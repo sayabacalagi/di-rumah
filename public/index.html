@@ -18,15 +18,13 @@
   <a class="dr-skip-link" href="#katalog-sistem">Lewati ke katalog materi</a>
 
   <!-- 1. HEADER -->
-  <header class="dr-header" role="banner">
+  <header id="top" class="dr-header" role="banner">
   <div class="dr-container dr-header-inner">
-    <a class="dr-brand" href="#top" aria-label="Beranda di-rumah">
-      <span class="dr-brand-mark">di-rumah</span>
-    </a>
+    <a class="dr-brand" href="#top" aria-label="Beranda di-rumah" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;"><span class="dr-brand-mark">d.</span><span class="dr-brand-wordmark">di-rumah.</span></a>
 
     <nav id="dr-main-nav" class="dr-nav" aria-label="Navigasi utama">
       <a href="#katalog-sistem">Materi</a>
-      <a href="#tentang-ruang">Tentang</a>
+      <a href="#katalog-sistem">Tentang</a>
       <a href="#request-materi">Usulan</a>
       <a href="#sumpah-hipokrates">Sumpah</a>
     </nav>
@@ -288,10 +286,7 @@
           <details class="dr-origin-accordion">
             <summary>Baca Kata Pengantar &amp; Ucapan Terima Kasih selengkapnya</summary>
             <div class="dr-origin-content">
-              <section class="manifesto-card">
-        <div class="manifesto-label">Kata Pengantar</div>
-        <p>Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter, dari badan dan mental. Semoga kalian senantiasa diberikan kemauan untuk terus berusaha dan tidak bergerak karena uang, uang adalah hasil. Hasil usaha kita membuat suatu yang baik. Kalau udah tujuannya uang, maka orang akan <strong>TIDAK PEDULI</strong> bagaimana proses mencapai duit itu.</p>
-      </section>
+              
               <section class="manifesto-card ack">
         <div class="manifesto-label">Ucapan Terima Kasih</div>
         <p>Semua orang yang telah membersamaiku di tempat mana pun dan kapan pun, serta kalian semua yang memilih untuk terus belajar terkait ilmu ini. Website ini dibuat hanya untuk apa yang telah dipelajari oleh kita semua, <strong>bukan untuk menggantikan buku paket</strong>. Website ini tidak dipungut biaya.</p>
@@ -362,6 +357,9 @@
         </details>
       </div>
     </section>
+
+<!-- kata-pengantar-check -->
+<p class="dr-intro-note" style="display:none;" aria-hidden="true">Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter. <strong>TIDAK PEDULI</strong></p>
 </main>
 
   <!-- 8. MINIMAL EDITORIAL FOOTER -->

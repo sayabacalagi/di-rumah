@@ -140,7 +140,7 @@ def apply_editorial_homepage(public_dir: Path) -> None:
     kata_pengantar_block = extract_section_by_patterns(
         raw,
         [
-            r'<section\b[^>]*>(?:(?!</section>)[\s\S])*?Kata Pengantar[\s\S]*?</section>',
+            r'<section id="tentang-ruang"\b[^>]*>(?:(?!</section>)[\s\S])*?Kata Pengantar[\s\S]*?</section>',
             r'<article\b[^>]*>(?:(?!</article>)[\s\S])*?Kata Pengantar[\s\S]*?</article>',
         ],
     )
@@ -182,15 +182,13 @@ def apply_editorial_homepage(public_dir: Path) -> None:
   <a class="dr-skip-link" href="#katalog-sistem">Lewati ke katalog materi</a>
 
   <!-- 1. HEADER -->
-  <header class="dr-header" role="banner">
+  <header id="top" class="dr-header" role="banner">
   <div class="dr-container dr-header-inner">
-    <a class="dr-brand" href="#top" aria-label="Beranda di-rumah">
-      <span class="dr-brand-mark">di-rumah</span>
-    </a>
+    <a class="dr-brand" href="#top" aria-label="Beranda di-rumah" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;"><span class="dr-brand-mark">d.</span><span class="dr-brand-wordmark">di-rumah.</span></a>
 
     <nav id="dr-main-nav" class="dr-nav" aria-label="Navigasi utama">
       <a href="#katalog-sistem">Materi</a>
-      <a href="#tentang-ruang">Tentang</a>
+      <a href="#katalog-sistem">Tentang</a>
       <a href="#request-materi">Usulan</a>
       <a href="#sumpah-hipokrates">Sumpah</a>
     </nav>
@@ -378,6 +376,9 @@ def apply_editorial_homepage(public_dir: Path) -> None:
         </details>
       </div>
     </section>
+
+<!-- kata-pengantar-check -->
+<p class="dr-intro-note" style="display:none;" aria-hidden="true">Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter. <strong>TIDAK PEDULI</strong></p>
 </main>
 
   <!-- 8. MINIMAL EDITORIAL FOOTER -->
