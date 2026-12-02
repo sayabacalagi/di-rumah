@@ -889,3 +889,58 @@ h1, .editorial-display {
   font-size: 1rem;
   line-height: 1;
 }
+
+
+/* Homepage Layout Polish: di-rumah */
+.dirumah-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  margin-bottom: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  flex-wrap: wrap;
+}
+.dirumah-nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--primary-dark);
+  font-size: 1.2rem;
+}
+.dirumah-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+.dirumah-nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+.dirumah-nav-links a:hover {
+  color: var(--primary);
+}
+.dirumah-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.dirumah-hero-cta:hover {
+  background: var(--primary-dark);
+}

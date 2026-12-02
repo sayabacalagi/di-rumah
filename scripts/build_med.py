@@ -636,6 +636,18 @@ def build():
     oath_items_html = "".join(f"<li>{format_inline(o, img_map)}</li>" for o in home_data["oath"])
 
     home_body = f"""
+    <nav class="dirumah-nav" aria-label="Navigasi utama di-rumah">
+      <a class="dirumah-nav-brand" href="/">
+        <span class="brand-monogram" aria-hidden="true">d.</span>
+        <span class="brand-wordmark">di-rumah</span>
+      </a>
+      <div class="dirumah-nav-links">
+        <a href="#katalog-sistem">Materi</a>
+        <a href="#tentang-di-rumah">Tentang</a>
+        <a href="#req-heading">Request Materi</a>
+        <a href="#account-auth-bar">Masuk</a>
+      </div>
+    </nav>
     <section id="account-auth-bar" class="auth-strip" aria-label="Akun peserta belajar">
       <div>
         <div id="auth-status-label" class="auth-status">Mode Tamu (Akun @xxx belum masuk)</div>
