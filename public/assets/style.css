@@ -2265,11 +2265,11 @@ main table {
   gap: 10px;
 }
 
-[data-system-slug].dr-card-locked {
+[data-lesson-slug].dr-card-locked {
   position: relative;
 }
 
-[data-system-slug].dr-card-locked::after {
+[data-lesson-slug].dr-card-locked::after {
   content: "Masuk @handle untuk membuka";
   display: inline-block;
   margin-top: 8px;

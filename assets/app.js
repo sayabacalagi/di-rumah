@@ -1444,26 +1444,19 @@
     const activeHandle = getActiveHandle();
     const isUnlocked = Boolean(activeHandle);
 
-    // 1. Tandai kartu modul di beranda saat masih terkunci
-    document.querySelectorAll("[data-system-slug]").forEach((card) => {
+    // 1. Tandai kartu submateri di halaman sistem organ saat masih terkunci
+    document.querySelectorAll("[data-lesson-slug]").forEach((card) => {
       card.classList.toggle("dr-card-locked", !isUnlocked);
     });
 
-    // 2. Kunci halaman sistem organ & halaman submateri jika diakses langsung tanpa @handle
+    // 2. Kunci HANYA halaman isi submateri (#lesson-app) jika diakses tanpa @handle
     const lessonApp = document.getElementById("lesson-app");
-    const systemCards = document.querySelectorAll("[data-lesson-slug]");
-    const isProtectedPage = Boolean(lessonApp || systemCards.length > 0);
-    if (!isProtectedPage) return;
+    if (!lessonApp) return;
 
     const targets = [];
-    if (lessonApp) {
-      ["#stage-pretest", "#stage-material", "#stage-posttest", "#no-quiz-complete-wrap", ".stage-bar"].forEach((sel) => {
-        lessonApp.querySelectorAll(sel).forEach((el) => targets.push(el));
-      });
-    }
-    if (systemCards.length > 0) {
-      document.querySelectorAll(".lesson-grid, .group-heading, #system-search, #system-filters").forEach((el) => targets.push(el));
-    }
+    ["#stage-pretest", "#stage-material", "#stage-posttest", "#no-quiz-complete-wrap", ".stage-bar"].forEach((sel) => {
+      lessonApp.querySelectorAll(sel).forEach((el) => targets.push(el));
+    });
 
     const existingGate = document.getElementById("dirumah-handle-gate");
     if (isUnlocked) {
@@ -1519,12 +1512,11 @@
   function initMaterialAccessGate() {
     document.addEventListener("click", (e) => {
       if (getActiveHandle()) return;
-      const guardedLink = e.target.closest("[data-system-slug], [data-lesson-slug], a[href='#dr-catalog-cta']");
+      const guardedLink = e.target.closest("[data-lesson-slug]");
       if (!guardedLink) return;
-      if (guardedLink.matches("[data-system-slug]") || guardedLink.matches("[data-lesson-slug]")) {
-        e.preventDefault();
-        openAccountPrompt("Buat atau masuk dengan @handle belajarmu dulu untuk mengakses materi.");
-      }
+      e.preventDefault();
+      const opened = openAccountPrompt("Buat atau masuk dengan @handle belajarmu dulu untuk membuka submateri ini.");
+      if (!opened) window.location.href = "/#account-auth-bar";
     });
 
     window.addEventListener("dirumah:auth-changed", applyMaterialAccessGate);
