@@ -1542,6 +1542,144 @@
     applyMaterialAccessGate();
   }
 
+  /* === PHASE P3: KAOMOJI & READING PROGRESS === */
+  const BROTY_KAOMOJI_POOLS = {
+    explaining: [
+      "(｡•ᴗ•｡)", "(o･ω･o)", "( ˙▿˙ )", "(◕‿◕)", "(✿◠‿◠)",
+      "(„• ֊ •„)", "(๑´ㅂ`๑)", "( • ⩊ • )", "(*￣▽￣)b", "(b ᵔ▽ᵔ)b",
+      "(o´▽`o)", "( ´ ▽ ` )", "(⁀ᗢ⁀)", "(｡◕‿◕｡)", "(◕ᴗ◕✿)"
+    ],
+    thinking: [
+      "(｡•̀ᴗ-)✧", "(✧ω✧)", "ᕦ(ò_óˇ)ᕤ", "ᕙ(⇀‸↼‶)ᕗ",
+      "(─‿‿─)", "<(￣︶￣)>", "( ‾́ ◡ ‾́ )", "( ˙꒳˙ )", "(¯▿¯)"
+    ],
+    celebrating: [
+      "ヽ(・∀・)ﾉ", "(≧◡≦)", "(⌒▽⌒)☆", "٩(｡•́‿•̀｡)۶", "＼(≧▽≦)／",
+      "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧", "°˖✧◝(⁰▿⁰)◜✧˖°", "╰(˶✨ᴗ✨˶)╯", "(๑˃ᴗ˂)ﻭ",
+      "＼(￣▽￣)／", "(*≧ω≦*)", "ヽ(o＾▽＾o)ノ", "⸜(*ˊᗜˋ*)⸝"
+    ],
+    empathy: [
+      "(っ˘ω˘ς )", "(ノ_<。)ヾ(´ ▽ ` )", "(´-ω-`( _ _ )", "(; ω ; )ヾ(´∀`* )",
+      "(ｏ・_・)ノ”(ノ_<、)", "(⌒_⌒;)", "(￣▽￣*)ゞ", "ᕦ(ò_óˇ)ᕤ", "( ´ ω ` )"
+    ],
+    friends: [
+      "ヾ(・ω・)メ(・ω・)ノ", "ヽ( ⌒o⌒)人(⌒-⌒ )ﾉ", "(*＾ω＾)人(＾ω＾*)",
+      "\\( ˙▿˙ )/\\( ˙▿˙ )/", "(づ｡◕‿‿◕｡)づ", "(◍•ᴗ•◍)♡ ✧*。", "(^人^)"
+    ]
+  };
+
+  function pickBrotyKaomoji(poolName, usedSet) {
+    const pool = BROTY_KAOMOJI_POOLS[poolName] || BROTY_KAOMOJI_POOLS.explaining;
+    const available = usedSet ? pool.filter((k) => !usedSet.has(k)) : pool;
+    const source = available.length > 0 ? available : pool;
+    const chosen = source[Math.floor(Math.random() * source.length)];
+    if (usedSet) usedSet.add(chosen);
+    return chosen;
+  }
+
+  function appendKaomojiSpan(el, poolName, usedSet) {
+    if (!el || el.dataset.kaomojiDone === "1") return;
+    const span = document.createElement("span");
+    span.className = "broty-kaomoji";
+    span.setAttribute("aria-hidden", "true");
+    span.textContent = pickBrotyKaomoji(poolName, usedSet);
+    el.appendChild(span);
+    el.dataset.kaomojiDone = "1";
+  }
+
+  function initReadingProgressBar() {
+    const article = document.getElementById("lesson-article-body");
+    if (!article || document.getElementById("dr-reading-progress")) return;
+    const bar = document.createElement("div");
+    bar.id = "dr-reading-progress";
+    bar.setAttribute("aria-hidden", "true");
+    document.body.appendChild(bar);
+
+    const updateBar = () => {
+      const rect = article.getBoundingClientRect();
+      const total = Math.max(1, article.offsetHeight - window.innerHeight * 0.65);
+      const passed = Math.max(0, -rect.top);
+      const pct = Math.min(100, Math.max(0, (passed / total) * 100));
+      bar.style.width = pct.toFixed(1) + "%";
+    };
+    window.addEventListener("scroll", updateBar, { passive: true });
+    window.addEventListener("resize", updateBar, { passive: true });
+    updateBar();
+  }
+
+  function decorateBrotyKaomojis() {
+    const used = new Set();
+
+    // 1. Ganti kaomoji statis pada setiap blok 'Kata Broty' di artikel
+    const brotyTargets = document.querySelectorAll(
+      "#lesson-article-body .callout-title, #lesson-article-body blockquote > p:first-child, #lesson-article-body strong"
+    );
+    brotyTargets.forEach((el) => {
+      if (el.dataset.kaomojiDone === "1") return;
+      const txt = el.textContent || "";
+      if (!/Kata Broty/i.test(txt)) return;
+
+      // Tandai parent blockquote sebagai tip Broty agar dapat aksen Terracotta
+      const bq = el.closest("blockquote");
+      if (bq) bq.classList.add("is-broty-tip");
+
+      // Bersihkan kaomoji statis lama tepat setelah 'Kata Broty'
+      el.childNodes.forEach((node) => {
+        if (node.nodeType === Node.TEXT_NODE && /Kata Broty/i.test(node.nodeValue || "")) {
+          node.nodeValue = node.nodeValue.replace(/(Kata Broty)[^
+]*/i, "$1");
+        }
+      });
+      appendKaomojiSpan(el, "explaining", used);
+    });
+
+    // 2. Tambahkan kaomoji kontekstual pada setiap .broty-state-banner
+    const stateToPool = {
+      thinking: "thinking",
+      explaining: "explaining",
+      celebrating: "celebrating",
+      reminder: "empathy",
+      resting: "empathy",
+      default: "friends"
+    };
+    document.querySelectorAll(".broty-state-banner").forEach((banner) => {
+      const stateKey = banner.dataset.brotyState || "default";
+      const kicker = banner.querySelector(".broty-state-kicker");
+      appendKaomojiSpan(kicker, stateToPool[stateKey] || "explaining", used);
+    });
+
+    // 3. Tambahkan kaomoji ramah pada kartu kunci @handle jika muncul
+    const gateHeading = document.querySelector("#dirumah-handle-gate h2");
+    if (gateHeading) appendKaomojiSpan(gateHeading, "friends", used);
+  }
+
+  function initSubmateriEditorialPolish() {
+    initReadingProgressBar();
+    decorateBrotyKaomojis();
+
+    // Pantau banner hasil Pretest/Posttest yang muncul dinamis
+    const lessonApp = document.getElementById("lesson-app");
+    if (lessonApp && typeof MutationObserver !== "undefined") {
+      const usedDynamic = new Set();
+      const obs = new MutationObserver(() => {
+        decorateBrotyKaomojis();
+        lessonApp.querySelectorAll(".score-banner, #pretest-result, #posttest-result").forEach((el) => {
+          if (el.dataset.kaomojiDone === "1") return;
+          const txt = (el.textContent || "").trim();
+          if (!txt) return;
+          const m = txt.match(/(\d{1,3})\s*%/);
+          const score = m ? parseInt(m[1], 10) : 80;
+          const pool = score >= 75 ? "celebrating" : "empathy";
+          const target = el.querySelector("strong, h3, h4") || el;
+          appendKaomojiSpan(target, pool, usedDynamic);
+          el.dataset.kaomojiDone = "1";
+        });
+      });
+      obs.observe(lessonApp, { childList: true, subtree: true });
+    }
+  }
+  /* === END PHASE P3 === */
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -1554,5 +1692,6 @@
     initSystemPage();
     initLessonPage();
     initMaterialAccessGate();
+    initSubmateriEditorialPolish();
   });
 })();
