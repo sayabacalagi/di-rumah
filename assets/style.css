@@ -2445,3 +2445,16 @@ button,
   background: rgba(37, 76, 67, 0.08);
   border-color: var(--dr-forest, #254C43);
 }
+
+
+#account-auth-bar.is-force-open,
+#account-auth-bar:not(.is-collapsed) {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  max-height: none !important;
+}
+#account-auth-bar.is-force-open *,
+#account-auth-bar:not(.is-collapsed) * {
+  visibility: visible !important;
+}

@@ -1,3 +1,60 @@
+/* === ACCOUNT PANEL VISIBILITY FIX === */
+(function () {
+  function forceShowAccountForm(triggerEl) {
+    var bar =
+      document.getElementById("account-auth-bar") ||
+      document.querySelector("[data-account-panel], .account-auth-bar, #dr-account-panel");
+    if (!bar) return false;
+
+    var isCurrentlyOpen =
+      !bar.classList.contains("is-collapsed") &&
+      !bar.classList.contains("hidden") &&
+      bar.classList.contains("is-force-open");
+
+    if (isCurrentlyOpen) {
+      bar.classList.add("is-collapsed");
+      bar.classList.remove("is-force-open");
+      if (triggerEl) triggerEl.setAttribute("aria-expanded", "false");
+      return true;
+    }
+
+    bar.classList.remove("is-collapsed");
+    bar.classList.remove("hidden");
+    bar.classList.add("is-force-open");
+    bar.style.setProperty("display", "block", "important");
+
+    var hiddenKids = bar.querySelectorAll(".hidden, [hidden]");
+    for (var i = 0; i < hiddenKids.length; i++) {
+      var el = hiddenKids[i];
+      if (el.id === "auth-logout-btn") continue;
+      el.classList.remove("hidden");
+      el.removeAttribute("hidden");
+      el.style.removeProperty("display");
+    }
+
+    var btn = triggerEl || document.getElementById("dr-account-toggle");
+    if (btn) btn.setAttribute("aria-expanded", "true");
+
+    var handleInput =
+      document.getElementById("auth-handle-input") ||
+      bar.querySelector("input[type='text'], input[name*='handle'], input");
+    if (handleInput) {
+      setTimeout(function () { handleInput.focus(); }, 100);
+    }
+    return true;
+  }
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(
+      "#dr-account-toggle, [data-account-toggle], button[aria-controls='account-auth-bar']"
+    );
+    if (!btn) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    forceShowAccountForm(btn);
+  }, true);
+})();
+
 /* === ACCOUNT TOGGLE RESCUE === */
 (function () {
   function toggleAccountBarFallback(triggerEl) {
