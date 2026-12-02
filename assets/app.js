@@ -1449,23 +1449,48 @@
       card.classList.toggle("dr-card-locked", !isUnlocked);
     });
 
-    // 2. Kunci HANYA halaman isi submateri (#lesson-app) jika diakses tanpa @handle
+    // 2. Deteksi halaman submateri (baik lewat #lesson-app maupun #stage-pretest)
     const lessonApp = document.getElementById("lesson-app");
-    if (!lessonApp) return;
+    const preSection = document.getElementById("stage-pretest");
+    if (!lessonApp && !preSection) return;
 
-    const targets = [];
-    ["#stage-pretest", "#stage-material", "#stage-posttest", "#no-quiz-complete-wrap", ".stage-bar"].forEach((sel) => {
-      lessonApp.querySelectorAll(sel).forEach((el) => targets.push(el));
-    });
+    const targetSelectors = [
+      "#stage-pretest",
+      "#stage-material",
+      "#stage-posttest",
+      "#no-quiz-complete-wrap",
+      ".stage-bar"
+    ];
+    const targets = Array.from(document.querySelectorAll(targetSelectors.join(", ")));
 
     const existingGate = document.getElementById("dirumah-handle-gate");
     if (isUnlocked) {
-      targets.forEach((el) => el.classList.remove("dr-gate-hidden"));
+      targets.forEach((el) => {
+        el.classList.remove("dr-gate-hidden");
+        el.style.removeProperty("display");
+        el.querySelectorAll("input, button").forEach((ctrl) => {
+          if (ctrl.dataset.gateDisabled === "1") {
+            ctrl.disabled = false;
+            delete ctrl.dataset.gateDisabled;
+          }
+        });
+      });
       if (existingGate) existingGate.remove();
       return;
     }
 
-    targets.forEach((el) => el.classList.add("dr-gate-hidden"));
+    // Kunci penuh semua tahap (Pretest, Materi, Posttest) saat tamu
+    targets.forEach((el) => {
+      el.classList.add("dr-gate-hidden");
+      el.style.setProperty("display", "none", "important");
+      el.querySelectorAll("input, button").forEach((ctrl) => {
+        if (!ctrl.disabled) {
+          ctrl.disabled = true;
+          ctrl.dataset.gateDisabled = "1";
+        }
+      });
+    });
+
     const accPanel = document.getElementById("account-auth-bar");
     if (accPanel) accPanel.classList.remove("is-collapsed");
 
@@ -1483,26 +1508,20 @@
             <h2>Buat @handle belajar dulu, yuk.</h2>
           </div>
         </div>
-        <p>Untuk membuka materi dan menyimpan progres Pretest/Posttest lintas perangkat, silakan buat akun <strong>@handle</strong> baru atau masuk menggunakan akun yang sudah kamu punya di panel akun.</p>
+        <p>Untuk membuka Pretest, materi, dan menyimpan progres belajar lintas perangkat, silakan buat akun <strong>@handle</strong> baru atau masuk terlebih dahulu.</p>
         <div class="dr-handle-gate-actions">
           <button type="button" class="btn" id="btn-gate-open-auth">Buat / Masuk @handle</button>
           <a href="/" class="btn btn-secondary">Kembali ke Beranda</a>
         </div>
       `;
 
-      const anchor = lessonApp || document.querySelector("main") || document.body;
-      if (lessonApp) {
-        lessonApp.insertBefore(gate, lessonApp.firstChild);
-      } else {
-        const firstGrid = document.querySelector(".lesson-grid, .group-heading");
-        if (firstGrid && firstGrid.parentNode) firstGrid.parentNode.insertBefore(gate, firstGrid);
-        else anchor.appendChild(gate);
-      }
+      const host = lessonApp || (preSection ? preSection.parentNode : document.querySelector("main")) || document.body;
+      host.insertBefore(gate, host.firstChild);
 
       const btnOpen = gate.querySelector("#btn-gate-open-auth");
       if (btnOpen) {
         btnOpen.addEventListener("click", () => {
-          const opened = openAccountPrompt("Buat akun @handle atau masuk terlebih dahulu untuk membuka materi ini.");
+          const opened = openAccountPrompt("Buat akun @handle atau masuk terlebih dahulu untuk membuka Pretest dan materi ini.");
           if (!opened) window.location.href = "/#account-auth-bar";
         });
       }
