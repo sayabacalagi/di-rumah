@@ -1,5 +1,58 @@
-we gonna belajar tabel 10x10 // YOU CAN OPEN YOUR harrison 20th 
-Tabel 23. Daftar Penyakit Sistem Hematologi dan Imunologi No Daftar Penyakit 1 Anemia aplastik Tingkat Kemampuan 2 2 Anemia defisiensi besi 4 3 Anemia makrositik 3A 4 Anemia hemolitik 3A 5 Anemia megaloblastik 3A 6 Hemoglobinopati 2 7 Polisitemia 2 8 Gangguan pembekuan darah (trombositopenia, hemofilia, Von Willebrand's disease) 2 9 Disseminates Intravascular Coagulation (DIC) 10 Agranulositosis 2 2 11 Inkompatibilitas golongan darah 2 Timus 12 Timoma Kelenjar Limfe dan Darah 1 13 Limfoma non-Hodgkin's, Hodgkin's 14 Leukemia akut, kronik 1 2 15 Mieloma multiple 16 Limfadenopati 1 3A 17 Limfadenitis 3A Infeksi 18 Bakteremia 19 Demam dengue, DHF 3B 4 20 Dengue shock syndrome 21 Malaria 3B 4 22 Leishmaniasis dan tripanosomiasis 23 Toxoplasmosis 2 3A 24 Toxoplasmosis pada anak 25 Leptospirosis (tanpa komplikasi) 2 4 26 Leptospirosis pada anak 27 Sepsis 2 3B 28 Thalasemia 29 Immune Trombositopenia Purpura 3A 3A 160 No Daftar Penyakit Tingkat Kemampuan 30 Hemofilia 31 Von Willebrand Disease Penyakit Autoimun 3A 1 32 Lupus eritematosus sistemik 33 Lupus eritematosus sistemik pada anak 3A 2 34 Lupus eritematosus sistemik ringan dan remisi 4 (rujuk balik) 35 Poliarteritis nodosa 36 Polimialgia reumatik 1 1 37 Polimiositis 38 Reaksi anafilaktik 1 4 39 Demam reumatik 40 Artritis reumatoid 3A 3A 41 Artritis reumatoid rujuk balik 42 Juvenile idiopathic arthritis 4 2 43 Henoch-schoenlein purpura 44 Eritema multiformis 2 2 45 Imunodefisiensi 46 Spondilitis ankilosa 2 2 47 Skleroderma 48 Miositis 2 1 49 Vaskulitis 50 Artritis psoriatik 1 3A 51 Artritis autoimun lainnya 2
+---
+title: "Peta Kompetensi SKDI & Pengantar Hematologi dan Imunologi"
+authors:
+  - "Lazuardi Akbar, dr."
+primary_textbook:
+  - "Harrison's Principles of Internal Medicine, 20th Ed"
+  - "Oxford Handbook of Clinical Specialties"
+topic_last_updated: "2026-12-02"
+tags:
+  - hematoimunologi
+  - penyakit-dalam
+  - landing-page
+  - skdi
+---
 
-PREFACE
-Fig 8.1 From Bram Stoker’s ‘Dracula’ to ‘Bu y the Vampire Slayer’ and the ‘Twilight’ series, we have been fascinated by the undying allure of vampires. Many times, perched by the unsuspecting patient’s antecubital fossa in the middle of the night, armed with a cannula and a variable degree of compe tency, we may have often felt like one ourselves. One theory regarding the origin of the vampire legend is that the hysteria arose because of outbreaks of infectious diseases that were associated with ab normal bleeding. For example, it is thought that the epidemic of supposed vampirism in the Serbian vil lage of Medvegia in 1731 was in fact due to anthrax whereby a ected individuals developed dissemin ated intravascular coagulation (DIC), causing them to bleed from their nose and mouth. Image courtesy of Eoin Kelleher. We thank Drew Provan and Siobhan Glavey, our Specialist Readers for this chapter. 319 A sense of humourism Whilst our understanding of blood has changed emphatically with the advent of medical research, its importance in health and disease is a common theme throughout human history and culture. Hippocrates (460– 370BC) first described the four bodily fluids, or humours (Latin umor = body fluid): blood, phlegm, and yellow and black bile. This is not bile and phlegm as we know it; rather, it was postulated by Fahråeus (1921, the Swedish physician who pioneered the ESR, p368) that humourism arose from watching blood coagulate in vitro: distilling into layers of bilious yellow serum floating on a scurf of white cells, with the dark red- black clot of erythrocytes lurking in the depths of the sample. These four humours were later elaborated by Roman physician, surgeon, and philosopher Claudius Galen (c.129– c.201AD) who attributed physical and behav ioural traits to each humour: sanguine people are warm hearted and confident, the phlegmatic practical and rational, those with a choleric nature are fiery and passionate, while the melancholic (melas = black, khole = bile) are depressed yet creative.1 It was thought that an imbalance of any of these elements was the source of disease, a belief which led to the wide- scale recommendation of the removal of the excess bodily fluid: expectoration, purging, and most popularly, bloodletting. William Harvey, Sydenham, and Dupuytren are among the famous names who celebrated this cure, with Harvey stating that ‘daily experience satis fies us that bloodletting has a most salutary e ect in many diseases, and is indeed the foremost among all the general remedial means’. Many tools were developed to aid this procedure, notably a collecting bowl with a convenient notch for the antecubital fossa or neck: the predecessor of the modern kidney dish. Such was the conviction of the healing brought about by bloodletting that ‘haematomania’ reigned despite a suspicious degree of mortality. Indeed, it may have even killed inaugural US president George Washington in 1799: on developing laryngitis he was enthusiastically bled four times by his personal physician, and died 24 hours after symptom onset. Eventually, the credibility of this practice waned, and by 1860 it had virtually disappeared. However, venesection still plays an important role in the manage ment of haemochromatosis (p284) and polycythaemia rubra vera (p362). Fig 8.2 A normal blood film, with a neutrophil, red cells, and platelets (arrows). © Prof. K Lewandowski & Dr H Jastrow
+Peta kompetensi **51 Penyakit Sistem Hematologi dan Imunologi (SKDI)** serta tinjauan sejarah fisiologi darah dan koagulasi.
+
+---
+
+### A. Peta Kompetensi Penyakit Hematologi & Imunologi (51 Penyakit SKDI)
+
+| No | Daftar Penyakit | SKDI | No | Daftar Penyakit | SKDI |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| **1** | Anemia aplastik *(Hematologi)* | **2** | **27** | Sepsis | **3B** |
+| **2** | Anemia defisiensi besi | **4** | **28** | Talasemia | **3A** |
+| **3** | Anemia makrositik | **3A** | **29** | *Immune Thrombocytopenia Purpura* (ITP) | **3A** |
+| **4** | Anemia hemolitik | **3A** | **30** | Hemofilia | **3A** |
+| **5** | Anemia megaloblastik | **3A** | **31** | *Von Willebrand Disease* | **1** |
+| **6** | Hemoglobinopati | **2** | **32** | Lupus eritematosus sistemik (SLE) *(Autoimun)* | **3A** |
+| **7** | Polisitemia | **2** | **33** | SLE pada anak | **2** |
+| **8** | Gangguan pembekuan darah (trombositopenia, hemofilia, vWD) | **2** | **34** | SLE ringan dan remisi (rujuk balik) | **4** |
+| **9** | *Disseminated Intravascular Coagulation* (DIC) | **2** | **35** | Poliarteritis nodosa | **1** |
+| **10** | Agranulositosis | **2** | **36** | Polimialgia reumatik | **1** |
+| **11** | Inkompatibilitas golongan darah | **2** | **37** | Polimiositis | **1** |
+| **12** | Timoma *(Timus)* | **1** | **38** | Reaksi anafilaktik | **4** |
+| **13** | Limfoma non-Hodgkin, Hodgkin *(Limfe & Darah)* | **1** | **39** | Demam reumatik | **3A** |
+| **14** | Leukemia akut, kronik | **2** | **40** | Artritis reumatoid | **3A** |
+| **15** | Mieloma multipel | **1** | **41** | Artritis reumatoid rujuk balik | **4** |
+| **16** | Limfadenopati | **3A** | **42** | *Juvenile idiopathic arthritis* | **2** |
+| **17** | Limfadenitis | **3A** | **43** | *Henoch–Schönlein purpura* (Vaskulitis IgA) | **2** |
+| **18** | Bakteremia *(Infeksi & Koagulasi)* | **3B** | **44** | Eritema multiformis | **2** |
+| **19** | Demam dengue, DHF | **4** | **45** | Imunodefisiensi | **2** |
+| **20** | *Dengue shock syndrome* (DSS) | **3B** | **46** | Spondilitis ankilosa | **2** |
+| **21** | Malaria | **4** | **47** | Skleroderma | **2** |
+| **22** | Leishmaniasis dan tripanosomiasis | **2** | **48** | Miositis | **1** |
+| **23** | Toksoplasmosis | **3A** | **49** | Vaskulitis | **1** |
+| **24** | Toksoplasmosis pada anak | **2** | **50** | Artritis psoriatik | **3A** |
+| **25** | Leptospirosis (tanpa komplikasi) | **4** | **51** | Artritis autoimun lainnya | **2** |
+| **26** | Leptospirosis pada anak | **2** | | | |
+
+---
+
+### B. Catatan Pengantar: Dari Humorisme ke Hematologi Modern
+
+> [!abstract] Refleksi Historis & Klinis Darah
+> * **Koagulasi *In Vitro* & Teori Empat Humor:** Hippocrates dan Galen mendeskripsikan empat cairan tubuh (*darah, flegma, empedu kuning, empedu hitam*) yang sebenarnya berawal dari pengamatan lapisan pembekuan darah *in vitro* (serum kuning di atas *buffy coat* leukosit dan bekuan eritrosit merah kehitaman di dasar tabung).
+> * **Dari *Bloodletting* ke Veneseksi Terarah:** Praktik flebotomi berlebihan (*haematomania*) di masa lampau terbukti berbahaya, dan kini hanya dipertahankan secara berbasis bukti sebagai **veneseksi terapeutik** pada **hemokromatosis** dan **polisitemia rubra vera**.
+> * **Infeksi & Koagulopati (DIC):** Wabah yang memicu legenda "vampir" di Medvegia (1731) diduga merupakan wabah **antraks** yang memicu *Disseminated Intravascular Coagulation* (DIC) dengan perdarahan spontan dari hidung dan mulut.

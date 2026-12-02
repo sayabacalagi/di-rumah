@@ -1,5 +1,74 @@
-we gonna belajar tabel 10x10 // YOU CAN OPEN YOUR harrison 20th 
-Tabel 22. Daftar Penyakit Sistem Endokrin, Metabolik dan Nutrisi No Daftar Penyakit Tingkat Kemampuan Endocrine Glands 1 Diabetes melitus tipe 1 tanpa komplikasi 4 2 Diabetes melitus tipe 1 pada anak 2 3 Diabetes melitus tipe 2 4 4 Diabetes melitus tipe 2 pada anak 2 5 Diabetes melitus tipe lain (intoleransi glukosa akibat penyakit lain atau obat-obatan) 3A 6 Abses diabetik 3A 7 Gangren diabetik 3A 8 Ketoasidosis diabetikum 3B 9 Hiperglikemi hiperosmolar non ketotik 10 Hipoglikemia ringan 3B 4 11 Hipoglikemia berat 12 Diabetes insipidus 3B 2 13 Akromegali, gigantisme 14 Defisiensi hormon pertumbuhan 15 hiponatremia) 2 2 Gangguan elektrolit dengan penyebab endokrin (neonatal 16 Hiperparatiroid hipokalsemia, neonatal 2 17 Hipoparatiroid 2 2 18 Hipertiroid 19 Hipertiroid pada anak 3A 2 20 Rujuk balik Hipertiroid 21 Tirotoksikosis 4 3B 22 Hipotiroid 23 Hipotiroid pada bayi / anak 3A 2 24 Goiter 25 Goiter pada anak 3A 2 26 Rujuk balik Goiter 27 Tiroiditis 4 3A 28 Cushing's disease 3B 158 29 Cushing's disease pada anak 30 Krisis adrenal 2 3B No Daftar Penyakit Tingkat Kemampuan 31 Addison's disease 32 Pubertas prekoks 1 2 33 Hipogonadisme 34 Prolaktinemia 2 1 35 Adenoma tiroid 36 Karsinoma tiroid Gizi dan Metabolisme 2 2 37 Malnutrisi energi-protein 38 Defisiensi vitamin 4 4 39 Defisiensi mineral 40 Dislipidemia 4 4 41 Dislipidemia pada anak 42 Porfiria 2 1 43 Hiperurisemia 44 Hiperurisemia pada anak 4 2 45 Obesitas 46 Obesitas pada anak 4 3A 47 Sindroma metabolic 48 Stunting (perawakan pendek) 4 4
+---
+title: "Peta Kompetensi SKDI & Pengantar Endokrinologi Klinis"
+authors:
+  - "Lazuardi Akbar, dr."
+primary_textbook:
+  - "Harrison's Principles of Internal Medicine, 20th Ed"
+  - "Oxford Handbook of Clinical Medicine"
+topic_last_updated: "2026-12-02"
+tags:
+  - endokrinologi
+  - penyakit-dalam
+  - landing-page
+  - skdi
+---
 
-PREFACE:
-portant Egyptian pharaoh of the 18th dynasty, reigning from 1365 to 1348 BC. Akhenaten made radical changes in Egypt including establishing a new capital and forming a new religion associated with a pacifist philosophy and a deep respect for nature. He also en couraged a new concept of art in which sculptures or reliefs portraying the pharaoh were no longer highly idealized. Akhenaten was then often portrayed as a person with a prominent jaw, sunken chest, bulky ab domen, and gynecoid fat distribution. Several authors have suggested that Akhenaten su ered from ac romegaly, with or without hypogonadism, isolated hypogonadism, or rickets. His sometimes androgynous portrayal, with wide hips, an elongated head, almond eyes, square jaw, gynaecomastia, and no male genitalia have also led some to suggest possible diagnoses of Klinefelter’s syndrome or even gender dysphoria. Artwork by Gillian Turner. We thank Helen Turner, Rustam Rea, and Michael Matheou, our Specialist Readers and Oliver Mowforth, our Junior Reader for this chapter. We also thank Michael Matheou for contributing to this chapter. 197 The essence of endocrinology For scientists • Define a syndrome, and match it to a gland malfunction. • Measure the gland’s output in the peripheral blood. Define clinical syndromes associated with too much or too little secretion (hyper- and hypo- syndromes, respectively; eu- means normal, neither  nor , as in euthyroid). Note factors that may make measurement variable, eg diurnal release of cortisol. • If suspecting hormone deficiency, test by stimulating the gland that produces it (eg short ACTH stimulation test or Synacthen® test in Addison’s). If the gland is not functioning normally, there will be a blunted response to stimulation. • If suspecting hormone excess, test by inhibiting the gland that produces it (eg dexamethasone suppression test in Cushing’s). If there is a hormone- secreting tumour then this will fail to suppress via normal feedback mechanisms. • Find a way to image the gland. NB: non- functioning tumours or ‘incidentalomas’ may be found in health, see p218. Imaging alone does not make the diagnosis. • Aim to halt disease progression; diet and exercise can stop progression of im paired fasting glucose to frank diabetes. 1, 2 For other glands, halting progression will depend on understanding autoimmunity, and the interaction of genes and environment. In thyroid autoimmunity (an archetypal autoimmune disease), it is possible to track interactions between genes and environment (eg smoking and stress) via expression of immunologically active molecules (HLA class I and II, adhesion molecules, cytokines, CD40, and complement regulatory proteins). 3 Endocrinologists love this reductionist approach, but have been less successful at understanding emergent phenomena— those properties and performances of ours that cannot be predicted from full knowledge of our perturbed parts. We under stand the diurnal nature of cortisol secretion, for example, but the science of re lating this to dreams, the consolidation of memory, and the psychopathology of families and other groups (such as the endocrinology ward round you may be about to join) is in its infancy. But as doctors we are steeped in the hormonal lives of pa tients (as they are in ours)— and we may as well start by recognizing this now. For those doing exams ‘What’s wrong with him?’ your examiner asks, boldly. While you apologize to the patient for this rudeness by asking, ‘Is it alright if we speak about you as if you weren’t here?’, think to yourself that if you were a betting person you would wager that the diagnosis will be endocrinological. In no other discipline are ge stalt impressions so characteristic. To get good at recognizing these conditions, spend time in endocrinology outpatients and looking at collections of clinical photographs. Also, specific cutaneous signs are important, as follows. Thyrotoxicosis: hair loss; pretibial myxoedema (confusing term, p212); onycholysis (nail separation from the nailbed); bulging eyes (exophthalmos/ proptosis). Hypothyroidism: hair loss; eyebrow loss; cold, pale skin; characteristic face. You might, perhaps should, fail your exam if you blurt out ‘Toad- like face’. Cushing’s syndrome: central obesity and wasted limbs (= ‘lemon on sticks’ see fig 5.2); proximal myopathy; moon face; bu alo hump; supraclavicular fat pads; striae. Addison’s disease: hyperpigmentation (face, neck, palmar cre ases), postural hypotension. Acromegaly: acral (distal) + soft tissue overgrowth; big jaws (macrognathia), hands, and feet; the skin is thick; facial features are coarse. Hyperandrogenism (): hirsutism; temporal balding; acne. Hypopituitarism: pale or yellow- tinged thinned skin, resulting in fine wrinkling around the eyes and mouth, making the patient look older. Hypoparathyroidism: dry, scaly, pu y skin; brittle nails; coarse hair. Pseudohypoparathyroidism: short stature, short neck, and short 4th and 5th metacarpals. Fig 5.2 ‘Lemon on sticks.’
+Peta kompetensi **48 Penyakit Sistem Endokrin, Metabolik, dan Nutrisi (SKDI)** beserta prinsip evaluasi endokrinologi klinis dan tanda kutaneus khas (*gestalt impressions*).
+
+---
+
+### A. Peta Kompetensi Penyakit Endokrin, Metabolik & Nutrisi (48 Penyakit SKDI)
+
+| No | Daftar Penyakit | SKDI | No | Daftar Penyakit | SKDI |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| **1** | Diabetes melitus tipe 1 tanpa komplikasi | **4** | **25** | Goiter pada anak | **2** |
+| **2** | Diabetes melitus tipe 1 pada anak | **2** | **26** | Rujuk balik Goiter | **4** |
+| **3** | Diabetes melitus tipe 2 | **4** | **27** | Tiroiditis | **3A** |
+| **4** | Diabetes melitus tipe 2 pada anak | **2** | **28** | *Cushing's disease* | **3B** |
+| **5** | Diabetes melitus tipe lain (akibat penyakit/obat) | **3A** | **29** | *Cushing's disease* pada anak | **2** |
+| **6** | Abses diabetik | **3A** | **30** | Krisis adrenal | **3B** |
+| **7** | Gangren diabetik | **3A** | **31** | *Addison's disease* | **1** |
+| **8** | Ketoasidosis diabetikum (KAD) | **3B** | **32** | Pubertas prekoks | **2** |
+| **9** | Hiperglikemi hiperosmolar non-ketotik (HONK/HHS) | **3B** | **33** | Hipogonadisme | **2** |
+| **10** | Hipoglikemia ringan | **4** | **34** | Prolaktinemia | **1** |
+| **11** | Hipoglikemia berat | **3B** | **35** | Adenoma tiroid | **2** |
+| **12** | Diabetes insipidus | **2** | **36** | Karsinoma tiroid | **2** |
+| **13** | Akromegali, gigantisme | **2** | **37** | Malnutrisi energi-protein *(Gizi & Metabolik)* | **4** |
+| **14** | Defisiensi hormon pertumbuhan | **2** | **38** | Defisiensi vitamin | **4** |
+| **15** | Gangguan elektrolit penyebab endokrin (hiponatremia/hipokalsemia neonatal) | **2** | **39** | Defisiensi mineral | **4** |
+| **16** | Hiperparatiroid | **2** | **40** | Dislipidemia | **4** |
+| **17** | Hipoparatiroid | **2** | **41** | Dislipidemia pada anak | **2** |
+| **18** | Hipertiroid | **3A** | **42** | Porfiria | **1** |
+| **19** | Hipertiroid pada anak | **2** | **43** | Hiperurisemia | **4** |
+| **20** | Rujuk balik Hipertiroid | **4** | **44** | Hiperurisemia pada anak | **2** |
+| **21** | Tirotoksikosis | **3B** | **45** | Obesitas | **4** |
+| **22** | Hipotiroid | **3A** | **46** | Obesitas pada anak | **3A** |
+| **23** | Hipotiroid pada bayi / anak | **2** | **47** | Sindrom metabolik | **4** |
+| **24** | Goiter | **3A** | **48** | Stunting (perawakan pendek) | **4** |
+
+---
+
+### B. Catatan Pengantar: Esensi Endokrinologi Klinis
+
+> [!abstract] 5 Langkah Pendekatan Diagnostik Endokrin
+> 1. **Definisikan Sindrom & Kelenjar Target:** Cocokkan kumpulan gejala klinis dengan kelebihan (*hyper-*), kekurangan (*hypo-*), atau keseimbangan normal (*eu-*, seperti *euthyroid*) fungsi kelenjar.
+> 2. **Ukur Keluaran Hormon Perifer:** Perhatikan variasi fisiologis seperti **ritme diurnal kortisol** (puncak pagi hari, titik terendah tengah malam).
+> 3. **Uji Dinamis Sesuai Arah Kelainan:**
+>    * Curiga **defisiensi hormon** $\rightarrow$ lakukan **uji stimulasi** (misalnya *short ACTH stimulation / Synacthen test* pada penyakit Addison $\rightarrow$ respons tumpul).
+>    * Curiga **kelebihan hormon** $\rightarrow$ lakukan **uji supresi** (misalnya *dexamethasone suppression test* pada sindrom Cushing $\rightarrow$ gagal tersupresi oleh umpan balik normal).
+> 4. **Pencitraan Kelenjar Setelah Konfirmasi Biokimiawi:** Pencitraan saja tidak menegakkan diagnosis karena tingginya temuan tumor non-fungsional (*incidentaloma*) pada populasi sehat.
+> 5. **Hentikan Progresivitas Penyakit:** Intervensi gaya hidup (diet & olahraga) mencegah progresivitas *impaired fasting glucose* menjadi diabetes melitus tipe 2, sementara penyakit tiroid autoimun dipengaruhi interaksi genetik (HLA kelas I/II, CD40) dan lingkungan (merokok, stres).
+
+#### Tanda Inspeksi & Kutaneus Khas Endokrin (*Gestalt Impressions*)
+
+| Kondisi Endokrin | Ciri Klinis & Tanda Kulit/Wajah Khas |
+| :--- | :--- |
+| **Tirotoksikosis** | Kerontokan rambut, *pretibial myxoedema*, *onycholysis* (lepasnya lempeng kuku dari dasar kuku), dan eksoftalmus / proptosis |
+| **Hipotiroidisme** | Kerontokan rambut dan **sepertiga lateral alis**, kulit dingin pucat kering, serta wajah sembab khas |
+| **Sindrom Cushing** | Obesitas sentral dengan ekstremitas kurus (***"lemon on sticks"***), miopati proksimal, *moon face*, *buffalo hump*, bantalan lemak supraklavikula, dan striae keunguan |
+| **Penyakit Addison** | **Hiperpigmentasi** (wajah, leher, lipatan telapak tangan/mukosa) disertai hipotensi postural |
+| **Akromegali** | Pertumbuhan berlebih akral (distal) dan jaringan lunak: rahang besar (*macrognathia*), tangan dan kaki membesar, kulit tebal, fitur wajah kasar *(catatan historis: Firaun Akhenaten sering didiskusikan memiliki ciri akromegali/hipogonadisme)* |
+| **Hiperandrogenisme (Wanita)** | Hirsutisme, kebotakan pola temporal, dan akne |
+| **Hipopituitarisme** | Kulit tipis pucat kekuningan dengan kerutan halus di sekitar mata dan mulut sehingga tampak lebih tua |
+| **Hipoparatiroidisme** | Kulit kering bersisik dan sembab, kuku rapuh, serta rambut kasar |
+| **Pseudohipoparatiroidisme** | Perawakan pendek, leher pendek, dan **pemendekan metakarpal ke-4 dan ke-5** |
