@@ -210,6 +210,24 @@ def apply_editorial_homepage(public_dir: Path) -> None:
   </header>
 
   <main>
+
+<section id="account-auth-bar" class="dr-account-panel" aria-label="Akun peserta belajar">
+  <div class="dr-account-head">
+    <div>
+      <div id="auth-status-label" class="dr-account-status">Kamu sedang belajar sebagai tamu.</div>
+      <p class="dr-account-help">Masukkan <strong>@handle</strong> dan <strong>password</strong> untuk menyimpan atau memuat progres belajar.</p>
+    </div>
+  </div>
+  <div id="dr-account-form-fields" class="auth-form dr-auth-form" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;">
+    <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" style="display:inline-block;opacity:1;visibility:visible;" />
+    <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" style="display:inline-block;opacity:1;visibility:visible;" />
+    <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
+    <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
+    <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
+  </div>
+  <div id="auth-msg" class="dr-auth-msg" aria-live="polite" style="margin-top:8px;"></div>
+</section>
+
     <!-- 2. HERO (2-COLUMN EDITORIAL) -->
     <section class="dr-hero" aria-labelledby="dr-hero-title">
       <div class="dr-container dr-hero-grid">
@@ -376,23 +394,6 @@ def apply_editorial_homepage(public_dir: Path) -> None:
         </details>
       </div>
     </section>
-  
-<section id="account-auth-bar" class="dr-account-panel" aria-label="Akun peserta belajar">
-  <div class="dr-account-head">
-    <div>
-      <div id="auth-status-label" class="dr-account-status">Kamu sedang belajar sebagai tamu.</div>
-      <p class="dr-account-help">Masukkan <strong>@handle</strong> dan <strong>password</strong> untuk menyimpan atau memuat progres belajar.</p>
-    </div>
-  </div>
-  <div id="dr-account-form-fields" class="auth-form dr-auth-form" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;">
-    <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" style="display:inline-block;opacity:1;visibility:visible;" />
-    <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" style="display:inline-block;opacity:1;visibility:visible;" />
-    <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
-    <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
-    <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
-  </div>
-  <div id="auth-msg" class="dr-auth-msg" aria-live="polite" style="margin-top:8px;"></div>
-</section>
 </main>
 
   <!-- 8. MINIMAL EDITORIAL FOOTER -->
