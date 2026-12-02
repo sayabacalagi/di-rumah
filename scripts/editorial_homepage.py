@@ -201,7 +201,7 @@ def apply_editorial_homepage(public_dir: Path) -> None:
       <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
       <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
       <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
-      <span id="auth-status-label" class="dr-account-status" style="font-size:0.8rem;">Tamu</span>
+      <span id="auth-status-label" class="dr-account-status" style="font-size:0.8rem;"></span>
       <span id="auth-msg" class="dr-auth-msg" aria-live="polite" style="font-size:0.8rem;"></span>
     </div>
 
