@@ -22,6 +22,21 @@
   </header>
   <main class="container">
     
+    <section id="account-auth-bar" class="auth-strip" aria-label="Akun peserta belajar">
+      <div>
+        <div id="auth-status-label" class="auth-status">Mode Tamu (Akun @xxx belum masuk)</div>
+        <div style="font-size:0.78rem;color:var(--muted);">Gunakan <strong>@nama</strong> + <strong>password</strong> untuk memisahkan progres pretest/posttest di perangkat ini.</div>
+      </div>
+      <div class="auth-form">
+        <input id="auth-handle-input" class="auth-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
+        <input id="auth-password-input" class="auth-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
+        <button id="btn-auth-login" class="btn btn-sm" type="button">Masuk</button>
+        <button id="btn-auth-register" class="btn btn-secondary btn-sm" type="button">Buat Akun</button>
+        <button id="btn-auth-logout" class="btn btn-danger-outline btn-sm hidden" type="button">Keluar</button>
+      </div>
+      <div id="auth-msg" style="width:100%;font-size:0.8rem;" aria-live="polite"></div>
+    </section>
+
     <div class="compact-hero">
       <div>
         <h1>🩺 MedBroty — Untuk Sejawat</h1>
@@ -210,6 +225,23 @@
       <ul class="oath-list">
         <li>Aku bersumpah demi Apollo sang tabib, Asclepius, Hygieia, Panacea, serta seluruh dewa dan dewi, dengan menjadikan mereka saksiku, bahwa aku akan menepati sumpah dan perjanjian ini sesuai dengan kemampuan dan pertimbanganku.</li><li>Aku akan memperlakukan guruku yang telah mengajarkan ilmu ini setara dengan kedua orang tuaku, menjalani hidup dalam kebersamaan dengannya, dan apabila ia membutuhkan bantuan materi, aku akan memberikan sebagian dari milikku kepadanya; memandang keturunannya setara dengan saudara kandungku sendiri, serta mengajarkan ilmu ini kepada mereka apabila mereka ingin mempelajarinya, tanpa memungut bayaran maupun ikatan perjanjian. Aku akan mewariskan ilmu ini melalui tuntunan, kuliah, dan segala bentuk pengajaran lainnya, tidak hanya kepada anak-anakku sendiri, tetapi juga kepada anak-anak guruku, serta kepada para murid yang terikat oleh perjanjian dan sumpah sesuai hukum para tabib, dan tidak kepada orang lain.</li><li>Aku akan menerapkan tata laksana pengobatan demi kebaikan dan manfaat pasien sesuai dengan kemampuan dan pertimbanganku terbaik, dan tidak pernah untuk mencelakai atau untuk tujuan yang keliru.</li><li>Aku tidak akan memberikan obat yang mematikan kepada siapa pun meskipun diminta, dan tidak akan menyarankan rencana semacam itu. Demikian pula, aku tidak akan memberikan alat atau obat kepada seorang perempuan untuk menggugurkan kandungan. Aku akan menjaga hidup dan keilmuanku dalam kemurnian dan kesucian. Aku tidak akan melakukan pembedahan batu saluran kemih, melainkan menyerahkannya kepada mereka yang memang ahli dalam bidang tersebut.</li><li>Ke rumah mana pun aku melangkah masuk, aku akan masuk demi kesembuhan dan kebaikan orang sakit, menjauhkan diri dari segala perbuatan salah dan kerusakan yang disengaja, terutama penyalahgunaan atau pelecehan terhadap laki-laki maupun perempuan, baik yang merdeka maupun hamba sahaya.</li><li>Apa pun yang kulihat atau kudengar mengenai kehidupan manusia, baik saat menjalankan praktik merawat orang sakit maupun di luar praktik, yang tidak patut disebarluaskan, akan kusimpan rapat dalam diam dan kujaga sebagai rahasia suci.</li><li>Apabila aku menepati sumpah ini dan tidak melanggarnya, semoga aku dianugerahi kenikmatan hidup dan keluhuran ilmu dengan nama baik sepanjang masa; namun apabila aku melanggar dan mengkhianati sumpah ini, biarlah hal yang sebaliknya menimpaku.</li>
       </ul>
+    </section>
+
+    <section class="req-box" aria-labelledby="req-heading">
+      <h2 id="req-heading">📩 Request Materi Baru (Publik)</h2>
+      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang pengin dibikinin rangkuman &amp; kuisnya? Tulis aja di sini—tersimpan lokal dan siap ditarik ke catatan <code>.md</code> di Obsidian.</p>
+      <form id="material-request-form" data-endpoint="">
+        <div class="req-grid">
+          <input id="req-module" class="auth-input" type="text" placeholder="Sistem / Modul (cth: Pediatri, Bedah, Kardiologi)" aria-label="Sistem atau modul yang diminta" />
+          <input id="req-topic" class="auth-input" type="text" placeholder="Topik / judul materi yang diminta *" aria-label="Topik materi yang diminta" required />
+        </div>
+        <textarea id="req-note" class="req-textarea" placeholder="Catatan tambahan (opsional: referensi buku, fokus kasus, atau poin penting)..." aria-label="Catatan tambahan request materi"></textarea>
+        <div class="btn-row" style="margin-top:10px;align-items:center;">
+          <button class="btn btn-sm" type="submit">Kirim Request Materi</button>
+          <span id="req-status-msg" style="font-size:0.82rem;" aria-live="polite"></span>
+        </div>
+      </form>
+      <div id="material-request-list" class="req-list"></div>
     </section>
     
   </main>

@@ -101,6 +101,12 @@ check("Nama Anda, dr." not in adeno_html, "Zero placeholder 'Nama Anda, dr.' di 
 check('aria-live="polite"' in adeno_html, "Atribut aria-live aktif pada banner skor")
 check("Disclaimer Medis:" in adeno_html, "Disclaimer medis & penulis tampil di footer artikel")
 
+
+print("\n=== 7. TEST AKUN @XXX + PASSWORD & FORM REQUEST MATERI ===")
+idx_v4 = (PUBLIC_DIR / "index.html").read_text(encoding="utf-8")
+check("account-auth-bar" in idx_v4 and "auth-handle-input" in idx_v4 and "auth-password-input" in idx_v4, "Panel akun @xxx + password tersedia di landing page")
+check("material-request-form" in idx_v4 and "req-topic" in idx_v4, "Form request materi publik tersedia di landing page")
+
 if errors:
     print(f"\nGAGAL: Terdapat {len(errors)} error.")
     sys.exit(1)

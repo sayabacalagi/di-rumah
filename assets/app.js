@@ -1,6 +1,10 @@
 (function () {
   const STORAGE_KEY = "medbroty_progress_v2";
   const LEGACY_KEY = "medbroty_progress_v1";
+  const ACCOUNTS_KEY = "medbroty_accounts_v1";
+  const SESSION_KEY = "medbroty_active_handle_v1";
+  const REQUESTS_KEY = "medbroty_material_requests_v1";
+  const THEME_KEY = "medbroty_theme_v1";
 
   function safeJsonParse(raw, fallback) {
     if (!raw || typeof raw !== "string") return fallback;
@@ -12,33 +16,118 @@
     }
   }
 
+  function normalizeHandle(raw) {
+    let h = String(raw || "").trim().toLowerCase().replace(/\s+/g, "");
+    if (!h) return "";
+    if (!h.startsWith("@")) h = "@" + h;
+    h = "@" + h.slice(1).replace(/[^a-z0-9_.-]/g, "");
+    return h.length > 1 ? h : "";
+  }
+
+  function simplePasswordDigest(pw) {
+    const str = String(pw || "");
+    let h1 = 0x811c9dc5;
+    let h2 = 0x01000193;
+    for (let i = 0; i < str.length; i++) {
+      const ch = str.charCodeAt(i);
+      h1 ^= ch;
+      h1 = Math.imul(h1, 0x01000193) >>> 0;
+      h2 = (Math.imul(h2, 31) + ch + i) >>> 0;
+    }
+    return `${h1.toString(16)}_${h2.toString(16)}_${str.length}`;
+  }
+
+  function loadAccounts() {
+    const acc = safeJsonParse(localStorage.getItem(ACCOUNTS_KEY), null);
+    return acc && typeof acc === "object" ? acc : {};
+  }
+
+  function saveAccounts(acc) {
+    try { localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(acc)); } catch (e) {}
+  }
+
+  function getActiveHandle() {
+    try {
+      const h = normalizeHandle(localStorage.getItem(SESSION_KEY) || "");
+      const acc = loadAccounts();
+      return h && acc[h] ? h : "";
+    } catch (e) {
+      return "";
+    }
+  }
+
+  function setActiveHandle(h) {
+    try {
+      if (h) localStorage.setItem(SESSION_KEY, h);
+      else localStorage.removeItem(SESSION_KEY);
+    } catch (e) {}
+  }
+
   function loadState() {
-    const current = safeJsonParse(localStorage.getItem(STORAGE_KEY), null);
+    const activeHandle = getActiveHandle();
+    const bucketKey = activeHandle ? `${STORAGE_KEY}__${activeHandle}` : STORAGE_KEY;
+    const current = safeJsonParse(localStorage.getItem(bucketKey), null);
     if (current && current.schemaVersion === 2 && current.lessons) {
       return current;
     }
-    // Migrasi otomatis dari v1 jika ada
-    const legacy = safeJsonParse(localStorage.getItem(LEGACY_KEY), null);
-    const migrated = { schemaVersion: 2, lessons: {} };
-    if (legacy && legacy.lessons && typeof legacy.lessons === "object") {
-      Object.entries(legacy.lessons).forEach(([slug, rec]) => {
-        if (rec && rec.posttest && rec.posttest.manual) {
-          migrated.lessons[slug] = { completed: true, manual: true, updatedAt: new Date().toISOString() };
-        } else {
-          migrated.lessons[slug] = rec;
-        }
-      });
+    if (!activeHandle) {
+      const legacy = safeJsonParse(localStorage.getItem(LEGACY_KEY), null);
+      const migrated = { schemaVersion: 2, lessons: {} };
+      if (legacy && legacy.lessons && typeof legacy.lessons === "object") {
+        Object.entries(legacy.lessons).forEach(([slug, rec]) => {
+          if (rec && rec.posttest && rec.posttest.manual) {
+            migrated.lessons[slug] = { completed: true, manual: true, updatedAt: new Date().toISOString() };
+          } else {
+            migrated.lessons[slug] = rec;
+          }
+        });
+      }
+      return migrated;
     }
-    return migrated;
+    return { schemaVersion: 2, lessons: {} };
   }
 
   function saveState(state) {
     try {
       state.schemaVersion = 2;
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch (e) {
-      // Abaikan jika storage penuh/private mode ketat
+      const activeHandle = getActiveHandle();
+      const bucketKey = activeHandle ? `${STORAGE_KEY}__${activeHandle}` : STORAGE_KEY;
+      localStorage.setItem(bucketKey, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function initTheme() {
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    if (savedTheme === "dark" || savedTheme === "light") {
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.setAttribute("data-theme", "dark");
     }
+
+    const btn = document.getElementById("btn-theme-toggle");
+    if (!btn) return;
+    const syncLabel = () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      btn.textContent = isDark ? "☀️ Mode Terang" : "🌙 Mode Gelap";
+    };
+    syncLabel();
+    btn.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      const next = isDark ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+      syncLabel();
+    });
+  }
+
+  function initBackToTop() {
+    const btn = document.getElementById("btn-back-to-top");
+    if (!btn) return;
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 360) btn.classList.add("visible");
+      else btn.classList.remove("visible");
+    }, { passive: true });
+    btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   }
 
   function sanitizeBasicHtml(str) {
@@ -108,99 +197,438 @@
     return null;
   }
 
-  // 1. Update Home Page Progress Bars
-  function initHomePage() {
-    const cards = document.querySelectorAll("[data-system-slug]");
-    if (!cards.length) return;
-    const state = loadState();
-    let totalAll = 0;
-    let doneAll = 0;
-    let scoreSumAll = 0;
-    let scoredCountAll = 0;
+  function getLessonStatusKey(rec) {
+    if (getRealPosttestScore(rec) !== null || (rec && rec.completed)) return "done";
+    if (rec && rec.pretest && rec.pretest.submitted) return "progress";
+    return "todo";
+  }
 
-    cards.forEach((card) => {
-      const slugs = safeJsonParse(card.dataset.lessonSlugs, []);
-      if (!Array.isArray(slugs)) return;
-      const total = slugs.length;
-      let done = 0;
-      let scoreSum = 0;
-      let scoredCount = 0;
+  function initAccountBar(onSessionChanged) {
+    const bar = document.getElementById("account-auth-bar");
+    if (!bar) return;
 
-      slugs.forEach((slug) => {
-        const rec = state.lessons[slug];
-        if (isLessonCompleted(rec)) done++;
-        const sc = getRealPosttestScore(rec);
-        if (sc !== null) {
-          scoreSum += sc;
-          scoredCount++;
+    const statusEl = document.getElementById("auth-status-label");
+    const handleInput = document.getElementById("auth-handle-input");
+    const pwInput = document.getElementById("auth-password-input");
+    const loginBtn = document.getElementById("btn-auth-login");
+    const registerBtn = document.getElementById("btn-auth-register");
+    const logoutBtn = document.getElementById("btn-auth-logout");
+    const msgEl = document.getElementById("auth-msg");
+
+    function setMsg(text, isErr) {
+      if (!msgEl) return;
+      msgEl.textContent = text;
+      msgEl.style.color = isErr ? "var(--danger)" : "var(--primary)";
+    }
+
+    function refreshAuthUI() {
+      const active = getActiveHandle();
+      if (active) {
+        statusEl.textContent = `Akun aktif: ${active}`;
+        if (handleInput) handleInput.classList.add("hidden");
+        if (pwInput) pwInput.classList.add("hidden");
+        if (loginBtn) loginBtn.classList.add("hidden");
+        if (registerBtn) registerBtn.classList.add("hidden");
+        if (logoutBtn) logoutBtn.classList.remove("hidden");
+      } else {
+        statusEl.textContent = "Mode Tamu (Akun @xxx belum masuk)";
+        if (handleInput) handleInput.classList.remove("hidden");
+        if (pwInput) pwInput.classList.remove("hidden");
+        if (loginBtn) loginBtn.classList.remove("hidden");
+        if (registerBtn) registerBtn.classList.remove("hidden");
+        if (logoutBtn) logoutBtn.classList.add("hidden");
+      }
+    }
+
+    if (registerBtn) {
+      registerBtn.addEventListener("click", () => {
+        const h = normalizeHandle(handleInput ? handleInput.value : "");
+        const pw = pwInput ? pwInput.value : "";
+        if (!h || h.length < 2) {
+          setMsg("Masukkan handle @nama (minimal 2 karakter).", true);
+          return;
         }
+        if (pw.length < 4) {
+          setMsg("Password minimal 4 karakter.", true);
+          return;
+        }
+        const acc = loadAccounts();
+        if (acc[h]) {
+          setMsg(`Handle ${h} sudah terdaftar. Klik 'Masuk' jika ini akun kamu.`, true);
+          return;
+        }
+        acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+        saveAccounts(acc);
+        setActiveHandle(h);
+        if (pwInput) pwInput.value = "";
+        setMsg(`Akun ${h} berhasil dibuat & aktif!`, false);
+        refreshAuthUI();
+        if (typeof onSessionChanged === "function") onSessionChanged();
       });
+    }
 
-      totalAll += total;
-      doneAll += done;
-      scoreSumAll += scoreSum;
-      scoredCountAll += scoredCount;
+    if (loginBtn) {
+      loginBtn.addEventListener("click", () => {
+        const h = normalizeHandle(handleInput ? handleInput.value : "");
+        const pw = pwInput ? pwInput.value : "";
+        if (!h) {
+          setMsg("Masukkan handle @xxx terlebih dahulu.", true);
+          return;
+        }
+        const acc = loadAccounts();
+        if (!acc[h]) {
+          setMsg(`Akun ${h} belum ditemukan. Klik 'Buat Akun' untuk mendaftar.`, true);
+          return;
+        }
+        if (acc[h].pwHash !== simplePasswordDigest(pw)) {
+          setMsg("Password salah untuk akun tersebut.", true);
+          return;
+        }
+        setActiveHandle(h);
+        if (pwInput) pwInput.value = "";
+        setMsg(`Berhasil masuk sebagai ${h}.`, false);
+        refreshAuthUI();
+        if (typeof onSessionChanged === "function") onSessionChanged();
+      });
+    }
 
-      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
-      const fill = card.querySelector(".progress-fill");
-      const text = card.querySelector(".progress-text");
-      const avg = card.querySelector(".progress-avg");
-      if (fill) fill.style.width = pct + "%";
-      if (text) text.textContent = `${done}/${total} Submateri (${pct}%)`;
-      if (avg) {
-        avg.textContent = scoredCount > 0 ? `Rata-rata Post: ${Math.round(scoreSum / scoredCount)}%` : (done > 0 ? "Selesai dibaca" : "Mulai belajar →");
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", () => {
+        setActiveHandle("");
+        setMsg("Keluar dari akun @xxx.", false);
+        refreshAuthUI();
+        if (typeof onSessionChanged === "function") onSessionChanged();
+      });
+    }
+
+    refreshAuthUI();
+  }
+
+  function initMaterialRequestForm() {
+    const form = document.getElementById("material-request-form");
+    if (!form) return;
+
+    const listEl = document.getElementById("material-request-list");
+    const statusEl = document.getElementById("req-status-msg");
+    const moduleInput = document.getElementById("req-module");
+    const topicInput = document.getElementById("req-topic");
+    const noteInput = document.getElementById("req-note");
+
+    function loadRequests() {
+      const arr = safeJsonParse(localStorage.getItem(REQUESTS_KEY), []);
+      return Array.isArray(arr) ? arr : [];
+    }
+
+    function saveRequests(arr) {
+      try { localStorage.setItem(REQUESTS_KEY, JSON.stringify(arr.slice(0, 30))); } catch (e) {}
+    }
+
+    function renderRequests() {
+      if (!listEl) return;
+      const items = loadRequests();
+      if (!items.length) {
+        listEl.innerHTML = "";
+        return;
+      }
+      listEl.innerHTML = items.map((it) => `
+        <div class="req-item">
+          <strong>${sanitizeBasicHtml(it.module || "Umum")}</strong> — ${sanitizeBasicHtml(it.topic)}
+          <div style="font-size:0.78rem;color:var(--muted);margin-top:2px;">Oleh ${sanitizeBasicHtml(it.requester || "@anonim")} • ${sanitizeBasicHtml(it.date || "")}</div>
+          ${it.note ? `<div style="margin-top:4px;">${sanitizeBasicHtml(it.note)}</div>` : ""}
+        </div>
+      `).join("");
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const modVal = (moduleInput ? moduleInput.value : "").trim();
+      const topVal = (topicInput ? topicInput.value : "").trim();
+      const noteVal = (noteInput ? noteInput.value : "").trim();
+      if (!topVal) {
+        if (statusEl) {
+          statusEl.textContent = "Tuliskan judul/topik materi yang diminta.";
+          statusEl.style.color = "var(--danger)";
+        }
+        return;
+      }
+
+      const activeHandle = getActiveHandle() || "@pengunjung";
+      const entry = {
+        module: modVal || "Umum",
+        topic: topVal,
+        note: noteVal,
+        requester: activeHandle,
+        date: new Date().toLocaleDateString("id-ID")
+      };
+
+      const items = loadRequests();
+      items.unshift(entry);
+      saveRequests(items);
+      renderRequests();
+
+      const endpoint = (form.dataset.endpoint || "").trim();
+      if (endpoint && endpoint.startsWith("https://")) {
+        try {
+          await fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify(entry)
+          });
+        } catch (err) {}
+      }
+
+      if (topicInput) topicInput.value = "";
+      if (noteInput) noteInput.value = "";
+      if (statusEl) {
+        statusEl.textContent = `Request "${topVal}" tersimpan & siap diproses ke catatan .md!`;
+        statusEl.style.color = "var(--primary)";
       }
     });
 
-    const elTotalDone = document.getElementById("hero-total-done");
-    const elAvgScore = document.getElementById("hero-avg-score");
-    if (elTotalDone) elTotalDone.textContent = `${doneAll}/${totalAll}`;
-    if (elAvgScore) {
-      elAvgScore.textContent = scoredCountAll > 0 ? `${Math.round(scoreSumAll / scoredCountAll)}%` : "-";
+    renderRequests();
+  }
+
+  function initQolControls(onAfterChange) {
+    const exportBtn = document.getElementById("btn-export-progress");
+    const importInput = document.getElementById("input-import-progress");
+    const resetBtn = document.getElementById("btn-reset-progress");
+    const confirmBox = document.getElementById("reset-confirm-box");
+    const msgBox = document.getElementById("qol-feedback");
+
+    function showFeedback(txt, isErr) {
+      if (!msgBox) return;
+      msgBox.textContent = txt;
+      msgBox.style.color = isErr ? "var(--danger)" : "var(--primary)";
+    }
+
+    if (exportBtn) {
+      exportBtn.addEventListener("click", () => {
+        const data = JSON.stringify({ handle: getActiveHandle() || "@tamu", progress: loadState() }, null, 2);
+        const blob = new Blob([data], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `medbroty-progres-${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+        showFeedback("File progres JSON berhasil diunduh.", false);
+      });
+    }
+
+    if (importInput) {
+      importInput.addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const parsed = safeJsonParse(reader.result, null);
+          const progObj = parsed && parsed.progress && parsed.progress.lessons ? parsed.progress : parsed;
+          if (!progObj || !progObj.lessons || typeof progObj.lessons !== "object") {
+            showFeedback("Format file JSON tidak valid.", true);
+            return;
+          }
+          progObj.schemaVersion = 2;
+          saveState(progObj);
+          showFeedback("Progres berhasil dipulihkan dari file JSON!", false);
+          if (typeof onAfterChange === "function") onAfterChange();
+        };
+        reader.readAsText(file);
+      });
+    }
+
+    if (resetBtn && confirmBox) {
+      resetBtn.addEventListener("click", () => confirmBox.classList.toggle("hidden"));
+      const yesBtn = document.getElementById("btn-confirm-reset");
+      const noBtn = document.getElementById("btn-cancel-reset");
+      if (yesBtn) {
+        yesBtn.addEventListener("click", () => {
+          const h = getActiveHandle();
+          const bucketKey = h ? `${STORAGE_KEY}__${h}` : STORAGE_KEY;
+          try {
+            localStorage.removeItem(bucketKey);
+            if (!h) localStorage.removeItem(LEGACY_KEY);
+          } catch (e) {}
+          confirmBox.classList.add("hidden");
+          showFeedback("Progres pada sesi ini telah direset.", false);
+          if (typeof onAfterChange === "function") onAfterChange();
+        });
+      }
+      if (noBtn) noBtn.addEventListener("click", () => confirmBox.classList.add("hidden"));
     }
   }
 
-  // 2. Update System Landing Page Badges
-  function initSystemPage() {
-    const cards = document.querySelectorAll("[data-lesson-slug]");
+  function initHomePage() {
+    const cards = Array.from(document.querySelectorAll("[data-system-slug]"));
     if (!cards.length) return;
-    const state = loadState();
-    let done = 0;
 
-    cards.forEach((card) => {
-      const slug = card.dataset.lessonSlug;
-      const rec = state.lessons[slug];
-      const badge = card.querySelector(".score-pill");
-      const statusText = card.querySelector(".lesson-status-text");
-      if (!badge) return;
+    const searchInput = document.getElementById("home-search");
+    const filterChips = Array.from(document.querySelectorAll("#home-filters .filter-chip"));
+    let activeFilter = "all";
 
-      const realScore = getRealPosttestScore(rec);
-      if (realScore !== null) {
-        done++;
-        badge.className = "score-pill done";
-        const preTxt = rec.pretest ? `Pre ${rec.pretest.score}% → ` : "";
-        badge.textContent = `${preTxt}Posttest: ${realScore}%`;
-        if (statusText) statusText.textContent = "Lihat Pembahasan →";
-      } else if (rec && rec.completed) {
-        done++;
-        badge.className = "score-pill done";
-        badge.textContent = "Selesai Dibaca ✓";
-        if (statusText) statusText.textContent = "Baca Ulang →";
-      } else if (rec && rec.pretest && rec.pretest.submitted) {
-        badge.className = "score-pill in-progress";
-        badge.textContent = `Pretest: ${rec.pretest.score}%`;
-        if (statusText) statusText.textContent = "Lanjutkan ke Materi →";
-      } else {
-        badge.className = "score-pill todo";
-        badge.textContent = "Belum Dikerjakan";
-        if (statusText) statusText.textContent = "Mulai Pretest →";
+    function applyFilter() {
+      const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+      cards.forEach((card) => {
+        const title = (card.dataset.systemName || "").toLowerCase();
+        const st = card.dataset.systemStatus || "todo";
+        const matchText = !q || title.includes(q);
+        const matchStatus = activeFilter === "all" || st === activeFilter;
+        card.classList.toggle("hidden", !(matchText && matchStatus));
+      });
+    }
+
+    function refreshHomeStats() {
+      const state = loadState();
+      let totalAll = 0;
+      let doneAll = 0;
+      let scoreSumAll = 0;
+      let scoredCountAll = 0;
+
+      cards.forEach((card) => {
+        const slugs = safeJsonParse(card.dataset.lessonSlugs, []);
+        if (!Array.isArray(slugs)) return;
+        const total = slugs.length;
+        let done = 0;
+        let started = 0;
+        let scoreSum = 0;
+        let scoredCount = 0;
+
+        slugs.forEach((slug) => {
+          const rec = state.lessons[slug];
+          if (isLessonCompleted(rec)) done++;
+          if (rec && ((rec.pretest && rec.pretest.submitted) || isLessonCompleted(rec))) started++;
+          const sc = getRealPosttestScore(rec);
+          if (sc !== null) {
+            scoreSum += sc;
+            scoredCount++;
+          }
+        });
+
+        totalAll += total;
+        doneAll += done;
+        scoreSumAll += scoreSum;
+        scoredCountAll += scoredCount;
+
+        card.dataset.systemStatus = done === total && total > 0 ? "done" : (started > 0 ? "progress" : "todo");
+
+        const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+        const fill = card.querySelector(".progress-fill");
+        const text = card.querySelector(".progress-text");
+        const avg = card.querySelector(".progress-avg");
+        if (fill) fill.style.width = pct + "%";
+        if (text) text.textContent = `${done}/${total} Submateri (${pct}%)`;
+        if (avg) {
+          avg.textContent = scoredCount > 0 ? `Rata-rata Post: ${Math.round(scoreSum / scoredCount)}%` : (done > 0 ? "Selesai dibaca" : "Buka modul →");
+        }
+      });
+
+      const elTotalDone = document.getElementById("hero-total-done");
+      const elAvgScore = document.getElementById("hero-avg-score");
+      if (elTotalDone) elTotalDone.textContent = `${doneAll}/${totalAll}`;
+      if (elAvgScore) {
+        elAvgScore.textContent = scoredCountAll > 0 ? `${Math.round(scoreSumAll / scoredCountAll)}%` : "-";
       }
+      applyFilter();
+    }
+
+    if (searchInput) searchInput.addEventListener("input", applyFilter);
+    filterChips.forEach((ch) => {
+      ch.addEventListener("click", () => {
+        filterChips.forEach((c) => c.classList.remove("active"));
+        ch.classList.add("active");
+        activeFilter = ch.dataset.filter || "all";
+        applyFilter();
+      });
     });
 
-    const sysProg = document.getElementById("system-progress-summary");
-    if (sysProg) {
-      sysProg.textContent = `${done}/${cards.length} Submateri Tuntas`;
+    initAccountBar(refreshHomeStats);
+    initMaterialRequestForm();
+    initQolControls(refreshHomeStats);
+    refreshHomeStats();
+  }
+
+  function initSystemPage() {
+    const cards = Array.from(document.querySelectorAll("[data-lesson-slug]"));
+    if (!cards.length) return;
+
+    const searchInput = document.getElementById("system-search");
+    const filterChips = Array.from(document.querySelectorAll("#system-filters .filter-chip"));
+    let activeFilter = "all";
+
+    function applyFilter() {
+      const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+      cards.forEach((card) => {
+        const title = (card.dataset.lessonTitle || "").toLowerCase();
+        const st = card.dataset.lessonStatus || "todo";
+        const matchText = !q || title.includes(q);
+        const matchStatus = activeFilter === "all" || st === activeFilter;
+        card.classList.toggle("hidden", !(matchText && matchStatus));
+      });
+
+      document.querySelectorAll(".lesson-grid").forEach((grid) => {
+        const anyVisible = Array.from(grid.querySelectorAll(".lesson-card")).some((c) => !c.classList.contains("hidden"));
+        grid.classList.toggle("hidden", !anyVisible);
+        const heading = grid.previousElementSibling;
+        if (heading && heading.classList.contains("group-heading")) {
+          heading.classList.toggle("hidden", !anyVisible);
+        }
+      });
     }
+
+    function refreshSystemStats() {
+      const state = loadState();
+      let done = 0;
+
+      cards.forEach((card) => {
+        const slug = card.dataset.lessonSlug;
+        const rec = state.lessons[slug];
+        const badge = card.querySelector(".score-pill");
+        const statusText = card.querySelector(".lesson-status-text");
+        if (!badge) return;
+
+        const stKey = getLessonStatusKey(rec);
+        card.dataset.lessonStatus = stKey;
+
+        const realScore = getRealPosttestScore(rec);
+        if (realScore !== null) {
+          done++;
+          badge.className = "score-pill done";
+          const preTxt = rec.pretest ? `Pre ${rec.pretest.score}% → ` : "";
+          badge.textContent = `${preTxt}Posttest: ${realScore}%`;
+          if (statusText) statusText.textContent = "Tinjau hasil →";
+        } else if (rec && rec.completed) {
+          done++;
+          badge.className = "score-pill done";
+          badge.textContent = "Selesai Dibaca ✓";
+          if (statusText) statusText.textContent = "Baca ulang →";
+        } else if (rec && rec.pretest && rec.pretest.submitted) {
+          badge.className = "score-pill in-progress";
+          badge.textContent = `Pretest: ${rec.pretest.score}%`;
+          if (statusText) statusText.textContent = "Lanjutkan →";
+        } else {
+          badge.className = "score-pill todo";
+          badge.textContent = "Belum Dikerjakan";
+          if (statusText) statusText.textContent = "Mulai Pretest →";
+        }
+      });
+
+      const sysProg = document.getElementById("system-progress-summary");
+      if (sysProg) sysProg.textContent = `${done}/${cards.length} Tuntas`;
+      applyFilter();
+    }
+
+    if (searchInput) searchInput.addEventListener("input", applyFilter);
+    filterChips.forEach((ch) => {
+      ch.addEventListener("click", () => {
+        filterChips.forEach((c) => c.classList.remove("active"));
+        ch.classList.add("active");
+        activeFilter = ch.dataset.filter || "all";
+        applyFilter();
+      });
+    });
+
+    initAccountBar(refreshSystemStats);
+    initQolControls(refreshSystemStats);
+    refreshSystemStats();
   }
 
   function extractKeywords(text) {
@@ -217,7 +645,6 @@
       .filter((w) => w.length >= 4 && !stop.has(w));
   }
 
-  // 3. Subtopic Page Engine
   function initLessonPage() {
     const root = document.getElementById("lesson-app");
     if (!root) return;
@@ -229,405 +656,430 @@
       ? rawQuiz.filter((q) => q && typeof q.question === "string" && q.options && typeof q.options === "object" && q.answer)
       : [];
 
-    const state = loadState();
-    if (!state.lessons[slug]) state.lessons[slug] = { drafts: {} };
-    if (!state.lessons[slug].drafts) state.lessons[slug].drafts = {};
-    const lessonState = state.lessons[slug];
-
     const preSection = document.getElementById("stage-pretest");
     const matSection = document.getElementById("stage-material");
     const postSection = document.getElementById("stage-posttest");
 
-    function updateStageBar() {
-      const s1 = document.getElementById("step-ind-1");
-      const s2 = document.getElementById("step-ind-2");
-      const s3 = document.getElementById("step-ind-3");
-      if (!s1) return;
+    function mountLessonState() {
+      const state = loadState();
+      if (!state.lessons[slug]) state.lessons[slug] = { drafts: {} };
+      if (!state.lessons[slug].drafts) state.lessons[slug].drafts = {};
+      const lessonState = state.lessons[slug];
 
-      if (quizData.length === 0) {
-        s1.className = "stage-step completed";
-        s1.textContent = "1. Pretest (Materi Bacaan)";
-        s2.className = lessonState.completed ? "stage-step completed" : "stage-step active";
-        s3.className = lessonState.completed ? "stage-step completed" : "stage-step";
-        s3.textContent = lessonState.completed ? "3. Selesai Dibaca ✓" : "3. Tandai Selesai";
-        return;
-      }
+      function updateStageBar() {
+        const s1 = document.getElementById("step-ind-1");
+        const s2 = document.getElementById("step-ind-2");
+        const s3 = document.getElementById("step-ind-3");
+        if (!s1) return;
 
-      if (lessonState.pretest && lessonState.pretest.submitted) {
-        s1.className = "stage-step completed";
-        s1.textContent = `1. Pretest (${lessonState.pretest.score}% • Terkunci)`;
-        s2.className = "stage-step active";
-      } else {
-        s1.className = "stage-step active";
-      }
+        if (quizData.length === 0) {
+          s1.className = "stage-step completed";
+          s1.textContent = "1. Pretest (Materi Bacaan)";
+          s2.className = lessonState.completed ? "stage-step completed" : "stage-step active";
+          s3.className = lessonState.completed ? "stage-step completed" : "stage-step";
+          s3.textContent = lessonState.completed ? "3. Selesai Dibaca ✓" : "3. Tandai Selesai";
+          return;
+        }
 
-      if (lessonState.posttest && lessonState.posttest.submitted) {
-        s2.className = "stage-step completed";
-        s3.className = "stage-step completed";
-        s3.textContent = `3. Posttest (${lessonState.posttest.score}% • Terkunci)`;
-      } else if (lessonState.pretest && lessonState.pretest.submitted) {
-        s3.className = "stage-step active";
-      }
-    }
-
-    // Materi tanpa bank soal -> pisahkan completed: true dari score (score tetap null!)
-    if (quizData.length === 0) {
-      if (preSection) preSection.classList.add("hidden");
-      if (matSection) matSection.classList.remove("hidden");
-      const debrief = document.getElementById("broty-pretest-debrief");
-      if (debrief) debrief.classList.add("hidden");
-      const noQuizPost = document.getElementById("no-quiz-complete-wrap");
-      if (noQuizPost) {
-        noQuizPost.classList.remove("hidden");
-        const btnDone = document.getElementById("btn-mark-read");
-        if (lessonState.completed) {
-          btnDone.textContent = "Sudah Ditandai Selesai Belajar ✓";
-          btnDone.disabled = true;
+        if (lessonState.pretest && lessonState.pretest.submitted) {
+          s1.className = "stage-step completed";
+          s1.textContent = `1. Pretest (${lessonState.pretest.score}% • Terkunci)`;
+          s2.className = "stage-step active";
         } else {
-          btnDone.addEventListener("click", () => {
-            lessonState.completed = true;
-            lessonState.completedAt = new Date().toISOString();
-            saveState(state);
-            btnDone.textContent = "Sudah Ditandai Selesai Belajar ✓";
-            btnDone.disabled = true;
-            updateStageBar();
-          });
+          s1.className = "stage-step active";
+          s1.textContent = "1. Pretest (1x • Kaku)";
+        }
+
+        if (lessonState.posttest && lessonState.posttest.submitted) {
+          s2.className = "stage-step completed";
+          s3.className = "stage-step completed";
+          s3.textContent = `3. Posttest (${lessonState.posttest.score}% • Terkunci)`;
+        } else if (lessonState.pretest && lessonState.pretest.submitted) {
+          s3.className = "stage-step active";
+          s3.textContent = "3. Posttest (1x • Nilai Final)";
+        } else {
+          s3.className = "stage-step";
+          s3.textContent = "3. Posttest (1x • Nilai Final)";
         }
       }
-      updateStageBar();
-      injectBrotyAvatars();
-      return;
-    }
 
-    function buildQuizItems(mode) {
-      const base = quizData.map((q, idx) => ({ item: q, origIdx: idx }));
-      const ordered = mode === "posttest" ? seededShuffle(base, `${slug}_post_order`) : base;
-      const letters = ["A", "B", "C", "D", "E"];
-
-      return ordered.map((entry) => {
-        const rawEntries = Object.entries(entry.item.options).map(([origKey, text]) => ({
-          origKey,
-          text
-        }));
-        // Acak urutan opsi A-E secara deterministik agar kunci tidak pernah menumpuk di satu huruf
-        const shuffledOpts = seededShuffle(rawEntries, `${slug}_${mode}_opt_${entry.origIdx}`);
-        const mappedOpts = shuffledOpts.map((opt, i) => ({
-          displayLetter: letters[i] || opt.origKey,
-          origKey: opt.origKey,
-          text: opt.text
-        }));
-        return {
-          ...entry,
-          mappedOpts
-        };
-      });
-    }
-
-    function renderQuiz(container, items, mode, savedRecord) {
-      const listEl = container.querySelector(".q-list");
-      const submitBtn = container.querySelector(".btn-submit-quiz");
-      const lockBadge = container.querySelector(".lock-badge");
-      const resultBox = container.querySelector(".score-result-banner");
-      const counterEl = container.querySelector(".quiz-counter");
-      const alertEl = container.querySelector(".inline-alert");
-      const reviewEl = container.querySelector(".review-panel");
-
-      const draftKey = `${mode}_draft`;
-      if (!lessonState.drafts[draftKey]) lessonState.drafts[draftKey] = {};
-      const draftAnswers = lessonState.drafts[draftKey];
-      const startedAt = Date.now();
-
-      function updateCounter() {
-        if (!counterEl) return;
-        const source = savedRecord && savedRecord.submitted ? savedRecord.answers : draftAnswers;
-        const answeredCount = items.filter((e) => Boolean(source[e.origIdx])).length;
-        counterEl.textContent = `Terjawab: ${answeredCount} / ${items.length} soal`;
-      }
-
-      listEl.innerHTML = "";
-      items.forEach((entry, displayIdx) => {
-        const q = entry.item;
-        const origIdx = entry.origIdx;
-
-        const fieldset = document.createElement("fieldset");
-        fieldset.className = "q-item";
-        fieldset.id = `${mode}_card_${displayIdx + 1}`;
-
-        const legend = document.createElement("legend");
-        legend.className = "q-stem";
-        legend.innerHTML = `${displayIdx + 1}. ${sanitizeBasicHtml(q.question)}`;
-        fieldset.appendChild(legend);
-
-        const optsDiv = document.createElement("div");
-        optsDiv.className = "q-options";
-
-        entry.mappedOpts.forEach((opt) => {
-          const label = document.createElement("label");
-          label.className = "q-opt";
-
-          const input = document.createElement("input");
-          input.type = "radio";
-          input.name = `${mode}_q_${origIdx}`;
-          input.value = opt.origKey;
-
-          const activeAns = savedRecord && savedRecord.submitted
-            ? savedRecord.answers[origIdx]
-            : draftAnswers[origIdx];
-
-          if (activeAns === opt.origKey) {
-            input.checked = true;
-          }
-
-          const span = document.createElement("span");
-          span.innerHTML = `<strong>${opt.displayLetter}.</strong> ${sanitizeBasicHtml(opt.text)}`;
-          label.appendChild(input);
-          label.appendChild(span);
-
-          if (savedRecord && savedRecord.submitted) {
-            input.disabled = true;
-            if (mode === "posttest") {
-              if (opt.origKey === q.answer) {
-                label.classList.add("correct-ans");
-                const tag = document.createElement("span");
-                tag.className = "ans-tag ok";
-                tag.textContent = "✓ Benar";
-                label.appendChild(tag);
-              } else if (savedRecord.answers[origIdx] === opt.origKey) {
-                label.classList.add("wrong-ans");
-                const tag = document.createElement("span");
-                tag.className = "ans-tag no";
-                tag.textContent = "✗ Salah";
-                label.appendChild(tag);
-              }
-            }
+      if (quizData.length === 0) {
+        if (preSection) preSection.classList.add("hidden");
+        if (matSection) matSection.classList.remove("hidden");
+        const debrief = document.getElementById("broty-pretest-debrief");
+        if (debrief) debrief.classList.add("hidden");
+        const noQuizPost = document.getElementById("no-quiz-complete-wrap");
+        if (noQuizPost) {
+          noQuizPost.classList.remove("hidden");
+          const btnDone = document.getElementById("btn-mark-read");
+          if (lessonState.completed) {
+            btnDone.textContent = "Sudah Ditandai Selesai Belajar ✓";
+            btnDone.disabled = true;
           } else {
-            input.addEventListener("change", () => {
-              draftAnswers[origIdx] = opt.origKey;
+            btnDone.disabled = false;
+            btnDone.textContent = "Tandai Selesai Belajar ✓";
+            btnDone.onclick = () => {
+              lessonState.completed = true;
+              lessonState.completedAt = new Date().toISOString();
               saveState(state);
-              updateCounter();
-              if (alertEl) alertEl.classList.add("hidden");
-              if (reviewEl) reviewEl.classList.add("hidden");
-            });
-          }
-
-          optsDiv.appendChild(label);
-        });
-
-        fieldset.appendChild(optsDiv);
-        listEl.appendChild(fieldset);
-      });
-
-      updateCounter();
-
-      if (savedRecord && savedRecord.submitted) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = mode === "pretest" ? "Pretest Terkunci (1x Kesempatan)" : "Posttest Terkunci (Selesai)";
-        lockBadge.className = "lock-badge";
-        lockBadge.textContent = "TERKUNCI • TIDAK BISA DIULANG";
-        if (reviewEl) reviewEl.classList.add("hidden");
-        if (alertEl) alertEl.classList.add("hidden");
-        showScoreBanner(resultBox, mode, savedRecord, false);
-      } else {
-        submitBtn.onclick = () => {
-          const missingNums = [];
-          items.forEach((entry, displayIdx) => {
-            if (!draftAnswers[entry.origIdx]) missingNums.push(displayIdx + 1);
-          });
-
-          if (missingNums.length > 0) {
-            alertEl.classList.remove("hidden");
-            alertEl.innerHTML = `<strong>Belum lengkap:</strong> Masih ada <strong>${missingNums.length} soal</strong> yang belum diisi (Nomor: ${missingNums.join(", ")}). Klik nomor di bawah atau lengkapi dulu sebelum mengunci jawaban.`;
-            alertEl.focus();
-            const firstMissing = document.getElementById(`${mode}_card_${missingNums[0]}`);
-            if (firstMissing) firstMissing.scrollIntoView({ behavior: "smooth", block: "center" });
-            return;
-          }
-
-          // Tampilkan panel review inline (tanpa dialog bawaan browser)
-          alertEl.classList.add("hidden");
-          reviewEl.classList.remove("hidden");
-          const chipsHtml = items.map((entry, idx) => {
-            const chosenOrig = draftAnswers[entry.origIdx];
-            const found = entry.mappedOpts.find((o) => o.origKey === chosenOrig);
-            const dispLetter = found ? found.displayLetter : "?";
-            return `<button type="button" class="review-chip answered" data-jump="${mode}_card_${idx + 1}">#${idx + 1}: ${dispLetter}</button>`;
-          }).join("");
-
-          reviewEl.innerHTML = `
-            <h3>📋 Review Jawaban Sebelum Dikunci (${items.length}/${items.length} Terjawab)</h3>
-            <p style="margin:0;font-size:0.86rem;color:var(--muted);">Periksa lagi pilihan kamu di bawah. Setelah dikunci, hasil tes ini bersifat permanen (tidak bisa diulang).</p>
-            <div class="review-chips">${chipsHtml}</div>
-            <div class="btn-row">
-              <button type="button" class="btn btn-confirm-lock">Ya, Kunci Jawaban Permanen</button>
-              <button type="button" class="btn btn-secondary btn-cancel-lock">Periksa Ulang</button>
-            </div>
-          `;
-
-          reviewEl.querySelectorAll(".review-chip").forEach((chip) => {
-            chip.addEventListener("click", () => {
-              const target = document.getElementById(chip.dataset.jump);
-              if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
-            });
-          });
-
-          reviewEl.querySelector(".btn-cancel-lock").addEventListener("click", () => {
-            reviewEl.classList.add("hidden");
-          });
-
-          reviewEl.querySelector(".btn-confirm-lock").addEventListener("click", () => {
-            let correct = 0;
-            const wrongIndices = [];
-            const finalAnswers = { ...draftAnswers };
-            items.forEach((entry) => {
-              if (finalAnswers[entry.origIdx] === entry.item.answer) {
-                correct++;
-              } else {
-                wrongIndices.push(entry.origIdx);
-              }
-            });
-
-            const score = Math.round((correct / items.length) * 100);
-            const record = {
-              submitted: true,
-              score,
-              correct,
-              total: items.length,
-              answers: finalAnswers,
-              wrongIndices,
-              submittedAt: new Date().toISOString(),
-              durationSec: Math.max(1, Math.round((Date.now() - startedAt) / 1000))
+              btnDone.textContent = "Sudah Ditandai Selesai Belajar ✓";
+              btnDone.disabled = true;
+              updateStageBar();
             };
-
-            lessonState[mode] = record;
-            if (mode === "posttest") lessonState.completed = true;
-            delete lessonState.drafts[draftKey];
-            saveState(state);
-
-            renderQuiz(container, items, mode, record);
-            showScoreBanner(resultBox, mode, record, true);
-            if (mode === "pretest") {
-              unlockMaterialAndBroty(record);
-            }
-            updateStageBar();
-          });
-
-          reviewEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        };
-      }
-    }
-
-    function showScoreBanner(box, mode, rec, shouldFocus) {
-      box.classList.remove("hidden");
-      if (mode === "pretest") {
-        box.innerHTML = `
-          <h3>Nilai Pretest Kamu: ${rec.score}% (${rec.correct}/${rec.total} Benar)</h3>
-          <p style="margin:0;font-size:0.9rem;">Kunci jawaban sengaja disembunyikan agar kamu aktif menemukannya di materi. <strong>Broty</strong> sudah menandai bagian bacaan yang perlu fokus ekstra di bawah ini.</p>
-        `;
-      } else {
-        const preScore = lessonState.pretest ? lessonState.pretest.score : 0;
-        const diff = rec.score - preScore;
-        const diffTxt = diff > 0 ? `Naik +${diff}% dari Pretest!` : diff === 0 ? `Sama dengan Pretest (${preScore}%).` : `Turun ${Math.abs(diff)}% dari Pretest (${preScore}%).`;
-        const brotyReact = rec.score >= 80
-          ? "Mantap! Konsep utamanya sudah kuat—cek lagi satu-dua detail yang masih merah kalau ada."
-          : "Progress yang bagus! Tinjau lagi opsi bertanda ✗ Salah dan ✓ Benar di atas supaya makin nempel.";
-        box.innerHTML = `
-          <h3>Nilai Posttest Akhir: ${rec.score}% (${rec.correct}/${rec.total} Benar) — ${diffTxt}</h3>
-          <p style="margin:4px 0 0;font-size:0.9rem;"><strong>Kata Broty:</strong> ${brotyReact}</p>
-        `;
-      }
-      if (shouldFocus) {
-        box.focus();
-      }
-    }
-
-    function unlockMaterialAndBroty(preRecord) {
-      matSection.classList.remove("hidden");
-      postSection.classList.remove("hidden");
-
-      const debriefBox = document.getElementById("broty-pretest-debrief");
-      const debriefText = document.getElementById("broty-debrief-content");
-      const wrongIndices = preRecord.wrongIndices || [];
-
-      if (wrongIndices.length === 0) {
-        debriefBox.classList.remove("remediation");
-        debriefText.innerHTML = `
-          <p><strong>Keren banget! Pretest kamu 100% benar semua!</strong> 🎉</p>
-          <p>Tetap baca ringkasan klinis dan jembatan keledai di bawah ini sebelum mengunci nilai Posttest ya.</p>
-        `;
+          }
+        }
+        updateStageBar();
         injectBrotyAvatars();
         return;
       }
 
-      debriefBox.classList.add("remediation");
-      const missedListHtml = wrongIndices.map((idx) => {
-        const q = quizData[idx];
-        if (!q) return "";
-        const cleanStem = q.question.replace(/<[^>]+>/g, "");
-        return `<li><strong>Konsep #${idx + 1}:</strong> ${sanitizeBasicHtml(cleanStem)}</li>`;
-      }).join("");
+      if (preSection) preSection.classList.remove("hidden");
+      if (matSection) matSection.classList.add("hidden");
+      if (postSection) postSection.classList.add("hidden");
 
-      debriefText.innerHTML = `
-        <p>Santai, pemanasan itu memang buat nyari celah! Di Pretest tadi kamu sempat kepleset di <strong>${wrongIndices.length} poin</strong> ini:</p>
-        <ul style="margin:6px 0 10px;padding-left:20px;">${missedListHtml}</ul>
-        <p>Broty sudah memberi tanda <strong>Sorotan Kuning</strong> pada paragraf materi yang paling relevan di bawah. Fokus di situ biar Posttest nanti melesat!</p>
-      `;
+      function buildQuizItems(mode) {
+        const base = quizData.map((q, idx) => ({ item: q, origIdx: idx }));
+        const ordered = mode === "posttest" ? seededShuffle(base, `${slug}_post_order`) : base;
+        const letters = ["A", "B", "C", "D", "E"];
 
-      const articleEl = document.getElementById("lesson-article-body");
-      if (articleEl) {
-        const blocks = articleEl.querySelectorAll("p, li, .table-wrap");
-        wrongIndices.forEach((idx) => {
-          const q = quizData[idx];
-          if (!q) return;
-          const kws = extractKeywords(q.question + " " + (q.options[q.answer] || ""));
-          if (!kws.length) return;
-
-          let bestBlock = null;
-          let bestScore = 0;
-          blocks.forEach((blk) => {
-            if (blk.closest(".broty-card")) return;
-            const txt = blk.textContent.toLowerCase();
-            let hits = 0;
-            kws.forEach((kw) => {
-              if (txt.includes(kw)) hits++;
-            });
-            if (hits > bestScore) {
-              bestScore = hits;
-              bestBlock = blk;
-            }
-          });
-
-          if (bestBlock && bestScore >= 1 && !bestBlock.dataset.brotyFlagged) {
-            bestBlock.dataset.brotyFlagged = "1";
-            const wrapper = document.createElement("div");
-            wrapper.className = "broty-spotlight";
-            const tag = document.createElement("div");
-            tag.className = "broty-spotlight-tag";
-            tag.textContent = `🩺 Sorotan Broty (Terkait Pretest #${idx + 1} yang sempat salah): Fokus di bagian ini!`;
-            bestBlock.parentNode.insertBefore(wrapper, bestBlock);
-            wrapper.appendChild(tag);
-            wrapper.appendChild(bestBlock);
-          }
+        return ordered.map((entry) => {
+          const rawEntries = Object.entries(entry.item.options).map(([origKey, text]) => ({
+            origKey,
+            text
+          }));
+          const shuffledOpts = seededShuffle(rawEntries, `${slug}_${mode}_opt_${entry.origIdx}`);
+          const mappedOpts = shuffledOpts.map((opt, i) => ({
+            displayLetter: letters[i] || opt.origKey,
+            origKey: opt.origKey,
+            text: opt.text
+          }));
+          return { ...entry, mappedOpts };
         });
       }
 
+      function renderQuiz(container, items, mode, savedRecord) {
+        const listEl = container.querySelector(".q-list");
+        const submitBtn = container.querySelector(".btn-submit-quiz");
+        const lockBadge = container.querySelector(".lock-badge");
+        const resultBox = container.querySelector(".score-result-banner");
+        const counterEl = container.querySelector(".quiz-counter");
+        const alertEl = container.querySelector(".inline-alert");
+        const reviewEl = container.querySelector(".review-panel");
+
+        const draftKey = `${mode}_draft`;
+        if (!lessonState.drafts[draftKey]) lessonState.drafts[draftKey] = {};
+        const draftAnswers = lessonState.drafts[draftKey];
+        const startedAt = Date.now();
+
+        function updateCounter() {
+          if (!counterEl) return;
+          const source = savedRecord && savedRecord.submitted ? savedRecord.answers : draftAnswers;
+          const answeredCount = items.filter((e) => Boolean(source[e.origIdx])).length;
+          counterEl.textContent = `Terjawab: ${answeredCount} / ${items.length} soal`;
+        }
+
+        listEl.innerHTML = "";
+        items.forEach((entry, displayIdx) => {
+          const q = entry.item;
+          const origIdx = entry.origIdx;
+
+          const fieldset = document.createElement("fieldset");
+          fieldset.className = "q-item";
+          fieldset.id = `${mode}_card_${displayIdx + 1}`;
+
+          const legend = document.createElement("legend");
+          legend.className = "q-stem";
+          legend.innerHTML = `${displayIdx + 1}. ${sanitizeBasicHtml(q.question)}`;
+          fieldset.appendChild(legend);
+
+          const optsDiv = document.createElement("div");
+          optsDiv.className = "q-options";
+
+          entry.mappedOpts.forEach((opt) => {
+            const label = document.createElement("label");
+            label.className = "q-opt";
+
+            const input = document.createElement("input");
+            input.type = "radio";
+            input.name = `${mode}_q_${origIdx}`;
+            input.value = opt.origKey;
+
+            const activeAns = savedRecord && savedRecord.submitted
+              ? savedRecord.answers[origIdx]
+              : draftAnswers[origIdx];
+
+            if (activeAns === opt.origKey) {
+              input.checked = true;
+            }
+
+            const span = document.createElement("span");
+            span.innerHTML = `<strong>${opt.displayLetter}.</strong> ${sanitizeBasicHtml(opt.text)}`;
+            label.appendChild(input);
+            label.appendChild(span);
+
+            if (savedRecord && savedRecord.submitted) {
+              input.disabled = true;
+              if (mode === "posttest") {
+                if (opt.origKey === q.answer) {
+                  label.classList.add("correct-ans");
+                  const tag = document.createElement("span");
+                  tag.className = "ans-tag ok";
+                  tag.textContent = "✓ Benar";
+                  label.appendChild(tag);
+                } else if (savedRecord.answers[origIdx] === opt.origKey) {
+                  label.classList.add("wrong-ans");
+                  const tag = document.createElement("span");
+                  tag.className = "ans-tag no";
+                  tag.textContent = "✗ Salah";
+                  label.appendChild(tag);
+                }
+              }
+            } else {
+              input.addEventListener("change", () => {
+                draftAnswers[origIdx] = opt.origKey;
+                saveState(state);
+                updateCounter();
+                if (alertEl) alertEl.classList.add("hidden");
+                if (reviewEl) reviewEl.classList.add("hidden");
+              });
+            }
+
+            optsDiv.appendChild(label);
+          });
+
+          fieldset.appendChild(optsDiv);
+          listEl.appendChild(fieldset);
+        });
+
+        updateCounter();
+
+        if (savedRecord && savedRecord.submitted) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = mode === "pretest" ? "Pretest Terkunci (1x Kesempatan)" : "Posttest Terkunci (Selesai)";
+          lockBadge.className = "lock-badge";
+          lockBadge.textContent = "TERKUNCI • TIDAK BISA DIULANG";
+          if (reviewEl) reviewEl.classList.add("hidden");
+          if (alertEl) alertEl.classList.add("hidden");
+          showScoreBanner(resultBox, mode, savedRecord, false);
+        } else {
+          submitBtn.disabled = false;
+          submitBtn.textContent = mode === "pretest" ? "Review & Kunci Pretest" : "Review & Kirim Posttest";
+          lockBadge.className = "lock-badge unlocked";
+          lockBadge.textContent = "1x KESEMPATAN";
+          resultBox.classList.add("hidden");
+
+          submitBtn.onclick = () => {
+            const missingNums = [];
+            items.forEach((entry, displayIdx) => {
+              if (!draftAnswers[entry.origIdx]) missingNums.push(displayIdx + 1);
+            });
+
+            if (missingNums.length > 0) {
+              alertEl.classList.remove("hidden");
+              alertEl.innerHTML = `<strong>Belum lengkap:</strong> Masih ada <strong>${missingNums.length} soal</strong> yang belum diisi (Nomor: ${missingNums.join(", ")}). Lengkapi dulu sebelum mengunci jawaban.`;
+              alertEl.focus();
+              const firstMissing = document.getElementById(`${mode}_card_${missingNums[0]}`);
+              if (firstMissing) firstMissing.scrollIntoView({ behavior: "smooth", block: "center" });
+              return;
+            }
+
+            alertEl.classList.add("hidden");
+            reviewEl.classList.remove("hidden");
+            const chipsHtml = items.map((entry, idx) => {
+              const chosenOrig = draftAnswers[entry.origIdx];
+              const found = entry.mappedOpts.find((o) => o.origKey === chosenOrig);
+              const dispLetter = found ? found.displayLetter : "?";
+              return `<button type="button" class="review-chip answered" data-jump="${mode}_card_${idx + 1}">#${idx + 1}: ${dispLetter}</button>`;
+            }).join("");
+
+            reviewEl.innerHTML = `
+              <h3>📋 Review Jawaban Sebelum Dikunci (${items.length}/${items.length} Terjawab)</h3>
+              <p style="margin:0;font-size:0.86rem;color:var(--muted);">Cek kembali pilihanmu sebelum dikunci. Setelah dikunci, hasil tes bersifat permanen (tidak bisa diulang).</p>
+              <div class="review-chips">${chipsHtml}</div>
+              <div class="btn-row">
+                <button type="button" class="btn btn-confirm-lock">Ya, Kunci Jawaban Permanen</button>
+                <button type="button" class="btn btn-secondary btn-cancel-lock">Periksa Ulang</button>
+              </div>
+            `;
+
+            reviewEl.querySelectorAll(".review-chip").forEach((chip) => {
+              chip.addEventListener("click", () => {
+                const target = document.getElementById(chip.dataset.jump);
+                if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+              });
+            });
+
+            reviewEl.querySelector(".btn-cancel-lock").addEventListener("click", () => {
+              reviewEl.classList.add("hidden");
+            });
+
+            reviewEl.querySelector(".btn-confirm-lock").addEventListener("click", () => {
+              let correct = 0;
+              const wrongIndices = [];
+              const finalAnswers = { ...draftAnswers };
+              items.forEach((entry) => {
+                if (finalAnswers[entry.origIdx] === entry.item.answer) {
+                  correct++;
+                } else {
+                  wrongIndices.push(entry.origIdx);
+                }
+              });
+
+              const score = Math.round((correct / items.length) * 100);
+              const record = {
+                submitted: true,
+                score,
+                correct,
+                total: items.length,
+                answers: finalAnswers,
+                wrongIndices,
+                submittedAt: new Date().toISOString(),
+                durationSec: Math.max(1, Math.round((Date.now() - startedAt) / 1000))
+              };
+
+              lessonState[mode] = record;
+              if (mode === "posttest") lessonState.completed = true;
+              delete lessonState.drafts[draftKey];
+              saveState(state);
+
+              renderQuiz(container, items, mode, record);
+              showScoreBanner(resultBox, mode, record, true);
+              if (mode === "pretest") {
+                unlockMaterialAndBroty(record);
+              }
+              updateStageBar();
+            });
+
+            reviewEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          };
+        }
+      }
+
+      function showScoreBanner(box, mode, rec, shouldFocus) {
+        box.classList.remove("hidden");
+        if (mode === "pretest") {
+          box.innerHTML = `
+            <h3>Nilai Pretest Kamu: ${rec.score}% (${rec.correct}/${rec.total} Benar)</h3>
+            <p style="margin:0;font-size:0.9rem;">Kunci jawaban sengaja disembunyikan dulu biar kamu nyari sendiri di bacaan. <strong>Broty</strong> udah tandai bagian yang perlu perhatian di bawah.</p>
+          `;
+        } else {
+          const preScore = lessonState.pretest ? lessonState.pretest.score : 0;
+          const diff = rec.score - preScore;
+          const diffTxt = diff > 0 ? `Naik +${diff}% dari Pretest!` : diff === 0 ? `Sama dengan Pretest (${preScore}%).` : `Turun ${Math.abs(diff)}% dari Pretest (${preScore}%).`;
+          const brotyLines = [
+            "Mantap! Poin utamanya udah dapet—cek lagi opsi yang merah biar makin nempel.",
+            "Solid! Kalau masih ada yang meleset, baca ulang ringkasannya sebentar aja.",
+            "Sip, progresnya aman! Lihat label ✓ Benar dan ✗ Salah di atas buat evaluasi cepat."
+          ];
+          const pickLine = brotyLines[hashSeed(slug) % brotyLines.length];
+          box.innerHTML = `
+            <h3>Nilai Posttest Akhir: ${rec.score}% (${rec.correct}/${rec.total} Benar) — ${diffTxt}</h3>
+            <p style="margin:4px 0 0;font-size:0.9rem;"><strong>Broty:</strong> ${pickLine}</p>
+          `;
+        }
+        if (shouldFocus) box.focus();
+      }
+
+      function unlockMaterialAndBroty(preRecord) {
+        matSection.classList.remove("hidden");
+        postSection.classList.remove("hidden");
+
+        const debriefBox = document.getElementById("broty-pretest-debrief");
+        const debriefText = document.getElementById("broty-debrief-content");
+        const wrongIndices = preRecord.wrongIndices || [];
+
+        if (wrongIndices.length === 0) {
+          debriefBox.classList.remove("remediation");
+          debriefText.innerHTML = `
+            <p><strong>Wih, 100% bener semua di Pretest!</strong> 🎉</p>
+            <p>Tetep cek ringkasan dan mnemonik di bawah ya sebelum kunci nilai Posttest.</p>
+          `;
+          injectBrotyAvatars();
+          return;
+        }
+
+        debriefBox.classList.add("remediation");
+        const missedListHtml = wrongIndices.map((idx) => {
+          const q = quizData[idx];
+          if (!q) return "";
+          const cleanStem = q.question.replace(/<[^>]+>/g, "");
+          return `<li><strong>Poin #${idx + 1}:</strong> ${sanitizeBasicHtml(cleanStem)}</li>`;
+        }).join("");
+
+        debriefText.innerHTML = `
+          <p>Santai, pemanasan itu memang buat ngecek titik buta! Tadi di Pretest kamu sempat meleset di <strong>${wrongIndices.length} poin</strong> ini:</p>
+          <ul style="margin:6px 0 10px;padding-left:20px;">${missedListHtml}</ul>
+          <p>Broty udah kasih <strong>Sorotan Kuning</strong> di bagian materi yang paling nyambung di bawah. Baca santai dulu, baru sikat Posttest!</p>
+        `;
+
+        const articleEl = document.getElementById("lesson-article-body");
+        if (articleEl) {
+          articleEl.querySelectorAll(".broty-spotlight").forEach((sp) => {
+            const inner = sp.querySelector("p, li, .table-wrap");
+            if (inner) sp.parentNode.insertBefore(inner, sp);
+            sp.remove();
+          });
+          const blocks = articleEl.querySelectorAll("p, li, .table-wrap");
+          wrongIndices.forEach((idx) => {
+            const q = quizData[idx];
+            if (!q) return;
+            const kws = extractKeywords(q.question + " " + (q.options[q.answer] || ""));
+            if (!kws.length) return;
+
+            let bestBlock = null;
+            let bestScore = 0;
+            blocks.forEach((blk) => {
+              if (blk.closest(".broty-card")) return;
+              const txt = blk.textContent.toLowerCase();
+              let hits = 0;
+              kws.forEach((kw) => {
+                if (txt.includes(kw)) hits++;
+              });
+              if (hits > bestScore) {
+                bestScore = hits;
+                bestBlock = blk;
+              }
+            });
+
+            if (bestBlock && bestScore >= 1 && !bestBlock.dataset.brotyFlagged) {
+              bestBlock.dataset.brotyFlagged = "1";
+              const wrapper = document.createElement("div");
+              wrapper.className = "broty-spotlight";
+              const tag = document.createElement("div");
+              tag.className = "broty-spotlight-tag";
+              tag.textContent = `🩺 Broty Ngingetin (Nyambung Pretest #${idx + 1}): Perhatiin bagian ini`;
+              bestBlock.parentNode.insertBefore(wrapper, bestBlock);
+              wrapper.appendChild(tag);
+              wrapper.appendChild(bestBlock);
+            }
+          });
+        }
+
+        injectBrotyAvatars();
+      }
+
+      const preItems = buildQuizItems("pretest");
+      const postItems = buildQuizItems("posttest");
+
+      renderQuiz(preSection, preItems, "pretest", lessonState.pretest);
+      renderQuiz(postSection, postItems, "posttest", lessonState.posttest);
+
+      if (lessonState.pretest && lessonState.pretest.submitted) {
+        unlockMaterialAndBroty(lessonState.pretest);
+      }
+
+      updateStageBar();
       injectBrotyAvatars();
     }
 
-    const preItems = buildQuizItems("pretest");
-    const postItems = buildQuizItems("posttest");
-
-    renderQuiz(preSection, preItems, "pretest", lessonState.pretest);
-    renderQuiz(postSection, postItems, "posttest", lessonState.posttest);
-
-    if (lessonState.pretest && lessonState.pretest.submitted) {
-      unlockMaterialAndBroty(lessonState.pretest);
-    }
-
-    updateStageBar();
-    injectBrotyAvatars();
+    initAccountBar(mountLessonState);
+    initQolControls(mountLessonState);
+    mountLessonState();
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    initTheme();
+    initBackToTop();
     injectBrotyAvatars();
     initHomePage();
     initSystemPage();

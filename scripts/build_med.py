@@ -509,7 +509,7 @@ def build():
             """
 
         sys_body = f"""
-        <div class="compact-hero">
+<div class="compact-hero">
           <div>
             <h1>Sistem {html.escape(sys['name'])}</h1>
             <p>Pilih submateri di bawah. Kerjakan Pretest dulu (1x kesempatan), baca bareng Broty, lalu kunci nilai Posttest!</p>
@@ -630,6 +630,21 @@ def build():
     oath_items_html = "".join(f"<li>{format_inline(o, img_map)}</li>" for o in home_data["oath"])
 
     home_body = f"""
+    <section id="account-auth-bar" class="auth-strip" aria-label="Akun peserta belajar">
+      <div>
+        <div id="auth-status-label" class="auth-status">Mode Tamu (Akun @xxx belum masuk)</div>
+        <div style="font-size:0.78rem;color:var(--muted);">Gunakan <strong>@nama</strong> + <strong>password</strong> untuk memisahkan progres pretest/posttest di perangkat ini.</div>
+      </div>
+      <div class="auth-form">
+        <input id="auth-handle-input" class="auth-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
+        <input id="auth-password-input" class="auth-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
+        <button id="btn-auth-login" class="btn btn-sm" type="button">Masuk</button>
+        <button id="btn-auth-register" class="btn btn-secondary btn-sm" type="button">Buat Akun</button>
+        <button id="btn-auth-logout" class="btn btn-danger-outline btn-sm hidden" type="button">Keluar</button>
+      </div>
+      <div id="auth-msg" style="width:100%;font-size:0.8rem;" aria-live="polite"></div>
+    </section>
+
     <div class="compact-hero">
       <div>
         <h1>🩺 MedBroty — Untuk Sejawat</h1>
@@ -674,6 +689,23 @@ def build():
       <ul class="oath-list">
         {oath_items_html}
       </ul>
+    </section>
+
+    <section class="req-box" aria-labelledby="req-heading">
+      <h2 id="req-heading">📩 Request Materi Baru (Publik)</h2>
+      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang pengin dibikinin rangkuman &amp; kuisnya? Tulis aja di sini—tersimpan lokal dan siap ditarik ke catatan <code>.md</code> di Obsidian.</p>
+      <form id="material-request-form" data-endpoint="">
+        <div class="req-grid">
+          <input id="req-module" class="auth-input" type="text" placeholder="Sistem / Modul (cth: Pediatri, Bedah, Kardiologi)" aria-label="Sistem atau modul yang diminta" />
+          <input id="req-topic" class="auth-input" type="text" placeholder="Topik / judul materi yang diminta *" aria-label="Topik materi yang diminta" required />
+        </div>
+        <textarea id="req-note" class="req-textarea" placeholder="Catatan tambahan (opsional: referensi buku, fokus kasus, atau poin penting)..." aria-label="Catatan tambahan request materi"></textarea>
+        <div class="btn-row" style="margin-top:10px;align-items:center;">
+          <button class="btn btn-sm" type="submit">Kirim Request Materi</button>
+          <span id="req-status-msg" style="font-size:0.82rem;" aria-live="polite"></span>
+        </div>
+      </form>
+      <div id="material-request-list" class="req-list"></div>
     </section>
     """
 
