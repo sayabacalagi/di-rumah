@@ -287,6 +287,7 @@
         if (registerBtn) registerBtn.classList.remove("hidden");
         if (logoutBtn) logoutBtn.classList.add("hidden");
       }
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
     }
 
     function setAuthBusy(busy) {
@@ -1417,6 +1418,119 @@
     });
   }
 
+
+  function openAccountPrompt(reasonText) {
+    const accPanel = document.getElementById("account-auth-bar");
+    const accBtn = document.getElementById("dr-account-toggle");
+    const msgEl = document.getElementById("auth-msg");
+    const handleInput = document.getElementById("auth-handle-input");
+
+    if (accPanel) {
+      accPanel.classList.remove("is-collapsed");
+      accPanel.classList.remove("hidden");
+      if (accBtn) accBtn.setAttribute("aria-expanded", "true");
+      if (msgEl && reasonText) {
+        msgEl.textContent = reasonText;
+        msgEl.style.color = "var(--danger, #B91C1C)";
+      }
+      accPanel.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (handleInput) setTimeout(() => handleInput.focus(), 220);
+      return true;
+    }
+    return false;
+  }
+
+  function applyMaterialAccessGate() {
+    const activeHandle = getActiveHandle();
+    const isUnlocked = Boolean(activeHandle);
+
+    // 1. Tandai kartu modul di beranda saat masih terkunci
+    document.querySelectorAll("[data-system-slug]").forEach((card) => {
+      card.classList.toggle("dr-card-locked", !isUnlocked);
+    });
+
+    // 2. Kunci halaman sistem organ & halaman submateri jika diakses langsung tanpa @handle
+    const lessonApp = document.getElementById("lesson-app");
+    const systemCards = document.querySelectorAll("[data-lesson-slug]");
+    const isProtectedPage = Boolean(lessonApp || systemCards.length > 0);
+    if (!isProtectedPage) return;
+
+    const targets = [];
+    if (lessonApp) {
+      ["#stage-pretest", "#stage-material", "#stage-posttest", "#no-quiz-complete-wrap", ".stage-bar"].forEach((sel) => {
+        lessonApp.querySelectorAll(sel).forEach((el) => targets.push(el));
+      });
+    }
+    if (systemCards.length > 0) {
+      document.querySelectorAll(".lesson-grid, .group-heading, #system-search, #system-filters").forEach((el) => targets.push(el));
+    }
+
+    const existingGate = document.getElementById("dirumah-handle-gate");
+    if (isUnlocked) {
+      targets.forEach((el) => el.classList.remove("dr-gate-hidden"));
+      if (existingGate) existingGate.remove();
+      return;
+    }
+
+    targets.forEach((el) => el.classList.add("dr-gate-hidden"));
+    const accPanel = document.getElementById("account-auth-bar");
+    if (accPanel) accPanel.classList.remove("is-collapsed");
+
+    if (!existingGate) {
+      const gate = document.createElement("section");
+      gate.id = "dirumah-handle-gate";
+      gate.className = "dr-handle-gate";
+      gate.setAttribute("role", "region");
+      gate.setAttribute("aria-label", "Akses Materi Terkunci");
+      gate.innerHTML = `
+        <div class="dr-handle-gate-head">
+          <img src="/images/Broty.png" alt="Broty" />
+          <div>
+            <div class="dr-handle-gate-kicker">Akses Khusus Sejawat Terdaftar</div>
+            <h2>Buat @handle belajar dulu, yuk.</h2>
+          </div>
+        </div>
+        <p>Untuk membuka materi dan menyimpan progres Pretest/Posttest lintas perangkat, silakan buat akun <strong>@handle</strong> baru atau masuk menggunakan akun yang sudah kamu punya di panel akun.</p>
+        <div class="dr-handle-gate-actions">
+          <button type="button" class="btn" id="btn-gate-open-auth">Buat / Masuk @handle</button>
+          <a href="/" class="btn btn-secondary">Kembali ke Beranda</a>
+        </div>
+      `;
+
+      const anchor = lessonApp || document.querySelector("main") || document.body;
+      if (lessonApp) {
+        lessonApp.insertBefore(gate, lessonApp.firstChild);
+      } else {
+        const firstGrid = document.querySelector(".lesson-grid, .group-heading");
+        if (firstGrid && firstGrid.parentNode) firstGrid.parentNode.insertBefore(gate, firstGrid);
+        else anchor.appendChild(gate);
+      }
+
+      const btnOpen = gate.querySelector("#btn-gate-open-auth");
+      if (btnOpen) {
+        btnOpen.addEventListener("click", () => {
+          const opened = openAccountPrompt("Buat akun @handle atau masuk terlebih dahulu untuk membuka materi ini.");
+          if (!opened) window.location.href = "/#account-auth-bar";
+        });
+      }
+    }
+  }
+
+  function initMaterialAccessGate() {
+    document.addEventListener("click", (e) => {
+      if (getActiveHandle()) return;
+      const guardedLink = e.target.closest("[data-system-slug], [data-lesson-slug], a[href='#dr-catalog-cta']");
+      if (!guardedLink) return;
+      if (guardedLink.matches("[data-system-slug]") || guardedLink.matches("[data-lesson-slug]")) {
+        e.preventDefault();
+        openAccountPrompt("Buat atau masuk dengan @handle belajarmu dulu untuk mengakses materi.");
+      }
+    });
+
+    window.addEventListener("dirumah:auth-changed", applyMaterialAccessGate);
+    applyMaterialAccessGate();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -1428,5 +1542,6 @@
     initHomePage();
     initSystemPage();
     initLessonPage();
+    initMaterialAccessGate();
   });
 })();

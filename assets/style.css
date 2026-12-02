@@ -2200,3 +2200,80 @@ main table {
     min-width: 440px;
   }
 }
+
+
+/* === HANDLE ACCESS GATE === */
+.dr-gate-hidden {
+  display: none !important;
+}
+
+.dr-handle-gate {
+  margin: 24px auto;
+  max-width: 640px;
+  padding: 28px 24px;
+  border-radius: 8px;
+  border: 1px solid var(--dr-border, #D6DBD1);
+  border-left: 4px solid var(--dr-terracotta, #C77B5B);
+  background: var(--dr-paper-elevated, #FAF8F3);
+  color: var(--dr-ink, #292E2B);
+  text-align: left;
+}
+
+.dr-handle-gate-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.dr-handle-gate-head img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: var(--dr-mist, #E5E9E2);
+  padding: 4px;
+  border: 1px solid var(--dr-border, #D6DBD1);
+}
+
+.dr-handle-gate-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dr-terracotta, #C77B5B);
+}
+
+.dr-handle-gate h2 {
+  margin: 2px 0 0;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-handle-gate p {
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-handle-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+[data-system-slug].dr-card-locked {
+  position: relative;
+}
+
+[data-system-slug].dr-card-locked::after {
+  content: "Masuk @handle untuk membuka";
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--dr-terracotta, #C77B5B);
+}
