@@ -1,3 +1,42 @@
+/* === CLEAN ACCOUNT PANEL TOGGLE === */
+document.addEventListener("click", function (e) {
+  var btn = e.target.closest("#dr-account-toggle, [data-account-toggle], button[aria-controls='account-auth-bar']");
+  if (!btn) return;
+  var bar = document.getElementById("account-auth-bar");
+  if (!bar) return;
+
+  e.preventDefault();
+  e.stopImmediatePropagation();
+
+  var isHiddenNow =
+    bar.classList.contains("is-collapsed") ||
+    bar.classList.contains("hidden") ||
+    bar.hasAttribute("hidden") ||
+    window.getComputedStyle(bar).display === "none";
+
+  if (isHiddenNow) {
+    bar.classList.remove("is-collapsed", "hidden");
+    bar.removeAttribute("hidden");
+    bar.style.setProperty("display", "block", "important");
+    bar.style.setProperty("visibility", "visible", "important");
+    bar.style.setProperty("opacity", "1", "important");
+    btn.setAttribute("aria-expanded", "true");
+    bar.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+    var inp = document.getElementById("auth-handle-input") || bar.querySelector("input");
+    if (inp) {
+      inp.classList.remove("hidden");
+      inp.removeAttribute("hidden");
+      inp.style.setProperty("display", "inline-block", "important");
+      setTimeout(function () { inp.focus(); }, 80);
+    }
+  } else {
+    bar.classList.add("is-collapsed");
+    bar.style.setProperty("display", "none", "important");
+    btn.setAttribute("aria-expanded", "false");
+  }
+}, true);
+
 
 /* === DIRECT ACCOUNT TOGGLE UNLOCK === */
 document.addEventListener("click", function (e) {
@@ -18,88 +57,7 @@ document.addEventListener("click", function (e) {
   }
 }, false);
 
-/* === ACCOUNT PANEL VISIBILITY FIX === */
-(function () {
-  function forceShowAccountForm(triggerEl) {
-    var bar =
-      document.getElementById("account-auth-bar") ||
-      document.querySelector("[data-account-panel], .account-auth-bar, #dr-account-panel");
-    if (!bar) return false;
 
-    var isCurrentlyOpen =
-      !bar.classList.contains("is-collapsed") &&
-      !bar.classList.contains("hidden") &&
-      bar.classList.contains("is-force-open");
-
-    if (isCurrentlyOpen) {
-      bar.classList.add("is-collapsed");
-      bar.classList.remove("is-force-open");
-      if (triggerEl) triggerEl.setAttribute("aria-expanded", "false");
-      return true;
-    }
-
-    bar.classList.remove("is-collapsed");
-    bar.classList.remove("hidden");
-    bar.classList.add("is-force-open");
-    bar.style.setProperty("display", "block", "important");
-
-    var hiddenKids = bar.querySelectorAll(".hidden, [hidden]");
-    for (var i = 0; i < hiddenKids.length; i++) {
-      var el = hiddenKids[i];
-      if (el.id === "auth-logout-btn") continue;
-      el.classList.remove("hidden");
-      el.removeAttribute("hidden");
-      el.style.removeProperty("display");
-    }
-
-    var btn = triggerEl || document.getElementById("dr-account-toggle");
-    if (btn) btn.setAttribute("aria-expanded", "true");
-
-    var handleInput =
-      document.getElementById("auth-handle-input") ||
-      bar.querySelector("input[type='text'], input[name*='handle'], input");
-    if (handleInput) {
-      setTimeout(function () { handleInput.focus(); }, 100);
-    }
-    return true;
-  }
-
-  document.addEventListener("click", function (e) {
-    var btn = e.target.closest(
-      "#dr-account-toggle, [data-account-toggle], button[aria-controls='account-auth-bar']"
-    );
-    if (!btn) return;
-    e.preventDefault();
-    
-    forceShowAccountForm(btn);
-  }, true);
-})();
-
-/* === ACCOUNT TOGGLE RESCUE === */
-(function () {
-  function toggleAccountBarFallback(triggerEl) {
-    var bar =
-      document.getElementById("account-auth-bar") ||
-      document.querySelector("[data-account-panel], .account-auth-bar, #dr-account-panel");
-    if (!bar) return false;
-    var willCollapse = !bar.classList.contains("is-collapsed");
-    bar.classList.toggle("is-collapsed", willCollapse);
-    bar.classList.remove("hidden");
-    bar.style.removeProperty("display");
-    var btn = triggerEl || document.getElementById("dr-account-toggle");
-    if (btn) btn.setAttribute("aria-expanded", String(!willCollapse));
-    return true;
-  }
-
-  document.addEventListener("click", function (e) {
-    var toggleBtn = e.target.closest(
-      "#dr-account-toggle, [data-account-toggle], button[aria-controls='account-auth-bar']"
-    );
-    if (!toggleBtn) return;
-    e.preventDefault();
-    toggleAccountBarFallback(toggleBtn);
-  }, true);
-})();
 
 (function () {
   const STORAGE_KEY = "dirumah_progress_v2";
