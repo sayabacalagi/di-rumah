@@ -1136,7 +1136,18 @@
     });
   }
 
+
+  function ensureEditorialFonts() {
+    if (document.getElementById("dirumah-editorial-fonts")) return;
+    const link = document.createElement("link");
+    link.id = "dirumah-editorial-fonts";
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap";
+    document.head.appendChild(link);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    ensureEditorialFonts();
     initImageLightbox();
     initTheme();
     initBackToTop();
