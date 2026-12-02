@@ -1,125 +1,125 @@
-Berikut 15 soal pilihan ganda dalam bahasa Indonesia berdasarkan bab **Mechanisms of Hormone Action**.
+Berikut 15 soal pilihan ganda dalam bahasa Indonesia berdasarkan bab **Physiology of Anterior Pituitary Hormones** (Harrison's 20th Ed, Chapter 371).
 
 **Pilih satu jawaban yang paling tepat.**
 
-1. Berdasarkan struktur dan sifatnya, hormon steroid, hormon tiroid, vitamin D, dan retinoid umumnya berikatan dengan…  
-A. Reseptor permukaan sel  
-B. Reseptor intraselular/nuklear  
-C. Kanal ion  
-D. Reseptor tirosin kinase  
-E. Reseptor sitokin
+1. Enam hormon utama yang disekresikan oleh kelenjar hipofisis anterior (*adenohypophysis*) adalah…
+A. PRL, GH, ACTH, LH, FSH, dan TSH
+B. ADH, oksitosin, GH, ACTH, LH, dan TSH
+C. CRH, TRH, GnRH, GHRH, dopamin, dan somatostatin
+D. Kortisol, aldosteron, T4, T3, estrogen, dan testosteron
+E. Insulin, glukagon, PRL, GH, PTH, dan kalsitonin
 
-2. Hormon glikoprotein (TSH, FSH, LH, hCG) tersusun atas…  
-A. Dua subunit α yang identik  
-B. Subunit α bersama dan subunit β yang berbeda serta menentukan aksi biologis spesifik  
-C. Hanya satu rantai polipeptida  
-D. Subunit β bersama dan subunit α yang berbeda  
-E. Kompleks steroid-protein
+2. Struktur anatomis yang berdekatan langsung dengan *sella turcica* sehingga massa intrasella kerap menimbulkan gangguan lapang pandang adalah…
+A. Nervus olfaktorius
+B. Kiasma optikum
+C. Medula oblongata
+D. Ganglion trigeminal
+E. Serebelum
 
-3. Reseptor GPCR (G protein–coupled receptor) memiliki karakteristik…  
-A. Tujuh domain transmembran  
-B. Aktivitas tirosin kinase intrinsik  
-C. Aktivitas serin kinase intrinsik  
-D. Berikatan langsung dengan JAK/STAT  
-E. Hanya mengenali steroid
+3. Berbeda dengan hormon hipofisis anterior lainnya, kontrol utama sekresi prolaktin (PRL) dari hipotalamus bersifat…
+A. Stimulasi tonik oleh TRH
+B. Stimulasi pulsatil oleh GnRH
+C. Inhibisi tonik oleh dopamin melalui reseptor D2
+D. Inhibisi oleh kortisol adrenal
+E. Stimulasi langsung oleh saraf simpatis
 
-4. Pada jalur sinyal Gsα, aktivasi reseptor oleh hormon menyebabkan…  
-A. Penurunan cAMP  
-B. Peningkatan cAMP dan aktivasi protein kinase A  
-C. Aktivasi fosfolipase C dan IP3  
-D. Aktivasi Smad  
-E. Aktivasi JAK/STAT
+4. Kompresi atau terputusnya tangkai hipofisis (*pituitary stalk section*) memicu hiperprolaktinemia spontan (*stalk effect*) karena…
+A. Peningkatan aliran darah portal hipofisis
+B. Hilangnya inhibisi tonik dopamin hipotalamus terhadap sel laktotrof
+C. Hiperplasia sel somatotrof akibat GHRH berlebih
+D. Aktivasi reseptor melanokortin-2 (MC2R)
+E. Penurunan kadar hormon tiroid secara mendadak
 
-5. Mutasi somatik aktivasi pada **Gsα** di tiroosit dapat menyebabkan…  
-A. Nodul tiroid hiperfungsi otonom  
-B. Hipotiroidisme kongenital  
-C. Resistensi androgen  
-D. Diabetes tipe 1  
-E. Sindrom Turner
+5. Mutasi gen faktor transkripsi **Pit-1** menyebabkan defisiensi kongenital gabungan hormon…
+A. ACTH dan kortisol
+B. LH dan FSH saja
+C. GH, PRL, dan TSH
+D. ADH dan oksitosin
+E. Hanya TSH dan ACTH
 
-6. Mutasi aktivasi reseptor TSH (TSH-R) pada germline menyebabkan…  
-A. Hipertiroidisme kongenital familial  
-B. Hipotiroidisme kongenital dengan hipoplasia tiroid  
-C. Resistensi hormon tiroid  
-D. Karsinoma tiroid meduler  
-E. Defisiensi GH
+6. Faktor transkripsi yang secara spesifik diperlukan untuk perkembangan sel kortikotrof pengekspresi gen *POMC* adalah…
+A. SF-1
+B. DAX-1
+C. TEF
+D. T-Pit
+E. Pit-1
 
-7. Reseptor tirosin kinase merupakan reseptor untuk…  
-A. Insulin dan IGF-I  
-B. TSH dan LH  
-C. GH dan PRL  
-D. Aktivin dan TGF-β  
-E. Glukagon dan PTH
+7. Populasi sel terbanyak (~50%) pada kelenjar hipofisis anterior adalah…
+A. Tirotrof
+B. Gonadotrof
+C. Kortikotrof
+D. Laktotrof
+E. Somatotrof
 
-8. Reseptor GH dan PRL termasuk keluarga reseptor…  
-A. GPCR  
-B. Tirosin kinase  
-C. Sitokin yang berikatan dengan JAK  
-D. Serin kinase  
-E. Nuklear
+8. Alasan pengukuran kadar **GH acak** siang hari tidak dapat digunakan untuk mendiagnosis defisiensi GH pada orang dewasa adalah…
+A. GH hanya diproduksi di hati
+B. Sekresi GH sangat pulsatil dan sering tidak terdeteksi pada ~50% sampel acak individu sehat
+C. Waktu paruh GH mencapai 7 hari
+D. GH selalu terikat kuat pada TBG
+E. Kadar GH tidak dipengaruhi oleh tidur atau nutrisi
 
-9. Reseptor serin kinase dan protein Smad terlibat dalam sinyal…  
-A. Aktivin, TGF-β, dan BMP  
-B. Insulin dan IGF-I  
-C. TSH dan hCG  
-D. Glukagon dan PTH  
-E. Kortisol dan aldosteron
+9. Penanda biologis terintegrasi di serum yang digunakan untuk menilai aktivitas aksis GH adalah…
+A. Insulin-like growth factor I (IGF-I)
+B. Prolaktin serum
+C. Kortisol urin 24 jam
+D. Tiroglobulin
+E. Inhibin B
 
-10. PTH dan PTHrP dapat menimbulkan hiperkalsemia karena…  
-A. Keduanya berikatan dengan reseptor PTH1R  
-B. Keduanya berikatan dengan reseptor TSH  
-C. PTHrP tidak memiliki kemiripan dengan PTH  
-D. PTH hanya bekerja di ginjal  
-E. PTHrP hanya diproduksi oleh paratiroid
+10. Efek metabolik utama Growth Hormone (GH) terhadap metabolisme glukosa dan lipid adalah…
+A. Menurunkan lipolisis dan meningkatkan sensitivitas insulin
+B. Meningkatkan lipolisis dan mengantagonis kerja insulin
+C. Menghambat sintesis protein otot
+D. Menyebabkan hipoglikemia berat
+E. Menurunkan retensi natrium dan air
 
-11. Hormon proinsulin harus diproses menjadi insulin melalui…  
-A. Proteolisis prekursor prohormon  
-B. Glikolisis  
-C. Deiodinasi  
-D. Hidroksilasi steroid  
-E. Fosforilasi tirosin
+11. Pola ritme sirkadian sekresi ACTH dan kortisol normal mencapai puncak dan titik terendah (*nadir*) pada…
+A. Puncak tengah malam; nadir pukul 06.00 pagi
+B. Puncak pukul 12.00 siang; nadir pukul 18.00 sore
+C. Puncak dini hari (~06.00); nadir pada tengah malam
+D. Konstan sepanjang 24 jam tanpa variasi
+E. Hanya meningkat setelah makan malam
 
-12. T4 memiliki waktu paruh sekitar 7 hari, sehingga…  
-A. Dosis tunggal harian dapat menghasilkan kadar hormon yang relatif stabil  
-B. Harus diberikan setiap 2 jam  
-C. Tidak memerlukan konversi menjadi T3  
-D. Kadarnya selalu pulsatile  
-E. Tidak terikat protein pembawa
+12. ACTH bekerja pada korteks adrenal untuk menstimulasi steroidogenesis melalui ikatan dengan reseptor…
+A. Reseptor dopamin tipe 2 (D2)
+B. Reseptor melanokortin-2 (MC2R)
+C. Reseptor tirosin kinase
+D. Reseptor estrogen nuklear
+E. Reseptor somatostatin tipe 5 (SST5)
 
-13. Sebagian besar hormon hanya aktif secara biologis ketika…  
-A. Terikat pada protein pembawa  
-B. Dalam bentuk bebas (unbound)  
-C. Terdegradasi di hati  
-D. Terkonjugasi dengan sulfat  
-E. Berada dalam vesikel sekretori
+13. Perbedaan efek pemberian GnRH secara pulsatil versus kontinu (*long-acting GnRH agonists*) terhadap sel gonadotrof adalah…
+A. Keduanya selalu meningkatkan sekresi LH dan FSH
+B. GnRH pulsatil menekan gonadotropin, sedangkan kontinu menstimulasinya
+C. GnRH pulsatil mempertahankan pelepasan LH/FSH, sedangkan paparan kontinu menginduksi desensitisasi reseptor dan supresi gonadotropin
+D. GnRH kontinu hanya menekan prolaktin
+E. GnRH tidak memengaruhi sekresi FSH
 
-14. Peningkatan kadar estrogen dapat meningkatkan **thyroxine-binding globulin (TBG)**, yang menyebabkan…  
-A. Kadar T4 total meningkat, tetapi T4 bebas dapat tetap normal  
-B. Kadar T4 bebas selalu sangat meningkat  
-C. Kadar TSH selalu menurun  
-D. Tidak ada perubahan kadar T4 total  
-E. Terjadi defisiensi TBG
+14. Hormon yang diproduksi sel granulosa ovarium atau sel Sertoli testis dan secara selektif menekan sekresi FSH adalah…
+A. Aktivin
+B. Kisspeptin
+C. Ghrelin
+D. Inhibin
+E. Vasopresin
 
-15. Pernyataan yang benar mengenai **paracrine regulation** adalah…  
-A. Faktor yang dilepaskan satu sel bekerja pada sel yang sama  
-B. Faktor yang dilepaskan satu sel bekerja pada sel adjacent dalam jaringan yang sama  
-C. Hormon bekerja pada organ jauh melalui darah  
-D. Hanya terjadi pada hormon steroid  
-E. Selalu merupakan mekanisme positif feedback
+15. Alasan pengukuran **TSH tunggal** sudah akurat untuk menilai status aksis tiroid pada sebagian besar pasien adalah…
+A. Amplitudo denyut TSH kecil dan waktu paruhnya relatif panjang
+B. TSH tidak dipengaruhi umpan balik hormon tiroid
+C. Tirotrof mencakup 50% sel hipofisis anterior
+D. TSH hanya disekresikan saat tidur REM
+E. TSH bekerja melalui reseptor nuklear
 
-**Kunci Jawaban:**  
-1. B  
-2. B  
-3. A  
-4. B  
-5. A  
-6. A  
-7. A  
-8. C  
-9. A  
-10. A  
-11. A  
-12. A  
-13. B  
-14. A  
-15. B
+**Kunci Jawaban:**
+1. A
+2. B
+3. C
+4. B
+5. C
+6. D
+7. E
+8. B
+9. A
+10. B
+11. C
+12. B
+13. C
+14. D
+15. A

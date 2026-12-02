@@ -86,6 +86,21 @@ check("TIDAK BISA DIULANG" in app_js, "Kunci permanen anti-retake berbahasa Indo
 check("broty-spotlight" in app_js, "Fitur sorotan Broty untuk soal pretest salah aktif")
 check("seededShuffle" in app_js, "Pengacakan urutan soal Posttest aktif")
 
+
+print("\n=== 5. TEST PERBAIKAN AUDIT P0 ===")
+app_js_v2 = (PUBLIC_DIR / "assets/app.js").read_text(encoding="utf-8")
+check("safeJsonParse" in app_js_v2, "Guard safeJsonParse aktif di app.js")
+check("fieldset" in app_js_v2 and "legend" in app_js_v2, "Aksesibilitas fieldset/legend aktif di kuis")
+check("✓ Benar" in app_js_v2 and "✗ Salah" in app_js_v2, "Indikator benar/salah non-warna (teks + ikon) aktif")
+check("confirm(" not in app_js_v2 and "alert(" not in app_js_v2, "Zero alert()/confirm() mentah — diganti panel review inline")
+check("schemaVersion: 2" in app_js_v2, "Skema state v2 + timestamp + migrasi aktif")
+
+adeno_html = (PUBLIC_DIR / "endokrin/adenohipofisis.html").read_text(encoding="utf-8")
+check("kiasma optikum" in adeno_html.lower() and "pit-1" in adeno_html.lower(), "Adenohipofisis sekarang memiliki paket soal asli (bukan duplikat)")
+check("Nama Anda, dr." not in adeno_html, "Zero placeholder 'Nama Anda, dr.' di halaman Adenohipofisis")
+check('aria-live="polite"' in adeno_html, "Atribut aria-live aktif pada banner skor")
+check("Disclaimer Medis:" in adeno_html, "Disclaimer medis & penulis tampil di footer artikel")
+
 if errors:
     print(f"\nGAGAL: Terdapat {len(errors)} error.")
     sys.exit(1)

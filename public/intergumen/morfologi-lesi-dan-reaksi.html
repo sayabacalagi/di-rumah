@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Fundamentals of Clinical Dermatology: Morfologi Lesi &amp; Pola Reaksi</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Fundamentals of Clinical Dermatology: Morfologi Lesi &amp; Pola Reaksi</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -105,6 +113,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Wolff K, Johnson RA, Saavedra AP, Roh EK. Fundamentals of clinical dermatology: morphology and special clinical considerations. In: Kang S, Amagai M, Bruckner AL, et al, eds. <em>Fitzpatrick&#x27;s Dermatology</em>. 9th ed. McGraw Hill; 2019:chap 1.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-11-30</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -113,17 +125,22 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Fundamentals of Clinical Dermatology: Morfologi Lesi &amp; Pola Reaksi</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Fundamentals of Clinical Dermatology: Morfologi Lesi &amp; Pola Reaksi</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <script id="quiz-json" type="application/json">[{"num": 1, "question": "Tujuan utama anamnesis pada pasien dengan keluhan kulit baru adalah…", "options": {"A": "Menentukan diagnosis", "B": "Menilai kandidat terapi", "C": "Mendokumentasikan lesi", "D": "Menentukan prognosis", "E": "Menilai kebutuhan biopsi"}, "answer": "A"}, {"num": 2, "question": "Area yang sering terlewat tetapi harus diperiksa dalam pemeriksaan kulit lengkap adalah…", "options": {"A": "Lengan dan tungkai", "B": "Dada dan punggung", "C": "Wajah dan leher", "D": "Kulit kepala, kelopak mata, telinga, genital, bokong, perineum, dan sela jari", "E": "Hanya area yang dikeluhkan pasien"}, "answer": "D"}, {"num": 3, "question": "Kondisi ideal untuk pemeriksaan kulit lengkap adalah…", "options": {"A": "Cahaya redup dan pasien tetap berpakaian", "B": "Cahaya alami terang dan pasien dibuka pakaiannya serta memakai gown", "C": "Cahaya lampu kuning dan pasien hanya membuka area lesi", "D": "Ruangan gelap untuk melihat fluoresensi", "E": "Tanpa perlu melepas kacamata atau make-up"}, "answer": "B"}, {"num": 4, "question": "Lampu Wood yang direkomendasikan untuk membantu menilai perubahan pigmen memiliki panjang gelombang…", "options": {"A": "365 nm", "B": "450 nm", "C": "532 nm", "D": "600 nm", "E": "780 nm"}, "answer": "A"}, {"num": 5, "question": "Morfologi primer menggambarkan tiga karakteristik lesi, yaitu…", "options": {"A": "Warna, tekstur, dan distribusi", "B": "Ukuran, topografi, dan isi lesi", "C": "Bentuk, konfigurasi, dan warna", "D": "Lokasi, simetri, dan gejala", "E": "Skala, krusta, dan erosi"}, "answer": "B"}, {"num": 6, "question": "Lesi datar, tidak teraba, hanya berupa perubahan warna, dan berukuran &lt;1 cm disebut…", "options": {"A": "Patch", "B": "Papula", "C": "Makula", "D": "Plak", "E": "Nodul"}, "answer": "C"}, {"num": 7, "question": "Plak adalah…", "options": {"A": "Lesi datar ≥1 cm", "B": "Lesi teraba &lt;1 cm", "C": "Elevasi plateau solid dengan diameter ≥1 cm", "D": "Lesi berisi cairan &lt;1 cm", "E": "Lesi berisi pus &lt;1 cm"}, "answer": "C"}, {"num": 8, "question": "Perbedaan vesikel dan bula yang benar adalah…", "options": {"A": "Vesikel ≥1 cm; bula &lt;1 cm", "B": "Vesikel &lt;1 cm; bula ≥1 cm", "C": "Vesikel berisi pus; bula berisi serum", "D": "Vesikel selalu teraba; bula tidak teraba", "E": "Vesikel hanya di epidermis; bula hanya di subkutis"}, "answer": "B"}, {"num": 9, "question": "Pustula adalah…", "options": {"A": "Lesi datar berwarna merah", "B": "Papula sirkumskrip yang terangkat dan mengandung pus yang terlihat", "C": "Lesi berisi serum &lt;1 cm", "D": "Penebalan garis kulit akibat garukan", "E": "Kehilangan kontinuitas kulit berbentuk linier"}, "answer": "B"}, {"num": 10, "question": "Pernyataan yang benar mengenai skala dan krusta adalah…", "options": {"A": "Skala menunjukkan perubahan epidermis; krusta adalah cairan kering di permukaan kulit", "B": "Skala adalah cairan kering; krusta adalah penebalan stratum korneum", "C": "Skala selalu berisi pus; krusta selalu berisi darah", "D": "Skala menunjukkan proses dermis; krusta menunjukkan proses subkutis", "E": "Skala dan krusta tidak dapat dibedakan secara klinis"}, "answer": "A"}, {"num": 11, "question": "Likenifikasi adalah…", "options": {"A": "Penipisan epidermis dengan tampilan seperti kertas rokok", "B": "Penebalan dan aksentuasi garis kulit akibat gesekan atau garukan berulang", "C": "Kehilangan kontinuitas kulit akibat tegangan", "D": "Lesi teraba &gt;1 cm", "E": "Perubahan warna akibat melanin di dermis"}, "answer": "B"}, {"num": 12, "question": "Melanin di dermis dapat tampak abu-abu atau biru karena…", "options": {"A": "Efek Tyndall", "B": "Efek Koebner", "C": "Fenomena Auspitz", "D": "Tanda Nikolsky", "E": "Tanda Darier"}, "answer": "A"}, {"num": 13, "question": "Lesi targetoid memiliki ciri…", "options": {"A": "Bagian tengah lebih pucat daripada tepi", "B": "Bagian tengah lebih gelap daripada tepi", "C": "Berbentuk seperti garis lurus", "D": "Berbentuk jaring-jaring", "E": "Berbentuk seperti ular"}, "answer": "B"}, {"num": 14, "question": "Distribusi dermatomal/zosteriform berarti…", "options": {"A": "Lesi bilateral simetris", "B": "Lesi pada area yang terpapar matahari", "C": "Lesi unilateral mengikuti distribusi satu akar saraf aferen spinal", "D": "Lesi pada lipatan kulit", "E": "Lesi tersebar jarang dan tidak teratur"}, "answer": "C"}, {"num": 15, "question": "Tanda Nikolsky positif paling relevan pada…", "options": {"A": "Psoriasis dan liken planus", "B": "Pemfigus vulgaris dan nekrolisis epidermal toksik", "C": "Dermatofibroma dan neurofibroma", "D": "Urtikaria dan dermatitis atopik", "E": "Tinea korporis dan tinea versikolor"}, "answer": "B"}]</script>

@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Disorders of Absorption</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Disorders of Absorption</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -101,6 +109,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Binder HJ. Disorders of absorption. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. <em>Harrison&#x27;s Principles of Internal Medicine</em>. 20th ed. McGraw Hill; 2018:chap 318.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-11-30</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -109,17 +121,22 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Disorders of Absorption</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Disorders of Absorption</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <script id="quiz-json" type="application/json">[{"num": 1, "question": "Steatorrhea didefinisikan sebagai peningkatan ekskresi lemak tinja melebihi…", "options": {"A": "2% asupan lemak diet", "B": "5% asupan lemak diet", "C": "7% asupan lemak diet", "D": "15% asupan lemak diet", "E": "25% asupan lemak diet"}, "answer": "C"}, {"num": 2, "question": "Gangguan malabsorpsi berikut yang <strong>tidak</strong> disertai steatorrhea adalah…", "options": {"A": "Penyakit celiac", "B": "Pankreatitis kronik", "C": "Defisiensi laktase primer", "D": "Abetalipoproteinemia", "E": "Limfangiektasia intestinal"}, "answer": "C"}, {"num": 3, "question": "Diare sebagai tanda secara kuantitatif didefinisikan sebagai peningkatan air atau berat tinja lebih dari…", "options": {"A": "50–100 mL/g per 24 jam", "B": "100–150 mL/g per 24 jam", "C": "200–225 mL/g per 24 jam", "D": "400–500 mL/g per 24 jam", "E": "800–1000 mL/g per 24 jam"}, "answer": "C"}, {"num": 4, "question": "Diare yang berhenti secara bermakna selama puasa prolongasi (&gt;24 jam) paling menunjukkan…", "options": {"A": "Diare sekretorik murni", "B": "Diare akibat malabsorpsi satu atau lebih nutrien diet", "C": "Diare akibat enterotoksin", "D": "Diare akibat VIPoma", "E": "Diare akibat obat"}, "answer": "B"}, {"num": 5, "question": "Rumus <em>stool osmotic gap</em> yang digunakan adalah…", "options": {"A": "300 − 2([Na⁺] + [K⁺])", "B": "2([Na⁺] + [K⁺]) − 300", "C": "[Na⁺] + [K⁺] − 300", "D": "300 + 2([Na⁺] + [K⁺])", "E": "[Na⁺] − [K⁺]"}, "answer": "A"}, {"num": 6, "question": "Asam empedu terutama diabsorpsi melalui proses aktif yang bergantung Na⁺ dan terjadi secara eksklusif di…", "options": {"A": "Duodenum", "B": "Jejunum", "C": "Ileum", "D": "Kolon", "E": "Lambung"}, "answer": "C"}, {"num": 7, "question": "Pasien dengan penyakit atau reseksi ileum terbatas yang mengalami diare tanpa steatorrhea bermakna paling mungkin mengalami…", "options": {"A": "Fatty acid diarrhea", "B": "Bile-acid diarrhea", "C": "Diare sekretorik akibat enterotoksin", "D": "Malabsorpsi glukosa-galaktosa", "E": "Defisiensi enterokinase"}, "answer": "B"}, {"num": 8, "question": "Pada <em>fatty acid diarrhea</em> akibat disfungsi ileum yang luas, terapi yang dapat membantu adalah…", "options": {"A": "Diet rendah lemak", "B": "Kolestiramin sebagai terapi utama", "C": "Diet tinggi laktosa", "D": "Pemberian MCT dalam jumlah sangat besar", "E": "Antibiotik rutin tanpa indikasi"}, "answer": "A"}, {"num": 9, "question": "Enzim yang sangat meningkatkan aktivitas lipase pankreas dengan memfasilitasi pergerakan lipase ke trigliserida adalah…", "options": {"A": "Amilase", "B": "Kolipase", "C": "Enterokinase", "D": "Laktase", "E": "Tripsin"}, "answer": "B"}, {"num": 10, "question": "Pembentukan misel campuran memerlukan…", "options": {"A": "Konsentrasi asam empedu terkonjugasi di atas <em>critical micellar concentration</em> (CMC)", "B": "Konsentrasi asam empedu di bawah CMC", "C": "Tidak adanya asam empedu", "D": "pH duodenum &lt;4", "E": "Hanya asam lemak rantai pendek"}, "answer": "A"}, {"num": 11, "question": "Pernyataan yang benar mengenai <em>medium-chain triglycerides</em> (MCT) adalah…", "options": {"A": "Memerlukan lipolisis pankreas dan pembentukan misel serta kilomikron", "B": "Diabsorpsi lebih efisien daripada LCT dan dapat keluar melalui vena porta tanpa pembentukan kilomikron", "C": "Hanya diabsorpsi di kolon", "D": "Tidak dapat diabsorpsi pada defisiensi asam empedu", "E": "Selalu memerlukan limfatik untuk transport"}, "answer": "B"}, {"num": 12, "question": "Abetalipoproteinemia menyebabkan steatorrhea karena…", "options": {"A": "Lipolisis pankreas gagal", "B": "Pembentukan misel gagal", "C": "Kegagalan sintesis β-lipoprotein sehingga kilomikron tidak terbentuk", "D": "Defisiensi asam empedu di ileum", "E": "Defisiensi laktase"}, "answer": "C"}, {"num": 13, "question": "Defisiensi laktase primer ditandai oleh…", "options": {"A": "Penurunan/absen laktase genetik dengan enzim brush border dan absorpsi usus lainnya normal", "B": "Kerusakan mukosa usus luas", "C": "Defisiensi SGLT1", "D": "Defisiensi enterokinase", "E": "Defisiensi GLUT5"}, "answer": "A"}, {"num": 14, "question": "Malabsorpsi glukosa-galaktosa kongenital disebabkan oleh…", "options": {"A": "Absen kongenital SGLT1", "B": "Absen kongenital GLUT5", "C": "Defisiensi laktase", "D": "Defisiensi kolipase", "E": "Defisiensi asam empedu"}, "answer": "A"}, {"num": 15, "question": "Sebagian besar diare terkait antibiotik yang tidak disebabkan <em>Clostridium difficile</em> diperkirakan akibat…", "options": {"A": "Peningkatan produksi SCFA kolon", "B": "Penurunan produksi SCFA kolon akibat supresi mikrobiota", "C": "Peningkatan absorpsi NaCl kolon", "D": "Defisiensi laktase sekunder", "E": "Peningkatan asam empedu di kolon"}, "answer": "B"}]</script>

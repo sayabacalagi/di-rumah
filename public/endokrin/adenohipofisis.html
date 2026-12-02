@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Physiology of Anterior Pituitary Hormones</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Physiology of Anterior Pituitary Hormones</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -94,6 +102,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Melmed S, Jameson JL. Physiology of anterior pituitary hormones. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. <em>Harrison&#x27;s Principles of Internal Medicine</em>. 20th ed. McGraw Hill; 2018:chap 371.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-11-30</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -102,20 +114,25 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Physiology of Anterior Pituitary Hormones</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Physiology of Anterior Pituitary Hormones</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
-              <script id="quiz-json" type="application/json">[]</script>
+              <script id="quiz-json" type="application/json">[{"num": 1, "question": "Enam hormon utama yang disekresikan oleh kelenjar hipofisis anterior (<em>adenohypophysis</em>) adalah…", "options": {"A": "PRL, GH, ACTH, LH, FSH, dan TSH", "B": "ADH, oksitosin, GH, ACTH, LH, dan TSH", "C": "CRH, TRH, GnRH, GHRH, dopamin, dan somatostatin", "D": "Kortisol, aldosteron, T4, T3, estrogen, dan testosteron", "E": "Insulin, glukagon, PRL, GH, PTH, dan kalsitonin"}, "answer": "A"}, {"num": 2, "question": "Struktur anatomis yang berdekatan langsung dengan <em>sella turcica</em> sehingga massa intrasella kerap menimbulkan gangguan lapang pandang adalah…", "options": {"A": "Nervus olfaktorius", "B": "Kiasma optikum", "C": "Medula oblongata", "D": "Ganglion trigeminal", "E": "Serebelum"}, "answer": "B"}, {"num": 3, "question": "Berbeda dengan hormon hipofisis anterior lainnya, kontrol utama sekresi prolaktin (PRL) dari hipotalamus bersifat…", "options": {"A": "Stimulasi tonik oleh TRH", "B": "Stimulasi pulsatil oleh GnRH", "C": "Inhibisi tonik oleh dopamin melalui reseptor D2", "D": "Inhibisi oleh kortisol adrenal", "E": "Stimulasi langsung oleh saraf simpatis"}, "answer": "C"}, {"num": 4, "question": "Kompresi atau terputusnya tangkai hipofisis (<em>pituitary stalk section</em>) memicu hiperprolaktinemia spontan (<em>stalk effect</em>) karena…", "options": {"A": "Peningkatan aliran darah portal hipofisis", "B": "Hilangnya inhibisi tonik dopamin hipotalamus terhadap sel laktotrof", "C": "Hiperplasia sel somatotrof akibat GHRH berlebih", "D": "Aktivasi reseptor melanokortin-2 (MC2R)", "E": "Penurunan kadar hormon tiroid secara mendadak"}, "answer": "B"}, {"num": 5, "question": "Mutasi gen faktor transkripsi <strong>Pit-1</strong> menyebabkan defisiensi kongenital gabungan hormon…", "options": {"A": "ACTH dan kortisol", "B": "LH dan FSH saja", "C": "GH, PRL, dan TSH", "D": "ADH dan oksitosin", "E": "Hanya TSH dan ACTH"}, "answer": "C"}, {"num": 6, "question": "Faktor transkripsi yang secara spesifik diperlukan untuk perkembangan sel kortikotrof pengekspresi gen <em>POMC</em> adalah…", "options": {"A": "SF-1", "B": "DAX-1", "C": "TEF", "D": "T-Pit", "E": "Pit-1"}, "answer": "D"}, {"num": 7, "question": "Populasi sel terbanyak (~50%) pada kelenjar hipofisis anterior adalah…", "options": {"A": "Tirotrof", "B": "Gonadotrof", "C": "Kortikotrof", "D": "Laktotrof", "E": "Somatotrof"}, "answer": "E"}, {"num": 8, "question": "Alasan pengukuran kadar <strong>GH acak</strong> siang hari tidak dapat digunakan untuk mendiagnosis defisiensi GH pada orang dewasa adalah…", "options": {"A": "GH hanya diproduksi di hati", "B": "Sekresi GH sangat pulsatil dan sering tidak terdeteksi pada ~50% sampel acak individu sehat", "C": "Waktu paruh GH mencapai 7 hari", "D": "GH selalu terikat kuat pada TBG", "E": "Kadar GH tidak dipengaruhi oleh tidur atau nutrisi"}, "answer": "B"}, {"num": 9, "question": "Penanda biologis terintegrasi di serum yang digunakan untuk menilai aktivitas aksis GH adalah…", "options": {"A": "Insulin-like growth factor I (IGF-I)", "B": "Prolaktin serum", "C": "Kortisol urin 24 jam", "D": "Tiroglobulin", "E": "Inhibin B"}, "answer": "A"}, {"num": 10, "question": "Efek metabolik utama Growth Hormone (GH) terhadap metabolisme glukosa dan lipid adalah…", "options": {"A": "Menurunkan lipolisis dan meningkatkan sensitivitas insulin", "B": "Meningkatkan lipolisis dan mengantagonis kerja insulin", "C": "Menghambat sintesis protein otot", "D": "Menyebabkan hipoglikemia berat", "E": "Menurunkan retensi natrium dan air"}, "answer": "B"}, {"num": 11, "question": "Pola ritme sirkadian sekresi ACTH dan kortisol normal mencapai puncak dan titik terendah (<em>nadir</em>) pada…", "options": {"A": "Puncak tengah malam; nadir pukul 06.00 pagi", "B": "Puncak pukul 12.00 siang; nadir pukul 18.00 sore", "C": "Puncak dini hari (~06.00); nadir pada tengah malam", "D": "Konstan sepanjang 24 jam tanpa variasi", "E": "Hanya meningkat setelah makan malam"}, "answer": "C"}, {"num": 12, "question": "ACTH bekerja pada korteks adrenal untuk menstimulasi steroidogenesis melalui ikatan dengan reseptor…", "options": {"A": "Reseptor dopamin tipe 2 (D2)", "B": "Reseptor melanokortin-2 (MC2R)", "C": "Reseptor tirosin kinase", "D": "Reseptor estrogen nuklear", "E": "Reseptor somatostatin tipe 5 (SST5)"}, "answer": "B"}, {"num": 13, "question": "Perbedaan efek pemberian GnRH secara pulsatil versus kontinu (<em>long-acting GnRH agonists</em>) terhadap sel gonadotrof adalah…", "options": {"A": "Keduanya selalu meningkatkan sekresi LH dan FSH", "B": "GnRH pulsatil menekan gonadotropin, sedangkan kontinu menstimulasinya", "C": "GnRH pulsatil mempertahankan pelepasan LH/FSH, sedangkan paparan kontinu menginduksi desensitisasi reseptor dan supresi gonadotropin", "D": "GnRH kontinu hanya menekan prolaktin", "E": "GnRH tidak memengaruhi sekresi FSH"}, "answer": "C"}, {"num": 14, "question": "Hormon yang diproduksi sel granulosa ovarium atau sel Sertoli testis dan secara selektif menekan sekresi FSH adalah…", "options": {"A": "Aktivin", "B": "Kisspeptin", "C": "Ghrelin", "D": "Inhibin", "E": "Vasopresin"}, "answer": "D"}, {"num": 15, "question": "Alasan pengukuran <strong>TSH tunggal</strong> sudah akurat untuk menilai status aksis tiroid pada sebagian besar pasien adalah…", "options": {"A": "Amplitudo denyut TSH kecil dan waktu paruhnya relatif panjang", "B": "TSH tidak dipengaruhi umpan balik hormon tiroid", "C": "Tirotrof mencakup 50% sel hipofisis anterior", "D": "TSH hanya disekresikan saat tidur REM", "E": "TSH bekerja melalui reseptor nuklear"}, "answer": "A"}]</script>
             </div>
             
   </main>

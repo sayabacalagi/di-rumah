@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Skin Glands: Sebaceous, Eccrine, and Apocrine Glands</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Skin Glands: Sebaceous, Eccrine, and Apocrine Glands</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -90,6 +98,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Zouboulis CC. Skin glands: sebaceous, eccrine, and apocrine glands. In: Kang S, Amagai M, Bruckner AL, et al, eds. <em>Fitzpatrick&#x27;s Dermatology</em>. 9th ed. McGraw Hill; 2019:chap 6.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-12-01</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -98,17 +110,22 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Skin Glands: Sebaceous, Eccrine, and Apocrine Glands</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Skin Glands: Sebaceous, Eccrine, and Apocrine Glands</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <script id="quiz-json" type="application/json">[{"num": 1, "question": "Klasifikasi kelenjar kulit berdasarkan cara sekresinya yang benar adalah…", "options": {"A": "Kelenjar sebasea holokrin; kelenjar keringat ekrin dan apokrin merokrin", "B": "Kelenjar sebasea merokrin; kelenjar ekrin holokrin", "C": "Kelenjar ekrin holokrin; kelenjar apokrin holokrin", "D": "Kelenjar sebasea apokrin; kelenjar ekrin holokrin", "E": "Semua kelenjar kulit bersifat holokrin"}, "answer": "A"}, {"num": 2, "question": "Struktur berikut merupakan kelenjar sebasea yang tidak berhubungan dengan folikel rambut, <strong>kecuali</strong>…", "options": {"A": "Meibomian gland", "B": "Montgomery gland", "C": "Tyson gland", "D": "Fordyce spot", "E": "Pilosebaceous unit"}, "answer": "E"}, {"num": 3, "question": "Kelenjar sebasea <strong>tidak ditemukan</strong> pada area…", "options": {"A": "Wajah", "B": "Kulit kepala", "C": "Punggung", "D": "Telapak tangan dan telapak kaki", "E": "Hidung"}, "answer": "D"}, {"num": 4, "question": "Kepadatan kelenjar sebasea tertinggi terdapat pada…", "options": {"A": "Hidung", "B": "Punggung", "C": "Telapak kaki", "D": "Lengan atas", "E": "Kulit kepala posterior"}, "answer": "A"}, {"num": 5, "question": "Sinyal paling awal yang diketahui esensial untuk perkembangan kelenjar sebasea adalah…", "options": {"A": "SOX9", "B": "MITF", "C": "Filaggrin", "D": "Claudin-1", "E": "CD34"}, "answer": "A"}, {"num": 6, "question": "Sekresi holokrin pada kelenjar sebasea saat ini diketahui terjadi melalui…", "options": {"A": "Apoptosis klasik", "B": "Nekroptosis", "C": "Kematian sel terprogram yang diperantarai DNase2 lisosomal", "D": "Kornifikasi biasa", "E": "Eksositosis merokrin"}, "answer": "C"}, {"num": 7, "question": "Asam lemak utama pada sebum manusia dewasa adalah…", "options": {"A": "Asam oleat (18:1Δ9)", "B": "Asam sapienat (16:1Δ6)", "C": "Asam linoleat (18:2Δ9,12)", "D": "Asam stearat (18:0)", "E": "Asam arakidonat (20:4)"}, "answer": "B"}, {"num": 8, "question": "Androgen adrenal lemah yang dianggap regulator penting aktivitas kelenjar sebasea melalui konversi lokal menjadi testosteron dan DHT adalah…", "options": {"A": "DHEAS", "B": "Estradiol", "C": "Progesteron", "D": "Kortisol", "E": "Aldosteron"}, "answer": "A"}, {"num": 9, "question": "Inhibitor farmakologis sekresi sebum yang paling poten adalah…", "options": {"A": "Isotretinoin", "B": "Klindamisin", "C": "Benzoyl peroxide", "D": "Spironolakton", "E": "Ketokonazol"}, "answer": "A"}, {"num": 10, "question": "Pada koil sekretori kelenjar keringat ekrin, sel yang terutama mensekresi air dan elektrolit adalah…", "options": {"A": "Sel gelap", "B": "Sel terang (<em>clear cell</em>)", "C": "Sel mioepitel", "D": "Sel basal duktus", "E": "Sel langerhans"}, "answer": "B"}, {"num": 11, "question": "Reabsorpsi Na⁺ pada duktus kelenjar keringat ekrin terutama melalui…", "options": {"A": "ENaC di membran apikal dan Na⁺/K⁺-ATPase di membran basolateral", "B": "CFTR di membran apikal dan ENaC di basolateral", "C": "Kanal K⁺ di membran apikal", "D": "Aquaporin di membran basolateral", "E": "Pertukaran Na⁺/Ca²⁺"}, "answer": "A"}, {"num": 12, "question": "Neurotransmiter utama yang merangsang kelenjar keringat ekrin adalah…", "options": {"A": "Noradrenalin", "B": "Asetilkolin", "C": "Dopamin", "D": "Histamin", "E": "Serotonin"}, "answer": "B"}, {"num": 13, "question": "Botulinum toxin menghambat keringat melalui mekanisme…", "options": {"A": "Menghambat reseptor adrenergik", "B": "Mencegah pelepasan asetilkolin", "C": "Memblokir kanal ENaC", "D": "Menghambat karbonat anhidrase", "E": "Merusak sel mioepitel"}, "answer": "B"}, {"num": 14, "question": "Bau khas keringat apokrin timbul karena…", "options": {"A": "Keringat apokrin sudah berbau saat disekresi", "B": "Degradasi oleh bakteri, terutama <em>Corynebacterium</em>", "C": "Reabsorpsi Na⁺ berlebihan di duktus", "D": "Sekresi ACh berlebihan", "E": "Aktivitas sel terang ekrin"}, "answer": "B"}, {"num": 15, "question": "Berdasarkan data terkini, mode sekresi kelenjar keringat apokrin manusia adalah…", "options": {"A": "Holokrin", "B": "Apokrin/dekapitasio", "C": "Merokrin", "D": "Ekkrin", "E": "Sebum"}, "answer": "C"}]</script>

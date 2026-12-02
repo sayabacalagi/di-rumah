@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Pathology of Skin Lesions</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Pathology of Skin Lesions</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -94,6 +102,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Elenitsas R, Chu EY. Pathology of skin lesions. In: Kang S, Amagai M, Bruckner AL, et al, eds. <em>Fitzpatrick&#x27;s Dermatology</em>. 9th ed. McGraw Hill; 2019:chap 2.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-11-30</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -102,17 +114,22 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Pathology of Skin Lesions</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Pathology of Skin Lesions</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <script id="quiz-json" type="application/json">[{"num": 1, "question": "Biopsi jenis <em>shave</em> paling sesuai untuk lesi yang proses patologinya terutama berada di…", "options": {"A": "Subkutis", "B": "Dermis retikularis profunda", "C": "Epidermis atau dermis superfisial", "D": "Fasia", "E": "Otot"}, "answer": "C"}, {"num": 2, "question": "Untuk sebagian besar dermatosis inflamasi, jenis biopsi yang memberikan hasil terbaik adalah…", "options": {"A": "<em>Shave</em>", "B": "<em>Punch</em>", "C": "<em>Curettage</em>", "D": "Eksisi luas", "E": "Biopsi jaring"}, "answer": "B"}, {"num": 3, "question": "Pada alopecia, dua biopsi <em>punch</em> 4 mm dianjurkan karena…", "options": {"A": "Satu untuk kultur, satu untuk DIF", "B": "Satu untuk potongan horizontal, satu untuk potongan vertikal", "C": "Satu untuk mikroskop elektron, satu untuk H&amp;E", "D": "Satu untuk jaringan beku, satu untuk formalin", "E": "Satu untuk bakteri, satu untuk jamur"}, "answer": "B"}, {"num": 4, "question": "Spesimen biopsi kulit rutin dikirim dalam…", "options": {"A": "Larutan salin", "B": "Michel medium", "C": "Formalin netral buffer 10%", "D": "Alkohol 95% tanpa formalin", "E": "Larutan KOH"}, "answer": "C"}, {"num": 5, "question": "Pada cuaca dingin, ditambahkan etil alkohol 95% sebanyak 10% volume formalin untuk…", "options": {"A": "Mencegah autolisis", "B": "Mencegah pembekuan jaringan dan artefak beku", "C": "Meningkatkan pewarnaan H&amp;E", "D": "Membunuh mikroorganisme", "E": "Mempertahankan lemak"}, "answer": "B"}, {"num": 6, "question": "<em>Superficial reactive unit</em> kulit terdiri atas…", "options": {"A": "Dermis retikularis dan pleksus vaskular profunda", "B": "Epidermis, zona junctional, dan papillary body dengan pleksus vaskular superfisial", "C": "Lobulus dan septum lemak subkutan", "D": "Folikel rambut dan kelenjar sebasea saja", "E": "Fasia dan otot"}, "answer": "B"}, {"num": 7, "question": "Penebalan epidermis akibat peningkatan proliferasi keratinosit disebut…", "options": {"A": "Atrofi", "B": "Akantosis", "C": "Spongiosis", "D": "Akantolisis", "E": "Parakeratosis"}, "answer": "B"}, {"num": 8, "question": "Parakeratosis adalah…", "options": {"A": "Penipisan epidermis", "B": "Retensi nukleus piknotik di stratum korneum akibat kornifikasi yang cepat/abnormal", "C": "Pelebaran ruang antar keratinosit", "D": "Hilangnya kohesi primer antar keratinosit", "E": "Pembentukan gelembung subepidermal"}, "answer": "B"}, {"num": 9, "question": "Gambaran histologis spongiosis adalah…", "options": {"A": "Sel keratinosit membulat dan terpisah akibat hilangnya desmosom", "B": "Akumulasi cairan di epidermis dengan ruang putih di antara keratinosit", "C": "Penebalan kolagen dermis", "D": "Nekrosis lemak subkutan", "E": "Proliferasi sel basaloid"}, "answer": "B"}, {"num": 10, "question": "Pada <em>bullous pemphigoid</em>, cleft blister terbentuk di…", "options": {"A": "Stratum korneum", "B": "Stratum granulosum", "C": "Lamina lucida zona junctional", "D": "Hipodermis", "E": "Fasia"}, "answer": "C"}, {"num": 11, "question": "Gambaran histologis psoriasis yang khas meliputi…", "options": {"A": "Akantosis, rete ridge memanjang, lapisan granular menurun, parakeratosis, dan Munro microabscess", "B": "Atrofi epidermis dan infiltrat band-like", "C": "Granuloma palisading dengan nekrobiosis", "D": "Panniculitis septal", "E": "Proliferasi kapiler lobular dengan collarette epidermal"}, "answer": "A"}, {"num": 12, "question": "Pada dermatitis interface/lichenoid, infiltrat limfosit terutama terletak…", "options": {"A": "Di subkutis", "B": "Sepanjang dermal–epidermal junction dengan perubahan vakuolar sel basal", "C": "Di sekitar folikel rambut saja", "D": "Di dalam pembuluh darah", "E": "Di septum lemak"}, "answer": "B"}, {"num": 13, "question": "Erythema nodosum merupakan contoh…", "options": {"A": "Panniculitis lobular", "B": "Panniculitis septal", "C": "Vaskulitis nekrotikans", "D": "Granuloma sarcoidal", "E": "Tumor vaskular"}, "answer": "B"}, {"num": 14, "question": "Faktor yang digunakan untuk menilai benignitas versus malignansi tumor kulit adalah…", "options": {"A": "Simetri, pola infiltrasi, sitologi, dan aktivitas mitosis", "B": "Warna, gatal, nyeri, dan lokasi", "C": "Kadar hemoglobin, leukosit, dan trombosit", "D": "Uji KOH, kultur jamur, dan DIF", "E": "Tekanan darah, suhu, dan nadi"}, "answer": "A"}, {"num": 15, "question": "Pada <em>dermatofibroma</em>, profil pewarnaan imunohistokimia yang khas adalah…", "options": {"A": "CD34 positif, Factor XIIIa negatif", "B": "Factor XIIIa positif, CD34 negatif", "C": "S100 positif, HMB-45 positif", "D": "CD31 positif, D2-40 positif", "E": "Desmin positif, SMA negatif"}, "answer": "B"}]</script>

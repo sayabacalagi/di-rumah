@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Approach to the Patient with Endocrine Disorders</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Approach to the Patient with Endocrine Disorders</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -107,6 +115,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Jameson JL. Approach to the patient with endocrine disorders. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. <em>Harrison&#x27;s Principles of Internal Medicine</em>. 20th ed. McGraw Hill; 2018:chap 369.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-11-30</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -115,17 +127,22 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Approach to the Patient with Endocrine Disorders</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Approach to the Patient with Endocrine Disorders</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <script id="quiz-json" type="application/json">[{"num": 1, "question": "Endokrinologi <strong>tidak dapat didefinisikan secara ketat berdasarkan garis anatomis</strong> karena…", "options": {"A": "Hormon hanya dihasilkan oleh kelenjar klasik", "B": "Banyak organ nonendokrin menghasilkan hormon dan berinteraksi dengan sistem endokrin", "C": "Hormon tidak memiliki fungsi fisiologis", "D": "Endokrinologi hanya mempelajari diabetes melitus", "E": "Semua hormon bekerja secara autokrin saja"}, "answer": "B"}, {"num": 2, "question": "Tiga kelompok utama penyakit endokrin adalah…", "options": {"A": "Hiperfungsi, hipofungsi, dan resistensi hormon", "B": "Infeksi, tumor, dan trauma", "C": "Obesitas, diabetes, dan hipertensi", "D": "Genetik, lingkungan, dan nutrisi", "E": "Akut, subakut, dan kronis"}, "answer": "A"}, {"num": 3, "question": "Sindrom <strong>MEN1</strong> terutama ditandai oleh triad tumor pada…", "options": {"A": "Paratiroid, pulau pankreas, dan hipofisis", "B": "Tiroid meduler, feokromositoma, dan paratiroid", "C": "Adrenal, ovarium, dan testis", "D": "Hipofisis, tiroid, dan adrenal", "E": "Paratiroid, tiroid, dan ovarium"}, "answer": "A"}, {"num": 4, "question": "Gen <strong>MEN1</strong> terletak pada kromosom…", "options": {"A": "11q13", "B": "22q11.2", "C": "7q31", "D": "17p13", "E": "Xq28"}, "answer": "A"}, {"num": 5, "question": "<strong>MEN2</strong> disebabkan oleh mutasi aktivasi pada…", "options": {"A": "<em>RET</em> protoonkogen", "B": "<em>MEN1</em> gen supresor tumor", "C": "Reseptor androgen", "D": "<em>Gs α</em>", "E": "Reseptor TSH"}, "answer": "A"}, {"num": 6, "question": "Penyakit Graves disebabkan oleh…", "options": {"A": "Autoantibodi yang berikatan dengan reseptor TSH dan meniru aksi TSH", "B": "Mutasi inaktivasi reseptor TSH", "C": "Defisiensi yodium", "D": "Destruksi autoimun sel β pankreas", "E": "Mutasi gen <em>RET</em>"}, "answer": "A"}, {"num": 7, "question": "Mutasi aktivasi reseptor <strong>LH</strong> menyebabkan…", "options": {"A": "Pubertas prekoks terbatas pada laki-laki", "B": "Sindrom Turner", "C": "Resistensi androgen lengkap", "D": "Hipotiroidisme kongenital", "E": "Diabetes tipe 1"}, "answer": "A"}, {"num": 8, "question": "Resistensi androgen lengkap pada individu dengan kariotipe XY ditandai oleh…", "options": {"A": "Fenotip perempuan meskipun kadar LH dan testosteron meningkat", "B": "Fenotip laki-laki dengan testosteron rendah", "C": "Kadar LH dan testosteron rendah", "D": "Hiperplasia adrenal kongenital", "E": "Defisiensi 21-hidroksilase"}, "answer": "A"}, {"num": 9, "question": "Imunoassay hormone yang menggunakan dua antibodi berbeda bertujuan untuk…", "options": {"A": "Meningkatkan afinitas dan spesifisitas ikatan", "B": "Menurunkan sensitivitas", "C": "Mengukur hanya metabolit urin", "D": "Menghindari penggunaan antibodi", "E": "Menggantikan semua uji dinamik"}, "answer": "A"}, {"num": 10, "question": "Pemeriksaan <strong>urine-free cortisol 24 jam</strong> terutama mencerminkan…", "options": {"A": "Jumlah kortisol tidak terikat yang tersedia secara biologis", "B": "Kortisol total serum", "C": "Kadar ACTH hipofisis", "D": "Kadar aldosteron", "E": "Kadar renin"}, "answer": "A"}, {"num": 11, "question": "Pada pasien dengan kadar testosteron rendah dan LH tinggi, kelainan yang paling mungkin adalah…", "options": {"A": "Gangguan primer pada gonad", "B": "Gangguan hipotalamus-hipofisis", "C": "Resistensi androgen", "D": "Hiperprolaktinemia", "E": "Defisiensi enzim adrenal"}, "answer": "A"}, {"num": 12, "question": "Pada evaluasi fungsi tiroid, pemeriksaan lini pertama yang paling sensitif adalah…", "options": {"A": "TSH", "B": "T3 total", "C": "Tiroglobulin", "D": "Kalsitonin", "E": "TRH"}, "answer": "A"}, {"num": 13, "question": "Kombinasi kalsium serum tinggi dan PTH meningkat paling mendukung diagnosis…", "options": {"A": "Hiperparatiroidisme", "B": "Hiperkalsemia akibat malignansi", "C": "Penyakit granulomatosa", "D": "Hipoparatiroidisme", "E": "Defisiensi vitamin D"}, "answer": "A"}, {"num": 14, "question": "Pada keadaan hiperkortisolemia, kadar ACTH yang <strong>tertekan</strong> paling menunjukkan…", "options": {"A": "Adenoma adrenal yang berfungsi", "B": "Penyakit Cushing hipofisis", "C": "Sekresi ACTH ektopik", "D": "Insufisiensi adrenal primer", "E": "Sindrom Sheehan"}, "answer": "A"}, {"num": 15, "question": "Uji <strong>ACTH stimulation test</strong> terutama digunakan untuk menilai…", "options": {"A": "Respons adrenal pada dugaan insufisiensi adrenal", "B": "Hiperfungsi adrenal pada Cushing", "C": "Cadangan hipofisis", "D": "Kadar hormon tiroid", "E": "Fungsi ovarium"}, "answer": "A"}]</script>

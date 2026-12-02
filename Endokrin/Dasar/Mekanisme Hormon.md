@@ -1,7 +1,7 @@
 ---
 title: "Mechanisms of Hormone Action"
 authors:
-  - "Nama Anda, dr."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 370)"
 literature_review_current_through: "2026-11"

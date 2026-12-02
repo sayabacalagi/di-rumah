@@ -1,7 +1,7 @@
 ---
 title: "Maternal Physiology: Adaptasi Sistemik, Kardiovaskular, dan Endokrin pada Kehamilan"
 authors:
-  - Nama Anda, dr.
+  - Lazuardi Akbar, dr.
 section_editors:
   - Williams Obstetrics, 25th Ed (Chapter 4)
 literature_review_current_through: 2026-11

@@ -1,7 +1,7 @@
 ---
 title: "Anatomi Maternal: Dinding Abdomen, Pelvis, dan Organ Reproduksi"
 authors:
-  - Nama Anda, dr.
+  - Lazuardi Akbar, dr.
 section_editors:
   - Williams Obstetrics, 25th Ed (Chapter 2)
   - Te Linde's Operative Gynecology, 11th Ed (Chapter 7)

@@ -1,7 +1,7 @@
 ---
 title: "Approach to the Patient with Endocrine Disorders"
 authors:
-  - "Nama Anda, dr."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 369)"
 literature_review_current_through: "2026-11"

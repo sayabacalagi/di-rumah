@@ -29,17 +29,25 @@
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <section id="stage-pretest" class="quiz-box">
+              <section id="stage-pretest" class="quiz-box" aria-labelledby="pretest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>📝 Pretest: Growth and Differentiation of the Epidermis</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
+                    <h2 id="pretest-heading">📝 Pretest: Growth and Differentiation of the Epidermis</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
+                <div class="why-lock-note">
+                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
+                </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kunci Pretest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <section id="stage-material" class="hidden">
@@ -96,6 +104,10 @@
 <h2>REFERENCES</h2>
 <p style='font-size:0.84rem;color:#5b6b82;margin:4px 0;'>&lt;strong&gt;[1]&lt;/strong&gt; Lechler T. Growth and differentiation of the epidermis. In: Kang S, Amagai M, Bruckner AL, et al, eds. <em>Fitzpatrick&#x27;s Dermatology</em>. 9th ed. McGraw Hill; 2019:chap 5.</p>
                   </div>
+                  <footer class="article-meta-footer">
+                    <div><strong>Penyusun / Reviewer:</strong> Lazuardi Akbar, dr. • <strong>Pembaruan:</strong> 2026-12-01</div>
+                    <div><strong>Disclaimer Medis:</strong> Catatan ini disusun untuk latihan belajar mandiri mahasiswa kedokteran (progres tersimpan lokal di browser) dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.</div>
+                  </footer>
                 </article>
 
                 <div id="no-quiz-complete-wrap" class="quiz-box hidden" style="text-align:center;">
@@ -104,17 +116,22 @@
                 </div>
               </section>
 
-              <section id="stage-posttest" class="quiz-box hidden">
+              <section id="stage-posttest" class="quiz-box hidden" aria-labelledby="posttest-heading">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Akhir: Growth and Differentiation of the Epidermis</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2 id="posttest-heading">🎯 Posttest Akhir: Growth and Differentiation of the Epidermis</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
-                <div class="score-result-banner hidden"></div>
+                <div class="quiz-toolbar">
+                  <span class="quiz-counter">Terjawab: 0 / 0 soal</span>
+                  <button class="btn btn-submit-quiz" type="button">Review &amp; Kirim Posttest</button>
+                </div>
+                <div class="inline-alert hidden" role="alert" tabindex="-1"></div>
+                <div class="review-panel hidden"></div>
+                <div class="score-result-banner hidden" aria-live="polite" tabindex="-1"></div>
               </section>
 
               <script id="quiz-json" type="application/json">[{"num": 1, "question": "Epidermis mengalami turnover dan menggantikan dirinya kira-kira setiap…", "options": {"A": "2 hari", "B": "2 minggu", "C": "2 bulan", "D": "2 tahun", "E": "20 tahun"}, "answer": "B"}, {"num": 2, "question": "Sel progenitor utama epidermis yang bertanggung jawab atas proliferasi dan self-renewal terletak di…", "options": {"A": "Stratum korneum", "B": "Lapisan basal", "C": "Lapisan granular", "D": "Dermis papilar", "E": "Hipodermis"}, "answer": "B"}, {"num": 3, "question": "Sel yang sangat proliferatif tetapi berumur pendek dan hanya mengalami beberapa kali pembelahan disebut…", "options": {"A": "Sel stem pluripoten", "B": "Transit-amplifying cells", "C": "Sel Merkel", "D": "Melanosit", "E": "Sel Langerhans"}, "answer": "B"}, {"num": 4, "question": "Penanda pada sel basal epidermis yang berkaitan dengan kapasitas self-renewal tinggi antara lain…", "options": {"A": "β1 integrin, LRIG1, dan CD46", "B": "Filaggrin, loricrin, dan involucrin", "C": "K1, K10, dan Dsg1", "D": "MITF, TYR, dan DCT", "E": "CD3, CD4, dan CD8"}, "answer": "A"}, {"num": 5, "question": "Keratin yang paling sering menandai sel basal epidermis adalah…", "options": {"A": "K1 dan K10", "B": "K5 dan K14", "C": "K6 dan K16", "D": "K8 dan K18", "E": "K9 dan K2"}, "answer": "B"}, {"num": 6, "question": "Perubahan utama saat sel basal berdiferensiasi menjadi sel spinosum adalah…", "options": {"A": "Tetap mitotik dan mengekspresikan K5/K14", "B": "Menjadi postmitotik dan mengekspresikan K1/K10", "C": "Kehilangan desmosom seluruhnya", "D": "Mengekspresikan filaggrin dan loricrin secara dominan", "E": "Berubah menjadi melanosit"}, "answer": "B"}, {"num": 7, "question": "Pada diferensiasi epidermis, perubahan komposisi desmosom yang benar adalah…", "options": {"A": "Dsg3 meningkat dan Dsg1 menurun", "B": "Dsg3 menurun dan Dsg1 meningkat", "C": "Dsg1 dan Dsg3 sama sekali tidak berubah", "D": "Dsg3 hilang total sejak lapisan basal", "E": "Dsg1 hanya terdapat pada sel basal"}, "answer": "B"}, {"num": 8, "question": "Gangguan pada Dsg3 seperti pada pemfigus vulgaris menyebabkan lepuh pada…", "options": {"A": "Stratum korneum", "B": "Antara sel basal dan lapisan spinosum pertama", "C": "Hanya di lapisan granular", "D": "Dermis profunda", "E": "Hipodermis"}, "answer": "B"}, {"num": 9, "question": "Granula keratohialin pada sel granular terutama tersusun atas…", "options": {"A": "Keratin, profilaggrin, dan loricrin", "B": "Melanin dan tirosinase", "C": "Kolagen tipe VII dan laminin", "D": "Claudin dan okludin", "E": "CD34 dan Factor XIIIa"}, "answer": "A"}, {"num": 10, "question": "Profilaggrin dimetabolisme menjadi asam amino, asam piroglutamat, dan asam urokanat yang berfungsi sebagai…", "options": {"A": "Natural moisturizing factor untuk hidrasi dan proteksi UV", "B": "Faktor transkripsi untuk K5/K14", "C": "Reseptor untuk Notch", "D": "Enzim transglutaminase", "E": "Komponen utama desmosom"}, "answer": "A"}, {"num": 11, "question": "Tight junction pada epidermis terbentuk terutama di…", "options": {"A": "Lapisan basal", "B": "Lapisan spinosum", "C": "Lapisan granular", "D": "Stratum korneum", "E": "Dermis papilar"}, "answer": "C"}, {"num": 12, "question": "Protein inti tight junction yang gangguannya dapat menyebabkan iktiosis neonatal pada manusia adalah…", "options": {"A": "Claudin 1", "B": "Filaggrin", "C": "Loricrin", "D": "Dsg1", "E": "K10"}, "answer": "A"}, {"num": 13, "question": "Enzim yang berperan besar dalam crosslinking protein dan lipid untuk membentuk cornified envelope adalah…", "options": {"A": "Tirosinase", "B": "Transglutaminase", "C": "DNMT1", "D": "Caspase", "E": "KIT"}, "answer": "B"}, {"num": 14, "question": "Faktor transkripsi yang merupakan commitment factor untuk transisi sel basal menjadi sel spinosum adalah…", "options": {"A": "p63", "B": "Notch", "C": "MITF", "D": "SOX10", "E": "Prdm16"}, "answer": "B"}, {"num": 15, "question": "MiRNA yang diekspresikan di sel spinosum dan menekan p63 untuk memastikan diferensiasi yang tepat adalah…", "options": {"A": "miR-203", "B": "ANCR", "C": "TINCR", "D": "Hes1", "E": "Klf4"}, "answer": "A"}]</script>
