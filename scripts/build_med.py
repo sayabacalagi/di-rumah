@@ -713,6 +713,14 @@ def build():
       </form>
       <div id="material-request-list" class="req-list"></div>
     </section>
+    <section class="info-card" id="tentang-di-rumah" aria-labelledby="tentang-heading">
+      <h2 id="tentang-heading">Tentang di-rumah</h2>
+      <p>Setiap dokter pernah menjadi seorang pembelajar.</p>
+      <p><strong>di-rumah</strong> lahir dari hal-hal yang telah kita pelajari, catat, diskusikan, dan lalui bersama selama perjalanan pendidikan kedokteran.</p>
+      <p>Tempat ini bukan pengganti buku teks, jurnal ilmiah, ataupun bimbingan klinis. Ia adalah ruang tambahan untuk memahami kembali ilmu yang kita pelajari, menguji pemahaman, dan berbagi pengetahuan dengan sesama sejawat.</p>
+      <p>Kami percaya bahwa ilmu kedokteran tidak berhenti ketika pendidikan selesai. Ia tumbuh melalui rasa ingin tahu, kerendahan hati untuk terus belajar, dan kemauan untuk berbagi.</p>
+      <p><strong>Belajar bersama. Bertumbuh sebagai sejawat.</strong></p>
+    </section>
     """
 
     (PUBLIC_DIR / "index.html").write_text(
