@@ -1079,7 +1079,32 @@
     mountLessonState();
   }
 
+
+  function initImageLightbox() {
+    const article = document.getElementById("lesson-article-body");
+    if (!article) return;
+    article.addEventListener("click", (e) => {
+      const img = e.target.closest("img");
+      if (!img) return;
+      const overlay = document.createElement("div");
+      overlay.className = "img-lightbox-overlay";
+      const clone = document.createElement("img");
+      clone.src = img.src;
+      clone.alt = img.alt || "Pratinjau gambar medis";
+      overlay.appendChild(clone);
+      overlay.addEventListener("click", () => overlay.remove());
+      document.addEventListener("keydown", function escHandler(ev) {
+        if (ev.key === "Escape") {
+          overlay.remove();
+          document.removeEventListener("keydown", escHandler);
+        }
+      });
+      document.body.appendChild(overlay);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initImageLightbox();
     initTheme();
     initBackToTop();
     injectBrotyAvatars();

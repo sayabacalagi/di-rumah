@@ -753,3 +753,44 @@ legend.q-stem {
   padding: 10px 14px;
   font-size: 0.85rem;
 }
+
+
+/* Visual Polish: System Card Hover, Article Readability & Image Lightbox */
+.system-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.system-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary);
+}
+#lesson-article-body {
+  line-height: 1.72;
+  font-size: 0.98rem;
+}
+#lesson-article-body img {
+  cursor: zoom-in;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  transition: transform 0.15s ease;
+}
+#lesson-article-body img:hover {
+  transform: scale(1.01);
+}
+.img-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.86);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  cursor: zoom-out;
+}
+.img-lightbox-overlay img {
+  max-width: 94vw;
+  max-height: 90vh;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  background: #fff;
+}
