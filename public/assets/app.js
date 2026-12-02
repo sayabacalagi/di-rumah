@@ -1,3 +1,23 @@
+
+/* === DIRECT ACCOUNT TOGGLE UNLOCK === */
+document.addEventListener("click", function (e) {
+  var btn = e.target.closest("#dr-account-toggle, [data-account-toggle], button[aria-controls='account-auth-bar']");
+  if (!btn) return;
+  var bar = document.getElementById("account-auth-bar");
+  if (!bar) return;
+  bar.classList.remove("is-collapsed", "hidden");
+  bar.classList.add("is-force-open", "is-open");
+  bar.removeAttribute("hidden");
+  bar.style.setProperty("display", "block", "important");
+  var inp = document.getElementById("auth-handle-input") || bar.querySelector("input");
+  if (inp) {
+    inp.classList.remove("hidden");
+    inp.removeAttribute("hidden");
+    inp.style.setProperty("display", "inline-block", "important");
+    setTimeout(function () { inp.focus(); }, 60);
+  }
+}, false);
+
 /* === ACCOUNT PANEL VISIBILITY FIX === */
 (function () {
   function forceShowAccountForm(triggerEl) {
@@ -50,7 +70,7 @@
     );
     if (!btn) return;
     e.preventDefault();
-    e.stopImmediatePropagation();
+    
     forceShowAccountForm(btn);
   }, true);
 })();

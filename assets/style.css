@@ -2458,3 +2458,32 @@ button,
 #account-auth-bar:not(.is-collapsed) * {
   visibility: visible !important;
 }
+
+
+/* === FORCE ACCOUNT FORM VISIBLE FIX === */
+#account-auth-bar:not(.is-collapsed),
+#account-auth-bar.is-open,
+#account-auth-bar.is-force-open {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+#account-auth-bar:not(.is-collapsed) .auth-form,
+#account-auth-bar:not(.is-collapsed) .dr-auth-form,
+#account-auth-bar.is-force-open .auth-form,
+#account-auth-bar.is-force-open .dr-auth-form {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+#account-auth-bar:not(.is-collapsed) input,
+#account-auth-bar.is-force-open input {
+  display: inline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  min-width: 180px;
+}
