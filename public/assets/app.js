@@ -557,7 +557,6 @@
     const btnCopy = document.createElement("button");
     btnCopy.type = "button";
     btnCopy.className = "btn btn-secondary btn-sm";
-    btnCopy.textContent = "Salin Draf Request (.md)";
 
     const submitRow = form.querySelector(".btn-row");
     if (submitRow && !form.querySelector(".btn-copy-req-md")) {
@@ -1627,7 +1626,8 @@
       el.childNodes.forEach((node) => {
         if (node.nodeType === Node.TEXT_NODE && /Kata Broty/i.test(node.nodeValue || "")) {
           node.nodeValue = node.nodeValue.replace(/(Kata Broty)[^
-]*/i, "$1");
+
+]*/i, "$1");
         }
       });
       appendKaomojiSpan(el, "explaining", used);
