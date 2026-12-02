@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 import html
 import json
-import os
 import re
 import shutil
 from pathlib import Path
@@ -9,8 +8,7 @@ from pathlib import Path
 ROOT = Path("/Users/mastff/Documents/sayabacalagi/Webpage").resolve()
 PUBLIC_DIR = ROOT / "public"
 ASSETS_DIR = ROOT / "assets"
-IGNORE_DIRS = {".git", ".obsidian", "scripts", "assets", "public", "node_modules", "__pycache__"}
-
+IGNORE_DIRS = {".git", ".obsidian", "scripts", "assets", "public", "node_modules", "__pycache__", "MEDIA"}
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 
 
@@ -39,10 +37,7 @@ def parse_frontmatter(raw: str):
                     k = k.strip()
                     v = v.strip().strip('"').strip("'")
                     curr_key = k
-                    if v:
-                        meta[k] = v
-                    else:
-                        meta[k] = []
+                    meta[k] = v if v else []
     return meta, body
 
 
@@ -51,7 +46,7 @@ def collect_images():
     out_img_dir = PUBLIC_DIR / "images"
     out_img_dir.mkdir(parents=True, exist_ok=True)
     for path in ROOT.rglob("*"):
-        if any(part in IGNORE_DIRS for part in path.parts):
+        if any(part in {".git", ".obsidian", "scripts", "assets", "public", "node_modules", "__pycache__"} for part in path.parts):
             continue
         if path.is_file() and path.suffix.lower() in IMAGE_EXTS:
             safe_name = re.sub(r"\s+", "_", path.name)
@@ -65,7 +60,6 @@ def parse_quiz_file(path: Path):
     text = path.read_text(encoding="utf-8", errors="replace")
     _, body = parse_frontmatter(text)
 
-    # Extract intro reference (e.g., "berdasarkan bab **Approach...**" or "Bab 318")
     intro_lines = []
     for line in body.splitlines():
         if re.match(r"^\s*1\.\s+", line):
@@ -73,7 +67,6 @@ def parse_quiz_file(path: Path):
         intro_lines.append(line)
     intro_text = " ".join(intro_lines)
 
-    # Split questions section vs Kunci Jawaban
     parts = re.split(r"\*\*Kunci Jawaban:?\*\*|Kunci Jawaban:?", body, maxsplit=1, flags=re.IGNORECASE)
     q_block = parts[0]
     ans_block = parts[1] if len(parts) > 1 else ""
@@ -116,7 +109,6 @@ def parse_quiz_file(path: Path):
 
 
 def format_inline(text: str, img_map: dict) -> str:
-    # Protect LaTeX math ($...$ and $$...$$) before escaping HTML
     math_tokens = []
 
     def save_math(m):
@@ -127,45 +119,36 @@ def format_inline(text: str, img_map: dict) -> str:
     text = re.sub(r"\$\$.+?\$\$", save_math, text)
     text = re.sub(r"\$[^$\n]+?\$", save_math, text)
 
-    # Handle Obsidian image embeds ![[file.png]] or ![[file.png|300]]
     def repl_obsidian_img(m):
         raw_target = m.group(1).split("|")[0].strip()
         fname = Path(raw_target).name.lower()
         fallback = re.sub(r"\s+", "_", Path(raw_target).name)
         src = img_map.get(fname, f"/images/{fallback}")
-        return f'@@IMG_START@@{src}@@IMG_ALT@@{html.escape(Path(raw_target).stem)}@@IMG_END@@'
+        alt_txt = html.escape(Path(raw_target).stem)
+        return f"@@IMG_START@@{src}@@IMG_ALT@@{alt_txt}@@IMG_END@@"
 
     text = re.sub(r"!\[\[([^\]]+)\]\]", repl_obsidian_img, text)
 
-    # Handle Wikilinks [[Target]] or [[Target|Label]]
     def repl_wikilink(m):
         inner = m.group(1)
         label = inner.split("|")[-1].strip()
         return f"<strong>{html.escape(label)}</strong>"
 
     text = re.sub(r"\[\[([^\]]+)\]\]", repl_wikilink, text)
-
-    # Remove footnote markers [^1] cleanly into superscript
     text = re.sub(r"\[\^(\d+)\]", r"<sup>[\1]</sup>", text)
-
     text = html.escape(text)
 
-    # Restore image tags
     text = re.sub(
         r"@@IMG_START@@(.*?)@@IMG_ALT@@(.*?)@@IMG_END@@",
         r'<img src="\1" alt="\2" loading="lazy" />',
         text,
     )
-
-    # Standard markdown images ![alt](url)
     text = re.sub(
         r"!\[([^\]]*)\]\(([^)]+)\)",
         r'<img src="\2" alt="\1" loading="lazy" />',
         text,
     )
-    # Links [label](url)
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', text)
-    # Bold & Italic & Code
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", text)
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
@@ -177,7 +160,6 @@ def format_inline(text: str, img_map: dict) -> str:
 
 
 def md_to_html(md_text: str, img_map: dict) -> str:
-    # Strip custom Obsidian pretest/posttest markers like ==NILAI PRETEST...== or ==POSTEST==
     lines = [
         ln for ln in md_text.splitlines()
         if not re.match(r"^\s*==(NILAI PRETEST|POSTEST).*$", ln.strip(), flags=re.IGNORECASE)
@@ -200,7 +182,6 @@ def md_to_html(md_text: str, img_map: dict) -> str:
             i += 1
             continue
 
-        # Footnote definition lines at bottom
         if re.match(r"^\[\^\d+\]:", stripped):
             fn_items = []
             while i < n and re.match(r"^\[\^\d+\]:", lines[i].strip()):
@@ -210,7 +191,6 @@ def md_to_html(md_text: str, img_map: dict) -> str:
             out.extend(fn_items)
             continue
 
-        # Headings
         hm = re.match(r"^(#{1,4})\s+(.+)$", stripped)
         if hm:
             lvl = len(hm.group(1))
@@ -218,7 +198,6 @@ def md_to_html(md_text: str, img_map: dict) -> str:
             i += 1
             continue
 
-        # Blockquotes & Obsidian Callouts (> [!tip] Kata Broty / > [!abstract])
         if stripped.startswith(">"):
             bq_lines = []
             while i < n and lines[i].strip().startswith(">"):
@@ -250,10 +229,9 @@ def md_to_html(md_text: str, img_map: dict) -> str:
                 out.append(f"<blockquote>{inner_html}</blockquote>")
             continue
 
-        # Markdown Tables
         if "|" in stripped and i + 1 < n and re.match(r"^\|?[\s:-]+\|[\s|:-]+$", lines[i + 1].strip()):
             header_cells = [c.strip() for c in stripped.strip("|").split("|")]
-            i += 2  # skip header + separator
+            i += 2
             rows = []
             while i < n and "|" in lines[i].strip() and lines[i].strip():
                 row_cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
@@ -267,7 +245,6 @@ def md_to_html(md_text: str, img_map: dict) -> str:
             out.append(f'<div class="table-wrap"><table><thead><tr>{ths}</tr></thead><tbody>{trs}</tbody></table></div>')
             continue
 
-        # Unordered List
         if re.match(r"^[-*]\s+", stripped):
             items = []
             while i < n and re.match(r"^\s*[-*]\s+", lines[i]):
@@ -277,7 +254,6 @@ def md_to_html(md_text: str, img_map: dict) -> str:
             out.append(f"<ul>{''.join(items)}</ul>")
             continue
 
-        # Ordered List
         if re.match(r"^\d+\.\s+", stripped):
             items = []
             while i < n and re.match(r"^\s*\d+\.\s+", lines[i]):
@@ -287,13 +263,11 @@ def md_to_html(md_text: str, img_map: dict) -> str:
             out.append(f"<ol>{''.join(items)}</ol>")
             continue
 
-        # Standalone Obsidian Image Embed
         if re.match(r"^!\[\[[^\]]+\]\]$", stripped):
             out.append(f"<p>{format_inline(stripped, img_map)}</p>")
             i += 1
             continue
 
-        # Regular Paragraph
         para_lines = []
         while i < n and lines[i].strip() and not (
             lines[i].strip().startswith(("#", ">", "---"))
@@ -326,7 +300,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
     <div class="topbar-inner">
       <a class="brand" href="/">
         <span>🩺 MedBroty</span>
-        <span class="brand-badge">FK Study</span>
+        <span class="brand-badge">Belajar FK</span>
       </a>
       <nav class="breadcrumb">{breadcrumb_html}</nav>
     </div>
@@ -340,14 +314,12 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
 
 
 def match_quiz_to_lesson(lesson: dict, quizzes: list):
-    # 1. Explicit frontmatter quiz filename
     if lesson["meta"].get("quiz"):
         target = lesson["meta"]["quiz"].lower().replace(".md", "")
         for q in quizzes:
             if q["stem"].lower() == target:
                 return q
 
-    # 2. Explicit ==NILAI PRETEST <quiz_stem> marker inside lesson raw text
     m = re.search(r"==NILAI PRETEST\s+([^\n=]+)", lesson["raw"], flags=re.IGNORECASE)
     if m:
         target = m.group(1).strip().lower()
@@ -355,7 +327,6 @@ def match_quiz_to_lesson(lesson: dict, quizzes: list):
             if target in q["stem"].lower():
                 return q
 
-    # 3. Match by Chapter number (e.g., Chapter 318 <-> Bab 318)
     sec_ed = " ".join(lesson["meta"].get("section_editors", [])) if isinstance(lesson["meta"].get("section_editors"), list) else str(lesson["meta"].get("section_editors", ""))
     ch_match = re.search(r"Chapter\s+(\d+)", sec_ed + " " + lesson["raw"][:400], flags=re.IGNORECASE)
     if ch_match:
@@ -364,7 +335,6 @@ def match_quiz_to_lesson(lesson: dict, quizzes: list):
             if re.search(rf"\b(?:Bab|Chapter)\s+{ch_num}\b", q["intro"], flags=re.IGNORECASE):
                 return q
 
-    # 4. Match by Title substring in quiz intro
     title_clean = lesson["title"].split(":")[-1].strip().lower()
     if len(title_clean) >= 6:
         for q in quizzes:
@@ -374,12 +344,49 @@ def match_quiz_to_lesson(lesson: dict, quizzes: list):
     return None
 
 
+def parse_home_landing_md():
+    landing_file = ROOT / "Untuk Sjawatdh (Landing).md"
+    data = {
+        "preface": "",
+        "acknowledgements": "",
+        "oath": [],
+    }
+    if not landing_file.exists():
+        return data
+
+    raw = landing_file.read_text(encoding="utf-8", errors="replace")
+    _, body = parse_frontmatter(raw)
+    section = None
+    for line in body.splitlines():
+        s = line.strip()
+        if not s:
+            continue
+        if s.startswith("## "):
+            h = s[3:].lower()
+            if "kata pengantar" in h or "preface" in h:
+                section = "preface"
+            elif "ucapan terima kasih" in h or "acknowledgement" in h:
+                section = "acknowledgements"
+            elif "sumpah" in h or "oath" in h:
+                section = "oath"
+            else:
+                section = None
+            continue
+
+        if section == "preface":
+            data["preface"] += (" " if data["preface"] else "") + s
+        elif section == "acknowledgements":
+            data["acknowledgements"] += (" " if data["acknowledgements"] else "") + s
+        elif section == "oath" and s.startswith("- "):
+            data["oath"].append(s[2:].strip())
+    return data
+
+
 def build():
     if PUBLIC_DIR.exists():
         shutil.rmtree(PUBLIC_DIR)
     PUBLIC_DIR.mkdir(parents=True)
 
-    # Copy CSS & JS
     pub_assets = PUBLIC_DIR / "assets"
     pub_assets.mkdir(parents=True)
     shutil.copy2(ASSETS_DIR / "style.css", pub_assets / "style.css")
@@ -387,8 +394,7 @@ def build():
 
     img_map = collect_images()
 
-    # Discover top-level subject folders (Endokrin, Gastrointestinal, etc.)
-    systems = []
+    systems_ordered = []
     for folder in sorted(ROOT.iterdir()):
         if not folder.is_dir() or folder.name in IGNORE_DIRS or folder.name.startswith("."):
             continue
@@ -401,7 +407,7 @@ def build():
 
         for md_file in sorted(folder.rglob("*.md")):
             stem_lower = md_file.stem.lower()
-            if "landing" in stem_lower:
+            if "landing" in stem_lower or "clinical reference hub" in stem_lower:
                 landing_md = md_file
             elif "pre-postest" in stem_lower or "pretest" in stem_lower:
                 q_obj = parse_quiz_file(md_file)
@@ -427,23 +433,21 @@ def build():
                     "quiz": None,
                 })
 
-        # Pair quizzes to lessons
         for lesson in lessons:
             matched_q = match_quiz_to_lesson(lesson, quizzes)
             if matched_q:
                 lesson["quiz"] = matched_q["questions"]
 
         if lessons or landing_md:
-            systems.append({
+            systems_ordered.append({
                 "name": sys_name,
                 "slug": sys_slug,
                 "landing_md": landing_md,
                 "lessons": lessons,
             })
 
-    # Build individual subtopic pages & subject landing pages
     home_cards_html = []
-    for sys in systems:
+    for sys in systems_ordered:
         sys_out_dir = PUBLIC_DIR / sys["slug"]
         sys_out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -466,7 +470,6 @@ def build():
         </a>
         """)
 
-        # Group lessons by subfolder (Dasar, Pato, ACLS, etc.)
         groups = {}
         for ls in sys["lessons"]:
             groups.setdefault(ls["group"], []).append(ls)
@@ -494,14 +497,13 @@ def build():
             <div class="lesson-grid">{''.join(cards)}</div>
             """)
 
-        # Optional SKDI / Landing notes inside collapsible box so subtopic selection stays clean
         landing_extra = ""
         if sys["landing_md"]:
             l_raw = sys["landing_md"].read_text(encoding="utf-8", errors="replace")
             _, l_body = parse_frontmatter(l_raw)
             landing_extra = f"""
             <details class="skdi-box">
-              <summary>📋 Peta Kompetensi SKDI & Catatan Pengantar {html.escape(sys['name'])}</summary>
+              <summary>📋 Peta Kompetensi SKDI &amp; Catatan Pengantar {html.escape(sys['name'])}</summary>
               <div style="margin-top:14px;">{md_to_html(l_body, img_map)}</div>
             </details>
             """
@@ -510,7 +512,7 @@ def build():
         <div class="compact-hero">
           <div>
             <h1>Sistem {html.escape(sys['name'])}</h1>
-            <p>Pilih submateri di bawah. Kerjakan Pretest dulu (1x attempt), baca bareng Broty, lalu kunci nilai Posttest!</p>
+            <p>Pilih submateri di bawah. Kerjakan Pretest dulu (1x kesempatan), baca bareng Broty, lalu kunci nilai Posttest!</p>
           </div>
           <div class="hero-stats">
             <div class="hero-pill">
@@ -526,13 +528,12 @@ def build():
         (sys_out_dir / "index.html").write_text(
             page_shell(
                 sys["name"],
-                f'<a href="/">Home</a> <span>/</span> <strong>{html.escape(sys["name"])}</strong>',
+                f'<a href="/">Beranda</a> <span>/</span> <strong>{html.escape(sys["name"])}</strong>',
                 sys_body,
             ),
             encoding="utf-8",
         )
 
-        # Build each subtopic page
         for ls in sys["lessons"]:
             article_html = md_to_html(ls["body"], img_map)
             quiz_json_str = json.dumps(ls["quiz"] or [], ensure_ascii=False)
@@ -545,21 +546,19 @@ def build():
                 <div id="step-ind-3" class="stage-step">3. Posttest (1x • Nilai Final)</div>
               </div>
 
-              <!-- FASE 1: PRETEST -->
               <section id="stage-pretest" class="quiz-box">
                 <div class="quiz-header">
                   <div>
                     <h2>📝 Pretest: {html.escape(ls['title'])}</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar & terkunci (tidak bisa retake).</p>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Kerjakan semampunya tanpa nyontek! Nilai langsung keluar &amp; terkunci (tidak bisa diulang).</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest & Buka Materi</button>
+                <button class="btn btn-submit-quiz" type="button">Kunci Jawaban Pretest &amp; Buka Materi</button>
                 <div class="score-result-banner hidden"></div>
               </section>
 
-              <!-- FASE 2: MATERI + BROTY -->
               <section id="stage-material" class="hidden">
                 <div id="broty-pretest-debrief" class="broty-card remediation">
                   <div class="broty-avatar"></div>
@@ -582,17 +581,16 @@ def build():
                 </div>
               </section>
 
-              <!-- FASE 3: POSTTEST -->
               <section id="stage-posttest" class="quiz-box hidden">
                 <div class="quiz-header">
                   <div>
-                    <h2>🎯 Posttest Final: {html.escape(ls['title'])}</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah submit, nilai permanen dan pembahasan benar/salah langsung terbuka.</p>
+                    <h2>🎯 Posttest Akhir: {html.escape(ls['title'])}</h2>
+                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Ujian akhir submateri. Setelah dikirim, nilai bersifat permanen dan pembahasan benar/salah langsung terbuka.</p>
                   </div>
                   <span class="lock-badge unlocked">1x KESEMPATAN</span>
                 </div>
                 <div class="q-list"></div>
-                <button class="btn btn-submit-quiz" type="button">Submit Posttest & Lihat Pembahasan</button>
+                <button class="btn btn-submit-quiz" type="button">Kirim Posttest &amp; Lihat Pembahasan</button>
                 <div class="score-result-banner hidden"></div>
               </section>
 
@@ -603,18 +601,22 @@ def build():
             (sys_out_dir / f"{ls['file_slug']}.html").write_text(
                 page_shell(
                     ls["title"],
-                    f'<a href="/">Home</a> <span>/</span> <a href="/{sys["slug"]}/">{html.escape(sys["name"])}</a> <span>/</span> <strong>{html.escape(ls["stem"])}</strong>',
+                    f'<a href="/">Beranda</a> <span>/</span> <a href="/{sys["slug"]}/">{html.escape(sys["name"])}</a> <span>/</span> <strong>{html.escape(ls["stem"])}</strong>',
                     lesson_body,
                 ),
                 encoding="utf-8",
             )
 
-    # Build Home Landing Page (Compact Grid + Progress Bars)
+    home_data = parse_home_landing_md()
+    preface_html = format_inline(home_data["preface"], img_map)
+    ack_html = format_inline(home_data["acknowledgements"], img_map)
+    oath_items_html = "".join(f"<li>{format_inline(o, img_map)}</li>" for o in home_data["oath"])
+
     home_body = f"""
     <div class="compact-hero">
       <div>
-        <h1>🩺 MedBroty — Modul Belajar Kedokteran</h1>
-        <p>Pretest kaku 1x • Belajar bareng Broty (slang &amp; mnemonik) • Kunci nilai Posttest</p>
+        <h1>🩺 MedBroty — Untuk Sejawat</h1>
+        <p>Pretest kaku 1x kesempatan • Belajar bareng Broty (slang &amp; mnemonik) • Kunci nilai Posttest</p>
       </div>
       <div class="hero-stats">
         <div class="hero-pill">
@@ -627,17 +629,43 @@ def build():
         </div>
       </div>
     </div>
+
+    <div class="manifesto-grid">
+      <section class="manifesto-card">
+        <div class="manifesto-label">Kata Pengantar</div>
+        <p>{preface_html}</p>
+      </section>
+      <section class="manifesto-card ack">
+        <div class="manifesto-label">Ucapan Terima Kasih</div>
+        <p>{ack_html}</p>
+      </section>
+    </div>
+
+    <div class="section-bar-title">
+      <span>Pilih Modul / Sistem Organ</span>
+      <span style="font-weight:600;font-size:0.78rem;">Klik kotak untuk masuk ke daftar submateri</span>
+    </div>
     <div class="system-grid">
       {''.join(home_cards_html)}
     </div>
+
+    <section class="oath-box">
+      <div class="oath-header">
+        <h2>⚕️ Sumpah Dokter — Sumpah Hipokrates</h2>
+        <span class="system-count">Sumpah Klasik Kedokteran</span>
+      </div>
+      <ul class="oath-list">
+        {oath_items_html}
+      </ul>
+    </section>
     """
 
     (PUBLIC_DIR / "index.html").write_text(
-        page_shell("Home", "<strong>Pilih Sistem Organ</strong>", home_body),
+        page_shell("Beranda", "<strong>Untuk Sejawat • Daftar Modul</strong>", home_body),
         encoding="utf-8",
     )
 
-    print(f"Build selesai: {len(systems)} sistem organ berhasil dikompilasi ke {PUBLIC_DIR}")
+    print(f"Build sukses: {len(systems_ordered)} kotak modul aktif berhasil dikompilasi ke public/index.html")
 
 
 if __name__ == "__main__":

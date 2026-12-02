@@ -34,7 +34,6 @@
     });
   }
 
-  // 1. Update Home Page Progress Bars
   function initHomePage() {
     const cards = document.querySelectorAll("[data-system-slug]");
     if (!cards.length) return;
@@ -74,7 +73,7 @@
       if (fill) fill.style.width = pct + "%";
       if (text) text.textContent = `${done}/${total} Submateri (${pct}%)`;
       if (avg) {
-        avg.textContent = scoredCount > 0 ? `Rata-rata Post: ${Math.round(scoreSum / scoredCount)}%` : "Belum ada nilai";
+        avg.textContent = scoredCount > 0 ? `Rata-rata Posttest: ${Math.round(scoreSum / scoredCount)}%` : "Belum ada nilai";
       }
     });
 
@@ -86,7 +85,6 @@
     }
   }
 
-  // 2. Update Subject Landing Page Badges
   function initSystemPage() {
     const cards = document.querySelectorAll("[data-lesson-slug]");
     if (!cards.length) return;
@@ -123,7 +121,6 @@
     }
   }
 
-  // 3. Deterministic shuffle for Posttest so question order differs from Pretest
   function seededShuffle(arr, seedStr) {
     const copy = arr.map((item, idx) => ({ item, origIdx: idx }));
     let seed = 0;
@@ -152,7 +149,6 @@
       .filter((w) => w.length >= 4 && !stop.has(w));
   }
 
-  // 4. Subtopic Page Engine
   function initLessonPage() {
     const root = document.getElementById("lesson-app");
     if (!root) return;
@@ -200,7 +196,6 @@
       }
     }
 
-    // If no quiz exists for this subtopic yet
     if (quizData.length === 0) {
       if (preSection) preSection.classList.add("hidden");
       if (matSection) matSection.classList.remove("hidden");
@@ -226,7 +221,6 @@
       return;
     }
 
-    // Render Quiz Helper
     function renderQuiz(container, items, mode, savedRecord) {
       const listEl = container.querySelector(".q-list");
       const submitBtn = container.querySelector(".btn-submit-quiz");
@@ -262,7 +256,6 @@
             if (savedRecord.answers[origIdx] === letter) {
               input.checked = true;
             }
-            // Only reveal right/wrong in POSTTEST! Pretest stays hidden so student must study.
             if (mode === "posttest") {
               if (letter === q.answer) {
                 label.classList.add("correct-ans");
@@ -287,7 +280,7 @@
         submitBtn.disabled = true;
         submitBtn.textContent = mode === "pretest" ? "Pretest Terkunci (1x Kesempatan)" : "Posttest Terkunci (Selesai)";
         lockBadge.className = "lock-badge";
-        lockBadge.textContent = "TERKUNCI • TIDAK BISA RETAKE";
+        lockBadge.textContent = "TERKUNCI • TIDAK BISA DIULANG";
         showScoreBanner(resultBox, mode, savedRecord);
       } else {
         submitBtn.addEventListener("click", () => {
@@ -301,11 +294,11 @@
           });
 
           if (unanswered > 0) {
-            alert(`Masih ada ${unanswered} soal yang belum diisi, Dok! Isi semua dulu karena cuma bisa 1x submit.`);
+            alert(`Masih ada ${unanswered} soal yang belum diisi, Dok! Isi semua dulu karena cuma bisa 1x kunci jawaban.`);
             return;
           }
 
-          if (!confirm("Yakin mau kunci jawaban sekarang? Setelah submit, tes ini tidak bisa diulang (retake).")) {
+          if (!confirm("Yakin mau kunci jawaban sekarang? Setelah dikirim, tes ini tidak bisa diulang lagi.")) {
             return;
           }
 
@@ -334,7 +327,6 @@
           lessonState[mode] = record;
           saveState(state);
 
-          // Re-render locked state
           renderQuiz(container, items, mode, record);
           if (mode === "pretest") {
             unlockMaterialAndBroty(record);
@@ -359,13 +351,12 @@
           ? "Gokil Dok! Otak klinisnya udah nyala banget, siap jaga bangsal!"
           : "Lumayan Dok, cek lagi yang warna merah di atas biar makin nempel di memori jangka panjang!";
         box.innerHTML = `
-          <h3>Nilai Posttest Final: ${rec.score}% (${rec.correct}/${rec.total} Benar) — ${diffTxt}</h3>
+          <h3>Nilai Posttest Akhir: ${rec.score}% (${rec.correct}/${rec.total} Benar) — ${diffTxt}</h3>
           <p style="margin:4px 0 0;font-size:0.9rem;"><strong>Kata Broty:</strong> ${brotyReact} Pembahasan benar/salah sudah terbuka di tiap nomor di atas, dan nilai ini otomatis tercatat di halaman depan.</p>
         `;
       }
     }
 
-    // Broty Adaptive Remediation inside Reading Material
     function unlockMaterialAndBroty(preRecord) {
       matSection.classList.remove("hidden");
       postSection.classList.remove("hidden");
@@ -397,7 +388,6 @@
         <p>Aku udah kasih tanda <strong>Sorotan Broty (kuning)</strong> di paragraf materi di bawah yang ngebahas soal-soal tadi. Baca pelan-pelan ya, nanti pas Posttest pasti auto-bener!</p>
       `;
 
-      // Highlight matching paragraphs/blocks in the article based on missed question keywords
       const articleEl = document.getElementById("lesson-article-body");
       if (articleEl) {
         const blocks = articleEl.querySelectorAll("p, li, .table-wrap");
@@ -438,7 +428,6 @@
       injectBrotyAvatars();
     }
 
-    // Initialize Pretest (original order) and Posttest (shuffled order)
     const preItems = quizData.map((q, idx) => ({ item: q, origIdx: idx }));
     const postItems = seededShuffle(quizData, slug + "_post");
 
