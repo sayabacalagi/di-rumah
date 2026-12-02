@@ -423,7 +423,7 @@ document.addEventListener("click", function (e) {
             password: pw
           });
           if (!resp.ok) {
-            setMsg(resp.error || "Handle atau password salah.", true);
+            setMsg(resp.error || "Login gagal: akun belum terdaftar atau password salah.", true);
             return;
           }
           const acc = loadAccounts();
