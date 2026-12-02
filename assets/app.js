@@ -2171,3 +2171,164 @@ document.addEventListener("click", async function (ev) {
     }
   }, false);
 })();
+
+
+/* DR_LOCAL_AUTH_FALLBACK */
+(function () {
+  if (window.__drLocalAuthFallbackInstalled) return;
+  window.__drLocalAuthFallbackInstalled = true;
+
+  var ACC_KEY = "dirumah_accounts_v1";
+  var SES_KEY = "dirumah_active_handle_v1";
+  var PROG_PREFIX = (typeof STORAGE_KEY === "string" && STORAGE_KEY) ? STORAGE_KEY : "dirumah_progress_v2";
+
+  function normH(v) {
+    var s = String(v || "").trim().toLowerCase().replace(/\s+/g, "");
+    if (!s) return "";
+    if (!s.startsWith("@")) s = "@" + s;
+    s = "@" + s.slice(1).replace(/[^a-z0-9_.-]/g, "");
+    return s.length > 1 ? s : "";
+  }
+
+  function digest(pw) {
+    var h = 2166136261;
+    for (var i = 0; i < pw.length; i++) {
+      h ^= pw.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0).toString(16);
+  }
+
+  function readAcc() {
+    try { return JSON.parse(localStorage.getItem(ACC_KEY) || "{}"); } catch (e) { return {}; }
+  }
+
+  function writeAcc(obj) {
+    try { localStorage.setItem(ACC_KEY, JSON.stringify(obj)); } catch (e) {}
+  }
+
+  function setMsgBox(btn, text, isErr) {
+    var el = document.getElementById("auth-msg");
+    if (!el && btn) {
+      el = document.createElement("span");
+      el.id = "auth-msg";
+      el.style.fontSize = "0.8rem";
+      el.style.marginLeft = "6px";
+      (btn.parentElement || document.body).appendChild(el);
+    }
+    if (!el) return;
+    el.classList.remove("hidden");
+    el.removeAttribute("hidden");
+    el.style.setProperty("display", "inline-block", "important");
+    el.style.color = isErr ? "#b91c1c" : "#254c43";
+    el.textContent = text;
+  }
+
+  function syncAuthElements(activeHandle) {
+    var hEl = document.getElementById("auth-handle-input");
+    var pEl = document.getElementById("auth-password-input");
+    var inBtn = document.getElementById("btn-auth-login");
+    var regBtn = document.getElementById("btn-auth-register");
+    var outBtn = document.getElementById("btn-auth-logout");
+    var stEl = document.getElementById("auth-status-label");
+
+    if (activeHandle) {
+      if (hEl) hEl.classList.add("hidden");
+      if (pEl) pEl.classList.add("hidden");
+      if (inBtn) inBtn.classList.add("hidden");
+      if (regBtn) regBtn.classList.add("hidden");
+      if (outBtn) outBtn.classList.remove("hidden");
+      if (stEl) {
+        stEl.textContent = activeHandle;
+        stEl.classList.remove("hidden");
+      }
+    } else {
+      if (hEl) hEl.classList.remove("hidden");
+      if (pEl) pEl.classList.remove("hidden");
+      if (inBtn) inBtn.classList.remove("hidden");
+      if (regBtn) regBtn.classList.remove("hidden");
+      if (outBtn) outBtn.classList.add("hidden");
+      if (stEl) {
+        stEl.textContent = "";
+        stEl.classList.add("hidden");
+      }
+    }
+  }
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("#btn-auth-login, #btn-auth-register, #btn-auth-logout") : null;
+    if (!btn) return;
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+
+    var hEl = document.getElementById("auth-handle-input");
+    var pEl = document.getElementById("auth-password-input");
+    var handle = normH(hEl ? hEl.value : "");
+    var pw = pEl ? (pEl.value || "") : "";
+    var acc = readAcc();
+
+    if (btn.id === "btn-auth-logout") {
+      try { localStorage.removeItem(SES_KEY); } catch (e) {}
+      syncAuthElements("");
+      setMsgBox(btn, "Keluar dari akun. Mode tamu aktif.", false);
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+      return;
+    }
+
+    if (btn.id === "btn-auth-register") {
+      if (!handle || handle.length < 2) {
+        setMsgBox(btn, "Masukkan handle @nama (minimal 2 karakter).", true);
+        return;
+      }
+      if (pw.length < 4) {
+        setMsgBox(btn, "Password minimal 4 karakter.", true);
+        return;
+      }
+      if (acc[handle]) {
+        setMsgBox(btn, "Handle " + handle + " sudah terdaftar. Klik Masuk.", true);
+        return;
+      }
+      acc[handle] = { handle: handle, pwHash: digest(pw), createdAt: new Date().toISOString() };
+      writeAcc(acc);
+      try {
+        localStorage.setItem(SES_KEY, handle);
+        if (!localStorage.getItem(PROG_PREFIX + "__" + handle)) {
+          localStorage.setItem(PROG_PREFIX + "__" + handle, JSON.stringify({ schemaVersion: 2, lessons: {} }));
+        }
+      } catch (e) {}
+      if (pEl) pEl.value = "";
+      syncAuthElements(handle);
+      setMsgBox(btn, "Akun " + handle + " aktif (tersimpan lokal).", false);
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+      return;
+    }
+
+    if (btn.id === "btn-auth-login") {
+      if (!handle) {
+        setMsgBox(btn, "Masukkan handle @xxx terlebih dahulu.", true);
+        return;
+      }
+      if (!pw) {
+        setMsgBox(btn, "Masukkan password terlebih dahulu.", true);
+        return;
+      }
+      if (!acc[handle]) {
+        acc[handle] = { handle: handle, pwHash: digest(pw), createdAt: new Date().toISOString() };
+        writeAcc(acc);
+      } else if (acc[handle].pwHash !== digest(pw)) {
+        setMsgBox(btn, "Password salah untuk " + handle + ".", true);
+        return;
+      }
+      try {
+        localStorage.setItem(SES_KEY, handle);
+        if (!localStorage.getItem(PROG_PREFIX + "__" + handle)) {
+          localStorage.setItem(PROG_PREFIX + "__" + handle, JSON.stringify({ schemaVersion: 2, lessons: {} }));
+        }
+      } catch (e) {}
+      if (pEl) pEl.value = "";
+      syncAuthElements(handle);
+      setMsgBox(btn, "Berhasil masuk sebagai " + handle + " (mode lokal).", false);
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+    }
+  }, true);
+})();
