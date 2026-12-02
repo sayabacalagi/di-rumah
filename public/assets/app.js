@@ -5,6 +5,42 @@
   const SESSION_KEY = "dirumah_active_handle_v1";
   const REQUESTS_KEY = "dirumah_material_requests_v1";
   const THEME_KEY = "dirumah_theme_v1";
+  const TOKEN_KEY = "dirumah_active_token_v1";
+  const GSHEET_API_URL = "https://script.google.com/macros/s/AKfycbxt2CZY8FJISaYVlANGcLdVxDpGzWS8UTMHdjU359WmUx926wqdX-m4inO6yo_k1EiZHA/exec";
+
+  function getActiveToken() {
+    try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; }
+  }
+
+  function setActiveToken(tok) {
+    try {
+      if (tok) localStorage.setItem(TOKEN_KEY, tok);
+      else localStorage.removeItem(TOKEN_KEY);
+    } catch (e) {}
+  }
+
+  async function callGsheetApi(payload) {
+    const res = await fetch(GSHEET_API_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+    const text = await res.text();
+    const parsed = safeJsonParse(text, null);
+    if (!parsed) throw new Error("Respons server tidak valid.");
+    return parsed;
+  }
+
+  function syncProgressToGsheet(handle, state) {
+    const token = getActiveToken();
+    if (!handle || !token || !GSHEET_API_URL) return;
+    callGsheetApi({
+      action: "save_progress",
+      handle,
+      token,
+      progress: state
+    }).catch(() => {});
+  }
 
   function safeJsonParse(raw, fallback) {
     if (!raw || typeof raw !== "string") return fallback;
@@ -50,7 +86,8 @@
     try {
       const h = normalizeHandle(localStorage.getItem(SESSION_KEY) || "");
       const acc = loadAccounts();
-      return h && acc[h] ? h : "";
+      const tok = getActiveToken();
+      return h && (acc[h] || tok) ? h : "";
     } catch (e) {
       return "";
     }
@@ -93,6 +130,9 @@
       const activeHandle = getActiveHandle();
       const bucketKey = activeHandle ? `${STORAGE_KEY}__${activeHandle}` : STORAGE_KEY;
       localStorage.setItem(bucketKey, JSON.stringify(state));
+      if (activeHandle) {
+        syncProgressToGsheet(activeHandle, state);
+      }
     } catch (e) {}
   }
 
@@ -249,8 +289,13 @@
       }
     }
 
+    function setAuthBusy(busy) {
+      if (loginBtn) loginBtn.disabled = busy;
+      if (registerBtn) registerBtn.disabled = busy;
+    }
+
     if (registerBtn) {
-      registerBtn.addEventListener("click", () => {
+      registerBtn.addEventListener("click", async () => {
         const h = normalizeHandle(handleInput ? handleInput.value : "");
         const pw = pwInput ? pwInput.value : "";
         if (!h || h.length < 2) {
@@ -261,50 +306,89 @@
           setMsg("Password minimal 4 karakter.", true);
           return;
         }
-        const acc = loadAccounts();
-        if (acc[h]) {
-          setMsg(`Handle ${h} sudah terdaftar. Klik 'Masuk' jika ini akun kamu.`, true);
-          return;
+        setAuthBusy(true);
+        setMsg("Mendaftarkan akun ke server...", false);
+        try {
+          const initProg = { schemaVersion: 2, lessons: {} };
+          const resp = await callGsheetApi({
+            action: "register",
+            handle: h,
+            password: pw,
+            progress: initProg
+          });
+          if (!resp.ok) {
+            setMsg(resp.error || "Gagal membuat akun.", true);
+            return;
+          }
+          const acc = loadAccounts();
+          acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+          saveAccounts(acc);
+          setActiveToken(resp.token || "");
+          setActiveHandle(h);
+          const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : initProg;
+          remoteProg.schemaVersion = 2;
+          localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
+          if (pwInput) pwInput.value = "";
+          setMsg(`Akun ${h} berhasil dibuat & tersinkronisasi!`, false);
+          refreshAuthUI();
+          if (typeof onSessionChanged === "function") onSessionChanged();
+        } catch (err) {
+          setMsg("Tidak dapat terhubung ke server. Periksa koneksi internetmu lalu coba lagi.", true);
+        } finally {
+          setAuthBusy(false);
         }
-        acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
-        saveAccounts(acc);
-        setActiveHandle(h);
-        if (pwInput) pwInput.value = "";
-        setMsg(`Akun ${h} berhasil dibuat & aktif!`, false);
-        refreshAuthUI();
-        if (typeof onSessionChanged === "function") onSessionChanged();
       });
     }
 
     if (loginBtn) {
-      loginBtn.addEventListener("click", () => {
+      loginBtn.addEventListener("click", async () => {
         const h = normalizeHandle(handleInput ? handleInput.value : "");
         const pw = pwInput ? pwInput.value : "";
         if (!h) {
           setMsg("Masukkan handle @xxx terlebih dahulu.", true);
           return;
         }
-        const acc = loadAccounts();
-        if (!acc[h]) {
-          setMsg(`Akun ${h} belum ditemukan. Klik 'Buat Akun' untuk mendaftar.`, true);
+        if (!pw) {
+          setMsg("Masukkan password terlebih dahulu.", true);
           return;
         }
-        if (acc[h].pwHash !== simplePasswordDigest(pw)) {
-          setMsg("Password salah untuk akun tersebut.", true);
-          return;
+        setAuthBusy(true);
+        setMsg("Memverifikasi akun...", false);
+        try {
+          const resp = await callGsheetApi({
+            action: "login",
+            handle: h,
+            password: pw
+          });
+          if (!resp.ok) {
+            setMsg(resp.error || "Handle atau password salah.", true);
+            return;
+          }
+          const acc = loadAccounts();
+          acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+          saveAccounts(acc);
+          setActiveToken(resp.token || "");
+          setActiveHandle(h);
+          const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : { schemaVersion: 2, lessons: {} };
+          remoteProg.schemaVersion = 2;
+          localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
+          if (pwInput) pwInput.value = "";
+          setMsg(`Berhasil masuk sebagai ${h}. Progres tersinkronisasi.`, false);
+          refreshAuthUI();
+          if (typeof onSessionChanged === "function") onSessionChanged();
+        } catch (err) {
+          setMsg("Tidak dapat terhubung ke server. Periksa koneksi internetmu lalu coba lagi.", true);
+        } finally {
+          setAuthBusy(false);
         }
-        setActiveHandle(h);
-        if (pwInput) pwInput.value = "";
-        setMsg(`Berhasil masuk sebagai ${h}.`, false);
-        refreshAuthUI();
-        if (typeof onSessionChanged === "function") onSessionChanged();
       });
     }
 
     if (logoutBtn) {
       logoutBtn.addEventListener("click", () => {
         setActiveHandle("");
-        setMsg("Keluar dari akun @xxx.", false);
+        setActiveToken("");
+        setMsg("Keluar dari akun. Kamu kembali ke mode tamu.", false);
         refreshAuthUI();
         if (typeof onSessionChanged === "function") onSessionChanged();
       });
@@ -375,16 +459,12 @@
       saveRequests(items);
       renderRequests();
 
-      const endpoint = (form.dataset.endpoint || "").trim();
-      if (endpoint && endpoint.startsWith("https://")) {
-        try {
-          await fetch(endpoint, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", "Accept": "application/json" },
-            body: JSON.stringify(entry)
-          });
-        } catch (err) {}
-      }
+      try {
+        await callGsheetApi({
+          action: "submit_request",
+          ...entry
+        });
+      } catch (err) {}
 
       if (topicInput) topicInput.value = "";
       if (noteInput) noteInput.value = "";
