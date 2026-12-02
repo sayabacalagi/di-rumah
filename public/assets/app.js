@@ -1985,3 +1985,17 @@ document.addEventListener("DOMContentLoaded", function () {
           "</tr></thead><tbody>" + rows + "</tbody></table>";
       }
     });
+
+
+/* === LOGIN BUTTON CLICK FALLBACK & DIAGNOSTIC === */
+document.addEventListener("click", function (ev) {
+  var loginEl = ev.target && ev.target.closest ? ev.target.closest("#btn-auth-login") : null;
+  if (!loginEl) return;
+  var msg = document.getElementById("auth-msg");
+  if (msg && !msg.textContent) {
+    msg.classList.remove("hidden");
+    msg.removeAttribute("hidden");
+    msg.style.display = "inline-block";
+    msg.textContent = "Memproses klik Masuk...";
+  }
+}, true);
