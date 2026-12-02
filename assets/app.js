@@ -67,7 +67,7 @@ document.addEventListener("click", function (e) {
   const REQUESTS_KEY = "dirumah_material_requests_v1";
   const THEME_KEY = "dirumah_theme_v1";
   const TOKEN_KEY = "dirumah_active_token_v1";
-  const GSHEET_API_URL = "https://script.google.com/macros/s/AKfycbxt2CZY8FJISaYVlANGcLdVxDpGzWS8UTMHdjU359WmUx926wqdX-m4inO6yo_k1EiZHA/exec";
+  const GSHEET_API_URL = "URL_WEB_APP_TERBARU";
 
   function getActiveToken() {
     try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; }
