@@ -334,14 +334,14 @@ document.addEventListener("click", function (e) {
     function refreshAuthUI() {
       const active = getActiveHandle();
       if (active) {
-        statusEl.textContent = `Akun aktif: ${active}`;
+        if (statusEl) { statusEl.textContent = active; if (statusEl.tagName === 'A') statusEl.setAttribute('href', '/raport.html'); }
         if (handleInput) handleInput.classList.add("hidden");
         if (pwInput) pwInput.classList.add("hidden");
         if (loginBtn) loginBtn.classList.add("hidden");
         if (registerBtn) registerBtn.classList.add("hidden");
         if (logoutBtn) logoutBtn.classList.remove("hidden");
       } else {
-        statusEl.textContent = "Kamu sedang belajar sebagai tamu.";
+        if (statusEl) { statusEl.textContent = ""; statusEl.classList.add("hidden"); }
         if (handleInput) handleInput.classList.remove("hidden");
         if (pwInput) pwInput.classList.remove("hidden");
         if (loginBtn) loginBtn.classList.remove("hidden");
@@ -1999,3 +1999,79 @@ document.addEventListener("click", function (ev) {
     msg.textContent = "Memproses klik Masuk...";
   }
 }, true);
+
+
+/* === PREVENT ACCIDENTAL FORM SUBMIT ON AUTH BAR === */
+document.addEventListener("submit", function (ev) {
+  if (ev.target && ev.target.closest && ev.target.closest("#account-auth-bar")) {
+    ev.preventDefault();
+  }
+}, true);
+
+
+/* === DIRECT LOGIN HANDLER DELEGATION === */
+document.addEventListener("click", async function (ev) {
+  var btn = ev.target && ev.target.closest ? ev.target.closest("#btn-auth-login") : null;
+  if (!btn || btn.dataset.drBound === "1") return;
+  var hEl = document.getElementById("auth-handle-input");
+  var pEl = document.getElementById("auth-password-input");
+  var mEl = document.getElementById("auth-msg");
+
+  function showLoginMsg(txt, err) {
+    if (!mEl) {
+      mEl = document.createElement("div");
+      mEl.id = "auth-msg";
+      mEl.style.fontSize = "0.85rem";
+      mEl.style.marginTop = "6px";
+      (btn.parentElement || document.body).appendChild(mEl);
+    }
+    mEl.classList.remove("hidden");
+    mEl.removeAttribute("hidden");
+    mEl.style.display = "inline-block";
+    mEl.textContent = txt;
+    mEl.style.color = err ? "#b91c1c" : "#254c43";
+  }
+
+  var rawH = hEl ? (hEl.value || "").trim() : "";
+  var h = rawH ? (rawH.startsWith("@") ? rawH.toLowerCase() : "@" + rawH.toLowerCase()) : "";
+  var pw = pEl ? (pEl.value || "") : "";
+  if (!h) { showLoginMsg("Masukkan handle @xxx terlebih dahulu.", true); return; }
+  if (!pw) { showLoginMsg("Masukkan password terlebih dahulu.", true); return; }
+
+  btn.disabled = true;
+  showLoginMsg("Memverifikasi akun...", false);
+  try {
+    var resp = null;
+    if (typeof callGsheetApi === "function") {
+      resp = await callGsheetApi({ action: "login", handle: h, password: pw });
+    } else if (typeof GSHEET_API_URL === "string" && GSHEET_API_URL) {
+      var r = await fetch(GSHEET_API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action: "login", handle: h, password: pw })
+      });
+      resp = await r.json();
+    } else {
+      throw new Error("Endpoint login belum terkonfigurasi.");
+    }
+
+    if (!resp || !resp.ok) {
+      showLoginMsg((resp && resp.error) || "Login gagal: akun belum terdaftar atau password salah.", true);
+      return;
+    }
+    if (typeof setActiveToken === "function") setActiveToken(resp.token || "");
+    if (typeof setActiveHandle === "function") setActiveHandle(h);
+    if (typeof STORAGE_KEY === "string" && resp.progress) {
+      var prog = resp.progress.lessons ? resp.progress : { schemaVersion: 2, lessons: {} };
+      prog.schemaVersion = 2;
+      localStorage.setItem(STORAGE_KEY + "__" + h, JSON.stringify(prog));
+    }
+    if (pEl) pEl.value = "";
+    showLoginMsg("Berhasil masuk sebagai " + h + ".", false);
+    window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+  } catch (e) {
+    showLoginMsg("Gagal masuk: " + (e && e.message ? e.message : "periksa koneksi."), true);
+  } finally {
+    btn.disabled = false;
+  }
+});
