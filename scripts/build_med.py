@@ -391,6 +391,12 @@ def build():
     pub_assets.mkdir(parents=True)
     shutil.copy2(ASSETS_DIR / "style.css", pub_assets / "style.css")
     shutil.copy2(ASSETS_DIR / "app.js", pub_assets / "app.js")
+    broty_src = ROOT / "MEDIA" / "Broty.png"
+    if not broty_src.exists():
+        broty_src = ASSETS_DIR / "Broty.png"
+    if broty_src.exists():
+        (PUBLIC_DIR / "images").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(broty_src, PUBLIC_DIR / "images" / "Broty.png")
 
     img_map = collect_images()
 

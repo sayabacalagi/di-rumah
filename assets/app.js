@@ -161,7 +161,9 @@
 
   function injectBrotyAvatars() {
     document.querySelectorAll(".broty-avatar").forEach((el) => {
-      if (!el.innerHTML.trim()) el.innerHTML = BROTY_SVG;
+      if (!el.innerHTML.trim()) {
+        el.innerHTML = `<img src="/images/Broty.png" alt="Broty" style="width:44px;height:44px;border-radius:50%;object-fit:cover;" onerror="this.outerHTML=BROTY_SVG.replace(/\s+/g,' ')" />`;
+      }
     });
   }
 
