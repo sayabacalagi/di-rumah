@@ -2487,3 +2487,39 @@ button,
   opacity: 1 !important;
   min-width: 180px;
 }
+
+
+/* === COMPACT HEADER AUTH FORM & MARGIN FIX === */
+#account-auth-bar.auth-form,
+#account-auth-bar.dr-auth-form,
+#account-auth-bar.dr-inline-auth {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 8px;
+}
+#account-auth-bar input.auth-input,
+#account-auth-bar input.dr-input {
+  height: 32px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  width: 112px;
+  min-width: 96px;
+  margin: 0;
+}
+#account-auth-bar button.btn,
+#account-auth-bar button.dr-btn {
+  height: 32px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  margin: 0;
+}
+#account-auth-bar #auth-status-label,
+#account-auth-bar #auth-msg {
+  margin-left: 4px;
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
