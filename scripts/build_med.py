@@ -699,7 +699,7 @@ def build():
 
     <section class="req-box" aria-labelledby="req-heading">
       <h2 id="req-heading">📩 Request Materi Baru (Publik)</h2>
-      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang pengin dibikinin rangkuman &amp; kuisnya? Tulis aja di sini—tersimpan lokal dan siap ditarik ke catatan <code>.md</code> di Obsidian.</p>
+      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang ingin dibahas bersama? Kirimkan usulan materi di sini—tersimpan rapi dan siap dirangkum ke catatan <code>.md</code> di Obsidian.</p>
       <form id="material-request-form" data-endpoint="">
         <div class="req-grid">
           <input id="req-module" class="auth-input" type="text" placeholder="Sistem / Modul (cth: Pediatri, Bedah, Kardiologi)" aria-label="Sistem atau modul yang diminta" />
