@@ -971,3 +971,39 @@ h1, .editorial-display {
   padding: 14px 18px;
   margin-top: 14px;
 }
+
+
+/* Learning Experience Polish: di-rumah */
+.score-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text);
+}
+.score-pill.done {
+  background: rgba(37, 76, 67, 0.12);
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+.score-pill.in-progress {
+  background: rgba(199, 123, 91, 0.14);
+  border-color: var(--accent);
+  color: var(--text);
+}
+[data-theme="dark"] .score-pill.done {
+  color: #9ED4C6;
+}
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  transition: transform 0.12s ease, opacity 0.15s ease, background-color 0.15s ease;
+}
+.btn:active {
+  transform: scale(0.98);
+}
