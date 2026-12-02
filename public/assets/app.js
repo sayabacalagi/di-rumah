@@ -459,6 +459,38 @@
     }
   }
 
+
+  function initRequestMarkdownCopy() {
+    const form = document.getElementById("material-request-form");
+    const listEl = document.getElementById("material-request-list");
+    const statusEl = document.getElementById("req-status-msg");
+    if (!form || !listEl) return;
+
+    const btnCopy = document.createElement("button");
+    btnCopy.type = "button";
+    btnCopy.className = "btn btn-secondary btn-sm";
+    btnCopy.textContent = "Salin Draf Request (.md)";
+
+    const submitRow = form.querySelector(".btn-row");
+    if (submitRow && !form.querySelector(".btn-copy-req-md")) {
+      btnCopy.classList.add("btn-copy-req-md");
+      submitRow.insertBefore(btnCopy, statusEl || null);
+      btnCopy.addEventListener("click", () => {
+        const modVal = (document.getElementById("req-module")?.value || "Umum").trim();
+        const topVal = (document.getElementById("req-topic")?.value || "Topik Baru").trim();
+        const noteVal = (document.getElementById("req-note")?.value || "").trim();
+        const mdDraft = `---\ntitle: "${topVal.replace(/"/g, '\"')}"\nmodul: "${modVal.replace(/"/g, '\"')}"\nstatus: "request"\n---\n\n## RINGKASAN\n${noteVal || "- Isi poin utama materi di sini."}\n`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(mdDraft).catch(() => {});
+        }
+        if (statusEl) {
+          statusEl.textContent = "Draf frontmatter .md disalin ke clipboard!";
+          statusEl.style.color = "var(--primary)";
+        }
+      });
+    }
+  }
+
   function initHomePage() {
     const cards = Array.from(document.querySelectorAll("[data-system-slug]"));
     if (!cards.length) return;
@@ -544,6 +576,7 @@
 
     initAccountBar(refreshHomeStats);
     initMaterialRequestForm();
+    initRequestMarkdownCopy();
     initQolControls(refreshHomeStats);
     refreshHomeStats();
   }
