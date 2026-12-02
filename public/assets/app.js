@@ -1837,3 +1837,151 @@ document.addEventListener("DOMContentLoaded", function () {
     tblWrap.innerHTML = "<table style='width:100%;border-collapse:collapse;font-size:0.9rem;'><thead><tr><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Submateri</th><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Pretest</th><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Posttest</th></tr></thead><tbody>" + rows + "</tbody></table>";
   }
 });
+
+    /* === RAPORT CHART RENDERER === */
+    document.addEventListener("DOMContentLoaded", function () {
+      var canvas = document.getElementById("raport-chart-canvas");
+      if (!canvas) return;
+      var activeHandle = typeof getActiveHandle === "function" ? getActiveHandle() : "";
+      var titleEl = document.getElementById("raport-title");
+      var subEl = document.getElementById("raport-subtitle");
+      var sumEl = document.getElementById("raport-summary");
+      var tblWrap = document.getElementById("raport-table-wrap");
+
+      if (!activeHandle) {
+        if (titleEl) titleEl.textContent = "Raport Belajar (Mode Tamu)";
+        if (subEl) subEl.textContent = "Masuk dengan @handle di atas untuk melihat grafik dan riwayat nilai akunmu.";
+      } else {
+        if (titleEl) titleEl.textContent = "Raport " + activeHandle;
+        if (subEl) subEl.textContent = "Rekapitulasi nilai pretest, posttest, dan progres belajar " + activeHandle + ".";
+      }
+
+      var state = typeof loadState === "function" ? loadState() : { lessons: {} };
+      var lessons = (state && state.lessons) || {};
+      var entries = Object.keys(lessons).map(function (key) {
+        var item = lessons[key] || {};
+        var preRaw = item.pretest && typeof item.pretest.score === "number" ? item.pretest.score : null;
+        var postRaw = item.posttest && typeof item.posttest.score === "number" ? item.posttest.score : null;
+        var pre = preRaw !== null ? (preRaw <= 1 ? Math.round(preRaw * 100) : Math.round(preRaw)) : null;
+        var post = postRaw !== null ? (postRaw <= 1 ? Math.round(postRaw * 100) : Math.round(postRaw)) : null;
+        return {
+          label: key.split("/").pop() || key,
+          pre: pre,
+          post: post,
+          done: Boolean(item.completed || post !== null)
+        };
+      });
+
+      var doneCount = entries.filter(function (e) { return e.done; }).length;
+      var postScores = entries.map(function (e) { return e.post; }).filter(function (v) { return v !== null; });
+      var avgPost = postScores.length
+        ? Math.round(postScores.reduce(function (a, b) { return a + b; }, 0) / postScores.length) + "%"
+        : "-";
+
+      if (sumEl) {
+        sumEl.innerHTML =
+          '<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);">' +
+            '<div style="font-size:0.78rem;color:var(--muted);">Akun Aktif</div>' +
+            '<div style="font-size:1.15rem;font-weight:700;margin-top:4px;">' + (activeHandle || "Tamu") + '</div>' +
+          '</div>' +
+          '<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);">' +
+            '<div style="font-size:0.78rem;color:var(--muted);">Submateri Tercatat</div>' +
+            '<div style="font-size:1.15rem;font-weight:700;margin-top:4px;">' + entries.length + '</div>' +
+          '</div>' +
+          '<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);">' +
+            '<div style="font-size:0.78rem;color:var(--muted);">Selesai / Posttest</div>' +
+            '<div style="font-size:1.15rem;font-weight:700;margin-top:4px;">' + doneCount + '</div>' +
+          '</div>' +
+          '<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);">' +
+            '<div style="font-size:0.78rem;color:var(--muted);">Rata-rata Posttest</div>' +
+            '<div style="font-size:1.15rem;font-weight:700;margin-top:4px;">' + avgPost + '</div>' +
+          '</div>';
+      }
+
+      var ctx = canvas.getContext("2d");
+      if (ctx) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Legenda atas grafik
+        ctx.font = "600 12px sans-serif";
+        ctx.fillStyle = "#A7B5A0";
+        ctx.fillRect(56, 10, 14, 14);
+        ctx.fillStyle = "#292E2B";
+        ctx.fillText("Pretest", 76, 21);
+
+        ctx.fillStyle = "#254C43";
+        ctx.fillRect(140, 10, 14, 14);
+        ctx.fillStyle = "#292E2B";
+        ctx.fillText("Posttest", 160, 21);
+
+        var chartLeft = 56;
+        var chartTop = 42;
+        var chartH = canvas.height - 86;
+
+        // Garis grid horizontal 0%, 50%, 100%
+        ctx.font = "12px sans-serif";
+        [0, 50, 100].forEach(function (pct) {
+          var y = chartTop + chartH - Math.round((pct / 100) * chartH);
+          ctx.strokeStyle = "#e5e9e2";
+          ctx.beginPath();
+          ctx.moveTo(chartLeft - 8, y);
+          ctx.lineTo(canvas.width - 16, y);
+          ctx.stroke();
+          ctx.fillStyle = "#555";
+          ctx.fillText(pct + "%", 10, y + 4);
+        });
+
+        if (entries.length === 0) {
+          ctx.fillStyle = "#555";
+          ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", chartLeft + 24, chartTop + chartH / 2);
+        } else {
+          var visible = entries.slice(0, 12);
+          var groupW = Math.max(64, Math.floor((canvas.width - chartLeft - 20) / visible.length));
+          visible.forEach(function (en, idx) {
+            var x0 = chartLeft + idx * groupW + 6;
+            var barW = Math.max(12, Math.min(22, Math.floor((groupW - 18) / 2)));
+
+            if (en.pre !== null) {
+              var hPre = Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH);
+              var yPre = chartTop + chartH - hPre;
+              ctx.fillStyle = "#A7B5A0";
+              ctx.fillRect(x0, yPre, barW, hPre);
+              ctx.fillStyle = "#292E2B";
+              ctx.fillText(en.pre + "%", x0 - 2, Math.max(chartTop + 10, yPre - 4));
+            }
+
+            if (en.post !== null) {
+              var hPost = Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH);
+              var yPost = chartTop + chartH - hPost;
+              ctx.fillStyle = "#254C43";
+              ctx.fillRect(x0 + barW + 4, yPost, barW, hPost);
+              ctx.fillStyle = "#292E2B";
+              ctx.fillText(en.post + "%", x0 + barW + 2, Math.max(chartTop + 10, yPost - 4));
+            }
+
+            ctx.fillStyle = "#292E2B";
+            ctx.fillText(en.label.slice(0, 11), x0, canvas.height - 14);
+          });
+        }
+      }
+
+      if (tblWrap && entries.length > 0) {
+        var rows = entries.map(function (en) {
+          var selisih = (en.pre !== null && en.post !== null) ? ((en.post - en.pre >= 0 ? "+" : "") + (en.post - en.pre) + "%") : "-";
+          return "<tr>" +
+            "<td style='padding:8px;border-bottom:1px solid #e5e9e2;'>" + en.label + "</td>" +
+            "<td style='padding:8px;border-bottom:1px solid #e5e9e2;'>" + (en.pre !== null ? en.pre + "%" : "-") + "</td>" +
+            "<td style='padding:8px;border-bottom:1px solid #e5e9e2;'>" + (en.post !== null ? en.post + "%" : "-") + "</td>" +
+            "<td style='padding:8px;border-bottom:1px solid #e5e9e2;'>" + selisih + "</td>" +
+          "</tr>";
+        }).join("");
+        tblWrap.innerHTML =
+          "<table style='width:100%;border-collapse:collapse;font-size:0.9rem;background:var(--surface,#fff);border:1px solid var(--border,#d8ddd6);border-radius:10px;overflow:hidden;'>" +
+          "<thead><tr style='background:#f4f1ea;'>" +
+          "<th style='text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;'>Submateri</th>" +
+          "<th style='text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;'>Pretest</th>" +
+          "<th style='text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;'>Posttest</th>" +
+          "<th style='text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;'>Selisih</th>" +
+          "</tr></thead><tbody>" + rows + "</tbody></table>";
+      }
+    });
