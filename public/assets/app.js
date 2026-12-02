@@ -233,7 +233,7 @@
         if (registerBtn) registerBtn.classList.add("hidden");
         if (logoutBtn) logoutBtn.classList.remove("hidden");
       } else {
-        statusEl.textContent = "Mode Tamu (Akun @xxx belum masuk)";
+        statusEl.textContent = "Kamu sedang belajar sebagai tamu.";
         if (handleInput) handleInput.classList.remove("hidden");
         if (pwInput) pwInput.classList.remove("hidden");
         if (loginBtn) loginBtn.classList.remove("hidden");
@@ -1146,7 +1146,110 @@
     document.head.appendChild(link);
   }
 
+
+  function initEditorialHomepageInteractions() {
+    if (!document.body.classList.contains("dr-home")) return;
+
+    // 1. Mobile navigation toggle
+    const mobileBtn = document.getElementById("dr-mobile-toggle");
+    const navEl = document.getElementById("dr-main-nav");
+    if (mobileBtn && navEl) {
+      mobileBtn.addEventListener("click", () => {
+        const open = navEl.classList.toggle("is-open");
+        mobileBtn.setAttribute("aria-expanded", String(open));
+      });
+      navEl.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          navEl.classList.remove("is-open");
+          mobileBtn.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
+    // 2. Account panel drawer toggle
+    const accBtn = document.getElementById("dr-account-toggle");
+    const accPanel = document.getElementById("account-auth-bar");
+    const toggleAccountPanel = (forceOpen) => {
+      if (!accPanel) return;
+      const shouldOpen = typeof forceOpen === "boolean" ? forceOpen : accPanel.classList.contains("is-collapsed");
+      accPanel.classList.toggle("is-collapsed", !shouldOpen);
+      if (accBtn) accBtn.setAttribute("aria-expanded", String(shouldOpen));
+      if (shouldOpen) {
+        accPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    };
+    if (accBtn) accBtn.addEventListener("click", () => toggleAccountPanel());
+    document.querySelectorAll("[data-open-account='true']").forEach((el) => {
+      el.addEventListener("click", () => toggleAccountPanel(true));
+    });
+
+    // 3. Sinkronkan label status akun & statistik progres aktual dari DOM/localStorage
+    const syncEditorialOverview = () => {
+      const authStatus = document.getElementById("auth-status-label");
+      const heroSession = document.getElementById("dr-hero-session-text");
+      const triggerLabel = document.getElementById("dr-account-trigger-label");
+      const guestNote = document.getElementById("dr-stat-guest-note");
+      const statusText = authStatus ? authStatus.textContent.trim() : "";
+      const isLoggedIn = statusText.includes("@") && !statusText.toLowerCase().includes("tamu");
+
+      if (heroSession && statusText) heroSession.textContent = statusText;
+      if (accBtn) accBtn.classList.toggle("is-authenticated", isLoggedIn);
+      if (triggerLabel) {
+        const m = statusText.match(/@[a-zA-Z0-9_.-]+/);
+        triggerLabel.textContent = isLoggedIn && m ? m[0] : "Masuk";
+      }
+      if (guestNote) {
+        guestNote.textContent = isLoggedIn
+          ? "Progresmu tersimpan khusus pada akun ini di perangkat yang kamu gunakan."
+          : "Progres tamu tersimpan lokal di perangkat ini. Masuk dengan akun @handle untuk memisahkan catatan progresmu.";
+      }
+
+      // Hitung progres aktual dari progress bar 9 sistem organ yang dirender app.js
+      const fills = Array.from(document.querySelectorAll("#dr-module-grid .progress-fill"));
+      const pctEl = document.getElementById("dr-stat-progress-pct");
+      const metaEl = document.getElementById("dr-stat-progress-meta");
+      if (fills.length && pctEl) {
+        const sum = fills.reduce((acc, el) => {
+          const w = parseFloat(el.style.width || "0");
+          return acc + (Number.isFinite(w) ? w : 0);
+        }, 0);
+        const avg = Math.round(sum / fills.length);
+        pctEl.textContent = avg + "%";
+        if (metaEl) {
+          metaEl.textContent = avg > 0
+            ? "Rata-rata capaian lintas sistem organ"
+            : "Belum ada submateri selesai pada sesi ini";
+        }
+      }
+    };
+
+    syncEditorialOverview();
+    setTimeout(syncEditorialOverview, 250);
+    const authStatusNode = document.getElementById("auth-status-label");
+    if (authStatusNode && typeof MutationObserver !== "undefined") {
+      new MutationObserver(syncEditorialOverview).observe(authStatusNode, { childList: true, characterData: true, subtree: true });
+    }
+
+    // 4. Filter pencarian cepat pada 9 sistem organ
+    const searchInput = document.getElementById("dr-module-search");
+    const cards = Array.from(document.querySelectorAll("#dr-module-grid .system-card"));
+    const emptyMsg = document.getElementById("dr-module-empty");
+    if (searchInput && cards.length) {
+      searchInput.addEventListener("input", () => {
+        const q = searchInput.value.trim().toLowerCase();
+        let visible = 0;
+        cards.forEach((card) => {
+          const match = !q || card.textContent.toLowerCase().includes(q);
+          card.style.display = match ? "" : "none";
+          if (match) visible += 1;
+        });
+        if (emptyMsg) emptyMsg.classList.toggle("hidden", visible > 0);
+      });
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initEditorialHomepageInteractions();
     ensureEditorialFonts();
     initImageLightbox();
     initTheme();

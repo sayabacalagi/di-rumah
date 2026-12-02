@@ -3,87 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Beranda — di-rumah</title>
+  <title>di-rumah — Ruang Belajar Kedokteran untuk Sejawat</title>
   <link rel="stylesheet" href="/assets/style.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
     onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="dirumah-editorial-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
 </head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="/">
-        <span>🩺 di-rumah</span>
-        <span class="brand-badge">Belajar FK</span>
+<body class="dr-home">
+  <a class="dr-skip-link" href="#katalog-sistem">Lewati ke katalog materi</a>
+
+  <!-- 1. HEADER -->
+  <header class="dr-header" id="top">
+    <div class="dr-container dr-header-inner">
+      <a class="dr-brand" href="./" aria-label="di-rumah beranda">
+        <span class="dr-monogram" aria-hidden="true">d.</span>
+        <span class="dr-wordmark">di-rumah<span class="dr-dot">.</span></span>
       </a>
-      <nav class="breadcrumb"><strong>Untuk Sejawat • Daftar Modul</strong></nav>
-    </div>
-  </header>
-  <main class="container">
-    
-    <nav class="dirumah-nav" aria-label="Navigasi utama di-rumah">
-      <a class="dirumah-nav-brand" href="/">
-        <span class="brand-monogram" aria-hidden="true">d.</span>
-        <span class="brand-wordmark">di-rumah</span>
-      </a>
-      <div class="dirumah-nav-links">
+
+      <nav class="dr-nav" id="dr-main-nav" aria-label="Navigasi utama">
         <a href="#katalog-sistem">Materi</a>
         <a href="#tentang-di-rumah">Tentang</a>
-        <a href="#req-heading">Request Materi</a>
-        <a href="#account-auth-bar">Masuk</a>
+        <a href="#request-materi">Usulan</a>
+        <a href="#sumpah-hipokrates">Sumpah</a>
+      </nav>
+
+      <div class="dr-header-actions">
+        <button id="dr-account-toggle" class="dr-account-trigger" type="button" aria-expanded="false" aria-controls="account-auth-bar">
+          <span class="dr-status-dot" aria-hidden="true"></span>
+          <span id="dr-account-trigger-label">Masuk</span>
+        </button>
+        <button id="theme-toggle" class="dr-icon-btn" type="button" aria-label="Ganti tema tampilan">Tema</button>
+        <button id="dr-mobile-toggle" class="dr-mobile-toggle" type="button" aria-expanded="false" aria-controls="dr-main-nav" aria-label="Buka menu navigasi">
+          <span></span><span></span>
+        </button>
       </div>
-    </nav>
-    <section id="account-auth-bar" class="auth-strip" aria-label="Akun peserta belajar">
-      <div>
-        <div id="auth-status-label" class="auth-status">Mode Tamu (Akun @xxx belum masuk)</div>
-        <div style="font-size:0.78rem;color:var(--muted);">Gunakan <strong>@nama</strong> + <strong>password</strong> untuk memisahkan progres pretest/posttest di perangkat ini.</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO (2-COLUMN EDITORIAL) -->
+    <section class="dr-hero" aria-labelledby="dr-hero-title">
+      <div class="dr-container dr-hero-grid">
+        <div class="dr-hero-copy">
+          <p class="dr-eyebrow">RUANG BELAJAR UNTUK SEJAWAT</p>
+          <h1 id="dr-hero-title" class="dr-display-title">Setiap dokter pernah menjadi pembelajar.</h1>
+          <p class="dr-hero-lead">
+            Ruang belajar kedokteran yang tenang, terstruktur, dan terbuka untuk sejawat—menghubungkan rangkuman klinis, pretest dengan satu kesempatan, dan posttest dalam satu perpustakaan personal.
+          </p>
+          <div class="dr-hero-actions">
+            <a href="#katalog-sistem" class="dr-btn dr-btn-primary">Mulai Belajar</a>
+            <a href="#tentang-di-rumah" class="dr-btn dr-btn-ghost">Jelajahi Materi</a>
+          </div>
+          <p class="dr-hero-session-note">
+            <span id="dr-hero-session-text">Kamu sedang belajar sebagai tamu.</span>
+            <button type="button" class="dr-inline-link" data-open-account="true">Kelola akun</button>
+          </p>
+        </div>
+
+        <figure class="dr-hero-visual">
+          <div class="dr-broty-stage">
+            <img src="assets/Broty.png" alt="Broty, maskot pendamping belajar di-rumah" class="dr-broty-img" />
+          </div>
+          <figcaption class="dr-broty-caption">
+            <span class="dr-caption-label">Broty</span> — pendamping belajar untuk catatan klinis dan pengingat konsep.
+          </figcaption>
+        </figure>
       </div>
-      <div class="auth-form">
-        <input id="auth-handle-input" class="auth-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
-        <input id="auth-password-input" class="auth-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
-        <button id="btn-auth-login" class="btn btn-sm" type="button">Masuk</button>
-        <button id="btn-auth-register" class="btn btn-secondary btn-sm" type="button">Buat Akun</button>
-        <button id="btn-auth-logout" class="btn btn-danger-outline btn-sm hidden" type="button">Keluar</button>
-      </div>
-      <div id="auth-msg" style="width:100%;font-size:0.8rem;" aria-live="polite"></div>
     </section>
 
-    <div class="compact-hero">
-      <div>
-        <h1>🩺 di-rumah — Untuk Sejawat</h1>
-        <p>Pretest kaku 1x kesempatan • Belajar bareng Broty (slang &amp; mnemonik) • Kunci nilai Posttest</p>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-pill">
-          <strong id="hero-total-done">0/0</strong>
-          <span>Submateri</span>
+    <!-- 3. LEARNING OVERVIEW + ACCOUNT DRAWER -->
+    <section class="dr-overview" aria-label="Ringkasan progres belajar">
+      <div class="dr-container">
+        <div class="dr-stats-strip">
+          <div class="dr-stat-item">
+            <span class="dr-stat-value" id="dr-stat-submaterials">23</span>
+            <span class="dr-stat-label">Submateri tersedia</span>
+          </div>
+          <div class="dr-stat-item">
+            <span class="dr-stat-value" id="dr-stat-systems">9</span>
+            <span class="dr-stat-label">Sistem organ</span>
+          </div>
+          <div class="dr-stat-item dr-stat-progress">
+            <div class="dr-stat-progress-head">
+              <span class="dr-stat-value" id="dr-stat-progress-pct">0%</span>
+              <span class="dr-stat-label" id="dr-stat-progress-meta">Progres belajar pada sesi ini</span>
+            </div>
+            <p class="dr-stat-subnote" id="dr-stat-guest-note">
+              Progres tamu tersimpan lokal di perangkat ini. Masuk dengan akun @handle untuk memisahkan catatan progresmu.
+            </p>
+          </div>
         </div>
-        <div class="hero-pill">
-          <strong id="hero-avg-score">-</strong>
-          <span>Rata-rata Post</span>
-        </div>
+
+        <!-- Panel Akun @xxx + Password (seluruh ID lama dipertahankan untuk app.js & test_med.py) -->
+        <section id="account-auth-bar" class="dr-account-panel is-collapsed" aria-label="Akun peserta belajar">
+          <div class="dr-account-head">
+            <div>
+              <div id="auth-status-label" class="dr-account-status">Kamu sedang belajar sebagai tamu.</div>
+              <p class="dr-account-help">Gunakan <strong>@handle</strong> dan <strong>password</strong> untuk memisahkan progres pretest dan posttest di perangkat ini. Pretest dengan satu kesempatan; hasil posttest tersimpan setelah memenuhi ketentuan pengerjaan.</p>
+            </div>
+            <div class="dr-account-backup">
+              
+            </div>
+          </div>
+          <div class="auth-form dr-auth-form">
+            <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
+            <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
+            <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
+            <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
+            <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
+          </div>
+          <div id="auth-msg" class="dr-auth-msg" aria-live="polite"></div>
+        </section>
       </div>
-    </div>
+    </section>
 
-    <div class="manifesto-grid">
-      <section class="manifesto-card">
-        <div class="manifesto-label">Kata Pengantar</div>
-        <p>Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter, dari badan dan mental. Semoga kalian senantiasa diberikan kemauan untuk terus berusaha dan tidak bergerak karena uang, uang adalah hasil. Hasil usaha kita membuat suatu yang baik. Kalau udah tujuannya uang, maka orang akan <strong>TIDAK PEDULI</strong> bagaimana proses mencapai duit itu.</p>
-      </section>
-      <section class="manifesto-card ack">
-        <div class="manifesto-label">Ucapan Terima Kasih</div>
-        <p>Semua orang yang telah membersamaiku di tempat mana pun dan kapan pun, serta kalian semua yang memilih untuk terus belajar terkait ilmu ini. Website ini dibuat hanya untuk apa yang telah dipelajari oleh kita semua, <strong>bukan untuk menggantikan buku paket</strong>. Website ini tidak dipungut biaya.</p>
-      </section>
-    </div>
+    <!-- 4. MATERIAL LIBRARY -->
+    <section class="dr-library" id="katalog-sistem" aria-labelledby="dr-library-heading">
+      <div class="dr-container">
+        <div class="dr-section-header dr-library-header">
+          <div>
+            <p class="dr-eyebrow">KATALOG MATERI</p>
+            <h2 id="dr-library-heading" class="dr-section-title">Jelajahi ilmu kedokteran.</h2>
+            <p class="dr-section-sub">Sembilan sistem organ. Satu ruang untuk terus belajar.</p>
+          </div>
+          <div class="dr-library-filter">
+            <label for="dr-module-search" class="dr-sr-only">Cari sistem organ</label>
+            <input id="dr-module-search" class="dr-input dr-search-input" type="search" placeholder="Cari sistem organ..." autocomplete="off" />
+          </div>
+        </div>
 
-    <div class="section-bar-title">
-      <span>Pilih Modul / Sistem Organ</span>
-      <span style="font-weight:600;font-size:0.78rem;">Klik kotak untuk masuk ke daftar submateri</span>
-    </div>
-    <div class="system-grid">
-      
-        <a class="system-card" href="/endokrin/" data-system-slug="endokrin" data-lesson-slugs='["endokrin/adenohipofisis", "endokrin/mekanisme-hormon", "endokrin/mengenal-masalah-endokrin"]'>
+        <div class="dr-module-grid" id="dr-module-grid">
+          <a class="system-card" href="/endokrin/" data-system-slug="endokrin" data-lesson-slugs='["endokrin/adenohipofisis", "endokrin/mekanisme-hormon", "endokrin/mengenal-masalah-endokrin"]'><span class="dr-card-index" aria-hidden="true">01</span>
           <div class="system-card-top">
             <h2 class="system-title">Endokrin</h2>
             <span class="system-count">3 Submateri</span>
@@ -98,8 +153,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/gastrointestinal/" data-system-slug="gastrointestinal" data-lesson-slugs='["gastrointestinal/gangguan-absorpsi"]'>
+          <a class="system-card" href="/gastrointestinal/" data-system-slug="gastrointestinal" data-lesson-slugs='["gastrointestinal/gangguan-absorpsi"]'><span class="dr-card-index" aria-hidden="true">02</span>
           <div class="system-card-top">
             <h2 class="system-title">Gastrointestinal</h2>
             <span class="system-count">1 Submateri</span>
@@ -114,8 +168,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/hematoimmuno/" data-system-slug="hematoimmuno" data-lesson-slugs='["hematoimmuno/sistem-imun"]'>
+          <a class="system-card" href="/hematoimmuno/" data-system-slug="hematoimmuno" data-lesson-slugs='["hematoimmuno/sistem-imun"]'><span class="dr-card-index" aria-hidden="true">03</span>
           <div class="system-card-top">
             <h2 class="system-title">Hematoimmuno</h2>
             <span class="system-count">1 Submateri</span>
@@ -130,8 +183,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/intergumen/" data-system-slug="intergumen" data-lesson-slugs='["intergumen/kelenjar-kulit", "intergumen/morfologi-lesi-dan-reaksi", "intergumen/patologi-lesi", "intergumen/perkembangan-kulit", "intergumen/tentang-epidermis", "intergumen/intergumen-6"]'>
+          <a class="system-card" href="/intergumen/" data-system-slug="intergumen" data-lesson-slugs='["intergumen/kelenjar-kulit", "intergumen/morfologi-lesi-dan-reaksi", "intergumen/patologi-lesi", "intergumen/perkembangan-kulit", "intergumen/tentang-epidermis", "intergumen/intergumen-6"]'><span class="dr-card-index" aria-hidden="true">04</span>
           <div class="system-card-top">
             <h2 class="system-title">Intergumen</h2>
             <span class="system-count">6 Submateri</span>
@@ -146,8 +198,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/kardiovaskular/" data-system-slug="kardiovaskular" data-lesson-slugs='["kardiovaskular/abcd", "kardiovaskular/aed", "kardiovaskular/bls-dan-acls", "kardiovaskular/kasus-acls", "kardiovaskular/systems-of-care", "kardiovaskular/elektrokardiogram", "kardiovaskular/sistem-kardiovaskular"]'>
+          <a class="system-card" href="/kardiovaskular/" data-system-slug="kardiovaskular" data-lesson-slugs='["kardiovaskular/abcd", "kardiovaskular/aed", "kardiovaskular/bls-dan-acls", "kardiovaskular/kasus-acls", "kardiovaskular/systems-of-care", "kardiovaskular/elektrokardiogram", "kardiovaskular/sistem-kardiovaskular"]'><span class="dr-card-index" aria-hidden="true">05</span>
           <div class="system-card-top">
             <h2 class="system-title">Kardiovaskular</h2>
             <span class="system-count">7 Submateri</span>
@@ -162,8 +213,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/nefro/" data-system-slug="nefro" data-lesson-slugs='["nefro/tentang-ginjal"]'>
+          <a class="system-card" href="/nefro/" data-system-slug="nefro" data-lesson-slugs='["nefro/tentang-ginjal"]'><span class="dr-card-index" aria-hidden="true">06</span>
           <div class="system-card-top">
             <h2 class="system-title">Nefro</h2>
             <span class="system-count">1 Submateri</span>
@@ -178,8 +228,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/neuro/" data-system-slug="neuro" data-lesson-slugs='["neuro/penyakit-neurologis"]'>
+          <a class="system-card" href="/neuro/" data-system-slug="neuro" data-lesson-slugs='["neuro/penyakit-neurologis"]'><span class="dr-card-index" aria-hidden="true">07</span>
           <div class="system-card-top">
             <h2 class="system-title">Neuro</h2>
             <span class="system-count">1 Submateri</span>
@@ -194,8 +243,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/obsgyn/" data-system-slug="obsgyn" data-lesson-slugs='["obsgyn/anatomi-maternal", "obsgyn/fisiologi-maternal"]'>
+          <a class="system-card" href="/obsgyn/" data-system-slug="obsgyn" data-lesson-slugs='["obsgyn/anatomi-maternal", "obsgyn/fisiologi-maternal"]'><span class="dr-card-index" aria-hidden="true">08</span>
           <div class="system-card-top">
             <h2 class="system-title">ObsGyn</h2>
             <span class="system-count">2 Submateri</span>
@@ -210,8 +258,7 @@
             </div>
           </div>
         </a>
-        
-        <a class="system-card" href="/pulmo/" data-system-slug="pulmo" data-lesson-slugs='["pulmo/pulmo-1"]'>
+          <a class="system-card" href="/pulmo/" data-system-slug="pulmo" data-lesson-slugs='["pulmo/pulmo-1"]'><span class="dr-card-index" aria-hidden="true">09</span>
           <div class="system-card-top">
             <h2 class="system-title">Pulmo</h2>
             <span class="system-count">1 Submateri</span>
@@ -226,10 +273,100 @@
             </div>
           </div>
         </a>
-        
-    </div>
+        </div>
+        <p id="dr-module-empty" class="dr-empty-state hidden">Tidak ada sistem organ yang cocok dengan pencarian tersebut.</p>
+      </div>
+    </section>
 
-    <section class="oath-box">
+    <!-- 5. ABOUT / EDITORIAL STATEMENT -->
+    <section class="dr-about" id="tentang-di-rumah" aria-labelledby="dr-about-heading">
+      <div class="dr-container dr-about-grid">
+        <div class="dr-about-quote-col">
+          <p class="dr-eyebrow">TENTANG DI-RUMAH</p>
+          <blockquote class="dr-pull-quote">
+            Belajar bersama.<br />Bertumbuh sebagai sejawat.
+          </blockquote>
+          <div class="dr-editorial-rule" aria-hidden="true"></div>
+        </div>
+
+        <div class="dr-about-body-col">
+          <h2 id="dr-about-heading" class="dr-sr-only">Tentang di-rumah</h2>
+          <p class="dr-about-lead">Setiap dokter pernah menjadi seorang pembelajar.</p>
+          <p>
+            <strong>di-rumah</strong> lahir dari hal-hal yang telah kita pelajari, catat, diskusikan, dan lalui bersama selama perjalanan pendidikan kedokteran.
+          </p>
+          <p>
+            Tempat ini bukan pengganti buku teks, jurnal ilmiah, ataupun bimbingan klinis. Ia adalah ruang tambahan untuk memahami kembali ilmu yang kita pelajari, menguji pemahaman, dan berbagi pengetahuan dengan sesama sejawat.
+          </p>
+          <p>
+            Kami percaya bahwa ilmu kedokteran tidak berhenti ketika pendidikan selesai. Ia tumbuh melalui rasa ingin tahu, kerendahan hati untuk terus belajar, dan kemauan untuk berbagi.
+          </p>
+
+          <details class="dr-origin-accordion">
+            <summary>Baca Kata Pengantar &amp; Ucapan Terima Kasih selengkapnya</summary>
+            <div class="dr-origin-content">
+              <section class="manifesto-card">
+        <div class="manifesto-label">Kata Pengantar</div>
+        <p>Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter, dari badan dan mental. Semoga kalian senantiasa diberikan kemauan untuk terus berusaha dan tidak bergerak karena uang, uang adalah hasil. Hasil usaha kita membuat suatu yang baik. Kalau udah tujuannya uang, maka orang akan <strong>TIDAK PEDULI</strong> bagaimana proses mencapai duit itu.</p>
+      </section>
+              <section class="manifesto-card ack">
+        <div class="manifesto-label">Ucapan Terima Kasih</div>
+        <p>Semua orang yang telah membersamaiku di tempat mana pun dan kapan pun, serta kalian semua yang memilih untuk terus belajar terkait ilmu ini. Website ini dibuat hanya untuk apa yang telah dipelajari oleh kita semua, <strong>bukan untuk menggantikan buku paket</strong>. Website ini tidak dipungut biaya.</p>
+      </section>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MATERIAL REQUEST -->
+    <section class="dr-request req-box" id="request-materi" aria-labelledby="req-heading">
+      <div class="dr-container dr-request-grid">
+        <div class="dr-request-intro">
+          <p class="dr-eyebrow">KONTRIBUSI SEJAWAT</p>
+          <h2 id="req-heading" class="dr-section-title">Ada materi yang ingin kamu pelajari?</h2>
+          <p class="dr-section-sub">Usulkan topik berikutnya untuk dipelajari bersama. Usulan tersimpan lokal dan siap diekspor ke format Markdown untuk Obsidian.</p>
+        </div>
+
+        <div class="dr-request-form-wrap">
+          <form id="material-request-form" data-endpoint="">
+            <div class="req-grid dr-req-grid">
+              <div class="dr-field">
+                <label for="req-module" class="dr-label">Sistem / Modul</label>
+                <input id="req-module" class="auth-input dr-input" type="text" placeholder="Contoh: Kardiovaskular, Neurologi, ObsGyn" />
+              </div>
+              <div class="dr-field">
+                <label for="req-topic" class="dr-label">Topik materi *</label>
+                <input id="req-topic" class="auth-input dr-input" type="text" placeholder="Judul atau topik yang diusulkan" required />
+              </div>
+            </div>
+            <div class="dr-field">
+              <label for="req-note" class="dr-label">Catatan tambahan (opsional)</label>
+              <textarea id="req-note" class="req-textarea dr-textarea" rows="3" placeholder="Referensi buku, fokus kasus klinis, atau poin penting yang ingin dibahas..."></textarea>
+            </div>
+            <div class="btn-row dr-btn-row">
+              <button class="btn dr-btn dr-btn-primary dr-btn-sm" type="submit">Kirim Usulan Materi</button>
+              <span id="req-status-msg" class="dr-req-status" aria-live="polite"></span>
+            </div>
+          </form>
+          <div id="material-request-list" class="req-list dr-req-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. HIPPOCRATIC OATH (COLLAPSIBLE EDITORIAL SECTION) -->
+    <section class="dr-oath" id="sumpah-hipokrates" aria-label="Sumpah Hipokrates">
+      <div class="dr-container">
+        <details class="dr-oath-accordion">
+          <summary class="dr-oath-summary">
+            <div>
+              <p class="dr-eyebrow">REFLEKSI ETIKA KEDOKTERAN</p>
+              <span class="dr-oath-title">Sumpah Hipokrates</span>
+            </div>
+            <span class="dr-oath-toggle-hint">Buka naskah lengkap</span>
+          </summary>
+          <div class="dr-oath-body">
+            <section class="oath-box">
       <div class="oath-header">
         <h2>⚕️ Sumpah Dokter — Sumpah Hipokrates</h2>
         <span class="system-count">Sumpah Klasik Kedokteran</span>
@@ -238,33 +375,39 @@
         <li>Aku bersumpah demi Apollo sang tabib, Asclepius, Hygieia, Panacea, serta seluruh dewa dan dewi, dengan menjadikan mereka saksiku, bahwa aku akan menepati sumpah dan perjanjian ini sesuai dengan kemampuan dan pertimbanganku.</li><li>Aku akan memperlakukan guruku yang telah mengajarkan ilmu ini setara dengan kedua orang tuaku, menjalani hidup dalam kebersamaan dengannya, dan apabila ia membutuhkan bantuan materi, aku akan memberikan sebagian dari milikku kepadanya; memandang keturunannya setara dengan saudara kandungku sendiri, serta mengajarkan ilmu ini kepada mereka apabila mereka ingin mempelajarinya, tanpa memungut bayaran maupun ikatan perjanjian. Aku akan mewariskan ilmu ini melalui tuntunan, kuliah, dan segala bentuk pengajaran lainnya, tidak hanya kepada anak-anakku sendiri, tetapi juga kepada anak-anak guruku, serta kepada para murid yang terikat oleh perjanjian dan sumpah sesuai hukum para tabib, dan tidak kepada orang lain.</li><li>Aku akan menerapkan tata laksana pengobatan demi kebaikan dan manfaat pasien sesuai dengan kemampuan dan pertimbanganku terbaik, dan tidak pernah untuk mencelakai atau untuk tujuan yang keliru.</li><li>Aku tidak akan memberikan obat yang mematikan kepada siapa pun meskipun diminta, dan tidak akan menyarankan rencana semacam itu. Demikian pula, aku tidak akan memberikan alat atau obat kepada seorang perempuan untuk menggugurkan kandungan. Aku akan menjaga hidup dan keilmuanku dalam kemurnian dan kesucian. Aku tidak akan melakukan pembedahan batu saluran kemih, melainkan menyerahkannya kepada mereka yang memang ahli dalam bidang tersebut.</li><li>Ke rumah mana pun aku melangkah masuk, aku akan masuk demi kesembuhan dan kebaikan orang sakit, menjauhkan diri dari segala perbuatan salah dan kerusakan yang disengaja, terutama penyalahgunaan atau pelecehan terhadap laki-laki maupun perempuan, baik yang merdeka maupun hamba sahaya.</li><li>Apa pun yang kulihat atau kudengar mengenai kehidupan manusia, baik saat menjalankan praktik merawat orang sakit maupun di luar praktik, yang tidak patut disebarluaskan, akan kusimpan rapat dalam diam dan kujaga sebagai rahasia suci.</li><li>Apabila aku menepati sumpah ini dan tidak melanggarnya, semoga aku dianugerahi kenikmatan hidup dan keluhuran ilmu dengan nama baik sepanjang masa; namun apabila aku melanggar dan mengkhianati sumpah ini, biarlah hal yang sebaliknya menimpaku.</li>
       </ul>
     </section>
-
-    <section class="req-box" aria-labelledby="req-heading">
-      <h2 id="req-heading">📩 Request Materi Baru (Publik)</h2>
-      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang ingin dibahas bersama? Kirimkan usulan materi di sini—tersimpan rapi dan siap dirangkum ke catatan <code>.md</code> di Obsidian.</p>
-      <form id="material-request-form" data-endpoint="">
-        <div class="req-grid">
-          <input id="req-module" class="auth-input" type="text" placeholder="Sistem / Modul (cth: Pediatri, Bedah, Kardiologi)" aria-label="Sistem atau modul yang diminta" />
-          <input id="req-topic" class="auth-input" type="text" placeholder="Topik / judul materi yang diminta *" aria-label="Topik materi yang diminta" required />
-        </div>
-        <textarea id="req-note" class="req-textarea" placeholder="Catatan tambahan (opsional: referensi buku, fokus kasus, atau poin penting)..." aria-label="Catatan tambahan request materi"></textarea>
-        <div class="btn-row" style="margin-top:10px;align-items:center;">
-          <button class="btn btn-sm" type="submit">Kirim Request Materi</button>
-          <span id="req-status-msg" style="font-size:0.82rem;" aria-live="polite"></span>
-        </div>
-      </form>
-      <div id="material-request-list" class="req-list"></div>
+          </div>
+        </details>
+      </div>
     </section>
-    <section class="info-card" id="tentang-di-rumah" aria-labelledby="tentang-heading">
-      <h2 id="tentang-heading">Tentang di-rumah</h2>
-      <p>Setiap dokter pernah menjadi seorang pembelajar.</p>
-      <p><strong>di-rumah</strong> lahir dari hal-hal yang telah kita pelajari, catat, diskusikan, dan lalui bersama selama perjalanan pendidikan kedokteran.</p>
-      <p>Tempat ini bukan pengganti buku teks, jurnal ilmiah, ataupun bimbingan klinis. Ia adalah ruang tambahan untuk memahami kembali ilmu yang kita pelajari, menguji pemahaman, dan berbagi pengetahuan dengan sesama sejawat.</p>
-      <p>Kami percaya bahwa ilmu kedokteran tidak berhenti ketika pendidikan selesai. Ia tumbuh melalui rasa ingin tahu, kerendahan hati untuk terus belajar, dan kemauan untuk berbagi.</p>
-      <p><strong>Belajar bersama. Bertumbuh sebagai sejawat.</strong></p>
-    </section>
-    
   </main>
+
+  <!-- 8. MINIMAL EDITORIAL FOOTER -->
+  <footer class="dr-footer">
+    <div class="dr-container dr-footer-grid">
+      <div class="dr-footer-brand">
+        <a class="dr-brand" href="#top">
+          <span class="dr-monogram" aria-hidden="true">d.</span>
+          <span class="dr-wordmark">di-rumah<span class="dr-dot">.</span></span>
+        </a>
+        <p class="dr-footer-tagline">Belajar bersama, bertumbuh sebagai sejawat.</p>
+        <p class="dr-footer-desc">Ruang belajar kedokteran independen untuk memahami kembali konsep klinis dan menguji pemahaman bersama sejawat. Bukan pengganti buku teks, jurnal ilmiah, atau keputusan klinis.</p>
+      </div>
+
+      <nav class="dr-footer-nav" aria-label="Navigasi footer">
+        <a href="#katalog-sistem">Katalog Materi</a>
+        <a href="#tentang-di-rumah">Tentang di-rumah</a>
+        <a href="#request-materi">Usulkan Materi</a>
+        <a href="#sumpah-hipokrates">Sumpah Hipokrates</a>
+      </nav>
+    </div>
+    <div class="dr-container dr-footer-bottom">
+      <span>© di-rumah. Disusun untuk tujuan edukasi kedokteran.</span>
+    </div>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
   <script src="/assets/app.js"></script>
 </body>
 </html>

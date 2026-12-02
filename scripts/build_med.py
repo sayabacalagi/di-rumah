@@ -650,7 +650,7 @@ def build():
     </nav>
     <section id="account-auth-bar" class="auth-strip" aria-label="Akun peserta belajar">
       <div>
-        <div id="auth-status-label" class="auth-status">Mode Tamu (Akun @xxx belum masuk)</div>
+        <div id="auth-status-label" class="auth-status">Kamu sedang belajar sebagai tamu.</div>
         <div style="font-size:0.78rem;color:var(--muted);">Gunakan <strong>@nama</strong> + <strong>password</strong> untuk memisahkan progres pretest/posttest di perangkat ini.</div>
       </div>
       <div class="auth-form">
@@ -666,7 +666,7 @@ def build():
     <div class="compact-hero">
       <div>
         <h1>🩺 di-rumah — Untuk Sejawat</h1>
-        <p>Pretest kaku 1x kesempatan • Belajar bareng Broty (slang &amp; mnemonik) • Kunci nilai Posttest</p>
+        <p>Pretest dengan satu kesempatan. • Belajar bareng Broty (slang &amp; mnemonik) • Hasil posttest tersimpan setelah memenuhi ketentuan pengerjaan.</p>
       </div>
       <div class="hero-stats">
         <div class="hero-pill">
@@ -739,6 +739,14 @@ def build():
         page_shell("Beranda", "<strong>Untuk Sejawat • Daftar Modul</strong>", home_body),
         encoding="utf-8",
     )
+
+    try:
+        import sys as _sys
+        _sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from editorial_homepage import apply_editorial_homepage
+        apply_editorial_homepage(PUBLIC_DIR)
+    except Exception as _exc:
+        print(f'Peringatan editorial_homepage: {_exc}')
 
     print(f"Build sukses: {len(systems_ordered)} kotak modul aktif berhasil dikompilasi ke public/index.html")
 
