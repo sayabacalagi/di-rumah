@@ -288,7 +288,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(title)} — MedBroty</title>
+  <title>{html.escape(title)} — di-rumah</title>
   <link rel="stylesheet" href="/assets/style.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
@@ -299,7 +299,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="/">
-        <span>🩺 MedBroty</span>
+        <span>🩺 di-rumah</span>
         <span class="brand-badge">Belajar FK</span>
       </a>
       <nav class="breadcrumb">{breadcrumb_html}</nav>
@@ -653,7 +653,7 @@ def build():
 
     <div class="compact-hero">
       <div>
-        <h1>🩺 MedBroty — Untuk Sejawat</h1>
+        <h1>🩺 di-rumah — Untuk Sejawat</h1>
         <p>Pretest kaku 1x kesempatan • Belajar bareng Broty (slang &amp; mnemonik) • Kunci nilai Posttest</p>
       </div>
       <div class="hero-stats">

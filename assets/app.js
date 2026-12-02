@@ -1,10 +1,10 @@
 (function () {
-  const STORAGE_KEY = "medbroty_progress_v2";
-  const LEGACY_KEY = "medbroty_progress_v1";
-  const ACCOUNTS_KEY = "medbroty_accounts_v1";
-  const SESSION_KEY = "medbroty_active_handle_v1";
-  const REQUESTS_KEY = "medbroty_material_requests_v1";
-  const THEME_KEY = "medbroty_theme_v1";
+  const STORAGE_KEY = "dirumah_progress_v2";
+  const LEGACY_KEY = "dirumah_progress_v1";
+  const ACCOUNTS_KEY = "dirumah_accounts_v1";
+  const SESSION_KEY = "dirumah_active_handle_v1";
+  const REQUESTS_KEY = "dirumah_material_requests_v1";
+  const THEME_KEY = "dirumah_theme_v1";
 
   function safeJsonParse(raw, fallback) {
     if (!raw || typeof raw !== "string") return fallback;
