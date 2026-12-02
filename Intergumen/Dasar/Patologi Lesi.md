@@ -11,7 +11,6 @@ tags:
   - integumen
   - dermatopatologi
   - fitzpatricks-9th
-  - uptodate-style
 ---
 ## INTRODUCTION
 Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling berinteraksi secara anatomis dan fungsional: (1) **unit reaktif superfisial** (epidermis, zona taut dermo-epidermal, dermis papilar, dan pleksus vaskular superfisial), (2) **dermis retikular** bersama pleksus vaskular dalam, (3) **jaringan subkutis** (kompartemen lobular dan septal), serta (4) **adneksa kulit** (folikel rambut dan kelenjar). Biopsi kulit memiliki ~20 langkah serah-terima (*handoff steps*) hingga pelaporan, sehingga pemilihan teknik biopsi, lokasi lesi, media fiksasi, serta informasi klinis yang tepat sangat menentukan akurasi korelasi klinis–patologis.[^1]
@@ -20,7 +19,7 @@ Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling beri
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Dermatopatologi Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Dermatopatologi Utama
 > * **Pemilihan Teknik & Lokasi Biopsi:** Gunakan **shave biopsy** untuk kelainan epidermal/dermis superfisial (keratosis seboroik, keratosis aktinik, veruka, KSB/KSS), **punch biopsy** untuk sebagian besar dermatosis inflamasi, dan **biopsi eksisi / elips / punch dalam (minimal 6 mm)** untuk panikulitis atau fasiitis. Untuk gangguan lepuh (*blistering disorders*), pilih **bula yang baru muncul** beserta tepinya dan kulit sehat di sekitarnya.[^1]
 > * **Media Fiksasi & Imunofluoresensi:** Biopsi rutin dimasukkan ke dalam **formalin netral dapar 10%** (volume minimal 10 kali volume jaringan; tambahkan etil alkohol 95% sebanyak 10% volume formalin pada cuaca dingin untuk mencegah artefak beku). Untuk **imunofluoresensi langsung (DIF)**, spesimen terpisah dikirim dalam **media Michel** atau kasa steril lembap salin jika segera dikirim ke laboratorium.[^1]
 > * **Kinetika & Kohesi Epidermis:** **Parakeratosis** menandakan percepatan/ketidaksempurnaan keratinisasi dengan retensi inti piknotik di stratum korneum (misalnya psoriasis, KSS). **Spongiosis** adalah edema interseluler sekunder yang menarik keratinosit membentuk jembatan desmosomal (dermatitis eksematosa), sedangkan **akantolisis** adalah hilangnya kohesi antarkeratinosit secara primer akibat rusaknya desmosom (pemfigus vulgaris, *staphylococcal scalded-skin syndrome*, penyakit Darier).[^1]

@@ -11,7 +11,6 @@ tags:
   - integumen
   - embriologi-kulit
   - fitzpatricks-9th
-  - uptodate-style
 ---
 ## INTRODUCTION
 Perkembangan kulit manusia berlangsung secara bertahap dari sel pluripoten menuju sel-sel yang berdiferensiasi tinggi untuk membentuk tiga kompartemen utama: **epidermis** (sawar fisik, proteksi UV, dan lokus surveilans imun), **dermis** (substansi struktural utama berbasis kolagen serta antarmuka vaskular dan saraf), dan **hipodermis** (jaringan adiposa subkutan untuk keseimbangan energi, komunikasi dengan epidermis, dan surveilans imun). Pemahaman mengenai embriologi dan jalur sinyal perkembangan kulit merupakan landasan penting untuk menginterpretasikan fenotipe penyakit kulit herediter maupun kelainan mosaikisme.
@@ -20,7 +19,7 @@ Perkembangan kulit manusia berlangsung secara bertahap dari sel pluripoten menuj
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Embriologi Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Embriologi Utama
 > * **Asal Lapisan Germinativum:** Setelah gastrulasi, **ektoderm** membentuk epidermis, melanosit, sel Merkel, adneksa kulit, serta sistem saraf; **mesoderm** membentuk fibroblas dermis, pembuluh darah, jaringan adiposa, dan tulang/otot (kecuali fibroblas wajah dan kulit kepala anterior yang berasal dari *neural crest*). **Endoderm** tidak berkontribusi pada pembentukan kulit.
 > * **Jalur Sinyal Perkembangan Utama:** Faktor transkripsi **p63** merupakan pengatur utama identitas dan stratifikasi epidermis (mutasinya menyebabkan sindrom EEC). Jalur **Wnt/$\beta$-catenin** dan **EDA/EDAR** sangat esensial bagi pembentukan adneksa kulit (folikel rambut, kelenjar keringat, kuku), sedangkan **Shh (Sonic hedgehog)** mengendalikan morfogenesis dan fungsi folikel rambut.
 > * **Tahapan Stratifikasi & Sawar Epidermis:** Epidermis berkembang di lingkungan cairan amnion melalui tahap *stratum germinativum* (**KRT5/KRT14**), pembentukan **periderm** (hari ke-15; **KRT17/KRT6** — mencegah adhesi patologis in utero; kegagalannya memicu *human cocoon syndrome*), *intermediate layer* (~hari ke-60), hingga maturasi stratum korneum yang tuntas **setelah lahir**.

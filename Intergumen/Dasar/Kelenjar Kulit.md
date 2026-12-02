@@ -11,7 +11,6 @@ tags:
   - integumen
   - kelenjar-kulit
   - fitzpatricks-9th
-  - uptodate-style
 ---
 ## INTRODUCTION
 Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) yang masing-masing tersusun atas segmen sekretorik (tubulus/asinus) dan saluran ekskretorik (duktus): **kelenjar sebasea**, **kelenjar keringat ekrin**, dan **kelenjar keringat apokrin**. Ketiganya dibedakan berdasarkan produk sekresi, mekanisme sekresi (**holokrin** pada kelenjar sebasea vs. **merokrin** pada kelenjar ekrin dan apokrin), serta muara duktusnya (kelenjar sebasea dan apokrin bermuara ke kanalis folikel rambut, sedangkan kelenjar ekrin bermuara langsung ke permukaan epidermis).[^1]
@@ -20,7 +19,7 @@ Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) ya
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Fisiologis Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Fisiologis Utama
 > * **Klasifikasi Mekanisme Sekresi:** Kelenjar sebasea melepaskan sebum melalui disintegrasi seluruh sel (**sekresi holokrin** yang dimediasi oleh enzim lisosomal *DNase2*), sedangkan kelenjar keringat ekrin dan apokrin sama-sama menggunakan mekanisme **eksositosis merokrin** (bukan sekresi dekapitasi/holokrin).[^1]
 > * **Komposisi Khas Sebum & Regulasi Androgen:** Sebum manusia yang baru disekresikan mengandung trigliserida, **wax esters** (25–30%), **squalene** (12–15%), serta ester kolesterol—dengan asam lemak utama **asam sapienat ($16:1\Delta 6$)** dan **asam sebaleat ($18:2\Delta 5,8$)** yang unik pada manusia. Produksi sebum bergantung pada stimulasi androgen (konversi **DHEAS** adrenal menjadi **DHT** via enzim *3$\beta$-HSD tipe 1*, *17$\beta$-HSD tipe 2*, dan *5$\alpha$-reduktase tipe 1*), sedangkan **isotretinoin (*13-cis-retinoic acid*)** merupakan inhibitor farmakologis sebum paling poten.[^1]
 > * **Kontrol Saraf Ekrin vs. Apokrin:** Kelenjar keringat **ekrin** dipersarafi oleh serabut saraf simpatis pascaganglionik kelas C yang melepaskan **asetilkolin (ACh)** sebagai neurotransmiter utama (sehingga keringat termoregulatorik maupun emosional dapat dihambat oleh atropin dan **toksin botulinum**). Sebaliknya, kelenjar **apokrin** dikendalikan terutama oleh stimulus **adrenergik** secara neurohumoral setelah pubertas.[^1]

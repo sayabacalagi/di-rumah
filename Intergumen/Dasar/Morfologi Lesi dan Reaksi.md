@@ -11,7 +11,6 @@ tags:
   - integumen
   - fitzpatricks-9th
   - morfologi-lesi
-  - uptodate-style
 ---
 ## INTRODUCTION
 Seperti prinsip yang dikemukakan oleh Wolff dan Johnson: *"untuk membaca kata, seseorang harus mengenali huruf; untuk membaca kulit, seseorang harus mengenali lesi dasar."* Dalam dermatologi klinis, "huruf" penyusun morfologi adalah **lesi primer (*primary lesion*)** dan **perubahan sekunder/epidermal (*secondary change*)**. Pemeriksaan makroskopis yang cermat memungkinkan klinisi mencapai **korelasi klinis–patologis** mengenai kedalaman dan jenis proses mikroskopis yang terjadi—misalnya papul/plak datar (*flat-topped*) umumnya melibatkan epidermis dan dermis superfisial, sedangkan lesi berbentuk kubah (*dome-shaped*) atau nodul menunjukkan infiltrasi yang lebih dalam ke dermis atau subkutis; adanya skuama (*scale*) atau krusta menandakan keterlibatan epidermis, sedangkan permukaan licin dan intak pada lesi yang teraba mencerminkan proses murni di dermis atau subkutis. Kombinasi lesi primer dan perubahan sekunder menentukan **pola reaksi (*reaction pattern*)**, yang kemudian dipersempit oleh warna, bentuk, konfigurasi, dan distribusi untuk menegakkan diagnosis banding.
@@ -20,7 +19,7 @@ Seperti prinsip yang dikemukakan oleh Wolff dan Johnson: *"untuk membaca kata, s
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Diagnostik Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Diagnostik Utama
 > * **Batas Ukuran Lesi Primer (Standar Fitzpatrick):** Batas ukuran standar yang memisahkan lesi kecil dan besar adalah **1 cm**—meliputi **makula (<1 cm) vs. patch (≥1 cm)**, **papul (<1 cm) vs. plak (≥1 cm)**, serta **vesikel (<1 cm) vs. bula (≥1 cm)**.
 > * **Korelasi Warna & Kedalaman Pigmen (*Efek Tyndall*):** Melanin di epidermis tampak cokelat muda hingga cokelat kehitaman (diperjelas dengan **lampu Wood**), sedangkan melanin, keratin teroksidasi, atau pigmen asing di dalam dermis tampak **abu-abu kebiruan** akibat hamburan cahaya panjang gelombang biru (**efek Tyndall**).
 > * **Targetoid vs. Anular:** Lesi **targetoid** (misalnya eritema multiforme, SJS) memiliki bagian tengah yang **lebih gelap** (*dusky* / keunguan) dibandingkan tepinya (3 zona pada target tipikal; 2 zona pada target atipikal), sedangkan lesi **anular** (misalnya tinea korporis, granuloma anulare) memiliki bagian tengah yang **lebih pucat/menyembuh** dengan tepi aktif yang lebih menonjol.

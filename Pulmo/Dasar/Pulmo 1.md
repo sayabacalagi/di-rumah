@@ -12,7 +12,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - fisiologi-paru
-  - uptodate-style
 ---
 ## INTRODUCTION
 Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi karbon dioksida ($\text{CO}_2$) melalui difusi gas melintasi membran alveolar–kapiler yang sangat tipis dengan luas permukaan total mencapai **$\sim 70\text{ m}^2$** di dalam rongga toraks bervolume $\sim 7\text{ L}$. Secara mekanis, sistem pernapasan dikonseptualisasikan sebagai tiga komponen independen: **paru** (termasuk saluran napas), **sistem neuromuskular** (gaya otot pernapasan), dan **dinding dada** (*chest wall*, mencakup massa otot pernapasan, abdomen, dan jantung).
@@ -21,7 +20,7 @@ Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi kar
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Fisiologi Respirasi Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Fisiologi Respirasi Utama
 > * **Functional Residual Capacity (FRC) & Tekanan Pleura:** FRC merupakan titik keseimbangan pasif sistem pernapasan di mana kecenderungan rekoil elastis paru ke dalam (*inward recoil*) tepat diimbangi oleh kecenderungan dinding dada mengembang ke luar (*outward recoil*), menghasilkan tekanan pleura istirahat sekitar **$-5\text{ cmH}_2\text{O}$**.
 > * **Limitasi Aliran Udara Dinamik (*Efek Bernoulli*):** Selama ekspirasi paksa, percepatan aliran gas menuju saluran napas sentral menurunkan tekanan intraluminal (efek Bernoulli) dan menyempitkan saluran napas yang mudah kolaps—sehingga usaha ekspirasi yang lebih kuat tidak lagi meningkatkan aliran. Penurunan rekoil elastis paru (misalnya pada **emfisema**) menurunkan tekanan pendorong aliran ekspirasi maksimal sekaligus mengurangi tarikan radial (*radial tethering*) pada saluran napas kecil.
 > * **Ventilasi Alveolar & Persamaan Gas Alveolar:** Kecukupan ventilasi alveolar tercermin langsung dari **$P_a\text{CO}_2$** (normal $\sim 40\text{ mmHg}$). Berdasarkan persamaan gas alveolar ($P_A\text{O}_2 = F_I\text{O}_2 \cdot [P_{\text{bar}} - P_{\text{H}_2\text{O}}] - P_a\text{CO}_2 / R$), hipoventilasi alveolar murni pada permukaan laut saat bernapas udara ruangan jarang menyebabkan hipoksemia arteri berat.

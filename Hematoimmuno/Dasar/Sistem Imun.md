@@ -11,7 +11,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - imunologi-dasar
-  - uptodate-style
 ---
 ## INTRODUCTION
 Sistem imun manusia bekerja melalui dua lini pertahanan yang saling terintegrasi untuk mengenali serta mengeliminasi patogen, sel terinfeksi virus, maupun sel ganas tanpa merusak jaringan tubuh sendiri (*self-tolerance*): **sistem imun bawaan (*innate immune system*)** yang merespons cepat dan nonspesifik tanpa memori imunologis, serta **sistem imun adaptif (*adaptive immune system*)** yang diperantarai oleh limfosit T dan B dengan spesifisitas antigen tinggi serta **memori imunologis** setelah paparan awal (*immunologic priming*).
@@ -20,7 +19,7 @@ Sistem imun manusia bekerja melalui dua lini pertahanan yang saling terintegrasi
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Imunologis Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Imunologis Utama
 > * **Jembatan Imunitas Bawaan & Adaptif (*Dendritic Cells*):** **Sel dendritik (DC)** merupakan *antigen-presenting cell* (APC) paling poten. Aktivasi *Pattern Recognition Receptors* (PRRs) seperti **Toll-like receptors (TLRs)** pada DC meningkatkan ekspresi MHC kelas II serta molekul ko-stimulator **B7-1 (CD80)** dan **B7-2 (CD86)**, sekaligus menentukan arah diferensiasi sel T helper melalui profil sitokin (misalnya **IL-12** dari DC mieloid memicu respons **$\text{T}_\text{H}1$**, sedangkan **IFN-$\alpha$** dari DC plasmasitoid mengarahkan respons **$\text{T}_\text{H}2$**).
 > * **Syarat Aktivasi vs. Anergi Sel T:** Pengenalan peptida-MHC oleh kompleks **TCR–CD3** saja tidak cukup untuk mengaktivasi sel T naif; diperlukan sinyal kedua melalui ikatan **CD28** (pada sel T) dengan **CD80/CD86** (pada APC). Ketiadaan sinyal CD28 atau aktivasi reseptor inhibitorik **CTLA-4 (CD152)** dan **PD-1 (CD279)** memicu **anergi** atau *T cell exhaustion*—menjadi target utama imunoterapi *checkpoint inhibitor* pada keganasan dan infeksi kronis.
 > * **Persentasi Antigen MHC Kelas I vs. II:** Antigen endogen sitosolik (misalnya virus) diproses oleh proteasom dan ditranspor via protein **TAP** menuju retikulum endoplasma untuk disajikan oleh **MHC kelas I** kepada **sel T sitotoksik $\text{CD8}^+$**. Antigen eksogen yang difagositosis/diendositosis diproses dalam vesikel terasidifikasi dan disajikan oleh **MHC kelas II** kepada **sel T helper $\text{CD4}^+$**.

@@ -18,7 +18,7 @@ Sebagian besar perubahan fisiologis maternal dimulai segera setelah fertilisasi,
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Fisiologis Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Fisiologis Utama
 > * **Hematologi & Anemia Fisiologis:** Volume darah meningkat rata-rata **40–45%** (puncak 32–34 minggu) akibat ekspansi plasma yang lebih besar daripada massa eritrosit (~450 mL). Kadar **Hb <11,0 g/dL** (terutama pada akhir kehamilan) dianggap abnormal dan umumnya disebabkan oleh defisiensi besi.[^1]
 > * **Kardiovaskular & Posisi Ibu:** Curah jantung meningkat sejak usia kehamilan 5 minggu akibat penurunan resistensi vaskular sistemik dan peningkatan denyut nadi (~10 kali/menit). Pada posisi telentang (*supine*), uterus menekan vena kava inferior dan aorta—menyebabkan **sindrom hipotensi supinasi** pada ~10% ibu hamil—sehingga posisi miring kiri (*left lateral recumbent*) meningkatkan curah jantung hingga 20% dan oksigenasi janin.[^1]
 > * **Respirasi & Keseimbangan Asam-Basa:** Progesteron meningkatkan *minute ventilation* (melalui peningkatan volume tidal, bukan frekuensi napas), memicu alkalosis respiratorik terkompensasi (penurunan $P\text{CO}_2$ dan $\text{HCO}_3^-$ plasma dari 26 menjadi 22 mmol/L) yang memfasilitasi transfer $\text{CO}_2$ janin ke ibu, namun sering menimbulkan keluhan *physiological dyspnea*.[^1]

@@ -2068,3 +2068,135 @@ body.dr-home {
     align-items: flex-start;
   }
 }
+
+
+/* ==========================================================================
+   Phase P2: Broty State System & Responsive Table / Viewport Polish
+   ========================================================================== */
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Komponen Broty Reusable (6 States: default, explaining, thinking, celebrating, reminder, resting) */
+.broty-state-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  margin: 14px 0;
+  border-radius: 6px;
+  border: 1px solid var(--dr-border, #D6DBD1);
+  background: var(--dr-paper-elevated, #FAF8F3);
+  color: var(--dr-ink, #292E2B);
+}
+
+.broty-state-banner[data-broty-state="thinking"] {
+  border-left: 3px solid var(--dr-terracotta, #C77B5B);
+}
+.broty-state-banner[data-broty-state="explaining"] {
+  border-left: 3px solid var(--dr-forest, #254C43);
+}
+.broty-state-banner[data-broty-state="celebrating"] {
+  border-left: 3px solid var(--dr-forest, #254C43);
+  background: var(--dr-mist, #E5E9E2);
+}
+.broty-state-banner[data-broty-state="reminder"] {
+  border-left: 3px solid var(--dr-sage, #A7B5A0);
+}
+.broty-state-banner[data-broty-state="resting"] {
+  border-style: dashed;
+  background: transparent;
+}
+
+.broty-state-avatar {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: var(--dr-mist, #E5E9E2);
+  border: 1px solid var(--dr-border, #D6DBD1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4px;
+}
+
+.broty-state-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.broty-state-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.broty-state-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dr-terracotta, #C77B5B);
+  margin-bottom: 2px;
+}
+
+.broty-state-banner[data-broty-state="celebrating"] .broty-state-kicker,
+.broty-state-banner[data-broty-state="explaining"] .broty-state-kicker {
+  color: var(--dr-forest, #254C43);
+}
+
+.broty-state-text {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--dr-ink, #292E2B);
+}
+
+/* Optimasi Tabel Medis & Matriks SKDI pada Mobile (360px - 768px) */
+.table-wrap,
+#lesson-article-body .table-wrap,
+main table {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#lesson-article-body table,
+.system-intro table {
+  font-family: "Inter", "Plus Jakarta Sans", sans-serif;
+  font-size: 0.86rem;
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 520px;
+}
+
+#lesson-article-body th,
+#lesson-article-body td,
+.system-intro th,
+.system-intro td {
+  padding: 8px 10px;
+  vertical-align: top;
+  word-break: break-word;
+}
+
+@media (max-width: 430px) {
+  .broty-state-banner {
+    align-items: flex-start;
+    padding: 12px;
+    gap: 10px;
+  }
+  .broty-state-avatar {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+  }
+  #lesson-article-body table,
+  .system-intro table {
+    font-size: 0.8rem;
+    min-width: 440px;
+  }
+}

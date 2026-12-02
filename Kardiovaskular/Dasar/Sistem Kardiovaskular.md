@@ -12,7 +12,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - fisiologi-jantung
-  - uptodate-style
 ---
 ## INTRODUCTION
 Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk menyirkulasikan darah, nutrien, dan oksigen ke organ yang sedang berkembang sembari menjalani perubahan morfogenetik kompleks. Pemahaman mengenai asal-usul embriologis sel jantung dan pembuluh darah, biologi sel endotel dan otot polos vaskular, mekanisme kopling eksitasi–kontraksi kardiomiosit, determinan curah jantung (*preload*, *afterload*, kontraktilitas), serta metabolisme energi miokard merupakan fondasi utama dalam memahami patofisiologi penyakit jantung kongenital maupun didapat.[^1]
@@ -21,7 +20,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Biologi Kardiovaskular Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Biologi Kardiovaskular Utama
 > * **Embriologi Jantung & Korelasi Sindromik:** Ventrikel kiri berasal terutama dari *first heart field*, sedangkan **ventrikel kanan, atrium kanan, dan saluran keluar (*outflow tract*)** berasal dari **second heart field** (ditandai ekspresi **Islet-1**). Sel **neural crest** mengatur *remodeling* arkus aorta dan septasi *truncus arteriosus* (sensitif terhadap defisiensi vitamin A dan asam folat), sedangkan **organ proepikardial** (dari *septum transversum*) membentuk epikardium dan otot polos **arteri koroner**.[^1]
 > * **Disfungsi Endotel & Hemostasis:** Endotel sehat menjaga vasodilatasi melalui **nitric oxide (NO)**, prostasiklin ($\text{PGI}_2$), EDHF, dan $\text{H}_2\text{O}_2$, serta bersifat antitrombotik. Aktivasi endotel oleh sitokin inflamasi, endotoksin, atau angiotensin II memicu produksi **plasminogen activator inhibitor 1 (PAI-1)** dan **tissue factor**, mengubah endotel menjadi protrombotik dan proinflamasi.[^1]
 > * **Mekanisme Kontraksi Otot Polos Vaskular vs. Kardiomiosit:** Kontraksi otot polos vaskular bergantung pada fosforilasi rantai ringan miosin oleh **myosin light chain kinase (MLCK)** yang diaktifkan kompleks $\text{Ca}^{2+}$–kalmodulin (dan direlaksasi oleh **MLCP** via jalur cGMP/PKG dari NO atau cAMP/PKA dari agonis $\beta_2$). Sebaliknya, kontraksi kardiomiosit diatur oleh **kompleks troponin–tropomiosin** melalui mekanisme *$\text{Ca}^{2+}$-induced $\text{Ca}^{2+}$ release* dari retikulum sarkoplasma via **reseptor ryanodin (RyR2)**.[^1]

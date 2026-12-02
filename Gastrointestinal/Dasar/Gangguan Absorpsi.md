@@ -11,7 +11,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - malabsorpsi
-  - uptodate-style
 ---
 ## INTRODUCTION
 Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan dengan berbagai etiologi dan manifestasi klinis yang hampir seluruhnya ditandai oleh penurunan absorpsi satu atau lebih nutrien makanan di usus—sering disebut sebagai **sindrom malabsorpsi** (*malabsorption syndrome*). Istilah ini merupakan gambaran status patofisiologis, bukan diagnosis akhir, sehingga klinisi harus menelusuri defek fisiologis spesifik yang mendasarinya. Satu-satunya kelainan klinis yang ditandai oleh **peningkatan absorpsi** adalah **hemokromatosis** (peningkatan absorpsi besi) dan **penyakit Wilson** (peningkatan absorpsi tembaga).
@@ -20,7 +19,7 @@ Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan de
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Diagnostik Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Diagnostik Utama
 > * **Steatorea vs. Malabsorpsi Non-Steatorea:** Sebagian besar sindrom malabsorpsi disertai **steatorea** (ekskresi lemak feses **>7%** dari asupan lemak harian). Pengecualian utama meliputi **defisiensi laktase primer** (malabsorpsi laktosa) dan **anemia pernisiosa** (malabsorpsi kobalamin/vitamin $\text{B}_{12}$ akibat ketiadaan faktor intrinsik sel parietal gaster).
 > * **Diare Osmotik vs. Sekretorik:** Penurunan bermakna keluaran feses setelah **puasa memanjang (>24 jam)** disertai **stool osmotic gap >50** menandakan **diare osmotik** akibat malabsorpsi nutrien. Sebaliknya, diare yang menetap saat puasa dengan **osmotic gap <25** menunjukkan **diare sekretorik**. Osmolalitas feses harus diasumsikan sebesar **300 mOsm/kg $\text{H}_2\text{O}$**; nilai terukur **<290 mOsm/kg $\text{H}_2\text{O}$** menandakan kontaminasi urin atau air (*factitious diarrhea*).
 > * **Diare Asam Empedu vs. Diare Asam Lemak (Disfungsi Ileum):** Penyakit/reseksi ileum terbatas memicu **diare asam empedu** (*choleretic enteropathy*) tanpa steatorea karena sintesis hati masih mampu mengompensasi kehilangan asam empedu—berespons baik terhadap **kolestiramin**. Pada kerusakan ileum luas, kapasitas sintesis hati terlampaui sehingga kadar asam empedu duodenum turun di bawah *critical micellar concentration* (CMC) dan memicu **diare asam lemak dengan steatorea**—yang tidak berespons (bahkan memburuk) dengan kolestiramin, melainkan memerlukan **diet rendah lemak**.

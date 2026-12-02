@@ -11,7 +11,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - anterior-pituitary
-  - uptodate-style
 ---
 ## INTRODUCTION
 Kelenjar hipofisis anterior (*adenohypophysis*) sering disebut sebagai *"master gland"* karena bersama hipotalamus mengatur fungsi berbagai kelenjar endokrin perifer melalui sekresi enam hormon utama secara pulsatil: **prolaktin (PRL)**, **growth hormone (GH)**, **adrenocorticotropic hormone (ACTH)**, **luteinizing hormone (LH)**, **follicle-stimulating hormone (FSH)**, dan **thyroid-stimulating hormone (TSH)**.[^1] Produk hormon dari kelenjar target perifer selanjutnya memberikan umpan balik negatif (*negative feedback*) pada tingkat hipotalamus dan hipofisis guna menjaga keseimbangan aksis endokrin.[^1]
@@ -20,7 +19,7 @@ Kelenjar hipofisis anterior (*adenohypophysis*) sering disebut sebagai *"master 
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Fisiologis Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Fisiologis Utama
 > * **Anatomi & Efek Massa Sella:** Kelenjar hipofisis (~600 mg) terletak di dalam *sella turcica* dan berdekatan langsung dengan sinus kavernosus, saraf kranial, serta **kiasma optikum**—sehingga massa intrasella tidak hanya memicu gangguan hormonal, tetapi juga defisit lapang pandang dan efek massa sentral.[^1]
 > * **Kontrol Dominan Prolaktin (Inhibitorik):** Berbeda dengan hormon hipofisis anterior lainnya yang dikendalikan secara stimulatorik, **prolaktin** berada di bawah **inhibisi tonik oleh dopamin** hipotalamus melalui reseptor dopamin tipe 2 ($\text{D}_2$). Oleh karena itu, kompresi atau terputusnya tangkai hipofisis (*pituitary stalk section*) memicu hiperprolaktinemia spontan (*stalk effect*).[^1]
 > * **Evaluasi Aksis GH–IGF-I:** Sekresi GH bersifat sangat pulsatil dan tidak terdeteksi pada ~50% sampel acak siang hari pada individu sehat, sehingga pengukuran GH acak tidak dapat mendiagnosis defisiensi GH dewasa. **IGF-I** serum berfungsi sebagai penanda biologis terintegrasi aktivitas GH, sedangkan uji toleransi glukosa oral (supresi GH $<0,7\ \mu\text{g/L}$ pada wanita dan $<0,07\ \mu\text{g/L}$ pada pria dengan asai ultrasensitif) digunakan untuk mengevaluasi kelebihan GH.[^1]

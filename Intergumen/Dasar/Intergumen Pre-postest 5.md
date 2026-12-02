@@ -1,4 +1,3 @@
-Pretest (jangan nyontek) // POSTEst boleh nyontek dikit2
 Berikut 15 soal pilihan ganda dalam bahasa Indonesia berdasarkan **Bab 6: Skin Glands: Sebaceous, Eccrine, and Apocrine Glands**.
 
 **Pilih satu jawaban yang paling tepat.**

@@ -12,7 +12,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - fisiologi-ginjal
-  - uptodate-style
 ---
 ## INTRODUCTION
 Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstraseluler, tonisitas plasma, keseimbangan elektrolit, status asam–basa, serta ekskresi sisa metabolisme melalui integrasi filtrasi glomerulus, reabsorpsi tubulus, dan sekresi tubulus. Aliran darah ginjal menerima **~20% dari curah jantung** ($\sim 1.000\text{ mL/menit}$), dengan **fraksi filtrasi** (*filtration fraction* = $\text{GFR} / \text{Renal Plasma Flow}$) sekitar **20%** ke dalam ruang Bowman.
@@ -21,7 +20,7 @@ Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstrasel
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Fisiologis Ginjal Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Fisiologis Ginjal Utama
 > * **Nefron Kortikal vs. Jukstamedular:** Nefron **kortikal** (mayoritas; ansa Henle pendek; kapiler peritubular saling berbagi; arteriol aferen lebih besar daripada eferen) menjalankan sebagian besar **filtrasi glomerulus**, sedangkan nefron **jukstamedular** (glomerulus di batas korteks–medula luar; ansa Henle panjang; diperdarahi secara individual oleh **vasa rekta**) membangun gradien osmotik untuk **pemekatan urin**.
 > * **Tiga Mekanisme Autoregulasi GFR:** (1) **Refleks miogenik** arteriol aferen terhadap perubahan tekanan perfusi akut, (2) **Tubuloglomerular Feedback (TGF)** di mana peningkatan hantaran $\text{NaCl}$ ke **makula densa** memicu pelepasan ATP $\rightarrow$ **adenosin** yang menyempitkan arteriol aferen, dan (3) vasokonstriksi arteriol eferen oleh **angiotensin II** saat perfusi ginjal menurun.
 > * **Penanganan Solut & Obat di Tubulus Proksimal:** Tubulus proksimal mereabsorpsi **~60% $\text{NaCl}$ dan air**, **~90% bikarbonat**, **60–70% kalsium**, **~85% fosfat**, serta hampir seluruh glukosa dan asam amino. Obat seperti **simetidin** dan **trimetoprim** berkompetisi pada sekresi kation organik sehingga meningkatkan **kreatinin serum tanpa menurunkan GFR sebenarnya**.

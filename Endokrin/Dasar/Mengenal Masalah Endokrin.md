@@ -11,7 +11,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - endocrine-testing
-  - uptodate-style
 ---
 ## INTRODUCTION
 Tatalaksana gangguan endokrin memerlukan pemahaman luas mengenai metabolisme intermediet, fisiologi reproduksi, metabolisme tulang, dan pertumbuhan, yang seluruhnya bertumpu pada kerangka konseptual sekresi hormon, mekanisme kerja hormon, serta prinsip kontrol umpan balik (*feedback control*). Sistem endokrin dievaluasi terutama melalui pengukuran kadar hormon dalam darah atau urin; sebagian besar kelainan dapat diterapi secara efektif setelah diagnosis ditegakkan—defisiensi hormon diatasi dengan terapi sulih hormon fisiologis (*physiologic hormone replacement*), sedangkan kelebihan hormon (yang umumnya disebabkan oleh adenoma kelenjar jinak) ditangani melalui reseksi bedah tumor atau penurunan kadar hormon secara medikamentosa.
@@ -20,7 +19,7 @@ Tatalaksana gangguan endokrin memerlukan pemahaman luas mengenai metabolisme int
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Diagnostik Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Diagnostik Utama
 > * **Klasifikasi Mekanisme Penyakit:** Seluruh kelainan endokrin terbagi ke dalam tiga mekanisme utama: (1) **kelebihan hormon** (*hyperfunction*), (2) **defisiensi hormon** (*hypofunction*), dan (3) **resistensi hormon** (*hormone resistance*).
 > * **Dasar Genetik Tumor Endokrin:** Sindrom **MEN1** disebabkan oleh inaktivasi gen supresor tumor *menin* (kromosom 11q13; membutuhkan mutasi somatik *"second hit"*), sedangkan **MEN2** disebabkan oleh mutasi aktivasi pada satu alel proto-onkogen **RET** (*receptor tyrosine kinase*)—sehingga skrining genetik *RET* memungkinkan tiroidektomi profilaksis dini sebelum berkembang menjadi karsinoma tiroid meduler.
 > * **Prinsip Uji Dinamis (*Dynamic Testing*):** Jika diduga terjadi **hiperfungsi** endokrin, lakukan **uji supresi** (misalnya uji supresi deksametason pada sindrom Cushing). Sebaliknya, jika diduga terjadi **hipofungsi**, lakukan **uji stimulasi** (misalnya uji stimulasi ACTH pada insufisiensi adrenal).

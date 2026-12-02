@@ -11,7 +11,6 @@ tags:
   - integumen
   - fisiologi-epidermis
   - fitzpatricks-9th
-  - uptodate-style
 ---
 ## INTRODUCTION
 Epidermis berfungsi mempertahankan sawar yang hampir tidak tertembus terhadap lingkungan eksternal sekaligus memperbarui dirinya secara terus-menerus setiap **~2 minggu** dan memperbaiki luka. Keseimbangan homeostasis ini dijalankan melalui program proliferasi dan diferensiasi yang teratur ketat: sel punca/progenitor di lapisan basal memiliki kapasitas pembelahan dan pembaruan diri (*self-renewal*) yang tinggi, sedangkan sel-sel yang bermigrasi ke atas berdiferensiasi untuk membentuk dua struktur sawar utama, yaitu **tight junctions** dan **cornified envelopes**.
@@ -20,7 +19,7 @@ Epidermis berfungsi mempertahankan sawar yang hampir tidak tertembus terhadap li
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Biologi Epidermis Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Biologi Epidermis Utama
 > * **Dua Sawar Utama Epidermis (*Inside-Out* vs. *Outside-In*):** Diferensiasi terminal epidermis menghasilkan **tight junctions** (berbasis **claudin-1** pada **stratum granulosum**) yang berfungsi sebagai sawar ***inside-out*** (mencegah kehilangan cairan dan ion dari dalam tubuh), serta **cornified envelopes** (pada **stratum korneum**) yang berfungsi sebagai sawar ***outside-in*** (melindungi dari lingkungan luar). Mutasi **claudin-1** menyebabkan defek sawar letal dan iktiosis neonatal.
 > * **Peralihan Keratin & Desmoglein Lapisan Epidermis:** Sel basal mengekspresikan **Keratin 5 dan 14 (K5/K14)** serta **desmoglein 3 (Dsg3)** tinggi, sedangkan sel suprabasal/spinosum yang pascamitosis beralih mengekspresikan **Keratin 1 dan 10 (K1/K10)** serta **desmoglein 1 (Dsg1)**. Perbedaan distribusi ini menjelaskan mengapa autoantibodi anti-Dsg3 (**pemfigus vulgaris**) memicu lepuh suprabasal/dalam, sedangkan autoantibodi anti-Dsg1 (**pemfigus foliaseus**) memicu lepuh superfisial.
 > * **Granula Keratohialin & Natural Moisturizing Factor (NMF):** Sel granulosum ditandai oleh granula keratohialin yang mengandung **profilaggrin** dan **lorikrin**. Profilaggrin dipecah menjadi asam amino, asam karboksilat pirolidon, dan asam urokanat (**NMF**) yang menjaga hidrasi serta proteksi UV kulit. Sebagian besar gen pembentuk amplop bertanduk (*cornified envelope*) terletak dalam **Epidermal Differentiation Complex (EDC)** pada kromosom **1q21**.

@@ -12,7 +12,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - elektrokardiografi
-  - uptodate-style
 ---
 ## INTRODUCTION
 Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasilkan oleh otot atrium dan ventrikel yang bekerja (*"working" myocardium*), direkam melalui elektroda permukaan ekstremitas dan dinding dada dengan kalibrasi standar **25 mm/detik** (1 kotak kecil horizontal = **0,04 detik [40 ms]**; 1 kotak besar = **0,20 detik [200 ms]**) dan **10 mm = 1 mV** secara vertikal. Selain mendeteksi aritmia dan iskemia/infark miokard, EKG sangat bernilai untuk mengidentifikasi gangguan metabolik yang mengancam nyawa serta kerentanan terhadap henti jantung mendadak.[^1]
@@ -21,7 +20,7 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Interpretasi EKG Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Interpretasi EKG Utama
 > * **Korelasi Potensial Aksi & Interval Normal:** Fase 0 potensial aksi berkorelasi dengan awal **QRS** (normal **$\le 100–110\text{ ms}$**), fase 2 (*plateau*) dengan segmen **ST**, dan fase 3 dengan gelombang **T**. **Interval PR** normal adalah **120–200 ms**; **$\text{QT}_c$** ($\text{QT}/\sqrt{\text{RR}}$) normal adalah **$\le 0,44\text{ detik}$** (batas atas referensi: $0,45\text{ detik}$ pada pria dan $0,46\text{ detik}$ pada wanita).[^1]
 > * **Sumbu Listrik & Gelombang P Normal:** Depolarisasi atrium normal mengarah ke bawah dan kiri sehingga menghasilkan **gelombang P positif di sadapan II dan negatif di aVR** (kebalikannya menandakan irama ektopik atrium bawah atau *junctional*). Aksis QRS normal berkisar antara **$-30^\circ$ hingga $+100^\circ$**.[^1]
 > * **Blok Cabang Berkas (*Bundle Branch Block*):** Pada **RBBB** komplit ($\text{QRS} \ge 120\text{ ms}$), vektor terminal mengarah ke kanan dan anterior (**$\text{rSR}'$ di $\text{V}_1$** dan **$\text{qRS}$ di $\text{V}_6$**). Pada **LBBB** komplit ($\text{QRS} \ge 120\text{ ms}$), depolarisasi septum berbalik dari kanan ke kiri sehingga menghasilkan kompleks **QS lebar di $\text{V}_1$** dan gelombang **R lebar murni di $\text{V}_6$** (disertai inversi gelombang T sekunder yang berlawanan arah dengan defleksi terminal QRS).[^1]

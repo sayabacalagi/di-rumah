@@ -162,7 +162,14 @@
   function injectBrotyAvatars() {
     document.querySelectorAll(".broty-avatar").forEach((el) => {
       if (!el.innerHTML.trim()) {
-        el.innerHTML = `<img src="/images/Broty.png" alt="Broty" style="width:44px;height:44px;border-radius:50%;object-fit:cover;" onerror="this.outerHTML=BROTY_SVG.replace(/\s+/g,' ')" />`;
+        const img = document.createElement("img");
+        img.src = "/images/Broty.png";
+        img.alt = "Broty";
+        img.style.cssText = "width:44px;height:44px;border-radius:50%;object-fit:cover;";
+        img.addEventListener("error", () => {
+          el.innerHTML = BROTY_SVG;
+        });
+        el.appendChild(img);
       }
     });
   }
@@ -410,7 +417,7 @@
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `medbroty-progres-${new Date().toISOString().slice(0, 10)}.json`;
+        a.download = `dirumah-progres-${new Date().toISOString().slice(0, 10)}.json`;
         a.click();
         URL.revokeObjectURL(url);
         showFeedback("File progres JSON berhasil diunduh.", false);
@@ -562,6 +569,7 @@
         elAvgScore.textContent = scoredCountAll > 0 ? `${Math.round(scoreSumAll / scoredCountAll)}%` : "-";
       }
       applyFilter();
+      window.dispatchEvent(new CustomEvent("dirumah:stats-updated"));
     }
 
     if (searchInput) searchInput.addEventListener("input", applyFilter);
@@ -722,7 +730,7 @@
           s2.className = "stage-step active";
         } else {
           s1.className = "stage-step active";
-          s1.textContent = "1. Pretest (1x • Kaku)";
+          s1.textContent = "1. Pretest (1x Kesempatan)";
         }
 
         if (lessonState.posttest && lessonState.posttest.submitted) {
@@ -1224,7 +1232,7 @@
     };
 
     syncEditorialOverview();
-    setTimeout(syncEditorialOverview, 250);
+    window.addEventListener("dirumah:stats-updated", syncEditorialOverview);
     const authStatusNode = document.getElementById("auth-status-label");
     if (authStatusNode && typeof MutationObserver !== "undefined") {
       new MutationObserver(syncEditorialOverview).observe(authStatusNode, { childList: true, characterData: true, subtree: true });
@@ -1248,7 +1256,89 @@
     }
   }
 
+
+  const BROTY_STATE_META = {
+    default: { label: "Broty", fallback: "Selamat datang di ruang belajar di-rumah." },
+    explaining: { label: "Broty • Penjelasan", fallback: "Pahami konsep inti terlebih dahulu sebelum lanjut ke evaluasi." },
+    thinking: { label: "Broty • Mode Fokus", fallback: "Kerjakan pretest satu kali untuk memetakan titik buta sebelum membaca materi." },
+    celebrating: { label: "Broty • Selesai", fallback: "Evaluasi tuntas. Tinjau kembali poin yang meleset agar konsep semakin melekat." },
+    reminder: { label: "Broty • Pengingat", fallback: "Lanjutkan satu submateri hari ini untuk menjaga ritme belajar." },
+    resting: { label: "Broty • Tidak Ditemukan", fallback: "Belum ada materi yang cocok dengan kata kunci tersebut." }
+  };
+
+  function createBrotyStateBanner(stateKey, customMessage) {
+    const meta = BROTY_STATE_META[stateKey] || BROTY_STATE_META.default;
+    const wrap = document.createElement("div");
+    wrap.className = "broty-state-banner";
+    wrap.dataset.brotyState = stateKey;
+
+    const av = document.createElement("div");
+    av.className = "broty-state-avatar";
+    const img = document.createElement("img");
+    img.src = "/images/Broty.png";
+    img.alt = meta.label;
+    img.addEventListener("error", () => {
+      av.innerHTML = BROTY_SVG;
+    });
+    av.appendChild(img);
+
+    const body = document.createElement("div");
+    body.className = "broty-state-content";
+    const kicker = document.createElement("div");
+    kicker.className = "broty-state-kicker";
+    kicker.textContent = meta.label;
+    const p = document.createElement("p");
+    p.className = "broty-state-text";
+    p.textContent = customMessage || meta.fallback;
+
+    body.appendChild(kicker);
+    body.appendChild(p);
+    wrap.appendChild(av);
+    wrap.appendChild(body);
+    return wrap;
+  }
+
+  function initBrotyContextualStates() {
+    // 1. State 'thinking' di bagian Pretest jika belum ada banner Broty
+    const preStage = document.getElementById("stage-pretest");
+    if (preStage && !preStage.querySelector(".broty-state-banner")) {
+      const qList = preStage.querySelector(".q-list");
+      if (qList) {
+        preStage.insertBefore(
+          createBrotyStateBanner(
+            "thinking",
+            "Pretest dengan satu kesempatan. Jawab sesuai pemahamanmu saat ini—hasilnya dipakai Broty untuk menyorot bagian materi yang paling relevan."
+          ),
+          qList
+        );
+      }
+    }
+
+    // 2. State 'resting' pada empty state pencarian katalog beranda
+    const emptyMsg = document.getElementById("dr-module-empty");
+    if (emptyMsg && !emptyMsg.querySelector(".broty-state-banner")) {
+      emptyMsg.textContent = "";
+      emptyMsg.appendChild(
+        createBrotyStateBanner(
+          "resting",
+          "Belum ada sistem organ yang cocok dengan pencarian tersebut. Coba kata kunci lain atau usulkan materi baru di bagian bawah."
+        )
+      );
+    }
+
+    // 3. Bungkus tabel medis mentah agar selalu aman di viewport kecil (360px)
+    document.querySelectorAll("#lesson-article-body table, .system-intro table").forEach((tbl) => {
+      if (!tbl.parentElement || !tbl.parentElement.classList.contains("table-wrap")) {
+        const wrapper = document.createElement("div");
+        wrapper.className = "table-wrap";
+        tbl.parentNode.insertBefore(wrapper, tbl);
+        wrapper.appendChild(tbl);
+      }
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initBrotyContextualStates();
     initEditorialHomepageInteractions();
     ensureEditorialFonts();
     initImageLightbox();

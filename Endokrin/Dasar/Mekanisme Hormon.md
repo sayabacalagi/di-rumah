@@ -11,7 +11,6 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - hormone-action
-  - uptodate-style
 ---
 ## INTRODUCTION
 Hormon berfungsi sebagai sistem komunikasi internal tubuh yang mengintegrasikan respons fisiologis terhadap stimulus eksternal maupun internal guna mengatur pertumbuhan, metabolisme, homeostasis, dan reproduksi.[^1] Sebagai contoh, siklus terang-gelap memodulasi pelepasan *corticotropin-releasing hormone* (CRH) hipotalamus $\rightarrow$ meningkatkan sekresi *adrenocorticotropic hormone* (ACTH) hipofisis $\rightarrow$ meningkatkan produksi kortisol adrenal menjelang bangun pagi, yang kemudian bekerja melalui reseptor glukokortikoid nuklear untuk mengatur program genetik pada sistem metabolik, kardiovaskular, perilaku, dan imun.[^1]
@@ -20,7 +19,7 @@ Hormon berfungsi sebagai sistem komunikasi internal tubuh yang mengintegrasikan 
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Molekuler Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Molekuler Utama
 > * **Reaksi Silang Keluarga Hormon (*Cross-Talk*):** Hormon glikoprotein (**TSH, FSH, LH, hCG**) memiliki subunit-$\alpha$ yang identik dengan subunit-$\beta$ yang spesifik. Pada kehamilan, kadar **hCG** yang sangat tinggi dapat menstimulasi reseptor TSH sehingga meningkatkan hormon tiroid dan menekan TSH melalui umpan balik negatif. Demikian pula, **PTHrP** (pada keganasan) berikatan dengan reseptor **PTH1R** sehingga menimbulkan hiperkalsemia dan hipofosfatemia yang menyerupai hiperparatiroidisme primer.[^1]
 > * **Spesifisitas Reseptor Nuklear & Enzim Pelindung:** Reseptor mineralokortikoid memiliki afinitas tinggi terhadap glukokortikoid; enzim **11$\beta$-hidroksisteroid dehidrogenase** di tubulus ginjal menginaktivasi kortisol agar aldosteron dapat bekerja selektif. Pada sindrom Cushing berat (terutama ACTH ektopik), enzim ini menjadi jenuh sehingga kortisol mengaktivasi reseptor mineralokortikoid dan memicu retensi natrium serta hipokalemia.[^1]
 > * **Waktu Paruh Hormon & Strategi Terapi:** Waktu paruh **$\text{T}_4$ adalah 7 hari** (membutuhkan >1 bulan untuk mencapai *steady state*; cukup diberikan sekali sehari), sedangkan **$\text{T}_3$ adalah 1 hari** (memerlukan dosis 2–3 kali sehari). Sebagian besar hormon peptida (ACTH, GH, PRL, PTH, LH) memiliki waktu paruh **<20 menit**, sehingga pengukuran PTH intraoperatif dapat segera mengonfirmasi keberhasilan reseksi adenoma paratiroid.[^1]

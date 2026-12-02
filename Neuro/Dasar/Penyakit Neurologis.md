@@ -12,7 +12,6 @@ tags:
   - harrisons-20th
   - pemeriksaan-neurologis
   - lokalisasi-lesi
-  - uptodate-style
 ---
 ## INTRODUCTION
 Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang **12%** beban penyakit global (*global burden of disease*), dan menyebabkan **14%** kematian global. Karena pemeriksaan *neuroimaging* dan laboratorium tidak pernah dapat menggantikan anamnesis serta pemeriksaan fisik yang cermat, metode neurologis wajib dilakukan secara berurutan: **(1) tentukan lokasi anatomis lesi (*"Where is the lesion?"*)**, lalu **(2) identifikasi patofisiologinya (*"What is the lesion?"*)**, sebelum menegakkan diagnosis etiologis spesifik dan memulai terapi.
@@ -21,7 +20,7 @@ Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang *
 
 ## SUMMARY AND RECOMMENDATIONS
 
-> [!abstract] Ringkasan Poin Klinis & Metode Neurologis Utama (Gaya UpToDate)
+> [!abstract] Ringkasan Poin Klinis & Metode Neurologis Utama
 > * **Prioritas Lokalisasi Anatomis:** Gejala vertigo berulang, diplopia, dan nistagmus harus diarahkan terlebih dahulu ke lokasi **batang otak/pons** (bukan langsung melabeli *multiple sclerosis*), sehingga kelainan struktural seperti malformasi arteriovenosa batang otak tidak terlewat. Demikian pula, kelemahan tangan kanan **tanpa afasia** mengarahkan lesi ke kapsula interna, batang otak, atau medula spinalis, berbeda dari kelemahan tangan kanan **dengan afasia** (hemisfer kiri).
 > * **Substansia Grisea vs. Substansia Alba:** Kelainan primer neuron (**substansia grisea**) umumnya bermanifestasi dini sebagai gangguan kognitif, gangguan gerak, atau kejang, sedangkan keterlibatan **substansia alba** menimbulkan sindrom *long tract* (motorik, sensorik, visual, serebelar). **Gejala Lhermitte** (sensasi tersengat listrik saat fleksi leher) menandakan ektopik impuls pada jaras demielinasi medula spinalis servikal (MS pada dewasa muda atau spondilosis servikalis kompresif pada lansia).
 > * **Perjalanan Waktu (*Temporal Course*) & Diagnosis:** Awitan mendadak dalam **detik–menit** mengarah pada kejadian vaskular, kejang (gejala positif/gerakan involunter), atau migrain (*fortification spectra* / depresi kortikal menyebar); awitan bertahap **jam–hari** mengarah pada proses toksik, metabolik, infeksi, atau inflamasi; progresivitas lambat tanpa remisi khas untuk penyakit neurodegeneratif atau neoplasma.
