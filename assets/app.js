@@ -1,3 +1,29 @@
+/* === ACCOUNT TOGGLE RESCUE === */
+(function () {
+  function toggleAccountBarFallback(triggerEl) {
+    var bar =
+      document.getElementById("account-auth-bar") ||
+      document.querySelector("[data-account-panel], .account-auth-bar, #dr-account-panel");
+    if (!bar) return false;
+    var willCollapse = !bar.classList.contains("is-collapsed");
+    bar.classList.toggle("is-collapsed", willCollapse);
+    bar.classList.remove("hidden");
+    bar.style.removeProperty("display");
+    var btn = triggerEl || document.getElementById("dr-account-toggle");
+    if (btn) btn.setAttribute("aria-expanded", String(!willCollapse));
+    return true;
+  }
+
+  document.addEventListener("click", function (e) {
+    var toggleBtn = e.target.closest(
+      "#dr-account-toggle, [data-account-toggle], button[aria-controls='account-auth-bar']"
+    );
+    if (!toggleBtn) return;
+    e.preventDefault();
+    toggleAccountBarFallback(toggleBtn);
+  }, true);
+})();
+
 (function () {
   const STORAGE_KEY = "dirumah_progress_v2";
   const LEGACY_KEY = "dirumah_progress_v1";
