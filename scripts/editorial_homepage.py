@@ -26,14 +26,14 @@ def strip_emoji(text: str) -> str:
 
 
 def extract_broty_src(raw_html: str) -> str:
-    m = re.search(r'<img[^>]+src="([^"]*Broty[^"]*)"', raw_html, flags=re.I)
-    if m:
-        return m.group(1)
-    for candidate in ("assets/Broty.png", "MEDIA/Broty.png", "media/Broty.png"):
-        if (Path("public") / candidate).exists():
+    pub = Path("public")
+    for candidate in ("images/Broty.png", "images/Broty.png", "assets/Broty.png", "MEDIA/Broty.png", "media/Broty.png"):
+        if (pub / candidate).exists():
             return candidate
-    return "assets/Broty.png"
-
+    for p in pub.rglob("*"):
+        if p.is_file() and "broty" in p.name.lower() and p.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg"}:
+            return p.relative_to(pub).as_posix()
+    return "images/Broty.png"
 
 def extract_system_cards(raw_html: str) -> list[str]:
     # Tangkap seluruh kartu modul (.system-card) baik berupa <a ...>...</a> maupun <div ...>...</div>
