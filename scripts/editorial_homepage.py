@@ -264,30 +264,7 @@ def apply_editorial_homepage(public_dir: Path) -> None:
         </div>
 
         <!-- Panel Akun @xxx + Password (seluruh ID lama dipertahankan untuk app.js & test_med.py) -->
-        <section id="account-auth-bar" class="dr-account-panel is-collapsed" aria-label="Akun peserta belajar">
-          <div class="dr-account-head">
-            <div>
-              <div id="auth-status-label" class="dr-account-status">Kamu sedang belajar sebagai tamu.</div>
-              <p class="dr-account-help">Gunakan <strong>@handle</strong> dan <strong>password</strong> untuk memisahkan progres pretest dan posttest di perangkat ini. Pretest dengan satu kesempatan; hasil posttest tersimpan setelah memenuhi ketentuan pengerjaan.</p>
-            </div>
-            <div class="dr-account-backup">
-              {backup_controls}
-            </div>
-          </div>
-          <div class="auth-form dr-auth-form">
-            <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
-<label for="auth-pw-input">Password</label>
-<input id="auth-pw-input" name="password" type="password" placeholder="Minimal 4 karakter" autocomplete="current-password" />
-<button type="button" class="btn" id="auth-login-btn">Masuk</button>
-<button type="button" class="btn btn-secondary" id="auth-register-btn">Buat Akun</button>
-            <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
-            <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
-            <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
-            <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
-          </div>
-          <div id="auth-msg" class="dr-auth-msg" aria-live="polite"></div>
-        </section>
-      </div>
+</div>
     </section>
 
     <!-- 4. MATERIAL LIBRARY -->
@@ -399,7 +376,24 @@ def apply_editorial_homepage(public_dir: Path) -> None:
         </details>
       </div>
     </section>
-  </main>
+  
+<section id="account-auth-bar" class="dr-account-panel" aria-label="Akun peserta belajar">
+  <div class="dr-account-head">
+    <div>
+      <div id="auth-status-label" class="dr-account-status">Kamu sedang belajar sebagai tamu.</div>
+      <p class="dr-account-help">Masukkan <strong>@handle</strong> dan <strong>password</strong> untuk menyimpan atau memuat progres belajar.</p>
+    </div>
+  </div>
+  <div id="dr-account-form-fields" class="auth-form dr-auth-form" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;">
+    <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" style="display:inline-block;opacity:1;visibility:visible;" />
+    <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" style="display:inline-block;opacity:1;visibility:visible;" />
+    <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
+    <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
+    <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
+  </div>
+  <div id="auth-msg" class="dr-auth-msg" aria-live="polite" style="margin-top:8px;"></div>
+</section>
+</main>
 
   <!-- 8. MINIMAL EDITORIAL FOOTER -->
   <footer class="dr-footer">
