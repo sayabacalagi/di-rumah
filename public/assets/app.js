@@ -2075,3 +2075,99 @@ document.addEventListener("click", async function (ev) {
     btn.disabled = false;
   }
 });
+
+
+/* === STANDALONE AUTH LOGIN TRIGGER === */
+(function () {
+  if (window.__drStandaloneLoginInstalled) return;
+  window.__drStandaloneLoginInstalled = true;
+
+  function ensureMsgBox(anchorEl) {
+    var box = document.getElementById("auth-msg");
+    if (!box) {
+      box = document.createElement("div");
+      box.id = "auth-msg";
+      box.setAttribute("role", "status");
+      box.setAttribute("aria-live", "polite");
+      box.style.marginTop = "8px";
+      box.style.fontSize = "0.85rem";
+      box.style.fontWeight = "600";
+      var parent = (anchorEl && (anchorEl.closest("#account-auth-bar") || anchorEl.parentElement)) || document.body;
+      parent.appendChild(box);
+    }
+    box.classList.remove("hidden");
+    box.removeAttribute("hidden");
+    box.style.setProperty("display", "inline-block", "important");
+    box.style.setProperty("visibility", "visible", "important");
+    box.style.setProperty("opacity", "1", "important");
+    return box;
+  }
+
+  function writeAuthStatus(anchorEl, text, isErr) {
+    var box = ensureMsgBox(anchorEl);
+    box.textContent = text;
+    box.style.color = isErr ? "#b91c1c" : "#254c43";
+  }
+
+  document.addEventListener("click", async function (ev) {
+    var target = ev.target && ev.target.closest ? ev.target.closest("#btn-auth-login") : null;
+    if (!target) return;
+    ev.preventDefault();
+
+    var bar = target.closest("#account-auth-bar") || document;
+    var hInput = bar.querySelector("#auth-handle-input") || document.getElementById("auth-handle-input");
+    var pInput = bar.querySelector("#auth-password-input") || document.getElementById("auth-password-input");
+
+    var rawHandle = hInput ? (hInput.value || "").trim() : "";
+    var handle = rawHandle ? (rawHandle.startsWith("@") ? rawHandle.toLowerCase() : "@" + rawHandle.toLowerCase()) : "";
+    var password = pInput ? (pInput.value || "") : "";
+
+    if (!handle) {
+      writeAuthStatus(target, "Masukkan handle @xxx terlebih dahulu.", true);
+      return;
+    }
+    if (!password) {
+      writeAuthStatus(target, "Masukkan password terlebih dahulu.", true);
+      return;
+    }
+
+    target.disabled = true;
+    writeAuthStatus(target, "Memverifikasi akun...", false);
+
+    try {
+      var resp = null;
+      if (typeof callGsheetApi === "function") {
+        resp = await callGsheetApi({ action: "login", handle: handle, password: password });
+      } else if (typeof GSHEET_API_URL === "string" && GSHEET_API_URL) {
+        var res = await fetch(GSHEET_API_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ action: "login", handle: handle, password: password })
+        });
+        resp = await res.json();
+      } else {
+        throw new Error("GSHEET_API_URL / callGsheetApi tidak tersedia.");
+      }
+
+      if (!resp || !resp.ok) {
+        writeAuthStatus(target, (resp && resp.error) || "Login gagal: akun belum terdaftar atau password salah.", true);
+        return;
+      }
+
+      if (typeof setActiveToken === "function") setActiveToken(resp.token || "");
+      if (typeof setActiveHandle === "function") setActiveHandle(handle);
+      if (typeof STORAGE_KEY === "string") {
+        var prog = (resp.progress && resp.progress.lessons) ? resp.progress : { schemaVersion: 2, lessons: {} };
+        prog.schemaVersion = 2;
+        localStorage.setItem(STORAGE_KEY + "__" + handle, JSON.stringify(prog));
+      }
+      if (pInput) pInput.value = "";
+      writeAuthStatus(target, "Berhasil masuk sebagai " + handle + ".", false);
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+    } catch (err) {
+      writeAuthStatus(target, "Error login: " + (err && err.message ? err.message : String(err)), true);
+    } finally {
+      target.disabled = false;
+    }
+  }, false);
+})();
