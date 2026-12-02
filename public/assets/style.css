@@ -857,3 +857,35 @@ h1, .editorial-display {
   color: var(--accent);
   margin-bottom: 4px;
 }
+
+
+/* Brand Identity: di-rumah (Editorial Academia) */
+:root {
+  --brand-forest: #254C43;
+  --brand-paper: #F4F1EA;
+  --brand-sage: #A7B5A0;
+  --brand-terracotta: #C77B5B;
+  --brand-ink: #292E2B;
+  --brand-mist: #E5E9E2;
+  --font-editorial: "DM Serif Display", Georgia, serif;
+  --font-ui: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-clinical: "Inter", "Plus Jakarta Sans", sans-serif;
+}
+.brand-wordmark {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.brand-monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--brand-forest);
+  color: var(--brand-paper);
+  font-family: var(--font-editorial);
+  font-size: 1rem;
+  line-height: 1;
+}
