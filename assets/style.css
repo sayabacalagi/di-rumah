@@ -944,3 +944,30 @@ h1, .editorial-display {
 .dirumah-hero-cta:hover {
   background: var(--primary-dark);
 }
+
+
+/* Module Page Polish: di-rumah Editorial Academia */
+#lesson-app .stage-step.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+#lesson-app .stage-step.completed {
+  background: var(--surface-soft);
+  color: var(--primary-dark);
+  border-color: var(--secondary);
+}
+#lesson-app .q-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+#lesson-app .score-result-banner {
+  background: var(--surface-soft);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  margin-top: 14px;
+}
