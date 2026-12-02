@@ -1007,3 +1007,59 @@ h1, .editorial-display {
 .btn:active {
   transform: scale(0.98);
 }
+
+
+/* Mobile Responsive Polish: di-rumah */
+.table-wrap,
+#lesson-article-body table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 768px) {
+  .dirumah-nav {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .dirumah-nav-links {
+    width: 100%;
+    gap: 10px;
+    font-size: 0.84rem;
+  }
+  .auth-strip {
+    padding: 12px 14px;
+  }
+  .auth-form {
+    width: 100%;
+  }
+  .auth-input {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+  .req-box {
+    padding: 16px 14px;
+  }
+  #lesson-app .q-item {
+    padding: 13px 14px;
+  }
+  #lesson-app .q-opt {
+    padding: 10px 12px;
+    min-height: 44px;
+    align-items: center;
+  }
+  .btn {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1, .editorial-display {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .dirumah-nav-brand {
+    font-size: 1.05rem;
+  }
+}
