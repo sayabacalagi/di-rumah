@@ -4052,7 +4052,529 @@ initQolControls(refreshHomeStats);
     }
   }
 
+
+  /* === PHASE 8: DEDICATED AUTH PAGE & ACCOUNT MENU === */
+  function getSafeReturnTo(raw) {
+    const candidate = String(raw || "").trim();
+    if (!candidate) return "";
+    if (!candidate.startsWith("/") || candidate.startsWith("//")) return "";
+    if (/^\/[a-z]+:/i.test(candidate) || candidate.includes("\\")) return "";
+    if (candidate.startsWith("/auth.html")) return "/";
+    return candidate;
+  }
+
+  function buildAuthUrl(mode, returnTo) {
+    const m = (mode === "register" || mode === "recovery") ? mode : "login";
+    const safeRet = getSafeReturnTo(returnTo);
+    const params = new URLSearchParams({ mode: m });
+    if (safeRet && safeRet !== "/") params.set("returnTo", safeRet);
+    return "/auth.html?" + params.toString();
+  }
+
+  function renderHeaderAuthEntry() {
+    const bar = document.getElementById("account-auth-bar");
+    if (!bar) return;
+
+    // Sembunyikan form login lama di header agar hanya ada satu alur autentikasi
+    ["auth-handle-input", "auth-password-input", "btn-auth-login", "btn-auth-register", "btn-auth-logout", "auth-status-label", "auth-msg"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.classList.add("hidden");
+    });
+
+    let mount = bar.querySelector(".dr-header-auth-entry");
+    if (!mount) {
+      mount = document.createElement("div");
+      mount.className = "dr-header-auth-entry";
+      bar.appendChild(mount);
+    }
+
+    const active = getActiveHandle();
+    const currentPath = window.location.pathname + window.location.search;
+
+    if (!active) {
+      mount.innerHTML = `
+        <a href="${buildAuthUrl("login", currentPath)}" class="btn btn-secondary btn-sm">Masuk</a>
+        <a href="${buildAuthUrl("register", currentPath)}" class="btn btn-sm">Buat Akun</a>
+      `;
+      return;
+    }
+
+    const safeHandle = active.replace(/</g, "&lt;");
+    mount.innerHTML = `
+      <div class="dr-account-menu-wrap">
+        <button type="button" class="dr-account-trigger" aria-haspopup="menu" aria-expanded="false">
+          <span>${safeHandle}</span>
+          <span aria-hidden="true">&#9662;</span>
+        </button>
+        <div class="dr-account-dropdown hidden" role="menu">
+          <a href="/raport.html" role="menuitem">Raport Belajar</a>
+          <a href="/auth.html?mode=login" role="menuitem">Akun Saya</a>
+          <button type="button" class="is-danger" data-dr-logout role="menuitem">Keluar</button>
+        </div>
+      </div>
+    `;
+
+    const trigger = mount.querySelector(".dr-account-trigger");
+    const menu = mount.querySelector(".dr-account-dropdown");
+    const logoutBtn = mount.querySelector("[data-dr-logout]");
+
+    trigger.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      const willOpen = menu.classList.contains("hidden");
+      menu.classList.toggle("hidden", !willOpen);
+      trigger.setAttribute("aria-expanded", String(willOpen));
+    });
+
+    document.addEventListener("click", (ev) => {
+      if (!mount.contains(ev.target)) {
+        menu.classList.add("hidden");
+        trigger.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    logoutBtn.addEventListener("click", () => {
+      const tok = getActiveToken();
+      if (tok && typeof callGsheetApi === "function" && GSHEET_API_URL) {
+        callGsheetApi({ action: "logout", token: tok }).catch(() => {});
+      }
+      setActiveToken("");
+      setActiveHandle("");
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+      if (typeof drNotify === "function") {
+        drNotify({ type: "info", title: "Berhasil keluar", message: "Kamu sekarang berada dalam mode tamu." });
+      }
+    });
+  }
+
+  function upgradeAccessGateLinks() {
+    const currentPath = window.location.pathname + window.location.search;
+    document.querySelectorAll("#btn-gate-open-auth, [data-open-auth]").forEach((btn) => {
+      if (btn.dataset.p8Bound) return;
+      btn.dataset.p8Bound = "1";
+      btn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        window.location.href = buildAuthUrl("login", currentPath);
+      });
+    });
+  }
+
+  function initDedicatedAuthPage() {
+    if (!document.body.classList.contains("dr-auth-page")) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const returnTo = getSafeReturnTo(params.get("returnTo")) || (typeof peekReturnPath === "function" ? getSafeReturnTo(peekReturnPath()) : "") || "/";
+
+    const returnNote = document.getElementById("dr-auth-return-note");
+    if (returnNote && returnTo && returnTo !== "/") {
+      const label = returnTo.split("/").filter(Boolean).pop() || returnTo;
+      returnNote.textContent = "Setelah berhasil masuk atau mendaftar, kamu akan langsung kembali ke " + label.replace(/\.html$/i, "").replace(/-/g, " ") + ".";
+      returnNote.classList.remove("hidden");
+    }
+
+    const panels = {
+      login: document.getElementById("auth-panel-login"),
+      register: document.getElementById("auth-panel-register"),
+      recovery: document.getElementById("auth-panel-recovery"),
+      signedin: document.getElementById("auth-panel-signedin"),
+      welcome: document.getElementById("auth-panel-welcome")
+    };
+
+    const setMode = (mode, pushUrl) => {
+      const active = getActiveHandle();
+      Object.values(panels).forEach((p) => p && p.classList.add("hidden"));
+
+      if (mode === "welcome") {
+        if (panels.welcome) panels.welcome.classList.remove("hidden");
+        return;
+      }
+
+      if (active && mode !== "recovery") {
+        if (panels.signedin) {
+          panels.signedin.classList.remove("hidden");
+          const hEl = document.getElementById("dr-auth-current-handle");
+          if (hEl) hEl.textContent = active;
+          const cont = document.getElementById("dr-auth-continue-btn");
+          if (cont && returnTo && returnTo !== "/") {
+            cont.setAttribute("href", returnTo);
+            cont.textContent = "Lanjutkan ke Tujuan Sebelumnya";
+          }
+        }
+        return;
+      }
+
+      const target = panels[mode] ? mode : "login";
+      panels[target].classList.remove("hidden");
+
+      if (pushUrl) {
+        const nextUrl = buildAuthUrl(target, returnTo);
+        window.history.pushState({ mode: target }, "", nextUrl);
+      }
+    };
+
+    const initialMode = params.get("mode") || "login";
+    setMode(initialMode, false);
+
+    window.addEventListener("popstate", () => {
+      const p = new URLSearchParams(window.location.search);
+      setMode(p.get("mode") || "login", false);
+    });
+
+    document.querySelectorAll("[data-switch-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => setMode(btn.getAttribute("data-switch-mode"), true));
+    });
+
+    // Password visibility toggles
+    document.querySelectorAll("[data-toggle-pw]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const input = document.getElementById(btn.getAttribute("data-toggle-pw"));
+        if (!input) return;
+        const show = input.type === "password";
+        input.type = show ? "text" : "password";
+        btn.textContent = show ? "Tutup" : "Lihat";
+        btn.setAttribute("aria-pressed", String(show));
+      });
+    });
+
+    // Caps Lock warnings
+    const bindCaps = (inputId, hintId) => {
+      const inp = document.getElementById(inputId);
+      const hint = document.getElementById(hintId);
+      if (!inp || !hint) return;
+      inp.addEventListener("keyup", (ev) => {
+        hint.textContent = (ev.getModifierState && ev.getModifierState("CapsLock")) ? "Perhatian: Caps Lock sedang aktif." : "";
+      });
+    };
+    bindCaps("dr-login-password", "dr-login-caps");
+    bindCaps("dr-reg-password", "dr-reg-caps");
+    bindCaps("dr-reg-password2", "dr-reg-caps");
+
+    // Switch account / logout from signed-in panel
+    const swLogout = document.getElementById("dr-auth-switch-logout");
+    if (swLogout) {
+      swLogout.addEventListener("click", () => {
+        const tok = getActiveToken();
+        if (tok && typeof callGsheetApi === "function" && GSHEET_API_URL) {
+          callGsheetApi({ action: "logout", token: tok }).catch(() => {});
+        }
+        setActiveToken("");
+        setActiveHandle("");
+        window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+        setMode("login", true);
+      });
+    }
+
+    const setFeedback = (el, msg, isErr) => {
+      if (!el) return;
+      el.textContent = msg || "";
+      el.classList.toggle("is-error", Boolean(isErr));
+      el.classList.toggle("is-success", !isErr && Boolean(msg));
+    };
+
+    const persistSessionAndProgress = (handle, resp) => {
+      if (resp.token) setActiveToken(resp.token);
+      setActiveHandle(handle);
+      if (resp.progress && resp.progress.lessons) {
+        try {
+          localStorage.setItem(`${STORAGE_KEY}__${handle}`, JSON.stringify(resp.progress));
+          if (resp.updatedAt) localStorage.setItem(`dirumah_prog_ts__${handle}`, resp.updatedAt);
+        } catch (_) {}
+      }
+      if (typeof consumeReturnPath === "function") consumeReturnPath();
+      window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+    };
+
+    // LOGIN SUBMIT
+    const loginForm = document.getElementById("dr-login-form");
+    if (loginForm) {
+      loginForm.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const hIn = document.getElementById("dr-login-handle");
+        const pIn = document.getElementById("dr-login-password");
+        const msgEl = document.getElementById("dr-login-msg");
+        const subBtn = document.getElementById("dr-login-submit");
+
+        const vh = validateHandleStrict(hIn.value);
+        if (!vh.ok) { setFeedback(msgEl, vh.error, true); hIn.focus(); return; }
+        if (!pIn.value) { setFeedback(msgEl, "Masukkan password terlebih dahulu.", true); pIn.focus(); return; }
+
+        subBtn.disabled = true;
+        subBtn.textContent = "Memeriksa akun...";
+        setFeedback(msgEl, "", false);
+
+        try {
+          const resp = await callGsheetApi({ action: "login", handle: vh.handle, password: pIn.value });
+          if (!resp || !resp.ok) {
+            const errText = (resp && resp.error) || "Akun atau password tidak sesuai. Periksa kembali informasi loginmu.";
+            setFeedback(msgEl, errText, true);
+            if (typeof drNotify === "function") drNotify({ type: "error", title: "Gagal masuk", message: errText });
+            return;
+          }
+          persistSessionAndProgress(resp.handle || vh.handle, resp);
+          setFeedback(msgEl, "Berhasil masuk. Mengarahkan...", false);
+          if (typeof drNotify === "function") drNotify({ type: "success", title: "Selamat datang kembali", message: "Masuk sebagai " + (resp.handle || vh.handle) + "." });
+          window.location.href = returnTo || "/";
+        } catch (_) {
+          setFeedback(msgEl, "Tidak dapat terhubung ke server. Periksa koneksi internetmu.", true);
+        } finally {
+          subBtn.disabled = false;
+          subBtn.textContent = "Masuk";
+        }
+      });
+    }
+
+    // REGISTER SUBMIT
+    const regForm = document.getElementById("dr-register-form");
+    if (regForm) {
+      regForm.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const hIn = document.getElementById("dr-reg-handle");
+        const p1 = document.getElementById("dr-reg-password");
+        const p2 = document.getElementById("dr-reg-password2");
+        const msgEl = document.getElementById("dr-reg-msg");
+        const subBtn = document.getElementById("dr-reg-submit");
+
+        const vh = validateHandleStrict(hIn.value);
+        if (!vh.ok) { setFeedback(msgEl, vh.error, true); hIn.focus(); return; }
+        if (p1.value.length < 8) { setFeedback(msgEl, "Password minimal 8 karakter (boleh memakai frasa panjang).", true); p1.focus(); return; }
+        if (p1.value.length > 128) { setFeedback(msgEl, "Password maksimal 128 karakter.", true); p1.focus(); return; }
+        if (p1.value !== p2.value) { setFeedback(msgEl, "Konfirmasi password tidak cocok.", true); p2.focus(); return; }
+
+        subBtn.disabled = true;
+        subBtn.textContent = "Membuat akun...";
+        setFeedback(msgEl, "", false);
+
+        try {
+          const resp = await callGsheetApi({ action: "register", handle: vh.handle, password: p1.value });
+          if (!resp || !resp.ok) {
+            const errText = (resp && resp.error) || "Gagal membuat akun. Silakan coba lagi.";
+            setFeedback(msgEl, errText, true);
+            if (typeof drNotify === "function") drNotify({ type: "error", title: "Pendaftaran gagal", message: errText });
+            return;
+          }
+          persistSessionAndProgress(resp.handle || vh.handle, resp);
+          if (typeof drNotify === "function") drNotify({ type: "success", title: "Akun berhasil dibuat", message: "Selamat datang di di-rumah, " + (resp.handle || vh.handle) + "." });
+
+          // Tampilkan panel welcome + kode pemulihan dengan tombol lanjut ke tujuan awal
+          const recWrap = document.getElementById("dr-welcome-rec-wrap");
+          const recCodeEl = document.getElementById("dr-welcome-rec-code");
+          const copyBtn = document.getElementById("dr-welcome-copy-code");
+          const nextBtn = document.getElementById("dr-welcome-next-btn");
+          if (resp.recoveryCode && recWrap && recCodeEl) {
+            recCodeEl.textContent = resp.recoveryCode;
+            recWrap.classList.remove("hidden");
+            if (copyBtn) {
+              copyBtn.onclick = () => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                  navigator.clipboard.writeText(resp.recoveryCode).then(() => { copyBtn.textContent = "Kode Tersalin"; }).catch(() => {});
+                }
+              };
+            }
+          }
+          if (nextBtn) {
+            nextBtn.setAttribute("href", returnTo || "/");
+            nextBtn.textContent = (returnTo && returnTo !== "/") ? "Lanjutkan ke Materi" : "Mulai Belajar";
+          }
+          setMode("welcome", false);
+        } catch (_) {
+          setFeedback(msgEl, "Tidak dapat terhubung ke server. Periksa koneksi internetmu.", true);
+        } finally {
+          subBtn.disabled = false;
+          subBtn.textContent = "Buat Akun";
+        }
+      });
+    }
+
+    // RECOVERY SUBMIT
+    const recForm = document.getElementById("dr-recovery-form");
+    if (recForm) {
+      recForm.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const hIn = document.getElementById("dr-rec-handle");
+        const cIn = document.getElementById("dr-rec-code");
+        const p1 = document.getElementById("dr-rec-pw");
+        const p2 = document.getElementById("dr-rec-pw2");
+        const msgEl = document.getElementById("dr-rec-msg");
+        const subBtn = document.getElementById("dr-rec-submit");
+
+        const vh = validateHandleStrict(hIn.value);
+        if (!vh.ok) { setFeedback(msgEl, vh.error, true); hIn.focus(); return; }
+        const code = (cIn.value || "").trim().toUpperCase();
+        if (code.length < 8) { setFeedback(msgEl, "Masukkan kode pemulihan akunmu.", true); cIn.focus(); return; }
+        if (p1.value.length < 8) { setFeedback(msgEl, "Password baru minimal 8 karakter.", true); p1.focus(); return; }
+        if (p1.value !== p2.value) { setFeedback(msgEl, "Konfirmasi password baru tidak cocok.", true); p2.focus(); return; }
+
+        subBtn.disabled = true;
+        subBtn.textContent = "Memverifikasi...";
+        setFeedback(msgEl, "", false);
+
+        try {
+          const resp = await callGsheetApi({ action: "reset_password", handle: vh.handle, recoveryCode: code, newPassword: p1.value });
+          if (!resp || !resp.ok) {
+            setFeedback(msgEl, (resp && resp.error) || "Akun atau kode pemulihan tidak cocok.", true);
+            return;
+          }
+          setFeedback(msgEl, "Password diperbarui. Simpan kode pemulihan barumu lalu masuk kembali.", false);
+          if (resp.recoveryCode && typeof showRecoveryCodeModal === "function") {
+            await showRecoveryCodeModal(vh.handle, resp.recoveryCode);
+          }
+          setMode("login", true);
+        } catch (_) {
+          setFeedback(msgEl, "Tidak dapat terhubung ke server. Periksa koneksi internetmu.", true);
+        } finally {
+          subBtn.disabled = false;
+          subBtn.textContent = "Perbarui Password";
+        }
+      });
+    }
+  }
+
+  function initPhase8AuthExperience() {
+    renderHeaderAuthEntry();
+    upgradeAccessGateLinks();
+    initDedicatedAuthPage();
+    window.addEventListener("dirumah:auth-changed", renderHeaderAuthEntry);
+  }
+
+
+  /* === PHASE 8: HERO LAST SEEN CTA === */
+  function getLastSeenStorageKey(handle) {
+    return "dirumah_last_seen_v1__" + String(handle || "").toLowerCase();
+  }
+
+  function trackLastSeenLesson() {
+    const active = typeof getActiveHandle === "function" ? getActiveHandle() : "";
+    if (!active) return;
+
+    const isLesson = Boolean(
+      document.getElementById("quiz-json") ||
+      document.getElementById("lesson-article-body")
+    );
+    if (!isLesson) return;
+
+    const path = window.location.pathname || "";
+    if (!path || path === "/" || path.endsWith("/index.html") || path.endsWith("/raport.html") || path.endsWith("/auth.html")) {
+      return;
+    }
+
+    const h1 = document.querySelector("h1");
+    const rawTitle = (h1 && h1.textContent ? h1.textContent : document.title || "")
+      .replace(/\s*[—–|-]\s*di-rumah.*$/i, "")
+      .trim();
+    const fallbackTitle = path.split("/").filter(Boolean).pop().replace(/\.html$/i, "").replace(/-/g, " ");
+    const title = rawTitle || fallbackTitle || "Materi Terakhir";
+
+    try {
+      localStorage.setItem(
+        getLastSeenStorageKey(active),
+        JSON.stringify({ path: path, title: title, ts: Date.now() })
+      );
+    } catch (_) {}
+  }
+
+  function getLastSeenForAccount(handle) {
+    if (!handle) return null;
+    try {
+      const raw = localStorage.getItem(getLastSeenStorageKey(handle));
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed.path === "string" && parsed.path.startsWith("/")) {
+          return parsed;
+        }
+      }
+    } catch (_) {}
+
+    // Fallback: ambil materi terakhir dari riwayat progres akun bila ada
+    try {
+      const prefix = (typeof STORAGE_KEY === "string" && STORAGE_KEY) ? STORAGE_KEY : "dirumah_progress_v2";
+      const progRaw = localStorage.getItem(prefix + "__" + handle);
+      if (!progRaw) return null;
+      const prog = JSON.parse(progRaw);
+      const lessons = prog && prog.lessons && typeof prog.lessons === "object" ? prog.lessons : {};
+      const entries = Object.entries(lessons);
+      if (!entries.length) return null;
+
+      entries.sort((a, b) => {
+        const ta = new Date((a[1] && (a[1].updatedAt || a[1].completedAt)) || 0).getTime();
+        const tb = new Date((b[1] && (b[1].updatedAt || b[1].completedAt)) || 0).getTime();
+        return tb - ta;
+      });
+      const [slug] = entries[0];
+      const cleanSlug = String(slug || "").replace(/^\/+/, "");
+      if (!cleanSlug) return null;
+      const pretty = cleanSlug.split("/").pop().replace(/\.html$/i, "").replace(/-/g, " ");
+      const title = pretty.replace(/\b\w/g, (c) => c.toUpperCase());
+      const href = "/" + (cleanSlug.endsWith(".html") ? cleanSlug : cleanSlug + ".html");
+      return { path: href, title: title, ts: 0 };
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function syncHeroPrimaryCta() {
+    const heroActions = document.querySelector(".dr-hero-actions");
+    if (!heroActions) return;
+
+    let primaryBtn = heroActions.querySelector('[data-dr-hero-primary="1"]');
+    if (!primaryBtn) {
+      const links = Array.from(heroActions.querySelectorAll("a"));
+      primaryBtn = links.find((a) =>
+        /mulai belajar/i.test(a.textContent || "") ||
+        (a.getAttribute("href") || "").includes("/auth.html")
+      );
+      if (!primaryBtn) return;
+      primaryBtn.dataset.drHeroPrimary = "1";
+      primaryBtn.dataset.drOrigText = primaryBtn.textContent.trim();
+      primaryBtn.dataset.drOrigHref = primaryBtn.getAttribute("href") || "/auth.html?mode=register";
+    }
+
+    const active = typeof getActiveHandle === "function" ? getActiveHandle() : "";
+    if (!active) {
+      primaryBtn.classList.remove("hidden");
+      primaryBtn.textContent = primaryBtn.dataset.drOrigText || "Mulai Belajar";
+      primaryBtn.setAttribute("href", primaryBtn.dataset.drOrigHref || "/auth.html?mode=register");
+      return;
+    }
+
+    const lastSeen = getLastSeenForAccount(active);
+    if (lastSeen && lastSeen.path) {
+      const shortTitle = lastSeen.title.length > 32 ? lastSeen.title.slice(0, 31).trim() + "…" : lastSeen.title;
+      primaryBtn.classList.remove("hidden");
+      primaryBtn.textContent = "Last Seen: " + shortTitle;
+      primaryBtn.setAttribute("href", lastSeen.path);
+    } else {
+      // Sudah login tapi belum pernah membuka materi -> hapus tombol Mulai Belajar
+      primaryBtn.classList.add("hidden");
+    }
+  }
+
+  function initHeroLastSeenCta() {
+    trackLastSeenLesson();
+    syncHeroPrimaryCta();
+    window.addEventListener("dirumah:auth-changed", () => {
+      trackLastSeenLesson();
+      syncHeroPrimaryCta();
+    });
+  }
+
+
+  /* === PHASE 8: STRIP LEADING @ ON HANDLE INPUT === */
+  function initPermanentAtHandleInputs() {
+    ["dr-login-handle", "dr-reg-handle", "dr-rec-handle"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el || el.dataset.atBound) return;
+      el.dataset.atBound = "1";
+      el.addEventListener("input", () => {
+        if (el.value.startsWith("@")) {
+          el.value = el.value.replace(/^@+/, "");
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initPermanentAtHandleInputs();
+    initHeroLastSeenCta();
+    initPhase8AuthExperience();
     initPhase7AuthHardening();
     window.addEventListener("dirumah:auth-changed", syncHeaderAuthBarDOM);
     syncHeaderAuthBarDOM();

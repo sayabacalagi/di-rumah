@@ -35,7 +35,7 @@ check(len(module_cards) >= 9, f"Seluruh {len(module_cards)} kotak modul aktif te
 check(len(progress_tracks) == len(module_cards), f"Setiap kotak memiliki progress bar ({len(progress_tracks)} bar)")
 
 print("\n=== 2. TEST HALAMAN SUBMATERI & BANK SOAL PRETEST/POSTTEST ===")
-lesson_files = sorted(p for p in PUBLIC_DIR.rglob("*.html") if p.name not in ("index.html", "raport.html"))
+lesson_files = sorted(p for p in PUBLIC_DIR.rglob("*.html") if p.name not in ("index.html", "raport.html", "auth.html"))
 check(len(lesson_files) > 0, f"Ditemukan {len(lesson_files)} halaman submateri HTML")
 
 quizzes_verified = 0

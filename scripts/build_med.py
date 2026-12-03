@@ -903,3 +903,8 @@ if __name__ == "__main__":
     build()
 
 finalize_seo_and_perf(PUBLIC_DIR)
+
+# Phase 8: salin dedicated auth.html ke public/auth.html
+if Path("auth.html").exists():
+    Path("public").mkdir(parents=True, exist_ok=True)
+    Path("public/auth.html").write_text(Path("auth.html").read_text(encoding="utf-8"), encoding="utf-8")
