@@ -300,19 +300,41 @@
     function refreshAuthUI() {
       const active = getActiveHandle();
       if (active) {
-        if (statusEl) statusEl.textContent = `Akun aktif: ${active}`;
-        if (handleInput) handleInput.classList.add("hidden");
-        if (pwInput) pwInput.classList.add("hidden");
-        if (loginBtn) loginBtn.classList.add("hidden");
-        if (registerBtn) registerBtn.classList.add("hidden");
-        if (logoutBtn) logoutBtn.classList.remove("hidden");
+        if (statusEl) {
+          statusEl.textContent = active;
+          statusEl.classList.remove("hidden");
+          statusEl.style.setProperty("display", "inline-flex", "important");
+          statusEl.style.fontWeight = "600";
+        }
+        [handleInput, pwInput, loginBtn, registerBtn].forEach((el) => {
+          if (!el) return;
+          el.classList.add("hidden");
+          el.style.setProperty("display", "none", "important");
+        });
+        if (logoutBtn) {
+          logoutBtn.classList.remove("hidden");
+          logoutBtn.style.removeProperty("display");
+        }
       } else {
-        if (statusEl) statusEl.textContent = "Kamu sedang belajar sebagai tamu.";
-        if (handleInput) handleInput.classList.remove("hidden");
-        if (pwInput) pwInput.classList.remove("hidden");
-        if (loginBtn) loginBtn.classList.remove("hidden");
-        if (registerBtn) registerBtn.classList.remove("hidden");
-        if (logoutBtn) logoutBtn.classList.add("hidden");
+        if (statusEl) {
+          statusEl.textContent = "";
+          statusEl.classList.add("hidden");
+          statusEl.style.setProperty("display", "none", "important");
+        }
+        [handleInput, pwInput].forEach((el) => {
+          if (!el) return;
+          el.classList.remove("hidden");
+          el.style.setProperty("display", "inline-block", "important");
+        });
+        [loginBtn, registerBtn].forEach((el) => {
+          if (!el) return;
+          el.classList.remove("hidden");
+          el.style.removeProperty("display");
+        });
+        if (logoutBtn) {
+          logoutBtn.classList.add("hidden");
+          logoutBtn.style.setProperty("display", "none", "important");
+        }
       }
       window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
     }
@@ -824,7 +846,7 @@
 
         if (quizData.length === 0) {
           s1.className = "stage-step completed";
-          s1.textContent = "1. Pretest (Materi Bacaan)";
+          s1.textContent = "1. Materi Bacaan";
           s2.className = lessonState.completed ? "stage-step completed" : "stage-step active";
           s3.className = lessonState.completed ? "stage-step completed" : "stage-step";
           s3.textContent = lessonState.completed ? "3. Selesai Dibaca ✓" : "3. Tandai Selesai";
@@ -833,23 +855,23 @@
 
         if (lessonState.pretest && lessonState.pretest.submitted) {
           s1.className = "stage-step completed";
-          s1.textContent = `1. Pretest (${lessonState.pretest.score}% • Terkunci)`;
+          s1.textContent = `1. Pretest • Skor ${lessonState.pretest.score}%`;
           s2.className = "stage-step active";
         } else {
           s1.className = "stage-step active";
-          s1.textContent = "1. Pretest (1x Kesempatan)";
+          s1.textContent = "1. Pretest • Cek Baseline";
         }
 
         if (lessonState.posttest && lessonState.posttest.submitted) {
           s2.className = "stage-step completed";
           s3.className = "stage-step completed";
-          s3.textContent = `3. Posttest (${lessonState.posttest.score}% • Terkunci)`;
+          s3.textContent = `3. Posttest • Final ${lessonState.posttest.score}%`;
         } else if (lessonState.pretest && lessonState.pretest.submitted) {
           s3.className = "stage-step active";
-          s3.textContent = "3. Posttest (1x • Nilai Final)";
+          s3.textContent = "3. Posttest • Skor Final";
         } else {
           s3.className = "stage-step";
-          s3.textContent = "3. Posttest (1x • Nilai Final)";
+          s3.textContent = "3. Posttest • Skor Final";
         }
       }
 
@@ -1005,17 +1027,17 @@
 
         if (savedRecord && savedRecord.submitted) {
           submitBtn.disabled = true;
-          submitBtn.textContent = mode === "pretest" ? "Pretest Terkunci (1x Kesempatan)" : "Posttest Terkunci (Selesai)";
+          submitBtn.textContent = mode === "pretest" ? "Pretest Selesai • Terkunci" : "Posttest Final • Terkunci";
           lockBadge.className = "lock-badge";
-          lockBadge.textContent = "TERKUNCI • TIDAK BISA DIULANG";
+          lockBadge.textContent = "FINAL • TERKUNCI (TIDAK BISA DIULANG)";
           if (reviewEl) reviewEl.classList.add("hidden");
           if (alertEl) alertEl.classList.add("hidden");
           showScoreBanner(resultBox, mode, savedRecord, false);
         } else {
           submitBtn.disabled = false;
-          submitBtn.textContent = mode === "pretest" ? "Review & Kunci Pretest" : "Review & Kirim Posttest";
+          submitBtn.textContent = mode === "pretest" ? "Cek & Kunci Pretest" : "Cek & Finalisasi Posttest";
           lockBadge.className = "lock-badge unlocked";
-          lockBadge.textContent = "1x KESEMPATAN";
+          lockBadge.textContent = "1x ATTEMPT";
           resultBox.classList.add("hidden");
 
           submitBtn.onclick = () => {
