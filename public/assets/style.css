@@ -5228,3 +5228,14 @@ body.dr-kbd-open .quiz-actions {
   }
 }
 .dr-pw-wrap:has(input.hidden), .dr-pw-wrap.hidden { display: none !important; }
+
+/* Citation superscript styling */
+#lesson-article-body sup,
+.dr-cite {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+  margin-left: 1px;
+  color: var(--dr-forest, #254C43);
+  font-weight: 600;
+}

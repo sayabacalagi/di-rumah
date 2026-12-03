@@ -882,6 +882,23 @@ def finalize_seo_and_perf(public_dir: Path, base_url: str = "https://di-rumah.ve
     (public_dir / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
     print(f"SEO & Perf finalized: {len(urls)} URL di sitemap.xml + robots.txt.")
 
+
+# === SAFE WRAPPER: UNESCAPE & CLEAN CITATION <sup> ===
+_orig_md_to_html_sup = md_to_html
+def md_to_html(*args, **kwargs):
+    res = _orig_md_to_html_sup(*args, **kwargs)
+    # 1. Kembalikan tag <sup> yang ter-escape (&lt;sup&gt;...&lt;/sup&gt;) menjadi <sup> asli
+    res = re.sub(
+        r'&lt;sup&gt;\s*([^&lt;&gt;]{1,24}?)\s*&lt;/sup&gt;',
+        r'<sup class="dr-cite">\1</sup>',
+        res,
+        flags=re.IGNORECASE,
+    )
+    # 2. Bersihkan <sup> bertumpuk/ganda jika ada
+    res = re.sub(r'<sup[^>]*>\s*(?:<sup[^>]*>\s*)+', '<sup class="dr-cite">', res, flags=re.I)
+    res = re.sub(r'</sup>\s*(?:</sup>\s*)+', '</sup>', res, flags=re.I)
+    return res
+
 if __name__ == "__main__":
     build()
 
