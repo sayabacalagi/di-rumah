@@ -3196,3 +3196,258 @@ button,
     animation: none !important;
   }
 }
+
+
+/* ==========================================================================
+   PHASE 2: PREMIUM INTERACTION & MICROINTERACTION SYSTEM (APPLE-LEVEL)
+   ========================================================================== */
+
+/* 1. Native Cross-Document Page Transitions (Zero JS delay, safe for Back/URL) */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  /* Unified Interaction Tokens */
+  --dr-fast: 140ms;
+  --dr-standard: 220ms;
+  --dr-slow: 360ms;
+  --dr-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dr-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --dr-lift: translateY(-2px);
+  --dr-press: scale(0.975);
+}
+
+/* Clean Mobile Tap Feedback (no harsh blue flash) */
+a, button, summary, label.q-option, .system-card, .lesson-card, .dr-cheer-pill {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 2. Reading Progress Bar (Lesson Pages — GPU transform: scaleX only) */
+.dr-reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  z-index: 120;
+  pointer-events: none;
+  background: transparent;
+}
+
+.dr-reading-progress-bar {
+  width: 100%;
+  height: 100%;
+  background: var(--dr-forest, #254C43);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+  opacity: 0;
+  transition: opacity var(--dr-standard) var(--dr-ease-out);
+}
+
+.dr-reading-progress-bar.is-active {
+  opacity: 0.92;
+}
+
+/* 3. Hover-Capable Devices Only (Prevents Sticky Hover on Touch Screens) */
+@media (hover: hover) and (pointer: fine) {
+  .btn:not(:disabled):hover,
+  .dr-btn:not(:disabled):hover {
+    transform: var(--dr-lift);
+  }
+
+  .system-card:hover,
+  .lesson-card:hover {
+    transform: translateY(-3px);
+  }
+
+  .dr-footer a:hover,
+  footer a:hover {
+    color: var(--dr-forest, #254C43);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  #theme-toggle:hover {
+    border-color: var(--dr-forest, #254C43);
+    background: var(--dr-surface-secondary, #ECE8DE);
+  }
+
+  .dr-cheer-pill:not(.is-disabled):hover {
+    border-color: var(--dr-forest, #254C43);
+  }
+}
+
+/* 4. Immediate Tactile Press Feedback (Desktop + Touch) */
+.btn:not(:disabled):active,
+.dr-btn:not(:disabled):active,
+#theme-toggle:active,
+.dr-cheer-pill:not(.is-disabled):active {
+  transform: var(--dr-press) !important;
+  transition-duration: 90ms !important;
+}
+
+.q-option:not(.is-locked):active {
+  transform: scale(0.992);
+  transition-duration: 90ms;
+}
+
+/* Theme Toggle Subtle Icon Response */
+#theme-toggle {
+  transition: transform var(--dr-fast) var(--dr-ease-out),
+              background-color var(--dr-standard) var(--dr-ease-out),
+              border-color var(--dr-standard) var(--dr-ease-out),
+              color var(--dr-standard) var(--dr-ease-out);
+}
+
+/* 5. Quiz Interactions — Distinct States & Locked Stability */
+.q-option {
+  position: relative;
+  cursor: pointer;
+}
+
+.q-option.is-checked::before,
+.q-option:has(input:checked)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--dr-forest, #254C43);
+}
+
+/* Disable hover/press motion once quiz is submitted/locked */
+.quiz-box.is-submitted .q-option,
+.q-option:has(input:disabled) {
+  cursor: default;
+  transform: none !important;
+}
+
+.quiz-box.is-submitted .q-option:not(.is-correct):not(.is-wrong):not(.correct):not(.wrong):hover,
+.q-option:has(input:disabled):hover {
+  border-color: var(--dr-border);
+  background: var(--dr-surface);
+  transform: none !important;
+}
+
+.q-option.is-correct::before,
+.q-option.correct::before {
+  background: var(--dr-success, #254C43);
+}
+
+.q-option.is-wrong::before,
+.q-option.wrong::before {
+  background: var(--dr-danger, #B43C3C);
+}
+
+/* Review Navigation Chips & Result Banner Entrance */
+.quiz-review-chip,
+.review-chip {
+  transition: transform var(--dr-fast) var(--dr-ease-out),
+              background-color var(--dr-standard) var(--dr-ease-out),
+              border-color var(--dr-standard) var(--dr-ease-out);
+}
+
+@media (hover: hover) {
+  .quiz-review-chip:hover,
+  .review-chip:hover {
+    transform: translateY(-1px);
+    border-color: var(--dr-forest, #254C43);
+  }
+}
+
+@keyframes drPanelSettle {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.score-result-banner:not(.hidden),
+.score-banner:not(.hidden),
+.dr-posttest-result-card {
+  animation: drPanelSettle var(--dr-slow) var(--dr-ease-out) both;
+}
+
+/* 6. Broty Restrained Microinteractions (No Continuous Bounce) */
+.broty-card,
+.broty-state-banner,
+.broty-highlight {
+  transition: border-color var(--dr-standard) var(--dr-ease-out),
+              background-color var(--dr-standard) var(--dr-ease-out),
+              box-shadow var(--dr-standard) var(--dr-ease-out);
+}
+
+.broty-card.dr-broty-enter,
+.broty-state-banner.dr-broty-enter {
+  animation: drPanelSettle 340ms var(--dr-ease-out) both;
+}
+
+/* 7. Inline Understated Loading Spinner for Buttons (Zero Full-Page Overlay) */
+@keyframes drSpin {
+  to { transform: rotate(360deg); }
+}
+
+.btn.is-loading,
+.dr-btn.is-loading {
+  pointer-events: none;
+  opacity: 0.82;
+}
+
+.btn.is-loading::before,
+.dr-btn.is-loading::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  display: inline-block;
+  flex-shrink: 0;
+  animation: drSpin 650ms linear infinite;
+}
+
+/* Prevent Layout Shifts on Status Messages */
+#auth-msg,
+#req-status-msg,
+#cheer-status-msg {
+  transition: opacity var(--dr-standard) var(--dr-ease-out),
+              color var(--dr-standard) var(--dr-ease-out);
+}
+
+/* Footer Links Subtle Transition */
+.dr-footer a,
+footer a {
+  transition: color var(--dr-standard) var(--dr-ease-out);
+}
+
+/* 8. Reduced Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none !important;
+  }
+  .score-result-banner,
+  .score-banner,
+  .dr-posttest-result-card,
+  .broty-card.dr-broty-enter,
+  .broty-state-banner.dr-broty-enter {
+    animation: none !important;
+  }
+  .dr-reading-progress-bar {
+    transition: none !important;
+  }
+}

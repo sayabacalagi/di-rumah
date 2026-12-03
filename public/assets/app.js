@@ -2359,6 +2359,86 @@ initQolControls(refreshHomeStats);
     });
   }
 
+
+  function initPhase2Microinteractions() {
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // 1. Reading Progress Bar on Long Lesson Pages (GPU scaleX, passive rAF)
+    const article = document.getElementById("lesson-article-body");
+    if (article && !document.querySelector(".dr-reading-progress")) {
+      const track = document.createElement("div");
+      track.className = "dr-reading-progress";
+      track.setAttribute("aria-hidden", "true");
+      const bar = document.createElement("div");
+      bar.className = "dr-reading-progress-bar";
+      track.appendChild(bar);
+      document.body.appendChild(track);
+
+      let rafPending = false;
+      const updateReadingBar = () => {
+        rafPending = false;
+        const rect = article.getBoundingClientRect();
+        const viewH = window.innerHeight || document.documentElement.clientHeight || 1;
+        const total = Math.max(1, article.offsetHeight - viewH * 0.65);
+        const passed = -rect.top + viewH * 0.15;
+        const ratio = Math.max(0, Math.min(1, passed / total));
+        bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+        bar.classList.toggle("is-active", ratio > 0.01 && ratio < 0.999);
+      };
+
+      const onScrollOrResize = () => {
+        if (!rafPending) {
+          rafPending = true;
+          window.requestAnimationFrame(updateReadingBar);
+        }
+      };
+
+      window.addEventListener("scroll", onScrollOrResize, { passive: true });
+      window.addEventListener("resize", onScrollOrResize, { passive: true });
+      updateReadingBar();
+    }
+
+    // 2. Understated Inline Loading Indicator for Async Buttons (Auth, Request, Cheer)
+    const asyncBtnIds = ["btn-auth-login", "btn-auth-register", "btn-cheer-submit"];
+    asyncBtnIds.forEach((id) => {
+      const btn = document.getElementById(id);
+      if (!btn || btn.dataset.drLoadObs) return;
+      btn.dataset.drLoadObs = "1";
+      const obs = new MutationObserver(() => {
+        btn.classList.toggle("is-loading", Boolean(btn.disabled));
+      });
+      obs.observe(btn, { attributes: true, attributeFilter: ["disabled"] });
+    });
+
+    // 3. Gentle One-Time Broty Feedback Reveal
+    if (!reducedMotion && typeof IntersectionObserver !== "undefined") {
+      const brotyEls = document.querySelectorAll(".broty-card, .broty-state-banner");
+      if (brotyEls.length) {
+        const bIo = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("dr-broty-enter");
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0.15 });
+        brotyEls.forEach((el) => bIo.observe(el));
+      }
+    }
+
+    // 4. Mark Quiz Box as Submitted when Inputs Become Disabled
+    document.querySelectorAll(".quiz-box").forEach((box) => {
+      const syncSubmitted = () => {
+        const radios = box.querySelectorAll('input[type="radio"]');
+        if (radios.length && Array.from(radios).every((r) => r.disabled)) {
+          box.classList.add("is-submitted");
+        }
+      };
+      syncSubmitted();
+      const qObs = new MutationObserver(syncSubmitted);
+      qObs.observe(box, { attributes: true, subtree: true, attributeFilter: ["disabled"] });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2371,6 +2451,7 @@ initQolControls(refreshHomeStats);
     initPremiumInteractions();
     initAppleLightbox();
     initQuizUnansweredFocus();
+    initPhase2Microinteractions();
     initCheerWall();
     initSystemPage();
     initLessonPage();
