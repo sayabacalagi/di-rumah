@@ -2895,7 +2895,6 @@ initQolControls(refreshHomeStats);
           p.insertAdjacentElement("afterend", ul);
         }
       }
-      }
       const btnOpen = gate.querySelector("#btn-gate-open-auth");
       if (btnOpen && !btnOpen.dataset.drP6Return) {
         btnOpen.dataset.drP6Return = "1";
@@ -2937,15 +2936,6 @@ initQolControls(refreshHomeStats);
         consumeReturnPath();
         b.remove();
       });
-    }
-);
-      wrap.appendChild(tgl);
-      const syncPwWrap = () => {
-        const hide = Boolean(getActiveHandle()) || pwInput.classList.contains("hidden");
-        wrap.classList.toggle("hidden", hide);
-      };
-      syncPwWrap();
-      window.addEventListener("dirumah:auth-changed", syncPwWrap);
     }
 
     const searchInput = document.querySelector('#catalog-search, #system-search, input[type="search"]');
@@ -3776,7 +3766,43 @@ initQolControls(refreshHomeStats);
     return "Audit notifikasi ditampilkan (Success, Warning, Error + Recovery Action).";
   };
 
+
+  function syncHeaderAuthBarDOM() {
+    const active = getActiveHandle();
+    const statusEl = document.getElementById("auth-status-label");
+    const handleInput = document.getElementById("auth-handle-input");
+    const pwInput = document.getElementById("auth-password-input");
+    const loginBtn = document.getElementById("btn-auth-login");
+    const registerBtn = document.getElementById("btn-auth-register");
+    const logoutBtn = document.getElementById("btn-auth-logout");
+
+    if (active) {
+      if (statusEl) {
+        statusEl.textContent = active;
+        statusEl.classList.remove("hidden");
+        if (statusEl.tagName === "A") statusEl.setAttribute("href", "/raport");
+      }
+      if (handleInput) handleInput.classList.add("hidden");
+      if (pwInput) pwInput.classList.add("hidden");
+      if (loginBtn) loginBtn.classList.add("hidden");
+      if (registerBtn) registerBtn.classList.add("hidden");
+      if (logoutBtn) logoutBtn.classList.remove("hidden");
+    } else {
+      if (statusEl) {
+        statusEl.textContent = "";
+        statusEl.classList.add("hidden");
+      }
+      if (handleInput) handleInput.classList.remove("hidden");
+      if (pwInput) pwInput.classList.remove("hidden");
+      if (loginBtn) loginBtn.classList.remove("hidden");
+      if (registerBtn) registerBtn.classList.remove("hidden");
+      if (logoutBtn) logoutBtn.classList.add("hidden");
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    window.addEventListener("dirumah:auth-changed", syncHeaderAuthBarDOM);
+    syncHeaderAuthBarDOM();
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
     ensureEditorialFonts();
