@@ -3589,3 +3589,33 @@ input[type="checkbox"]:active {
     transition: none !important;
   }
 }
+
+
+/* === PHASE 2C: MOBILE NAV TRANSITION & RAPORT EMPTY STATE === */
+@media (max-width: 768px) {
+  #dr-main-nav.is-open,
+  .dr-nav.is-open {
+    animation: drPanelSettle var(--dr-standard, 220ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  }
+}
+
+.dr-raport-empty {
+  padding: 28px 20px;
+  text-align: center;
+  border-radius: var(--dr-radius-md, 12px);
+  border: 1px dashed var(--dr-border-strong, rgba(41, 46, 43, 0.22));
+  background: var(--dr-surface, #FAF8F3);
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+[data-theme="dark"] .dr-raport-empty {
+  background: var(--dr-surface, #181F1C);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.20));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #dr-main-nav.is-open,
+  .dr-nav.is-open {
+    animation: none !important;
+  }
+}
