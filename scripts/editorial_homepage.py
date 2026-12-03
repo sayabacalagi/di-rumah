@@ -102,7 +102,7 @@ def apply_editorial_homepage(public_dir: Path) -> None:
 
     # Ambil <head> dan pastikan Google Fonts + metadata tetap lengkap
     head_m = re.search(r'<head\b[^>]*>([\s\S]*?)</head>', raw, flags=re.I)
-    head_inner = head_m.group(1) if head_m else '<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>di-rumah — Ruang Belajar Kedokteran</title><link rel="stylesheet" href="assets/style.css">'
+    head_inner = head_m.group(1) if head_m else '<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>di-rumah — Ruang Belajar Kedokteran</title><link rel="stylesheet" href="assets/style.css">'
 
     fonts_link = (
         '<link rel="preconnect" href="https://fonts.googleapis.com">\n'

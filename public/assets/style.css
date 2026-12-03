@@ -4253,3 +4253,396 @@ footer {
     transition: none !important;
   }
 }
+
+
+/* ==========================================================================
+   PHASE 4: MOBILE-FIRST EXPERIENCE & RESPONSIVE ENGINEERING (iOS / SAFARI)
+   Breakpoints: 360 • 375 • 390 • 414 • 430 • 768 • 1024 • 1280 • 1440 • 1920
+   ========================================================================== */
+
+:root {
+  --dr-safe-top: env(safe-area-inset-top, 0px);
+  --dr-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --dr-safe-left: env(safe-area-inset-left, 0px);
+  --dr-safe-right: env(safe-area-inset-right, 0px);
+  --dr-touch-min: 44px;
+}
+
+/* 1. Zero Horizontal Page Overflow (clip preserves position:sticky) & dvh */
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  min-height: 100dvh;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Eliminate 300ms Tap Delay & Double-Tap Zoom Conflicts on Touch Controls */
+a,
+button,
+summary,
+input,
+select,
+textarea,
+label.q-option,
+.system-card,
+.lesson-card,
+.dr-cheer-pill {
+  touch-action: manipulation;
+}
+
+/* Safe-Area Aware Sticky Header, Footer & Floating Controls */
+.dr-header,
+.site-header {
+  padding-top: max(8px, var(--dr-safe-top));
+}
+
+.dr-footer,
+footer {
+  padding-bottom: calc(28px + var(--dr-safe-bottom));
+}
+
+.dr-back-top {
+  bottom: calc(64px + var(--dr-safe-bottom));
+  right: calc(14px + var(--dr-safe-right));
+}
+
+.dr-sync-pill {
+  bottom: calc(14px + var(--dr-safe-bottom));
+}
+
+.dr-lightbox-close {
+  top: calc(14px + var(--dr-safe-top));
+  right: calc(14px + var(--dr-safe-right));
+}
+
+/* Prevent Sticky Header / Mobile Keyboard from Covering Focused Inputs & Anchors */
+[id] {
+  scroll-margin-top: 96px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  scroll-margin-top: 112px;
+  scroll-margin-bottom: 120px;
+}
+
+/* Table Scroll Affordance Cue (shown by JS only when table overflows) */
+.dr-table-scroll-hint {
+  display: none;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: 0 0 6px;
+  font-family: var(--dr-font-ui, "Plus Jakarta Sans", sans-serif);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+.dr-table-scroll-hint.is-needed {
+  display: flex;
+}
+
+/* --- 2. Tablet & Below (<= 1024px) --- */
+@media (max-width: 1024px) {
+  .dr-container,
+  main.container {
+    padding-left: max(20px, var(--dr-safe-left));
+    padding-right: max(20px, var(--dr-safe-right));
+  }
+
+  .dr-catalog-grid,
+  .systems-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .lesson-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+/* --- 3. Smartphone Primary Composition (<= 768px: iPhone 430, 414, 390, 375, 360) --- */
+@media (max-width: 768px) {
+  .dr-container,
+  main.container {
+    padding-left: max(16px, var(--dr-safe-left));
+    padding-right: max(16px, var(--dr-safe-right));
+  }
+
+  /* Mobile Navigation Panel (Compact iOS Sheet Style) */
+  #dr-main-nav,
+  .dr-nav {
+    background: var(--dr-surface-elevated, #FFFFFF);
+    border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
+    border-radius: var(--dr-radius-md, 12px);
+    box-shadow: var(--dr-shadow-md);
+    padding: 8px;
+    margin-top: 6px;
+  }
+
+  [data-theme="dark"] #dr-main-nav,
+  [data-theme="dark"] .dr-nav {
+    background: var(--dr-surface-elevated, #1E2723);
+  }
+
+  #dr-main-nav a,
+  .dr-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--dr-touch-min);
+    padding: 10px 14px;
+    border-radius: var(--dr-radius-sm, 8px);
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  #dr-main-nav a::after,
+  .dr-nav a::after {
+    display: none;
+  }
+
+  #dr-main-nav a:active,
+  #dr-main-nav a.is-active,
+  .dr-nav a.is-active {
+    background: var(--dr-mist, #E5E9E2);
+    color: var(--dr-forest, #254C43);
+  }
+
+  /* Hero Mobile Recomposition (Concise Vertical Rhythm + Balanced Broty) */
+  .dr-hero {
+    padding-top: 24px;
+    padding-bottom: 28px;
+  }
+
+  .dr-hero-grid {
+    display: flex !important;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dr-hero-title {
+    font-size: clamp(1.95rem, 7.6vw, 2.5rem);
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+
+  .dr-hero-lead {
+    font-size: 0.95rem;
+    line-height: 1.62;
+    margin-bottom: 16px;
+  }
+
+  .dr-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .dr-hero-actions .btn,
+  .dr-hero-actions .dr-btn {
+    flex: 1 1 148px;
+    min-height: 46px;
+  }
+
+  .dr-broty-frame {
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 14px;
+  }
+
+  .dr-broty-img {
+    max-height: 210px;
+    width: auto;
+    margin: 0 auto;
+    object-fit: contain;
+  }
+
+  /* Compact Learning Overview Stats (No Cramped Columns) */
+  .dr-overview-grid,
+  .dr-stats-grid,
+  #raport-summary {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  /* Catalog & Organ-System Cards */
+  .dr-catalog-grid,
+  .systems-grid,
+  .lesson-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .system-card,
+  .lesson-card {
+    padding: 16px;
+  }
+
+  .compact-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  /* Mobile Forms & Search (16px prevents iOS Safari Focus Zoom) */
+  #catalog-search,
+  #system-search,
+  input[type="search"],
+  .req-grid input,
+  .req-textarea,
+  .dr-cheer-textarea {
+    width: 100%;
+    min-height: var(--dr-touch-min);
+    font-size: 16px !important;
+    box-sizing: border-box;
+  }
+
+  .req-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+
+  /* Mobile Quiz Touch Engineering */
+  .quiz-box {
+    padding: 16px 14px;
+  }
+
+  .q-card {
+    padding: 16px 14px;
+    margin-bottom: 14px;
+  }
+
+  .q-options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .q-option {
+    min-height: 48px;
+    padding: 12px 14px;
+    font-size: 0.94rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .q-option input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    flex: 0 0 20px;
+  }
+
+  /* Sticky-Safe Quiz Action Bar (Never Covers Questions or Feedback) */
+  .quiz-box .btn-row,
+  .quiz-actions {
+    position: sticky;
+    bottom: calc(8px + var(--dr-safe-bottom));
+    z-index: 20;
+    padding: 10px 12px;
+    margin-top: 14px;
+    border-radius: var(--dr-radius-md, 12px);
+    background: rgba(250, 248, 243, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
+    box-shadow: var(--dr-shadow-sm);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  [data-theme="dark"] .quiz-box .btn-row,
+  [data-theme="dark"] .quiz-actions {
+    background: rgba(24, 31, 28, 0.92);
+  }
+
+  .quiz-box .btn-row .btn,
+  .quiz-actions .btn {
+    flex: 1 1 auto;
+    min-height: 46px;
+  }
+
+  /* Mobile KaTeX & Images Safety */
+  .katex-display {
+    font-size: 0.92rem;
+    padding: 10px 12px;
+    max-width: 100%;
+  }
+
+  #lesson-article-body img {
+    max-height: 420px;
+    padding: 4px;
+  }
+
+  /* Mobile Raport Chart & Table Containment */
+  #raport-chart-canvas {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 210px;
+  }
+
+  #raport-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* --- 4. Small Smartphone Refinement (<= 390px: iPhone SE / 360px Android) --- */
+@media (max-width: 390px) {
+  .dr-container,
+  main.container {
+    padding-left: max(14px, var(--dr-safe-left));
+    padding-right: max(14px, var(--dr-safe-right));
+  }
+
+  .dr-hero-title {
+    font-size: 1.85rem;
+  }
+
+  .dr-hero-actions .btn,
+  .dr-hero-actions .dr-btn {
+    flex: 1 1 100%;
+  }
+
+  .dr-quiz-progress-bar {
+    padding: 8px 10px;
+    font-size: 0.78rem;
+  }
+
+  .dr-back-top {
+    bottom: calc(74px + var(--dr-safe-bottom));
+  }
+}
+
+/* --- 5. Landscape Smartphone Ergonomics (Short Viewport Height) --- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .dr-header,
+  .site-header {
+    position: relative;
+  }
+
+  .quiz-box .btn-row,
+  .quiz-actions {
+    position: static;
+  }
+}
+
+/* --- 6. Wide Desktop & Ultrawide Containment (1440px – 1920px) --- */
+@media (min-width: 1440px) {
+  .dr-container {
+    max-width: 1200px;
+  }
+}

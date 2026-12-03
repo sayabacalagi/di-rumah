@@ -287,7 +287,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{html.escape(title)} — di-rumah</title>
   <link rel="stylesheet" href="/assets/style.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
@@ -759,7 +759,7 @@ def write_raport_page(public_dir: Path):
 <html lang="id">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Raport Belajar — di-rumah</title>
   <link rel="stylesheet" href="/assets/style.css" />
 </head>

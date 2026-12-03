@@ -2592,6 +2592,104 @@ initQolControls(refreshHomeStats);
     syncBtn();
   }
 
+
+  function initPhase4MobileUX() {
+    // 1. Accessible Mobile Navigation (Escape, Outside Click, Link Tap & Focus Return)
+    const toggleBtn = document.getElementById("dr-mobile-toggle");
+    const mainNav = document.getElementById("dr-main-nav");
+    if (toggleBtn && mainNav && !toggleBtn.dataset.drP4NavBound) {
+      toggleBtn.dataset.drP4NavBound = "1";
+
+      const isNavOpen = () =>
+        mainNav.classList.contains("is-open") || toggleBtn.getAttribute("aria-expanded") === "true";
+
+      const closeNav = (returnFocus) => {
+        if (!isNavOpen()) return;
+        mainNav.classList.remove("is-open");
+        toggleBtn.setAttribute("aria-expanded", "false");
+        if (returnFocus && typeof toggleBtn.focus === "function") toggleBtn.focus();
+      };
+
+      document.addEventListener("keydown", (ev) => {
+        if (ev.key === "Escape" && isNavOpen()) {
+          ev.preventDefault();
+          closeNav(true);
+        }
+      });
+
+      document.addEventListener("click", (ev) => {
+        if (!isNavOpen()) return;
+        const t = ev.target;
+        if (t && !mainNav.contains(t) && !toggleBtn.contains(t)) {
+          closeNav(false);
+        }
+      });
+
+      mainNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => closeNav(false));
+      });
+    }
+
+    // 2. Smart Horizontal Scroll Affordance for Wide Medical & Raport Tables
+    const syncTableHints = () => {
+      document.querySelectorAll(".dr-table-wrap").forEach((wrap) => {
+        let hint = wrap.previousElementSibling;
+        if (!hint || !hint.classList.contains("dr-table-scroll-hint")) {
+          hint = document.createElement("div");
+          hint.className = "dr-table-scroll-hint";
+          hint.setAttribute("aria-hidden", "true");
+          hint.textContent = "Geser tabel →";
+          wrap.parentNode.insertBefore(hint, wrap);
+        }
+        const overflows = wrap.scrollWidth > wrap.clientWidth + 6;
+        hint.classList.toggle("is-needed", overflows);
+      });
+    };
+
+    // Wrap Raport table in .dr-table-wrap once rendered
+    const raportTblWrap = document.getElementById("raport-table-wrap");
+    if (raportTblWrap) {
+      const wrapRaportTable = () => {
+        raportTblWrap.querySelectorAll("table").forEach((tbl) => {
+          if (tbl.closest(".dr-table-wrap")) return;
+          const box = document.createElement("div");
+          box.className = "dr-table-wrap";
+          box.setAttribute("tabindex", "0");
+          box.setAttribute("role", "region");
+          box.setAttribute("aria-label", "Tabel riwayat raport dapat digeser horizontal");
+          tbl.parentNode.insertBefore(box, tbl);
+          box.appendChild(tbl);
+        });
+        syncTableHints();
+      };
+      wrapRaportTable();
+      const rObs = new MutationObserver(wrapRaportTable);
+      rObs.observe(raportTblWrap, { childList: true, subtree: true });
+    }
+
+    window.addEventListener("resize", () => window.requestAnimationFrame(syncTableHints), { passive: true });
+    window.setTimeout(syncTableHints, 120);
+
+    // 3. Optimize Below-the-Fold Medical Images (Lazy Loading + Async Decoding)
+    document.querySelectorAll("#lesson-article-body img, .system-intro img").forEach((img) => {
+      if (!img.getAttribute("loading")) img.setAttribute("loading", "lazy");
+      if (!img.getAttribute("decoding")) img.setAttribute("decoding", "async");
+    });
+
+    // 4. Correct Mobile Keyboard Input Hints for @handle Auth Field
+    const handleInput = document.getElementById("auth-handle-input");
+    if (handleInput) {
+      handleInput.setAttribute("autocapitalize", "none");
+      handleInput.setAttribute("autocorrect", "off");
+      handleInput.setAttribute("spellcheck", "false");
+      handleInput.setAttribute("enterkeyhint", "next");
+    }
+    const passInput = document.getElementById("auth-password-input");
+    if (passInput) {
+      passInput.setAttribute("enterkeyhint", "go");
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2608,6 +2706,7 @@ initQolControls(refreshHomeStats);
     initPhase2BFeedbackStates();
     initEditorialReadingEnhancements();
     initLessonWayfinding();
+    initPhase4MobileUX();
     initCheerWall();
     initSystemPage();
     initLessonPage();
