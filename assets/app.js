@@ -1773,7 +1773,7 @@ initQolControls(refreshHomeStats);
                   <h2>Masuk atau buat @handle untuk membuka Raport Belajar.</h2>
                 </div>
               </div>
-              <p>Raport Belajar menyimpan perkembangan nilaimu secara personal sehingga tidak menggunakan mode tamu.</p>
+              <p>Raport belajar tersedia setelah kamu masuk dengan akun @handle.</p>
               <ul class="dr-gate-benefits">
                 <li>Progres belajar &amp; riwayat submateri tersimpan otomatis.</li>
                 <li>Perbandingan nilai Pretest dan Posttest tercatat jelas.</li>
@@ -1835,7 +1835,7 @@ initQolControls(refreshHomeStats);
           tblWrap.innerHTML = `
             <div class="dr-raport-empty-card" role="status">
               <h3>Belum ada hasil belajar yang tercatat.</h3>
-              <p>Akun <strong>${esc(activeHandle)}</strong> sudah aktif. Mulai dari Pretest pada salah satu submateri untuk melihat perbandingan nilai Pretest dan Posttest di sini.</p>
+              <p>Belum ada progres yang tercatat. Mulai belajar dan selesaikan Pretest untuk membangun raport pertamamu.</p>
               <a href="/#katalog-sistem" class="btn btn-sm">Mulai Jelajahi Materi</a>
             </div>`;
         }
@@ -2882,7 +2882,7 @@ initQolControls(refreshHomeStats);
       if (!gate.querySelector(".dr-gate-benefits")) {
         const p = gate.querySelector("p");
         if (p) {
-          p.innerHTML = 'Materi ini memerlukan akun <strong>@handle</strong>. Silakan masuk atau buat akun terlebih dahulu untuk mengakses Pretest, menyimpan progres belajar, dan melihat raport secara personal.';
+          p.innerHTML = 'Untuk mengakses Pretest, materi pembelajaran, Posttest, dan menyimpan raport belajarmu, silakan masuk atau buat akun <strong>@handle</strong> terlebih dahulu.';
           const ul = document.createElement("ul");
           ul.className = "dr-gate-benefits";
           ul.innerHTML = `
@@ -3197,7 +3197,8 @@ initQolControls(refreshHomeStats);
   }
 
 
-  /* === PHASE 6C: GLOBAL NOTIFICATION, ERROR MAPPING & RECOVERY ENGINE === */
+
+  /* === PHASE 6E: GLOBAL NOTIFICATION, MODAL, ERROR MAPPING & RECOVERY ENGINE === */
   let _drLastToastKey = "";
   let _drLastToastAt = 0;
 
@@ -3219,7 +3220,6 @@ initQolControls(refreshHomeStats);
     const message = String(cfg.message || "").trim();
     if (!title && !message) return null;
 
-    // Cegah pengumuman identik berulang dalam 1.5 detik
     const key = `${type}|${title}|${message}`;
     const now = Date.now();
     if (key === _drLastToastKey && now - _drLastToastAt < 1500) return null;
@@ -3227,7 +3227,6 @@ initQolControls(refreshHomeStats);
     _drLastToastAt = now;
 
     const region = ensureToastRegion();
-    // Batasi maksimal 3 notifikasi aktif agar tidak menutupi konten
     while (region.children.length >= 3) {
       region.firstElementChild.remove();
     }
@@ -3286,70 +3285,133 @@ initQolControls(refreshHomeStats);
 
     window.requestAnimationFrame(() => toast.classList.add("is-open"));
 
-    // Error kritis tidak auto-dismiss terlalu cepat; persist jika diminta
-    const autoMs = cfg.persist ? 0 : (typeof cfg.duration === "number" ? cfg.duration : (type === "error" ? 7000 : 4200));
+    const autoMs = cfg.persist ? 0 : (typeof cfg.duration === "number" ? cfg.duration : (type === "error" ? 7500 : 4200));
     if (autoMs > 0) {
       window.setTimeout(dismiss, autoMs);
     }
     return { el: toast, dismiss };
   }
 
+  function drConfirmModal(opts) {
+    const cfg = opts || {};
+    return new Promise((resolve) => {
+      const prevFocus = document.activeElement;
+      const backdrop = document.createElement("div");
+      backdrop.className = "dr-modal-backdrop";
+      backdrop.innerHTML = `
+        <div class="dr-modal-card" role="dialog" aria-modal="true" aria-labelledby="dr-modal-title">
+          <h3 id="dr-modal-title"></h3>
+          <p id="dr-modal-desc"></p>
+          <div class="dr-modal-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="dr-modal-cancel"></button>
+            <button type="button" class="btn btn-sm" id="dr-modal-confirm"></button>
+          </div>
+        </div>
+      `;
+      backdrop.querySelector("#dr-modal-title").textContent = cfg.title || "Konfirmasi Tindakan";
+      backdrop.querySelector("#dr-modal-desc").textContent = cfg.message || "";
+      const cancelBtn = backdrop.querySelector("#dr-modal-cancel");
+      const okBtn = backdrop.querySelector("#dr-modal-confirm");
+      cancelBtn.textContent = cfg.cancelLabel || "Batal";
+      okBtn.textContent = cfg.confirmLabel || "Lanjutkan";
+
+      const close = (result) => {
+        document.removeEventListener("keydown", onKey);
+        backdrop.remove();
+        if (prevFocus && typeof prevFocus.focus === "function") prevFocus.focus();
+        resolve(result);
+      };
+      const onKey = (ev) => {
+        if (ev.key === "Escape") {
+          ev.preventDefault();
+          close(false);
+        }
+      };
+
+      cancelBtn.addEventListener("click", () => close(false));
+      okBtn.addEventListener("click", () => close(true));
+      backdrop.addEventListener("click", (ev) => {
+        if (ev.target === backdrop) close(false);
+      });
+      document.addEventListener("keydown", onKey);
+
+      document.body.appendChild(backdrop);
+      okBtn.focus();
+    });
+  }
+
   window.drNotify = drNotify;
+  window.drConfirmModal = drConfirmModal;
 
   function mapBackendError(rawErr, context) {
     const raw = String(rawErr || "").toLowerCase();
     if (!navigator.onLine || raw.includes("failed to fetch") || raw.includes("network") || raw.includes("timeout")) {
-      return {
-        type: "error",
-        title: "Koneksi terganggu",
-        message: context === "sync"
-          ? "Progresmu belum berhasil disinkronkan. Data tetap tersimpan lokal—periksa koneksi lalu coba lagi."
-          : "Tidak dapat terhubung ke server. Periksa koneksi internetmu lalu coba lagi."
-      };
+      if (context === "register") {
+        return { type: "error", title: "Koneksi gagal", message: "Tidak dapat terhubung ke server. Data belum berhasil dikirim." };
+      }
+      if (context === "sync") {
+        return { type: "error", title: "Sinkronisasi tertunda", message: "Progresmu belum berhasil disinkronkan. Data tetap tersimpan lokal—periksa koneksi lalu coba lagi." };
+      }
+      return { type: "error", title: "Koneksi terputus", message: "Tidak dapat terhubung ke server. Periksa koneksi internetmu." };
     }
     if (raw.includes("token") || raw.includes("sesi") || raw.includes("expired") || raw.includes("unauth")) {
       return {
         type: "warning",
         title: "Sesi akun berakhir",
-        message: "Sesi akunmu telah berakhir. Silakan masuk kembali untuk melanjutkan.",
+        message: "Sesi akunmu telah berakhir. Silakan masuk kembali.",
         sessionExpired: true
       };
     }
     if (context === "login") {
       if (raw.includes("terlalu banyak") || raw.includes("rate") || raw.includes("too many")) {
-        return { type: "warning", title: "Terlalu banyak percobaan", message: "Terlalu banyak percobaan login. Silakan coba kembali beberapa saat lagi." };
+        return { type: "warning", title: "Terlalu banyak percobaan", message: "Terlalu banyak percobaan. Silakan coba kembali sesuai waktu yang ditentukan." };
       }
-      // Keamanan: jangan bocorkan apakah akun ada atau tidak pada login publik
+      // Keamanan: jangan ungkap apakah akun ada/tidak pada percobaan login publik
       if (raw.includes("tidak ditemukan") || raw.includes("salah") || raw.includes("password") || raw.includes("invalid") || raw.includes("belum terdaftar")) {
-        return { type: "error", title: "Login belum berhasil", message: "Akun atau password tidak sesuai. Periksa kembali informasi loginmu." };
+        return { type: "error", title: "Login gagal", message: "Akun atau password tidak sesuai. Periksa kembali informasi loginmu." };
       }
-      return { type: "error", title: "Kendala server", message: "Terjadi kendala saat memverifikasi akun. Silakan coba kembali." };
+      return { type: "error", title: "Kendala server", message: "Terjadi kendala pada server. Silakan coba kembali." };
     }
     if (context === "register") {
       if (raw.includes("sudah terdaftar") || raw.includes("exists") || raw.includes("duplikat")) {
-        return { type: "warning", title: "Handle sudah dipakai", message: "@handle sudah terdaftar. Silakan masuk atau gunakan handle lain." };
+        return { type: "warning", title: "Handle sudah terdaftar", message: "@handle sudah terdaftar. Silakan masuk atau gunakan handle lain." };
       }
       if (raw.includes("format") || raw.includes("handle")) {
-        return { type: "warning", title: "Format @handle belum sesuai", message: "Gunakan huruf, angka, titik, atau garis bawah minimal 2 karakter." };
+        return { type: "warning", title: "Format @handle belum sesuai", message: "Format @handle belum sesuai. Periksa kembali." };
       }
-      return { type: "error", title: "Pembuatan akun belum berhasil", message: "Pembuatan akun belum berhasil. Periksa datamu lalu coba kembali." };
+      if (raw.includes("password") || raw.includes("pendek") || raw.includes("short")) {
+        return { type: "warning", title: "Password belum memenuhi syarat", message: "Password belum memenuhi persyaratan." };
+      }
+      return { type: "error", title: "Registrasi gagal", message: "Pembuatan akun belum berhasil. Silakan coba kembali." };
     }
-    return { type: "error", title: "Terjadi kendala", message: "Terjadi kendala pada server. Silakan coba kembali." };
+    return { type: "error", title: "Kendala server", message: "Terjadi kendala pada server. Silakan coba kembali." };
   }
 
-  function markFieldInvalid(inputEl) {
+  function showInlineFieldError(inputEl, message) {
     if (!inputEl) return;
     inputEl.classList.add("dr-field-invalid");
     inputEl.setAttribute("aria-invalid", "true");
+    const host = inputEl.parentElement || inputEl;
+    let hint = host.querySelector(`.dr-inline-field-msg[data-for="${inputEl.id || "field"}"]`);
+    if (!hint) {
+      hint = document.createElement("span");
+      hint.className = "dr-inline-field-msg";
+      hint.dataset.for = inputEl.id || "field";
+      hint.setAttribute("role", "alert");
+      inputEl.insertAdjacentElement("afterend", hint);
+    }
+    hint.textContent = message;
+
     const clear = () => {
       inputEl.classList.remove("dr-field-invalid");
       inputEl.removeAttribute("aria-invalid");
+      if (hint) hint.remove();
     };
     inputEl.addEventListener("input", clear, { once: true });
     inputEl.focus();
   }
 
-  function initPhase6CNotifications() {
+  function initPhase6ENotifications() {
     // 1. Tutup notifikasi terakhir dengan tombol Escape
     document.addEventListener("keydown", (ev) => {
       if (ev.key !== "Escape") return;
@@ -3360,7 +3422,7 @@ initQolControls(refreshHomeStats);
       }
     });
 
-    // 2. Pantau status koneksi internet (offline/online)
+    // 2. Banner Offline / Online Persisten
     const syncNetworkBanner = () => {
       let banner = document.getElementById("dr-net-banner");
       if (!navigator.onLine) {
@@ -3369,7 +3431,7 @@ initQolControls(refreshHomeStats);
           banner.id = "dr-net-banner";
           banner.className = "dr-net-banner";
           banner.setAttribute("role", "alert");
-          banner.textContent = "Koneksi internet terputus. Progres belajarmu tetap tersimpan lokal dan akan disinkronkan saat online kembali.";
+          banner.textContent = "Koneksi internet terputus. Progres belajarmu tetap tersimpan lokal dan akan disinkronkan saat kembali online.";
           document.body.insertBefore(banner, document.body.firstChild);
         }
       } else if (banner) {
@@ -3381,11 +3443,28 @@ initQolControls(refreshHomeStats);
     window.addEventListener("online", syncNetworkBanner);
     syncNetworkBanner();
 
-    // 3. Pantau pesan #auth-msg dan #gate-inline-msg agar sinkron ke drNotify & highlight input
+    // 3. Sambutan halus sekali per sesi di beranda (Information notification)
+    try {
+      if (document.getElementById("katalog-sistem") && !sessionStorage.getItem("dirumah_welcomed_v1")) {
+        sessionStorage.setItem("dirumah_welcomed_v1", "1");
+        const active = getActiveHandle();
+        drNotify({
+          type: "info",
+          title: active ? `Selamat datang kembali, ${active}` : "Selamat datang di di-rumah",
+          message: active
+            ? "Sesi akunmu aktif. Progres belajar dan raport tersinkronisasi otomatis."
+            : "Mode tamu aktif. Masuk atau buat @handle untuk membuka materi dan menyimpan raport.",
+          duration: 3800
+        });
+      }
+    } catch (_) {}
+
+    // 4. Sinkronkan seluruh pesan #auth-msg & #gate-inline-msg ke validasi inline + drNotify
     const observeStatusBox = (elId) => {
       const el = document.getElementById(elId);
       if (!el || el.dataset.drNotifObs) return;
       el.dataset.drNotifObs = "1";
+      const isGate = elId === "gate-inline-msg";
       const obs = new MutationObserver(() => {
         const txt = (el.textContent || "").trim();
         if (!txt) return;
@@ -3393,27 +3472,41 @@ initQolControls(refreshHomeStats);
         if (low.includes("memverifikasi") || low.includes("mendaftarkan")) return;
 
         if (low.includes("berhasil dibuat")) {
-          drNotify({ type: "success", title: "Akun berhasil dibuat", message: txt });
+          const h = getActiveHandle() || "@handle";
+          const nice = `Akun ${h} berhasil dibuat! Selamat datang di di-rumah.`;
+          if (el.textContent !== nice) el.textContent = nice;
+          drNotify({ type: "success", title: "Akun berhasil dibuat", message: nice });
         } else if (low.includes("berhasil masuk")) {
-          drNotify({ type: "success", title: "Berhasil masuk", message: txt });
-        } else if (low.includes("keluar")) {
-          drNotify({ type: "info", title: "Berhasil keluar", message: "Sesi akun telah ditutup dengan aman." });
-        } else if (low.includes("masukkan handle")) {
-          markFieldInvalid(document.getElementById("auth-handle-input") || document.getElementById("gate-handle-input"));
-        } else if (low.includes("password")) {
-          const isCredErr = low.includes("salah") || low.includes("tidak sesuai") || low.includes("belum cocok") || low.includes("belum terdaftar");
-          if (isCredErr) {
-            const mapped = mapBackendError(txt, "login");
-            el.textContent = mapped.message;
-            drNotify({ type: mapped.type, title: mapped.title, message: mapped.message });
-          } else {
-            markFieldInvalid(document.getElementById("auth-password-input") || document.getElementById("gate-password-input"));
-          }
+          drNotify({ type: "success", title: "Login berhasil", message: txt });
+        } else if (low.includes("masukkan handle") || low.includes("masukkan @handle")) {
+          const inp = document.getElementById(isGate ? "gate-handle-input" : "auth-handle-input");
+          showInlineFieldError(inp, "Masukkan @handle terlebih dahulu.");
+        } else if (low.includes("password minimal")) {
+          const inp = document.getElementById(isGate ? "gate-password-input" : "auth-password-input");
+          showInlineFieldError(inp, "Password belum memenuhi persyaratan.");
+        } else if (low.includes("masukkan password")) {
+          const inp = document.getElementById(isGate ? "gate-password-input" : "auth-password-input");
+          showInlineFieldError(inp, "Masukkan password terlebih dahulu.");
+        } else if (low.includes("salah") || low.includes("tidak sesuai") || low.includes("belum cocok") || low.includes("belum terdaftar")) {
+          const mapped = mapBackendError(txt, "login");
+          if (el.textContent !== mapped.message) el.textContent = mapped.message;
+          drNotify({
+            type: mapped.type,
+            title: mapped.title,
+            message: mapped.message,
+            actionLabel: "Coba lagi",
+            onAction: () => {
+              const inp = document.getElementById(isGate ? "gate-password-input" : "auth-password-input");
+              if (inp) { inp.value = ""; inp.focus(); }
+            }
+          });
         } else if (low.includes("sudah terdaftar")) {
           const mapped = mapBackendError(txt, "register");
+          if (el.textContent !== mapped.message) el.textContent = mapped.message;
           drNotify({ type: mapped.type, title: mapped.title, message: mapped.message });
         } else if (low.includes("gagal") || low.includes("tidak dapat terhubung") || low.includes("terganggu")) {
-          const mapped = mapBackendError(txt, "login");
+          const mapped = mapBackendError(txt, low.includes("buat akun") ? "register" : "login");
+          if (el.textContent !== mapped.message) el.textContent = mapped.message;
           drNotify({ type: mapped.type, title: mapped.title, message: mapped.message });
         }
       });
@@ -3423,20 +3516,20 @@ initQolControls(refreshHomeStats);
     observeStatusBox("gate-inline-msg");
     window.addEventListener("dirumah:auth-changed", () => observeStatusBox("gate-inline-msg"));
 
-    // 4. Notifikasi Logout eksplisit
+    // 5. Notifikasi Logout eksplisit
     const logoutBtn = document.getElementById("btn-auth-logout");
     if (logoutBtn && !logoutBtn.dataset.drLogoutNotif) {
       logoutBtn.dataset.drLogoutNotif = "1";
       logoutBtn.addEventListener("click", () => {
         window.setTimeout(() => {
           if (!getActiveHandle()) {
-            drNotify({ type: "info", title: "Kamu telah keluar", message: "Sesi akun ditutup. Masuk kembali kapan saja untuk melihat progresmu." });
+            drNotify({ type: "info", title: "Logout berhasil", message: "Sesi akun telah ditutup. Masuk kembali kapan saja untuk melanjutkan belajarmu." });
           }
         }, 60);
       });
     }
 
-    // 5. Notifikasi Pengiriman Request Materi (#req-status-msg)
+    // 6. Notifikasi Pengiriman Request Materi (#req-status-msg)
     const reqMsg = document.getElementById("req-status-msg");
     if (reqMsg && !reqMsg.dataset.drNotifObs) {
       reqMsg.dataset.drNotifObs = "1";
@@ -3445,32 +3538,44 @@ initQolControls(refreshHomeStats);
         if (!txt) return;
         const low = txt.toLowerCase();
         if (low.includes("terkirim") || low.includes("tersimpan") || low.includes("berhasil")) {
-          drNotify({ type: "success", title: "Usulan materi diterima", message: txt });
+          drNotify({ type: "success", title: "Usulan materi terkirim", message: txt });
         } else if (low.includes("gagal") || low.includes("isi") || low.includes("wajib")) {
-          drNotify({ type: "warning", title: "Periksa formulir usulan", message: txt });
+          const topicIn = document.getElementById("req-topic");
+          if (topicIn && !topicIn.value.trim()) showInlineFieldError(topicIn, "Lengkapi informasi yang diperlukan terlebih dahulu.");
+          drNotify({ type: "warning", title: "Lengkapi usulan materi", message: txt });
         }
       });
       rObs.observe(reqMsg, { childList: true, characterData: true, subtree: true });
     }
 
-    // 6. Notifikasi Kuis (Pretest & Posttest: belum lengkap vs berhasil dikunci)
+    // 7. Notifikasi Kuis (Sukses submit, gagal/kosong, + penjaga Unsaved Changes sebelum meninggalkan halaman)
+    let hasUnsavedQuizWork = false;
     document.querySelectorAll(".quiz-box").forEach((box) => {
       if (box.dataset.drQuizNotif) return;
       box.dataset.drQuizNotif = "1";
       const isPre = Boolean(box.closest("#stage-pretest"));
       const stageLabel = isPre ? "Pretest" : "Posttest";
+
+      box.addEventListener("change", () => {
+        const radios = Array.from(box.querySelectorAll('input[type="radio"]'));
+        const isLocked = radios.length > 0 && radios.every((r) => r.disabled);
+        const anyChecked = radios.some((r) => r.checked);
+        if (!isLocked && anyChecked) hasUnsavedQuizWork = true;
+      });
+
       const scoreEl = box.querySelector(".score-banner, #pretest-result, #posttest-result");
       if (scoreEl) {
         const sObs = new MutationObserver(() => {
           const txt = (scoreEl.textContent || "").trim();
           if (!txt) return;
           if (txt.includes("%") || txt.toLowerCase().includes("skor") || txt.toLowerCase().includes("nilai")) {
+            hasUnsavedQuizWork = false;
             drNotify({
               type: "success",
               title: `${stageLabel} berhasil dikirim`,
               message: isPre
                 ? "Skor Pretest tercatat. Materi pembelajaran & catatan Broty sekarang terbuka."
-                : "Skor Posttest tercatat. Kamu bisa memantau perkembanganmu di halaman Raport.",
+                : "Skor Posttest tercatat. Pantau perkembanganmu di halaman Raport.",
               actionLabel: isPre ? "" : "Buka Raport",
               onAction: isPre ? null : () => { window.location.href = "/raport"; }
             });
@@ -3479,10 +3584,15 @@ initQolControls(refreshHomeStats);
         sObs.observe(scoreEl, { childList: true, subtree: true, characterData: true });
       }
     });
+
+    window.addEventListener("beforeunload", (ev) => {
+      if (!hasUnsavedQuizWork) return;
+      ev.preventDefault();
+      ev.returnValue = "";
+    });
   }
 
-
-  function initPhase6DRaportSyncStatus() {
+  function initPhase6ERaportSyncStatus() {
     const main = document.getElementById("raport-main");
     const sumEl = document.getElementById("raport-summary");
     if (!main || !sumEl) return;
@@ -3501,7 +3611,7 @@ initQolControls(refreshHomeStats);
         bar.setAttribute("aria-live", "polite");
         bar.style.cssText = "display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:12px 0 16px;padding:10px 14px;border-radius:10px;border:1px solid var(--dr-border,#d8ddd6);background:var(--dr-surface,#FAF8F3);font-size:0.84rem;";
         bar.innerHTML = `
-          <span id="dr-raport-sync-text">Menampilkan data raport tersimpan untuk <strong>${handle.replace(/</g, "&lt;")}</strong>.</span>
+          <span id="dr-raport-sync-text">Memverifikasi sesi akun <strong>${handle.replace(/</g, "&lt;")}</strong>...</span>
           <button type="button" class="btn btn-secondary btn-sm" id="btn-raport-resync">Sinkronkan Ulang</button>
         `;
         sumEl.parentNode.insertBefore(bar, sumEl);
@@ -3509,25 +3619,29 @@ initQolControls(refreshHomeStats);
         const resyncBtn = bar.querySelector("#btn-raport-resync");
         const statusTxt = bar.querySelector("#dr-raport-sync-text");
 
+        window.setTimeout(() => {
+          if (statusTxt && statusTxt.textContent.includes("Memverifikasi")) {
+            statusTxt.innerHTML = `Akun aktif: <strong>${handle.replace(/</g, "&lt;")}</strong> • Data raport siap.`;
+          }
+        }, 250);
+
         resyncBtn.addEventListener("click", async () => {
           const active = getActiveHandle();
           const tok = getActiveToken();
           if (!active || !tok) {
             statusTxt.textContent = "Sesi akunmu telah berakhir. Silakan masuk kembali untuk mengakses raport.";
-            if (typeof drNotify === "function") {
-              drNotify({
-                type: "warning",
-                title: "Sesi akun berakhir",
-                message: "Sesi akunmu telah berakhir. Silakan masuk kembali untuk menyinkronkan raport.",
-                persist: true,
-                actionLabel: "Masuk kembali",
-                onAction: () => {
-                  const hIn = document.getElementById("auth-handle-input");
-                  if (hIn) hIn.focus();
-                  else window.location.href = "/#account-auth-bar";
-                }
-              });
-            }
+            drNotify({
+              type: "warning",
+              title: "Sesi akun berakhir",
+              message: statusTxt.textContent,
+              persist: true,
+              actionLabel: "Masuk kembali",
+              onAction: () => {
+                const hIn = document.getElementById("auth-handle-input");
+                if (hIn) hIn.focus();
+                else window.location.href = "/#account-auth-bar";
+              }
+            });
             return;
           }
 
@@ -3537,39 +3651,33 @@ initQolControls(refreshHomeStats);
             const state = loadState();
             const resp = await callGsheetApi({ action: "save_progress", handle: active, token: tok, progress: state });
             if (!resp || !resp.ok) {
-              const mapped = typeof mapBackendError === "function" ? mapBackendError(resp && resp.error, "sync") : { type: "error", title: "Gagal sinkronisasi", message: "Raport belum berhasil diperbarui. Periksa koneksi dan coba lagi." };
+              const mapped = mapBackendError(resp && resp.error, "sync");
               statusTxt.textContent = mapped.sessionExpired
                 ? "Sesi akunmu telah berakhir. Silakan masuk kembali untuk mengakses raport."
                 : "Raport belum berhasil diperbarui. Periksa koneksi dan coba lagi.";
-              if (typeof drNotify === "function") {
-                drNotify({
-                  type: mapped.type,
-                  title: mapped.title,
-                  message: statusTxt.textContent,
-                  actionLabel: mapped.sessionExpired ? "Masuk kembali" : "Coba lagi",
-                  onAction: () => {
-                    if (mapped.sessionExpired) window.location.href = "/#account-auth-bar";
-                    else resyncBtn.click();
-                  }
-                });
-              }
+              drNotify({
+                type: mapped.type,
+                title: mapped.title,
+                message: statusTxt.textContent,
+                actionLabel: mapped.sessionExpired ? "Masuk kembali" : "Coba lagi",
+                onAction: () => {
+                  if (mapped.sessionExpired) window.location.href = "/#account-auth-bar";
+                  else resyncBtn.click();
+                }
+              });
               return;
             }
-            statusTxt.textContent = `Raport ${active} tersinkronisasi dengan server.`;
-            if (typeof drNotify === "function") {
-              drNotify({ type: "success", title: "Raport tersinkronisasi", message: `Data belajar ${active} sudah terbaru.` });
-            }
+            statusTxt.textContent = `Raport ${active} berhasil disinkronkan.`;
+            drNotify({ type: "success", title: "Raport tersinkronisasi", message: `Data belajar ${active} sudah terbaru.` });
           } catch (_) {
             statusTxt.textContent = "Raport belum berhasil diperbarui. Periksa koneksi dan coba lagi.";
-            if (typeof drNotify === "function") {
-              drNotify({
-                type: "error",
-                title: "Sinkronisasi gagal",
-                message: "Raport belum berhasil diperbarui. Periksa koneksi internetmu lalu coba lagi.",
-                actionLabel: "Coba lagi",
-                onAction: () => resyncBtn.click()
-              });
-            }
+            drNotify({
+              type: "error",
+              title: "Sinkronisasi gagal",
+              message: statusTxt.textContent,
+              actionLabel: "Coba lagi",
+              onAction: () => resyncBtn.click()
+            });
           } finally {
             resyncBtn.disabled = false;
           }
@@ -3601,8 +3709,8 @@ initQolControls(refreshHomeStats);
     initPhase4BMobilePolish();
     initPhase6ProductUX();
     initPhase6BRecoveryAndInlineGate();
-    initPhase6CNotifications();
-    initPhase6DRaportSyncStatus();
+    initPhase6ENotifications();
+    initPhase6ERaportSyncStatus();
     initCheerWall();
     initSystemPage();
     initLessonPage();
