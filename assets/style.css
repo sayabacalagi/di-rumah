@@ -4937,36 +4937,6 @@ body.dr-kbd-open .quiz-actions {
 }
 
 /* 2. Password Visibility Toggle & Clear-Search Control */
-.dr-pw-wrap {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  min-width: 0;
-}
-
-.dr-pw-wrap input {
-  padding-right: 36px !important;
-  width: 100%;
-}
-
-.dr-pw-toggle {
-  position: absolute;
-  right: 4px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 30px;
-  height: 30px;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--dr-ink-muted, #5A645E);
-  font-size: 0.78rem;
-  font-weight: 600;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
 
 .dr-search-wrap {
   position: relative;
@@ -5159,9 +5129,6 @@ body.dr-kbd-open .quiz-actions {
   .dr-onboard-steps {
     grid-template-columns: 1fr;
   }
-  #account-auth-bar .dr-pw-wrap {
-    width: 100%;
-  }
 }
 
 
@@ -5227,7 +5194,6 @@ body.dr-kbd-open .quiz-actions {
     grid-template-columns: 1fr;
   }
 }
-.dr-pw-wrap:has(input.hidden), .dr-pw-wrap.hidden { display: none !important; }
 
 /* Citation superscript styling */
 #lesson-article-body sup,

@@ -2908,24 +2908,7 @@ initQolControls(refreshHomeStats);
         b.remove();
       });
     }
-
-    const pwInput = document.getElementById("auth-password-input");
-    if (pwInput && !pwInput.closest(".dr-pw-wrap")) {
-      const wrap = document.createElement("span");
-      wrap.className = "dr-pw-wrap";
-      pwInput.parentNode.insertBefore(wrap, pwInput);
-      wrap.appendChild(pwInput);
-      const tgl = document.createElement("button");
-      tgl.type = "button";
-      tgl.className = "dr-pw-toggle";
-      tgl.setAttribute("aria-label", "Tampilkan password");
-      tgl.textContent = "Lihat";
-      tgl.addEventListener("click", () => {
-        const show = pwInput.type === "password";
-        pwInput.type = show ? "text" : "password";
-        tgl.textContent = show ? "Tutup" : "Lihat";
-        tgl.setAttribute("aria-label", show ? "Sembunyikan password" : "Tampilkan password");
-      });
+);
       wrap.appendChild(tgl);
       const syncPwWrap = () => {
         const hide = Boolean(getActiveHandle()) || pwInput.classList.contains("hidden");
