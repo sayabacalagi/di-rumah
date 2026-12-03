@@ -2443,6 +2443,14 @@ initQolControls(refreshHomeStats);
 
         if (firstEmpty) {
           firstEmpty.scrollIntoView({ behavior: "smooth", block: "center" });
+          const emptyCount = box.querySelectorAll(".q-card.is-unanswered").length;
+          if (typeof drNotify === "function") {
+            drNotify({
+              type: "warning",
+              title: "Jawaban belum lengkap",
+              message: `Masih ada ${emptyCount} soal yang belum dipilih. Kami arahkan ke soal pertama yang kosong.`
+            });
+          }
         }
       });
     });
@@ -3056,6 +3064,9 @@ initQolControls(refreshHomeStats);
         }
         detail.classList.add("hidden");
         msgEl.textContent = "Terima kasih atas masukanmu — sangat membantu kami menyempurnakan di-rumah.";
+          if (typeof drNotify === "function") {
+            drNotify({ type: "success", title: "Masukan terkirim", message: "Terima kasih! Umpan balikmu sudah dicatat." });
+          }
       });
     }
   }
@@ -3470,6 +3481,106 @@ initQolControls(refreshHomeStats);
     });
   }
 
+
+  function initPhase6DRaportSyncStatus() {
+    const main = document.getElementById("raport-main");
+    const sumEl = document.getElementById("raport-summary");
+    if (!main || !sumEl) return;
+
+    const mountBar = () => {
+      const handle = getActiveHandle();
+      let bar = document.getElementById("dr-raport-sync-bar");
+      if (!handle) {
+        if (bar) bar.remove();
+        return;
+      }
+      if (!bar) {
+        bar = document.createElement("div");
+        bar.id = "dr-raport-sync-bar";
+        bar.setAttribute("role", "status");
+        bar.setAttribute("aria-live", "polite");
+        bar.style.cssText = "display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:12px 0 16px;padding:10px 14px;border-radius:10px;border:1px solid var(--dr-border,#d8ddd6);background:var(--dr-surface,#FAF8F3);font-size:0.84rem;";
+        bar.innerHTML = `
+          <span id="dr-raport-sync-text">Menampilkan data raport tersimpan untuk <strong>${handle.replace(/</g, "&lt;")}</strong>.</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-raport-resync">Sinkronkan Ulang</button>
+        `;
+        sumEl.parentNode.insertBefore(bar, sumEl);
+
+        const resyncBtn = bar.querySelector("#btn-raport-resync");
+        const statusTxt = bar.querySelector("#dr-raport-sync-text");
+
+        resyncBtn.addEventListener("click", async () => {
+          const active = getActiveHandle();
+          const tok = getActiveToken();
+          if (!active || !tok) {
+            statusTxt.textContent = "Sesi akunmu telah berakhir. Silakan masuk kembali untuk mengakses raport.";
+            if (typeof drNotify === "function") {
+              drNotify({
+                type: "warning",
+                title: "Sesi akun berakhir",
+                message: "Sesi akunmu telah berakhir. Silakan masuk kembali untuk menyinkronkan raport.",
+                persist: true,
+                actionLabel: "Masuk kembali",
+                onAction: () => {
+                  const hIn = document.getElementById("auth-handle-input");
+                  if (hIn) hIn.focus();
+                  else window.location.href = "/#account-auth-bar";
+                }
+              });
+            }
+            return;
+          }
+
+          resyncBtn.disabled = true;
+          statusTxt.textContent = "Memuat dan menyinkronkan raport belajarmu...";
+          try {
+            const state = loadState();
+            const resp = await callGsheetApi({ action: "save_progress", handle: active, token: tok, progress: state });
+            if (!resp || !resp.ok) {
+              const mapped = typeof mapBackendError === "function" ? mapBackendError(resp && resp.error, "sync") : { type: "error", title: "Gagal sinkronisasi", message: "Raport belum berhasil diperbarui. Periksa koneksi dan coba lagi." };
+              statusTxt.textContent = mapped.sessionExpired
+                ? "Sesi akunmu telah berakhir. Silakan masuk kembali untuk mengakses raport."
+                : "Raport belum berhasil diperbarui. Periksa koneksi dan coba lagi.";
+              if (typeof drNotify === "function") {
+                drNotify({
+                  type: mapped.type,
+                  title: mapped.title,
+                  message: statusTxt.textContent,
+                  actionLabel: mapped.sessionExpired ? "Masuk kembali" : "Coba lagi",
+                  onAction: () => {
+                    if (mapped.sessionExpired) window.location.href = "/#account-auth-bar";
+                    else resyncBtn.click();
+                  }
+                });
+              }
+              return;
+            }
+            statusTxt.textContent = `Raport ${active} tersinkronisasi dengan server.`;
+            if (typeof drNotify === "function") {
+              drNotify({ type: "success", title: "Raport tersinkronisasi", message: `Data belajar ${active} sudah terbaru.` });
+            }
+          } catch (_) {
+            statusTxt.textContent = "Raport belum berhasil diperbarui. Periksa koneksi dan coba lagi.";
+            if (typeof drNotify === "function") {
+              drNotify({
+                type: "error",
+                title: "Sinkronisasi gagal",
+                message: "Raport belum berhasil diperbarui. Periksa koneksi internetmu lalu coba lagi.",
+                actionLabel: "Coba lagi",
+                onAction: () => resyncBtn.click()
+              });
+            }
+          } finally {
+            resyncBtn.disabled = false;
+          }
+        });
+      }
+    };
+
+    mountBar();
+    window.addEventListener("dirumah:auth-changed", mountBar);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -3491,6 +3602,7 @@ initQolControls(refreshHomeStats);
     initPhase6ProductUX();
     initPhase6BRecoveryAndInlineGate();
     initPhase6CNotifications();
+    initPhase6DRaportSyncStatus();
     initCheerWall();
     initSystemPage();
     initLessonPage();
