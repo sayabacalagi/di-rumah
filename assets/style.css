@@ -3451,3 +3451,141 @@ footer a {
     transition: none !important;
   }
 }
+
+
+/* === PHASE 2B: QUIZ PROGRESS, SYNC PILL & EMPTY STATES === */
+
+/* 1. Crisp Radio & Checkbox Micro-transitions */
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--dr-forest, #254C43);
+  transition: transform var(--dr-fast, 140ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+input[type="radio"]:active,
+input[type="checkbox"]:active {
+  transform: scale(0.92);
+}
+
+/* 2. Live Quiz Progress Bar & Counter Pill */
+.dr-quiz-progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-radius: var(--dr-radius-sm, 8px);
+  border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.11));
+  background: var(--dr-surface, #FAF8F3);
+  font-size: 0.82rem;
+  color: var(--dr-ink-muted, #5A645E);
+  font-variant-numeric: tabular-nums;
+}
+
+.dr-quiz-progress-track {
+  flex: 1 1 auto;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--dr-surface-secondary, #ECE8DE);
+  overflow: hidden;
+}
+
+.dr-quiz-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: var(--dr-forest, #254C43);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 260ms var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.dr-quiz-progress-count {
+  font-weight: 700;
+  color: var(--dr-ink, #292E2B);
+  white-space: nowrap;
+}
+
+/* 3. Understated Non-Blocking Sync Status Pill */
+.dr-sync-pill {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--dr-border-strong, rgba(41, 46, 43, 0.22));
+  background: var(--dr-surface-elevated, #FFFFFF);
+  color: var(--dr-ink, #292E2B);
+  font-size: 0.8rem;
+  font-weight: 600;
+  box-shadow: var(--dr-shadow-sm, 0 4px 16px rgba(27, 57, 50, 0.08));
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity var(--dr-standard, 220ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1)),
+              transform var(--dr-standard, 220ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.dr-sync-pill.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dr-sync-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--dr-forest, #254C43);
+}
+
+.dr-sync-pill.is-error .dr-sync-dot {
+  background: var(--dr-danger, #B43C3C);
+}
+
+/* 4. Polished Empty Search State */
+.dr-empty-search {
+  grid-column: 1 / -1;
+  padding: 28px 20px;
+  text-align: center;
+  border-radius: var(--dr-radius-md, 12px);
+  border: 1px dashed var(--dr-border-strong, rgba(41, 46, 43, 0.22));
+  background: var(--dr-surface, #FAF8F3);
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+.dr-empty-search p {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+}
+
+/* Dark Mode Consistency for Phase 2B Components */
+[data-theme="dark"] .dr-quiz-progress-bar,
+[data-theme="dark"] .dr-empty-search {
+  background: var(--dr-surface, #181F1C);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.20));
+}
+
+[data-theme="dark"] .dr-sync-pill {
+  background: var(--dr-surface-elevated, #1E2723);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.20));
+}
+
+@media (max-width: 640px) {
+  .dr-sync-pill {
+    right: 12px;
+    left: 12px;
+    bottom: 12px;
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-quiz-progress-fill,
+  .dr-sync-pill {
+    transition: none !important;
+  }
+}

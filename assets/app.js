@@ -61,12 +61,18 @@
   function syncProgressToGsheet(handle, state) {
     const token = getActiveToken();
     if (!handle || !token || !GSHEET_API_URL) return;
+    showSyncPill("Menyimpan progres…", false, 0);
     callGsheetApi({
       action: "save_progress",
       handle,
       token,
       progress: state
-    }).catch(() => {});
+    }).then((res) => {
+      if (res && res.ok) showSyncPill("Progres tersimpan", false, 1800);
+      else showSyncPill("Tersimpan lokal", true, 2200);
+    }).catch(() => {
+      showSyncPill("Tersimpan lokal (offline)", true, 2200);
+    });
   }
 
   function safeJsonParse(raw, fallback) {
@@ -2439,6 +2445,97 @@ initQolControls(refreshHomeStats);
     });
   }
 
+
+  function showSyncPill(text, isError, autoHideMs) {
+    let pill = document.getElementById("dr-sync-pill");
+    if (!pill) {
+      pill = document.createElement("div");
+      pill.id = "dr-sync-pill";
+      pill.className = "dr-sync-pill";
+      pill.setAttribute("role", "status");
+      pill.setAttribute("aria-live", "polite");
+      pill.innerHTML = '<span class="dr-sync-dot" aria-hidden="true"></span><span class="dr-sync-text"></span>';
+      document.body.appendChild(pill);
+    }
+    const textEl = pill.querySelector(".dr-sync-text");
+    if (textEl) textEl.textContent = text;
+    pill.classList.toggle("is-error", Boolean(isError));
+    pill.classList.add("is-visible");
+
+    if (pill._hideTimer) window.clearTimeout(pill._hideTimer);
+    if (autoHideMs && autoHideMs > 0) {
+      pill._hideTimer = window.setTimeout(() => {
+        pill.classList.remove("is-visible");
+      }, autoHideMs);
+    }
+  }
+
+  function initPhase2BFeedbackStates() {
+    // 1. Live Quiz Question Progress Counter (GPU scaleX, zero layout shift)
+    document.querySelectorAll(".quiz-box").forEach((box) => {
+      const cards = Array.from(box.querySelectorAll(".q-card"));
+      if (!cards.length || box.querySelector(".dr-quiz-progress-bar")) return;
+
+      const bar = document.createElement("div");
+      bar.className = "dr-quiz-progress-bar";
+      bar.setAttribute("aria-live", "polite");
+      bar.innerHTML = `
+        <span>Progres jawaban</span>
+        <div class="dr-quiz-progress-track" aria-hidden="true">
+          <div class="dr-quiz-progress-fill"></div>
+        </div>
+        <span class="dr-quiz-progress-count">0/${cards.length}</span>
+      `;
+      const firstCard = cards[0];
+      firstCard.parentNode.insertBefore(bar, firstCard);
+
+      const fill = bar.querySelector(".dr-quiz-progress-fill");
+      const countEl = bar.querySelector(".dr-quiz-progress-count");
+
+      const updateCount = () => {
+        const answered = cards.filter((c) => c.querySelector('input[type="radio"]:checked')).length;
+        const ratio = cards.length ? answered / cards.length : 0;
+        if (fill) fill.style.transform = `scaleX(${ratio.toFixed(4)})`;
+        if (countEl) countEl.textContent = `${answered}/${cards.length}`;
+      };
+
+      box.addEventListener("change", updateCount);
+      updateCount();
+    });
+
+    // 2. Empty Search Result State with Reset Button on Catalog
+    const searchInput = document.querySelector('#catalog-search, #system-search, input[type="search"]');
+    const catalogGrid = document.querySelector(".dr-catalog-grid, .systems-grid");
+    if (searchInput && catalogGrid && !searchInput.dataset.drEmptyBound) {
+      searchInput.dataset.drEmptyBound = "1";
+      let emptyEl = catalogGrid.querySelector(".dr-empty-search");
+      if (!emptyEl) {
+        emptyEl = document.createElement("div");
+        emptyEl.className = "dr-empty-search hidden";
+        emptyEl.setAttribute("role", "status");
+        emptyEl.innerHTML = `
+          <p>Tidak ditemukan sistem organ yang cocok dengan pencarianmu.</p>
+          <button type="button" class="btn btn-secondary btn-sm dr-empty-reset">Reset Pencarian</button>
+        `;
+        catalogGrid.appendChild(emptyEl);
+        emptyEl.querySelector(".dr-empty-reset").addEventListener("click", () => {
+          searchInput.value = "";
+          searchInput.dispatchEvent(new Event("input", { bubbles: true }));
+          searchInput.focus();
+        });
+      }
+
+      const checkEmpty = () => {
+        const cards = Array.from(catalogGrid.querySelectorAll(".system-card"));
+        if (!cards.length) return;
+        const visibleCount = cards.filter((c) => !c.classList.contains("hidden") && c.style.display !== "none").length;
+        emptyEl.classList.toggle("hidden", visibleCount > 0 || !searchInput.value.trim());
+      };
+
+      searchInput.addEventListener("input", () => window.requestAnimationFrame(checkEmpty));
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2452,6 +2549,7 @@ initQolControls(refreshHomeStats);
     initAppleLightbox();
     initQuizUnansweredFocus();
     initPhase2Microinteractions();
+    initPhase2BFeedbackStates();
     initCheerWall();
     initSystemPage();
     initLessonPage();
