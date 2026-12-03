@@ -2524,34 +2524,67 @@ button,
   line-height: 1.2;
 }
 
-
 /* === LESSON SCROLL PROGRESS BAR === */
-.stage-bar.stage-bar-scroll {
-  position: sticky;
-  top: 0;
-  z-index: 45;
-  display: block;
-  padding: 0;
-  margin: 0 0 18px 0;
-  background: transparent;
-  border: none;
-  box-shadow: none;
+.stage-bar.stage-bar-scroll,
+#lesson-scroll-bar {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100vw !important;
+  height: 5px !important;
+  z-index: 9999 !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: rgba(37, 76, 67, 0.14) !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+  grid-template-columns: none !important;
+  gap: 0 !important;
 }
-.stage-bar-scroll .stage-bar-track {
-  width: 100%;
-  height: 6px;
-  background: rgba(37, 76, 67, 0.14);
-  border-radius: 999px;
-  overflow: hidden;
-  backdrop-filter: blur(4px);
+#lesson-scroll-bar .stage-bar-track {
+  width: 100% !important;
+  height: 100% !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
 }
-.stage-bar-scroll .stage-bar-fill {
+#lesson-scroll-bar .stage-bar-fill {
   width: 0%;
-  height: 100%;
-  background: linear-gradient(90deg, var(--primary, #254C43), #4E7A6E);
-  border-radius: 999px;
-  transition: width 120ms ease-out;
+  height: 100% !important;
+  background: linear-gradient(90deg, #254C43 0%, #3E7B6D 60%, #C77B5B 100%) !important;
+  border-radius: 0 999px 999px 0 !important;
+  transition: width 90ms linear !important;
 }
+.stage-step,
 #dr-reading-progress {
   display: none !important;
+}
+.dr-posttest-cta {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid rgba(37, 76, 67, 0.18);
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(37, 76, 67, 0.06), rgba(199, 123, 91, 0.07));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.dr-posttest-result-card {
+  margin-top: 14px;
+  padding: 18px;
+  border-radius: 14px;
+  background: var(--surface, #fff);
+  border: 1px solid rgba(37, 76, 67, 0.16);
+}
+.dr-posttest-cheer {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #254C43;
+  margin: 0 0 6px;
 }

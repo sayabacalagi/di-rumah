@@ -1404,7 +1404,7 @@
   const BROTY_STATE_META = {
     default: { label: "Broty", fallback: "Selamat datang di ruang belajar di-rumah." },
     explaining: { label: "Broty • Penjelasan", fallback: "Pahami konsep inti terlebih dahulu sebelum lanjut ke evaluasi." },
-    thinking: { label: "Broty • Mode Fokus", fallback: "Kerjakan pretest satu kali untuk memetakan titik buta sebelum membaca materi." },
+    thinking: { label: "Broty • Mode Fokus", fallback: "Cek baseline dulu sebelum bedah materi." },
     celebrating: { label: "Broty • Selesai", fallback: "Evaluasi tuntas. Tinjau kembali poin yang meleset agar konsep semakin melekat." },
     reminder: { label: "Broty • Pengingat", fallback: "Lanjutkan satu submateri hari ini untuk menjaga ritme belajar." },
     resting: { label: "Broty • Tidak Ditemukan", fallback: "Belum ada materi yang cocok dengan kata kunci tersebut." }
@@ -1653,7 +1653,6 @@
   function initReadingProgressBar() {
     const barWrap = document.getElementById("lesson-scroll-bar");
     const fill = document.getElementById("lesson-scroll-fill");
-    const scope = document.getElementById("lesson-app") || document.documentElement;
     if (!barWrap || !fill) return;
 
     let rafId = 0;
@@ -1661,12 +1660,10 @@
 
     const updateBar = () => {
       rafId = 0;
-      const rect = scope.getBoundingClientRect();
-      const scrollTop = window.scrollY || window.pageYOffset || 0;
-      const scopeTop = rect.top + scrollTop;
-      const scrollable = Math.max(1, scope.offsetHeight - window.innerHeight * 0.75);
-      const passed = Math.max(0, scrollTop - scopeTop);
-      const pct = Math.min(100, Math.max(0, (passed / scrollable) * 100));
+      const docEl = document.documentElement;
+      const scrollTop = window.scrollY || docEl.scrollTop || 0;
+      const maxScroll = Math.max(1, docEl.scrollHeight - window.innerHeight);
+      const pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
       const rounded = Math.round(pct * 10) / 10;
       if (rounded === lastPct) return;
       lastPct = rounded;
@@ -1897,6 +1894,143 @@
     renderRaport();
   }
 
+
+  function initDedicatedPosttestFlow() {
+    const root = document.getElementById("lesson-app");
+    if (!root) return;
+
+    const slug = root.dataset.slug || "";
+    const preSection = document.getElementById("stage-pretest");
+    const matSection = document.getElementById("stage-material");
+    const postSection = document.getElementById("stage-posttest");
+    if (!postSection) return;
+
+    const params = new URLSearchParams(window.location.search);
+    const isPosttestPage = params.get("mode") === "posttest";
+
+    function drawBeforeAfterChart(canvas, preScore, postScore) {
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      const left = 52;
+      const top = 28;
+      const chartH = canvas.height - 68;
+      ctx.font = "12px sans-serif";
+
+      [0, 50, 100].forEach((pct) => {
+        const y = top + chartH - Math.round((pct / 100) * chartH);
+        ctx.strokeStyle = "#e5e9e2";
+        ctx.beginPath();
+        ctx.moveTo(left - 6, y);
+        ctx.lineTo(canvas.width - 20, y);
+        ctx.stroke();
+        ctx.fillStyle = "#666";
+        ctx.fillText(pct + "%", 10, y + 4);
+      });
+
+      const bars = [
+        { label: "Awal (Pretest)", val: preScore, color: "#A7B5A0" },
+        { label: "Akhir (Posttest)", val: postScore, color: "#254C43" }
+      ];
+      const barW = 72;
+      const gap = 84;
+      const startX = left + 56;
+
+      bars.forEach((b, i) => {
+        const x = startX + i * (barW + gap);
+        const clamped = Math.max(0, Math.min(100, Number(b.val) || 0));
+        const h = Math.max(4, Math.round((clamped / 100) * chartH));
+        const y = top + chartH - h;
+        ctx.fillStyle = b.color;
+        ctx.fillRect(x, y, barW, h);
+        ctx.fillStyle = "#292E2B";
+        ctx.font = "700 13px sans-serif";
+        ctx.fillText(clamped + "%", x + 18, Math.max(top + 12, y - 6));
+        ctx.font = "600 12px sans-serif";
+        ctx.fillText(b.label, x - 6, canvas.height - 14);
+      });
+    }
+
+    function renderPosttestVisualResult() {
+      const state = loadState();
+      const rec = state && state.lessons ? state.lessons[slug] : null;
+      if (!rec || !rec.posttest || !rec.posttest.submitted) return;
+      const banner = postSection.querySelector(".score-result-banner");
+      if (!banner) return;
+
+      let card = banner.querySelector(".dr-posttest-result-card");
+      if (!card) {
+        card = document.createElement("div");
+        card.className = "dr-posttest-result-card";
+        const preScore = rec.pretest && typeof rec.pretest.score === "number" ? Math.round(rec.pretest.score) : 0;
+        const postScore = typeof rec.posttest.score === "number" ? Math.round(rec.posttest.score) : 0;
+        const diff = postScore - preScore;
+        const diffLabel = diff > 0 ? `+${diff}%` : `${diff}%`;
+
+        card.innerHTML = `
+          <p class="dr-posttest-cheer">You are doing a great job! 🎉</p>
+          <p style="margin:0 0 12px;font-size:0.9rem;color:var(--muted);">Perbandingan skor Awal (Pretest: <strong>${preScore}%</strong>) vs Akhir (Posttest: <strong>${postScore}%</strong> • Selisih <strong>${diffLabel}</strong>).</p>
+          <canvas id="dr-before-after-canvas" width="420" height="220" style="width:100%;max-width:420px;height:auto;display:block;"></canvas>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;">
+            <a href="/raport.html" class="btn btn-sm">Lihat Raport Lengkap</a>
+            <a href="/${sanitizeBasicHtml(slug)}" class="btn btn-secondary btn-sm">Kembali ke Materi</a>
+          </div>
+        `;
+        banner.appendChild(card);
+        drawBeforeAfterChart(card.querySelector("#dr-before-after-canvas"), preScore, postScore);
+      }
+    }
+
+    function applyPosttestPageMode() {
+      const state = loadState();
+      const rec = state && state.lessons ? state.lessons[slug] : null;
+      const preDone = Boolean(rec && rec.pretest && rec.pretest.submitted);
+
+      if (isPosttestPage) {
+        if (preSection) preSection.style.setProperty("display", "none", "important");
+        if (matSection) matSection.style.setProperty("display", "none", "important");
+        if (preDone) {
+          postSection.classList.remove("hidden");
+          postSection.style.removeProperty("display");
+          if (!postSection.querySelector(".dr-back-to-mat")) {
+            const backBar = document.createElement("div");
+            backBar.className = "dr-back-to-mat";
+            backBar.style.marginBottom = "14px";
+            backBar.innerHTML = `<a href="/${sanitizeBasicHtml(slug)}" class="btn btn-secondary btn-sm">← Kembali ke Materi</a>`;
+            postSection.insertBefore(backBar, postSection.firstChild);
+          }
+          renderPosttestVisualResult();
+        } else {
+          window.location.replace("/" + slug);
+        }
+      } else {
+        // Sembunyikan Posttest dari halaman baca materi; ganti dengan CTA menuju halaman Posttest terpisah
+        postSection.style.setProperty("display", "none", "important");
+        if (preDone && matSection) {
+          let cta = document.getElementById("dr-posttest-cta-box");
+          if (!cta) {
+            cta = document.createElement("div");
+            cta.id = "dr-posttest-cta-box";
+            cta.className = "dr-posttest-cta";
+            matSection.appendChild(cta);
+          }
+          const postDone = Boolean(rec && rec.posttest && rec.posttest.submitted);
+          cta.innerHTML = postDone
+            ? `<div><strong>Posttest sudah tuntas (${rec.posttest.score}%)</strong><div style="font-size:0.86rem;color:var(--muted);">Buka halaman Posttest untuk melihat grafik perbandingan Awal vs Akhir.</div></div><a href="/${sanitizeBasicHtml(slug)}?mode=posttest" class="btn btn-sm">Lihat Hasil & Grafik →</a>`
+            : `<div><strong>Materi sudah kelar?</strong><div style="font-size:0.86rem;color:var(--muted);">Uji pemahamanmu di halaman Posttest terpisah dan cek grafik kenaikan skor.</div></div><a href="/${sanitizeBasicHtml(slug)}?mode=posttest" class="btn btn-sm">Lanjut ke Halaman Posttest →</a>`;
+        }
+      }
+    }
+
+    // Pantau saat Pretest/Posttest baru saja disubmit agar CTA / grafik langsung muncul
+    postSection.addEventListener("click", () => setTimeout(renderPosttestVisualResult, 80));
+    if (preSection) preSection.addEventListener("click", () => setTimeout(applyPosttestPageMode, 80));
+    window.addEventListener("dirumah:auth-changed", () => setTimeout(applyPosttestPageMode, 60));
+    applyPosttestPageMode();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -1908,6 +2042,7 @@
     initHomePage();
     initSystemPage();
     initLessonPage();
+    initDedicatedPosttestFlow();
     initRaportPage();
     initMaterialAccessGate();
     initSubmateriEditorialPolish();

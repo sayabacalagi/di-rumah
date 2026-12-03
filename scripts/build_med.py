@@ -559,12 +559,10 @@ def build():
                 <div class="quiz-header">
                   <div>
                     <h2 id="pretest-heading">📝 Pretest: {html.escape(ls['title'])}</h2>
-                    <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Latihan mandiri • Jawaban otomatis tersimpan sementara (*autosave*) saat kamu memilih.</p>
                   </div>
-                  <span class="lock-badge unlocked">1x KESEMPATAN</span>
+                  <span class="lock-badge unlocked">1x ATTEMPT</span>
                 </div>
                 <div class="why-lock-note">
-                  <strong>Kenapa Pretest dikunci 1x?</strong> Tujuannya memetakan konsep yang belum kamu kuasai sebelum membaca, agar <strong>Broty</strong> bisa menyorot tepat di bagian materi yang paling kamu butuhkan.
                 </div>
                 <div class="q-list"></div>
                 <div class="quiz-toolbar">
@@ -608,7 +606,7 @@ def build():
                     <h2 id="posttest-heading">🎯 Posttest Akhir: {html.escape(ls['title'])}</h2>
                     <p style="margin:4px 0 0;font-size:0.85rem;color:var(--muted);">Urutan soal &amp; opsi diacak. Setelah dikunci, status ✓ Benar / ✗ Salah terbuka penuh.</p>
                   </div>
-                  <span class="lock-badge unlocked">1x KESEMPATAN</span>
+                  <span class="lock-badge unlocked">1x ATTEMPT</span>
                 </div>
                 <div class="q-list"></div>
                 <div class="quiz-toolbar">
@@ -805,6 +803,17 @@ def write_raport_page(public_dir: Path):
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
+
+
+# === SAFE WRAPPER: CLEAN NESTED <sup> ===
+_orig_md_to_html = md_to_html
+def md_to_html(*args, **kwargs):
+    res = _orig_md_to_html(*args, **kwargs)
+    res = re.sub(r'<sup>\s*\[(\d+)\]\s*<sup>\s*\[\1\]\s*</sup>', r'<sup>[\1]</sup>', res)
+    res = re.sub(r'<sup>\s*(?:<sup>\s*)+', '<sup>', res)
+    res = re.sub(r'</sup>\s*(?:</sup>\s*)+', '</sup>', res)
+    res = re.sub(r'<sup>\s*\[(\d+)\](?!\s*</sup>)', r'<sup>[\1]</sup>', res)
+    return res
 
 if __name__ == "__main__":
     build()
