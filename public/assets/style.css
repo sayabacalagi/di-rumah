@@ -5430,3 +5430,69 @@ body.dr-kbd-open .quiz-actions {
     transform: none !important;
   }
 }
+
+
+/* === PHASE 7: AUTH RECOVERY MODAL, CAPS LOCK & CODE DISPLAY === */
+.dr-recovery-code-box {
+  margin: 12px 0;
+  padding: 14px 16px;
+  border-radius: var(--dr-radius-sm, 8px);
+  border: 1.5px dashed var(--dr-forest, #254C43);
+  background: var(--dr-mist, #E5E9E2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  color: var(--dr-ink, #292E2B);
+  user-select: all;
+}
+
+.dr-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 11px;
+}
+
+.dr-modal-field label {
+  font-size: 0.82rem;
+  font-weight: 650;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-modal-field input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.dr-caps-hint {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--dr-terracotta, #C77B5B);
+  min-height: 1.1em;
+}
+
+.dr-forgot-link {
+  background: none;
+  border: 0;
+  padding: 4px 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dr-ink-muted, #5A645E);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .dr-recovery-code-box {
+  background: rgba(77, 182, 155, 0.14);
+  border-color: #4DB69B;
+  color: #ECEFEA;
+}
+
+[data-theme="dark"] .dr-modal-field label {
+  color: #ECEFEA;
+}

@@ -50,7 +50,7 @@
       method: "POST",
       redirect: "follow",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
-      body: JSON.stringify(payload)
+      body: JSON.stringify((payload && !payload.token && typeof getActiveToken === "function" && getActiveToken()) ? Object.assign({}, payload, { token: getActiveToken() }) : payload)
     });
     const text = await res.text();
     const parsed = safeJsonParse(text, null);
@@ -392,8 +392,8 @@
           setMsg("Masukkan handle @nama (minimal 2 karakter).", true);
           return;
         }
-        if (pw.length < 4) {
-          setMsg("Password minimal 4 karakter.", true);
+        if (pw.length < 8) {
+          setMsg("Password minimal 8 karakter (boleh memakai frasa panjang).", true);
           return;
         }
         setAuthBusy(true);
@@ -411,10 +411,10 @@
             return;
           }
           const acc = loadAccounts();
-          acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+          acc[h] = { handle: h, createdAt: new Date().toISOString() };
           saveAccounts(acc);
           setActiveToken(resp.token || "");
-          setActiveHandle(h);
+          setActiveHandle(h); if (resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
           const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : initProg;
           remoteProg.schemaVersion = 2;
           localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
@@ -455,10 +455,10 @@
             return;
           }
           const acc = loadAccounts();
-          acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+          acc[h] = { handle: h, createdAt: new Date().toISOString() };
           saveAccounts(acc);
           setActiveToken(resp.token || "");
-          setActiveHandle(h);
+          setActiveHandle(h); if (resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
           const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : { schemaVersion: 2, lessons: {} };
           remoteProg.schemaVersion = 2;
           localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
@@ -3103,7 +3103,7 @@ initQolControls(refreshHomeStats);
     form.innerHTML = `
       <div class="dr-gate-fields">
         <input id="gate-handle-input" class="auth-input" type="text" placeholder="@username" aria-label="Username @handle" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" />
-        <input id="gate-password-input" class="auth-input" type="password" placeholder="Password (min. 4 karakter)" aria-label="Password akun" autocomplete="current-password" />
+        <input id="gate-password-input" class="auth-input" type="password" placeholder="Password (min. 8 karakter)" aria-label="Password akun" autocomplete="current-password" />
       </div>
       <div class="dr-handle-gate-actions">
         <button type="button" class="btn" id="btn-gate-inline-login">Masuk ke Akun</button>
@@ -3135,8 +3135,8 @@ initQolControls(refreshHomeStats);
         if (hIn) hIn.focus();
         return;
       }
-      if (!pw || (mode === "register" && pw.length < 4)) {
-        setGateMsg(mode === "register" ? "Password minimal 4 karakter." : "Masukkan password akunmu terlebih dahulu.", true);
+      if (!pw || (mode === "register" && pw.length < 8)) {
+        setGateMsg(mode === "register" ? "Password minimal 8 karakter (boleh memakai frasa panjang)." : "Masukkan password akunmu terlebih dahulu.", true);
         if (pIn) pIn.focus();
         return;
       }
@@ -3157,10 +3157,10 @@ initQolControls(refreshHomeStats);
         }
 
         const acc = loadAccounts();
-        acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+        acc[h] = { handle: h, createdAt: new Date().toISOString() };
         saveAccounts(acc);
         setActiveToken(resp.token || "");
-        setActiveHandle(h);
+        setActiveHandle(h); if (resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
         const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : initProg;
         remoteProg.schemaVersion = 2;
         localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
@@ -3800,7 +3800,260 @@ initQolControls(refreshHomeStats);
     }
   }
 
+
+  /* === PHASE 7: AUTH v2 HARDENING, RECOVERY CODE & SESSION VALIDATION === */
+  function validateHandleStrict(raw) {
+    const trimmed = String(raw || "").trim();
+    if (!trimmed) return { ok: false, error: "Masukkan @handle terlebih dahulu." };
+    const body = trimmed.startsWith("@") ? trimmed.slice(1) : trimmed;
+    if (body.length < 2 || body.length > 32) {
+      return { ok: false, error: "Panjang @handle harus 2 sampai 32 karakter." };
+    }
+    if (!/^[a-zA-Z0-9_.-]+$/.test(body)) {
+      return { ok: false, error: "Format @handle hanya boleh huruf, angka, titik (.), underscore (_), atau hubung (-)." };
+    }
+    return { ok: true, handle: "@" + body.toLowerCase() };
+  }
+
+  function showRecoveryCodeModal(handle, code) {
+    if (!code) return Promise.resolve();
+    return new Promise((resolve) => {
+      const backdrop = document.createElement("div");
+      backdrop.className = "dr-modal-backdrop";
+      backdrop.innerHTML = `
+        <div class="dr-modal-card" role="dialog" aria-modal="true" aria-labelledby="dr-rec-title">
+          <h3 id="dr-rec-title">Simpan Kode Pemulihan Akun ${handle.replace(/</g, "&lt;")}</h3>
+          <p>Kode ini hanya ditampilkan <strong>satu kali</strong> dan digunakan jika suatu saat kamu lupa password. Simpan di catatan pribadi yang aman.</p>
+          <div class="dr-recovery-code-box" id="dr-rec-code-text"></div>
+          <div class="dr-modal-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="dr-rec-copy">Salin Kode</button>
+            <button type="button" class="btn btn-sm" id="dr-rec-done">Sudah Saya Simpan</button>
+          </div>
+        </div>
+      `;
+      backdrop.querySelector("#dr-rec-code-text").textContent = code;
+      const copyBtn = backdrop.querySelector("#dr-rec-copy");
+      const doneBtn = backdrop.querySelector("#dr-rec-done");
+      copyBtn.addEventListener("click", () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).then(() => {
+            copyBtn.textContent = "Tersalin";
+            if (typeof drNotify === "function") drNotify({ type: "success", title: "Kode disalin", message: "Simpan kode pemulihan di tempat aman." });
+          }).catch(() => {});
+        }
+      });
+      doneBtn.addEventListener("click", () => {
+        backdrop.remove();
+        resolve();
+      });
+      document.body.appendChild(backdrop);
+      doneBtn.focus();
+    });
+  }
+
+  function openForgotPasswordModal() {
+    if (document.getElementById("dr-forgot-modal")) return;
+    const backdrop = document.createElement("div");
+    backdrop.id = "dr-forgot-modal";
+    backdrop.className = "dr-modal-backdrop";
+    backdrop.innerHTML = `
+      <div class="dr-modal-card" role="dialog" aria-modal="true" aria-labelledby="dr-fp-title">
+        <h3 id="dr-fp-title">Atur Ulang Password</h3>
+        <p>Masukkan @handle dan kode pemulihan yang kamu simpan saat mendaftar. Password baru minimal 8 karakter (boleh memakai frasa panjang).</p>
+        <div class="dr-modal-field">
+          <label for="dr-fp-handle">@handle</label>
+          <input id="dr-fp-handle" class="auth-input" type="text" placeholder="@username" autocomplete="username" autocapitalize="none" spellcheck="false" />
+        </div>
+        <div class="dr-modal-field">
+          <label for="dr-fp-code">Kode Pemulihan</label>
+          <input id="dr-fp-code" class="auth-input" type="text" placeholder="DR-XXXX-XXXX-XXXX" autocomplete="off" spellcheck="false" />
+        </div>
+        <div class="dr-modal-field">
+          <label for="dr-fp-pw">Password Baru (min. 8 karakter)</label>
+          <input id="dr-fp-pw" class="auth-input" type="password" placeholder="Buat frasa sandi minimal 8 karakter" autocomplete="new-password" />
+          <div id="dr-fp-caps" class="dr-caps-hint" aria-live="polite"></div>
+        </div>
+        <div class="dr-modal-field">
+          <label for="dr-fp-pw2">Konfirmasi Password Baru</label>
+          <input id="dr-fp-pw2" class="auth-input" type="password" placeholder="Ulangi password baru" autocomplete="new-password" />
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:10px;font-size:0.82rem;">
+          <input id="dr-fp-show" type="checkbox" />
+          <label for="dr-fp-show">Tampilkan password</label>
+        </div>
+        <div id="dr-fp-msg" style="font-size:0.82rem;margin-bottom:10px;min-height:1.2em;" role="status" aria-live="polite"></div>
+        <div class="dr-modal-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="dr-fp-cancel">Batal</button>
+          <button type="button" class="btn btn-sm" id="dr-fp-submit">Perbarui Password</button>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(backdrop);
+
+    const hIn = backdrop.querySelector("#dr-fp-handle");
+    const cIn = backdrop.querySelector("#dr-fp-code");
+    const p1 = backdrop.querySelector("#dr-fp-pw");
+    const p2 = backdrop.querySelector("#dr-fp-pw2");
+    const showCb = backdrop.querySelector("#dr-fp-show");
+    const capsEl = backdrop.querySelector("#dr-fp-caps");
+    const msgEl = backdrop.querySelector("#dr-fp-msg");
+    const cancelBtn = backdrop.querySelector("#dr-fp-cancel");
+    const subBtn = backdrop.querySelector("#dr-fp-submit");
+
+    const close = () => backdrop.remove();
+    cancelBtn.addEventListener("click", close);
+    backdrop.addEventListener("click", (ev) => { if (ev.target === backdrop) close(); });
+    showCb.addEventListener("change", () => {
+      const t = showCb.checked ? "text" : "password";
+      p1.type = t;
+      p2.type = t;
+    });
+    const checkCaps = (ev) => {
+      if (ev.getModifierState && ev.getModifierState("CapsLock")) {
+        capsEl.textContent = "Perhatian: Caps Lock sedang aktif.";
+      } else {
+        capsEl.textContent = "";
+      }
+    };
+    p1.addEventListener("keyup", checkCaps);
+    p2.addEventListener("keyup", checkCaps);
+
+    subBtn.addEventListener("click", async () => {
+      const vh = validateHandleStrict(hIn.value);
+      if (!vh.ok) { msgEl.style.color = "#B43C3C"; msgEl.textContent = vh.error; hIn.focus(); return; }
+      const code = (cIn.value || "").trim().toUpperCase();
+      if (code.length < 8) { msgEl.style.color = "#B43C3C"; msgEl.textContent = "Masukkan kode pemulihan akunmu."; cIn.focus(); return; }
+      if (p1.value.length < 8) { msgEl.style.color = "#B43C3C"; msgEl.textContent = "Password baru minimal 8 karakter."; p1.focus(); return; }
+      if (p1.value !== p2.value) { msgEl.style.color = "#B43C3C"; msgEl.textContent = "Konfirmasi password tidak cocok."; p2.focus(); return; }
+
+      subBtn.disabled = true;
+      msgEl.style.color = "var(--dr-forest, #254C43)";
+      msgEl.textContent = "Memverifikasi kode pemulihan...";
+      try {
+        const resp = await callGsheetApi({
+          action: "reset_password",
+          handle: vh.handle,
+          recoveryCode: code,
+          newPassword: p1.value
+        });
+        if (!resp || !resp.ok) {
+          msgEl.style.color = "#B43C3C";
+          msgEl.textContent = (resp && resp.error) || "Akun atau kode pemulihan tidak cocok.";
+          return;
+        }
+        close();
+        if (resp.recoveryCode) {
+          await showRecoveryCodeModal(vh.handle, resp.recoveryCode);
+        }
+        if (typeof drNotify === "function") {
+          drNotify({ type: "success", title: "Password diperbarui", message: "Silakan masuk kembali menggunakan password barumu." });
+        }
+      } catch (_) {
+        msgEl.style.color = "#B43C3C";
+        msgEl.textContent = "Tidak dapat terhubung ke server. Periksa koneksi internetmu.";
+      } finally {
+        subBtn.disabled = false;
+      }
+    });
+    hIn.focus();
+  }
+
+  function initPhase7AuthHardening() {
+    // 1. Bersihkan jejak pwHash lokal lama agar tidak tersisa di localStorage
+    try {
+      const raw = localStorage.getItem("dirumah_accounts_v1");
+      if (raw && raw.includes("pwHash")) {
+        const obj = JSON.parse(raw);
+        Object.keys(obj || {}).forEach((k) => {
+          if (obj[k] && typeof obj[k] === "object") delete obj[k].pwHash;
+        });
+        localStorage.setItem("dirumah_accounts_v1", JSON.stringify(obj));
+      }
+    } catch (_) {}
+
+    // 2. Dukungan tombol Enter pada kolom password header & tautan Lupa Password di Access Gate
+    const headerPw = document.getElementById("auth-password-input");
+    const headerLoginBtn = document.getElementById("btn-auth-login");
+    if (headerPw && headerLoginBtn && !headerPw.dataset.drEnterBound) {
+      headerPw.dataset.drEnterBound = "1";
+      headerPw.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter") {
+          ev.preventDefault();
+          headerLoginBtn.click();
+        }
+      });
+    }
+
+    const injectForgotLink = () => {
+      const gateForm = document.querySelector(".dr-gate-inline-form");
+      if (gateForm && !gateForm.querySelector(".dr-forgot-link")) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "dr-forgot-link";
+        btn.textContent = "Lupa password? Pulihkan dengan kode pemulihan";
+        btn.addEventListener("click", openForgotPasswordModal);
+        gateForm.appendChild(btn);
+      }
+    };
+    injectForgotLink();
+    window.addEventListener("dirumah:auth-changed", injectForgotLink);
+
+    // 3. Cabut sesi di server secara halus saat user klik Keluar
+    const logoutBtn = document.getElementById("btn-auth-logout");
+    if (logoutBtn && !logoutBtn.dataset.drServerLogout) {
+      logoutBtn.dataset.drServerLogout = "1";
+      logoutBtn.addEventListener("click", () => {
+        const tok = getActiveToken();
+        if (tok && typeof callGsheetApi === "function" && GSHEET_API_URL) {
+          callGsheetApi({ action: "logout", token: tok }).catch(() => {});
+        }
+      }, true);
+    }
+
+    // 4. Validasi sesi ke server sekali per sesi browser agar token kedaluwarsa/dicabut langsung tertangani
+    const active = getActiveHandle();
+    const tok = getActiveToken();
+    if (active && tok && typeof callGsheetApi === "function" && GSHEET_API_URL) {
+      try {
+        const lastCheck = Number(sessionStorage.getItem("dirumah_sess_checked_at") || "0");
+        if (Date.now() - lastCheck > 5 * 60 * 1000) {
+          sessionStorage.setItem("dirumah_sess_checked_at", String(Date.now()));
+          callGsheetApi({ action: "validate_session", token: tok }).then((res) => {
+            if (!res) return;
+            if (res.ok && res.handle) {
+              // Sinkronkan progres terbaru dari server bila akun cocok
+              if (res.progress && res.progress.lessons) {
+                try {
+                  localStorage.setItem(`${STORAGE_KEY}__${res.handle}`, JSON.stringify(res.progress));
+                  if (res.updatedAt) localStorage.setItem(`dirumah_prog_ts__${res.handle}`, res.updatedAt);
+                } catch (_) {}
+              }
+            } else if (res.errorCode === "SESSION_EXPIRED" || res.errorCode === "SESSION_REVOKED" || res.errorCode === "SESSION_INVALID") {
+              setActiveToken("");
+              setActiveHandle("");
+              window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+              if (typeof drNotify === "function") {
+                drNotify({
+                  type: "warning",
+                  title: "Sesi akun berakhir",
+                  message: "Sesi akunmu telah berakhir. Silakan masuk kembali untuk melanjutkan.",
+                  persist: true,
+                  actionLabel: "Masuk kembali",
+                  onAction: () => {
+                    if (typeof saveReturnPath === "function") saveReturnPath(window.location.pathname + window.location.search);
+                    window.location.href = "/#account-auth-bar";
+                  }
+                });
+              }
+            }
+          }).catch(() => {});
+        }
+      } catch (_) {}
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initPhase7AuthHardening();
     window.addEventListener("dirumah:auth-changed", syncHeaderAuthBarDOM);
     syncHeaderAuthBarDOM();
     initBrotyContextualStates();
