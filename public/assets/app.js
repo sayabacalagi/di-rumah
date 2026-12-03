@@ -1728,16 +1728,60 @@ initQolControls(refreshHomeStats);
     const subEl = document.getElementById("raport-subtitle");
     const sumEl = document.getElementById("raport-summary");
     const tblWrap = document.getElementById("raport-table-wrap");
+    const chartSection = canvas.closest("section");
+
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
 
     function renderRaport() {
       const activeHandle = getActiveHandle();
+
       if (!activeHandle) {
-        if (titleEl) titleEl.textContent = "Raport Belajar (Mode Tamu)";
-        if (subEl) subEl.textContent = "Masuk dengan @handle di atas untuk melihat grafik dan riwayat nilai akunmu.";
-      } else {
-        if (titleEl) titleEl.textContent = `Raport ${activeHandle}`;
-        if (subEl) subEl.textContent = `Ringkasan progres & perbandingan skor Awal vs Akhir untuk ${activeHandle}.`;
+        if (titleEl) titleEl.textContent = "Raport Belajar";
+        if (subEl) subEl.textContent = "Rekap nilai Pretest, Posttest, dan grafik progres tersedia khusus akun @handle.";
+        if (chartSection) chartSection.classList.add("dr-gate-hidden");
+        if (tblWrap) tblWrap.innerHTML = "";
+        if (sumEl) {
+          sumEl.style.display = "block";
+          sumEl.innerHTML = `
+            <section class="dr-handle-gate" role="region" aria-label="Akun @handle diperlukan untuk Raport">
+              <div class="dr-handle-gate-head">
+                <img src="/images/Broty.png" alt="Broty" />
+                <div>
+                  <div class="dr-handle-gate-kicker">Akun @handle Diperlukan</div>
+                  <h2>Masuk atau buat @handle untuk membuka Raport Belajar.</h2>
+                </div>
+              </div>
+              <p>Raport Belajar menyimpan perkembangan nilaimu secara personal sehingga tidak menggunakan mode tamu.</p>
+              <ul class="dr-gate-benefits">
+                <li>Progres belajar &amp; riwayat submateri tersimpan otomatis.</li>
+                <li>Perbandingan nilai Pretest dan Posttest tercatat jelas.</li>
+                <li>Progres dapat disinkronkan lintas perangkat.</li>
+              </ul>
+              <div class="dr-handle-gate-actions">
+                <button type="button" class="btn" id="btn-raport-focus-auth">Masuk / Buat @handle di Atas</button>
+                <a href="/" class="btn btn-secondary">Kembali ke Beranda</a>
+              </div>
+            </section>`;
+          const focusBtn = sumEl.querySelector("#btn-raport-focus-auth");
+          if (focusBtn) {
+            focusBtn.addEventListener("click", () => {
+              const opened = typeof openAccountPrompt === "function"
+                ? openAccountPrompt("Masukkan @handle dan password di atas untuk langsung membuka Raport Belajar.")
+                : false;
+              if (!opened) window.location.href = "/#account-auth-bar";
+            });
+          }
+        }
+        return;
       }
+
+      if (sumEl) sumEl.style.display = "";
+      if (titleEl) titleEl.textContent = `Raport ${activeHandle}`;
+      if (subEl) subEl.textContent = `Rekapitulasi nilai Pretest, Posttest, dan perkembangan belajar ${activeHandle}.`;
 
       const state = loadState();
       const lessons = (state && state.lessons && typeof state.lessons === "object") ? state.lessons : {};
@@ -1745,11 +1789,12 @@ initQolControls(refreshHomeStats);
         const item = lessons[key] || {};
         const pre = item.pretest && item.pretest.submitted && typeof item.pretest.score === "number"
           ? Math.round(item.pretest.score) : null;
-        const post = getRealPosttestScore(item) !== null
-          ? Math.round(getRealPosttestScore(item)) : null;
+        const postRaw = typeof getRealPosttestScore === "function" ? getRealPosttestScore(item) : (item.posttest && typeof item.posttest.score === "number" ? item.posttest.score : null);
+        const post = postRaw !== null ? Math.round(postRaw) : null;
         const slugTail = key.split("/").pop() || key;
         const label = slugTail.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
-        return { key, label, pre, post, done: isLessonCompleted(item) };
+        const done = typeof isLessonCompleted === "function" ? isLessonCompleted(item) : Boolean(item.completed || post !== null);
+        return { key, label, pre, post, done };
       }).filter((e) => e.pre !== null || e.post !== null || e.done);
 
       const doneCount = entries.filter((e) => e.done).length;
@@ -1760,25 +1805,53 @@ initQolControls(refreshHomeStats);
 
       if (sumEl) {
         sumEl.innerHTML =
-          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Akun Aktif</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${sanitizeBasicHtml(activeHandle || "Tamu")}</div></div>` +
-          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Submateri Tercatat</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${entries.length}</div></div>` +
-          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Tuntas</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${doneCount}</div></div>` +
-          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Rata-rata Pre / Post</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${avgPre} / ${avgPost}</div></div>`;
+          `<div style="padding:14px;border:1px solid var(--dr-border,#d8ddd6);border-radius:10px;background:var(--dr-surface-elevated,#fff);"><div style="font-size:0.78rem;color:var(--dr-ink-muted,#5A645E);">Akun Aktif</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${esc(activeHandle)}</div></div>` +
+          `<div style="padding:14px;border:1px solid var(--dr-border,#d8ddd6);border-radius:10px;background:var(--dr-surface-elevated,#fff);"><div style="font-size:0.78rem;color:var(--dr-ink-muted,#5A645E);">Submateri Tercatat</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${entries.length}</div></div>` +
+          `<div style="padding:14px;border:1px solid var(--dr-border,#d8ddd6);border-radius:10px;background:var(--dr-surface-elevated,#fff);"><div style="font-size:0.78rem;color:var(--dr-ink-muted,#5A645E);">Tuntas</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${doneCount}</div></div>` +
+          `<div style="padding:14px;border:1px solid var(--dr-border,#d8ddd6);border-radius:10px;background:var(--dr-surface-elevated,#fff);"><div style="font-size:0.78rem;color:var(--dr-ink-muted,#5A645E);">Rata-rata Pre / Post</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${avgPre} / ${avgPost}</div></div>`;
       }
 
+      if (entries.length === 0) {
+        if (chartSection) chartSection.classList.add("dr-gate-hidden");
+        if (tblWrap) {
+          tblWrap.innerHTML = `
+            <div class="dr-raport-empty-card" role="status">
+              <h3>Belum ada hasil belajar yang tercatat.</h3>
+              <p>Akun <strong>${esc(activeHandle)}</strong> sudah aktif. Mulai dari Pretest pada salah satu submateri untuk melihat perbandingan nilai Pretest dan Posttest di sini.</p>
+              <a href="/#katalog-sistem" class="btn btn-sm">Mulai Jelajahi Materi</a>
+            </div>`;
+        }
+        return;
+      }
+
+      if (chartSection) chartSection.classList.remove("dr-gate-hidden");
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const logicalW = Number(canvas.dataset.logicalW || canvas.getAttribute("width") || 900);
+      const logicalH = Number(canvas.dataset.logicalH || canvas.getAttribute("height") || 340);
+      canvas.dataset.logicalW = String(logicalW);
+      canvas.dataset.logicalH = String(logicalH);
+      if (canvas.width !== logicalW * dpr || canvas.height !== logicalH * dpr) {
+        canvas.width = logicalW * dpr;
+        canvas.height = logicalH * dpr;
+      }
       const ctx = canvas.getContext("2d");
       if (ctx) {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        const textInk = isDark ? "#ECEFEA" : "#292E2B";
+        const gridInk = isDark ? "rgba(236,239,234,0.14)" : "#E5E9E2";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, logicalW, logicalH);
 
         ctx.font = "600 12px sans-serif";
-        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().preBar : "#A7B5A0");
+        ctx.fillStyle = "#A7B5A0";
         ctx.fillRect(56, 10, 14, 14);
-        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
+        ctx.fillStyle = textInk;
         ctx.fillText("Pretest", 76, 21);
 
-        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().postBar : "#254C43");
+        ctx.fillStyle = isDark ? "#4DB69B" : "#254C43";
         ctx.fillRect(140, 10, 14, 14);
-        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
+        ctx.fillStyle = textInk;
         ctx.fillText("Posttest", 160, 21);
 
         const chartLeft = 56;
@@ -1788,70 +1861,62 @@ initQolControls(refreshHomeStats);
         ctx.font = "12px sans-serif";
         [0, 50, 100].forEach((pct) => {
           const y = chartTop + chartH - Math.round((pct / 100) * chartH);
-          ctx.strokeStyle = (typeof getChartPalette === "function" ? getChartPalette().grid : "#e5e9e2");
+          ctx.strokeStyle = gridInk;
           ctx.beginPath();
           ctx.moveTo(chartLeft - 8, y);
           ctx.lineTo(logicalW - 16, y);
           ctx.stroke();
-          ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().muted : "#555");
+          ctx.fillStyle = isDark ? "#9CA8A1" : "#5A645E";
           ctx.fillText(`${pct}%`, 10, y + 4);
         });
 
-        if (entries.length === 0) {
-          ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().muted : "#555");
-          ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", chartLeft + 20, chartTop + chartH / 2);
-        } else {
-          const visible = entries.slice(0, 12);
-          const groupW = Math.max(68, Math.floor((logicalW - chartLeft - 20) / visible.length));
-          visible.forEach((en, idx) => {
-            const x0 = chartLeft + idx * groupW + 6;
-            const barW = Math.max(14, Math.min(24, Math.floor((groupW - 18) / 2)));
+        const visible = entries.slice(0, 12);
+        const groupW = Math.max(68, Math.floor((logicalW - chartLeft - 20) / visible.length));
+        visible.forEach((en, idx) => {
+          const x0 = chartLeft + idx * groupW + 6;
+          const barW = Math.max(14, Math.min(24, Math.floor((groupW - 18) / 2)));
 
-            if (en.pre !== null) {
-              const hPre = Math.max(2, Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH));
-              const yPre = chartTop + chartH - hPre;
-              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().preBar : "#A7B5A0");
-              ctx.fillRect(x0, yPre, barW, hPre);
-              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
-              ctx.fillText(`${en.pre}%`, x0 - 2, Math.max(chartTop + 10, yPre - 4));
-            }
+          if (en.pre !== null) {
+            const hPre = Math.max(2, Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH));
+            const yPre = chartTop + chartH - hPre;
+            ctx.fillStyle = "#A7B5A0";
+            ctx.fillRect(x0, yPre, barW, hPre);
+            ctx.fillStyle = textInk;
+            ctx.fillText(`${en.pre}%`, x0 - 2, Math.max(chartTop + 10, yPre - 4));
+          }
 
-            if (en.post !== null) {
-              const hPost = Math.max(2, Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH));
-              const yPost = chartTop + chartH - hPost;
-              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().postBar : "#254C43");
-              ctx.fillRect(x0 + barW + 4, yPost, barW, hPost);
-              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
-              ctx.fillText(`${en.post}%`, x0 + barW + 2, Math.max(chartTop + 10, yPost - 4));
-            }
+          if (en.post !== null) {
+            const hPost = Math.max(2, Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH));
+            const yPost = chartTop + chartH - hPost;
+            ctx.fillStyle = isDark ? "#4DB69B" : "#254C43";
+            ctx.fillRect(x0 + barW + 4, yPost, barW, hPost);
+            ctx.fillStyle = textInk;
+            ctx.fillText(`${en.post}%`, x0 + barW + 2, Math.max(chartTop + 10, yPost - 4));
+          }
 
-            ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
-            const shortLbl = en.label.length > 12 ? en.label.slice(0, 11) + "…" : en.label;
-            ctx.fillText(shortLbl, x0, logicalH - 14);
-          });
-        }
+          ctx.fillStyle = textInk;
+          const shortLbl = en.label.length > 12 ? en.label.slice(0, 11) + "…" : en.label;
+          ctx.fillText(shortLbl, x0, logicalH - 14);
+        });
       }
 
       if (tblWrap) {
-        if (entries.length === 0) {
-          tblWrap.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">Belum ada riwayat submateri yang terekam pada akun ini.</p>`;
-        } else {
-          const rows = entries.map((en) => {
-            const diff = (en.pre !== null && en.post !== null)
-              ? `${en.post - en.pre >= 0 ? "+" : ""}${en.post - en.pre}%`
-              : "-";
-            return `<tr>` +
-              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;"><a href="/${sanitizeBasicHtml(en.key)}">${sanitizeBasicHtml(en.label)}</a></td>` +
-              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;">${en.pre !== null ? en.pre + "%" : "-"}</td>` +
-              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;">${en.post !== null ? en.post + "%" : "-"}</td>` +
-              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;">${diff}</td>` +
-            `</tr>`;
-          }).join("");
-          tblWrap.innerHTML =
-            `<div class="table-wrap"><table class="dr-raport-table">` +
-            `<thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Submateri</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Pretest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Posttest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Selisih</th></tr></thead>` +
-            `<tbody>${rows}</tbody></table></div>`;
-        }
+        const rows = entries.map((en) => {
+          const diff = (en.pre !== null && en.post !== null)
+            ? `${en.post - en.pre >= 0 ? "+" : ""}${en.post - en.pre}%`
+            : "-";
+          const href = "/" + encodeURI(en.key.replace(/^\/+/, ""));
+          return `<tr>` +
+            `<td><a href="${href}">${esc(en.label)}</a></td>` +
+            `<td>${en.pre !== null ? en.pre + "%" : "-"}</td>` +
+            `<td>${en.post !== null ? en.post + "%" : "-"}</td>` +
+            `<td>${diff}</td>` +
+          `</tr>`;
+        }).join("");
+        tblWrap.innerHTML =
+          `<div class="dr-table-wrap"><table>` +
+          `<thead><tr><th>Submateri</th><th>Pretest</th><th>Posttest</th><th>Selisih</th></tr></thead>` +
+          `<tbody>${rows}</tbody></table></div>`;
       }
     }
 
@@ -2738,6 +2803,256 @@ initQolControls(refreshHomeStats);
     }
   }
 
+
+  const DR_RETURN_KEY = "dirumah_return_to_v1";
+  const DR_ONBOARD_DISMISS_KEY = "dirumah_onboard_dismissed_v1";
+
+  function isSafeInternalRoute(path) {
+    if (!path || typeof path !== "string") return false;
+    const trimmed = path.trim();
+    if (!trimmed.startsWith("/") || trimmed.startsWith("//") || trimmed.includes("://")) return false;
+    if (trimmed === "/" || trimmed === "/index.html") return false;
+    return true;
+  }
+
+  function saveReturnPath(path) {
+    try {
+      if (isSafeInternalRoute(path)) sessionStorage.setItem(DR_RETURN_KEY, path);
+    } catch (_) {}
+  }
+
+  function peekReturnPath() {
+    try {
+      const p = sessionStorage.getItem(DR_RETURN_KEY);
+      return isSafeInternalRoute(p) ? p : "";
+    } catch (_) { return ""; }
+  }
+
+  function consumeReturnPath() {
+    const p = peekReturnPath();
+    try { sessionStorage.removeItem(DR_RETURN_KEY); } catch (_) {}
+    return p;
+  }
+
+  function initPhase6ProductUX() {
+    const activeHandle = getActiveHandle();
+
+    const lessonApp = document.getElementById("lesson-app");
+    if (lessonApp && activeHandle) {
+      const h1 = document.querySelector(".lesson-header h1, main h1");
+      const title = h1 ? h1.textContent.trim() : document.title.split("—")[0].trim();
+      try {
+        localStorage.setItem(`dirumah_last_lesson__${activeHandle}`, JSON.stringify({
+          path: window.location.pathname,
+          title,
+          visitedAt: new Date().toISOString()
+        }));
+      } catch (_) {}
+    }
+
+    const syncGateReturnBehavior = () => {
+      const gate = document.getElementById("dirumah-handle-gate");
+      if (!gate) return;
+      if (!gate.querySelector(".dr-gate-benefits")) {
+        const p = gate.querySelector("p");
+        if (p) {
+          p.innerHTML = 'Materi ini memerlukan akun <strong>@handle</strong>. Silakan masuk atau buat akun terlebih dahulu untuk mengakses Pretest, menyimpan progres belajar, dan melihat raport secara personal.';
+          const ul = document.createElement("ul");
+          ul.className = "dr-gate-benefits";
+          ul.innerHTML = `
+            <li>Progres belajar &amp; tahap pengerjaan tersimpan otomatis.</li>
+            <li>Nilai Pretest dan Posttest tercatat pada raport personal.</li>
+            <li>Progres dapat disinkronkan lintas perangkat.</li>`;
+          p.insertAdjacentElement("afterend", ul);
+        }
+      }
+      const btnOpen = gate.querySelector("#btn-gate-open-auth");
+      if (btnOpen && !btnOpen.dataset.drP6Return) {
+        btnOpen.dataset.drP6Return = "1";
+        btnOpen.addEventListener("click", () => {
+          saveReturnPath(window.location.pathname + window.location.search);
+        }, true);
+      }
+    };
+    syncGateReturnBehavior();
+    window.addEventListener("dirumah:auth-changed", () => {
+      syncGateReturnBehavior();
+      if (getActiveHandle()) {
+        const dest = consumeReturnPath();
+        if (dest && dest !== window.location.pathname + window.location.search) {
+          window.location.href = dest;
+        }
+      }
+    });
+
+    document.addEventListener("click", (ev) => {
+      if (getActiveHandle()) return;
+      const link = ev.target && ev.target.closest ? ev.target.closest("a[data-lesson-slug], a[data-system-slug]") : null;
+      if (!link) return;
+      const href = link.getAttribute("href");
+      if (isSafeInternalRoute(href)) saveReturnPath(href);
+    }, true);
+
+    const authBar = document.getElementById("account-auth-bar");
+    const pendingDest = peekReturnPath();
+    if (authBar && pendingDest && !activeHandle && !document.getElementById("dr-return-banner")) {
+      const b = document.createElement("div");
+      b.id = "dr-return-banner";
+      b.className = "dr-return-banner";
+      b.setAttribute("role", "status");
+      const label = pendingDest.split("/").filter(Boolean).pop() || pendingDest;
+      b.innerHTML = `<span>Masuk atau buat <strong>@handle</strong> untuk langsung kembali ke materi <strong>${label.replace(/-/g, " ")}</strong>.</span><button type="button" class="btn btn-secondary btn-sm" id="dr-clear-return">Batal</button>`;
+      authBar.insertAdjacentElement("afterend", b);
+      b.querySelector("#dr-clear-return").addEventListener("click", () => {
+        consumeReturnPath();
+        b.remove();
+      });
+    }
+
+    const pwInput = document.getElementById("auth-password-input");
+    if (pwInput && !pwInput.closest(".dr-pw-wrap")) {
+      const wrap = document.createElement("span");
+      wrap.className = "dr-pw-wrap";
+      pwInput.parentNode.insertBefore(wrap, pwInput);
+      wrap.appendChild(pwInput);
+      const tgl = document.createElement("button");
+      tgl.type = "button";
+      tgl.className = "dr-pw-toggle";
+      tgl.setAttribute("aria-label", "Tampilkan password");
+      tgl.textContent = "Lihat";
+      tgl.addEventListener("click", () => {
+        const show = pwInput.type === "password";
+        pwInput.type = show ? "text" : "password";
+        tgl.textContent = show ? "Tutup" : "Lihat";
+        tgl.setAttribute("aria-label", show ? "Sembunyikan password" : "Tampilkan password");
+      });
+      wrap.appendChild(tgl);
+    }
+
+    const searchInput = document.querySelector('#catalog-search, #system-search, input[type="search"]');
+    if (searchInput && !searchInput.closest(".dr-search-wrap")) {
+      const sw = document.createElement("span");
+      sw.className = "dr-search-wrap";
+      searchInput.parentNode.insertBefore(sw, searchInput);
+      sw.appendChild(searchInput);
+      const clr = document.createElement("button");
+      clr.type = "button";
+      clr.className = "dr-search-clear";
+      clr.setAttribute("aria-label", "Hapus pencarian");
+      clr.innerHTML = "&times;";
+      const syncClr = () => clr.classList.toggle("is-visible", Boolean(searchInput.value.trim()));
+      searchInput.addEventListener("input", syncClr);
+      clr.addEventListener("click", () => {
+        searchInput.value = "";
+        syncClr();
+        searchInput.dispatchEvent(new Event("input", { bubbles: true }));
+        searchInput.focus();
+      });
+      sw.appendChild(clr);
+      syncClr();
+    }
+
+    const catalogAnchor = document.getElementById("katalog-sistem");
+    if (catalogAnchor) {
+      if (activeHandle && !document.getElementById("dr-continue-card")) {
+        let last = null;
+        try { last = JSON.parse(localStorage.getItem(`dirumah_last_lesson__${activeHandle}`) || "null"); } catch (_) {}
+        if (last && isSafeInternalRoute(last.path)) {
+          const card = document.createElement("section");
+          card.id = "dr-continue-card";
+          card.className = "dr-continue-card";
+          card.setAttribute("aria-label", "Lanjutkan belajar terakhir");
+          card.innerHTML = `
+            <div>
+              <div class="dr-continue-kicker">Lanjutkan Belajar</div>
+              <div class="dr-continue-title">${last.title.replace(/</g, "&lt;")}</div>
+              <div class="dr-continue-meta">Akun aktif ${activeHandle.replace(/</g, "&lt;")} • Kembali tepat ke materi terakhirmu</div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a href="${last.path}" class="btn btn-sm">Lanjutkan Materi →</a>
+              <a href="/raport" class="btn btn-secondary btn-sm">Buka Raport</a>
+            </div>`;
+          catalogAnchor.parentNode.insertBefore(card, catalogAnchor);
+        }
+      }
+
+      let dismissed = false;
+      try { dismissed = localStorage.getItem(DR_ONBOARD_DISMISS_KEY) === "1"; } catch (_) {}
+      if (!dismissed && !document.getElementById("dr-onboard-strip")) {
+        const strip = document.createElement("section");
+        strip.id = "dr-onboard-strip";
+        strip.className = "dr-onboard-strip";
+        strip.setAttribute("aria-label", "Cara belajar di di-rumah");
+        strip.innerHTML = `
+          <div class="dr-onboard-head">
+            <div>
+              <div class="dr-continue-kicker">Alur Belajar di-rumah</div>
+              <strong style="font-size:0.96rem;">3 langkah singkat untuk mulai belajar</strong>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="dr-dismiss-onboard">Mengerti, tutup</button>
+          </div>
+          <div class="dr-onboard-steps">
+            <div class="dr-onboard-step"><strong>1. Buat atau Masuk @handle</strong>Progres, nilai Pretest/Posttest, dan Raport tersimpan per akun.</div>
+            <div class="dr-onboard-step"><strong>2. Pretest → Materi + Broty</strong>Uji pemahaman awal 1x kesempatan, lalu pelajari rangkuman klinis.</div>
+            <div class="dr-onboard-step"><strong>3. Posttest &amp; Raport</strong>Kunci skor akhir dan pantau grafik perkembanganmu di halaman Raport.</div>
+          </div>`;
+        catalogAnchor.parentNode.insertBefore(strip, catalogAnchor);
+        strip.querySelector("#dr-dismiss-onboard").addEventListener("click", () => {
+          try { localStorage.setItem(DR_ONBOARD_DISMISS_KEY, "1"); } catch (_) {}
+          strip.remove();
+        });
+      }
+    }
+
+    const footer = document.querySelector("footer, .dr-footer");
+    if (footer && !document.getElementById("dr-ux-feedback")) {
+      const fb = document.createElement("section");
+      fb.id = "dr-ux-feedback";
+      fb.className = "dr-container dr-ux-feedback";
+      fb.setAttribute("aria-label", "Umpan balik pengalaman belajar");
+      fb.innerHTML = `
+        <strong style="font-size:0.9rem;">Bagaimana pengalaman belajarmu di di-rumah?</strong>
+        <div class="dr-ux-fb-pills" role="group" aria-label="Pilihan pengalaman belajar">
+          <button type="button" class="dr-ux-fb-pill" data-rating="Sangat mudah">Sangat mudah</button>
+          <button type="button" class="dr-ux-fb-pill" data-rating="Cukup mudah">Cukup mudah</button>
+          <button type="button" class="dr-ux-fb-pill" data-rating="Membingungkan">Membingungkan</button>
+          <button type="button" class="dr-ux-fb-pill" data-rating="Mengalami kendala">Mengalami kendala</button>
+        </div>
+        <div id="dr-ux-fb-detail" class="hidden" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+          <input id="dr-ux-fb-note" type="text" class="auth-input" placeholder="Opsional: apa yang menurutmu perlu diperbaiki?" style="flex:1 1 240px;" />
+          <button type="button" class="btn btn-sm" id="dr-ux-fb-send">Kirim Masukan</button>
+        </div>
+        <div id="dr-ux-fb-msg" style="font-size:0.82rem;margin-top:6px;color:var(--dr-forest,#254C43);" aria-live="polite"></div>`;
+      footer.parentNode.insertBefore(fb, footer);
+
+      let chosen = "";
+      const detail = fb.querySelector("#dr-ux-fb-detail");
+      const noteEl = fb.querySelector("#dr-ux-fb-note");
+      const msgEl = fb.querySelector("#dr-ux-fb-msg");
+      fb.querySelectorAll(".dr-ux-fb-pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          chosen = pill.dataset.rating || "";
+          fb.querySelectorAll(".dr-ux-fb-pill").forEach((p) => p.classList.toggle("is-selected", p === pill));
+          detail.classList.remove("hidden");
+        });
+      });
+      fb.querySelector("#dr-ux-fb-send").addEventListener("click", () => {
+        if (!chosen) return;
+        const note = (noteEl.value || "").trim().slice(0, 300);
+        try {
+          const hist = JSON.parse(localStorage.getItem("dirumah_ux_feedback_v1") || "[]");
+          hist.push({ rating: chosen, note, page: window.location.pathname, at: new Date().toISOString() });
+          localStorage.setItem("dirumah_ux_feedback_v1", JSON.stringify(hist.slice(-20)));
+        } catch (_) {}
+        if (typeof callGsheetApi === "function" && GSHEET_API_URL) {
+          callGsheetApi({ action: "material_request", module: "UX Feedback", topic: `[${chosen}] ${window.location.pathname}`, note }).catch(() => {});
+        }
+        detail.classList.add("hidden");
+        msgEl.textContent = "Terima kasih atas masukanmu — sangat membantu kami menyempurnakan di-rumah.";
+      });
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2756,6 +3071,7 @@ initQolControls(refreshHomeStats);
     initLessonWayfinding();
     initPhase4MobileUX();
     initPhase4BMobilePolish();
+    initPhase6ProductUX();
     initCheerWall();
     initSystemPage();
     initLessonPage();
@@ -2765,125 +3081,3 @@ initQolControls(refreshHomeStats);
     initSubmateriEditorialPolish();
   });
 })();
-
-/* === RAPORT CHART RENDERER === */
-function drEscHtml(s) {
-  return String(s == null ? "" : s)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-document.addEventListener("DOMContentLoaded", function () {
-  var canvas = document.getElementById("raport-chart-canvas");
-  if (!canvas) return;
-  var activeHandle = typeof getActiveHandle === "function" ? getActiveHandle() : "";
-  var titleEl = document.getElementById("raport-title");
-  var subEl = document.getElementById("raport-subtitle");
-  var sumEl = document.getElementById("raport-summary");
-  var tblWrap = document.getElementById("raport-table-wrap");
-  var chartSection = canvas.closest("section");
-
-  if (!activeHandle) {
-    if (titleEl) titleEl.textContent = "Raport Belajar";
-    if (subEl) subEl.textContent = "Halaman raport khusus akun @handle terdaftar.";
-    if (chartSection) chartSection.classList.add("dr-gate-hidden");
-    if (tblWrap) tblWrap.innerHTML = "";
-    if (sumEl) {
-      sumEl.style.display = "block";
-      sumEl.innerHTML =
-        '<section class="dr-handle-gate" role="region" aria-label="Buat @handle untuk melihat Raport">' +
-          '<div class="dr-handle-gate-head">' +
-            '<img src="/images/Broty.png" alt="Broty" />' +
-            '<div>' +
-              '<div class="dr-handle-gate-kicker">Akun @handle Diperlukan</div>' +
-              '<h2>Buat @handle dulu untuk membuka Raport Belajar.</h2>' +
-            '</div>' +
-          '</div>' +
-          '<p>Mode tamu tidak dipakai di Raport Belajar. Silakan buat akun <strong>@handle</strong> baru atau masuk terlebih dahulu agar nilai Pretest, Posttest, dan grafik progresmu tersimpan.</p>' +
-          '<div class="dr-handle-gate-actions">' +
-            '<a href="/#account-auth-bar" class="btn" id="btn-raport-make-handle">Buat / Masuk @handle</a>' +
-            '<a href="/" class="btn btn-secondary">Kembali ke Beranda</a>' +
-          '</div>' +
-        '</section>';
-    }
-    return;
-  }
-
-  if (chartSection) chartSection.classList.remove("dr-gate-hidden");
-  if (sumEl) sumEl.style.display = "";
-  if (titleEl) titleEl.textContent = "Raport " + activeHandle;
-  if (subEl) subEl.textContent = "Rekapitulasi nilai pretest, posttest, dan progres belajar " + activeHandle + ".";
-
-  var state = typeof loadState === "function" ? loadState() : { lessons: {} };
-  var lessons = (state && state.lessons) || {};
-  var entries = Object.keys(lessons).map(function (key) {
-    var item = lessons[key] || {};
-    var pre = item.pretest && typeof item.pretest.score === "number" ? item.pretest.score : null;
-    var post = item.posttest && typeof item.posttest.score === "number" ? item.posttest.score : null;
-    return { label: key.split("/").pop() || key, pre: pre, post: post, done: Boolean(item.completed || post !== null) };
-  });
-
-  if (sumEl) {
-    var doneCount = entries.filter(function (e) { return e.done; }).length;
-    sumEl.innerHTML =
-      '<div style="padding:12px;border:1px solid var(--border,#d8ddd6);border-radius:10px;"><div style="font-size:0.8rem;color:var(--muted);">Akun Aktif</div><div style="font-size:1.1rem;font-weight:700;">' + activeHandle + '</div></div>' +
-      '<div style="padding:12px;border:1px solid var(--border,#d8ddd6);border-radius:10px;"><div style="font-size:0.8rem;color:var(--muted);">Submateri Tercatat</div><div style="font-size:1.1rem;font-weight:700;">' + entries.length + '</div></div>' +
-      '<div style="padding:12px;border:1px solid var(--border,#d8ddd6);border-radius:10px;"><div style="font-size:0.8rem;color:var(--muted);">Selesai / Posttest</div><div style="font-size:1.1rem;font-weight:700;">' + doneCount + '</div></div>';
-  }
-
-  var dpr = Math.min(window.devicePixelRatio || 1, 2);
-  var logicalW = Number(canvas.dataset.logicalW || canvas.getAttribute("width") || 900);
-  var logicalH = Number(canvas.dataset.logicalH || canvas.getAttribute("height") || 340);
-  canvas.dataset.logicalW = String(logicalW);
-  canvas.dataset.logicalH = String(logicalH);
-  if (canvas.width !== logicalW * dpr || canvas.height !== logicalH * dpr) {
-    canvas.width = logicalW * dpr;
-    canvas.height = logicalH * dpr;
-  }
-  var ctx = canvas.getContext("2d");
-  if (ctx) {
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, logicalW, logicalH);
-    ctx.font = "12px sans-serif";
-    ctx.fillStyle = "#555";
-    ctx.fillText("0%", 12, logicalH - 36);
-    ctx.fillText("50%", 6, logicalH / 2);
-    ctx.fillText("100%", 2, 24);
-
-    if (entries.length === 0) {
-      ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", 70, logicalH / 2);
-    } else {
-      var chartLeft = 52;
-      var chartTop = 20;
-      var chartH = logicalH - 64;
-      var groupW = Math.max(56, Math.floor((logicalW - chartLeft - 20) / entries.length));
-      entries.slice(0, 12).forEach(function (en, idx) {
-        var x0 = chartLeft + idx * groupW;
-        var barW = Math.max(10, Math.min(20, Math.floor(groupW / 3)));
-        if (en.pre !== null) {
-          var hPre = Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH);
-          ctx.fillStyle = "#A7B5A0";
-          ctx.fillRect(x0, chartTop + chartH - hPre, barW, hPre);
-        }
-        if (en.post !== null) {
-          var hPost = Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH);
-          ctx.fillStyle = "#254C43";
-          ctx.fillRect(x0 + barW + 4, chartTop + chartH - hPost, barW, hPost);
-        }
-        ctx.fillStyle = "#292E2B";
-        ctx.fillText(en.label.slice(0, 10), x0, logicalH - 14);
-      });
-    }
-  }
-
-  if (tblWrap && entries.length > 0) {
-    var rows = entries.map(function (en) {
-      return "<tr><td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + drEscHtml(en.label) + "</td>" +
-             "<td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + (en.pre !== null ? en.pre + "%" : "-") + "</td>" +
-             "<td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + (en.post !== null ? en.post + "%" : "-") + "</td></tr>";
-    }).join("");
-    tblWrap.innerHTML = "<table style='width:100%;border-collapse:collapse;font-size:0.9rem;'><thead><tr><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Submateri</th><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Pretest</th><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Posttest</th></tr></thead><tbody>" + rows + "</tbody></table>";
-  }
-});

@@ -4896,3 +4896,270 @@ body.dr-kbd-open .quiz-actions {
     justify-content: center;
   }
 }
+
+
+/* ==========================================================================
+   PHASE 6: UX, RETURN-PATH, ONBOARDING, QOL & FEEDBACK SYSTEM
+   ========================================================================== */
+
+/* 1. Access Gate Benefits List & Context Banner */
+.dr-gate-benefits {
+  margin: 0 0 18px;
+  padding: 12px 14px 12px 30px;
+  border-radius: var(--dr-radius-sm, 8px);
+  background: var(--dr-mist, #E5E9E2);
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-gate-benefits li {
+  margin-bottom: 4px;
+}
+
+.dr-gate-benefits li:last-child {
+  margin-bottom: 0;
+}
+
+.dr-return-banner {
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  border-radius: var(--dr-radius-sm, 8px);
+  border: 1px solid var(--dr-forest, #254C43);
+  background: var(--dr-mist, #E5E9E2);
+  color: var(--dr-ink, #292E2B);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* 2. Password Visibility Toggle & Clear-Search Control */
+.dr-pw-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.dr-pw-wrap input {
+  padding-right: 36px !important;
+  width: 100%;
+}
+
+.dr-pw-toggle {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dr-ink-muted, #5A645E);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dr-search-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+.dr-search-wrap input {
+  padding-right: 36px !important;
+  width: 100%;
+}
+
+.dr-search-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--dr-surface-secondary, #ECE8DE);
+  color: var(--dr-ink, #292E2B);
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.dr-search-clear.is-visible {
+  display: inline-flex;
+}
+
+/* 3. Dismissible Onboarding Strip & Continue Learning Card */
+.dr-onboard-strip,
+.dr-continue-card {
+  margin: 0 0 20px;
+  padding: 16px 18px;
+  border-radius: var(--dr-radius-md, 12px);
+  border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
+  background: var(--dr-surface-elevated, #FFFFFF);
+  box-shadow: var(--dr-shadow-xs);
+}
+
+.dr-onboard-head,
+.dr-continue-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dr-onboard-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+.dr-onboard-step {
+  padding: 10px 12px;
+  border-radius: var(--dr-radius-sm, 8px);
+  background: var(--dr-surface, #FAF8F3);
+  border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.09));
+}
+
+.dr-onboard-step strong {
+  display: block;
+  color: var(--dr-ink, #292E2B);
+  margin-bottom: 2px;
+}
+
+.dr-continue-card {
+  border-left: 3.5px solid var(--dr-forest, #254C43);
+}
+
+.dr-continue-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--dr-forest, #254C43);
+}
+
+.dr-continue-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--dr-ink, #292E2B);
+  margin: 2px 0;
+}
+
+.dr-continue-meta {
+  font-size: 0.83rem;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+/* 4. Informative Raport Empty State (for Newly Registered Accounts) */
+.dr-raport-empty-card {
+  margin: 18px 0;
+  padding: 24px 20px;
+  border-radius: var(--dr-radius-md, 12px);
+  border: 1px dashed var(--dr-border-strong, rgba(41, 46, 43, 0.22));
+  background: var(--dr-surface, #FAF8F3);
+  text-align: center;
+}
+
+.dr-raport-empty-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-raport-empty-card p {
+  margin: 0 auto 14px;
+  max-width: 48ch;
+  font-size: 0.88rem;
+  line-height: 1.58;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+/* 5. Optional Unobtrusive UX Feedback Card */
+.dr-ux-feedback {
+  margin: 28px auto 0;
+  padding: 16px 18px;
+  border-radius: var(--dr-radius-md, 12px);
+  border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
+  background: var(--dr-surface, #FAF8F3);
+}
+
+.dr-ux-fb-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.dr-ux-fb-pill {
+  padding: 7px 12px;
+  min-height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--dr-border-strong, rgba(41, 46, 43, 0.2));
+  background: var(--dr-surface-elevated, #FFFFFF);
+  color: var(--dr-ink, #292E2B);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dr-ux-fb-pill.is-selected {
+  background: var(--dr-forest, #254C43);
+  border-color: var(--dr-forest, #254C43);
+  color: #FAF8F3;
+}
+
+/* Dark Mode Consistency */
+[data-theme="dark"] .dr-gate-benefits,
+[data-theme="dark"] .dr-return-banner {
+  background: rgba(77, 182, 155, 0.12);
+  color: var(--dr-ink, #ECEFEA);
+}
+
+[data-theme="dark"] .dr-onboard-strip,
+[data-theme="dark"] .dr-continue-card,
+[data-theme="dark"] .dr-ux-feedback,
+[data-theme="dark"] .dr-raport-empty-card {
+  background: var(--dr-surface, #181F1C);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
+}
+
+[data-theme="dark"] .dr-onboard-step,
+[data-theme="dark"] .dr-ux-fb-pill {
+  background: var(--dr-surface-elevated, #1E2723);
+  color: var(--dr-ink, #ECEFEA);
+}
+
+[data-theme="dark"] .dr-ux-fb-pill.is-selected {
+  background: var(--dr-forest, #4DB69B);
+  color: #0E1714;
+}
+
+@media (max-width: 768px) {
+  .dr-onboard-steps {
+    grid-template-columns: 1fr;
+  }
+  #account-auth-bar .dr-pw-wrap {
+    width: 100%;
+  }
+}
