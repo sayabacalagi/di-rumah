@@ -518,7 +518,7 @@ def build():
 <div class="compact-hero">
           <div>
             <h1>Sistem {html.escape(sys['name'])}</h1>
-            <p>Pilih submateri di bawah. Kerjakan Pretest dulu (1x kesempatan), baca bareng Broty, lalu kunci nilai Posttest!</p>
+            <p>Pilih submateri di bawah—cek baseline di Pretest, bedah materi bareng Broty, lalu kunci skor akhirmu di Posttest.</p>
           </div>
           <div class="hero-stats">
             <div class="hero-pill">
@@ -667,7 +667,7 @@ def build():
     <div class="compact-hero">
       <div>
         <h1>🩺 di-rumah — Untuk Sejawat</h1>
-        <p>Pretest dengan satu kesempatan. • Belajar bareng Broty (slang &amp; mnemonik) • Hasil posttest tersimpan setelah memenuhi ketentuan pengerjaan.</p>
+        <p>Cek baseline lewat Pretest, bedah konsep bareng Broty, lalu kunci skor akhirmu di Posttest.</p>
       </div>
       <div class="hero-stats">
         <div class="hero-pill">
@@ -712,7 +712,7 @@ def build():
 
     <section class="req-box" aria-labelledby="req-heading">
       <h2 id="req-heading">📩 Request Materi Baru (Publik)</h2>
-      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang ingin dibahas bersama? Kirimkan usulan materi di sini—tersimpan rapi dan siap dirangkum ke catatan <code>.md</code> di Obsidian.</p>
+      <p style="margin:0;font-size:0.86rem;color:var(--muted);">Ada topik atau sistem organ yang ingin dibahas? Tulis usulanmu di sini untuk masuk antrean materi di-rumah.</p>
       <form id="material-request-form" data-endpoint="">
         <div class="req-grid">
           <input id="req-module" class="auth-input" type="text" placeholder="Sistem / Modul (cth: Pediatri, Bedah, Kardiologi)" aria-label="Sistem atau modul yang diminta" />
@@ -788,7 +788,7 @@ def write_raport_page(public_dir: Path):
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
       <div>
         <h1 id="raport-title" style="margin:0;">Raport Belajar</h1>
-        <p id="raport-subtitle" style="margin:4px 0 0;color:var(--muted);">Ringkasan progres pretest, posttest, dan grafik capaian per submateri.</p>
+        <p id="raport-subtitle" style="margin:4px 0 0;color:var(--muted);">Ringkasan progres & perbandingan skor Awal vs Akhir per submateri.</p>
       </div>
       <a class="btn btn-secondary btn-sm" href="/index.html">Kembali ke Beranda</a>
     </div>

@@ -48,7 +48,7 @@ E. Defisiensi GH
 A. Insulin dan IGF-I  
 B. TSH dan LH  
 C. GH dan PRL  
-D. Aktivin dan TGF-β  
+D. Aktivin dan TGF-ββ  
 E. Glukagon dan PTH
 
 8. Reseptor GH dan PRL termasuk keluarga reseptor…  

@@ -534,7 +534,7 @@
       if (topicInput) topicInput.value = "";
       if (noteInput) noteInput.value = "";
       if (statusEl) {
-        statusEl.textContent = `Request "${topVal}" tersimpan & siap diproses ke catatan .md!`;
+        statusEl.textContent = `Usulan "${topVal}" sudah masuk antrean. Terima kasih sudah ikut melengkapi di-rumah.`;
         statusEl.style.color = "var(--primary)";
       }
     });
@@ -1147,15 +1147,15 @@
         if (mode === "pretest") {
           box.innerHTML = `
             <h3>Nilai Pretest Kamu: ${rec.score}% (${rec.correct}/${rec.total} Benar)</h3>
-            <p style="margin:0;font-size:0.9rem;">Kunci jawaban sengaja disembunyikan dulu biar kamu nyari sendiri di bacaan. <strong>Broty</strong> udah tandai bagian yang perlu perhatian di bawah.</p>
+            <p style="margin:0;font-size:0.9rem;">Kunci jawaban masih terkunci supaya kamu nemuin sendiri di materi. <strong>Broty</strong> sudah tandai bagian yang paling perlu kamu cek di bawah.</p>
           `;
         } else {
           const preScore = lessonState.pretest ? lessonState.pretest.score : 0;
           const diff = rec.score - preScore;
           const diffTxt = diff > 0 ? `Naik +${diff}% dari Pretest!` : diff === 0 ? `Sama dengan Pretest (${preScore}%).` : `Turun ${Math.abs(diff)}% dari Pretest (${preScore}%).`;
           const brotyLines = [
-            "Mantap! Poin utamanya udah dapet—cek lagi opsi yang merah biar makin nempel.",
-            "Solid! Kalau masih ada yang meleset, baca ulang ringkasannya sebentar aja.",
+            "Nice progress. Poin utamanya sudah masuk—tinggal review sebentar opsi yang masih merah.",
+            "Solid. Bagian yang meleset cukup dibaca ulang sekilas di ringkasan.",
             "Sip, progresnya aman! Lihat label ✓ Benar dan ✗ Salah di atas buat evaluasi cepat."
           ];
           const pickLine = brotyLines[hashSeed(slug) % brotyLines.length];
@@ -1179,7 +1179,7 @@
           debriefBox.classList.remove("remediation");
           debriefText.innerHTML = `
             <p><strong>Wih, 100% bener semua di Pretest!</strong> 🎉</p>
-            <p>Tetep cek ringkasan dan mnemonik di bawah ya sebelum kunci nilai Posttest.</p>
+            <p>Tetap cek ringkasan dan poin klinis di bawah sebelum kunci skor Posttest.</p>
           `;
           injectBrotyAvatars();
           return;
@@ -1194,9 +1194,9 @@
         }).join("");
 
         debriefText.innerHTML = `
-          <p>Santai, pemanasan itu memang buat ngecek titik buta! Tadi di Pretest kamu sempat meleset di <strong>${wrongIndices.length} poin</strong> ini:</p>
+          <p>Baseline sudah terpetakan. Ada <strong>${wrongIndices.length} poin</strong> dari Pretest yang perlu kamu fokuskan saat membaca:</p>
           <ul style="margin:6px 0 10px;padding-left:20px;">${missedListHtml}</ul>
-          <p>Broty udah kasih <strong>Sorotan Kuning</strong> di bagian materi yang paling nyambung di bawah. Baca santai dulu, baru sikat Posttest!</p>
+          <p>Broty sudah memberi <strong>sorotan</strong> pada bagian materi yang paling relevan di bawah. Pahami dulu, lalu lanjut ke Posttest.</p>
         `;
 
         const articleEl = document.getElementById("lesson-article-body");
@@ -1234,7 +1234,7 @@
               wrapper.className = "broty-spotlight";
               const tag = document.createElement("div");
               tag.className = "broty-spotlight-tag";
-              tag.textContent = `🩺 Broty Ngingetin (Nyambung Pretest #${idx + 1}): Perhatiin bagian ini`;
+              tag.textContent = `🩺Fokus Broty (Pretest #${idx + 1})`;
               bestBlock.parentNode.insertBefore(wrapper, bestBlock);
               wrapper.appendChild(tag);
               wrapper.appendChild(bestBlock);
@@ -1443,20 +1443,7 @@
   }
 
   function initBrotyContextualStates() {
-    // 1. State 'thinking' di bagian Pretest jika belum ada banner Broty
-    const preStage = document.getElementById("stage-pretest");
-    if (preStage && !preStage.querySelector(".broty-state-banner")) {
-      const qList = preStage.querySelector(".q-list");
-      if (qList) {
-        preStage.insertBefore(
-          createBrotyStateBanner(
-            "thinking",
-            "Pretest dengan satu kesempatan. Jawab sesuai pemahamanmu saat ini—hasilnya dipakai Broty untuk menyorot bagian materi yang paling relevan."
-          ),
-          qList
-        );
-      }
-    }
+    // 1. Pretest dibuat bersih tanpa banner redundan (cukup badge 1x ATTEMPT)
 
     // 2. State 'resting' pada empty state pencarian katalog beranda
     const emptyMsg = document.getElementById("dr-module-empty");
@@ -1567,11 +1554,11 @@
         <div class="dr-handle-gate-head">
           <img src="/images/Broty.png" alt="Broty" />
           <div>
-            <div class="dr-handle-gate-kicker">Akses Khusus Sejawat Terdaftar</div>
-            <h2>Buat @handle belajar dulu, yuk.</h2>
+            <div class="dr-handle-gate-kicker">Masuk dengan @handle</div>
+            <h2>Masuk atau buat @handle dulu.</h2>
           </div>
         </div>
-        <p>Untuk membuka Pretest, materi, dan menyimpan progres belajar lintas perangkat, silakan buat akun <strong>@handle</strong> baru atau masuk terlebih dahulu.</p>
+        <p>Simpan progres, skor Pretest–Posttest, dan raport belajarmu lintas perangkat dengan akun <strong>@handle</strong>.</p>
         <div class="dr-handle-gate-actions">
           <button type="button" class="btn" id="btn-gate-open-auth">Buat / Masuk @handle</button>
           <a href="/" class="btn btn-secondary">Kembali ke Beranda</a>
@@ -1608,26 +1595,19 @@
   /* === PHASE P3: KAOMOJI & READING PROGRESS === */
   const BROTY_KAOMOJI_POOLS = {
     explaining: [
-      "(｡•ᴗ•｡)", "(o･ω･o)", "( ˙▿˙ )", "(◕‿◕)", "(✿◠‿◠)",
-      "(„• ֊ •„)", "(๑´ㅂ`๑)", "( • ⩊ • )", "(*￣▽￣)b", "(b ᵔ▽ᵔ)b",
-      "(o´▽`o)", "( ´ ▽ ` )", "(⁀ᗢ⁀)", "(｡◕‿◕｡)", "(◕ᴗ◕✿)"
+      "(•̀ᴗ•́)و", "( ˙꒳˙ )", "(・∀・)", "(ง •̀_•́)ง", "( ˘͈ ᵕ ˘͈ )"
     ],
     thinking: [
-      "(｡•̀ᴗ-)✧", "(✧ω✧)", "ᕦ(ò_óˇ)ᕤ", "ᕙ(⇀‸↼‶)ᕗ",
-      "(─‿‿─)", "<(￣︶￣)>", "( ‾́ ◡ ‾́ )", "( ˙꒳˙ )", "(¯▿¯)"
+      "(・_・?)", "(¬‿¬)", "( •_•)>⌐■-■", "( ˘•ω•˘ )"
     ],
     celebrating: [
-      "ヽ(・∀・)ﾉ", "(≧◡≦)", "(⌒▽⌒)☆", "٩(｡•́‿•̀｡)۶", "＼(≧▽≦)／",
-      "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧", "°˖✧◝(⁰▿⁰)◜✧˖°", "╰(˶✨ᴗ✨˶)╯", "(๑˃ᴗ˂)ﻭ",
-      "＼(￣▽￣)／", "(*≧ω≦*)", "ヽ(o＾▽＾o)ノ", "⸜(*ˊᗜˋ*)⸝"
+      "\( ﾟヮﾟ)/", "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧", "(๑˃ᴗ˂)ﻭ", "٩(ˊᗜˋ*)و"
     ],
     empathy: [
-      "(っ˘ω˘ς )", "(ノ_<。)ヾ(´ ▽ ` )", "(´-ω-`( _ _ )", "(; ω ; )ヾ(´∀`* )",
-      "(ｏ・_・)ノ”(ノ_<、)", "(⌒_⌒;)", "(￣▽￣*)ゞ", "ᕦ(ò_óˇ)ᕤ", "( ´ ω ` )"
+      "(っ´ω`)ﾉ(╥ω╥)", "( •́ _ •̀ )", "(ง •̀_•́)ง", "( ´ ▽ ` )ﾉ"
     ],
     friends: [
-      "ヾ(・ω・)メ(・ω・)ノ", "ヽ( ⌒o⌒)人(⌒-⌒ )ﾉ", "(*＾ω＾)人(＾ω＾*)",
-      "\\( ˙▿˙ )/\\( ˙▿˙ )/", "(づ｡◕‿‿◕｡)づ", "(◍•ᴗ•◍)♡ ✧*。", "(^人^)"
+      "(•̀ᴗ•́)و", "( ´ ▽ ` )ﾉ", "(๑•̀ㅂ•́)و✧"
     ]
   };
 
@@ -1770,7 +1750,7 @@
         if (subEl) subEl.textContent = "Masuk dengan @handle di atas untuk melihat grafik dan riwayat nilai akunmu.";
       } else {
         if (titleEl) titleEl.textContent = `Raport ${activeHandle}`;
-        if (subEl) subEl.textContent = `Rekapitulasi nilai pretest, posttest, dan progres belajar ${activeHandle}.`;
+        if (subEl) subEl.textContent = `Ringkasan progres & perbandingan skor Awal vs Akhir untuk ${activeHandle}.`;
       }
 
       const state = loadState();

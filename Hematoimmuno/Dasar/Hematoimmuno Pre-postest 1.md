@@ -18,7 +18,7 @@ E. Eritrosit
 
 3. Dendritik sel plasmacytoid (*plasmacytoid DC*) terutama berperan sebagai…  
 A. APC yang sangat efisien  
-B. Produsen interferon tipe I yang poten, terutama IFN-α  
+B. Produsen interferon tipe I yang poten, terutama IFN-αα  
 C. Sel fagosit utama bakteri  
 D. Sel pembunuh alami  
 E. Produsen antibodi
