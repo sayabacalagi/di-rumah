@@ -2656,3 +2656,143 @@ button,
     text-align: right;
   }
 }
+
+
+/* === PESAN SEMANGAT WALL === */
+.dr-cheers-section {
+  padding: 56px 0;
+  border-top: 1px solid var(--dr-border, #D6DBD1);
+}
+.dr-cheer-form {
+  background: var(--surface, #FAF8F3);
+  border: 1px solid var(--dr-border, #D6DBD1);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 18px;
+}
+.dr-cheer-textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 68px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+.dr-cheer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+.dr-cheer-identity {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.dr-cheer-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--dr-border, #D6DBD1);
+  background: var(--bg, #F4F1EA);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+.dr-cheer-pill.is-disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.dr-cheer-pill input[type="radio"] {
+  accent-color: var(--primary, #254C43);
+  margin: 0;
+}
+.dr-cheer-submit-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dr-cheer-count {
+  font-size: 0.78rem;
+  color: var(--muted, #5c6660);
+}
+.dr-cheers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.dr-cheer-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--dr-border, #D6DBD1);
+  background: var(--surface, #FFFFFF);
+  color: var(--ink, #292E2B);
+}
+.dr-cheer-text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  word-break: break-word;
+}
+.dr-cheer-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--muted, #5c6660);
+  border-top: 1px dashed var(--dr-border, #E5E9E2);
+  padding-top: 8px;
+}
+.dr-cheer-author {
+  font-weight: 700;
+  color: var(--primary, #254C43);
+}
+.dr-cheer-author.is-anon {
+  color: var(--muted, #5c6660);
+  font-style: italic;
+}
+.dr-cheer-empty {
+  grid-column: 1 / -1;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--muted, #5c6660);
+  border: 1px dashed var(--dr-border, #D6DBD1);
+  border-radius: 12px;
+}
+[data-theme="dark"] .dr-cheer-form,
+[data-theme="dark"] .dr-cheer-card {
+  background: var(--surface, #1d2421);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+[data-theme="dark"] .dr-cheer-pill {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+[data-theme="dark"] .dr-cheer-author:not(.is-anon) {
+  color: #8fd3c1;
+}
+@media (max-width: 1024px) {
+  .dr-cheers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .dr-cheers-grid {
+    grid-template-columns: 1fr;
+  }
+}

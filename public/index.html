@@ -302,7 +302,45 @@
     </section>
 
     <!-- 6. MATERIAL REQUEST -->
-    <section class="dr-request req-box" id="request-materi" aria-labelledby="req-heading">
+    <!-- PESAN SEMANGAT SEJAWAT -->
+<section class="dr-cheers-section" id="pesan-semangat" aria-labelledby="dr-cheers-heading">
+  <div class="dr-container">
+    <div class="dr-section-header">
+      <div>
+        <p class="dr-eyebrow">RUANG SEMANGAT</p>
+        <h2 id="dr-cheers-heading" class="dr-section-title">Titip pesan untuk sejawat.</h2>
+        <p class="dr-section-sub">Menampilkan 8 pesan terbaru—bisa kirim anonim atau pakai @handle kamu.</p>
+      </div>
+    </div>
+
+    <form id="cheer-form" class="dr-cheer-form">
+      <textarea id="cheer-message-input" class="dr-input dr-cheer-textarea" maxlength="240" rows="2" placeholder="Tulis pesan semangat singkat untuk sejawat yang sedang belajar atau jaga..." aria-label="Pesan semangat" required></textarea>
+      <div class="dr-cheer-controls">
+        <div class="dr-cheer-identity" role="radiogroup" aria-label="Pilihan identitas pengirim">
+          <label class="dr-cheer-pill">
+            <input type="radio" name="cheer-identity" value="anon" id="cheer-opt-anon" checked />
+            <span>Anonim</span>
+          </label>
+          <label class="dr-cheer-pill" id="cheer-opt-handle-wrap">
+            <input type="radio" name="cheer-identity" value="handle" id="cheer-opt-handle" />
+            <span id="cheer-opt-handle-label">@handle (masuk dulu)</span>
+          </label>
+        </div>
+        <div class="dr-cheer-submit-wrap">
+          <span id="cheer-char-count" class="dr-cheer-count">0/240</span>
+          <button type="submit" id="btn-cheer-submit" class="btn dr-btn dr-btn-primary dr-btn-sm">Kirim Pesan</button>
+        </div>
+      </div>
+      <div id="cheer-status-msg" class="dr-auth-msg" aria-live="polite"></div>
+    </form>
+
+    <div id="cheer-wall-grid" class="dr-cheers-grid" aria-live="polite">
+      <div class="dr-cheer-empty">Memuat pesan semangat terbaru...</div>
+    </div>
+  </div>
+</section>
+
+<section class="dr-request req-box" id="request-materi" aria-labelledby="req-heading">
       <div class="dr-container dr-request-grid">
         <div class="dr-request-intro">
           <p class="dr-eyebrow">KONTRIBUSI SEJAWAT</p>

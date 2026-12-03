@@ -32,7 +32,7 @@
   const REQUESTS_KEY = "dirumah_material_requests_v1";
   const THEME_KEY = "dirumah_theme_v1";
   const TOKEN_KEY = "dirumah_active_token_v1";
-  const GSHEET_API_URL = "https://script.google.com/macros/s/AKfycbxt2CZY8FJISaYVlANGcLdVxDpGzWS8UTMHdjU359WmUx926wqdX-m4inO6yo_k1EiZHA/exec";
+  const GSHEET_API_URL = "https://script.google.com/macros/s/AKfycbxCrwRgC-5O04UQEpXmHhV9chB8xRvKY9kaF3yO0vX0um4Bnos2iTfB3o1tjhEdwAVxkA/exec";
 
   function getActiveToken() {
     try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; }
@@ -2023,6 +2023,144 @@
     applyPosttestPageMode();
   }
 
+
+  function initCheerWall() {
+    const form = document.getElementById("cheer-form");
+    const grid = document.getElementById("cheer-wall-grid");
+    if (!form || !grid) return;
+
+    const CACHE_KEY = "dirumah_cheers_cache_v1";
+    const msgInput = document.getElementById("cheer-message-input");
+    const optAnon = document.getElementById("cheer-opt-anon");
+    const optHandle = document.getElementById("cheer-opt-handle");
+    const optHandleWrap = document.getElementById("cheer-opt-handle-wrap");
+    const optHandleLabel = document.getElementById("cheer-opt-handle-label");
+    const countEl = document.getElementById("cheer-char-count");
+    const statusEl = document.getElementById("cheer-status-msg");
+    const submitBtn = document.getElementById("btn-cheer-submit");
+
+    function setCheerStatus(txt, isErr) {
+      if (!statusEl) return;
+      statusEl.textContent = txt;
+      statusEl.style.color = isErr ? "var(--danger, #b91c1c)" : "var(--primary, #254C43)";
+    }
+
+    function formatShortDate(iso) {
+      if (!iso) return "";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "";
+      return d.toLocaleDateString("id-ID", { day: "numeric", month: "short" });
+    }
+
+    function syncIdentityOptions() {
+      const active = getActiveHandle();
+      if (active) {
+        if (optHandle) optHandle.disabled = false;
+        if (optHandleWrap) optHandleWrap.classList.remove("is-disabled");
+        if (optHandleLabel) optHandleLabel.textContent = `Tampilkan ${active}`;
+      } else {
+        if (optHandle) {
+          optHandle.disabled = true;
+          optHandle.checked = false;
+        }
+        if (optAnon) optAnon.checked = true;
+        if (optHandleWrap) optHandleWrap.classList.add("is-disabled");
+        if (optHandleLabel) optHandleLabel.textContent = "@handle (masuk dulu)";
+      }
+    }
+
+    function renderCheers(items) {
+      const list = Array.isArray(items) ? items.slice(0, 8) : [];
+      if (!list.length) {
+        grid.innerHTML = '<div class="dr-cheer-empty">Belum ada pesan semangat. Jadilah yang pertama menitip pesan untuk sejawat.</div>';
+        return;
+      }
+      grid.innerHTML = list.map((it) => {
+        const isAnon = Boolean(it.anonymous) || String(it.author || "").toLowerCase() === "anonim";
+        const authorTxt = isAnon ? "Anonim" : (it.author || "Anonim");
+        const dateTxt = formatShortDate(it.date);
+        return `
+          <article class="dr-cheer-card">
+            <p class="dr-cheer-text">“${sanitizeBasicHtml(it.message || "")}”</p>
+            <div class="dr-cheer-meta">
+              <span class="dr-cheer-author ${isAnon ? "is-anon" : ""}">${sanitizeBasicHtml(authorTxt)}</span>
+              <span>${sanitizeBasicHtml(dateTxt)}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function fetchCheers() {
+      const cached = safeJsonParse(localStorage.getItem(CACHE_KEY), null);
+      if (Array.isArray(cached) && cached.length) renderCheers(cached);
+      try {
+        const resp = await callGsheetApi({ action: "get_cheers", limit: 8 });
+        if (resp && resp.ok && Array.isArray(resp.items)) {
+          try { localStorage.setItem(CACHE_KEY, JSON.stringify(resp.items)); } catch (e) {}
+          renderCheers(resp.items);
+        } else if (!cached) {
+          renderCheers([]);
+        }
+      } catch (err) {
+        if (!cached) {
+          grid.innerHTML = '<div class="dr-cheer-empty">Belum dapat memuat pesan terbaru saat ini.</div>';
+        }
+      }
+    }
+
+    if (msgInput && countEl) {
+      msgInput.addEventListener("input", () => {
+        countEl.textContent = `${msgInput.value.length}/240`;
+      });
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const rawMsg = (msgInput ? msgInput.value : "").trim();
+      if (rawMsg.length < 3) {
+        setCheerStatus("Tulis pesan minimal 3 karakter.", true);
+        return;
+      }
+      const active = getActiveHandle();
+      const useHandle = Boolean(active && optHandle && optHandle.checked);
+      const isAnon = !useHandle;
+
+      if (submitBtn) submitBtn.disabled = true;
+      setCheerStatus("Mengirim pesan...", false);
+
+      try {
+        const resp = await callGsheetApi({
+          action: "submit_cheer",
+          message: rawMsg,
+          anonymous: isAnon,
+          handle: active
+        });
+        if (!resp || !resp.ok) {
+          setCheerStatus((resp && resp.error) || "Gagal mengirim pesan.", true);
+          return;
+        }
+        if (msgInput) msgInput.value = "";
+        if (countEl) countEl.textContent = "0/240";
+        if (Array.isArray(resp.items)) {
+          try { localStorage.setItem(CACHE_KEY, JSON.stringify(resp.items)); } catch (e) {}
+          renderCheers(resp.items);
+        } else {
+          fetchCheers();
+        }
+        setCheerStatus(isAnon ? "Pesanmu tampil sebagai Anonim." : `Pesanmu tampil sebagai ${active}.`, false);
+      } catch (err) {
+        setCheerStatus("Tidak dapat terhubung ke server. Coba lagi sebentar.", true);
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+
+    window.addEventListener("dirumah:auth-changed", syncIdentityOptions);
+    syncIdentityOptions();
+    fetchCheers();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2032,6 +2170,7 @@
     initBackToTop();
     injectBrotyAvatars();
     initHomePage();
+    initCheerWall();
     initSystemPage();
     initLessonPage();
     initDedicatedPosttestFlow();
