@@ -1656,23 +1656,32 @@
     const scope = document.getElementById("lesson-app") || document.documentElement;
     if (!barWrap || !fill) return;
 
+    let rafId = 0;
+    let lastPct = -1;
+
     const updateBar = () => {
+      rafId = 0;
       const rect = scope.getBoundingClientRect();
       const scrollTop = window.scrollY || window.pageYOffset || 0;
       const scopeTop = rect.top + scrollTop;
       const scrollable = Math.max(1, scope.offsetHeight - window.innerHeight * 0.75);
       const passed = Math.max(0, scrollTop - scopeTop);
       const pct = Math.min(100, Math.max(0, (passed / scrollable) * 100));
-      fill.style.width = pct.toFixed(1) + "%";
-      barWrap.setAttribute("aria-valuenow", String(Math.round(pct)));
+      const rounded = Math.round(pct * 10) / 10;
+      if (rounded === lastPct) return;
+      lastPct = rounded;
+      fill.style.width = rounded.toFixed(1) + "%";
+      barWrap.setAttribute("aria-valuenow", String(Math.round(rounded)));
     };
 
-    window.addEventListener("scroll", updateBar, { passive: true });
-    window.addEventListener("resize", updateBar, { passive: true });
-    if (typeof MutationObserver !== "undefined" && scope) {
-      new MutationObserver(updateBar).observe(scope, { attributes: true, childList: true, subtree: true });
-    }
-    updateBar();
+    const scheduleUpdate = () => {
+      if (!rafId) rafId = window.requestAnimationFrame(updateBar);
+    };
+
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate, { passive: true });
+    window.addEventListener("dirumah:auth-changed", scheduleUpdate);
+    scheduleUpdate();
   }
 
   function decorateBrotyKaomojis() {
