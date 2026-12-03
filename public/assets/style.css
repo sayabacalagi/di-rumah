@@ -5163,3 +5163,67 @@ body.dr-kbd-open .quiz-actions {
     width: 100%;
   }
 }
+
+
+/* === PHASE 6B: INLINE AUTH GATE & RETRY SYNC RECOVERY === */
+.dr-gate-inline-form {
+  margin: 14px 0 12px;
+  padding: 14px;
+  border-radius: var(--dr-radius-sm, 8px);
+  border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.14));
+  background: var(--dr-surface-elevated, #FFFFFF);
+}
+
+.dr-gate-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.dr-gate-fields input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.dr-gate-inline-msg {
+  margin-top: 8px;
+  font-size: 0.83rem;
+  line-height: 1.45;
+  min-height: 1.2em;
+}
+
+.dr-sync-pill.has-retry {
+  pointer-events: auto;
+}
+
+.dr-sync-retry {
+  margin-left: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--dr-border-strong, rgba(41, 46, 43, 0.25));
+  background: var(--dr-surface, #FAF8F3);
+  color: var(--dr-ink, #292E2B);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .dr-gate-inline-form {
+  background: var(--dr-surface-elevated, #1E2723);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
+}
+
+[data-theme="dark"] .dr-sync-retry {
+  background: var(--dr-surface, #181F1C);
+  color: var(--dr-ink, #ECEFEA);
+}
+
+@media (max-width: 640px) {
+  .dr-gate-fields {
+    grid-template-columns: 1fr;
+  }
+}

@@ -71,7 +71,7 @@
       if (res && res.ok) showSyncPill("Progres tersimpan", false, 1800);
       else showSyncPill("Tersimpan lokal", true, 2200);
     }).catch(() => {
-      showSyncPill("Tersimpan lokal (offline)", true, 2200);
+      showSyncPill("Belum tersinkron (tersimpan lokal)", true, 0); showSyncRetryOption(handle, state);
     });
   }
 
@@ -3053,6 +3053,131 @@ initQolControls(refreshHomeStats);
     }
   }
 
+
+  let _drLastFailedSync = null;
+
+  function showSyncRetryOption(handle, state) {
+    _drLastFailedSync = { handle, state };
+    const pill = document.getElementById("dr-sync-pill");
+    if (!pill) return;
+    pill.classList.add("has-retry");
+    let btn = pill.querySelector(".dr-sync-retry");
+    if (!btn) {
+      btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "dr-sync-retry";
+      btn.textContent = "Coba lagi";
+      btn.addEventListener("click", () => {
+        if (!_drLastFailedSync) return;
+        const payload = _drLastFailedSync;
+        _drLastFailedSync = null;
+        pill.classList.remove("has-retry");
+        btn.remove();
+        syncProgressToGsheet(payload.handle, payload.state);
+      });
+      pill.appendChild(btn);
+    }
+  }
+
+  function mountInlineGateAuth() {
+    const gate = document.getElementById("dirumah-handle-gate");
+    if (!gate || getActiveHandle() || gate.querySelector(".dr-gate-inline-form")) return;
+
+    const actions = gate.querySelector(".dr-handle-gate-actions");
+    if (!actions) return;
+
+    const form = document.createElement("div");
+    form.className = "dr-gate-inline-form";
+    form.innerHTML = `
+      <div class="dr-gate-fields">
+        <input id="gate-handle-input" class="auth-input" type="text" placeholder="@username" aria-label="Username @handle" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" />
+        <input id="gate-password-input" class="auth-input" type="password" placeholder="Password (min. 4 karakter)" aria-label="Password akun" autocomplete="current-password" />
+      </div>
+      <div class="dr-handle-gate-actions">
+        <button type="button" class="btn" id="btn-gate-inline-login">Masuk ke Akun</button>
+        <button type="button" class="btn btn-secondary" id="btn-gate-inline-register">Buat Akun Baru</button>
+        <a href="/" class="btn btn-secondary">Kembali ke Beranda</a>
+      </div>
+      <div id="gate-inline-msg" class="dr-gate-inline-msg" role="status" aria-live="polite"></div>
+    `;
+
+    actions.replaceWith(form);
+
+    const hIn = form.querySelector("#gate-handle-input");
+    const pIn = form.querySelector("#gate-password-input");
+    const loginBtn = form.querySelector("#btn-gate-inline-login");
+    const regBtn = form.querySelector("#btn-gate-inline-register");
+    const msgEl = form.querySelector("#gate-inline-msg");
+
+    const setGateMsg = (txt, isErr) => {
+      if (!msgEl) return;
+      msgEl.textContent = txt;
+      msgEl.style.color = isErr ? "var(--dr-danger, #B43C3C)" : "var(--dr-forest, #254C43)";
+    };
+
+    async function runInlineAuth(mode) {
+      const h = normalizeHandle(hIn ? hIn.value : "");
+      const pw = pIn ? pIn.value : "";
+      if (!h || h.length < 2) {
+        setGateMsg("Masukkan @handle minimal 2 karakter terlebih dahulu.", true);
+        if (hIn) hIn.focus();
+        return;
+      }
+      if (!pw || (mode === "register" && pw.length < 4)) {
+        setGateMsg(mode === "register" ? "Password minimal 4 karakter." : "Masukkan password akunmu terlebih dahulu.", true);
+        if (pIn) pIn.focus();
+        return;
+      }
+
+      loginBtn.disabled = true;
+      regBtn.disabled = true;
+      setGateMsg(mode === "register" ? "Mendaftarkan akun @handle..." : "Memverifikasi akun...", false);
+
+      try {
+        const initProg = { schemaVersion: 2, lessons: {} };
+        const payload = mode === "register"
+          ? { action: "register", handle: h, password: pw, progress: initProg }
+          : { action: "login", handle: h, password: pw };
+        const resp = await callGsheetApi(payload);
+        if (!resp || !resp.ok) {
+          setGateMsg((resp && resp.error) || (mode === "register" ? "Gagal membuat akun. Coba @handle lain." : "Username atau password belum cocok. Periksa kembali."), true);
+          return;
+        }
+
+        const acc = loadAccounts();
+        acc[h] = { handle: h, pwHash: simplePasswordDigest(pw), createdAt: new Date().toISOString() };
+        saveAccounts(acc);
+        setActiveToken(resp.token || "");
+        setActiveHandle(h);
+        const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : initProg;
+        remoteProg.schemaVersion = 2;
+        localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
+
+        setGateMsg(`Berhasil masuk sebagai ${h}. Membuka materi...`, false);
+        window.dispatchEvent(new CustomEvent("dirumah:auth-changed"));
+      } catch (_) {
+        setGateMsg("Koneksi ke server sedang terganggu. Periksa internetmu lalu coba lagi.", true);
+      } finally {
+        loginBtn.disabled = false;
+        regBtn.disabled = false;
+      }
+    }
+
+    loginBtn.addEventListener("click", () => runInlineAuth("login"));
+    regBtn.addEventListener("click", () => runInlineAuth("register"));
+    pIn.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter") {
+        ev.preventDefault();
+        runInlineAuth("login");
+      }
+    });
+  }
+
+  function initPhase6BRecoveryAndInlineGate() {
+    mountInlineGateAuth();
+    window.addEventListener("dirumah:auth-changed", mountInlineGateAuth);
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -3072,6 +3197,7 @@ initQolControls(refreshHomeStats);
     initPhase4MobileUX();
     initPhase4BMobilePolish();
     initPhase6ProductUX();
+    initPhase6BRecoveryAndInlineGate();
     initCheerWall();
     initSystemPage();
     initLessonPage();
