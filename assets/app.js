@@ -2765,3 +2765,117 @@ initQolControls(refreshHomeStats);
     initSubmateriEditorialPolish();
   });
 })();
+
+/* === RAPORT CHART RENDERER === */
+document.addEventListener("DOMContentLoaded", function () {
+  var canvas = document.getElementById("raport-chart-canvas");
+  if (!canvas) return;
+  var activeHandle = typeof getActiveHandle === "function" ? getActiveHandle() : "";
+  var titleEl = document.getElementById("raport-title");
+  var subEl = document.getElementById("raport-subtitle");
+  var sumEl = document.getElementById("raport-summary");
+  var tblWrap = document.getElementById("raport-table-wrap");
+  var chartSection = canvas.closest("section");
+
+  if (!activeHandle) {
+    if (titleEl) titleEl.textContent = "Raport Belajar";
+    if (subEl) subEl.textContent = "Halaman raport khusus akun @handle terdaftar.";
+    if (chartSection) chartSection.classList.add("dr-gate-hidden");
+    if (tblWrap) tblWrap.innerHTML = "";
+    if (sumEl) {
+      sumEl.style.display = "block";
+      sumEl.innerHTML =
+        '<section class="dr-handle-gate" role="region" aria-label="Buat @handle untuk melihat Raport">' +
+          '<div class="dr-handle-gate-head">' +
+            '<img src="/images/Broty.png" alt="Broty" />' +
+            '<div>' +
+              '<div class="dr-handle-gate-kicker">Akun @handle Diperlukan</div>' +
+              '<h2>Buat @handle dulu untuk membuka Raport Belajar.</h2>' +
+            '</div>' +
+          '</div>' +
+          '<p>Mode tamu tidak dipakai di Raport Belajar. Silakan buat akun <strong>@handle</strong> baru atau masuk terlebih dahulu agar nilai Pretest, Posttest, dan grafik progresmu tersimpan.</p>' +
+          '<div class="dr-handle-gate-actions">' +
+            '<a href="/#account-auth-bar" class="btn" id="btn-raport-make-handle">Buat / Masuk @handle</a>' +
+            '<a href="/" class="btn btn-secondary">Kembali ke Beranda</a>' +
+          '</div>' +
+        '</section>';
+    }
+    return;
+  }
+
+  if (chartSection) chartSection.classList.remove("dr-gate-hidden");
+  if (sumEl) sumEl.style.display = "";
+  if (titleEl) titleEl.textContent = "Raport " + activeHandle;
+  if (subEl) subEl.textContent = "Rekapitulasi nilai pretest, posttest, dan progres belajar " + activeHandle + ".";
+
+  var state = typeof loadState === "function" ? loadState() : { lessons: {} };
+  var lessons = (state && state.lessons) || {};
+  var entries = Object.keys(lessons).map(function (key) {
+    var item = lessons[key] || {};
+    var pre = item.pretest && typeof item.pretest.score === "number" ? item.pretest.score : null;
+    var post = item.posttest && typeof item.posttest.score === "number" ? item.posttest.score : null;
+    return { label: key.split("/").pop() || key, pre: pre, post: post, done: Boolean(item.completed || post !== null) };
+  });
+
+  if (sumEl) {
+    var doneCount = entries.filter(function (e) { return e.done; }).length;
+    sumEl.innerHTML =
+      '<div style="padding:12px;border:1px solid var(--border,#d8ddd6);border-radius:10px;"><div style="font-size:0.8rem;color:var(--muted);">Akun Aktif</div><div style="font-size:1.1rem;font-weight:700;">' + activeHandle + '</div></div>' +
+      '<div style="padding:12px;border:1px solid var(--border,#d8ddd6);border-radius:10px;"><div style="font-size:0.8rem;color:var(--muted);">Submateri Tercatat</div><div style="font-size:1.1rem;font-weight:700;">' + entries.length + '</div></div>' +
+      '<div style="padding:12px;border:1px solid var(--border,#d8ddd6);border-radius:10px;"><div style="font-size:0.8rem;color:var(--muted);">Selesai / Posttest</div><div style="font-size:1.1rem;font-weight:700;">' + doneCount + '</div></div>';
+  }
+
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  var logicalW = Number(canvas.dataset.logicalW || canvas.getAttribute("width") || 900);
+  var logicalH = Number(canvas.dataset.logicalH || canvas.getAttribute("height") || 340);
+  canvas.dataset.logicalW = String(logicalW);
+  canvas.dataset.logicalH = String(logicalH);
+  if (canvas.width !== logicalW * dpr || canvas.height !== logicalH * dpr) {
+    canvas.width = logicalW * dpr;
+    canvas.height = logicalH * dpr;
+  }
+  var ctx = canvas.getContext("2d");
+  if (ctx) {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, logicalW, logicalH);
+    ctx.font = "12px sans-serif";
+    ctx.fillStyle = "#555";
+    ctx.fillText("0%", 12, logicalH - 36);
+    ctx.fillText("50%", 6, logicalH / 2);
+    ctx.fillText("100%", 2, 24);
+
+    if (entries.length === 0) {
+      ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", 70, logicalH / 2);
+    } else {
+      var chartLeft = 52;
+      var chartTop = 20;
+      var chartH = logicalH - 64;
+      var groupW = Math.max(56, Math.floor((logicalW - chartLeft - 20) / entries.length));
+      entries.slice(0, 12).forEach(function (en, idx) {
+        var x0 = chartLeft + idx * groupW;
+        var barW = Math.max(10, Math.min(20, Math.floor(groupW / 3)));
+        if (en.pre !== null) {
+          var hPre = Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH);
+          ctx.fillStyle = "#A7B5A0";
+          ctx.fillRect(x0, chartTop + chartH - hPre, barW, hPre);
+        }
+        if (en.post !== null) {
+          var hPost = Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH);
+          ctx.fillStyle = "#254C43";
+          ctx.fillRect(x0 + barW + 4, chartTop + chartH - hPost, barW, hPost);
+        }
+        ctx.fillStyle = "#292E2B";
+        ctx.fillText(en.label.slice(0, 10), x0, logicalH - 14);
+      });
+    }
+  }
+
+  if (tblWrap && entries.length > 0) {
+    var rows = entries.map(function (en) {
+      return "<tr><td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + en.label + "</td>" +
+             "<td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + (en.pre !== null ? en.pre + "%" : "-") + "</td>" +
+             "<td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + (en.post !== null ? en.post + "%" : "-") + "</td></tr>";
+    }).join("");
+    tblWrap.innerHTML = "<table style='width:100%;border-collapse:collapse;font-size:0.9rem;'><thead><tr><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Submateri</th><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Pretest</th><th style='text-align:left;padding:6px 8px;border-bottom:2px solid #ccc;'>Posttest</th></tr></thead><tbody>" + rows + "</tbody></table>";
+  }
+});
