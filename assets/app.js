@@ -2536,6 +2536,31 @@ initQolControls(refreshHomeStats);
     }
   }
 
+
+  function initEditorialReadingEnhancements() {
+    // 1. Bungkus tabel medis dalam .dr-table-wrap agar horizontal scroll & sticky header rapi di mobile
+    document.querySelectorAll("#lesson-article-body table, .system-intro table").forEach((tbl) => {
+      if (tbl.closest(".dr-table-wrap")) return;
+      const wrap = document.createElement("div");
+      wrap.className = "dr-table-wrap";
+      wrap.setAttribute("tabindex", "0");
+      wrap.setAttribute("role", "region");
+      wrap.setAttribute("aria-label", "Tabel klinis dapat digeser horizontal");
+      tbl.parentNode.insertBefore(wrap, tbl);
+      wrap.appendChild(tbl);
+    });
+
+    // 2. Rapikan caption gambar medis (pola markdown: gambar diikuti paragraf miring singkat)
+    document.querySelectorAll("#lesson-article-body img").forEach((img) => {
+      const parentP = img.closest("p");
+      if (!parentP) return;
+      const next = parentP.nextElementSibling;
+      if (next && next.tagName === "P" && next.children.length === 1 && next.firstElementChild.tagName === "EM") {
+        next.classList.add("dr-figure-caption");
+      }
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2550,6 +2575,7 @@ initQolControls(refreshHomeStats);
     initQuizUnansweredFocus();
     initPhase2Microinteractions();
     initPhase2BFeedbackStates();
+    initEditorialReadingEnhancements();
     initCheerWall();
     initSystemPage();
     initLessonPage();
