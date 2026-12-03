@@ -3620,19 +3620,18 @@ input[type="checkbox"]:active {
   }
 }
 
-
 /* ==========================================================================
-   PHASE 3: EDITORIAL TYPOGRAPHY & MEDICAL PUBLISHING SYSTEM
+   PHASE 3: EDITORIAL TYPOGRAPHY & MEDICAL PUBLISHING SYSTEM (UNIFIED)
    DM Serif Display (Editorial) • Plus Jakarta Sans (UI) • Inter (Clinical)
    ========================================================================== */
 
 :root {
-  /* 1. Font Families */
+  /* Font Families */
   --dr-font-editorial: "DM Serif Display", Georgia, "Times New Roman", serif;
   --dr-font-ui: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --dr-font-clinical: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* 2. Fluid Typography Scale */
+  /* Fluid Typographic Scale */
   --dr-text-display: clamp(2.25rem, 4.6vw, 3.65rem);
   --dr-text-page-title: clamp(1.75rem, 3.2vw, 2.5rem);
   --dr-text-h2: clamp(1.35rem, 2.2vw, 1.75rem);
@@ -3641,11 +3640,13 @@ input[type="checkbox"]:active {
   --dr-text-body: 0.96rem;
   --dr-text-clinical: clamp(0.97rem, 0.35vw + 0.92rem, 1.035rem);
   --dr-text-secondary: 0.88rem;
-  --dr-text-caption: 0.81rem;
-  --dr-text-label: 0.72rem;
   --dr-text-table: 0.875rem;
+  --dr-text-annotation: 0.82rem;
+  --dr-text-caption: 0.81rem;
+  --dr-text-meta: 0.79rem;
+  --dr-text-label: 0.72rem;
 
-  /* 3. Reading Measure & Rhythm */
+  /* Reading Measure & Vertical Rhythm */
   --dr-measure-editorial: 62ch;
   --dr-measure-clinical: 70ch;
   --dr-leading-tight: 1.12;
@@ -3654,7 +3655,6 @@ input[type="checkbox"]:active {
   --dr-leading-clinical: 1.78;
 }
 
-/* Base UI Font Responsibility */
 body {
   font-family: var(--dr-font-ui);
   font-size: var(--dr-text-body);
@@ -3662,11 +3662,12 @@ body {
 }
 
 /* --- 1. Homepage Editorial Composition --- */
-.dr-eyebrow {
+.dr-eyebrow,
+.group-heading {
   font-family: var(--dr-font-ui);
   font-size: var(--dr-text-label);
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--dr-forest, #254C43);
 }
@@ -3696,9 +3697,11 @@ body {
   text-wrap: balance;
 }
 
-.dr-section-sub {
+.dr-section-sub,
+.compact-hero p {
+  font-family: var(--dr-font-ui);
   font-size: var(--dr-text-secondary);
-  line-height: 1.6;
+  line-height: 1.62;
   color: var(--dr-ink-muted, #5A645E);
   max-width: var(--dr-measure-editorial);
 }
@@ -3717,11 +3720,44 @@ body {
 }
 
 .system-card h3,
-.lesson-card h3 {
+.lesson-card h3,
+.lesson-card-title {
   font-family: var(--dr-font-ui);
   font-weight: 700;
-  letter-spacing: -0.015em;
-  line-height: 1.32;
+  letter-spacing: -0.014em;
+  line-height: 1.34;
+  color: var(--dr-ink, #292E2B);
+}
+
+.lesson-card-title {
+  font-size: 1.02rem;
+  margin-bottom: 6px;
+}
+
+.lesson-card-sub {
+  font-family: var(--dr-font-clinical);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+.lesson-meta,
+.system-meta,
+.dr-meta,
+.article-meta {
+  font-family: var(--dr-font-ui);
+  font-size: var(--dr-text-meta);
+  line-height: 1.45;
+  color: var(--dr-ink-muted, #5A645E);
+  font-variant-numeric: tabular-nums;
+}
+
+.score-pill {
+  font-family: var(--dr-font-ui);
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
 }
 
 .dr-footer,
@@ -3731,17 +3767,43 @@ footer {
   color: var(--dr-ink-muted, #5A645E);
 }
 
-/* --- 2. Medical Article Reading Experience (Digital Textbook) --- */
+/* --- 2. Organ-System & Lesson Page Hierarchy --- */
+.compact-hero {
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--dr-border, rgba(41, 46, 43, 0.11));
+}
+
+.compact-hero h1,
 .lesson-header h1,
 .system-hero h1 {
   font-family: var(--dr-font-editorial);
   font-size: var(--dr-text-page-title);
   font-weight: 400;
-  line-height: 1.18;
+  line-height: 1.17;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
+.group-heading {
+  margin: 28px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--dr-border, rgba(41, 46, 43, 0.11));
+}
+
+.skdi-box {
+  margin: 18px 0 24px;
+  padding: 14px 18px;
+}
+
+.skdi-box > summary {
+  font-family: var(--dr-font-ui);
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: var(--dr-ink, #292E2B);
+}
+
+/* --- 3. Medical Article Long-Form Reading (Digital Textbook) --- */
 #lesson-article-body,
 .system-intro {
   font-family: var(--dr-font-clinical);
@@ -3797,7 +3859,6 @@ footer {
   margin-bottom: 0.4em;
 }
 
-/* Lists & Nested Clinical Lists */
 #lesson-article-body ul,
 #lesson-article-body ol {
   margin-top: 0.4em;
@@ -3821,14 +3882,9 @@ footer {
   margin-bottom: 0.55em;
 }
 
-/* Restrained Clinical Emphasis */
 #lesson-article-body strong {
   font-weight: 650;
   color: var(--dr-ink, #292E2B);
-}
-
-#lesson-article-body em {
-  font-style: italic;
 }
 
 #lesson-article-body hr {
@@ -3837,7 +3893,16 @@ footer {
   margin: 2.2em 0;
 }
 
-/* --- 3. Medical Tables (Textbook Grade & Mobile Scroll) --- */
+.clinical-note,
+.dr-annotation,
+#lesson-article-body small {
+  font-family: var(--dr-font-clinical);
+  font-size: var(--dr-text-annotation);
+  line-height: 1.55;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+/* --- 4. Medical Tables (Textbook Grade, Sticky Header & Scroll Cue) --- */
 .dr-table-wrap {
   width: 100%;
   max-width: 100%;
@@ -3848,6 +3913,25 @@ footer {
   border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
   background: var(--dr-surface-elevated, #FFFFFF);
   box-shadow: var(--dr-shadow-xs, 0 1px 2px rgba(27, 57, 50, 0.04));
+  background-image:
+    linear-gradient(to right, var(--dr-surface-elevated, #FFFFFF), var(--dr-surface-elevated, #FFFFFF)),
+    linear-gradient(to right, var(--dr-surface-elevated, #FFFFFF), var(--dr-surface-elevated, #FFFFFF)),
+    linear-gradient(to right, rgba(27, 57, 50, 0.08), rgba(27, 57, 50, 0)),
+    linear-gradient(to left, rgba(27, 57, 50, 0.08), rgba(27, 57, 50, 0));
+  background-position: left center, right center, left center, right center;
+  background-repeat: no-repeat;
+  background-size: 20px 100%, 20px 100%, 12px 100%, 12px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+
+@media (min-width: 1120px) {
+  #lesson-article-body .dr-table-wrap,
+  #lesson-article-body figure {
+    width: min(84ch, calc(100vw - 96px));
+    max-width: calc(100% + 14ch);
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
 }
 
 .dr-table-wrap table,
@@ -3896,7 +3980,7 @@ footer {
   background: rgba(41, 46, 43, 0.022);
 }
 
-/* --- 4. Medical Figures & Images --- */
+/* --- 5. Medical Figures & Images --- */
 #lesson-article-body figure,
 .dr-figure {
   margin: 1.85em auto;
@@ -3929,7 +4013,7 @@ footer {
   color: var(--dr-ink-muted, #5A645E);
 }
 
-/* --- 5. Callouts & Clinical Pearls (Forest / Sage / Terracotta System) --- */
+/* --- 6. Semantic Callouts & References (Forest / Sage / Terracotta) --- */
 #lesson-article-body .callout,
 #lesson-article-body blockquote:not(.dr-editorial-quote),
 .broty-card {
@@ -3943,16 +4027,35 @@ footer {
   line-height: 1.68;
 }
 
-#lesson-article-body .callout-tip,
-#lesson-article-body .callout[data-callout="tip"],
-.broty-card {
-  border-left-color: var(--dr-forest, #254C43);
+#lesson-article-body .callout-title {
+  font-family: var(--dr-font-ui);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+  color: var(--dr-ink, #292E2B);
+}
+
+#lesson-article-body .callout-note,
+#lesson-article-body .callout-info,
+#lesson-article-body .callout[data-callout="note"],
+#lesson-article-body .callout[data-callout="info"] {
+  border-left-color: var(--dr-sage, #A7B5A0);
+  background: var(--dr-surface, #FAF8F3);
 }
 
 #lesson-article-body .callout-abstract,
 #lesson-article-body .callout[data-callout="abstract"] {
   border-left-color: var(--dr-sage, #A7B5A0);
   background: var(--dr-surface-elevated, #FFFFFF);
+}
+
+#lesson-article-body .callout-important,
+#lesson-article-body .callout-definition,
+#lesson-article-body .callout[data-callout="important"],
+#lesson-article-body .callout[data-callout="definition"] {
+  border-left-color: var(--dr-forest, #254C43);
+  background: var(--dr-mist, #E5E9E2);
 }
 
 #lesson-article-body .callout-warning,
@@ -3962,7 +4065,6 @@ footer {
   background: rgba(199, 123, 91, 0.06);
 }
 
-/* References / Footnotes */
 #lesson-article-body .footnotes,
 #lesson-article-body .references-list {
   margin-top: 2.2em;
@@ -3973,7 +4075,7 @@ footer {
   color: var(--dr-ink-muted, #5A645E);
 }
 
-/* --- 6. Mathematical & Scientific Content (KaTeX) --- */
+/* --- 7. Mathematical & Scientific Content (KaTeX) --- */
 .katex {
   font-size: 1.04em;
 }
@@ -3989,17 +4091,7 @@ footer {
   border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.09));
 }
 
-[data-theme="dark"] .katex,
-[data-theme="dark"] .katex-display {
-  color: var(--dr-ink, #ECEFEA);
-}
-
-[data-theme="dark"] .katex-display {
-  background: var(--dr-surface, #181F1C);
-  border-color: var(--dr-border, rgba(236, 239, 234, 0.12));
-}
-
-/* --- 7. Quiz Clinical Vignette & Option Typography --- */
+/* --- 8. Quiz Clinical Vignette Typography --- */
 .q-card {
   padding: 20px 22px;
 }
@@ -4033,105 +4125,15 @@ footer {
   color: var(--dr-ink-muted, #5A645E);
 }
 
-/* --- 8. Dark Mode Editorial Refinements --- */
-[data-theme="dark"] .dr-table-wrap {
-  background: var(--dr-surface, #181F1C);
-  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
-}
-
-[data-theme="dark"] #lesson-article-body img {
-  /* Pertahankan latar terang tipis di belakang diagram klinis transparan agar garis anatomi/EKG tetap terbaca */
-  background: #F4F1EA;
-  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
-}
-
-[data-theme="dark"] #lesson-article-body strong {
-  color: #F5F7F4;
-}
-
-[data-theme="dark"] #lesson-article-body .callout-warning,
-[data-theme="dark"] #lesson-article-body .callout-danger {
-  background: rgba(217, 142, 108, 0.12) !important;
-  border-left-color: var(--dr-terracotta, #D98E6C) !important;
-}
-
-/* --- 9. Responsive Editorial Design (Tablet & Mobile 360px) --- */
-@media (max-width: 768px) {
-  #lesson-article-body {
-    max-width: 100%;
-    font-size: 0.965rem;
-    line-height: 1.74;
-  }
-
-  .dr-table-wrap th,
-  .dr-table-wrap td {
-    padding: 9px 11px;
-    font-size: 0.83rem;
-  }
-
-  .q-card {
-    padding: 16px;
-  }
-
-  .q-stem,
-  .q-card legend {
-    font-size: 0.95rem;
-  }
-}
-
-
-/* === PHASE 3B: WIDE TABLE BREAKOUT, METADATA TOKENS & WAYFINDING === */
-:root {
-  --dr-text-meta: 0.79rem;
-  --dr-text-annotation: 0.82rem;
-}
-
-/* 1. Metadata & Clinical Annotations */
-.lesson-meta,
-.system-meta,
-.dr-meta,
-.article-meta {
+/* --- 9. Reading Wayfinding (Stage Bar & Unobtrusive Back-to-Top) --- */
+.stage-bar,
+.lesson-stage-nav {
   font-family: var(--dr-font-ui);
-  font-size: var(--dr-text-meta);
-  line-height: 1.45;
-  color: var(--dr-ink-muted, #5A645E);
-  font-variant-numeric: tabular-nums;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
 }
 
-.clinical-note,
-.dr-annotation,
-#lesson-article-body small {
-  font-family: var(--dr-font-clinical);
-  font-size: var(--dr-text-annotation);
-  line-height: 1.55;
-  color: var(--dr-ink-muted, #5A645E);
-}
-
-/* 2. Allow Wide Clinical Tables & Figures Extra Breathing Room on Large Desktop */
-@media (min-width: 1120px) {
-  #lesson-article-body .dr-table-wrap,
-  #lesson-article-body figure {
-    width: min(84ch, calc(100vw - 96px));
-    max-width: calc(100% + 14ch);
-    margin-left: 50%;
-    transform: translateX(-50%);
-  }
-}
-
-/* 3. Subtle Sticky Table Scroll Shadow Cue */
-.dr-table-wrap {
-  background-image:
-    linear-gradient(to right, var(--dr-surface-elevated, #FFFFFF), var(--dr-surface-elevated, #FFFFFF)),
-    linear-gradient(to right, var(--dr-surface-elevated, #FFFFFF), var(--dr-surface-elevated, #FFFFFF)),
-    linear-gradient(to right, rgba(27, 57, 50, 0.08), rgba(27, 57, 50, 0)),
-    linear-gradient(to left, rgba(27, 57, 50, 0.08), rgba(27, 57, 50, 0));
-  background-position: left center, right center, left center, right center;
-  background-repeat: no-repeat;
-  background-size: 20px 100%, 20px 100%, 12px 100%, 12px 100%;
-  background-attachment: local, local, scroll, scroll;
-}
-
-/* 4. Unobtrusive Back-to-Top Wayfinding Button on Long Lessons */
 .dr-back-top {
   position: fixed;
   right: 18px;
@@ -4163,9 +4165,78 @@ footer {
   pointer-events: auto;
 }
 
+/* --- 10. Dark Mode Editorial Refinements --- */
+[data-theme="dark"] .dr-table-wrap {
+  background: var(--dr-surface, #181F1C);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
+}
+
+[data-theme="dark"] #lesson-article-body img {
+  background: #F4F1EA;
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
+}
+
+[data-theme="dark"] #lesson-article-body strong {
+  color: #F5F7F4;
+}
+
+[data-theme="dark"] .katex,
+[data-theme="dark"] .katex-display {
+  color: var(--dr-ink, #ECEFEA);
+}
+
+[data-theme="dark"] .katex-display {
+  background: var(--dr-surface, #181F1C);
+  border-color: var(--dr-border, rgba(236, 239, 234, 0.12));
+}
+
+[data-theme="dark"] #lesson-article-body .callout-important,
+[data-theme="dark"] #lesson-article-body .callout-definition,
+[data-theme="dark"] #lesson-article-body .callout[data-callout="important"],
+[data-theme="dark"] #lesson-article-body .callout[data-callout="definition"] {
+  background: rgba(77, 182, 155, 0.12) !important;
+  border-left-color: var(--dr-forest, #4DB69B) !important;
+}
+
+[data-theme="dark"] #lesson-article-body .callout-note,
+[data-theme="dark"] #lesson-article-body .callout-info,
+[data-theme="dark"] #lesson-article-body .callout[data-callout="note"],
+[data-theme="dark"] #lesson-article-body .callout[data-callout="info"] {
+  background: var(--dr-surface, #181F1C) !important;
+  border-left-color: var(--dr-sage, #7F9684) !important;
+}
+
+[data-theme="dark"] #lesson-article-body .callout-warning,
+[data-theme="dark"] #lesson-article-body .callout-danger,
+[data-theme="dark"] #lesson-article-body .callout[data-callout="warning"] {
+  background: rgba(217, 142, 108, 0.12) !important;
+  border-left-color: var(--dr-terracotta, #D98E6C) !important;
+}
+
 [data-theme="dark"] .dr-back-top {
   background: var(--dr-surface-elevated, #1E2723);
   border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.20));
+}
+
+/* --- 11. Responsive Editorial Adjustments & Reduced Motion --- */
+@media (max-width: 768px) {
+  #lesson-article-body {
+    max-width: 100%;
+    font-size: 0.965rem;
+    line-height: 1.74;
+  }
+  .dr-table-wrap th,
+  .dr-table-wrap td {
+    padding: 9px 11px;
+    font-size: 0.83rem;
+  }
+  .q-card {
+    padding: 16px;
+  }
+  .q-stem,
+  .q-card legend {
+    font-size: 0.95rem;
+  }
 }
 
 @media (max-width: 640px) {
