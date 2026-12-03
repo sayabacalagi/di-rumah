@@ -2129,6 +2129,78 @@ initQolControls(refreshHomeStats);
     fetchCheers();
   }
 
+
+  function initPremiumInteractions() {
+    const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // 1. Scroll-aware translucent header
+    const header = document.querySelector(".dr-header, .site-header");
+    if (header) {
+      let ticking = false;
+      const syncHeader = () => {
+        ticking = false;
+        header.classList.toggle("is-scrolled", (window.scrollY || 0) > 12);
+      };
+      window.addEventListener("scroll", () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(syncHeader);
+        }
+      }, { passive: true });
+      syncHeader();
+    }
+
+    // 2. Smooth theme transition (prevents abrupt color flash)
+    const themeBtn = document.getElementById("theme-toggle");
+    if (themeBtn && !themeBtn.dataset.drSmoothBound) {
+      themeBtn.dataset.drSmoothBound = "1";
+      themeBtn.addEventListener("click", () => {
+        if (reducedMotion) return;
+        document.documentElement.classList.add("dr-theme-transitioning");
+        window.setTimeout(() => {
+          document.documentElement.classList.remove("dr-theme-transitioning");
+        }, 300);
+      }, true);
+    }
+
+    // 3. Quiz option active-state fallback (for browsers without :has())
+    document.addEventListener("change", (ev) => {
+      const target = ev.target;
+      if (!target || target.type !== "radio") return;
+      const group = target.closest(".q-options, fieldset");
+      if (!group) return;
+      group.querySelectorAll(".q-option").forEach((opt) => opt.classList.remove("is-checked"));
+      const parentOpt = target.closest(".q-option");
+      if (parentOpt) parentOpt.classList.add("is-checked");
+    });
+
+    // 4. Restrained IntersectionObserver Scroll Reveal (triggers once)
+    if (!reducedMotion && typeof IntersectionObserver !== "undefined") {
+      const revealTargets = document.querySelectorAll(
+        ".dr-overview, .dr-library, .dr-cheers-section, .dr-about, .dr-oath, .system-card, .lesson-card, #raport-summary, .dr-posttest-cta"
+      );
+      if (revealTargets.length) {
+        const io = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+
+        revealTargets.forEach((el, idx) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.92) return; // jangan sembunyikan elemen above-the-fold
+          el.classList.add("dr-reveal");
+          if (el.classList.contains("system-card") || el.classList.contains("lesson-card")) {
+            el.style.transitionDelay = `${Math.min(idx % 6, 5) * 45}ms`;
+          }
+          io.observe(el);
+        });
+      }
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2138,6 +2210,7 @@ initQolControls(refreshHomeStats);
     initBackToTop();
     injectBrotyAvatars();
     initHomePage();
+    initPremiumInteractions();
     initCheerWall();
     initSystemPage();
     initLessonPage();
