@@ -12,12 +12,12 @@ tags:
   - fisiologi-epidermis
   - fitzpatricks-9th
 ---
-## INTRODUCTION
+## Pendahuluan
 Epidermis berfungsi mempertahankan sawar yang hampir tidak tertembus terhadap lingkungan eksternal sekaligus memperbarui dirinya secara terus-menerus setiap **~2 minggu** dan memperbaiki luka. Keseimbangan homeostasis ini dijalankan melalui program proliferasi dan diferensiasi yang teratur ketat: sel punca/progenitor di lapisan basal memiliki kapasitas pembelahan dan pembaruan diri (*self-renewal*) yang tinggi, sedangkan sel-sel yang bermigrasi ke atas berdiferensiasi untuk membentuk dua struktur sawar utama, yaitu **tight junctions** dan **cornified envelopes**.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Biologi Epidermis Utama
 > * **Dua Sawar Utama Epidermis (*Inside-Out* vs. *Outside-In*):** Diferensiasi terminal epidermis menghasilkan **tight junctions** (berbasis **claudin-1** pada **stratum granulosum**) yang berfungsi sebagai sawar ***inside-out*** (mencegah kehilangan cairan dan ion dari dalam tubuh), serta **cornified envelopes** (pada **stratum korneum**) yang berfungsi sebagai sawar ***outside-in*** (melindungi dari lingkungan luar). Mutasi **claudin-1** menyebabkan defek sawar letal dan iktiosis neonatal.
@@ -28,7 +28,7 @@ Epidermis berfungsi mempertahankan sawar yang hampir tidak tertembus terhadap li
 
 ---
 
-## EPIDERMAL GROWTH, STEM CELLS & PROLIFERATION
+## Pertumbuhan, Sel Punca & Proliferasi Epidermis
 
 ### Sel Punca Epidermis Interfolikular (*Interfollicular Epidermal Stem Cells*)
 * **Sel Punca vs. *Transit-Amplifying Cells*:** Dalam kultur epidermis manusia (pertama kali dikembangkan oleh Howard Green dan dimanfaatkan sebagai terapi regeneratif luka bakar luas), sel progenitor basal bersifat heterogen:
@@ -40,7 +40,7 @@ Epidermis berfungsi mempertahankan sawar yang hampir tidak tertembus terhadap li
 
 ---
 
-## EPIDERMAL DIFFERENTIATION BY LAYER
+## Diferensiasi Epidermis per Lapisan
 
 ### 1. Lapisan Basal (*Stratum Basale*)
 * **Karakteristik Struktural:** Sel kuboid/kolumnar yang aktif bermitosis dan menempel pada membran basalis melalui **hemidesmosom** (berikatan dengan filamen intermediet keratin) serta **focal adhesions** (berikatan dengan aktin filamentosa untuk kelangsungan hidup dan proliferasi sel). Seluruh keratinosit juga memiliki **adherens junctions** (berbasis aktin) dan **desmosom** (berbasis keratin).
@@ -67,7 +67,7 @@ Epidermis berfungsi mempertahankan sawar yang hampir tidak tertembus terhadap li
 
 ---
 
-## KERATIN FAMILY & INHERITED EPIDERMAL BULLOUS DISEASES
+## Keluarga Keratin & Penyakit Bulosa Herediter
 
 Keratin merupakan protein filamen intermediet heterodimer obligat (pasangan **Keratin Tipe I [asam]** dan **Keratin Tipe II [netral-basa]**) yang diekspresikan spesifik menurut jaringan dan lapisan epitel:
 * **Epitel Basal Kompleks:** **K5** (Tipe II) + **K14** (Tipe I) — serta **K15**.
@@ -91,7 +91,7 @@ Keratin merupakan protein filamen intermediet heterodimer obligat (pasangan **Ke
 
 ---
 
-## MULTI-LAYERED REGULATION OF EPIDERMAL DIFFERENTIATION
+## Regulasi Berlapis Diferensiasi Epidermis
 
 > [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Peta Kendali Lapisan Epidermis (Dari Basal ke Korneum):**
@@ -112,5 +112,5 @@ Keratin merupakan protein filamen intermediet heterodimer obligat (pasangan **Ke
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Lechler T. Growth and differentiation of the epidermis. In: Kang S, Amagai M, Bruckner AL, et al, eds. *Fitzpatrick's Dermatology*. 9th ed. McGraw Hill; 2019:chap 5.

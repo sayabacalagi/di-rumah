@@ -13,12 +13,12 @@ tags:
   - fitzpatricks-9th
 ---
 
-## INTRODUCTION
+## Pendahuluan
 Dermatitis atopik (*atopic dermatitis* / AD) adalah penyakit inflamasi kulit kronis atau kronis residif yang umumnya berawal pada masa kanak-kanak dengan perjalanan klinis bervariasi hingga dewasa. Prevalensi AD mencapai puncaknya sekitar **15–20% pada anak usia dini** di negara industri (dan diperkirakan **3–7% pada orang dewasa**), dengan beban disabilitas penyakit kulit tertinggi secara global. Gejala utama (*hallmark*) AD adalah **pruritus** hebat yang memicu siklus gatal–garuk (*itch–scratch cycle*), gangguan tidur, ekskoriasi, serta kerentanan terhadap infeksi sekunder.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Tata Laksana Utama
 > * **Kriteria Diagnostik & Distribusi Menurut Usia:** **Kriteria Hanifin–Rajka** tetap menjadi standar emas diagnosis AD (disamping kriteria *UK Working Party* dan AAD). Distribusi lesi berubah sesuai usia: pada **bayi** cenderung akut mengenai **wajah, kulit kepala, dan permukaan ekstensor ekstremitas** (area popok biasanya terhindar), sedangkan pada **anak yang lebih besar dan dewasa** bersifat kronis mengenai **lipatan fleksural dengan likenifikasi** serta eksim tangan kronis.[^1]
@@ -29,7 +29,7 @@ Dermatitis atopik (*atopic dermatitis* / AD) adalah penyakit inflamasi kulit kro
 
 ---
 
-## CLINICAL FEATURES & DIAGNOSTIC CRITERIA
+## Gambaran Klinis & Kriteria Diagnostik
 
 ### 1. Manifestasi Kutaneus & Pola Distribusi Usia
 * **Morfologi Lesi:** Lesi akut berupa papulovesikel eritematosa dengan eksudasi (*weeping*) dan krusta; lesi subakut–kronis ditandai skuama, ekskoriasi, dan **likenifikasi**. Pasien sering menampilkan kombinasi lesi akut dan kronis secara bersamaan. Pada kulit berwarna gelap sering tampak aksentuasi folikular, papul datar pada area likenifikasi, dan hiperpigmentasi pascainflamasi.[^1]
@@ -50,7 +50,7 @@ Pasien AD berisiko tinggi mengalami komorbiditas alergi (**alergi makanan, asma,
 
 ---
 
-## ETIOLOGY, PATHOGENESIS & HISTOPATHOLOGY
+## Etiologi, Patogenesis & Histopatologi
 
 ### 1. Disfungsi Sawar Kulit & Genetika
 * Penurunan ekspresi protein *cornified envelope* (keratin, **filaggrin**, lorikrin), penurunan kadar **seramid**, peningkatan aktivitas protease endogen, dan peningkatan *transepidermal water loss* (TEWL) memudahkan masuknya alergen serta kolonisasi mikroba.[^1]
@@ -69,7 +69,7 @@ Pasien AD berisiko tinggi mengalami komorbiditas alergi (**alergi makanan, asma,
 
 ---
 
-## DIAGNOSIS & DIFFERENTIAL DIAGNOSIS
+## Diagnosis & Diagnosis Banding
 
 Diagnosis ditegakkan secara klinis setelah menyingkirkan diagnosis banding utama: dermatitis kontak (alergi/iritan), dermatitis seboroik, **skabies**, psoriasis, iktiosis vulgaris, dermatofitosis, defisiensi zink (*acrodermatitis enteropathica*), **limfoma sel T kutaneus** (mikosis fungoides / sindrom Sézary pada dewasa tanpa riwayat atopi anak), serta **sindrom imunodefisiensi primer** pada bayi/anak dengan gagal tumbuh dan infeksi berulang (SCID, sindrom Omenn, IPEX/*Foxp3*, sindrom Wiskott–Aldrich, serta sindrom Hiper-IgE akibat mutasi *STAT3* atau *DOCK8*).[^1]
 
@@ -77,7 +77,7 @@ Diagnosis ditegakkan secara klinis setelah menyingkirkan diagnosis banding utama
 
 ---
 
-## MANAGEMENT & PREVENTION
+## Tata Laksana & Pencegahan
 
 ### 1. Perawatan Dasar, Edukasi & Pengendalian Pencetus
 * **Edukasi & Eliminasi Iritan:** Edukasi terstruktur menurunkan skor keparahan AD. Gunakan sabun ber-pH netral/sedikit asam, detergen cair dengan bilasan ganda, kendalikan suhu/kelembapan ruangan, serta tangani stres emosional.[^1]
@@ -107,5 +107,5 @@ Menghindari makanan secara ketat pada ibu hamil/menyusui atau menunda pengenalan
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Simpson EL, Leung DYM, Eichenfield LF, Boguniewicz M. Atopic dermatitis. In: Kang S, Amagai M, Bruckner AL, et al, eds. *Fitzpatrick's Dermatology*. 9th ed. McGraw Hill; 2019:chap 22.

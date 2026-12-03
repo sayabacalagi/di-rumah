@@ -13,12 +13,12 @@ tags:
   - harrisons-20th
   - fisiologi-jantung
 ---
-## INTRODUCTION
+## Pendahuluan
 Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk menyirkulasikan darah, nutrien, dan oksigen ke organ yang sedang berkembang sembari menjalani perubahan morfogenetik kompleks. Pemahaman mengenai asal-usul embriologis sel jantung dan pembuluh darah, biologi sel endotel dan otot polos vaskular, mekanisme kopling eksitasi–kontraksi kardiomiosit, determinan curah jantung (*preload*, *afterload*, kontraktilitas), serta metabolisme energi miokard merupakan fondasi utama dalam memahami patofisiologi penyakit jantung kongenital maupun didapat.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Biologi Kardiovaskular Utama
 > * **Embriologi Jantung & Korelasi Sindromik:** Ventrikel kiri berasal terutama dari *first heart field*, sedangkan **ventrikel kanan, atrium kanan, dan saluran keluar (*outflow tract*)** berasal dari **second heart field** (ditandai ekspresi **Islet-1**). Sel **neural crest** mengatur *remodeling* arkus aorta dan septasi *truncus arteriosus* (sensitif terhadap defisiensi vitamin A dan asam folat), sedangkan **organ proepikardial** (dari *septum transversum*) membentuk epikardium dan otot polos **arteri koroner**.[^1]
@@ -29,7 +29,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 
 ---
 
-## DEVELOPMENTAL BIOLOGY OF THE CARDIOVASCULAR SYSTEM
+## Developmental Biology Of The Cardiovascular System
 
 ### 1. Pembentukan Tabung Jantung, *Heart Fields* & Katup
 * **First vs. Second Heart Field:** Progenitor jantung awal muncul dari mesoderm splanknik lateral berbentuk bulan sabit (*cardiac crescent*) dan bermigrasi ke garis tengah membentuk tabung jantung linear (*first heart field* $\rightarrow$ membentuk sebagian besar ventrikel kiri). Sel-sel dari **second heart field** (mesoderm faringeal; mengekspresikan faktor transkripsi **Islet-1**) bermigrasi ke kutub *inflow* dan *outflow* selama proses *looping* untuk membentuk **ventrikel kanan, atrium kanan, dan *outflow tract***—perbedaan asal embriologis ini menjelaskan mengapa penyakit jantung bawaan maupun dewasa memengaruhi ventrikel kanan dan kiri secara berbeda.[^1]
@@ -42,7 +42,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 
 ---
 
-## THE BLOOD VESSEL: ULTRASTRUCTURE & CELL BIOLOGY
+## The Blood Vessel: Ultrastructure & Cell Biology
 
 ### 1. Ultrastruktur Dinding Pembuluh Darah
 * **Kapiler:** Selapis sel endotel pada membran basalis yang dikelilingi secara diskontinu oleh **perisit** (*pericytes*).[^1]
@@ -64,7 +64,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 
 ---
 
-## CELLULAR BASIS OF CARDIAC CONTRACTION
+## Cellular Basis Of Cardiac Contraction
 
 ### 1. Ultrastruktur Sarkomer & Protein Kontraktil
 * **Arsitektur Sarkomer:** Unit fungsional kontraksi di antara dua **garis Z** (panjang istirahat 1,6–2,2 $\mu\text{m}$). **Pita A** (gelap, panjang tetap 1,5 $\mu\text{m}$) berisi tumpang-tindih filamen tebal (**miosin**, ~300 molekul per filamen dengan kepala globular beraktivitas ATPase) dan filamen tipis (**aktin**, **tropomiosin**, dan kompleks regulator **troponin C, I, T**). **Pita I** (terang, memendek saat kontraksi) hanya berisi filamen tipis.[^1]
@@ -83,7 +83,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 
 ---
 
-## CONTROL OF CARDIAC PERFORMANCE & ASSESSMENT
+## Control Of Cardiac Performance & Assessment
 
 ### 1. Tiga Determinan Utama Volume Sekuncup (*Stroke Volume*)
 | Determinan | Definisi & Prinsip Fisiologis | Faktor Utama yang Memengaruhi |
@@ -101,7 +101,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 
 ---
 
-## CARDIAC METABOLISM
+## Cardiac Metabolism
 
 Jantung mengonsumsi **~15% total kebutuhan $\text{O}_2$ tubuh** untuk menopang kontraksi dan homeostasis ionik:
 * **Substrat Energi Utama (Asam Lemak Bebas vs. Glukosa):**
@@ -112,5 +112,5 @@ Jantung mengonsumsi **~15% total kebutuhan $\text{O}_2$ tubuh** untuk menopang k
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Loscalzo J, Libby P, MacRae CA. Basic biology of the cardiovascular system. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 232.

@@ -16,12 +16,12 @@ tags:
   - clinical-style
 ---
 
-## INTRODUCTION
+## Pendahuluan
 Pemahaman komprehensif mengenai anatomi dinding abdomen, perineum, dasar panggul, organ reproduksi interna, ruang bedah pelvis (*pelvic spaces*), serta jalur saraf dan limfatik merupakan fondasi utama dalam praktik obstetri dan ginekologi—baik untuk menilai kemajuan persalinan (akomodasi janin terhadap jalan lahir), merekonstruksi laserasi perineum, maupun mencegah cedera iatrogenik saat seksio sesarea, histerektomi, dan laparoskopi.[^1][^2]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Bedah Utama
 > * **Insisi & Retraktor Dinding Abdomen:** Pada insisi transversal suprapubik (Pfannenstiel), identifikasi dan perlindungan terhadap **nervus iliohipogastrikus** dan **nervus ilioinguinalis** di antara *m. obliquus internus* dan *m. transversus abdominis* mencegah nyeri neuropatik kronis, sedangkan penempatan retraktor pelvis wajib menghindari kompresi **nervus genitofemoralis** dan **nervus kutaneus femoralis lateralis**.[^1][^2]
@@ -32,7 +32,7 @@ Pemahaman komprehensif mengenai anatomi dinding abdomen, perineum, dasar panggul
 
 ---
 
-## ANTERIOR ABDOMINAL WALL
+## Anterior Abdominal Wall
 
 Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta menjadi jalur akses utama pada seksio sesarea dan laparotomi obstetri.[^1]
 
@@ -58,7 +58,7 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 
 ---
 
-## EXTERNAL GENERATIVE ORGANS & PERINEUM
+## External Generative Organs & Perineum
 
 ### Mons Pubis, Labia & Kelenjar Vestibularis
 * **Labia Mayora:** Homolog dengan skrotum, memiliki lapisan lemak subkutan yang mengandung terminasi *ligamentum rotundum* (dapat berkembang menjadi leiomioma vulva) serta kelenjar sebasea dan keringat (apokrin & ekrin).[^1][^2]
@@ -76,7 +76,7 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 
 ---
 
-## PERINEUM & PELVIC FLOOR
+## Perineum & Pelvic Floor
 
 Perineum dibatasi oleh simfisis pubis di anterior, tuberositas iskiadika di lateral, dan koksiks di posterior, yang terbagi oleh garis intertuberosa menjadi **segitiga urogenital** (anterior) dan **segitiga anal** (posterior).[^1][^2]
 
@@ -94,7 +94,7 @@ Perineum dibatasi oleh simfisis pubis di anterior, tuberositas iskiadika di late
 
 ---
 
-## INTERNAL GENERATIVE ORGANS, URETER & PELVIC SPACES
+## Internal Generative Organs, Ureter & Pelvic Spaces
 
 ### Uterus & Vagina
 * **Struktur & Segmen Uterus:** Terdiri dari **korpus** (fundus, kornu) dan **serviks** (*portio vaginalis* dan *supravaginalis*), yang dihubungkan oleh **istmus**.[^1][^2] Selama kehamilan, istmus berkembang membentuk **Segmen Bawah Rahim (SBR)**—lokasi standar pembuatan insisi *low transverse cesarean section* karena lebih tipis dan minim perdarahan dibandingkan segmen atas.[^1]
@@ -134,7 +134,7 @@ Perineum dibatasi oleh simfisis pubis di anterior, tuberositas iskiadika di late
 
 ---
 
-## MUSCULOSKELETAL PELVIS
+## Musculoskeletal Pelvis
 
 ### Anatomi Tulang dan Bidang Pelvis
 Pelvis dibentuk oleh empat tulang: dua tulang koksa (ilium, iskium, pubis), sakrum, dan koksiks, yang dihubungkan oleh simfisis pubis dan sendi sakroiliaka.[^1] Pelvis dibagi oleh *linea terminalis* menjadi **false pelvis** (di atas) dan **true pelvis** (jalan lahir sejati di bawah).[^1]
@@ -153,6 +153,6 @@ Pelvis dibentuk oleh empat tulang: dua tulang koksa (ilium, iskium, pubis), sakr
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Hoffman BL. Maternal anatomy. In: Cunningham FG, Leveno KJ, Bloom SL, et al, eds. *Williams Obstetrics*. 25th ed. McGraw Hill; 2018:chap 2.
 [^2]: DeLancey JOL. Surgical anatomy of the female pelvis. In: Jones HW III, Rock JA, eds. *Te Linde's Operative Gynecology*. 11th ed. Wolters Kluwer; 2015:chap 7.

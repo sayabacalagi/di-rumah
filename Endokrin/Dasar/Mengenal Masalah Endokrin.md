@@ -12,12 +12,12 @@ tags:
   - harrisons-20th
   - endocrine-testing
 ---
-## INTRODUCTION
+## Pendahuluan
 Tatalaksana gangguan endokrin memerlukan pemahaman luas mengenai metabolisme intermediet, fisiologi reproduksi, metabolisme tulang, dan pertumbuhan, yang seluruhnya bertumpu pada kerangka konseptual sekresi hormon, mekanisme kerja hormon, serta prinsip kontrol umpan balik (*feedback control*). Sistem endokrin dievaluasi terutama melalui pengukuran kadar hormon dalam darah atau urin; sebagian besar kelainan dapat diterapi secara efektif setelah diagnosis ditegakkan—defisiensi hormon diatasi dengan terapi sulih hormon fisiologis (*physiologic hormone replacement*), sedangkan kelebihan hormon (yang umumnya disebabkan oleh adenoma kelenjar jinak) ditangani melalui reseksi bedah tumor atau penurunan kadar hormon secara medikamentosa.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Diagnostik Utama
 > * **Klasifikasi Mekanisme Penyakit:** Seluruh kelainan endokrin terbagi ke dalam tiga mekanisme utama: (1) **kelebihan hormon** (*hyperfunction*), (2) **defisiensi hormon** (*hypofunction*), dan (3) **resistensi hormon** (*hormone resistance*).
@@ -28,7 +28,7 @@ Tatalaksana gangguan endokrin memerlukan pemahaman luas mengenai metabolisme int
 
 ---
 
-## SCOPE OF ENDOCRINOLOGY
+## Ruang Lingkup Endokrinologi
 
 Istilah *endokrin* diperkenalkan oleh Starling untuk membedakan hormon yang disekresikan ke dalam sirkulasi internal (*endocrine*) dari sekresi eksternal ke permukaan tubuh atau lumen saluran cerna (*exocrine*). Kata *hormon* berasal dari bahasa Yunani yang berarti *"menggerakkan"* (*"to set in motion"*).
 
@@ -40,7 +40,7 @@ Istilah *endokrin* diperkenalkan oleh Starling untuk membedakan hormon yang dise
 
 ---
 
-## PATHOLOGIC MECHANISMS OF ENDOCRINE DISEASE
+## Mekanisme Patologis Penyakit Endokrin
 
 ### 1. Penyebab Kelebihan Hormon (*Hormone Excess / Hyperfunction*)
 * **Neoplasia Endokrin & Gangguan *Set Point*:** Adenoma jinak (paratiroid, hipofisis, adrenal) mempertahankan kemampuan memproduksi hormon dengan defek pada ambang umpan balik (*set point*)—contohnya pada penyakit Cushing, sekresi ACTH bersifat otonom pada dosis fisiologis tetapi masih dapat ditekan oleh deksametason dosis tinggi (*high-dose dexamethasone suppression test*).
@@ -72,7 +72,7 @@ Ditandai oleh kegagalan kerja hormon pada jaringan target **meskipun kadar hormo
 
 ---
 
-## CLINICAL EVALUATION & ENDOCRINE TESTING
+## Evaluasi Klinis & Pemeriksaan Endokrin
 
 ### Evaluasi Klinis & Prinsip Pengukuran Hormon
 * **Anamnesis & Pemeriksaan Fisik:** Sebagian besar kelenjar endokrin sulit dipalpasi secara langsung (kecuali tiroid dan gonad), sehingga evaluasi berfokus pada tanda dan gejala klinis kelebihan atau defisiensi hormon yang sering samar—seperti membedakan sindrom Cushing (redistribusi lemak sentral, striae kulit, kelemahan otot proksimal) dari obesitas dan hipertensi umum, atau membedakan hipotiroidisme awitan perlahan dari kelelahan nonspesifik.
@@ -95,7 +95,7 @@ Pengukuran pasangan hormon dalam satu aksis sering kali langsung menentukan loka
 
 ---
 
-## SCREENING AND ASSESSMENT OF COMMON ENDOCRINE DISORDERS
+## Penapisan & Evaluasi Gangguan Endokrin Umum
 
 Tingginya prevalensi kelainan endokrin dan metabolik pada populasi dewasa menuntut kewaspadaan klinis dan penapisan terarah pada kelompok berisiko tinggi:
 
@@ -123,5 +123,5 @@ Tingginya prevalensi kelainan endokrin dan metabolik pada populasi dewasa menunt
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Jameson JL. Approach to the patient with endocrine disorders. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 369.

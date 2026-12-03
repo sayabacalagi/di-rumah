@@ -12,12 +12,12 @@ tags:
   - harrisons-20th
   - imunologi-dasar
 ---
-## INTRODUCTION
+## Pendahuluan
 Sistem imun manusia bekerja melalui dua lini pertahanan yang saling terintegrasi untuk mengenali serta mengeliminasi patogen, sel terinfeksi virus, maupun sel ganas tanpa merusak jaringan tubuh sendiri (*self-tolerance*): **sistem imun bawaan (*innate immune system*)** yang merespons cepat dan nonspesifik tanpa memori imunologis, serta **sistem imun adaptif (*adaptive immune system*)** yang diperantarai oleh limfosit T dan B dengan spesifisitas antigen tinggi serta **memori imunologis** setelah paparan awal (*immunologic priming*).
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Imunologis Utama
 > * **Jembatan Imunitas Bawaan & Adaptif (*Dendritic Cells*):** **Sel dendritik (DC)** merupakan *antigen-presenting cell* (APC) paling poten. Aktivasi *Pattern Recognition Receptors* (PRRs) seperti **Toll-like receptors (TLRs)** pada DC meningkatkan ekspresi MHC kelas II serta molekul ko-stimulator **B7-1 (CD80)** dan **B7-2 (CD86)**, sekaligus menentukan arah diferensiasi sel T helper melalui profil sitokin (misalnya **IL-12** dari DC mieloid memicu respons **$\text{T}_\text{H}1$**, sedangkan **IFN-$\alpha$** dari DC plasmasitoid mengarahkan respons **$\text{T}_\text{H}2$**).
@@ -28,7 +28,7 @@ Sistem imun manusia bekerja melalui dua lini pertahanan yang saling terintegrasi
 
 ---
 
-## THE INNATE IMMUNE SYSTEM
+## Sistem Imun Bawaan (Innate)
 
 Sistem imun bawaan mencakup sawar epitel, peptida antimikroba ($\alpha$- dan $\beta$-defensin, katelin, granulisin, protein surfaktan kolektin), sel efektor (makrofag, sel dendritik, sel NK, sel NK-T, neutrofil, eosinofil, basofil, sel mast), sistem komplemen, dan sitokin.
 
@@ -71,7 +71,7 @@ Kaskade enzim serin protease plasma yang terdiri dari tiga jalur aktivasi awal y
 
 ---
 
-## CYTOKINES & CHEMOKINES
+## Sitokin & Kemokin
 
 Sitokin bekerja secara **autokrin**, **parakrin**, maupun **endokrin** dengan sifat redundansi dan pleiotropisme.
 
@@ -85,7 +85,7 @@ Sitokin bekerja secara **autokrin**, **parakrin**, maupun **endokrin** dengan si
 
 ---
 
-## THE ADAPTIVE IMMUNE SYSTEM
+## Sistem Imun Adaptif
 
 ### 1. Limfosit T & Pengenalan Antigen
 * **Populasi & Maturasi Timus:** Limfosit T matang mencakup 70–80% limfosit darah tepi dan terbagi menjadi galur **TCR-$\alpha\beta$** (mayoritas; berdiferensiasi menjadi $\text{CD4}^+$ atau $\text{CD8}^+$) dan **TCR-$\gamma\delta$** (minoritas di darah tepi; surveilans epitel dan pengenalan lipid bakteri via molekul **CD1**).
@@ -122,7 +122,7 @@ Sitokin bekerja secara **autokrin**, **parakrin**, maupun **endokrin** dengan si
 
 ---
 
-## MUCOSAL IMMUNITY, APOPTOSIS & LEUKOCYTE MIGRATION
+## Imunitas Mukosa, Apoptosis & Migrasi Leukosit
 
 ### 1. Imunitas Mukosa (MALT) & Apoptosis
 * **Mucosa-Associated Lymphoid Tissue (MALT):** Menyimpan **~80%** seluruh sel imun tubuh. Sel epitel khusus (**sel M**) menangkap antigen dari lumen usus/saluran napas untuk disajikan kepada sel dendritik di *Peyer's patches*, menghasilkan sel plasma penghasil **secretory IgA (sIgA)** (>50 mg/kg/hari). Kerusakan sawar epitel mukosa memicu inflamasi kronis terhadap flora komensal (penyakit Crohn) atau antigen makanan (penyakit seliak).
@@ -138,7 +138,7 @@ Sitokin bekerja secara **autokrin**, **parakrin**, maupun **endokrin** dengan si
 
 ---
 
-## IMMUNOTHERAPY & BIOLOGIC AGENTS
+## Imunoterapi & Agen Biologis
 
 | Golongan Agen Imunoterapi | Contoh Obat / Terapi | Target Molekuler & Mekanisme Kerja | Indikasi Klinis & Efek Samping Penting |
 | :--- | :--- | :--- | :--- |
@@ -151,5 +151,5 @@ Sitokin bekerja secara **autokrin**, **parakrin**, maupun **endokrin** dengan si
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Haynes BF, Soderberg KA, Fauci AS. Introduction to the immune system. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 342.

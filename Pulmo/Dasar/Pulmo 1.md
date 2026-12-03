@@ -13,12 +13,12 @@ tags:
   - harrisons-20th
   - fisiologi-paru
 ---
-## INTRODUCTION
+## Pendahuluan
 Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi karbon dioksida ($\text{CO}_2$) melalui difusi gas melintasi membran alveolar–kapiler yang sangat tipis dengan luas permukaan total mencapai **$\sim 70\text{ m}^2$** di dalam rongga toraks bervolume $\sim 7\text{ L}$. Secara mekanis, sistem pernapasan dikonseptualisasikan sebagai tiga komponen independen: **paru** (termasuk saluran napas), **sistem neuromuskular** (gaya otot pernapasan), dan **dinding dada** (*chest wall*, mencakup massa otot pernapasan, abdomen, dan jantung).
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Fisiologi Respirasi Utama
 > * **Functional Residual Capacity (FRC) & Tekanan Pleura:** FRC merupakan titik keseimbangan pasif sistem pernapasan di mana kecenderungan rekoil elastis paru ke dalam (*inward recoil*) tepat diimbangi oleh kecenderungan dinding dada mengembang ke luar (*outward recoil*), menghasilkan tekanan pleura istirahat sekitar **$-5\text{ cmH}_2\text{O}$**.
@@ -29,7 +29,7 @@ Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi kar
 
 ---
 
-## VENTILATION: STATICS, DYNAMICS & GAS EXCHANGE
+## Ventilation: Statics, Dynamics & Gas Exchange
 
 ### 1. Mekanika Statik & Dinamik Sistem Pernapasan
 * **Kurva Tekanan–Volume (*Statics*):**
@@ -65,7 +65,7 @@ Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi kar
 
 ---
 
-## PATHOPHYSIOLOGY & PULMONARY FUNCTION PATTERNS
+## Pathophysiology & Pulmonary Function Patterns
 
 | Kategori Kelainan & Contoh Penyakit | TLC | FRC | RV | FVC | $\text{FEV}_1$ | $R_{aw}$ | $\text{DL}_{\text{CO}}$ | Ciri Khas Patofisiologis & Kurva *Flow–Volume* |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -80,7 +80,7 @@ Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi kar
 
 ---
 
-## CLINICAL MEASUREMENTS OF PULMONARY FUNCTION
+## Clinical Measurements Of Pulmonary Function
 
 1. **Pengukuran Volume Paru Absolut (TLC, FRC, RV):** Spirometri hanya mengukur perubahan volume relatif (seperti VC, $\text{FEV}_1$, FVC), tidak dapat mengukur RV atau TLC secara langsung. Volume absolut diukur menggunakan:
    * **Dilusi Gas Inert (Helium / Neon):** Cenderung **meremehkan (*underestimate*)** volume paru sebenarnya pada penyakit obstruktif karena gas tidak mencapai area paru yang berventilasi buruk (*air trapping*).
@@ -94,5 +94,5 @@ Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi kar
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Naureckas ET, Solway J. Disturbances of respiratory function. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 279.

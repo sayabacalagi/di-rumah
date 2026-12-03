@@ -12,12 +12,12 @@ tags:
   - harrisons-20th
   - hormone-action
 ---
-## INTRODUCTION
+## Pendahuluan
 Hormon berfungsi sebagai sistem komunikasi internal tubuh yang mengintegrasikan respons fisiologis terhadap stimulus eksternal maupun internal guna mengatur pertumbuhan, metabolisme, homeostasis, dan reproduksi.[^1] Sebagai contoh, siklus terang-gelap memodulasi pelepasan *corticotropin-releasing hormone* (CRH) hipotalamus $\rightarrow$ meningkatkan sekresi *adrenocorticotropic hormone* (ACTH) hipofisis $\rightarrow$ meningkatkan produksi kortisol adrenal menjelang bangun pagi, yang kemudian bekerja melalui reseptor glukokortikoid nuklear untuk mengatur program genetik pada sistem metabolik, kardiovaskular, perilaku, dan imun.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Molekuler Utama
 > * **Reaksi Silang Keluarga Hormon (*Cross-Talk*):** Hormon glikoprotein (**TSH, FSH, LH, hCG**) memiliki subunit-$\alpha$ yang identik dengan subunit-$\beta$ yang spesifik. Pada kehamilan, kadar **hCG** yang sangat tinggi dapat menstimulasi reseptor TSH sehingga meningkatkan hormon tiroid dan menekan TSH melalui umpan balik negatif. Demikian pula, **PTHrP** (pada keganasan) berikatan dengan reseptor **PTH1R** sehingga menimbulkan hiperkalsemia dan hipofosfatemia yang menyerupai hiperparatiroidisme primer.[^1]
@@ -28,7 +28,7 @@ Hormon berfungsi sebagai sistem komunikasi internal tubuh yang mengintegrasikan 
 
 ---
 
-## CLASSES OF HORMONES
+## Klasifikasi Hormon
 
 Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok utama:[^1]
 1. **Derivat Asam Amino:** Dopamin, katekolamin (epinefrin, norepinefrin), dan hormon tiroid ($\text{T}_4$, $\text{T}_3$).[^1]
@@ -42,7 +42,7 @@ Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok uta
 
 ---
 
-## HORMONE AND RECEPTOR FAMILIES
+## Keluarga Hormon & Reseptor
 
 ### Keluarga Hormon & Reaksi Silang (*Receptor Cross-Talk*)
 * **Keluarga Hormon Glikoprotein (TSH, FSH, LH, hCG):** Merupakan heterodimer yang berbagi **subunit-$\alpha$ identik** dengan **subunit-$\beta$ berbeda** yang menentukan spesifisitas biologisnya. Meskipun selektivitas reseptor GPCR masing-masing sangat tinggi, kadar **hCG** yang sangat tinggi pada kehamilan dapat menstimulasi reseptor TSH (menyebabkan supresi TSH fisiologis trimester pertama).[^1]
@@ -55,7 +55,7 @@ Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok uta
 
 ---
 
-## HORMONE SYNTHESIS, PROCESSING, AND TRANSPORT
+## Sintesis, Pemrosesan & Transpor Hormon
 
 ### Sintesis, Prohormon & Sekresi
 * **Pemrosesan Prohormon:** Hormon peptida disintesis sebagai polipeptida prekursor inaktif yang mengalami pembelahan proteolitik spesifik—misalnya *proopiomelanocortin* (**POMC**) $\rightarrow$ ACTH, proglukagon $\rightarrow$ glukagon, proinsulin $\rightarrow$ insulin, dan pro-PTH $\rightarrow$ PTH. Aktivasi prohormon juga terjadi pada steroid (testosteron $\rightarrow$ dihidrotestosteron) dan tiroid ($\text{T}_4 \rightarrow \text{T}_3$ oleh enzim deiodinase).[^1]
@@ -72,7 +72,7 @@ Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok uta
 
 ---
 
-## HORMONE ACTION THROUGH RECEPTORS
+## Mekanisme Kerja Hormon melalui Reseptor
 
 ### 1. Reseptor Membran (*Membrane Receptors*)
 
@@ -103,7 +103,7 @@ Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok uta
 
 ---
 
-## PHYSIOLOGIC FUNCTIONS & FEEDBACK REGULATORY SYSTEMS
+## Fungsi Fisiologis & Sistem Umpan Balik
 
 ### Tiga Fungsi Utama & Respons Stres Terintegrasi
 1. **Pertumbuhan & Diferensiasi:** Distimulasi oleh GH, IGF-I, dan hormon tiroid, sedangkan penutupan lempeng epifisis dipicu oleh steroid seks.[^1]
@@ -121,5 +121,5 @@ Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok uta
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Jameson JL. Mechanisms of hormone action. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 370.

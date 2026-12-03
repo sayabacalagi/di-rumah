@@ -2588,3 +2588,71 @@ button,
   color: #254C43;
   margin: 0 0 6px;
 }
+
+
+/* === PHASE P3B: DARK MODE RAPORT & TABLE HINT === */
+.dr-raport-stat-card {
+  padding: 14px;
+  border: 1px solid var(--border, #d8ddd6);
+  border-radius: 10px;
+  background: var(--surface, #ffffff);
+  color: var(--ink, #292E2B);
+}
+.dr-raport-stat-label {
+  font-size: 0.78rem;
+  color: var(--muted, #5c6660);
+}
+.dr-raport-stat-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 4px;
+  color: var(--ink, #292E2B);
+}
+.dr-raport-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: var(--surface, #ffffff);
+  color: var(--ink, #292E2B);
+  border: 1px solid var(--border, #d8ddd6);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.dr-raport-table thead tr {
+  background: var(--bg-soft, #f4f1ea);
+}
+[data-theme="dark"] .dr-raport-table thead tr {
+  background: rgba(255, 255, 255, 0.06);
+}
+.dr-raport-table th,
+.dr-raport-table td {
+  text-align: left;
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border, #d8ddd6);
+}
+.dr-raport-table a {
+  color: var(--primary, #254C43);
+  font-weight: 600;
+  text-decoration: none;
+}
+[data-theme="dark"] .dr-raport-table a {
+  color: #8fd3c1;
+}
+[data-theme="dark"] .dr-posttest-cheer {
+  color: #8fd3c1;
+}
+[data-theme="dark"] .dr-posttest-result-card {
+  background: var(--surface, #1d2421);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+@media (max-width: 768px) {
+  .table-wrap::before {
+    content: "Geser tabel ke samping →";
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--muted, #6b7280);
+    margin-bottom: 4px;
+    text-align: right;
+  }
+}

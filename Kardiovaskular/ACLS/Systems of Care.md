@@ -16,12 +16,12 @@ tags:
   - acs
   - stroke
 ---
-## INTRODUCTION
+## Pendahuluan
 *Systems of Care* dalam panduan *International Liaison Committee on Resuscitation* (ILCOR) mengatur pengorganisasian tenaga profesional, fasilitas pra-rumah sakit (EMS), dan layanan rumah sakit secara terintegrasi untuk mencapai luaran klinis terbaik pada kegawatdaruratan yang mengancam nyawa—mencakup **henti jantung dan perawatan pasca-henti jantung (*Post-Cardiac Arrest Care*)**, **sindrom koroner akut (*Acute Coronary Syndrome* / ACS)**, **stroke iskemik akut**, serta **dinamika tim resusitasi dan *Rapid Response Team* (RRT)**.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Protokol Systems of Care Utama
 > * **Perawatan Pasca-Henti Jantung (*ROSC*):** Pada pasien koma pasca-ROSC, lakukan **Targeted Temperature Management (TTM)** dengan mendinginkan suhu tubuh pada rentang **$32^\circ\text{C}–36^\circ\text{C}$ ($89{,}6^\circ\text{F}–93{,}2^\circ\text{F}$) selama minimal 24 jam**, titrasi oksigen untuk menjaga **$\text{SpO}_2 > 94\%$** (hindari hiperoksia), atur ventilasi **10–12 napas/menit** (target **$\text{ETCO}_2$ 35–40 mmHg**), serta prioritaskan transfer langsung ke pusat yang mampu melakukan **Percutaneous Coronary Intervention (PCI)**.
@@ -31,7 +31,7 @@ tags:
 
 ---
 
-## POST-CARDIAC ARREST CARE (POST-ROSC)
+## Perawatan Pasca-Henti Jantung (Post-ROSC)
 
 Perawatan pasca-henti jantung merupakan mata rantai kelima pada *Adult Chain of Survival* dan sangat menentukan kesintasan serta luaran neurologis pasien setelah kembalinya sirkulasi spontan (*Return of Spontaneous Circulation* / ROSC):
 
@@ -45,7 +45,7 @@ Perawatan pasca-henti jantung merupakan mata rantai kelima pada *Adult Chain of 
 
 ---
 
-## ACUTE CORONARY SYNDROME (ACS) & ACUTE STROKE SYSTEMS
+## Sistem Layanan ACS & Stroke Akut
 
 ### 1. Acute Coronary Syndrome (ACS)
 * **Rantai Kelangsungan Hidup ACS:** Pengenalan gejala & aktivasi EMS $\rightarrow$ manajemen pra-rumah sakit (perekaman EKG 12-sadapan di lokasi/ambulans dan pemberitahuan dini ke RS tujuan) $\rightarrow$ perawatan berbasis bukti di UGD $\rightarrow$ reperfusi cepat dengan **PCI** atau **fibrinolitik** $\rightarrow$ perawatan pasca-infark berkualitas.
@@ -74,7 +74,7 @@ Perawatan pasca-henti jantung merupakan mata rantai kelima pada *Adult Chain of 
 
 ---
 
-## TEAM DYNAMICS & RAPID RESPONSE TEAM (RRT)
+## Dinamika Tim & Rapid Response Team (RRT)
 
 ### 1. Kriteria Aktivasi *Rapid Response Team* (RRT / MET)
 Hanya ~20% pasien henti jantung di dalam rumah sakit (*in-hospital cardiac arrest*) yang bertahan hidup, padahal 80% di antaranya menunjukkan tanda perburukan klinis sebelumnya. Siapa pun (perawat, dokter, maupun keluarga pasien) dapat mengaktifkan RRT/MET apabila ditemukan tanda bahaya berikut:
@@ -99,7 +99,7 @@ Hanya ~20% pasien henti jantung di dalam rumah sakit (*in-hospital cardiac arres
 
 ---
 
-## SELF-ASSESSMENT REVIEW (SOAL & PEMBAHASAN)
+## Uji Pemahaman Mandiri (Soal & Pembahasan)
 
 | No. | Pertanyaan Kunci | Jawaban & Rasional Klinis |
 | :---: | :--- | :--- |
@@ -109,5 +109,5 @@ Hanya ~20% pasien henti jantung di dalam rumah sakit (*in-hospital cardiac arres
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Save a Life Initiative. *ACLS – Advanced Cardiac Life Support Provider Handbook* (Based on ILCOR 2020 Guidelines for CPR and ECC). Disa Publishing; 2023:chap 6.

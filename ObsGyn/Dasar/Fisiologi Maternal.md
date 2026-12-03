@@ -13,12 +13,12 @@ tags:
   - clinical-style
 ---
 
-## INTRODUCTION
+## Pendahuluan
 Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovaskular, renal, dan endokrin secara menyeluruh untuk menunjang pertumbuhan janin-plasenta serta mempersiapkan persalinan. Pemahaman batas adaptasi fisiologis ini penting agar klinisi dapat membedakan perubahan normal kehamilan—seperti eversi serviks, peningkatan fibrinogen, peningkatan TBG, dan refrakteritas vaskular terhadap angiotensin II—dari kondisi patologis seperti preeklampsia, penyakit tiroid, atau gangguan koagulasi.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis Utama
 > * **Uterus, Perfusi & Serviks:** Pada usia gestasi **12 minggu**, uterus berbentuk globular dan mulai keluar dari rongga pelvis dengan kecenderungan **dekstrorotasi** akibat keberadaan rektosigmoid di sisi kiri. Aliran darah uteroplasenta meningkat dari **~450 mL/menit** pada trimester kedua menjadi **500–750 mL/menit** pada usia 36 minggu. Pada serviks, proliferasi kelenjar memicu **eversi endoserviks** (mudah berdarah saat Pap smear), sumbat mukus (*bloody show* saat keluar), pola ***beading*** akibat progesteron (vs. ***ferning*** bila ada kebocoran cairan amnion), serta **reaksi Arias–Stella**.[^1]
@@ -29,7 +29,7 @@ Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovask
 
 ---
 
-## REPRODUCTIVE TRACT & PELVIC ADAPTATIONS
+## Reproductive Tract & Pelvic Adaptations
 
 ### 1. Uterus & Aliran Darah Uteroplasenta
 * **Bentuk & Posisi:** Korpus dan fundus menjadi globular hampir sferis pada usia **12 minggu**, lalu memanjang menjadi ovoid. Di akhir minggu ke-12, uterus naik keluar dari pelvis, menyentuh dinding abdomen anterior, mendorong usus ke lateral-superior, dan mengalami **dekstrorotasi** (berputar ke kanan) akibat posisi rektosigmoid di pelvis kiri. Pada posisi telentang (*supine*), uterus jatuh ke belakang menekan kolumna vertebralis dan pembuluh darah besar.[^1]
@@ -46,7 +46,7 @@ Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovask
 
 ---
 
-## INTEGUMENTARY & METABOLIC CHANGES
+## Integumentary & Metabolic Changes
 
 * **Kulit & Dinding Abdomen:** *Striae gravidarum* (terkait usia muda, riwayat keluarga, berat badan awal, dan kenaikan berat badan), **diastasis rekti** (jika berat membentuk hernia ventralis), hiperpigmentasi hingga **90%** ibu (**linea nigra**), *spider angioma* dan eritema palmar (akibat hiperestrogenemia; menghilang pascapersalinan).[^1]
 * **Rambut:** Fase pertumbuhan (**anagen**) memanjang selama kehamilan dan proporsi fase istirahat (**telogen**) meningkat pascapersalinan; kerontokan rambut berlebih pada masa nifas disebut ***telogen effluvium***.[^1]
@@ -54,7 +54,7 @@ Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovask
 
 ---
 
-## HEMATOLOGIC, CARDIOVASCULAR & RENAL ADAPTATIONS
+## Hematologic, Cardiovascular & Renal Adaptations
 
 ### 1. Hemostasis & Sistem Koagulasi
 | Parameter Hemostasis | Perubahan pada Kehamilan Normal | Implikasi Klinis |
@@ -75,7 +75,7 @@ Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovask
 
 ---
 
-## ENDOCRINE ADAPTATIONS (THYROID & CALCIUM)
+## Endocrine Adaptations (Thyroid & Calcium)
 
 * **Fungsi Tiroid:** Produksi hormon tiroid meningkat **40–100%** dengan pembesaran volume moderat dari **12 mL** (trimester I) menjadi **15 mL** (aterm)—goiter bermakna tetap memerlukan evaluasi. Kadar **TBG** meningkat sejak awal trimester I hingga mencapai **~2 kali lipat** pada minggu ke-20 (sintesis hepatik meningkat akibat estrogen + metabolisme melambat akibat sialilasi/glikosilasi). Akibatnya, **T4 total** (mencapai plato pada minggu ke-18) dan **T3 total** meningkat, sedangkan **free T4 dan free T3** tetap dalam rentang normal (free T4 sempat naik tipis seiring puncak hCG). Tiroid janin mulai mengonsentrasikan yodium pada usia **10–12 minggu** sehingga sebelumnya bergantung pada T4 ibu.[^1]
 * **Metabolisme Kalsium & Vitamin D:** Absorpsi kalsium maternal meningkat bertahap hingga **~400 mg/hari** pada trimester ketiga melalui peningkatan **1,25-dihidroksivitamin D**, meskipun kadar **PTH** plasma menurun pada trimester pertama. Peningkatan produksi vitamin D aktif ini didorong oleh sekresi **PTH** atau **PTH-related protein (PTH-rP)** oleh plasenta.[^1]
@@ -85,5 +85,5 @@ Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovask
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Cunningham FG, Leveno KJ, Bloom SL, et al. Maternal physiology. In: Cunningham FG, Leveno KJ, Bloom SL, et al, eds. *Williams Obstetrics*. 25th ed. McGraw Hill; 2018:chap 4.

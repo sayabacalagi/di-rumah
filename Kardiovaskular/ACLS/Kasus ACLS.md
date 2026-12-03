@@ -16,12 +16,12 @@ tags:
   - acs
   - stroke
 ---
-## INTRODUCTION
+## Pendahuluan
 Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS (A–B–C–D) ke dalam algoritma tata laksana kegawatdaruratan kardiovaskular dan serebrovaskular utama: **henti napas (*respiratory arrest*)**, **henti jantung dewasa** (jalur *shockable* VF/pVT vs. *non-shockable* Asistol/PEA), **perawatan pasca-henti jantung (*post-ROSC care*)**, **bradikardia dengan nadi**, **takikardia dengan nadi**, **sindrom koroner akut (ACS)**, serta **stroke iskemik akut**.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Algoritma Kegawatdaruratan Utama
 > * **Henti Jantung (*Shockable* vs. *Non-Shockable*):**
@@ -34,7 +34,7 @@ Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS 
 
 ---
 
-## RESPIRATORY ARREST & ADULT CARDIAC ARREST ALGORITHM
+## Algoritma Henti Napas & Henti Jantung Dewasa
 
 ### 1. Henti Napas (*Respiratory Arrest*) & Manajemen Jalan Napas
 * Pasien tidak sadar yang tidak bernapas atau hanya bernapas agonal (*gasping*) dengan **nadi teraba** mengalami henti napas: berikan **1 napas bantuan setiap 5–6 detik (10–12 napas/menit)** dan evaluasi nadi setiap 2 menit.
@@ -64,7 +64,7 @@ Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS 
 
 ---
 
-## BRADYCARDIA & TACHYCARDIA WITH PULSE ALGORITHMS
+## Algoritma Bradikardia & Takikardia dengan Nadi
 
 ### 1. Bradikardia Dewasa dengan Nadi (Umumnya HR <50 bpm)
 * **Langkah Awal:** Pertahankan jalan napas, berikan oksigen bila hipoksemik, pasang monitor jantung, tekanan darah, oksimetri, akses IV, rekam EKG 12-sadapan, dan identifikasi penyebab hipoksik/toksik.
@@ -88,7 +88,7 @@ Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS 
 
 ---
 
-## ACUTE CORONARY SYNDROME (ACS) & ACUTE STROKE
+## Sindrom Koroner Akut (ACS) & Stroke Akut
 
 ### 1. Tata Laksana Awal Sindrom Koroner Akut (ACS)
 * **Terapi Segera Pra-Rumah Sakit / UGD (*MONA* Terarah):**
@@ -115,7 +115,7 @@ Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS 
 
 ---
 
-## SELF-ASSESSMENT REVIEW (SOAL & PEMBAHASAN)
+## Uji Pemahaman Mandiri (Soal & Pembahasan)
 
 | No. | Pertanyaan Kunci | Jawaban & Rasional Klinis |
 | :---: | :--- | :--- |
@@ -131,5 +131,5 @@ Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS 
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Save a Life Initiative. *ACLS – Advanced Cardiac Life Support Provider Handbook* (Based on ILCOR 2020 Guidelines for CPR and ECC). Disa Publishing; 2023:chap 7.

@@ -13,12 +13,12 @@ tags:
   - harrisons-20th
   - fisiologi-ginjal
 ---
-## INTRODUCTION
+## Pendahuluan
 Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstraseluler, tonisitas plasma, keseimbangan elektrolit, status asam–basa, serta ekskresi sisa metabolisme melalui integrasi filtrasi glomerulus, reabsorpsi tubulus, dan sekresi tubulus. Aliran darah ginjal menerima **~20% dari curah jantung** ($\sim 1.000\text{ mL/menit}$), dengan **fraksi filtrasi** (*filtration fraction* = $\text{GFR} / \text{Renal Plasma Flow}$) sekitar **20%** ke dalam ruang Bowman.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Fisiologis Ginjal Utama
 > * **Nefron Kortikal vs. Jukstamedular:** Nefron **kortikal** (mayoritas; ansa Henle pendek; kapiler peritubular saling berbagi; arteriol aferen lebih besar daripada eferen) menjalankan sebagian besar **filtrasi glomerulus**, sedangkan nefron **jukstamedular** (glomerulus di batas korteks–medula luar; ansa Henle panjang; diperdarahi secara individual oleh **vasa rekta**) membangun gradien osmotik untuk **pemekatan urin**.
@@ -33,7 +33,7 @@ Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstrasel
 
 ---
 
-## EMBRYOLOGIC DEVELOPMENT & GLOMERULAR FILTRATION
+## Embryologic Development & Glomerular Filtration
 
 ### 1. Nefrogenesis & Arsitektur Glomerulus
 * **Induksi Tunas Ureter (*Ureteric Bud*):** Ginjal berasal dari mesoderm intermediet; dua tunas ureter dari duktus nefritik posterior menembus blastema metanefrik bilateral (diatur oleh **Pax2, Gdnf/Ret, Eya1, Six1, Wt1**) untuk membentuk sistem pengumpul (pelvis renalis dan ureter), sementara mesenkim menjalani transisi mesenkimal–epitelial (**Wnt4, Fgf8**) menjadi badan koma (*comma-shaped*) $\rightarrow$ badan huruf-S (*S-shaped*) $\rightarrow$ nefron matur.
@@ -49,7 +49,7 @@ Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstrasel
 
 ---
 
-## SEGMENTAL NEPHRON TRANSPORT & INHERITED DISORDERS
+## Segmental Nephron Transport & Inherited Disorders
 
 Epitel tubulus ginjal bersifat **terpolarisasi** (membran apikal menghadap lumen; membran basolateral menghadap interstitium) dengan gradien elektrokimia yang digerakkan oleh pompa **$\text{Na}^+/\text{K}^+$-ATPase basolateral**. Tubulus proksimal memiliki *tight junctions* yang longgar (**leaky epithelium**) untuk reabsorpsi cairan dalam jumlah besar, sedangkan nefron distal memiliki **tight epithelium** untuk regulasi halus yang dikendalikan hormon.
 
@@ -67,7 +67,7 @@ Epitel tubulus ginjal bersifat **terpolarisasi** (membran apikal menghadap lumen
 
 ---
 
-## HORMONAL REGULATION OF WATER & SODIUM BALANCE
+## Hormonal Regulation Of Water & Sodium Balance
 
 ### 1. Keseimbangan Air & Tonisitas Plasma ($\text{Na}^+$ Serum)
 * **Prinsip Tonisitas:** Tonisitas plasma normal (**~280 mOsm/L**) ditentukan oleh rasio osmol efektif total tubuh ($\text{TB Na}^+ + \text{TB K}^+$) terhadap air tubuh total ($\text{TB H}_2\text{O}$), dengan kadar **$\text{Na}^+$ serum** sebagai penanda klinis utamanya.
@@ -79,5 +79,5 @@ Epitel tubulus ginjal bersifat **terpolarisasi** (membran apikal menghadap lumen
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Mount DB, Pollak MR. Cellular and molecular biology of the kidney. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 303.

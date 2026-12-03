@@ -12,12 +12,12 @@ tags:
   - fitzpatricks-9th
   - morfologi-lesi
 ---
-## INTRODUCTION
+## Pendahuluan
 Seperti prinsip yang dikemukakan oleh Wolff dan Johnson: *"untuk membaca kata, seseorang harus mengenali huruf; untuk membaca kulit, seseorang harus mengenali lesi dasar."* Dalam dermatologi klinis, "huruf" penyusun morfologi adalah **lesi primer (*primary lesion*)** dan **perubahan sekunder/epidermal (*secondary change*)**. Pemeriksaan makroskopis yang cermat memungkinkan klinisi mencapai **korelasi klinis–patologis** mengenai kedalaman dan jenis proses mikroskopis yang terjadi—misalnya papul/plak datar (*flat-topped*) umumnya melibatkan epidermis dan dermis superfisial, sedangkan lesi berbentuk kubah (*dome-shaped*) atau nodul menunjukkan infiltrasi yang lebih dalam ke dermis atau subkutis; adanya skuama (*scale*) atau krusta menandakan keterlibatan epidermis, sedangkan permukaan licin dan intak pada lesi yang teraba mencerminkan proses murni di dermis atau subkutis. Kombinasi lesi primer dan perubahan sekunder menentukan **pola reaksi (*reaction pattern*)**, yang kemudian dipersempit oleh warna, bentuk, konfigurasi, dan distribusi untuk menegakkan diagnosis banding.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Diagnostik Utama
 > * **Batas Ukuran Lesi Primer (Standar Fitzpatrick):** Batas ukuran standar yang memisahkan lesi kecil dan besar adalah **1 cm**—meliputi **makula (<1 cm) vs. patch (≥1 cm)**, **papul (<1 cm) vs. plak (≥1 cm)**, serta **vesikel (<1 cm) vs. bula (≥1 cm)**.
@@ -28,7 +28,7 @@ Seperti prinsip yang dikemukakan oleh Wolff dan Johnson: *"untuk membaca kata, s
 
 ---
 
-## PRIMARY MORPHOLOGY
+## Morfologi Lesi Primer
 
 Morfologi primer merupakan "kata benda" utama dalam deskripsi dermatologis yang ditentukan oleh **ukuran**, **topografi**, dan **karakter isi lesi** (erosi dan ulkus dapat bersifat primer maupun sekunder):
 
@@ -47,7 +47,7 @@ Morfologi primer merupakan "kata benda" utama dalam deskripsi dermatologis yang 
 
 ---
 
-## SECONDARY CHANGE (EPIDERMAL OR SURFACE CHANGE)
+## Perubahan Sekunder (Permukaan Epidermis)
 
 Perubahan sekunder mencerminkan modifikasi pada permukaan epidermis (terutama stratum korneum) atau perjalanan alami/manipulasi lesi primer:
 
@@ -69,7 +69,7 @@ Perubahan sekunder mencerminkan modifikasi pada permukaan epidermis (terutama st
 
 ---
 
-## OTHER LESIONAL CHARACTERISTICS & CUTANEOUS SIGNS
+## Karakteristik Lesi & Tanda Diagnostik Kulit
 
 ### 1. Warna Lesi & Korelasi Histopatologis
 * **Cokelat & Abu-abu Kebiruan (*Efek Tyndall*):** Melanin di epidermis tampak cokelat muda hingga cokelat kehitaman (diperjelas dengan **lampu Wood**). Apabila melanin berada di dermis (misalnya *inkontinensia pigmen* pascainflamasi epidermis, nevus biru) atau terdapat keratin teroksidasi/tato di dermis, cahaya biru dihamburkan lebih kuat (**efek Tyndall**) sehingga tampak **abu-abu kebiruan** dan tidak diperjelas oleh lampu Wood.
@@ -114,7 +114,7 @@ Perubahan sekunder mencerminkan modifikasi pada permukaan epidermis (terutama st
 
 ---
 
-## REACTION PATTERNS
+## Pola Reaksi Dermatologis
 
 > [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Cara Menentukan Pola Reaksi di Klinik:** Identifikasi terlebih dahulu apakah lesi memiliki **perubahan permukaan epidermis** (skuama, krusta, erosi, vesikel) atau **tanpa perubahan permukaan**. Jika ruam bersifat generalisata atau polimorfik, periksa **tepi lesi yang paling baru/besar** untuk menemukan morfologi primernya.
@@ -148,5 +148,5 @@ Perubahan sekunder mencerminkan modifikasi pada permukaan epidermis (terutama st
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Wolff K, Johnson RA, Saavedra AP, Roh EK. Fundamentals of clinical dermatology: morphology and special clinical considerations. In: Kang S, Amagai M, Bruckner AL, et al, eds. *Fitzpatrick's Dermatology*. 9th ed. McGraw Hill; 2019:chap 1.

@@ -13,12 +13,12 @@ tags:
   - acls
   - resusitasi
 ---
-## INTRODUCTION
+## Pendahuluan
 Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luaran klinis terbaik pada pasien yang mengalami kegawatdaruratan yang mengancam nyawa melalui protokol berbasis bukti dari *International Liaison Committee on Resuscitation* (ILCOR). Seluruh algoritma ACLS bertumpu pada penguasaan **Basic Life Support (BLS)** dan pendekatan sistematis yang dimulai dengan memastikan keamanan lokasi (*scene safety*), menilai kesadaran korban, mengaktifkan sistem tanggap darurat (EMS), serta memulai kompresi dada berkualitas tinggi sesegera mungkin.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Kriteria RJP Berkualitas Tinggi
 > * **Keamanan Lokasi & Penilaian Awal (<10 Detik):** Pastikan keamanan lokasi (*scene safety*) sebelum mendekati korban. Periksa respons korban, lalu periksa napas dan nadi (karotis pada dewasa/anak; brakialis pada bayi) **secara bersamaan selama maksimal 10 detik** (minimal 5 detik pada anak/bayi). Napas agonal (*gasping*) bukan merupakan pernapasan normal.
@@ -33,7 +33,7 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
 
 ---
 
-## INITIAL ASSESSMENT & CHAIN OF SURVIVAL
+## Penilaian Awal & Rantai Kelangsungan Hidup
 
 ### 1. Rantai Kelangsungan Hidup (*Chain of Survival*)
 * **Rantai Kelangsungan Hidup Dewasa (6 Mata Rantai):**
@@ -55,7 +55,7 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
 
 ---
 
-## PERBANDINGAN PROTOKOL BLS: DEWASA, ANAK & BAYI
+## Perbandingan Protokol BLS: Dewasa, Anak & Bayi
 
 | Parameter BLS | Dewasa (Pubertas ke Atas) | Anak (Usia 1 Tahun – Pubertas) | Bayi (Neonatus – 12 Bulan) |
 | :--- | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
 
 ---
 
-## TEKNIK VENTILASI & PENGGUNAAN AED
+## Teknik Ventilasi & Penggunaan AED
 
 ### 1. Teknik Ventilasi Bantuan
 * **1 Penolong (*Mouth-to-Mask Ventilation*):** Gunakan *pocket mask*, tempelkan 4 jari satu tangan di bagian atas masker dan ibu jari tangan lainnya di tepi bawah masker, buka jalan napas dengan *head-tilt/chin-lift*, tekan erat tepi masker, dan tiup selama **1 detik** sambil mengamati pengembangan dada.
@@ -86,7 +86,7 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
 
 ---
 
-## SELF-ASSESSMENT REVIEW (SOAL & PEMBAHASAN)
+## Uji Pemahaman Mandiri (Soal & Pembahasan)
 
 | No. | Pertanyaan Kunci | Jawaban & Rasional Klinis |
 | :---: | :--- | :--- |
@@ -99,5 +99,5 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Save a Life Initiative. *ACLS – Advanced Cardiac Life Support Provider Handbook* (Based on ILCOR 2020 Guidelines for CPR and ECC). Disa Publishing; 2023:chap 1–3.

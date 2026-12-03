@@ -13,12 +13,12 @@ tags:
   - pemeriksaan-neurologis
   - lokalisasi-lesi
 ---
-## INTRODUCTION
+## Pendahuluan
 Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang **12%** beban penyakit global (*global burden of disease*), dan menyebabkan **14%** kematian global. Karena pemeriksaan *neuroimaging* dan laboratorium tidak pernah dapat menggantikan anamnesis serta pemeriksaan fisik yang cermat, metode neurologis wajib dilakukan secara berurutan: **(1) tentukan lokasi anatomis lesi (*"Where is the lesion?"*)**, lalu **(2) identifikasi patofisiologinya (*"What is the lesion?"*)**, sebelum menegakkan diagnosis etiologis spesifik dan memulai terapi.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Metode Neurologis Utama
 > * **Prioritas Lokalisasi Anatomis:** Gejala vertigo berulang, diplopia, dan nistagmus harus diarahkan terlebih dahulu ke lokasi **batang otak/pons** (bukan langsung melabeli *multiple sclerosis*), sehingga kelainan struktural seperti malformasi arteriovenosa batang otak tidak terlewat. Demikian pula, kelemahan tangan kanan **tanpa afasia** mengarahkan lesi ke kapsula interna, batang otak, atau medula spinalis, berbeda dari kelemahan tangan kanan **dengan afasia** (hemisfer kiri).
@@ -29,7 +29,7 @@ Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang *
 
 ---
 
-## THE NEUROLOGIC METHOD & HISTORY
+## The Neurologic Method & History
 
 ### 1. Menentukan Anatomi & Patofisiologi
 * **Lokalisasi SSP vs. SST:**
@@ -53,7 +53,7 @@ Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang *
 
 ---
 
-## THE NEUROLOGIC EXAMINATION
+## The Neurologic Examination
 
 > [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Prinsip Pencatatan & Skrining Cepat:** Hindari istilah kabur seperti *"obtunded"*; catat respons spesifik terhadap stimulus minimal (misalnya *"pasien mengerang saat sternum digosok"*). Untuk mendeteksi kelainan hemisfer yang halus, gunakan tes aktivasi simultan kedua sisi (**pronator drift** dengan mata tertutup, **double simultaneous stimulation**, dan **ayunan lengan** saat berjalan). Jika gejala hanya muncul saat aktivitas tertentu, reproduksi aktivitas tersebut di ruang periksa!
@@ -100,7 +100,7 @@ Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang *
 
 ---
 
-## ANATOMIC LOCALIZATION SUMMARY
+## Anatomic Localization Summary
 
 | Lokasi Lesi | Tanda & Gejala Kunci untuk Lokalisasi Anatomis |
 | :--- | :--- |
@@ -114,5 +114,5 @@ Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang *
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Lowenstein DH, Martin JB, Hauser SL. Approach to the patient with neurologic disease. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 415.

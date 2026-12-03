@@ -12,12 +12,12 @@ tags:
   - kelenjar-kulit
   - fitzpatricks-9th
 ---
-## INTRODUCTION
+## Pendahuluan
 Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) yang masing-masing tersusun atas segmen sekretorik (tubulus/asinus) dan saluran ekskretorik (duktus): **kelenjar sebasea**, **kelenjar keringat ekrin**, dan **kelenjar keringat apokrin**. Ketiganya dibedakan berdasarkan produk sekresi, mekanisme sekresi (**holokrin** pada kelenjar sebasea vs. **merokrin** pada kelenjar ekrin dan apokrin), serta muara duktusnya (kelenjar sebasea dan apokrin bermuara ke kanalis folikel rambut, sedangkan kelenjar ekrin bermuara langsung ke permukaan epidermis).[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Fisiologis Utama
 > * **Klasifikasi Mekanisme Sekresi:** Kelenjar sebasea melepaskan sebum melalui disintegrasi seluruh sel (**sekresi holokrin** yang dimediasi oleh enzim lisosomal *DNase2*), sedangkan kelenjar keringat ekrin dan apokrin sama-sama menggunakan mekanisme **eksositosis merokrin** (bukan sekresi dekapitasi/holokrin).[^1]
@@ -28,7 +28,7 @@ Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) ya
 
 ---
 
-## SEBACEOUS GLANDS
+## Kelenjar Sebasea
 
 ### 1. Anatomi, Distribusi & Embriogenesis
 * **Struktur Histologis:** Kelenjar multilobular yang terdiri atas asinus-asinus berisi **sebosit** yang bermuara ke satu duktus bersama (*ductus seboglandularis*) berlapis epitel skuamosa berlapis tak berkeratin. Zona perifer (~40% kelenjar) tersusun atas sel basal kuboid berinti padat yang aktif bermitosis; sel bergerak ke arah pusat, mengakumulasi tetesan lipid (*lipid droplets* / LDs), kehilangan inti dan organel, lalu pecah di zona maturasi (~40%).[^1]
@@ -59,7 +59,7 @@ Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) ya
 
 ---
 
-## ECCRINE SWEAT GLANDS
+## Kelenjar Keringat Ekrin
 
 ### 1. Anatomi, Distribusi & Kontrol Saraf
 * **Distribusi & Embriogenesis:** Manusia memiliki **2–4 juta** kelenjar keringat ekrin ($200–400/\text{cm}^2$), terpadat di telapak tangan, telapak kaki, dahi, dan ekstremitas atas; **absen** di tepi bibir, membran timpani, dan dasar kuku (*nailbeds*).[^1] Mulai terbentuk pada usia janin **3,5 bulan** di telapak tangan/kaki, bulan ke-5 di aksila, dan bulan ke-6 di seluruh tubuh.[^1]
@@ -85,7 +85,7 @@ Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) ya
 
 ---
 
-## APOCRINE SWEAT GLANDS
+## Kelenjar Keringat Apokrin
 
 * **Anatomi & Lokasi:** Terletak di lemak subkutis dekat dermis pada regio **aksila, perineum, areola payudara**, serta kanalis auditorius eksternus (**kelenjar seruminosa**). Mulai aktif menjelang **pubertas**. Duktusnya bermuara ke **infundibulum folikel rambut** (berbeda secara imunohistokimia dari duktus ekrin yang mengekspresikan **SSEA-4**).[^1]
 * **Mekanisme & Kontrol Sekresi:** Menggunakan **sekresi merokrin** dengan kontraksi pulsatil sel mioepitel. Dikendalikan terutama oleh stimulus **adrenergik** (epinefrin/norepinefrin melalui sirkulasi kapiler lokal / transmisi neurohumoral) dan merespons stres emosional setelah pubertas.[^1]
@@ -93,7 +93,7 @@ Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) ya
 
 ---
 
-## SUMMARY COMPARISON & SKIN GLAND DISORDERS
+## Perbandingan & Kelainan Kelenjar Kulit
 
 ### Perbandingan Tiga Kelenjar Kulit Utama
 | Karakteristik | Kelenjar Sebasea | Kelenjar Keringat Ekrin | Kelenjar Keringat Apokrin |
@@ -117,5 +117,5 @@ Kulit manusia memiliki tiga jenis kelenjar eksokrin utama (*glandulae cutis*) ya
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Zouboulis CC. Skin glands: sebaceous, eccrine, and apocrine glands. In: Kang S, Amagai M, Bruckner AL, et al, eds. *Fitzpatrick's Dermatology*. 9th ed. McGraw Hill; 2019:chap 6.

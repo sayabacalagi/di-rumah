@@ -184,6 +184,7 @@
       document.documentElement.setAttribute("data-theme", next);
       try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
       syncLabel();
+      window.dispatchEvent(new CustomEvent("dirumah:theme-changed"));
     });
   }
 
@@ -1734,6 +1735,17 @@
   /* === END PHASE P3 === */
 
 
+  function getChartPalette() {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    return {
+      text: isDark ? "#EAEFEA" : "#292E2B",
+      muted: isDark ? "#A9B5AE" : "#5B645F",
+      grid: isDark ? "rgba(255, 255, 255, 0.12)" : "#E5E9E2",
+      preBar: isDark ? "#88A08E" : "#A7B5A0",
+      postBar: isDark ? "#4DB69B" : "#254C43"
+    };
+  }
+
   function initRaportPage() {
     const canvas = document.getElementById("raport-chart-canvas");
     if (!canvas) return;
@@ -1774,10 +1786,10 @@
 
       if (sumEl) {
         sumEl.innerHTML =
-          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Akun Aktif</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${sanitizeBasicHtml(activeHandle || "Tamu")}</div></div>` +
-          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Submateri Tercatat</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${entries.length}</div></div>` +
-          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Tuntas</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${doneCount}</div></div>` +
-          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Rata-rata Pre / Post</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${avgPre} / ${avgPost}</div></div>`;
+          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Akun Aktif</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${sanitizeBasicHtml(activeHandle || "Tamu")}</div></div>` +
+          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Submateri Tercatat</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${entries.length}</div></div>` +
+          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Tuntas</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${doneCount}</div></div>` +
+          `<div class="dr-raport-stat-card"><div style="font-size:0.78rem;color:var(--muted);">Rata-rata Pre / Post</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${avgPre} / ${avgPost}</div></div>`;
       }
 
       const ctx = canvas.getContext("2d");
@@ -1785,14 +1797,14 @@
         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
         ctx.font = "600 12px sans-serif";
-        ctx.fillStyle = "#A7B5A0";
+        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().preBar : "#A7B5A0");
         ctx.fillRect(56, 10, 14, 14);
-        ctx.fillStyle = "#292E2B";
+        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
         ctx.fillText("Pretest", 76, 21);
 
-        ctx.fillStyle = "#254C43";
+        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().postBar : "#254C43");
         ctx.fillRect(140, 10, 14, 14);
-        ctx.fillStyle = "#292E2B";
+        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
         ctx.fillText("Posttest", 160, 21);
 
         const chartLeft = 56;
@@ -1802,17 +1814,17 @@
         ctx.font = "12px sans-serif";
         [0, 50, 100].forEach((pct) => {
           const y = chartTop + chartH - Math.round((pct / 100) * chartH);
-          ctx.strokeStyle = "#e5e9e2";
+          ctx.strokeStyle = (typeof getChartPalette === "function" ? getChartPalette().grid : "#e5e9e2");
           ctx.beginPath();
           ctx.moveTo(chartLeft - 8, y);
           ctx.lineTo(canvas.width - 16, y);
           ctx.stroke();
-          ctx.fillStyle = "#555";
+          ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().muted : "#555");
           ctx.fillText(`${pct}%`, 10, y + 4);
         });
 
         if (entries.length === 0) {
-          ctx.fillStyle = "#555";
+          ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().muted : "#555");
           ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", chartLeft + 20, chartTop + chartH / 2);
         } else {
           const visible = entries.slice(0, 12);
@@ -1824,22 +1836,22 @@
             if (en.pre !== null) {
               const hPre = Math.max(2, Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH));
               const yPre = chartTop + chartH - hPre;
-              ctx.fillStyle = "#A7B5A0";
+              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().preBar : "#A7B5A0");
               ctx.fillRect(x0, yPre, barW, hPre);
-              ctx.fillStyle = "#292E2B";
+              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
               ctx.fillText(`${en.pre}%`, x0 - 2, Math.max(chartTop + 10, yPre - 4));
             }
 
             if (en.post !== null) {
               const hPost = Math.max(2, Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH));
               const yPost = chartTop + chartH - hPost;
-              ctx.fillStyle = "#254C43";
+              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().postBar : "#254C43");
               ctx.fillRect(x0 + barW + 4, yPost, barW, hPost);
-              ctx.fillStyle = "#292E2B";
+              ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
               ctx.fillText(`${en.post}%`, x0 + barW + 2, Math.max(chartTop + 10, yPost - 4));
             }
 
-            ctx.fillStyle = "#292E2B";
+            ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
             const shortLbl = en.label.length > 12 ? en.label.slice(0, 11) + "…" : en.label;
             ctx.fillText(shortLbl, x0, canvas.height - 14);
           });
@@ -1862,8 +1874,8 @@
             `</tr>`;
           }).join("");
           tblWrap.innerHTML =
-            `<div class="table-wrap"><table style="width:100%;border-collapse:collapse;font-size:0.9rem;background:var(--surface,#fff);border:1px solid var(--border,#d8ddd6);border-radius:10px;overflow:hidden;">` +
-            `<thead><tr style="background:#f4f1ea;"><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Submateri</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Pretest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Posttest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Selisih</th></tr></thead>` +
+            `<div class="table-wrap"><table class="dr-raport-table">` +
+            `<thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Submateri</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Pretest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Posttest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Selisih</th></tr></thead>` +
             `<tbody>${rows}</tbody></table></div>`;
         }
       }
@@ -1901,18 +1913,18 @@
 
       [0, 50, 100].forEach((pct) => {
         const y = top + chartH - Math.round((pct / 100) * chartH);
-        ctx.strokeStyle = "#e5e9e2";
+        ctx.strokeStyle = (typeof getChartPalette === "function" ? getChartPalette().grid : "#e5e9e2");
         ctx.beginPath();
         ctx.moveTo(left - 6, y);
         ctx.lineTo(canvas.width - 20, y);
         ctx.stroke();
-        ctx.fillStyle = "#666";
+        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().muted : "#666");
         ctx.fillText(pct + "%", 10, y + 4);
       });
 
       const bars = [
-        { label: "Awal (Pretest)", val: preScore, color: "#A7B5A0" },
-        { label: "Akhir (Posttest)", val: postScore, color: "#254C43" }
+        { label: "Awal (Pretest)", val: preScore, color: getChartPalette().preBar },
+        { label: "Akhir (Posttest)", val: postScore, color: getChartPalette().postBar }
       ];
       const barW = 72;
       const gap = 84;
@@ -1925,7 +1937,7 @@
         const y = top + chartH - h;
         ctx.fillStyle = b.color;
         ctx.fillRect(x, y, barW, h);
-        ctx.fillStyle = "#292E2B";
+        ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
         ctx.font = "700 13px sans-serif";
         ctx.fillText(clamped + "%", x + 18, Math.max(top + 12, y - 6));
         ctx.font = "600 12px sans-serif";

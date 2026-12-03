@@ -12,12 +12,12 @@ tags:
   - embriologi-kulit
   - fitzpatricks-9th
 ---
-## INTRODUCTION
+## Pendahuluan
 Perkembangan kulit manusia berlangsung secara bertahap dari sel pluripoten menuju sel-sel yang berdiferensiasi tinggi untuk membentuk tiga kompartemen utama: **epidermis** (sawar fisik, proteksi UV, dan lokus surveilans imun), **dermis** (substansi struktural utama berbasis kolagen serta antarmuka vaskular dan saraf), dan **hipodermis** (jaringan adiposa subkutan untuk keseimbangan energi, komunikasi dengan epidermis, dan surveilans imun). Pemahaman mengenai embriologi dan jalur sinyal perkembangan kulit merupakan landasan penting untuk menginterpretasikan fenotipe penyakit kulit herediter maupun kelainan mosaikisme.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Embriologi Utama
 > * **Asal Lapisan Germinativum:** Setelah gastrulasi, **ektoderm** membentuk epidermis, melanosit, sel Merkel, adneksa kulit, serta sistem saraf; **mesoderm** membentuk fibroblas dermis, pembuluh darah, jaringan adiposa, dan tulang/otot (kecuali fibroblas wajah dan kulit kepala anterior yang berasal dari *neural crest*). **Endoderm** tidak berkontribusi pada pembentukan kulit.
@@ -28,7 +28,7 @@ Perkembangan kulit manusia berlangsung secara bertahap dari sel pluripoten menuj
 
 ---
 
-## CENTRAL DEVELOPMENTAL SIGNALING PATHWAYS
+## Jalur Sinyal Utama Perkembangan Kulit
 
 | Jalur Sinyal / Faktor Transkripsi | Mekanisme Molekuler | Peran Utama dalam Perkembangan Kulit & Korelasi Klinis |
 | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ Perkembangan kulit manusia berlangsung secara bertahap dari sel pluripoten menuj
 
 ---
 
-## EMBRYONIC TIMELINE & EPIDERMAL DIFFERENTIATION
+## Kronologi Embrionik & Diferensiasi Epidermis
 
 ### Kronologi Perkembangan Kulit Berdasarkan Trimester
 Setelah fertilisasi, zigot berkembang menjadi **morula** $\rightarrow$ **blastula** (terdiri dari *trofoblas* pembentuk plasenta janin dan *inner cell mass* [ICM] pembentuk embrio) $\rightarrow$ **gastrula** (pembentukan 3 lapisan germinativum: ektoderm, mesoderm, endoderm pada minggu ke-2).
@@ -63,7 +63,7 @@ Setelah fertilisasi, zigot berkembang menjadi **morula** $\rightarrow$ **blastul
 
 ---
 
-## DERMAL, ADIPOSE, MELANOCYTE & NEURAL CREST DEVELOPMENT
+## Perkembangan Dermis, Adiposa, Melanosit & Neural Crest
 
 ### 1. Mesenkim, Heterogenitas Fibroblas & Adiposa
 * **Asal Embriologis Fibroblas:** Fibroblas dermis ventrolateral berasal dari mesoderm lempeng lateral (*lateral plate mesoderm*), fibroblas punggung berasal dari **dermatomiotom somit**, sedangkan fibroblas wajah dan kulit kepala anterior berasal dari **neural crest**.
@@ -80,7 +80,7 @@ Setelah fertilisasi, zigot berkembang menjadi **morula** $\rightarrow$ **blastul
 
 ---
 
-## ADNEXAL, VASCULAR, NEURAL & HEMATOPOIETIC DEVELOPMENT
+## Perkembangan Adneksa, Vaskular, Saraf & Imun Kulit
 
 ### 1. Perkembangan Adneksa (Folikel Rambut, Kelenjar & Kuku)
 * **Tahapan Morfogenesis Folikel Rambut:**
@@ -108,5 +108,5 @@ Setelah fertilisasi, zigot berkembang menjadi **morula** $\rightarrow$ **blastul
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Garza LA. Developmental biology of the skin. In: Kang S, Amagai M, Bruckner AL, et al, eds. *Fitzpatrick's Dermatology*. 9th ed. McGraw Hill; 2019:chap 4.

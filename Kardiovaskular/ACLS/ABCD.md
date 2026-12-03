@@ -14,12 +14,12 @@ tags:
   - airway-management
   - farmakologi-resusitasi
 ---
-## INTRODUCTION
+## Pendahuluan
 Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguasaan **Survei ACLS sistematis (A–B–C–D)**, kemampuan mengenali irama jantung normal maupun disritmia mematikan secara cepat pada rekaman elektrokardiogram (EKG), pengamanan jalan napas dan ventilasi tanpa mengganggu perfusi kompresi dada, serta pemilihan rute akses vaskular dan obat-obatan resusitasi yang tepat sesuai indikasi klinis.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Protokol ACLS Utama
 > * **Survei ACLS (A–B–C–D) & Target Kapnografi ($\text{ETCO}_2$):** Berikan oksigen **100%** selama henti jantung (target $\text{SpO}_2 \ge 94\%$) dan pantau kualitas RJP menggunakan **kapnografi gelombang kuantitatif** (target $\text{ETCO}_2$ **10–20 mmHg** selama RJP; nilai $<10\text{ mmHg}$ menandakan kualitas kompresi buruk atau malposisi selang endotrakeal, dan jika menetap $<10\text{ mmHg}$ setelah 20 menit RJP pada pasien terintubasi, penghentian resusitasi dapat dipertimbangkan).
@@ -30,7 +30,7 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 
 ---
 
-## NORMAL CARDIAC CONDUCTION & ECG PROPERTIES
+## Konduksi Jantung Normal & Komponen EKG
 
 ### 1. Anatomi & Jalur Konduksi Jantung
 * **Sirkulasi & Ruang Jantung:** Atrium kanan (RA) dan ventrikel kanan (RV) memompa darah terdeoksigenasi ke paru; darah teroksigenasi kembali ke atrium kiri (LA) lalu masuk ke ventrikel kiri (LV—ruang berdinding paling tebal dan pompa utama sistemik) menuju aorta.
@@ -50,7 +50,7 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 
 ---
 
-## ACLS RHYTHMS & INTERPRETATION
+## Interpretasi Irama EKG dalam ACLS
 
 | Kategori & Nama Irama | Karakteristik Khas pada Strip EKG | Tata Laksana Utama (ACLS) |
 | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 
 ---
 
-## THE ACLS SURVEY (A–B–C–D), AIRWAY & VASCULAR ACCESS
+## Survei ACLS (A–B–C–D), Jalan Napas & Akses Vaskular
 
 ### 1. Sistematika Survei ACLS (A–B–C–D)
 * **A — Airway:** Pertahankan jalan napas terbuka. Jika ventilasi *bag-mask* sudah adekuat dan dada mengembang baik, pen pemasangan *advanced airway* dapat ditunda agar tidak menghentikan kompresi dada; jika dipasang di rumah sakit oleh tenaga terlatih, batasi jeda kompresi **maksimal 10 detik**.
@@ -91,7 +91,7 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 
 ---
 
-## PHARMACOLOGICAL TOOLS IN ACLS
+## Farmakologi Resusitasi ACLS
 
 | Nama Obat | Indikasi Utama ACLS | Dosis Dewasa (IV / IO) | Catatan Klinis & Kewaspadaan Penting |
 | :--- | :--- | :--- | :--- |
@@ -107,7 +107,7 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 
 ---
 
-## SELF-ASSESSMENT REVIEW (SOAL & PEMBAHASAN)
+## Uji Pemahaman Mandiri (Soal & Pembahasan)
 
 | No. | Pertanyaan Kunci | Jawaban & Rasional Klinis |
 | :---: | :--- | :--- |
@@ -117,5 +117,5 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Save a Life Initiative. *ACLS – Advanced Cardiac Life Support Provider Handbook* (Based on ILCOR 2020 Guidelines for CPR and ECC). Disa Publishing; 2023:chap 4.

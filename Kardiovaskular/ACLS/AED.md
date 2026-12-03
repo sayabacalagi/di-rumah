@@ -13,12 +13,12 @@ tags:
   - defibrilasi
   - aed
 ---
-## INTRODUCTION
+## Pendahuluan
 Semakin cepat defibrilasi dilakukan pada aritmia mematikan (*ventricular fibrillation* [VF] atau *pulseless ventricular tachycardia* [pVT]), semakin tinggi tingkat kelangsungan hidup pasien. RJP (*cardiopulmonary resuscitation*) mampu mempertahankan aliran darah minimal ke jantung dan otak, tetapi tidak dapat secara langsung mengembalikan irama listrik yang terorganisasi; tujuan defibrilasi adalah mendepolarisasi seluruh sel otot jantung secara serentak untuk menghentikan irama yang kacau sehingga *pacemaker* alami jantung dapat mengambil alih kembali aktivitas listrik yang efektif.
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Keselamatan Defibrilasi Utama
 > * **Dosis Energi Monofasik vs. Bifasik:** Defibrilator **monofasik** menggunakan dosis tunggal **360 J** untuk kejut pertama dan kejut berikutnya. Defibrilator **bifasik** lebih efektif dan menggunakan dosis energi sesuai rekomendasi pabrikan yang tertera pada alat (energi dapat ditingkatkan pada kejut berikutnya bila kejut pertama gagal dan perangkat mendukung eskalasi energi).
@@ -29,7 +29,7 @@ Semakin cepat defibrilasi dilakukan pada aritmia mematikan (*ventricular fibrill
 
 ---
 
-## DEFIBRILLATOR ENERGY DOSING & CPR INTEGRATION
+## Dosis Energi Defibrilator & Integrasi RJP
 
 | Parameter Defibrilasi | Defibrilator Monofasik | Defibrilator Bifasik |
 | :--- | :--- | :--- |
@@ -40,7 +40,7 @@ Semakin cepat defibrilasi dilakukan pada aritmia mematikan (*ventricular fibrill
 
 ---
 
-## AUTOMATED EXTERNAL DEFIBRILLATOR (AED) PROTOCOL
+## Protokol Penggunaan AED
 
 ### 1. Kriteria Pemasangan AED
 Gunakan AED segera apabila ditemukan ketiga kriteria berikut:
@@ -69,5 +69,5 @@ Gunakan AED segera apabila ditemukan ketiga kriteria berikut:
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Save a Life Initiative. *ACLS – Advanced Cardiac Life Support Provider Handbook* (Based on ILCOR 2020 Guidelines for CPR and ECC). Disa Publishing; 2023:chap 5.

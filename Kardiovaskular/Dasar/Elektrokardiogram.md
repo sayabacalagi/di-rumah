@@ -13,12 +13,12 @@ tags:
   - harrisons-20th
   - elektrokardiografi
 ---
-## INTRODUCTION
+## Pendahuluan
 Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasilkan oleh otot atrium dan ventrikel yang bekerja (*"working" myocardium*), direkam melalui elektroda permukaan ekstremitas dan dinding dada dengan kalibrasi standar **25 mm/detik** (1 kotak kecil horizontal = **0,04 detik [40 ms]**; 1 kotak besar = **0,20 detik [200 ms]**) dan **10 mm = 1 mV** secara vertikal. Selain mendeteksi aritmia dan iskemia/infark miokard, EKG sangat bernilai untuk mengidentifikasi gangguan metabolik yang mengancam nyawa serta kerentanan terhadap henti jantung mendadak.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Interpretasi EKG Utama
 > * **Korelasi Potensial Aksi & Interval Normal:** Fase 0 potensial aksi berkorelasi dengan awal **QRS** (normal **$\le 100–110\text{ ms}$**), fase 2 (*plateau*) dengan segmen **ST**, dan fase 3 dengan gelombang **T**. **Interval PR** normal adalah **120–200 ms**; **$\text{QT}_c$** ($\text{QT}/\sqrt{\text{RR}}$) normal adalah **$\le 0,44\text{ detik}$** (batas atas referensi: $0,45\text{ detik}$ pada pria dan $0,46\text{ detik}$ pada wanita).[^1]
@@ -29,7 +29,7 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 
 ---
 
-## ELECTROPHYSIOLOGIC BACKGROUND & GENESIS OF NORMAL ECG
+## Dasar Elektrofisiologi & Genesis EKG Normal
 
 ### 1. Sistem Konduksi & Sadapan EKG (12-Lead)
 * **Jalur Konduksi:** Impuls berasal dari **nodus sinoatrial (SA)** $\rightarrow$ depolarisasi atrium kanan lalu kiri $\rightarrow$ **AV junction** (nodus AV dan berkas His) $\rightarrow$ cabang berkas kanan dan kiri (fasikulus anterior dan posterior kiri) $\rightarrow$ serabut Purkinje (depolarisasi ventrikel dari **endokardium ke epikardium**).[^1]
@@ -47,7 +47,7 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 
 ---
 
-## MAJOR ECG ABNORMALITIES
+## Kelainan Utama pada EKG
 
 ### 1. Pembesaran & Hipertrofi Ruang Jantung
 | Kelainan Ruang Jantung | Kriteria & Gambaran Khas EKG | Korelasi Klinis |
@@ -67,7 +67,7 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 
 ---
 
-## MYOCARDIAL ISCHEMIA, INFARCTION & ST-ELEVATION DIFFERENTIALS
+## Iskemia, Infark Miokard & Diagnosis Banding Elevasi ST
 
 ### 1. Lokalisasi Anatomis Iskemia & Evolusi Infark Gelombang-Q
 * **Evolusi Infark Transmural:** Gelombang T hiperakut $\rightarrow$ **elevasi segmen ST** (arus cedera epikardial) $\rightarrow$ **inversi gelombang T** (dalam hitungan jam hingga hari) $\rightarrow$ munculnya **gelombang Q patologis** (hilangnya gaya depolarisasi akibat nekrosis miokard). Elevasi ST yang menetap beberapa minggu pascainfark menandakan gangguan gerak dinding berat atau aneurisma ventrikel kiri.[^1]
@@ -86,7 +86,7 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 
 ---
 
-## METABOLIC DISTURBANCES, DRUG EFFECTS & SYSTEMATIC INTERPRETATION
+## Metabolic Disturbances, Drug Effects & Systematic Interpretation
 
 ### 1. Perubahan EKG Akibat Gangguan Elektrolit, Metabolik & Obat
 | Kondisi / Agen | Perubahan Khas pada EKG |
@@ -118,5 +118,5 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Goldberger AL. Electrocardiography. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 235.

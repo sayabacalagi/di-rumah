@@ -12,12 +12,12 @@ tags:
   - harrisons-20th
   - malabsorpsi
 ---
-## INTRODUCTION
+## Pendahuluan
 Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan dengan berbagai etiologi dan manifestasi klinis yang hampir seluruhnya ditandai oleh penurunan absorpsi satu atau lebih nutrien makanan di usus—sering disebut sebagai **sindrom malabsorpsi** (*malabsorption syndrome*). Istilah ini merupakan gambaran status patofisiologis, bukan diagnosis akhir, sehingga klinisi harus menelusuri defek fisiologis spesifik yang mendasarinya. Satu-satunya kelainan klinis yang ditandai oleh **peningkatan absorpsi** adalah **hemokromatosis** (peningkatan absorpsi besi) dan **penyakit Wilson** (peningkatan absorpsi tembaga).
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Diagnostik Utama
 > * **Steatorea vs. Malabsorpsi Non-Steatorea:** Sebagian besar sindrom malabsorpsi disertai **steatorea** (ekskresi lemak feses **>7%** dari asupan lemak harian). Pengecualian utama meliputi **defisiensi laktase primer** (malabsorpsi laktosa) dan **anemia pernisiosa** (malabsorpsi kobalamin/vitamin $\text{B}_{12}$ akibat ketiadaan faktor intrinsik sel parietal gaster).
@@ -28,7 +28,7 @@ Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan de
 
 ---
 
-## CLINICAL DIFFERENTIATION OF DIARRHEA
+## Diferensiasi Klinis Diare
 
 ### Definisi Kuantitatif & Evaluasi Awal
 * **Gejala vs. Tanda Diare:** Secara kualitatif pasien mengeluhkan penurunan konsistensi, peningkatan volume, atau peningkatan frekuensi buang air besar, sedangkan secara kuantitatif diare didefinisikan sebagai peningkatan air atau berat feses **>200–225 mL atau g/24 jam** pada diet Barat (hingga 400 g/24 jam pada diet tinggi serat). Sekitar **10%** pasien yang dirujuk karena diare tidak memiliki peningkatan air feses kuantitatif (misalnya pada proktitis dengan urgensi atau inkontinensia fekal).
@@ -44,7 +44,7 @@ Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan de
 
 ---
 
-## INTESTINAL PHYSIOLOGY & ENTEROHEPATIC CIRCULATION
+## Fisiologi Usus & Sirkulasi Enterohepatik
 
 ### Anatomi Fungsional & Transpor Epitel Usus
 * **Luas Permukaan & Pembaruan Epitel:** Panjang usus halus (~300 cm) dan kolon (~80 cm) memiliki luas permukaan fungsional ~600 kali lipat akibat lipatan mukosa, vili (hanya di usus halus), dan mikrovili. Sel epitel berproliferasi di dasar kripta dan bermigrasi ke ujung vili dalam **48–72 jam** (menjelaskan cepatnya pemulihan mukosa pascakemoterapi).
@@ -76,7 +76,7 @@ Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan de
 
 ---
 
-## NUTRIENT DIGESTION, ABSORPTION & SPECIFIC DISORDERS
+## Pencernaan, Absorpsi Nutrien & Kelainan Spesifik
 
 ### 1. Lipid (*Fats*)
 Asimilasi lemak makanan (hampir seluruhnya berupa *long-chain triglycerides* / **LCT**) memerlukan tiga fase terintegrasi: **fase digestif** (lipolisis dan pembentukan misel), **fase absorptif** (ambilan mukosa dan re-esterifikasi menjadi trigliserida di retikulum endoplasma), dan **fase pascaabsorptif** (pembentukan kilomikron dengan $\beta$-lipoprotein dan sekresi ke **pembuluh limfatik**, bukan vena porta).
@@ -113,5 +113,5 @@ Hidrolisis protein dimulai di lambung oleh **pepsin** (diaktifkan dari pepsinoge
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Binder HJ. Disorders of absorption. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 318.

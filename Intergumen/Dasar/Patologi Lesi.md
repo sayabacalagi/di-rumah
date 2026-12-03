@@ -12,12 +12,12 @@ tags:
   - dermatopatologi
   - fitzpatricks-9th
 ---
-## INTRODUCTION
+## Pendahuluan
 Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling berinteraksi secara anatomis dan fungsional: (1) **unit reaktif superfisial** (epidermis, zona taut dermo-epidermal, dermis papilar, dan pleksus vaskular superfisial), (2) **dermis retikular** bersama pleksus vaskular dalam, (3) **jaringan subkutis** (kompartemen lobular dan septal), serta (4) **adneksa kulit** (folikel rambut dan kelenjar). Biopsi kulit memiliki ~20 langkah serah-terima (*handoff steps*) hingga pelaporan, sehingga pemilihan teknik biopsi, lokasi lesi, media fiksasi, serta informasi klinis yang tepat sangat menentukan akurasi korelasi klinis–patologis.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Dermatopatologi Utama
 > * **Pemilihan Teknik & Lokasi Biopsi:** Gunakan **shave biopsy** untuk kelainan epidermal/dermis superfisial (keratosis seboroik, keratosis aktinik, veruka, KSB/KSS), **punch biopsy** untuk sebagian besar dermatosis inflamasi, dan **biopsi eksisi / elips / punch dalam (minimal 6 mm)** untuk panikulitis atau fasiitis. Untuk gangguan lepuh (*blistering disorders*), pilih **bula yang baru muncul** beserta tepinya dan kulit sehat di sekitarnya.[^1]
@@ -28,7 +28,7 @@ Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling beri
 
 ---
 
-## SKIN BIOPSY: TECHNIQUE, SITE SELECTION & SUBMISSION
+## Biopsi Kulit: Teknik, Lokasi & Pengiriman Spesimen
 
 ### Pemilihan Jenis Biopsi
 | Dugaan Diagnosis Klinis | Jenis Biopsi yang Direkomendasikan | Pertimbangan Teknis |
@@ -48,7 +48,7 @@ Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling beri
 
 ---
 
-## DIAGNOSTIC STAINS IN DERMATOPATHOLOGY
+## Pewarnaan Diagnostik dalam Dermatopatologi
 
 ### 1. Pewarnaan Imunohistokimia (*Immunohistochemical Stains*)
 | Kelompok Penanda | Penanda Spesifik | Kondisi / Neoplasma Terkait |
@@ -74,7 +74,7 @@ Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling beri
 
 ---
 
-## INFLAMMATORY REACTIONS BY REACTIVE UNIT
+## Reaksi Inflamasi Berdasarkan Unit Reaktif
 
 ### 1. Unit Reaktif Superfisial (Epidermis, Taut Dermo-Epidermal & Dermis Papilar)
 * **Gangguan Kinetika & Diferensiasi Epidermis:**
@@ -109,7 +109,7 @@ Secara patofisiologis, kulit terbagi menjadi empat unit reaktif yang saling beri
 
 ---
 
-## NEOPLASTIC DISORDERS OF THE SKIN
+## Kelainan Neoplastik Kulit
 
 Kriteria utama membedakan tumor jinak vs. ganas secara histopatologis meliputi: **simetri** (garis vertikal membagi dua tumor secara simetris pada lesi jinak), **pola infiltrasi** (berbatas tegas vs. infiltratif), **sitologi** (inti kecil seragam vs. pleomorfisme/nukleolus menonjol), dan **aktivitas mitosis** (mitosis atipikal/multipolar menandakan keganasan).[^1]
 
@@ -148,5 +148,5 @@ Kriteria utama membedakan tumor jinak vs. ganas secara histopatologis meliputi: 
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Elenitsas R, Chu EY. Pathology of skin lesions. In: Kang S, Amagai M, Bruckner AL, et al, eds. *Fitzpatrick's Dermatology*. 9th ed. McGraw Hill; 2019:chap 2.

@@ -12,12 +12,12 @@ tags:
   - harrisons-20th
   - anterior-pituitary
 ---
-## INTRODUCTION
+## Pendahuluan
 Kelenjar hipofisis anterior (*adenohypophysis*) sering disebut sebagai *"master gland"* karena bersama hipotalamus mengatur fungsi berbagai kelenjar endokrin perifer melalui sekresi enam hormon utama secara pulsatil: **prolaktin (PRL)**, **growth hormone (GH)**, **adrenocorticotropic hormone (ACTH)**, **luteinizing hormone (LH)**, **follicle-stimulating hormone (FSH)**, dan **thyroid-stimulating hormone (TSH)**.[^1] Produk hormon dari kelenjar target perifer selanjutnya memberikan umpan balik negatif (*negative feedback*) pada tingkat hipotalamus dan hipofisis guna menjaga keseimbangan aksis endokrin.[^1]
 
 ---
 
-## SUMMARY AND RECOMMENDATIONS
+## Ringkasan & Rekomendasi Klinis
 
 > [!abstract] Ringkasan Poin Klinis & Fisiologis Utama
 > * **Anatomi & Efek Massa Sella:** Kelenjar hipofisis (~600 mg) terletak di dalam *sella turcica* dan berdekatan langsung dengan sinus kavernosus, saraf kranial, serta **kiasma optikum**—sehingga massa intrasella tidak hanya memicu gangguan hormonal, tetapi juga defisit lapang pandang dan efek massa sentral.[^1]
@@ -28,7 +28,7 @@ Kelenjar hipofisis anterior (*adenohypophysis*) sering disebut sebagai *"master 
 
 ---
 
-## ANATOMY AND EMBRYONIC DEVELOPMENT
+## Anatomi & Perkembangan Embrionik
 
 ### Anatomi & Vaskularisasi Hipotalamus-Hipofisis
 * **Struktur Sella:** Kelenjar hipofisis memiliki berat ~600 mg, berada di dalam *sella turcica* di bawah *diaphragma sellae*, dan terbagi menjadi lobus anterior serta lobus posterior yang berbeda secara anatomis maupun fungsional.[^1]
@@ -47,7 +47,7 @@ Diferensiasi sel hipofisis anterior dari **kantong Rathke** (*Rathke's pouch*) d
 
 ---
 
-## OVERVIEW OF ANTERIOR PITUITARY HORMONES
+## Ringkasan Hormon Hipofisis Anterior
 
 | Tipe Sel Hipofisis | Faktor Transkripsi | Kemunculan Janin | Hormon & Struktur | Stimulator Utama | Inhibitor Utama | Kelenjar Target & Efek Trofik |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ Diferensiasi sel hipofisis anterior dari **kantong Rathke** (*Rathke's pouch*) d
 
 ---
 
-## DETAILED PHYSIOLOGY OF EACH HORMONE
+## Fisiologi Rinci Tiap Hormon
 
 ### 1. Prolactin (PRL)
 * **Sintesis & Hiperplasia Laktotrof:** Terdiri atas 198 asam amino (homolog lemah dengan GH dan *human placental lactogen* / hPL). Laktotrof dan somatotrof berasal dari sel prekursor yang sama (sel *mammosomatotrof* dapat mensekresi keduanya). Selama kehamilan dan beberapa bulan pertama laktasi, estrogen menginduksi hiperplasia sel laktotrof yang bermakna.[^1]
@@ -96,5 +96,5 @@ Diferensiasi sel hipofisis anterior dari **kantong Rathke** (*Rathke's pouch*) d
 
 ---
 
-## REFERENCES
+## Referensi
 [^1]: Melmed S, Jameson JL. Physiology of anterior pituitary hormones. In: Jameson JL, Fauci AS, Kasper DL, Hauser SL, Longo DL, Loscalzo J, eds. *Harrison's Principles of Internal Medicine*. 20th ed. McGraw Hill; 2018:chap 371.
