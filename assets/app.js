@@ -414,7 +414,7 @@
           acc[h] = { handle: h, createdAt: new Date().toISOString() };
           saveAccounts(acc);
           setActiveToken(resp.token || "");
-          setActiveHandle(h); if (resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
+          setActiveHandle(h); if (typeof resp !== "undefined" && resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
           const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : initProg;
           remoteProg.schemaVersion = 2;
           localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
@@ -458,7 +458,7 @@
           acc[h] = { handle: h, createdAt: new Date().toISOString() };
           saveAccounts(acc);
           setActiveToken(resp.token || "");
-          setActiveHandle(h); if (resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
+          setActiveHandle(h); if (typeof resp !== "undefined" && resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
           const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : { schemaVersion: 2, lessons: {} };
           remoteProg.schemaVersion = 2;
           localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
@@ -3160,7 +3160,7 @@ initQolControls(refreshHomeStats);
         acc[h] = { handle: h, createdAt: new Date().toISOString() };
         saveAccounts(acc);
         setActiveToken(resp.token || "");
-        setActiveHandle(h); if (resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
+        setActiveHandle(h); if (typeof resp !== "undefined" && resp && resp.recoveryCode && typeof showRecoveryCodeModal === "function") { showRecoveryCodeModal(h, resp.recoveryCode); }
         const remoteProg = resp.progress && resp.progress.lessons ? resp.progress : initProg;
         remoteProg.schemaVersion = 2;
         localStorage.setItem(`${STORAGE_KEY}__${h}`, JSON.stringify(remoteProg));
