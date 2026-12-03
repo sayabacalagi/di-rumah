@@ -69,7 +69,25 @@
       progress: state
     }).then((res) => {
       if (res && res.ok) showSyncPill("Progres tersimpan", false, 1800);
-      else showSyncPill("Tersimpan lokal", true, 2200);
+      else {
+            const mapped = mapBackendError(res && res.error, "sync");
+            showSyncPill(mapped.sessionExpired ? "Sesi berakhir" : "Belum tersinkron", true, 0);
+            drNotify({
+              type: mapped.type,
+              title: mapped.title,
+              message: mapped.message,
+              persist: Boolean(mapped.sessionExpired),
+              actionLabel: mapped.sessionExpired ? "Masuk kembali" : "Coba lagi",
+              onAction: () => {
+                if (mapped.sessionExpired) {
+                  if (typeof saveReturnPath === "function") saveReturnPath(window.location.pathname + window.location.search);
+                  window.location.href = "/#account-auth-bar";
+                } else {
+                  syncProgressToGsheet(handle, state);
+                }
+              }
+            });
+          }
     }).catch(() => {
       showSyncPill("Belum tersinkron (tersimpan lokal)", true, 0); showSyncRetryOption(handle, state);
     });
@@ -3167,6 +3185,291 @@ initQolControls(refreshHomeStats);
     window.addEventListener("dirumah:auth-changed", mountInlineGateAuth);
   }
 
+
+  /* === PHASE 6C: GLOBAL NOTIFICATION, ERROR MAPPING & RECOVERY ENGINE === */
+  let _drLastToastKey = "";
+  let _drLastToastAt = 0;
+
+  function ensureToastRegion() {
+    let region = document.getElementById("dr-toast-region");
+    if (!region) {
+      region = document.createElement("div");
+      region.id = "dr-toast-region";
+      region.className = "dr-toast-region";
+      document.body.appendChild(region);
+    }
+    return region;
+  }
+
+  function drNotify(opts) {
+    const cfg = opts || {};
+    const type = ["success", "error", "warning", "info"].includes(cfg.type) ? cfg.type : "info";
+    const title = String(cfg.title || "").trim();
+    const message = String(cfg.message || "").trim();
+    if (!title && !message) return null;
+
+    // Cegah pengumuman identik berulang dalam 1.5 detik
+    const key = `${type}|${title}|${message}`;
+    const now = Date.now();
+    if (key === _drLastToastKey && now - _drLastToastAt < 1500) return null;
+    _drLastToastKey = key;
+    _drLastToastAt = now;
+
+    const region = ensureToastRegion();
+    // Batasi maksimal 3 notifikasi aktif agar tidak menutupi konten
+    while (region.children.length >= 3) {
+      region.firstElementChild.remove();
+    }
+
+    const toast = document.createElement("div");
+    toast.className = `dr-toast dr-toast--${type}`;
+    const isUrgent = type === "error";
+    toast.setAttribute("role", isUrgent ? "alert" : "status");
+    toast.setAttribute("aria-live", isUrgent ? "assertive" : "polite");
+
+    const body = document.createElement("div");
+    body.className = "dr-toast-body";
+    if (title) {
+      const strong = document.createElement("strong");
+      strong.className = "dr-toast-title";
+      strong.textContent = title;
+      body.appendChild(strong);
+    }
+    if (message) {
+      const p = document.createElement("p");
+      p.className = "dr-toast-msg";
+      p.textContent = message;
+      body.appendChild(p);
+    }
+
+    const dismiss = () => {
+      toast.classList.remove("is-open");
+      window.setTimeout(() => toast.remove(), 210);
+    };
+
+    if (cfg.actionLabel && typeof cfg.onAction === "function") {
+      const actWrap = document.createElement("div");
+      actWrap.className = "dr-toast-actions";
+      const actBtn = document.createElement("button");
+      actBtn.type = "button";
+      actBtn.className = "dr-toast-action-btn";
+      actBtn.textContent = cfg.actionLabel;
+      actBtn.addEventListener("click", () => {
+        dismiss();
+        cfg.onAction();
+      });
+      actWrap.appendChild(actBtn);
+      body.appendChild(actWrap);
+    }
+
+    const closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.className = "dr-toast-close";
+    closeBtn.setAttribute("aria-label", "Tutup notifikasi");
+    closeBtn.innerHTML = "&times;";
+    closeBtn.addEventListener("click", dismiss);
+
+    toast.appendChild(body);
+    toast.appendChild(closeBtn);
+    region.appendChild(toast);
+
+    window.requestAnimationFrame(() => toast.classList.add("is-open"));
+
+    // Error kritis tidak auto-dismiss terlalu cepat; persist jika diminta
+    const autoMs = cfg.persist ? 0 : (typeof cfg.duration === "number" ? cfg.duration : (type === "error" ? 7000 : 4200));
+    if (autoMs > 0) {
+      window.setTimeout(dismiss, autoMs);
+    }
+    return { el: toast, dismiss };
+  }
+
+  window.drNotify = drNotify;
+
+  function mapBackendError(rawErr, context) {
+    const raw = String(rawErr || "").toLowerCase();
+    if (!navigator.onLine || raw.includes("failed to fetch") || raw.includes("network") || raw.includes("timeout")) {
+      return {
+        type: "error",
+        title: "Koneksi terganggu",
+        message: context === "sync"
+          ? "Progresmu belum berhasil disinkronkan. Data tetap tersimpan lokal—periksa koneksi lalu coba lagi."
+          : "Tidak dapat terhubung ke server. Periksa koneksi internetmu lalu coba lagi."
+      };
+    }
+    if (raw.includes("token") || raw.includes("sesi") || raw.includes("expired") || raw.includes("unauth")) {
+      return {
+        type: "warning",
+        title: "Sesi akun berakhir",
+        message: "Sesi akunmu telah berakhir. Silakan masuk kembali untuk melanjutkan.",
+        sessionExpired: true
+      };
+    }
+    if (context === "login") {
+      if (raw.includes("terlalu banyak") || raw.includes("rate") || raw.includes("too many")) {
+        return { type: "warning", title: "Terlalu banyak percobaan", message: "Terlalu banyak percobaan login. Silakan coba kembali beberapa saat lagi." };
+      }
+      // Keamanan: jangan bocorkan apakah akun ada atau tidak pada login publik
+      if (raw.includes("tidak ditemukan") || raw.includes("salah") || raw.includes("password") || raw.includes("invalid") || raw.includes("belum terdaftar")) {
+        return { type: "error", title: "Login belum berhasil", message: "Akun atau password tidak sesuai. Periksa kembali informasi loginmu." };
+      }
+      return { type: "error", title: "Kendala server", message: "Terjadi kendala saat memverifikasi akun. Silakan coba kembali." };
+    }
+    if (context === "register") {
+      if (raw.includes("sudah terdaftar") || raw.includes("exists") || raw.includes("duplikat")) {
+        return { type: "warning", title: "Handle sudah dipakai", message: "@handle sudah terdaftar. Silakan masuk atau gunakan handle lain." };
+      }
+      if (raw.includes("format") || raw.includes("handle")) {
+        return { type: "warning", title: "Format @handle belum sesuai", message: "Gunakan huruf, angka, titik, atau garis bawah minimal 2 karakter." };
+      }
+      return { type: "error", title: "Pembuatan akun belum berhasil", message: "Pembuatan akun belum berhasil. Periksa datamu lalu coba kembali." };
+    }
+    return { type: "error", title: "Terjadi kendala", message: "Terjadi kendala pada server. Silakan coba kembali." };
+  }
+
+  function markFieldInvalid(inputEl) {
+    if (!inputEl) return;
+    inputEl.classList.add("dr-field-invalid");
+    inputEl.setAttribute("aria-invalid", "true");
+    const clear = () => {
+      inputEl.classList.remove("dr-field-invalid");
+      inputEl.removeAttribute("aria-invalid");
+    };
+    inputEl.addEventListener("input", clear, { once: true });
+    inputEl.focus();
+  }
+
+  function initPhase6CNotifications() {
+    // 1. Tutup notifikasi terakhir dengan tombol Escape
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key !== "Escape") return;
+      const region = document.getElementById("dr-toast-region");
+      if (region && region.lastElementChild) {
+        const closeBtn = region.lastElementChild.querySelector(".dr-toast-close");
+        if (closeBtn) closeBtn.click();
+      }
+    });
+
+    // 2. Pantau status koneksi internet (offline/online)
+    const syncNetworkBanner = () => {
+      let banner = document.getElementById("dr-net-banner");
+      if (!navigator.onLine) {
+        if (!banner) {
+          banner = document.createElement("div");
+          banner.id = "dr-net-banner";
+          banner.className = "dr-net-banner";
+          banner.setAttribute("role", "alert");
+          banner.textContent = "Koneksi internet terputus. Progres belajarmu tetap tersimpan lokal dan akan disinkronkan saat online kembali.";
+          document.body.insertBefore(banner, document.body.firstChild);
+        }
+      } else if (banner) {
+        banner.remove();
+        drNotify({ type: "success", title: "Koneksi kembali aktif", message: "Kamu sudah terhubung kembali ke internet." });
+      }
+    };
+    window.addEventListener("offline", syncNetworkBanner);
+    window.addEventListener("online", syncNetworkBanner);
+    syncNetworkBanner();
+
+    // 3. Pantau pesan #auth-msg dan #gate-inline-msg agar sinkron ke drNotify & highlight input
+    const observeStatusBox = (elId) => {
+      const el = document.getElementById(elId);
+      if (!el || el.dataset.drNotifObs) return;
+      el.dataset.drNotifObs = "1";
+      const obs = new MutationObserver(() => {
+        const txt = (el.textContent || "").trim();
+        if (!txt) return;
+        const low = txt.toLowerCase();
+        if (low.includes("memverifikasi") || low.includes("mendaftarkan")) return;
+
+        if (low.includes("berhasil dibuat")) {
+          drNotify({ type: "success", title: "Akun berhasil dibuat", message: txt });
+        } else if (low.includes("berhasil masuk")) {
+          drNotify({ type: "success", title: "Berhasil masuk", message: txt });
+        } else if (low.includes("keluar")) {
+          drNotify({ type: "info", title: "Berhasil keluar", message: "Sesi akun telah ditutup dengan aman." });
+        } else if (low.includes("masukkan handle")) {
+          markFieldInvalid(document.getElementById("auth-handle-input") || document.getElementById("gate-handle-input"));
+        } else if (low.includes("password")) {
+          const isCredErr = low.includes("salah") || low.includes("tidak sesuai") || low.includes("belum cocok") || low.includes("belum terdaftar");
+          if (isCredErr) {
+            const mapped = mapBackendError(txt, "login");
+            el.textContent = mapped.message;
+            drNotify({ type: mapped.type, title: mapped.title, message: mapped.message });
+          } else {
+            markFieldInvalid(document.getElementById("auth-password-input") || document.getElementById("gate-password-input"));
+          }
+        } else if (low.includes("sudah terdaftar")) {
+          const mapped = mapBackendError(txt, "register");
+          drNotify({ type: mapped.type, title: mapped.title, message: mapped.message });
+        } else if (low.includes("gagal") || low.includes("tidak dapat terhubung") || low.includes("terganggu")) {
+          const mapped = mapBackendError(txt, "login");
+          drNotify({ type: mapped.type, title: mapped.title, message: mapped.message });
+        }
+      });
+      obs.observe(el, { childList: true, characterData: true, subtree: true });
+    };
+    observeStatusBox("auth-msg");
+    observeStatusBox("gate-inline-msg");
+    window.addEventListener("dirumah:auth-changed", () => observeStatusBox("gate-inline-msg"));
+
+    // 4. Notifikasi Logout eksplisit
+    const logoutBtn = document.getElementById("btn-auth-logout");
+    if (logoutBtn && !logoutBtn.dataset.drLogoutNotif) {
+      logoutBtn.dataset.drLogoutNotif = "1";
+      logoutBtn.addEventListener("click", () => {
+        window.setTimeout(() => {
+          if (!getActiveHandle()) {
+            drNotify({ type: "info", title: "Kamu telah keluar", message: "Sesi akun ditutup. Masuk kembali kapan saja untuk melihat progresmu." });
+          }
+        }, 60);
+      });
+    }
+
+    // 5. Notifikasi Pengiriman Request Materi (#req-status-msg)
+    const reqMsg = document.getElementById("req-status-msg");
+    if (reqMsg && !reqMsg.dataset.drNotifObs) {
+      reqMsg.dataset.drNotifObs = "1";
+      const rObs = new MutationObserver(() => {
+        const txt = (reqMsg.textContent || "").trim();
+        if (!txt) return;
+        const low = txt.toLowerCase();
+        if (low.includes("terkirim") || low.includes("tersimpan") || low.includes("berhasil")) {
+          drNotify({ type: "success", title: "Usulan materi diterima", message: txt });
+        } else if (low.includes("gagal") || low.includes("isi") || low.includes("wajib")) {
+          drNotify({ type: "warning", title: "Periksa formulir usulan", message: txt });
+        }
+      });
+      rObs.observe(reqMsg, { childList: true, characterData: true, subtree: true });
+    }
+
+    // 6. Notifikasi Kuis (Pretest & Posttest: belum lengkap vs berhasil dikunci)
+    document.querySelectorAll(".quiz-box").forEach((box) => {
+      if (box.dataset.drQuizNotif) return;
+      box.dataset.drQuizNotif = "1";
+      const isPre = Boolean(box.closest("#stage-pretest"));
+      const stageLabel = isPre ? "Pretest" : "Posttest";
+      const scoreEl = box.querySelector(".score-banner, #pretest-result, #posttest-result");
+      if (scoreEl) {
+        const sObs = new MutationObserver(() => {
+          const txt = (scoreEl.textContent || "").trim();
+          if (!txt) return;
+          if (txt.includes("%") || txt.toLowerCase().includes("skor") || txt.toLowerCase().includes("nilai")) {
+            drNotify({
+              type: "success",
+              title: `${stageLabel} berhasil dikirim`,
+              message: isPre
+                ? "Skor Pretest tercatat. Materi pembelajaran & catatan Broty sekarang terbuka."
+                : "Skor Posttest tercatat. Kamu bisa memantau perkembanganmu di halaman Raport.",
+              actionLabel: isPre ? "" : "Buka Raport",
+              onAction: isPre ? null : () => { window.location.href = "/raport"; }
+            });
+          }
+        });
+        sObs.observe(scoreEl, { childList: true, subtree: true, characterData: true });
+      }
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -3187,6 +3490,7 @@ initQolControls(refreshHomeStats);
     initPhase4BMobilePolish();
     initPhase6ProductUX();
     initPhase6BRecoveryAndInlineGate();
+    initPhase6CNotifications();
     initCheerWall();
     initSystemPage();
     initLessonPage();

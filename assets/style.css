@@ -5205,3 +5205,165 @@ body.dr-kbd-open .quiz-actions {
   color: var(--dr-forest, #254C43);
   font-weight: 600;
 }
+
+
+/* === PHASE 6C: GLOBAL NOTIFICATION & RECOVERY SYSTEM === */
+.dr-toast-region {
+  position: fixed;
+  right: max(16px, var(--dr-safe-right, 0px));
+  bottom: calc(18px + var(--dr-safe-bottom, 0px));
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(380px, calc(100vw - 24px));
+  pointer-events: none;
+}
+
+.dr-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: var(--dr-radius-md, 12px);
+  border: 1px solid var(--dr-border-strong, rgba(41, 46, 43, 0.18));
+  border-left: 4px solid var(--dr-forest, #254C43);
+  background: var(--dr-surface-elevated, #FFFFFF);
+  color: var(--dr-ink, #292E2B);
+  box-shadow: var(--dr-shadow-md, 0 10px 28px rgba(27, 57, 50, 0.14));
+  font-family: var(--dr-font-ui, "Plus Jakarta Sans", sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dr-toast.is-open {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dr-toast--success { border-left-color: var(--dr-forest, #254C43); }
+.dr-toast--warning { border-left-color: var(--dr-terracotta, #C77B5B); }
+.dr-toast--error   { border-left-color: #B43C3C; }
+.dr-toast--info    { border-left-color: var(--dr-sage, #A7B5A0); }
+
+.dr-toast-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.dr-toast-title {
+  display: block;
+  font-weight: 700;
+  font-size: 0.87rem;
+  margin-bottom: 2px;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-toast-msg {
+  margin: 0;
+  color: var(--dr-ink-muted, #5A645E);
+  overflow-wrap: break-word;
+}
+
+.dr-toast-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.dr-toast-action-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--dr-border-strong, rgba(41, 46, 43, 0.22));
+  background: var(--dr-surface, #FAF8F3);
+  color: var(--dr-ink, #292E2B);
+  font-size: 0.78rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.dr-toast-close {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--dr-ink-muted, #5A645E);
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dr-toast-close:focus-visible,
+.dr-toast-action-btn:focus-visible {
+  outline: 2px solid var(--dr-forest, #254C43);
+  outline-offset: 2px;
+}
+
+/* Inline Field Error Highlight */
+.dr-field-invalid {
+  border-color: #B43C3C !important;
+  box-shadow: 0 0 0 2px rgba(180, 60, 60, 0.14) !important;
+}
+
+/* Persistent Network Offline Banner */
+.dr-net-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  padding: 9px 16px;
+  background: #FAF0EC;
+  color: #7D331E;
+  border-bottom: 1px solid rgba(199, 123, 91, 0.35);
+  font-family: var(--dr-font-ui, "Plus Jakarta Sans", sans-serif);
+  font-size: 0.83rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+[data-theme="dark"] .dr-toast {
+  background: var(--dr-surface-elevated, #1E2723);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.2));
+  color: var(--dr-ink, #ECEFEA);
+}
+
+[data-theme="dark"] .dr-toast--success { border-left-color: #4DB69B; }
+[data-theme="dark"] .dr-toast--warning { border-left-color: #D98E6C; }
+[data-theme="dark"] .dr-toast--error   { border-left-color: #E06C6C; }
+[data-theme="dark"] .dr-toast-title    { color: #ECEFEA; }
+[data-theme="dark"] .dr-toast-msg      { color: #B4C0B9; }
+[data-theme="dark"] .dr-toast-action-btn {
+  background: var(--dr-surface, #181F1C);
+  color: #ECEFEA;
+}
+[data-theme="dark"] .dr-net-banner {
+  background: #2C1E1A;
+  color: #F2B59B;
+  border-bottom-color: rgba(217, 142, 108, 0.35);
+}
+
+@media (max-width: 640px) {
+  .dr-toast-region {
+    left: 12px;
+    right: 12px;
+    width: auto;
+    bottom: calc(14px + var(--dr-safe-bottom, 0px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-toast {
+    transition: none !important;
+    transform: none !important;
+  }
+}
