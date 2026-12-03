@@ -2767,6 +2767,14 @@ initQolControls(refreshHomeStats);
 })();
 
 /* === RAPORT CHART RENDERER === */
+function drEscHtml(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
 document.addEventListener("DOMContentLoaded", function () {
   var canvas = document.getElementById("raport-chart-canvas");
   if (!canvas) return;
@@ -2872,7 +2880,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (tblWrap && entries.length > 0) {
     var rows = entries.map(function (en) {
-      return "<tr><td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + en.label + "</td>" +
+      return "<tr><td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + drEscHtml(en.label) + "</td>" +
              "<td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + (en.pre !== null ? en.pre + "%" : "-") + "</td>" +
              "<td style='padding:6px 8px;border-bottom:1px solid #e5e9e2;'>" + (en.post !== null ? en.post + "%" : "-") + "</td></tr>";
     }).join("");

@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 .obsidian/workspace*
+.backup_images_orig/

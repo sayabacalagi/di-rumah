@@ -815,5 +815,74 @@ def md_to_html(*args, **kwargs):
     res = re.sub(r'<sup>\s*\[(\d+)\](?!\s*</sup>)', r'<sup>[\1]</sup>', res)
     return res
 
+
+def finalize_seo_and_perf(public_dir: Path, base_url: str = "https://di-rumah.vercel.app"):
+    import datetime, html as _html, re as _re
+    today = datetime.date.today().isoformat()
+    urls = []
+
+    for hf in sorted(public_dir.rglob("*.html")):
+        rel = hf.relative_to(public_dir).as_posix()
+        txt = hf.read_text(encoding="utf-8", errors="ignore")
+
+        if rel == "index.html":
+            canon = f"{base_url}/"
+            desc = "di-rumah adalah ruang belajar kedokteran terstruktur dengan rangkuman klinis berbasis sistem organ, pretest, posttest, dan pendamping Broty."
+        elif rel == "raport.html":
+            canon = f"{base_url}/raport"
+            desc = "Raport belajar pribadi peserta di-rumah."
+        elif rel.endswith("/index.html"):
+            seg = rel[:-len("index.html")]
+            canon = f"{base_url}/{seg}"
+            sys_label = seg.strip("/").replace("-", " ")
+            desc = f"Katalog submateri klinis dan latihan pretest-posttest sistem {sys_label} di di-rumah."
+        else:
+            clean = rel[:-5] if rel.endswith(".html") else rel
+            canon = f"{base_url}/{clean}"
+            m_h1 = _re.search(r"<h1[^>]*>(.*?)</h1>", txt, flags=_re.S | _re.I)
+            h1_clean = _re.sub(r"<[^>]+>", "", m_h1.group(1)).strip() if m_h1 else clean.split("/")[-1]
+            desc = f"Materi kedokteran {h1_clean} lengkap dengan rangkuman klinis, pretest, posttest, dan pembahasan di di-rumah."
+
+        m_title = _re.search(r"<title[^>]*>(.*?)</title>", txt, flags=_re.S | _re.I)
+        page_title = m_title.group(1).strip() if m_title else "di-rumah"
+
+        inject = []
+        if 'name="description"' not in txt:
+            inject.append(f'  <meta name="description" content="{_html.escape(desc, quote=True)}" />')
+        if 'rel="canonical"' not in txt:
+            inject.append(f'  <link rel="canonical" href="{canon}" />')
+        if 'property="og:title"' not in txt:
+            inject.append('  <meta property="og:type" content="website" />')
+            inject.append(f'  <meta property="og:title" content="{_html.escape(page_title, quote=True)}" />')
+            inject.append(f'  <meta property="og:description" content="{_html.escape(desc, quote=True)}" />')
+            inject.append(f'  <meta property="og:url" content="{canon}" />')
+        if rel == "raport.html" and 'name="robots"' not in txt:
+            inject.append('  <meta name="robots" content="noindex, nofollow" />')
+
+        if inject and "</head>" in txt:
+            txt = txt.replace("</head>", "\n".join(inject) + "\n</head>", 1)
+
+        if rel == "index.html" and 'class="dr-broty-img"' in txt and 'fetchpriority=' not in txt:
+            txt = txt.replace('class="dr-broty-img"', 'class="dr-broty-img" fetchpriority="high" decoding="async"', 1)
+
+        hf.write_text(txt, encoding="utf-8")
+        if rel != "raport.html":
+            urls.append(canon)
+
+    robots_txt = f"User-agent: *\nAllow: /\nDisallow: /raport\nDisallow: /raport.html\n\nSitemap: {base_url}/sitemap.xml\n"
+    (public_dir / "robots.txt").write_text(robots_txt, encoding="utf-8")
+
+    url_nodes = "\n".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{url_nodes}\n"
+        "</urlset>\n"
+    )
+    (public_dir / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    print(f"SEO & Perf finalized: {len(urls)} URL di sitemap.xml + robots.txt.")
+
 if __name__ == "__main__":
     build()
+
+finalize_seo_and_perf(PUBLIC_DIR)

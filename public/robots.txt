@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /raport
+Disallow: /raport.html
+
+Sitemap: https://di-rumah.vercel.app/sitemap.xml
