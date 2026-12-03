@@ -4646,3 +4646,89 @@ select:focus {
     max-width: 1200px;
   }
 }
+
+
+/* === PHASE 4B: iOS KEYBOARD GUARD, READABLE MOBILE CHARTS & SNAP CHIPS === */
+
+/* 1. Prevent Floating Chrome from Obstructing Inputs When iOS/Android Keyboard Opens */
+body.dr-kbd-open .dr-back-top,
+body.dr-kbd-open .dr-sync-pill {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+body.dr-kbd-open .quiz-box .btn-row,
+body.dr-kbd-open .quiz-actions {
+  position: static !important;
+}
+
+/* 2. Readable Mobile Raport Chart Container (Prevents Micro-Shrunk Canvas Labels) */
+.dr-chart-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+
+@media (max-width: 640px) {
+  .dr-chart-scroll #raport-chart-canvas {
+    min-width: 560px !important;
+    width: 560px !important;
+    height: auto !important;
+  }
+}
+
+/* 3. Smooth Horizontal Snap-Scroll for Stage Navigation & Quiz Review Chips */
+@media (max-width: 768px) {
+  .stage-bar,
+  .lesson-stage-nav,
+  .quiz-review-chips,
+  .review-chips {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    gap: 8px;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .stage-bar::-webkit-scrollbar,
+  .lesson-stage-nav::-webkit-scrollbar,
+  .quiz-review-chips::-webkit-scrollbar,
+  .review-chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .stage-bar > *,
+  .lesson-stage-nav > *,
+  .quiz-review-chip,
+  .review-chip {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Ensure Broty feedback & score banners breathe comfortably on 360-430px */
+  .broty-card,
+  .broty-state-banner,
+  .score-result-banner,
+  .score-banner,
+  .dr-posttest-cta {
+    padding: 14px 15px;
+  }
+
+  /* Footer tidy vertical stack without awkward wraps */
+  .dr-footer-inner,
+  .footer-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

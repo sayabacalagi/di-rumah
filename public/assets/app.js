@@ -2690,6 +2690,54 @@ initQolControls(refreshHomeStats);
     }
   }
 
+
+  function initPhase4BMobilePolish() {
+    // 1. iOS/Android Virtual Keyboard Detection via visualViewport (prevents button obstruction)
+    if (window.visualViewport) {
+      const baseHeight = window.innerHeight;
+      const syncKeyboardState = () => {
+        const vv = window.visualViewport;
+        const kbdLikelyOpen = vv && (baseHeight - vv.height > 140);
+        document.body.classList.toggle("dr-kbd-open", Boolean(kbdLikelyOpen));
+      };
+      window.visualViewport.addEventListener("resize", syncKeyboardState, { passive: true });
+    }
+
+    // Also smooth-center focused form fields inside mobile viewports
+    document.addEventListener("focusin", (ev) => {
+      const el = ev.target;
+      if (!el || !el.matches || !el.matches("input, textarea, select")) return;
+      if ((window.innerWidth || 999) > 768) return;
+      window.setTimeout(() => {
+        try { el.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (_) {}
+      }, 180);
+    });
+
+    // 2. Wrap Raport Canvas in .dr-chart-scroll so labels remain legible on 360px-430px phones
+    const chartCanvas = document.getElementById("raport-chart-canvas");
+    if (chartCanvas && !chartCanvas.closest(".dr-chart-scroll")) {
+      const scrollWrap = document.createElement("div");
+      scrollWrap.className = "dr-chart-scroll";
+      scrollWrap.setAttribute("tabindex", "0");
+      scrollWrap.setAttribute("role", "region");
+      scrollWrap.setAttribute("aria-label", "Grafik raport dapat digeser horizontal");
+      chartCanvas.parentNode.insertBefore(scrollWrap, chartCanvas);
+      scrollWrap.appendChild(chartCanvas);
+
+      const hint = document.createElement("div");
+      hint.className = "dr-table-scroll-hint";
+      hint.setAttribute("aria-hidden", "true");
+      hint.textContent = "Geser grafik →";
+      scrollWrap.parentNode.insertBefore(hint, scrollWrap);
+
+      const syncChartHint = () => {
+        hint.classList.toggle("is-needed", scrollWrap.scrollWidth > scrollWrap.clientWidth + 6);
+      };
+      window.addEventListener("resize", () => window.requestAnimationFrame(syncChartHint), { passive: true });
+      window.setTimeout(syncChartHint, 150);
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2707,6 +2755,7 @@ initQolControls(refreshHomeStats);
     initEditorialReadingEnhancements();
     initLessonWayfinding();
     initPhase4MobileUX();
+    initPhase4BMobilePolish();
     initCheerWall();
     initSystemPage();
     initLessonPage();
