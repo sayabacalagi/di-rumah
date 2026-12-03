@@ -1777,7 +1777,7 @@ initQolControls(refreshHomeStats);
 
         const chartLeft = 56;
         const chartTop = 42;
-        const chartH = canvas.height - 86;
+        const chartH = logicalH - 86;
 
         ctx.font = "12px sans-serif";
         [0, 50, 100].forEach((pct) => {
@@ -1785,7 +1785,7 @@ initQolControls(refreshHomeStats);
           ctx.strokeStyle = (typeof getChartPalette === "function" ? getChartPalette().grid : "#e5e9e2");
           ctx.beginPath();
           ctx.moveTo(chartLeft - 8, y);
-          ctx.lineTo(canvas.width - 16, y);
+          ctx.lineTo(logicalW - 16, y);
           ctx.stroke();
           ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().muted : "#555");
           ctx.fillText(`${pct}%`, 10, y + 4);
@@ -1796,7 +1796,7 @@ initQolControls(refreshHomeStats);
           ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", chartLeft + 20, chartTop + chartH / 2);
         } else {
           const visible = entries.slice(0, 12);
-          const groupW = Math.max(68, Math.floor((canvas.width - chartLeft - 20) / visible.length));
+          const groupW = Math.max(68, Math.floor((logicalW - chartLeft - 20) / visible.length));
           visible.forEach((en, idx) => {
             const x0 = chartLeft + idx * groupW + 6;
             const barW = Math.max(14, Math.min(24, Math.floor((groupW - 18) / 2)));
@@ -1821,7 +1821,7 @@ initQolControls(refreshHomeStats);
 
             ctx.fillStyle = (typeof getChartPalette === "function" ? getChartPalette().text : "#292E2B");
             const shortLbl = en.label.length > 12 ? en.label.slice(0, 11) + "…" : en.label;
-            ctx.fillText(shortLbl, x0, canvas.height - 14);
+            ctx.fillText(shortLbl, x0, logicalH - 14);
           });
         }
       }
@@ -1909,7 +1909,7 @@ initQolControls(refreshHomeStats);
         ctx.font = "700 13px sans-serif";
         ctx.fillText(clamped + "%", x + 18, Math.max(top + 12, y - 6));
         ctx.font = "600 12px sans-serif";
-        ctx.fillText(b.label, x - 6, canvas.height - 14);
+        ctx.fillText(b.label, x - 6, logicalH - 14);
       });
     }
 
@@ -2150,7 +2150,29 @@ initQolControls(refreshHomeStats);
       syncHeader();
     }
 
-    // 2. Smooth theme transition (prevents abrupt color flash)
+    // 2. Active-Section Scroll Spy for Navigation Links
+    const navLinks = Array.from(document.querySelectorAll('.dr-nav a[href^="#"]'));
+    if (navLinks.length && typeof IntersectionObserver !== "undefined") {
+      const linkMap = new Map();
+      navLinks.forEach((a) => {
+        const id = a.getAttribute("href").slice(1);
+        const sec = id ? document.getElementById(id) : null;
+        if (sec) linkMap.set(sec, a);
+      });
+      if (linkMap.size) {
+        const spy = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            navLinks.forEach((a) => a.classList.remove("is-active"));
+            const activeLink = linkMap.get(entry.target);
+            if (activeLink) activeLink.classList.add("is-active");
+          });
+        }, { rootMargin: "-28% 0px -58% 0px", threshold: 0.01 });
+        linkMap.forEach((_, sec) => spy.observe(sec));
+      }
+    }
+
+    // 3. Smooth theme transition (prevents abrupt color flash)
     const themeBtn = document.getElementById("theme-toggle");
     if (themeBtn && !themeBtn.dataset.drSmoothBound) {
       themeBtn.dataset.drSmoothBound = "1";
@@ -2163,7 +2185,35 @@ initQolControls(refreshHomeStats);
       }, true);
     }
 
-    // 3. Quiz option active-state fallback (for browsers without :has())
+    // 4. Smooth <details> Accordion Expansion (Web Animations API)
+    if (!reducedMotion && typeof Element !== "undefined" && Element.prototype.animate) {
+      document.querySelectorAll("details").forEach((det) => {
+        const summary = det.querySelector(":scope > summary");
+        if (!summary || det.dataset.drAccordionBound) return;
+        det.dataset.drAccordionBound = "1";
+        summary.addEventListener("click", (ev) => {
+          ev.preventDefault();
+          const startH = det.offsetHeight;
+          if (det.open) {
+            const endH = summary.offsetHeight + 2;
+            const anim = det.animate(
+              [{ height: startH + "px" }, { height: endH + "px" }],
+              { duration: 260, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+            );
+            anim.onfinish = () => { det.open = false; det.style.height = ""; };
+          } else {
+            det.open = true;
+            const endH = det.offsetHeight;
+            det.animate(
+              [{ height: startH + "px" }, { height: endH + "px" }],
+              { duration: 300, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+            );
+          }
+        });
+      });
+    }
+
+    // 5. Quiz option active-state fallback
     document.addEventListener("change", (ev) => {
       const target = ev.target;
       if (!target || target.type !== "radio") return;
@@ -2174,7 +2224,7 @@ initQolControls(refreshHomeStats);
       if (parentOpt) parentOpt.classList.add("is-checked");
     });
 
-    // 4. Restrained IntersectionObserver Scroll Reveal (triggers once)
+    // 6. Restrained IntersectionObserver Scroll Reveal (triggers once)
     if (!reducedMotion && typeof IntersectionObserver !== "undefined") {
       const revealTargets = document.querySelectorAll(
         ".dr-overview, .dr-library, .dr-cheers-section, .dr-about, .dr-oath, .system-card, .lesson-card, #raport-summary, .dr-posttest-cta"
@@ -2190,7 +2240,7 @@ initQolControls(refreshHomeStats);
 
         revealTargets.forEach((el, idx) => {
           const rect = el.getBoundingClientRect();
-          if (rect.top < window.innerHeight * 0.92) return; // jangan sembunyikan elemen above-the-fold
+          if (rect.top < window.innerHeight * 0.92) return;
           el.classList.add("dr-reveal");
           if (el.classList.contains("system-card") || el.classList.contains("lesson-card")) {
             el.style.transitionDelay = `${Math.min(idx % 6, 5) * 45}ms`;
@@ -2199,6 +2249,114 @@ initQolControls(refreshHomeStats);
         });
       }
     }
+  }
+
+
+  function initAppleLightbox() {
+    const imgs = document.querySelectorAll("#lesson-article-body img, .system-intro img");
+    if (!imgs.length) return;
+
+    let overlay = document.getElementById("dr-lightbox-overlay");
+    if (!overlay) {
+      overlay = document.createElement("div");
+      overlay.id = "dr-lightbox-overlay";
+      overlay.className = "dr-lightbox-overlay";
+      overlay.setAttribute("role", "dialog");
+      overlay.setAttribute("aria-modal", "true");
+      overlay.setAttribute("aria-label", "Pratinjau gambar medis");
+      overlay.innerHTML = `
+        <button type="button" class="dr-lightbox-close" aria-label="Tutup gambar">&times;</button>
+        <img class="dr-lightbox-img" src="" alt="" />
+        <div class="dr-lightbox-caption"></div>
+      `;
+      document.body.appendChild(overlay);
+    }
+
+    const lbImg = overlay.querySelector(".dr-lightbox-img");
+    const lbCap = overlay.querySelector(".dr-lightbox-caption");
+    const closeBtn = overlay.querySelector(".dr-lightbox-close");
+    let lastFocused = null;
+
+    const closeLightbox = () => {
+      overlay.classList.remove("is-open");
+      document.body.style.overflow = "";
+      if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
+    };
+
+    const openLightbox = (imgEl) => {
+      lastFocused = document.activeElement;
+      lbImg.src = imgEl.currentSrc || imgEl.src;
+      lbImg.alt = imgEl.alt || "Gambar medis";
+      lbCap.textContent = imgEl.alt || "";
+      lbCap.style.display = imgEl.alt ? "block" : "none";
+      overlay.classList.add("is-open");
+      document.body.style.overflow = "hidden";
+      if (closeBtn) closeBtn.focus();
+    };
+
+    if (!overlay.dataset.drBound) {
+      overlay.dataset.drBound = "1";
+      closeBtn.addEventListener("click", closeLightbox);
+      overlay.addEventListener("click", (e) => {
+        if (e.target === overlay) closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && overlay.classList.contains("is-open")) {
+          closeLightbox();
+        }
+      });
+    }
+
+    imgs.forEach((img) => {
+      if (img.dataset.drLightboxBound) return;
+      img.dataset.drLightboxBound = "1";
+      img.setAttribute("tabindex", "0");
+      img.addEventListener("click", () => openLightbox(img));
+      img.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openLightbox(img);
+        }
+      });
+    });
+  }
+
+  function initQuizUnansweredFocus() {
+    document.querySelectorAll(".quiz-box").forEach((box) => {
+      if (box.dataset.drUnansweredBound) return;
+      box.dataset.drUnansweredBound = "1";
+
+      // Hapus sorotan segera setelah peserta memilih opsi
+      box.addEventListener("change", (ev) => {
+        const card = ev.target && ev.target.closest ? ev.target.closest(".q-card") : null;
+        if (card) card.classList.remove("is-unanswered");
+      });
+
+      // Saat tombol submit/review diklik, sorot & gulir halus ke soal pertama yang kosong
+      box.addEventListener("click", (ev) => {
+        const btn = ev.target && ev.target.closest ? ev.target.closest("button") : null;
+        if (!btn || btn.disabled) return;
+        const label = (btn.textContent || "").toLowerCase();
+        if (!label.includes("review") && !label.includes("kunci") && !label.includes("kirim")) return;
+
+        const cards = Array.from(box.querySelectorAll(".q-card"));
+        let firstEmpty = null;
+        cards.forEach((card) => {
+          const checked = card.querySelector('input[type="radio"]:checked');
+          const hasRadios = card.querySelector('input[type="radio"]');
+          if (hasRadios && !checked) {
+            card.classList.add("is-unanswered");
+            if (!firstEmpty) firstEmpty = card;
+          } else {
+            card.classList.remove("is-unanswered");
+          }
+        });
+
+        if (firstEmpty) {
+          firstEmpty.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -2211,6 +2369,8 @@ initQolControls(refreshHomeStats);
     injectBrotyAvatars();
     initHomePage();
     initPremiumInteractions();
+    initAppleLightbox();
+    initQuizUnansweredFocus();
     initCheerWall();
     initSystemPage();
     initLessonPage();

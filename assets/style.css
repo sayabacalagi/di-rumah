@@ -3031,3 +3031,168 @@ button,
     font-size: 1.05rem;
   }
 }
+
+
+/* === PHASE 7: ENTRANCE, LIGHTBOX, QUIZ FOCUS & STATE POLISH === */
+
+/* 1. Gentle Staggered Hero & Page Entrance */
+@keyframes drFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dr-hero .dr-eyebrow {
+  animation: drFadeUp 460ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  animation-delay: 40ms;
+}
+.dr-hero .dr-hero-title {
+  animation: drFadeUp 500ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  animation-delay: 110ms;
+}
+.dr-hero .dr-hero-lead {
+  animation: drFadeUp 500ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  animation-delay: 180ms;
+}
+.dr-hero .dr-hero-actions {
+  animation: drFadeUp 500ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  animation-delay: 240ms;
+}
+.dr-hero .dr-broty-frame {
+  animation: drFadeUp 540ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  animation-delay: 200ms;
+}
+
+/* 2. Apple-Style Image Lightbox Overlay */
+.dr-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(14, 19, 17, 0.84);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 240ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1)),
+              visibility 240ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.dr-lightbox-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dr-lightbox-img {
+  max-width: min(92vw, 1120px);
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+  transform: scale(0.96);
+  transition: transform 280ms var(--dr-ease, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.dr-lightbox-overlay.is-open .dr-lightbox-img {
+  transform: scale(1);
+}
+
+.dr-lightbox-caption {
+  margin-top: 14px;
+  max-width: 64ch;
+  text-align: center;
+  font-size: 0.88rem;
+  color: rgba(236, 239, 234, 0.88);
+  line-height: 1.5;
+}
+
+.dr-lightbox-close {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 150ms ease;
+}
+
+.dr-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.24);
+  transform: scale(1.04);
+}
+
+.dr-lightbox-close:active {
+  transform: scale(0.95);
+}
+
+#lesson-article-body img {
+  cursor: zoom-in;
+}
+
+/* 3. Quiz Unanswered Highlight (gentle, non-jarring) */
+.q-card.is-unanswered {
+  border-color: var(--dr-terracotta, #C77B5B) !important;
+  box-shadow: 0 0 0 3px rgba(199, 123, 91, 0.22) !important;
+}
+
+/* 4. Subtle Loading Shimmer for Async States */
+@keyframes drShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.dr-cheer-empty.is-loading {
+  background: linear-gradient(
+    90deg,
+    var(--dr-surface, #FAF8F3) 25%,
+    var(--dr-surface-secondary, #ECE8DE) 50%,
+    var(--dr-surface, #FAF8F3) 75%
+  );
+  background-size: 200% 100%;
+  animation: drShimmer 1.6s ease-in-out infinite;
+}
+
+/* 5. Secondary Pages Cohesive Rhythm (Organ System & Lesson Header) */
+.system-hero,
+.lesson-header {
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--dr-border, rgba(41, 46, 43, 0.11));
+}
+
+.lesson-card .lesson-meta,
+.system-card .system-meta {
+  font-size: 0.82rem;
+  color: var(--dr-ink-muted, #5A645E);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-hero .dr-eyebrow,
+  .dr-hero .dr-hero-title,
+  .dr-hero .dr-hero-lead,
+  .dr-hero .dr-hero-actions,
+  .dr-hero .dr-broty-frame,
+  .dr-cheer-empty.is-loading {
+    animation: none !important;
+  }
+}
