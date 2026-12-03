@@ -4254,10 +4254,9 @@ footer {
   }
 }
 
-
 /* ==========================================================================
-   PHASE 4: MOBILE-FIRST EXPERIENCE & RESPONSIVE ENGINEERING (iOS / SAFARI)
-   Breakpoints: 360 • 375 • 390 • 414 • 430 • 768 • 1024 • 1280 • 1440 • 1920
+   PHASE 4: MOBILE-FIRST EXPERIENCE & RESPONSIVE ENGINEERING (CONSOLIDATED)
+   Viewports: 360 • 375 • 390 • 414 • 430 • 768 • 1024 • 1280 • 1440 • 1920
    ========================================================================== */
 
 :root {
@@ -4268,7 +4267,7 @@ footer {
   --dr-touch-min: 44px;
 }
 
-/* 1. Zero Horizontal Page Overflow (clip preserves position:sticky) & dvh */
+/* 1. Global Overflow Guard (clip preserves position:sticky) & iOS Dynamic VH */
 html,
 body {
   overflow-x: clip;
@@ -4278,21 +4277,35 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
-/* Eliminate 300ms Tap Delay & Double-Tap Zoom Conflicts on Touch Controls */
-a,
-button,
-summary,
-input,
-select,
-textarea,
-label.q-option,
-.system-card,
-.lesson-card,
-.dr-cheer-pill {
+a, button, summary, input, select, textarea,
+label.q-option, .system-card, .lesson-card, .dr-cheer-pill {
   touch-action: manipulation;
 }
 
-/* Safe-Area Aware Sticky Header, Footer & Floating Controls */
+/* Prevent long URLs, DOIs, footnotes, or inline KaTeX from stretching 360px viewports */
+#lesson-article-body p,
+#lesson-article-body li,
+#lesson-article-body .footnotes,
+#lesson-article-body .references-list,
+.q-stem,
+.q-option {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+#lesson-article-body a,
+#lesson-article-body .footnotes a {
+  overflow-wrap: anywhere;
+}
+
+#lesson-article-body .katex {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+}
+
+/* Safe-Area Insets for iPhone Notch / Dynamic Island / Home Indicator */
 .dr-header,
 .site-header {
   padding-top: max(8px, var(--dr-safe-top));
@@ -4317,7 +4330,6 @@ footer {
   right: calc(14px + var(--dr-safe-right));
 }
 
-/* Prevent Sticky Header / Mobile Keyboard from Covering Focused Inputs & Anchors */
 [id] {
   scroll-margin-top: 96px;
 }
@@ -4329,7 +4341,19 @@ select:focus {
   scroll-margin-bottom: 120px;
 }
 
-/* Table Scroll Affordance Cue (shown by JS only when table overflows) */
+/* Virtual Keyboard Active State (set via visualViewport in app.js) */
+body.dr-kbd-open .dr-back-top,
+body.dr-kbd-open .dr-sync-pill {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+body.dr-kbd-open .quiz-box .btn-row,
+body.dr-kbd-open .quiz-actions {
+  position: static !important;
+}
+
+/* Scroll Hints & Contained Horizontal Scrollers */
 .dr-table-scroll-hint {
   display: none;
   align-items: center;
@@ -4347,7 +4371,15 @@ select:focus {
   display: flex;
 }
 
-/* --- 2. Tablet & Below (<= 1024px) --- */
+.dr-chart-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+
+/* --- 2. Tablet & Small Laptop (<= 1024px) --- */
 @media (max-width: 1024px) {
   .dr-container,
   main.container {
@@ -4356,18 +4388,14 @@ select:focus {
   }
 
   .dr-catalog-grid,
-  .systems-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-  }
-
+  .systems-grid,
   .lesson-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
   }
 }
 
-/* --- 3. Smartphone Primary Composition (<= 768px: iPhone 430, 414, 390, 375, 360) --- */
+/* --- 3. Smartphone Layout (<= 768px: 430, 414, 390, 375, 360px) --- */
 @media (max-width: 768px) {
   .dr-container,
   main.container {
@@ -4375,7 +4403,7 @@ select:focus {
     padding-right: max(16px, var(--dr-safe-right));
   }
 
-  /* Mobile Navigation Panel (Compact iOS Sheet Style) */
+  /* Compact iOS-Style Mobile Menu Panel */
   #dr-main-nav,
   .dr-nav {
     background: var(--dr-surface-elevated, #FFFFFF);
@@ -4415,7 +4443,7 @@ select:focus {
     color: var(--dr-forest, #254C43);
   }
 
-  /* Hero Mobile Recomposition (Concise Vertical Rhythm + Balanced Broty) */
+  /* Hero Mobile Stack */
   .dr-hero {
     padding-top: 24px;
     padding-bottom: 28px;
@@ -4428,7 +4456,7 @@ select:focus {
   }
 
   .dr-hero-title {
-    font-size: clamp(1.95rem, 7.6vw, 2.5rem);
+    font-size: clamp(1.92rem, 7.6vw, 2.5rem);
     line-height: 1.1;
     margin-bottom: 10px;
   }
@@ -4464,7 +4492,7 @@ select:focus {
     object-fit: contain;
   }
 
-  /* Compact Learning Overview Stats (No Cramped Columns) */
+  /* Compact 2-Column Stats & Single-Column Cards */
   .dr-overview-grid,
   .dr-stats-grid,
   #raport-summary {
@@ -4473,7 +4501,6 @@ select:focus {
     gap: 10px !important;
   }
 
-  /* Catalog & Organ-System Cards */
   .dr-catalog-grid,
   .systems-grid,
   .lesson-grid {
@@ -4493,7 +4520,7 @@ select:focus {
     gap: 12px;
   }
 
-  /* Mobile Forms & Search (16px prevents iOS Safari Focus Zoom) */
+  /* Forms & Search (16px prevents iOS Safari auto-zoom) */
   #catalog-search,
   #system-search,
   input[type="search"],
@@ -4512,175 +4539,7 @@ select:focus {
     gap: 10px !important;
   }
 
-  /* Mobile Quiz Touch Engineering */
-  .quiz-box {
-    padding: 16px 14px;
-  }
-
-  .q-card {
-    padding: 16px 14px;
-    margin-bottom: 14px;
-  }
-
-  .q-options {
-    display: flex;
-    flex-direction: column;
-    gap: 9px;
-  }
-
-  .q-option {
-    min-height: 48px;
-    padding: 12px 14px;
-    font-size: 0.94rem;
-    line-height: 1.5;
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .q-option input[type="radio"] {
-    width: 20px;
-    height: 20px;
-    margin-top: 2px;
-    flex: 0 0 20px;
-  }
-
-  /* Sticky-Safe Quiz Action Bar (Never Covers Questions or Feedback) */
-  .quiz-box .btn-row,
-  .quiz-actions {
-    position: sticky;
-    bottom: calc(8px + var(--dr-safe-bottom));
-    z-index: 20;
-    padding: 10px 12px;
-    margin-top: 14px;
-    border-radius: var(--dr-radius-md, 12px);
-    background: rgba(250, 248, 243, 0.92);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
-    box-shadow: var(--dr-shadow-sm);
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  [data-theme="dark"] .quiz-box .btn-row,
-  [data-theme="dark"] .quiz-actions {
-    background: rgba(24, 31, 28, 0.92);
-  }
-
-  .quiz-box .btn-row .btn,
-  .quiz-actions .btn {
-    flex: 1 1 auto;
-    min-height: 46px;
-  }
-
-  /* Mobile KaTeX & Images Safety */
-  .katex-display {
-    font-size: 0.92rem;
-    padding: 10px 12px;
-    max-width: 100%;
-  }
-
-  #lesson-article-body img {
-    max-height: 420px;
-    padding: 4px;
-  }
-
-  /* Mobile Raport Chart & Table Containment */
-  #raport-chart-canvas {
-    width: 100% !important;
-    height: auto !important;
-    min-height: 210px;
-  }
-
-  #raport-table-wrap {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-}
-
-/* --- 4. Small Smartphone Refinement (<= 390px: iPhone SE / 360px Android) --- */
-@media (max-width: 390px) {
-  .dr-container,
-  main.container {
-    padding-left: max(14px, var(--dr-safe-left));
-    padding-right: max(14px, var(--dr-safe-right));
-  }
-
-  .dr-hero-title {
-    font-size: 1.85rem;
-  }
-
-  .dr-hero-actions .btn,
-  .dr-hero-actions .dr-btn {
-    flex: 1 1 100%;
-  }
-
-  .dr-quiz-progress-bar {
-    padding: 8px 10px;
-    font-size: 0.78rem;
-  }
-
-  .dr-back-top {
-    bottom: calc(74px + var(--dr-safe-bottom));
-  }
-}
-
-/* --- 5. Landscape Smartphone Ergonomics (Short Viewport Height) --- */
-@media (max-height: 500px) and (orientation: landscape) {
-  .dr-header,
-  .site-header {
-    position: relative;
-  }
-
-  .quiz-box .btn-row,
-  .quiz-actions {
-    position: static;
-  }
-}
-
-/* --- 6. Wide Desktop & Ultrawide Containment (1440px – 1920px) --- */
-@media (min-width: 1440px) {
-  .dr-container {
-    max-width: 1200px;
-  }
-}
-
-
-/* === PHASE 4B: iOS KEYBOARD GUARD, READABLE MOBILE CHARTS & SNAP CHIPS === */
-
-/* 1. Prevent Floating Chrome from Obstructing Inputs When iOS/Android Keyboard Opens */
-body.dr-kbd-open .dr-back-top,
-body.dr-kbd-open .dr-sync-pill {
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-
-body.dr-kbd-open .quiz-box .btn-row,
-body.dr-kbd-open .quiz-actions {
-  position: static !important;
-}
-
-/* 2. Readable Mobile Raport Chart Container (Prevents Micro-Shrunk Canvas Labels) */
-.dr-chart-scroll {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: 4px;
-}
-
-@media (max-width: 640px) {
-  .dr-chart-scroll #raport-chart-canvas {
-    min-width: 560px !important;
-    width: 560px !important;
-    height: auto !important;
-  }
-}
-
-/* 3. Smooth Horizontal Snap-Scroll for Stage Navigation & Quiz Review Chips */
-@media (max-width: 768px) {
+  /* Snap-Scroll Stage Bar & Review Chips */
   .stage-bar,
   .lesson-stage-nav,
   .quiz-review-chips,
@@ -4714,7 +4573,68 @@ body.dr-kbd-open .quiz-actions {
     justify-content: center;
   }
 
-  /* Ensure Broty feedback & score banners breathe comfortably on 360-430px */
+  /* Mobile Quiz Touch Targets & Sticky Action Bar */
+  .quiz-box {
+    padding: 16px 14px;
+  }
+
+  .q-card {
+    padding: 16px 14px;
+    margin-bottom: 14px;
+  }
+
+  .q-options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .q-option {
+    min-height: 48px;
+    padding: 12px 14px;
+    font-size: 0.94rem;
+    line-height: 1.5;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .q-option input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+    flex: 0 0 20px;
+  }
+
+  .quiz-box .btn-row,
+  .quiz-actions {
+    position: sticky;
+    bottom: calc(8px + var(--dr-safe-bottom));
+    z-index: 20;
+    padding: 10px 12px;
+    margin-top: 14px;
+    border-radius: var(--dr-radius-md, 12px);
+    background: rgba(250, 248, 243, 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
+    box-shadow: var(--dr-shadow-sm);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  [data-theme="dark"] .quiz-box .btn-row,
+  [data-theme="dark"] .quiz-actions {
+    background: rgba(24, 31, 28, 0.92);
+  }
+
+  .quiz-box .btn-row .btn,
+  .quiz-actions .btn {
+    flex: 1 1 auto;
+    min-height: 46px;
+  }
+
   .broty-card,
   .broty-state-banner,
   .score-result-banner,
@@ -4723,12 +4643,82 @@ body.dr-kbd-open .quiz-actions {
     padding: 14px 15px;
   }
 
-  /* Footer tidy vertical stack without awkward wraps */
+  .katex-display {
+    font-size: 0.92rem;
+    padding: 10px 12px;
+    max-width: 100%;
+  }
+
+  #lesson-article-body img {
+    max-height: 420px;
+    padding: 4px;
+  }
+
+  #raport-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
   .dr-footer-inner,
   .footer-inner {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
+  }
+}
+
+/* --- 4. Small Phone Readable Chart & Tight Spacing (<= 640px & <= 390px) --- */
+@media (max-width: 640px) {
+  .dr-chart-scroll #raport-chart-canvas {
+    min-width: 560px !important;
+    width: 560px !important;
+    height: auto !important;
+  }
+}
+
+@media (max-width: 390px) {
+  .dr-container,
+  main.container {
+    padding-left: max(14px, var(--dr-safe-left));
+    padding-right: max(14px, var(--dr-safe-right));
+  }
+
+  .dr-hero-title {
+    font-size: 1.85rem;
+  }
+
+  .dr-hero-actions .btn,
+  .dr-hero-actions .dr-btn {
+    flex: 1 1 100%;
+  }
+
+  .dr-quiz-progress-bar {
+    padding: 8px 10px;
+    font-size: 0.78rem;
+  }
+
+  .dr-back-top {
+    bottom: calc(74px + var(--dr-safe-bottom));
+  }
+}
+
+/* --- 5. Landscape Phone Ergonomics --- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .dr-header,
+  .site-header {
+    position: relative;
+  }
+
+  .quiz-box .btn-row,
+  .quiz-actions {
+    position: static;
+  }
+}
+
+/* --- 6. Wide Desktop & Ultrawide Containment (1440px – 1920px) --- */
+@media (min-width: 1440px) {
+  .dr-container {
+    max-width: 1200px;
   }
 }
