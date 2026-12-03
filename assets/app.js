@@ -297,6 +297,21 @@
       msgEl.style.color = isErr ? "var(--danger)" : "var(--primary)";
     }
 
+    if (statusEl && !statusEl.dataset.drRaportClickBound) {
+      statusEl.dataset.drRaportClickBound = "1";
+      statusEl.style.cursor = "pointer";
+      statusEl.title = "Buka halaman Raport Belajar";
+      statusEl.addEventListener("click", (ev) => {
+        if (!getActiveHandle()) return;
+        if (statusEl.tagName !== "A") {
+          ev.preventDefault();
+          window.location.href = "/raport.html";
+        } else {
+          statusEl.setAttribute("href", "/raport.html");
+        }
+      });
+    }
+
     function refreshAuthUI() {
       const active = getActiveHandle();
       if (active) {
@@ -1732,6 +1747,147 @@
   }
   /* === END PHASE P3 === */
 
+
+  function initRaportPage() {
+    const canvas = document.getElementById("raport-chart-canvas");
+    if (!canvas) return;
+
+    const titleEl = document.getElementById("raport-title");
+    const subEl = document.getElementById("raport-subtitle");
+    const sumEl = document.getElementById("raport-summary");
+    const tblWrap = document.getElementById("raport-table-wrap");
+
+    function renderRaport() {
+      const activeHandle = getActiveHandle();
+      if (!activeHandle) {
+        if (titleEl) titleEl.textContent = "Raport Belajar (Mode Tamu)";
+        if (subEl) subEl.textContent = "Masuk dengan @handle di atas untuk melihat grafik dan riwayat nilai akunmu.";
+      } else {
+        if (titleEl) titleEl.textContent = `Raport ${activeHandle}`;
+        if (subEl) subEl.textContent = `Rekapitulasi nilai pretest, posttest, dan progres belajar ${activeHandle}.`;
+      }
+
+      const state = loadState();
+      const lessons = (state && state.lessons && typeof state.lessons === "object") ? state.lessons : {};
+      const entries = Object.keys(lessons).map((key) => {
+        const item = lessons[key] || {};
+        const pre = item.pretest && item.pretest.submitted && typeof item.pretest.score === "number"
+          ? Math.round(item.pretest.score) : null;
+        const post = getRealPosttestScore(item) !== null
+          ? Math.round(getRealPosttestScore(item)) : null;
+        const slugTail = key.split("/").pop() || key;
+        const label = slugTail.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+        return { key, label, pre, post, done: isLessonCompleted(item) };
+      }).filter((e) => e.pre !== null || e.post !== null || e.done);
+
+      const doneCount = entries.filter((e) => e.done).length;
+      const preScores = entries.map((e) => e.pre).filter((v) => v !== null);
+      const postScores = entries.map((e) => e.post).filter((v) => v !== null);
+      const avgPre = preScores.length ? `${Math.round(preScores.reduce((a, b) => a + b, 0) / preScores.length)}%` : "-";
+      const avgPost = postScores.length ? `${Math.round(postScores.reduce((a, b) => a + b, 0) / postScores.length)}%` : "-";
+
+      if (sumEl) {
+        sumEl.innerHTML =
+          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Akun Aktif</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${sanitizeBasicHtml(activeHandle || "Tamu")}</div></div>` +
+          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Submateri Tercatat</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${entries.length}</div></div>` +
+          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Tuntas</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${doneCount}</div></div>` +
+          `<div style="padding:14px;border:1px solid var(--border,#d8ddd6);border-radius:10px;background:var(--surface,#fff);"><div style="font-size:0.78rem;color:var(--muted);">Rata-rata Pre / Post</div><div style="font-size:1.15rem;font-weight:700;margin-top:4px;">${avgPre} / ${avgPost}</div></div>`;
+      }
+
+      const ctx = canvas.getContext("2d");
+      if (ctx) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        ctx.font = "600 12px sans-serif";
+        ctx.fillStyle = "#A7B5A0";
+        ctx.fillRect(56, 10, 14, 14);
+        ctx.fillStyle = "#292E2B";
+        ctx.fillText("Pretest", 76, 21);
+
+        ctx.fillStyle = "#254C43";
+        ctx.fillRect(140, 10, 14, 14);
+        ctx.fillStyle = "#292E2B";
+        ctx.fillText("Posttest", 160, 21);
+
+        const chartLeft = 56;
+        const chartTop = 42;
+        const chartH = canvas.height - 86;
+
+        ctx.font = "12px sans-serif";
+        [0, 50, 100].forEach((pct) => {
+          const y = chartTop + chartH - Math.round((pct / 100) * chartH);
+          ctx.strokeStyle = "#e5e9e2";
+          ctx.beginPath();
+          ctx.moveTo(chartLeft - 8, y);
+          ctx.lineTo(canvas.width - 16, y);
+          ctx.stroke();
+          ctx.fillStyle = "#555";
+          ctx.fillText(`${pct}%`, 10, y + 4);
+        });
+
+        if (entries.length === 0) {
+          ctx.fillStyle = "#555";
+          ctx.fillText("Belum ada data nilai pretest/posttest untuk ditampilkan pada grafik.", chartLeft + 20, chartTop + chartH / 2);
+        } else {
+          const visible = entries.slice(0, 12);
+          const groupW = Math.max(68, Math.floor((canvas.width - chartLeft - 20) / visible.length));
+          visible.forEach((en, idx) => {
+            const x0 = chartLeft + idx * groupW + 6;
+            const barW = Math.max(14, Math.min(24, Math.floor((groupW - 18) / 2)));
+
+            if (en.pre !== null) {
+              const hPre = Math.max(2, Math.round((Math.max(0, Math.min(100, en.pre)) / 100) * chartH));
+              const yPre = chartTop + chartH - hPre;
+              ctx.fillStyle = "#A7B5A0";
+              ctx.fillRect(x0, yPre, barW, hPre);
+              ctx.fillStyle = "#292E2B";
+              ctx.fillText(`${en.pre}%`, x0 - 2, Math.max(chartTop + 10, yPre - 4));
+            }
+
+            if (en.post !== null) {
+              const hPost = Math.max(2, Math.round((Math.max(0, Math.min(100, en.post)) / 100) * chartH));
+              const yPost = chartTop + chartH - hPost;
+              ctx.fillStyle = "#254C43";
+              ctx.fillRect(x0 + barW + 4, yPost, barW, hPost);
+              ctx.fillStyle = "#292E2B";
+              ctx.fillText(`${en.post}%`, x0 + barW + 2, Math.max(chartTop + 10, yPost - 4));
+            }
+
+            ctx.fillStyle = "#292E2B";
+            const shortLbl = en.label.length > 12 ? en.label.slice(0, 11) + "…" : en.label;
+            ctx.fillText(shortLbl, x0, canvas.height - 14);
+          });
+        }
+      }
+
+      if (tblWrap) {
+        if (entries.length === 0) {
+          tblWrap.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;">Belum ada riwayat submateri yang terekam pada akun ini.</p>`;
+        } else {
+          const rows = entries.map((en) => {
+            const diff = (en.pre !== null && en.post !== null)
+              ? `${en.post - en.pre >= 0 ? "+" : ""}${en.post - en.pre}%`
+              : "-";
+            return `<tr>` +
+              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;"><a href="/${sanitizeBasicHtml(en.key)}">${sanitizeBasicHtml(en.label)}</a></td>` +
+              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;">${en.pre !== null ? en.pre + "%" : "-"}</td>` +
+              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;">${en.post !== null ? en.post + "%" : "-"}</td>` +
+              `<td style="padding:8px;border-bottom:1px solid #e5e9e2;">${diff}</td>` +
+            `</tr>`;
+          }).join("");
+          tblWrap.innerHTML =
+            `<div class="table-wrap"><table style="width:100%;border-collapse:collapse;font-size:0.9rem;background:var(--surface,#fff);border:1px solid var(--border,#d8ddd6);border-radius:10px;overflow:hidden;">` +
+            `<thead><tr style="background:#f4f1ea;"><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Submateri</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Pretest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Posttest</th><th style="text-align:left;padding:8px;border-bottom:1px solid #d8ddd6;">Selisih</th></tr></thead>` +
+            `<tbody>${rows}</tbody></table></div>`;
+        }
+      }
+    }
+
+    initAccountBar(renderRaport);
+    window.addEventListener("dirumah:auth-changed", renderRaport);
+    renderRaport();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -1743,6 +1899,7 @@
     initHomePage();
     initSystemPage();
     initLessonPage();
+    initRaportPage();
     initMaterialAccessGate();
     initSubmateriEditorialPolish();
   });
