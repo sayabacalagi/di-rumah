@@ -1548,7 +1548,7 @@ initQolControls(refreshHomeStats);
           <img src="/images/Broty.png" alt="Broty" />
           <div>
             <div class="dr-handle-gate-kicker">Masuk dengan @handle</div>
-            <h2>Masuk atau buat @handle dulu.</h2>
+            <h2>Materi ini memerlukan akun @handle</h2>
           </div>
         </div>
         <p>Simpan progres, skor Pretest–Posttest, dan raport belajarmu lintas perangkat dengan akun <strong>@handle</strong>.</p>
@@ -1770,7 +1770,7 @@ initQolControls(refreshHomeStats);
                 <img src="/images/Broty.png" alt="Broty" />
                 <div>
                   <div class="dr-handle-gate-kicker">Akun @handle Diperlukan</div>
-                  <h2>Masuk atau buat @handle untuk membuka Raport Belajar.</h2>
+                  <h2>Materi ini memerlukan akun @handle</h2>
                 </div>
               </div>
               <p>Raport belajar tersedia setelah kamu masuk dengan akun @handle.</p>
@@ -2880,17 +2880,21 @@ initQolControls(refreshHomeStats);
       const gate = document.getElementById("dirumah-handle-gate");
       if (!gate) return;
       if (!gate.querySelector(".dr-gate-benefits")) {
+        const h2 = gate.querySelector("h2");
+        if (h2) h2.textContent = "Materi ini memerlukan akun @handle";
         const p = gate.querySelector("p");
         if (p) {
           p.innerHTML = 'Untuk mengakses Pretest, materi pembelajaran, Posttest, dan menyimpan raport belajarmu, silakan masuk atau buat akun <strong>@handle</strong> terlebih dahulu.';
           const ul = document.createElement("ul");
           ul.className = "dr-gate-benefits";
           ul.innerHTML = `
-            <li>Progres belajar &amp; tahap pengerjaan tersimpan otomatis.</li>
-            <li>Nilai Pretest dan Posttest tercatat pada raport personal.</li>
+            <li>Progres belajar tersimpan.</li>
+            <li>Nilai Pretest dan Posttest tercatat.</li>
+            <li>Raport belajar dapat diakses.</li>
             <li>Progres dapat disinkronkan lintas perangkat.</li>`;
           p.insertAdjacentElement("afterend", ul);
         }
+      }
       }
       const btnOpen = gate.querySelector("#btn-gate-open-auth");
       if (btnOpen && !btnOpen.dataset.drP6Return) {
