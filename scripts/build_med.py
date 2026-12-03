@@ -523,7 +523,7 @@ def build():
           <div class="hero-stats">
             <div class="hero-pill">
               <strong id="system-progress-summary">0/{len(sys['lessons'])}</strong>
-              <span>Tuntas</span>
+              <span>Submateri Selesai</span>
             </div>
           </div>
         </div>

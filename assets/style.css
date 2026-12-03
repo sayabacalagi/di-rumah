@@ -4722,3 +4722,146 @@ body.dr-kbd-open .quiz-actions {
     max-width: 1200px;
   }
 }
+
+
+/* === PHASE 4C: VISUAL QA FIXES (CONTRAST, AUTH GRID, MONOGRAM & TOPBAR) === */
+
+/* 1. Fix kontras teks putih di banner hijau .compact-hero (Halaman Sistem Organ) */
+.compact-hero,
+.compact-hero h1 {
+  color: #FAF8F3 !important;
+}
+
+.compact-hero p {
+  color: rgba(250, 248, 243, 0.90) !important;
+}
+
+.compact-hero .hero-pill strong,
+.compact-hero .hero-pill span {
+  color: #FAF8F3 !important;
+}
+
+/* 2. Perkuat kontras & hentikan opacity pudar pada lead paragraph Hero */
+.dr-hero .dr-hero-lead {
+  color: #46504A !important;
+  opacity: 1 !important;
+  animation: none !important;
+}
+
+[data-theme="dark"] .dr-hero .dr-hero-lead {
+  color: #B4C0B9 !important;
+}
+
+/* 3. Seragamkan kotak monogram hijau "d." di semua halaman (termasuk /raport.html) */
+.dr-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.dr-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--dr-forest, #254C43);
+  color: #FAF8F3 !important;
+  font-family: var(--dr-font-editorial, "DM Serif Display", Georgia, serif);
+  font-size: 1.05rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .dr-brand-mark {
+  color: #0E1714 !important;
+}
+
+/* 4. Kunci Grid 2x2 pada Form Login Mobile (<= 768px) agar Masuk & Buat Akun selalu sejajar 50/50 */
+@media (max-width: 768px) {
+  #account-auth-bar,
+  .dr-inline-auth {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding-top: 8px;
+    border-top: 1px solid var(--dr-border, rgba(41, 46, 43, 0.12));
+    box-sizing: border-box;
+  }
+
+  #account-auth-bar #auth-handle-input,
+  #account-auth-bar #auth-password-input,
+  #account-auth-bar #auth-pw-input,
+  #account-auth-bar #btn-auth-login,
+  #account-auth-bar #btn-auth-register,
+  #account-auth-bar #auth-login-btn,
+  #account-auth-bar #auth-register-btn {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  #account-auth-bar #auth-status-label {
+    grid-column: 1 / 2;
+    align-self: center;
+  }
+
+  #account-auth-bar #btn-auth-logout {
+    grid-column: 2 / 3;
+    justify-self: end;
+    width: auto !important;
+  }
+
+  #account-auth-bar #auth-msg {
+    grid-column: 1 / -1;
+  }
+
+  /* 5. Topbar halaman sekunder & Handle Gate agar tidak pernah meluber di 360-390px */
+  .topbar,
+  .topbar-inner,
+  header .container {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+
+  .topbar .breadcrumb,
+  .topbar nav {
+    flex: 1 1 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .dr-handle-gate {
+    max-width: 100% !important;
+    padding: 18px 16px !important;
+    box-sizing: border-box;
+  }
+
+  .dr-handle-gate-head {
+    align-items: flex-start;
+  }
+
+  .dr-handle-gate-head h2 {
+    font-size: 1.25rem;
+    line-height: 1.25;
+  }
+
+  .dr-handle-gate-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .dr-handle-gate-actions .btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
