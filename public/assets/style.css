@@ -5227,3 +5227,4 @@ body.dr-kbd-open .quiz-actions {
     grid-template-columns: 1fr;
   }
 }
+.dr-pw-wrap:has(input.hidden), .dr-pw-wrap.hidden { display: none !important; }

@@ -2927,6 +2927,12 @@ initQolControls(refreshHomeStats);
         tgl.setAttribute("aria-label", show ? "Sembunyikan password" : "Tampilkan password");
       });
       wrap.appendChild(tgl);
+      const syncPwWrap = () => {
+        const hide = Boolean(getActiveHandle()) || pwInput.classList.contains("hidden");
+        wrap.classList.toggle("hidden", hide);
+      };
+      syncPwWrap();
+      window.addEventListener("dirumah:auth-changed", syncPwWrap);
     }
 
     const searchInput = document.querySelector('#catalog-search, #system-search, input[type="search"]');
