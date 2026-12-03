@@ -4571,7 +4571,40 @@ initQolControls(refreshHomeStats);
     });
   }
 
+
+  /* === CONTRAST FIX: EXPLICIT THEME & COLOR-SCHEME SYNC === */
+  function syncExplicitColorScheme() {
+    const root = document.documentElement;
+    const isDark = root.getAttribute("data-theme") === "dark";
+    root.style.colorScheme = isDark ? "dark" : "light";
+    let meta = document.querySelector('meta[name="color-scheme"]');
+    if (!meta) {
+      meta = document.createElement("meta");
+      meta.setAttribute("name", "color-scheme");
+      document.head.appendChild(meta);
+    }
+    meta.setAttribute("content", isDark ? "dark" : "light");
+  }
+
+  function initExplicitThemeGuard() {
+    // Default selalu Light Mode kecuali user secara eksplisit menyimpan pilihan "dark"
+    try {
+      const saved = localStorage.getItem("dirumah_theme_v1") || localStorage.getItem("theme");
+      if (saved === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      } else {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    } catch (_) {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+    syncExplicitColorScheme();
+    const obs = new MutationObserver(syncExplicitColorScheme);
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    initExplicitThemeGuard();
     initPermanentAtHandleInputs();
     initHeroLastSeenCta();
     initPhase8AuthExperience();

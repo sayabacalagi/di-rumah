@@ -6058,3 +6058,126 @@ body.dr-auth-page {
 [data-theme="dark"] .dr-auth-handle-prefix {
   color: #7AD1B8;
 }
+
+
+/* === CRITICAL FIX: EXPLICIT COLOR-SCHEME & WCAG AA CONTRAST PAIRING === */
+
+/* 1. Deklarasi color-scheme eksplisit — cegah adaptasi otomatis browser yang merusak kontras */
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --dr-bg: #F4F1EA;
+  --dr-surface: #FAF8F3;
+  --dr-surface-elevated: #FFFFFF;
+  --dr-surface-secondary: #ECE8DE;
+  --dr-ink: #292E2B;
+  --dr-ink-muted: #505A54;
+  --dr-forest: #254C43;
+  --dr-forest-deep: #1B3932;
+  --dr-on-primary: #FAF8F3;
+  --dr-accent-text: #254C43;
+  --bg: var(--dr-bg);
+  --surface: var(--dr-surface-elevated);
+  --ink: var(--dr-ink);
+  --text: var(--dr-ink);
+  --muted: var(--dr-ink-muted);
+  --primary: var(--dr-forest);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --dr-bg: #121715;
+  --dr-surface: #181F1C;
+  --dr-surface-elevated: #1E2723;
+  --dr-surface-secondary: #242E2A;
+  --dr-ink: #ECEFEA;
+  --dr-ink-muted: #B2BEB7;
+  --dr-forest: #58C4A8;
+  --dr-forest-deep: #43AF93;
+  --dr-on-primary: #0E1714;
+  --dr-accent-text: #7ED8BF;
+  --bg: var(--dr-bg);
+  --surface: var(--dr-surface-elevated);
+  --ink: var(--dr-ink);
+  --text: var(--dr-ink);
+  --muted: var(--dr-ink-muted);
+  --primary: var(--dr-forest);
+}
+
+/* 2. Pairing eksplisit permukaan terang vs teks gelap (cegah white-on-light) */
+html,
+body {
+  background-color: var(--dr-bg);
+  color: var(--dr-ink);
+}
+
+/* 3. Perbaikan 28 elemen gagal kontras di Dark Mode (target >= 7:1 AAA / >= 4.5:1 AA) */
+[data-theme="dark"] .dr-cheer-text,
+[data-theme="dark"] .dr-cheer-card p,
+[data-theme="dark"] .dr-cheer-card {
+  color: var(--dr-ink);
+}
+
+[data-theme="dark"] .btn:not(.btn-secondary):not(.btn-danger-outline),
+[data-theme="dark"] .dr-btn.dr-btn-primary,
+[data-theme="dark"] button.btn.dr-btn:not(.btn-secondary):not(.dr-btn-secondary):not(.dr-btn-danger),
+[data-theme="dark"] .dr-monogram {
+  background-color: #58C4A8;
+  color: #0E1714;
+  border-color: transparent;
+}
+
+[data-theme="dark"] .btn:not(.btn-secondary):not(.btn-danger-outline):hover,
+[data-theme="dark"] .dr-btn.dr-btn-primary:hover {
+  background-color: #6FD0B7;
+  color: #0E1714;
+}
+
+[data-theme="dark"] .dr-eyebrow,
+[data-theme="dark"] .dr-inline-link,
+[data-theme="dark"] .dr-oath-toggle-hint,
+[data-theme="dark"] .dr-skip-link,
+[data-theme="dark"] details > summary {
+  color: #7ED8BF;
+}
+
+[data-theme="dark"] .system-count,
+[data-theme="dark"] .lock-badge,
+[data-theme="dark"] .lesson-badge {
+  background-color: #1B352D;
+  color: #C6F4E7;
+  border-color: rgba(126, 216, 191, 0.35);
+}
+
+/* 4. Pastikan mode terang (referensi utama) tetap menjaga kontras tinggi pada tombol & badge */
+:root:not([data-theme="dark"]) .dr-cheer-text,
+:root:not([data-theme="dark"]) .dr-cheer-card p {
+  color: #292E2B;
+}
+
+:root:not([data-theme="dark"]) .btn:not(.btn-secondary):not(.btn-danger-outline),
+:root:not([data-theme="dark"]) .dr-btn.dr-btn-primary,
+:root:not([data-theme="dark"]) .dr-monogram {
+  background-color: #254C43;
+  color: #FAF8F3;
+}
+
+:root:not([data-theme="dark"]) .dr-eyebrow,
+:root:not([data-theme="dark"]) .dr-inline-link,
+:root:not([data-theme="dark"]) .dr-oath-toggle-hint,
+:root:not([data-theme="dark"]) details > summary {
+  color: #254C43;
+}
+
+/* 5. Hormati mode aksesibilitas High-Contrast / Forced-Colors bawaan OS */
+@media (forced-colors: active) {
+  .btn,
+  .dr-btn,
+  .system-card,
+  .lesson-card,
+  .dr-auth-card {
+    border: 1px solid CanvasText;
+  }
+}
+
+#account-auth-bar:empty { display: none !important; }

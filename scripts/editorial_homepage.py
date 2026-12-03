@@ -198,13 +198,6 @@ def apply_editorial_homepage(public_dir: Path) -> None:
     </nav>
 
     <div id="account-auth-bar" class="auth-form dr-auth-form dr-inline-auth" aria-label="Akun peserta belajar" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-      <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" style="display:inline-block;opacity:1;visibility:visible;width:130px;" />
-      <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" style="display:inline-block;opacity:1;visibility:visible;width:130px;" />
-      <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
-      <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
-      <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
-      <span id="auth-status-label" class="dr-account-status" style="font-size:0.8rem;"></span>
-      <span id="auth-msg" class="dr-auth-msg" aria-live="polite" style="font-size:0.8rem;"></span>
     </div>
 
     <button id="dr-mobile-toggle" class="dr-mobile-toggle" type="button" aria-expanded="false" aria-controls="dr-main-nav" aria-label="Buka menu navigasi">
@@ -224,8 +217,8 @@ def apply_editorial_homepage(public_dir: Path) -> None:
             Ruang belajar kedokteran yang tenang, terstruktur, dan terbuka untuk sejawat—menghubungkan rangkuman klinis, pretest dengan satu kesempatan, dan posttest dalam satu perpustakaan personal.
           </p>
           <div class="dr-hero-actions">
-            <a href="#katalog-sistem" class="dr-btn dr-btn-primary">Mulai Belajar</a>
-            <a href="#tentang-di-rumah" class="dr-btn dr-btn-ghost">Jelajahi Materi</a>
+            <a href="/auth.html?mode=register" class="dr-btn dr-btn-primary">Mulai Belajar</a>
+            <a href="https://di-rumah.vercel.app/#katalog-sistem" class="dr-btn dr-btn-ghost">Jelajahi Materi</a>
           </div>
           <p class="dr-hero-session-note">
             <span id="dr-hero-session-text">Kamu sedang belajar sebagai tamu.</span>

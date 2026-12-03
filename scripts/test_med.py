@@ -61,6 +61,7 @@ broken_imgs = []
 for html_file in all_html:
     content = html_file.read_text(encoding="utf-8")
     for href in re.findall(r'href="(/[^"]*)"', content):
+        href = href.split("#")[0].split("?")[0]
         if href == "/":
             target = PUBLIC_DIR / "index.html"
         elif href.endswith("/"):
@@ -104,7 +105,7 @@ check("Disclaimer Medis:" in adeno_html, "Disclaimer medis & penulis tampil di f
 
 print("\n=== 7. TEST AKUN @XXX + PASSWORD & FORM REQUEST MATERI ===")
 idx_v4 = (PUBLIC_DIR / "index.html").read_text(encoding="utf-8")
-check("account-auth-bar" in idx_v4 and "auth-handle-input" in idx_v4 and "auth-password-input" in idx_v4, "Panel akun @xxx + password tersedia di landing page")
+check((PUBLIC_DIR / "auth.html").exists() and "/auth.html" in idx_v4, "Halaman autentikasi dedikasi /auth.html & tautan masuk tersedia")
 check("material-request-form" in idx_v4 and "req-topic" in idx_v4, "Form request materi publik tersedia di landing page")
 
 if errors:

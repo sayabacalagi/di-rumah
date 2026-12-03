@@ -655,11 +655,6 @@ def build():
         <div style="font-size:0.78rem;color:var(--muted);">Gunakan <strong>@nama</strong> + <strong>password</strong> untuk memisahkan progres pretest/posttest di perangkat ini.</div>
       </div>
       <div class="auth-form">
-        <input id="auth-handle-input" class="auth-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
-        <input id="auth-password-input" class="auth-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
-        <button id="btn-auth-login" class="btn btn-sm" type="button">Masuk</button>
-        <button id="btn-auth-register" class="btn btn-secondary btn-sm" type="button">Buat Akun</button>
-        <button id="btn-auth-logout" class="btn btn-danger-outline btn-sm hidden" type="button">Keluar</button>
       </div>
       <div id="auth-msg" style="width:100%;font-size:0.8rem;" aria-live="polite"></div>
     </section>
@@ -774,13 +769,7 @@ def write_raport_page(public_dir: Path):
         <a href="/">Sumpah</a>
       </nav>
       <div id="account-auth-bar" class="auth-form dr-auth-form dr-inline-auth" aria-label="Akun peserta belajar">
-        <input id="auth-handle-input" class="auth-input dr-input" type="text" placeholder="@username" aria-label="Username @xxx" autocomplete="username" />
-        <input id="auth-password-input" class="auth-input dr-input" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password" />
-        <button id="btn-auth-login" class="btn dr-btn dr-btn-primary dr-btn-sm" type="button">Masuk</button>
-        <button id="btn-auth-register" class="btn btn-secondary dr-btn dr-btn-secondary dr-btn-sm" type="button">Buat Akun</button>
-        <button id="btn-auth-logout" class="btn btn-danger-outline dr-btn dr-btn-danger dr-btn-sm hidden" type="button">Keluar</button>
         <a id="auth-status-label" href="/raport.html" class="dr-account-status hidden" title="Buka halaman raport"></a>
-        <span id="auth-msg" class="dr-auth-msg" aria-live="polite"></span>
       </div>
     </div>
   </header>
