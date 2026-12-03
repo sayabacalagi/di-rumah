@@ -1636,22 +1636,27 @@
   }
 
   function initReadingProgressBar() {
-    const article = document.getElementById("lesson-article-body");
-    if (!article || document.getElementById("dr-reading-progress")) return;
-    const bar = document.createElement("div");
-    bar.id = "dr-reading-progress";
-    bar.setAttribute("aria-hidden", "true");
-    document.body.appendChild(bar);
+    const barWrap = document.getElementById("lesson-scroll-bar");
+    const fill = document.getElementById("lesson-scroll-fill");
+    const scope = document.getElementById("lesson-app") || document.documentElement;
+    if (!barWrap || !fill) return;
 
     const updateBar = () => {
-      const rect = article.getBoundingClientRect();
-      const total = Math.max(1, article.offsetHeight - window.innerHeight * 0.65);
-      const passed = Math.max(0, -rect.top);
-      const pct = Math.min(100, Math.max(0, (passed / total) * 100));
-      bar.style.width = pct.toFixed(1) + "%";
+      const rect = scope.getBoundingClientRect();
+      const scrollTop = window.scrollY || window.pageYOffset || 0;
+      const scopeTop = rect.top + scrollTop;
+      const scrollable = Math.max(1, scope.offsetHeight - window.innerHeight * 0.75);
+      const passed = Math.max(0, scrollTop - scopeTop);
+      const pct = Math.min(100, Math.max(0, (passed / scrollable) * 100));
+      fill.style.width = pct.toFixed(1) + "%";
+      barWrap.setAttribute("aria-valuenow", String(Math.round(pct)));
     };
+
     window.addEventListener("scroll", updateBar, { passive: true });
     window.addEventListener("resize", updateBar, { passive: true });
+    if (typeof MutationObserver !== "undefined" && scope) {
+      new MutationObserver(updateBar).observe(scope, { attributes: true, childList: true, subtree: true });
+    }
     updateBar();
   }
 

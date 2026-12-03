@@ -23,8 +23,11 @@
   <main class="container">
     
             <div id="lesson-app" data-slug="endokrin/mengenal-masalah-endokrin">
-              <div class="stage-bar">
-                <div id="step-ind-1" class="stage-step active">1. Pretest (1x • Kaku)</div>
+              <div class="stage-bar stage-bar-scroll" id="lesson-scroll-bar" role="progressbar" aria-label="Progres baca & evaluasi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="stage-bar-track">
+          <div class="stage-bar-fill" id="lesson-scroll-fill"></div>
+        </div>
+      </div>
                 <div id="step-ind-2" class="stage-step">2. Bedah Materi + Broty</div>
                 <div id="step-ind-3" class="stage-step">3. Posttest • Skor Final</div>
               </div>
