@@ -4078,3 +4078,107 @@ footer {
     font-size: 0.95rem;
   }
 }
+
+
+/* === PHASE 3B: WIDE TABLE BREAKOUT, METADATA TOKENS & WAYFINDING === */
+:root {
+  --dr-text-meta: 0.79rem;
+  --dr-text-annotation: 0.82rem;
+}
+
+/* 1. Metadata & Clinical Annotations */
+.lesson-meta,
+.system-meta,
+.dr-meta,
+.article-meta {
+  font-family: var(--dr-font-ui);
+  font-size: var(--dr-text-meta);
+  line-height: 1.45;
+  color: var(--dr-ink-muted, #5A645E);
+  font-variant-numeric: tabular-nums;
+}
+
+.clinical-note,
+.dr-annotation,
+#lesson-article-body small {
+  font-family: var(--dr-font-clinical);
+  font-size: var(--dr-text-annotation);
+  line-height: 1.55;
+  color: var(--dr-ink-muted, #5A645E);
+}
+
+/* 2. Allow Wide Clinical Tables & Figures Extra Breathing Room on Large Desktop */
+@media (min-width: 1120px) {
+  #lesson-article-body .dr-table-wrap,
+  #lesson-article-body figure {
+    width: min(84ch, calc(100vw - 96px));
+    max-width: calc(100% + 14ch);
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* 3. Subtle Sticky Table Scroll Shadow Cue */
+.dr-table-wrap {
+  background-image:
+    linear-gradient(to right, var(--dr-surface-elevated, #FFFFFF), var(--dr-surface-elevated, #FFFFFF)),
+    linear-gradient(to right, var(--dr-surface-elevated, #FFFFFF), var(--dr-surface-elevated, #FFFFFF)),
+    linear-gradient(to right, rgba(27, 57, 50, 0.08), rgba(27, 57, 50, 0)),
+    linear-gradient(to left, rgba(27, 57, 50, 0.08), rgba(27, 57, 50, 0));
+  background-position: left center, right center, left center, right center;
+  background-repeat: no-repeat;
+  background-size: 20px 100%, 20px 100%, 12px 100%, 12px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+
+/* 4. Unobtrusive Back-to-Top Wayfinding Button on Long Lessons */
+.dr-back-top {
+  position: fixed;
+  right: 18px;
+  bottom: 66px;
+  z-index: 85;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--dr-border-strong, rgba(41, 46, 43, 0.22));
+  background: var(--dr-surface-elevated, #FFFFFF);
+  color: var(--dr-ink, #292E2B);
+  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--dr-shadow-sm);
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity var(--dr-standard, 220ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1)),
+              transform var(--dr-standard, 220ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1)),
+              border-color var(--dr-standard, 220ms) var(--dr-ease-out, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.dr-back-top.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+[data-theme="dark"] .dr-back-top {
+  background: var(--dr-surface-elevated, #1E2723);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.20));
+}
+
+@media (max-width: 640px) {
+  .dr-back-top {
+    width: 44px;
+    height: 44px;
+    right: 12px;
+    bottom: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-back-top {
+    transition: none !important;
+  }
+}

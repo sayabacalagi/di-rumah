@@ -2561,6 +2561,37 @@ initQolControls(refreshHomeStats);
     });
   }
 
+
+  function initLessonWayfinding() {
+    const article = document.getElementById("lesson-article-body");
+    if (!article || document.getElementById("dr-back-top")) return;
+
+    const btn = document.createElement("button");
+    btn.id = "dr-back-top";
+    btn.type = "button";
+    btn.className = "dr-back-top";
+    btn.setAttribute("aria-label", "Kembali ke atas halaman");
+    btn.innerHTML = "&#8593;";
+    document.body.appendChild(btn);
+
+    let raf = false;
+    const syncBtn = () => {
+      raf = false;
+      btn.classList.toggle("is-visible", (window.scrollY || 0) > 480);
+    };
+    window.addEventListener("scroll", () => {
+      if (!raf) {
+        raf = true;
+        window.requestAnimationFrame(syncBtn);
+      }
+    }, { passive: true });
+    btn.addEventListener("click", () => {
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+    });
+    syncBtn();
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -2576,6 +2607,7 @@ initQolControls(refreshHomeStats);
     initPhase2Microinteractions();
     initPhase2BFeedbackStates();
     initEditorialReadingEnhancements();
+    initLessonWayfinding();
     initCheerWall();
     initSystemPage();
     initLessonPage();
