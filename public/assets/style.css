@@ -4865,3 +4865,34 @@ body.dr-kbd-open .quiz-actions {
     box-sizing: border-box;
   }
 }
+
+
+/* === PHASE 4D: DARK MODE MOBILE GATE & 44PX TOUCH TARGETS === */
+[data-theme="dark"] .dr-handle-gate {
+  background: var(--dr-surface, #181F1C);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
+  border-left-color: var(--dr-terracotta, #D98E6C);
+  color: var(--dr-ink, #ECEFEA);
+}
+
+[data-theme="dark"] .dr-handle-gate h2,
+[data-theme="dark"] .dr-handle-gate p {
+  color: var(--dr-ink, #ECEFEA);
+}
+
+[data-theme="dark"] .dr-handle-gate-head img {
+  background: var(--dr-surface-elevated, #1E2723);
+  border-color: var(--dr-border-strong, rgba(236, 239, 234, 0.18));
+}
+
+@media (max-width: 768px) {
+  #theme-toggle,
+  #dr-mobile-toggle,
+  .dr-mobile-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
