@@ -3689,6 +3689,89 @@ initQolControls(refreshHomeStats);
     window.addEventListener("dirumah:auth-changed", mountBar);
   }
 
+
+  /* === PHASE 6F: EDGE-CASE RECOVERY, DOUBLE-SUBMIT LOCK & VISUAL TEST HARNESS === */
+  function initPhase6FEdgeGuards() {
+    // 1. Cegah double-submit pada form Request Materi & jaga input tetap utuh bila gagal
+    const reqForm = document.getElementById("material-request-form");
+    if (reqForm && !reqForm.dataset.drDoubleGuard) {
+      reqForm.dataset.drDoubleGuard = "1";
+      reqForm.addEventListener("submit", () => {
+        const btn = reqForm.querySelector('button[type="submit"]');
+        if (!btn || btn.disabled) return;
+        btn.disabled = true;
+        btn.classList.add("is-loading");
+        window.setTimeout(() => {
+          btn.disabled = false;
+          btn.classList.remove("is-loading");
+        }, 1200);
+      }, true);
+    }
+
+    // 2. Cegah double-submit pada tombol UX Feedback
+    const fbBtn = document.getElementById("dr-ux-fb-send");
+    if (fbBtn && !fbBtn.dataset.drDoubleGuard) {
+      fbBtn.dataset.drDoubleGuard = "1";
+      fbBtn.addEventListener("click", () => {
+        if (fbBtn.disabled) return;
+        fbBtn.disabled = true;
+        window.setTimeout(() => { fbBtn.disabled = false; }, 1200);
+      }, true);
+    }
+
+    // 3. Error boundary untuk kegagalan submit kuis atau storage browser penuh (Safari Private Mode)
+    window.addEventListener("error", (ev) => {
+      const msg = String((ev && ev.message) || "").toLowerCase();
+      if (msg.includes("quota") || msg.includes("storage")) {
+        if (typeof drNotify === "function") {
+          drNotify({
+            type: "error",
+            title: "Penyimpanan browser penuh",
+            message: "Progres belum berhasil disimpan di perangkat ini. Kosongkan sebagian cache browser atau masuk akun @handle untuk sinkronisasi."
+          });
+        }
+      }
+    });
+
+    // 4. Deteksi data #quiz-json rusak agar tidak gagal diam-diam di halaman submateri
+    const quizEl = document.getElementById("quiz-json");
+    if (quizEl) {
+      try {
+        JSON.parse(quizEl.textContent || "[]");
+      } catch (_) {
+        if (typeof drNotify === "function") {
+          drNotify({
+            type: "error",
+            title: "Soal kuis belum dapat dimuat",
+            message: "Terjadi kendala saat membaca data kuis di halaman ini. Muat ulang halaman atau kembali ke katalog materi.",
+            persist: true,
+            actionLabel: "Muat ulang",
+            onAction: () => window.location.reload()
+          });
+        }
+      }
+    }
+  }
+
+  // Helper pengujian visual untuk QA Desktop/Mobile & Light/Dark Mode (panggil di DevTools Console)
+  window.drRunNotificationAudit = function () {
+    if (typeof drNotify !== "function") return "drNotify belum aktif.";
+    drNotify({ type: "success", title: "Login berhasil", message: "Selamat datang kembali di di-rumah." });
+    window.setTimeout(() => {
+      drNotify({ type: "warning", title: "Jawaban belum lengkap", message: "Masih ada 2 soal yang belum dijawab." });
+    }, 350);
+    window.setTimeout(() => {
+      drNotify({
+        type: "error",
+        title: "Sinkronisasi tertunda",
+        message: "Progres tetap tersimpan lokal. Periksa koneksi lalu coba lagi.",
+        actionLabel: "Coba lagi",
+        onAction: () => drNotify({ type: "info", title: "Menyinkronkan...", message: "Memuat dan menyinkronkan progres belajarmu." })
+      });
+    }, 700);
+    return "Audit notifikasi ditampilkan (Success, Warning, Error + Recovery Action).";
+  };
+
   document.addEventListener("DOMContentLoaded", () => {
     initBrotyContextualStates();
     initEditorialHomepageInteractions();
@@ -3711,6 +3794,7 @@ initQolControls(refreshHomeStats);
     initPhase6BRecoveryAndInlineGate();
     initPhase6ENotifications();
     initPhase6ERaportSyncStatus();
+    initPhase6FEdgeGuards();
     initCheerWall();
     initSystemPage();
     initLessonPage();
