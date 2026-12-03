@@ -48,6 +48,7 @@
   async function callGsheetApi(payload) {
     const res = await fetch(GSHEET_API_URL, {
       method: "POST",
+      redirect: "follow",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(payload)
     });
@@ -299,14 +300,14 @@
     function refreshAuthUI() {
       const active = getActiveHandle();
       if (active) {
-        statusEl.textContent = `Akun aktif: ${active}`;
+        if (statusEl) statusEl.textContent = `Akun aktif: ${active}`;
         if (handleInput) handleInput.classList.add("hidden");
         if (pwInput) pwInput.classList.add("hidden");
         if (loginBtn) loginBtn.classList.add("hidden");
         if (registerBtn) registerBtn.classList.add("hidden");
         if (logoutBtn) logoutBtn.classList.remove("hidden");
       } else {
-        statusEl.textContent = "Kamu sedang belajar sebagai tamu.";
+        if (statusEl) statusEl.textContent = "Kamu sedang belajar sebagai tamu.";
         if (handleInput) handleInput.classList.remove("hidden");
         if (pwInput) pwInput.classList.remove("hidden");
         if (loginBtn) loginBtn.classList.remove("hidden");
@@ -1292,7 +1293,7 @@
         accPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
     };
-    if (accBtn) accBtn.addEventListener("click", () => toggleAccountPanel());
+    // Toggle klik #dr-account-toggle ditangani ACCOUNT TOGGLE RESCUE
     document.querySelectorAll("[data-open-account='true']").forEach((el) => {
       el.addEventListener("click", () => toggleAccountPanel(true));
     });
@@ -1651,9 +1652,7 @@
       // Bersihkan kaomoji statis lama tepat setelah 'Kata Broty'
       el.childNodes.forEach((node) => {
         if (node.nodeType === Node.TEXT_NODE && /Kata Broty/i.test(node.nodeValue || "")) {
-          node.nodeValue = node.nodeValue.replace(/(Kata Broty)[^
-
-]*/i, "$1");
+          node.nodeValue = node.nodeValue.replace(/(Kata Broty)[^\n\r]*/i, "$1");
         }
       });
       appendKaomojiSpan(el, "explaining", used);
