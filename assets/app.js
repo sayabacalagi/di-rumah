@@ -81,7 +81,7 @@
               onAction: () => {
                 if (mapped.sessionExpired) {
                   if (typeof saveReturnPath === "function") saveReturnPath(window.location.pathname + window.location.search);
-                  window.location.href = "/#account-auth-bar";
+                  window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
                 } else {
                   syncProgressToGsheet(handle, state);
                 }
@@ -1565,7 +1565,7 @@ initQolControls(refreshHomeStats);
       if (btnOpen) {
         btnOpen.addEventListener("click", () => {
           const opened = openAccountPrompt("Buat akun @handle atau masuk terlebih dahulu untuk membuka Pretest dan materi ini.");
-          if (!opened) window.location.href = "/#account-auth-bar";
+          if (!opened) window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
         });
       }
     }
@@ -1578,7 +1578,7 @@ initQolControls(refreshHomeStats);
       if (!guardedLink) return;
       e.preventDefault();
       const opened = openAccountPrompt("Buat atau masuk dengan @handle belajarmu dulu untuk membuka submateri ini.");
-      if (!opened) window.location.href = "/#account-auth-bar";
+      if (!opened) window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
     });
 
     window.addEventListener("dirumah:auth-changed", applyMaterialAccessGate);
@@ -1790,7 +1790,7 @@ initQolControls(refreshHomeStats);
               const opened = typeof openAccountPrompt === "function"
                 ? openAccountPrompt("Masukkan @handle dan password di atas untuk langsung membuka Raport Belajar.")
                 : false;
-              if (!opened) window.location.href = "/#account-auth-bar";
+              if (!opened) window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
             });
           }
         }
@@ -3633,7 +3633,7 @@ initQolControls(refreshHomeStats);
               onAction: () => {
                 const hIn = document.getElementById("auth-handle-input");
                 if (hIn) hIn.focus();
-                else window.location.href = "/#account-auth-bar";
+                else window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
               }
             });
             return;
@@ -3655,7 +3655,7 @@ initQolControls(refreshHomeStats);
                 message: statusTxt.textContent,
                 actionLabel: mapped.sessionExpired ? "Masuk kembali" : "Coba lagi",
                 onAction: () => {
-                  if (mapped.sessionExpired) window.location.href = "/#account-auth-bar";
+                  if (mapped.sessionExpired) window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
                   else resyncBtn.click();
                 }
               });
@@ -4041,7 +4041,7 @@ initQolControls(refreshHomeStats);
                   actionLabel: "Masuk kembali",
                   onAction: () => {
                     if (typeof saveReturnPath === "function") saveReturnPath(window.location.pathname + window.location.search);
-                    window.location.href = "/#account-auth-bar";
+                    window.location.href = "/auth.html?mode=login&returnTo=%2Fraport.html";
                   }
                 });
               }
@@ -4639,5 +4639,49 @@ initQolControls(refreshHomeStats);
     initRaportPage();
     initMaterialAccessGate();
     initSubmateriEditorialPolish();
+  });
+})();
+
+
+/* === PRE-PUBLISH AUDIT FIX: RAPORT DARK MODE & KELOLA AKUN === */
+(function () {
+  if (window.__drAuditFixInstalled) return;
+  window.__drAuditFixInstalled = true;
+
+  // Route any leftover "Kelola akun" inline button to /auth.html
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("button.dr-inline-link, #dr-account-toggle") : null;
+    if (!btn) return;
+    ev.preventDefault();
+    var ret = encodeURIComponent(window.location.pathname + window.location.search);
+    window.location.href = "/auth.html?mode=login&returnTo=" + ret;
+  }, true);
+
+  // Theme-aware Raport chart + table sync
+  function applyRaportThemeStyles() {
+    var canvas = document.getElementById("raport-chart-canvas");
+    if (!canvas) return;
+    var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    var tblWrap = document.getElementById("raport-table-wrap");
+    if (tblWrap) {
+      tblWrap.querySelectorAll("thead tr").forEach(function (tr) {
+        tr.style.background = isDark ? "#242E2A" : "#F4F1EA";
+        tr.style.color = isDark ? "#ECEFEA" : "#292E2B";
+      });
+      tblWrap.querySelectorAll("td, th").forEach(function (cell) {
+        cell.style.borderBottomColor = isDark ? "rgba(236, 239, 234, 0.14)" : "#E5E9E2";
+        cell.style.color = isDark ? "#ECEFEA" : "#292E2B";
+      });
+    }
+    // Invert-free clean canvas redraw trigger if global renderer exists
+    if (typeof window.__drRedrawRaportCanvas === "function") {
+      window.__drRedrawRaportCanvas(isDark);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    applyRaportThemeStyles();
+    var obs = new MutationObserver(applyRaportThemeStyles);
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   });
 })();

@@ -2,5 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /raport
 Disallow: /raport.html
+Disallow: /auth
+Disallow: /auth.html
 
 Sitemap: https://di-rumah.vercel.app/sitemap.xml

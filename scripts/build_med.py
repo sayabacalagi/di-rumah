@@ -289,7 +289,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{html.escape(title)} — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204c" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204d" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -308,7 +308,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <main class="container">
     {body_html}
   </main>
-  <script src="/assets/app.js?v=p8-20261204c"></script>
+  <script src="/assets/app.js?v=p8-20261204d"></script>
 </body>
 </html>"""
 
@@ -756,7 +756,7 @@ def write_raport_page(public_dir: Path):
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Raport Belajar — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204c" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204d" />
 </head>
 <body data-page="raport">
   <header class="dr-header" role="banner">
@@ -788,7 +788,7 @@ def write_raport_page(public_dir: Path):
     </section>
     <section id="raport-table-wrap" style="margin-top:20px;"></section>
   </main>
-  <script src="/assets/app.js?v=p8-20261204c"></script>
+  <script src="/assets/app.js?v=p8-20261204d"></script>
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
@@ -804,6 +804,36 @@ def md_to_html(*args, **kwargs):
     res = re.sub(r'<sup>\s*\[(\d+)\](?!\s*</sup>)', r'<sup>[\1]</sup>', res)
     return res
 
+
+
+
+
+# /* DR_CUSTOM_404_GEN */
+def write_custom_404(public_dir: Path):
+    html_404 = """<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="color-scheme" content="light" />
+  <title>Halaman Tidak Ditemukan — di-rumah</title>
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204d" />
+</head>
+<body>
+  <main style="max-width:560px;margin:12vh auto;padding:32px 24px;text-align:center;">
+    <p class="dr-eyebrow">404 — TIDAK DITEMUKAN</p>
+    <h1 style="font-family:var(--font-display,Georgia,serif);font-size:2.1rem;margin:10px 0 14px;">Halaman ini tidak tersedia.</h1>
+    <p style="color:var(--dr-ink-muted,#505A54);margin-bottom:24px;">Tautan yang kamu buka mungkin sudah berpindah atau salah ketik. Kembali ke beranda untuk menjelajahi katalog sistem organ.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="/" class="btn dr-btn dr-btn-primary">Kembali ke Beranda</a>
+      <a href="/#katalog-sistem" class="btn btn-secondary dr-btn dr-btn-secondary">Lihat Katalog Materi</a>
+    </div>
+  </main>
+</body>
+</html>
+"""
+    (public_dir / "404.html").write_text(html_404, encoding="utf-8")
 
 def finalize_seo_and_perf(public_dir: Path, base_url: str = "https://di-rumah.vercel.app"):
     import datetime, html as _html, re as _re
@@ -855,10 +885,10 @@ def finalize_seo_and_perf(public_dir: Path, base_url: str = "https://di-rumah.ve
             txt = txt.replace('class="dr-broty-img"', 'class="dr-broty-img" fetchpriority="high" decoding="async"', 1)
 
         hf.write_text(txt, encoding="utf-8")
-        if rel != "raport.html":
+        if rel not in ("raport.html", "auth.html", "404.html"):
             urls.append(canon)
 
-    robots_txt = f"User-agent: *\nAllow: /\nDisallow: /raport\nDisallow: /raport.html\n\nSitemap: {base_url}/sitemap.xml\n"
+    robots_txt = f"User-agent: *\nAllow: /\nDisallow: /raport\nDisallow: /raport.html\nDisallow: /auth\nDisallow: /auth.html\n\nSitemap: {base_url}/sitemap.xml\n"
     (public_dir / "robots.txt").write_text(robots_txt, encoding="utf-8")
 
     url_nodes = "\n".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
@@ -891,7 +921,8 @@ def md_to_html(*args, **kwargs):
 if __name__ == "__main__":
     build()
 
-finalize_seo_and_perf(PUBLIC_DIR)
+    write_custom_404(PUBLIC_DIR)
+    finalize_seo_and_perf(PUBLIC_DIR)
 
 # Phase 8: salin dedicated auth.html ke public/auth.html
 if Path("auth.html").exists():
