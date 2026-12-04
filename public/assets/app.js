@@ -4685,3 +4685,99 @@ initQolControls(refreshHomeStats);
     obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   });
 })();
+
+
+/* === PHASE 8.1: CONTINUE-LEARNING CARD VISUAL ENHANCER === */
+(function () {
+  if (window.__drContinueEnhancerInstalled) return;
+  window.__drContinueEnhancerInstalled = true;
+
+  var SYSTEM_LABELS = {
+    endokrin: "Endokrin",
+    gastrointestinal: "Gastrointestinal",
+    hematoimmuno: "Hematoimmuno",
+    intergumen: "Integumen",
+    kardiovaskular: "Kardiovaskular",
+    nefro: "Nefro",
+    neuro: "Neuro",
+    obsgyn: "ObsGyn",
+    pulmo: "Pulmo"
+  };
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function enhanceContinueCard() {
+    var links = Array.prototype.slice.call(document.querySelectorAll("a"));
+    var resumeLink = links.find(function (a) {
+      return /Lanjutkan Materi/i.test((a.textContent || "").trim());
+    });
+    if (!resumeLink) return;
+
+    var card = resumeLink.closest("section, article, div[id*='continue'], div[class*='continue'], div[class*='resume'], div[class*='last-seen']") || resumeLink.parentElement.parentElement;
+    if (!card || card.dataset.drEnhanced === "1") return;
+
+    var href = resumeLink.getAttribute("href") || "/";
+    var parts = href.replace(/^\/+|\/+$/g, "").split("/");
+    var sysSlug = (parts[0] || "").toLowerCase();
+    var sysLabel = SYSTEM_LABELS[sysSlug] || (sysSlug ? sysSlug.charAt(0).toUpperCase() + sysSlug.slice(1) : "Materi Klinis");
+
+    var titleNode = card.querySelector("h2, h3, strong, .dr-continue-title, .dr-last-seen-title");
+    var titleText = titleNode ? titleNode.textContent.trim() : "Lanjutkan Submateri Terakhir";
+
+    var rawText = card.textContent || "";
+    var handleMatch = rawText.match(/@[a-zA-Z0-9._-]+/);
+    var handleText = handleMatch ? handleMatch[0] : "";
+
+    var raportLink = Array.prototype.slice.call(card.querySelectorAll("a")).find(function (a) {
+      return /Raport/i.test(a.textContent || "");
+    });
+    var raportHref = raportLink ? raportLink.getAttribute("href") : "/raport.html";
+
+    // Baca progres aktual dari badge statistik halaman jika ada (tanpa mengarang angka)
+    var pctEl = document.querySelector("#dr-stat-progress, .dr-stat-progress, [data-stat-progress]");
+    var pctNum = 0;
+    if (pctEl) {
+      var mPct = (pctEl.textContent || "").match(/(\d+)\s*%/);
+      if (mPct) pctNum = Math.max(0, Math.min(100, parseInt(mPct[1], 10)));
+    }
+
+    var statusLabel = pctNum > 0 ? ("Progres keseluruhan " + pctNum + "%") : "Siap dilanjutkan";
+
+    card.dataset.drEnhanced = "1";
+    card.className = "dr-continue-enhanced-wrap";
+    card.removeAttribute("style");
+    card.innerHTML =
+      '<div class="dr-continue-enhanced-card" role="region" aria-label="Lanjutkan Belajar">' +
+        '<div class="dr-ce-body">' +
+          '<div class="dr-ce-toprow">' +
+            '<span class="dr-ce-kicker"><span class="dr-ce-dot" aria-hidden="true"></span>Lanjutkan Belajar</span>' +
+            '<span class="dr-ce-pill">' + esc(sysLabel) + '</span>' +
+            '<span class="dr-ce-pill dr-ce-pill--status">' + esc(statusLabel) + '</span>' +
+          '</div>' +
+          '<h3 class="dr-ce-title">' + esc(titleText) + '</h3>' +
+          '<div class="dr-ce-meta">' +
+            (handleText ? '<span class="dr-ce-handle">' + esc(handleText) + '</span><span class="dr-ce-sep" aria-hidden="true">•</span>' : '') +
+            '<span>Kembali tepat ke materi terakhirmu</span>' +
+          '</div>' +
+          '<div class="dr-ce-progress-row" aria-label="Ringkasan progres">' +
+            '<div class="dr-ce-progress-track"><div class="dr-ce-progress-fill" style="width:' + pctNum + '%"></div></div>' +
+            '<span class="dr-ce-progress-pct">' + pctNum + '% selesai</span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="dr-ce-actions">' +
+          '<a class="btn dr-btn dr-btn-primary" href="' + esc(href) + '">Lanjutkan Materi &rarr;</a>' +
+          '<a class="btn btn-secondary dr-btn dr-btn-secondary" href="' + esc(raportHref) + '">Buka Raport</a>' +
+        '</div>' +
+      '</div>';
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    enhanceContinueCard();
+    setTimeout(enhanceContinueCard, 250);
+    setTimeout(enhanceContinueCard, 900);
+  });
+})();
