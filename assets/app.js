@@ -4092,12 +4092,11 @@ initQolControls(refreshHomeStats);
     const currentPath = window.location.pathname + window.location.search;
 
     if (!active) {
-      mount.innerHTML = `
-        <a href="${buildAuthUrl("login", currentPath)}" class="btn btn-secondary btn-sm">Masuk</a>
-        <a href="${buildAuthUrl("register", currentPath)}" class="btn btn-sm">Buat Akun</a>
-      `;
+      mount.innerHTML = "";
+      bar.classList.add("hidden");
       return;
     }
+    bar.classList.remove("hidden");
 
     const safeHandle = active.replace(/</g, "&lt;");
     mount.innerHTML = `

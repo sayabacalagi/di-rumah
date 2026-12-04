@@ -6264,3 +6264,58 @@ body {
   top: 50%;
   transform: translateY(-50%);
 }
+
+
+/* === PHASE 8: TOP BAR LAYOUT & SINGLE-LINE WORDMARK FIX === */
+.dr-header-inner,
+.site-header .container,
+.dr-header > .dr-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.dr-brand,
+.dr-brand-link,
+.dr-header a.dr-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  text-decoration: none;
+}
+
+.dr-wordmark,
+.dr-brand span {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+
+.dr-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* Sembunyikan tombol tamu Masuk / Buat Akun di top bar, tetap tampilkan menu @handle saat login */
+.dr-header-auth-entry > a,
+#account-auth-bar:empty,
+#account-auth-bar.hidden {
+  display: none !important;
+}
+
+#account-auth-bar:not(.hidden):not(:empty) {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  flex-shrink: 0;
+}

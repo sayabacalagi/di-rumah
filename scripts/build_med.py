@@ -289,7 +289,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{html.escape(title)} — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204b" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204c" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -308,7 +308,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <main class="container">
     {body_html}
   </main>
-  <script src="/assets/app.js"></script>
+  <script src="/assets/app.js?v=p8-20261204c"></script>
 </body>
 </html>"""
 
@@ -756,7 +756,7 @@ def write_raport_page(public_dir: Path):
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Raport Belajar — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204b" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261204c" />
 </head>
 <body data-page="raport">
   <header class="dr-header" role="banner">
@@ -788,7 +788,7 @@ def write_raport_page(public_dir: Path):
     </section>
     <section id="raport-table-wrap" style="margin-top:20px;"></section>
   </main>
-  <script src="/assets/app.js"></script>
+  <script src="/assets/app.js?v=p8-20261204c"></script>
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
