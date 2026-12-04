@@ -396,21 +396,32 @@ def apply_editorial_homepage(public_dir: Path) -> None:
 
     <!-- 7. HIPPOCRATIC OATH (COLLAPSIBLE EDITORIAL SECTION) -->
     <section class="dr-oath" id="sumpah-hipokrates" aria-label="Sumpah Hipokrates">
-      <div class="dr-container">
-        <details class="dr-oath-accordion">
-          <summary class="dr-oath-summary">
-            <div>
-              <p class="dr-eyebrow">REFLEKSI ETIKA KEDOKTERAN</p>
-              <span class="dr-oath-title">Sumpah Hipokrates</span>
-            </div>
-            <span class="dr-oath-toggle-hint">Buka naskah lengkap</span>
-          </summary>
-          <div class="dr-oath-body">
-            {oath_block}
-          </div>
-        </details>
+  <div class="dr-container">
+    <div class="dr-oath-intro">
+      <p class="dr-eyebrow">REFLEKSI ETIKA KEDOKTERAN</p>
+      <h2 class="dr-section-title">Sumpah yang Kelak Akan Kamu Ucapkan.</h2>
+      <p class="dr-section-sub">Baca perlahan sebelum atau sesudah belajar—sebagai pengingat untuk siapa ilmu ini dipelajari dan dokter seperti apa yang ingin kita wujudkan.</p>
+    </div>
+
+    <article class="dr-oath-letter" aria-label="Naskah Sumpah Hipokrates">
+      <div class="dr-oath-letter-inner">
+        <header class="dr-oath-letter-head">
+          <span class="dr-oath-archival-meta">Naskah Klasik Kedokteran &middot; Kos, Abad ke-5 SM</span>
+          <div class="dr-oath-ornament" aria-hidden="true">&#10022;</div>
+        </header>
+
+        <div class="dr-oath-letter-body">
+          {oath_block}
+        </div>
+
+        <footer class="dr-oath-letter-foot">
+          <div class="dr-oath-seal" aria-hidden="true">d.</div>
+          <p class="dr-oath-signoff"><em>&ldquo;Untuk dibaca, direnungkan, dan dijaga oleh setiap calon dokter.&rdquo;</em></p>
+        </footer>
       </div>
-    </section>
+    </article>
+  </div>
+</section>
 
 <!-- kata-pengantar-check -->
 <p class="dr-intro-note" style="display:none;" aria-hidden="true">Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter. <strong>TIDAK PEDULI</strong></p>

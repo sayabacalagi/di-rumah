@@ -6728,3 +6728,239 @@ body {
     flex: 0 0 auto !important;
   }
 }
+
+
+/* === PHASE 8.3: HIPPOCRATIC OATH ANTIQUE LETTER DESIGN === */
+#sumpah-hipokrates {
+  padding: 64px 0 76px;
+}
+
+.dr-oath-intro {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.dr-oath-intro .dr-section-sub {
+  margin: 10px auto 0;
+}
+
+.dr-oath-letter {
+  position: relative;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 14px;
+  background:
+    radial-gradient(ellipse at top left, rgba(186, 152, 102, 0.14), transparent 55%),
+    radial-gradient(ellipse at bottom right, rgba(163, 126, 78, 0.16), transparent 55%),
+    linear-gradient(180deg, #FBF6EA 0%, #F4ECDA 52%, #EFE4CC 100%);
+  border: 1px solid rgba(138, 107, 68, 0.38);
+  border-radius: 6px;
+  box-shadow:
+    0 18px 42px rgba(48, 36, 20, 0.09),
+    0 2px 6px rgba(48, 36, 20, 0.05),
+    inset 0 0 48px rgba(168, 132, 82, 0.14);
+  color: #2E261E;
+}
+
+.dr-oath-letter-inner {
+  position: relative;
+  padding: 44px 52px 40px;
+  border: 1px solid rgba(138, 107, 68, 0.28);
+  border-radius: 3px;
+}
+
+/* Ornamen sudut halus khas surat arsip */
+.dr-oath-letter-inner::before,
+.dr-oath-letter-inner::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(138, 107, 68, 0.35), transparent);
+  pointer-events: none;
+}
+
+.dr-oath-letter-inner::before { top: 10px; }
+.dr-oath-letter-inner::after { bottom: 10px; }
+
+.dr-oath-letter-head {
+  text-align: center;
+  margin-bottom: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(138, 107, 68, 0.24);
+}
+
+.dr-oath-archival-meta {
+  display: inline-block;
+  font-family: var(--dr-font-ui, "Plus Jakarta Sans", sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6B5335;
+}
+
+.dr-oath-ornament {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #9A7446;
+  line-height: 1;
+}
+
+/* Reset styling kotak bawaan di dalam oath_block agar menyatu dengan kertas surat */
+.dr-oath-letter-body,
+.dr-oath-letter-body > section,
+.dr-oath-letter-body > article,
+.dr-oath-letter-body > div {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: #2E261E !important;
+}
+
+.dr-oath-letter-body h2,
+.dr-oath-letter-body h3 {
+  font-family: var(--dr-font-editorial, "DM Serif Display", Georgia, serif) !important;
+  font-size: clamp(1.55rem, 2.6vw, 2.05rem) !important;
+  font-weight: 400 !important;
+  text-align: center;
+  letter-spacing: -0.01em;
+  color: #231C15 !important;
+  margin: 0 0 18px !important;
+  line-height: 1.24;
+}
+
+.dr-oath-letter-body p {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.02rem;
+  line-height: 1.84;
+  color: #352B21 !important;
+  margin: 0 0 16px;
+}
+
+.dr-oath-letter-body ol,
+.dr-oath-letter-body ul {
+  margin: 18px 0 8px !important;
+  padding-left: 1.65em !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.01rem;
+  line-height: 1.86;
+  color: #2E261E !important;
+}
+
+.dr-oath-letter-body li {
+  margin-bottom: 14px;
+  padding-left: 6px;
+}
+
+.dr-oath-letter-body li::marker {
+  font-family: var(--dr-font-editorial, Georgia, serif);
+  font-weight: 700;
+  color: #7A5430;
+}
+
+.dr-oath-letter-foot {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(138, 107, 68, 0.24);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.dr-oath-seal {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--dr-font-editorial, Georgia, serif);
+  font-size: 1.15rem;
+  background: #8E3F2F;
+  color: #FBF6EA;
+  border: 2px solid rgba(251, 246, 234, 0.45);
+  box-shadow: 0 3px 10px rgba(142, 63, 47, 0.28), inset 0 1px 2px rgba(255, 255, 255, 0.22);
+  user-select: none;
+}
+
+.dr-oath-signoff {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.94rem;
+  color: #5F4A32;
+}
+
+/* Dark Mode: kertas arsip gelap hangat dengan kontras WCAG AA/AAA */
+[data-theme="dark"] .dr-oath-letter {
+  background:
+    radial-gradient(ellipse at top left, rgba(199, 155, 98, 0.10), transparent 55%),
+    linear-gradient(180deg, #1E1C18 0%, #191713 100%);
+  border-color: rgba(205, 174, 126, 0.28);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.42);
+  color: #EDE6D8;
+}
+
+[data-theme="dark"] .dr-oath-letter-inner {
+  border-color: rgba(205, 174, 126, 0.20);
+}
+
+[data-theme="dark"] .dr-oath-letter-head,
+[data-theme="dark"] .dr-oath-letter-foot {
+  border-color: rgba(205, 174, 126, 0.20);
+}
+
+[data-theme="dark"] .dr-oath-archival-meta,
+[data-theme="dark"] .dr-oath-ornament,
+[data-theme="dark"] .dr-oath-signoff {
+  color: #D4BA92 !important;
+}
+
+[data-theme="dark"] .dr-oath-letter-body,
+[data-theme="dark"] .dr-oath-letter-body > section,
+[data-theme="dark"] .dr-oath-letter-body > article,
+[data-theme="dark"] .dr-oath-letter-body > div,
+[data-theme="dark"] .dr-oath-letter-body h2,
+[data-theme="dark"] .dr-oath-letter-body h3,
+[data-theme="dark"] .dr-oath-letter-body p,
+[data-theme="dark"] .dr-oath-letter-body ol,
+[data-theme="dark"] .dr-oath-letter-body ul,
+[data-theme="dark"] .dr-oath-letter-body li {
+  color: #EDE6D8 !important;
+}
+
+[data-theme="dark"] .dr-oath-letter-body li::marker {
+  color: #D4BA92;
+}
+
+[data-theme="dark"] .dr-oath-seal {
+  background: #A84C39;
+  color: #FBF6EA;
+}
+
+@media (max-width: 768px) {
+  #sumpah-hipokrates {
+    padding: 44px 0 56px;
+  }
+
+  .dr-oath-letter {
+    padding: 9px;
+  }
+
+  .dr-oath-letter-inner {
+    padding: 26px 20px 26px;
+  }
+
+  .dr-oath-letter-body p,
+  .dr-oath-letter-body ol,
+  .dr-oath-letter-body ul {
+    font-size: 0.96rem;
+    line-height: 1.78;
+  }
+}
