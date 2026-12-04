@@ -6181,3 +6181,86 @@ body {
 }
 
 #account-auth-bar:empty { display: none !important; }
+
+
+/* === PHASE 8: FULL-WIDTH ALIGNED AUTH INPUTS === */
+.dr-auth-card form,
+.dr-auth-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  text-align: left;
+}
+
+.dr-auth-card .dr-auth-field,
+.dr-auth-card .dr-field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+.dr-auth-card .dr-auth-field > label,
+.dr-auth-card .dr-auth-label-row,
+.dr-auth-card .dr-auth-field-head {
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+.dr-auth-card .dr-auth-label-row,
+.dr-auth-card .dr-auth-field-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dr-auth-card .dr-auth-handle-wrap,
+.dr-auth-card .dr-auth-pw-wrap,
+.dr-auth-card .dr-auth-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  box-sizing: border-box;
+}
+
+.dr-auth-card input[type="text"],
+.dr-auth-card input[type="password"],
+.dr-auth-card input[type="email"],
+.dr-auth-card .dr-auth-input {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  flex: 1 1 auto;
+  box-sizing: border-box;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.dr-auth-card .dr-auth-handle-wrap input {
+  padding-left: 34px !important;
+}
+
+.dr-auth-card .dr-auth-pw-wrap input {
+  padding-right: 72px !important;
+}
+
+.dr-auth-card .dr-auth-pw-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
