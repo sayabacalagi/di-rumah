@@ -289,7 +289,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{html.escape(title)} — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261206" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261206c" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -308,7 +308,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <main class="container">
     {body_html}
   </main>
-  <script src="/assets/app.js?v=p8-20261206"></script>
+  <script src="/assets/app.js?v=p8-20261206c"></script>
 </body>
 </html>"""
 
@@ -756,7 +756,7 @@ def write_raport_page(public_dir: Path):
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Raport Belajar — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261206" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261206c" />
 </head>
 <body data-page="raport">
   <header class="dr-header" role="banner">
@@ -788,7 +788,7 @@ def write_raport_page(public_dir: Path):
     </section>
     <section id="raport-table-wrap" style="margin-top:20px;"></section>
   </main>
-  <script src="/assets/app.js?v=p8-20261206"></script>
+  <script src="/assets/app.js?v=p8-20261206c"></script>
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
@@ -818,7 +818,7 @@ def write_custom_404(public_dir: Path):
   <meta name="robots" content="noindex, nofollow" />
   <meta name="color-scheme" content="light" />
   <title>Halaman Tidak Ditemukan — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261206" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261206c" />
 </head>
 <body>
   <main style="max-width:560px;margin:12vh auto;padding:32px 24px;text-align:center;">
@@ -878,6 +878,11 @@ def finalize_seo_and_perf(public_dir: Path, base_url: str = "https://di-rumah.ve
         if rel == "raport.html" and 'name="robots"' not in txt:
             inject.append('  <meta name="robots" content="noindex, nofollow" />')
 
+        if 'id="dr-apple-dark-init"' not in txt:
+            inject.append('  <meta name="color-scheme" content="light dark" />')
+            inject.append('  <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)" />')
+            inject.append('  <meta name="theme-color" content="#121715" media="(prefers-color-scheme: dark)" />')
+            inject.append('  <script id="dr-apple-dark-init">(function(){try{var s=localStorage.getItem("dirumah_theme_v1")||localStorage.getItem("theme")||"";var d=(s==="dark"||s==="light")?(s==="dark"):(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;r.setAttribute("data-theme",d?"dark":"light");r.style.colorScheme=d?"dark":"light";r.style.backgroundColor=d?"#121715":"#F4F1EA";}catch(e){}})();</script>')
         if inject and "</head>" in txt:
             txt = txt.replace("</head>", "\n".join(inject) + "\n</head>", 1)
 

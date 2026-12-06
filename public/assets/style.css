@@ -7066,3 +7066,15 @@ body {
     white-space: nowrap;
   }
 }
+
+
+/* === PHASE 8.6: SAFARI OVERSCROLL & COLOR-SCHEME GUARD === */
+html {
+  background-color: #F4F1EA;
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  background-color: #121715;
+  color-scheme: dark;
+}

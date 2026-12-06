@@ -4586,19 +4586,17 @@ initQolControls(refreshHomeStats);
   }
 
   function initExplicitThemeGuard() {
-    // Default selalu Light Mode kecuali user secara eksplisit menyimpan pilihan "dark"
+    var saved = "";
     try {
-      const saved = localStorage.getItem("dirumah_theme_v1") || localStorage.getItem("theme");
-      if (saved === "dark") {
-        document.documentElement.setAttribute("data-theme", "dark");
-      } else {
-        document.documentElement.setAttribute("data-theme", "light");
-      }
-    } catch (_) {
-      document.documentElement.setAttribute("data-theme", "light");
-    }
+      saved = localStorage.getItem("dirumah_theme_v1") || localStorage.getItem("theme") || "";
+    } catch (_) {}
+    var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+    var resolved = (saved === "dark" || saved === "light")
+      ? saved
+      : (mq && mq.matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", resolved);
     syncExplicitColorScheme();
-    const obs = new MutationObserver(syncExplicitColorScheme);
+    var obs = new MutationObserver(syncExplicitColorScheme);
     obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
   }
 
@@ -4884,5 +4882,85 @@ initQolControls(refreshHomeStats);
       closeAllMenus("");
       syncHeroGuestStatus();
     });
+  });
+})();
+
+
+/* === PHASE 8.6: APPLE DARK APPEARANCE (iOS / iPadOS / macOS) === */
+(function () {
+  if (window.__drAppleDarkInstalled) return;
+  window.__drAppleDarkInstalled = true;
+
+  var LIGHT_BG = "#F4F1EA";
+  var DARK_BG = "#121715";
+
+  function getSavedManualTheme() {
+    try {
+      var v = localStorage.getItem("dirumah_theme_v1") || localStorage.getItem("theme") || "";
+      return (v === "dark" || v === "light") ? v : "";
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function syncSafariChrome() {
+    var root = document.documentElement;
+    var isDark = root.getAttribute("data-theme") === "dark";
+    var bg = isDark ? DARK_BG : LIGHT_BG;
+
+    root.style.colorScheme = isDark ? "dark" : "light";
+    root.style.backgroundColor = bg;
+
+    var csMeta = document.querySelector('meta[name="color-scheme"]');
+    if (!csMeta) {
+      csMeta = document.createElement("meta");
+      csMeta.setAttribute("name", "color-scheme");
+      document.head.appendChild(csMeta);
+    }
+    csMeta.setAttribute("content", isDark ? "dark" : "light");
+
+    // Sinkronkan status bar iPhone/iPad & toolbar Safari Mac
+    var dynamicThemeMeta = document.querySelector('meta[name="theme-color"][data-dr-dynamic="1"]');
+    if (!dynamicThemeMeta) {
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.remove(); });
+      dynamicThemeMeta = document.createElement("meta");
+      dynamicThemeMeta.setAttribute("name", "theme-color");
+      dynamicThemeMeta.setAttribute("data-dr-dynamic", "1");
+      document.head.appendChild(dynamicThemeMeta);
+    }
+    dynamicThemeMeta.setAttribute("content", bg);
+  }
+
+  function applyResolvedTheme() {
+    var manual = getSavedManualTheme();
+    var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+    var target = manual || (mq && mq.matches ? "dark" : "light");
+    if (document.documentElement.getAttribute("data-theme") !== target) {
+      document.documentElement.setAttribute("data-theme", target);
+    }
+    syncSafariChrome();
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    applyResolvedTheme();
+
+    // Pantau perubahan data-theme dari tombol toggle manual
+    var obs = new MutationObserver(syncSafariChrome);
+    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+    // Pantau perubahan Dark Appearance OS real-time (mis. jadwal Sunset to Sunrise di iPhone/iPad/Mac)
+    if (window.matchMedia) {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      var onOsChange = function (e) {
+        if (getSavedManualTheme()) return; // Hormati pilihan manual pengguna
+        document.documentElement.setAttribute("data-theme", e.matches ? "dark" : "light");
+        syncSafariChrome();
+      };
+      if (typeof mq.addEventListener === "function") {
+        mq.addEventListener("change", onOsChange);
+      } else if (typeof mq.addListener === "function") {
+        mq.addListener(onOsChange);
+      }
+    }
   });
 })();
