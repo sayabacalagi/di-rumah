@@ -4781,3 +4781,108 @@ initQolControls(refreshHomeStats);
     setTimeout(enhanceContinueCard, 900);
   });
 })();
+
+
+/* === PHASE 8.4: UNIFIED MOBILE & ACCOUNT DROPDOWN CONTROLLER === */
+(function () {
+  if (window.__drDropdownFixInstalled) return;
+  window.__drDropdownFixInstalled = true;
+
+  function closeAllMenus(except) {
+    var nav = document.getElementById("dr-main-nav");
+    var toggle = document.getElementById("dr-mobile-toggle");
+    if (except !== "nav" && nav && nav.classList.contains("is-open")) {
+      nav.classList.remove("is-open");
+      if (toggle) toggle.setAttribute("aria-expanded", "false");
+    }
+    if (except !== "account") {
+      document.querySelectorAll(".dr-account-dropdown").forEach(function (m) {
+        m.classList.add("hidden");
+      });
+      document.querySelectorAll(".dr-account-trigger").forEach(function (t) {
+        t.setAttribute("aria-expanded", "false");
+      });
+    }
+  }
+
+  function syncHeroGuestStatus() {
+    var handle = "";
+    try {
+      handle = localStorage.getItem("dirumah_active_handle_v1") || localStorage.getItem("medbroty_active_handle") || "";
+    } catch (_) {}
+    if (!handle) {
+      var trig = document.querySelector(".dr-account-trigger span");
+      if (trig && /^@/.test((trig.textContent || "").trim())) {
+        handle = trig.textContent.trim();
+      }
+    }
+    var heroMeta = document.querySelector(".dr-hero-account-note, .dr-hero-meta, .dr-hero-status");
+    if (!heroMeta) {
+      var inlineBtn = document.querySelector(".dr-hero button.dr-inline-link, .dr-hero a.dr-inline-link");
+      if (inlineBtn) heroMeta = inlineBtn.parentElement;
+    }
+    if (!heroMeta) return;
+
+    if (handle) {
+      heroMeta.innerHTML =
+        'Masuk sebagai <strong>' + handle.replace(/</g, "&lt;") + '</strong>. ' +
+        '<a href="/raport.html" class="dr-inline-link">Buka Raport</a>';
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    // Pastikan menu mobile selalu tertutup saat halaman pertama kali dimuat
+    closeAllMenus("");
+    syncHeroGuestStatus();
+    setTimeout(syncHeroGuestStatus, 300);
+
+    // Ambil alih klik #dr-mobile-toggle secara bersih (capture phase) agar tidak double-toggle
+    var toggle = document.getElementById("dr-mobile-toggle");
+    var nav = document.getElementById("dr-main-nav");
+    if (toggle && nav) {
+      toggle.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        ev.stopImmediatePropagation();
+        var willOpen = !nav.classList.contains("is-open");
+        closeAllMenus(willOpen ? "nav" : "");
+        nav.classList.toggle("is-open", willOpen);
+        toggle.setAttribute("aria-expanded", String(willOpen));
+      }, true);
+
+      nav.addEventListener("click", function (ev) {
+        if (ev.target && ev.target.closest("a")) {
+          closeAllMenus("");
+        }
+      });
+    }
+
+    // Tutup nav mobile saat akun dropdown dibuka
+    document.addEventListener("click", function (ev) {
+      var accTrig = ev.target && ev.target.closest ? ev.target.closest(".dr-account-trigger") : null;
+      if (accTrig) {
+        closeAllMenus("account");
+        return;
+      }
+      var inNav = nav && nav.contains(ev.target);
+      var inToggle = toggle && toggle.contains(ev.target);
+      var inAcc = ev.target && ev.target.closest ? ev.target.closest(".dr-account-menu-wrap") : null;
+      if (!inNav && !inToggle && !inAcc) {
+        closeAllMenus("");
+      }
+    });
+
+    // Tutup semua dropdown saat tekan Escape atau resize ke desktop (> 860px)
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") closeAllMenus("");
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 860) closeAllMenus("");
+    }, { passive: true });
+
+    window.addEventListener("dirumah:auth-changed", function () {
+      closeAllMenus("");
+      syncHeroGuestStatus();
+    });
+  });
+})();
