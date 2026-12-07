@@ -7479,3 +7479,82 @@ html[data-theme="dark"] {
   background: rgba(248, 113, 113, 0.18);
   color: #FECACA;
 }
+
+
+/* === PHASE 8.11: FIXED SIZE CONTINUE LEARNING CARD === */
+#dr-continue-box,
+#dr-continue-card,
+.dr-continue-box,
+.dr-continue-card,
+.dr-continue-enhanced-wrap {
+  width: 560px !important;
+  max-width: 100% !important;
+  height: 104px !important;
+  min-height: 104px !important;
+  max-height: 104px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+  padding: 16px 20px !important;
+  overflow: hidden !important;
+}
+
+#dr-continue-box > div:first-child,
+#dr-continue-card > div:first-child,
+.dr-continue-box > div:first-child,
+.dr-continue-card > div:first-child,
+.dr-continue-enhanced-wrap > div:first-child {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  overflow: hidden !important;
+}
+
+#dr-continue-box p, #dr-continue-box h3, #dr-continue-box h4, #dr-continue-box strong, #dr-continue-box .dr-continue-title, #dr-continue-box .dr-continue-meta,
+#dr-continue-card p, #dr-continue-card h3, #dr-continue-card h4, #dr-continue-card strong, #dr-continue-card .dr-continue-title, #dr-continue-card .dr-continue-meta,
+.dr-continue-box p, .dr-continue-box h3, .dr-continue-box h4, .dr-continue-box strong, .dr-continue-box .dr-continue-title, .dr-continue-box .dr-continue-meta,
+.dr-continue-card p, .dr-continue-card h3, .dr-continue-card h4, .dr-continue-card strong, .dr-continue-card .dr-continue-title, .dr-continue-card .dr-continue-meta,
+.dr-continue-enhanced-wrap p, .dr-continue-enhanced-wrap h3, .dr-continue-enhanced-wrap h4, .dr-continue-enhanced-wrap strong, .dr-continue-enhanced-wrap .dr-continue-title, .dr-continue-enhanced-wrap .dr-continue-meta {
+  margin: 0 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+#dr-continue-box a, #dr-continue-box button,
+#dr-continue-card a, #dr-continue-card button,
+.dr-continue-box a, .dr-continue-box button,
+.dr-continue-card a, .dr-continue-card button,
+.dr-continue-enhanced-wrap a, .dr-continue-enhanced-wrap button {
+  flex: 0 0 auto !important;
+  white-space: nowrap !important;
+  margin-top: 0 !important;
+}
+
+@media (max-width: 640px) {
+  #dr-continue-box,
+#dr-continue-card,
+.dr-continue-box,
+.dr-continue-card,
+.dr-continue-enhanced-wrap {
+    width: 100% !important;
+    height: 132px !important;
+    min-height: 132px !important;
+    max-height: 132px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding: 14px 16px !important;
+  }
+
+  #dr-continue-box > div:first-child,
+#dr-continue-card > div:first-child,
+.dr-continue-box > div:first-child,
+.dr-continue-card > div:first-child,
+.dr-continue-enhanced-wrap > div:first-child {
+    width: 100% !important;
+    flex: 0 0 auto !important;
+  }
+}
