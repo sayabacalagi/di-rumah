@@ -153,8 +153,7 @@ export function PostCard({
         )}
       </div>
 
-      <ReactionBar
-        postId={post.id}
+      <ReactionBar postId={post.id} initialSummary={post.reaction_summary}
         commentsOpen={commentsOpen}
         onToggleComments={() => setCommentsOpen((v) => !v)}
       />

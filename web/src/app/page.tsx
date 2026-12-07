@@ -2,6 +2,7 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { FeedClient } from "@/components/feed/FeedClient";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
+import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
 import type { CurrentUserProfile, FeedPost } from "@/types/social";
 
@@ -54,7 +55,8 @@ export default async function HomePage() {
 
   const rows = (feedRes.data ?? []) as FeedPost[];
   const hasMore = rows.length > 15;
-  const initialPosts = hasMore ? rows.slice(0, 15) : rows;
+  const rawPosts = hasMore ? rows.slice(0, 15) : rows;
+  const initialPosts = await hydrateFeedPosts(supabase, rawPosts, user?.id ?? null);
   const initialCursor =
     hasMore && initialPosts.length > 0 ? initialPosts[initialPosts.length - 1].created_at : null;
 

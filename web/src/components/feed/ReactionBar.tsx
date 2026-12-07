@@ -1,5 +1,7 @@
 "use client";
 
+import type { ReactionSummary } from "@/types/social";
+
 import { useEffect, useState } from "react";
 import { Bookmark, MessageCircle } from "lucide-react";
 
@@ -13,19 +15,22 @@ const REACTIONS = [
 
 export function ReactionBar({
   postId,
+  initialSummary,
   commentsOpen,
   onToggleComments,
 }: {
   postId: string;
+  initialSummary?: ReactionSummary;
   commentsOpen: boolean;
   onToggleComments: () => void;
 }) {
-  const [counts, setCounts] = useState<Record<string, number>>({});
-  const [mine, setMine] = useState<string[]>([]);
-  const [bookmarked, setBookmarked] = useState(false);
+  const [counts, setCounts] = useState<Record<string, number>>(initialSummary?.counts ?? { appreciate: 0, learned: 0, helpful: 0, support: 0, relatable: 0 });
+  const [mine, setMine] = useState<string[]>(initialSummary?.mine ?? []);
+  const [bookmarked, setBookmarked] = useState(initialSummary?.bookmarked ?? false);
   const [notice, setNotice] = useState("");
 
   useEffect(() => {
+    if (initialSummary) return;
     let active = true;
     fetch(`/api/posts/${postId}/reactions`)
       .then((r) => r.json())
@@ -39,7 +44,7 @@ export function ReactionBar({
     return () => {
       active = false;
     };
-  }, [postId]);
+  }, [postId, initialSummary]);
 
   async function toggleReaction(reactionType: string) {
     setNotice("");

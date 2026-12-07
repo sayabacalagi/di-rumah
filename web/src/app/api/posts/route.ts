@@ -1,6 +1,9 @@
+import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
+import type { FeedPost } from "@/types/social";
 
 const createPostSchema = z.object({
   content: z
@@ -23,14 +26,16 @@ export async function GET(req: Request) {
     const limitRaw = Number(searchParams.get("limit") ?? "15");
     const limit = Math.min(30, Math.max(5, Number.isFinite(limitRaw) ? limitRaw : 15));
 
+    const cookieStore = await cookies();
+    const hasAuthCookie = cookieStore
+      .getAll()
+      .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
+
     const supabase = await createClient();
+    const user = hasAuthCookie ? (await supabase.auth.getUser()).data.user : null;
+
     let campusFilter: string | null = null;
-
     if (scope === "campus") {
-      const {
-        data: { user },
-      } = await supabase.auth.getUser();
-
       if (!user) {
         return NextResponse.json({
           ok: true,
@@ -67,27 +72,20 @@ export async function GET(req: Request) {
       .order("id", { ascending: false })
       .limit(limit + 1);
 
-    if (before) {
-      query = query.lt("created_at", before);
-    }
-    if (postType && postType !== "all") {
-      query = query.eq("post_type", postType);
-    }
-    if (scope === "preklinik" || scope === "koas") {
-      query = query.eq("author_stage", scope);
-    }
-    if (campusFilter) {
-      query = query.eq("author_affiliation", campusFilter);
-    }
+    if (before) query = query.lt("created_at", before);
+    if (postType && postType !== "all") query = query.eq("post_type", postType);
+    if (scope === "preklinik" || scope === "koas") query = query.eq("author_stage", scope);
+    if (campusFilter) query = query.eq("author_affiliation", campusFilter);
 
     const { data, error } = await query;
     if (error) {
       return NextResponse.json({ ok: false, error: "Gagal memuat feed." }, { status: 500 });
     }
 
-    const rows = data ?? [];
+    const rows = (data ?? []) as FeedPost[];
     const hasMore = rows.length > limit;
-    const items = hasMore ? rows.slice(0, limit) : rows;
+    const rawItems = hasMore ? rows.slice(0, limit) : rows;
+    const items = await hydrateFeedPosts(supabase, rawItems, user?.id ?? null);
     const nextCursor = hasMore && items.length > 0 ? items[items.length - 1].created_at : null;
 
     return NextResponse.json({ ok: true, items, nextCursor });
@@ -148,7 +146,11 @@ export async function POST(req: Request) {
       .eq("id", inserted.id)
       .single();
 
-    return NextResponse.json({ ok: true, post: safePost }, { status: 201 });
+    const hydrated = safePost
+      ? (await hydrateFeedPosts(supabase, [safePost as FeedPost], user.id))[0]
+      : null;
+
+    return NextResponse.json({ ok: true, post: hydrated }, { status: 201 });
   } catch {
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }

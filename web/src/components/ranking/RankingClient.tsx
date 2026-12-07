@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Award, Medal, Sparkles, Trophy } from "lucide-react";
+import { Medal, Sparkles, Trophy } from "lucide-react";
 import type {
   RankingPeriod,
   RankingResponse,

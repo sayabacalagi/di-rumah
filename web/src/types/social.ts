@@ -7,6 +7,12 @@ export type MedicalLabel =
   | "evidence_based"
   | "official_material";
 
+export interface ReactionSummary {
+  counts: Record<string, number>;
+  mine: string[];
+  bookmarked: boolean;
+}
+
 export interface FeedPost {
   id: string;
   public_author_id: string | null;
@@ -23,6 +29,7 @@ export interface FeedPost {
   content: string;
   reference_meta: { source?: string } | null;
   created_at: string;
+  reaction_summary?: ReactionSummary;
 }
 
 export interface CurrentUserProfile {
