@@ -1,3 +1,4 @@
+import { cookies } from "next/headers";
 import Link from "next/link";
 import { FeedClient } from "@/components/feed/FeedClient";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
@@ -8,18 +9,25 @@ export default async function HomePage() {
   const systems = getAllOrganSystems();
   const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
 
+  const cookieStore = await cookies();
+  const hasAuthCookie = cookieStore
+    .getAll()
+    .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
+
   const supabase = await createClient();
 
+  const feedPromise = supabase
+    .from("feed_posts_view")
+    .select(
+      "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
+    )
+    .order("created_at", { ascending: false })
+    .order("id", { ascending: false })
+    .limit(16);
+
   const [authRes, feedRes] = await Promise.all([
-    supabase.auth.getUser(),
-    supabase
-      .from("feed_posts_view")
-      .select(
-        "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
-      )
-      .order("created_at", { ascending: false })
-      .order("id", { ascending: false })
-      .limit(16),
+    hasAuthCookie ? supabase.auth.getUser() : Promise.resolve({ data: { user: null } }),
+    feedPromise,
   ]);
 
   const user = authRes.data.user;

@@ -437,7 +437,10 @@ interface InternalSystem extends OrganSystem {
   quizMap: Map<string, ServerQuizQuestion[]>;
 }
 
+let cachedSystems: InternalSystem[] | null = null;
+
 function loadAllSystemsInternal(): InternalSystem[] {
+  if (cachedSystems) return cachedSystems;
   if (!fs.existsSync(CONTENT_ROOT)) return [];
   const imgMap = buildImageMap();
   const systems: InternalSystem[] = [];
@@ -529,6 +532,7 @@ function loadAllSystemsInternal(): InternalSystem[] {
     }
   }
 
+  cachedSystems = systems;
   return systems;
 }
 
