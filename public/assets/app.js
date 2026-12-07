@@ -2991,7 +2991,7 @@ initQolControls(refreshHomeStats);
         const strip = document.createElement("section");
         strip.id = "dr-onboard-strip";
         strip.className = "dr-onboard-strip";
-        strip.setAttribute("aria-label", "Cara belajar di di-rumah");
+        strip.setAttribute("aria-label", "Cara belajar di-rumah");
         strip.innerHTML = `
           <div class="dr-onboard-head">
             <div>
@@ -3020,7 +3020,7 @@ initQolControls(refreshHomeStats);
       fb.className = "dr-container dr-ux-feedback";
       fb.setAttribute("aria-label", "Umpan balik pengalaman belajar");
       fb.innerHTML = `
-        <strong style="font-size:0.9rem;">Bagaimana pengalaman belajarmu di di-rumah?</strong>
+        <strong style="font-size:0.9rem;">Bagaimana pengalaman belajarmu di-rumah?</strong>
         <div class="dr-ux-fb-pills" role="group" aria-label="Pilihan pengalaman belajar">
           <button type="button" class="dr-ux-fb-pill" data-rating="Sangat mudah">Sangat mudah</button>
           <button type="button" class="dr-ux-fb-pill" data-rating="Cukup mudah">Cukup mudah</button>
@@ -3444,7 +3444,7 @@ initQolControls(refreshHomeStats);
         const active = getActiveHandle();
         drNotify({
           type: "info",
-          title: active ? `Selamat datang kembali, ${active}` : "Selamat datang di di-rumah",
+          title: active ? `Selamat datang kembali, ${active}` : "Selamat datang di-rumah",
           message: active
             ? "Sesi akunmu aktif. Progres belajar dan raport tersinkronisasi otomatis."
             : "Mode tamu aktif. Masuk atau buat @handle untuk membuka materi dan menyimpan raport.",
@@ -3467,7 +3467,7 @@ initQolControls(refreshHomeStats);
 
         if (low.includes("berhasil dibuat")) {
           const h = getActiveHandle() || "@handle";
-          const nice = `Akun ${h} berhasil dibuat! Selamat datang di di-rumah.`;
+          const nice = `Akun ${h} berhasil dibuat! Selamat datang di-rumah.`;
           if (el.textContent !== nice) el.textContent = nice;
           drNotify({ type: "success", title: "Akun berhasil dibuat", message: nice });
         } else if (low.includes("berhasil masuk")) {
@@ -3750,7 +3750,7 @@ initQolControls(refreshHomeStats);
   // Helper pengujian visual untuk QA Desktop/Mobile & Light/Dark Mode (panggil di DevTools Console)
   window.drRunNotificationAudit = function () {
     if (typeof drNotify !== "function") return "drNotify belum aktif.";
-    drNotify({ type: "success", title: "Login berhasil", message: "Selamat datang kembali di di-rumah." });
+    drNotify({ type: "success", title: "Login berhasil", message: "Selamat datang kembali di-rumah." });
     window.setTimeout(() => {
       drNotify({ type: "warning", title: "Jawaban belum lengkap", message: "Masih ada 2 soal yang belum dijawab." });
     }, 350);
@@ -4351,7 +4351,7 @@ initQolControls(refreshHomeStats);
             return;
           }
           persistSessionAndProgress(resp.handle || vh.handle, resp);
-          if (typeof drNotify === "function") drNotify({ type: "success", title: "Akun berhasil dibuat", message: "Selamat datang di di-rumah, " + (resp.handle || vh.handle) + "." });
+          if (typeof drNotify === "function") drNotify({ type: "success", title: "Akun berhasil dibuat", message: "Selamat datang di-rumah, " + (resp.handle || vh.handle) + "." });
 
           // Tampilkan panel welcome + kode pemulihan dengan tombol lanjut ke tujuan awal
           const recWrap = document.getElementById("dr-welcome-rec-wrap");

@@ -308,7 +308,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <main class="container">
     {body_html}
   </main>
-  <script src="/assets/app.js?v=p8-20261207"></script>
+  <script src="/assets/app.js?v=p8-20261207b"></script>
 </body>
 </html>"""
 
@@ -788,7 +788,7 @@ def write_raport_page(public_dir: Path):
     </section>
     <section id="raport-table-wrap" style="margin-top:20px;"></section>
   </main>
-  <script src="/assets/app.js?v=p8-20261207"></script>
+  <script src="/assets/app.js?v=p8-20261207b"></script>
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
@@ -854,13 +854,13 @@ def finalize_seo_and_perf(public_dir: Path, base_url: str = "https://di-rumah.ve
             seg = rel[:-len("index.html")]
             canon = f"{base_url}/{seg}"
             sys_label = seg.strip("/").replace("-", " ")
-            desc = f"Katalog submateri klinis dan latihan pretest-posttest sistem {sys_label} di di-rumah."
+            desc = f"Katalog submateri klinis dan latihan pretest-posttest sistem {sys_label} di-rumah."
         else:
             clean = rel[:-5] if rel.endswith(".html") else rel
             canon = f"{base_url}/{clean}"
             m_h1 = _re.search(r"<h1[^>]*>(.*?)</h1>", txt, flags=_re.S | _re.I)
             h1_clean = _re.sub(r"<[^>]+>", "", m_h1.group(1)).strip() if m_h1 else clean.split("/")[-1]
-            desc = f"Materi kedokteran {h1_clean} lengkap dengan rangkuman klinis, pretest, posttest, dan pembahasan di di-rumah."
+            desc = f"Materi kedokteran {h1_clean} lengkap dengan rangkuman klinis, pretest, posttest, dan pembahasan di-rumah."
 
         m_title = _re.search(r"<title[^>]*>(.*?)</title>", txt, flags=_re.S | _re.I)
         page_title = m_title.group(1).strip() if m_title else "di-rumah"
