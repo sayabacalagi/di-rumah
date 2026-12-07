@@ -1,0 +1,95 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { createClient } from "@/lib/supabase/server";
+
+const commentSchema = z.object({
+  content: z
+    .string()
+    .trim()
+    .min(2, "Balasan minimal 2 karakter.")
+    .max(2500, "Balasan maksimal 2500 karakter."),
+  identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous"),
+  parentCommentId: z.string().uuid().nullable().optional().default(null),
+  referenceSource: z.string().trim().max(240).optional().default(""),
+});
+
+export async function GET(
+  _req: Request,
+  context: { params: Promise<{ id: string }> }
+) {
+  const { id: postId } = await context.params;
+  const supabase = await createClient();
+
+  const { data, error } = await supabase
+    .from("feed_comments_view")
+    .select(
+      "id, post_id, parent_comment_id, public_author_id, author_display_name, author_handle, identity_mode, is_anonymous, is_owner, content, reference_meta, is_helpful, created_at"
+    )
+    .eq("post_id", postId)
+    .order("is_helpful", { ascending: false })
+    .order("created_at", { ascending: true })
+    .limit(100);
+
+  if (error) {
+    return NextResponse.json({ ok: false, error: "Gagal memuat komentar." }, { status: 500 });
+  }
+
+  return NextResponse.json({ ok: true, items: data ?? [] });
+}
+
+export async function POST(
+  req: Request,
+  context: { params: Promise<{ id: string }> }
+) {
+  try {
+    const { id: postId } = await context.params;
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user) {
+      return NextResponse.json({ ok: false, error: "Masuk dulu untuk membalas diskusi." }, { status: 401 });
+    }
+
+    const body = await req.json();
+    const parsed = commentSchema.safeParse(body);
+    if (!parsed.success) {
+      return NextResponse.json(
+        { ok: false, error: parsed.error.issues[0]?.message ?? "Isi balasan tidak valid." },
+        { status: 400 }
+      );
+    }
+
+    const { content, identityMode, parentCommentId, referenceSource } = parsed.data;
+    const { data: inserted, error: insErr } = await supabase
+      .from("comments")
+      .insert({
+        post_id: postId,
+        parent_comment_id: parentCommentId,
+        author_id: user.id,
+        identity_mode: identityMode,
+        is_anonymous: identityMode === "anonymous",
+        content,
+        reference_meta: referenceSource ? { source: referenceSource } : null,
+      })
+      .select("id")
+      .single();
+
+    if (insErr || !inserted) {
+      return NextResponse.json({ ok: false, error: "Gagal mengirim balasan." }, { status: 500 });
+    }
+
+    const { data: safeComment } = await supabase
+      .from("feed_comments_view")
+      .select(
+        "id, post_id, parent_comment_id, public_author_id, author_display_name, author_handle, identity_mode, is_anonymous, is_owner, content, reference_meta, is_helpful, created_at"
+      )
+      .eq("id", inserted.id)
+      .single();
+
+    return NextResponse.json({ ok: true, comment: safeComment }, { status: 201 });
+  } catch {
+    return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
+  }
+}

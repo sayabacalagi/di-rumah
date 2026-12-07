@@ -1,0 +1,114 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { createClient } from "@/lib/supabase/server";
+
+const createPostSchema = z.object({
+  content: z
+    .string()
+    .trim()
+    .min(3, "Tulisan minimal 3 karakter.")
+    .max(5000, "Tulisan maksimal 5000 karakter."),
+  identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous"),
+  postType: z.enum(["discussion", "note", "experience", "achievement", "checkin"]).default("discussion"),
+  medicalLabel: z.enum(["community_discussion", "student_notes"]).default("community_discussion"),
+  referenceSource: z.string().trim().max(240).optional().default(""),
+});
+
+export async function GET(req: Request) {
+  try {
+    const { searchParams } = new URL(req.url);
+    const before = searchParams.get("before");
+    const postType = searchParams.get("type");
+    const limitRaw = Number(searchParams.get("limit") ?? "15");
+    const limit = Math.min(30, Math.max(5, Number.isFinite(limitRaw) ? limitRaw : 15));
+
+    const supabase = await createClient();
+    let query = supabase
+      .from("feed_posts_view")
+      .select(
+        "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
+      )
+      .order("created_at", { ascending: false })
+      .order("id", { ascending: false })
+      .limit(limit + 1);
+
+    if (before) {
+      query = query.lt("created_at", before);
+    }
+    if (postType && postType !== "all") {
+      query = query.eq("post_type", postType);
+    }
+
+    const { data, error } = await query;
+    if (error) {
+      return NextResponse.json({ ok: false, error: "Gagal memuat feed." }, { status: 500 });
+    }
+
+    const rows = data ?? [];
+    const hasMore = rows.length > limit;
+    const items = hasMore ? rows.slice(0, limit) : rows;
+    const nextCursor = hasMore && items.length > 0 ? items[items.length - 1].created_at : null;
+
+    return NextResponse.json({ ok: true, items, nextCursor });
+  } catch {
+    return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
+  }
+}
+
+export async function POST(req: Request) {
+  try {
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user) {
+      return NextResponse.json(
+        { ok: false, error: "Masuk dengan @handle dulu untuk membuat postingan." },
+        { status: 401 }
+      );
+    }
+
+    const body = await req.json();
+    const parsed = createPostSchema.safeParse(body);
+    if (!parsed.success) {
+      return NextResponse.json(
+        { ok: false, error: parsed.error.issues[0]?.message ?? "Isi postingan tidak valid." },
+        { status: 400 }
+      );
+    }
+
+    const { content, identityMode, postType, medicalLabel, referenceSource } = parsed.data;
+    const isAnonymous = identityMode === "anonymous";
+
+    const { data: inserted, error: insErr } = await supabase
+      .from("posts")
+      .insert({
+        author_id: user.id,
+        identity_mode: identityMode,
+        is_anonymous: isAnonymous,
+        post_type: postType,
+        medical_label: medicalLabel,
+        content,
+        reference_meta: referenceSource ? { source: referenceSource } : null,
+      })
+      .select("id")
+      .single();
+
+    if (insErr || !inserted) {
+      return NextResponse.json({ ok: false, error: "Gagal menyimpan postingan." }, { status: 500 });
+    }
+
+    const { data: safePost } = await supabase
+      .from("feed_posts_view")
+      .select(
+        "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
+      )
+      .eq("id", inserted.id)
+      .single();
+
+    return NextResponse.json({ ok: true, post: safePost }, { status: 201 });
+  } catch {
+    return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
+  }
+}

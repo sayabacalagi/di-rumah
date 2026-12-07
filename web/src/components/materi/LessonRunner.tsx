@@ -1,0 +1,473 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
+
+interface GradeResult {
+  score: number;
+  correct: number;
+  total: number;
+  wrongNums: number[];
+  timedOut: boolean;
+  saved: boolean;
+  correctAnswers?: Record<number, string>;
+}
+
+function formatMMSS(sec: number): string {
+  const s = Math.max(0, Math.floor(sec));
+  const mm = String(Math.floor(s / 60)).padStart(2, "0");
+  const ss = String(s % 60).padStart(2, "0");
+  return `${mm}:${ss}`;
+}
+
+export function LessonRunner({
+  lesson,
+  quiz,
+}: {
+  lesson: LessonItem;
+  quiz: PublicQuizQuestion[];
+}) {
+  const hasQuiz = quiz.length > 0;
+  const durationSec = Math.max(5, quiz.length) * 60;
+
+  const [stage, setStage] = useState<"pretest" | "material" | "posttest">(
+    hasQuiz ? "pretest" : "material"
+  );
+  const [preStarted, setPreStarted] = useState(false);
+  const [postStarted, setPostStarted] = useState(false);
+
+  const [preAnswers, setPreAnswers] = useState<Record<string, string>>({});
+  const [postAnswers, setPostAnswers] = useState<Record<string, string>>({});
+
+  const [preResult, setPreResult] = useState<GradeResult | null>(null);
+  const [postResult, setPostResult] = useState<GradeResult | null>(null);
+
+  const [remainingSec, setRemainingSec] = useState<number>(durationSec);
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
+
+  const deadlineRef = useRef<number | null>(null);
+  const lockedRef = useRef<boolean>(false);
+
+  const submitQuiz = useCallback(
+    async (mode: "pretest" | "posttest", timedOut: boolean) => {
+      if (lockedRef.current) return;
+      const ans = mode === "pretest" ? preAnswers : postAnswers;
+
+      if (!timedOut) {
+        const missing = quiz.filter((q) => !ans[String(q.num)]).map((q) => q.num);
+        if (missing.length > 0) {
+          setErrorMsg(
+            `Masih ada ${missing.length} soal belum dipilih (Nomor: ${missing.slice(0, 6).join(", ")}).`
+          );
+          return;
+        }
+      }
+
+      lockedRef.current = true;
+      setSubmitting(true);
+      setErrorMsg("");
+
+      try {
+        const elapsed = timedOut ? durationSec : Math.max(1, durationSec - remainingSec);
+        const res = await fetch("/api/quiz/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            systemSlug: lesson.systemSlug,
+            lessonSlug: lesson.slug,
+            mode,
+            answers: ans,
+            timedOut,
+            durationSec: elapsed,
+          }),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          lockedRef.current = false;
+          setErrorMsg(data.error || "Gagal mengirim jawaban.");
+          return;
+        }
+
+        const graded: GradeResult = {
+          score: data.score,
+          correct: data.correct,
+          total: data.total,
+          wrongNums: data.wrongNums ?? [],
+          timedOut: Boolean(data.timedOut),
+          saved: Boolean(data.saved),
+          correctAnswers: data.correctAnswers,
+        };
+
+        deadlineRef.current = null;
+        if (mode === "pretest") {
+          setPreResult(graded);
+          setStage("material");
+        } else {
+          setPostResult(graded);
+        }
+      } catch {
+        lockedRef.current = false;
+        setErrorMsg("Koneksi bermasalah. Coba kirim ulang.");
+      } finally {
+        setSubmitting(false);
+      }
+    },
+    [durationSec, lesson.slug, lesson.systemSlug, postAnswers, preAnswers, quiz, remainingSec]
+  );
+
+  const activeMode =
+    stage === "pretest" && preStarted && !preResult
+      ? "pretest"
+      : stage === "posttest" && postStarted && !postResult
+        ? "posttest"
+        : null;
+
+  useEffect(() => {
+    if (!activeMode || !deadlineRef.current) return;
+    const id = window.setInterval(() => {
+      const rem = Math.ceil(((deadlineRef.current ?? Date.now()) - Date.now()) / 1000);
+      if (rem <= 0) {
+        setRemainingSec(0);
+        window.clearInterval(id);
+        void submitQuiz(activeMode, true);
+      } else {
+        setRemainingSec(rem);
+      }
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [activeMode, submitQuiz]);
+
+  function startTimedMode(mode: "pretest" | "posttest") {
+    lockedRef.current = false;
+    setErrorMsg("");
+    setRemainingSec(durationSec);
+    deadlineRef.current = Date.now() + durationSec * 1000;
+    if (mode === "pretest") setPreStarted(true);
+    else setPostStarted(true);
+  }
+
+  return (
+    <div className="space-y-6">
+      {hasQuiz && (
+        <div className="grid grid-cols-3 gap-2 text-center text-xs font-semibold">
+          <div
+            className="rounded-xl border px-3 py-2"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor:
+                stage === "pretest" || preResult ? "var(--dr-surface-soft)" : "var(--dr-surface)",
+              color: preResult ? "var(--dr-forest)" : "var(--dr-ink)",
+            }}
+          >
+            1. Pretest {preResult ? `(${preResult.score}%)` : ""}
+          </div>
+          <div
+            className="rounded-xl border px-3 py-2"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor:
+                stage === "material" ? "var(--dr-surface-soft)" : "var(--dr-surface)",
+            }}
+          >
+            2. Materi + Broty
+          </div>
+          <div
+            className="rounded-xl border px-3 py-2"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor:
+                stage === "posttest" || postResult ? "var(--dr-surface-soft)" : "var(--dr-surface)",
+              color: postResult ? "var(--dr-forest)" : "var(--dr-ink)",
+            }}
+          >
+            3. Posttest {postResult ? `(${postResult.score}%)` : ""}
+          </div>
+        </div>
+      )}
+
+      {hasQuiz && stage === "pretest" && !preResult && (
+        <section
+          className="rounded-2xl border p-6"
+          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="font-editorial text-2xl">Pretest: {lesson.title}</h2>
+            <span className="rounded-full px-3 py-1 text-xs font-bold" style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}>
+              1x Kesempatan • {Math.round(durationSec / 60)} Menit
+            </span>
+          </div>
+
+          {!preStarted ? (
+            <div className="mt-5 rounded-xl border border-dashed p-6 text-center" style={{ borderColor: "var(--dr-border)" }}>
+              <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
+                Kerjakan {quiz.length} soal Pretest untuk memetakan pemahaman awalmu. Hitung mundur
+                berjalan setelah tombol diklik dan jawaban terkunci otomatis di 00:00.
+              </p>
+              <button
+                type="button"
+                onClick={() => startTimedMode("pretest")}
+                className="mt-4 rounded-xl px-5 py-2.5 text-sm font-semibold"
+                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+              >
+                Mulai Pretest ({Math.round(durationSec / 60)} Menit)
+              </button>
+            </div>
+          ) : (
+            <div className="mt-5 space-y-5">
+              <div
+                className="sticky top-14 z-10 flex items-center justify-between rounded-xl border px-4 py-2.5 text-sm font-bold"
+                style={{
+                  borderColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-border)",
+                  backgroundColor: "var(--dr-paper)",
+                  color: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)",
+                }}
+              >
+                <span>Waktu Pretest</span>
+                <span className="tabular-nums text-base">{formatMMSS(remainingSec)}</span>
+              </div>
+
+              {quiz.map((q, idx) => (
+                <fieldset key={q.num} className="space-y-2 border-b pb-4" style={{ borderColor: "var(--dr-border)" }}>
+                  <legend
+                    className="text-sm font-semibold leading-relaxed"
+                    dangerouslySetInnerHTML={{ __html: `${idx + 1}. ${q.question}` }}
+                  />
+                  <div className="space-y-2 pt-1">
+                    {Object.entries(q.options).map(([letter, optHtml]) => (
+                      <label
+                        key={letter}
+                        className="flex cursor-pointer items-start gap-2.5 rounded-lg border px-3 py-2 text-sm"
+                        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                      >
+                        <input
+                          type="radio"
+                          name={`pre_${q.num}`}
+                          value={letter}
+                          checked={preAnswers[String(q.num)] === letter}
+                          onChange={() =>
+                            setPreAnswers((prev) => ({ ...prev, [String(q.num)]: letter }))
+                          }
+                          className="mt-1"
+                        />
+                        <span dangerouslySetInnerHTML={{ __html: `<strong>${letter}.</strong> ${optHtml}` }} />
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+              ))}
+
+              {errorMsg && (
+                <p className="rounded-lg bg-red-500/10 px-3 py-2 text-xs font-semibold text-red-700 dark:text-red-300">
+                  {errorMsg}
+                </p>
+              )}
+
+              <button
+                type="button"
+                disabled={submitting}
+                onClick={() => void submitQuiz("pretest", false)}
+                className="rounded-xl px-5 py-2.5 text-sm font-semibold disabled:opacity-50"
+                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+              >
+                {submitting ? "Menilai di server..." : "Kunci Jawaban Pretest"}
+              </button>
+            </div>
+          )}
+        </section>
+      )}
+
+      {(stage === "material" || stage === "posttest") && (
+        <>
+          {preResult && (
+            <div
+              className="rounded-2xl border p-5"
+              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface-soft)" }}
+            >
+              <p className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-forest)" }}>
+                Broty • Debrief Pretest
+              </p>
+              <h3 className="font-editorial mt-1 text-xl">
+                Skor Awal: {preResult.score}% ({preResult.correct}/{preResult.total} benar)
+              </h3>
+              <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
+                {preResult.timedOut
+                  ? "Waktu Pretest habis sehingga jawaban dikunci otomatis. "
+                  : ""}
+                {preResult.wrongNums.length === 0
+                  ? "Keren, semua soal Pretest tepat! Tetap baca ringkasan klinis di bawah sebelum Posttest."
+                  : `Ada ${preResult.wrongNums.length} nomor yang perlu diperkuat (No. ${preResult.wrongNums.join(", ")}). Kunci jawaban sengaja dibuka setelah Posttest.`}
+              </p>
+              {!preResult.saved && (
+                <p className="mt-2 text-xs" style={{ color: "var(--dr-terracotta)" }}>
+                  Masuk dengan @handle di menu Akun agar progres tersimpan permanen di server.
+                </p>
+              )}
+            </div>
+          )}
+
+          <article
+            className="rounded-2xl border p-6 sm:p-8"
+            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+          >
+            <h1 className="font-editorial text-3xl leading-tight">{lesson.title}</h1>
+            <p className="mt-2 text-xs" style={{ color: "var(--dr-muted)" }}>
+              Penyusun: {lesson.meta.authors} • Pembaruan: {lesson.meta.updated}
+            </p>
+            <div
+              className="mt-6"
+              dangerouslySetInnerHTML={{ __html: lesson.html }}
+            />
+            <footer className="mt-8 border-t pt-4 text-xs leading-relaxed" style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}>
+              <strong>Disclaimer Medis:</strong> Catatan ini disusun untuk belajar mandiri mahasiswa
+              kedokteran dan tidak menggantikan buku teks resmi maupun keputusan klinis pada pasien.
+            </footer>
+          </article>
+
+          {hasQuiz && stage === "material" && (
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  setStage("posttest");
+                  setErrorMsg("");
+                }}
+                className="rounded-xl px-5 py-2.5 text-sm font-semibold"
+                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+              >
+                Lanjut ke Posttest Akhir →
+              </button>
+            </div>
+          )}
+        </>
+      )}
+
+      {hasQuiz && stage === "posttest" && (
+        <section
+          className="rounded-2xl border p-6"
+          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="font-editorial text-2xl">Posttest Akhir: {lesson.title}</h2>
+            <span className="rounded-full px-3 py-1 text-xs font-bold" style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}>
+              Server-Side Graded • {Math.round(durationSec / 60)} Menit
+            </span>
+          </div>
+
+          {!postStarted && !postResult ? (
+            <div className="mt-5 rounded-xl border border-dashed p-6 text-center" style={{ borderColor: "var(--dr-border)" }}>
+              <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
+                Siap mengunci skor akhir? Setelah dikunci, kunci jawaban benar/salah akan terbuka penuh.
+              </p>
+              <button
+                type="button"
+                onClick={() => startTimedMode("posttest")}
+                className="mt-4 rounded-xl px-5 py-2.5 text-sm font-semibold"
+                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+              >
+                Mulai Posttest ({Math.round(durationSec / 60)} Menit)
+              </button>
+            </div>
+          ) : (
+            <div className="mt-5 space-y-5">
+              {!postResult && (
+                <div
+                  className="sticky top-14 z-10 flex items-center justify-between rounded-xl border px-4 py-2.5 text-sm font-bold"
+                  style={{
+                    borderColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-border)",
+                    backgroundColor: "var(--dr-paper)",
+                    color: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)",
+                  }}
+                >
+                  <span>Waktu Posttest</span>
+                  <span className="tabular-nums text-base">{formatMMSS(remainingSec)}</span>
+                </div>
+              )}
+
+              {postResult && (
+                <div className="rounded-xl border p-4" style={{ borderColor: "var(--dr-forest)", backgroundColor: "var(--dr-surface-soft)" }}>
+                  <h3 className="font-editorial text-xl">
+                    Nilai Posttest: {postResult.score}% ({postResult.correct}/{postResult.total} benar)
+                  </h3>
+                  <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
+                    {postResult.saved
+                      ? "Skor final telah tersimpan ke akun Supabase kamu."
+                      : "Skor dinilai server (masuk dengan @handle untuk menyimpan ke Raport)."}
+                  </p>
+                </div>
+              )}
+
+              {quiz.map((q, idx) => {
+                const keyAns = postResult?.correctAnswers?.[q.num];
+                const chosenAns = postAnswers[String(q.num)];
+                return (
+                  <fieldset key={q.num} className="space-y-2 border-b pb-4" style={{ borderColor: "var(--dr-border)" }}>
+                    <legend
+                      className="text-sm font-semibold leading-relaxed"
+                      dangerouslySetInnerHTML={{ __html: `${idx + 1}. ${q.question}` }}
+                    />
+                    <div className="space-y-2 pt-1">
+                      {Object.entries(q.options).map(([letter, optHtml]) => {
+                        const isRight = Boolean(postResult && keyAns === letter);
+                        const isWrongChosen = Boolean(postResult && chosenAns === letter && keyAns !== letter);
+                        return (
+                          <label
+                            key={letter}
+                            className="flex cursor-pointer items-start justify-between gap-2.5 rounded-lg border px-3 py-2 text-sm"
+                            style={{
+                              borderColor: isRight ? "#15803d" : isWrongChosen ? "#b91c1c" : "var(--dr-border)",
+                              backgroundColor: isRight
+                                ? "rgba(21,128,61,0.08)"
+                                : isWrongChosen
+                                  ? "rgba(185,28,28,0.08)"
+                                  : "var(--dr-paper)",
+                            }}
+                          >
+                            <span className="flex items-start gap-2.5">
+                              <input
+                                type="radio"
+                                name={`post_${q.num}`}
+                                value={letter}
+                                disabled={Boolean(postResult)}
+                                checked={chosenAns === letter}
+                                onChange={() =>
+                                  setPostAnswers((prev) => ({ ...prev, [String(q.num)]: letter }))
+                                }
+                                className="mt-1"
+                              />
+                              <span dangerouslySetInnerHTML={{ __html: `<strong>${letter}.</strong> ${optHtml}` }} />
+                            </span>
+                            {isRight && <span className="shrink-0 text-xs font-bold text-emerald-700">✓ Benar</span>}
+                            {isWrongChosen && <span className="shrink-0 text-xs font-bold text-red-700">✗ Salah</span>}
+                          </label>
+                        );
+                      })}
+                    </div>
+                  </fieldset>
+                );
+              })}
+
+              {errorMsg && (
+                <p className="rounded-lg bg-red-500/10 px-3 py-2 text-xs font-semibold text-red-700 dark:text-red-300">
+                  {errorMsg}
+                </p>
+              )}
+
+              {!postResult && (
+                <button
+                  type="button"
+                  disabled={submitting}
+                  onClick={() => void submitQuiz("posttest", false)}
+                  className="rounded-xl px-5 py-2.5 text-sm font-semibold disabled:opacity-50"
+                  style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                >
+                  {submitting ? "Menilai di server..." : "Finalisasi & Kunci Posttest"}
+                </button>
+              )}
+            </div>
+          )}
+        </section>
+      )}
+    </div>
+  );
+}

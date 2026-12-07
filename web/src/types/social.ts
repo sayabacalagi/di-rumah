@@ -1,0 +1,36 @@
+export type IdentityMode = "pseudonymous" | "professional" | "anonymous";
+export type PostType = "discussion" | "note" | "experience" | "achievement" | "checkin";
+export type MedicalLabel =
+  | "community_discussion"
+  | "student_notes"
+  | "faculty_reviewed"
+  | "evidence_based"
+  | "official_material";
+
+export interface FeedPost {
+  id: string;
+  public_author_id: string | null;
+  author_display_name: string;
+  author_handle: string | null;
+  author_avatar_url: string | null;
+  author_stage: string | null;
+  author_affiliation: string | null;
+  identity_mode: IdentityMode;
+  is_anonymous: boolean;
+  is_owner: boolean;
+  post_type: PostType;
+  medical_label: MedicalLabel;
+  content: string;
+  reference_meta: { source?: string } | null;
+  created_at: string;
+}
+
+export interface CurrentUserProfile {
+  id: string;
+  handle: string;
+  display_name: string;
+  bio: string;
+  academic_affiliation: string;
+  education_stage: string;
+  default_identity_mode: "pseudonymous" | "professional";
+}
