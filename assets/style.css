@@ -7078,3 +7078,110 @@ html[data-theme="dark"] {
   background-color: #121715;
   color-scheme: dark;
 }
+
+
+/* === PHASE 8.7: UNIVERSAL ARTICLE & SPOTLIGHT CONTRAST FIX === */
+
+/* Light Mode: pastikan seluruh teks artikel & sorotan kontras gelap di atas terang */
+:root:not([data-theme="dark"]) #lesson-article-body,
+:root:not([data-theme="dark"]) #lesson-article-body p,
+:root:not([data-theme="dark"]) #lesson-article-body li,
+:root:not([data-theme="dark"]) #lesson-article-body td,
+:root:not([data-theme="dark"]) #lesson-article-body th,
+:root:not([data-theme="dark"]) #lesson-article-body blockquote,
+:root:not([data-theme="dark"]) #lesson-article-body .callout,
+:root:not([data-theme="dark"]) #lesson-article-body .callout-abstract,
+:root:not([data-theme="dark"]) #lesson-article-body .broty-spotlight,
+:root:not([data-theme="dark"]) #lesson-article-body .broty-card {
+  color: #292E2B !important;
+}
+
+:root:not([data-theme="dark"]) #lesson-article-body strong,
+:root:not([data-theme="dark"]) #lesson-article-body b,
+:root:not([data-theme="dark"]) #lesson-article-body em,
+:root:not([data-theme="dark"]) #lesson-article-body sup {
+  color: inherit !important;
+}
+
+/* Dark Mode: pastikan seluruh teks artikel, list, tabel, callout, dan Fokus Broty kontras terang */
+[data-theme="dark"] .article-card,
+[data-theme="dark"] #lesson-article-body {
+  background-color: var(--dr-surface, #181F1C) !important;
+  color: #ECEFEA !important;
+}
+
+[data-theme="dark"] #lesson-article-body p,
+[data-theme="dark"] #lesson-article-body li,
+[data-theme="dark"] #lesson-article-body dd,
+[data-theme="dark"] #lesson-article-body dt,
+[data-theme="dark"] #lesson-article-body td,
+[data-theme="dark"] #lesson-article-body th,
+[data-theme="dark"] #lesson-article-body span:not(.broty-spotlight-tag):not(.ans-tag):not(.score-pill),
+[data-theme="dark"] #lesson-article-body em,
+[data-theme="dark"] #lesson-article-body sup {
+  color: #ECEFEA !important;
+}
+
+[data-theme="dark"] #lesson-article-body strong,
+[data-theme="dark"] #lesson-article-body b {
+  color: #F7FAF8 !important;
+}
+
+[data-theme="dark"] #lesson-article-body h1,
+[data-theme="dark"] #lesson-article-body h2,
+[data-theme="dark"] #lesson-article-body h3,
+[data-theme="dark"] #lesson-article-body h4 {
+  color: #F2F6F3 !important;
+}
+
+[data-theme="dark"] #lesson-article-body blockquote,
+[data-theme="dark"] #lesson-article-body .callout {
+  background: #1C2622 !important;
+  border-color: rgba(236, 239, 234, 0.16) !important;
+  border-left-color: #58C4A8 !important;
+  color: #ECEFEA !important;
+}
+
+[data-theme="dark"] #lesson-article-body .broty-spotlight,
+[data-theme="dark"] li.broty-spotlight,
+[data-theme="dark"] p.broty-spotlight {
+  background: #2A2316 !important;
+  border-left: 4px solid #E5A443 !important;
+  color: #F5F1E8 !important;
+}
+
+[data-theme="dark"] #lesson-article-body .broty-spotlight *,
+[data-theme="dark"] li.broty-spotlight *,
+[data-theme="dark"] p.broty-spotlight * {
+  color: #F5F1E8 !important;
+}
+
+[data-theme="dark"] #lesson-article-body .broty-spotlight-tag {
+  background: rgba(229, 164, 67, 0.24) !important;
+  color: #FCD58B !important;
+}
+
+[data-theme="dark"] #lesson-article-body mark {
+  background: rgba(229, 164, 67, 0.28) !important;
+  color: #FFF7E6 !important;
+  padding: 0 3px;
+  border-radius: 3px;
+}
+
+[data-theme="dark"] #lesson-article-body code {
+  background: #232E29 !important;
+  color: #A7E6D5 !important;
+}
+
+[data-theme="dark"] #lesson-article-body table th {
+  background: #222C28 !important;
+  color: #F2F6F3 !important;
+}
+
+[data-theme="dark"] #lesson-article-body table tbody tr:nth-child(even) {
+  background: rgba(236, 239, 234, 0.03) !important;
+}
+
+[data-theme="dark"] #lesson-article-body a {
+  color: #7ED8BF !important;
+}
