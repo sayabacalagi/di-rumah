@@ -19,10 +19,45 @@ export async function GET(req: Request) {
     const { searchParams } = new URL(req.url);
     const before = searchParams.get("before");
     const postType = searchParams.get("type");
+    const scope = searchParams.get("scope") ?? "all";
     const limitRaw = Number(searchParams.get("limit") ?? "15");
     const limit = Math.min(30, Math.max(5, Number.isFinite(limitRaw) ? limitRaw : 15));
 
     const supabase = await createClient();
+    let campusFilter: string | null = null;
+
+    if (scope === "campus") {
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+
+      if (!user) {
+        return NextResponse.json({
+          ok: true,
+          items: [],
+          nextCursor: null,
+          info: "Masuk dengan @handle dan isi FK/kampus di profil untuk melihat feed satu kampus.",
+        });
+      }
+
+      const { data: prof } = await supabase
+        .from("profiles")
+        .select("academic_affiliation")
+        .eq("id", user.id)
+        .maybeSingle();
+
+      const aff = (prof?.academic_affiliation ?? "").trim();
+      if (!aff) {
+        return NextResponse.json({
+          ok: true,
+          items: [],
+          nextCursor: null,
+          info: "Isi Universitas / FK di halaman profilmu terlebih dahulu untuk memakai filter Satu Kampus.",
+        });
+      }
+      campusFilter = aff;
+    }
+
     let query = supabase
       .from("feed_posts_view")
       .select(
@@ -37,6 +72,12 @@ export async function GET(req: Request) {
     }
     if (postType && postType !== "all") {
       query = query.eq("post_type", postType);
+    }
+    if (scope === "preklinik" || scope === "koas") {
+      query = query.eq("author_stage", scope);
+    }
+    if (campusFilter) {
+      query = query.eq("author_affiliation", campusFilter);
     }
 
     const { data, error } = await query;

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { INDONESIAN_FK_LIST } from "@/lib/constants/fk";
 
 type Mode = "login" | "register";
 
@@ -12,7 +13,8 @@ export default function AuthPage() {
   const [password, setPassword] = useState("");
   const [displayName, setDisplayName] = useState("");
   const [educationStage, setEducationStage] = useState("preklinik");
-  const [academicAffiliation, setAcademicAffiliation] = useState("");
+  const [selectedCampus, setSelectedCampus] = useState("");
+  const [customCampus, setCustomCampus] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
@@ -24,6 +26,8 @@ export default function AuthPage() {
     setLoading(true);
 
     try {
+      const academicAffiliation =
+        selectedCampus === "__other__" ? customCampus.trim() : selectedCampus;
       const endpoint = mode === "register" ? "/api/auth/register" : "/api/auth/login";
       const payload =
         mode === "register"
@@ -62,7 +66,10 @@ export default function AuthPage() {
         className="rounded-2xl border p-6 sm:p-8"
         style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
       >
-        <div className="mb-6 flex gap-2 rounded-xl p-1" style={{ backgroundColor: "var(--dr-surface-soft)" }}>
+        <div
+          className="mb-6 flex gap-2 rounded-xl p-1"
+          style={{ backgroundColor: "var(--dr-surface-soft)" }}
+        >
           <button
             type="button"
             onClick={() => {
@@ -134,34 +141,50 @@ export default function AuthPage() {
                 />
               </div>
 
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                <div>
-                  <label className="mb-1 block text-xs font-semibold">Tahap Studi</label>
-                  <select
-                    value={educationStage}
-                    onChange={(e) => setEducationStage(e.target.value)}
-                    className="w-full rounded-xl border px-3 py-2.5 text-sm outline-none"
-                    style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-                  >
-                    <option value="preklinik">Preklinik</option>
-                    <option value="koas">Klinik / Koas</option>
-                    <option value="internship">Internship</option>
-                    <option value="dokter">Dokter</option>
-                    <option value="umum">Umum</option>
-                  </select>
-                </div>
+              <div>
+                <label className="mb-1 block text-xs font-semibold">Tahap Studi</label>
+                <select
+                  value={educationStage}
+                  onChange={(e) => setEducationStage(e.target.value)}
+                  className="w-full rounded-xl border px-3 py-2.5 text-sm outline-none"
+                  style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                >
+                  <option value="preklinik">Preklinik (Tahun 1–4)</option>
+                  <option value="koas">Klinik / Koas</option>
+                  <option value="internship">Internship / Dokter Muda</option>
+                  <option value="dokter">Dokter</option>
+                  <option value="umum">Umum</option>
+                </select>
+              </div>
 
-                <div>
-                  <label className="mb-1 block text-xs font-semibold">FK / Kampus (opsional)</label>
+              <div>
+                <label className="mb-1 block text-xs font-semibold">
+                  Universitas / Fakultas Kedokteran (opsional)
+                </label>
+                <select
+                  value={selectedCampus}
+                  onChange={(e) => setSelectedCampus(e.target.value)}
+                  className="w-full rounded-xl border px-3 py-2.5 text-sm outline-none"
+                  style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                >
+                  <option value="">Belum memilih / Rahasiakan</option>
+                  {INDONESIAN_FK_LIST.map((fk) => (
+                    <option key={fk} value={fk}>
+                      {fk}
+                    </option>
+                  ))}
+                  <option value="__other__">FK / Kampus Lainnya (ketik manual)</option>
+                </select>
+                {selectedCampus === "__other__" && (
                   <input
                     type="text"
-                    value={academicAffiliation}
-                    onChange={(e) => setAcademicAffiliation(e.target.value)}
-                    placeholder="Contoh: FK Unpad"
-                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm outline-none"
+                    value={customCampus}
+                    onChange={(e) => setCustomCampus(e.target.value)}
+                    placeholder="Ketik nama FK / kampusmu"
+                    className="mt-2 w-full rounded-xl border px-3.5 py-2.5 text-sm outline-none"
                     style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
                   />
-                </div>
+                )}
               </div>
             </>
           )}
