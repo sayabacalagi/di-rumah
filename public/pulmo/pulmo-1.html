@@ -4,7 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Disturbances of Respiratory Function — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -21,16 +24,26 @@
   <script id="dr-apple-dark-init">(function(){try{var s=localStorage.getItem("dirumah_theme_v1")||localStorage.getItem("theme")||"";var d=(s==="dark"||s==="light")?(s==="dark"):(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);var r=document.documentElement;r.setAttribute("data-theme",d?"dark":"light");r.style.colorScheme=d?"dark":"light";r.style.backgroundColor=d?"#121715":"#F4F1EA";}catch(e){}})();</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="/">
-        <span>🩺 di-rumah</span>
-        <span class="brand-badge">Belajar FK</span>
+  <header class="dr-header dr-subpage-header" role="banner">
+    <div class="dr-container dr-header-inner">
+      <a class="dr-brand" href="/" aria-label="Beranda di-rumah">
+        <span class="dr-monogram" aria-hidden="true">d.</span>
+        <span class="dr-wordmark">di-rumah<span class="dr-dot">.</span></span>
       </a>
-      <nav class="breadcrumb"><a href="/">Beranda</a> <span>/</span> <a href="/pulmo/">Pulmo</a> <span>/</span> <strong>Pulmo 1</strong></nav>
+      <nav id="dr-main-nav" class="dr-nav" aria-label="Navigasi utama">
+        <a href="/#katalog-sistem">Materi</a>
+        <a href="/#tentang-di-rumah">Tentang</a>
+        <a href="/#request-materi">Usulan</a>
+        <a href="/#sumpah-hipokrates">Sumpah</a>
+      </nav>
+      <div id="account-auth-bar" class="dr-header-right" aria-label="Akun peserta belajar"></div>
+      <button id="dr-mobile-toggle" class="dr-mobile-toggle" type="button" aria-expanded="false" aria-controls="dr-main-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
-  <main class="container">
+  <main class="container dr-subpage-main">
+    <nav class="breadcrumb dr-subpage-breadcrumb" aria-label="Jejak halaman"><a href="/">Beranda</a> <span>/</span> <a href="/pulmo/">Pulmo</a> <span>/</span> <strong>Pulmo 1</strong></nav>
     
             <div id="lesson-app" data-slug="pulmo/pulmo-1">
               <div class="stage-bar stage-bar-scroll" id="lesson-scroll-bar" role="progressbar" aria-label="Progres baca & evaluasi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
@@ -148,6 +161,6 @@
             </div>
             
   </main>
-  <script src="/assets/app.js?v=p8-20261207c"></script>
+  <script src="/assets/app.js?v=p8-20261207d"></script>
 </body>
 </html>

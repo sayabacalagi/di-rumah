@@ -289,26 +289,39 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{html.escape(title)} — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
     onload="renderMathInElement(document.body, {{delimiters: [{{left: '$$', right: '$$', display: true}}, {{left: '$', right: '$', display: false}}]}});"></script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="/">
-        <span>🩺 di-rumah</span>
-        <span class="brand-badge">Belajar FK</span>
+  <header class="dr-header dr-subpage-header" role="banner">
+    <div class="dr-container dr-header-inner">
+      <a class="dr-brand" href="/" aria-label="Beranda di-rumah">
+        <span class="dr-monogram" aria-hidden="true">d.</span>
+        <span class="dr-wordmark">di-rumah<span class="dr-dot">.</span></span>
       </a>
-      <nav class="breadcrumb">{breadcrumb_html}</nav>
+      <nav id="dr-main-nav" class="dr-nav" aria-label="Navigasi utama">
+        <a href="/#katalog-sistem">Materi</a>
+        <a href="/#tentang-di-rumah">Tentang</a>
+        <a href="/#request-materi">Usulan</a>
+        <a href="/#sumpah-hipokrates">Sumpah</a>
+      </nav>
+      <div id="account-auth-bar" class="dr-header-right" aria-label="Akun peserta belajar"></div>
+      <button id="dr-mobile-toggle" class="dr-mobile-toggle" type="button" aria-expanded="false" aria-controls="dr-main-nav" aria-label="Buka menu navigasi">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
-  <main class="container">
+  <main class="container dr-subpage-main">
+    <nav class="breadcrumb dr-subpage-breadcrumb" aria-label="Jejak halaman">{breadcrumb_html}</nav>
     {body_html}
   </main>
-  <script src="/assets/app.js?v=p8-20261207c"></script>
+  <script src="/assets/app.js?v=p8-20261207d"></script>
 </body>
 </html>"""
 
@@ -756,12 +769,16 @@ def write_raport_page(public_dir: Path):
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Raport Belajar — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
 </head>
 <body data-page="raport">
   <header class="dr-header" role="banner">
     <div class="dr-container dr-header-inner">
-      <a class="dr-brand" href="/index.html" aria-label="Beranda di-rumah" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;"><span class="dr-brand-mark">d.</span><span class="dr-brand-wordmark">di-rumah.</span></a>
+      <a class="dr-brand" href="/index.html" aria-label="Beranda di-rumah" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;"><span class="dr-monogram" aria-hidden="true">d.</span>
+        <span class="dr-wordmark">di-rumah<span class="dr-dot">.</span></span><span class="dr-brand-wordmark">di-rumah.</span></a>
       <nav id="dr-main-nav" class="dr-nav" aria-label="Navigasi utama">
         <a href="/">Materi</a>
         <a href="/">Tentang</a>
@@ -788,7 +805,7 @@ def write_raport_page(public_dir: Path):
     </section>
     <section id="raport-table-wrap" style="margin-top:20px;"></section>
   </main>
-  <script src="/assets/app.js?v=p8-20261207c"></script>
+  <script src="/assets/app.js?v=p8-20261207d"></script>
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
@@ -818,7 +835,7 @@ def write_custom_404(public_dir: Path):
   <meta name="robots" content="noindex, nofollow" />
   <meta name="color-scheme" content="light" />
   <title>Halaman Tidak Ditemukan — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207c" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
 </head>
 <body>
   <main style="max-width:560px;margin:12vh auto;padding:32px 24px;text-align:center;">

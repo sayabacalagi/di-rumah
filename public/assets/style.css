@@ -7196,3 +7196,136 @@ html[data-theme="dark"] {
 #account-auth-bar:has(.dr-header-auth-entry) #btn-auth-register {
   display: none !important;
 }
+
+
+/* === PHASE 8.9: UNIFIED EDITORIAL HEADER & LOGO ON SUBPAGES === */
+.dr-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: rgba(244, 241, 234, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(41, 46, 43, 0.10);
+}
+
+[data-theme="dark"] .dr-header {
+  background: rgba(18, 23, 21, 0.92);
+  border-bottom-color: rgba(236, 239, 234, 0.12);
+}
+
+.dr-header .dr-brand {
+  text-decoration: none !important;
+  color: var(--dr-ink, #292E2B);
+}
+
+.dr-monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--dr-forest, #254C43);
+  color: var(--dr-on-primary, #FAF8F3);
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.dr-wordmark {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.32rem;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: var(--dr-ink, #292E2B);
+  line-height: 1;
+}
+
+.dr-dot {
+  color: var(--dr-terracotta, #C77B5B);
+}
+
+.dr-header .dr-nav a {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--dr-ink-muted, #505A54);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.dr-header .dr-nav a:hover {
+  color: var(--dr-forest, #254C43);
+  text-decoration: none;
+}
+
+[data-theme="dark"] .dr-header .dr-nav a:hover {
+  color: #7ED8BF;
+}
+
+.dr-mobile-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgba(41, 46, 43, 0.16);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.dr-mobile-toggle span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--dr-ink, #292E2B);
+}
+
+[data-theme="dark"] .dr-mobile-toggle {
+  border-color: rgba(236, 239, 234, 0.2);
+}
+
+[data-theme="dark"] .dr-mobile-toggle span {
+  background: #ECEFEA;
+}
+
+/* Breadcrumb bersih di atas halaman sistem organ & submateri */
+.dr-subpage-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 18px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--border, rgba(41, 46, 43, 0.10));
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-size: 0.84rem;
+  color: var(--dr-ink-muted, #505A54);
+}
+
+.dr-subpage-breadcrumb a {
+  color: var(--dr-forest, #254C43);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.dr-subpage-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+[data-theme="dark"] .dr-subpage-breadcrumb {
+  border-bottom-color: rgba(236, 239, 234, 0.10);
+  color: #B2BEB7;
+}
+
+[data-theme="dark"] .dr-subpage-breadcrumb a {
+  color: #7ED8BF;
+}
