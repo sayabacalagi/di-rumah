@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 :root {
   color-scheme: light;
@@ -12,7 +11,7 @@
   --dr-terracotta: #C77B5B;
   --dr-ink: #292E2B;
   --dr-muted: #55605A;
-  --dr-border: rgba(41, 46, 43, 0.12);
+  --dr-border: rgba(41, 46, 43, 0.14);
   --dr-on-primary: #FAF8F3;
 }
 
@@ -27,11 +26,14 @@
   --dr-terracotta: #D98E6F;
   --dr-ink: #ECEFEA;
   --dr-muted: #A9B5AE;
-  --dr-border: rgba(236, 239, 234, 0.12);
+  --dr-border: rgba(236, 239, 234, 0.14);
   --dr-on-primary: #0F1714;
 }
 
+html,
 body {
+  max-width: 100%;
+  overflow-x: hidden;
   background-color: var(--dr-paper);
   color: var(--dr-ink);
   font-family: var(--font-sans), system-ui, sans-serif;
@@ -40,4 +42,26 @@ body {
 
 .font-editorial {
   font-family: var(--font-editorial), Georgia, serif;
+}
+
+.dr-article-content {
+  font-family: var(--font-medical), var(--font-sans), system-ui, sans-serif;
+  font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.05rem);
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.dr-article-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: collapse;
+}
+
+.dr-article-content img,
+.dr-article-content svg,
+.dr-article-content pre {
+  max-width: 100%;
+  height: auto;
 }

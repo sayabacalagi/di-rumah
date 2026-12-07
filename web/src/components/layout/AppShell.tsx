@@ -2,45 +2,29 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import {
-  Sparkles,
-  BarChart3,
-  Bell,
-  BookOpen,
-  Bookmark,
-  Compass,
-  Home,
-  MessageSquare,
-  Trophy,
-  User,
-  Users,
-} from "lucide-react";
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 
-const NAV_ITEMS = [
-  { href: "/", label: "Home", icon: Home },
-  { href: "/materi", label: "Materi", icon: BookOpen },
-  { href: "/ranking", label: "Ranking", icon: Trophy },
-  { href: "/raport", label: "Raport", icon: BarChart3 },
-  { href: "/toko", label: "Toko Kosmetik", icon: Sparkles },
-  { href: "/explore", label: "Explore", icon: Compass },
-  { href: "/communities", label: "Communities", icon: Users },
-  { href: "/messages", label: "Messages", icon: MessageSquare },
-  { href: "/notifications", label: "Notifications", icon: Bell },
-  { href: "/bookmarks", label: "Bookmarks", icon: Bookmark },
-  { href: "/auth", label: "Akun", icon: User },
+const PRIMARY_NAV = [
+  { href: "/", label: "Beranda" },
+  { href: "/materi", label: "Materi" },
+  { href: "/ranking", label: "Ranking" },
+  { href: "/raport", label: "Raport" },
+  { href: "/toko", label: "Toko" },
+  { href: "/communities", label: "Komunitas" },
 ];
 
-const MOBILE_NAV = [
-  { href: "/", label: "Home", icon: Home },
-  { href: "/materi", label: "Materi", icon: BookOpen },
-  { href: "/ranking", label: "Ranking", icon: Trophy },
-  { href: "/communities", label: "Komunitas", icon: Users },
-  { href: "/auth", label: "Akun", icon: User },
+const SECONDARY_NAV = [
+  { href: "/explore", label: "Explore" },
+  { href: "/messages", label: "Messages" },
+  { href: "/notifications", label: "Notifications" },
+  { href: "/bookmarks", label: "Bookmarks" },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const [menuOpen, setMenuOpen] = useState(false);
 
   function isActive(href: string) {
     if (href === "/") return pathname === "/";
@@ -48,112 +32,155 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "var(--dr-paper)" }}>
-      <div className="mx-auto flex max-w-6xl">
-        <aside
-          className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col justify-between overflow-y-auto border-r px-4 py-6 md:flex"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-        >
-          <div className="space-y-6">
-            <Link href="/" className="inline-flex items-center gap-2.5 px-2">
-              <span
-                className="font-editorial inline-flex h-8 w-8 items-center justify-center rounded-lg text-lg"
-                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-              >
-                d.
-              </span>
-              <span className="font-editorial text-xl tracking-tight">
-                di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
-              </span>
-            </Link>
+    <div className="min-h-screen" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
+      <header
+        className="sticky top-0 z-30 border-b"
+        style={{
+          borderColor: "var(--dr-border)",
+          backgroundColor: "var(--dr-paper)",
+        }}
+      >
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+          <Link href="/" onClick={() => setMenuOpen(false)} className="inline-flex shrink-0 items-center gap-2.5">
+            <span
+              className="font-editorial inline-flex h-8 w-8 items-center justify-center rounded-md text-lg"
+              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+            >
+              d.
+            </span>
+            <span className="font-editorial text-xl tracking-tight">
+              di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
+            </span>
+          </Link>
 
-            <nav className="space-y-1" aria-label="Navigasi utama">
-              {NAV_ITEMS.map(({ href, label, icon: Icon }) => {
-                const active = isActive(href);
-                return (
-                  <Link
-                    key={href}
-                    href={href}
-                    className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold transition-colors"
-                    style={{
-                      backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
-                      color: active ? "var(--dr-forest)" : "var(--dr-ink)",
-                    }}
-                  >
-                    <Icon className="h-4 w-4 shrink-0" />
-                    <span>{label}</span>
-                  </Link>
-                );
-              })}
-            </nav>
-          </div>
-
-          <div className="space-y-3 px-2 pt-4">
-            <ThemeToggle />
-            <p className="text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-              Ruang belajar kedokteran untuk sejawat.
-            </p>
-          </div>
-        </aside>
-
-        <div className="flex min-w-0 flex-1 flex-col pb-20 md:pb-0">
-          <header
-            className="sticky top-0 z-20 flex items-center justify-between border-b px-4 py-3 md:hidden"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+          <nav
+            aria-label="Navigasi utama"
+            className="hidden items-center gap-5 lg:flex"
           >
-            <Link href="/" className="inline-flex items-center gap-2">
-              <span
-                className="font-editorial inline-flex h-7 w-7 items-center justify-center rounded-md text-base"
-                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-              >
-                d.
-              </span>
-              <span className="font-editorial text-lg">
-                di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
-              </span>
-            </Link>
+            {PRIMARY_NAV.map((item) => {
+              const active = isActive(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="text-sm font-medium transition-colors"
+                  style={{
+                    color: active ? "var(--dr-forest)" : "var(--dr-muted)",
+                    fontWeight: active ? 700 : 500,
+                    borderBottom: active ? "2px solid var(--dr-terracotta)" : "2px solid transparent",
+                    paddingBottom: "2px",
+                  }}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
 
-            <div className="flex items-center gap-2">
-              <Link
-                href="/raport"
-                className="inline-flex items-center gap-1 rounded-lg border px-2.5 py-2 text-xs font-semibold"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-surface)",
-                  color: "var(--dr-ink)",
-                }}
-              >
-                <BarChart3 className="h-3.5 w-3.5" />
-                <span>Raport</span>
-              </Link>
+          <div className="flex shrink-0 items-center gap-2">
+            <div className="hidden sm:block">
               <ThemeToggle />
             </div>
-          </header>
 
-          <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 sm:px-6">{children}</main>
-        </div>
-      </div>
-
-      <nav
-        className="fixed right-0 bottom-0 left-0 z-30 flex items-center justify-around border-t py-2 md:hidden"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        aria-label="Navigasi mobile"
-      >
-        {MOBILE_NAV.map(({ href, label, icon: Icon }) => {
-          const active = isActive(href);
-          return (
             <Link
-              key={href}
-              href={href}
-              className="flex flex-col items-center gap-1 px-2 py-1 text-[11px] font-semibold"
-              style={{ color: active ? "var(--dr-forest)" : "var(--dr-muted)" }}
+              href="/auth"
+              onClick={() => setMenuOpen(false)}
+              className="rounded-md px-3.5 py-2 text-xs font-semibold transition-opacity hover:opacity-90 sm:text-sm"
+              style={{
+                backgroundColor: isActive("/auth") ? "var(--dr-surface-soft)" : "var(--dr-forest)",
+                color: isActive("/auth") ? "var(--dr-forest)" : "var(--dr-on-primary)",
+              }}
             >
-              <Icon className="h-5 w-5" />
-              <span>{label}</span>
+              Akun
             </Link>
-          );
-        })}
-      </nav>
+
+            <button
+              type="button"
+              onClick={() => setMenuOpen((prev) => !prev)}
+              aria-expanded={menuOpen}
+              aria-label="Buka menu navigasi"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-md border lg:hidden"
+              style={{
+                borderColor: "var(--dr-border)",
+                backgroundColor: "var(--dr-surface)",
+                color: "var(--dr-ink)",
+              }}
+            >
+              {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            </button>
+          </div>
+        </div>
+
+        {menuOpen && (
+          <div
+            className="border-t px-4 py-4 lg:hidden"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+            }}
+          >
+            <div className="mx-auto max-w-5xl space-y-4">
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+                {[...PRIMARY_NAV, ...SECONDARY_NAV].map((item) => {
+                  const active = isActive(item.href);
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setMenuOpen(false)}
+                      className="rounded-md px-3 py-2 text-sm font-medium"
+                      style={{
+                        backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
+                        color: active ? "var(--dr-forest)" : "var(--dr-ink)",
+                        fontWeight: active ? 700 : 500,
+                      }}
+                    >
+                      {item.label}
+                    </Link>
+                  );
+                })}
+              </div>
+
+              <div
+                className="flex flex-wrap items-center justify-between gap-3 border-t pt-3"
+                style={{ borderColor: "var(--dr-border)" }}
+              >
+                <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                  Belajar bersama, bertumbuh sebagai sejawat.
+                </span>
+                <ThemeToggle />
+              </div>
+            </div>
+          </div>
+        )}
+      </header>
+
+      <main className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 sm:py-10">{children}</main>
+
+      <footer
+        className="mt-16 border-t"
+        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+      >
+        <div className="mx-auto flex max-w-5xl flex-col gap-4 px-4 py-8 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6" style={{ color: "var(--dr-muted)" }}>
+          <div>
+            <p className="font-editorial text-base" style={{ color: "var(--dr-ink)" }}>
+              di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
+            </p>
+            <p className="mt-1">
+              Ruang belajar mandiri sejawat — bukan pengganti buku teks, jurnal, maupun bimbingan klinis.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-4">
+            <Link href="/materi" className="hover:underline">Materi</Link>
+            <Link href="/ranking" className="hover:underline">Ranking</Link>
+            <Link href="/raport" className="hover:underline">Raport</Link>
+            <Link href="/toko" className="hover:underline">Toko</Link>
+            <Link href="/communities" className="hover:underline">Komunitas</Link>
+            <Link href="/explore" className="hover:underline">Explore</Link>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

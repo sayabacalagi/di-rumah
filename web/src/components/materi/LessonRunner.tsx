@@ -381,7 +381,7 @@ export function LessonRunner({
             <p className="mt-2 text-xs" style={{ color: "var(--dr-muted)" }}>
               Penyusun: {lesson.meta.authors} • Pembaruan: {lesson.meta.updated}
             </p>
-            <div className="mt-6" dangerouslySetInnerHTML={{ __html: lesson.html }} />
+            <div className="dr-article-content mt-6" dangerouslySetInnerHTML={{ __html: lesson.html }} />
             <footer
               className="mt-8 border-t pt-4 text-xs leading-relaxed"
               style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
