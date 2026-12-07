@@ -13,6 +13,8 @@ interface GradeResult {
   timedOut: boolean;
   saved: boolean;
   correctAnswers?: Record<number, string>;
+  pointsEarned?: number;
+  alreadyLocked?: boolean;
 }
 
 function formatMMSS(sec: number): string {
@@ -105,6 +107,8 @@ export function LessonRunner({
           timedOut: Boolean(data.timedOut),
           saved: Boolean(data.saved),
           correctAnswers: data.correctAnswers,
+          pointsEarned: Number(data.pointsEarned ?? 0),
+          alreadyLocked: Boolean(data.alreadyLocked),
         };
 
         deadlineRef.current = null;
@@ -462,6 +466,11 @@ export function LessonRunner({
                     <h3 className="font-editorial text-xl">
                       Nilai Posttest: {postResult.score}% ({postResult.correct}/{postResult.total} benar)
                     </h3>
+                    {postResult.pointsEarned && postResult.pointsEarned > 0 ? (
+                      <p className="mt-1 text-xs font-bold" style={{ color: "var(--dr-terracotta)" }}>
+                        +{postResult.pointsEarned} Poin Belajar ditambahkan ke akunmu!
+                      </p>
+                    ) : null}
                     <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
                       {postResult.saved
                         ? "Skor final telah tersimpan ke akun Supabase kamu."

@@ -3,12 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  BarChart3,
   Bell,
   BookOpen,
   Bookmark,
   Compass,
   Home,
   MessageSquare,
+  Trophy,
   User,
   Users,
 } from "lucide-react";
@@ -17,6 +19,8 @@ import { ThemeToggle } from "./ThemeToggle";
 const NAV_ITEMS = [
   { href: "/", label: "Home", icon: Home },
   { href: "/materi", label: "Materi", icon: BookOpen },
+  { href: "/ranking", label: "Ranking", icon: Trophy },
+  { href: "/raport", label: "Raport", icon: BarChart3 },
   { href: "/explore", label: "Explore", icon: Compass },
   { href: "/communities", label: "Communities", icon: Users },
   { href: "/messages", label: "Messages", icon: MessageSquare },
@@ -25,16 +29,27 @@ const NAV_ITEMS = [
   { href: "/auth", label: "Akun", icon: User },
 ];
 
-const MOBILE_NAV = NAV_ITEMS.slice(0, 5);
+const MOBILE_NAV = [
+  { href: "/", label: "Home", icon: Home },
+  { href: "/materi", label: "Materi", icon: BookOpen },
+  { href: "/ranking", label: "Ranking", icon: Trophy },
+  { href: "/communities", label: "Komunitas", icon: Users },
+  { href: "/auth", label: "Akun", icon: User },
+];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+
+  function isActive(href: string) {
+    if (href === "/") return pathname === "/";
+    return pathname === href || pathname.startsWith(`${href}/`);
+  }
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--dr-paper)" }}>
       <div className="mx-auto flex max-w-6xl">
         <aside
-          className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col justify-between border-r px-4 py-6 md:flex"
+          className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col justify-between overflow-y-auto border-r px-4 py-6 md:flex"
           style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
         >
           <div className="space-y-6">
@@ -52,12 +67,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
             <nav className="space-y-1" aria-label="Navigasi utama">
               {NAV_ITEMS.map(({ href, label, icon: Icon }) => {
-                const active = pathname === href;
+                const active = isActive(href);
                 return (
                   <Link
                     key={href}
                     href={href}
-                    className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors"
+                    className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-semibold transition-colors"
                     style={{
                       backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
                       color: active ? "var(--dr-forest)" : "var(--dr-ink)",
@@ -71,7 +86,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </nav>
           </div>
 
-          <div className="space-y-3 px-2">
+          <div className="space-y-3 px-2 pt-4">
             <ThemeToggle />
             <p className="text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
               Ruang belajar kedokteran untuk sejawat.
@@ -95,7 +110,22 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
               </span>
             </Link>
-            <ThemeToggle />
+
+            <div className="flex items-center gap-2">
+              <Link
+                href="/raport"
+                className="inline-flex items-center gap-1 rounded-lg border px-2.5 py-2 text-xs font-semibold"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                  color: "var(--dr-ink)",
+                }}
+              >
+                <BarChart3 className="h-3.5 w-3.5" />
+                <span>Raport</span>
+              </Link>
+              <ThemeToggle />
+            </div>
           </header>
 
           <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 sm:px-6">{children}</main>
@@ -108,7 +138,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="Navigasi mobile"
       >
         {MOBILE_NAV.map(({ href, label, icon: Icon }) => {
-          const active = pathname === href;
+          const active = isActive(href);
           return (
             <Link
               key={href}
