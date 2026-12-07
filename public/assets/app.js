@@ -342,9 +342,14 @@
       if (active) {
         if (statusEl) {
           statusEl.textContent = active;
-          statusEl.classList.remove("hidden");
-          statusEl.style.setProperty("display", "inline-flex", "important");
-          statusEl.style.fontWeight = "600";
+          if (bar.querySelector(".dr-header-auth-entry")) {
+            statusEl.classList.add("hidden");
+            statusEl.style.setProperty("display", "none", "important");
+          } else {
+            statusEl.classList.remove("hidden");
+            statusEl.style.setProperty("display", "inline-flex", "important");
+            statusEl.style.fontWeight = "600";
+          }
         }
         [handleInput, pwInput, loginBtn, registerBtn].forEach((el) => {
           if (!el) return;
@@ -4078,8 +4083,14 @@ initQolControls(refreshHomeStats);
     // Sembunyikan form login lama di header agar hanya ada satu alur autentikasi
     ["auth-handle-input", "auth-password-input", "btn-auth-login", "btn-auth-register", "btn-auth-logout", "auth-status-label", "auth-msg"].forEach((id) => {
       const el = document.getElementById(id);
-      if (el) el.classList.add("hidden");
+      if (el) {
+        el.classList.add("hidden");
+        el.style.setProperty("display", "none", "important");
+      }
     });
+    // Bersihkan jika ada mount .dr-header-auth-entry lebih dari satu
+    const mounts = bar.querySelectorAll(".dr-header-auth-entry");
+    for (let i = 1; i < mounts.length; i++) mounts[i].remove();
 
     let mount = bar.querySelector(".dr-header-auth-entry");
     if (!mount) {

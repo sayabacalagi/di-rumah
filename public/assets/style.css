@@ -7185,3 +7185,14 @@ html[data-theme="dark"] {
 [data-theme="dark"] #lesson-article-body a {
   color: #7ED8BF !important;
 }
+
+
+/* === PHASE 8.8: PREVENT DUPLICATE HEADER HANDLE === */
+#account-auth-bar:has(.dr-header-auth-entry) #auth-status-label,
+#account-auth-bar:has(.dr-header-auth-entry) #btn-auth-logout,
+#account-auth-bar:has(.dr-header-auth-entry) #auth-handle-input,
+#account-auth-bar:has(.dr-header-auth-entry) #auth-password-input,
+#account-auth-bar:has(.dr-header-auth-entry) #btn-auth-login,
+#account-auth-bar:has(.dr-header-auth-entry) #btn-auth-register {
+  display: none !important;
+}
