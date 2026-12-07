@@ -16,3 +16,4 @@ Jalankan 4 file di `../supabase/migrations/` lewat Supabase SQL Editor:
 
 ## 3. Verifikasi & Build
 Jalankan `npx tsc --noEmit && npm run lint && npm run build`.
+
