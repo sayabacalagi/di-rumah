@@ -30,17 +30,32 @@ const EMOTION_GRID: Record<BrotyEmotion, { col: number; row: number; label: stri
 };
 
 export function avatarTokenToEmotion(token: string): BrotyEmotion {
-  switch (token) {
-    case "focus":
-      return "determined";
-    case "koas":
-      return "proud";
-    case "sleepy":
-      return "sleepy";
-    case "celebrate":
-      return "celebrate";
+  const clean = token.replace(/^broty_/, "").trim().toLowerCase();
+  switch (clean) {
+    case "happy":
+      return "happy";
     case "thinking":
       return "thinking";
+    case "focus":
+    case "determined":
+      return "determined";
+    case "celebrate":
+      return "celebrate";
+    case "encouraging":
+      return "encouraging";
+    case "worried":
+      return "worried";
+    case "shocked":
+      return "shocked";
+    case "sleepy":
+      return "sleepy";
+    case "dizzy":
+      return "dizzy";
+    case "koas":
+    case "proud":
+      return "proud";
+    case "explaining":
+      return "explaining";
     default:
       return "calm";
   }

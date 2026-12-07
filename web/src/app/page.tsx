@@ -2,6 +2,7 @@ import { cookies } from "next/headers";
 import Link from "next/link";
 import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
 import { FeedClient } from "@/components/feed/FeedClient";
+import { MaterialRequestSection, type MaterialRequestItem } from "@/components/home/MaterialRequestSection";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
@@ -27,10 +28,18 @@ export default async function HomePage() {
     .order("id", { ascending: false })
     .limit(16);
 
-  const [authRes, feedRes] = await Promise.all([
+  const reqPromise = supabase
+    .from("material_requests")
+    .select("id, requester_label, organ_system, topic, note, status, created_at")
+    .order("created_at", { ascending: false })
+    .limit(12);
+
+  const [authRes, feedRes, reqRes] = await Promise.all([
     hasAuthCookie ? supabase.auth.getUser() : Promise.resolve({ data: { user: null } }),
     feedPromise,
+    reqPromise,
   ]);
+  const initialRequests = (reqRes.data ?? []) as MaterialRequestItem[];
 
   const user = authRes.data.user;
   let currentUser: CurrentUserProfile | null = null;
@@ -167,6 +176,8 @@ export default async function HomePage() {
           currentUser={currentUser}
         />
       </section>
+
+      <MaterialRequestSection initialRequests={initialRequests} />
     </div>
   );
 }
