@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  Sparkles,
   BarChart3,
   Bell,
   BookOpen,
@@ -21,6 +22,7 @@ const NAV_ITEMS = [
   { href: "/materi", label: "Materi", icon: BookOpen },
   { href: "/ranking", label: "Ranking", icon: Trophy },
   { href: "/raport", label: "Raport", icon: BarChart3 },
+  { href: "/toko", label: "Toko Kosmetik", icon: Sparkles },
   { href: "/explore", label: "Explore", icon: Compass },
   { href: "/communities", label: "Communities", icon: Users },
   { href: "/messages", label: "Messages", icon: MessageSquare },

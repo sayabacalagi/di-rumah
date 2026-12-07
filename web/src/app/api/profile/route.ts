@@ -7,6 +7,8 @@ const updateProfileSchema = z.object({
   bio: z.string().trim().max(400).default(""),
   academicAffiliation: z.string().trim().max(120).default(""),
   educationStage: z.enum(["preklinik", "koas", "internship", "dokter", "umum"]),
+  studyFocus: z.string().trim().max(120).optional().default(""),
+  showDetailedScores: z.boolean().optional().default(false),
   defaultIdentityMode: z.enum(["pseudonymous", "professional"]).default("pseudonymous"),
 });
 
@@ -30,7 +32,16 @@ export async function PATCH(req: Request) {
       );
     }
 
-    const { displayName, bio, academicAffiliation, educationStage, defaultIdentityMode } = parsed.data;
+    const {
+      displayName,
+      bio,
+      academicAffiliation,
+      educationStage,
+      studyFocus,
+      showDetailedScores,
+      defaultIdentityMode,
+    } = parsed.data;
+
     const { error } = await supabase
       .from("profiles")
       .update({
@@ -38,6 +49,8 @@ export async function PATCH(req: Request) {
         bio,
         academic_affiliation: academicAffiliation,
         education_stage: educationStage,
+        study_focus: studyFocus,
+        show_detailed_scores: showDetailedScores,
         default_identity_mode: defaultIdentityMode,
       })
       .eq("id", user.id);
