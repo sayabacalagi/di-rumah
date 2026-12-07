@@ -72,17 +72,25 @@ export function BrotyPortrait({
     <div
       role="img"
       aria-label={cell.label}
-      className={`shrink-0 overflow-hidden rounded-xl ${className}`}
+      className={`relative shrink-0 overflow-hidden rounded-xl ${className}`}
       style={{
         width: size,
         height: size,
-        backgroundImage: "url('/images/broty-emotions.jpg')",
-        backgroundSize: "400% 300%",
-        backgroundPosition: `${x}% ${y}%`,
-        backgroundRepeat: "no-repeat",
-        imageRendering: "pixelated",
         ...style,
       }}
-    />
+    >
+      <div
+        aria-hidden="true"
+        className="h-full w-full"
+        style={{
+          backgroundImage: "url('/images/broty-emotions.jpg')",
+          backgroundSize: "400% 300%",
+          backgroundPosition: `${x}% ${y}%`,
+          backgroundRepeat: "no-repeat",
+          imageRendering: "pixelated",
+          transform: "scale(1.08)",
+        }}
+      />
+    </div>
   );
 }
