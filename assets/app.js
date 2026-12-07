@@ -942,8 +942,16 @@ initQolControls(refreshHomeStats);
         });
       }
 
+      function formatTimerMMSS(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        const mm = String(Math.floor(s / 60)).padStart(2, "0");
+        const ss = String(s % 60).padStart(2, "0");
+        return `${mm}:${ss}`;
+      }
+
       function renderQuiz(container, items, mode, savedRecord) {
         const listEl = container.querySelector(".q-list");
+        const toolbarEl = container.querySelector(".quiz-toolbar");
         const submitBtn = container.querySelector(".btn-submit-quiz");
         const lockBadge = container.querySelector(".lock-badge");
         const resultBox = container.querySelector(".score-result-banner");
@@ -951,16 +959,96 @@ initQolControls(refreshHomeStats);
         const alertEl = container.querySelector(".inline-alert");
         const reviewEl = container.querySelector(".review-panel");
 
+        // Bersihkan timer & gate lama bila renderQuiz dipanggil ulang
+        if (container._drTimerId) {
+          clearInterval(container._drTimerId);
+          container._drTimerId = null;
+        }
+        if (container._drVisHandler) {
+          document.removeEventListener("visibilitychange", container._drVisHandler);
+          container._drVisHandler = null;
+        }
+        const oldTimerBar = container.querySelector(".dr-quiz-timer-bar");
+        if (oldTimerBar) oldTimerBar.remove();
+        const oldStartGate = container.querySelector(".dr-quiz-start-gate");
+        if (oldStartGate) oldStartGate.remove();
+
         const draftKey = `${mode}_draft`;
+        const deadlineKey = `${mode}_deadline`;
+        const startedKey = `${mode}_startedAt`;
         if (!lessonState.drafts[draftKey]) lessonState.drafts[draftKey] = {};
         const draftAnswers = lessonState.drafts[draftKey];
-        const startedAt = Date.now();
+        const durationSecTotal = Math.max(5, items.length) * 60;
+        const durationMin = Math.round(durationSecTotal / 60);
 
         function updateCounter() {
           if (!counterEl) return;
           const source = savedRecord && savedRecord.submitted ? savedRecord.answers : draftAnswers;
           const answeredCount = items.filter((e) => Boolean(source[e.origIdx])).length;
           counterEl.textContent = `Terjawab: ${answeredCount} / ${items.length} soal`;
+        }
+
+        function commitQuizLock(isTimedOut) {
+          if (lessonState[mode] && lessonState[mode].submitted) return;
+          if (container._drTimerId) {
+            clearInterval(container._drTimerId);
+            container._drTimerId = null;
+          }
+          if (container._drVisHandler) {
+            document.removeEventListener("visibilitychange", container._drVisHandler);
+            container._drVisHandler = null;
+          }
+
+          let correct = 0;
+          const wrongIndices = [];
+          const finalAnswers = { ...draftAnswers };
+          items.forEach((entry) => {
+            if (finalAnswers[entry.origIdx] === entry.item.answer) {
+              correct++;
+            } else {
+              wrongIndices.push(entry.origIdx);
+            }
+          });
+
+          const startTs = Number(lessonState.drafts[startedKey]) || Date.now();
+          const elapsedSec = isTimedOut
+            ? durationSecTotal
+            : Math.max(1, Math.min(durationSecTotal, Math.round((Date.now() - startTs) / 1000)));
+
+          const score = Math.round((correct / items.length) * 100);
+          const record = {
+            submitted: true,
+            timedOut: Boolean(isTimedOut),
+            score,
+            correct,
+            total: items.length,
+            answers: finalAnswers,
+            wrongIndices,
+            submittedAt: new Date().toISOString(),
+            durationSec: elapsedSec
+          };
+
+          lessonState[mode] = record;
+          if (mode === "posttest") lessonState.completed = true;
+          delete lessonState.drafts[draftKey];
+          delete lessonState.drafts[deadlineKey];
+          delete lessonState.drafts[startedKey];
+          saveState(state);
+
+          renderQuiz(container, items, mode, record);
+          showScoreBanner(resultBox, mode, record, true);
+          if (mode === "pretest") {
+            unlockMaterialAndBroty(record);
+          }
+          updateStageBar();
+
+          if (isTimedOut && typeof drNotify === "function") {
+            drNotify({
+              type: "warning",
+              title: "Waktu pengerjaan habis",
+              message: `Jawaban ${mode === "pretest" ? "Pretest" : "Posttest"} dikunci otomatis sesuai pilihan terakhir.`
+            });
+          }
         }
 
         listEl.innerHTML = "";
@@ -1039,112 +1127,159 @@ initQolControls(refreshHomeStats);
         updateCounter();
 
         if (savedRecord && savedRecord.submitted) {
+          listEl.classList.remove("hidden");
+          if (toolbarEl) toolbarEl.classList.remove("hidden");
           submitBtn.disabled = true;
           submitBtn.textContent = mode === "pretest" ? "Pretest Selesai • Terkunci" : "Posttest Final • Terkunci";
           lockBadge.className = "lock-badge";
-          lockBadge.textContent = "FINAL • TERKUNCI (TIDAK BISA DIULANG)";
+          const durTxt = typeof savedRecord.durationSec === "number" ? ` • ${formatTimerMMSS(savedRecord.durationSec)}` : "";
+          lockBadge.textContent = savedRecord.timedOut
+            ? `WAKTU HABIS • TERKUNCI OTOMATIS (TIDAK BISA DIULANG)${durTxt}`
+            : `FINAL • TERKUNCI (TIDAK BISA DIULANG)${durTxt}`;
           if (reviewEl) reviewEl.classList.add("hidden");
           if (alertEl) alertEl.classList.add("hidden");
           showScoreBanner(resultBox, mode, savedRecord, false);
-        } else {
-          submitBtn.disabled = false;
-          submitBtn.textContent = mode === "pretest" ? "Cek & Kunci Pretest" : "Cek & Finalisasi Posttest";
-          lockBadge.className = "lock-badge unlocked";
-          lockBadge.textContent = "1x ATTEMPT";
-          resultBox.classList.add("hidden");
+          return;
+        }
 
-          submitBtn.onclick = () => {
-            const missingNums = [];
-            items.forEach((entry, displayIdx) => {
-              if (!draftAnswers[entry.origIdx]) missingNums.push(displayIdx + 1);
-            });
+        // Mode aktif (belum disubmit)
+        submitBtn.disabled = false;
+        submitBtn.textContent = mode === "pretest" ? "Cek & Kunci Pretest" : "Cek & Finalisasi Posttest";
+        lockBadge.className = "lock-badge unlocked";
+        lockBadge.textContent = `1x ATTEMPT • ${durationMin} MENIT`;
+        resultBox.classList.add("hidden");
 
-            if (missingNums.length > 0) {
-              alertEl.classList.remove("hidden");
-              alertEl.innerHTML = `<strong>Belum lengkap:</strong> Masih ada <strong>${missingNums.length} soal</strong> yang belum diisi (Nomor: ${missingNums.join(", ")}). Lengkapi dulu sebelum mengunci jawaban.`;
-              alertEl.focus();
-              const firstMissing = document.getElementById(`${mode}_card_${missingNums[0]}`);
-              if (firstMissing) firstMissing.scrollIntoView({ behavior: "smooth", block: "center" });
+        function startActiveTimer(deadlineMs) {
+          listEl.classList.remove("hidden");
+          if (toolbarEl) toolbarEl.classList.remove("hidden");
+
+          const timerBar = document.createElement("div");
+          timerBar.className = "dr-quiz-timer-bar";
+          timerBar.setAttribute("role", "timer");
+          timerBar.setAttribute("aria-live", "off");
+          timerBar.innerHTML = `
+            <span class="dr-quiz-timer-label">Waktu ${mode === "pretest" ? "Pretest" : "Posttest"}</span>
+            <strong class="dr-quiz-timer-clock">${formatTimerMMSS(durationSecTotal)}</strong>
+            <span class="dr-quiz-timer-hint">Terkunci otomatis saat 00:00</span>
+          `;
+          listEl.parentNode.insertBefore(timerBar, listEl);
+          const clockEl = timerBar.querySelector(".dr-quiz-timer-clock");
+
+          const tick = () => {
+            const remSec = Math.ceil((deadlineMs - Date.now()) / 1000);
+            if (remSec <= 0) {
+              clockEl.textContent = "00:00";
+              timerBar.classList.add("is-danger");
+              commitQuizLock(true);
               return;
             }
-
-            alertEl.classList.add("hidden");
-            reviewEl.classList.remove("hidden");
-            const chipsHtml = items.map((entry, idx) => {
-              const chosenOrig = draftAnswers[entry.origIdx];
-              const found = entry.mappedOpts.find((o) => o.origKey === chosenOrig);
-              const dispLetter = found ? found.displayLetter : "?";
-              return `<button type="button" class="review-chip answered" data-jump="${mode}_card_${idx + 1}">#${idx + 1}: ${dispLetter}</button>`;
-            }).join("");
-
-            reviewEl.innerHTML = `
-              <h3>📋 Review Jawaban Sebelum Dikunci (${items.length}/${items.length} Terjawab)</h3>
-              <p style="margin:0;font-size:0.86rem;color:var(--muted);">Cek kembali pilihanmu sebelum dikunci. Setelah dikunci, hasil tes bersifat permanen (tidak bisa diulang).</p>
-              <div class="review-chips">${chipsHtml}</div>
-              <div class="btn-row">
-                <button type="button" class="btn btn-confirm-lock">Ya, Kunci Jawaban Permanen</button>
-                <button type="button" class="btn btn-secondary btn-cancel-lock">Periksa Ulang</button>
-              </div>
-            `;
-
-            reviewEl.querySelectorAll(".review-chip").forEach((chip) => {
-              chip.addEventListener("click", () => {
-                const target = document.getElementById(chip.dataset.jump);
-                if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
-              });
-            });
-
-            reviewEl.querySelector(".btn-cancel-lock").addEventListener("click", () => {
-              reviewEl.classList.add("hidden");
-            });
-
-            reviewEl.querySelector(".btn-confirm-lock").addEventListener("click", () => {
-              let correct = 0;
-              const wrongIndices = [];
-              const finalAnswers = { ...draftAnswers };
-              items.forEach((entry) => {
-                if (finalAnswers[entry.origIdx] === entry.item.answer) {
-                  correct++;
-                } else {
-                  wrongIndices.push(entry.origIdx);
-                }
-              });
-
-              const score = Math.round((correct / items.length) * 100);
-              const record = {
-                submitted: true,
-                score,
-                correct,
-                total: items.length,
-                answers: finalAnswers,
-                wrongIndices,
-                submittedAt: new Date().toISOString(),
-                durationSec: Math.max(1, Math.round((Date.now() - startedAt) / 1000))
-              };
-
-              lessonState[mode] = record;
-              if (mode === "posttest") lessonState.completed = true;
-              delete lessonState.drafts[draftKey];
-              saveState(state);
-
-              renderQuiz(container, items, mode, record);
-              showScoreBanner(resultBox, mode, record, true);
-              if (mode === "pretest") {
-                unlockMaterialAndBroty(record);
-              }
-              updateStageBar();
-            });
-
-            reviewEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            clockEl.textContent = formatTimerMMSS(remSec);
+            timerBar.classList.toggle("is-warning", remSec <= 180 && remSec > 60);
+            timerBar.classList.toggle("is-danger", remSec <= 60);
           };
-        }
-      }
 
+          tick();
+          if (!lessonState[mode] || !lessonState[mode].submitted) {
+            container._drTimerId = setInterval(tick, 1000);
+            container._drVisHandler = () => {
+              if (!document.hidden) tick();
+            };
+            document.addEventListener("visibilitychange", container._drVisHandler);
+          }
+        }
+
+        const existingDeadline = Number(lessonState.drafts[deadlineKey]) || 0;
+        if (existingDeadline > 0) {
+          // Sudah pernah dimulai sebelumnya: lanjutkan hitung mundur (atau kunci langsung jika sudah lewat)
+          if (Date.now() >= existingDeadline) {
+            commitQuizLock(true);
+            return;
+          }
+          startActiveTimer(existingDeadline);
+        } else {
+          // Tampilkan gerbang Mulai agar waktu tidak terbuang saat membaca materi / sebelum siap
+          listEl.classList.add("hidden");
+          if (toolbarEl) toolbarEl.classList.add("hidden");
+          const startGate = document.createElement("div");
+          startGate.className = "dr-quiz-start-gate";
+          const labelMode = mode === "pretest" ? "Pretest" : "Posttest";
+          startGate.innerHTML = `
+            <p class="dr-quiz-start-title">Siap mengerjakan ${labelMode}?</p>
+            <p class="dr-quiz-start-desc">Durasi pengerjaan <strong>${durationMin} menit</strong> untuk <strong>${items.length} soal</strong>. Hitung mundur berjalan segera setelah tombol di bawah diklik, dan jawaban akan <strong>dikunci otomatis</strong> saat waktu habis.</p>
+            <button type="button" class="btn dr-btn dr-btn-primary dr-btn-start-quiz">Mulai ${labelMode} (${durationMin} Menit)</button>
+          `;
+          listEl.parentNode.insertBefore(startGate, listEl);
+
+          startGate.querySelector(".dr-btn-start-quiz").addEventListener("click", () => {
+            const now = Date.now();
+            const newDeadline = now + durationSecTotal * 1000;
+            lessonState.drafts[startedKey] = now;
+            lessonState.drafts[deadlineKey] = newDeadline;
+            saveState(state);
+            startGate.remove();
+            startActiveTimer(newDeadline);
+          });
+        }
+
+        submitBtn.onclick = () => {
+          const missingNums = [];
+          items.forEach((entry, displayIdx) => {
+            if (!draftAnswers[entry.origIdx]) missingNums.push(displayIdx + 1);
+          });
+
+          if (missingNums.length > 0) {
+            alertEl.classList.remove("hidden");
+            alertEl.innerHTML = `<strong>Belum lengkap:</strong> Masih ada <strong>${missingNums.length} soal</strong> yang belum diisi (Nomor: ${missingNums.join(", ")}). Lengkapi dulu sebelum mengunci jawaban.`;
+            alertEl.focus();
+            const firstMissing = document.getElementById(`${mode}_card_${missingNums[0]}`);
+            if (firstMissing) firstMissing.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+
+          alertEl.classList.add("hidden");
+          reviewEl.classList.remove("hidden");
+          const chipsHtml = items.map((entry, idx) => {
+            const chosenOrig = draftAnswers[entry.origIdx];
+            const found = entry.mappedOpts.find((o) => o.origKey === chosenOrig);
+            const dispLetter = found ? found.displayLetter : "?";
+            return `<button type="button" class="review-chip answered" data-jump="${mode}_card_${idx + 1}">#${idx + 1}: ${dispLetter}</button>`;
+          }).join("");
+
+          reviewEl.innerHTML = `
+            <h3>📋 Review Jawaban Sebelum Dikunci (${items.length}/${items.length} Terjawab)</h3>
+            <p style="margin:0;font-size:0.86rem;color:var(--muted);">Cek kembali pilihanmu sebelum dikunci. Setelah dikunci, hasil tes bersifat permanen (tidak bisa diulang).</p>
+            <div class="review-chips">${chipsHtml}</div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-confirm-lock">Ya, Kunci Jawaban Permanen</button>
+              <button type="button" class="btn btn-secondary btn-cancel-lock">Periksa Ulang</button>
+            </div>
+          `;
+
+          reviewEl.querySelectorAll(".review-chip").forEach((chip) => {
+            chip.addEventListener("click", () => {
+              const target = document.getElementById(chip.dataset.jump);
+              if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+            });
+          });
+
+          reviewEl.querySelector(".btn-cancel-lock").addEventListener("click", () => {
+            reviewEl.classList.add("hidden");
+          });
+
+          reviewEl.querySelector(".btn-confirm-lock").addEventListener("click", () => {
+            commitQuizLock(false);
+          });
+
+          reviewEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        };
+      }
       function showScoreBanner(box, mode, rec, shouldFocus) {
         box.classList.remove("hidden");
+        const timeoutNote = rec && rec.timedOut ? `<p class="dr-quiz-timeout-note">Waktu pengerjaan habis — jawaban dikunci otomatis.</p>` : "";
         if (mode === "pretest") {
           box.innerHTML = `
             <h3>Nilai Pretest Kamu: ${rec.score}% (${rec.correct}/${rec.total} Benar)</h3>
+            ${timeoutNote}
             <p style="margin:0;font-size:0.9rem;">Kunci jawaban masih terkunci supaya kamu nemuin sendiri di materi. <strong>Broty</strong> sudah tandai bagian yang paling perlu kamu cek di bawah.</p>
           `;
         } else {
@@ -1159,6 +1294,7 @@ initQolControls(refreshHomeStats);
           const pickLine = brotyLines[hashSeed(slug) % brotyLines.length];
           box.innerHTML = `
             <h3>Nilai Posttest Akhir: ${rec.score}% (${rec.correct}/${rec.total} Benar) — ${diffTxt}</h3>
+            ${timeoutNote}
             <p style="margin:4px 0 0;font-size:0.9rem;"><strong>Broty:</strong> ${pickLine}</p>
           `;
         }

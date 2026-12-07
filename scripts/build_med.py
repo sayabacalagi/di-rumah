@@ -292,7 +292,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207e" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -321,7 +321,7 @@ def page_shell(title: str, breadcrumb_html: str, body_html: str) -> str:
     <nav class="breadcrumb dr-subpage-breadcrumb" aria-label="Jejak halaman">{breadcrumb_html}</nav>
     {body_html}
   </main>
-  <script src="/assets/app.js?v=p8-20261207d"></script>
+  <script src="/assets/app.js?v=p8-20261207e"></script>
 </body>
 </html>"""
 
@@ -772,7 +772,7 @@ def write_raport_page(public_dir: Path):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207e" />
 </head>
 <body data-page="raport">
   <header class="dr-header" role="banner">
@@ -805,7 +805,7 @@ def write_raport_page(public_dir: Path):
     </section>
     <section id="raport-table-wrap" style="margin-top:20px;"></section>
   </main>
-  <script src="/assets/app.js?v=p8-20261207d"></script>
+  <script src="/assets/app.js?v=p8-20261207e"></script>
 </body>
 </html>"""
     (public_dir / "raport.html").write_text(raport_html, encoding="utf-8")
@@ -835,7 +835,7 @@ def write_custom_404(public_dir: Path):
   <meta name="robots" content="noindex, nofollow" />
   <meta name="color-scheme" content="light" />
   <title>Halaman Tidak Ditemukan — di-rumah</title>
-  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207d" />
+  <link rel="stylesheet" href="/assets/style.css?v=p8-20261207e" />
 </head>
 <body>
   <main style="max-width:560px;margin:12vh auto;padding:32px 24px;text-align:center;">
