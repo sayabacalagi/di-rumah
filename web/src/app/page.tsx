@@ -9,10 +9,20 @@ export default async function HomePage() {
   const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
 
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
 
+  const [authRes, feedRes] = await Promise.all([
+    supabase.auth.getUser(),
+    supabase
+      .from("feed_posts_view")
+      .select(
+        "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
+      )
+      .order("created_at", { ascending: false })
+      .order("id", { ascending: false })
+      .limit(16),
+  ]);
+
+  const user = authRes.data.user;
   let currentUser: CurrentUserProfile | null = null;
   if (user) {
     const { data: prof } = await supabase
@@ -34,16 +44,7 @@ export default async function HomePage() {
     }
   }
 
-  const { data: initialRows } = await supabase
-    .from("feed_posts_view")
-    .select(
-      "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
-    )
-    .order("created_at", { ascending: false })
-    .order("id", { ascending: false })
-    .limit(16);
-
-  const rows = (initialRows ?? []) as FeedPost[];
+  const rows = (feedRes.data ?? []) as FeedPost[];
   const hasMore = rows.length > 15;
   const initialPosts = hasMore ? rows.slice(0, 15) : rows;
   const initialCursor =
