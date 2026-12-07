@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Check, Coins, Sparkles, Store } from "lucide-react";
+import { BrotyPortrait, avatarTokenToEmotion } from "@/components/broty/BrotyPortrait";
 import {
-  getAvatarBadge,
   getBannerStyle,
   getFrameStyle,
   getThemeAccent,
@@ -125,7 +125,6 @@ export function ShopClient({
   const frameVis = getFrameStyle(equipped.frame);
   const bannerVis = getBannerStyle(equipped.banner);
   const themeVis = getThemeAccent(equipped.theme);
-  const avatarVis = getAvatarBadge(equipped.avatar);
 
   return (
     <div className="space-y-6">
@@ -136,18 +135,13 @@ export function ShopClient({
         <div className="p-5" style={{ background: bannerVis.background }}>
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-3.5">
-              <div
-                className="font-editorial flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-xl"
-                style={{
-                  backgroundColor: "var(--dr-surface)",
-                  color: themeVis.accentColor,
-                  border: `${frameVis.ringWidth} solid ${frameVis.ringColor}`,
-                }}
-              >
-                {avatarVis.code}
-              </div>
+              <BrotyPortrait
+                emotion={avatarTokenToEmotion(equipped.avatar)}
+                size={56}
+                style={{ border: `${frameVis.ringWidth} solid ${frameVis.ringColor}` }}
+              />
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: "var(--dr-muted)" }}>
+                <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: themeVis.accentColor }}>
                   Pratinjau Kartu Profil
                 </p>
                 <h2 className="font-editorial text-xl">

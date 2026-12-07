@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { CheckCircle2, Share2 } from "lucide-react";
+import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPortrait";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
 
 interface GradeResult {
@@ -262,6 +263,7 @@ export function LessonRunner({
               className="mt-5 rounded-xl border border-dashed p-6 text-center"
               style={{ borderColor: "var(--dr-border)" }}
             >
+              <BrotyPortrait emotion="thinking" size={64} className="mx-auto mb-3 border" style={{ borderColor: "var(--dr-border)" }} />
               <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
                 Kerjakan {quiz.length} soal Pretest untuk memetakan pemahaman awalmu. Hitung mundur
                 berjalan setelah tombol diklik dan jawaban terkunci otomatis di 00:00.
@@ -356,9 +358,12 @@ export function LessonRunner({
               >
                 Broty • Debrief Pretest
               </p>
-              <h3 className="font-editorial mt-1 text-xl">
+              <div className="mt-2 flex items-center gap-3.5">
+                <BrotyPortrait emotion={preResult.wrongNums.length === 0 ? "celebrate" : "explaining"} size={56} className="border" style={{ borderColor: "var(--dr-border)" }} />
+                <h3 className="font-editorial text-xl">
                 Skor Awal: {preResult.score}% ({preResult.correct}/{preResult.total} benar)
-              </h3>
+                </h3>
+              </div>
               <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
                 {preResult.timedOut ? "Waktu Pretest habis sehingga jawaban dikunci otomatis. " : ""}
                 {preResult.wrongNums.length === 0
@@ -429,6 +434,7 @@ export function LessonRunner({
               className="mt-5 rounded-xl border border-dashed p-6 text-center"
               style={{ borderColor: "var(--dr-border)" }}
             >
+              <BrotyPortrait emotion="determined" size={64} className="mx-auto mb-3 border" style={{ borderColor: "var(--dr-border)" }} />
               <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
                 Siap mengunci skor akhir? Setelah dikunci, kunci jawaban benar/salah akan terbuka penuh.
               </p>
@@ -462,7 +468,9 @@ export function LessonRunner({
                   className="space-y-4 rounded-xl border p-5"
                   style={{ borderColor: "var(--dr-forest)", backgroundColor: "var(--dr-surface-soft)" }}
                 >
-                  <div>
+                  <div className="flex items-start gap-3.5">
+                    <BrotyPortrait emotion={scoreToBrotyEmotion(postResult.score)} size={60} className="border" style={{ borderColor: "var(--dr-border)" }} />
+                    <div>
                     <h3 className="font-editorial text-xl">
                       Nilai Posttest: {postResult.score}% ({postResult.correct}/{postResult.total} benar)
                     </h3>
@@ -476,6 +484,7 @@ export function LessonRunner({
                         ? "Skor final telah tersimpan ke akun Supabase kamu."
                         : "Skor dinilai server (masuk dengan @handle untuk menyimpan ke Raport)."}
                     </p>
+                    </div>
                   </div>
 
                   <div

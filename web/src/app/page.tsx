@@ -1,5 +1,6 @@
 import { cookies } from "next/headers";
 import Link from "next/link";
+import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
 import { FeedClient } from "@/components/feed/FeedClient";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
@@ -108,9 +109,17 @@ export default async function HomePage() {
           className="rounded-lg border p-6 lg:col-span-5"
           style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
         >
-          <p className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-forest)" }}>
-            Ringkasan Ruang Belajar
-          </p>
+          <div className="flex items-center gap-3.5">
+            <BrotyPortrait emotion="explaining" size={56} className="border" style={{ borderColor: "var(--dr-border)" }} />
+            <div>
+              <p className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-forest)" }}>
+                Ringkasan Ruang Belajar
+              </p>
+              <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                Halo sejawat! Broty siap menemani blok &amp; stasemu.
+              </p>
+            </div>
+          </div>
           <div className="mt-4 grid grid-cols-2 gap-4 border-y py-4" style={{ borderColor: "var(--dr-border)" }}>
             <div>
               <p className="font-editorial text-3xl">{systems.length}</p>

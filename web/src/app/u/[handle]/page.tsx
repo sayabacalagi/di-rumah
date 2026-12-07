@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Award, GraduationCap, Sparkles } from "lucide-react";
+import { BrotyPortrait, avatarTokenToEmotion } from "@/components/broty/BrotyPortrait";
 import { PostCard } from "@/components/feed/PostCard";
 import { ProfileEditForm } from "@/components/profile/ProfileEditForm";
 import { normalizeHandle } from "@/lib/auth/handle";
 import {
-  getAvatarBadge,
   getBannerStyle,
   getFrameStyle,
   getThemeAccent,
@@ -74,9 +74,6 @@ export default async function PublicProfilePage({
   const themeVis = getThemeAccent(
     String(profile.equipped_theme ?? "theme_editorial").replace(/^theme_/, "")
   );
-  const avatarVis = getAvatarBadge(
-    String(profile.equipped_avatar ?? "broty_default").replace(/^broty_/, "")
-  );
 
   const showcase = (completedProgress ?? []) as {
     module_slug: string;
@@ -92,16 +89,11 @@ export default async function PublicProfilePage({
         <div className="px-6 pt-6 pb-4" style={{ background: bannerVis.background }}>
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="flex items-start gap-4">
-              <div
-                className="font-editorial flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl text-2xl"
-                style={{
-                  backgroundColor: "var(--dr-surface)",
-                  color: themeVis.accentColor,
-                  border: `${frameVis.ringWidth} solid ${frameVis.ringColor}`,
-                }}
-              >
-                {avatarVis.code}
-              </div>
+              <BrotyPortrait
+                emotion={avatarTokenToEmotion(String(profile.equipped_avatar ?? "broty_default").replace(/^broty_/, ""))}
+                size={68}
+                style={{ border: `${frameVis.ringWidth} solid ${frameVis.ringColor}` }}
+              />
 
               <div>
                 <h1 className="font-editorial text-2xl sm:text-3xl">{profile.display_name}</h1>
