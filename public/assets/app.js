@@ -3013,7 +3013,7 @@ initQolControls(refreshHomeStats);
       }
     }
 
-    const footer = document.querySelector("footer, .dr-footer");
+    const footer = document.querySelector("footer.dr-footer, footer.site-footer, body > footer");
     if (footer && !document.getElementById("dr-ux-feedback")) {
       const fb = document.createElement("section");
       fb.id = "dr-ux-feedback";

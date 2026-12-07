@@ -414,10 +414,10 @@ def apply_editorial_homepage(public_dir: Path) -> None:
           {oath_block}
         </div>
 
-        <footer class="dr-oath-letter-foot">
+        <div class="dr-oath-letter-foot">
           <div class="dr-oath-seal" aria-hidden="true">d.</div>
           <p class="dr-oath-signoff"><em>&ldquo;Untuk dibaca, direnungkan, dan dijaga oleh setiap calon dokter.&rdquo;</em></p>
-        </footer>
+        </div>
       </div>
     </article>
   </div>
