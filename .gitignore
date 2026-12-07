@@ -4,3 +4,12 @@ __pycache__/
 .obsidian/workspace*
 .backup_images_orig/
 .notebook_bundle/
+
+# v2 secrets, migration exports & Next.js
+.env
+.env.local
+.env.*.local
+tmp_migration/
+node_modules/
+.next/
+*.csv
