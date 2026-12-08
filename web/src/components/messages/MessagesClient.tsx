@@ -35,7 +35,8 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
     if (res.ok && data.ok) {
       const list = (data.items ?? []) as ConversationSummary[];
       setConversations(list);
-      setActiveId((prev) => prev ?? list[0]?.id ?? null);
+      const fromUrl = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("c") : null;
+        setActiveId((prev) => prev ?? (fromUrl && list.some((x) => x.id === fromUrl) ? fromUrl : list[0]?.id ?? null));
     }
   }, []);
 

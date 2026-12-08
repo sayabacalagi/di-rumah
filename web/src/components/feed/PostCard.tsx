@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable @next/next/no-img-element */
 
 import Link from "next/link";
 import { useState } from "react";
@@ -52,15 +53,33 @@ export function PostCard({
       style={{ borderColor: "var(--dr-divider)" }}
     >
       {/* Kolom kiri: Avatar */}
-      <div
-        className="font-editorial mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base"
-        style={{
-          backgroundColor: post.is_anonymous ? "var(--dr-surface-soft)" : "var(--dr-forest)",
-          color: post.is_anonymous ? "var(--dr-muted)" : "var(--dr-on-primary)",
-        }}
-      >
-        {initial}
-      </div>
+      {(() => {
+        const avatarEl =
+          !post.is_anonymous && post.author_avatar_url ? (
+            <img
+              src={post.author_avatar_url}
+              alt={post.author_display_name}
+              className="mt-0.5 h-10 w-10 shrink-0 rounded-full object-cover"
+            />
+          ) : (
+            <div
+              className="font-editorial mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base"
+              style={{
+                backgroundColor: post.is_anonymous ? "var(--dr-surface-soft)" : "var(--dr-forest)",
+                color: post.is_anonymous ? "var(--dr-muted)" : "var(--dr-on-primary)",
+              }}
+            >
+              {initial}
+            </div>
+          );
+        return profileSlug && !post.is_anonymous ? (
+          <Link href={`/u/${profileSlug}`} aria-label={`Buka profil ${post.author_display_name}`}>
+            {avatarEl}
+          </Link>
+        ) : (
+          avatarEl
+        );
+      })()}
 
       {/* Kolom kanan: Konten sejajar satu garis vertikal */}
       <div className="min-w-0">

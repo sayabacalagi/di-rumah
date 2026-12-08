@@ -8,6 +8,8 @@ const updateProfileSchema = z.object({
   academicAffiliation: z.string().trim().max(120).default(""),
   educationStage: z.enum(["preklinik", "koas", "internship", "dokter", "umum"]),
   studyFocus: z.string().trim().max(120).optional().default(""),
+  statusText: z.string().trim().max(80).optional().default(""),
+  pinnedAchievements: z.array(z.string().trim().min(1).max(160)).max(3).optional().default([]),
   showDetailedScores: z.boolean().optional().default(false),
   defaultIdentityMode: z.enum(["pseudonymous", "professional"]).default("pseudonymous"),
 });
@@ -38,22 +40,44 @@ export async function PATCH(req: Request) {
       academicAffiliation,
       educationStage,
       studyFocus,
+      statusText,
+      pinnedAchievements,
       showDetailedScores,
       defaultIdentityMode,
     } = parsed.data;
 
-    const { error } = await supabase
-      .from("profiles")
-      .update({
-        display_name: displayName,
-        bio,
-        academic_affiliation: academicAffiliation,
-        education_stage: educationStage,
-        study_focus: studyFocus,
-        show_detailed_scores: showDetailedScores,
-        default_identity_mode: defaultIdentityMode,
-      })
-      .eq("id", user.id);
+    const dedupedPinned = Array.from(new Set(pinnedAchievements)).slice(0, 3);
+
+    const fullPayload = {
+      display_name: displayName,
+      bio,
+      academic_affiliation: academicAffiliation,
+      education_stage: educationStage,
+      study_focus: studyFocus,
+      status_text: statusText,
+      pinned_achievements: dedupedPinned,
+      show_detailed_scores: showDetailedScores,
+      default_identity_mode: defaultIdentityMode,
+    };
+
+    let { error } = await supabase.from("profiles").update(fullPayload).eq("id", user.id);
+
+    // Fallback bila migrasi SQL 0007 belum dijalankan
+    if (error && /column .* does not exist/i.test(error.message)) {
+      const retry = await supabase
+        .from("profiles")
+        .update({
+          display_name: displayName,
+          bio,
+          academic_affiliation: academicAffiliation,
+          education_stage: educationStage,
+          study_focus: statusText || studyFocus,
+          show_detailed_scores: showDetailedScores,
+          default_identity_mode: defaultIdentityMode,
+        })
+        .eq("id", user.id);
+      error = retry.error;
+    }
 
     if (error) {
       return NextResponse.json({ ok: false, error: "Gagal memperbarui profil." }, { status: 500 });
