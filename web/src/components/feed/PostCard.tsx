@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { AchievementCard, parseAchievementContent } from "./AchievementCard";
 import { useState } from "react";
 import { BookMarked, Flag, ShieldAlert, Trash2 } from "lucide-react";
 import { ReportDialog } from "@/components/moderation/ReportDialog";
@@ -46,6 +47,8 @@ export function PostCard({
     ? "?"
     : (post.author_display_name || "S").slice(0, 1).toUpperCase();
   const profileSlug = post.author_handle ? post.author_handle.replace(/^@/, "") : null;
+
+  const parsedAchievement = post.post_type === "achievement" ? parseAchievementContent(post.content) : null;
 
   return (
     <article
@@ -136,7 +139,11 @@ export function PostCard({
         </div>
       </div>
 
-      <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed">{post.content}</p>
+      {parsedAchievement ? (
+        <AchievementCard data={parsedAchievement} />
+      ) : (
+        <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed">{post.content}</p>
+      )}
 
       <div className="mt-3 flex flex-wrap items-center gap-2 text-[11px]" style={{ color: "var(--dr-muted)" }}>
         <span className="inline-flex items-center gap-1">
