@@ -9,6 +9,7 @@ import { ThemeToggle } from "./ThemeToggle";
 
 const PRIMARY_NAV = [
   { href: "/", label: "Beranda" },
+  { href: "/feed", label: "Feed" },
   { href: "/materi", label: "Materi" },
   { href: "/ranking", label: "Ranking" },
   { href: "/raport", label: "Raport" },
@@ -267,6 +268,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
 
           <div className="flex flex-wrap gap-4">
+            <Link href="/feed" className="hover:underline">Feed</Link>
             <Link href="/materi" className="hover:underline">Materi</Link>
             <Link href="/ranking" className="hover:underline">Ranking</Link>
             <Link href="/raport" className="hover:underline">Raport</Link>

@@ -25,23 +25,6 @@ export function MaterialRequestSection({
   const [submitting, setSubmitting] = useState(false);
   const [statusMsg, setStatusMsg] = useState<{ text: string; isError?: boolean } | null>(null);
 
-  function buildObsidianMarkdown(modVal: string, topVal: string, noteVal: string) {
-    const safeTitle = (topVal.trim() || "Topik Baru").replace(/"/g, '\\"');
-    const safeMod = (modVal.trim() || "Umum").replace(/"/g, '\\"');
-    const safeNote = noteVal.trim() || "- Isi poin utama materi & referensi klinis di sini.";
-    return `---\ntitle: "${safeTitle}"\nmodul: "${safeMod}"\nstatus: "request"\n---\n\n## RINGKASAN\n${safeNote}\n`;
-  }
-
-  async function handleCopyMarkdown() {
-    const md = buildObsidianMarkdown(organSystem, topic, note);
-    try {
-      await navigator.clipboard.writeText(md);
-      setStatusMsg({ text: "Draf frontmatter .md disalin ke clipboard untuk Obsidian." });
-    } catch {
-      setStatusMsg({ text: "Gagal menyalin otomatis. Coba ulangi dari browser.", isError: true });
-    }
-  }
-
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!topic.trim()) {
@@ -129,8 +112,8 @@ export function MaterialRequestSection({
               Ada materi yang ingin kamu pelajari?
             </h2>
             <p className="mt-1 text-xs sm:text-sm" style={{ color: "var(--dr-muted)" }}>
-              Usulkan topik blok, kasus klinis, atau checklist OSCE berikutnya. Bisa langsung
-              disimpan ke antrean atau disalin sebagai draf <code>.md</code> untuk Obsidian.
+              Usulkan topik blok, kasus klinis, atau checklist OSCE berikutnya untuk kita pelajari
+              bersama.
             </p>
           </div>
         </div>
@@ -198,18 +181,6 @@ export function MaterialRequestSection({
               style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
             >
               {submitting ? "Mengirim..." : "Kirim Usulan Materi"}
-            </button>
-            <button
-              type="button"
-              onClick={handleCopyMarkdown}
-              className="rounded-md border px-4 py-2 text-xs font-semibold sm:text-sm"
-              style={{
-                borderColor: "var(--dr-border)",
-                backgroundColor: "var(--dr-paper)",
-                color: "var(--dr-ink)",
-              }}
-            >
-              Salin Draf (.md) Obsidian
             </button>
             {statusMsg && (
               <span
