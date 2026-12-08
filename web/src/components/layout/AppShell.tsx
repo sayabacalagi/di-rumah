@@ -11,17 +11,17 @@ const PRIMARY_NAV = [
   { href: "/", label: "Beranda" },
   { href: "/feed", label: "Feed" },
   { href: "/materi", label: "Materi" },
-  { href: "/ranking", label: "Ranking" },
-  { href: "/raport", label: "Raport" },
+  { href: "/ranking", label: "Peringkat" },
+  { href: "/raport", label: "Rapor" },
   { href: "/toko", label: "Toko" },
   { href: "/communities", label: "Komunitas" },
 ];
 
 const SECONDARY_NAV = [
-  { href: "/explore", label: "Explore" },
-  { href: "/messages", label: "Messages" },
-  { href: "/notifications", label: "Notifications" },
-  { href: "/bookmarks", label: "Bookmarks" },
+  { href: "/explore", label: "Jelajah" },
+  { href: "/messages", label: "Pesan" },
+  { href: "/notifications", label: "Notifikasi" },
+  { href: "/bookmarks", label: "Tersimpan" },
 ];
 
 interface NavUser {
@@ -152,7 +152,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       onClick={() => setAccountOpen(false)}
                       className="block rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
-                      Raport Belajar
+                      Rapor Belajar
                     </Link>
                     <Link
                       href="/auth"
@@ -262,7 +262,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             <p className="font-editorial text-base" style={{ color: "var(--dr-ink)" }}>
               di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
             </p>
-            <p className="mt-1">
+            <p className="mt-1 max-w-[65ch]">
               Ruang belajar mandiri sejawat — bukan pengganti buku teks, jurnal, maupun bimbingan klinis.
             </p>
           </div>
@@ -270,11 +270,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div className="flex flex-wrap gap-4">
             <Link href="/feed" className="hover:underline">Feed</Link>
             <Link href="/materi" className="hover:underline">Materi</Link>
-            <Link href="/ranking" className="hover:underline">Ranking</Link>
-            <Link href="/raport" className="hover:underline">Raport</Link>
+            <Link href="/ranking" className="hover:underline">Peringkat</Link>
+            <Link href="/raport" className="hover:underline">Rapor</Link>
             <Link href="/toko" className="hover:underline">Toko</Link>
             <Link href="/communities" className="hover:underline">Komunitas</Link>
-            <Link href="/explore" className="hover:underline">Explore</Link>
+            <Link href="/explore" className="hover:underline">Jelajah</Link>
           </div>
         </div>
       </footer>

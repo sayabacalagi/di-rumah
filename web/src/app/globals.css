@@ -12,7 +12,24 @@
   --dr-ink: #292E2B;
   --dr-muted: #55605A;
   --dr-border: rgba(41, 46, 43, 0.14);
+  --dr-divider: rgba(41, 46, 43, 0.08);
   --dr-on-primary: #FAF8F3;
+
+  /* Skala spacing 8pt & layout tokens (Fase 1) */
+  --dr-space-1: 8px;
+  --dr-space-2: 16px;
+  --dr-space-3: 24px;
+  --dr-space-4: 32px;
+  --dr-space-6: 48px;
+  --dr-space-8: 64px;
+  --dr-space-12: 96px;
+
+  --dr-radius-card: 16px;
+  --dr-radius-control: 12px;
+  --dr-radius-pill: 999px;
+
+  --dr-content-max: 1024px;
+  --dr-reading-max: 65ch;
 }
 
 [data-theme="dark"] {
@@ -27,28 +44,141 @@
   --dr-ink: #ECEFEA;
   --dr-muted: #A9B5AE;
   --dr-border: rgba(236, 239, 234, 0.14);
+  --dr-divider: rgba(236, 239, 234, 0.08);
   --dr-on-primary: #0F1714;
 }
 
-html,
-body {
+html {
   max-width: 100%;
   overflow-x: hidden;
   background-color: var(--dr-paper);
   color: var(--dr-ink);
   font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: var(--dr-paper);
+  color: var(--dr-ink);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 2px solid var(--dr-forest);
+  outline-offset: 3px;
 }
 
 .font-editorial {
   font-family: var(--font-editorial), Georgia, serif;
 }
 
+/* Utilitas fondasi editorial (Fase 1) */
+.dr-prose {
+  max-width: var(--dr-reading-max);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.dr-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.dr-eyebrow {
+  font-size: 11px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dr-terracotta);
+}
+
+.dr-meta-row {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--dr-muted);
+}
+
+.dr-card {
+  border: 1px solid var(--dr-border);
+  border-radius: var(--dr-radius-card);
+  background-color: var(--dr-surface);
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.dr-divider {
+  border-color: var(--dr-divider);
+}
+
+/* Base tabel editorial tanpa border vertikal (siap dipakai di Fase 2B) */
+.dr-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.dr-skdi-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dr-skdi-table thead th {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--dr-border);
+  color: var(--dr-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.dr-skdi-table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--dr-divider);
+  font-size: 13.5px;
+  line-height: 1.45;
+  vertical-align: middle;
+}
+
+/* Konten artikel Obsidian */
 .dr-article-content {
   font-family: var(--font-medical), var(--font-sans), system-ui, sans-serif;
   font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.05rem);
-  line-height: 1.75;
+  line-height: 1.7;
   overflow-wrap: anywhere;
+}
+
+.dr-article-content p,
+.dr-article-content ul,
+.dr-article-content ol,
+.dr-article-content blockquote {
+  max-width: var(--dr-reading-max);
 }
 
 .dr-article-content table {
@@ -66,6 +196,7 @@ body {
   height: auto;
 }
 
+/* Emoticon sprite Seya inline */
 .dr-broty-inline-emoji {
   position: relative;
   display: inline-block;
@@ -90,6 +221,7 @@ body {
   transform: scale(1.08);
 }
 
+/* Sitasi superscript & daftar referensi */
 .dr-cite {
   font-size: 0.72em;
   line-height: 0;
@@ -121,4 +253,30 @@ body {
   font-weight: 700;
   color: var(--dr-forest);
   min-width: 1.5em;
+}
+
+/* Aturan cetak/export agar tidak ada kartu terbelah atau halaman kosong */
+@media print {
+  header,
+  .dr-print-hide {
+    display: none !important;
+  }
+
+  body,
+  html {
+    background: #ffffff !important;
+    color: #1d1d1f !important;
+  }
+
+  article,
+  section,
+  .dr-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  footer {
+    margin-top: 24px !important;
+    break-inside: avoid;
+  }
 }
