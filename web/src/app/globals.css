@@ -65,3 +65,27 @@ body {
   max-width: 100%;
   height: auto;
 }
+
+.dr-broty-inline-emoji {
+  position: relative;
+  display: inline-block;
+  width: 1.6em;
+  height: 1.6em;
+  vertical-align: -0.35em;
+  margin: 0 0.15em;
+  overflow: hidden;
+  border-radius: 0.35rem;
+  border: 1px solid var(--dr-border);
+}
+
+.dr-broty-inline-emoji::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/broty-emotions.jpg");
+  background-size: 400% 300%;
+  background-position: 33.3333% 0%;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  transform: scale(1.08);
+}

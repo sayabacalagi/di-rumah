@@ -145,6 +145,13 @@ function resolveImage(rawTarget: string, imgMap: Map<string, string>): string | 
   return null;
 }
 
+function replaceBrotyKaomoji(html: string): string {
+  return html.replace(
+    /꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g,
+    '<span class="dr-broty-inline-emoji" role="img" aria-label="Broty" title="Broty"></span>'
+  );
+}
+
 function formatInline(raw: string, imgMap: Map<string, string>): string {
   const imgTokens: string[] = [];
 
@@ -184,7 +191,7 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
     text = text.replace(`@@IMG${idx}@@`, htmlTag);
   });
 
-  return text;
+  return replaceBrotyKaomoji(text);
 }
 
 function mdToHtml(md: string, imgMap: Map<string, string>): string {
@@ -234,7 +241,7 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
       out.push(
         `<blockquote class="my-4 rounded-xl border-l-4 px-4 py-3 ${
           isBroty ? "border-emerald-700 bg-emerald-900/5" : "border-amber-600 bg-amber-500/5"
-        }">${title ? `<p class="mb-1 text-xs font-bold uppercase tracking-wide">${escapeHtml(title)}</p>` : ""}<p class="text-sm leading-relaxed">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></blockquote>`
+        }">${title ? `<p class="mb-1 text-xs font-bold uppercase tracking-wide">${replaceBrotyKaomoji(escapeHtml(title))}</p>` : ""}<p class="text-sm leading-relaxed">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></blockquote>`
       );
       continue;
     }
