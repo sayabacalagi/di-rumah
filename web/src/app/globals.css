@@ -306,6 +306,43 @@ li {
   border-radius: 0;
 }
 
+
+.dr-landing-editorial h4 {
+  margin-top: 24px;
+  margin-bottom: 8px;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--dr-ink);
+}
+
+.dr-landing-editorial p {
+  margin-top: 12px;
+  margin-bottom: 12px;
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+.dr-landing-editorial ul,
+.dr-landing-editorial ol {
+  margin-top: 12px;
+  margin-bottom: 16px;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.dr-landing-editorial ul {
+  list-style-type: disc;
+}
+
+.dr-landing-editorial ol {
+  list-style-type: decimal;
+}
+
 /* Aturan cetak/export agar tidak ada kartu terbelah atau halaman kosong */
 @media print {
   header,
@@ -324,6 +361,15 @@ li {
   .dr-card {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+
+  .min-h-screen {
+    min-height: auto !important;
+  }
+
+  main {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
   }
 
   footer {
