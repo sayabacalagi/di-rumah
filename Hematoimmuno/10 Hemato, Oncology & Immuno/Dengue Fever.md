@@ -1,3 +1,11 @@
+---
+title: "Demam Dengue & DBD (DHF)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Demam Dengue (DHF)"
+---
+
 # Dengue Fever
 
 <aside>
@@ -279,3 +287,16 @@ Catatan: DBD merupakan manifestasi yang lebih parah dari demam dengue biasa, sem
 </aside>
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Awas jebakan "Demam Turun = Sembuh"!** Justru saat suhu turun di hari ke-3 sampai ke-5 itulah **fase kritis** kebocoran plasma dimulai. Pantau ketat *warning signs* (nyeri perut, muntah persisten, hematokrit melonjak, tekanan nadi menyempit <= 20 mmHg)!
+
+> [!tip] Kata Seya
+> **Jangan panik langsung transfusi trombosit:** Pada pasien DBD stabil tanpa perdarahan aktif, transfusi trombosit profilaksis tidak dianjurkan. Kunci keselamatan DBD ada pada **terapi cairan kristaloid yang tepat dan terpantau**.
+
+> [!tip] Kata Seya
+> **Pantangan obat di Dengue:** Hanya gunakan **parasetamol** untuk demam—hindari **aspirin dan NSAID** (ibuprofen, diklofenak, asam mefenamat) karena mengganggu fungsi trombosit dan memicu perdarahan saluran cerna!

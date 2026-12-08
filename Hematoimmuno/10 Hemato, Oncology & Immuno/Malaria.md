@@ -1,3 +1,11 @@
+---
+title: "Malaria"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Malaria"
+---
+
 # Malaria
 
 ## Introduction
@@ -70,3 +78,16 @@
 - Combination therapy targets both hepatic and erythrocytic forms.
 - Common antimalarials include chloroquine, hydroxychloroquine, primaquine, artemisinin-based combination therapy (ACT), and atovaquone-proguanil.
 - Treatment depends on species, clinical stability, patient age, and regional antimalarial susceptibility.
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jembatan keledai obat malaria di Indonesia:** Malaria **tanpa komplikasi** = **DHP 3 hari** (+ Primakuin: **1 hari** untuk *P. falciparum*, **14 hari** untuk *P. vivax/ovale* demi membasmi hipnozoit hati). Begitu masuk **malaria berat** = langsung **Artesunat IV**!
+
+> [!tip] Kata Seya
+> **Waspada kontraindikasi Primakuin!** Jangan pernah memberikan **Primakuin** pada **ibu hamil** atau pasien dengan **defisiensi G6PD berat** karena berisiko memicu anemia hemolitik akut yang berbahaya.
+
+> [!tip] Kata Seya
+> **Ingat bentuk khas di mikroskop:** Gametosit berbentuk **pisang/bulan sabit** = ***P. falciparum***; eritrosit membesar dengan **titik Schüffner** = ***P. vivax***!

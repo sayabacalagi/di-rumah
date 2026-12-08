@@ -1,3 +1,11 @@
+---
+title: "Anafilaksis & Syok Anafilaktik"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Anafilaksis"
+---
+
 # Anaphylaxis
 
 **Anaphylaxis** is a severe and life-threatening allergic reaction that occurs rapidly and affects multiple body systems. It is characterized by a sudden onset and can lead to respiratory collapse if not treated promptly. Historically, anaphylactic reactions were categorized as either IgE-mediated or IgE-independent (anaphylactoid) events. However, this distinction has been unified under the single diagnosis of **anaphylaxis** because the clinical presentation and treatment are the same, regardless of the underlying cause.
@@ -43,3 +51,16 @@ Understanding and recognizing the triggers and classification of anaphylaxis is 
 **Sematan:**
 
 [**Anaphylactic Shock**](Anaphylaxis/Anaphylactic%20Shock%205aa795b61bed449b9937698643ca360f.md)
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Aturan nomor 1 di IGD & OSCE:** Jangan tunda **Epinefrin 1:1.000 IM (0,3–0,5 mg dewasa)** di paha anterolateral demi mencari akses infus atau memberi antihistamin/steroid dulu! Antihistamin dan steroid hanya pelengkap.
+
+> [!tip] Kata Seya
+> **Jangan dudukkan atau berdirikan pasien syok anafilaktik!** Baringkan telentang dan tinggikan kedua tungkai—mengubah posisi ke tegak mendadak dapat memicu *empty ventricle syndrome* dan henti jantung.
+
+> [!tip] Kata Seya
+> **Jebakan soal PPDS (pasien minum beta-bloker):** Jika pasien syok anafilaktik rutin minum propranolol/bisoprolol dan tidak membaik dengan epinefrin berulang, siapkan **Glukagon IV** untuk memintas blokade reseptor beta!

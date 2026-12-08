@@ -2,7 +2,6 @@ import {
   CatalogFilterClient,
   type CatalogSystemCard,
 } from "@/components/materi/CatalogFilterClient";
-import { OSCE_CATEGORIES, PREKLINIK_PHASES } from "@/lib/content/curriculum";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 
 const FOCUS_SUMMARY: Record<string, string> = {
@@ -20,10 +19,6 @@ const FOCUS_SUMMARY: Record<string, string> = {
 
 export default function MateriCatalogPage() {
   const systems = getAllOrganSystems();
-  const totalPreklinikBlocks = PREKLINIK_PHASES.reduce(
-    (sum, p) => sum + p.blocks.length,
-    0,
-  );
 
   const cards: CatalogSystemCard[] = systems.map((sys) => ({
     slug: sys.slug,
@@ -38,14 +33,6 @@ export default function MateriCatalogPage() {
 
   return (
     <div className="space-y-12">
-      <header className="space-y-3 py-8 sm:py-14">
-        <p className="dr-eyebrow">Katalog materi</p>
-        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Jelajahi ilmu kedokteran.
-        </h1>
-        
-      </header>
-
       <CatalogFilterClient systems={cards} />
     </div>
   );
