@@ -1,1 +1,0 @@
-# Resistensi Osmotik

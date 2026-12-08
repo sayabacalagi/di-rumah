@@ -1,1 +1,0 @@
-# Darbepoetin Alfa

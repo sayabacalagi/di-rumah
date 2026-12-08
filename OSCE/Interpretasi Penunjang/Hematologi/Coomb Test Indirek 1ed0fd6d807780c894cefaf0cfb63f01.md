@@ -1,1 +1,0 @@
-# Coomb Test Indirek

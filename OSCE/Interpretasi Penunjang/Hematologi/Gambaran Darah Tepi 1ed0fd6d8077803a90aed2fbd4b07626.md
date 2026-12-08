@@ -1,1 +1,0 @@
-# Gambaran Darah Tepi

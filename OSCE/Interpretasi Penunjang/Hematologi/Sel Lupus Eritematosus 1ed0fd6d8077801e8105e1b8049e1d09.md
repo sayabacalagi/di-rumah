@@ -1,1 +1,0 @@
-# Sel Lupus Eritematosus

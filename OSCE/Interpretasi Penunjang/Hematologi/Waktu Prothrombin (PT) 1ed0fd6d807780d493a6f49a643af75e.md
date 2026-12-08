@@ -1,1 +1,0 @@
-# Waktu Prothrombin (PT)

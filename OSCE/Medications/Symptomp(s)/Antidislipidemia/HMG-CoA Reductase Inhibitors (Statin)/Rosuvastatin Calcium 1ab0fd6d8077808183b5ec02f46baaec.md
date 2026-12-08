@@ -1,1 +1,0 @@
-# Rosuvastatin Calcium

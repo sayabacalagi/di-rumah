@@ -551,15 +551,21 @@ interface InternalSystem extends OrganSystem {
 
 const STANDARD_SYSTEM_NAMES: Record<string, string> = {
   endokrin: "Endokrinologi",
+  forensik: "Forensik & Medikolegal",
   gastrointestinal: "Gastrointestinal",
   hematoimmuno: "Hematoimunologi",
+  indera: "Indera (Mata & THT-KL)",
   intergumen: "Integumen",
   kardiovaskular: "Kardiovaskular",
-  nefro: "Nefrologi",
+  muskuloskeletal: "Muskuloskeletal",
+  nefro: "Nefrologi & Urologi",
   neuro: "Neurologi",
   obsgyn: "Obstetri dan Ginekologi",
   osce: "OSCE & Keterampilan Klinis",
+  pediatri: "Pediatri & Neonatal",
+  psikiatri: "Psikiatri",
   pulmo: "Pulmonologi",
+  skn: "Sistem Kesehatan Nasional",
 };
 
 let cachedSystems: InternalSystem[] | null = null;

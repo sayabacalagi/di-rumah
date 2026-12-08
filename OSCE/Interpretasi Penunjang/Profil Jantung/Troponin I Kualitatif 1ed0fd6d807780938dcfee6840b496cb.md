@@ -1,1 +1,0 @@
-# Troponin I Kualitatif

@@ -1,1 +1,0 @@
-# Glukosa 2 Jam Post GTT

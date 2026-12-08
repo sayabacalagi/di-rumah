@@ -1,1 +1,0 @@
-# Imipenem-cilastatin

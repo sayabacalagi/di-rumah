@@ -1,1 +1,0 @@
-# Fosfatase Alkali (AP)

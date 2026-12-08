@@ -11,16 +11,22 @@ import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
 
 const SHORT_SUMMARY: Record<string, string> = {
-  endokrin: "Aksis hormon dan kelainan endokrin klinis.",
-  gastrointestinal: "Saluran cerna, absorpsi, dan gejala GI.",
-  hematoimmuno: "Imunologi dasar dan sel darah.",
-  intergumen: "Struktur kulit dan morfologi lesi.",
-  kardiovaskular: "EKG, BLS/ACLS, dan kasus jantung.",
-  nefro: "Fisiologi nefron dan keseimbangan cairan.",
-  neuro: "Jaras neuroanatomi dan penyakit neurologis.",
-  obsgyn: "Fisiologi maternal dan stase kebidanan.",
-  osce: "Anamnesis, pemeriksaan fisik, dan checklist OSCE.",
-  pulmo: "Ventilasi, pertukaran gas, dan respirasi.",
+  endokrin: "Aksis hormon, metabolisme, nutrisi, dan kelainan endokrin klinis.",
+  forensik: "Visum et Repertum, tanatologi, dan aspek medikolegal.",
+  gastrointestinal: "Saluran cerna, hepatobilier, pankreas, dan gangguan absorpsi.",
+  hematoimmuno: "Imunologi dasar, anemia, koagulasi, dan infeksi sistemik.",
+  indera: "Oftalmologi (mata merah, glaukoma, kornea) serta THT-KL.",
+  intergumen: "Struktur kulit, morfologi lesi, dan dermatologi klinis.",
+  kardiovaskular: "EKG, gagal jantung, hipertensi, BLS/ACLS, dan kasus jantung.",
+  muskuloskeletal: "Artritis, penyakit reumatik, tulang, otot, dan sendi.",
+  nefro: "Fisiologi nefron, ISK, AKI/PGK, batu ginjal, dan urologi.",
+  neuro: "Jaras neuroanatomi, nyeri kepala, kejang, dan penyakit saraf.",
+  obsgyn: "Anatomi–fisiologi maternal, ANC, persalinan, dan ginekologi.",
+  osce: "Anamnesis, pemeriksaan fisik, CXR/EKG, panel lab, obat, dan EBM.",
+  pediatri: "Neonatologi, kegawatan bayi baru lahir, dan kesehatan anak.",
+  psikiatri: "Wawancara status mental, gangguan mood, cemas, dan psikotik.",
+  pulmo: "Ventilasi, TB paru, asma, PPOK, pneumonia, dan efusi pleura.",
+  skn: "Layanan primer, keselamatan pasien, PPI, dan manajemen RS.",
 };
 
 export default async function HomePage() {
