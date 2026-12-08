@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { BookMarked } from "lucide-react";
 import type { CurrentUserProfile, FeedPost, IdentityMode, PostType } from "@/types/social";
 
 export function PostComposer({
@@ -24,25 +25,27 @@ export function PostComposer({
   if (!user) {
     return (
       <div
-        className="rounded-2xl border p-5"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        className="flex flex-wrap items-center justify-between gap-3 border-b py-4"
+        style={{ borderColor: "var(--dr-divider)" }}
       >
-        <p className="font-editorial text-xl">Ada yang ingin ditanyakan atau dibagikan, sejawat?</p>
-        <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-          Masuk dengan @handle untuk ikut berdiskusi, bertanya secara anonim, atau menyimpan catatan belajar.
+        <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
+          Masuk untuk mulai berdiskusi atau mencatat bersama sejawat.
         </p>
-        <div className="mt-4 flex gap-3">
-          <Link
-            href="/auth"
-            className="rounded-xl px-4 py-2 text-xs font-semibold"
-            style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-          >
-            Masuk / Buat @handle
-          </Link>
-        </div>
+        <Link
+          href="/auth"
+          className="rounded-full px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90"
+          style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+        >
+          Masuk
+        </Link>
       </div>
     );
   }
+
+  const initial =
+    identityMode === "anonymous"
+      ? "?"
+      : (user.display_name || user.handle || "S").slice(0, 1).toUpperCase();
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -68,7 +71,7 @@ export function PostComposer({
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.error || "Gagal mengirim postingan.");
+        setError(data.error || "Gagal mengirim.");
         return;
       }
 
@@ -88,98 +91,104 @@ export function PostComposer({
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-2xl border p-5"
-      style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+      className="grid grid-cols-[40px_1fr] gap-3 border-b py-4"
+      style={{ borderColor: "var(--dr-divider)" }}
     >
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap gap-1.5">
-          {(
-            [
-              ["discussion", "Diskusi"],
-              ["note", "Catatan Mini"],
-              ["experience", "Cerita"],
-              ["checkin", "Study Check-in"],
-            ] as [PostType, string][]
-          ).map(([val, label]) => (
-            <button
-              key={val}
-              type="button"
-              onClick={() => setPostType(val)}
-              className="rounded-full px-3 py-1 text-xs font-semibold transition-colors"
-              style={{
-                backgroundColor: postType === val ? "var(--dr-forest)" : "var(--dr-surface-soft)",
-                color: postType === val ? "var(--dr-on-primary)" : "var(--dr-ink)",
-              }}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
-
-        <select
-          aria-label="Mode identitas posting"
-          value={identityMode}
-          onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
-          className="rounded-lg border px-2.5 py-1 text-xs font-semibold outline-none"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-        >
-          <option value="pseudonymous">as @handle</option>
-          <option value="professional">Profesional ({user.display_name})</option>
-          <option value="anonymous">Mode Anonim (Sembunyikan Profil)</option>
-        </select>
+      <div
+        className="font-editorial mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base"
+        style={{
+          backgroundColor:
+            identityMode === "anonymous" ? "var(--dr-surface-soft)" : "var(--dr-forest)",
+          color:
+            identityMode === "anonymous" ? "var(--dr-muted)" : "var(--dr-on-primary)",
+        }}
+      >
+        {initial}
       </div>
 
-      <textarea
-        rows={3}
-        value={content}
-        onChange={(e) => setContent(e.target.value)}
-        placeholder={
-          identityMode === "anonymous"
-            ? "Tanyakan apa saja tanpa takut terlihat bodoh — identitas publikmu disembunyikan..."
-            : "Lagi belajar sistem apa hari ini, sejawat? Bagikan pertanyaan, mnemonik, atau catatan singkat..."
-        }
-        className="w-full resize-none rounded-xl border p-3 text-sm leading-relaxed outline-none"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-      />
-
-      {showRef && (
-        <input
-          type="text"
-          value={referenceSource}
-          onChange={(e) => setReferenceSource(e.target.value)}
-          placeholder="Referensi opsional (cth: Harrison's 21st ed, PPK IDI, DOI/PMID)"
-          className="mt-2 w-full rounded-xl border px-3 py-2 text-xs outline-none"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+      <div className="min-w-0 space-y-2.5">
+        <label htmlFor="feed-composer-input" className="sr-only">
+          Tulis postingan baru
+        </label>
+        <textarea
+          id="feed-composer-input"
+          rows={2}
+          value={content}
+          onChange={(e) => setContent(e.target.value)}
+          placeholder={
+            identityMode === "anonymous"
+              ? "Tanya secara anonim… (tanpa data identitas pasien)"
+              : "Bagikan catatan, pertanyaan, atau kasus hari ini…"
+          }
+          className="w-full resize-none bg-transparent py-1 text-[15px] leading-relaxed outline-none placeholder:opacity-60"
+          style={{ color: "var(--dr-ink)" }}
         />
-      )}
 
-      {error && (
-        <p className="mt-2 text-xs font-semibold text-red-700 dark:text-red-300">{error}</p>
-      )}
+        {showRef && (
+          <input
+            type="text"
+            value={referenceSource}
+            onChange={(e) => setReferenceSource(e.target.value)}
+            placeholder="Referensi (cth: Harrison 21st ed, PPK IDI, DOI)"
+            className="w-full border-b bg-transparent pb-1.5 text-xs outline-none"
+            style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
+          />
+        )}
 
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-3">
+        {error && (
+          <p className="text-xs font-medium text-red-700 dark:text-red-300">{error}</p>
+        )}
+
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div className="flex flex-wrap items-center gap-3 text-xs" style={{ color: "var(--dr-muted)" }}>
+            <select
+              aria-label="Jenis kiriman"
+              value={postType}
+              onChange={(e) => setPostType(e.target.value as PostType)}
+              className="bg-transparent font-medium outline-none"
+              style={{ color: "var(--dr-forest)" }}
+            >
+              <option value="discussion">Diskusi</option>
+              <option value="note">Catatan</option>
+              <option value="experience">Cerita</option>
+              <option value="checkin">Check-in</option>
+            </select>
+
+            <span aria-hidden="true">·</span>
+
+            <select
+              aria-label="Mode identitas"
+              value={identityMode}
+              onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
+              className="bg-transparent font-medium outline-none"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              <option value="pseudonymous">@{user.handle.replace(/^@+/, "")}</option>
+              <option value="professional">{user.display_name}</option>
+              <option value="anonymous">Anonim</option>
+            </select>
+
+            <button
+              type="button"
+              onClick={() => setShowRef((v) => !v)}
+              title="Tambah referensi"
+              aria-label="Tambah referensi"
+              className="inline-flex items-center gap-1 transition-opacity hover:opacity-80"
+              style={{ color: showRef ? "var(--dr-forest)" : "var(--dr-muted)" }}
+            >
+              <BookMarked className="h-3.5 w-3.5" />
+            </button>
+          </div>
+
           <button
-            type="button"
-            onClick={() => setShowRef((v) => !v)}
-            className="text-xs font-semibold hover:underline"
-            style={{ color: "var(--dr-forest)" }}
+            type="submit"
+            disabled={submitting || content.trim().length < 3}
+            className="rounded-full px-4 py-1.5 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-40"
+            style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
-            {showRef ? "Sembunyikan Referensi" : "+ Tambah Referensi"}
+            {submitting ? "Mengirim…" : "Kirim"}
           </button>
-          <span className="text-[11px]" style={{ color: "var(--dr-muted)" }}>
-            Jaga privasi pasien: tanpa nama/foto/no. RM.
-          </span>
         </div>
-
-        <button
-          type="submit"
-          disabled={submitting || content.trim().length < 3}
-          className="rounded-xl px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-50"
-          style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-        >
-          {submitting ? "Mengirim..." : "Kirim ke Feed"}
-        </button>
       </div>
     </form>
   );

@@ -57,28 +57,17 @@ export default async function FeedPage() {
     hasMore && initialPosts.length > 0 ? initialPosts[initialPosts.length - 1].created_at : null;
 
   return (
-    <div className="space-y-6">
-      <header className="flex flex-wrap items-end justify-between gap-3 border-b pb-5" style={{ borderColor: "var(--dr-border)" }}>
-        <div>
-          <p
-            className="text-xs font-bold tracking-widest uppercase"
-            style={{ color: "var(--dr-terracotta)" }}
-          >
-            LINI MASA SEJAWAT
-          </p>
-          <h1 className="font-editorial mt-1 text-3xl sm:text-4xl">
-            Diskusi, catatan, &amp; pencapaian belajar.
-          </h1>
-          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Ruang berbagi refleksi blok, laporan Posttest, dan saling menyemangati antar sejawat.
-          </p>
-        </div>
+    <div className="mx-auto max-w-[620px]">
+      <header className="flex items-baseline justify-between gap-4 pb-4 pt-2 sm:pt-4">
+        <h1 className="font-editorial text-3xl leading-none tracking-tight sm:text-4xl">
+          Feed
+        </h1>
         <Link
           href="/ranking"
-          className="text-xs font-semibold hover:underline"
+          className="text-xs font-medium hover:underline sm:text-sm"
           style={{ color: "var(--dr-forest)" }}
         >
-          Lihat Peringkat Posttest →
+          Peringkat
         </Link>
       </header>
 

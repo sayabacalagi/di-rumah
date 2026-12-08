@@ -7,17 +7,17 @@ import { PostComposer } from "./PostComposer";
 
 const TABS = [
   { id: "all", label: "Terbaru" },
-  { id: "achievement", label: "Pencapaian" },
   { id: "discussion", label: "Diskusi" },
-  { id: "note", label: "Catatan Mini" },
+  { id: "note", label: "Catatan" },
+  { id: "achievement", label: "Pencapaian" },
   { id: "experience", label: "Cerita" },
 ];
 
 const SCOPES = [
-  { id: "all", label: "Semua Sejawat" },
+  { id: "all", label: "Semua" },
   { id: "preklinik", label: "Preklinik" },
-  { id: "koas", label: "Klinik / Koas" },
-  { id: "campus", label: "Satu Kampus" },
+  { id: "koas", label: "Koas" },
+  { id: "campus", label: "Satu kampus" },
 ];
 
 export function FeedClient({
@@ -65,7 +65,72 @@ export function FeedClient({
   }
 
   return (
-    <div className="space-y-5">
+    <div>
+      {/* Tab garis bawah gaya X + Scope dropdown ringkas */}
+      <div
+        className="flex items-center justify-between gap-3 border-b"
+        style={{ borderColor: "var(--dr-divider)" }}
+      >
+        <div
+          role="tablist"
+          aria-label="Filter jenis feed"
+          className="flex items-center gap-5 overflow-x-auto"
+        >
+          {TABS.map((t) => {
+            const active = activeTab === t.id;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => {
+                  setActiveTab(t.id);
+                  void fetchFeed(t.id, activeScope, null, false);
+                }}
+                className="relative shrink-0 pb-3 pt-1 text-sm transition-colors"
+                style={{
+                  color: active ? "var(--dr-ink)" : "var(--dr-muted)",
+                  fontWeight: active ? 600 : 500,
+                }}
+              >
+                {t.label}
+                {active && (
+                  <span
+                    className="absolute inset-x-0 bottom-0 h-[2px] rounded-full"
+                    style={{ backgroundColor: "var(--dr-forest)" }}
+                  />
+                )}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="shrink-0 pb-2">
+          <label htmlFor="feed-scope-select" className="sr-only">
+            Ruang lingkup feed
+          </label>
+          <select
+            id="feed-scope-select"
+            value={activeScope}
+            onChange={(e) => {
+              const next = e.target.value;
+              setActiveScope(next);
+              void fetchFeed(activeTab, next, null, false);
+            }}
+            className="bg-transparent text-xs font-medium outline-none"
+            style={{ color: "var(--dr-muted)" }}
+          >
+            {SCOPES.map((sc) => (
+              <option key={sc.id} value={sc.id}>
+                {sc.label}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      {/* Inline Composer menyatu dengan timeline */}
       <PostComposer
         user={currentUser}
         onCreated={(newPost) => {
@@ -73,99 +138,46 @@ export function FeedClient({
         }}
       />
 
-      <div className="space-y-2.5 border-b pb-3" style={{ borderColor: "var(--dr-border)" }}>
-        <div className="flex gap-1.5 overflow-x-auto">
-          {TABS.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => {
-                setActiveTab(t.id);
-                void fetchFeed(t.id, activeScope, null, false);
-              }}
-              className="shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors"
-              style={{
-                backgroundColor: activeTab === t.id ? "var(--dr-forest)" : "var(--dr-surface)",
-                color: activeTab === t.id ? "var(--dr-on-primary)" : "var(--dr-muted)",
-              }}
-            >
-              {t.label}
-            </button>
-          ))}
-        </div>
-
-        <div className="flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 text-[11px] font-semibold" style={{ color: "var(--dr-muted)" }}>
-            Ruang lingkup:
-          </span>
-          {SCOPES.map((sc) => (
-            <button
-              key={sc.id}
-              type="button"
-              onClick={() => {
-                setActiveScope(sc.id);
-                void fetchFeed(activeTab, sc.id, null, false);
-              }}
-              className="rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition-colors"
-              style={{
-                borderColor: activeScope === sc.id ? "var(--dr-terracotta)" : "var(--dr-border)",
-                backgroundColor:
-                  activeScope === sc.id ? "var(--dr-surface-soft)" : "var(--dr-surface)",
-                color: activeScope === sc.id ? "var(--dr-ink)" : "var(--dr-muted)",
-              }}
-            >
-              {sc.label}
-            </button>
-          ))}
-        </div>
-      </div>
-
       {infoMsg && (
         <div
-          className="rounded-xl border px-4 py-3 text-xs"
-          style={{
-            borderColor: "var(--dr-border)",
-            backgroundColor: "var(--dr-surface-soft)",
-            color: "var(--dr-ink)",
-          }}
+          className="border-b py-3 text-xs"
+          style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
         >
           {infoMsg}
         </div>
       )}
 
+      {/* Flat stream tanpa kartu ber-border */}
       {posts.length === 0 && !loading ? (
-        <div
-          className="rounded-2xl border border-dashed p-8 text-center"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <p className="font-editorial text-xl">Sepertinya masih sepi di sini.</p>
+        <div className="py-16 text-center">
+          <p className="font-editorial text-xl">Belum ada kiriman.</p>
           <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Mau mulai percakapan pertama atau bagikan pencapaian Posttest-mu hari ini?
+            Mulai percakapan pertama hari ini.
           </p>
         </div>
       ) : (
-        <div className="space-y-4">
+        <div>
           {posts.map((post) => (
             <PostCard key={post.id} post={post} onDelete={handleDelete} />
           ))}
         </div>
       )}
 
-      <div className="py-4 text-center">
+      <div className="py-8 text-center">
         {cursor ? (
           <button
             type="button"
             disabled={loading}
             onClick={() => void fetchFeed(activeTab, activeScope, cursor, true)}
-            className="rounded-xl border px-4 py-2 text-xs font-semibold disabled:opacity-50"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+            className="rounded-full border px-5 py-2 text-xs font-medium transition-opacity hover:opacity-80 disabled:opacity-50"
+            style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
           >
-            {loading ? "Memuat..." : "Muat postingan sebelumnya"}
+            {loading ? "Memuat…" : "Muat sebelumnya"}
           </button>
         ) : (
           posts.length > 0 && (
             <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-              Kamu sudah membaca semuanya. Tenang, dunia kedokteran tidak akan selesai hari ini.
+              Semua kiriman sudah ditampilkan.
             </p>
           )
         )}

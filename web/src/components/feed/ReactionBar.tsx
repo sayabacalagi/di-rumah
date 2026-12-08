@@ -1,12 +1,10 @@
 "use client";
 
+import { useEffect, useState } from "react";
+import { Bookmark, Heart, MessageCircle, SmilePlus } from "lucide-react";
 import type { ReactionSummary } from "@/types/social";
 
-import { useEffect, useState } from "react";
-import { Bookmark, MessageCircle } from "lucide-react";
-
-const REACTIONS = [
-  { key: "appreciate", emoji: "❤️", label: "Appreciate" },
+const EXTRA_REACTIONS = [
   { key: "learned", emoji: "🧠", label: "Learned" },
   { key: "helpful", emoji: "💡", label: "Helpful" },
   { key: "support", emoji: "🫂", label: "Support" },
@@ -26,9 +24,18 @@ export function ReactionBar({
   onToggleComments: () => void;
   commentCount?: number;
 }) {
-  const [counts, setCounts] = useState<Record<string, number>>(initialSummary?.counts ?? { appreciate: 0, learned: 0, helpful: 0, support: 0, relatable: 0 });
+  const [counts, setCounts] = useState<Record<string, number>>(
+    initialSummary?.counts ?? {
+      appreciate: 0,
+      learned: 0,
+      helpful: 0,
+      support: 0,
+      relatable: 0,
+    }
+  );
   const [mine, setMine] = useState<string[]>(initialSummary?.mine ?? []);
   const [bookmarked, setBookmarked] = useState(initialSummary?.bookmarked ?? false);
+  const [pickerOpen, setPickerOpen] = useState(false);
   const [notice, setNotice] = useState("");
 
   useEffect(() => {
@@ -86,75 +93,125 @@ export function ReactionBar({
     setBookmarked(Boolean(data.bookmarked));
   }
 
+  const appreciateMine = mine.includes("appreciate");
+  const appreciateCount = counts.appreciate ?? 0;
+  const activeExtras = EXTRA_REACTIONS.filter(
+    (r) => (counts[r.key] ?? 0) > 0 || mine.includes(r.key)
+  );
+
   return (
-    <div className="mt-4 space-y-2 border-t pt-3" style={{ borderColor: "var(--dr-border)" }}>
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-1.5">
-          {REACTIONS.map((r) => {
+    <div className="mt-2.5 space-y-1.5">
+      <div className="-ml-1.5 flex flex-wrap items-center gap-5 text-xs">
+        {/* Balas / Diskusi */}
+        <button
+          type="button"
+          onClick={onToggleComments}
+          aria-label="Buka diskusi"
+          className="inline-flex items-center gap-1.5 rounded-full px-1.5 py-1 transition-opacity hover:opacity-80"
+          style={{
+            color: commentsOpen ? "var(--dr-forest)" : "var(--dr-muted)",
+          }}
+        >
+          <MessageCircle className="h-4 w-4" />
+          {commentCount > 0 && <span className="dr-tabular">{commentCount}</span>}
+        </button>
+
+        {/* Apresiasi utama (1-klik gaya X) */}
+        <button
+          type="button"
+          onClick={() => void toggleReaction("appreciate")}
+          aria-label="Apresiasi"
+          className="inline-flex items-center gap-1.5 rounded-full px-1.5 py-1 transition-opacity hover:opacity-80"
+          style={{
+            color: appreciateMine ? "var(--dr-terracotta)" : "var(--dr-muted)",
+          }}
+        >
+          <Heart className="h-4 w-4" fill={appreciateMine ? "currentColor" : "none"} />
+          {appreciateCount > 0 && <span className="dr-tabular">{appreciateCount}</span>}
+        </button>
+
+        {/* Reaksi tambahan yang sudah ada angkanya */}
+        {activeExtras.map((r) => {
+          const isMine = mine.includes(r.key);
+          const cnt = counts[r.key] ?? 0;
+          return (
+            <button
+              key={r.key}
+              type="button"
+              title={r.label}
+              onClick={() => void toggleReaction(r.key)}
+              className="inline-flex items-center gap-1 rounded-full px-1.5 py-1 transition-opacity hover:opacity-80"
+              style={{
+                color: isMine ? "var(--dr-forest)" : "var(--dr-muted)",
+                fontWeight: isMine ? 600 : 400,
+              }}
+            >
+              <span className="text-[13px] leading-none">{r.emoji}</span>
+              {cnt > 0 && <span className="dr-tabular">{cnt}</span>}
+            </button>
+          );
+        })}
+
+        {/* Picker reaksi medis lain */}
+        <button
+          type="button"
+          onClick={() => setPickerOpen((v) => !v)}
+          aria-label="Reaksi lainnya"
+          title="Reaksi lainnya"
+          className="inline-flex items-center rounded-full px-1.5 py-1 transition-opacity hover:opacity-80"
+          style={{ color: pickerOpen ? "var(--dr-forest)" : "var(--dr-muted)" }}
+        >
+          <SmilePlus className="h-4 w-4" />
+        </button>
+
+        {/* Simpan */}
+        <button
+          type="button"
+          onClick={() => void toggleBookmark()}
+          aria-label={bookmarked ? "Hapus dari tersimpan" : "Simpan"}
+          title={bookmarked ? "Tersimpan" : "Simpan"}
+          className="ml-auto inline-flex items-center rounded-full px-1.5 py-1 transition-opacity hover:opacity-80"
+          style={{
+            color: bookmarked ? "var(--dr-forest)" : "var(--dr-muted)",
+          }}
+        >
+          <Bookmark className="h-4 w-4" fill={bookmarked ? "currentColor" : "none"} />
+        </button>
+      </div>
+
+      {pickerOpen && (
+        <div
+          className="inline-flex items-center gap-1 rounded-full border px-2 py-1"
+          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        >
+          {EXTRA_REACTIONS.map((r) => {
             const isMine = mine.includes(r.key);
-            const cnt = counts[r.key] ?? 0;
             return (
               <button
                 key={r.key}
                 type="button"
                 title={r.label}
-                onClick={() => void toggleReaction(r.key)}
-                className="inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors"
+                onClick={() => {
+                  void toggleReaction(r.key);
+                  setPickerOpen(false);
+                }}
+                className="rounded-full px-2 py-0.5 text-sm transition-transform hover:scale-110"
                 style={{
-                  borderColor: isMine ? "var(--dr-forest)" : "var(--dr-border)",
                   backgroundColor: isMine ? "var(--dr-surface-soft)" : "transparent",
-                  color: isMine ? "var(--dr-forest)" : "var(--dr-muted)",
                 }}
               >
-                <span>{r.emoji}</span>
-                {cnt > 0 && <span>{cnt}</span>}
+                {r.emoji}
               </button>
             );
           })}
         </div>
+      )}
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onToggleComments}
-            className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors"
-            style={{
-              backgroundColor: commentsOpen ? "var(--dr-surface-soft)" : "transparent",
-              color: commentsOpen ? "var(--dr-forest)" : "var(--dr-muted)",
-            }}
-          >
-            <MessageCircle className="h-3.5 w-3.5" />
-            <span>Diskusi</span>
-            {commentCount > 0 && (
-              <span
-                className="rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none tabular-nums"
-                style={{
-                  backgroundColor: "var(--dr-forest)",
-                  color: "var(--dr-on-primary)",
-                }}
-              >
-                {commentCount}
-              </span>
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => void toggleBookmark()}
-            aria-label="Simpan ke koleksi"
-            className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors"
-            style={{
-              backgroundColor: bookmarked ? "var(--dr-surface-soft)" : "transparent",
-              color: bookmarked ? "var(--dr-forest)" : "var(--dr-muted)",
-            }}
-          >
-            <Bookmark className="h-3.5 w-3.5" fill={bookmarked ? "currentColor" : "none"} />
-            <span>{bookmarked ? "Tersimpan" : "Simpan"}</span>
-          </button>
-        </div>
-      </div>
-
-      {notice && <p className="text-[11px] font-semibold" style={{ color: "var(--dr-terracotta)" }}>{notice}</p>}
+      {notice && (
+        <p className="text-xs" style={{ color: "var(--dr-terracotta)" }}>
+          {notice}
+        </p>
+      )}
     </div>
   );
 }
