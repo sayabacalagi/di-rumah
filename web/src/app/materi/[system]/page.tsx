@@ -3,19 +3,6 @@ import { notFound } from "next/navigation";
 import { ChevronDown } from "lucide-react";
 import { getOrganSystem, type LessonItem } from "@/lib/content/obsidian";
 
-const STAGE_LABEL_BY_SLUG: Record<string, string> = {
-  endokrin: "Preklinik & Koas",
-  gastrointestinal: "Preklinik & Koas",
-  hematoimmuno: "Preklinik",
-  intergumen: "Preklinik",
-  kardiovaskular: "Klinis & Koas",
-  nefro: "Preklinik",
-  neuro: "Preklinik & Koas",
-  obsgyn: "Klinis & Koas",
-  osce: "Preklinik & Koas",
-  pulmo: "Preklinik & Koas",
-};
-
 function groupLessons(lessons: LessonItem[]): Array<{ name: string; items: LessonItem[] }> {
   const map = new Map<string, LessonItem[]>();
   for (const ls of lessons) {
@@ -36,7 +23,7 @@ export default async function SystemDetailPage({
   const sys = getOrganSystem(system);
   if (!sys) notFound();
 
-  const stageLabel = STAGE_LABEL_BY_SLUG[sys.slug] ?? "Preklinik & Koas";
+  const stageLabel = "Preklinik & Koas";
   const groups = groupLessons(sys.lessons);
   const showGroupHeadings =
     groups.length > 1 ||
