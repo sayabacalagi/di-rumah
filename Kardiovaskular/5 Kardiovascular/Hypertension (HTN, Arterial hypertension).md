@@ -1,3 +1,11 @@
+---
+title: "Hipertensi (Hypertension)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Hipertensi"
+---
+
 # Hypertension (HTN, Arterial hypertension)
 
 <aside>
@@ -248,3 +256,16 @@ Target Pengobatan:
 </aside>
 
 [**Increased Intracranial Pressure (ICP)**](Hypertension%20(HTN,%20Arterial%20hypertension)/Increased%20Intracranial%20Pressure%20(ICP)%201060fd6d807780b3bec7f96db1ee4298.md)
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Ingat larangan keras obat hipertensi di kehamilan:** Jangan pernah meresepkan **ACE inhibitor atau ARB** pada ibu hamil (teratogenik pada ginjal janin)! Pilihan amannya: **Metildopa, Labetalol, atau Nifedipin lepas lambat**.
+
+> [!tip] Kata Seya
+> **Awas jebakan IGD (Hipertensi Urgensi vs Emergensi):** Keduanya punya TD >= 180/120 mmHg, bedanya **Emergensi** disertai **kerusakan organ target akut** (butuh obat IV titrasi, turunkan MAP maksimal **20–25%** di jam pertama). Jangan lagi memakai nifedipin sublingual!
+
+> [!tip] Kata Seya
+> **Clue soal hipertensi sekunder:** Pasien muda/resisten 3 obat + **hipokalemia spontan**? Langsung curigai **Hiperaldosteronisme Primer (Sindrom Conn)** dan periksa rasio Aldosteron-Renin (ARR)!

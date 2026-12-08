@@ -1,3 +1,11 @@
+---
+title: "Gagal Jantung (Heart Failure)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Gagal Jantung"
+---
+
 # Heart Failure
 
 <aside>
@@ -163,3 +171,16 @@ Gagal jantung didiagnosis jika terdapat **dua kriteria mayor** atau **satu krite
 ## Penanganan
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Hafalan wajib 4 pilar terapi HFrEF (*Fantastic Four*):** **ARNI/ACEi/ARB + Beta-bloker + MRA (Spironolakton) + SGLT2 inhibitor**. Keempatnya menurunkan mortalitas—sedangkan furosemid hanya meredakan gejala kongesti!
+
+> [!tip] Kata Seya
+> **Awas kontraindikasi obat di HFrEF:** Hindari **NSAID** (bikin retensi air & gagal ginjal) serta **verapamil/diltiazem** (inotropik negatif yang memperburuk dekompensasi jantung)!
+
+> [!tip] Kata Seya
+> **Cara cepat membaca profil gagal jantung akut di IGD:** Cek 2 hal—**Basah/Kering** (kongesti paru/edema?) dan **Hangat/Dingin** (perfusi perifer?). *Warm & Wet* = diuretik + vasodilator; *Cold & Wet* = inotropik/vasopresor dulu!

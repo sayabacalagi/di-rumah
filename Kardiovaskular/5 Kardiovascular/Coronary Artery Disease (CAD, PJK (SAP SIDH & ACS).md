@@ -1,3 +1,11 @@
+---
+title: "Penyakit Jantung Koroner (CAD) & Sindrom Koroner Akut (ACS)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest CAD dan Sindrom Koroner Akut"
+---
+
 # Coronary Artery Disease (CAD, PJK (SAP/SIDH & ACS))
 
 <aside>
@@ -268,3 +276,16 @@ Terapi farmakologis untuk Angina Pectoris Stabil dibagi menjadi beberapa kelompo
 </aside>
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Aturan emas 10 menit pertama di IGD:** Pasien nyeri dada khas koroner wajib **EKG 12 sadapan <= 10 menit** dan langsung kunyah **Aspirin 160–325 mg** (jangan tunggu hasil troponin bila EKG sudah ST-elevasi!).
+
+> [!tip] Kata Seya
+> **Jebakan klasik STEMI Inferior (II, III, aVF):** Selalu cek sadapan kanan (**V4R**)! Jika ada **infark ventrikel kanan** (hipotensi + JVP naik + paru bersih), **JANGAN berikan nitrogliserin atau diuretik** karena bisa memicu syok berat akibat *preload* anjlok!
+
+> [!tip] Kata Seya
+> **Update penting oksigen di SKA:** Jangan refleks pasang oksigen bila **SpO2 >= 90%** dan pasien tidak sesak—hiperoksia justru dapat menyempitkan arteri koroner!

@@ -1,3 +1,11 @@
+---
+title: "Stroke (Iskemik & Hemoragik)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Stroke"
+---
+
 # Stroke
 
 <aside>
@@ -270,3 +278,16 @@ These age and gender-related risk factors highlight the need for tailored preven
 [**VAN Assessment**](Stroke/VAN%20Assessment%201070fd6d807780158bc7dbe5153028e6.md)
 
 [**Cincinnati Stroke Scale**](Stroke/Cincinnati%20Stroke%20Scale%2019136ee7471c40cda793eaeb254c7e30.md)
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Dua hal paling pertama saat pasien suspek stroke masuk IGD:** (1) Cek **gula darah sewaktu** (singkirkan hipoglikemia sebagai *stroke mimic*), dan (2) **CT scan kepala non-kontras cito** untuk membedakan iskemik vs hemoragik!
+
+> [!tip] Kata Seya
+> **Awas jebakan tekanan darah di stroke iskemik akut:** Jika **tidak** trombolisis, terapkan *permissive hypertension* (jangan turunkan TD kecuali **>= 220/120 mmHg**). Jika **akan** trombolisis IV, TD wajib diturunkan **< 185/110 mmHg** dulu!
+
+> [!tip] Kata Seya
+> **Ingat jendela emas reperfusi stroke iskemik:** Trombolisis IV (Alteplase/Tenekteplase) **<= 4,5 jam** sejak *last known well*; sedangkan **Trombektomi Mekanik** untuk oklusi pembuluh besar (LVO) dapat bermanfaat hingga **24 jam** bila penumbra masih luas!
