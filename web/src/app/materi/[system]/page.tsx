@@ -1,6 +1,31 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getOrganSystem } from "@/lib/content/obsidian";
+import { ChevronDown } from "lucide-react";
+import { getOrganSystem, type LessonItem } from "@/lib/content/obsidian";
+
+const STAGE_LABEL_BY_SLUG: Record<string, string> = {
+  endokrin: "Preklinik & Koas",
+  gastrointestinal: "Preklinik & Koas",
+  hematoimmuno: "Preklinik",
+  intergumen: "Preklinik",
+  kardiovaskular: "Klinis & Koas",
+  nefro: "Preklinik",
+  neuro: "Preklinik & Koas",
+  obsgyn: "Klinis & Koas",
+  osce: "Preklinik & Koas",
+  pulmo: "Preklinik & Koas",
+};
+
+function groupLessons(lessons: LessonItem[]): Array<{ name: string; items: LessonItem[] }> {
+  const map = new Map<string, LessonItem[]>();
+  for (const ls of lessons) {
+    const key = (ls.group || "Umum").trim();
+    const list = map.get(key) ?? [];
+    list.push(ls);
+    map.set(key, list);
+  }
+  return Array.from(map.entries()).map(([name, items]) => ({ name, items }));
+}
 
 export default async function SystemDetailPage({
   params,
@@ -11,53 +36,111 @@ export default async function SystemDetailPage({
   const sys = getOrganSystem(system);
   if (!sys) notFound();
 
-  return (
-    <div className="space-y-6">
-      <nav className="text-xs" style={{ color: "var(--dr-muted)" }}>
-        <Link href="/materi" className="font-semibold hover:underline" style={{ color: "var(--dr-forest)" }}>
-          Katalog Materi
-        </Link>{" "}
-        / <span>{sys.name}</span>
-      </nav>
+  const stageLabel = STAGE_LABEL_BY_SLUG[sys.slug] ?? "Preklinik & Koas";
+  const groups = groupLessons(sys.lessons);
+  const showGroupHeadings =
+    groups.length > 1 ||
+    (groups.length === 1 &&
+      groups[0].name.toLowerCase() !== "umum" &&
+      groups[0].name.toLowerCase() !== sys.name.toLowerCase());
 
-      <header>
-        <h1 className="font-editorial text-3xl">Sistem {sys.name}</h1>
-        <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-          Pilih submateri untuk memulai Pretest, membaca ringkasan + Broty, lalu mengunci skor Posttest.
+  return (
+    <div className="space-y-12">
+      <header className="space-y-3 py-4 sm:py-8">
+        <nav aria-label="Breadcrumb" className="dr-meta-row">
+          <Link
+            href="/materi"
+            className="font-medium hover:underline"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            Katalog materi
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span>{sys.name}</span>
+        </nav>
+
+        <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
+          Sistem {sys.name}
+        </h1>
+        <p className="max-w-[65ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+          Pilih submateri untuk mulai pretest.
+        </p>
+        <p className="dr-meta-row dr-tabular pt-0.5">
+          <span>{sys.lessons.length} submateri</span>
+          <span aria-hidden="true">·</span>
+          <span>{stageLabel}</span>
         </p>
       </header>
 
-      <div className="space-y-3">
-        {sys.lessons.map((ls) => (
-          <Link
-            key={ls.slug}
-            href={`/materi/${sys.slug}/${ls.slug}`}
-            className="flex items-center justify-between gap-4 rounded-2xl border p-4 transition-colors hover:border-emerald-700/50"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-          >
-            <div>
-              <h2 className="text-sm font-bold">{ls.title}</h2>
-              <p className="mt-0.5 text-xs" style={{ color: "var(--dr-muted)" }}>
-                {ls.group} • {ls.questionCount > 0 ? `${ls.questionCount} Soal Pre/Posttest` : "Materi Bacaan"}
-              </p>
+      <div className="space-y-10">
+        {groups.map((grp) => (
+          <section key={grp.name} className="space-y-4">
+            {showGroupHeadings && (
+              <h2 className="font-editorial text-2xl leading-snug">{grp.name}</h2>
+            )}
+
+            <div className="dr-card overflow-hidden">
+              <ul className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
+                {grp.items.map((ls) => (
+                  <li key={ls.slug}>
+                    <Link
+                      href={`/materi/${sys.slug}/${ls.slug}`}
+                      className="group flex items-center justify-between gap-4 px-5 py-4 transition-colors hover:bg-[var(--dr-surface-soft)] sm:px-6"
+                    >
+                      <div className="min-w-0 space-y-1">
+                        <h3 className="text-base font-medium leading-snug group-hover:underline">
+                          {ls.title}
+                        </h3>
+                        <p className="dr-meta-row dr-tabular">
+                          <span>{ls.group}</span>
+                          <span aria-hidden="true">·</span>
+                          <span>
+                            {ls.questionCount > 0
+                              ? `${ls.questionCount} soal pre/posttest`
+                              : "Materi bacaan"}
+                          </span>
+                        </p>
+                      </div>
+
+                      <span
+                        className="shrink-0 text-sm font-medium"
+                        style={{ color: "var(--dr-forest)" }}
+                      >
+                        Buka
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <span className="shrink-0 text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
-              Buka →
-            </span>
-          </Link>
+          </section>
         ))}
       </div>
 
       {sys.landingHtml && (
-        <details
-          className="rounded-2xl border p-5"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <summary className="cursor-pointer text-sm font-bold">
-            Peta Kompetensi SKDI &amp; Catatan Pengantar {sys.name}
-          </summary>
-          <div className="mt-4" dangerouslySetInnerHTML={{ __html: sys.landingHtml }} />
-        </details>
+        <section aria-label={`Peta kompetensi dan catatan pengantar ${sys.name}`}>
+          <details className="dr-card group overflow-hidden">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 sm:px-6">
+              <div className="space-y-1">
+                <p className="dr-eyebrow">Peta kompetensi</p>
+                <h2 className="font-editorial text-xl leading-snug sm:text-2xl">
+                  Peta kompetensi SKDI &amp; catatan pengantar {sys.name}
+                </h2>
+              </div>
+              <ChevronDown
+                className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180"
+                style={{ color: "var(--dr-muted)" }}
+                aria-hidden="true"
+              />
+            </summary>
+
+            <div
+              className="dr-article-content dr-landing-editorial border-t px-5 py-8 sm:px-8"
+              style={{ borderColor: "var(--dr-divider)" }}
+              dangerouslySetInnerHTML={{ __html: sys.landingHtml }}
+            />
+          </details>
+        </section>
       )}
     </div>
   );
