@@ -26,17 +26,16 @@ export default async function RankingPage() {
   });
 
   return (
-    <div className="space-y-6">
-      <header>
-        <p
-          className="text-xs font-bold tracking-widest uppercase"
-          style={{ color: "var(--dr-terracotta)" }}
-        >
-          TOP GLOBAL POSTTEST
+    <div className="space-y-10">
+      <header className="space-y-2.5 py-6 sm:py-10">
+        <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
+          Papan peringkat
+        </h1>
+        <p className="max-w-[65ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+          Kompetisi sehat lintas kampus berbasis skor posttest percobaan pertama.
         </p>
-        <h1 className="font-editorial mt-1 text-3xl">Papan Peringkat Sejawat</h1>
-        <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-          Kompetisi sehat lintas kampus berbasis skor Posttest percobaan pertama yang dinilai di server.
+        <p className="dr-meta-row pt-0.5">
+          <span>Skor dikunci di server</span>
         </p>
       </header>
 

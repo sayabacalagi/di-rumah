@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Medal, Sparkles, Trophy } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import type {
   RankingPeriod,
   RankingResponse,
@@ -11,11 +11,27 @@ import type {
 
 const STAGE_LABEL: Record<string, string> = {
   preklinik: "Preklinik",
-  koas: "Klinik / Koas",
+  koas: "Klinik & Koas",
   internship: "Internship",
   dokter: "Dokter",
   umum: "Umum",
 };
+
+const PERIOD_TABS = [
+  { id: "all", label: "Sepanjang waktu" },
+  { id: "monthly", label: "Bulan ini" },
+] as const;
+
+const SCOPE_TABS = [
+  { id: "global", label: "Semua" },
+  { id: "preklinik", label: "Preklinik" },
+  { id: "koas", label: "Klinik & Koas" },
+  { id: "campus", label: "Per universitas" },
+] as const;
+
+function cleanHandle(handle: string): string {
+  return handle.replace(/^@+/, "");
+}
 
 export function RankingClient({
   initialData,
@@ -49,322 +65,294 @@ export function RankingClient({
     }
   }
 
-  const topThree = data.entries.slice(0, 3);
-  const restEntries = data.entries.slice(3);
   const availableCampuses = Array.from(
     new Set([...(userCampus ? [userCampus] : []), ...data.campuses])
   ).sort((a, b) => a.localeCompare(b, "id"));
 
   return (
     <div className="space-y-6">
-      <div
-        className="space-y-3 rounded-2xl border p-4"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-      >
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex gap-1.5 rounded-xl p-1" style={{ backgroundColor: "var(--dr-surface-soft)" }}>
-            {(
-              [
-                { id: "all", label: "All-Time" },
-                { id: "monthly", label: "Bulan Ini" },
-              ] as const
-            ).map((p) => (
-              <button
-                key={p.id}
-                type="button"
-                onClick={() => {
-                  setPeriod(p.id);
-                  void loadRanking(p.id, scope, campus);
-                }}
-                className="rounded-lg px-3.5 py-1.5 text-xs font-semibold transition-colors"
-                style={{
-                  backgroundColor: period === p.id ? "var(--dr-surface)" : "transparent",
-                  color: period === p.id ? "var(--dr-forest)" : "var(--dr-muted)",
-                }}
-              >
-                {p.label}
-              </button>
-            ))}
-          </div>
-
-          <span className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-            {loading ? "Memperbarui..." : `${data.totalParticipants} sejawat terdata`}
-          </span>
-        </div>
-
-        <div className="flex flex-wrap gap-1.5">
-          {(
-            [
-              { id: "global", label: "Top Global" },
-              { id: "preklinik", label: "Preklinik" },
-              { id: "koas", label: "Klinik / Koas" },
-              { id: "campus", label: "Per Universitas" },
-            ] as const
-          ).map((sc) => (
-            <button
-              key={sc.id}
-              type="button"
-              onClick={() => {
-                const targetCampus =
-                  sc.id === "campus" ? campus || availableCampuses[0] || "" : campus;
-                setScope(sc.id);
-                if (sc.id === "campus" && !campus && targetCampus) setCampus(targetCampus);
-                void loadRanking(period, sc.id, targetCampus);
-              }}
-              className="rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors"
-              style={{
-                backgroundColor: scope === sc.id ? "var(--dr-forest)" : "var(--dr-paper)",
-                color: scope === sc.id ? "var(--dr-on-primary)" : "var(--dr-muted)",
-              }}
-            >
-              {sc.label}
-            </button>
-          ))}
-        </div>
-
-        {scope === "campus" && (
-          <div className="pt-1">
-            <select
-              aria-label="Pilih Fakultas Kedokteran"
-              value={campus}
-              onChange={(e) => {
-                setCampus(e.target.value);
-                void loadRanking(period, "campus", e.target.value);
-              }}
-              className="w-full rounded-xl border px-3.5 py-2 text-xs font-semibold outline-none sm:max-w-sm"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-            >
-              <option value="">Pilih FK / Universitas...</option>
-              {availableCampuses.map((c) => (
-                <option key={c} value={c}>
-                  {c}
-                </option>
-              ))}
-            </select>
-          </div>
-        )}
-      </div>
-
-      {data.myEntry && (
-        <div
-          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-5 py-4"
-          style={{ borderColor: "var(--dr-forest)", backgroundColor: "var(--dr-surface-soft)" }}
-        >
-          <div className="flex items-center gap-3">
-            <span
-              className="font-editorial inline-flex h-10 w-10 items-center justify-center rounded-xl text-lg"
-              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-            >
-              #{data.myEntry.rank}
-            </span>
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-forest)" }}>
-                Posisi Kamu Saat Ini
-              </p>
-              <p className="text-sm font-bold">
-                {data.myEntry.displayName}{" "}
-                <span className="font-normal" style={{ color: "var(--dr-muted)" }}>
-                  {data.myEntry.handle}
-                </span>
-              </p>
-            </div>
-          </div>
-          <div className="flex items-center gap-4 text-right text-xs">
-            <div>
-              <p style={{ color: "var(--dr-muted)" }}>Indeks</p>
-              <p className="text-sm font-bold">{data.myEntry.compositeScore}</p>
-            </div>
-            <div>
-              <p style={{ color: "var(--dr-muted)" }}>Rata Posttest</p>
-              <p className="text-sm font-bold">{data.myEntry.avgPosttest}%</p>
-            </div>
-            <div>
-              <p style={{ color: "var(--dr-muted)" }}>Poin</p>
-              <p className="text-sm font-bold" style={{ color: "var(--dr-terracotta)" }}>
-                {data.myEntry.pointsBalance} XP
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {data.entries.length === 0 ? (
-        <div
-          className="rounded-2xl border border-dashed p-8 text-center"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <Trophy className="mx-auto h-8 w-8" style={{ color: "var(--dr-terracotta)" }} />
-          <p className="font-editorial mt-3 text-xl">Papan peringkat masih menunggu peserta pertama.</p>
-          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Selesaikan Posttest pertamamu di halaman Materi untuk mencatat skor dan meraih Poin Belajar.
-          </p>
-          <Link
-            href="/materi"
-            className="mt-4 inline-block rounded-xl px-4 py-2 text-xs font-semibold"
-            style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+      {/* Baris kontrol periode & cakupan */}
+      <div className="space-y-4">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            role="tablist"
+            aria-label="Periode peringkat"
+            className="inline-flex w-fit items-center gap-1 rounded-full p-1"
+            style={{ backgroundColor: "var(--dr-surface-soft)" }}
           >
-            Mulai Belajar &amp; Posttest →
-          </Link>
-        </div>
-      ) : (
-        <>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-            {topThree.map((entry) => {
-              const slug = entry.handle.replace(/^@/, "");
-              const accent =
-                entry.rank === 1
-                  ? "var(--dr-forest)"
-                  : entry.rank === 2
-                    ? "var(--dr-terracotta)"
-                    : "var(--dr-sage)";
+            {PERIOD_TABS.map((p) => {
+              const active = period === p.id;
               return (
-                <div
-                  key={entry.userId}
-                  className="flex flex-col justify-between rounded-2xl border p-5"
+                <button
+                  key={p.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => {
+                    setPeriod(p.id);
+                    void loadRanking(p.id, scope, campus);
+                  }}
+                  className="rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
                   style={{
-                    borderColor: entry.rank === 1 ? "var(--dr-forest)" : "var(--dr-border)",
-                    backgroundColor: "var(--dr-surface)",
+                    backgroundColor: active ? "var(--dr-surface)" : "transparent",
+                    color: active ? "var(--dr-ink)" : "var(--dr-muted)",
+                    fontWeight: active ? 600 : 500,
                   }}
                 >
-                  <div>
-                    <div className="flex items-center justify-between">
-                      <span
-                        className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold"
-                        style={{ backgroundColor: accent, color: "var(--dr-on-primary)" }}
-                      >
-                        <Medal className="h-3.5 w-3.5" />
-                        Peringkat #{entry.rank}
-                      </span>
-                      <span className="text-xs font-bold" style={{ color: "var(--dr-terracotta)" }}>
-                        {entry.pointsBalance} XP
-                      </span>
-                    </div>
-
-                    <Link
-                      href={`/u/${slug}`}
-                      className="font-editorial mt-3 block truncate text-xl hover:underline"
-                    >
-                      {entry.displayName}
-                    </Link>
-                    <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
-                      {entry.handle} • {STAGE_LABEL[entry.educationStage] ?? entry.educationStage}
-                    </p>
-                    {entry.academicAffiliation && (
-                      <p className="mt-0.5 truncate text-[11px]" style={{ color: "var(--dr-muted)" }}>
-                        {entry.academicAffiliation}
-                      </p>
-                    )}
-                  </div>
-
-                  <div
-                    className="mt-4 grid grid-cols-3 gap-2 border-t pt-3 text-center text-xs"
-                    style={{ borderColor: "var(--dr-border)" }}
-                  >
-                    <div>
-                      <p className="text-[10px]" style={{ color: "var(--dr-muted)" }}>
-                        Indeks
-                      </p>
-                      <p className="font-bold">{entry.compositeScore}</p>
-                    </div>
-                    <div>
-                      <p className="text-[10px]" style={{ color: "var(--dr-muted)" }}>
-                        Posttest
-                      </p>
-                      <p className="font-bold">{entry.avgPosttest}%</p>
-                    </div>
-                    <div>
-                      <p className="text-[10px]" style={{ color: "var(--dr-muted)" }}>
-                        Modul
-                      </p>
-                      <p className="font-bold">{entry.modulesCompleted}</p>
-                    </div>
-                  </div>
-                </div>
+                  {p.label}
+                </button>
               );
             })}
           </div>
 
-          {restEntries.length > 0 && (
-            <div
-              className="overflow-hidden rounded-2xl border"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-            >
-              <div className="divide-y" style={{ borderColor: "var(--dr-border)" }}>
-                {restEntries.map((entry) => {
-                  const slug = entry.handle.replace(/^@/, "");
-                  return (
-                    <div
-                      key={entry.userId}
-                      className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm"
-                    >
-                      <div className="flex min-w-0 items-center gap-3">
-                        <span
-                          className="w-8 shrink-0 text-center text-xs font-bold tabular-nums"
-                          style={{ color: "var(--dr-muted)" }}
-                        >
-                          #{entry.rank}
-                        </span>
-                        <div className="min-w-0">
-                          <Link
-                            href={`/u/${slug}`}
-                            className="block truncate text-sm font-bold hover:underline"
-                          >
-                            {entry.displayName}{" "}
-                            <span className="font-normal text-xs" style={{ color: "var(--dr-muted)" }}>
-                              {entry.handle}
-                            </span>
-                          </Link>
-                          <p className="truncate text-[11px]" style={{ color: "var(--dr-muted)" }}>
-                            {STAGE_LABEL[entry.educationStage] ?? entry.educationStage}
-                            {entry.academicAffiliation ? ` • ${entry.academicAffiliation}` : ""}
-                          </p>
-                        </div>
-                      </div>
+          <p className="dr-meta-row dr-tabular">
+            <span>{loading ? "Memperbarui…" : `${data.totalParticipants} sejawat terdata`}</span>
+          </p>
+        </div>
 
-                      <div className="flex shrink-0 items-center gap-4 text-xs tabular-nums">
-                        <span style={{ color: "var(--dr-muted)" }}>
-                          {entry.modulesCompleted} modul
-                        </span>
-                        <span className="font-semibold">{entry.avgPosttest}%</span>
-                        <span
-                          className="rounded-md px-2 py-0.5 font-bold"
-                          style={{
-                            backgroundColor: "var(--dr-surface-soft)",
-                            color: "var(--dr-forest)",
-                          }}
-                        >
-                          {entry.compositeScore}
-                        </span>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <div
+            role="tablist"
+            aria-label="Cakupan peringkat"
+            className="flex flex-wrap items-center gap-1.5"
+          >
+            {SCOPE_TABS.map((sc) => {
+              const active = scope === sc.id;
+              return (
+                <button
+                  key={sc.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => {
+                    const targetCampus =
+                      sc.id === "campus" ? campus || availableCampuses[0] || "" : campus;
+                    setScope(sc.id);
+                    if (sc.id === "campus" && !campus && targetCampus) setCampus(targetCampus);
+                    void loadRanking(period, sc.id, targetCampus);
+                  }}
+                  className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
+                  style={{
+                    borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
+                    backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
+                    color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                    fontWeight: active ? 600 : 500,
+                  }}
+                >
+                  {sc.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {scope === "campus" && (
+            <div className="w-full sm:w-auto sm:min-w-[260px]">
+              <label htmlFor="ranking-campus-select" className="sr-only">
+                Pilih Fakultas Kedokteran atau Universitas
+              </label>
+              <select
+                id="ranking-campus-select"
+                value={campus}
+                onChange={(e) => {
+                  setCampus(e.target.value);
+                  void loadRanking(period, "campus", e.target.value);
+                }}
+                className="w-full rounded-xl border px-3.5 py-1.5 text-xs font-medium outline-none"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                  color: "var(--dr-ink)",
+                }}
+              >
+                <option value="">Pilih FK / Universitas…</option>
+                {availableCampuses.map((c) => (
+                  <option key={c} value={c}>
+                    {c}
+                  </option>
+                ))}
+              </select>
             </div>
           )}
-        </>
+        </div>
+      </div>
+
+      {/* Ringkasan posisi pengguna saat ini (satu baris subtle) */}
+      {data.myEntry && (
+        <div
+          className="grid grid-cols-[48px_1fr_auto] items-center gap-4 rounded-xl px-4 py-3.5 sm:grid-cols-[48px_1fr_auto_auto] sm:px-5"
+          style={{ backgroundColor: "var(--dr-surface-soft)" }}
+        >
+          <span
+            className="dr-tabular text-xl font-semibold"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            #{data.myEntry.rank}
+          </span>
+
+          <div className="min-w-0">
+            <p className="truncate text-base font-semibold">
+              {data.myEntry.displayName}
+            </p>
+            <p className="dr-meta-row truncate">
+              <span>Posisi kamu</span>
+              <span aria-hidden="true">·</span>
+              <span>@{cleanHandle(data.myEntry.handle)}</span>
+              <span aria-hidden="true">·</span>
+              <span className="dr-tabular">Posttest {data.myEntry.avgPosttest}%</span>
+            </p>
+          </div>
+
+          <div className="text-right">
+            <p className="dr-tabular text-base font-semibold" style={{ color: "var(--dr-ink)" }}>
+              {data.myEntry.compositeScore}
+            </p>
+            <p className="text-xs sm:hidden" style={{ color: "var(--dr-muted)" }}>
+              {data.myEntry.pointsBalance} XP
+            </p>
+          </div>
+
+          <span
+            className="dr-tabular hidden text-right text-xs font-medium sm:inline"
+            style={{ color: "var(--dr-muted)" }}
+          >
+            {data.myEntry.pointsBalance} XP
+          </span>
+        </div>
       )}
 
-      <div
-        className="flex items-start gap-2.5 rounded-2xl border p-4 text-xs leading-relaxed"
-        style={{
-          borderColor: "var(--dr-border)",
-          backgroundColor: "var(--dr-surface)",
-          color: "var(--dr-muted)",
-        }}
+      {/* Daftar leaderboard utama */}
+      {data.entries.length === 0 ? (
+        <div
+          className="dr-card p-8 text-center"
+          style={{ borderStyle: "dashed" }}
+        >
+          <p className="font-editorial text-xl">Belum ada peserta pada filter ini.</p>
+          <p className="mx-auto mt-1.5 max-w-[50ch] text-sm" style={{ color: "var(--dr-muted)" }}>
+            Selesaikan posttest pertamamu di halaman Materi untuk mencatat skor dan muncul di papan
+            peringkat.
+          </p>
+          <Link
+            href="/materi"
+            className="mt-5 inline-block rounded-xl px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90"
+            style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+          >
+            Mulai belajar
+          </Link>
+        </div>
+      ) : (
+        <div className="dr-card overflow-hidden">
+          <div
+            className="hidden grid-cols-[48px_1fr_96px_80px] items-center gap-4 border-b px-5 py-3 text-xs font-semibold uppercase tracking-wider sm:grid"
+            style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+          >
+            <span>No</span>
+            <span>Sejawat</span>
+            <span className="text-right">Indeks</span>
+            <span className="text-right">Poin</span>
+          </div>
+
+          <ol className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
+            {data.entries.map((entry) => {
+              const slug = cleanHandle(entry.handle);
+              const isMe = data.myEntry?.userId === entry.userId;
+              const rankColor =
+                entry.rank === 1
+                  ? "var(--dr-forest)"
+                  : entry.rank <= 3
+                    ? "var(--dr-terracotta)"
+                    : "var(--dr-muted)";
+
+              return (
+                <li
+                  key={entry.userId}
+                  className="grid grid-cols-[48px_1fr_auto] items-center gap-4 px-4 py-4 sm:grid-cols-[48px_1fr_96px_80px] sm:px-5"
+                  style={{
+                    backgroundColor: isMe ? "var(--dr-surface-soft)" : "transparent",
+                  }}
+                >
+                  <span
+                    className="dr-tabular text-xl font-semibold"
+                    style={{ color: rankColor }}
+                  >
+                    {entry.rank}
+                  </span>
+
+                  <div className="min-w-0">
+                    <Link
+                      href={`/u/${slug}`}
+                      className="block truncate text-base font-medium hover:underline"
+                      style={{ color: "var(--dr-ink)" }}
+                    >
+                      {entry.displayName}
+                    </Link>
+                    <p className="dr-meta-row truncate">
+                      <span>@{slug}</span>
+                      <span aria-hidden="true">·</span>
+                      <span>{STAGE_LABEL[entry.educationStage] ?? entry.educationStage}</span>
+                      {entry.academicAffiliation && (
+                        <>
+                          <span aria-hidden="true">·</span>
+                          <span className="truncate">{entry.academicAffiliation}</span>
+                        </>
+                      )}
+                      <span aria-hidden="true">·</span>
+                      <span className="dr-tabular">
+                        {entry.modulesCompleted} modul · {entry.avgPosttest}%
+                      </span>
+                    </p>
+                  </div>
+
+                  <div className="text-right">
+                    <p
+                      className="dr-tabular text-base font-semibold"
+                      style={{ color: "var(--dr-ink)" }}
+                    >
+                      {entry.compositeScore}
+                    </p>
+                    <p className="dr-tabular text-xs sm:hidden" style={{ color: "var(--dr-muted)" }}>
+                      {entry.pointsBalance} XP
+                    </p>
+                  </div>
+
+                  <span
+                    className="dr-tabular hidden text-right text-xs font-medium sm:inline"
+                    style={{ color: "var(--dr-muted)" }}
+                  >
+                    {entry.pointsBalance} XP
+                  </span>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      )}
+
+      {/* Penjelasan rumus yang tenang */}
+      <details
+        className="dr-card px-5 py-4"
+        style={{ color: "var(--dr-muted)" }}
       >
-        <Sparkles className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "var(--dr-forest)" }} />
-        <p>
-          <strong>Rumus Adil Indeks Capaian:</strong> Total skor Posttest percobaan pertama + bonus
-          kenaikan dari Pretest. Skor dikunci di server pada percobaan pertama agar adil dan tidak
-          bisa di-<em>farming</em>. Poin Belajar (+10 Pretest, +30 Posttest, +20 bonus ≥ 80%) dapat
-          dipantau di halaman{" "}
-          <Link href="/raport" className="font-semibold underline" style={{ color: "var(--dr-forest)" }}>
-            Raport
+        <summary
+          className="flex cursor-pointer list-none items-center justify-between text-sm font-medium"
+          style={{ color: "var(--dr-ink)" }}
+        >
+          <span>Cara menghitung indeks &amp; poin</span>
+          <ChevronDown className="h-4 w-4 shrink-0" style={{ color: "var(--dr-muted)" }} />
+        </summary>
+        <p className="mt-3 max-w-[65ch] text-sm leading-relaxed">
+          Indeks capaian dihitung dari total skor posttest percobaan pertama ditambah bonus
+          kenaikan dari pretest. Skor dikunci di server pada percobaan pertama agar adil. Poin
+          belajar (+10 pretest, +30 posttest, +20 bonus ≥ 80%) dapat dipantau di halaman{" "}
+          <Link
+            href="/raport"
+            className="font-medium underline"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            Rapor
           </Link>
           .
         </p>
-      </div>
+      </details>
     </div>
   );
 }
