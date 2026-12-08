@@ -8,6 +8,7 @@ export interface RankingEntry {
   userId: string;
   handle: string;
   displayName: string;
+  avatarUrl: string | null;
   educationStage: string;
   academicAffiliation: string;
   pointsBalance: number;
@@ -39,6 +40,7 @@ interface ProfileRow {
   id: string;
   handle: string;
   display_name: string;
+  avatar_url: string | null;
   education_stage: string | null;
   academic_affiliation: string | null;
   points_balance: number | null;
@@ -106,7 +108,7 @@ export async function getRankingData({
   const userIds = Array.from(agg.keys());
   const { data: profData } = await admin
     .from("profiles")
-    .select("id, handle, display_name, education_stage, academic_affiliation, points_balance")
+    .select("id, handle, display_name, avatar_url, education_stage, academic_affiliation, points_balance")
     .in("id", userIds);
 
   const profiles = (profData ?? []) as ProfileRow[];
@@ -127,6 +129,7 @@ export async function getRankingData({
       userId: p.id,
       handle: p.handle,
       displayName: p.display_name || p.handle.replace(/^@/, ""),
+      avatarUrl: p.avatar_url ?? null,
       educationStage: p.education_stage || "preklinik",
       academicAffiliation: aff,
       pointsBalance: p.points_balance ?? 0,

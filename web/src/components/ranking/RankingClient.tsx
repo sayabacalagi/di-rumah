@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable @next/next/no-img-element */
 
 import Link from "next/link";
 import { useState } from "react";
@@ -164,7 +165,7 @@ export function RankingClient({
         </div>
       </div>
 
-      {/* Ringkasan status & posisi pengguna (1 baris teks tipis) */}
+      {/* Ringkasan status & posisi pengguna */}
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: "var(--dr-muted)" }}>
         <p className="dr-tabular">
           {loading ? "Memperbarui…" : `${data.totalParticipants} sejawat terdata`}
@@ -178,7 +179,7 @@ export function RankingClient({
         )}
       </div>
 
-      {/* Daftar leaderboard flat */}
+      {/* Daftar leaderboard flat dengan avatar */}
       {data.entries.length === 0 ? (
         <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>
           <p className="font-editorial text-xl">Belum ada peserta pada filter ini.</p>
@@ -209,37 +210,64 @@ export function RankingClient({
                 entry.academicAffiliation ||
                 STAGE_LABEL[entry.educationStage] ||
                 entry.educationStage;
+              const initial = (entry.displayName || "S").slice(0, 1).toUpperCase();
 
               return (
                 <li
                   key={entry.userId}
-                  className="grid grid-cols-[40px_1fr_auto] items-center gap-4 px-2 py-4 transition-colors sm:px-3"
+                  className="grid grid-cols-[36px_1fr_auto] items-center gap-3 px-2 py-3.5 transition-colors sm:px-3"
                   style={{
                     backgroundColor: isMe ? "var(--dr-surface-soft)" : "transparent",
                   }}
                 >
                   <span
-                    className="dr-tabular text-lg font-semibold"
+                    className="dr-tabular text-base font-semibold sm:text-lg"
                     style={{ color: rankColor }}
                   >
                     {entry.rank}
                   </span>
 
-                  <div className="min-w-0">
+                  <div className="flex min-w-0 items-center gap-3">
                     <Link
                       href={`/u/${slug}`}
-                      className="block truncate text-base font-medium hover:underline"
-                      style={{ color: "var(--dr-ink)" }}
+                      aria-label={`Buka profil ${entry.displayName}`}
+                      className="shrink-0"
                     >
-                      {entry.displayName}
+                      {entry.avatarUrl ? (
+                        <img
+                          src={entry.avatarUrl}
+                          alt={entry.displayName}
+                          className="h-9 w-9 rounded-full object-cover"
+                        />
+                      ) : (
+                        <div
+                          className="font-editorial flex h-9 w-9 items-center justify-center rounded-full text-sm"
+                          style={{
+                            backgroundColor: "var(--dr-surface-soft)",
+                            color: "var(--dr-forest)",
+                          }}
+                        >
+                          {initial}
+                        </div>
+                      )}
                     </Link>
-                    <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
-                      {subline}
-                    </p>
+
+                    <div className="min-w-0">
+                      <Link
+                        href={`/u/${slug}`}
+                        className="block truncate text-sm font-medium hover:underline sm:text-base"
+                        style={{ color: "var(--dr-ink)" }}
+                      >
+                        {entry.displayName}
+                      </Link>
+                      <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
+                        {subline}
+                      </p>
+                    </div>
                   </div>
 
                   <span
-                    className="dr-tabular text-right text-base font-semibold"
+                    className="dr-tabular text-right text-sm font-semibold sm:text-base"
                     style={{ color: "var(--dr-ink)" }}
                   >
                     {entry.compositeScore}
