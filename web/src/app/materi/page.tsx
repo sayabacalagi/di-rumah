@@ -20,7 +20,6 @@ const FOCUS_SUMMARY: Record<string, string> = {
 
 export default function MateriCatalogPage() {
   const systems = getAllOrganSystems();
-  const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
   const totalPreklinikBlocks = PREKLINIK_PHASES.reduce(
     (sum, p) => sum + p.blocks.length,
     0,

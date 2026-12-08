@@ -139,7 +139,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
       {activeTab === "aktif" &&
         (filteredSystems.length === 0 ? (
           <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
-            <p className="font-editorial text-xl">Tidak ada modul aktif yang cocok.</p>
+            
             <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
               Coba pindah ke tab Preklinik atau OSCE &amp; Misc. untuk melihat peta materi lengkap.
             </p>
