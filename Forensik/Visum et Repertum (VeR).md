@@ -1,3 +1,11 @@
+---
+title: "Kedokteran Forensik & Visum et Repertum"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Kedokteran Forensik & Visum"
+---
+
 # Visum et Repertum (VeR)
 
 Visum et Repertum is a crucial medical-legal document in emergency cases, particularly those involving trauma. It serves as a bridge between medical findings and legal proceedings.
@@ -190,3 +198,16 @@ Pihak yang terlibat dalam kegiatan pelayanan forensik klinik:
 Tahapan dalam pembuatan VeR pada korban hidup:
 
 - Penerimaan korban yang dikirim oleh Penyidik
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Aturan emas menulis Kesimpulan *Visum et Repertum*:** Dokter **TIDAK boleh** menuliskan nomor pasal KUHP atau menuduh nama pelaku/benda spesifik dari cerita korban! Cukup tulis **jenis luka, sifat kekerasan (tumpul/tajam), dan kualifikasi dampak klinisnya**.
+
+> [!tip] Kata Seya
+> **Cara cepat memperkirakan waktu kematian (PMI):** Lebam mayat mulai muncul **20–30 menit** (menetap **8–12 jam**); Kaku mayat mulai **2–4 jam** (lengkap **12 jam**, hilang saat pembusukan **24–36 jam**); Pembusukan mulai tampak hijau di perut kanan bawah setelah **24–36 jam**!
+
+> [!tip] Kata Seya
+> **Ciri pembeda kilat luka tumpul vs tajam:** Ada **jembatan jaringan (*tissue bridging*)** + tepi tidak rata + memar sekitar = **trauma tumpul**; tepi rata + sudut lancip + tanpa jembatan jaringan = **benda tajam**!
