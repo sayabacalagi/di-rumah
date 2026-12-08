@@ -29,10 +29,12 @@ export async function POST(req: Request) {
     let correct = 0;
     const wrongNums: number[] = [];
     const answerKey: Record<number, string> = {};
+    const normalizedAnswers: Record<string, string> = {};
 
     for (const q of questions) {
       answerKey[q.num] = q.answer;
       const chosen = String(answers[String(q.num)] ?? "").toUpperCase();
+      if (chosen) normalizedAnswers[String(q.num)] = chosen;
       if (chosen === q.answer) {
         correct++;
       } else {
@@ -49,6 +51,12 @@ export async function POST(req: Request) {
     let alreadyLocked = false;
     let pointsEarned = 0;
 
+    let finalScore = score;
+    let finalCorrect = correct;
+    let finalTotal = total;
+    let finalTimedOut = timedOut;
+    let finalWrongNums = wrongNums;
+
     const supabase = await createClient();
     const {
       data: { user },
@@ -57,20 +65,61 @@ export async function POST(req: Request) {
     if (user) {
       const { data: existing } = await supabase
         .from("learning_progress")
-        .select("pretest_submitted_at, posttest_submitted_at")
+        .select(
+          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+        )
         .eq("user_id", user.id)
         .eq("module_slug", fullSlug)
         .maybeSingle();
+
+      const prevRaw =
+        existing?.raw_record && typeof existing.raw_record === "object"
+          ? (existing.raw_record as Record<string, unknown>)
+          : {};
 
       const isAlreadyDone =
         mode === "pretest"
           ? Boolean(existing?.pretest_submitted_at)
           : Boolean(existing?.posttest_submitted_at);
 
-      if (isAlreadyDone) {
+      if (isAlreadyDone && existing) {
         alreadyLocked = true;
         saved = true;
+        if (mode === "pretest") {
+          finalScore = existing.pretest_score ?? score;
+          finalCorrect = existing.pretest_correct ?? correct;
+          finalTotal = existing.pretest_total ?? total;
+          finalTimedOut = Boolean(existing.pretest_timed_out);
+          if (Array.isArray(prevRaw.pretestWrongNums)) {
+            finalWrongNums = prevRaw.pretestWrongNums as number[];
+          }
+        } else {
+          finalScore = existing.posttest_score ?? score;
+          finalCorrect = existing.posttest_correct ?? correct;
+          finalTotal = existing.posttest_total ?? total;
+          finalTimedOut = Boolean(existing.posttest_timed_out);
+          if (Array.isArray(prevRaw.posttestWrongNums)) {
+            finalWrongNums = prevRaw.posttestWrongNums as number[];
+          }
+        }
       } else {
+        const mergedRaw =
+          mode === "pretest"
+            ? {
+                ...prevRaw,
+                lastMode: mode,
+                pretestDurationSec: durationSec,
+                pretestWrongNums: wrongNums,
+                pretestAnswers: normalizedAnswers,
+              }
+            : {
+                ...prevRaw,
+                lastMode: mode,
+                posttestDurationSec: durationSec,
+                posttestWrongNums: wrongNums,
+                posttestAnswers: normalizedAnswers,
+              };
+
         const updateRow: Record<string, unknown> =
           mode === "pretest"
             ? {
@@ -81,7 +130,7 @@ export async function POST(req: Request) {
                 pretest_total: total,
                 pretest_timed_out: timedOut,
                 pretest_submitted_at: now,
-                raw_record: { lastMode: mode, durationSec, wrongNums },
+                raw_record: mergedRaw,
               }
             : {
                 user_id: user.id,
@@ -92,7 +141,7 @@ export async function POST(req: Request) {
                 posttest_timed_out: timedOut,
                 posttest_submitted_at: now,
                 completed: true,
-                raw_record: { lastMode: mode, durationSec, wrongNums },
+                raw_record: mergedRaw,
               };
 
         const { error: dbErr } = await supabase
@@ -140,11 +189,11 @@ export async function POST(req: Request) {
     return NextResponse.json({
       ok: true,
       mode,
-      score,
-      correct,
-      total,
-      wrongNums,
-      timedOut,
+      score: finalScore,
+      correct: finalCorrect,
+      total: finalTotal,
+      wrongNums: finalWrongNums,
+      timedOut: finalTimedOut,
       saved,
       alreadyLocked,
       pointsEarned,

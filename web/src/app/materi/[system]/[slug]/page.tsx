@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { LessonRunner } from "@/components/materi/LessonRunner";
-import { getLessonWithPublicQuiz } from "@/lib/content/obsidian";
+import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
+import { getLessonWithPublicQuiz, getServerQuizAnswers } from "@/lib/content/obsidian";
+import { createClient } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
 
 export default async function LessonDetailPage({
   params,
@@ -12,20 +15,113 @@ export default async function LessonDetailPage({
   const data = getLessonWithPublicQuiz(system, slug);
   if (!data) notFound();
 
+  const fullSlug = `${data.lesson.systemSlug}/${data.lesson.slug}`;
+  let initialPreResult: GradeResult | null = null;
+  let initialPostResult: GradeResult | null = null;
+  let initialPostAnswers: Record<string, string> = {};
+
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (user) {
+    const { data: progress } = await supabase
+      .from("learning_progress")
+      .select(
+        "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+      )
+      .eq("user_id", user.id)
+      .eq("module_slug", fullSlug)
+      .maybeSingle();
+
+    if (progress) {
+      const raw =
+        progress.raw_record && typeof progress.raw_record === "object"
+          ? (progress.raw_record as Record<string, unknown>)
+          : {};
+
+      const hasPre =
+        Boolean(progress.pretest_submitted_at) || typeof progress.pretest_score === "number";
+      if (hasPre && typeof progress.pretest_score === "number") {
+        const preWrong = Array.isArray(raw.pretestWrongNums)
+          ? (raw.pretestWrongNums as number[])
+          : Array.isArray(raw.wrongNums) && raw.lastMode === "pretest"
+            ? (raw.wrongNums as number[])
+            : [];
+        initialPreResult = {
+          score: progress.pretest_score,
+          correct: progress.pretest_correct ?? 0,
+          total: progress.pretest_total ?? data.publicQuiz.length,
+          wrongNums: preWrong,
+          timedOut: Boolean(progress.pretest_timed_out),
+          saved: true,
+          alreadyLocked: true,
+        };
+      }
+
+      const hasPost =
+        Boolean(progress.posttest_submitted_at) || typeof progress.posttest_score === "number";
+      if (hasPost && typeof progress.posttest_score === "number") {
+        const serverQuestions = getServerQuizAnswers(system, slug) ?? [];
+        const answerKey: Record<number, string> = {};
+        for (const q of serverQuestions) {
+          answerKey[q.num] = q.answer;
+        }
+
+        const postWrong = Array.isArray(raw.posttestWrongNums)
+          ? (raw.posttestWrongNums as number[])
+          : Array.isArray(raw.wrongNums) && raw.lastMode === "posttest"
+            ? (raw.wrongNums as number[])
+            : [];
+
+        if (raw.posttestAnswers && typeof raw.posttestAnswers === "object") {
+          initialPostAnswers = raw.posttestAnswers as Record<string, string>;
+        }
+
+        initialPostResult = {
+          score: progress.posttest_score,
+          correct: progress.posttest_correct ?? 0,
+          total: progress.posttest_total ?? data.publicQuiz.length,
+          wrongNums: postWrong,
+          timedOut: Boolean(progress.posttest_timed_out),
+          saved: true,
+          alreadyLocked: true,
+          correctAnswers: Object.keys(answerKey).length > 0 ? answerKey : undefined,
+        };
+      }
+    }
+  }
+
   return (
-    <div className="space-y-5">
-      <nav className="text-xs" style={{ color: "var(--dr-muted)" }}>
-        <Link href="/materi" className="font-semibold hover:underline" style={{ color: "var(--dr-forest)" }}>
+    <div className="mx-auto max-w-3xl space-y-8">
+      <nav aria-label="Breadcrumb" className="dr-meta-row pt-2">
+        <Link
+          href="/materi"
+          className="font-medium hover:underline"
+          style={{ color: "var(--dr-forest)" }}
+        >
           Materi
-        </Link>{" "}
-        /{" "}
-        <Link href={`/materi/${data.lesson.systemSlug}`} className="font-semibold hover:underline" style={{ color: "var(--dr-forest)" }}>
+        </Link>
+        <span aria-hidden="true">/</span>
+        <Link
+          href={`/materi/${data.lesson.systemSlug}`}
+          className="font-medium hover:underline"
+          style={{ color: "var(--dr-forest)" }}
+        >
           {data.lesson.systemName}
-        </Link>{" "}
-        / <span>{data.lesson.stem}</span>
+        </Link>
+        <span aria-hidden="true">/</span>
+        <span className="truncate">{data.lesson.title}</span>
       </nav>
 
-      <LessonRunner lesson={data.lesson} quiz={data.publicQuiz} />
+      <LessonRunner
+        lesson={data.lesson}
+        quiz={data.publicQuiz}
+        initialPreResult={initialPreResult}
+        initialPostResult={initialPostResult}
+        initialPostAnswers={initialPostAnswers}
+      />
     </div>
   );
 }
