@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Award, BookOpen, Sparkles, TrendingUp } from "lucide-react";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
 
@@ -18,6 +17,12 @@ interface LedgerItem {
   created_at: string;
 }
 
+function formatPointDelta(delta: number): string {
+  if (delta > 0) return `Naik ${delta} poin`;
+  if (delta < 0) return `Turun ${Math.abs(delta)} poin`;
+  return "Stabil";
+}
+
 export default async function RaportPage() {
   const supabase = await createClient();
   const {
@@ -26,28 +31,27 @@ export default async function RaportPage() {
 
   if (!user) {
     return (
-      <div
-        className="rounded-2xl border p-8 text-center"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-      >
-        <p
-          className="text-xs font-bold tracking-widest uppercase"
-          style={{ color: "var(--dr-terracotta)" }}
-        >
-          RAPORT BELAJAR
-        </p>
-        <h1 className="font-editorial mt-2 text-2xl">Masuk untuk melihat Raport &amp; Poinmu.</h1>
-        <p className="mx-auto mt-2 max-w-md text-sm" style={{ color: "var(--dr-muted)" }}>
-          Rekapitulasi nilai Pretest, Posttest, tren peningkatan belajar, dan saldo Poin Belajar
-          tersimpan aman di akun @handle kamu.
-        </p>
-        <Link
-          href="/auth"
-          className="mt-5 inline-block rounded-xl px-5 py-2.5 text-sm font-semibold"
-          style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-        >
-          Masuk / Buat @handle
-        </Link>
+      <div className="py-6 sm:py-10">
+        <div className="dr-card mx-auto max-w-xl p-8 text-center">
+          <p className="dr-eyebrow">Rapor belajar</p>
+          <h1 className="font-editorial mt-2 text-3xl leading-tight">
+            Masuk untuk melihat rapor dan poinmu.
+          </h1>
+          <p
+            className="mx-auto mt-2.5 max-w-[50ch] text-sm leading-relaxed"
+            style={{ color: "var(--dr-muted)" }}
+          >
+            Rekapitulasi nilai pretest, posttest, perubahan skor, dan saldo poin belajar tersimpan
+            aman di akun @handle kamu.
+          </p>
+          <Link
+            href="/auth"
+            className="mt-6 inline-block rounded-xl px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+            style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+          >
+            Masuk atau buat akun
+          </Link>
+        </div>
       </div>
     );
   }
@@ -103,129 +107,136 @@ export default async function RaportPage() {
       : null;
 
   const pointsBalance = Number(profile?.points_balance ?? 0);
+  const cleanHandle = profile?.handle ? `@${profile.handle.replace(/^@+/, "")}` : null;
 
   return (
-    <div className="space-y-6">
-      <header className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <p
-            className="text-xs font-bold tracking-widest uppercase"
-            style={{ color: "var(--dr-terracotta)" }}
+    <div className="space-y-12">
+      <header className="space-y-3 py-4 sm:py-8">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div className="space-y-2">
+            <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
+              Rapor belajar
+            </h1>
+            <p className="max-w-[65ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              Lihat progres pretest ke posttest.
+            </p>
+          </div>
+
+          <Link
+            href="/ranking"
+            className="text-sm font-medium hover:underline"
+            style={{ color: "var(--dr-forest)" }}
           >
-            RAPORT BELAJAR
-          </p>
-          <h1 className="font-editorial mt-1 text-3xl">
-            {profile?.display_name || profile?.handle || "Sejawat"}
-          </h1>
-          <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
-            {profile?.handle}
-            {profile?.academic_affiliation ? ` • ${profile.academic_affiliation}` : ""}
-          </p>
+            Lihat papan peringkat
+          </Link>
         </div>
 
-        <Link
-          href="/ranking"
-          className="rounded-xl border px-3.5 py-2 text-xs font-semibold"
-          style={{
-            borderColor: "var(--dr-border)",
-            backgroundColor: "var(--dr-surface)",
-            color: "var(--dr-forest)",
-          }}
-        >
-          Lihat Papan Peringkat →
-        </Link>
+        <p className="dr-meta-row pt-0.5">
+          <span>{profile?.display_name || cleanHandle || "Sejawat"}</span>
+          {cleanHandle && profile?.display_name && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>{cleanHandle}</span>
+            </>
+          )}
+          {profile?.academic_affiliation && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>{profile.academic_affiliation}</span>
+            </>
+          )}
+        </p>
       </header>
 
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <div
-          className="rounded-2xl border p-4"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <p className="inline-flex items-center gap-1 text-[11px] font-semibold" style={{ color: "var(--dr-muted)" }}>
-            <Sparkles className="h-3.5 w-3.5" style={{ color: "var(--dr-terracotta)" }} />
-            Poin Belajar
+      {/* Tiga metrik utama sejajar */}
+      <section aria-label="Ringkasan capaian belajar" className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div className="dr-card p-6">
+          <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+            Poin belajar
           </p>
-          <p className="font-editorial mt-1 text-2xl" style={{ color: "var(--dr-terracotta)" }}>
-            {pointsBalance} XP
+          <p
+            className="dr-tabular font-editorial mt-2 text-3xl leading-none"
+            style={{ color: "var(--dr-ink)" }}
+          >
+            {pointsBalance}{" "}
+            <span className="font-sans text-sm font-medium" style={{ color: "var(--dr-muted)" }}>
+              XP
+            </span>
           </p>
         </div>
 
-        <div
-          className="rounded-2xl border p-4"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <p className="inline-flex items-center gap-1 text-[11px] font-semibold" style={{ color: "var(--dr-muted)" }}>
-            <BookOpen className="h-3.5 w-3.5" style={{ color: "var(--dr-forest)" }} />
-            Modul Tuntas
+        <div className="dr-card p-6">
+          <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+            Modul tuntas
           </p>
-          <p className="font-editorial mt-1 text-2xl">{completedPost.length}</p>
+          <p className="dr-tabular font-editorial mt-2 text-3xl leading-none">
+            {completedPost.length}
+          </p>
         </div>
 
-        <div
-          className="rounded-2xl border p-4"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <p className="inline-flex items-center gap-1 text-[11px] font-semibold" style={{ color: "var(--dr-muted)" }}>
-            <Award className="h-3.5 w-3.5" style={{ color: "var(--dr-forest)" }} />
-            Rata Posttest
+        <div className="dr-card p-6">
+          <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+            Rata-rata posttest
           </p>
-          <p className="font-editorial mt-1 text-2xl">
+          <p className="dr-tabular font-editorial mt-2 text-3xl leading-none">
             {avgPost !== null ? `${avgPost}%` : "—"}
           </p>
+          {avgDelta !== null && (
+            <p
+              className="dr-tabular mt-2 text-xs font-medium"
+              style={{ color: avgDelta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)" }}
+            >
+              Rata-rata {formatPointDelta(avgDelta).toLowerCase()} dari pretest
+            </p>
+          )}
         </div>
+      </section>
 
-        <div
-          className="rounded-2xl border p-4"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <p className="inline-flex items-center gap-1 text-[11px] font-semibold" style={{ color: "var(--dr-muted)" }}>
-            <TrendingUp className="h-3.5 w-3.5" style={{ color: "var(--dr-forest)" }} />
-            Rata Kenaikan
-          </p>
-          <p className="font-editorial mt-1 text-2xl">
-            {avgDelta !== null ? `${avgDelta >= 0 ? "+" : ""}${avgDelta}%` : "—"}
-          </p>
-        </div>
-      </div>
-
+      {/* Perbandingan Pretest vs Posttest */}
       {progress.length === 0 ? (
-        <div
-          className="rounded-2xl border border-dashed p-8 text-center"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
+        <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
           <p className="font-editorial text-xl">Belum ada progres belajar yang tercatat.</p>
-          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Mulai kerjakan Pretest dan Posttest pada salah satu sistem organ untuk melihat grafik
-            perkembanganmu di sini.
+          <p
+            className="mx-auto mt-1.5 max-w-[55ch] text-sm leading-relaxed"
+            style={{ color: "var(--dr-muted)" }}
+          >
+            Kerjakan pretest dan posttest pada salah satu sistem organ untuk melihat perkembanganmu
+            di sini.
           </p>
           <Link
             href="/materi"
-            className="mt-4 inline-block rounded-xl px-4 py-2 text-xs font-semibold"
+            className="mt-5 inline-block rounded-xl px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90"
             style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
-            Jelajahi Katalog Materi →
+            Jelajahi katalog materi
           </Link>
         </div>
       ) : (
-        <section
-          className="space-y-4 rounded-2xl border p-5"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2 className="font-editorial text-xl">Perbandingan Pretest vs. Posttest</h2>
-            <div className="flex items-center gap-3 text-[11px] font-semibold">
+        <section className="space-y-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="font-editorial text-2xl leading-snug">
+              Perbandingan pretest dan posttest
+            </h2>
+            <div className="dr-meta-row">
               <span className="inline-flex items-center gap-1.5">
-                <span className="inline-block h-2.5 w-2.5 rounded-sm" style={{ backgroundColor: "var(--dr-sage)" }} />
+                <span
+                  className="inline-block h-2 w-2 rounded-full"
+                  style={{ backgroundColor: "var(--dr-sage)" }}
+                />
                 Pretest
               </span>
+              <span aria-hidden="true">·</span>
               <span className="inline-flex items-center gap-1.5">
-                <span className="inline-block h-2.5 w-2.5 rounded-sm" style={{ backgroundColor: "var(--dr-forest)" }} />
+                <span
+                  className="inline-block h-2 w-2 rounded-full"
+                  style={{ backgroundColor: "var(--dr-forest)" }}
+                />
                 Posttest
               </span>
             </div>
           </div>
 
-          <div className="space-y-4">
+          <div className="dr-card divide-y overflow-hidden" style={{ borderColor: "var(--dr-divider)" }}>
             {progress.map((item) => {
               const meta = lessonTitleMap.get(item.module_slug);
               const pre = item.pretest_score;
@@ -234,49 +245,49 @@ export default async function RaportPage() {
                 typeof pre === "number" && typeof post === "number" ? post - pre : null;
 
               return (
-                <div
-                  key={item.module_slug}
-                  className="space-y-2 border-b pb-4 last:border-b-0 last:pb-0"
-                  style={{ borderColor: "var(--dr-border)" }}
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div>
+                <div key={item.module_slug} className="space-y-3 p-5 sm:p-6">
+                  <div className="flex flex-wrap items-start justify-between gap-3">
+                    <div className="min-w-0 space-y-0.5">
                       <Link
                         href={`/materi/${item.module_slug}`}
-                        className="text-sm font-bold hover:underline"
+                        className="block text-base font-medium leading-snug hover:underline"
                       >
                         {meta?.title ?? item.module_slug}
                       </Link>
                       {meta?.systemName && (
-                        <p className="text-[11px]" style={{ color: "var(--dr-muted)" }}>
+                        <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
                           Sistem {meta.systemName}
                         </p>
                       )}
                     </div>
 
-                    <div className="flex items-center gap-2 text-xs tabular-nums">
-                      <span style={{ color: "var(--dr-muted)" }}>
-                        Pre: <strong>{pre !== null ? `${pre}%` : "—"}</strong>
-                      </span>
-                      <span>
-                        Post: <strong>{post !== null ? `${post}%` : "Belum"}</strong>
+                    <div className="dr-meta-row dr-tabular shrink-0">
+                      <span>Pretest {pre !== null ? `${pre}%` : "—"}</span>
+                      <span aria-hidden="true">·</span>
+                      <span style={{ color: "var(--dr-ink)", fontWeight: 600 }}>
+                        Posttest {post !== null ? `${post}%` : "Belum"}
                       </span>
                       {delta !== null && (
-                        <span
-                          className="rounded-full px-2 py-0.5 text-[11px] font-bold"
-                          style={{
-                            backgroundColor: "var(--dr-surface-soft)",
-                            color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
-                          }}
-                        >
-                          {delta >= 0 ? `+${delta}%` : `${delta}%`}
-                        </span>
+                        <>
+                          <span aria-hidden="true">·</span>
+                          <span
+                            style={{
+                              color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
+                              fontWeight: 600,
+                            }}
+                          >
+                            {formatPointDelta(delta)}
+                          </span>
+                        </>
                       )}
                     </div>
                   </div>
 
                   <div className="space-y-1.5">
-                    <div className="h-2 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-surface-soft)" }}>
+                    <div
+                      className="h-2 w-full overflow-hidden rounded-full"
+                      style={{ backgroundColor: "var(--dr-surface-soft)" }}
+                    >
                       <div
                         className="h-full rounded-full transition-all"
                         style={{
@@ -285,7 +296,10 @@ export default async function RaportPage() {
                         }}
                       />
                     </div>
-                    <div className="h-2 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-surface-soft)" }}>
+                    <div
+                      className="h-2 w-full overflow-hidden rounded-full"
+                      style={{ backgroundColor: "var(--dr-surface-soft)" }}
+                    >
                       <div
                         className="h-full rounded-full transition-all"
                         style={{
@@ -302,21 +316,27 @@ export default async function RaportPage() {
         </section>
       )}
 
+      {/* Riwayat Poin Belajar */}
       {ledger.length > 0 && (
-        <section
-          className="space-y-3 rounded-2xl border p-5"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
-          <h2 className="font-editorial text-xl">Riwayat Poin Belajar Terbaru</h2>
-          <div className="divide-y" style={{ borderColor: "var(--dr-border)" }}>
-            {ledger.map((row) => (
-              <div key={row.id} className="flex items-center justify-between py-2.5 text-xs">
-                <span>{row.reason}</span>
-                <span className="font-bold tabular-nums" style={{ color: "var(--dr-forest)" }}>
-                  +{row.points} XP
-                </span>
-              </div>
-            ))}
+        <section className="space-y-4">
+          <h2 className="font-editorial text-2xl leading-snug">Riwayat poin belajar</h2>
+          <div className="dr-card overflow-hidden">
+            <ul className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
+              {ledger.map((row) => (
+                <li
+                  key={row.id}
+                  className="flex items-center justify-between gap-4 px-5 py-3.5 text-sm sm:px-6"
+                >
+                  <span style={{ color: "var(--dr-ink)" }}>{row.reason}</span>
+                  <span
+                    className="dr-tabular shrink-0 text-right text-xs font-semibold"
+                    style={{ color: "var(--dr-forest)" }}
+                  >
+                    +{row.points} XP
+                  </span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}

@@ -6,11 +6,11 @@ export const dynamic = "force-dynamic";
 
 const CAT_LABEL: Record<string, string> = {
   faculty: "Fakultas",
-  study_group: "Study Group",
+  study_group: "Kelompok belajar",
   specialty: "Spesialis",
   research: "Riset",
-  exam_prep: "OSCE / UKMPPD",
-  case_discussion: "Kasus Klinis",
+  exam_prep: "OSCE & UKMPPD",
+  case_discussion: "Kasus klinis",
   general: "Umum",
 };
 
@@ -30,47 +30,54 @@ export default async function CommunitiesPage() {
   const list = communities ?? [];
 
   return (
-    <div className="space-y-6">
-      <header className="space-y-3">
-        <p className="text-xs font-bold tracking-widest uppercase" style={{ color: "var(--dr-terracotta)" }}>
-          COMMUNITIES &amp; CIRCLES
+    <div className="space-y-10">
+      <header className="space-y-3 py-4 sm:py-8">
+        <p className="dr-eyebrow">Komunitas</p>
+        <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
+          Temukan teman seperjalanan.
+        </h1>
+        <p className="max-w-[65ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+          Bergabung dengan ruang belajar berdasarkan tahap studi, persiapan OSCE/UKMPPD, atau buat
+          lingkar belajarmu sendiri.
         </p>
-        <h1 className="font-editorial text-3xl">Temukan teman seperjalanan.</h1>
-        <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
-          Bergabung dengan ruang belajar berdasarkan tahap studi, persiapan OSCE/UKMPPD, atau buat Circle sendiri.
-        </p>
-        <CreateCommunityForm isLoggedIn={Boolean(user)} />
+        <div className="pt-2">
+          <CreateCommunityForm isLoggedIn={Boolean(user)} />
+        </div>
       </header>
 
       {list.length === 0 ? (
-        <div
-          className="rounded-2xl border border-dashed p-8 text-center"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-        >
+        <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
           <p className="font-editorial text-xl">Belum ada komunitas aktif.</p>
-          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Jalankan 0003_seed_communities.sql di Supabase SQL Editor atau buat Circle pertamamu di atas.
+          <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
+            Buat lingkar belajar pertamamu di atas untuk mulai berdiskusi bersama sejawat.
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
           {list.map((c) => (
             <Link
               key={c.id}
               href={`/communities/${c.slug}`}
-              className="rounded-2xl border p-5 transition-colors hover:border-emerald-700/50"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+              className="dr-card group flex min-w-0 flex-col justify-between gap-3 p-6 transition-colors hover:border-[var(--dr-forest)]"
             >
+              <div className="space-y-2">
+                <p className="dr-meta-row">
+                  <span>{CAT_LABEL[c.category] ?? c.category}</span>
+                </p>
+                <h2 className="font-editorial text-xl leading-snug">{c.name}</h2>
+                <p
+                  className="line-clamp-2 text-sm leading-relaxed"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  {c.description || "Ruang diskusi belajar bersama sejawat."}
+                </p>
+              </div>
               <span
-                className="rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
-                style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}
+                className="inline-block w-fit text-sm font-medium group-hover:underline"
+                style={{ color: "var(--dr-forest)" }}
               >
-                {CAT_LABEL[c.category] ?? c.category}
+                Buka komunitas
               </span>
-              <h2 className="font-editorial mt-3 text-xl">{c.name}</h2>
-              <p className="mt-1 line-clamp-2 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                {c.description || "Ruang diskusi belajar bersama sejawat."}
-              </p>
             </Link>
           ))}
         </div>
