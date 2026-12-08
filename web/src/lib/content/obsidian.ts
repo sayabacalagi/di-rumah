@@ -157,7 +157,8 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
 
   let text = raw.replace(/!\[\[([^\]]+)\]\]/g, (_, inner: string) => {
     const target = inner.split("|")[0].trim();
-    const src = resolveImage(target, imgMap) ?? `/images/${path.basename(target).replace(/\s+/g, "_")}`;
+    const src = resolveImage(target, imgMap);
+    if (!src) return "";
     const alt = escapeHtml(path.basename(target, path.extname(target)));
     const idx = imgTokens.length;
     imgTokens.push(
@@ -186,6 +187,11 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
   text = text.replace(/\*(.+?)\*/g, "<em>$1</em>");
   text = text.replace(/`([^`]+)`/g, '<code class="rounded bg-black/5 px-1.5 py-0.5 text-[0.88em]">$1</code>');
   text = text.replace(/==(.+?)==/g, '<mark class="rounded bg-amber-200/60 px-1">$1</mark>');
+  text = text.replace(/\[\^([^\]]+)\]/g, (_, id: string) => {
+    const clean = id.trim();
+    const safeId = clean.replace(/[^a-zA-Z0-9_-]/g, "");
+    return `<sup class="dr-cite"><a href="#fn-${safeId}">${clean}</a></sup>`;
+  });
 
   imgTokens.forEach((htmlTag, idx) => {
     text = text.replace(`@@IMG${idx}@@`, htmlTag);
@@ -302,16 +308,34 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
       continue;
     }
 
+    if (/^\[\^([^\]]+)\]:\s*/.test(stripped)) {
+      const fnItems: string[] = [];
+      while (i < lines.length && /^\[\^([^\]]+)\]:\s*/.test(lines[i].trim())) {
+        const m = lines[i].trim().match(/^\[\^([^\]]+)\]:\s*(.*)$/);
+        if (m) {
+          const rawId = m[1].trim();
+          const safeId = rawId.replace(/[^a-zA-Z0-9_-]/g, "");
+          fnItems.push(
+            `<li id="fn-${safeId}" class="flex gap-2"><span class="dr-fn-label">${escapeHtml(rawId)}.</span><span>${formatInline(m[2], imgMap)}</span></li>`
+          );
+        }
+        i++;
+      }
+      out.push(`<ol class="dr-footnotes my-4 space-y-1.5 border-t border-black/10 pt-3 text-xs leading-relaxed">${fnItems.join("")}</ol>`);
+      continue;
+    }
+
     const para: string[] = [];
     while (
       i < lines.length &&
       lines[i].trim() &&
-      !/^(#{1,4}\s|>|---+|\s*[-*]\s+|\s*\d+\.\s+)/.test(lines[i].trim())
+      !/^(#{1,4}\s|>|---+|\s*[-*]\s+|\s*\d+\.\s+|\[\^[^\]]+\]:)/.test(lines[i].trim())
     ) {
       para.push(lines[i].trim());
       i++;
     }
-    out.push(`<p class="my-3 text-sm leading-relaxed">${formatInline(para.join(" "), imgMap)}</p>`);
+    const renderedPara = formatInline(para.join(" "), imgMap).trim();
+    if (renderedPara) out.push(`<p class="my-3 text-sm leading-relaxed">${renderedPara}</p>`);
   }
 
   return out.join("\n");

@@ -89,3 +89,36 @@ body {
   image-rendering: pixelated;
   transform: scale(1.08);
 }
+
+.dr-cite {
+  font-size: 0.72em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  top: -0.45em;
+  margin-left: 0.12em;
+  font-weight: 600;
+  color: var(--dr-forest);
+}
+
+.dr-cite a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.dr-cite a:hover {
+  text-decoration: underline;
+  color: var(--dr-terracotta);
+}
+
+.dr-footnotes {
+  list-style: none;
+  padding-left: 0;
+  color: var(--dr-muted);
+}
+
+.dr-fn-label {
+  font-weight: 700;
+  color: var(--dr-forest);
+  min-width: 1.5em;
+}
