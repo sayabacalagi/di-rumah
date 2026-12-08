@@ -1,3 +1,11 @@
+---
+title: "Penyakit Paru Obstruktif Kronik (PPOK / COPD)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest PPOK (COPD)"
+---
+
 # Chronic Obstructive Pulmonary Disease (COPD, PPOK)
 
 <aside>
@@ -363,3 +371,16 @@ PPOK umumnya terjadi pada orang dewasa dengan gejala yang memburuk saat cuaca di
 | Ekstremitas | • Jari tabuh
 • Edema tungkai bawah pada gagal jantung kanan |
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Hati-hati oksigenasi pada PPOK eksaserbasi!** Jangan kejar SpO2 100% dengan aliran tinggi—target aman pada PPOK adalah **SpO2 88–92%** agar tidak memicu *V/Q mismatch*, efek Haldane, dan hiperkapnia berat.
+
+> [!tip] Kata Seya
+> **Kunci diagnosis baku emas PPOK:** Riwayat merokok/biomassa + sesak progresif saja belum cukup—wajib dibuktikan dengan **spirometri pasca-bronkodilator FEV1/FVC < 0,70**.
+
+> [!tip] Kata Seya
+> **Waspada PPOK pada pasien muda tidak merokok:** Jika muncul emfisema lobus bawah (panasinar) pada usia < 45 tahun tanpa riwayat merokok, langsung pikirkan **Defisiensi Alfa-1 Antitripsin**.

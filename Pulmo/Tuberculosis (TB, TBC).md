@@ -1,3 +1,11 @@
+---
+title: "Tuberkulosis Paru (TB)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest Tuberkulosis Paru (TB)"
+---
+
 # Tuberculosis (TB, TBC)
 
 <aside>
@@ -441,3 +449,16 @@ Kultur merupakan metode diagnostik TB dengan:
 ** Data sensitivitas dan spesifisitas lengkap tersedia berdasarkan jumlah CD4+*
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jembatan keledai efek samping OAT lini pertama (RHZE):** **R**ifampisin bikin urin **R**ed (jingga merah), **H** (Isoniazid) bikin kesemutan (cegah dengan vitamin B6), **Z** (Pirazinamid) naikkan asam urat & paling hepatotoksik, dan **E**tambutol ganggu **E**ye (neuritis optik/buta warna merah-hijau).
+
+> [!tip] Kata Seya
+> **Awas jebakan OSCE & klinis:** Kalau pasien TB datang dengan mata kuning dan mual hebat (SGOT/SGPT > 3x dengan gejala atau > 5x tanpa gejala), **jangan teruskan RHZE!** Hentikan dulu obat hepatotoksik (R, H, Z) dan pantau fungsi hati sebelum *reintroduction* bertahap.
+
+> [!tip] Kata Seya
+> **Ingat prioritas pencegahan anak:** Balita sehat yang kontak serumah dengan pasien TB paru BTA positif jangan langsung diberi OAT penuh—singkirkan TB aktif dulu, lalu berikan **Terapi Pencegahan Tuberkulosis (TPT)**.

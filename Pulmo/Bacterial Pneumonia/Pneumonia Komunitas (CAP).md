@@ -1,3 +1,11 @@
+---
+title: "Pneumonia Komunitas (CAP)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest Pneumonia Komunitas (CAP)"
+---
+
 # Pneumonia Komunitas (CAP)
 
 ### Etiologi CAP (Pneumonia Komunitas)
@@ -41,3 +49,16 @@ Patogen lain dengan prevalensi yang bervariasi berdasarkan lokasi geografis dan 
 - *Escherichia coli*
 - *Proteus mirabilis*
 - *Bordetella pertussis* (pada populasi yang tidak divaksinasi)
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jembatan keledai skor CURB-65:** **C**onfusion, **U**rea > 7 mmol/L (BUN > 19 mg/dL), **R**espiratory rate >= 30x/menit, **B**lood pressure (< 90/60 mmHg), dan usia >= **65** tahun. Skor 0–1 umumnya rawat jalan, skor 2 rawat inap, skor >= 3 pertimbangkan ICU.
+
+> [!tip] Kata Seya
+> **Awas jebakan soal pneumonia atipikal:** Kalau ada skenario pasien pulang dari hotel/AC sentral dengan pneumonia + **diare + hiponatremia**, langsung curigai ***Legionella pneumophila*** dan pilih makrolida atau fluorokuinolon respirasi (beta-laktam tunggal tidak mempan!).
+
+> [!tip] Kata Seya
+> **Fokus pemeriksaan fisik OSCE:** Pada konsolidasi pneumonia, ingat tiga temuan klasiknya: **fremitus taktil meningkat**, perkusi **redup**, serta auskultasi **suara bronkial + ronki basah**.

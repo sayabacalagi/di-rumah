@@ -1,3 +1,11 @@
+---
+title: "Asma Bronkial"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest Asma Bronkial"
+---
+
 # Asthma
 
 Inflamasi kronis saluran napas yang berhubungan dengan hiperreaktivitas bronkus terhadap allergen, bersifat reversible baik dengan atau tanpa pengobatan.
@@ -130,3 +138,16 @@ Pada pemeriksaan fisik dapat ditemukan:
 - Pada auskultasi paru terdengar bunyi mengi (wheezing) terutama saat fase ekspirasi
 - Pada serangan berat dapat ditemukan retraksi dinding dada
 - Pada kasus parah dapat terjadi sianosis (warna kebiruan pada bibir dan kuku)
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Waspada red flag "Silent Chest"!** Saat serangan asma berat di IGD, hilangnya suara mengi disertai pasien tampak lelah/mengantuk dan PaCO2 mulai naik **bukan tanda sembuh**, melainkan tanda aliran udara nyaris berhenti (ancaman gagal napas!).
+
+> [!tip] Kata Seya
+> **Tips wajib OSCE edukasi inhaler:** Setiap kali meresepkan kortikosteroid inhalasi (ICS), selalu pesan kepada pasien untuk **berkumur air bersih lalu membuangnya** setelah menyemprot agar tidak terkena kandidiasis oral.
+
+> [!tip] Kata Seya
+> **Poin penting pedoman GINA:** Jangan lagi memberikan SABA tunggal (*SABA-only*) sebagai terapi utama asma dewasa—selalu pasangkan dengan kortikosteroid inhalasi (ICS) untuk menekan inflamasi dasar saluran napas.
