@@ -5,16 +5,26 @@ import {
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 
 const FOCUS_SUMMARY: Record<string, string> = {
+  bedah: "Kegawatdaruratan bedah, trauma toraks ATLS, akut abdomen, dan luka bakar.",
+  bioetika: "Kaidah dasar bioetika, informed consent, dan keselamatan pasien.",
   endokrin: "Fisiologi aksis hormon, kelainan endokrin dasar, hingga kasus klinis.",
+  farmakologi: "Farmakokinetik, farmakodinamik, interaksi obat, dan terapi rasional.",
+  forensik: "Tanatologi, traumatologi forensik, dan penyusunan Visum et Repertum.",
   gastrointestinal: "Saluran cerna, absorpsi, hingga pendekatan klinis gejala GI.",
-  hematoimmuno: "Imunologi dasar, sel darah, dan mekanisme pertahanan tubuh.",
-  intergumen: "Struktur kulit, adneksa, morfologi lesi, dan patologi dasar.",
+  hematoimmuno: "Imunologi dasar, sel darah, infeksi tropis, dan mekanisme pertahanan tubuh.",
+  ikm: "Epidemiologi klinis, uji diagnostik, dan biostatistik kedokteran.",
+  indera: "Oftalmologi (mata) dan THT-KL: evaluasi mata merah hingga infeksi telinga.",
+  intergumen: "Struktur kulit, adneksa, morfologi lesi, dan dermatologi klinis.",
   kardiovaskular: "EKG, alur kegawatdaruratan BLS/ACLS, dan kasus kardiovaskular.",
+  muskuloskeletal: "Sendi, tulang, degenerasi kartilago, dan penyakit metabolik tulang.",
   nefro: "Fisiologi nefron, keseimbangan cairan, dan fungsi ginjal dasar.",
   neuro: "Jaras neuroanatomi dan pengenalan penyakit neurologis.",
   obsgyn: "Anatomi & fisiologi maternal serta persiapan stase kebidanan.",
-  osce: "Keterampilan anamnesis, pemeriksaan fisik, dan checklist stasiun OSCE.",
+  osce: "Keterampilan anamnesis, pemeriksaan fisik, prosedur, dan checklist stasiun OSCE.",
+  pediatri: "Tumbuh kembang, kegawatdaruratan anak, dan infeksi pediatrik.",
+  psikiatri: "Psikopatologi, gangguan mood, dan kegawatdaruratan psikiatri.",
   pulmo: "Ventilasi, pertukaran gas, dan masalah pernapasan sehari-hari.",
+  skn: "Sistem Kesehatan Nasional, pembiayaan kesehatan, dan layanan primer.",
 };
 
 export default function MateriCatalogPage() {
