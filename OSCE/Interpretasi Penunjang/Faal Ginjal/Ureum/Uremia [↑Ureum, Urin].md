@@ -1,3 +1,11 @@
+---
+title: "Kateterisasi Urin (Urinary Catheterization)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Kateterisasi Urin"
+---
+
 # Uremia [↑Ureum, Urin]
 
 <aside>
@@ -260,3 +268,16 @@ Untuk mengurangi risiko nefrotoksisitas:
 - Pemberian *N*-asetilsistein sebelum kontras IV
 - Lebih disarankan menggunakan MRI sebagai alternatif untuk mencegah cedera ginjal akut
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **3 jebakan klasik OSCE Kateterisasi Pria:** (1) Isi balon pakai **air steril (aquabides)**, BUKAN NaCl 0,9%; (2) Masukkan kateter sampai batas **percabangan (*hub*)** sebelum mengembangkan balon agar tidak pecah di uretra; (3) **Kembalikan preputium** ke posisi semula agar tidak terjadi **parafimosis**!
+
+> [!tip] Kata Seya
+> **Kontraindikasi mutlak kateter uretra di IGD trauma:** Ada **darah di meatus uretra**, hematom perineum kupu-kupu, atau fraktur pelvis? **STOP!** Jangan pasang kateter uretra—curigai ruptur uretra dan konsultasikan untuk uretrografi / sistostomi suprapubik!
+
+> [!tip] Kata Seya
+> **Waspada nyeri saat mengembangkan balon:** Jika pasien tiba-tiba kesakitan saat spuit balon ditekan, **langsung berhenti dan kempiskan**—itu tanda balon masih berada di uretra!

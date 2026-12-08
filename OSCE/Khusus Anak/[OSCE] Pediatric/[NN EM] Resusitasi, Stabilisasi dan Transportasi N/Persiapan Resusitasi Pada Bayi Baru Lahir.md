@@ -1,3 +1,11 @@
+---
+title: "Bantuan Hidup Dasar (BHD / RJP / CPR)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Bantuan Hidup Dasar (RJP)"
+---
+
 # Persiapan Resusitasi Pada Bayi Baru Lahir
 
 Persiapan resusitasi adalah langkah krusial yang harus dilakukan oleh tenaga kesehatan sebagai penolong persalinan. Berikut adalah aspek-aspek penting dalam persiapan resusitasi:
@@ -517,3 +525,16 @@ E --> F["Siap melakukan resusitasi"];
 ```
 
 Catatan: Penjelasan lebih lanjut mengenai pengendalian infeksi dapat ditemukan pada materi Pelayanan Kesehatan Neonatal Esensial.
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Angka keramat RJP Dewasa (AHA):** Kecepatan **100–120x/menit**, kedalaman **5–6 cm**, ***full chest recoil***, rasio **30:2**, jeda kompresi **< 10 detik**, dan ganti pengompresi tiap **2 menit**!
+
+> [!tip] Kata Seya
+> **Jangan tertipu napas *gasping* (agonal)!** Korban henti jantung sering tampak terengah-engah 1–2 kali—itu **bukan napas normal**, langsung mulai kompresi dada!
+
+> [!tip] Kata Seya
+> **Aturan emas irama *Shockable* vs *Non-Shockable*:** Hanya **VF** dan **pVT** yang di-defibrilasi! **Asistol dan PEA JANGAN di-shock**—lanjutkan RJP berkualitas tinggi, berikan **Epinefrin 1 mg IV/IO**, dan kejar penyebab reversibel (**5H & 5T**)!
