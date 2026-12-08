@@ -1,3 +1,11 @@
+---
+title: "Osteoartritis & Artritis Gout"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Osteoartritis & Gout"
+---
+
 # Osteoarthritis (OA)
 
 Osteoarthritis dapat dibagi menjadi dua jenis berdasarkan penyebabnya:
@@ -139,3 +147,16 @@ Note: Always consider individual patient factors, comorbidities, and potential d
 ·Sakroiliaka
 ·Temporomandibular |
 | OA generalisata/sistemik | Meliputi 3 atau lebih daerah yang tersebut di atas |
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Cara kilat bedakan OA vs RA di soal ujian:** **OA** = nyeri memberat saat dipakai, kaku pagi **< 30 menit**, asimetris, nodus **Heberden (DIP) & Bouchard (PIP)**; **RA** = kaku pagi **> 1 jam**, simetris di MCP/PIP/pergelangan tangan!
+
+> [!tip] Kata Seya
+> **Awas jebakan Gout Akut!** Jangan buru-buru memulai **Alopurinol** sendirian saat sendi sedang merah meradang hebat (bisa memicu *flare* makin parah!). Redakan radang dulu pakai **NSAID / Kolkisin / Steroid**, baru mulai ULT dengan profilaksis antiinflamasi.
+
+> [!tip] Kata Seya
+> **Red flag monoartritis akut + demam tinggi:** Sendi tunggal bengkak merah panas + demam tinggi = **singkirkan Artritis Septik dulu dengan artrosentesis segera!** Jangan pernah suntik steroid intraartikular sebelum infeksi disingkirkan.
