@@ -1,7 +1,7 @@
 ---
 title: "Pathology of Skin Lesions"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Fitzpatrick's Dermatology, 9th Ed (Chapter 2)"
 literature_review_current_through: "2026-11"

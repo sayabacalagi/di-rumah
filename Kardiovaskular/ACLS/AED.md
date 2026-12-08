@@ -1,7 +1,7 @@
 ---
 title: "Principles of Early Defibrillation & AED Operation (ACLS Handbook)"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Save a Life Initiative — ACLS Provider Handbook (Chapter 5, ILCOR 2020 Guidelines)"
 literature_review_current_through: "2026-12"
@@ -61,7 +61,7 @@ Gunakan AED segera apabila ditemukan ketiga kriteria berikut:
 10. **Evaluasi Ulang 2 Menit:** Setelah 2 menit RJP, biarkan AED menganalisis ulang irama jantung dan cek nadi bila terindikasi.
 11. **Ikuti Instruksi AED:** Teruskan siklus hingga tim medis lanjutan mengambil alih atau pasien menunjukkan tanda kembalinya sirkulasi spontan (*ROSC*).
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Situasi Khusus Penggunaan AED:**
 > * **Air:** Jangan gunakan AED di dalam genangan air; pindahkan korban tenggelam ke tempat kering dan keringkan dadanya sebelum menempelkan *pad*.
 > * **Alat Pacu Jantung / ICD Tertanam:** Pemakaian AED **tidak dikontraindikasikan**, namun hindari menempelkan *pad* tepat di atas benjolan perangkat implan (geser minimal 2,5 cm / 1 inci dari perangkat).

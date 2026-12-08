@@ -1,7 +1,7 @@
 ---
 title: "Fundamentals of Clinical Dermatology: Morfologi Lesi & Pola Reaksi"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Fitzpatrick's Dermatology, 9th Ed (Chapter 1)"
 literature_review_current_through: "2026-11"
@@ -116,7 +116,7 @@ Perubahan sekunder mencerminkan modifikasi pada permukaan epidermis (terutama st
 
 ## Pola Reaksi Dermatologis
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cara Menentukan Pola Reaksi di Klinik:** Identifikasi terlebih dahulu apakah lesi memiliki **perubahan permukaan epidermis** (skuama, krusta, erosi, vesikel) atau **tanpa perubahan permukaan**. Jika ruam bersifat generalisata atau polimorfik, periksa **tepi lesi yang paling baru/besar** untuk menemukan morfologi primernya.
 
 ### A. Pola Reaksi dengan Perubahan Permukaan (*With Surface Change*)

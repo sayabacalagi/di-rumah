@@ -123,7 +123,7 @@ export function PostComposer({
           className="rounded-lg border px-2.5 py-1 text-xs font-semibold outline-none"
           style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
         >
-          <option value="pseudonymous">Pseudonim ({user.handle})</option>
+          <option value="pseudonymous">as @handle</option>
           <option value="professional">Profesional ({user.display_name})</option>
           <option value="anonymous">Mode Anonim (Sembunyikan Profil)</option>
         </select>

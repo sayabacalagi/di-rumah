@@ -1,7 +1,7 @@
 ---
 title: "ACLS Survey, Rhythm Interpretation, Airway Management & Pharmacology"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Save a Life Initiative — ACLS Provider Handbook (Chapter 4, ILCOR 2020 Guidelines)"
 literature_review_current_through: "2026-12"
@@ -86,7 +86,7 @@ Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguas
 * **Penghisapan Lendiran (*Suctioning*):** Lakukan preoksigenasi 100% bila memungkinkan; batasi setiap upaya penghisapan **maksimal 10 detik** dan segera hentikan jika terjadi hipoksemia ($\text{SpO}_2 < 94\%$), aritmia baru, atau sianosis.
 * **Advanced Airway (*ETT, LMA, Laryngeal Tube, Combitube*):** Setelah terpasang dan terkonfirmasi dengan kapnografi gelombang, lakukan kompresi dada kontinu tanpa jeda dan berikan ventilasi **1 napas setiap 6 detik (10 napas/menit)**.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Ingat Teknik Pemberian Obat via IV Perifer Saat RJP:** Obat yang diberikan lewat jalur IV perifer membutuhkan waktu hingga **2 menit atau lebih** untuk mencapai sirkulasi sentral! Oleh karena itu, berikan obat di awal siklus RJP 2 menit, langsung bilas dengan **20 mL cairan salin**, angkat ekstremitas selama **10–20 detik**, dan teruskan kompresi dada berkualitas tinggi untuk memompa obat ke jantung.
 
 ---

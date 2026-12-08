@@ -356,7 +356,7 @@ export function LessonRunner({
                 className="text-xs font-bold uppercase tracking-wider"
                 style={{ color: "var(--dr-forest)" }}
               >
-                Broty • Debrief Pretest
+                Seya • Debrief Pretest
               </p>
               <div className="mt-2 flex items-center gap-3.5">
                 <BrotyPortrait emotion={preResult.wrongNums.length === 0 ? "celebrate" : "explaining"} size={56} className="border" style={{ borderColor: "var(--dr-border)" }} />

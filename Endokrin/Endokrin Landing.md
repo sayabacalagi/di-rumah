@@ -1,7 +1,7 @@
 ---
 title: "Peta Kompetensi SKDI & Pengantar Endokrinologi Klinis"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 primary_textbook:
   - "Harrison's Principles of Internal Medicine, 20th Ed"
   - "Oxford Handbook of Clinical Medicine"

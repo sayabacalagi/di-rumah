@@ -112,17 +112,17 @@ export default function AuthPage() {
         <form onSubmit={onSubmit} className="mt-6 space-y-4">
           <div>
             <label className="mb-1 block text-xs font-semibold">@handle</label>
-            <input
+            <div className="flex items-center overflow-hidden rounded-lg border" style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}><span className="select-none border-r px-3 py-2 text-sm font-bold" style={{ borderColor: "var(--dr-border)", color: "var(--dr-forest)", backgroundColor: "var(--dr-surface-soft)" }}>@</span><input
               type="text"
               required
               value={handle}
-              onChange={(e) => setHandle(e.target.value)}
-              placeholder="@renalraccoon"
+              onChange={(e) => setHandle(e.target.value.replace(/^@+/, ""))}
+              placeholder="renalraccoon"
               autoCapitalize="none"
               spellCheck={false}
-              className="w-full rounded-xl border px-3.5 py-2.5 text-sm outline-none"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-            />
+              className="w-full  border-0 outline-none px-3.5 py-2.5 text-sm outline-none"
+              style={{ borderColor: "var(--dr-border-0 outline-none)", backgroundColor: "var(--dr-paper)" }}
+            /></div>
           </div>
 
           {mode === "register" && (

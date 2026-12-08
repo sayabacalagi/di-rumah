@@ -1,7 +1,7 @@
 ---
 title: "05. Riwayat Pengobatan & Alergi"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Standar Kompetensi Dokter Indonesia (SKDI), Bates' Guide, & Panduan OSCE Nasional"
 literature_review_current_through: "2026-12"

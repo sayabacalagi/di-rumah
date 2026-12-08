@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+import { ChevronDown, LogOut, Menu, User, X } from "lucide-react";
+import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
 
 const PRIMARY_NAV = [
@@ -22,13 +23,46 @@ const SECONDARY_NAV = [
   { href: "/bookmarks", label: "Bookmarks" },
 ];
 
+interface NavUser {
+  handle: string;
+  display_name: string;
+}
+
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [accountOpen, setAccountOpen] = useState(false);
+  const [activeUser, setActiveUser] = useState<NavUser | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/auth/me")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        if (active && json?.ok) {
+          setActiveUser(json.user ? { handle: json.user.handle, display_name: json.user.display_name } : null);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [pathname]);
 
   function isActive(href: string) {
     if (href === "/") return pathname === "/";
     return pathname === href || pathname.startsWith(`${href}/`);
+  }
+
+  async function handleLogout() {
+    const supabase = createClient();
+    await supabase.auth.signOut();
+    setActiveUser(null);
+    setAccountOpen(false);
+    setMenuOpen(false);
+    router.push("/");
+    router.refresh();
   }
 
   return (
@@ -53,10 +87,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </span>
           </Link>
 
-          <nav
-            aria-label="Navigasi utama"
-            className="hidden items-center gap-5 lg:flex"
-          >
+          <nav aria-label="Navigasi utama" className="hidden items-center gap-5 lg:flex">
             {PRIMARY_NAV.map((item) => {
               const active = isActive(item.href);
               return (
@@ -82,17 +113,78 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <ThemeToggle />
             </div>
 
-            <Link
-              href="/auth"
-              onClick={() => setMenuOpen(false)}
-              className="rounded-md px-3.5 py-2 text-xs font-semibold transition-opacity hover:opacity-90 sm:text-sm"
-              style={{
-                backgroundColor: isActive("/auth") ? "var(--dr-surface-soft)" : "var(--dr-forest)",
-                color: isActive("/auth") ? "var(--dr-forest)" : "var(--dr-on-primary)",
-              }}
-            >
-              Akun
-            </Link>
+            {activeUser ? (
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() => setAccountOpen((prev) => !prev)}
+                  aria-expanded={accountOpen}
+                  className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors sm:text-sm"
+                  style={{
+                    borderColor: "var(--dr-forest)",
+                    backgroundColor: "var(--dr-surface)",
+                    color: "var(--dr-forest)",
+                  }}
+                >
+                  <span className="max-w-[120px] truncate">@{activeUser.handle}</span>
+                  <ChevronDown className="h-3.5 w-3.5 shrink-0" />
+                </button>
+
+                {accountOpen && (
+                  <div
+                    className="absolute right-0 mt-2 w-48 rounded-lg border p-1.5 shadow-lg"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                    }}
+                  >
+                    <Link
+                      href={`/u/${activeUser.handle}`}
+                      onClick={() => setAccountOpen(false)}
+                      className="flex items-center gap-2 rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      <User className="h-3.5 w-3.5" />
+                      Profil @{activeUser.handle}
+                    </Link>
+                    <Link
+                      href="/raport"
+                      onClick={() => setAccountOpen(false)}
+                      className="block rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      Raport Belajar
+                    </Link>
+                    <Link
+                      href="/auth"
+                      onClick={() => setAccountOpen(false)}
+                      className="block rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      Pengaturan Akun
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={handleLogout}
+                      className="mt-1 flex w-full items-center gap-2 border-t px-3 py-2 text-left text-xs font-semibold text-red-700 hover:opacity-80"
+                      style={{ borderColor: "var(--dr-border)" }}
+                    >
+                      <LogOut className="h-3.5 w-3.5" />
+                      Keluar
+                    </button>
+                  </div>
+                )}
+              </div>
+            ) : (
+              <Link
+                href="/auth"
+                onClick={() => setMenuOpen(false)}
+                className="rounded-md px-3.5 py-2 text-xs font-semibold transition-opacity hover:opacity-90 sm:text-sm"
+                style={{
+                  backgroundColor: isActive("/auth") ? "var(--dr-surface-soft)" : "var(--dr-forest)",
+                  color: isActive("/auth") ? "var(--dr-forest)" : "var(--dr-on-primary)",
+                }}
+              >
+                Masuk
+              </Link>
+            )}
 
             <button
               type="button"
@@ -161,7 +253,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         className="mt-16 border-t"
         style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
       >
-        <div className="mx-auto flex max-w-5xl flex-col gap-4 px-4 py-8 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6" style={{ color: "var(--dr-muted)" }}>
+        <div
+          className="mx-auto flex max-w-5xl flex-col gap-4 px-4 py-8 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6"
+          style={{ color: "var(--dr-muted)" }}
+        >
           <div>
             <p className="font-editorial text-base" style={{ color: "var(--dr-ink)" }}>
               di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>

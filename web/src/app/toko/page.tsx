@@ -116,7 +116,7 @@ const FALLBACK_ITEMS: ShopItem[] = [
   {
     id: "broty_default",
     category: "avatar",
-    name: "Broty • Teman Belajar",
+    name: "Seya • Teman Belajar",
     description: "Ekspresi ramah Broty siap menemani Pretest & Posttest.",
     tier: "points",
     cost_points: 0,
@@ -127,7 +127,7 @@ const FALLBACK_ITEMS: ShopItem[] = [
   {
     id: "broty_focus",
     category: "avatar",
-    name: "Broty • Mode Fokus Blok",
+    name: "Seya • Mode Fokus Blok",
     description: "Tatapan fokus siap menghadapi ujian blok & SOCA.",
     tier: "points",
     cost_points: 25,
@@ -138,7 +138,7 @@ const FALLBACK_ITEMS: ShopItem[] = [
   {
     id: "broty_koas",
     category: "avatar",
-    name: "Broty • Koas Siap Jaga",
+    name: "Seya • Koas Siap Jaga",
     description: "Gaya santai siap stase klinik & diskusi kasus.",
     tier: "points",
     cost_points: 45,

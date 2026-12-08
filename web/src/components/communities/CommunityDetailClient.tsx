@@ -116,7 +116,7 @@ export function CommunityDetailClient({
               className="rounded-lg border px-2.5 py-1 text-xs font-semibold outline-none"
               style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
             >
-              <option value="pseudonymous">Pseudonim</option>
+              <option value="pseudonymous">as @handle</option>
               <option value="professional">Profesional</option>
               <option value="anonymous">Mode Anonim</option>
             </select>

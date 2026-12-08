@@ -125,7 +125,7 @@ export default async function HomePage() {
                 Ringkasan Ruang Belajar
               </p>
               <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                Halo sejawat! Broty siap menemani blok &amp; stasemu.
+                Halo sejawat! Seya siap menemani blok &amp; stasemu.
               </p>
             </div>
           </div>

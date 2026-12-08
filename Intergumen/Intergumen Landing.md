@@ -1,7 +1,7 @@
 ---
 title: "Peta Kompetensi SKDI & Pengantar Dermatologi Klinis"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 primary_textbook:
   - "Fitzpatrick's Dermatology, 9th Ed (Chapter 1)"
 topic_last_updated: "2026-12-02"

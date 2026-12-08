@@ -1,7 +1,7 @@
 ---
 title: "Anatomi Maternal: Dinding Abdomen, Pelvis, dan Organ Reproduksi"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Williams Obstetrics, 25th Ed (Chapter 2)"
   - "Te Linde's Operative Gynecology, 11th Ed (Chapter 7)"
@@ -43,7 +43,7 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 
 
 
-   > [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+   > [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
    > [[Figure 2.png]]
    > *Fascia Scarpa* berkembang paling jelas di bagian lateral dan secara anatomis berlanjut ke arah kaudal di perineum sebagai **fascia Colles** (yang melekat pada rami iskiopubika dan tepi posterior membran perineum, namun terbuka ke arah anterior menuju dinding abdomen—sehingga hematoma/infeksi ruang perineum superfisial dapat menjalar naik ke dinding abdomen anterior, tetapi tertahan ke arah paha).[^2]
 
@@ -72,7 +72,7 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 * **Labia Mayora:** Homolog dengan skrotum, memiliki lapisan lemak subkutan yang mengandung terminasi *ligamentum rotundum* (dapat berkembang menjadi leiomioma vulva) serta kelenjar sebasea dan keringat (apokrin & ekrin).[^1][^2]
 * **Labia Minora:** Lipatan kulit tanpa folikel rambut dan tanpa jaringan lemak subkutan, namun kaya akan ujung saraf sensorik serta kelenjar sebasea bebas.[^1][^2]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Jangan memperlakukan labia mayora dan labia minora sebagai dua lipatan yang sama. Mobilitas jaringan ikat longgar di bawah labia minora memudahkan diseksi kulit (misalnya pada *skinning vulvectomy*), sementara labia mayora memiliki bantalan lemak dan kelenjar apokrin yang responsif terhadap siklus menstruasi dan rentan mengalami infeksi kronis (*hidradenitis suppurativa*).[^2]
 
 [[Figure 5.png]]
@@ -111,7 +111,7 @@ Perineum dibatasi oleh simfisis pubis di anterior, tuberositas iskiadika di late
 ### Uterus & Vagina
 * **Struktur & Segmen Uterus:** Terdiri dari **korpus** (fundus, kornu) dan **serviks** (*portio vaginalis* dan *supravaginalis*), yang dihubungkan oleh **istmus**.[^1][^2] Selama kehamilan, istmus berkembang membentuk **Segmen Bawah Rahim (SBR)**—lokasi standar pembuatan insisi *low transverse cesarean section* karena lebih tipis dan minim perdarahan dibandingkan segmen atas.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > SBR yang selama kehamilan dibentuk dari perluasan istmus punya karakter lebih tipis dan relatif lebih sedikit perdarahan dibanding segmen atas/korpus. **Tapi ini bukan berarti “avaskular” atau “bebas risiko”**—ekstensi insisi ke lateral tetap dapat mencederai cabang arteri uterina dan pleksus vena di ligamentum latum.
 
 [[Figure 9.png]]
@@ -122,7 +122,7 @@ Perineum dibatasi oleh simfisis pubis di anterior, tuberositas iskiadika di late
 * **Vaskularisasi Uterus & Sirkulasi Kolateral (Korelasi Bedah):**
   * **Arteri Uterina** (dari divisi anterior a. iliaka interna) berjalan ke medial di dasar ligamentum latum dan menyilang tepat **di atas ureter** pada jarak **~1,5–2 cm lateral serviks** sebelum bercabang menjadi cabang asendens (korpus) dan desendens (serviks–vagina).[^1][^2]
 
-  > [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+  > [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
   > [[Figure 10.png]]
   > **“Water under the bridge”** = **ureter** (*water*) lewat di bawah **arteri uterina** (*bridge*). Jadi saat arteri uterina menyilang, posisinya **di atas/anterior ureter**—bukan sebaliknya.[^1][^2]
 

@@ -15,18 +15,18 @@ export type BrotyEmotion =
   | "explaining";
 
 const EMOTION_GRID: Record<BrotyEmotion, { col: number; row: number; label: string }> = {
-  calm: { col: 0, row: 0, label: "Broty ramah" },
-  happy: { col: 1, row: 0, label: "Broty senang" },
-  thinking: { col: 2, row: 0, label: "Broty berpikir" },
-  determined: { col: 3, row: 0, label: "Broty fokus blok" },
-  celebrate: { col: 0, row: 1, label: "Broty selebrasi" },
-  encouraging: { col: 1, row: 1, label: "Broty menyemangati" },
-  worried: { col: 2, row: 1, label: "Broty gugup" },
-  shocked: { col: 3, row: 1, label: "Broty terkejut" },
-  sleepy: { col: 0, row: 2, label: "Broty jaga malam" },
-  dizzy: { col: 1, row: 2, label: "Broty pusing" },
-  proud: { col: 2, row: 2, label: "Broty percaya diri" },
-  explaining: { col: 3, row: 2, label: "Broty menjelaskan" },
+  calm: { col: 0, row: 0, label: "Seya ramah" },
+  happy: { col: 1, row: 0, label: "Seya senang" },
+  thinking: { col: 2, row: 0, label: "Seya berpikir" },
+  determined: { col: 3, row: 0, label: "Seya fokus blok" },
+  celebrate: { col: 0, row: 1, label: "Seya selebrasi" },
+  encouraging: { col: 1, row: 1, label: "Seya menyemangati" },
+  worried: { col: 2, row: 1, label: "Seya gugup" },
+  shocked: { col: 3, row: 1, label: "Seya terkejut" },
+  sleepy: { col: 0, row: 2, label: "Seya jaga malam" },
+  dizzy: { col: 1, row: 2, label: "Seya pusing" },
+  proud: { col: 2, row: 2, label: "Seya percaya diri" },
+  explaining: { col: 3, row: 2, label: "Seya menjelaskan" },
 };
 
 export function avatarTokenToEmotion(token: string): BrotyEmotion {

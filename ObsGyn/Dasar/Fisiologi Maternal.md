@@ -1,7 +1,7 @@
 ---
 title: "Adaptasi Fisiologi Maternal pada Kehamilan"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Williams Obstetrics, 25th Ed (Chapter 4)"
 literature_review_current_through: "2026-12"
@@ -80,7 +80,7 @@ Kehamilan memicu adaptasi anatomis, vaskular, metabolik, hematologis, kardiovask
 * **Fungsi Tiroid:** Produksi hormon tiroid meningkat **40–100%** dengan pembesaran volume moderat dari **12 mL** (trimester I) menjadi **15 mL** (aterm)—goiter bermakna tetap memerlukan evaluasi. Kadar **TBG** meningkat sejak awal trimester I hingga mencapai **~2 kali lipat** pada minggu ke-20 (sintesis hepatik meningkat akibat estrogen + metabolisme melambat akibat sialilasi/glikosilasi). Akibatnya, **T4 total** (mencapai plato pada minggu ke-18) dan **T3 total** meningkat, sedangkan **free T4 dan free T3** tetap dalam rentang normal (free T4 sempat naik tipis seiring puncak hCG). Tiroid janin mulai mengonsentrasikan yodium pada usia **10–12 minggu** sehingga sebelumnya bergantung pada T4 ibu.[^1]
 * **Metabolisme Kalsium & Vitamin D:** Absorpsi kalsium maternal meningkat bertahap hingga **~400 mg/hari** pada trimester ketiga melalui peningkatan **1,25-dihidroksivitamin D**, meskipun kadar **PTH** plasma menurun pada trimester pertama. Peningkatan produksi vitamin D aktif ini didorong oleh sekresi **PTH** atau **PTH-related protein (PTH-rP)** oleh plasenta.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Empat angka cepat Fisiologi Maternal yang sering keluar di ujian: **(1) Korpus luteum:** krusial hingga **6–7 minggu**; **(2) Faktor koagulasi:** semua naik kecuali **XI & XIII** (fibrinogen naik ~50%); **(3) TBG:** naik **2x lipat** (T4 total naik, **free T4 normal**); **(4) Refrakteritas Angiotensin II:** hilang dalam **15–30 menit** setelah plasenta lahir!
 
 ---

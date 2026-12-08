@@ -148,7 +148,7 @@ function resolveImage(rawTarget: string, imgMap: Map<string, string>): string | 
 function replaceBrotyKaomoji(html: string): string {
   return html.replace(
     /꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g,
-    '<span class="dr-broty-inline-emoji" role="img" aria-label="Broty" title="Broty"></span>'
+    '<span class="dr-broty-inline-emoji" role="img" aria-label="Seya" title="Seya"></span>'
   );
 }
 
@@ -239,10 +239,10 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
         i++;
       }
       const first = quoteLines[0] ?? "";
-      const isBroty = /\[!tip\]|broty/i.test(first);
+      const isBroty = /\[!tip\]|broty|seya/i.test(first);
       const bodyLines = first.startsWith("[!") ? quoteLines.slice(1) : quoteLines;
       const title = first.startsWith("[!")
-        ? first.replace(/^\[![^\]]+\]\s*/, "").trim() || "Catatan Broty"
+        ? first.replace(/^\[![^\]]+\]\s*/, "").trim() || "Catatan Seya"
         : "";
       out.push(
         `<blockquote class="my-4 rounded-xl border-l-4 px-4 py-3 ${

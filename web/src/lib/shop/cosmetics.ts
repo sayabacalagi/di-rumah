@@ -87,6 +87,6 @@ export function getAvatarBadge(token: string): {
     case "koas":
       return { code: "BK", tag: "Koas Siap Jaga" };
     default:
-      return { code: "DR", tag: "Broty" };
+      return { code: "DR", tag: "Seya" };
   }
 }

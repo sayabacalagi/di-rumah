@@ -1,7 +1,7 @@
 ---
 title: "Basic Life Support (BLS) & Initial Assessment (ACLS Handbook)"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 section_editors:
   - "Save a Life Initiative — ACLS Provider Handbook (Chapters 1–3, ILCOR 2020 Guidelines)"
 literature_review_current_through: "2026-12"
@@ -81,7 +81,7 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
    * **Irama *Shockable* (VF / pVT):** Pastikan area aman (*clear*), berikan **1 kali kejut listrik (*shock*)**, dan **segera lanjutkan RJP selama 2 menit** dimulai dari kompresi dada.
    * **Irama *Non-Shockable* (Asistol / PEA):** **Segera lanjutkan RJP selama 2 menit**, evaluasi ulang irama setiap 2 menit hingga tim ACLS tiba atau muncul tanda-tanda kembalinya sirkulasi spontan (*ROSC*).
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Ingat Urutan Setelah Kejutan AED:** Jangan pernah membuang waktu memeriksa nadi atau irama sesaat setelah menekan tombol *shock* pada AED! Segera letakkan tangan di dada dan lakukan **kompresi dada selama 2 menit (5 siklus)** sebelum AED menganalisis irama berikutnya.
 
 ---

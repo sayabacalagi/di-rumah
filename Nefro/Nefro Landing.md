@@ -1,7 +1,7 @@
 ---
 title: "Peta Kompetensi SKDI & Pengantar Nefro"
 authors:
-  - "Lazuardi Akbar, dr."
+  - "Anonim."
 topic_last_updated: "2026-12-02"
 tags:
   - nefro
