@@ -31,20 +31,20 @@ interface ProfileRow {
   id: string;
   handle: string;
   display_name: string;
-  bio: string | null;
-  academic_affiliation: string | null;
-  education_stage: string | null;
-  study_focus: string | null;
+  bio?: string | null;
+  academic_affiliation?: string | null;
+  education_stage?: string | null;
+  study_focus?: string | null;
   status_text?: string | null;
   avatar_url?: string | null;
   pinned_achievements?: string[] | null;
-  show_detailed_scores: boolean | null;
-  points_balance: number | null;
-  equipped_frame: string | null;
-  equipped_banner: string | null;
-  equipped_theme: string | null;
-  equipped_avatar: string | null;
-  default_identity_mode: string | null;
+  show_detailed_scores?: boolean | null;
+  points_balance?: number | null;
+  equipped_frame?: string | null;
+  equipped_banner?: string | null;
+  equipped_theme?: string | null;
+  equipped_avatar?: string | null;
+  default_identity_mode?: string | null;
 }
 
 type PublicBadge =
@@ -76,28 +76,13 @@ export default async function PublicProfilePage({
     data: { user },
   } = await supabase.auth.getUser();
 
-  let profile: ProfileRow | null = null;
-  const fullRes = await supabase
+  const { data: profileData } = await supabase
     .from("profiles")
-    .select(
-      "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, status_text, avatar_url, pinned_achievements, show_detailed_scores, points_balance, equipped_frame, equipped_banner, equipped_theme, equipped_avatar, default_identity_mode"
-    )
+    .select("*")
     .or(handleFilter)
     .maybeSingle();
 
-  if (fullRes.error) {
-    const fallbackRes = await supabase
-      .from("profiles")
-      .select(
-        "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, show_detailed_scores, points_balance, equipped_frame, equipped_banner, equipped_theme, equipped_avatar, default_identity_mode"
-      )
-      .or(handleFilter)
-      .maybeSingle();
-    profile = (fallbackRes.data as ProfileRow | null) ?? null;
-  } else {
-    profile = (fullRes.data as ProfileRow | null) ?? null;
-  }
-
+  const profile = (profileData as ProfileRow | null) ?? null;
   if (!profile) notFound();
 
   const isOwner = Boolean(user && user.id === profile.id);
@@ -186,7 +171,6 @@ export default async function PublicProfilePage({
 
   return (
     <div className="mx-auto max-w-[680px] space-y-10">
-      {/* Header Profil Publik */}
       <section
         className="overflow-hidden rounded-2xl border"
         style={{ borderColor: "var(--dr-divider)" }}
@@ -213,7 +197,7 @@ export default async function PublicProfilePage({
 
               <div className="space-y-1">
                 <h1 className="font-editorial text-2xl leading-tight sm:text-3xl">
-                  {profile.display_name}
+                  {profile.display_name || cleanHandle}
                 </h1>
                 <p className="dr-meta-row">
                   <span>@{cleanHandle}</span>
@@ -295,7 +279,6 @@ export default async function PublicProfilePage({
         )}
       </section>
 
-      {/* 3 Badge Profil Publik (Minat / Vibe / Pencapaian Modul) */}
       {displayedBadges.length > 0 && (
         <section className="space-y-3">
           <div className="flex items-baseline justify-between gap-2">
@@ -354,7 +337,6 @@ export default async function PublicProfilePage({
         </section>
       )}
 
-      {/* Kiriman Publik */}
       <section className="space-y-3">
         <h2 className="font-editorial text-xl">Kiriman publik</h2>
         {posts.length === 0 ? (

@@ -62,8 +62,8 @@ export async function PATCH(req: Request) {
 
     let { error } = await supabase.from("profiles").update(fullPayload).eq("id", user.id);
 
-    // Fallback bila migrasi SQL 0007 belum dijalankan
-    if (error && /column .* does not exist/i.test(error.message)) {
+    // Fallback aman bila sebagian kolom belum ada di schema cache Supabase
+    if (error && /column|schema cache/i.test(error.message)) {
       const retry = await supabase
         .from("profiles")
         .update({
@@ -71,8 +71,6 @@ export async function PATCH(req: Request) {
           bio,
           academic_affiliation: academicAffiliation,
           education_stage: educationStage,
-          study_focus: statusText || studyFocus,
-          show_detailed_scores: showDetailedScores,
           default_identity_mode: defaultIdentityMode,
         })
         .eq("id", user.id);

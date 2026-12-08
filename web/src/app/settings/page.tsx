@@ -13,15 +13,15 @@ interface SettingsProfileRow {
   id: string;
   handle: string;
   display_name: string;
-  bio: string | null;
-  academic_affiliation: string | null;
-  education_stage: string | null;
-  study_focus: string | null;
+  bio?: string | null;
+  academic_affiliation?: string | null;
+  education_stage?: string | null;
+  study_focus?: string | null;
   status_text?: string | null;
   avatar_url?: string | null;
   pinned_achievements?: string[] | null;
-  show_detailed_scores: boolean | null;
-  default_identity_mode: string | null;
+  show_detailed_scores?: boolean | null;
+  default_identity_mode?: string | null;
 }
 
 export default async function SettingsPage() {
@@ -53,38 +53,27 @@ export default async function SettingsPage() {
     );
   }
 
-  let profile: SettingsProfileRow | null = null;
-  const fullRes = await supabase
+  const { data: profileData } = await supabase
     .from("profiles")
-    .select(
-      "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, status_text, avatar_url, pinned_achievements, show_detailed_scores, default_identity_mode"
-    )
+    .select("*")
     .eq("id", user.id)
     .maybeSingle();
 
-  if (fullRes.error) {
-    const fallbackRes = await supabase
-      .from("profiles")
-      .select(
-        "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, show_detailed_scores, default_identity_mode"
-      )
-      .eq("id", user.id)
-      .maybeSingle();
-    profile = (fallbackRes.data as SettingsProfileRow | null) ?? null;
-  } else {
-    profile = (fullRes.data as SettingsProfileRow | null) ?? null;
-  }
+  const profile = (profileData as SettingsProfileRow | null) ?? null;
 
   if (!profile) {
     return (
       <div className="py-12 text-center">
-        <h1 className="font-editorial text-2xl">Profil belum lengkap.</h1>
+        <h1 className="font-editorial text-2xl">Profil belum ditemukan.</h1>
+        <p className="mt-2 text-sm" style={{ color: "var(--dr-muted)" }}>
+          Coba keluar lalu masuk kembali melalui halaman akun.
+        </p>
         <Link
           href="/auth"
           className="mt-4 inline-block rounded-full px-5 py-2 text-sm font-medium"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
-          Lengkapi di halaman akun
+          Buka halaman akun
         </Link>
       </div>
     );
@@ -142,14 +131,16 @@ export default async function SettingsPage() {
 
       <ProfileEditForm
         profile={{
-          display_name: profile.display_name,
+          display_name: profile.display_name || cleanHandle,
           bio: profile.bio ?? "",
           academic_affiliation: profile.academic_affiliation ?? "",
           education_stage: profile.education_stage ?? "preklinik",
           study_focus: profile.study_focus ?? "",
           status_text: profile.status_text ?? "",
           avatar_url: profile.avatar_url ?? null,
-          pinned_achievements: profile.pinned_achievements ?? [],
+          pinned_achievements: Array.isArray(profile.pinned_achievements)
+            ? profile.pinned_achievements
+            : [],
           show_detailed_scores: Boolean(profile.show_detailed_scores),
           default_identity_mode: profile.default_identity_mode ?? "pseudonymous",
         }}
