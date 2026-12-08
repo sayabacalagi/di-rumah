@@ -73,8 +73,12 @@ export function CommunityDetailClient({
   }
 
   return (
-    <div className="space-y-8">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+    <div className="mx-auto max-w-[620px]">
+      {/* Baris status keanggotaan */}
+      <div
+        className="flex flex-wrap items-center justify-between gap-3 border-b pb-4"
+        style={{ borderColor: "var(--dr-divider)" }}
+      >
         <p className="dr-meta-row dr-tabular">
           <span>{memberCount} sejawat bergabung</span>
         </p>
@@ -84,107 +88,93 @@ export function CommunityDetailClient({
             type="button"
             disabled={loadingJoin}
             onClick={() => void toggleMembership()}
-            className="rounded-xl px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-50 sm:text-sm"
+            className="rounded-full px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
             style={{
               backgroundColor: joined ? "var(--dr-surface-soft)" : "var(--dr-forest)",
               color: joined ? "var(--dr-forest)" : "var(--dr-on-primary)",
             }}
           >
-            {joined ? "Keluar komunitas" : "Gabung komunitas"}
+            {joined ? "Keluar" : "Gabung"}
           </button>
         )}
       </div>
 
-      {/* Satu composer utama dengan label aksesibel */}
+      {/* Inline composer menyatu dengan timeline */}
       {joined && (
-        <form onSubmit={submitPost} className="dr-card space-y-4 p-5 sm:p-6">
-          <div className="space-y-1.5">
-            <label
-              htmlFor="community-post-content"
-              className="block text-xs font-medium"
+        <form
+          onSubmit={submitPost}
+          className="space-y-2.5 border-b py-4"
+          style={{ borderColor: "var(--dr-divider)" }}
+        >
+          <label htmlFor="community-post-content" className="sr-only">
+            Tulis diskusi
+          </label>
+          <textarea
+            id="community-post-content"
+            rows={2}
+            value={content}
+            onChange={(e) => setContent(e.target.value)}
+            placeholder="Mulai diskusi… (tanpa data identitas pasien)"
+            className="w-full resize-none bg-transparent py-1 text-[15px] leading-relaxed outline-none placeholder:opacity-60"
+            style={{ color: "var(--dr-ink)" }}
+          />
+
+          {error && (
+            <p className="text-xs font-medium text-red-700 dark:text-red-300">{error}</p>
+          )}
+
+          <div className="flex items-center justify-between gap-3">
+            <label htmlFor="community-identity-mode" className="sr-only">
+              Mode identitas
+            </label>
+            <select
+              id="community-identity-mode"
+              value={identityMode}
+              onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
+              className="bg-transparent text-xs font-medium outline-none"
               style={{ color: "var(--dr-muted)" }}
             >
-              Tulis diskusi
-            </label>
-            <textarea
-              id="community-post-content"
-              rows={3}
-              value={content}
-              onChange={(e) => setContent(e.target.value)}
-              placeholder="Mulai diskusi… (jaga privasi pasien)"
-              className="w-full resize-none rounded-xl border p-3.5 text-sm leading-relaxed outline-none sm:text-[15px]"
-              style={{
-                borderColor: "var(--dr-border)",
-                backgroundColor: "var(--dr-paper)",
-                color: "var(--dr-ink)",
-              }}
-            />
-          </div>
-
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div className="space-y-1">
-              <label
-                htmlFor="community-identity-mode"
-                className="block text-xs font-medium"
-                style={{ color: "var(--dr-muted)" }}
-              >
-                Identitas
-              </label>
-              <select
-                id="community-identity-mode"
-                value={identityMode}
-                onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
-                className="rounded-xl border px-3 py-1.5 text-xs font-medium outline-none"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-paper)",
-                  color: "var(--dr-ink)",
-                }}
-              >
-                <option value="pseudonymous">as @handle</option>
-                <option value="professional">Profesional</option>
-                <option value="anonymous">Anonim</option>
-              </select>
-            </div>
+              <option value="pseudonymous">as @handle</option>
+              <option value="professional">Profesional</option>
+              <option value="anonymous">Anonim</option>
+            </select>
 
             <button
               type="submit"
               disabled={submitting || content.trim().length < 3}
-              className="rounded-xl px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
+              className="rounded-full px-4 py-1.5 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-40"
               style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
             >
               {submitting ? "Mengirim…" : "Kirim"}
             </button>
           </div>
-
-          {error && (
-            <p className="text-xs font-medium text-red-700 dark:text-red-300">{error}</p>
-          )}
         </form>
       )}
 
       {!joined && isLoggedIn && (
         <p
-          className="dr-card p-5 text-sm"
-          style={{ borderStyle: "dashed", color: "var(--dr-muted)" }}
+          className="border-b py-4 text-xs"
+          style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
         >
-          Klik <strong style={{ color: "var(--dr-ink)" }}>Gabung komunitas</strong> di atas untuk
-          ikut berdiskusi di ruang ini.
+          Gabung komunitas untuk mulai berdiskusi di ruang ini.
         </p>
       )}
 
-      <div className="space-y-4">
-        {posts.length === 0 ? (
-          <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
-            <p className="font-editorial text-xl">Belum ada diskusi di komunitas ini.</p>
-            <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
-              Jadilah sejawat pertama yang membuka topik belajar di sini.
-            </p>
-          </div>
-        ) : (
-          posts.map((p) => <PostCard key={p.id} post={p} onDelete={handleDelete} />)
-        )}
-      </div>
+      {/* Flat stream diskusi */}
+      {posts.length === 0 ? (
+        <div className="py-16 text-center">
+          <p className="font-editorial text-xl">Belum ada diskusi.</p>
+          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
+            Mulai topik pertama di komunitas ini.
+          </p>
+        </div>
+      ) : (
+        <div>
+          {posts.map((p) => (
+            <PostCard key={p.id} post={p} onDelete={handleDelete} />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
