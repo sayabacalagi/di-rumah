@@ -1,3 +1,11 @@
+---
+title: "Hiperemesis Gravidarum (HEG)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Hiperemesis Gravidarum (HEG)"
+---
+
 # Hiperemesis Gravidarum (HEG)
 
 HEG (Hiperemesis Gravidarum) adalah kondisi mual dan muntah yang parah selama kehamilan, biasanya terjadi <u>**sebelum usia kehamilan 20 minggu</u>.** Kondisi ini tidak berkaitan dengan penyakit lain dan seringkali memerlukan perawatan di rumah sakit karena tingkat keparahannya.
@@ -139,3 +147,16 @@ graph TD
     P --> Q[Stocking Antiemboli]
     P --> R[Heparin Berat Molekul Rendah]
 ```
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Aturan wajib sebelum infus glukosa pada HEG:** Selalu berikan **Tiamin (Vitamin B1)** sebelum atau bersama cairan mengandung dekstrosa! Memberi glukosa tanpa tiamin pada ibu yang muntah berkepanjangan bisa memicu **Ensefalopati Wernicke** (oftalmoplegia, ataksia, *confusion*).
+
+> [!tip] Kata Seya
+> **Jangan tertipu hasil lab tiroid di HEG!** TSH rendah dan fT4 sedikit naik tanpa struma/oftalmopati sering kali adalah **Hipertiroidisme Gestasional Transien** akibat lonjakan hCG—tidak perlu langsung diberi PTU/metimazol, cukup obati HEG-nya.
+
+> [!tip] Kata Seya
+> **Cek USG pada HEG berat:** Kalau mual-muntah sangat parah atau uterus tampak lebih besar dari usia kehamilan, selalu singkirkan **kehamilan kembar** dan **mola hidatidosa**!

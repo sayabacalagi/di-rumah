@@ -1,3 +1,11 @@
+---
+title: "Kala Persalinan Normal (Stages of Labor)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Kala Persalinan (Stages of Labor)"
+---
+
 # Stages of Labor
 
 Labor is the process of delivering a fetus and placenta from the uterus through the vagina. It consists of three main stages, with the first stage further divided into two phases.
@@ -155,3 +163,16 @@ Nurses play a crucial role in labor management:
 - Administer and titrate medications (e.g., oxytocin)
 - Monitor vital signs, pain scores, and labor progression
 - Recognize and report abnormalities to physicians and midwives
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jembatan keledai 3 langkah Manajemen Aktif Kala III (MAK III):** (1) **Oksitosin 10 IU IM** dalam 1 menit setelah bayi lahir (pastikan tidak ada janin kedua), (2) **Penegangan Tali Pusat Terkendali (PTT)**, dan (3) **Masase fundus uteri** segera setelah plasenta lahir.
+
+> [!tip] Kata Seya
+> **Hafalan wajib 4T penyebab Perdarahan Postpartum (HPP):** **T**one (atonia uteri — paling sering, uterus lembek!), **T**rauma (robekan jalan lahir), **T**issue (sisa/retensio plasenta), dan **T**hrombin (gangguan koagulasi).
+
+> [!tip] Kata Seya
+> **Kala IV = 2 jam paling krusial:** Pantau tekanan darah, nadi, tinggi & kontraksi fundus uteri, kandung kemih, serta jumlah perdarahan setiap 15 menit pada jam pertama dan setiap 30 menit pada jam kedua!

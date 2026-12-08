@@ -1,3 +1,11 @@
+---
+title: "Diabetes Mellitus Tipe 1 (DMT1) & KAD"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Diabetes Mellitus Tipe 1"
+---
+
 # Diabetes tipe 1 (T1D, T1DM, DMT1)
 
 <aside>
@@ -215,3 +223,16 @@ Setelah diagnosis awal dan stabilisasi medis, pengelolaan T1D yang berhasil meli
 • Sensasi protektif
 • Tes monofilamen 10-g |
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Awas jebakan fatal penanganan KAD (DKA)!** Urutan prioritas di IGD adalah **Cairan NaCl 0,9% dulu → Cek Kalium → baru Insulin IV!** Kalau kalium serum < 3,3 mEq/L, **tunda insulin** dan koreksi kalium dulu agar tidak memicu hipokalemia berat & henti jantung.
+
+> [!tip] Kata Seya
+> **Jangan stop insulin IV hanya karena gula darah sudah turun!** Saat GDS mencapai <= 200–250 mg/dL tapi anion gap masih tinggi, **tambahkan infus dekstrosa (D5%)** dan lanjutkan insulin sampai ketoasidosisnya benar-benar tertutup.
+
+> [!tip] Kata Seya
+> **Waspada red flag KAD pada anak:** Jika anak KAD tiba-tiba nyeri kepala hebat, gelisah/mengantuk, dan bradikardia saat terapi cairan, langsung curigai **edema serebri**!

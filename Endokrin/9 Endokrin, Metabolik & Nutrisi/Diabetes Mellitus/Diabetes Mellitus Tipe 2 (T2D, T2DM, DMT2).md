@@ -1,3 +1,11 @@
+---
+title: "Diabetes Mellitus Tipe 2 (DMT2)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Diabetes Mellitus Tipe 2"
+---
+
 # Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)
 
 <aside>
@@ -200,3 +208,16 @@ Gejala DMT2 umumnya meliputi poliuria (sering buang air kecil), polidipsia (haus
 • Pemeriksaan refleks
 • Tes sensibilitas |
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Ingat angka sakti diagnosis DM (PERKENI/ADA):** **GDP >= 126 mg/dL**, **GD2PP (TTGO) >= 200 mg/dL**, **GDS >= 200 mg/dL + gejala klasik 3P**, atau **HbA1c >= 6,5%**. Jangan tertukar dengan pradiabetes (GDP 100–125 atau HbA1c 5,7–6,4%)!
+
+> [!tip] Kata Seya
+> **Aturan emas memilih obat tambahan DMT2:** Lini pertama tetap **Metformin**. Kalau pasien juga punya **gagal jantung (HFrEF/HFpEF)** atau **PGK (albuminuria/eGFR turun)**, langsung prioritaskan **SGLT2 inhibitor** untuk proteksi jantung & ginjal!
+
+> [!tip] Kata Seya
+> **Tips cepat OSCE hipoglikemia sadar (Aturan 15):** Berikan **15 gram karbohidrat cepat serap** (air gula/teh manis/jus), tunggu **15 menit**, lalu cek ulang gula darah. Jangan berikan cokelat/susu berlemak dulu karena penyerapannya lambat!
