@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 
 interface ConversationSummary {
@@ -27,6 +27,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
   const [draft, setDraft] = useState("");
   const [error, setError] = useState("");
   const [sending, setSending] = useState(false);
+  const bottomRef = useRef<HTMLDivElement | null>(null);
 
   const loadConversations = useCallback(async () => {
     const res = await fetch("/api/messages/conversations");
@@ -94,6 +95,10 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
     };
   }, [activeId]);
 
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }, [messages.length]);
+
   async function startDm(e: React.FormEvent) {
     e.preventDefault();
     setError("");
@@ -140,72 +145,116 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
     }
   }
 
+  const activeConv = conversations.find((c) => c.id === activeId) ?? null;
+
   return (
-    <div className="space-y-4">
-      <form onSubmit={startDm} className="flex gap-2">
+    <div className="space-y-6">
+      {/* Mulai percakapan baru */}
+      <form onSubmit={startDm} className="flex max-w-md items-center gap-2">
+        <label htmlFor="dm-target-handle" className="sr-only">
+          Masukkan @handle sejawat untuk memulai pesan
+        </label>
         <input
+          id="dm-target-handle"
           type="text"
           value={targetHandle}
           onChange={(e) => setTargetHandle(e.target.value)}
-          placeholder="Mulai chat baru dengan @handle sejawat..."
-          className="flex-1 rounded-xl border px-3.5 py-2 text-sm outline-none"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+          placeholder="Mulai pesan dengan @handle…"
+          className="flex-1 rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
+          style={{
+            borderColor: "var(--dr-border)",
+            backgroundColor: "var(--dr-surface)",
+            color: "var(--dr-ink)",
+          }}
         />
         <button
           type="submit"
-          className="rounded-xl px-4 py-2 text-xs font-semibold"
+          className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
-          Mulai DM
+          Mulai
         </button>
       </form>
 
-      {error && <p className="text-xs font-semibold text-red-700 dark:text-red-300">{error}</p>}
+      {error && (
+        <p className="text-xs font-medium text-red-700 dark:text-red-300">{error}</p>
+      )}
 
+      {/* Dua kolom datar beralas garis tipis */}
       <div
-        className="grid min-h-[420px] grid-cols-1 overflow-hidden rounded-2xl border md:grid-cols-3"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        className="grid min-h-[460px] grid-cols-1 border-t md:grid-cols-3"
+        style={{ borderColor: "var(--dr-divider)" }}
       >
-        <aside className="border-b p-3 md:border-r md:border-b-0" style={{ borderColor: "var(--dr-border)" }}>
-          <p className="mb-2 px-2 text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-muted)" }}>
+        <aside
+          className="border-b py-4 md:border-r md:border-b-0 md:pr-5"
+          style={{ borderColor: "var(--dr-divider)" }}
+        >
+          <p className="mb-3 text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
             Percakapan
           </p>
+
           {conversations.length === 0 ? (
-            <p className="px-2 text-xs" style={{ color: "var(--dr-muted)" }}>
-              Belum ada percakapan. Masukkan @handle di atas untuk mulai bertukar pesan.
+            <p className="text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              Belum ada percakapan. Masukkan @handle di atas untuk mulai berkirim pesan.
             </p>
           ) : (
-            <div className="space-y-1">
-              {conversations.map((c) => (
-                <button
-                  key={c.id}
-                  type="button"
-                  onClick={() => setActiveId(c.id)}
-                  className="w-full rounded-xl px-3 py-2.5 text-left transition-colors"
-                  style={{
-                    backgroundColor: activeId === c.id ? "var(--dr-surface-soft)" : "transparent",
-                  }}
-                >
-                  <p className="truncate text-sm font-bold">{c.title}</p>
-                  {c.peerHandle && (
-                    <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
-                      {c.peerHandle}
-                    </p>
-                  )}
-                </button>
-              ))}
-            </div>
+            <ul className="space-y-1">
+              {conversations.map((c) => {
+                const active = activeId === c.id;
+                return (
+                  <li key={c.id}>
+                    <button
+                      type="button"
+                      onClick={() => setActiveId(c.id)}
+                      className="w-full rounded-xl px-3 py-2.5 text-left transition-colors"
+                      style={{
+                        backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
+                      }}
+                    >
+                      <p
+                        className="truncate text-sm"
+                        style={{
+                          color: "var(--dr-ink)",
+                          fontWeight: active ? 600 : 500,
+                        }}
+                      >
+                        {c.title}
+                      </p>
+                      {c.peerHandle && (
+                        <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
+                          @{c.peerHandle.replace(/^@+/, "")}
+                        </p>
+                      )}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
           )}
         </aside>
 
-        <div className="flex flex-col md:col-span-2">
-          <div className="flex-1 space-y-2.5 overflow-y-auto p-4">
+        <div className="flex flex-col md:col-span-2 md:pl-6">
+          {activeConv && (
+            <div
+              className="flex items-baseline justify-between gap-2 border-b py-3.5"
+              style={{ borderColor: "var(--dr-divider)" }}
+            >
+              <p className="text-sm font-semibold">{activeConv.title}</p>
+              {activeConv.peerHandle && (
+                <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                  @{activeConv.peerHandle.replace(/^@+/, "")}
+                </span>
+              )}
+            </div>
+          )}
+
+          <div className="flex-1 space-y-2.5 overflow-y-auto py-5">
             {!activeId ? (
-              <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                Pilih percakapan di sebelah kiri untuk membaca pesan.
+              <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
+                Pilih percakapan untuk membaca pesan.
               </p>
             ) : messages.length === 0 ? (
-              <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
+              <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
                 Belum ada pesan. Sapa sejawatmu di bawah.
               </p>
             ) : (
@@ -214,7 +263,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
                 return (
                   <div key={m.id} className={`flex ${isMine ? "justify-end" : "justify-start"}`}>
                     <div
-                      className="max-w-[80%] rounded-2xl px-3.5 py-2 text-sm leading-relaxed"
+                      className="max-w-[80%] rounded-2xl px-4 py-2 text-sm leading-relaxed"
                       style={{
                         backgroundColor: isMine ? "var(--dr-forest)" : "var(--dr-surface-soft)",
                         color: isMine ? "var(--dr-on-primary)" : "var(--dr-ink)",
@@ -226,26 +275,35 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
                 );
               })
             )}
+            <div ref={bottomRef} />
           </div>
 
           {activeId && (
             <form
               onSubmit={sendMessage}
-              className="flex gap-2 border-t p-3"
-              style={{ borderColor: "var(--dr-border)" }}
+              className="flex items-center gap-2 border-t pt-3.5"
+              style={{ borderColor: "var(--dr-divider)" }}
             >
+              <label htmlFor="dm-message-input" className="sr-only">
+                Tulis pesan
+              </label>
               <input
+                id="dm-message-input"
                 type="text"
                 value={draft}
                 onChange={(e) => setDraft(e.target.value)}
-                placeholder="Tulis pesan..."
-                className="flex-1 rounded-xl border px-3 py-2 text-sm outline-none"
-                style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                placeholder="Tulis pesan…"
+                className="flex-1 rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                  color: "var(--dr-ink)",
+                }}
               />
               <button
                 type="submit"
                 disabled={sending || !draft.trim()}
-                className="rounded-xl px-4 py-2 text-xs font-semibold disabled:opacity-50"
+                className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-40"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
                 Kirim
