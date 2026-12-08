@@ -1,13 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Award, GraduationCap } from "lucide-react";
+import { Award, GraduationCap, Settings } from "lucide-react";
 import { BrotyPortrait, avatarTokenToEmotion } from "@/components/broty/BrotyPortrait";
 import { PostCard } from "@/components/feed/PostCard";
-import {
-  ProfileEditForm,
-  type CompletedAchievementOption,
-} from "@/components/profile/ProfileEditForm";
 import { StartMessageButton } from "@/components/profile/StartMessageButton";
 import { normalizeHandle } from "@/lib/auth/handle";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
@@ -56,8 +52,8 @@ export default async function PublicProfilePage({
   params: Promise<{ handle: string }>;
 }) {
   const { handle: rawHandle } = await params;
-  const targetHandle = normalizeHandle(decodeURIComponent(rawHandle));
-  const candidates = [targetHandle.replace(/^@+/, ""), `@${targetHandle.replace(/^@+/, "")}`];
+  const cleanTarget = normalizeHandle(decodeURIComponent(rawHandle)).replace(/^@+/, "");
+  const handleFilter = `handle.ilike.${cleanTarget},handle.ilike.@${cleanTarget}`;
 
   const supabase = await createClient();
   const {
@@ -70,16 +66,17 @@ export default async function PublicProfilePage({
     .select(
       "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, status_text, avatar_url, pinned_achievements, show_detailed_scores, points_balance, equipped_frame, equipped_banner, equipped_theme, equipped_avatar, default_identity_mode"
     )
-    .in("handle", candidates)
+    .or(handleFilter)
     .maybeSingle();
 
-  if (fullRes.error && /column .* does not exist/i.test(fullRes.error.message)) {
+  if (fullRes.error) {
+    // Fallback aman bila schema cache / migrasi 0007 belum aktif
     const fallbackRes = await supabase
       .from("profiles")
       .select(
-        "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, avatar_url, show_detailed_scores, points_balance, equipped_frame, equipped_banner, equipped_theme, equipped_avatar, default_identity_mode"
+        "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, show_detailed_scores, points_balance, equipped_frame, equipped_banner, equipped_theme, equipped_avatar, default_identity_mode"
       )
-      .in("handle", candidates)
+      .or(handleFilter)
       .maybeSingle();
     profile = (fallbackRes.data as ProfileRow | null) ?? null;
   } else {
@@ -115,7 +112,6 @@ export default async function PublicProfilePage({
     user?.id ?? null
   );
 
-  // Petakan slug materi ke judul yang terbaca rapi
   const lessonMap = new Map<string, { title: string; systemName: string }>();
   for (const sys of getAllOrganSystems()) {
     for (const ls of sys.lessons) {
@@ -123,7 +119,7 @@ export default async function PublicProfilePage({
     }
   }
 
-  const completedOptions: CompletedAchievementOption[] = (completedRows ?? []).map((r) => {
+  const completedOptions = (completedRows ?? []).map((r) => {
     const meta = lessonMap.get(r.module_slug);
     return {
       moduleSlug: r.module_slug,
@@ -137,7 +133,7 @@ export default async function PublicProfilePage({
   const pinnedList = Array.isArray(profile.pinned_achievements)
     ? profile.pinned_achievements
         .map((slug) => completedBySlug.get(slug))
-        .filter((x): x is CompletedAchievementOption => Boolean(x))
+        .filter((x): x is (typeof completedOptions)[number] => Boolean(x))
         .slice(0, 3)
     : [];
 
@@ -158,7 +154,7 @@ export default async function PublicProfilePage({
 
   return (
     <div className="mx-auto max-w-[680px] space-y-10">
-      {/* Kartu Header Profil Publik */}
+      {/* Header Profil Publik */}
       <section
         className="overflow-hidden rounded-2xl border"
         style={{ borderColor: "var(--dr-divider)" }}
@@ -224,19 +220,32 @@ export default async function PublicProfilePage({
               </div>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {isOwner ? (
-                <Link
-                  href="/toko"
-                  className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-opacity hover:opacity-80"
-                  style={{
-                    borderColor: "var(--dr-border)",
-                    backgroundColor: "var(--dr-surface)",
-                    color: themeVis.accentColor,
-                  }}
-                >
-                  Toko poin
-                </Link>
+                <>
+                  <Link
+                    href="/settings"
+                    className="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-medium transition-opacity hover:opacity-90"
+                    style={{
+                      backgroundColor: "var(--dr-forest)",
+                      color: "var(--dr-on-primary)",
+                    }}
+                  >
+                    <Settings className="h-3.5 w-3.5" />
+                    Edit profil
+                  </Link>
+                  <Link
+                    href="/toko"
+                    className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-opacity hover:opacity-80"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                      color: themeVis.accentColor,
+                    }}
+                  >
+                    Toko poin
+                  </Link>
+                </>
               ) : (
                 <StartMessageButton targetHandle={cleanHandle} isLoggedIn={Boolean(user)} />
               )}
@@ -293,26 +302,7 @@ export default async function PublicProfilePage({
         </section>
       )}
 
-      {/* Panel Personalisasi (hanya tampil untuk pemilik akun) */}
-      {isOwner && (
-        <ProfileEditForm
-          profile={{
-            display_name: profile.display_name,
-            bio: profile.bio ?? "",
-            academic_affiliation: profile.academic_affiliation ?? "",
-            education_stage: profile.education_stage ?? "preklinik",
-            study_focus: profile.study_focus ?? "",
-            status_text: profile.status_text ?? "",
-            avatar_url: profile.avatar_url ?? null,
-            pinned_achievements: profile.pinned_achievements ?? [],
-            show_detailed_scores: Boolean(profile.show_detailed_scores),
-            default_identity_mode: profile.default_identity_mode ?? "pseudonymous",
-          }}
-          completedModules={completedOptions}
-        />
-      )}
-
-      {/* Kiriman Publik (flat stream) */}
+      {/* Kiriman Publik */}
       <section className="space-y-3">
         <h2 className="font-editorial text-xl">Kiriman publik</h2>
         {posts.length === 0 ? (

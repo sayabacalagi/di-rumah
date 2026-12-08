@@ -313,7 +313,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       Toko poin
                     </Link>
                     <Link
-                      href="/auth"
+                      href="/settings"
                       onClick={() => setAccountOpen(false)}
                       className="block rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
