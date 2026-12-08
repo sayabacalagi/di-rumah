@@ -63,20 +63,68 @@ export default async function SystemDetailPage({
           Sistem {sys.name}
         </h1>
         <p className="max-w-[65ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-          Pilih submateri untuk mulai pretest.
+          Baca catatan pengantar terlebih dahulu, lalu pilih submateri di bawah untuk mulai pretest.
         </p>
-        <p className="dr-meta-row dr-tabular pt-0.5">
-          <span>{sys.lessons.length} submateri</span>
-          <span aria-hidden="true">·</span>
-          <span>{stageLabel}</span>
-        </p>
+
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <p className="dr-meta-row dr-tabular">
+            <span>{sys.lessons.length} submateri</span>
+            <span aria-hidden="true">·</span>
+            <span>{stageLabel}</span>
+          </p>
+
+          {sys.landingHtml && (
+            <a
+              href="#daftar-submateri"
+              className="text-xs font-medium hover:underline sm:text-sm"
+              style={{ color: "var(--dr-forest)" }}
+            >
+              Langsung ke daftar submateri
+            </a>
+          )}
+        </div>
       </header>
 
-      <div className="space-y-10">
+      {/* Opening materi: Catatan pengantar & Peta kompetensi SKDI (terbuka default) */}
+      {sys.landingHtml && (
+        <section aria-label={`Catatan pengantar dan peta kompetensi ${sys.name}`}>
+          <details open className="dr-card group overflow-hidden">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 sm:px-6">
+              <div className="space-y-1">
+                <p className="dr-eyebrow">Pengantar modul</p>
+                <h2 className="font-editorial text-xl leading-snug sm:text-2xl">
+                  Catatan pengantar &amp; peta kompetensi {sys.name}
+                </h2>
+              </div>
+              <ChevronDown
+                className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180"
+                style={{ color: "var(--dr-muted)" }}
+                aria-hidden="true"
+              />
+            </summary>
+
+            <div
+              className="dr-article-content dr-landing-editorial border-t px-5 py-8 sm:px-8"
+              style={{ borderColor: "var(--dr-divider)" }}
+              dangerouslySetInnerHTML={{ __html: sys.landingHtml }}
+            />
+          </details>
+        </section>
+      )}
+
+      {/* Daftar submateri yang dapat dipilih */}
+      <div id="daftar-submateri" className="scroll-mt-24 space-y-10">
+        <div className="space-y-1">
+          <p className="dr-eyebrow">Daftar submateri</p>
+          <h2 className="font-editorial text-2xl leading-snug sm:text-3xl">
+            Pilih submateri untuk mulai belajar
+          </h2>
+        </div>
+
         {groups.map((grp) => (
           <section key={grp.name} className="space-y-4">
             {showGroupHeadings && (
-              <h2 className="font-editorial text-2xl leading-snug">{grp.name}</h2>
+              <h3 className="font-editorial text-xl leading-snug sm:text-2xl">{grp.name}</h3>
             )}
 
             <div className="dr-card overflow-hidden">
@@ -88,9 +136,9 @@ export default async function SystemDetailPage({
                       className="group flex items-center justify-between gap-4 px-5 py-4 transition-colors hover:bg-[var(--dr-surface-soft)] sm:px-6"
                     >
                       <div className="min-w-0 space-y-1">
-                        <h3 className="text-base font-medium leading-snug group-hover:underline">
+                        <h4 className="text-base font-medium leading-snug group-hover:underline">
                           {ls.title}
-                        </h3>
+                        </h4>
                         <p className="dr-meta-row dr-tabular">
                           <span>{ls.group}</span>
                           <span aria-hidden="true">·</span>
@@ -116,32 +164,6 @@ export default async function SystemDetailPage({
           </section>
         ))}
       </div>
-
-      {sys.landingHtml && (
-        <section aria-label={`Peta kompetensi dan catatan pengantar ${sys.name}`}>
-          <details className="dr-card group overflow-hidden">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 sm:px-6">
-              <div className="space-y-1">
-                <p className="dr-eyebrow">Peta kompetensi</p>
-                <h2 className="font-editorial text-xl leading-snug sm:text-2xl">
-                  Peta kompetensi SKDI &amp; catatan pengantar {sys.name}
-                </h2>
-              </div>
-              <ChevronDown
-                className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180"
-                style={{ color: "var(--dr-muted)" }}
-                aria-hidden="true"
-              />
-            </summary>
-
-            <div
-              className="dr-article-content dr-landing-editorial border-t px-5 py-8 sm:px-8"
-              style={{ borderColor: "var(--dr-divider)" }}
-              dangerouslySetInnerHTML={{ __html: sys.landingHtml }}
-            />
-          </details>
-        </section>
-      )}
     </div>
   );
 }
