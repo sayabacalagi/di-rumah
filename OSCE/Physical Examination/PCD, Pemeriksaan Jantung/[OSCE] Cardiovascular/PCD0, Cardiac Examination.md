@@ -1,3 +1,11 @@
+---
+title: "Pemeriksaan Fisik Jantung (Kardiovaskular)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Pemeriksaan Fisik Jantung"
+---
+
 # PCD0, Cardiac Examination
 
 <aside>
@@ -43,3 +51,16 @@ Panduan Posisi Pasien dan Temuan:
 Catatan: S1 menurun pada blok jantung derajat pertama; S2 menurun pada stenosis aorta.
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jembatan keledai 4 titik auskultasi katup (APTM):** **A**orta (ICS II kanan), **P**ulmonal (ICS II kiri), **T**rikuspid (ICS IV–V kiri bawah), **M**itral (ICS V midklavikula kiri). Jangan lupa pakai **bell** ringan untuk suara rendah (S3, S4, stenosis mitral)!
+
+> [!tip] Kata Seya
+> **Cara anti-salah membedakan murmur sistolik vs diastolik di OSCE:** Sambil mendengarkan stetoskop, **raba nadi karotis** pasien! Murmur yang terdengar tepat bersamaan dengan denyut karotis adalah **sistolik**.
+
+> [!tip] Kata Seya
+> **Clue PPDS untuk manuver Valsalva:** Hampir semua murmur melemah saat Valsalva (*preload* turun), **KECUALI** dua kondisi: **HOCM** (kardiomiopati hipertrofik obstruktif) dan **MVP** (prolaps katup mitral) yang justru mengeras/muncul lebih awal!

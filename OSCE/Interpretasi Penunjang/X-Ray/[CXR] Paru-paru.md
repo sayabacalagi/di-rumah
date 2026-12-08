@@ -1,3 +1,11 @@
+---
+title: "Pemeriksaan Fisik Paru (Respirasi)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Pemeriksaan Fisik Paru"
+---
+
 # [CXR] Paru-paru
 
 <aside>
@@ -55,3 +63,16 @@ Solitary pulmonary node - SPN is discussed [here](https://radiologyassistant.nl
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a514f12c1b6942_12-tab-interst.png)
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Aturan emas OSCE Paru:** Selalu periksa dengan pola **zig-zag simetris (kanan vs kiri)** dari apeks sampai basal, baik di dada anterior maupun punggung posterior—jangan selesaikan satu sisi dulu baru pindah sisi lain!
+
+> [!tip] Kata Seya
+> **Tabel kilat bedakan 3 kelainan paru di soal klinis:** **Konsolidasi (Pneumonia)** = fremitus **NAIK**, perkusi **redup**, suara **bronkial + ronki**; **Efusi Pleura** = fremitus **TURUN**, perkusi **redup/pekak**, trakea **terdorong**; **Pneumotoraks** = fremitus **TURUN**, perkusi **hipersonor**, trakea **terdorong** (bila tension)!
+
+> [!tip] Kata Seya
+> **Waspada suara Stridor!** Mengi (*wheezing*) = penyempitan saluran napas bawah (ekspirasi); sedangkan **Stridor** = penyempitan saluran napas atas (inspirasi) yang merupakan **alarm gawat darurat jalan napas**!

@@ -1,3 +1,11 @@
+---
+title: "Pemeriksaan Fisik Abdomen"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Pemeriksaan Fisik Abdomen"
+---
+
 # PE9, Abdominal Examination
 
 ## Inspection
@@ -128,3 +136,16 @@ mapping liver
 - Abdominal wall mass investigation:
     - Carnett's test: Tense abdominal muscles to differentiate wall from intra-abdominal masses
     - Imaging: Consider ultrasound or CT for further characterization
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jebakan nomor 1 di stasiun OSCE Abdomen:** Urutannya adalah **Inspeksi → Auskultasi → Perkusi → Palpasi**! Kalau kamu langsung palpasi sebelum auskultasi, poin langsung melayang karena palpasi memicu bising usus palsu.
+
+> [!tip] Kata Seya
+> **Tips etika & kenyamanan pasien:** Selalu hangatkan tangan dan stetoskop, tanya titik mana yang paling nyeri, lalu **mulai palpasi ringan dari kuadran yang paling jauh dari nyeri**—simpan area nyeri di urutan paling akhir!
+
+> [!tip] Kata Seya
+> **Hafalan cepat tanda khas akut abdomen:** **McBurney / Rovsing** = Apendisitis; **Murphy** = Kolesistitis; **Metallic sound** = Ileus obstruktif; **Defans muskular seperti papan + pekak hati hilang** = Perforasi/peritonitis!
