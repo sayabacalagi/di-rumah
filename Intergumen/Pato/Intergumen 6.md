@@ -1,7 +1,7 @@
 ---
 title: "Atopic Dermatitis (Dermatitis Atopik)"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Fitzpatrick's Dermatology, 9th Ed (Chapter 22)"
 literature_review_current_through: "2026-12"
@@ -102,7 +102,7 @@ Diagnosis ditegakkan secara klinis setelah menyingkirkan diagnosis banding utama
 ### 4. Pencegahan
 Menghindari makanan secara ketat pada ibu hamil/menyusui atau menunda pengenalan makanan padat pada bayi justru dapat meningkatkan risiko alergi makanan. Studi **LEAP** dan pedoman NIAID 2017 menunjukkan pengenalan dini kacang (usia 4–6 bulan, didahului tes alergi pada bayi dengan eksim berat/alergi telur) menurunkan risiko alergi kacang secara drastis. Perlindungan sawar kulit sejak dini dengan emolien pada bayi berisiko tinggi juga menjanjikan untuk menurunkan insidensi AD.[^1]
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > Ingat tiga jangkar cepat Dermatitis Atopik untuk ujian & jaga: **(1) Gen & Lokasi:** mutasi *FLG* di kromosom **1q21**; **(2) Jalur Imun:** keratinosit melepas **TSLP & IL-33** $\rightarrow$ **$\text{T}_\text{H}2$ (IL-4/IL-13)** $\rightarrow$ diblokade oleh **Dupilumab**; **(3) Red Flag Infeksi:** vesikel umbilikasi nyeri dengan erosi *punched-out* = ***eczema herpeticum***, segera beri **asiklovir**!
 
 ---

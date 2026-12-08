@@ -1,7 +1,7 @@
 ---
 title: "Introduction to the Immune System"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 342)"
 literature_review_current_through: "2026-11"
@@ -46,7 +46,7 @@ PRR mengenali pola molekuler patogen yang terkonservasi (*pathogen-associated mo
 | **NOD-like Receptors (NLRs)** | **NOD1**, **NOD2**, **NLRP3** | Sitoplasma | Peptidoglikan bakteri (iE-DAP, MDP); kristal asam urat/CPPD | Aktivasi NF-$\kappa$B; **NLRP3** membentuk **inflamasom** yang mengaktifkan kaspase-1 dan **IL-1$\beta$** |
 | **C-type Lectin Receptors (CLRs)** | **Dectin-1/2**, **DC-SIGN** | Membran plasma | $\beta$-glukan jamur (Dectin); HIV, HCV, *M. tuberculosis* (DC-SIGN) | Dectin memicu respons antijamur; DC-SIGN menekan IL-12 ($\text{T}_\text{H}2$/Treg) |
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Penyakit Autoinflamasi & Inflamasom:** Mutasi aktivasi pada gen komponen inflamasom **NLRP3 (NALP3)** menyebabkan sindrom demam periodik herediter (*cryopyrin-associated periodic syndromes* seperti FCAS, Muckle-Wells, dan NOMID/CINCA), sedangkan kristal asam urat (gout) dan CPPD (pseudogout) juga mengaktivasi inflamasom NLRP3. Sebagian besar kondisi ini berespons dramatis terhadap **anakinra** (antagonis reseptor IL-1 rekombinan).
 
 ### 2. Sel Efektor Imunitas Bawaan

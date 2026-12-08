@@ -1,7 +1,7 @@
 ---
 title: "Electrocardiography (ECG)"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 235)"
 literature_review_current_through: "2026-12"
@@ -99,7 +99,7 @@ Elektrokardiogram (EKG) adalah representasi grafis aktivitas listrik yang dihasi
 | **Hipotermia Sistemik** | Elevasi konveks khas pada titik J (**gelombang Osborn / J wave**), bradikardia, dan pemanjangan QT[^1] |
 | **Perdarahan Intrakranial (SAH)** | Pemanjangan interval QT mencolok disertai inversi gelombang T yang sangat dalam dan lebar (**"CVA T-wave" pattern**)[^1] |
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **14 Langkah Sistematis Membaca EKG (Agar Tidak Ada yang Terlewat):**
 > 1. Standardisasi & kualitas teknis (kalibrasi 10 mm/mV, 25 mm/detik, posisi sadapan)
 > 2. Irama (*rhythm*)

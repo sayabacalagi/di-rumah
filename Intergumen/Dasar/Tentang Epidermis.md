@@ -1,7 +1,7 @@
 ---
 title: "Growth and Differentiation of the Epidermis"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Fitzpatrick's Dermatology, 9th Ed (Chapter 5)"
 literature_review_current_through: "2026-12"
@@ -93,7 +93,7 @@ Keratin merupakan protein filamen intermediet heterodimer obligat (pasangan **Ke
 
 ## Regulasi Berlapis Diferensiasi Epidermis
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Peta Kendali Lapisan Epidermis (Dari Basal ke Korneum):**
 > * **Menjaga Status Sel Basal (Mencegah Diferensiasi Dini):** **p63**, **DNMT1**, **H3K27me3**, dan lncRNA **ANCR**.
 > * **Mendorong Diferensiasi Spinosum & Granulosum:** Sinyal **Notch (Hes1)**, **ZNF750 $\rightarrow$ Klf4**, **GRHL3**, kompleks **SWI/SNF**, **miR-203** (mematikan p63 di spinosum), dan lncRNA **TINCR** (menstabilkan mRNA diferensiasi).

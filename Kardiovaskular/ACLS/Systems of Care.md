@@ -1,7 +1,7 @@
 ---
 title: "Systems of Care, Post-Cardiac Arrest Care, ACS, Stroke & Team Dynamics (ACLS Handbook)"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Save a Life Initiative — ACLS Provider Handbook (Chapter 6, ILCOR 2020 Guidelines)"
 literature_review_current_through: "2026-12"
@@ -90,7 +90,7 @@ Hanya ~20% pasien henti jantung di dalam rumah sakit (*in-hospital cardiac arres
 * **Peran *Team Member*:** Memahami peran diri sendiri dan anggota lain, terampil menjalankan tugas sesuai kompetensi (tidak mencoba teknik baru yang belum dikuasai saat resusitasi), serta mengikuti urutan algoritma ACLS.
 * **8 Elemen Dinamika Tim yang Baik:** (1) Peran dan tanggung jawab yang jelas, (2) Mengetahui keterbatasan diri, (3) Intervensi konstruktif, (4) Berbagi pengetahuan (*knowledge sharing*), (5) Merangkum dan mengevaluasi ulang (*summarizing & reevaluating*), (6) **Komunikasi tertutup (*closed-loop communication*)**, (7) Pesan yang jelas, dan (8) Saling menghormati (*mutual respect*).
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Alur *Closed-Loop Communication* (4 Langkah Anti-Miskomunikasi):**
 > 1. *Team Leader* memberikan tugas spesifik dengan memanggil nama/peran anggota tim.
 > 2. Anggota tim merespons dengan **kontak mata dan suara** mengonfirmasi perintah.

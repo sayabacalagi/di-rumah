@@ -1,7 +1,7 @@
 ---
 title: "Approach to the Patient with Neurologic Disease"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 415)"
 literature_review_current_through: "2026-12"
@@ -55,7 +55,7 @@ Penyakit neurologis memengaruhi lebih dari 1 miliar penduduk dunia, menyumbang *
 
 ## The Neurologic Examination
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Prinsip Pencatatan & Skrining Cepat:** Hindari istilah kabur seperti *"obtunded"*; catat respons spesifik terhadap stimulus minimal (misalnya *"pasien mengerang saat sternum digosok"*). Untuk mendeteksi kelainan hemisfer yang halus, gunakan tes aktivasi simultan kedua sisi (**pronator drift** dengan mata tertutup, **double simultaneous stimulation**, dan **ayunan lengan** saat berjalan). Jika gejala hanya muncul saat aktivitas tertentu, reproduksi aktivitas tersebut di ruang periksa!
 
 ### 1. Pemeriksaan Status Mental (*Mental Status Examination*)

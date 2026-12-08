@@ -1,7 +1,7 @@
 ---
 title: "Cellular and Molecular Biology of the Kidney"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 303)"
 literature_review_current_through: "2026-12"
@@ -62,7 +62,7 @@ Epitel tubulus ginjal bersifat **terpolarisasi** (membran apikal menghadap lumen
 | **Duktus Koligens Kortikal — Sel Interkalatus (Tipe A & B)** | • **Sel Interkalatus Tipe A (Asidemia):** Pompa **$\text{H}^+$-ATPase** apikal (sekresi $\text{H}^+$, dibufer oleh $\text{NH}_3$) + penukar anion **$\text{Cl}^-/\text{HCO}_3^-$** basolateral (reabsorpsi $\text{HCO}_3^-$)<br>• **Sel Interkalatus Tipe B (Alkalemia):** Penukar **$\text{Cl}^-/\text{HCO}_3^-$** apikal + pompa $\text{H}^+$-ATPase basolateral (dimediasi protein **hensin**) | • **Hormon:** **Aldosteron** meningkatkan jumlah pompa $\text{H}^+$-ATPase apikal pada sel tipe A (dapat memicu alkalosis metabolik)<br>• **Genetik:** **Distal RTA** (*SLC4A1* / AE1, *ATP6V1B1* disertai tuli sensorineural, *ATP6V0A4*) |
 | **Duktus Koligens Medula Dalam (IMCD)** | • Reabsorpsi $\text{Na}^+$ via ENaC dan transpor **urea** keluar lumen ke interstitium medula (daur ulang urea menjaga hipertonisitas medula) | • **Hormon:** **ANP** (basolateral) & **urodilatin** (apikal) mengaktifkan *guanylyl cyclase* $\rightarrow$ **cGMP** $\rightarrow$ menghambat ENaC dan memicu natriuresis; **Vasopresin** meningkatkan permeabilitas air & urea |
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Mengapa Diuretik Loop & Tiazid Memicu Hipokalemia, sedangkan Diuretik Hemat Kalium Tidak?** Diuretik yang bekerja di hulu (loop diuretics dan tiazid) meningkatkan laju aliran cairan tubulus dan hantaran $\text{Na}^+$ menuju duktus koligens kortikal. Peningkatan reabsorpsi $\text{Na}^+$ melalui **ENaC** tanpa disertai anion menciptakan muatan **lumen-negatif** yang kuat sehingga menarik ion $\text{K}^+$ keluar ke urin. Sebaliknya, **amilorid** dan **spironolakton** memblokir ENaC sehingga menghilangkan gradien listrik lumen-negatif tersebut!
 
 ---

@@ -1,0 +1,1 @@
+# Glutamat Dehydrogenase (GLDH)

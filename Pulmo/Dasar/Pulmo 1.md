@@ -1,7 +1,7 @@
 ---
 title: "Disturbances of Respiratory Function"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 279)"
 literature_review_current_through: "2026-12"
@@ -75,7 +75,7 @@ Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi kar
 | **Obstruksi: Penyempitan Saluran Napas** (*Asma Akut*) | Normal (~100%) | Normal / $\uparrow$ dinamik | $\uparrow$ (~120%) | Normal / $\downarrow$ (~90%) | **$\downarrow\downarrow$ (~35% $\rightarrow$ 75% pascabronkodilator)** | **$\uparrow$ (~2,5)** | Normal / $\uparrow$ (~120%) | *Scooping* pada kurva ekspirasi yang **reversibel** dengan agonis $\beta_2$; $R_{aw}$ meningkat akibat bronkokonstriksi & inflamasi saluran napas |
 | **Obstruksi: Penurunan Rekoil Elastis Paru** (*Emfisema Berat*) | **$\uparrow$ (~130%)** | **$\uparrow\uparrow$ (~220%)** | **$\uparrow\uparrow\uparrow$ (~310%)** | $\downarrow$ (~60%) | **$\downarrow\downarrow$ (~35% $\rightarrow$ 38% pascabronkodilator)** | Normal (~1,5) | **$\downarrow\downarrow$ (~40%)** | Hiperinflasi berat & *auto-PEEP*; *scooping* tajam dengan lonjakan awal singkat (*spike*) dari kolaps saluran napas sentral; $\text{DL}_{\text{CO}}$ rendah akibat destruksi kapiler alveolar |
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > **Jebakan Rasio $\text{FEV}_1/\text{FVC}$ "Normal Palsu":** Pada obstruksi aliran udara, peningkatan RV yang berat dapat menurunkan FVC secara bersamaan sehingga rasio $\text{FEV}_1/\text{FVC}$ tampak mendekati normal. Bandingkan selalu **% prediksi $\text{FEV}_1$ terhadap % prediksi TLC**—pada orang sehat keduanya sejajar, sedangkan bila TLC 110% prediksi tetapi $\text{FEV}_1$ hanya 95% prediksi, obstruksi aliran udara tetap ada!
 
 ---

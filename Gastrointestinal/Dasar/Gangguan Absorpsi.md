@@ -1,7 +1,7 @@
 ---
 title: "Disorders of Absorption"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Harrison's Principles of Internal Medicine, 20th Ed (Chapter 318)"
 literature_review_current_through: "2026-11"
@@ -71,7 +71,7 @@ Gangguan absorpsi (*disorders of absorption*) mencakup spektrum luas kelainan de
 | **Respons terhadap kolestiramin** | **Ya** (mengikat asam empedu yang menstimulasi sekresi $\text{Cl}^-$ kolon) | **Tidak** (justru dapat memperburuk steatorea) |
 | **Respons terhadap diet rendah lemak** | Tidak | **Ya** (mengurangi asam lemak terhidroksilasi seperti asam oleat/risinoleat di kolon) |
 
-> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
 > Mengapa steatorea menyebabkan diare? Asam lemak diet yang tidak terserap (seperti asam oleat dan asam risinoleat—bahan aktif minyak jarak/*castor oil*) mengalami hidroksilasi oleh bakteri kolon dan secara aktif menstimulasi sekresi ion $\text{Cl}^-$ kolon melalui peningkatan $\text{Ca}^{2+}$ intraseluler!
 
 ---

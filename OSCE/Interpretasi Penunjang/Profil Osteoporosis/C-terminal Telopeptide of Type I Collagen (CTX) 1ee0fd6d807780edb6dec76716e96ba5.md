@@ -1,0 +1,1 @@
+# C-terminal Telopeptide of Type I Collagen (CTX)

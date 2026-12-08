@@ -1,7 +1,7 @@
 ---
 title: "Peta Kompetensi SKDI & Pengantar Neuro"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 topic_last_updated: "2026-12-02"
 tags:
   - neuro

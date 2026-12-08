@@ -1,0 +1,45 @@
+# PE2, Tanda-Tanda Vital (TTV)
+
+<aside>
+
+Persiapkan pasien dan lingkungan
+
+- Posisi: **Duduk** atau berbaring, tergantung pada kondisi pasien dan tanda vital spesifik yang akan diukur
+- Pastikan lingkungan yang tenang dan nyaman dengan pencahayaan yang memadai
+- Biarkan pasien beristirahat selama 3-5 menit sebelum pengukuran
+
+<aside>
+
+Catatan: Selalu pastikan kenyamanan pasien, gunakan teknik yang tepat, dan pertimbangkan faktor-faktor individual pasien saat mengukur tanda vital. Interpretasikan hasil dalam konteks gambaran klinis pasien secara keseluruhan dan nilai-nilai yang berkembang.
+
+</aside>
+
+</aside>
+
+[Tanda-Tanda Vital (TTV)](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Tanda-Tanda%20Vital%20(TTV)%2019b0fd6d8077803e9b29f325cdf5e776.csv)
+
+[Pemeriksaan Tekanan Darah Dewasa](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Pemeriksaan%20Tekanan%20Darah%20Dewasa%2019b0fd6d807780b2a6b1fd544137c786.csv)
+
+<aside>
+
+Ukur tanda-tanda vital dengan urutan berikut:
+
+| Tanda Vital | Deskripsi | Teknik Pengukuran |
+| --- | --- | --- |
+| Tekanan darah (TD) | Mengukur tekanan darah terhadap dinding arteri | - Gunakan ukuran manset yang sesuai
+- Ikuti protokol standar
+- Ambil minimal dua kali pengukuran, dengan jarak 1-2 menit
+- Rata-ratakan hasilnya |
+| Denyut jantung (DJ) | Menghitung jumlah detak jantung per menit | - Raba nadi radialis selama 30 detik dan kalikan 2
+- Hitung selama satu menit penuh jika tidak teratur
+- Perhatikan irama dan kekuatan |
+| Laju pernapasan (RR) | Mengukur jumlah napas per menit | - Hitung selama 60 detik penuh tanpa sepengetahuan pasien
+- Amati kedalaman, irama, dan tanda-tanda kesulitan bernapas |
+| Saturasi oksigen (SpO2) | Mengukur persentase hemoglobin yang tersaturasi oksigen | - Gunakan pulse oximetry pada jari yang hangat dan perfusi baik
+- Pastikan penempatan probe yang tepat
+- Tunggu hingga pembacaan stabil |
+| Suhu tubuh | Menilai panas inti tubuh | - Gunakan metode yang sesuai berdasarkan faktor pasien
+- Pertimbangkan variasi diurnal dan aktivitas terkini |
+| Penilaian nyeri | Sering disebut sebagai "tanda vital kelima" | - Gunakan skala nyeri terstandar sesuai usia
+- Nilai intensitas, lokasi, kualitas, dan faktor-faktor yang mempengaruhi |
+</aside>

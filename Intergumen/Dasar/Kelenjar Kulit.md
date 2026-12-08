@@ -1,7 +1,7 @@
 ---
 title: "Skin Glands: Sebaceous, Eccrine, and Apocrine Glands"
 authors:
-  - "Anonim."
+  - "Lazuardi Akbar, dr."
 section_editors:
   - "Fitzpatrick's Dermatology, 9th Ed (Chapter 6)"
 literature_review_current_through: "2026-12"
