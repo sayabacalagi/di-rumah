@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import Link from "next/link";
 import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
+import { TrakteerButton } from "@/components/support/TrakteerButton";
 import { HippocraticOathSection } from "@/components/home/HippocraticOathSection";
 import {
   MaterialRequestSection,
@@ -210,7 +211,7 @@ export default async function HomePage() {
                 sejawat yang lebih siap.
               </p>
 
-              <div className="pt-2">
+              <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Link
                   href="/materi"
                   className="inline-block rounded-full px-5 py-2 text-xs font-medium transition-opacity hover:opacity-90 sm:text-sm"
@@ -218,6 +219,7 @@ export default async function HomePage() {
                 >
                   Bantu Seya belajar
                 </Link>
+                <TrakteerButton />
               </div>
             </div>
           </div>

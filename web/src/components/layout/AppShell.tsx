@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
+import { TrakteerButton } from "@/components/support/TrakteerButton";
 
 const PRIMARY_NAV = [
   { href: "/materi", label: "Materi" },
@@ -434,6 +435,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             Bukan pengganti buku teks, pedoman klinis, maupun bimbingan langsung.
           </p>
         </div>
+        <div className="mx-auto mt-3 flex max-w-5xl justify-center sm:justify-start"><TrakteerButton compact /></div>
       </footer>
     </div>
   );

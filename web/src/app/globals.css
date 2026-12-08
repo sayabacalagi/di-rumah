@@ -443,3 +443,87 @@ li {
   background: linear-gradient(135deg, rgba(234, 88, 12, 0.22), rgba(154, 52, 18, 0.12));
   color: #fdba74;
 }
+
+
+/* Materi justify penuh untuk paragraf, daftar poin, dan kutipan */
+.dr-article-content p,
+.dr-article-content li,
+.dr-article-content blockquote,
+.dr-landing-editorial p,
+.dr-landing-editorial li {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+
+/* Kotak Kata Seya multi-emosi (sprite sheet 4x3) */
+.dr-seya-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin: 1.5rem 0;
+  padding: 16px 18px;
+  border-radius: 16px;
+  border: 1px solid var(--dr-border);
+  background-color: var(--dr-surface);
+  max-width: var(--dr-reading-max);
+}
+
+.dr-seya-callout-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.dr-seya-callout-title {
+  margin: 0 0 6px 0 !important;
+  font-size: 12px !important;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dr-forest);
+  text-align: left !important;
+}
+
+.dr-seya-callout-text {
+  margin: 0 !important;
+  font-size: 14.5px !important;
+  line-height: 1.65 !important;
+  color: var(--dr-ink);
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.dr-seya-portrait {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--dr-border);
+  background-color: var(--dr-surface-soft);
+}
+
+.dr-seya-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/broty-emotions.jpg");
+  background-size: 400% 300%;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  transform: scale(1.08);
+}
+
+.dr-seya-emo-calm::before { background-position: 0% 0%; }
+.dr-seya-emo-happy::before { background-position: 33.3333% 0%; }
+.dr-seya-emo-thinking::before { background-position: 66.6667% 0%; }
+.dr-seya-emo-determined::before { background-position: 100% 0%; }
+.dr-seya-emo-celebrate::before { background-position: 0% 50%; }
+.dr-seya-emo-encouraging::before { background-position: 33.3333% 50%; }
+.dr-seya-emo-worried::before { background-position: 66.6667% 50%; }
+.dr-seya-emo-shocked::before { background-position: 100% 50%; }
+.dr-seya-emo-sleepy::before { background-position: 0% 100%; }
+.dr-seya-emo-dizzy::before { background-position: 33.3333% 100%; }
+.dr-seya-emo-proud::before { background-position: 66.6667% 100%; }
+.dr-seya-emo-explaining::before { background-position: 100% 100%; }

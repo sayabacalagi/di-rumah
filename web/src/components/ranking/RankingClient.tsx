@@ -295,51 +295,81 @@ export function RankingClient({
 
       {/* Kotak Aturan & Perhitungan Peringkat bersama Seya */}
       <section className="dr-card p-6 sm:p-7">
-        <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
+        <div
+          className="flex items-center gap-3.5 border-b pb-5"
+          style={{ borderColor: "var(--dr-divider)" }}
+        >
           <BrotyPortrait
             emotion="explaining"
-            size={64}
+            size={52}
             className="shrink-0 border"
             style={{ borderColor: "var(--dr-border)" }}
           />
-
-          <div className="min-w-0 flex-1 space-y-3">
+          <div className="min-w-0">
             <h2 className="font-editorial text-xl leading-snug">
               Bagaimana sistem peringkat dihitung?
             </h2>
-
-            <p className="dr-justify text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-              Setiap kali kamu menuntaskan sebuah modul materi, sistem menilai jawaban{" "}
-              <strong style={{ color: "var(--dr-ink)" }}>Posttest percobaan pertama</strong>{" "}
-              secara langsung di server dan menguncinya agar tidak bisa diulang demi menjaga
-              keadilan lintas kampus.
+            <p className="mt-0.5 text-xs sm:text-sm" style={{ color: "var(--dr-muted)" }}>
+              Dinilai otomatis di server dari{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>Posttest percobaan pertama</strong> dan
+              dikunci agar adil lintas kampus.
             </p>
+          </div>
+        </div>
 
-            <ul className="space-y-1.5 text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-              <li className="dr-justify">
-                <strong style={{ color: "var(--dr-ink)" }}>Rumus Indeks:</strong>{" "}
-                <span className="dr-tabular">
-                  Total Skor Posttest + Bonus Kenaikan (Posttest &minus; Pretest jika skor naik)
-                </span>
-                . Makin banyak modul yang kamu tuntaskan dan makin besar peningkatan pemahamanmu
-                dari Pretest ke Posttest, makin tinggi indeksmu.
-              </li>
-              <li className="dr-justify">
-                <strong style={{ color: "var(--dr-ink)" }}>Penentuan jika seri:</strong> Jika dua
-                sejawat memiliki indeks sama, urutan ditentukan berturut-turut dari rata-rata skor
-                Posttest, jumlah modul tuntas, lalu saldo XP belajar.
-              </li>
-              <li className="dr-justify">
-                <strong style={{ color: "var(--dr-ink)" }}>Keistimewaan Top 3:</strong> Sejawat di
-                peringkat 1, 2, dan 3 otomatis mendapatkan pil{" "}
-                <strong style={{ color: "var(--dr-ink)" }}>
-                  @handle bermahkota Emas, Perak, dan Perunggu
-                </strong>{" "}
-                yang tampil di Feed, Profil Publik, dan Papan Peringkat.
-              </li>
-            </ul>
+        <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div
+            className="rounded-xl border p-4"
+            style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-paper)" }}
+          >
+            <p className="text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
+              1. Rumus Indeks
+            </p>
+            <p
+              className="dr-tabular mt-2 rounded-lg px-2.5 py-1.5 text-xs font-semibold"
+              style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-ink)" }}
+            >
+              Skor Posttest + Bonus Kenaikan
+            </p>
+            <p className="mt-2 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              Bonus dihitung dari selisih kenaikan Posttest terhadap Pretest pada tiap modul.
+            </p>
+          </div>
 
-            <div className="flex flex-wrap items-center gap-2 pt-1">
+          <div
+            className="rounded-xl border p-4"
+            style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-paper)" }}
+          >
+            <p className="text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
+              2. Jika Skor Seri
+            </p>
+            <ol
+              className="mt-2 space-y-1 text-xs leading-relaxed"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              <li>
+                <strong style={{ color: "var(--dr-ink)" }}>1.</strong> Rata-rata skor Posttest
+              </li>
+              <li>
+                <strong style={{ color: "var(--dr-ink)" }}>2.</strong> Jumlah modul tuntas
+              </li>
+              <li>
+                <strong style={{ color: "var(--dr-ink)" }}>3.</strong> Total saldo XP belajar
+              </li>
+            </ol>
+          </div>
+
+          <div
+            className="rounded-xl border p-4"
+            style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-paper)" }}
+          >
+            <p className="text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
+              3. Keistimewaan Top 3
+            </p>
+            <p className="mt-2 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              Pil @handle bermahkota tampil di Feed, Profil Publik, dan Papan Peringkat.
+            </p>
+            <div className="mt-2.5 flex flex-wrap gap-1.5">
               <RankHandlePill handle="rank1" rank={1} />
               <RankHandlePill handle="rank2" rank={2} />
               <RankHandlePill handle="rank3" rank={3} />

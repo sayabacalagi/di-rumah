@@ -145,6 +145,52 @@ function resolveImage(rawTarget: string, imgMap: Map<string, string>): string | 
   return null;
 }
 
+const SEYA_FALLBACK_EMOS = [
+  "explaining",
+  "encouraging",
+  "thinking",
+  "happy",
+  "determined",
+  "proud",
+] as const;
+
+function detectSeyaEmotion(text: string): { emo: string; label: string } {
+  const t = text.toLowerCase();
+  if (/awas|hati-hati|bahaya|emergensi|red flag|fatal|jangan sampai|jebakan|trap|kaget|waspada/.test(t)) {
+    return { emo: "shocked", label: "Seya mengingatkan dengan tegas" };
+  }
+  if (/osce|ujian|remedial|takut|gugup|sering salah|sering tertukar|lupa|keliru/.test(t)) {
+    return { emo: "worried", label: "Seya gugup tapi peduli" };
+  }
+  if (/pusing|rumit|kompleks|hafal|siklus|jalur|patofisiologi|panjang/.test(t)) {
+    return { emo: "dizzy", label: "Seya ikut pusing" };
+  }
+  if (/jaga malam|begadang|ngantuk|lelah|capek|istirahat/.test(t)) {
+    return { emo: "sleepy", label: "Seya mode jaga malam" };
+  }
+  if (/selamat|keren|mantap|hebat|juara|mudah|bonus/.test(t)) {
+    return { emo: "celebrate", label: "Seya ikut senang" };
+  }
+  if (/fokus|wajib|kunci|inti|ingat|prioritas|target|skdi/.test(t)) {
+    return { emo: "determined", label: "Seya fokus penuh" };
+  }
+  if (/semangat|tenang|pelan-pelan|tips|trik|jembatan keledai|mnemonik|mudah diingat/.test(t)) {
+    return { emo: "encouraging", label: "Seya menyemangati" };
+  }
+  if (/klinis|koas|dokter|stase|pasien|diagnosis|tatalaksana/.test(t)) {
+    return { emo: "proud", label: "Seya mode klinis" };
+  }
+  if (/kenapa|mengapa|bayangkan|perhatikan|bedakan|bandingkan/.test(t)) {
+    return { emo: "thinking", label: "Seya sedang berpikir" };
+  }
+  let hash = 0;
+  for (let idx = 0; idx < t.length; idx++) {
+    hash = (hash * 31 + t.charCodeAt(idx)) >>> 0;
+  }
+  const emo = SEYA_FALLBACK_EMOS[hash % SEYA_FALLBACK_EMOS.length];
+  return { emo, label: "Seya menjelaskan" };
+}
+
 function replaceBrotyKaomoji(html: string): string {
   return html.replace(
     /꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g,
@@ -244,11 +290,21 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
       const title = first.startsWith("[!")
         ? first.replace(/^\[![^\]]+\]\s*/, "").trim() || "Catatan Seya"
         : "";
-      out.push(
-        `<blockquote class="my-4 rounded-xl border-l-4 px-4 py-3 ${
-          isBroty ? "border-emerald-700 bg-emerald-900/5" : "border-amber-600 bg-amber-500/5"
-        }">${title ? `<p class="mb-1 text-xs font-bold uppercase tracking-wide">${replaceBrotyKaomoji(escapeHtml(title))}</p>` : ""}<p class="text-sm leading-relaxed">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></blockquote>`
-      );
+      if (isBroty) {
+        const cleanTitle = (title || "Kata Seya")
+          .replace(/broty/gi, "Seya")
+          .replace(/꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g, "")
+          .trim() || "Kata Seya";
+        const combinedText = cleanTitle + " " + bodyLines.join(" ");
+        const { emo, label } = detectSeyaEmotion(combinedText);
+        out.push(
+          `<aside class="dr-seya-callout" aria-label="${escapeHtml(cleanTitle)}"><div class="dr-seya-portrait dr-seya-emo-${emo}" role="img" aria-label="${label}" title="${label}"></div><div class="dr-seya-callout-body"><p class="dr-seya-callout-title">${escapeHtml(cleanTitle)}</p><p class="dr-seya-callout-text">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></div></aside>`
+        );
+      } else {
+        out.push(
+          `<blockquote class="my-4 rounded-xl border-l-4 border-amber-600 bg-amber-500/5 px-4 py-3">${title ? `<p class="mb-1 text-xs font-bold uppercase tracking-wide">${replaceBrotyKaomoji(escapeHtml(title))}</p>` : ""}<p class="dr-justify text-sm leading-relaxed">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></blockquote>`
+        );
+      }
       continue;
     }
 
