@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { FeedPost, ReactionSummary } from "@/types/social";
+import type { CommentSummary, FeedPost, ReactionSummary } from "@/types/social";
 
 function emptySummary(): ReactionSummary {
   return {
@@ -15,6 +15,10 @@ function emptySummary(): ReactionSummary {
   };
 }
 
+function emptyCommentSummary(): CommentSummary {
+  return { count: 0, participants: [] };
+}
+
 export async function hydrateFeedPosts(
   supabase: SupabaseClient,
   posts: FeedPost[],
@@ -24,7 +28,7 @@ export async function hydrateFeedPosts(
 
   const postIds = posts.map((p) => p.id);
 
-  const [reactionsRes, bookmarksRes] = await Promise.all([
+  const [reactionsRes, bookmarksRes, commentsRes] = await Promise.all([
     supabase
       .from("reactions")
       .select("post_id, user_id, reaction_type")
@@ -36,11 +40,18 @@ export async function hydrateFeedPosts(
           .eq("user_id", currentUserId)
           .in("post_id", postIds)
       : Promise.resolve({ data: [] as { post_id: string }[] }),
+    supabase
+      .from("feed_comments_view")
+      .select("post_id, author_handle, author_display_name, is_anonymous, created_at")
+      .in("post_id", postIds)
+      .order("created_at", { ascending: false }),
   ]);
 
   const summaryMap = new Map<string, ReactionSummary>();
+  const commentMap = new Map<string, CommentSummary>();
   for (const id of postIds) {
     summaryMap.set(id, emptySummary());
+    commentMap.set(id, emptyCommentSummary());
   }
 
   for (const r of reactionsRes.data ?? []) {
@@ -59,8 +70,28 @@ export async function hydrateFeedPosts(
     if (entry) entry.bookmarked = true;
   }
 
+  for (const c of (commentsRes.data ?? []) as Array<{
+    post_id: string;
+    author_handle?: string | null;
+    author_display_name?: string | null;
+    is_anonymous?: boolean;
+  }>) {
+    const entry = commentMap.get(c.post_id);
+    if (!entry) continue;
+    entry.count += 1;
+    const label = c.is_anonymous
+      ? "Anonim"
+      : c.author_handle
+        ? "@" + c.author_handle.replace(/^@+/, "")
+        : c.author_display_name || "Sejawat";
+    if (!entry.participants.includes(label) && entry.participants.length < 3) {
+      entry.participants.push(label);
+    }
+  }
+
   return posts.map((p) => ({
     ...p,
     reaction_summary: summaryMap.get(p.id) ?? emptySummary(),
+    comment_summary: commentMap.get(p.id) ?? emptyCommentSummary(),
   }));
 }

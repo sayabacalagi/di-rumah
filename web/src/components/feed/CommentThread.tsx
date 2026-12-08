@@ -24,9 +24,11 @@ interface FeedComment {
 export function CommentThread({
   postId,
   isPostOwner,
+  onCommentAdded,
 }: {
   postId: string;
   isPostOwner: boolean;
+  onCommentAdded?: (label: string) => void;
 }) {
   const [comments, setComments] = useState<FeedComment[]>([]);
   const [loading, setLoading] = useState(true);
@@ -74,6 +76,13 @@ export function CommentThread({
       }
       if (data.comment) {
         setComments((prev) => [...prev, data.comment]);
+        const c = data.comment;
+        const label = c.is_anonymous
+          ? "Anonim"
+          : c.author_handle
+            ? "@" + String(c.author_handle).replace(/^@+/, "")
+            : c.author_display_name || "Sejawat";
+        onCommentAdded?.(label);
       }
       setContent("");
       setReferenceSource("");

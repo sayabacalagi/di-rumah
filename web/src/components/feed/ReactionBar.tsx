@@ -18,11 +18,13 @@ export function ReactionBar({
   initialSummary,
   commentsOpen,
   onToggleComments,
+  commentCount = 0,
 }: {
   postId: string;
   initialSummary?: ReactionSummary;
   commentsOpen: boolean;
   onToggleComments: () => void;
+  commentCount?: number;
 }) {
   const [counts, setCounts] = useState<Record<string, number>>(initialSummary?.counts ?? { appreciate: 0, learned: 0, helpful: 0, support: 0, relatable: 0 });
   const [mine, setMine] = useState<string[]>(initialSummary?.mine ?? []);
@@ -123,6 +125,17 @@ export function ReactionBar({
           >
             <MessageCircle className="h-3.5 w-3.5" />
             <span>Diskusi</span>
+            {commentCount > 0 && (
+              <span
+                className="rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none tabular-nums"
+                style={{
+                  backgroundColor: "var(--dr-forest)",
+                  color: "var(--dr-on-primary)",
+                }}
+              >
+                {commentCount}
+              </span>
+            )}
           </button>
 
           <button

@@ -41,6 +41,10 @@ export function PostCard({
   onDelete?: (id: string) => void;
 }) {
   const [commentsOpen, setCommentsOpen] = useState(false);
+  const [commentCount, setCommentCount] = useState(post.comment_summary?.count ?? 0);
+  const [commentParticipants, setCommentParticipants] = useState<string[]>(
+    post.comment_summary?.participants ?? []
+  );
   const [reportOpen, setReportOpen] = useState(false);
 
   const initial = post.is_anonymous
@@ -162,10 +166,51 @@ export function PostCard({
 
       <ReactionBar postId={post.id} initialSummary={post.reaction_summary}
         commentsOpen={commentsOpen}
+        commentCount={commentCount}
         onToggleComments={() => setCommentsOpen((v) => !v)}
       />
 
-      {commentsOpen && <CommentThread postId={post.id} isPostOwner={post.is_owner} />}
+      {!commentsOpen && commentCount > 0 && (
+        <button
+          type="button"
+          onClick={() => setCommentsOpen(true)}
+          className="mt-2.5 flex w-full flex-wrap items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-xs transition-colors hover:opacity-90"
+          style={{
+            borderColor: "var(--dr-border)",
+            backgroundColor: "var(--dr-paper)",
+            color: "var(--dr-muted)",
+          }}
+        >
+          <span>
+            <strong style={{ color: "var(--dr-forest)" }}>{commentCount} diskusi</strong>
+            {commentParticipants.length > 0 && (
+              <>
+                {" oleh "}
+                <strong style={{ color: "var(--dr-ink)" }}>
+                  {commentParticipants.join(", ")}
+                </strong>
+                {commentCount > commentParticipants.length ? " dkk." : ""}
+              </>
+            )}
+          </span>
+          <span className="font-semibold" style={{ color: "var(--dr-forest)" }}>
+            Lihat diskusi →
+          </span>
+        </button>
+      )}
+
+      {commentsOpen && (
+        <CommentThread
+          postId={post.id}
+          isPostOwner={post.is_owner}
+          onCommentAdded={(label) => {
+            setCommentCount((n) => n + 1);
+            setCommentParticipants((prev) =>
+              prev.includes(label) || prev.length >= 3 ? prev : [label, ...prev]
+            );
+          }}
+        />
+      )}
 
       {reportOpen && (
         <ReportDialog targetType="post" targetId={post.id} onClose={() => setReportOpen(false)} />
