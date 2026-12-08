@@ -549,6 +549,19 @@ interface InternalSystem extends OrganSystem {
   quizMap: Map<string, ServerQuizQuestion[]>;
 }
 
+const STANDARD_SYSTEM_NAMES: Record<string, string> = {
+  endokrin: "Endokrinologi",
+  gastrointestinal: "Gastrointestinal",
+  hematoimmuno: "Hematoimunologi",
+  intergumen: "Integumen",
+  kardiovaskular: "Kardiovaskular",
+  nefro: "Nefrologi",
+  neuro: "Neurologi",
+  obsgyn: "Obstetri dan Ginekologi",
+  osce: "OSCE & Keterampilan Klinis",
+  pulmo: "Pulmonologi",
+};
+
 let cachedSystems: InternalSystem[] | null = null;
 
 function loadAllSystemsInternal(): InternalSystem[] {
@@ -643,6 +656,17 @@ function loadAllSystemsInternal(): InternalSystem[] {
       });
     }
   }
+
+  for (const sys of systems) {
+    const standardName = STANDARD_SYSTEM_NAMES[sys.slug];
+    if (standardName) {
+      sys.name = standardName;
+      for (const ls of sys.lessons) {
+        ls.systemName = standardName;
+      }
+    }
+  }
+  systems.sort((a, b) => a.name.localeCompare(b.name, "id"));
 
   cachedSystems = systems;
   return systems;

@@ -54,7 +54,7 @@ export default async function SystemDetailPage({
         </nav>
 
         <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Sistem {sys.name}
+          {sys.name}
         </h1>
 
         <p className="dr-meta-row dr-tabular pt-0.5">
