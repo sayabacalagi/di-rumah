@@ -4,17 +4,17 @@ import {
 } from "@/components/materi/CatalogFilterClient";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 
-const FOCUS_SUMMARY: Record<string, string> = {
-  endokrin: "Fisiologi aksis hormon, kelainan endokrin dasar, hingga kasus klinis.",
-  gastrointestinal: "Saluran cerna, absorpsi, hingga pendekatan klinis gejala GI.",
-  hematoimmuno: "Imunologi dasar, sel darah, dan mekanisme pertahanan tubuh.",
-  intergumen: "Struktur kulit, adneksa, morfologi lesi, dan patologi dasar.",
-  kardiovaskular: "EKG, alur kegawatdaruratan BLS/ACLS, dan kasus kardiovaskular.",
-  nefro: "Fisiologi nefron, keseimbangan cairan, dan fungsi ginjal dasar.",
-  neuro: "Jaras neuroanatomi dan pengenalan penyakit neurologis.",
-  obsgyn: "Anatomi & fisiologi maternal serta persiapan stase kebidanan.",
-  osce: "Keterampilan anamnesis, pemeriksaan fisik, dan checklist stasiun OSCE.",
-  pulmo: "Ventilasi, pertukaran gas, dan masalah pernapasan sehari-hari.",
+const SHORT_SUMMARY: Record<string, string> = {
+  endokrin: "Aksis hormon dan kelainan endokrin klinis.",
+  gastrointestinal: "Saluran cerna, absorpsi, dan gejala GI.",
+  hematoimmuno: "Imunologi dasar dan sel darah.",
+  intergumen: "Struktur kulit dan morfologi lesi.",
+  kardiovaskular: "EKG, BLS/ACLS, dan kasus jantung.",
+  nefro: "Fisiologi nefron dan keseimbangan cairan.",
+  neuro: "Jaras neuroanatomi dan penyakit neurologis.",
+  obsgyn: "Fisiologi maternal dan stase kebidanan.",
+  osce: "Anamnesis, pemeriksaan fisik, dan checklist OSCE.",
+  pulmo: "Ventilasi, pertukaran gas, dan respirasi.",
 };
 
 export default function MateriCatalogPage() {
@@ -25,25 +25,21 @@ export default function MateriCatalogPage() {
     slug: sys.slug,
     name: sys.name,
     lessonCount: sys.lessons.length,
-    stageTag: "keduanya",
-    stageLabel: "Preklinik & Koas",
-    focusSummary:
-      FOCUS_SUMMARY[sys.slug] ??
-      "Ringkasan konsep inti, Seya, dan latihan soal pre/posttest.",
+    focusSummary: SHORT_SUMMARY[sys.slug] ?? "Konsep inti dan latihan pre/posttest.",
   }));
 
   return (
     <div className="space-y-12">
-      <header className="space-y-3 py-8 sm:py-14">
-        <p className="dr-eyebrow">Katalog materi</p>
+      <header className="space-y-2.5 pt-6 sm:pt-12">
         <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
           Jelajahi ilmu kedokteran.
         </h1>
-        <p
-          className="dr-tabular max-w-[65ch] text-base leading-relaxed"
-          style={{ color: "var(--dr-muted)" }}
-        >
-          {systems.length} sistem organ · {totalLessons} submateri untuk Preklinik &amp; Koas.
+        <p className="dr-meta-row dr-tabular pt-1">
+          <span>{systems.length} sistem organ</span>
+          <span aria-hidden="true">·</span>
+          <span>{totalLessons} submateri</span>
+          <span aria-hidden="true">·</span>
+          <span>Preklinik &amp; Koas</span>
         </p>
       </header>
 

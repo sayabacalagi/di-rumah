@@ -1,5 +1,6 @@
 import { cookies } from "next/headers";
 import Link from "next/link";
+import { ChevronDown } from "lucide-react";
 import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
 import { HippocraticOathSection } from "@/components/home/HippocraticOathSection";
 import {
@@ -9,22 +10,23 @@ import {
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
 
-const FOCUS_SUMMARY: Record<string, string> = {
-  endokrin: "Fisiologi aksis hormon, kelainan endokrin dasar, hingga kasus klinis.",
-  gastrointestinal: "Saluran cerna, absorpsi, hingga pendekatan klinis gejala GI.",
-  hematoimmuno: "Imunologi dasar, sel darah, dan mekanisme pertahanan tubuh.",
-  intergumen: "Struktur kulit, adneksa, morfologi lesi, dan patologi dasar.",
-  kardiovaskular: "EKG, alur kegawatdaruratan BLS/ACLS, dan kasus kardiovaskular.",
-  nefro: "Fisiologi nefron, keseimbangan cairan, dan fungsi ginjal dasar.",
-  neuro: "Jaras neuroanatomi dan pengenalan penyakit neurologis.",
-  obsgyn: "Anatomi & fisiologi maternal serta persiapan stase kebidanan.",
-  osce: "Keterampilan anamnesis, pemeriksaan fisik, dan checklist stasiun OSCE.",
-  pulmo: "Ventilasi, pertukaran gas, dan masalah pernapasan sehari-hari.",
+const SHORT_SUMMARY: Record<string, string> = {
+  endokrin: "Aksis hormon dan kelainan endokrin klinis.",
+  gastrointestinal: "Saluran cerna, absorpsi, dan gejala GI.",
+  hematoimmuno: "Imunologi dasar dan sel darah.",
+  intergumen: "Struktur kulit dan morfologi lesi.",
+  kardiovaskular: "EKG, BLS/ACLS, dan kasus jantung.",
+  nefro: "Fisiologi nefron dan keseimbangan cairan.",
+  neuro: "Jaras neuroanatomi dan penyakit neurologis.",
+  obsgyn: "Fisiologi maternal dan stase kebidanan.",
+  osce: "Anamnesis, pemeriksaan fisik, dan checklist OSCE.",
+  pulmo: "Ventilasi, pertukaran gas, dan respirasi.",
 };
 
 export default async function HomePage() {
   const systems = getAllOrganSystems();
   const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
+  const featuredSystems = systems.slice(0, 6);
 
   const cookieStore = await cookies();
   const hasAuthCookie = cookieStore
@@ -46,151 +48,146 @@ export default async function HomePage() {
   const initialRequests = (reqRes.data ?? []) as MaterialRequestItem[];
 
   return (
-    <div className="space-y-16">
-      {/* 1. HERO EDITORIAL */}
-      <section
-        className="grid grid-cols-1 items-center gap-8 border-b pb-12 pt-4 sm:pt-8 lg:grid-cols-12"
-        style={{ borderColor: "var(--dr-border)" }}
-      >
-        <div className="space-y-5 lg:col-span-7">
-          <p className="dr-eyebrow">Ruang belajar untuk sejawat</p>
-          <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-            Setiap dokter pernah menjadi pembelajar.
-          </h1>
-          <p
-            className="max-w-[65ch] text-base leading-relaxed"
-            style={{ color: "var(--dr-muted)" }}
-          >
-            Belajar bersama, bertumbuh sebagai sejawat. Ruang tenang bernuansa editorial untuk
-            mengulas blok, berdiskusi lintas kampus, dan saling menyemangati di perjalanan
-            preklinik maupun koas.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-3 pt-1">
-            <Link
-              href={isLoggedIn ? "/materi" : "/auth"}
-              className="rounded-xl px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
-              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-            >
-              {isLoggedIn ? "Lanjutkan belajar" : "Mulai belajar"}
-            </Link>
-            <Link
-              href="/feed"
-              className="rounded-xl border px-5 py-2.5 text-sm font-medium transition-colors"
-              style={{
-                borderColor: "var(--dr-border)",
-                backgroundColor: "var(--dr-surface)",
-                color: "var(--dr-ink)",
-              }}
-            >
-              Buka feed sejawat
-            </Link>
-          </div>
+    <div className="space-y-20 sm:space-y-24">
+      {/* 1. HERO SATU KOLOM LAPANG */}
+      <section className="max-w-2xl space-y-6 pt-8 sm:pt-14">
+        <div className="inline-flex items-center gap-2.5">
+          <BrotyPortrait
+            emotion="explaining"
+            size={32}
+            className="border"
+            style={{ borderColor: "var(--dr-border)" }}
+          />
+          <span className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+            Ruang belajar sejawat bersama Seya
+          </span>
         </div>
 
-        <div className="dr-card p-6 sm:p-7 lg:col-span-5">
-          <div className="flex items-center gap-3.5">
-            <BrotyPortrait
-              emotion="explaining"
-              size={52}
-              className="border"
-              style={{ borderColor: "var(--dr-border)" }}
-            />
-            <div className="space-y-0.5">
-              <p className="text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
-                Ringkasan ruang belajar
-              </p>
-              <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                Seya siap menemani blok dan stasemu.
-              </p>
-            </div>
-          </div>
+        <h1 className="font-editorial text-4xl leading-[1.08] tracking-tight sm:text-6xl">
+          Setiap dokter pernah menjadi pembelajar.
+        </h1>
 
-          <div
-            className="mt-5 grid grid-cols-2 gap-4 border-y py-4"
-            style={{ borderColor: "var(--dr-divider)" }}
-          >
-            <div>
-              <p className="dr-tabular font-editorial text-3xl leading-none">{systems.length}</p>
-              <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
-                Sistem organ
-              </p>
-            </div>
-            <div>
-              <p className="dr-tabular font-editorial text-3xl leading-none">{totalLessons}</p>
-              <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
-                Submateri aktif
-              </p>
-            </div>
-          </div>
+        <p
+          className="max-w-[52ch] text-lg leading-relaxed"
+          style={{ color: "var(--dr-muted)" }}
+        >
+          Ulas blok. Diskusi lintas kampus. Tumbuh sebagai sejawat.
+        </p>
 
-          <blockquote
-            className="font-editorial mt-4 border-l-2 pl-4 text-base leading-snug"
-            style={{ borderColor: "var(--dr-terracotta)" }}
+        <div className="flex flex-wrap items-center gap-5 pt-2">
+          <Link
+            href={isLoggedIn ? "/materi" : "/auth"}
+            className="rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+            style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
-            “Belajar bersama. Bertumbuh sebagai sejawat.”
-          </blockquote>
+            {isLoggedIn ? "Lanjutkan belajar" : "Mulai belajar"}
+          </Link>
+
+          <Link
+            href="/feed"
+            className="text-sm font-medium hover:underline"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            Buka feed sejawat
+          </Link>
         </div>
+
+        <p className="dr-meta-row dr-tabular pt-2">
+          <span>{systems.length} sistem organ</span>
+          <span aria-hidden="true">·</span>
+          <span>{totalLessons} submateri</span>
+          <span aria-hidden="true">·</span>
+          <span>Preklinik &amp; Koas</span>
+        </p>
       </section>
 
-      {/* 2. KATALOG SISTEM ORGAN */}
-      <section className="space-y-6" id="katalog-sistem">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div className="space-y-1.5">
-            <p className="dr-eyebrow">Katalog materi</p>
-            <h2 className="font-editorial text-2xl leading-snug sm:text-3xl">
-              Jelajahi per sistem organ.
-            </h2>
-          </div>
+      {/* 2. PREVIEW KATALOG SISTEM ORGAN (FLAT, TANPA CARD-ITIS) */}
+      <section
+        className="space-y-8 border-t pt-14"
+        style={{ borderColor: "var(--dr-divider)" }}
+        id="katalog-sistem"
+      >
+        <div className="flex flex-wrap items-baseline justify-between gap-4">
+          <h2 className="font-editorial text-2xl leading-snug sm:text-3xl">
+            Materi per sistem organ
+          </h2>
           <Link
             href="/materi"
             className="text-sm font-medium hover:underline"
             style={{ color: "var(--dr-forest)" }}
           >
-            Lihat semua modul
+            Lihat semua {systems.length} sistem
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {systems.map((sys) => (
+        <div
+          className="grid grid-cols-1 border-t sm:grid-cols-2 sm:gap-x-12"
+          style={{ borderColor: "var(--dr-divider)" }}
+        >
+          {featuredSystems.map((sys) => (
             <Link
               key={sys.slug}
               href={`/materi/${sys.slug}`}
-              className="dr-card group flex min-w-0 flex-col justify-between gap-4 p-6 transition-colors hover:border-[var(--dr-forest)] sm:p-7"
+              className="group block border-b py-5 transition-opacity hover:opacity-80"
+              style={{ borderColor: "var(--dr-divider)" }}
             >
-              <div className="space-y-2.5">
-                <p className="dr-meta-row dr-tabular">
-                  <span>Preklinik &amp; Koas</span>
-                  <span aria-hidden="true">·</span>
-                  <span>{sys.lessons.length} submateri</span>
-                </p>
-                <h3 className="font-editorial text-xl leading-snug sm:text-[22px]">
+              <div className="flex items-baseline justify-between gap-4">
+                <h3 className="font-editorial text-xl leading-snug group-hover:underline">
                   {sys.name}
                 </h3>
-                <p
-                  className="line-clamp-2 text-sm leading-relaxed"
+                <span
+                  className="dr-tabular shrink-0 text-xs font-medium"
                   style={{ color: "var(--dr-muted)" }}
                 >
-                  {FOCUS_SUMMARY[sys.slug] ??
-                    "Ringkasan konsep inti, Seya, dan latihan soal pre/posttest."}
-                </p>
+                  {sys.lessons.length} materi
+                </span>
               </div>
-              <span
-                className="inline-block w-fit text-sm font-medium group-hover:underline"
-                style={{ color: "var(--dr-forest)" }}
+              <p
+                className="mt-1.5 text-sm leading-relaxed"
+                style={{ color: "var(--dr-muted)" }}
               >
-                Buka modul
-              </span>
+                {SHORT_SUMMARY[sys.slug] ?? "Konsep inti dan latihan pre/posttest."}
+              </p>
             </Link>
           ))}
         </div>
       </section>
 
-      {/* 3. TENTANG & USULAN MATERI */}
-      <MaterialRequestSection initialRequests={initialRequests} />
+      {/* 3. USULAN MATERI */}
+      <section
+        className="border-t pt-14"
+        style={{ borderColor: "var(--dr-divider)" }}
+      >
+        <MaterialRequestSection initialRequests={initialRequests} />
+      </section>
 
-      {/* 4. SUMPAH HIPOKRATES (SURAT ARSIP TERBUKA) */}
-      <HippocraticOathSection />
+      {/* 4. SUMPAH HIPOKRATES (DILIPAT TENANG) */}
+      <section
+        className="border-t pt-10"
+        style={{ borderColor: "var(--dr-divider)" }}
+      >
+        <details className="group">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+            <div>
+              <h2 className="font-editorial text-xl leading-snug sm:text-2xl">
+                Sumpah Hipokrates
+              </h2>
+              <p className="mt-0.5 text-sm" style={{ color: "var(--dr-muted)" }}>
+                Baca naskah arsip lengkap
+              </p>
+            </div>
+            <ChevronDown
+              className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180"
+              style={{ color: "var(--dr-muted)" }}
+              aria-hidden="true"
+            />
+          </summary>
+
+          <div className="pt-6">
+            <HippocraticOathSection />
+          </div>
+        </details>
+      </section>
     </div>
   );
 }
