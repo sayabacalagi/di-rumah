@@ -52,21 +52,28 @@ export default async function CommunityDetailPage({
   ]);
 
   return (
-    <div className="space-y-6">
-      <nav className="text-xs" style={{ color: "var(--dr-muted)" }}>
-        <Link href="/communities" className="font-semibold hover:underline" style={{ color: "var(--dr-forest)" }}>
-          Communities
-        </Link>{" "}
-        / <span>{community.name}</span>
-      </nav>
+    <div className="space-y-8">
+      <header className="space-y-3 pt-4 sm:pt-8">
+        <nav aria-label="Breadcrumb" className="dr-meta-row">
+          <Link
+            href="/communities"
+            className="font-medium hover:underline"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            Komunitas
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span>{community.name}</span>
+        </nav>
 
-      <header
-        className="rounded-2xl border p-6"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-      >
-        <h1 className="font-editorial text-3xl">{community.name}</h1>
+        <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
+          {community.name}
+        </h1>
         {community.description && (
-          <p className="mt-2 text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+          <p
+            className="max-w-[60ch] text-sm leading-relaxed sm:text-base"
+            style={{ color: "var(--dr-muted)" }}
+          >
             {community.description}
           </p>
         )}

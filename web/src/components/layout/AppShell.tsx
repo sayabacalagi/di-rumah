@@ -8,16 +8,16 @@ import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
 
 const PRIMARY_NAV = [
-  { href: "/", label: "Beranda" },
-  { href: "/feed", label: "Feed" },
   { href: "/materi", label: "Materi" },
+  { href: "/feed", label: "Feed" },
   { href: "/ranking", label: "Peringkat" },
   { href: "/raport", label: "Rapor" },
-  { href: "/toko", label: "Toko" },
   { href: "/communities", label: "Komunitas" },
 ];
 
 const SECONDARY_NAV = [
+  { href: "/", label: "Beranda" },
+  { href: "/toko", label: "Toko" },
   { href: "/explore", label: "Jelajah" },
   { href: "/messages", label: "Pesan" },
   { href: "/notifications", label: "Notifikasi" },
@@ -42,7 +42,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       .then((res) => (res.ok ? res.json() : null))
       .then((json) => {
         if (active && json?.ok) {
-          setActiveUser(json.user ? { handle: json.user.handle, display_name: json.user.display_name } : null);
+          setActiveUser(
+            json.user ? { handle: json.user.handle, display_name: json.user.display_name } : null
+          );
         }
       })
       .catch(() => {});
@@ -71,36 +73,32 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <header
         className="sticky top-0 z-30 border-b"
         style={{
-          borderColor: "var(--dr-border)",
+          borderColor: "var(--dr-divider)",
           backgroundColor: "var(--dr-paper)",
         }}
       >
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
-          <Link href="/" onClick={() => setMenuOpen(false)} className="inline-flex shrink-0 items-center gap-2.5">
-            <span
-              className="font-editorial inline-flex h-8 w-8 items-center justify-center rounded-md text-lg"
-              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-            >
-              d.
-            </span>
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+          <Link
+            href="/"
+            onClick={() => setMenuOpen(false)}
+            className="inline-flex shrink-0 items-center gap-2"
+          >
             <span className="font-editorial text-xl tracking-tight">
               di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
             </span>
           </Link>
 
-          <nav aria-label="Navigasi utama" className="hidden items-center gap-5 lg:flex">
+          <nav aria-label="Navigasi utama" className="hidden items-center gap-6 lg:flex">
             {PRIMARY_NAV.map((item) => {
               const active = isActive(item.href);
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-sm font-medium transition-colors"
+                  className="text-sm transition-colors hover:opacity-80"
                   style={{
                     color: active ? "var(--dr-forest)" : "var(--dr-muted)",
-                    fontWeight: active ? 700 : 500,
-                    borderBottom: active ? "2px solid var(--dr-terracotta)" : "2px solid transparent",
-                    paddingBottom: "2px",
+                    fontWeight: active ? 600 : 500,
                   }}
                 >
                   {item.label}
@@ -120,20 +118,22 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   type="button"
                   onClick={() => setAccountOpen((prev) => !prev)}
                   aria-expanded={accountOpen}
-                  className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors sm:text-sm"
+                  className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors sm:text-sm"
                   style={{
-                    borderColor: "var(--dr-forest)",
+                    borderColor: "var(--dr-border)",
                     backgroundColor: "var(--dr-surface)",
-                    color: "var(--dr-forest)",
+                    color: "var(--dr-ink)",
                   }}
                 >
-                  <span className="max-w-[120px] truncate">@{activeUser.handle.replace(/^@+/, "")}</span>
-                  <ChevronDown className="h-3.5 w-3.5 shrink-0" />
+                  <span className="max-w-[120px] truncate">
+                    @{activeUser.handle.replace(/^@+/, "")}
+                  </span>
+                  <ChevronDown className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-muted)" }} />
                 </button>
 
                 {accountOpen && (
                   <div
-                    className="absolute right-0 mt-2 w-48 rounded-lg border p-1.5 shadow-lg"
+                    className="absolute right-0 mt-2 w-48 rounded-xl border p-1.5 shadow-sm"
                     style={{
                       borderColor: "var(--dr-border)",
                       backgroundColor: "var(--dr-surface)",
@@ -142,7 +142,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     <Link
                       href={`/u/${activeUser.handle.replace(/^@+/, "")}`}
                       onClick={() => setAccountOpen(false)}
-                      className="flex items-center gap-2 rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
+                      className="flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
                       <User className="h-3.5 w-3.5" />
                       Profil @{activeUser.handle.replace(/^@+/, "")}
@@ -150,22 +150,29 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     <Link
                       href="/raport"
                       onClick={() => setAccountOpen(false)}
-                      className="block rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
+                      className="block rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
-                      Rapor Belajar
+                      Rapor belajar
+                    </Link>
+                    <Link
+                      href="/toko"
+                      onClick={() => setAccountOpen(false)}
+                      className="block rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      Toko poin
                     </Link>
                     <Link
                       href="/auth"
                       onClick={() => setAccountOpen(false)}
-                      className="block rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
+                      className="block rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
-                      Pengaturan Akun
+                      Pengaturan akun
                     </Link>
                     <button
                       type="button"
                       onClick={handleLogout}
-                      className="mt-1 flex w-full items-center gap-2 border-t px-3 py-2 text-left text-xs font-semibold text-red-700 hover:opacity-80"
-                      style={{ borderColor: "var(--dr-border)" }}
+                      className="mt-1 flex w-full items-center gap-2 border-t px-3 py-2 text-left text-xs font-medium text-red-700 hover:opacity-80"
+                      style={{ borderColor: "var(--dr-divider)" }}
                     >
                       <LogOut className="h-3.5 w-3.5" />
                       Keluar
@@ -177,7 +184,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 href="/auth"
                 onClick={() => setMenuOpen(false)}
-                className="rounded-md px-3.5 py-2 text-xs font-semibold transition-opacity hover:opacity-90 sm:text-sm"
+                className="rounded-full px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90 sm:text-sm"
                 style={{
                   backgroundColor: isActive("/auth") ? "var(--dr-surface-soft)" : "var(--dr-forest)",
                   color: isActive("/auth") ? "var(--dr-forest)" : "var(--dr-on-primary)",
@@ -192,7 +199,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               onClick={() => setMenuOpen((prev) => !prev)}
               aria-expanded={menuOpen}
               aria-label="Buka menu navigasi"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-md border lg:hidden"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border lg:hidden"
               style={{
                 borderColor: "var(--dr-border)",
                 backgroundColor: "var(--dr-surface)",
@@ -208,12 +215,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <div
             className="border-t px-4 py-4 lg:hidden"
             style={{
-              borderColor: "var(--dr-border)",
+              borderColor: "var(--dr-divider)",
               backgroundColor: "var(--dr-surface)",
             }}
           >
             <div className="mx-auto max-w-5xl space-y-4">
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+              <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3">
                 {[...PRIMARY_NAV, ...SECONDARY_NAV].map((item) => {
                   const active = isActive(item.href);
                   return (
@@ -221,11 +228,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       key={item.href}
                       href={item.href}
                       onClick={() => setMenuOpen(false)}
-                      className="rounded-md px-3 py-2 text-sm font-medium"
+                      className="rounded-lg px-3 py-2 text-sm"
                       style={{
                         backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
                         color: active ? "var(--dr-forest)" : "var(--dr-ink)",
-                        fontWeight: active ? 700 : 500,
+                        fontWeight: active ? 600 : 500,
                       }}
                     >
                       {item.label}
@@ -235,11 +242,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </div>
 
               <div
-                className="flex flex-wrap items-center justify-between gap-3 border-t pt-3"
-                style={{ borderColor: "var(--dr-border)" }}
+                className="flex items-center justify-between gap-3 border-t pt-3"
+                style={{ borderColor: "var(--dr-divider)" }}
               >
                 <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                  Belajar bersama, bertumbuh sebagai sejawat.
+                  Ulas blok · Diskusi sejawat
                 </span>
                 <ThemeToggle />
               </div>
@@ -251,31 +258,22 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <main className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 sm:py-10">{children}</main>
 
       <footer
-        className="mt-16 border-t"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        className="mt-20 border-t"
+        style={{ borderColor: "var(--dr-divider)" }}
       >
         <div
-          className="mx-auto flex max-w-5xl flex-col gap-4 px-4 py-8 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6"
+          className="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-8 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6"
           style={{ color: "var(--dr-muted)" }}
         >
-          <div>
-            <p className="font-editorial text-base" style={{ color: "var(--dr-ink)" }}>
+          <p>
+            <span className="font-editorial text-sm" style={{ color: "var(--dr-ink)" }}>
               di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
-            </p>
-            <p className="mt-1 max-w-[65ch]">
-              Ruang belajar mandiri sejawat — bukan pengganti buku teks, jurnal, maupun bimbingan klinis.
-            </p>
-          </div>
-
-          <div className="flex flex-wrap gap-4">
-            <Link href="/feed" className="hover:underline">Feed</Link>
-            <Link href="/materi" className="hover:underline">Materi</Link>
-            <Link href="/ranking" className="hover:underline">Peringkat</Link>
-            <Link href="/raport" className="hover:underline">Rapor</Link>
-            <Link href="/toko" className="hover:underline">Toko</Link>
-            <Link href="/communities" className="hover:underline">Komunitas</Link>
-            <Link href="/explore" className="hover:underline">Jelajah</Link>
-          </div>
+            </span>{" "}
+            — Ruang belajar mandiri sejawat.
+          </p>
+          <p className="max-w-[65ch]">
+            Bukan pengganti buku teks, pedoman klinis, maupun bimbingan langsung.
+          </p>
         </div>
       </footer>
     </div>
