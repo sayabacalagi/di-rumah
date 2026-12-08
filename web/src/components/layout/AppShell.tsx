@@ -418,24 +418,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <main className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 sm:py-10">{children}</main>
 
       <footer
-        className="mt-20 border-t"
+        className="mt-16 border-t py-8"
         style={{ borderColor: "var(--dr-divider)" }}
       >
-        <div
-          className="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-8 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6"
-          style={{ color: "var(--dr-muted)" }}
-        >
-          <p>
-            <span className="font-editorial text-sm" style={{ color: "var(--dr-ink)" }}>
-              di-rumah<span style={{ color: "var(--dr-terracotta)" }}>.</span>
-            </span>{" "}
-            — Ruang belajar mandiri sejawat.
-          </p>
-          <p className="max-w-[65ch]">
-            Bukan pengganti buku teks, pedoman klinis, maupun bimbingan langsung.
-          </p>
+        <div className="mx-auto flex max-w-5xl flex-col gap-4 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+          <div className="space-y-1 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+            <p>
+              <strong style={{ color: "var(--dr-ink)" }}>di-rumah.</strong> — Ruang belajar mandiri
+              sejawat.
+            </p>
+            <p>Bukan pengganti buku teks, pedoman klinis, maupun bimbingan langsung.</p>
+          </div>
+          <div className="shrink-0">
+            <TrakteerButton compact />
+          </div>
         </div>
-        <div className="mx-auto mt-3 flex max-w-5xl justify-center sm:justify-start"><TrakteerButton compact /></div>
       </footer>
     </div>
   );
