@@ -22,8 +22,8 @@ const PERIOD_TABS = [
   { id: "monthly", label: "Bulan ini" },
 ] as const;
 
-const SCOPE_TABS = [
-  { id: "global", label: "Semua" },
+const SCOPE_OPTIONS = [
+  { id: "global", label: "Semua sejawat" },
   { id: "preklinik", label: "Preklinik" },
   { id: "koas", label: "Klinik & Koas" },
   { id: "campus", label: "Per universitas" },
@@ -70,83 +70,71 @@ export function RankingClient({
   ).sort((a, b) => a.localeCompare(b, "id"));
 
   return (
-    <div className="space-y-6">
-      {/* Baris kontrol periode & cakupan */}
-      <div className="space-y-4">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div
-            role="tablist"
-            aria-label="Periode peringkat"
-            className="inline-flex w-fit items-center gap-1 rounded-full p-1"
-            style={{ backgroundColor: "var(--dr-surface-soft)" }}
-          >
-            {PERIOD_TABS.map((p) => {
-              const active = period === p.id;
-              return (
-                <button
-                  key={p.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => {
-                    setPeriod(p.id);
-                    void loadRanking(p.id, scope, campus);
-                  }}
-                  className="rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
-                  style={{
-                    backgroundColor: active ? "var(--dr-surface)" : "transparent",
-                    color: active ? "var(--dr-ink)" : "var(--dr-muted)",
-                    fontWeight: active ? 600 : 500,
-                  }}
-                >
-                  {p.label}
-                </button>
-              );
-            })}
-          </div>
-
-          <p className="dr-meta-row dr-tabular">
-            <span>{loading ? "Memperbarui…" : `${data.totalParticipants} sejawat terdata`}</span>
-          </p>
+    <div className="space-y-8">
+      {/* Kontrol filter 1 baris */}
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div
+          role="tablist"
+          aria-label="Periode peringkat"
+          className="inline-flex w-fit items-center gap-1 rounded-full p-1"
+          style={{ backgroundColor: "var(--dr-surface-soft)" }}
+        >
+          {PERIOD_TABS.map((p) => {
+            const active = period === p.id;
+            return (
+              <button
+                key={p.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => {
+                  setPeriod(p.id);
+                  void loadRanking(p.id, scope, campus);
+                }}
+                className="rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
+                style={{
+                  backgroundColor: active ? "var(--dr-surface)" : "transparent",
+                  color: active ? "var(--dr-ink)" : "var(--dr-muted)",
+                  fontWeight: active ? 600 : 500,
+                }}
+              >
+                {p.label}
+              </button>
+            );
+          })}
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <div
-            role="tablist"
-            aria-label="Cakupan peringkat"
-            className="flex flex-wrap items-center gap-1.5"
+          <label htmlFor="ranking-scope-select" className="sr-only">
+            Cakupan peringkat
+          </label>
+          <select
+            id="ranking-scope-select"
+            value={scope}
+            onChange={(e) => {
+              const nextScope = e.target.value as RankingScope;
+              const targetCampus =
+                nextScope === "campus" ? campus || availableCampuses[0] || "" : campus;
+              setScope(nextScope);
+              if (nextScope === "campus" && !campus && targetCampus) setCampus(targetCampus);
+              void loadRanking(period, nextScope, targetCampus);
+            }}
+            className="rounded-full border px-4 py-2 text-xs font-medium outline-none sm:text-sm"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+              color: "var(--dr-ink)",
+            }}
           >
-            {SCOPE_TABS.map((sc) => {
-              const active = scope === sc.id;
-              return (
-                <button
-                  key={sc.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => {
-                    const targetCampus =
-                      sc.id === "campus" ? campus || availableCampuses[0] || "" : campus;
-                    setScope(sc.id);
-                    if (sc.id === "campus" && !campus && targetCampus) setCampus(targetCampus);
-                    void loadRanking(period, sc.id, targetCampus);
-                  }}
-                  className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
-                  style={{
-                    borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
-                    backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
-                    color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
-                    fontWeight: active ? 600 : 500,
-                  }}
-                >
-                  {sc.label}
-                </button>
-              );
-            })}
-          </div>
+            {SCOPE_OPTIONS.map((opt) => (
+              <option key={opt.id} value={opt.id}>
+                {opt.label}
+              </option>
+            ))}
+          </select>
 
           {scope === "campus" && (
-            <div className="w-full sm:w-auto sm:min-w-[260px]">
+            <>
               <label htmlFor="ranking-campus-select" className="sr-only">
                 Pilih Fakultas Kedokteran atau Universitas
               </label>
@@ -157,7 +145,7 @@ export function RankingClient({
                   setCampus(e.target.value);
                   void loadRanking(period, "campus", e.target.value);
                 }}
-                className="w-full rounded-xl border px-3.5 py-1.5 text-xs font-medium outline-none"
+                className="max-w-[240px] rounded-full border px-4 py-2 text-xs font-medium outline-none sm:text-sm"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -171,86 +159,42 @@ export function RankingClient({
                   </option>
                 ))}
               </select>
-            </div>
+            </>
           )}
         </div>
       </div>
 
-      {/* Ringkasan posisi pengguna saat ini (satu baris subtle) */}
-      {data.myEntry && (
-        <div
-          className="grid grid-cols-[48px_1fr_auto] items-center gap-4 rounded-xl px-4 py-3.5 sm:grid-cols-[48px_1fr_auto_auto] sm:px-5"
-          style={{ backgroundColor: "var(--dr-surface-soft)" }}
-        >
-          <span
-            className="dr-tabular text-xl font-semibold"
-            style={{ color: "var(--dr-forest)" }}
-          >
-            #{data.myEntry.rank}
-          </span>
+      {/* Ringkasan status & posisi pengguna (1 baris teks tipis) */}
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: "var(--dr-muted)" }}>
+        <p className="dr-tabular">
+          {loading ? "Memperbarui…" : `${data.totalParticipants} sejawat terdata`}
+        </p>
+        {data.myEntry && (
+          <p className="dr-tabular">
+            Posisimu saat ini:{" "}
+            <strong style={{ color: "var(--dr-forest)" }}>#{data.myEntry.rank}</strong>
+            {" · "}Indeks <strong style={{ color: "var(--dr-ink)" }}>{data.myEntry.compositeScore}</strong>
+          </p>
+        )}
+      </div>
 
-          <div className="min-w-0">
-            <p className="truncate text-base font-semibold">
-              {data.myEntry.displayName}
-            </p>
-            <p className="dr-meta-row truncate">
-              <span>Posisi kamu</span>
-              <span aria-hidden="true">·</span>
-              <span>@{cleanHandle(data.myEntry.handle)}</span>
-              <span aria-hidden="true">·</span>
-              <span className="dr-tabular">Posttest {data.myEntry.avgPosttest}%</span>
-            </p>
-          </div>
-
-          <div className="text-right">
-            <p className="dr-tabular text-base font-semibold" style={{ color: "var(--dr-ink)" }}>
-              {data.myEntry.compositeScore}
-            </p>
-            <p className="text-xs sm:hidden" style={{ color: "var(--dr-muted)" }}>
-              {data.myEntry.pointsBalance} XP
-            </p>
-          </div>
-
-          <span
-            className="dr-tabular hidden text-right text-xs font-medium sm:inline"
-            style={{ color: "var(--dr-muted)" }}
-          >
-            {data.myEntry.pointsBalance} XP
-          </span>
-        </div>
-      )}
-
-      {/* Daftar leaderboard utama */}
+      {/* Daftar leaderboard flat */}
       {data.entries.length === 0 ? (
-        <div
-          className="dr-card p-8 text-center"
-          style={{ borderStyle: "dashed" }}
-        >
+        <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>
           <p className="font-editorial text-xl">Belum ada peserta pada filter ini.</p>
-          <p className="mx-auto mt-1.5 max-w-[50ch] text-sm" style={{ color: "var(--dr-muted)" }}>
-            Selesaikan posttest pertamamu di halaman Materi untuk mencatat skor dan muncul di papan
-            peringkat.
+          <p className="mx-auto mt-1.5 max-w-[46ch] text-sm" style={{ color: "var(--dr-muted)" }}>
+            Selesaikan posttest pertamamu di halaman Materi untuk mulai mencatat skor.
           </p>
           <Link
             href="/materi"
-            className="mt-5 inline-block rounded-xl px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90"
+            className="mt-5 inline-block rounded-full px-5 py-2 text-sm font-medium transition-opacity hover:opacity-90"
             style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
             Mulai belajar
           </Link>
         </div>
       ) : (
-        <div className="dr-card overflow-hidden">
-          <div
-            className="hidden grid-cols-[48px_1fr_96px_80px] items-center gap-4 border-b px-5 py-3 text-xs font-semibold uppercase tracking-wider sm:grid"
-            style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
-          >
-            <span>No</span>
-            <span>Sejawat</span>
-            <span className="text-right">Indeks</span>
-            <span className="text-right">Poin</span>
-          </div>
-
+        <div className="border-t" style={{ borderColor: "var(--dr-divider)" }}>
           <ol className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
             {data.entries.map((entry) => {
               const slug = cleanHandle(entry.handle);
@@ -261,17 +205,21 @@ export function RankingClient({
                   : entry.rank <= 3
                     ? "var(--dr-terracotta)"
                     : "var(--dr-muted)";
+              const subline =
+                entry.academicAffiliation ||
+                STAGE_LABEL[entry.educationStage] ||
+                entry.educationStage;
 
               return (
                 <li
                   key={entry.userId}
-                  className="grid grid-cols-[48px_1fr_auto] items-center gap-4 px-4 py-4 sm:grid-cols-[48px_1fr_96px_80px] sm:px-5"
+                  className="grid grid-cols-[40px_1fr_auto] items-center gap-4 px-2 py-4 transition-colors sm:px-3"
                   style={{
                     backgroundColor: isMe ? "var(--dr-surface-soft)" : "transparent",
                   }}
                 >
                   <span
-                    className="dr-tabular text-xl font-semibold"
+                    className="dr-tabular text-lg font-semibold"
                     style={{ color: rankColor }}
                   >
                     {entry.rank}
@@ -285,40 +233,16 @@ export function RankingClient({
                     >
                       {entry.displayName}
                     </Link>
-                    <p className="dr-meta-row truncate">
-                      <span>@{slug}</span>
-                      <span aria-hidden="true">·</span>
-                      <span>{STAGE_LABEL[entry.educationStage] ?? entry.educationStage}</span>
-                      {entry.academicAffiliation && (
-                        <>
-                          <span aria-hidden="true">·</span>
-                          <span className="truncate">{entry.academicAffiliation}</span>
-                        </>
-                      )}
-                      <span aria-hidden="true">·</span>
-                      <span className="dr-tabular">
-                        {entry.modulesCompleted} modul · {entry.avgPosttest}%
-                      </span>
-                    </p>
-                  </div>
-
-                  <div className="text-right">
-                    <p
-                      className="dr-tabular text-base font-semibold"
-                      style={{ color: "var(--dr-ink)" }}
-                    >
-                      {entry.compositeScore}
-                    </p>
-                    <p className="dr-tabular text-xs sm:hidden" style={{ color: "var(--dr-muted)" }}>
-                      {entry.pointsBalance} XP
+                    <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
+                      {subline}
                     </p>
                   </div>
 
                   <span
-                    className="dr-tabular hidden text-right text-xs font-medium sm:inline"
-                    style={{ color: "var(--dr-muted)" }}
+                    className="dr-tabular text-right text-base font-semibold"
+                    style={{ color: "var(--dr-ink)" }}
                   >
-                    {entry.pointsBalance} XP
+                    {entry.compositeScore}
                   </span>
                 </li>
               );
@@ -329,20 +253,19 @@ export function RankingClient({
 
       {/* Penjelasan rumus yang tenang */}
       <details
-        className="dr-card px-5 py-4"
-        style={{ color: "var(--dr-muted)" }}
+        className="border-t pt-5"
+        style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
       >
         <summary
           className="flex cursor-pointer list-none items-center justify-between text-sm font-medium"
           style={{ color: "var(--dr-ink)" }}
         >
-          <span>Cara menghitung indeks &amp; poin</span>
+          <span>Cara menghitung indeks</span>
           <ChevronDown className="h-4 w-4 shrink-0" style={{ color: "var(--dr-muted)" }} />
         </summary>
         <p className="mt-3 max-w-[65ch] text-sm leading-relaxed">
-          Indeks capaian dihitung dari total skor posttest percobaan pertama ditambah bonus
-          kenaikan dari pretest. Skor dikunci di server pada percobaan pertama agar adil. Poin
-          belajar (+10 pretest, +30 posttest, +20 bonus ≥ 80%) dapat dipantau di halaman{" "}
+          Indeks dihitung dari total skor posttest percobaan pertama ditambah bonus kenaikan dari
+          pretest. Skor dikunci di server agar adil. Rincian poin belajar dapat dilihat di{" "}
           <Link
             href="/raport"
             className="font-medium underline"
