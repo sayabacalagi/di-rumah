@@ -1,3 +1,11 @@
+---
+title: "Anamnesis & Komunikasi Klinis"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Anamnesis & Komunikasi Klinis"
+---
+
 # [PD.AN] Anamnesis Anak
 
 Anamnesis pediatrik adalah proses pengumpulan informasi medis menyeluruh tentang pasien anak. Berdasarkan penelitian terbaru NCBI, terdapat dua jenis utama anamnesis:
@@ -92,3 +100,16 @@ Catatan: Pendekatan anamnesis harus disesuaikan dengan usia anak, tingkat perkem
 ![Screenshot 2024-09-22 at 00.34.57.png](%5BPD%20AN%5D%20Anamnesis%20Anak/247fc291-b60e-4161-864e-8ed09930264b.png)
 
 ![Screenshot 2024-09-22 at 00.35.01.png](%5BPD%20AN%5D%20Anamnesis%20Anak/ccd0a81e-3f1a-4137-bcd6-6be10d42cc7d.png)
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Rumus anti-lupa skor penuh OSCE Anamnesis:** Mulai dengan **Salam–Perkenalan–Identitas**, buka dengan **pertanyaan terbuka**, gali RPS pakai **Sacred Seven / SOCRATES**, lengkapi **Fundamental Four** (jangan lupa **alergi obat**!), tanya **ICE** (*Ideas, Concerns, Expectations*), lalu tutup dengan **rangkuman (*summarizing*)**!
+
+> [!tip] Kata Seya
+> **Ingat langkah wajib Protokol SPIKES saat berita buruk:** Jangan langsung *to the point* sebelum mengecek **P (*Perception*)**—tanyakan dulu sejauh mana pemahaman pasien saat ini agar penyampaian berita selaras dan penuh empati.
+
+> [!tip] Kata Seya
+> **Tips emas komunikasi:** Selalu validasi emosi pasien secara eksplisit (*"Saya mengerti Bapak khawatir..."*) sebelum melanjutkan pertanyaan medis—satu kalimat empati bisa menyelamatkan poin perilaku profesional di stasiun OSCE!

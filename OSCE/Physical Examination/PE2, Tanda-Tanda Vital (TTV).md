@@ -1,3 +1,11 @@
+---
+title: "Tanda-Tanda Vital (TTV / Vital Signs)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Tanda-Tanda Vital (TTV)"
+---
+
 # PE2, Tanda-Tanda Vital (TTV)
 
 <aside>
@@ -43,3 +51,16 @@ Ukur tanda-tanda vital dengan urutan berikut:
 | Penilaian nyeri | Sering disebut sebagai "tanda vital kelima" | - Gunakan skala nyeri terstandar sesuai usia
 - Nilai intensitas, lokasi, kualitas, dan faktor-faktor yang mempengaruhi |
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jebakan klasik OSCE Tensi (*Auscultatory Gap*):** Selalu lakukan **palpasi nadi radialis** dulu saat memompa manset hingga denyut hilang, lalu tambah 20–30 mmHg sebelum auskultasi! Ini mencegah hasil sistolik terbaca rendah palsu pada pasien hipertensi berat.
+
+> [!tip] Kata Seya
+> **Trik pro menghitung frekuensi napas (RR):** Tetap pegang pergelangan tangan pasien seolah masih menghitung nadi sambil melihat naik-turunnya dada selama 30–60 detik—pasien tidak akan sadar napasnya dihitung sehingga hasilnya alami!
+
+> [!tip] Kata Seya
+> **Waspada SpO2 99% palsu pada keracunan CO:** *Pulse oximeter* biasa tidak bisa membedakan COHb dan O2Hb. Pada korban kebakaran atau keracunan asap, selalu konfirmasi dengan **AGD *co-oximetry***!

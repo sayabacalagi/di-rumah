@@ -1,3 +1,11 @@
+---
+title: "Dasar Membaca EKG (ECG 12 Sadapan)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Dasar Membaca EKG"
+---
+
 # Tugas ECG/EKG
 
 ### Paper 1
@@ -396,3 +404,16 @@ $$
 → Normal *(4 — 12ms)*
 
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Urutan baca EKG sistematis anti-panik di OSCE:** (1) Kalibrasi & identitas, (2) **Irama** (sinus? reguler?), (3) **Laju/HR** (300 ÷ kotak besar), (4) **Aksis** (I & aVF positif?), (5) **Gelombang P & PR** (0,12–0,20 dtk), (6) **QRS** (< 0,12 dtk), (7) **Segmen ST & Gelombang T**!
+
+> [!tip] Kata Seya
+> **Hafalan kilat wilayah koroner di EKG:** **II, III, aVF** = Inferior (RCA); **V1–V4** = Anteroseptal/Anterior (LAD); **I, aVL, V5–V6** = Lateral (LCx). Kalau ketemu STEMI Inferior, jangan lupa rekam sadapan kanan **V4R**!
+
+> [!tip] Kata Seya
+> **Awas gambaran EKG gawat darurat elektrolit:** Gelombang **T tinggi runcing (*peaked T*)** + QRS melebar = **Hiperkalemia berat** (segera **Kalsium Glukonas IV**!); sedangkan **QT memanjang** berisiko memicu ***Torsades de Pointes*** (terapi: **Defibrilasi** bila tanpa nadi + **MgSO4 IV**)!

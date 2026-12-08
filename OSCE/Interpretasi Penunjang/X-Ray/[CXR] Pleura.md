@@ -1,3 +1,11 @@
+---
+title: "Interpretasi Foto Toraks (CXR)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Interpretasi Foto Toraks (CXR)"
+---
+
 # [CXR] Pleura
 
 <aside>
@@ -185,3 +193,16 @@ Unilateral pleural calcifications are usually due to:
 These images are of a patient, who had a pleural opacity after a chest trauma.
 
 It was believed to be a hematoma and resolved spontaneously.
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jangan langsung menebak diagnosis sebelum cek kualitas foto (RIPE):** Cek **R**otasi (klavikula simetris terhadap prosesus spinosus?), **I**nspirasi (minimal 5–6 iga anterior / 8–10 posterior?), **P**royeksi (PA atau AP? Ingat AP bikin jantung tampak besar semu!), dan **E**ksposur/penetrasi!
+
+> [!tip] Kata Seya
+> **Cara cepat membedakan Atelektasis Total vs Efusi Pleura Masif (keduanya bikin satu hemitoraks putih pekat):** Lihat arah trakea & mediastinum! **Atelektasis = MENARIK** ke arah lesi; **Efusi masif / Tension pneumothorax = MENDORONG** menjauhi lesi!
+
+> [!tip] Kata Seya
+> **Ingat *Silhouette Sign*:** Batas jantung kanan hilang → lesi di **lobus medius kanan**; batas jantung kiri hilang → lesi di **lingula**; batas hemidiafragma hilang → lesi di **lobus inferior**!
