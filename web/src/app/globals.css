@@ -159,11 +159,32 @@ li {
 }
 
 .dr-skdi-table tbody td {
-  padding: 14px 16px;
+  padding: 13px 16px;
   border-bottom: 1px solid var(--dr-divider);
   font-size: 13.5px;
   line-height: 1.45;
   vertical-align: middle;
+}
+
+.dr-skdi-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.dr-skdi-table .dr-col-no {
+  width: 44px;
+  color: var(--dr-muted);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+  text-align: right;
+  white-space: nowrap;
+}
+
+.dr-skdi-table .dr-col-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+  text-align: center;
+  white-space: nowrap;
+  font-weight: 600;
 }
 
 /* Konten artikel Obsidian */
@@ -182,10 +203,7 @@ li {
 }
 
 .dr-article-content table {
-  display: block;
   width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
   border-collapse: collapse;
 }
 

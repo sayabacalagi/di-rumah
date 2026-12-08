@@ -273,17 +273,42 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
         );
         i++;
       }
+      const colTypes = headers.map((h) => {
+        const clean = h.replace(/\./g, "").trim().toLowerCase();
+        if (clean === "no" || clean === "#") return "no";
+        if (/^(skdi|tingkat|level|skor|nilai|kompetensi|jumlah)$/.test(clean)) return "num";
+        return "text";
+      });
       const thead = headers
-        .map((h) => `<th class="border border-black/10 bg-black/5 px-3 py-2 text-left font-semibold">${formatInline(h, imgMap)}</th>`)
+        .map((h, idx) => {
+          const normalized = h.replace(/\bSKDI\./gi, "SKDI").trim();
+          const cls =
+            colTypes[idx] === "no"
+              ? "dr-col-no"
+              : colTypes[idx] === "num"
+                ? "dr-col-num"
+                : "";
+          return `<th scope="col"${cls ? ` class="${cls}"` : ""}>${formatInline(normalized, imgMap)}</th>`;
+        })
         .join("");
       const tbody = rows
-        .map(
-          (r) =>
-            `<tr>${r.map((c) => `<td class="border border-black/10 px-3 py-2 align-top">${formatInline(c, imgMap)}</td>`).join("")}</tr>`
-        )
+        .map((r) => {
+          const cells = r
+            .map((c, idx) => {
+              const cls =
+                colTypes[idx] === "no"
+                  ? "dr-col-no"
+                  : colTypes[idx] === "num"
+                    ? "dr-col-num"
+                    : "";
+              return `<td${cls ? ` class="${cls}"` : ""}>${formatInline(c, imgMap)}</td>`;
+            })
+            .join("");
+          return `<tr>${cells}</tr>`;
+        })
         .join("");
       out.push(
-        `<div class="my-4 overflow-x-auto"><table class="w-full border-collapse text-sm"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`
+        `<div class="dr-table-wrap my-6"><table class="dr-skdi-table"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`
       );
       continue;
     }
