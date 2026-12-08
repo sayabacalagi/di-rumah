@@ -65,6 +65,7 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Sistem Muskuloskeletal",
         description:
           "Mempelajari anatomi dan kelainan pada tulang, otot, sendi, dan jaringan ikat.",
+        systemSlug: "muskuloskeletal",
       },
       {
         name: "Blok Sistem Kardiovaskuler",
@@ -114,11 +115,13 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Psikiatri (Kesehatan Jiwa)",
         description:
           "Membahas perilaku manusia, psikopatologi, serta gangguan kejiwaan dan kesehatan mental.",
+        systemSlug: "psikiatri",
       },
       {
         name: "Blok Sistem Indera",
         description:
           "Mempelajari anatomi dan penyakit pada mata (oftalmologi) serta telinga, hidung, dan tenggorokan (THT-KL).",
+        systemSlug: "indera",
       },
       {
         name: "Blok Sistem Integumen (Kulit dan Kelamin)",
@@ -136,6 +139,7 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Tumbuh Kembang dan Pediatri",
         description:
           "Membahas kesehatan bayi, anak, remaja, imunisasi, serta gangguan tumbuh kembang.",
+        systemSlug: "pediatri",
       },
       {
         name: "Blok Geriatri",
@@ -165,11 +169,13 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Kedokteran Forensik dan Medikolegal",
         description:
           "Mempelajari visum et repertum, tanatologi, toksikologi forensik, dan aspek hukum medis.",
+        systemSlug: "forensik",
       },
       {
         name: "Blok Kedokteran Komunitas dan Kesehatan Masyarakat",
         description:
           "Membahas epidemiologi, promosi kesehatan, layanan primer (Puskesmas), dan kedokteran keluarga.",
+        systemSlug: "skn",
       },
       {
         name: "Blok Metodologi Penelitian dan Skripsi",

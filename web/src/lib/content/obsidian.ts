@@ -200,6 +200,7 @@ function replaceBrotyKaomoji(html: string): string {
 
 function formatInline(raw: string, imgMap: Map<string, string>): string {
   const imgTokens: string[] = [];
+  const linkTokens: string[] = [];
 
   let text = raw.replace(/!\[\[([^\]]+)\]\]/g, (_, inner: string) => {
     const target = inner.split("|")[0].trim();
@@ -228,6 +229,40 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
     return `<strong>${escapeHtml(label)}</strong>`;
   });
 
+  // Gambar Markdown standar ![alt](path) dari catatan eks-Notion
+  text = text.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, altRaw: string, rawPath: string) => {
+    const cleaned = decodeURIComponent(rawPath.split(" ")[0].trim());
+    if (/^https?:\/\//i.test(cleaned)) {
+      const idx = imgTokens.length;
+      imgTokens.push(
+        `<figure class="my-4"><img src="${escapeHtml(cleaned)}" alt="${escapeHtml(altRaw || "Ilustrasi")}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+      );
+      return `@@IMG${idx}@@`;
+    }
+    const src = resolveImage(cleaned, imgMap);
+    if (!src) return altRaw ? escapeHtml(altRaw) : "";
+    const alt = escapeHtml(altRaw || path.basename(cleaned, path.extname(cleaned)));
+    const idx = imgTokens.length;
+    imgTokens.push(
+      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+    );
+    return `@@IMG${idx}@@`;
+  });
+
+  // Tautan Markdown standar [label](url)
+  text = text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, labelRaw: string, urlRaw: string) => {
+    const href = urlRaw.trim();
+    const label = labelRaw.replace(/\s+[0-9a-f]{32}$/i, "").trim() || labelRaw;
+    if (/^https?:\/\//i.test(href)) {
+      const idx = linkTokens.length;
+      linkTokens.push(
+        `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="underline decoration-[var(--dr-forest)] underline-offset-2 hover:opacity-80">${escapeHtml(label)}</a>`
+      );
+      return `@@LNK${idx}@@`;
+    }
+    return `**${label}**`;
+  });
+
   text = escapeHtml(text);
   text = text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   text = text.replace(/\*(.+?)\*/g, "<em>$1</em>");
@@ -241,6 +276,9 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
 
   imgTokens.forEach((htmlTag, idx) => {
     text = text.replace(`@@IMG${idx}@@`, htmlTag);
+  });
+  linkTokens.forEach((htmlTag, idx) => {
+    text = text.replace(`@@LNK${idx}@@`, htmlTag);
   });
 
   return replaceBrotyKaomoji(text);
@@ -541,6 +579,37 @@ function matchQuiz(
     );
     if (hit) return hit;
   }
+
+  // Fallback: skor kemiripan kata kunci antara nama file/judul dengan nama/intro kuis
+  const stopWords = new Set(["dan", "yang", "pada", "dari", "untuk", "dengan", "pre", "postest", "pretest", "posttest", "soal", "the", "and", "of"]);
+  const tokenize = (str: string) =>
+    str
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, " ")
+      .split(/\s+/)
+      .filter((w) => w.length >= 3 && !stopWords.has(w));
+
+  const lessonTokens = new Set(tokenize(`${title} ${String(meta.slug ?? "")}`));
+  let bestQuiz: ParsedQuizFile | null = null;
+  let bestScore = 0;
+
+  const quizTokenScore = (q: ParsedQuizFile) => {
+    const qTokens = new Set(tokenize(`${q.stem} ${q.intro.slice(0, 260)}`));
+    let overlap = 0;
+    for (const t of lessonTokens) {
+      if (qTokens.has(t)) overlap++;
+    }
+    return overlap;
+  };
+
+  for (const q of quizzes) {
+    const score = quizTokenScore(q);
+    if (score > bestScore && score >= 2) {
+      bestScore = score;
+      bestQuiz = q;
+    }
+  }
+  if (bestQuiz) return bestQuiz;
 
   return null;
 }
