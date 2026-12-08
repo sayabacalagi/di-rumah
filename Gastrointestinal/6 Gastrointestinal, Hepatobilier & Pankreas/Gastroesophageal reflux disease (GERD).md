@@ -1,3 +1,11 @@
+---
+title: "GERD (Gastroesophageal Reflux Disease)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest GERD"
+---
+
 # Gastroesophageal reflux disease (GERD)
 
 Gastroesophageal reflux disease (GERD) esophagitis is classified based on the presence of symptoms and whether there are esophageal erosions visible upon endoscopic examination. There are two main types of GERD esophagitis:
@@ -43,3 +51,16 @@ ERD is characterized by the presence of typical GERD symptoms along with visible
     - **Diagnosis:** Confirmed through endoscopy
 
 Understanding the classification of GERD is crucial for determining the appropriate management and treatment strategies for patients. While NERD and ERD share common symptoms, their differentiation through endoscopic examination helps guide the clinical approach and potential need for more intensive treatment options.
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Tips edukasi wajib di OSCE:** Pasien sering bilang obat maag PPI "tidak mempan" padahal diminum setelah makan. Selalu ajarkan minum **PPI 30–60 menit sebelum sarapan** agar pompa proton terblokir tepat saat aktif!
+
+> [!tip] Kata Seya
+> **Waspada red flag GERD:** Begitu muncul **disfagia progresif**, berat badan turun, anemia, atau usia awitan baru >= 55–60 tahun, jangan tunda dengan PPI saja—segera jadwalkan **endoskopi (EGD)** untuk menyingkirkan striktur, Barrett's esophagus, atau keganasan.
+
+> [!tip] Kata Seya
+> **Ingat komplikasi kronisnya:** GERD bertahun-tahun dapat mengubah epitel skuamosa esofagus bawah menjadi epitel kolumnar dengan sel goblet (**Barrett's esophagus**), yang merupakan lesi prakanker adenokarsinoma esofagus.

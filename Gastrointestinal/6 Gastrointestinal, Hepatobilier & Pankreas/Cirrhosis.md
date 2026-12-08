@@ -1,3 +1,11 @@
+---
+title: "Sirosis Hati"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest Sirosis Hati"
+---
+
 # Cirrhosis
 
 **Cirrhosis is scarring (fibrosis) of the liver caused by long-term liver damage. The scar tissue prevents the liver from working properly.**
@@ -31,3 +39,16 @@ If cirrhosis gets worse, some of the symptoms and complications include:
 - Loss of sex drive (libido)
 
 See a GP if you think you may have cirrhosis.
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Jembatan keledai rasio diuretik asites sirosis:** Mulai dengan **Spironolakton 100 mg : Furosemid 40 mg** (rasio **100 : 40** atau 5 : 2) agar cairan turun efektif sekaligus menjaga kadar kalium darah tetap seimbang!
+
+> [!tip] Kata Seya
+> **Waspada red flag SBP (*Spontaneous Bacterial Peritonitis*):** Pasien sirosis dengan asites yang tiba-tiba demam, nyeri perut, atau bingung wajib **parasentesis diagnostik segera**. Begitu **PMN >= 250 sel/mm3**, langsung mulai seftriakson/sefotaksim IV!
+
+> [!tip] Kata Seya
+> **Hati-hati perdarahan varises esofagus:** Jangan transfusi berlebihan! Targetkan **Hb 7–8 g/dL** (strategi restriktif) karena transfusi berlebih menaikkan tekanan vena porta dan justru membuat varises pecah lagi.

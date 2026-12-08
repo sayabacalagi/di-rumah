@@ -1,3 +1,11 @@
+---
+title: "Gastroenteritis Akut (GEA / Diare Akut)"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest Gastroenteritis Akut (GEA)"
+---
+
 # Gastroenteritis Akut (GEA, Diare Akut)
 
 ## Definisi
@@ -46,3 +54,16 @@ pada anak diagnosis yang diberikan adalah diare akut dengan/tanpa dispepsia deng
 - **Antipiretik:** Untuk mengatasi demam (mis. Paracetamol)
 - **Antasida:** Hanya jika ada ketidaknyamanan lambung signifikan
 - **Suplementasi zinc:** 10-20 mg/hari
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Ingat rumus emas diare anak (Lintas Diare):** Oralit (cegah & atasi dehidrasi), **Zinc 10–14 hari** (tetap lanjut walau diare sudah berhenti!), teruskan ASI/makan, antibiotik **selektif** saja, dan edukasi tanda bahaya pada orang tua.
+
+> [!tip] Kata Seya
+> **Awas jebakan ujian & IGD:** Jangan pernah memberikan **loperamid** pada diare berdarah disertai demam tinggi (disentri), dan jangan berikan antibiotik pada infeksi ***E. coli* O157:H7 (STEC)** karena justru memicu Sindrom Hemolitik Uremik (HUS)!
+
+> [!tip] Kata Seya
+> **Tips cepat soal diare pasca-antibiotik:** Pasien baru selesai minum klindamisin atau sefalosporin lalu diare cair + leukositosis tinggi? Langsung pikirkan ***Clostridioides difficile***—pilihan lini pertamanya **vankomisin oral** (bukan IV!).

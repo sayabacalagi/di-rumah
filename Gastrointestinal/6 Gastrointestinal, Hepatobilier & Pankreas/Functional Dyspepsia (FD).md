@@ -1,3 +1,11 @@
+---
+title: "Dispepsia Fungsional"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-08"
+quiz: "Pre-Postest Dispepsia Fungsional"
+---
+
 # Functional Dyspepsia (FD)
 
 <aside>
@@ -257,3 +265,16 @@ Diminum 30 menit sebelum makan dan sebelum tidur | • Dapat menyebabkan ganggua
 • Jangan gunakan lebih dari 12 minggu
 • Harus hati-hati pada pasien demensia |
 </aside>
+
+---
+
+## Catatan Klinis Seya
+
+> [!tip] Kata Seya
+> **Cara gampang membedakan 2 subtipe Roma IV:** Kalau keluhannya **cepat kenyang & perut penuh setelah makan**, itu **PDS** (*Postprandial Distress Syndrome*). Kalau dominan **nyeri/panas terbakar di ulu hati**, itu **EPS** (*Epigastric Pain Syndrome*).
+
+> [!tip] Kata Seya
+> **Awas jebakan tes *H. pylori*:** Sebelum melakukan *Urea Breath Test* (UBT) atau tes antigen feses untuk memastikan kuman sudah bersih, pastikan pasien **sudah berhenti minum antibiotik >= 4 minggu** dan **berhenti PPI >= 2 minggu** agar hasilnya tidak negatif palsu!
+
+> [!tip] Kata Seya
+> **Jangan lupa tanya riwayat obat bebas:** Banyak kasus dispepsia yang tampak ringan ternyata dipicu konsumsi rutin **NSAID/jamu pegal linu**—selalu tanyakan riwayat obat dan cek tanda bahaya (melena, anemia, BB turun).
