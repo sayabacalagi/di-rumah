@@ -12,20 +12,22 @@ export default async function NotificationsPage() {
 
   if (!user) {
     return (
-      <div
-        className="rounded-2xl border p-8 text-center"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-      >
-        <h1 className="font-editorial text-2xl">Notifications</h1>
-        <p className="mt-2 text-sm" style={{ color: "var(--dr-muted)" }}>
-          Masuk dengan @handle untuk melihat pembaruan interaksi dan pesanmu.
+      <div className="py-12 text-center">
+        <h1 className="font-editorial text-3xl leading-tight sm:text-4xl">
+          Masuk untuk melihat notifikasi.
+        </h1>
+        <p
+          className="mx-auto mt-3 max-w-[46ch] text-sm leading-relaxed"
+          style={{ color: "var(--dr-muted)" }}
+        >
+          Pembaruan dari komunitas, balasan diskusi, dan pesan langsung muncul di sini.
         </p>
         <Link
           href="/auth"
-          className="mt-4 inline-block rounded-xl px-5 py-2.5 text-sm font-semibold"
+          className="mt-6 inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
-          Masuk ke di-rumah
+          Masuk atau buat akun
         </Link>
       </div>
     );
@@ -39,12 +41,11 @@ export default async function NotificationsPage() {
     .limit(40);
 
   return (
-    <div className="space-y-5">
-      <header>
-        <p className="text-xs font-bold tracking-widest uppercase" style={{ color: "var(--dr-terracotta)" }}>
-          NOTIFICATIONS
-        </p>
-        <h1 className="font-editorial mt-1 text-3xl">Kabar Terbaru</h1>
+    <div className="mx-auto max-w-[620px] space-y-8">
+      <header className="pt-4 sm:pt-8">
+        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
+          Notifikasi
+        </h1>
       </header>
       <NotificationsClient initialItems={data ?? []} />
     </div>

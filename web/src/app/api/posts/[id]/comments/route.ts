@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { createClient } from "@/lib/supabase/server";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 const commentSchema = z.object({
   content: z
@@ -78,6 +78,59 @@ export async function POST(
 
     if (insErr || !inserted) {
       return NextResponse.json({ ok: false, error: "Gagal mengirim balasan." }, { status: 500 });
+    }
+
+    // Kirim notifikasi langsung ke pemilik post dan/atau penulis komentar induk
+    try {
+      const admin = createAdminClient();
+      const [postRes, parentRes, senderRes] = await Promise.all([
+        admin.from("posts").select("author_id").eq("id", postId).maybeSingle(),
+        parentCommentId
+          ? admin.from("comments").select("author_id").eq("id", parentCommentId).maybeSingle()
+          : Promise.resolve({ data: null }),
+        admin.from("profiles").select("handle").eq("id", user.id).maybeSingle(),
+      ]);
+
+      const senderLabel =
+        identityMode === "anonymous" ? "Anonim" : senderRes.data?.handle ?? "@sejawat";
+      const notifRows: Array<{
+        recipient_id: string;
+        actor_id: string;
+        type: string;
+        entity_id: string;
+        payload: Record<string, string>;
+      }> = [];
+      const seen = new Set<string>([user.id]);
+
+      const parentAuthorId = parentRes.data?.author_id;
+      if (parentAuthorId && !seen.has(parentAuthorId)) {
+        seen.add(parentAuthorId);
+        notifRows.push({
+          recipient_id: parentAuthorId,
+          actor_id: user.id,
+          type: "reply",
+          entity_id: postId,
+          payload: { senderHandle: senderLabel, preview: content.slice(0, 80) },
+        });
+      }
+
+      const postAuthorId = postRes.data?.author_id;
+      if (postAuthorId && !seen.has(postAuthorId)) {
+        seen.add(postAuthorId);
+        notifRows.push({
+          recipient_id: postAuthorId,
+          actor_id: user.id,
+          type: "comment",
+          entity_id: postId,
+          payload: { senderHandle: senderLabel, preview: content.slice(0, 80) },
+        });
+      }
+
+      if (notifRows.length > 0) {
+        await admin.from("notifications").insert(notifRows);
+      }
+    } catch {
+      // Jangan gagalkan pengiriman balasan jika notifikasi gagal dicatat
     }
 
     const { data: safeComment } = await supabase

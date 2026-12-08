@@ -12,32 +12,33 @@ export default async function MessagesPage() {
 
   if (!user) {
     return (
-      <div
-        className="rounded-2xl border p-8 text-center"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-      >
-        <h1 className="font-editorial text-2xl">Messages</h1>
-        <p className="mt-2 text-sm" style={{ color: "var(--dr-muted)" }}>
-          Masuk dengan @handle untuk berdiskusi langsung dengan sejawat.
+      <div className="py-12 text-center">
+        <h1 className="font-editorial text-3xl leading-tight sm:text-4xl">
+          Masuk untuk membuka pesan.
+        </h1>
+        <p
+          className="mx-auto mt-3 max-w-[46ch] text-sm leading-relaxed"
+          style={{ color: "var(--dr-muted)" }}
+        >
+          Diskusi langsung antar sejawat tersimpan aman di akunmu.
         </p>
         <Link
           href="/auth"
-          className="mt-4 inline-block rounded-xl px-5 py-2.5 text-sm font-semibold"
+          className="mt-6 inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
-          Masuk ke di-rumah
+          Masuk atau buat akun
         </Link>
       </div>
     );
   }
 
   return (
-    <div className="space-y-5">
-      <header>
-        <p className="text-xs font-bold tracking-widest uppercase" style={{ color: "var(--dr-terracotta)" }}>
-          MESSAGES
-        </p>
-        <h1 className="font-editorial mt-1 text-3xl">Pesan Langsung</h1>
+    <div className="space-y-8">
+      <header className="pt-4 sm:pt-8">
+        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
+          Pesan
+        </h1>
       </header>
       <MessagesClient currentUserId={user.id} />
     </div>

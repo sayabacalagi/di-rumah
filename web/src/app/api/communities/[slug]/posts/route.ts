@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { createClient } from "@/lib/supabase/server";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 const postSchema = z.object({
   content: z.string().trim().min(3, "Tulisan minimal 3 karakter.").max(5000),
@@ -26,7 +26,7 @@ export async function POST(
 
     const { data: community } = await supabase
       .from("communities")
-      .select("id")
+      .select("id, slug, name")
       .eq("slug", slug)
       .is("deleted_at", null)
       .maybeSingle();
@@ -65,6 +65,49 @@ export async function POST(
         { ok: false, error: "Pastikan kamu sudah bergabung di komunitas ini sebelum mengirim diskusi." },
         { status: 403 }
       );
+    }
+
+    // Kirim notifikasi ke anggota aktif komunitas (selain pengirim)
+    try {
+      const admin = createAdminClient();
+      const [{ data: members }, { data: senderProf }] = await Promise.all([
+        admin
+          .from("community_members")
+          .select("user_id")
+          .eq("community_id", community.id)
+          .eq("status", "active")
+          .neq("user_id", user.id)
+          .limit(200),
+        admin.from("profiles").select("handle").eq("id", user.id).maybeSingle(),
+      ]);
+
+      const senderLabel =
+        identityMode === "anonymous" ? "Anonim" : senderProf?.handle ?? "@sejawat";
+      const basePayload = {
+        communitySlug: community.slug,
+        communityName: community.name,
+        senderHandle: senderLabel,
+        preview: content.slice(0, 80),
+      };
+
+      if ((members ?? []).length > 0) {
+        const rows = (members ?? []).map((m) => ({
+          recipient_id: m.user_id,
+          actor_id: user.id,
+          type: "community_post",
+          entity_id: inserted.id,
+          payload: basePayload,
+        }));
+
+        const { error: notifErr } = await admin.from("notifications").insert(rows);
+        if (notifErr) {
+          await admin.from("notifications").insert(
+            rows.map((r) => ({ ...r, type: "community" }))
+          );
+        }
+      }
+    } catch {
+      // Jangan gagalkan pengiriman post jika notifikasi gagal dicatat
     }
 
     const { data: safePost } = await supabase
