@@ -137,6 +137,21 @@ export function PostCard({
           </div>
         </div>
 
+        {post.community && (
+          <div className="mt-1">
+            <Link
+              href={`/communities/${post.community.slug}`}
+              className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium transition-opacity hover:opacity-80"
+              style={{
+                backgroundColor: "var(--dr-surface-soft)",
+                color: "var(--dr-forest)",
+              }}
+            >
+              {post.community.name}
+            </Link>
+          </div>
+        )}
+
         {/* Isi utama */}
         <div className="mt-1">
           {parsedAchievement ? (

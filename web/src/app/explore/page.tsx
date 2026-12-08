@@ -1,4 +1,5 @@
 import { ExploreClient } from "@/components/explore/ExploreClient";
+import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
 import type { FeedPost } from "@/types/social";
 
@@ -6,7 +7,8 @@ export const dynamic = "force-dynamic";
 
 export default async function ExplorePage() {
   const supabase = await createClient();
-  const [postsRes, commRes] = await Promise.all([
+  const [{ data: authData }, postsRes, commRes] = await Promise.all([
+    supabase.auth.getUser(),
     supabase
       .from("feed_posts_view")
       .select(
@@ -22,16 +24,21 @@ export default async function ExplorePage() {
       .limit(6),
   ]);
 
+  const hydratedPosts = await hydrateFeedPosts(
+    supabase,
+    (postsRes.data ?? []) as FeedPost[],
+    authData.user?.id ?? null
+  );
+
   return (
-    <div className="space-y-5">
-      <header>
-        <p className="text-xs font-bold tracking-widest uppercase" style={{ color: "var(--dr-terracotta)" }}>
-          EXPLORE
-        </p>
-        <h1 className="font-editorial mt-1 text-3xl">Temukan diskusi &amp; sejawat.</h1>
+    <div className="space-y-8">
+      <header className="pt-4 sm:pt-8">
+        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
+          Jelajah
+        </h1>
       </header>
       <ExploreClient
-        initialPosts={(postsRes.data ?? []) as FeedPost[]}
+        initialPosts={hydratedPosts}
         initialCommunities={commRes.data ?? []}
       />
     </div>

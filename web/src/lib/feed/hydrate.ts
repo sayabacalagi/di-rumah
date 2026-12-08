@@ -19,7 +19,7 @@ function emptyCommentSummary(): CommentSummary {
   return { count: 0, participants: [] };
 }
 
-export async function hydrateFeedPosts(
+async function _baseHydrateFeedPosts(
   supabase: SupabaseClient,
   posts: FeedPost[],
   currentUserId: string | null
@@ -93,5 +93,53 @@ export async function hydrateFeedPosts(
     ...p,
     reaction_summary: summaryMap.get(p.id) ?? emptySummary(),
     comment_summary: commentMap.get(p.id) ?? emptyCommentSummary(),
+  }));
+}
+
+
+export async function hydrateFeedPosts(
+  supabase: SupabaseClient,
+  posts: FeedPost[],
+  currentUserId: string | null
+): Promise<FeedPost[]> {
+  const base = await _baseHydrateFeedPosts(supabase, posts, currentUserId);
+  if (base.length === 0) return base;
+
+  const postIds = base.map((p) => p.id);
+  const { data: postComms } = await supabase
+    .from("feed_posts_view")
+    .select("id, community_id")
+    .in("id", postIds);
+
+  const commIds = Array.from(
+    new Set(
+      (postComms ?? [])
+        .map((r: { community_id: string | null }) => r.community_id)
+        .filter((id): id is string => Boolean(id))
+    )
+  );
+
+  if (commIds.length === 0) return base;
+
+  const { data: comms } = await supabase
+    .from("communities")
+    .select("id, slug, name")
+    .in("id", commIds);
+
+  const commById = new Map<string, { slug: string; name: string }>();
+  for (const c of comms ?? []) {
+    commById.set(c.id, { slug: c.slug, name: c.name });
+  }
+
+  const postCommMap = new Map<string, { slug: string; name: string }>();
+  for (const r of postComms ?? []) {
+    if (r.community_id && commById.has(r.community_id)) {
+      postCommMap.set(r.id, commById.get(r.community_id)!);
+    }
+  }
+
+  return base.map((p) => ({
+    ...p,
+    community: postCommMap.get(p.id) ?? null,
   }));
 }

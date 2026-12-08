@@ -190,7 +190,7 @@ export default async function TokoPage() {
       userHandle = prof.handle;
       userDisplayName = prof.display_name || prof.handle;
       userCampus = prof.academic_affiliation || "";
-      userStage = prof.education_stage === "koas" ? "Klinik / Koas" : "Preklinik";
+      userStage = prof.education_stage === "koas" ? "Klinik & Koas" : "Preklinik";
       points = Number(prof.points_balance ?? 0);
       equipped = {
         frame: String(prof.equipped_frame ?? "frame_classic").replace(/^frame_/, ""),
@@ -204,18 +204,13 @@ export default async function TokoPage() {
   }
 
   return (
-    <div className="space-y-6">
-      <header>
-        <p
-          className="text-xs font-bold tracking-widest uppercase"
-          style={{ color: "var(--dr-terracotta)" }}
-        >
-          TOKO KOSMETIK SEJAWAT
-        </p>
-        <h1 className="font-editorial mt-1 text-3xl">Personalisasi Laman &amp; Gaya Belajar</h1>
-        <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-          Tukarkan Poin Belajar (XP) hasil mengerjakan Pretest/Posttest atau dukung pengembangan
-          platform lewat aksesoris kosmetik opsional.
+    <div className="space-y-10">
+      <header className="space-y-2 pt-6 sm:pt-12">
+        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
+          Toko poin
+        </h1>
+        <p className="max-w-[52ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+          Tukarkan XP belajar untuk kustomisasi profil.
         </p>
       </header>
 

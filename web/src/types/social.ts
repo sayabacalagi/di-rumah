@@ -19,6 +19,7 @@ export interface ReactionSummary {
 }
 
 export interface FeedPost {
+  community?: { slug: string; name: string } | null;
   id: string;
   public_author_id: string | null;
   author_display_name: string;
