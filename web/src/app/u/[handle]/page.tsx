@@ -1,11 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Award, GraduationCap, Settings } from "lucide-react";
+import { Award, GraduationCap, Settings, Sparkles } from "lucide-react";
 import { BrotyPortrait, avatarTokenToEmotion } from "@/components/broty/BrotyPortrait";
 import { PostCard } from "@/components/feed/PostCard";
 import { StartMessageButton } from "@/components/profile/StartMessageButton";
 import { normalizeHandle } from "@/lib/auth/handle";
+import { getPersonaBadge } from "@/lib/constants/badges";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import {
@@ -46,6 +47,21 @@ interface ProfileRow {
   default_identity_mode: string | null;
 }
 
+type PublicBadge =
+  | {
+      kind: "persona";
+      id: string;
+      label: string;
+      group: "interest" | "vibe";
+    }
+  | {
+      kind: "module";
+      moduleSlug: string;
+      title: string;
+      systemName: string;
+      score: number;
+    };
+
 export default async function PublicProfilePage({
   params,
 }: {
@@ -70,7 +86,6 @@ export default async function PublicProfilePage({
     .maybeSingle();
 
   if (fullRes.error) {
-    // Fallback aman bila schema cache / migrasi 0007 belum aktif
     const fallbackRes = await supabase
       .from("profiles")
       .select(
@@ -128,16 +143,33 @@ export default async function PublicProfilePage({
       score: Number(r.posttest_score ?? 0),
     };
   });
-
   const completedBySlug = new Map(completedOptions.map((m) => [m.moduleSlug, m]));
-  const pinnedList = Array.isArray(profile.pinned_achievements)
-    ? profile.pinned_achievements
-        .map((slug) => completedBySlug.get(slug))
-        .filter((x): x is (typeof completedOptions)[number] => Boolean(x))
-        .slice(0, 3)
-    : [];
 
-  const displayedBadges = pinnedList.length > 0 ? pinnedList : completedOptions.slice(0, 3);
+  const resolvedPinned: PublicBadge[] = [];
+  if (Array.isArray(profile.pinned_achievements)) {
+    for (const token of profile.pinned_achievements) {
+      if (resolvedPinned.length >= 3) break;
+      const persona = getPersonaBadge(token);
+      if (persona) {
+        resolvedPinned.push({
+          kind: "persona",
+          id: persona.id,
+          label: persona.label,
+          group: persona.group,
+        });
+        continue;
+      }
+      const mod = completedBySlug.get(token);
+      if (mod) {
+        resolvedPinned.push({ kind: "module", ...mod });
+      }
+    }
+  }
+
+  const displayedBadges: PublicBadge[] =
+    resolvedPinned.length > 0
+      ? resolvedPinned
+      : completedOptions.slice(0, 3).map((m) => ({ kind: "module", ...m }));
 
   const frameVis = getFrameStyle(
     String(profile.equipped_frame ?? "frame_classic").replace(/^frame_/, "")
@@ -263,41 +295,61 @@ export default async function PublicProfilePage({
         )}
       </section>
 
-      {/* 3 Badge Pencapaian Publik */}
+      {/* 3 Badge Profil Publik (Minat / Vibe / Pencapaian Modul) */}
       {displayedBadges.length > 0 && (
         <section className="space-y-3">
           <div className="flex items-baseline justify-between gap-2">
-            <h2 className="font-editorial text-xl">Badge pencapaian</h2>
+            <h2 className="font-editorial text-xl">Badge</h2>
             <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
               {displayedBadges.length} ditampilkan
             </span>
           </div>
 
           <div className="flex flex-wrap gap-2">
-            {displayedBadges.map((item) => (
-              <Link
-                key={item.moduleSlug}
-                href={`/materi/${item.moduleSlug}`}
-                className="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs transition-opacity hover:opacity-80"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-surface)",
-                  color: "var(--dr-ink)",
-                }}
-              >
-                <Award className="h-3.5 w-3.5 shrink-0" style={{ color: themeVis.accentColor }} />
-                <span className="font-medium">{item.title}</span>
-                <span className="hidden opacity-60 sm:inline">· {item.systemName}</span>
-                {profile.show_detailed_scores && (
+            {displayedBadges.map((item) => {
+              if (item.kind === "persona") {
+                const isVibe = item.group === "vibe";
+                return (
                   <span
-                    className="dr-tabular font-semibold"
-                    style={{ color: "var(--dr-forest)" }}
+                    key={item.id}
+                    className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium"
+                    style={{
+                      borderColor: isVibe ? "var(--dr-terracotta)" : "var(--dr-forest)",
+                      backgroundColor: "var(--dr-surface-soft)",
+                      color: isVibe ? "var(--dr-terracotta)" : "var(--dr-forest)",
+                    }}
                   >
-                    {item.score}%
+                    {isVibe && <Sparkles className="h-3 w-3 shrink-0" />}
+                    <span>{item.label}</span>
                   </span>
-                )}
-              </Link>
-            ))}
+                );
+              }
+
+              return (
+                <Link
+                  key={item.moduleSlug}
+                  href={`/materi/${item.moduleSlug}`}
+                  className="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs transition-opacity hover:opacity-80"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-surface)",
+                    color: "var(--dr-ink)",
+                  }}
+                >
+                  <Award className="h-3.5 w-3.5 shrink-0" style={{ color: themeVis.accentColor }} />
+                  <span className="font-medium">{item.title}</span>
+                  <span className="hidden opacity-60 sm:inline">· {item.systemName}</span>
+                  {profile.show_detailed_scores && (
+                    <span
+                      className="dr-tabular font-semibold"
+                      style={{ color: "var(--dr-forest)" }}
+                    >
+                      {item.score}%
+                    </span>
+                  )}
+                </Link>
+              );
+            })}
           </div>
         </section>
       )}
