@@ -126,7 +126,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     color: "var(--dr-forest)",
                   }}
                 >
-                  <span className="max-w-[120px] truncate">@{activeUser.handle}</span>
+                  <span className="max-w-[120px] truncate">@{activeUser.handle.replace(/^@+/, "")}</span>
                   <ChevronDown className="h-3.5 w-3.5 shrink-0" />
                 </button>
 
@@ -139,12 +139,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     }}
                   >
                     <Link
-                      href={`/u/${activeUser.handle}`}
+                      href={`/u/${activeUser.handle.replace(/^@+/, "")}`}
                       onClick={() => setAccountOpen(false)}
                       className="flex items-center gap-2 rounded-md px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
                       <User className="h-3.5 w-3.5" />
-                      Profil @{activeUser.handle}
+                      Profil @{activeUser.handle.replace(/^@+/, "")}
                     </Link>
                     <Link
                       href="/raport"

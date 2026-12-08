@@ -39,7 +39,7 @@ export default async function PublicProfilePage({
     .select(
       "id, handle, display_name, bio, academic_affiliation, education_stage, study_focus, show_detailed_scores, points_balance, equipped_frame, equipped_banner, equipped_theme, equipped_avatar, default_identity_mode"
     )
-    .eq("handle", targetHandle)
+    .in("handle", [targetHandle.replace(/^@+/, ""), `@${targetHandle.replace(/^@+/, "")}`])
     .maybeSingle();
 
   if (!profile) notFound();

@@ -53,7 +53,7 @@ export async function POST(req: Request) {
         .select("handle")
         .eq("id", user.id)
         .maybeSingle();
-      if (prof?.handle) requesterLabel = `@${prof.handle}`;
+      if (prof?.handle) requesterLabel = `@${prof.handle.replace(/^@+/, "")}`;
     }
 
     const organSystem = parsed.data.organSystem || "Umum";
