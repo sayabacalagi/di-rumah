@@ -42,7 +42,7 @@ Diferensiasi sel hipofisis anterior dari **kantong Rathke** (*Rathke's pouch*) d
 * **SF-1 & DAX-1:** Mengatur diferensiasi sel **gonadotrof** (penghasil LH dan FSH).[^1]
 * **T-Pit:** Diperlukan untuk perkembangan sel **kortikotrof** yang mengekspresikan gen *proopiomelanocortin* (**POMC**).[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Mutasi pada gen faktor transkripsi hipofisis (**Pit-1, Prop-1, SF-1, DAX-1, atau T-Pit**) menyebabkan sindrom defisiensi hormon hipofisis kongenital yang bersifat selektif maupun kombinasi (*combined pituitary hormone deficiency* / CPHD). Misalnya, mutasi **Pit-1** menyebabkan defisiensi gabungan GH, PRL, dan TSH, sedangkan mutasi **Prop-1** juga mencakup defisiensi gonadotropin (LH/FSH).[^1]
 
 ---

@@ -92,7 +92,7 @@ Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk men
 | **Afterload** | Tegangan dinding ventrikel yang harus dilawan selama ejeksi (**Hukum Laplace**: $\text{Tegangan} = \frac{\text{Tekanan} \times \text{Radius}}{2 \times \text{Tebal Dinding}}$) | Resistensi vaskular sistemik (SVR), elastisitas aorta/arteri, volume darah arteri, serta radius & ketebalan dinding ventrikel (dilatasi meningkatkan *afterload*; hipertrofi menurunkannya)[^1] |
 | **Kontraktilitas (*Inotropy*)** | Kecepatan dan kekuatan pemendekan miokard pada *preload* dan *afterload* tertentu (menggeser kurva fungsi ventrikel ke kiri atas) | $[\text{Ca}^{2+}]$ intraseluler, aktivitas simpatis/katekolamin, agen inotropik positif (digitalis, agonis $\beta$), iskemia (menurunkan), nekrosis/fibrosis/remodeling (menurunkan)[^1] |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Respons Kardiovaskular Terintegrasi Saat Olahraga (*Exercise*):** Peningkatan *venous return* (pompa otot + venokonstriksi) meningkatkan *preload*, stimulasi simpatis meningkatkan kontraktilitas dan denyut jantung, sementara **vasodilatasi pada otot rangka yang aktif** menahan lonjakan *afterload* meskipun curah jantung meningkat hingga **5 kali lipat** dari nilai istirahat![^1]
 
 ### 2. Penilaian Fungsi Sistolik & Diastolik

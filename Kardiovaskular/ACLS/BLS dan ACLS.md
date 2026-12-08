@@ -81,7 +81,7 @@ Tujuan utama *Advanced Cardiovascular Life Support* (ACLS) adalah mencapai luara
    * **Irama *Shockable* (VF / pVT):** Pastikan area aman (*clear*), berikan **1 kali kejut listrik (*shock*)**, dan **segera lanjutkan RJP selama 2 menit** dimulai dari kompresi dada.
    * **Irama *Non-Shockable* (Asistol / PEA):** **Segera lanjutkan RJP selama 2 menit**, evaluasi ulang irama setiap 2 menit hingga tim ACLS tiba atau muncul tanda-tanda kembalinya sirkulasi spontan (*ROSC*).
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Ingat Urutan Setelah Kejutan AED:** Jangan pernah membuang waktu memeriksa nadi atau irama sesaat setelah menekan tombol *shock* pada AED! Segera letakkan tangan di dada dan lakukan **kompresi dada selama 2 menit (5 siklus)** sebelum AED menganalisis irama berikutnya.
 
 ---

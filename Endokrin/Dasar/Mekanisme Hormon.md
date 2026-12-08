@@ -37,7 +37,7 @@ Berdasarkan struktur kimianya, hormon diklasifikasikan menjadi lima kelompok uta
 4. **Hormon Steroid:** Kortisol, aldosteron, estrogen, progesteron, dan testosteron (disintesis dari prekursor kolesterol).[^1]
 5. **Derivat Vitamin:** Retinoid (vitamin A) dan vitamin D.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Aturan Lokasi Reseptor:** Secara umum, derivat asam amino (kecuali hormon tiroid) dan hormon peptida bersifat hidrofilik sehingga berikatan dengan **reseptor membran permukaan sel**. Sebaliknya, hormon steroid, hormon tiroid, vitamin D, dan retinoid bersifat larut lemak (*lipid-soluble*) sehingga berdifusi menembus membran plasma dan berikatan dengan **reseptor nuklear intraseluler**.[^1]
 
 ---

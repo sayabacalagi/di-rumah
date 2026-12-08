@@ -93,7 +93,7 @@ Keratin merupakan protein filamen intermediet heterodimer obligat (pasangan **Ke
 
 ## Regulasi Berlapis Diferensiasi Epidermis
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Peta Kendali Lapisan Epidermis (Dari Basal ke Korneum):**
 > * **Menjaga Status Sel Basal (Mencegah Diferensiasi Dini):** **p63**, **DNMT1**, **H3K27me3**, dan lncRNA **ANCR**.
 > * **Mendorong Diferensiasi Spinosum & Granulosum:** Sinyal **Notch (Hes1)**, **ZNF750 $\rightarrow$ Klf4**, **GRHL3**, kompleks **SWI/SNF**, **miR-203** (mematikan p63 di spinosum), dan lncRNA **TINCR** (menstabilkan mRNA diferensiasi).

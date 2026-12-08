@@ -1062,7 +1062,7 @@ graph TD
     M --> B
 ```
 
-Contoh pencatatan: ••• (kurang dari 20 detik), ═══ (20-40 detik), ■■■ (lebih dari 40 detik)
+Contoh pencatatan: ••• (kurang dari 20 detik), ═══ (20-40 detik),  (lebih dari 40 detik)
 
 ### 6. Pencatatan Obat-obatan dan Cairan IV
 

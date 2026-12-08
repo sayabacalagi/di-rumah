@@ -54,7 +54,7 @@ Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS 
 * **The H's (6):** **H**ypovolemia, **H**ypoxia, **H**ydrogen ion (asidosis), **H**ypo-/Hyperkalemia, **H**ypoglycemia, **H**ypothermia.
 * **The T's (5):** **T**ension pneumothorax, **T**amponade (kardiak), **T**oxins, **T**hrombosis (pulmonal / emboli paru), **T**hrombosis (koroner / infark miokard), serta **T**rauma yang tidak terdeteksi.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Jembatan Keledai Perawatan Pasca-ROSC — "VOMIT":**
 > * **V — Vital Signs:** Pantau tekanan darah ketat (target **TDS $>90\text{ mmHg}$**, **MAP $>65\text{ mmHg}$**; bolus 1–2 L NaCl 0,9%/RL $\rightarrow$ infus **norepinefrin** atau **dopamin** 5–10 mcg/kg/menit; epinefrin 0,1–0,5 mcg/kg/menit untuk hipotensi berat).
 > * **O — Oxygen:** Jaga $\text{SpO}_2$ **92–98%** dan $P_a\text{CO}_2$ **35–45 mmHg**.
