@@ -48,6 +48,11 @@ const STAGE_META: Record<
     stageLabel: "Klinis & Koas",
     focusSummary: "Anatomi & fisiologi maternal serta persiapan stase kebidanan.",
   },
+  osce: {
+    stageTag: "keduanya",
+    stageLabel: "Preklinik & Koas",
+    focusSummary: "Keterampilan anamnesis, pemeriksaan fisik, dan checklist stasiun OSCE.",
+  },
   pulmo: {
     stageTag: "keduanya",
     stageLabel: "Preklinik & Koas",
@@ -63,7 +68,7 @@ export default function MateriCatalogPage() {
     const mapped = STAGE_META[sys.slug] ?? {
       stageTag: "keduanya" as const,
       stageLabel: "Preklinik & Koas",
-      focusSummary: "Ringkasan konsep inti, Broty, dan latihan soal Pre/Posttest.",
+      focusSummary: "Ringkasan konsep inti, Seya, dan latihan soal pre/posttest.",
     };
     return {
       slug: sys.slug,
@@ -74,18 +79,14 @@ export default function MateriCatalogPage() {
   });
 
   return (
-    <div className="space-y-6">
-      <header>
-        <p
-          className="text-xs font-bold tracking-widest uppercase"
-          style={{ color: "var(--dr-terracotta)" }}
-        >
-          KATALOG MATERI
-        </p>
-        <h1 className="font-editorial mt-1 text-3xl">Jelajahi ilmu kedokteran.</h1>
-        <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-          {systems.length} sistem organ • {totalLessons} submateri aktif untuk mahasiswa Preklinik
-          &amp; Koas.
+    <div className="space-y-12">
+      <header className="space-y-3 py-8 sm:py-14">
+        <p className="dr-eyebrow">Katalog materi</p>
+        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
+          Jelajahi ilmu kedokteran.
+        </h1>
+        <p className="dr-tabular max-w-[65ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+          {systems.length} sistem organ · {totalLessons} submateri untuk Preklinik &amp; Koas.
         </p>
       </header>
 

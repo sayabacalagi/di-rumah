@@ -12,12 +12,18 @@ export interface CatalogSystemCard {
   focusSummary: string;
 }
 
+const STAGE_TABS = [
+  { id: "all", label: "Semua" },
+  { id: "preklinik", label: "Preklinik" },
+  { id: "koas", label: "Klinis & Koas" },
+] as const;
+
 export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] }) {
   const [stageFilter, setStageFilter] = useState<"all" | "preklinik" | "koas">("all");
   const [query, setQuery] = useState("");
 
   const q = query.trim().toLowerCase();
-  const filtered = systems.filter((sys, index) => {
+  const filtered = systems.filter((sys) => {
     const matchesStage =
       stageFilter === "all" ||
       sys.stageTag === stageFilter ||
@@ -26,117 +32,106 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
       !q ||
       sys.name.toLowerCase().includes(q) ||
       sys.focusSummary.toLowerCase().includes(q) ||
-      String(index + 1).padStart(2, "0").includes(q);
+      sys.stageLabel.toLowerCase().includes(q);
     return matchesStage && matchesQuery;
   });
 
   return (
-    <div className="space-y-5">
-      <div
-        className="flex flex-col gap-3 rounded-2xl border p-4 sm:flex-row sm:items-center sm:justify-between"
-        style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-      >
-        <div className="flex flex-wrap gap-1.5">
-          {(
-            [
-              { id: "all", label: "Semua Tahap" },
-              { id: "preklinik", label: "Preklinik" },
-              { id: "koas", label: "Klinis & Koas" },
-            ] as const
-          ).map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => setStageFilter(tab.id)}
-              className="rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors"
-              style={{
-                backgroundColor: stageFilter === tab.id ? "var(--dr-forest)" : "var(--dr-paper)",
-                color: stageFilter === tab.id ? "var(--dr-on-primary)" : "var(--dr-muted)",
-              }}
-            >
-              {tab.label}
-            </button>
-          ))}
+    <div className="space-y-8">
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div
+          role="tablist"
+          aria-label="Filter tahap studi"
+          className="inline-flex w-fit max-w-full items-center gap-1 overflow-x-auto rounded-full p-1"
+          style={{ backgroundColor: "var(--dr-surface-soft)" }}
+        >
+          {STAGE_TABS.map((tab) => {
+            const active = stageFilter === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setStageFilter(tab.id)}
+                className="shrink-0 rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
+                style={{
+                  backgroundColor: active ? "var(--dr-surface)" : "transparent",
+                  color: active ? "var(--dr-ink)" : "var(--dr-muted)",
+                  fontWeight: active ? 600 : 500,
+                }}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
         </div>
 
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Cari blok atau topik..."
-          aria-label="Cari blok atau topik materi"
-          className="w-full rounded-xl border px-3.5 py-2 text-xs outline-none sm:w-60"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-        />
+        <div className="w-full sm:max-w-[480px] sm:flex-1 sm:flex sm:justify-end">
+          <label htmlFor="catalog-search" className="sr-only">
+            Cari blok atau topik materi
+          </label>
+          <input
+            id="catalog-search"
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Cari blok atau topik…"
+            className="w-full max-w-[480px] rounded-xl border px-4 py-2.5 text-sm outline-none transition-colors"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+              color: "var(--dr-ink)",
+            }}
+          />
+        </div>
       </div>
 
       {filtered.length === 0 ? (
         <div
-          className="rounded-2xl border border-dashed p-8 text-center"
-          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+          className="dr-card p-8 text-center"
+          style={{ borderStyle: "dashed" }}
         >
-          <p className="font-editorial text-xl">Tidak ada blok yang cocok dengan filter ini.</p>
-          <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
-            Coba reset filter tahap studi atau bersihkan kata kunci pencarian.
+          <p className="font-editorial text-xl">Tidak ada modul yang cocok.</p>
+          <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
+            Coba pilih tahap studi lain atau bersihkan kata kunci pencarian.
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {filtered.map((sys) => {
-            const globalIndex = systems.findIndex((item) => item.slug === sys.slug);
-            return (
-              <Link
-                key={sys.slug}
-                href={`/materi/${sys.slug}`}
-                className="group flex flex-col justify-between rounded-2xl border p-5 transition-colors hover:border-emerald-700/50"
-                style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-xs font-bold" style={{ color: "var(--dr-terracotta)" }}>
-                      {String(globalIndex + 1).padStart(2, "0")}
-                    </span>
-
-                    <div className="flex items-center gap-1.5">
-                      <span
-                        className="rounded-full px-2.5 py-0.5 text-[11px] font-bold"
-                        style={{
-                          backgroundColor:
-                            sys.stageTag === "koas"
-                              ? "rgba(199,123,91,0.16)"
-                              : "var(--dr-surface-soft)",
-                          color:
-                            sys.stageTag === "koas"
-                              ? "var(--dr-terracotta)"
-                              : "var(--dr-forest)",
-                        }}
-                      >
-                        {sys.stageLabel}
-                      </span>
-                      <span
-                        className="rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
-                        style={{
-                          backgroundColor: "var(--dr-paper)",
-                          color: "var(--dr-muted)",
-                        }}
-                      >
-                        {sys.lessonCount} Submateri
-                      </span>
-                    </div>
-                  </div>
-
-                  <h2 className="font-editorial mt-3 text-xl">{sys.name}</h2>
-                  <p className="mt-1 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                    {sys.focusSummary}
-                  </p>
-                </div>
-
-                <p className="mt-4 text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
-                  Buka modul →
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+          {filtered.map((sys) => (
+            <Link
+              key={sys.slug}
+              href={`/materi/${sys.slug}`}
+              className="dr-card group flex min-w-0 flex-col justify-between gap-4 p-6 transition-colors hover:border-[var(--dr-forest)] sm:p-7"
+            >
+              <div className="space-y-2.5">
+                <p className="dr-meta-row dr-tabular">
+                  <span>{sys.stageLabel}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{sys.lessonCount} submateri</span>
                 </p>
-              </Link>
-            );
-          })}
+
+                <h2 className="font-editorial text-xl leading-snug sm:text-[22px]">
+                  {sys.name}
+                </h2>
+
+                <p
+                  className="line-clamp-2 text-sm leading-relaxed"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  {sys.focusSummary}
+                </p>
+              </div>
+
+              <span
+                className="inline-block w-fit text-sm font-medium transition-opacity group-hover:underline"
+                style={{ color: "var(--dr-forest)" }}
+              >
+                Buka modul
+              </span>
+            </Link>
+          ))}
         </div>
       )}
     </div>
