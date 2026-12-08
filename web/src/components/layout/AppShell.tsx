@@ -2,8 +2,18 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
-import { ChevronDown, LogOut, Menu, User, X } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import {
+  Bell,
+  Bookmark,
+  ChevronDown,
+  Compass,
+  LogOut,
+  Menu,
+  MessageSquare,
+  User,
+  X,
+} from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -15,18 +25,26 @@ const PRIMARY_NAV = [
   { href: "/communities", label: "Komunitas" },
 ];
 
-const SECONDARY_NAV = [
-  { href: "/", label: "Beranda" },
-  { href: "/toko", label: "Toko" },
-  { href: "/explore", label: "Jelajah" },
-  { href: "/messages", label: "Pesan" },
-  { href: "/notifications", label: "Notifikasi" },
-  { href: "/bookmarks", label: "Tersimpan" },
-];
+const DIRECT_OR_COMMUNITY_TYPES = new Set([
+  "message",
+  "comment",
+  "reply",
+  "mention",
+  "community",
+  "community_post",
+  "community_invite",
+  "discussion",
+]);
 
 interface NavUser {
   handle: string;
   display_name: string;
+}
+
+interface NotificationItem {
+  id: string;
+  type?: string | null;
+  is_read?: boolean;
 }
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -35,23 +53,62 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
   const [activeUser, setActiveUser] = useState<NavUser | null>(null);
+  const [unreadNotifCount, setUnreadNotifCount] = useState(0);
+  const [unreadMessageCount, setUnreadMessageCount] = useState(0);
+  const accountMenuRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     let active = true;
     fetch("/api/auth/me")
       .then((res) => (res.ok ? res.json() : null))
       .then((json) => {
-        if (active && json?.ok) {
-          setActiveUser(
-            json.user ? { handle: json.user.handle, display_name: json.user.display_name } : null
-          );
+        if (!active) return;
+        const user =
+          json?.ok && json.user
+            ? { handle: json.user.handle, display_name: json.user.display_name }
+            : null;
+        setActiveUser(user);
+
+        if (!user) {
+          setUnreadNotifCount(0);
+          setUnreadMessageCount(0);
+          return;
         }
+
+        fetch("/api/notifications")
+          .then((res) => (res.ok ? res.json() : null))
+          .then((notifJson) => {
+            if (!active || !notifJson?.ok || !Array.isArray(notifJson.items)) return;
+            const items = notifJson.items as NotificationItem[];
+            const relevantUnread = items.filter(
+              (item) =>
+                !item.is_read &&
+                DIRECT_OR_COMMUNITY_TYPES.has(String(item.type ?? "").toLowerCase())
+            );
+            const messageUnread = relevantUnread.filter(
+              (item) => String(item.type ?? "").toLowerCase() === "message"
+            );
+            setUnreadNotifCount(relevantUnread.length);
+            setUnreadMessageCount(messageUnread.length);
+          })
+          .catch(() => {});
       })
       .catch(() => {});
+
     return () => {
       active = false;
     };
   }, [pathname]);
+
+  useEffect(() => {
+    function handleOutsideClick(e: MouseEvent) {
+      if (accountMenuRef.current && !accountMenuRef.current.contains(e.target as Node)) {
+        setAccountOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleOutsideClick);
+    return () => document.removeEventListener("mousedown", handleOutsideClick);
+  }, []);
 
   function isActive(href: string) {
     if (href === "/") return pathname === "/";
@@ -62,11 +119,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     const supabase = createClient();
     await supabase.auth.signOut();
     setActiveUser(null);
+    setUnreadNotifCount(0);
+    setUnreadMessageCount(0);
     setAccountOpen(false);
     setMenuOpen(false);
     router.push("/");
     router.refresh();
   }
+
+  const cleanHandle = activeUser ? activeUser.handle.replace(/^@+/, "") : "";
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
@@ -77,10 +138,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           backgroundColor: "var(--dr-paper)",
         }}
       >
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
           <Link
             href="/"
-            onClick={() => setMenuOpen(false)}
+            onClick={() => {
+              setMenuOpen(false);
+              setAccountOpen(false);
+            }}
             className="inline-flex shrink-0 items-center gap-2"
           >
             <span className="font-editorial text-xl tracking-tight">
@@ -112,41 +176,128 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <ThemeToggle />
             </div>
 
+            {activeUser && (
+              <Link
+                href="/notifications"
+                onClick={() => {
+                  setMenuOpen(false);
+                  setAccountOpen(false);
+                }}
+                aria-label={
+                  unreadNotifCount > 0
+                    ? `Notifikasi (${unreadNotifCount} belum dibaca)`
+                    : "Notifikasi"
+                }
+                title="Notifikasi"
+                className="relative inline-flex h-9 w-9 items-center justify-center rounded-full border transition-colors hover:opacity-80"
+                style={{
+                  borderColor: isActive("/notifications") ? "var(--dr-forest)" : "var(--dr-border)",
+                  backgroundColor: isActive("/notifications")
+                    ? "var(--dr-surface-soft)"
+                    : "var(--dr-surface)",
+                  color: isActive("/notifications") ? "var(--dr-forest)" : "var(--dr-ink)",
+                }}
+              >
+                <Bell className="h-4 w-4" />
+                {unreadNotifCount > 0 && (
+                  <span
+                    className="dr-tabular absolute -right-1 -top-1 flex h-4 min-w-[16px] items-center justify-center rounded-full px-1 text-[10px] font-bold leading-none"
+                    style={{
+                      backgroundColor: "var(--dr-terracotta)",
+                      color: "var(--dr-on-primary)",
+                    }}
+                  >
+                    {unreadNotifCount > 9 ? "9+" : unreadNotifCount}
+                  </span>
+                )}
+              </Link>
+            )}
+
             {activeUser ? (
-              <div className="relative">
+              <div className="relative" ref={accountMenuRef}>
                 <button
                   type="button"
-                  onClick={() => setAccountOpen((prev) => !prev)}
+                  onClick={() => {
+                    setAccountOpen((prev) => !prev);
+                    setMenuOpen(false);
+                  }}
                   aria-expanded={accountOpen}
-                  className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors sm:text-sm"
+                  className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors sm:px-3.5 sm:text-sm"
                   style={{
                     borderColor: "var(--dr-border)",
                     backgroundColor: "var(--dr-surface)",
                     color: "var(--dr-ink)",
                   }}
                 >
-                  <span className="max-w-[120px] truncate">
-                    @{activeUser.handle.replace(/^@+/, "")}
-                  </span>
-                  <ChevronDown className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-muted)" }} />
+                  <span className="max-w-[96px] truncate sm:max-w-[120px]">@{cleanHandle}</span>
+                  <ChevronDown
+                    className="h-3.5 w-3.5 shrink-0"
+                    style={{ color: "var(--dr-muted)" }}
+                  />
                 </button>
 
                 {accountOpen && (
                   <div
-                    className="absolute right-0 mt-2 w-48 rounded-xl border p-1.5 shadow-sm"
+                    className="absolute right-0 mt-2 w-52 rounded-xl border p-1.5 shadow-sm"
                     style={{
                       borderColor: "var(--dr-border)",
                       backgroundColor: "var(--dr-surface)",
                     }}
                   >
                     <Link
-                      href={`/u/${activeUser.handle.replace(/^@+/, "")}`}
+                      href={`/u/${cleanHandle}`}
                       onClick={() => setAccountOpen(false)}
                       className="flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
                       <User className="h-3.5 w-3.5" />
-                      Profil @{activeUser.handle.replace(/^@+/, "")}
+                      <span className="truncate">Profil @{cleanHandle}</span>
                     </Link>
+
+                    <Link
+                      href="/messages"
+                      onClick={() => setAccountOpen(false)}
+                      className="flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      <span className="inline-flex items-center gap-2">
+                        <MessageSquare className="h-3.5 w-3.5" />
+                        Pesan
+                      </span>
+                      {unreadMessageCount > 0 && (
+                        <span
+                          className="dr-tabular rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none"
+                          style={{
+                            backgroundColor: "var(--dr-terracotta)",
+                            color: "var(--dr-on-primary)",
+                          }}
+                        >
+                          {unreadMessageCount > 9 ? "9+" : unreadMessageCount}
+                        </span>
+                      )}
+                    </Link>
+
+                    <Link
+                      href="/bookmarks"
+                      onClick={() => setAccountOpen(false)}
+                      className="flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      <Bookmark className="h-3.5 w-3.5" />
+                      Tersimpan
+                    </Link>
+
+                    <Link
+                      href="/explore"
+                      onClick={() => setAccountOpen(false)}
+                      className="flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      <Compass className="h-3.5 w-3.5" />
+                      Jelajah
+                    </Link>
+
+                    <div
+                      className="my-1 border-t"
+                      style={{ borderColor: "var(--dr-divider)" }}
+                    />
+
                     <Link
                       href="/raport"
                       onClick={() => setAccountOpen(false)}
@@ -168,10 +319,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     >
                       Pengaturan akun
                     </Link>
+
                     <button
                       type="button"
                       onClick={handleLogout}
-                      className="mt-1 flex w-full items-center gap-2 border-t px-3 py-2 text-left text-xs font-medium text-red-700 hover:opacity-80"
+                      className="mt-1 flex w-full items-center gap-2 border-t px-3 py-2 text-left text-xs font-medium text-red-700 hover:opacity-80 dark:text-red-300"
                       style={{ borderColor: "var(--dr-divider)" }}
                     >
                       <LogOut className="h-3.5 w-3.5" />
@@ -196,7 +348,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
             <button
               type="button"
-              onClick={() => setMenuOpen((prev) => !prev)}
+              onClick={() => {
+                setMenuOpen((prev) => !prev);
+                setAccountOpen(false);
+              }}
               aria-expanded={menuOpen}
               aria-label="Buka menu navigasi"
               className="inline-flex h-9 w-9 items-center justify-center rounded-full border lg:hidden"
@@ -211,6 +366,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
         </div>
 
+        {/* Drawer HP: identik dengan navigasi utama PC */}
         {menuOpen && (
           <div
             className="border-t px-4 py-4 lg:hidden"
@@ -221,7 +377,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           >
             <div className="mx-auto max-w-5xl space-y-4">
               <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3">
-                {[...PRIMARY_NAV, ...SECONDARY_NAV].map((item) => {
+                {PRIMARY_NAV.map((item) => {
                   const active = isActive(item.href);
                   return (
                     <Link
