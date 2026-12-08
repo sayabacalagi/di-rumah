@@ -117,7 +117,7 @@ const FALLBACK_ITEMS: ShopItem[] = [
     id: "broty_default",
     category: "avatar",
     name: "Seya • Teman Belajar",
-    description: "Ekspresi ramah Broty siap menemani Pretest & Posttest.",
+    description: "Ekspresi ramah Seya siap menemani Pretest & Posttest.",
     tier: "points",
     cost_points: 0,
     cost_idr: 0,
@@ -205,14 +205,7 @@ export default async function TokoPage() {
 
   return (
     <div className="space-y-10">
-      <header className="space-y-2 pt-6 sm:pt-12">
-        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Toko poin
-        </h1>
-        <p className="max-w-[52ch] text-base leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-          Tukarkan XP belajar untuk kustomisasi profil.
-        </p>
-      </header>
+      <h1 className="sr-only">Toko poin</h1>
 
       <ShopClient
         items={items}

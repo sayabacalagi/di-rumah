@@ -5,6 +5,8 @@ import { Award, GraduationCap, Settings, Sparkles } from "lucide-react";
 import { BrotyPortrait, avatarTokenToEmotion } from "@/components/broty/BrotyPortrait";
 import { PostCard } from "@/components/feed/PostCard";
 import { StartMessageButton } from "@/components/profile/StartMessageButton";
+import { RankHandlePill } from "@/components/ranking/RankHandlePill";
+import { getTopThreeRankMap } from "@/lib/ranking/leaderboard";
 import { normalizeHandle } from "@/lib/auth/handle";
 import { getPersonaBadge } from "@/lib/constants/badges";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
@@ -86,6 +88,8 @@ export default async function PublicProfilePage({
   if (!profile) notFound();
 
   const isOwner = Boolean(user && user.id === profile.id);
+  const topRankMap = await getTopThreeRankMap();
+  const profileRank = topRankMap.get(profile.id) ?? null;
 
   const [{ data: rawPosts }, { data: completedRows }] = await Promise.all([
     supabase
@@ -200,7 +204,7 @@ export default async function PublicProfilePage({
                   {profile.display_name || cleanHandle}
                 </h1>
                 <p className="dr-meta-row">
-                  <span>@{cleanHandle}</span>
+                  <RankHandlePill handle={cleanHandle} rank={profileRank} />
                   <span aria-hidden="true">·</span>
                   <span>
                     {STAGE_LABEL[profile.education_stage ?? "preklinik"] ??

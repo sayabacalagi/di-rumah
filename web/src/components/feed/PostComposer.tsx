@@ -1,4 +1,5 @@
 "use client";
+/* eslint-disable @next/next/no-img-element */
 
 import Link from "next/link";
 import { useState } from "react";
@@ -94,17 +95,25 @@ export function PostComposer({
       className="grid grid-cols-[40px_1fr] gap-3 border-b py-4"
       style={{ borderColor: "var(--dr-divider)" }}
     >
-      <div
-        className="font-editorial mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base"
-        style={{
-          backgroundColor:
-            identityMode === "anonymous" ? "var(--dr-surface-soft)" : "var(--dr-forest)",
-          color:
-            identityMode === "anonymous" ? "var(--dr-muted)" : "var(--dr-on-primary)",
-        }}
-      >
-        {initial}
-      </div>
+      {identityMode !== "anonymous" && user.avatar_url ? (
+        <img
+          src={user.avatar_url}
+          alt={user.display_name}
+          className="mt-0.5 h-10 w-10 shrink-0 rounded-full object-cover"
+        />
+      ) : (
+        <div
+          className="font-editorial mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base"
+          style={{
+            backgroundColor:
+              identityMode === "anonymous" ? "var(--dr-surface-soft)" : "var(--dr-forest)",
+            color:
+              identityMode === "anonymous" ? "var(--dr-muted)" : "var(--dr-on-primary)",
+          }}
+        >
+          {initial}
+        </div>
+      )}
 
       <div className="min-w-0 space-y-2.5">
         <label htmlFor="feed-composer-input" className="sr-only">
@@ -140,7 +149,10 @@ export function PostComposer({
         )}
 
         <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <div className="flex flex-wrap items-center gap-3 text-xs" style={{ color: "var(--dr-muted)" }}>
+          <div
+            className="flex flex-wrap items-center gap-3 text-xs"
+            style={{ color: "var(--dr-muted)" }}
+          >
             <select
               aria-label="Jenis kiriman"
               value={postType}

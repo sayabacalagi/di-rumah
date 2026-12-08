@@ -206,7 +206,7 @@ export function ShopClient({
             { id: "frame", label: "Frame Avatar" },
             { id: "banner", label: "Banner Profil" },
             { id: "theme", label: "Tema Warna" },
-            { id: "avatar", label: "Ekspresi Broty" },
+            { id: "avatar", label: "Ekspresi Seya" },
           ] as const
         ).map((tab) => (
           <button

@@ -108,18 +108,8 @@ export default async function SettingsPage() {
 
   return (
     <div className="mx-auto max-w-[680px] space-y-10">
-      <header className="flex flex-wrap items-baseline justify-between gap-4 pt-4 sm:pt-8">
-        <div className="space-y-1">
-          <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-            Pengaturan akun
-          </h1>
-          <p className="dr-meta-row">
-            <span>@{cleanHandle}</span>
-            <span aria-hidden="true">·</span>
-            <span>Profil, badge publik, dan keamanan</span>
-          </p>
-        </div>
-
+      <div className="flex items-center justify-end">
+        <h1 className="sr-only">Pengaturan akun</h1>
         <Link
           href={`/u/${cleanHandle}`}
           className="text-xs font-medium hover:underline sm:text-sm"
@@ -127,7 +117,7 @@ export default async function SettingsPage() {
         >
           Lihat profil publik
         </Link>
-      </header>
+      </div>
 
       <ProfileEditForm
         profile={{

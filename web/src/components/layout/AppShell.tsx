@@ -8,6 +8,7 @@ import {
   Bookmark,
   ChevronDown,
   Compass,
+  Crown,
   LogOut,
   Menu,
   MessageSquare,
@@ -39,6 +40,7 @@ const DIRECT_OR_COMMUNITY_TYPES = new Set([
 interface NavUser {
   handle: string;
   display_name: string;
+  rank?: 1 | 2 | 3 | null;
 }
 
 interface NotificationItem {
@@ -65,7 +67,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         if (!active) return;
         const user =
           json?.ok && json.user
-            ? { handle: json.user.handle, display_name: json.user.display_name }
+            ? { handle: json.user.handle, display_name: json.user.display_name, rank: json.user.rank ?? null }
             : null;
         setActiveUser(user);
 
@@ -222,13 +224,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     setMenuOpen(false);
                   }}
                   aria-expanded={accountOpen}
-                  className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors sm:px-3.5 sm:text-sm"
+                  className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors sm:px-3.5 sm:text-sm ${activeUser.rank ? `dr-rank-pill-${activeUser.rank}` : ""}`}
                   style={{
                     borderColor: "var(--dr-border)",
                     backgroundColor: "var(--dr-surface)",
                     color: "var(--dr-ink)",
                   }}
                 >
+                  {activeUser.rank ? <Crown className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /> : null}
                   <span className="max-w-[96px] truncate sm:max-w-[120px]">@{cleanHandle}</span>
                   <ChevronDown
                     className="h-3.5 w-3.5 shrink-0"

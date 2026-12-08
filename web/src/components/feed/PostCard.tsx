@@ -2,6 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 
 import Link from "next/link";
+import { RankHandlePill } from "@/components/ranking/RankHandlePill";
 import { useState } from "react";
 import { BookMarked, Flag, Trash2 } from "lucide-react";
 import { ReportDialog } from "@/components/moderation/ReportDialog";
@@ -85,7 +86,7 @@ export function PostCard({
       <div className="min-w-0">
         {/* Header 1 baris gaya X */}
         <div className="flex items-center justify-between gap-2">
-          <div className="flex min-w-0 items-baseline gap-1.5 truncate">
+          <div className="flex min-w-0 items-center gap-1.5 truncate">
             {profileSlug && !post.is_anonymous ? (
               <Link
                 href={`/u/${profileSlug}`}
@@ -104,13 +105,16 @@ export function PostCard({
             )}
 
             {profileSlug && !post.is_anonymous && (
-              <Link
+              <RankHandlePill
+                handle={profileSlug}
+                rank={post.author_rank}
                 href={`/u/${profileSlug}`}
-                className="hidden truncate text-xs hover:underline sm:inline"
-                style={{ color: "var(--dr-muted)" }}
-              >
-                @{profileSlug}
-              </Link>
+                className={
+                  post.author_rank
+                    ? "shrink-0"
+                    : "hidden truncate text-xs sm:inline text-[var(--dr-muted)]"
+                }
+              />
             )}
 
             <span className="shrink-0 text-xs" style={{ color: "var(--dr-muted)" }}>

@@ -176,3 +176,19 @@ export async function getRankingData({
     totalParticipants: ranked.length,
   };
 }
+
+
+export async function getTopThreeRankMap() {
+  const map = new Map<string, 1 | 2 | 3>();
+  try {
+    const res = await getRankingData({ period: "all", scope: "global" });
+    for (const entry of res.entries.slice(0, 3)) {
+      if (entry.rank === 1 || entry.rank === 2 || entry.rank === 3) {
+        map.set(entry.userId, entry.rank);
+      }
+    }
+  } catch {
+    // Abaikan jika gagal mengambil peringkat
+  }
+  return map;
+}

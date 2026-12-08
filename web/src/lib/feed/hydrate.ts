@@ -1,3 +1,4 @@
+import { getTopThreeRankMap } from "@/lib/ranking/leaderboard";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { CommentSummary, FeedPost, ReactionSummary } from "@/types/social";
 
@@ -97,7 +98,7 @@ async function _baseHydrateFeedPosts(
 }
 
 
-export async function hydrateFeedPosts(
+async function _communityHydrateFeedPosts(
   supabase: SupabaseClient,
   posts: FeedPost[],
   currentUserId: string | null
@@ -141,5 +142,23 @@ export async function hydrateFeedPosts(
   return base.map((p) => ({
     ...p,
     community: postCommMap.get(p.id) ?? null,
+  }));
+}
+
+
+export async function hydrateFeedPosts(
+  supabase: SupabaseClient,
+  posts: FeedPost[],
+  currentUserId: string | null
+): Promise<FeedPost[]> {
+  const [hydrated, rankMap] = await Promise.all([
+    _communityHydrateFeedPosts(supabase, posts, currentUserId),
+    getTopThreeRankMap(),
+  ]);
+
+  return hydrated.map((p) => ({
+    ...p,
+    author_rank:
+      !p.is_anonymous && p.public_author_id ? (rankMap.get(p.public_author_id) ?? null) : null,
   }));
 }

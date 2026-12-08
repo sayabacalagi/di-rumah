@@ -64,18 +64,10 @@ export default async function CommunitiesPage() {
 
   return (
     <div className="space-y-10">
-      <header className="flex flex-wrap items-end justify-between gap-4 pt-6 sm:pt-12">
-        <div className="space-y-1.5">
-          <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-            Komunitas
-          </h1>
-          <p className="dr-meta-row dr-tabular">
-            <span>{list.length} ruang diskusi aktif</span>
-          </p>
-        </div>
-
+      <div className="flex items-center justify-end">
+        <h1 className="sr-only">Komunitas</h1>
         <CreateCommunityForm isLoggedIn={Boolean(user)} />
-      </header>
+      </div>
 
       {list.length === 0 ? (
         <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>

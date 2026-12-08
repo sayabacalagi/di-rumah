@@ -35,11 +35,7 @@ export default async function MessagesPage() {
 
   return (
     <div className="space-y-8">
-      <header className="pt-4 sm:pt-8">
-        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Pesan
-        </h1>
-      </header>
+      <h1 className="sr-only">Pesan</h1>
       <MessagesClient currentUserId={user.id} />
     </div>
   );

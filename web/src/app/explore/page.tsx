@@ -32,11 +32,7 @@ export default async function ExplorePage() {
 
   return (
     <div className="space-y-8">
-      <header className="pt-4 sm:pt-8">
-        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Jelajah
-        </h1>
-      </header>
+      <h1 className="sr-only">Jelajah</h1>
       <ExploreClient
         initialPosts={hydratedPosts}
         initialCommunities={commRes.data ?? []}

@@ -103,40 +103,10 @@ export default async function RaportPage() {
       : null;
 
   const pointsBalance = Number(profile?.points_balance ?? 0);
-  const cleanHandle = profile?.handle ? `@${profile.handle.replace(/^@+/, "")}` : null;
 
   return (
     <div className="space-y-16">
-      <header className="space-y-3 pt-6 sm:pt-12">
-        <div className="flex flex-wrap items-baseline justify-between gap-4">
-          <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-            Rapor belajar
-          </h1>
-          <Link
-            href="/ranking"
-            className="text-sm font-medium hover:underline"
-            style={{ color: "var(--dr-forest)" }}
-          >
-            Papan peringkat
-          </Link>
-        </div>
-
-        <p className="dr-meta-row pt-0.5">
-          <span>{profile?.display_name || cleanHandle || "Sejawat"}</span>
-          {cleanHandle && profile?.display_name && (
-            <>
-              <span aria-hidden="true">·</span>
-              <span>{cleanHandle}</span>
-            </>
-          )}
-          {profile?.academic_affiliation && (
-            <>
-              <span aria-hidden="true">·</span>
-              <span>{profile.academic_affiliation}</span>
-            </>
-          )}
-        </p>
-      </header>
+      <h1 className="sr-only">Rapor belajar</h1>
 
       {/* 3 metrik utama langsung di atas kanvas (tanpa border kartu) */}
       <section

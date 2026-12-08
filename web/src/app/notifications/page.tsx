@@ -42,11 +42,7 @@ export default async function NotificationsPage() {
 
   return (
     <div className="mx-auto max-w-[620px] space-y-8">
-      <header className="pt-4 sm:pt-8">
-        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Notifikasi
-        </h1>
-      </header>
+      <h1 className="sr-only">Notifikasi</h1>
       <NotificationsClient initialItems={data ?? []} />
     </div>
   );

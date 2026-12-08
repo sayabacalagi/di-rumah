@@ -19,6 +19,7 @@ export interface ReactionSummary {
 }
 
 export interface FeedPost {
+  author_rank?: 1 | 2 | 3 | null;
   community?: { slug: string; name: string } | null;
   id: string;
   public_author_id: string | null;
@@ -40,6 +41,8 @@ export interface FeedPost {
 }
 
 export interface CurrentUserProfile {
+  avatar_url?: string | null;
+  rank?: 1 | 2 | 3 | null;
   id: string;
   handle: string;
   display_name: string;

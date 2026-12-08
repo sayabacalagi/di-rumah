@@ -1,5 +1,4 @@
 import { cookies } from "next/headers";
-import Link from "next/link";
 import { FeedClient } from "@/components/feed/FeedClient";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
@@ -32,7 +31,7 @@ export default async function FeedPage() {
   if (user) {
     const { data: prof } = await supabase
       .from("profiles")
-      .select("id, handle, display_name, bio, academic_affiliation, education_stage, default_identity_mode")
+      .select("*")
       .eq("id", user.id)
       .maybeSingle();
     if (prof) {
@@ -43,6 +42,7 @@ export default async function FeedPage() {
         bio: prof.bio ?? "",
         academic_affiliation: prof.academic_affiliation ?? "",
         education_stage: prof.education_stage ?? "preklinik",
+        avatar_url: (prof as { avatar_url?: string | null }).avatar_url ?? null,
         default_identity_mode:
           prof.default_identity_mode === "professional" ? "professional" : "pseudonymous",
       };
@@ -58,18 +58,7 @@ export default async function FeedPage() {
 
   return (
     <div className="mx-auto max-w-[620px]">
-      <header className="flex items-baseline justify-between gap-4 pb-4 pt-2 sm:pt-4">
-        <h1 className="font-editorial text-3xl leading-none tracking-tight sm:text-4xl">
-          Feed
-        </h1>
-        <Link
-          href="/ranking"
-          className="text-xs font-medium hover:underline sm:text-sm"
-          style={{ color: "var(--dr-forest)" }}
-        >
-          Peringkat
-        </Link>
-      </header>
+      <h1 className="sr-only">Feed</h1>
 
       <FeedClient
         initialPosts={initialPosts}

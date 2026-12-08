@@ -19,7 +19,6 @@ const SHORT_SUMMARY: Record<string, string> = {
 
 export default function MateriCatalogPage() {
   const systems = getAllOrganSystems();
-  const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
 
   const cards: CatalogSystemCard[] = systems.map((sys) => ({
     slug: sys.slug,
@@ -30,18 +29,7 @@ export default function MateriCatalogPage() {
 
   return (
     <div className="space-y-12">
-      <header className="space-y-2.5 pt-6 sm:pt-12">
-        <h1 className="font-editorial text-4xl leading-[1.1] tracking-tight sm:text-5xl">
-          Jelajahi ilmu kedokteran.
-        </h1>
-        <p className="dr-meta-row dr-tabular pt-1">
-          <span>{systems.length} sistem organ</span>
-          <span aria-hidden="true">·</span>
-          <span>{totalLessons} submateri</span>
-          <span aria-hidden="true">·</span>
-          <span>Preklinik &amp; Koas</span>
-        </p>
-      </header>
+      <h1 className="sr-only">Katalog materi</h1>
 
       <CatalogFilterClient systems={cards} />
     </div>

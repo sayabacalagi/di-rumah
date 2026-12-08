@@ -1,5 +1,6 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
+import { getTopThreeRankMap } from "@/lib/ranking/leaderboard";
 import { createClient } from "@/lib/supabase/server";
 
 export async function GET() {
@@ -27,5 +28,6 @@ export async function GET() {
     .eq("id", user.id)
     .maybeSingle();
 
-  return NextResponse.json({ ok: true, user: profile ?? null });
+  const rankMap = await getTopThreeRankMap();
+  return NextResponse.json({ ok: true, user: profile ? { ...profile, rank: rankMap.get(user.id) ?? null } : null });
 }

@@ -3,7 +3,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
+import { RankHandlePill, type TopRank } from "@/components/ranking/RankHandlePill";
 import type {
   RankingPeriod,
   RankingResponse,
@@ -166,7 +167,10 @@ export function RankingClient({
       </div>
 
       {/* Ringkasan status & posisi pengguna */}
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: "var(--dr-muted)" }}>
+      <div
+        className="flex flex-wrap items-center justify-between gap-2 text-xs"
+        style={{ color: "var(--dr-muted)" }}
+      >
         <p className="dr-tabular">
           {loading ? "Memperbarui…" : `${data.totalParticipants} sejawat terdata`}
         </p>
@@ -174,12 +178,13 @@ export function RankingClient({
           <p className="dr-tabular">
             Posisimu saat ini:{" "}
             <strong style={{ color: "var(--dr-forest)" }}>#{data.myEntry.rank}</strong>
-            {" · "}Indeks <strong style={{ color: "var(--dr-ink)" }}>{data.myEntry.compositeScore}</strong>
+            {" · "}Indeks{" "}
+            <strong style={{ color: "var(--dr-ink)" }}>{data.myEntry.compositeScore}</strong>
           </p>
         )}
       </div>
 
-      {/* Daftar leaderboard flat dengan avatar */}
+      {/* Daftar leaderboard flat dengan avatar & mahkota Top 3 */}
       {data.entries.length === 0 ? (
         <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>
           <p className="font-editorial text-xl">Belum ada peserta pada filter ini.</p>
@@ -200,12 +205,16 @@ export function RankingClient({
             {data.entries.map((entry) => {
               const slug = cleanHandle(entry.handle);
               const isMe = data.myEntry?.userId === entry.userId;
+              const topRank: TopRank | null =
+                entry.rank === 1 || entry.rank === 2 || entry.rank === 3 ? entry.rank : null;
               const rankColor =
                 entry.rank === 1
-                  ? "var(--dr-forest)"
-                  : entry.rank <= 3
-                    ? "var(--dr-terracotta)"
-                    : "var(--dr-muted)";
+                  ? "#b45309"
+                  : entry.rank === 2
+                    ? "#64748b"
+                    : entry.rank === 3
+                      ? "#9a3412"
+                      : "var(--dr-muted)";
               const subline =
                 entry.academicAffiliation ||
                 STAGE_LABEL[entry.educationStage] ||
@@ -252,14 +261,19 @@ export function RankingClient({
                       )}
                     </Link>
 
-                    <div className="min-w-0">
-                      <Link
-                        href={`/u/${slug}`}
-                        className="block truncate text-sm font-medium hover:underline sm:text-base"
-                        style={{ color: "var(--dr-ink)" }}
-                      >
-                        {entry.displayName}
-                      </Link>
+                    <div className="min-w-0 space-y-0.5">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <Link
+                          href={`/u/${slug}`}
+                          className="truncate text-sm font-medium hover:underline sm:text-base"
+                          style={{ color: "var(--dr-ink)" }}
+                        >
+                          {entry.displayName}
+                        </Link>
+                        {topRank && (
+                          <RankHandlePill handle={slug} rank={topRank} href={`/u/${slug}`} />
+                        )}
+                      </div>
                       <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
                         {subline}
                       </p>
@@ -279,31 +293,60 @@ export function RankingClient({
         </div>
       )}
 
-      {/* Penjelasan rumus yang tenang */}
-      <details
-        className="border-t pt-5"
-        style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
-      >
-        <summary
-          className="flex cursor-pointer list-none items-center justify-between text-sm font-medium"
-          style={{ color: "var(--dr-ink)" }}
-        >
-          <span>Cara menghitung indeks</span>
-          <ChevronDown className="h-4 w-4 shrink-0" style={{ color: "var(--dr-muted)" }} />
-        </summary>
-        <p className="mt-3 max-w-[65ch] text-sm leading-relaxed">
-          Indeks dihitung dari total skor posttest percobaan pertama ditambah bonus kenaikan dari
-          pretest. Skor dikunci di server agar adil. Rincian poin belajar dapat dilihat di{" "}
-          <Link
-            href="/raport"
-            className="font-medium underline"
-            style={{ color: "var(--dr-forest)" }}
-          >
-            Rapor
-          </Link>
-          .
-        </p>
-      </details>
+      {/* Kotak Aturan & Perhitungan Peringkat bersama Seya */}
+      <section className="dr-card p-6 sm:p-7">
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
+          <BrotyPortrait
+            emotion="explaining"
+            size={64}
+            className="shrink-0 border"
+            style={{ borderColor: "var(--dr-border)" }}
+          />
+
+          <div className="min-w-0 flex-1 space-y-3">
+            <h2 className="font-editorial text-xl leading-snug">
+              Bagaimana sistem peringkat dihitung?
+            </h2>
+
+            <p className="dr-justify text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              Setiap kali kamu menuntaskan sebuah modul materi, sistem menilai jawaban{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>Posttest percobaan pertama</strong>{" "}
+              secara langsung di server dan menguncinya agar tidak bisa diulang demi menjaga
+              keadilan lintas kampus.
+            </p>
+
+            <ul className="space-y-1.5 text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              <li className="dr-justify">
+                <strong style={{ color: "var(--dr-ink)" }}>Rumus Indeks:</strong>{" "}
+                <span className="dr-tabular">
+                  Total Skor Posttest + Bonus Kenaikan (Posttest &minus; Pretest jika skor naik)
+                </span>
+                . Makin banyak modul yang kamu tuntaskan dan makin besar peningkatan pemahamanmu
+                dari Pretest ke Posttest, makin tinggi indeksmu.
+              </li>
+              <li className="dr-justify">
+                <strong style={{ color: "var(--dr-ink)" }}>Penentuan jika seri:</strong> Jika dua
+                sejawat memiliki indeks sama, urutan ditentukan berturut-turut dari rata-rata skor
+                Posttest, jumlah modul tuntas, lalu saldo XP belajar.
+              </li>
+              <li className="dr-justify">
+                <strong style={{ color: "var(--dr-ink)" }}>Keistimewaan Top 3:</strong> Sejawat di
+                peringkat 1, 2, dan 3 otomatis mendapatkan pil{" "}
+                <strong style={{ color: "var(--dr-ink)" }}>
+                  @handle bermahkota Emas, Perak, dan Perunggu
+                </strong>{" "}
+                yang tampil di Feed, Profil Publik, dan Papan Peringkat.
+              </li>
+            </ul>
+
+            <div className="flex flex-wrap items-center gap-2 pt-1">
+              <RankHandlePill handle="rank1" rank={1} />
+              <RankHandlePill handle="rank2" rank={2} />
+              <RankHandlePill handle="rank3" rank={3} />
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
