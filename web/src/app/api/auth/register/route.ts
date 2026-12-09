@@ -5,6 +5,29 @@ import { createAdminClient, createClient } from "@/lib/supabase/server";
 export async function POST(req: Request) {
   try {
     const body = await req.json();
+
+    const turnstileSecret = process.env.TURNSTILE_SECRET_KEY;
+    if (turnstileSecret) {
+      const token = typeof body?.turnstileToken === "string" ? body.turnstileToken : "";
+      if (!token) {
+        return NextResponse.json(
+          { ok: false, error: "Verifikasi keamanan diperlukan." },
+          { status: 400 }
+        );
+      }
+      const verifyRes = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ secret: turnstileSecret, response: token }),
+      });
+      const verifyData = (await verifyRes.json()) as { success?: boolean };
+      if (!verifyData.success) {
+        return NextResponse.json(
+          { ok: false, error: "Verifikasi keamanan gagal. Muat ulang halaman dan coba lagi." },
+          { status: 403 }
+        );
+      }
+    }
     const parsed = registerSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json(

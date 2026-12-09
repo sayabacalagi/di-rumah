@@ -1,8 +1,17 @@
 import { NextResponse } from "next/server";
+import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 const ALLOWED_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
 const MAX_BYTES = 2 * 1024 * 1024;
+
+interface R2BucketLike {
+  put(
+    key: string,
+    value: Uint8Array,
+    options?: { httpMetadata?: { contentType?: string; cacheControl?: string } }
+  ): Promise<unknown>;
+}
 
 export async function POST(req: Request) {
   try {
@@ -32,27 +41,48 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Ukuran foto maksimal 2 MB." }, { status: 400 });
     }
 
-    const admin = createAdminClient();
-    const { data: bucket } = await admin.storage.getBucket("avatars");
-    if (!bucket) {
-      await admin.storage.createBucket("avatars", { public: true });
-    }
-
     const ext = file.type === "image/png" ? "png" : file.type === "image/webp" ? "webp" : "jpg";
-    const filePath = `${user.id}/avatar-${Date.now()}.${ext}`;
+    const objectKey = `avatars/${user.id}/avatar-${Date.now()}.${ext}`;
     const bytes = new Uint8Array(await file.arrayBuffer());
 
-    const { error: uploadErr } = await admin.storage.from("avatars").upload(filePath, bytes, {
-      contentType: file.type,
-      upsert: true,
-    });
+    let avatarUrl: string;
 
-    if (uploadErr) {
-      return NextResponse.json({ ok: false, error: "Gagal mengunggah foto." }, { status: 500 });
+    // Utamakan Cloudflare R2 jika binding tersedia (Workers)
+    let r2Bucket: R2BucketLike | undefined;
+    try {
+      const { env } = await getCloudflareContext({ async: true });
+      r2Bucket = (env as unknown as { MEDIA_BUCKET?: R2BucketLike }).MEDIA_BUCKET;
+    } catch {
+      r2Bucket = undefined;
     }
 
-    const { data: pub } = admin.storage.from("avatars").getPublicUrl(filePath);
-    const avatarUrl = pub.publicUrl;
+    if (r2Bucket) {
+      await r2Bucket.put(objectKey, bytes, {
+        httpMetadata: {
+          contentType: file.type,
+          cacheControl: "public, max-age=31536000, immutable",
+        },
+      });
+      const publicBase = process.env.NEXT_PUBLIC_R2_PUBLIC_URL?.replace(/\/$/, "");
+      avatarUrl = publicBase ? `${publicBase}/${objectKey}` : `/api/media/${objectKey}`;
+    } else {
+      // Fallback ke Supabase Storage (misalnya saat npm run dev lokal)
+      const admin = createAdminClient();
+      const { data: bucket } = await admin.storage.getBucket("avatars");
+      if (!bucket) {
+        await admin.storage.createBucket("avatars", { public: true });
+      }
+      const filePath = `${user.id}/avatar-${Date.now()}.${ext}`;
+      const { error: uploadErr } = await admin.storage.from("avatars").upload(filePath, bytes, {
+        contentType: file.type,
+        upsert: true,
+      });
+      if (uploadErr) {
+        return NextResponse.json({ ok: false, error: "Gagal mengunggah foto." }, { status: 500 });
+      }
+      const { data: pub } = admin.storage.from("avatars").getPublicUrl(filePath);
+      avatarUrl = pub.publicUrl;
+    }
 
     const { error: updErr } = await supabase
       .from("profiles")
