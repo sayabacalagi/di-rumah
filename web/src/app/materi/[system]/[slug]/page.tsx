@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/seo/JsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -123,8 +124,43 @@ export default async function LessonDetailPage({
     }
   }
 
+  const lessonUrl = `https://di-rumah.com/materi/${data.lesson.systemSlug}/${data.lesson.slug}`;
+  const systemUrl = `https://di-rumah.com/materi/${data.lesson.systemSlug}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Beranda", item: "https://di-rumah.com" },
+          { "@type": "ListItem", position: 2, name: "Materi", item: "https://di-rumah.com/materi" },
+          { "@type": "ListItem", position: 3, name: data.lesson.systemName, item: systemUrl },
+          { "@type": "ListItem", position: 4, name: data.lesson.title, item: lessonUrl },
+        ],
+      },
+      {
+        "@type": ["Article", "LearningResource"],
+        headline: data.lesson.title,
+        description: `Ringkasan materi ${data.lesson.title} pada blok ${data.lesson.systemName} lengkap dengan latihan soal pretest dan posttest.`,
+        inLanguage: "id-ID",
+        educationalLevel: "Medical Education",
+        mainEntityOfPage: lessonUrl,
+        isPartOf: {
+          "@type": "Course",
+          name: data.lesson.systemName,
+          url: systemUrl,
+        },
+        publisher: {
+          "@type": "Organization",
+          name: "di-rumah",
+          url: "https://di-rumah.com",
+        },
+      },
+    ],
+  };
   return (
     <div className="mx-auto max-w-3xl space-y-8">
+      <JsonLd data={jsonLd} />
       <nav aria-label="Breadcrumb" className="dr-meta-row pt-2">
         <Link
           href="/materi"

@@ -1,3 +1,4 @@
+import { JsonLd } from "@/components/seo/JsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -43,8 +44,34 @@ export default async function SystemDetailPage({
     questionCount: ls.questionCount,
   }));
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Beranda", item: "https://di-rumah.com" },
+          { "@type": "ListItem", position: 2, name: "Materi", item: "https://di-rumah.com/materi" },
+          { "@type": "ListItem", position: 3, name: sys.name, item: `https://di-rumah.com/materi/${sys.slug}` },
+        ],
+      },
+      {
+        "@type": "Course",
+        name: `Materi ${sys.name}`,
+        description: `Pelajari ${sys.lessons.length} submateri ${sys.name} lengkap dengan ringkasan konsep inti, pretest, dan posttest di di-rumah.`,
+        inLanguage: "id-ID",
+        url: `https://di-rumah.com/materi/${sys.slug}`,
+        provider: {
+          "@type": "Organization",
+          name: "di-rumah",
+          url: "https://di-rumah.com",
+        },
+      },
+    ],
+  };
   return (
     <div className="space-y-6">
+      <JsonLd data={jsonLd} />
       <nav aria-label="Breadcrumb" className="dr-meta-row pt-2">
         <Link
           href="/materi"
