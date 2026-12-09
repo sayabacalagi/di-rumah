@@ -25,6 +25,67 @@ function formatMMSS(sec: number): string {
   return `${mm}:${ss}`;
 }
 
+function extractDifficultyTag(rawHtml: string): {
+  level: "Mudah" | "Sedang" | "Sulit" | null;
+  cleanHtml: string;
+} {
+  const match = rawHtml.match(/^\s*(?:<[^>]+>\s*)*\[(Mudah|Sedang|Sulit)\]\s*/i);
+  if (!match) {
+    return { level: null, cleanHtml: rawHtml };
+  }
+  const normalized = match[1].charAt(0).toUpperCase() + match[1].slice(1).toLowerCase();
+  const level = (normalized === "Mudah" || normalized === "Sedang" || normalized === "Sulit")
+    ? normalized
+    : null;
+  return {
+    level,
+    cleanHtml: rawHtml.replace(match[0], ""),
+  };
+}
+
+function DifficultyPill({ level }: { level: "Mudah" | "Sedang" | "Sulit" | null }) {
+  if (!level) return null;
+  const styles =
+    level === "Mudah"
+      ? {
+          bg: "rgba(37, 76, 67, 0.10)",
+          border: "rgba(37, 76, 67, 0.28)",
+          color: "var(--dr-forest)",
+          dot: "#254C43",
+        }
+      : level === "Sedang"
+      ? {
+          bg: "rgba(199, 123, 91, 0.14)",
+          border: "rgba(199, 123, 91, 0.36)",
+          color: "#9a4f32",
+          dot: "#C77B5B",
+        }
+      : {
+          bg: "rgba(41, 46, 43, 0.08)",
+          border: "rgba(41, 46, 43, 0.26)",
+          color: "var(--dr-ink)",
+          dot: "#292E2B",
+        };
+
+  return (
+    <span
+      className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold tracking-wide uppercase"
+      style={{
+        backgroundColor: styles.bg,
+        borderColor: styles.border,
+        color: styles.color,
+      }}
+    >
+      <span
+        aria-hidden="true"
+        className="h-1.5 w-1.5 rounded-full"
+        style={{ backgroundColor: styles.dot }}
+      />
+      {level}
+    </span>
+  );
+}
+
 export function LessonRunner({
   lesson,
   quiz,
@@ -382,8 +443,25 @@ export function LessonRunner({
                   >
                     <legend
                       className="text-base font-medium leading-relaxed"
-                      dangerouslySetInnerHTML={{ __html: `${idx + 1}. ${q.question}` }}
-                    />
+                      >
+                      {(() => {
+                        const { level, cleanHtml } = extractDifficultyTag(q.question);
+                        return (
+                          <span className="flex flex-col gap-2">
+                            <span className="flex items-center gap-2">
+                              <span
+                                className="font-editorial text-sm font-normal"
+                                style={{ color: "var(--dr-muted)" }}
+                              >
+                                Soal {idx + 1}
+                              </span>
+                              <DifficultyPill level={level} />
+                            </span>
+                            <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                          </span>
+                        );
+                      })()}
+                    </legend>
                     <div className="space-y-2 pt-1">
                       {Object.entries(q.options).map(([letter, optHtml]) => {
                         const checked = preAnswers[String(q.num)] === letter;
@@ -749,8 +827,25 @@ export function LessonRunner({
                     >
                       <legend
                         className="text-base font-medium leading-relaxed"
-                        dangerouslySetInnerHTML={{ __html: `${idx + 1}. ${q.question}` }}
-                      />
+                        >
+                      {(() => {
+                        const { level, cleanHtml } = extractDifficultyTag(q.question);
+                        return (
+                          <span className="flex flex-col gap-2">
+                            <span className="flex items-center gap-2">
+                              <span
+                                className="font-editorial text-sm font-normal"
+                                style={{ color: "var(--dr-muted)" }}
+                              >
+                                Soal {idx + 1}
+                              </span>
+                              <DifficultyPill level={level} />
+                            </span>
+                            <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                          </span>
+                        );
+                      })()}
+                    </legend>
                       <div className="space-y-2 pt-1">
                         {Object.entries(q.options).map(([letter, optHtml]) => {
                           const isRight = Boolean(postResult && keyAns === letter);

@@ -510,9 +510,19 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
       continue;
     }
 
-    const om = s.match(/^([A-Ea-e])\.\s+(.+)$/);
+    const cleanedOptLine = s
+      .replace(/^\*\*([A-Ea-e]\.\s+.+?)\*\*$/, "$1")
+      .replace(/^__([A-Ea-e]\.\s+.+?)__$/, "$1");
+    const om = cleanedOptLine.match(/^([A-Ea-e])\.\s+(.+)$/);
     if (om && curr) {
-      curr.options[om[1].toUpperCase()] = formatInline(om[2], imgMap);
+      const noBoldRaw = om[2]
+        .replace(/\*\*([\s\S]+?)\*\*/g, "$1")
+        .replace(/__([\s\S]+?)__/g, "$1")
+        .replace(/\*\*/g, "");
+      curr.options[om[1].toUpperCase()] = formatInline(noBoldRaw, imgMap).replace(
+        /<\/?(?:strong|b)\b[^>]*>/gi,
+        ""
+      );
     }
   }
   if (curr && Object.keys(curr.options).length > 0) {
