@@ -8,6 +8,13 @@ quiz: "Pre-Postest Apendisitis Akut"
 
 # Apendisitis Akut
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan patofisiologi obstruksi lumen dan pola **migrasi nyeri viseral ke somatik** pada **Apendisitis Akut**.
+2. Melakukan pemeriksaan fisik khas (**Titik McBurney, Rovsing, Psoas, Obturator**) serta stratifikasi klinis dengan **Skor Alvarado (MANTRELS)**.
+3. Memilih pencitraan yang aman pada **anak & ibu hamil (USG/MRI)** serta menentukan tatalaksana definitif (**apendektomi** vs terapi non-operatif pada **abses periappendikular**).
+
 Ringkasan *high-yield* modul **Apendisitis Akut** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

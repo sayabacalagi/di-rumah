@@ -111,18 +111,18 @@ D. **Cedera Trakeobronkial (*tracheobronchial tree injury*)** — konfirmasi den
 E. Fraktur skapula — konfirmasi dengan foto bahu
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. D
-4. C
-5. B
-6. E
-7. A
-8. C
-9. D
-10. B
-11. A
-12. C
-13. E
-14. B
-15. D
+1. B — Survei Primer ATLS mengikuti urutan ABCDE (Airway + proteksi servikal, Breathing, Circulation, Disability, Exposure) untuk menangani ancaman nyawa paling cepat terlebih dahulu.
+2. A — Efek katup satu arah membuat udara terperangkap di pleura, meningkatkan tekanan intratoraks, menggeser mediastinum, dan menekuk vena kava sehingga aliran balik vena kolaps (syok obstruktif).
+3. D — Trias klinis tension pneumothorax meliputi distres napas berat dengan suara napas menghilang + perkusi hipersonor ipsilateral, distensi vena leher (JVP naik), dan hipotensi (deviasi trakea adalah tanda lanjut).
+4. C — Tension pneumothorax adalah diagnosis klinis murni; dekompresi jarum harus dilakukan segera tanpa menunggu foto toraks atau CT scan.
+5. B — ATLS edisi ke-10 merekomendasikan insersi dekompresi jarum pada dewasa di ICS IV atau V sedikit anterior dari garis midaksilaris (pada anak tetap di ICS II garis midklavikula).
+6. E — Dekompresi jarum hanyalah tindakan penyelamatan sementara; terapi definitifnya adalah pemasangan chest tube / WSD (tube thoracostomy) di safe triangle.
+7. A — ATLS mendefinisikan hematotoraks masif bila darah keluar >= 1.500 mL segera saat pemasangan WSD (atau >= 1/3 volume darah) atau berlanjut >= 200 mL/jam selama 2–4 jam.
+8. C — Pembalut oklusif 3 sisi berfungsi sebagai katup satu arah (udara keluar saat ekspirasi, tidak masuk saat inspirasi) untuk mencegah open pneumothorax berubah menjadi tension pneumothorax sebelum WSD terpasang.
+9. D — Trias Beck pada tamponade jantung terdiri dari hipotensi, distensi vena leher (JVP meningkat), dan bunyi jantung menjauh/melemah (muffled heart sounds).
+10. B — eFAST adalah pemeriksaan ultrasound bedside cepat di ruang resusitasi yang mendeteksi cairan perikardium (tamponade), hematotoraks, dan pneumotoraks tanpa memindahkan pasien.
+11. A — Kondisi ini adalah tension pneumothorax dengan syok obstruktif; langkah penyelamatan paling pertama adalah dekompresi jarum segera di sisi kanan diikuti pemasangan WSD dan oksigen aliran tinggi.
+12. C — Penyebab utama hipoksemia berat pada flail chest adalah kontusio paru di bawah segmen fraktur diperberat nyeri hebat; terapi utamanya oksigenasi, analgesia adekuat, dan manajemen cairan hati-hati.
+13. E — Keluarnya darah 1.750 mL segera setelah WSD disertai syok memenuhi kriteria hematotoraks masif yang menjadi indikasi torakotomi darurat (emergent thoracotomy) selain resusitasi darah.
+14. B — Pelebaran mediastinum > 8 cm, hilangnya aortic knob, deviasi trakea/NGT ke kanan, dan left apical cap pada cedera deselerasi khas untuk Blunt Thoracic Aortic Injury (BTAI); konfirmasi dengan CT angiografi, kendalikan HR/TD (esmolol IV), dan siapkan TEVAR.
+15. D — Kebocoran udara masif persisten, emfisema subkutis cepat meluas, dan gagal mengembangnya paru meski WSD terpasang baik mencurigakan cedera trakeobronkial; baku emas konfirmasinya adalah bronkoskopi.

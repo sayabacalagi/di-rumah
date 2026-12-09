@@ -111,18 +111,18 @@ D. **Hemikolektomi kanan** (karena ukuran > 2 cm dan/atau keterlibatan basis/mes
 E. Gastrektomi subtotal
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. D
-5. B
-6. E
-7. A
-8. C
-9. D
-10. B
-11. A
-12. C
-13. E
-14. B
-15. D
+1. B — Apendiks vermiformis berpangkal di aspek posteromedial sekum (pertemuan 3 taenia coli) di kuadran kanan bawah (RLQ).
+2. A — Obstruksi lumen apendiks memicu stasis mukus, proliferasi bakteri, dan iskemia dinding; penyebab tersering adalah hiperplasia limfoid pada anak/remaja dan fekalit (apendikolit) pada dewasa.
+3. C — Iritasi awal hanya melibatkan saraf viseral (T10) sehingga terasa tumpul di periumbilikus/epigastrium; saat inflamasi mencapai peritoneum parietal RLQ, nyeri berubah tajam dan terlokalisasi.
+4. D — Titik McBurney berada di 1/3 lateral garis imajiner yang menghubungkan SIAS kanan ke umbilikus, tepat di atas proyeksi pangkal apendiks.
+5. B — Rovsing's sign positif bila palpasi dalam pada kuadran kiri bawah (LLQ) memicu nyeri di kuadran kanan bawah (RLQ) akibat pergeseran gas/iritasi peritoneum.
+6. E — Apendiks letak retrosekal menempel langsung pada otot iliopsoas kanan sehingga ekstensi panggul kanan (Psoas sign) meregangkan otot dan memicu nyeri RLQ.
+7. A — Skor Alvarado (MANTRELS: Migration, Anorexia, Nausea, Tenderness RLQ, Rebound, Elevated temp, Leukocytosis, Shift to left; maks 10) dipakai untuk stratifikasi klinis apendisitis akut.
+8. C — Graded-compression USG abdomen adalah pencitraan lini pertama pada anak dan ibu hamil karena bebas radiasi pengion.
+9. D — Apendektomi (laparoskopi atau terbuka) disertai resusitasi cairan IV dan antibiotik perioperatif tetap menjadi terapi definitif standar apendisitis akut tanpa komplikasi.
+10. B — Keterlambatan penanganan 24–48 jam menyebabkan nekrosis transmural dan perforasi apendiks yang berujung peritonitis difus atau abses periappendikular.
+11. A — Pasien dengan probabilitas klinis tinggi (Alvarado >= 7) harus segera dipuasakan (NPO), diberi cairan IV, analgesik (tidak perlu ditunda), antibiotik spektrum Gram-negatif/anaerob, dan konsul bedah untuk apendektomi.
+12. C — Pada ibu hamil dengan hasil USG inkonklusif, MRI abdomen-pelvis tanpa kontras gadolinium adalah pencitraan lanjutan pilihan karena akurat dan bebas radiasi pengion.
+13. E — Obturator sign positif (nyeri saat rotasi internal pasif panggul kanan yang difleksikan) menunjukkan iritasi otot obturator internus oleh apendiks letak pelvika.
+14. B — Pada abses periappendikular besar/berbatas tegas dengan hemodinamik stabil tanpa peritonitis difus, terapi non-operatif awal (antibiotik IV + drainase perkutan) menurunkan risiko cedera usus/reseksi ileosekal dibanding operasi langsung.
+15. D — Tumor neuroendokrin (karsinoid) apendiks berukuran > 2 cm atau mengenai basis/mesoapendiks memiliki risiko metastasis KGB regional bermakna sehingga diindikasikan hemikolektomi kanan.

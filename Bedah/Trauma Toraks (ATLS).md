@@ -8,6 +8,13 @@ quiz: "Pre-Postest Trauma Toraks (ATLS)"
 
 # Trauma Toraks (ATLS)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menerapkan **Survei Primer ABCDE (ATLS)** untuk mengenali 6 cedera toraks yang cepat mengancam nyawa.
+2. Menegakkan diagnosis klinis dan tindakan penyelamatan segera pada ***Tension Pneumothorax*** (dekompresi jarum ICS IV/V → WSD), ***Open Pneumothorax*** (pembalut 3 sisi), ***Massive Hemothorax***, dan **Tamponade Jantung** (**Trias Beck** & **eFAST**).
+3. Mengenali cedera toraks berisiko tinggi pada survei sekunder (**kontusio paru/*flail chest*, BTAI, dan cedera trakeobronkial**).
+
 Ringkasan *high-yield* modul **Trauma Toraks (ATLS)** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik
