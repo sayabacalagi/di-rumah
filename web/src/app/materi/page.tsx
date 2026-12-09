@@ -50,7 +50,7 @@ export default function MateriCatalogPage() {
   }));
 
   return (
-    <div className="space-y-12">
+    <div className="dr-reveal space-y-12 sm:space-y-14">
       <CatalogFilterClient systems={cards} />
     </div>
   );

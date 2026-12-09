@@ -31,7 +31,7 @@ export default async function RaportPage() {
 
   if (!user) {
     return (
-      <div className="py-12 text-center">
+      <div className="dr-reveal py-16 text-center">
         <h1 className="font-editorial text-3xl leading-tight sm:text-4xl">
           Masuk untuk melihat rapor belajar.
         </h1>
@@ -43,7 +43,7 @@ export default async function RaportPage() {
         </p>
         <Link
           href="/auth"
-          className="mt-6 inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          className="dr-btn-primary mt-7 inline-block rounded-full px-6 py-3 text-sm font-medium"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           Masuk atau buat akun
@@ -105,7 +105,7 @@ export default async function RaportPage() {
   const pointsBalance = Number(profile?.points_balance ?? 0);
 
   return (
-    <div className="space-y-16">
+    <div className="dr-reveal space-y-16 sm:space-y-20">
       <h1 className="sr-only">Rapor belajar</h1>
 
       {/* 3 metrik utama langsung di atas kanvas (tanpa border kartu) */}

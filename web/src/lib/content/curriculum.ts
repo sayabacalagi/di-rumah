@@ -65,7 +65,6 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Sistem Muskuloskeletal",
         description:
           "Mempelajari anatomi dan kelainan pada tulang, otot, sendi, dan jaringan ikat.",
-        systemSlug: "muskuloskeletal",
       },
       {
         name: "Blok Sistem Kardiovaskuler",
@@ -115,13 +114,11 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Psikiatri (Kesehatan Jiwa)",
         description:
           "Membahas perilaku manusia, psikopatologi, serta gangguan kejiwaan dan kesehatan mental.",
-        systemSlug: "psikiatri",
       },
       {
         name: "Blok Sistem Indera",
         description:
           "Mempelajari anatomi dan penyakit pada mata (oftalmologi) serta telinga, hidung, dan tenggorokan (THT-KL).",
-        systemSlug: "indera",
       },
       {
         name: "Blok Sistem Integumen (Kulit dan Kelamin)",
@@ -139,7 +136,6 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Tumbuh Kembang dan Pediatri",
         description:
           "Membahas kesehatan bayi, anak, remaja, imunisasi, serta gangguan tumbuh kembang.",
-        systemSlug: "pediatri",
       },
       {
         name: "Blok Geriatri",
@@ -169,13 +165,11 @@ export const PREKLINIK_PHASES: PreklinikPhase[] = [
         name: "Blok Kedokteran Forensik dan Medikolegal",
         description:
           "Mempelajari visum et repertum, tanatologi, toksikologi forensik, dan aspek hukum medis.",
-        systemSlug: "forensik",
       },
       {
         name: "Blok Kedokteran Komunitas dan Kesehatan Masyarakat",
         description:
           "Membahas epidemiologi, promosi kesehatan, layanan primer (Puskesmas), dan kedokteran keluarga.",
-        systemSlug: "skn",
       },
       {
         name: "Blok Metodologi Penelitian dan Skripsi",
@@ -220,6 +214,7 @@ export const OSCE_CATEGORIES: OsceCategory[] = [
     id: "pemeriksaan-fisik",
     title: "Pemeriksaan Fisik",
     subtitle: "[OSCE] Physical Examination — Persiapan & PE0 hingga PE14",
+    systemSlug: "osce",
     subgroups: [
       {
         title: "Sebelum Pemeriksaan Fisik",
@@ -264,6 +259,7 @@ export const OSCE_CATEGORIES: OsceCategory[] = [
     id: "khusus-anak",
     title: "Khusus Anak (Pediatri & Neonatal)",
     subtitle: "[OSCE] Pediatric & Neonatal Assessment",
+    systemSlug: "osce",
     items: [
       "[PD.AN] Anamnesis Anak",
       "[PD.TK] Kurva CDC 2000",
@@ -277,6 +273,7 @@ export const OSCE_CATEGORIES: OsceCategory[] = [
     id: "khusus-psikiatri",
     title: "Khusus Psikiatri",
     subtitle: "[OSCE] Psychiatry — Mental Status Examination",
+    systemSlug: "osce",
     items: [
       "[PSY] Mental Health Examination",
       "[PSY.1] Higher Cognitive Functions Assessment",
@@ -476,6 +473,7 @@ export const OSCE_CATEGORIES: OsceCategory[] = [
     id: "khusus-geriatri",
     title: "Khusus Geriatri",
     subtitle: "[OSCE] Comprehensive Geriatric Assessment",
+    systemSlug: "osce",
     items: [
       "Abbreviated Mental Test (AMT)",
       "Mini Mental State Examination (MMSE)",

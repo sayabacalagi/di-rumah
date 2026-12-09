@@ -71,12 +71,12 @@ export default async function SystemDetailPage({
     ],
   };
   return (
-    <div className="space-y-6">
+    <div className="dr-reveal space-y-8 sm:space-y-10">
       <JsonLd data={jsonLd} />
-      <nav aria-label="Breadcrumb" className="dr-meta-row pt-2">
+      <nav aria-label="Breadcrumb" className="dr-meta-row pt-1">
         <Link
           href="/materi"
-          className="font-medium hover:underline"
+          className="font-medium transition-opacity hover:opacity-80 hover:underline"
           style={{ color: "var(--dr-forest)" }}
         >
           Materi
@@ -87,11 +87,11 @@ export default async function SystemDetailPage({
 
       {sys.landingHtml && (
         <section aria-label={`Catatan pengantar dan peta kompetensi ${sys.name}`}>
-          <details className="dr-card group overflow-hidden">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 sm:px-6">
-              <div className="space-y-0.5">
+          <details className="dr-card dr-card-elevated group overflow-hidden rounded-[22px]">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 transition-colors hover:bg-[var(--dr-surface-soft)]/50 sm:px-7">
+              <div className="space-y-1">
                 <p className="dr-eyebrow">Pengantar &amp; SKDI</p>
-                <h2 className="font-editorial text-lg leading-snug sm:text-xl">
+                <h2 className="font-editorial text-xl leading-snug sm:text-2xl">
                   Catatan pengantar &amp; peta kompetensi {sys.name}
                 </h2>
               </div>
@@ -103,7 +103,7 @@ export default async function SystemDetailPage({
             </summary>
 
             <div
-              className="dr-article-content dr-landing-editorial border-t px-5 py-8 sm:px-8"
+              className="dr-article-content dr-landing-editorial border-t px-5 py-8 sm:px-8 sm:py-10"
               style={{ borderColor: "var(--dr-divider)" }}
               dangerouslySetInnerHTML={{ __html: sys.landingHtml }}
             />

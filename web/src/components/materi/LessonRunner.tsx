@@ -302,7 +302,7 @@ export function LessonRunner({
   const canOpenPosttest = Boolean(preResult) || Boolean(postResult);
 
   return (
-    <div className="space-y-10">
+    <div className="dr-reveal space-y-12">
       {/* Stepper 1 baris tipis gaya Apple */}
       {hasQuiz && (
         <div
@@ -432,7 +432,7 @@ export function LessonRunner({
               <button
                 type="button"
                 onClick={() => startTimedMode("pretest")}
-                className="rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
                 Mulai pretest
@@ -441,7 +441,7 @@ export function LessonRunner({
           ) : (
             <div className="space-y-8">
               <div
-                className="sticky top-16 z-10 flex items-center justify-between border-y py-3 text-sm font-semibold backdrop-blur"
+                className="sticky top-16 z-10 flex items-center justify-between rounded-2xl border px-4 py-3 text-sm font-semibold backdrop-blur-md transition-colors"
                 style={{
                   borderColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-divider)",
                   backgroundColor: "var(--dr-paper)",
@@ -486,7 +486,7 @@ export function LessonRunner({
                         return (
                           <label
                             key={letter}
-                            className="flex cursor-pointer items-start gap-3 rounded-xl border px-4 py-3 text-sm transition-colors"
+                            className="flex cursor-pointer items-start gap-3.5 rounded-2xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)]"
                             style={{
                               borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
                               backgroundColor: checked
@@ -525,7 +525,7 @@ export function LessonRunner({
                 type="button"
                 disabled={submitting}
                 onClick={() => void submitQuiz("pretest", false)}
-                className="rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
+                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium disabled:opacity-50"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
                 {submitting ? "Menilai…" : "Kunci pretest"}
@@ -540,7 +540,7 @@ export function LessonRunner({
         <div className="space-y-10">
           {(preResult || postResult) && (
             <div
-              className="flex flex-wrap items-center justify-between gap-4 border-y py-4"
+              className="dr-card dr-card-elevated flex flex-wrap items-center justify-between gap-4 rounded-[20px] px-5 py-4"
               style={{ borderColor: "var(--dr-divider)" }}
             >
               <div className="flex items-center gap-3.5">
@@ -630,7 +630,7 @@ export function LessonRunner({
                   setStage("posttest");
                   setErrorMsg("");
                 }}
-                className="rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
                 {postResult ? "Lihat hasil posttest" : "Lanjut ke posttest"}
@@ -700,7 +700,7 @@ export function LessonRunner({
               <button
                 type="button"
                 onClick={() => startTimedMode("posttest")}
-                className="rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
                 Mulai posttest
@@ -975,7 +975,7 @@ export function LessonRunner({
                   type="button"
                   disabled={submitting}
                   onClick={() => void submitQuiz("posttest", false)}
-                  className="rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
+                  className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium disabled:opacity-50"
                   style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
                 >
                   {submitting ? "Menilai…" : "Kunci posttest"}
