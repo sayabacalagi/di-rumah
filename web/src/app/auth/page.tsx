@@ -3,6 +3,9 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { INDONESIAN_FK_LIST } from "@/lib/constants/fk";
+import { TurnstileWidget } from "@/components/auth/TurnstileWidget";
+
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
 
 type Mode = "login" | "register";
 
@@ -18,11 +21,17 @@ export default function AuthPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
     setError("");
     setSuccess("");
+    if (mode === "register" && TURNSTILE_SITE_KEY && !turnstileToken) {
+      setError("Selesaikan verifikasi keamanan terlebih dahulu.");
+      return;
+    }
     setLoading(true);
 
     try {
@@ -31,7 +40,7 @@ export default function AuthPage() {
       const endpoint = mode === "register" ? "/api/auth/register" : "/api/auth/login";
       const payload =
         mode === "register"
-          ? { handle, password, displayName, educationStage, academicAffiliation }
+          ? { handle, password, displayName, educationStage, academicAffiliation, turnstileToken }
           : { handle, password };
 
       const res = await fetch(endpoint, {
@@ -43,6 +52,9 @@ export default function AuthPage() {
 
       if (!res.ok || !data.ok) {
         setError(data.error || "Gagal memproses akun.");
+        if (mode === "register" && TURNSTILE_SITE_KEY) {
+          setTurnstileReset((n) => n + 1);
+        }
         return;
       }
 
@@ -251,6 +263,14 @@ export default function AuthPage() {
             style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
           />
         </div>
+
+        {mode === "register" && TURNSTILE_SITE_KEY && (
+          <TurnstileWidget
+            siteKey={TURNSTILE_SITE_KEY}
+            onToken={setTurnstileToken}
+            resetSignal={turnstileReset}
+          />
+        )}
 
         {error && (
           <p className="text-xs font-medium text-red-700 dark:text-red-300">{error}</p>
