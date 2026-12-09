@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
-import { getLessonWithPublicQuiz, getServerQuizAnswers } from "@/lib/content/obsidian";
+import { getLessonWithPublicQuiz, getOrganSystem, getServerQuizAnswers } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -14,6 +15,15 @@ export default async function LessonDetailPage({
   const { system, slug } = await params;
   const data = getLessonWithPublicQuiz(system, slug);
   if (!data) notFound();
+
+  const sys = getOrganSystem(system);
+  const allLessons = sys?.lessons ?? [];
+  const currentIdx = allLessons.findIndex((l) => l.slug === data.lesson.slug);
+  const prevLesson = currentIdx > 0 ? allLessons[currentIdx - 1] : null;
+  const nextLesson =
+    currentIdx >= 0 && currentIdx < allLessons.length - 1
+      ? allLessons[currentIdx + 1]
+      : null;
 
   const fullSlug = `${data.lesson.systemSlug}/${data.lesson.slug}`;
   let initialPreResult: GradeResult | null = null;
@@ -122,6 +132,54 @@ export default async function LessonDetailPage({
         initialPostResult={initialPostResult}
         initialPostAnswers={initialPostAnswers}
       />
+
+      {(prevLesson || nextLesson) && (
+        <nav
+          aria-label="Navigasi submateri"
+          className="grid grid-cols-1 gap-3 border-t pt-6 sm:grid-cols-2"
+          style={{ borderColor: "var(--dr-divider)" }}
+        >
+          {prevLesson ? (
+            <Link
+              href={`/materi/${data.lesson.systemSlug}/${prevLesson.slug}`}
+              className="dr-card group flex items-center gap-3 px-4 py-3.5 transition-colors hover:border-[var(--dr-forest)]"
+            >
+              <ArrowLeft
+                className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-x-0.5"
+                style={{ color: "var(--dr-forest)" }}
+                aria-hidden="true"
+              />
+              <div className="min-w-0">
+                <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                  Sebelumnya
+                </p>
+                <p className="truncate text-sm font-medium">{prevLesson.title}</p>
+              </div>
+            </Link>
+          ) : (
+            <div className="hidden sm:block" />
+          )}
+
+          {nextLesson && (
+            <Link
+              href={`/materi/${data.lesson.systemSlug}/${nextLesson.slug}`}
+              className="dr-card group flex items-center justify-end gap-3 px-4 py-3.5 text-right transition-colors hover:border-[var(--dr-forest)]"
+            >
+              <div className="min-w-0">
+                <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                  Berikutnya
+                </p>
+                <p className="truncate text-sm font-medium">{nextLesson.title}</p>
+              </div>
+              <ArrowRight
+                className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5"
+                style={{ color: "var(--dr-forest)" }}
+                aria-hidden="true"
+              />
+            </Link>
+          )}
+        </nav>
+      )}
     </div>
   );
 }
