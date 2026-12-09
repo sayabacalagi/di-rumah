@@ -68,8 +68,8 @@ export default async function HomePage() {
         <figure className="dr-hero-stage overflow-hidden rounded-[28px] p-5 sm:p-10">
           <div className="mx-auto max-w-3xl overflow-hidden rounded-2xl bg-[#FAF8F3] p-4 sm:p-6">
             <img
-              src="/images/FIGURE_2-1_Anterior_abdominal_wall_anatomy.png"
-              alt="Visualisasi anatomi dinding abdomen anterior di ruang belajar di-rumah"
+              src="/images/seya-full.png"
+              alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
               loading="eager"
               className="mx-auto max-h-[420px] w-full object-contain"
             />
