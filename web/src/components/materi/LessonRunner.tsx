@@ -323,9 +323,6 @@ export function LessonRunner({
       {hasQuiz && stage === "pretest" && !preResult && (
         <section className="space-y-8">
           <header className="space-y-2">
-            <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
-              Pretest: {lesson.title}
-            </h1>
             <p className="dr-meta-row dr-tabular">
               <span>{quiz.length} soal</span>
               <span aria-hidden="true">·</span>
@@ -501,16 +498,6 @@ export function LessonRunner({
           )}
 
           <article className="space-y-6">
-            <header className="space-y-2">
-              <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
-                {lesson.title}
-              </h1>
-              <p className="dr-meta-row">
-                <span>{lesson.meta.authors}</span>
-                <span aria-hidden="true">·</span>
-                <span>Pembaruan {lesson.meta.updated}</span>
-              </p>
-            </header>
 
             <div
               className="dr-article-content dr-landing-editorial pt-2"
@@ -549,9 +536,6 @@ export function LessonRunner({
         <section className="space-y-8">
           <header className="flex flex-wrap items-baseline justify-between gap-3">
             <div className="space-y-1.5">
-              <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
-                {postResult ? `Hasil posttest: ${lesson.title}` : `Posttest: ${lesson.title}`}
-              </h1>
               <p className="dr-meta-row dr-tabular">
                 {postResult ? (
                   <>
