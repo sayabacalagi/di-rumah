@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import {
   CatalogFilterClient,
   type CatalogSystemCard,
@@ -25,6 +26,13 @@ const FOCUS_SUMMARY: Record<string, string> = {
   psikiatri: "Psikopatologi, gangguan mood, dan kegawatdaruratan psikiatri.",
   pulmo: "Ventilasi, pertukaran gas, dan masalah pernapasan sehari-hari.",
   skn: "Sistem Kesehatan Nasional, pembiayaan kesehatan, dan layanan primer.",
+};
+
+export const metadata: Metadata = {
+  title: "Katalog Materi Kedokteran | di-rumah",
+  description:
+    "Kumpulan materi kedokteran preklinik, koas, dan OSCE lintas sistem organ lengkap dengan pretest dan posttest.",
+  alternates: { canonical: "https://di-rumah.com/materi" },
 };
 
 export default function MateriCatalogPage() {

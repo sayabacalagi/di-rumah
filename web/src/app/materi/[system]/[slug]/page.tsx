@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
@@ -6,6 +7,25 @@ import { getLessonWithPublicQuiz, getOrganSystem, getServerQuizAnswers } from "@
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ system: string; slug: string }>;
+}): Promise<Metadata> {
+  const { system, slug } = await params;
+  const data = getLessonWithPublicQuiz(system, slug);
+  if (!data) return { title: "Submateri tidak ditemukan | di-rumah" };
+  const title = `${data.lesson.title} — ${data.lesson.systemName} | di-rumah`;
+  const description = `Ringkasan materi ${data.lesson.title} pada blok ${data.lesson.systemName} lengkap dengan latihan soal pretest dan posttest.`;
+  const url = `https://di-rumah.com/materi/${data.lesson.systemSlug}/${data.lesson.slug}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { title, description, url, type: "article" },
+  };
+}
 
 export default async function LessonDetailPage({
   params,

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronDown } from "lucide-react";
@@ -6,6 +7,25 @@ import {
   type SystemLessonLite,
 } from "@/components/materi/SystemLessonsClient";
 import { getOrganSystem } from "@/lib/content/obsidian";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ system: string }>;
+}): Promise<Metadata> {
+  const { system } = await params;
+  const sys = getOrganSystem(system);
+  if (!sys) return { title: "Materi tidak ditemukan | di-rumah" };
+  const title = `Materi ${sys.name} (${sys.lessons.length} Submateri) | di-rumah`;
+  const description = `Pelajari ${sys.lessons.length} submateri ${sys.name} lengkap dengan ringkasan konsep inti, pretest, dan posttest di di-rumah.`;
+  const url = `https://di-rumah.com/materi/${sys.slug}`;
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { title, description, url, type: "website" },
+  };
+}
 
 export default async function SystemDetailPage({
   params,
