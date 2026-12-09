@@ -7,25 +7,6 @@ import {
 } from "@/components/materi/SystemLessonsClient";
 import { getOrganSystem } from "@/lib/content/obsidian";
 
-const STAGE_LABEL_BY_SLUG: Record<string, string> = {
-  endokrin: "Preklinik & Koas",
-  forensik: "Klinis & Koas",
-  gastrointestinal: "Preklinik & Koas",
-  hematoimmuno: "Preklinik & Koas",
-  indera: "Klinis & Koas",
-  intergumen: "Preklinik & Koas",
-  kardiovaskular: "Klinis & Koas",
-  muskuloskeletal: "Preklinik & Koas",
-  nefro: "Preklinik & Koas",
-  neuro: "Preklinik & Koas",
-  obsgyn: "Klinis & Koas",
-  osce: "Preklinik & Koas",
-  pediatri: "Klinis & Koas",
-  psikiatri: "Klinis & Koas",
-  pulmo: "Preklinik & Koas",
-  skn: "Klinis & Koas",
-};
-
 export default async function SystemDetailPage({
   params,
 }: {
@@ -35,7 +16,6 @@ export default async function SystemDetailPage({
   const sys = getOrganSystem(system);
   if (!sys) notFound();
 
-  const stageLabel = STAGE_LABEL_BY_SLUG[sys.slug] ?? "Preklinik & Koas";
   const liteLessons: SystemLessonLite[] = sys.lessons.map((ls) => ({
     slug: ls.slug,
     title: ls.title,
@@ -44,31 +24,18 @@ export default async function SystemDetailPage({
   }));
 
   return (
-    <div className="space-y-10">
-      <header className="space-y-2.5 pt-2 sm:pt-4">
-        <nav aria-label="Breadcrumb" className="dr-meta-row">
-          <Link
-            href="/materi"
-            className="font-medium hover:underline"
-            style={{ color: "var(--dr-forest)" }}
-          >
-            Katalog materi
-          </Link>
-          <span aria-hidden="true">/</span>
-          <span>{sys.name}</span>
-        </nav>
-
-        <div className="flex flex-wrap items-baseline justify-between gap-3">
-          <h1 className="font-editorial text-3xl leading-[1.15] tracking-tight sm:text-4xl">
-            {sys.name}
-          </h1>
-          <p className="dr-meta-row dr-tabular">
-            <span>{sys.lessons.length} submateri</span>
-            <span aria-hidden="true">·</span>
-            <span>{stageLabel}</span>
-          </p>
-        </div>
-      </header>
+    <div className="space-y-6">
+      <nav aria-label="Breadcrumb" className="dr-meta-row pt-2">
+        <Link
+          href="/materi"
+          className="font-medium hover:underline"
+          style={{ color: "var(--dr-forest)" }}
+        >
+          Materi
+        </Link>
+        <span aria-hidden="true">/</span>
+        <span>{sys.name}</span>
+      </nav>
 
       {sys.landingHtml && (
         <section aria-label={`Catatan pengantar dan peta kompetensi ${sys.name}`}>
