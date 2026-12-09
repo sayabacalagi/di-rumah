@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { syncUserDominionMembership } from "@/lib/communities/dominion";
 import { createClient } from "@/lib/supabase/server";
 
 const updateProfileSchema = z.object({
@@ -90,6 +91,8 @@ export async function PATCH(req: Request) {
       },
       { onConflict: "user_id,mode" }
     );
+
+    await syncUserDominionMembership(user.id, academicAffiliation);
 
     return NextResponse.json({ ok: true });
   } catch {

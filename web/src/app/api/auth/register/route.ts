@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { handleToInternalEmail, registerSchema } from "@/lib/auth/handle";
+import { syncUserDominionMembership } from "@/lib/communities/dominion";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export async function POST(req: Request) {
@@ -95,6 +96,7 @@ export async function POST(req: Request) {
       }),
       admin.from("user_settings").insert({ user_id: uid }),
       admin.from("notification_preferences").insert({ user_id: uid }),
+      syncUserDominionMembership(uid, academicAffiliation),
     ]);
 
     const supabase = await createClient();

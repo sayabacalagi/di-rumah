@@ -12,6 +12,7 @@ const CATEGORY_ORDER = [
   "specialty",
   "research",
   "general",
+  "dominion",
 ] as const;
 
 const CAT_LABEL: Record<string, string> = {
@@ -22,6 +23,7 @@ const CAT_LABEL: Record<string, string> = {
   specialty: "Spesialis",
   research: "Riset",
   general: "Umum",
+  dominion: "Dominion",
 };
 
 interface CommunityRow {

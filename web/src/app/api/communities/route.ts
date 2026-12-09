@@ -5,7 +5,7 @@ import { createAdminClient, createClient } from "@/lib/supabase/server";
 const createCommunitySchema = z.object({
   name: z.string().trim().min(3, "Nama komunitas minimal 3 karakter.").max(100),
   category: z
-    .enum(["faculty", "study_group", "specialty", "research", "exam_prep", "case_discussion", "general"])
+    .enum(["faculty", "study_group", "specialty", "research", "exam_prep", "case_discussion", "general", "dominion",])
     .default("study_group"),
   description: z.string().trim().max(1000).optional().default(""),
   visibility: z.enum(["public", "restricted", "private"]).default("public"),
