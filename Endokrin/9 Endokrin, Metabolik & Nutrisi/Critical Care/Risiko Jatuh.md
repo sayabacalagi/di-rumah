@@ -1,3 +1,9 @@
+---
+title: "Risiko Jatuh"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Risiko Jatuh
 
 ### Tujuan (3x24 jam):

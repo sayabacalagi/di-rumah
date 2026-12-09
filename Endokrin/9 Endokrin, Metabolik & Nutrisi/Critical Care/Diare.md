@@ -1,3 +1,9 @@
+---
+title: "Diare"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Diare
 
 Tujuan (setelah intervensi 2 jam):

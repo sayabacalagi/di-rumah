@@ -17,4 +17,3 @@ Perhatian: Tes ini tidak spesifik karena banyak kondisi lain yang dapat menyebab
 
 ![image.png](The%20Painful%20Arc%20Drop%20Arm%20Test,%20Supraspinatus%20(Arm%20/image.png)
 
-![image.png](The%20Painful%20Arc%20Drop%20Arm%20Test,%20Supraspinatus%20(Arm%20/image%201.png)

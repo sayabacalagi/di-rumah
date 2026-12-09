@@ -58,7 +58,7 @@ Dasar interpretasi:
 
 ### Paper 2
 
-![image.png](Tugas%20ECG%20EKG/image%201.png)
+
 
 - ST depresi di V2-V6
 - PR interval: 12ms
@@ -115,7 +115,7 @@ Dasar interpretasi:
 
 ### Paper 3
 
-![image.png](Tugas%20ECG%20EKG/image%202.png)
+
 
 **V2 dan V6:**
 
@@ -183,7 +183,7 @@ $$
 
 ### Paper 4
 
-![image.png](Tugas%20ECG%20EKG/image%203.png)
+
 
 - PR interval: 6ms
 
@@ -229,7 +229,7 @@ Dasar interpretasi:
 
 ### Paper 5
 
-![image.png](Tugas%20ECG%20EKG/image%204.png)
+
 
 **V2 dan V6:**
 

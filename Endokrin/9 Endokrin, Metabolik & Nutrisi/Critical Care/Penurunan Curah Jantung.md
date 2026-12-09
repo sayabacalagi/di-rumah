@@ -1,3 +1,9 @@
+---
+title: "Penurunan Curah Jantung"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Penurunan Curah Jantung
 
 ### Tujuan (2 jam post-intervensi):

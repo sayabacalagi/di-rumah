@@ -1,3 +1,9 @@
+---
+title: "Gangguan Pertukaran Gas"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Gangguan Pertukaran Gas
 
 ### Tujuan (2 jam post-intervensi)

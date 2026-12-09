@@ -1,3 +1,9 @@
+---
+title: "Gangguan Sirkulasi Spontan"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Gangguan Sirkulasi Spontan
 
 Tujuan (setelah intervensi 2 jam):

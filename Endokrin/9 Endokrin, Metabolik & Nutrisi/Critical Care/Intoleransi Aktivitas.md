@@ -1,3 +1,9 @@
+---
+title: "Intoleransi Aktivitas"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Intoleransi Aktivitas
 
 Setelah dilakukan intervensi keperawatan selama 2 jam, intoleransi aktivitas menunjukkan peningkatan dengan kriteria hasil:

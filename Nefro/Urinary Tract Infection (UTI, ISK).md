@@ -8,6 +8,13 @@ quiz: "Pre-Postest Urinary Tract Infection (UTI, ISK)"
 
 # Urinary Tract Infection (UTI, ISK)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **ISK bawah (sistitis)** dan **ISK atas (pielonefritis akut)** serta memisahkan **ISK tanpa komplikasi** dari **ISK komplikata**.
+2. Menginterpretasikan pemeriksaan dipstik urin, sedimen mikroskopis (*WBC casts*), dan indikasi kultur urin.
+3. Memilih antibiotik empiris lini pertama yang rasional termasuk tata laksana khusus pada **ibu hamil** dan **bakteriuria asimtomatik**.
+
 | Aspect | Uncomplicated UTI | Complicated UTI |
 | --- | --- | --- |
 | Definition | Simple bacterial infection of the bladder without underlying complications | UTIs with increased risk of treatment failure due to complicating factors |

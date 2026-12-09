@@ -14,6 +14,14 @@ tags:
   - fisiologi-ginjal
 quiz: "Pre-Postest Tentang Ginjal"
 ---
+
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan struktur sawar filtrasi glomerulus, segmen nefron, serta lokasi utama transporter (**SGLT2, NKCC2, NCC, ENaC, AQP2**).
+2. Memahami mekanisme regulasi hemodinamik ginjal (**umpan balik tubuloglomerular, Angiotensin II, prostaglandin**) dan fungsi endokrin ginjal (**EPO, kalsitriol, renin**).
+3. Menghubungkan mekanisme kerja golongan diuretik dan kelainan tubulopati herediter (**Bartter, Gitelman, Liddle**) dengan lokasi targetnya di nefron.
+
 ## Pendahuluan
 Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstraseluler, tonisitas plasma, keseimbangan elektrolit, status asam–basa, serta ekskresi sisa metabolisme melalui integrasi filtrasi glomerulus, reabsorpsi tubulus, dan sekresi tubulus. Aliran darah ginjal menerima **~20% dari curah jantung** ($\sim 1.000\text{ mL/menit}$), dengan **fraksi filtrasi** (*filtration fraction* = $\text{GFR} / \text{Renal Plasma Flow}$) sekitar **20%** ke dalam ruang Bowman.
 

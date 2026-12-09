@@ -31,7 +31,7 @@ Pemahaman yang baik tentang saraf kranial I dan cara pemeriksaannya sangat penti
 4. Parosmia: Persepsi bau yang terdistorsi
 5. Fantosmia: Persepsi bau yang tidak ada |
 
-![image.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/image.png)
+/image.png)
 
 Catatan: Disfungsi olfaktori dapat mengindikasikan berbagai kondisi, termasuk infeksi saluran napas atas, trauma kepala, penyakit neurodegeneratif, atau gangguan endokrin. Evaluasi lebih lanjut mungkin diperlukan jika ditemukan abnormalitas.
 
@@ -65,7 +65,7 @@ Catatan: Disfungsi olfaktori dapat mengindikasikan berbagai kondisi, termasuk in
 ·Refleks pupil cahaya tidak langsung
 ·Refleks akomodasi |
 
-![Screenshot 2024-10-19 at 13.09.36.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.09.36.png)
+/Screenshot_2024-10-19_at_13.09.36.png)
 
 **III (Okulomotor), IV (Trochlearis), VI (Abducen)**
 
@@ -96,9 +96,9 @@ VI (Abducen):
 • Refleks cahaya kornea | • Pergerakan Bola Mata: Pemeriksa memegang pensil, membentuk huruf "H", pasien mengikuti dengan gerakan mata (fokus pada gerakan ke bawah dan ke dalam) | • Pergerakan Bola Mata: Pemeriksa memegang pensil, membentuk huruf "H", pasien mengikuti dengan gerakan mata (fokus pada gerakan lateral)
 • Tes penutupan mata (Cover test) |
 
-![Screenshot 2024-10-19 at 13.27.17.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.27.17.png)
+/Screenshot_2024-10-19_at_13.27.17.png)
 
-![Screenshot 2024-09-24 at 18.15.43.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-09-24_at_18.15.43.png)
+/Screenshot_2024-09-24_at_18.15.43.png)
 
 **V (Trigeminus)**
 
@@ -131,7 +131,7 @@ Penting untuk menilai sensasi wajah secara bilateral dan membandingkannya.
   - Masseter
 • Tes tambahan: Jaw jerk |
 
-![Screenshot 2024-10-19 at 13.32.16.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.32.16.png)
+/Screenshot_2024-10-19_at_13.32.16.png)
 
 **VII (Facialis)**
 
@@ -161,7 +161,7 @@ Pemeriksaan saraf fasialis meliputi evaluasi fungsi motorik otot-otot wajah dan 
 ·Menyeringai
 ·Chvostek's sign: Penekanan pada 2/3 sudut bibir dan zygomatic arch |
 
-![Screenshot 2024-10-19 at 13.47.30.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.47.30.png)
+/Screenshot_2024-10-19_at_13.47.30.png)
 
 **VIII (Vestibulo-Choclearis)**
 
@@ -193,7 +193,7 @@ audiometry | • Tes Romberg:
   - Satu kaki maju, tangan disilangkan di dada
 • Tes Unterberger |
 
-![Screenshot 2024-10-19 at 13.59.47.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.59.47.png)
+/Screenshot_2024-10-19_at_13.59.47.png)
 
 **IX (Glossofaringeus) dan X (Vagus)**
 
@@ -220,7 +220,7 @@ Pemeriksaan kedua saraf ini meliputi evaluasi kualitas suara, kemampuan menelan,
 · Kedudukan Palatum Mole, Arkus Faring, dan Uvula
 · Gag-reflex |
 
-![Screenshot 2024-10-19 at 14.07.25.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.07.25.png)
+/Screenshot_2024-10-19_at_14.07.25.png)
 
 **XI (Accesorius)**
 
@@ -247,7 +247,7 @@ Pemeriksaan saraf accessorius melibatkan evaluasi kekuatan otot SCM dan trapeziu
 · Pemeriksa mendorong dagu kiri ke kanan
 · Pasien menahan |
 
-![Screenshot 2024-10-19 at 14.12.06.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.12.06.png)
+/Screenshot_2024-10-19_at_14.12.06.png)
 
 **XII (Hipoglossus)**
 
@@ -275,6 +275,6 @@ Pemeriksaan saraf hipoglosus melibatkan evaluasi pergerakan lidah, seperti yang 
   - Gerakkan ke kanan
   - Julurkan |
 
-![Screenshot 2024-10-19 at 14.15.52.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.15.52.png)
+/Screenshot_2024-10-19_at_14.15.52.png)
 
 Catatan: Untuk pemeriksaan lebih lanjut, lakukan inspeksi Postur, Habitus, dan Gerakan Involunter, serta periksa Trofi dan Tonus (Pasif dan Aktif) pada Lengan dan Tungkai.

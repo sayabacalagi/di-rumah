@@ -1,3 +1,9 @@
+---
+title: "Ansietas"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Ansietas
 
 ### Tujuan (setelah 2 jam intervensi)

@@ -28,4 +28,4 @@
 
 kunjaw
 
-![Screenshot 2025-05-29 at 22.29.06.png](Geriatric%20Depression%20Scale%20(GDS-15)/Screenshot_2025-05-29_at_22.29.06.png)
+/Screenshot_2025-05-29_at_22.29.06.png)

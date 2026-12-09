@@ -1,3 +1,9 @@
+---
+title: "Risiko Perfusi Miokard Tidak Efektif"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Risiko Perfusi Miokard Tidak Efektif
 
 Setelah dilakukan intervensi keperawatan selama 2 jam, perfusi miokard membaik dengan kriteria hasil:

@@ -65,7 +65,7 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
 
 ![image.png](Pelayanan%20Kamar%20Operasi/image.png)
 
-![image.png](Pelayanan%20Kamar%20Operasi/image%201.png)
+
 
 ---
 

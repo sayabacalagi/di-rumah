@@ -1,3 +1,9 @@
+---
+title: "Pola Napas Tidak Efektif"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Pola Napas Tidak Efektif
 
 ### Evaluasi (setelah 2 jam perawatan)

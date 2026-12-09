@@ -23,6 +23,7 @@ export interface ServerQuizQuestion {
   question: string;
   options: Record<string, string>;
   answer: string;
+  explanation?: string;
 }
 
 export interface PublicQuizQuestion {
@@ -281,11 +282,103 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
     text = text.replace(`@@LNK${idx}@@`, htmlTag);
   });
 
+  text = text.replace(/@@BR@@/g, "<br />");
   return replaceBrotyKaomoji(text);
 }
 
+function renderMermaidBlock(rawBlock: string): string {
+  const cleanLines = rawBlock
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^(flowchart|graph)\s+(TD|TB|LR|RL|BT)\b/i.test(l));
+
+  const steps: { from: string; edge?: string; to: string }[] = [];
+  const labelMap = new Map<string, string>();
+
+  const extractNode = (token: string): { id: string; label: string } => {
+    const t = token.trim();
+    const m = t.match(/^([A-Za-z0-9_-]+)\s*(?:\[([^\]]+)\]|\(([^)]+)\)|\{([^}]+)\}|"([^"]+)")$/);
+    if (m) {
+      const id = m[1];
+      const lbl = (m[2] || m[3] || m[4] || m[5] || id).trim();
+      labelMap.set(id, lbl);
+      return { id, label: lbl };
+    }
+    const idOnly = t.replace(/[^A-Za-z0-9_-]/g, "");
+    return { id: idOnly || t, label: labelMap.get(idOnly) || t };
+  };
+
+  for (const line of cleanLines) {
+    const edgeMatch = line.match(/^(.+?)\s*(?:--\s*\|([^|]+)\|\s*-->|--+>|-\.->|---+)\s*(.+)$/);
+    if (edgeMatch) {
+      const a = extractNode(edgeMatch[1]);
+      const edge = edgeMatch[2]?.trim();
+      const b = extractNode(edgeMatch[3]);
+      steps.push({ from: a.label, edge, to: b.label });
+    } else {
+      extractNode(line);
+    }
+  }
+
+  if (steps.length > 0) {
+    const itemsHtml = steps
+      .map(
+        (st, idx) =>
+          `<li class="flex flex-wrap items-center gap-2 rounded-lg border border-black/10 bg-black/[0.02] px-3 py-2 text-xs"><span class="font-semibold text-[var(--dr-forest)]">${idx + 1}.</span><span class="font-medium">${escapeHtml(st.from)}</span>${st.edge ? `<span class="rounded bg-amber-500/15 px-1.5 py-0.5 text-[11px] font-medium text-amber-900">${escapeHtml(st.edge)}</span>` : ""}<span aria-hidden="true">→</span><span class="font-medium">${escapeHtml(st.to)}</span></li>`
+      )
+      .join("");
+    return `<div class="dr-mermaid-wrap my-5 rounded-xl border border-black/10 bg-black/[0.015] p-4"><p class="mb-2.5 text-[11px] font-bold uppercase tracking-wider text-[var(--dr-muted)]">Alur Diagram Klinis</p><ol class="space-y-1.5">${itemsHtml}</ol></div>`;
+  }
+
+  return `<div class="dr-mermaid-wrap my-5 rounded-xl border border-black/10 bg-black/[0.015] p-4"><p class="mb-2 text-[11px] font-bold uppercase tracking-wider text-[var(--dr-muted)]">Diagram</p><pre class="overflow-x-auto text-xs leading-relaxed"><code>${escapeHtml(rawBlock.trim())}</code></pre></div>`;
+}
+
+function normalizeBrokenNotionTables(md: string): string {
+  // inlineTableSplit: pecah baris tabel Notion yang seluruh barisnya menempel dalam 1 baris
+  const preExpanded = md
+    .replace(/\r\n/g, "\n")
+    .replace(/\|\s*\|\s*(?=(?:[-:]{2,}\s*\|)+)/g, "|\n| ")
+    .replace(/((?:\|\s*[-:]{2,}\s*)+\|)\s*\|/g, "$1\n|");
+  const rawLines = preExpanded.split("\n");
+  const out: string[] = [];
+  let i = 0;
+
+  while (i < rawLines.length) {
+    const trimmed = rawLines[i].trim();
+    // Deteksi baris tabel yang terbuka dengan '|' tetapi belum ditutup '|' (sel multi-baris Notion)
+    if (trimmed.startsWith("|") && !trimmed.endsWith("|")) {
+      const buf = [trimmed];
+      let j = i + 1;
+      let closed = false;
+      while (j < rawLines.length && j - i <= 50) {
+        const nxt = rawLines[j].trim();
+        if (/^(#{1,4}\s|```|---+$)/.test(nxt)) break;
+        if (!nxt) {
+          j++;
+          continue;
+        }
+        buf.push(nxt);
+        if (nxt.endsWith("|")) {
+          closed = true;
+          j++;
+          break;
+        }
+        j++;
+      }
+      if (closed) {
+        out.push(buf.join(" @@BR@@ "));
+        i = j;
+        continue;
+      }
+    }
+    out.push(rawLines[i]);
+    i++;
+  }
+  return out.join("\n");
+}
+
 function mdToHtml(md: string, imgMap: Map<string, string>): string {
-  const lines = md.replace(/\r\n/g, "\n").split("\n");
+  const lines = normalizeBrokenNotionTables(md).split("\n");
   const out: string[] = [];
   let i = 0;
 
@@ -293,6 +386,18 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
     const stripped = lines[i].trim();
     if (!stripped) {
       i++;
+      continue;
+    }
+
+    if (/^```mermaid\b/i.test(stripped)) {
+      i++;
+      const mLines: string[] = [];
+      while (i < lines.length && !/^```\s*$/.test(lines[i].trim())) {
+        mLines.push(lines[i]);
+        i++;
+      }
+      if (i < lines.length) i++;
+      out.push(renderMermaidBlock(mLines.join("\n")));
       continue;
     }
 
@@ -349,7 +454,7 @@ function mdToHtml(md: string, imgMap: Map<string, string>): string {
     if (
       stripped.includes("|") &&
       i + 1 < lines.length &&
-      /^\|?[\s:-]+\|[\s|:-]+$/.test(lines[i + 1].trim())
+      /^\|(?:\s*:?-{2,}:?\s*\|)+$/.test(lines[i + 1].trim())
     ) {
       const headers = stripped
         .replace(/^\||\|$/g, "")
@@ -482,10 +587,15 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
   const ansBlock = splitParts[1] ?? "";
 
   const answers = new Map<number, string>();
-  const ansRegex = /^\s*(\d+)\.\s*([A-Ea-e])\b/gm;
+  const explMap = new Map<number, string>();
+  const ansRegex = /^\s*(\d+)\.\s*([A-Ea-e])\b(?:\s*[—–:-]\s*(.+))?$/gm;
   let m: RegExpExecArray | null;
   while ((m = ansRegex.exec(ansBlock)) !== null) {
-    answers.set(Number(m[1]), m[2].toUpperCase());
+    const qn = Number(m[1]);
+    answers.set(qn, m[2].toUpperCase());
+    if (m[3] && m[3].trim()) {
+      explMap.set(qn, formatInline(m[3].trim(), imgMap));
+    }
   }
 
   const questions: ServerQuizQuestion[] = [];
@@ -506,6 +616,7 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
         question: formatInline(qm[2], imgMap),
         options: {},
         answer: answers.get(qnum) ?? "A",
+        explanation: explMap.get(qnum),
       };
       continue;
     }
@@ -513,6 +624,12 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
     const cleanedOptLine = s
       .replace(/^\*\*([A-Ea-e]\.\s+.+?)\*\*$/, "$1")
       .replace(/^__([A-Ea-e]\.\s+.+?)__$/, "$1");
+    const em = s.match(/^(?:\*\*)?(?:Pembahasan|Penjelasan|Rationale):?(?:\*\*)?\s*(.+)$/i);
+    if (em && curr) {
+      curr.explanation = formatInline(em[1].trim(), imgMap);
+      continue;
+    }
+
     const om = cleanedOptLine.match(/^([A-Ea-e])\.\s+(.+)$/);
     if (om && curr) {
       const noBoldRaw = om[2]
@@ -688,6 +805,9 @@ function loadAllSystemsInternal(): InternalSystem[] {
       } else {
         const raw = fs.readFileSync(f, "utf-8");
         const { meta, body } = parseFrontmatter(raw);
+        if (String(meta.draft ?? "").toLowerCase() === "true") {
+          continue;
+        }
         const title = typeof meta.title === "string" && meta.title ? meta.title : stem;
         const relDir = path.relative(folderPath, path.dirname(f));
         rawLessons.push({

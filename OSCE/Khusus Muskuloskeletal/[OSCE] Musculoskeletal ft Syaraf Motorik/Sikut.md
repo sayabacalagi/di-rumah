@@ -24,7 +24,7 @@ Tulang-tulang ini membentuk tiga persendian berbeda yang bekerja bersama:
 
 Stabilitas sendi siku didukung oleh ligamen kuat yang terletak di kedua sisi siku.
 
-![image.png](Sikut/image%201.png)
+
 
 ### Ligamen Kolateral Ulnar (UCL)
 

@@ -1,3 +1,9 @@
+---
+title: "Retensi Urin"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Retensi Urin
 
 ### Tujuan (Setelah Intervensi 2 Jam)

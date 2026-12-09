@@ -1,3 +1,9 @@
+---
+title: "Hipervolemia"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Hipervolemia
 
 ### Tujuan (setelah intervensi 2 jam)

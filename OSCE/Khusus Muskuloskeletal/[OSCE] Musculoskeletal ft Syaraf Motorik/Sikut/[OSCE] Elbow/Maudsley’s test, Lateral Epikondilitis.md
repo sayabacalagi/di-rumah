@@ -1,3 +1,9 @@
+---
+title: "Maudsley’s test, Lateral Epikondilitis"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Maudsley’s test, Lateral Epikondilitis
 
 - Pemeriksa memberikan tahanan pada jari ketiga pasien saat melakukan ekstensi

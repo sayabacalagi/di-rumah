@@ -6,6 +6,8 @@ import { createAdminClient, createClient } from "@/lib/supabase/server";
 const submitSchema = z.object({
   systemSlug: z.string().min(1),
   lessonSlug: z.string().min(1),
+  lessonTitle: z.string().trim().max(180).optional(),
+  systemName: z.string().trim().max(120).optional(),
   mode: z.enum(["pretest", "posttest"]),
   answers: z.record(z.string(), z.string()),
   timedOut: z.boolean().default(false),
@@ -20,7 +22,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Payload kuis tidak valid." }, { status: 400 });
     }
 
-    const { systemSlug, lessonSlug, mode, answers, timedOut, durationSec } = parsed.data;
+    const { systemSlug, lessonSlug, lessonTitle, systemName, mode, answers, timedOut, durationSec } = parsed.data;
     const questions = getServerQuizAnswers(systemSlug, lessonSlug);
     if (!questions || questions.length === 0) {
       return NextResponse.json({ ok: false, error: "Bank soal tidak ditemukan." }, { status: 404 });
@@ -29,10 +31,12 @@ export async function POST(req: Request) {
     let correct = 0;
     const wrongNums: number[] = [];
     const answerKey: Record<number, string> = {};
+    const explanationMap: Record<number, string> = {};
     const normalizedAnswers: Record<string, string> = {};
 
     for (const q of questions) {
       answerKey[q.num] = q.answer;
+      if (q.explanation) explanationMap[q.num] = q.explanation;
       const chosen = String(answers[String(q.num)] ?? "").toUpperCase();
       if (chosen) normalizedAnswers[String(q.num)] = chosen;
       if (chosen === q.answer) {
@@ -50,6 +54,7 @@ export async function POST(req: Request) {
     let saved = false;
     let alreadyLocked = false;
     let pointsEarned = 0;
+    let autoPostedToFeed = false;
 
     let finalScore = score;
     let finalCorrect = correct;
@@ -178,6 +183,44 @@ export async function POST(req: Request) {
                 });
                 pointsEarned += Number(p3 ?? 0);
               }
+              // Auto-publish hasil Posttest pertama ke Feed sebagai kartu pencapaian
+              try {
+                const { data: prof } = await admin
+                  .from("profiles")
+                  .select("default_identity_mode")
+                  .eq("id", user.id)
+                  .maybeSingle();
+
+                const identityMode =
+                  prof?.default_identity_mode === "professional" ||
+                  prof?.default_identity_mode === "anonymous"
+                    ? prof.default_identity_mode
+                    : "pseudonymous";
+
+                const finalTitle = lessonTitle && lessonTitle.length > 0 ? lessonTitle : lessonSlug;
+                const finalSystem = systemName && systemName.length > 0 ? systemName : systemSlug;
+                const prePart =
+                  typeof existing?.pretest_score === "number"
+                    ? ` (Pretest ${existing.pretest_score}%)`
+                    : "";
+                const autoContent = `Menuntaskan materi "${finalTitle}" pada blok ${finalSystem} dengan skor Posttest ${score}% (${correct}/${total} benar)${prePart}.`;
+
+                const { error: postErr } = await admin.from("posts").insert({
+                  author_id: user.id,
+                  identity_mode: identityMode,
+                  is_anonymous: identityMode === "anonymous",
+                  post_type: "achievement",
+                  medical_label: "community_discussion",
+                  content: autoContent,
+                  reference_meta: { source: `Modul ${finalSystem} — ${finalTitle}`, moduleSlug: fullSlug },
+                });
+
+                if (!postErr) {
+                  autoPostedToFeed = true;
+                }
+              } catch {
+                // Jangan gagalkan submit kuis bila auto-post feed gagal
+              }
             }
           } catch {
             // Diabaikan bila fungsi SQL 0005 belum terpasang
@@ -197,7 +240,9 @@ export async function POST(req: Request) {
       saved,
       alreadyLocked,
       pointsEarned,
+      autoPostedToFeed,
       correctAnswers: mode === "posttest" ? answerKey : undefined,
+      explanations: mode === "posttest" && Object.keys(explanationMap).length > 0 ? explanationMap : undefined,
     });
   } catch {
     return NextResponse.json({ ok: false, error: "Gagal menilai kuis di server." }, { status: 500 });

@@ -111,18 +111,18 @@ D. Kejadian Nyaris Cedera (KNC) — cukup evaluasi bulanan biasa
 E. Efek samping obat wajar — tidak perlu dilaporkan
 
 **Kunci Jawaban:**
-1. C
-2. B
-3. B
-4. B
-5. B
-6. B
-7. B
-8. B
-9. A
-10. B
-11. B
-12. B
-13. A
-14. C
-15. C
+1. C — Terdapat 6 Sasaran Keselamatan Pasien (SKP / IPSG) internasional yang menjadi standar wajib akreditasi rumah sakit.
+2. B — SKP 1 mewajibkan verifikasi aktif minimal 2 identitas spesifik pasien (mis. Nama Lengkap & Tanggal Lahir / No. RM), dan melarang penggunaan nomor kamar atau tempat tidur sebagai identitas.
+3. B — SBAR (Situation, Background, Assessment, Recommendation) adalah kerangka komunikasi terstruktur standar untuk serah terima pasien dan pelaporan kondisi kritis.
+4. B — Obat dengan tampilan kemasan atau bunyi nama yang mirip sehingga rawan tertukar disebut LASA (Look-Alike Sound-Alike) atau NORUM.
+5. B — Elektrolit pekat (seperti KCl 7,46%) berisiko henti jantung fatal bila disuntikkan langsung, sehingga tidak boleh disimpan bebas di ruang perawatan biasa dan wajib dilabel high-alert + double check.
+6. B — Surgical Safety Checklist WHO terdiri dari 3 fase berurutan: Sign In (sebelum induksi anestesi), Time Out (tepat sebelum insisi kulit), dan Sign Out (sebelum pasien keluar kamar operasi).
+7. B — Penandaan lokasi operasi (site marking) wajib dilakukan oleh dokter operator yang akan melakukan tindakan saat pasien masih sadar dan terlibat sebelum masuk kamar operasi.
+8. B — Kebersihan tangan (hand hygiene) sesuai 5 Momen WHO merupakan intervensi paling dasar dan efektif untuk mencegah infeksi terkait pelayanan kesehatan (SKP 5).
+9. A — Morse Fall Scale digunakan untuk skrining risiko jatuh pasien dewasa rawat inap, sedangkan Humpty Dumpty Scale digunakan pada pasien anak.
+10. B — Instruksi verbal/telepon wajib menggunakan prosedur TBAK (Tulis, Baca ulang, Konfirmasi) dan diverifikasi tanda tangan dokter dalam 24 jam untuk mencegah kesalahan dengar.
+11. B — Identifikasi aktif sebelum transfusi mengharuskan petugas meminta pasien menyebutkan nama lengkap dan tanggal lahirnya, lalu mencocokkan dengan gelang, kantong darah, dan rekam medis bersama petugas kedua.
+12. B — Tall Man Lettering menonjolkan huruf kapital pada suku kata pembeda obat LASA (mis. doBUTamine vs doPamine) untuk menurunkan risiko salah ambil secara visual.
+13. A — Pencegahan jatuh (SKP 6) meliputi penanda risiko jatuh (gelang kuning), posisi tempat tidur rendah dengan roda terkunci, pagar pengaman sesuai indikasi, pencahayaan cukup, dan bel mudah dijangkau.
+14. C — Insiden yang sudah terjadi tetapi berhasil dicegah sebelum sampai ke pasien disebut Kejadian Nyaris Cedera (KNC / Near Miss).
+15. C — Operasi pada sisi/lokasi yang salah adalah Kejadian Sentinel yang wajib dilaporkan segera dan diinvestigasi menyeluruh dengan Root Cause Analysis (RCA) maksimal dalam 45 hari.

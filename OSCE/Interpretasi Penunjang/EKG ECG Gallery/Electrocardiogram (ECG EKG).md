@@ -18,7 +18,7 @@ Elektrokardiogram (EKG atau ECG) adalah alat diagnostik non-invasif yang merekam
 | Miokardium kerja | - Potensial membran istirahat sejati
 - Fungsi kontraktil | Dinding atrium dan ventrikel | Kontraksi dan pemompaan darah |
 
-![image.png](Electrocardiogram%20(ECG%20EKG)/image.png)
+/image.png)
 
 [https://www.google.com/url?sa=i&url=https://www.youtube.com/watch?v=RYZ4daFwMa8&psig=AOvVaw2IzAfNQKLI5poFPmzen-Cw&ust=1728476562412000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNi9mq3j_ogDFQAAAAAdAAAAABAQ](https://www.google.com/url?sa=i&url=https://www.youtube.com/watch?v=RYZ4daFwMa8&psig=AOvVaw2IzAfNQKLI5poFPmzen-Cw&ust=1728476562412000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCNi9mq3j_ogDFQAAAAAdAAAAABAQ)
 
@@ -34,7 +34,7 @@ Elektrokardiogram (EKG atau ECG) adalah alat diagnostik non-invasif yang merekam
 | Sadapan Anggota Gerak | Bipolar standar (I, II, III) dan unipolar augmentasi (aVL, aVF, aVR) |
 | Sadapan Prekordial | V1 hingga V6 |
 
-![*The conventional 12-lead ECG uses ten wires*](Electrocardiogram%20(ECG%20EKG)/image%201.png)
+/image%201.png)
 
 *The conventional 12-lead ECG uses ten wires*
 
@@ -45,9 +45,9 @@ Elektrokardiogram (EKG atau ECG) adalah alat diagnostik non-invasif yang merekam
 | Kaki Kiri (LL) | Hijau |
 | Kaki Kanan (RL) | Hitam |
 
-![image.png](Electrocardiogram%20(ECG%20EKG)/image%202.png)
+/image%202.png)
 
-![image.png](Electrocardiogram%20(ECG%20EKG)/4920202d-1a17-43d9-b4d0-60a4ff869009.png)
+/4920202d-1a17-43d9-b4d0-60a4ff869009.png)
 
 EKG merekam aktivitas listrik jantung pada kertas elektrokardiograf. Prinsip dasarnya melibatkan pengukuran gaya elektromagnetik dengan besaran dan arah.
 
@@ -82,7 +82,7 @@ EKG merekam aktivitas listrik jantung pada kertas elektrokardiograf. Prinsip das
 
 ***—  Gunakan metode "Angle de Louis" untuk penempatan yang tepat***
 
-![image.png](Electrocardiogram%20(ECG%20EKG)/image%203.png)
+/image%203.png)
 
 ## Komplikasi
 

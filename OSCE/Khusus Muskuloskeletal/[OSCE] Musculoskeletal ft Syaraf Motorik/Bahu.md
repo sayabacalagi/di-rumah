@@ -23,7 +23,7 @@ Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan
 
 🐱
 
-![image.png](Bahu/image%201.png)
+
 
 ### **Labrum Glenoid:**
 
@@ -35,7 +35,7 @@ Struktur fibrokartilago berbentuk cincin yang mengelilingi tepi soket glenoid. B
 
 🐱
 
-![image.png](Bahu/image%202.png)
+
 
 ### Ligamen Glenohumeral (GHL) — Soket Glenoid & Humerus
 
@@ -48,7 +48,7 @@ Ini adalah tiga penebalan pada bagian depan kapsul yang bertindak seperti penaha
 
 🐱
 
-![image.png](Bahu/image%203.png)
+
 
 ### Grup Ligamen pada Sendi Separasi Bahu (CC-AC) — Klavikula & Friends
 
@@ -67,7 +67,7 @@ Ini adalah penstabil **paling kuat** untuk sendi AC. Ligamen ini terdiri dari 
 
 🐱
 
-![image.png](Bahu/image%204.png)
+
 
 ### Grup Ligamen dan Struktur Penjaga Stabilitas GHL (CA-CH) - Korakodeus & Friends
 
@@ -81,7 +81,7 @@ Ini adalah penstabil **paling kuat** untuk sendi AC. Ligamen ini terdiri dari 
 - **Lokasi:** Menghubungkan prosesus coracoideus ke humerus.
 - **Fungsi Utama:** Memberikan dukungan di bagian atas sendi dan membantu menahan berat lengan melawan gravitasi.
 
-![image.png](Bahu/image%205.png)
+
 
 ### **Rotator Cuff:**
 

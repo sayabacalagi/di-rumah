@@ -1,3 +1,9 @@
+---
+title: "Speed Palm-up Straight Arm test, Biceps tendon"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Speed/Palm-up/Straight Arm test, Biceps tendon
 
 Cara melakukan Tes Speed:

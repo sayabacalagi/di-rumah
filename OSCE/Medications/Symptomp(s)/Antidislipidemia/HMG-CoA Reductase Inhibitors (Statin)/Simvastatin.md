@@ -1,3 +1,9 @@
+---
+title: "Simvastatin"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Simvastatin
 
 **Simvastatin Dosis Maksimum (80 mg):**

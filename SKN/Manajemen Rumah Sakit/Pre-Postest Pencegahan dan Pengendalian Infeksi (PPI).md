@@ -111,18 +111,18 @@ D. Cukup membersihkan permukaan ruangan dengan air hangat tanpa disinfektan
 E. Menggunakan stetoskop yang sama bergantian ke semua pasien tanpa dibersihkan
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. A
-4. B
-5. A
-6. B
-7. C
-8. B
-9. A
-10. B
-11. B
-12. A
-13. B
-14. B
-15. B
+1. A — Program PPI bertujuan mencegah dan menurunkan angka kejadian infeksi terkait pelayanan kesehatan (HAIs) guna melindungi pasien, tenaga kesehatan, dan pengunjung.
+2. B — Kewaspadaan isolasi modern terdiri dari dua lapis: Kewaspadaan Standar (diterapkan ke semua pasien) dan Kewaspadaan Berdasarkan Transmisi (tambahan sesuai jalur penularan).
+3. A — Cuci tangan dengan sabun dan air mengalir (40–60 detik) wajib dilakukan bila tangan tampak kotor/terkena cairan tubuh, setelah dari toilet, atau setelah kontak dengan pasien infeksi spora seperti C. difficile (alkohol tidak membunuh spora).
+4. B — Tiga kategori Kewaspadaan Berdasarkan Transmisi adalah transmisi Kontak (Contact), Droplet, dan Udara (Airborne).
+5. A — Tuberkulosis paru aktif, campak (measles), dan varisela menular lewat nuklei droplet di udara (< 5 mikron) sehingga memerlukan ruang isolasi tekanan negatif dan respirator N95.
+6. B — Untuk mencegah luka tusuk jarum (needlestick injury), jarum bekas tidak boleh ditutup ulang (no recapping) dan harus langsung dibuang ke wadah tahan tusuk (safety box).
+7. C — Menurut Klasifikasi Spaulding, peralatan kritis yang menembus jaringan steril atau sistem vaskular wajib melalui sterilisasi untuk memusnahkan seluruh mikroorganisme termasuk spora.
+8. B — Di fasilitas kesehatan Indonesia, kantong plastik kuning digunakan untuk limbah infeksius, hitam untuk domestik, ungu untuk sitotoksik, dan cokelat untuk limbah kimia/farmasi.
+9. A — Empat jenis HAIs utama yang wajib disurveilans oleh tim PPI adalah CAUTI (kateter urin), CLABSI (kateter vena sentral), VAP (ventilator), dan IDO/SSI (daerah operasi).
+10. B — Etika batuk/bersin yang benar adalah menutup mulut dan hidung dengan tisu sekali pakai atau lengan atas bagian dalam, segera membuang tisu, mencuci tangan, dan memakai masker bila sedang sakit.
+11. B — Melepas APD dimulai dari komponen paling terkontaminasi: sarung tangan → pelindung mata/wajah → gaun → masker/respirator (di luar ruangan) disertai kebersihan tangan.
+12. A — VAP Bundle berbasis bukti meliputi elevasi kepala tempat tidur 30°–45°, kebersihan rongga mulut berkala, evaluasi harian penghentian sedasi & kesiapan ekstubasi, serta kebersihan tangan ketat.
+13. B — Pertolongan pertama luka tusuk jarum adalah mencuci dengan sabun dan air mengalir tanpa memeras luka, segera melapor ke PPI/K3RS untuk tes serologi sumber/petugas, dan memulai PEP secepatnya (< 72 jam untuk HIV).
+14. B — SSI Bundle praoperatif mencakup penggunaan clipper bila rambut perlu dirapikan (bukan silet), antibiotik profilaksis IV 30–60 menit sebelum insisi, normotermia, kontrol glukosa, dan antisepsis kulit.
+15. B — Pasien MRSA dan C. difficile memerlukan Kewaspadaan Kontak (gaun & sarung tangan); khusus C. difficile wajib cuci tangan dengan sabun & air mengalir serta disinfeksi permukaan dengan agen sporisidal (natrium hipoklorit).

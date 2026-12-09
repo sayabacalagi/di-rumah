@@ -197,7 +197,7 @@ Skoring:
 | --- | --- |
 | Interpretasi | Mulut membuka |
 
-![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image%201.png)
+
 
 **Grasp Reflex**
 
@@ -205,7 +205,7 @@ Skoring:
 | --- | --- |
 | Interpretasi | Refleks menggenggam |
 
-![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image%202.png)
+
 
 **Glabela**
 
@@ -213,7 +213,7 @@ Skoring:
 | --- | --- |
 | Interpretasi | Menutup mata, normalnya (-) |
 
-![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image%203.png)
+
 
 **Palmomental**
 

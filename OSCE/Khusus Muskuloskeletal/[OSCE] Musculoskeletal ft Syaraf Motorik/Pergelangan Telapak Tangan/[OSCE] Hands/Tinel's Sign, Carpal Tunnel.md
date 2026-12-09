@@ -1,3 +1,9 @@
+---
+title: "Tinel's Sign, Carpal Tunnel"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Tinel's Sign, Carpal Tunnel
 
 ![image.png](Tinel's%20Sign,%20Carpal%20Tunnel/image.png)

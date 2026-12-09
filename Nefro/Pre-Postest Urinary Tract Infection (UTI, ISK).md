@@ -111,18 +111,18 @@ D. Sistitis interstisial kronis
 E. Nefropati diabetik stadium 1
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. A
-4. B
-5. C
-6. B
-7. B
-8. A
-9. A
-10. B
-11. A
-12. B
-13. B
-14. B
-15. B
+1. B — Escherichia coli uropatogenik (UPEC) bertanggung jawab atas ~75–85% kasus ISK komunitas tanpa komplikasi.
+2. A — Sistitis akut (ISK bawah) ditandai gejala iritatif lokal (disuria, frekuensi, urgensi, nyeri suprapubik) tanpa gejala sistemik berat seperti demam tinggi atau nyeri pinggang.
+3. A — Pielonefritis akut (ISK atas) dibedakan dari sistitis melalui gejala sistemik (demam > 38°C, menggigil, mual/muntah) dan nyeri ketok sudut kostovertebral (CVA) positif.
+4. B — Uretra wanita yang lebih pendek (~4 cm) dan dekat dengan perineum/anus memudahkan kolonisasi dan migrasi bakteri usus secara ascending ke kandung kemih.
+5. C — Leukosit esterase menandakan adanya piuria (leukosit di urin), sedangkan nitrit positif menunjukkan bakteri Gram-negatif (seperti E. coli) yang mereduksi nitrat menjadi nitrit.
+6. B — Kultur urin pancar tengah (midstream clean-catch) dengan uji sensitivitas antibiotik adalah baku emas untuk memastikan patogen dan memandu terapi definitif.
+7. B — ISK pada pria, ibu hamil, pasien ber-kateter, obstruksi/batu, kelainan anatomi, atau imunokompromais/DM tidak terkontrol diklasifikasikan sebagai ISK komplikata.
+8. A — Silinder leukosit (WBC casts) terbentuk di dalam lumen tubulus ginjal, sehingga keberadaannya sangat spesifik menunjukkan inflamasi parenkim ginjal (pielonefritis).
+9. A — Nitrofurantoin (5 hari), fosfomisin dosis tunggal (3 g), atau kotrimoksazol (3 hari bila resistensi lokal < 20%) adalah lini pertama sistitis akut tanpa komplikasi; fluorokuinolon dicadangkan untuk kasus lain.
+10. B — Bakteriuria asimtomatik pada wanita sehat tidak hamil TIDAK diobati untuk mencegah resistensi antibiotik dan efek samping; terapi hanya untuk ibu hamil atau pra-prosedur urologi invasif.
+11. A — Sistitis akut tanpa komplikasi pada wanita muda tidak hamil cukup diterapi rawat jalan dengan antibiotik oral lini pertama (fosfomisin 3 g dosis tunggal atau nitrofurantoin 5 hari).
+12. B — Pada kehamilan, bakteriuria asimtomatik berisiko 20–40% berkembang menjadi pielonefritis dan persalinan prematur sehingga wajib diobati dengan antibiotik aman kehamilan (hindari fluorokuinolon & tetrasiklin).
+13. B — Pielonefritis akut dengan muntah berulang (intoleransi oral) memerlukan rawat inap, hidrasi IV, kultur urin/darah, dan antibiotik parenteral empiris seperti seftriakson IV.
+14. B — Biofilm bakteri menempel pada kateter lama; oleh karena itu kateter harus dilepas bila tidak lagi diindikasikan, atau diganti baru sebelum mengambil sampel kultur bila sudah terpasang > 2 minggu.
+15. B — Adanya gas di parenkim ginjal pada pasien DM tidak terkontrol dengan sepsis khas untuk pielonefritis emfisematosa, kegawatdaruratan urologi yang butuh resusitasi, antibiotik IV, kontrol glikemia, dan drainase segera.

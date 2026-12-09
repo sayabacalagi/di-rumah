@@ -35,7 +35,7 @@ Interface mediastinal-paru yang penting untuk diperiksa adalah garis atau resesu
 
 ### **Vena Azigos Lobe**
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%201.png)
+
 
 Vena azigos lobe adalah varian normal yang umum ditemukan pada foto toraks.
 
@@ -53,7 +53,7 @@ Contoh kasus:
 
 ### **Pectus Excavatum**
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%202.png)
+
 
 Pectus excavatum adalah kelainan bawaan pada tulang rusuk dan sternum yang menyebabkan dinding dada anterior tampak cekung.
 
@@ -70,7 +70,7 @@ Contoh kasus:
 
 ### **Resesus Azigo-esofageal**
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%203.png)
+
 
 Resesus azigo-esofageal adalah area di bawah lengkung **vena azigos** dimana paru kanan membentuk batas dengan mediastinum antara jantung (di anterior) dan kolom vertebra (di posterior).
 
@@ -91,7 +91,7 @@ Contoh kasus deviasi garis azigo-esofageal:
 - Pasien dengan karsinoma esofagus menunjukkan deviasi ke lateral
 - Pembesaran atrium kiri dapat mendorong garis ke posterior
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%204.png)
+
 
 Perhatikan pada film PA:
 
@@ -108,13 +108,13 @@ Perhatikan pada film PA:
 
 Berikut contoh kasus lain pasien dengan lobus azigos:
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%205.png)
+
 
 | Temuan | Deskripsi |
 | --- | --- |
 | Vena Azigos | Terlihat sebagai struktur tebal di dalam fisura azigos |
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%206.png)
+
 
 | Temuan | Deskripsi |
 | --- | --- |
@@ -125,7 +125,7 @@ Berikut contoh kasus lain pasien dengan lobus azigos:
 
 Pada pandangan lateral normal, kita dapat melihat:
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%207.png)
+
 
 | Struktur | Karakteristik Normal |
 | --- | --- |
@@ -146,7 +146,7 @@ Contoh kasus: Pada foto lateral normal, terlihat gradasi yang baik dari area ver
 
 ### **Pembuluh Darah Paru**
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%208.png)
+
 
 | Struktur | Karakteristik |
 | --- | --- |
@@ -159,7 +159,7 @@ Pemahaman struktur hilus normal pada pandangan lateral memudahkan deteksi kelain
 
 ### Contoh Kasus 2: Spondilosis
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%209.png)
+
 
 - Pada pandangan lateral:
     - Dapat menyerupai massa paru
@@ -172,7 +172,7 @@ Pemahaman struktur hilus normal pada pandangan lateral memudahkan deteksi kelain
 
 Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%2010.png)
+
 
 | Diafragma | Karakteristik |
 | --- | --- |
@@ -189,7 +189,7 @@ Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 
 ### Contoh Kasus 1: Pembesaran Kelenjar Getah Bening
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%2011.png)
+
 
 - Tampilan pada foto PA:
     - Terlihat pembesaran hilus
@@ -201,7 +201,7 @@ Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 
 ### Contoh Kasus 3: Limfoma Hodgkin
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%2012.png)
+
 
 - Tampilan pada foto PA:
     - Pelebaran mediastinum superior

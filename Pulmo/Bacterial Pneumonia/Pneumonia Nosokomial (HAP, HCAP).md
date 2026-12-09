@@ -1,3 +1,9 @@
+---
+title: "Pneumonia Nosokomial (HAP, HCAP)"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Pneumonia Nosokomial (HAP, HCAP)
 
 ### Patogen pada HAP dan HCAP

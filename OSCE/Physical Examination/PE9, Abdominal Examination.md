@@ -29,7 +29,7 @@ quiz: "Pre-Postest Pemeriksaan Fisik Abdomen"
 
 - Lightly percuss all four quadrants
 
-![image.png](PE9,%20Abdominal%20Examination/image%201.png)
+
 
 - Note tympany, dullness, and areas of change
 - Perform "pekak samping dan pekak pindah" (flank dullness) test:

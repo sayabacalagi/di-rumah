@@ -14,4 +14,4 @@ MeSH (Medical Subject Headings) is the National Library of Medicine controlled v
 
 [https://www.ncbi.nlm.nih.gov/mesh/](https://www.ncbi.nlm.nih.gov/mesh/)
 
-![image.png](MeSH%20(Medical%20Subject%20Headings)/image.png)
+/image.png)

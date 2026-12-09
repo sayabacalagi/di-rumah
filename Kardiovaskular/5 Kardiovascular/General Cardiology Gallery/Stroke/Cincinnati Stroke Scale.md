@@ -1,3 +1,9 @@
+---
+title: "Cincinnati Stroke Scale"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Cincinnati Stroke Scale
 
 is a prehospital screening tool used to quickly identify potential stroke patients. It tests for three signs of stroke:

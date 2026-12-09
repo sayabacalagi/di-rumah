@@ -1,3 +1,9 @@
+---
+title: "Neer test, Subacromial (Impingement)"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Neer test, Subacromial (Impingement)
 
 Cara melakukan Tes Neer:
@@ -8,4 +14,4 @@ Cara melakukan Tes Neer:
 
 [https://www.youtube.com/watch?v=bXA8cblZUok](https://www.youtube.com/watch?v=bXA8cblZUok)
 
-![image.png](Neer%20test,%20Subacromial%20(Impingement)/image.png)
+/image.png)

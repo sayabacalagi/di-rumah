@@ -8,6 +8,13 @@ quiz: "Pre-Postest Acute Kidney Injury"
 
 # Acute Kidney Injury
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menegakkan diagnosis dan menentukan stadium **Acute Kidney Injury (AKI)** berdasarkan kriteria **KDIGO**.
+2. Membedakan etiologi **prerenal, intrinsik (renal), dan postrenal** menggunakan anamnesis, sedimen urin, serta parameter urin (FENa/FEUrea).
+3. Mengenali kegawatdaruratan elektrolit (**hiperkalemia**) dan indikasi hemodialisis darurat (**AEIOU**).
+
 **Acute kidney injury (AKI)**, previously known as acute renal failure (ARF), represents a sudden and often reversible decline in kidney function, as measured by glomerular filtration rate (GFR). Initially, blood urea nitrogen (BUN) or creatinine (Cr) levels may remain within normal ranges, with a decrease in urine output being the only early sign of AKI. This condition can lead to the accumulation of water, sodium, and other metabolic products, as well as other electrolyte disturbances. AKI is common, particularly among hospitalized patients, affecting up to 7% of hospital admissions and 30% of ICU admissions. Various criteria, such as RIFLE, AKIN (Acute Kidney Injury Network), and KDIGO (Kidney Disease: Improving Global Outcomes), are used to identify AKI, with KDIGO being the most recent and widely used tool.
 
 ### Classification of AKI:

@@ -74,15 +74,15 @@ Pada foto lateral ini terlihat peningkatan densitas di bagian bawah tulang belak
 
 ![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image.png)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%201.png)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%202.png)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%203.png)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%204.png)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%205.png)
+
+
+
+
+
 
 | Langkah Analisis | Penjelasan |
 | --- | --- |
@@ -130,7 +130,7 @@ Bandingkan dengan film lama untuk analisis yang lebih akurat.
 
 ![](https://radiologyassistant.nl/assets/_1-old-1.jpg)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%206.png)
+
 
 Saat membandingkan film toraks dengan yang lama, beberapa tanda gagal jantung kongestif akan terlihat lebih jelas:
 
@@ -157,7 +157,7 @@ Beberapa area pada foto toraks memerlukan perhatian khusus karena kelainan di ar
 
 ![](https://radiologyassistant.nl/assets/a-1649102812.jpg)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%207.png)
+
 
 Perhatikan bahwa terdapat volume paru yang cukup besar di bawah kubah diafragma yang memerlukan perhatian khusus Anda (area biru).
 
@@ -190,7 +190,7 @@ Perhatikan contoh kasus berikut:
 
 ![](https://radiologyassistant.nl/assets/a0-1649104580.jpg)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image%208.png)
+
 
 | Langkah | Penjelasan |
 | --- | --- |

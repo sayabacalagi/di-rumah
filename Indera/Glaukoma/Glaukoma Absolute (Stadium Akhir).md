@@ -1,3 +1,9 @@
+---
+title: "Glaukoma Absolute (Stadium Akhir)"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Glaukoma Absolute (Stadium Akhir)
 
 **Gejala Utama:**

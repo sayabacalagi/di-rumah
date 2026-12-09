@@ -24,4 +24,4 @@ Instruksi berikut adalah untuk memeriksa lutut kanan, gunakan tangan yang berlaw
 
 Adanya bunyi klik dan ketidaknyamanan menunjukkan kemungkinan robekan meniskus lateral.
 
-![Screenshot 2025-09-12 at 18.28.07.png](McMurray%E2%80%99s%20test%20(Valgus%20Varus),%20Meniskus/Screenshot_2025-09-12_at_18.28.07.png)
+,%20Meniskus/Screenshot_2025-09-12_at_18.28.07.png)

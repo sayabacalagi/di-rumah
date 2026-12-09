@@ -48,25 +48,25 @@ Contoh Tabel 3. Telaah kritis: validitas dan level of evidence
 
 Contoh Tabel 3. Telaah kritis: validitas dan level of evidence
 
-![image.png](Modifikasi%20Penilaian%20Kualitas%20Evidence/image%201.png)
+
 
 ## 3. ****Studi terapi
 
 Contoh Tabel 3 Telaah kritis: validitas dan level of evidence
 
-![image.png](Modifikasi%20Penilaian%20Kualitas%20Evidence/image%202.png)
+
 
 ## 4. ****Studi diagnostik
 
 Contoh Tabel 3 Telaah kritis: validitas dan level of evidence
 
-![image.png](Modifikasi%20Penilaian%20Kualitas%20Evidence/image%203.png)
+
 
 ## 5. ****Studi prognostik
 
 Tabel 3 Telaah kritis: validitas dan level of evidence
 
-![image.png](Modifikasi%20Penilaian%20Kualitas%20Evidence/image%204.png)
+
 
 ### Pendekatan Penilaian Kualitas Bukti
 

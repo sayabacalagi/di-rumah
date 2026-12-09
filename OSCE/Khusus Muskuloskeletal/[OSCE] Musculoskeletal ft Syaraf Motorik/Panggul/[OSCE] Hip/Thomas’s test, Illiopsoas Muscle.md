@@ -20,7 +20,7 @@ Tes ini **tidak boleh dilakukan** pada pasien yang telah menjalani **penggantian
 
 ![image.png](Thomas%E2%80%99s%20test,%20Illiopsoas%20Muscle/image.png)
 
-![image.png](Thomas%E2%80%99s%20test,%20Illiopsoas%20Muscle/image%201.png)
+
 
 ![Screenshot 2025-09-12 at 18.52.56.png](Thomas%E2%80%99s%20test,%20Illiopsoas%20Muscle/Screenshot_2025-09-12_at_18.52.56.png)
 

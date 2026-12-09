@@ -14,4 +14,3 @@
 
 ![image.png](Thompson%20Simmonds%E2%80%99%20test,%20Achilles%20tendon%20rupture/image.png)
 
-![image.png](Thompson%20Simmonds%E2%80%99%20test,%20Achilles%20tendon%20rupture/image%201.png)

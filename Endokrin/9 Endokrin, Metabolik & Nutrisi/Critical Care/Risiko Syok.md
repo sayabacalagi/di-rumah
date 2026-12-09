@@ -1,3 +1,9 @@
+---
+title: "Risiko Syok"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Risiko Syok
 
 ### Tujuan (dalam 2 jam)

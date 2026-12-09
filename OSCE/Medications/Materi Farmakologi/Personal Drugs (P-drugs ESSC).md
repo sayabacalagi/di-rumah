@@ -108,11 +108,11 @@ Dispenser could be:
 - Pharmacist/assistant
 - Nurse
 
-![Screenshot 2024-08-25 at 16.43.10.png](Personal%20Drugs%20(P-drugs%20ESSC)/b2f61cb7-c870-4ee7-8604-9956509d8dae.png)
+/b2f61cb7-c870-4ee7-8604-9956509d8dae.png)
 
-![Screenshot 2024-08-25 at 16.43.44.png](Personal%20Drugs%20(P-drugs%20ESSC)/5b06735d-825a-432b-952d-739e85ed63d3.png)
+/5b06735d-825a-432b-952d-739e85ed63d3.png)
 
-![Screenshot 2024-08-25 at 16.46.21.png](Personal%20Drugs%20(P-drugs%20ESSC)/Screenshot_2024-08-25_at_16.46.21.png)
+/Screenshot_2024-08-25_at_16.46.21.png)
 
 ## WHEN GIVING PRESCRIPTION…
 

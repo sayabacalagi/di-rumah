@@ -1,3 +1,9 @@
+---
+title: "Hipovolemia"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Hipovolemia
 
 ## Tujuan (2 jam post-intervensi)

@@ -1,3 +1,9 @@
+---
+title: "Risiko Ketidakseimbangan Elektrolit"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Risiko Ketidakseimbangan Elektrolit
 
 ### Tujuan (Setelah 2 Jam Intervensi)

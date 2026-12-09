@@ -111,18 +111,18 @@ D. Penyakit Ginjal Kronis Stadium 5
 E. Belum memenuhi kriteria AKI
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. A
-4. B
-5. C
-6. D
-7. A
-8. B
-9. B
-10. A
-11. C
-12. A
-13. B
-14. B
-15. C
+1. A — Kriteria KDIGO mendefinisikan AKI bila kreatinin serum naik >= 0,3 mg/dL dalam 48 jam, >= 1,5x baseline dalam 7 hari, atau urin < 0,5 mL/kgBB/jam selama >= 6 jam.
+2. B — Klasifikasi etiologi AKI dibagi menjadi prerenal (hipoperfusi), intrinsik/renal (kerusakan parenkim), dan postrenal (obstruksi aliran keluar urin).
+3. A — AKI prerenal paling sering dipicu hipoperfusi ginjal akibat hipovolemia (dehidrasi, perdarahan, diare berat), penurunan curah jantung, atau vasodilatasi sistemik pada sepsis.
+4. B — Nekrosis Tubular Akut (ATN) akibat iskemia berkepanjangan atau nefrotoksin merupakan penyebab tersering AKI intrinsik pada pasien rawat inap dan ICU.
+5. C — Silinder granular cokelat berlumpur (muddy brown granular casts) dan sel epitel tubulus ginjal adalah temuan sedimen urin klasik pada ATN.
+6. D — USG ginjal dan saluran kemih adalah pemeriksaan lini pertama yang cepat, aman (tanpa kontras), dan akurat untuk mendeteksi hidronefrosis/obstruksi pada AKI postrenal.
+7. A — Pada AKI prerenal, tubulus masih utuh sehingga ginjal menyerap natrium dan air secara maksimal (FENa < 1%, UNa < 20 mEq/L, osmolalitas urin > 500 mOsm/kg, BUN:Cr > 20:1).
+8. B — Hiperkalemia berat adalah komplikasi elektrolit paling cepat mengancam nyawa pada AKI oligurik/anurik karena dapat memicu aritmia ventrikel fatal.
+9. B — Obstruksi saluran kemih bawah (retensi urin akut) harus segera didekompresi dengan kateter Foley (atau sistostomi suprapubik bila kateterisasi uretra gagal/kontraindikasi).
+10. A — Mnemonik AEIOU merangkum indikasi hemodialisis cito: Acidosis refrakter, Electrolyte (hiperkalemia refrakter), Intoxication, Overload cairan/edema paru refrakter, dan Uremia simtomatik.
+11. C — Kalsium glukonas 10% IV adalah langkah paling pertama pada hiperkalemia dengan perubahan EKG untuk segera menstabilkan membran miokard (tidak menurunkan kadar K+ serum).
+12. A — Diuretik loop meningkatkan ekskresi natrium sehingga FENa menjadi tinggi palsu; FEUrea (< 35% mendukung prerenal) tetap andal karena reabsorpsi urea di tubulus proksimal tidak dipengaruhi diuretik loop.
+13. B — Trias klinis demam, ruam, eosinofilia/eosinofiluria setelah paparan obat (beta-laktam, NSAID, PPI) khas untuk Nefritis Interstisial Akut (AIN); terapi utamanya adalah menghentikan obat pemicu.
+14. B — Dipstik darah positif kuat tanpa eritrosit bermakna di mikroskop disertai CK sangat tinggi khas untuk mioglobinuria/rabdomiolisis; pilar utamanya adalah resusitasi cairan kristaloid agresif dini.
+15. C — Kenaikan kreatinin >= 3x baseline (dari 1,0 ke 3,4 mg/dL) atau anuria >= 12 jam memenuhi kriteria AKI Stadium 3 menurut KDIGO.

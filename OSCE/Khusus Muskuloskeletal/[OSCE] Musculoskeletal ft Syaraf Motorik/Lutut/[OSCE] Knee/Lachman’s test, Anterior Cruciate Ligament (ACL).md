@@ -17,8 +17,8 @@ Pada lutut yang sehat, terdapat sangat sedikit gerakan ke depan karena ACL mengh
 
 Temuan kuncinya adalah kelonggaran yang dalam istilah klinis kita sebut sebagai "titik akhir yang lunak" atau **"soft endpoint"**. Alih-alih berhenti secara tiba-tiba dengan kuat, tibia memiliki peningkatan gerakan ke depan dan terasa lunak pada akhir rentang geraknya.
 
-![image.png](Lachman%E2%80%99s%20test,%20Anterior%20Cruciate%20Ligament%20(ACL)/image.png)
+/image.png)
 
-![image.png](Lachman%E2%80%99s%20test,%20Anterior%20Cruciate%20Ligament%20(ACL)/image%201.png)
+/image%201.png)
 
 [https://www.youtube.com/watch?v=gfN-p-xZx24](https://www.youtube.com/watch?v=gfN-p-xZx24)

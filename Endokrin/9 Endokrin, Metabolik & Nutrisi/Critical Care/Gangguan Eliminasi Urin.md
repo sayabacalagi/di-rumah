@@ -1,3 +1,9 @@
+---
+title: "Gangguan Eliminasi Urin"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Gangguan Eliminasi Urin
 
 Tujuan (setelah intervensi 2 jam):

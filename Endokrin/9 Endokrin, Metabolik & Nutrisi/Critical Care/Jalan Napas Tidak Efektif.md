@@ -1,3 +1,9 @@
+---
+title: "Jalan Napas Tidak Efektif"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Jalan Napas Tidak Efektif
 
 Tujuan (setelah intervensi 2 jam):

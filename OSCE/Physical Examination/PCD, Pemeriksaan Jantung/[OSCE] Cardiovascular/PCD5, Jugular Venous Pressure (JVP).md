@@ -1,6 +1,6 @@
 # PCD5, Jugular Venous Pressure (JVP)
 
-![Screenshot 2024-09-25 at 16.34.33.png](PCD5,%20Jugular%20Venous%20Pressure%20(JVP)/Screenshot_2024-09-25_at_16.34.33.png)
+/Screenshot_2024-09-25_at_16.34.33.png)
 
 ### Key Points for JVP Identification
 

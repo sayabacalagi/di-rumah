@@ -1,3 +1,9 @@
+---
+title: "Ketidakstabilan Kadar Glukosa Darah"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Ketidakstabilan Kadar Glukosa Darah
 
 Tujuan (setelah 2 jam intervensi):

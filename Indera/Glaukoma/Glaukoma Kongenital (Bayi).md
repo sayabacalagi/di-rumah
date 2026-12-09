@@ -1,3 +1,9 @@
+---
+title: "Glaukoma Kongenital (Bayi)"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Glaukoma Kongenital (Bayi)
 
 | Karakteristik | Deskripsi |
@@ -8,4 +14,4 @@
 | Tanda Lain | Megalokornea (diameter kornea >11mm) |
 | Mnemonic | **B-E-F:**Blefarospasme-Epifora-Fotofobia |
 
-![Screenshot 2025-06-24 at 11.57.57.png](Glaukoma%20Kongenital%20(Bayi)/Screenshot_2025-06-24_at_11.57.57.png)
+/Screenshot_2025-06-24_at_11.57.57.png)

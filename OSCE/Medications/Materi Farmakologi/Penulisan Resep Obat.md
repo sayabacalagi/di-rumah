@@ -140,7 +140,7 @@ Jenis cara pemberian obat:
 
 ## Blanko Resep & Elemen Resep
 
-![Blanko resep](Penulisan%20Resep%20Obat/image%201.png)
+
 
 Blanko resep
 
@@ -390,7 +390,7 @@ Obat Amoxilin, sediaan sirup dengan kekuatan 125 mg/5ml (= 1 sdt)
 | BERHUBUNGAN DENGAN WAKTU | Pagi | Ditulis pagi (atau o.m = omne mane) |
 |  | Malam | Ditulis malam (o.n = omne nocturna atau o.vesp = omne vespere) atau "jam 8 malam"  |
 
-![image.png](Penulisan%20Resep%20Obat/image%202.png)
+
 
 ## MASALAH DALAM PENULISAN RESEP
 

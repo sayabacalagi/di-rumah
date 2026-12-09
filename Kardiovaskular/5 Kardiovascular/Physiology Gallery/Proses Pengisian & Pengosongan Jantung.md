@@ -74,4 +74,3 @@
 
 Selain Diagram Wigger, untuk melihat hubungan antara tekanan dan volume yang terjadi dalam keseluruhan siklus jantung adalah kurva tekanan-volume, yang tidak memasukkan elemen waktu tetapi merupakan alat visualisasi yang bagus untuk melihat perubahan tekanan dan volume sewaktu katup membuka dan menutup dan darah mengalir masuk dan keluar dari ventrikel
 
-![image.png](Proses%20Pengisian%20&%20Pengosongan%20Jantung/image%201.png)

@@ -1,3 +1,9 @@
+---
+title: "Ulkus Kornea"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Ulkus Kornea
 
 - Hilangnya sebagian permukaan kornea akibat kematian jaringan kornea

@@ -1,3 +1,9 @@
+---
+title: "Defisit Nutrisi"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Defisit Nutrisi
 
 ### Tujuan (2 jam post-intervensi)

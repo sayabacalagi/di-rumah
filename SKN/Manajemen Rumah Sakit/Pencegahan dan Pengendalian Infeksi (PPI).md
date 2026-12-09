@@ -9,6 +9,13 @@ quiz: "Pre-Postest Pencegahan dan Pengendalian Infeksi (PPI)"
 # Pencegahan dan Pengendalian Infeksi (PPI)
 
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menerapkan **Kewaspadaan Standar** (kebersihan tangan 5 Momen WHO, APD, etika batuk, *no recapping*, pemilahan limbah) dan **Kewaspadaan Berdasarkan Transmisi** (*Contact, Droplet, Airborne*).
+2. Memahami prinsip pemrosesan ulang alat medis (**Klasifikasi Spaulding**) dan paket pencegahan **HAIs** (**VAP, CAUTI, CLABSI, IDO/SSI Bundle**).
+3. Melaksanakan alur pertolongan pertama dan pelaporan pajanan okupasional (*needlestick injury* & indikasi **PEP**).
+
 ### Pencegahan dan Pengendalian Infeksi (PPI)
 
 Puskesmas harus menerapkan prinsip PPI sesuai dengan Peraturan Menteri Kesehatan.

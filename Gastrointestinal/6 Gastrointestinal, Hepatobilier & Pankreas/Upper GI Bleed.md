@@ -1,3 +1,9 @@
+---
+title: "Upper GI Bleed"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Upper GI Bleed
 
 - Note the Hb, Fe, %saturation

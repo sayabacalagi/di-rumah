@@ -1,3 +1,9 @@
+---
+title: "Antispasmodik (Muscle Relaxant)"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Antispasmodik (Muscle Relaxant)
 
 # Antispasmodik (Muscle Relaxant)

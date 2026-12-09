@@ -14,6 +14,7 @@ export interface GradeResult {
   timedOut: boolean;
   saved: boolean;
   correctAnswers?: Record<number, string>;
+  explanations?: Record<number, string>;
   pointsEarned?: number;
   alreadyLocked?: boolean;
 }
@@ -111,6 +112,17 @@ export function LessonRunner({
         : "pretest";
 
   const [stage, setStage] = useState<"pretest" | "material" | "posttest">(initialStage);
+  const [zoomImg, setZoomImg] = useState<{ src: string; alt: string } | null>(null);
+  const readingMinutes = Math.max(
+    1,
+    Math.round(
+      lesson.html
+        .replace(/<[^>]+>/g, " ")
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean).length / 200
+    )
+  );
   const [preStarted, setPreStarted] = useState(false);
   const [postStarted, setPostStarted] = useState(false);
 
@@ -162,6 +174,8 @@ export function LessonRunner({
           body: JSON.stringify({
             systemSlug: lesson.systemSlug,
             lessonSlug: lesson.slug,
+            lessonTitle: lesson.title,
+            systemName: lesson.systemName,
             mode,
             answers: ans,
             timedOut,
@@ -183,6 +197,7 @@ export function LessonRunner({
           timedOut: Boolean(data.timedOut),
           saved: Boolean(data.saved),
           correctAnswers: data.correctAnswers,
+          explanations: data.explanations,
           pointsEarned: Number(data.pointsEarned ?? 0),
           alreadyLocked: Boolean(data.alreadyLocked),
         };
@@ -193,6 +208,9 @@ export function LessonRunner({
           setStage("material");
         } else {
           setPostResult(graded);
+          if (data.autoPostedToFeed) {
+            setSharedDone(true);
+          }
         }
       } catch {
         lockedRef.current = false;
@@ -201,7 +219,7 @@ export function LessonRunner({
         setSubmitting(false);
       }
     },
-    [durationSec, lesson.slug, lesson.systemSlug, postAnswers, preAnswers, quiz, remainingSec]
+    [durationSec, lesson.slug, lesson.systemName, lesson.systemSlug, lesson.title, postAnswers, preAnswers, quiz, remainingSec]
   );
 
   const activeMode =
@@ -251,7 +269,7 @@ export function LessonRunner({
             ? ` (konsisten dengan Pretest ${preResult?.score}%)`
             : ` (Pretest ${preResult?.score}%)`;
 
-    const baseLine = `Menuntaskan "${lesson.title}" pada blok ${lesson.systemName} dengan skor Posttest ${postResult.score}% (${postResult.correct}/${postResult.total} benar)${deltaText}.`;
+    const baseLine = `Menuntaskan materi "${lesson.title}" pada blok ${lesson.systemName} dengan skor Posttest ${postResult.score}% (${postResult.correct}/${postResult.total} benar)${deltaText}.`;
     const extra = shareNote.trim();
     const content = extra ? `${baseLine}\n\nCatatan refleksi: ${extra}` : baseLine;
 
@@ -576,9 +594,22 @@ export function LessonRunner({
           )}
 
           <article className="space-y-6">
+            <div
+              className="flex flex-wrap items-center justify-between gap-2 text-xs"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              <span>Estimasi baca ~{readingMinutes} menit · Klik gambar untuk memperbesar</span>
+            </div>
 
             <div
-              className="dr-article-content dr-landing-editorial pt-2"
+              className="dr-article-content dr-landing-editorial pt-2 [&_img]:cursor-zoom-in"
+              onClick={(e) => {
+                const target = e.target as HTMLElement | null;
+                if (target && target.tagName === "IMG") {
+                  const img = target as HTMLImageElement;
+                  setZoomImg({ src: img.src, alt: img.alt || lesson.title });
+                }
+              }}
               dangerouslySetInnerHTML={{ __html: lesson.html }}
             />
 
@@ -908,6 +939,28 @@ export function LessonRunner({
                           );
                         })}
                       </div>
+                      {postResult && postResult.explanations?.[q.num] && (
+                        <div
+                          className="mt-3 rounded-xl border-l-4 px-4 py-3 text-xs leading-relaxed"
+                          style={{
+                            borderColor: "var(--dr-forest)",
+                            backgroundColor: "var(--dr-surface-soft)",
+                            color: "var(--dr-ink)",
+                          }}
+                        >
+                          <p
+                            className="mb-1 text-[11px] font-bold uppercase tracking-wider"
+                            style={{ color: "var(--dr-forest)" }}
+                          >
+                            Pembahasan
+                          </p>
+                          <div
+                            dangerouslySetInnerHTML={{
+                              __html: postResult.explanations[q.num],
+                            }}
+                          />
+                        </div>
+                      )}
                     </fieldset>
                   );
                 })}
@@ -931,6 +984,41 @@ export function LessonRunner({
             </div>
           )}
         </section>
+      )}
+
+      {zoomImg && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={zoomImg.alt}
+          onClick={() => setZoomImg(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-h-[90vh] max-w-5xl overflow-auto rounded-2xl bg-[var(--dr-paper)] p-3 shadow-2xl"
+          >
+            <div className="mb-2 flex items-center justify-between gap-4 px-1">
+              <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+                {zoomImg.alt}
+              </p>
+              <button
+                type="button"
+                onClick={() => setZoomImg(null)}
+                className="rounded-full border px-3 py-1 text-xs font-medium"
+                style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
+              >
+                Tutup
+              </button>
+            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={zoomImg.src}
+              alt={zoomImg.alt}
+              className="max-h-[80vh] w-auto rounded-xl object-contain"
+            />
+          </div>
+        </div>
       )}
     </div>
   );

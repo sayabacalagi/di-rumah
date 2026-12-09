@@ -41,7 +41,7 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 1. **Kulit & Garis Langer:** Garis tegangan kulit (*Langer lines*) berjalan transversal dengan lengkungan konkaf ke atas. Insisi transversal seperti Pfannenstiel mengikuti garis ini sehingga menghasilkan penyembuhan kosmetik yang lebih baik dan risiko dehisensi jauh lebih rendah dibandingkan insisi vertikal mediana.[^1][^2]
 2. **Jaringan Subkutan:** Terdiri dari lapisan lemak superfisial (*fascia Camper*) dan lapisan membranosa/fibrosa profunda (*fascia Scarpa*).[^1][^2]
 
-![[FIGURE 2-1 Anterior abdominal wall anatomy.png]]
+
 
    > [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
    > [[Figure 2.png]]
@@ -54,7 +54,7 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 
 ### Vaskularisasi & Inervasi Klinis
 
-![[FIGURE 2-2 Intercostal and subcostal nerves.png]]
+
 
 [[Figure 3.png]]
 * **Arteri Epigastrika Inferior:** Berasal dari arteri iliaka eksterna (tepat sebelum melewati ligamentum inguinale) dan berjalan kranial secara diagonal menuju umbilikus di permukaan posterior *m. rectus abdominis*.[^1][^2] Pembuluh ini terletak sekitar **5,5 cm dari garis tengah** di atas simfisis pubis dan **4,5 cm dari garis tengah** setinggi umbilikus—sangat rawan tercederai saat pemasangan trokar laparoskopi lateral atau pemisahan otot rektus yang agresif.[^1][^2]

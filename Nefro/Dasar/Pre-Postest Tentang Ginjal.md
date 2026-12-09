@@ -111,18 +111,18 @@ D. Asetazolamid
 E. Hidroklorotiazid
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. D
-5. E
-6. A
-7. B
-8. C
-9. C
-10. A
-11. D
-12. B
-13. A
-14. E
-15. C
+1. B — Nefron adalah unit struktural dan fungsional terkecil ginjal (sekitar 1 juta per ginjal) yang menjalankan filtrasi glomerulus, reabsorpsi tubulus, dan sekresi tubulus.
+2. A — Tubulus proksimal mereabsorpsi sekitar 65% air dan natrium serta hampir seluruh glukosa (melalui SGLT2/SGLT1), asam amino, dan sebagian besar bikarbonat.
+3. C — Sawar filtrasi glomerulus dari sisi kapiler ke ruang Bowman tersusun atas endotel kapiler berfenestrasi, membran basalis glomerulus (GBM) bermuatan negatif, dan celah filtrasi (slit diaphragm) podosit.
+4. D — Sel interstisial peritubular ginjal memproduksi eritropoietin (EPO) sebagai respons terhadap hipoksia jaringan untuk merangsang eritropoiesis di sumsum tulang.
+5. E — Cabang asendens tebal Ansa Henle (TAL) mengekspresikan kotransporter apikal NKCC2 (Na+-K+-2Cl-) yang menjadi target inhibisi langsung diuretik loop (furosemid, bumetanid).
+6. A — Enzim 1-alfa-hidroksilase di tubulus proksimal ginjal mengonversi 25-hidroksivitamin D menjadi kalsitriol (1,25-dihidroksivitamin D) yang aktif secara biologis.
+7. B — Peningkatan penghantaran NaCl ke makula densa memicu umpan balik tubuloglomerular (TGF) berupa vasokonstriksi arteriol aferen (via adenosin/ATP) dan penurunan pelepasan renin untuk menstabilkan GFR.
+8. C — Vasopresin (ADH) berikatan pada reseptor V2 di membran basolateral sel prinsipal duktus koligens, meningkatkan cAMP, dan memicu insersi kanal air Aquaporin-2 (AQP2) ke membran apikal.
+9. C — Angiotensin II menyebabkan vasokonstriksi lebih kuat pada arteriol eferen dibanding aferen sehingga tekanan hidrostatik kapiler glomerulus dan GFR tetap terjaga saat perfusi menurun.
+10. A — Diuretik tiazid bekerja dengan menghambat kotransporter NCC (Na+-Cl-) di membran apikal tubulus kontortus distal awal (DCT).
+11. D — Aldosteron meningkatkan reabsorpsi Na+ lewat kanal ENaC di sel prinsipal, menciptakan lumen bermuatan lebih negatif yang mendorong sekresi K+ (via ROMK) dan H+ (di sel interkalata).
+12. B — Nefrin (dikode gen NPHS1) adalah protein kunci pembentuk celah filtrasi podosit; mutasinya menyebabkan sindrom nefrotik kongenital tipe Finlandia dengan proteinuria masif sejak lahir.
+13. A — Prostaglandin menjaga vasodilatasi arteriol aferen saat perfusi ginjal turun; NSAID menghambat sintesis prostaglandin sehingga aliran darah glomerulus dan GFR dapat anjlok mendadak.
+14. E — Sindrom Gitelman disebabkan mutasi loss-of-function pada gen pengkode NCC di DCT, menghasilkan gambaran klinis mirip penggunaan tiazid kronis (hipokalemia, alkalosis metabolik, hipokalsiuria).
+15. C — Sindrom Liddle terjadi akibat aktivasi konstitutif (gain-of-function) kanal ENaC yang menekan renin dan aldosteron; terapi spesifiknya adalah penghambat langsung ENaC seperti amilorid atau triamteren.

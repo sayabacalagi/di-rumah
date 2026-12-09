@@ -5,6 +5,7 @@ export interface ServerQuizQuestion {
   question: string;
   options: Record<string, string>;
   answer: string;
+  explanation?: string;
 }
 
 export interface PublicQuizQuestion {

@@ -1,3 +1,9 @@
+---
+title: "Perfusi Perifer Tidak Efektif"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Perfusi Perifer Tidak Efektif
 
 ### Tujuan (Setelah 2 Jam Intervensi)

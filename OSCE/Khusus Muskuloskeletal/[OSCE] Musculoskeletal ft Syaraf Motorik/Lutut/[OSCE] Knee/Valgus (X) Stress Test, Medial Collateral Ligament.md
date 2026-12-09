@@ -19,6 +19,6 @@ Pada ligamen kolateral yang sehat, tidak boleh ada abduksi atau adduksi yang mun
 
 Jika terdapat **kelonggaran MCL** atau **ruptur**, jari-jari Anda seharusnya dapat merasakan **celah yang dapat diraba** yang disebabkan oleh terbukanya aspek medial sendi akibat gaya valgus yang diterapkan.
 
-![image.png](Valgus%20(X)%20Stress%20Test,%20Medial%20Collateral%20Ligament/image.png)
+%20Stress%20Test,%20Medial%20Collateral%20Ligament/image.png)
 
 [https://www.youtube.com/watch?v=j_Ke0bmsJXE](https://www.youtube.com/watch?v=j_Ke0bmsJXE)

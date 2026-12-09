@@ -59,10 +59,10 @@ Lainnya:
 - Conjunctival arteries near limbus → Pericorneal Injection (PCI)
 - Anterior ciliary artery → Ciliary injection
 
-![Screenshot 2025-06-23 at 13.35.42.png](Mata%20Merah%20(Anterior)/Screenshot_2025-06-23_at_13.35.42.png)
+/Screenshot_2025-06-23_at_13.35.42.png)
 
 ### 2. Perdarahan
 
 - Subconjunctival hemorrhage (perdarahan di bawah konjungtiva)
 
-![Screenshot 2025-06-23 at 13.36.04.png](Mata%20Merah%20(Anterior)/Screenshot_2025-06-23_at_13.36.04.png)
+/Screenshot_2025-06-23_at_13.36.04.png)

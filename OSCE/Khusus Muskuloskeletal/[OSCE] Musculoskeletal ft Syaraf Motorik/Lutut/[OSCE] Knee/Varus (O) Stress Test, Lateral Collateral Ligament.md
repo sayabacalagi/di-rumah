@@ -18,6 +18,6 @@ Pengkajian ligamentum kolateral lateral (LCL) melibatkan penerapan gaya varus un
 - Pada ligamen kolateral yang sehat, tidak boleh ada abduksi atau adduksi yang mungkin terjadi.
 - Jika terdapat **kelonggaran LCL** atau **ruptur**, jari-jari Anda seharusnya dapat merasakan **celah yang teraba** yang disebabkan oleh aspek lateral sendi yang terbuka akibat gaya varus yang diterapkan.
 
-![image.png](Varus%20(O)%20Stress%20Test,%20Lateral%20Collateral%20Ligament/image.png)
+%20Stress%20Test,%20Lateral%20Collateral%20Ligament/image.png)
 
 [https://www.youtube.com/watch?v=kZm5VEHKMPQ](https://www.youtube.com/watch?v=kZm5VEHKMPQ)

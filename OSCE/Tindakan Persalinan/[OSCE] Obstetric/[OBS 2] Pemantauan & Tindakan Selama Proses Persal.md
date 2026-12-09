@@ -273,7 +273,7 @@ Perhatikan kaput suksedaneum yang dapat mempersulit penentuan. Pastikan ukuran t
 
 ![image.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/image.png)
 
-![image.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/image%201.png)
+
 
 ### 5. Kaput Suksedaneum
 

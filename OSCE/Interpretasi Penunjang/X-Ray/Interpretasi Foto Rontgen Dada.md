@@ -50,7 +50,7 @@ Periksa trakea untuk melihat adanya **deviasi**:
 
 - Berada di tengah atau sedikit berdeviasi ke kanan
 
-![image.png](Interpretasi%20Foto%20Rontgen%20Dada/image%201.png)
+
 
 Jika trakea terlihat berdeviasi signifikan:
 
@@ -96,7 +96,7 @@ Merupakan penanda anatomis penting yang menunjukkan pertemuan arteri pulmonalis 
 
 Karina adalah tulang rawan yang terletak di titik percabangan **trakea** menjadi **bronkus utama kiri** dan **kanan**.
 
-![image.png](Interpretasi%20Foto%20Rontgen%20Dada/image%202.png)
+
 
 **Identifikasi pada Foto Rontgen**
 
@@ -213,13 +213,13 @@ Periksa batas jantung yang seharusnya terlihat jelas pada individu sehat:
     - Batas kanan jantung kurang jelas: Biasanya terkait dengan konsolidasi lobus tengah kanan
     - Batas kiri jantung kurang jelas: Biasanya terkait dengan konsolidasi lingula
     
-    ![image.png](Interpretasi%20Foto%20Rontgen%20Dada/image%203.png)
+    
 
 # **Diaphragm**
 
 # **Sudut Kostofrenikus**
 
-![image.png](Interpretasi%20Foto%20Rontgen%20Dada/image%204.png)
+
 
 Sudut kostofrenikus terbentuk dari pertemuan antara **kubah diafragma** dan **dinding dada lateral**.
 

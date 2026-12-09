@@ -1,3 +1,9 @@
+---
+title: "Fungsi Luhur"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Fungsi Luhur
 
 1. Orientasi

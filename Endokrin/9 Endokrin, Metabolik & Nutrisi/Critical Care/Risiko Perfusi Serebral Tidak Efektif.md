@@ -1,3 +1,9 @@
+---
+title: "Risiko Perfusi Serebral Tidak Efektif"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Risiko Perfusi Serebral Tidak Efektif
 
 ### Tujuan (2 jam)

@@ -10,9 +10,9 @@
 
 ### Tanda Klinis
 
-![Screenshot 2025-06-24 at 11.30.31.png](Uveitis%20Anterior%20(Iridosiklitis)/Screenshot_2025-06-24_at_11.30.31.png)
+/Screenshot_2025-06-24_at_11.30.31.png)
 
-![Screenshot 2025-06-24 at 11.36.42.png](Uveitis%20Anterior%20(Iridosiklitis)/Screenshot_2025-06-24_at_11.36.42.png)
+/Screenshot_2025-06-24_at_11.36.42.png)
 
 | Lokasi | Manifestasi |
 | --- | --- |
@@ -40,7 +40,7 @@ Hilangnya refleks pupil |
 
 ### Komplikasi
 
-![Screenshot 2025-06-24 at 11.33.48.png](Uveitis%20Anterior%20(Iridosiklitis)/Screenshot_2025-06-24_at_11.33.48.png)
+/Screenshot_2025-06-24_at_11.33.48.png)
 
 - Sinekia anterior/posterior → perlengketan iris
 - Katarak dan glaukoma → komplikasi terapi steroid

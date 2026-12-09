@@ -1,3 +1,9 @@
+---
+title: "Nyeri Akut"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Nyeri Akut
 
 ### Tujuan (2 jam post-intervensi):

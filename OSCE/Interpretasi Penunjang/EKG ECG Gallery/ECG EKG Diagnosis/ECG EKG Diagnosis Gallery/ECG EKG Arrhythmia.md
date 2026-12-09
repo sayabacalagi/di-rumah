@@ -65,7 +65,7 @@ Contoh: Seorang pasien dengan AVNRT mungkin memiliki detak jantung 180 detak per
 | --- |
 | Irama atrial tidak teratur dan sangat cepat akibat impuls listrik acak di atrium |
 
-![image.png](ECG%20EKG%20Arrhythmia/image%201.png)
+
 
 | Aspek | Deskripsi |
 | --- | --- |
@@ -82,7 +82,7 @@ Karakteristik AF pada EKG:
     - Impuls yang masuk ke AV irregular/terlalu banyak
 - Garis dasar bisa bergelombang atau datar, tergantung jumlah situs ektopik
 
-![image.png](ECG%20EKG%20Arrhythmia/image%202.png)
+
 
 🐈 Contoh: Semakin banyak situs ektopik, semakin datar garis dasarnya. Situs ektopik adalah lokasi di luar jalur konduksi normal jantung yang menghasilkan impuls listrik
 
@@ -153,7 +153,7 @@ V-tach dapat muncul dalam dua bentuk:
 
 **Penting:** Takikardia ventrikel dapat berkembang menjadi fibrilasi ventrikel, aritmia yang lebih parah.
 
-![image.png](ECG%20EKG%20Arrhythmia/image%203.png)
+
 
 🐈 Kompleks QRS yang lebar dan terlihat aneh, gelombang P tidak ada karena tertutup oleh kencangnya Laju ventrikel
 
@@ -213,7 +213,7 @@ Karakteristik EKG V-fib:
 | Amplitudo | Bervariasi |
 | Gelombang P, Kompleks QRS, Gelombang T | Tidak dapat diidentifikasi |
 
-![image.png](ECG%20EKG%20Arrhythmia/image%204.png)
+
 
 🐈 Sama seperti V-tach tapi lebih ***chaos***
 

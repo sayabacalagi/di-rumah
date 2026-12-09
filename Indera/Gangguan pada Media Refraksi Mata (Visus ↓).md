@@ -29,7 +29,7 @@ Media refraksi adalah struktur mata yang membiaskan cahaya, memungkinkan cahaya 
 | Lensa kristal | Akomodasi dan fokus |
 | Vitreous humor | Mempertahankan bentuk mata |
 
-![Screenshot 2025-06-23 at 13.54.18.png](Gangguan%20pada%20Media%20Refraksi%20Mata%20(Visus%20%E2%86%93)/Screenshot_2025-06-23_at_13.54.18.png)
+/Screenshot_2025-06-23_at_13.54.18.png)
 
 Jalur Cahaya:
 

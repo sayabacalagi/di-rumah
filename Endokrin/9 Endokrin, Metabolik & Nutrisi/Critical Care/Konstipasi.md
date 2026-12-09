@@ -1,3 +1,9 @@
+---
+title: "Konstipasi"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Konstipasi
 
 ### Tujuan (dalam 2 jam):

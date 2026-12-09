@@ -190,7 +190,7 @@ Catatan: Pemeriksaan pupil sangat penting dalam menilai kondisi neurologis kriti
 
 🐈 **Pemeriksaan Near Response**
 
-![Screenshot 2024-09-24 at 19.00.41.png](../../Kowas/Freshmen,%20Ejkmann/Freshmen%20Phase/Station%201,%20Emergensi%20Trauma%20Jadwal%20dan%20Informasi%20M/Manajemen%20Disabilitas/Screenshot_2024-09-24_at_19.00.41.png)
+
 
 Prosedur pemeriksaan *near response*:
 
@@ -224,11 +224,11 @@ Penilaian ketajaman penglihatan melibatkan evaluasi penglihatan jarak jauh dan d
 
 ![image.png](PE5,%20Eyes%20Examination/fdc497c8-6b77-4419-8999-3db739900599.png)
 
-![LogMAR chart](PE5,%20Eyes%20Examination/image%201.png)
+
 
 LogMAR chart
 
-![Snellen chart](PE5,%20Eyes%20Examination/image%202.png)
+
 
 Snellen chart
 
@@ -285,7 +285,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 
 Gunakan kartu uji penglihatan jarak dekat untuk menilai penglihatan jarak dekat pasien. Pastikan pasien mengenakan kacamata baca jika biasa digunakan. Anda juga dapat menggunakan Jaeger chart untuk penilaian ini.
 
-![image.png](PE5,%20Eyes%20Examination/image%203.png)
+
 
 ### **Prosedur Penilaian**
 
@@ -327,7 +327,7 @@ Metode ini membandingkan lapang pandang pasien dengan pemeriksa. Kunci keberhasi
 | 8 | Ulangi proses untuk mata lain |
 | 9 | Dokumentasikan temuan |
 
-![Diagram Amsler ](PE5,%20Eyes%20Examination/image%204.png)
+
 
 Diagram Amsler 
 
@@ -377,7 +377,7 @@ Untuk penilaian yang lebih akurat, perimetri otomatis seperti Humphrey Field Ana
 
 Lempeng Ishihara adalah alat untuk menilai penglihatan warna, terdiri dari lingkaran berwarna dengan titik-titik yang membentuk angka atau bentuk. Pola ini terlihat jelas bagi mereka dengan penglihatan warna normal, namun sulit atau tidak terlihat bagi mereka dengan cacat penglihatan warna merah-hijau.
 
-![image.png](PE5,%20Eyes%20Examination/image%205.png)
+
 
 ### Prosedur Penggunaan
 

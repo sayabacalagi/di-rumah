@@ -1,3 +1,9 @@
+---
+title: "Vasopressor"
+draft: true
+draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
+---
+
 # Vasopressor
 
 # **Inotropic**

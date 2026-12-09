@@ -23,7 +23,7 @@ Tulang falang membentuk jari-jari kaki.
 
 🐱
 
-![image.png](Telapak%20kaki/image%201.png)
+
 
 **Lengkungan Telapak Kaki**
 
@@ -40,7 +40,7 @@ Masalah pada lengkungan ini dapat menyebabkan kondisi umum seperti **kaki rata 
 
 🐱
 
-![image.png](Telapak%20kaki/image%202.png)
+
 
 **Plantar Fascia**
 

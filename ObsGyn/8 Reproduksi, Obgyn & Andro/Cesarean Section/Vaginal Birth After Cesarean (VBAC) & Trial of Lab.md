@@ -259,4 +259,4 @@ Successful management of TOLAC requires:
 - Vigilant monitoring by labor and delivery nurses
 - Clinical acumen in decision-making to balance successful vaginal delivery with potential risks
 
-![image.png](Vaginal%20Birth%20After%20Cesarean%20(VBAC)%20&%20Trial%20of%20Lab/image.png)
+%20&%20Trial%20of%20Lab/image.png)

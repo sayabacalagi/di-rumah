@@ -10,7 +10,7 @@
 
 🐱
 
-![image.png](Pergelangan%20Telapak%20Tangan/image%201.png)
+
 
 **Terowongan Karpal (Carpal Tunnel)**
 
@@ -18,7 +18,7 @@ Ini adalah "terowongan" sempit di pergelangan tangan yang dibentuk oleh tulang-t
 
 🐱
 
-![image.png](Pergelangan%20Telapak%20Tangan/image%202.png)
+
 
 **Anatomical Snuffbox**
 

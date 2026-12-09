@@ -1,3 +1,9 @@
+---
+title: "Ikterus Neonatus"
+draft: true
+draft_reason: "P0_NURSING_SCOPE_ASKEP"
+---
+
 # Ikterus Neonatus
 
 Tujuan (48 jam):

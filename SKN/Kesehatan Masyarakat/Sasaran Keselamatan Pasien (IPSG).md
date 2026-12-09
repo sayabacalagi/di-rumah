@@ -8,6 +8,13 @@ quiz: "Pre-Postest Sasaran Keselamatan Pasien (IPSG)"
 
 # Sasaran Keselamatan Pasien (IPSG)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menyebutkan dan menerapkan ke-6 **Sasaran Keselamatan Pasien (SKP / IPSG)** di lingkungan rumah sakit dan layanan primer.
+2. Mempraktikkan identifikasi aktif 2 identitas, komunikasi efektif **SBAR & TBAK**, pengelolaan obat **LASA/high-alert**, serta *Surgical Safety Checklist* (**Sign In, Time Out, Sign Out**).
+3. Membedakan klasifikasi insiden keselamatan pasien (**KNC, KTC, KTD, Kejadian Sentinel**) dan prinsip tindak lanjutnya (**RCA**).
+
 Ada enam **sasaran keselamatan pasien** yaitu:
 
 1. **Ketepatan identifikasi pasien**: Memastikan bahwa pasien yang diberikan perawatan adalah benar-benar pasien yang dimaksudkan, mengurangi risiko kesalahan identifikasi.
