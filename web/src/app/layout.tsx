@@ -22,9 +22,34 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://di-rumah.com"),
   title: "di-rumah — Ruang Belajar & Komunitas Sejawat",
   description:
     "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: "https://di-rumah.com",
+    siteName: "di-rumah",
+    title: "di-rumah — Ruang Belajar & Komunitas Sejawat",
+    description:
+      "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+    images: [
+      {
+        url: "/images/og-card.jpg",
+        width: 1200,
+        height: 630,
+        alt: "di-rumah — Ruang Belajar & Komunitas Sejawat",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "di-rumah — Ruang Belajar & Komunitas Sejawat",
+    description:
+      "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+    images: ["/images/og-card.jpg"],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

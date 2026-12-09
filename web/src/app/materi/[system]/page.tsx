@@ -24,7 +24,8 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, type: "website" },
+    openGraph: {
+      images: [{ url: "/images/og-card.jpg", width: 1200, height: 630 }], title, description, url, type: "website" },
   };
 }
 
