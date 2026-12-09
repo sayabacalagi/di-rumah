@@ -1,46 +1,18 @@
 # Compartment Syndrome
 
-<aside>
-
 ## Pendahuluan
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
-</aside>
-
-<aside>
-
 ## Patofisiologi
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
-</aside>
-
-<aside>
-
 ## Klasifikasi
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
-</aside>
-
-<aside>
-
 ## Pemeriksaan Fisik
-
-</aside>
 
 **Definition:** A serious condition characterized by increased pressure within a muscle compartment, leading to impaired tissue perfusion and potential tissue damage.
 

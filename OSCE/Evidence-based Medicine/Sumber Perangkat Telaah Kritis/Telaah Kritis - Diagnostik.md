@@ -64,11 +64,8 @@ Contoh: Dalam studi 1000 orang tua dengan dugaan demensia, prevalensi demensia 2
 | Positive Predictive Value (PPV) | Proporsi orang dengan tes positif yang memiliki kondisi tersebut | PPV = TP / (TP + FP) | PPV = 240/390 = 0.62 | Dari orang yang memiliki hasil tes positif, berapa persen yang benar-benar memiliki kondisi tersebut |
 | Negative Predictive Value (NPV) | Proporsi orang dengan tes negatif yang tidak memiliki kondisi tersebut | NPV = TN / (TN + FN) | NPV = 600/610 = 0.98 | Dari orang dengan tes negatif, berapa persen yang benar-benar tidak memiliki kondisi tersebut |
 
-<aside>
-👉 Catatan:
+Catatan:
 TP = True Positive, TN = True Negative, FP = False Positive, FN = False Negative
-
-</aside>
 
 ### 2. Apakah metode untuk melakukan pengujian dijelaskan secara cukup rinci untuk memungkinkan replikasi?
 

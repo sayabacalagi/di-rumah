@@ -8,7 +8,6 @@
 2. **Metacarpal:** Lima tulang panjang yang membentuk telapak tangan Anda.
 3. **Falang (Phalanges):** Tulang-tulang yang membentuk jari-jari Anda. Ibu jari memiliki dua falang, sedangkan empat jari lainnya masing-masing memiliki tiga falang.
 
-<aside>
 🐱
 
 ![image.png](Pergelangan%20Telapak%20Tangan/image%201.png)
@@ -17,9 +16,6 @@
 
 Ini adalah "terowongan" sempit di pergelangan tangan yang dibentuk oleh tulang-tulang carpal di bagian bawah dan sebuah ligamen tebal di bagian atas. Melalui terowongan ini lewat **saraf median** dan tendon-tendon fleksor jari. Penyempitan di area ini menyebabkan **Carpal Tunnel Syndrome**.
 
-</aside>
-
-<aside>
 🐱
 
 ![image.png](Pergelangan%20Telapak%20Tangan/image%202.png)
@@ -27,8 +23,6 @@ Ini adalah "terowongan" sempit di pergelangan tangan yang dibentuk oleh tulang-t
 **Anatomical Snuffbox**
 
 Cekungan di dasar ibu jari saat diacungkan) yang merupakan tanda klasik fraktur tulang scaphoid.
-
-</aside>
 
 ### Saraf Pergelangan Telapak Tangan
 

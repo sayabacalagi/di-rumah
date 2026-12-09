@@ -497,8 +497,6 @@ graph TD
 
 ### Perubahan Denyut Jantung Janin (DJJ)
 
-<aside>
-
 ### Akselerasi
 
 Peningkatan DJJ > 15 kali dengan durasi > 15 detik. Pada kehamilan prematur, amplitudo dan durasi akselerasi bisa berkurang.
@@ -506,8 +504,6 @@ Peningkatan DJJ > 15 kali dengan durasi > 15 detik. Pada kehamilan prematur, amp
 ### Deselerasi
 
 Penurunan DJJ > 15 kali dengan durasi > 15 detik. Merupakan tanda adanya permasalahan dalam oksigenasi janin.
-
-</aside>
 
 ![Screenshot 2024-10-01 at 22.51.16.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.51.16.png)
 

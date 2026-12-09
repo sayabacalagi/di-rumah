@@ -8,11 +8,7 @@
 | 2 | Palpasi Area Utama | - Kanal anal- Rektum- Prostat |
 | 3 | Genitalia Eksternal | - Penis- Isi skrotum- Periksa hernia indirek |
 
-<aside>
-
 **Catatan Penting:** Jika pasien tidak dapat berdiri, lakukan pemeriksaan genitalia sebelum pemeriksaan rektal.
-
-</aside>
 
 ### 2. Posisi Pasien untuk Pemeriksaan Rektal
 

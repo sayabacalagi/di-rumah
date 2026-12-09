@@ -1,11 +1,8 @@
 # Urolithiasis
 
-**Urolithiasis** refers to the condition where stones formed in the kidney ([Renal calculi/Nephrolithiasis](../7%20Renal%20Nephro%20&%20Urologi/Renal%20calculi%20Nephrolithiasis%204f97c7a9fdeb473cbb3d474285e639b1.md)) move into the rest of the urinary collecting system, which includes the ureters, bladder, and urethra. This can result in significant pain and potential complications such as urinary obstruction, renal failure, and infection. While many cases can be managed with non-invasive treatments like pain relief and anti-nausea medications, severe cases may necessitate surgical intervention.
+**Urolithiasis** refers to the condition where stones formed in the kidney (Renal calculi/Nephrolithiasis) move into the rest of the urinary collecting system, which includes the ureters, bladder, and urethra. This can result in significant pain and potential complications such as urinary obstruction, renal failure, and infection. While many cases can be managed with non-invasive treatments like pain relief and anti-nausea medications, severe cases may necessitate surgical intervention.
 
-<aside>
-💡 Urolithiasis refers to stones in any part of the urinary tract (kidneys, ureter, bladder and urethra).
-
-</aside>
+Urolithiasis refers to stones in any part of the urinary tract (kidneys, ureter, bladder and urethra).
 
 ### Classification and Explanation of Urolithiasis
 

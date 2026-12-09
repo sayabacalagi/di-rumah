@@ -28,4 +28,4 @@ Rubeola, also known as **measles**, is a type of infectious disease caused by a 
 
 **Sematan:**
 
-[**Subacute Sclerosing Panencephalitis**](Rubeola%20Measles%20Campak/Subacute%20Sclerosing%20Panencephalitis%204f9a36f5c8aa4cb59dc9c82a9935e418.md)
+**Subacute Sclerosing Panencephalitis**

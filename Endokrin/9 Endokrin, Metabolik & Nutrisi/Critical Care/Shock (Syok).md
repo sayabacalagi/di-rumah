@@ -1,7 +1,5 @@
 # Shock (Syok)
 
-<aside>
-
 ## Pendahuluan
 
 Syok adalah kondisi yang mengancam nyawa akibat kegagalan sistem sirkulasi darah. Berikut karakteristik utama syok:
@@ -29,8 +27,6 @@ Hipoksia pada tingkat sel menyebabkan serangkaian perubahan fisiologis dan bioki
 
 Syok berkembang dalam spektrum perubahan fisiologis, mulai dari tahap awal yang reversibel hingga tahap akhir yang irreversibel dengan kegagalan multi-organ dan kematian.
 
-<aside>
-
 ### Tahapan Syok:
 
 - Pre-syok atau Syok Terkompensasi
@@ -46,11 +42,6 @@ Syok berkembang dalam spektrum perubahan fisiologis, mulai dari tahap awal yang 
     - Kerusakan organ irreversibel
     - Kegagalan multi-organ
     - Dapat berakhir dengan kematian
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -89,9 +80,6 @@ Prinsip utama: Resusitasi tidak boleh tertunda karena mencari penyebab syok. Eva
 - Pemeriksaan Tambahan:
     - CT Scan sesuai indikasi klinis
     - USG jantung fokus (point of care)
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -134,10 +122,6 @@ Prinsip utama: Resusitasi tidak boleh tertunda karena mencari penyebab syok. Eva
 
 Contoh kasus tetap sama seperti di atas untuk referensi.
 
-</aside>
-
-<aside>
-
 ## Differential Diagnosis
 
 | Jenis Syok | Anamnesis |
@@ -160,9 +144,6 @@ Contoh kasus tetap sama seperti di atas untuk referensi.
 - Beta bloker
 - CCB
 - Sedatif |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -188,43 +169,31 @@ Syok adalah kondisi yang ditandai dengan penurunan pengiriman oksigen dan/atau p
 
 ### Detail Penyebab:
 
-<aside>
 **Syok Septik:**
 
 - Disfungsi organ akibat respon tubuh yang tidak teratur terhadap infeksi
 - Membutuhkan vasopressor
 - Kadar laktat >2 mmol/L
 - Penyebab tersering: bakteri gram positif
-</aside>
 
-<aside>
 **Systemic Inflammatory Response Syndrome (SIRS):**
 
 - Respon inflamasi sistemik
 - Penyebab infeksi: bakteri, jamur, virus
 - Penyebab non-infeksi: pankreatitis, luka bakar
-</aside>
 
-<aside>
 **Syok Hipovolemik Non-Hemoragik:**
 
 - Kehilangan cairan GI: muntah, diare
 - Kehilangan cairan ginjal: diuresis berlebihan
 - Kehilangan cairan kulit: luka bakar, SJS/TEN
 - Kehilangan cairan ruang ketiga: pankreatitis, sirosis
-</aside>
 
-<aside>
 **Syok Kardiogenik:**
 
 - Kardiomiopati: infark miokard luas, gagal jantung berat
 - Aritmia: takikardia atau bradikardia berat
 - Masalah mekanis: insufisiensi katup, ruptur otot papilaris
-</aside>
-
-</aside>
-
-<aside>
 
 ## Anamnesis & Pemeriksaan Fisik
 
@@ -278,7 +247,6 @@ Anamnesis terfokus harus dilakukan pada pasien (jika memungkinkan) dan/atau kelu
 • JVP meningkat
 • Ronkhi paru
 • Aritmia signifikan |
-</aside>
 
 Seorang laki-laki berusia 50 tahun datang ke UGD dengan keluhan nyeri dada hebat mendadak yang dialami sejak 2 jam yang lalu. Keluhan tidak mereda dengan istirahat. Pasien juga mengeluhkan sesak napas dan keringat dingin. Pasien tampak cemas, GCS 15. TD: 70/50 mmHg, nadi 110x/menit, RR 28x/menit, suhu 37°C, BB 50 kg. Pada pemeriksaan fisik didapatkan ronki basah kedua paru, akral dingin, SpO2: 96%. EKG: ST elevasi >2 mm di lead V1-V6, I, aVL. Dokter IGD memberikan terapi cairan 100 cc dalam 10 menit, kemudian dievaluasi didapatkan TD 60/40 mmHg, HR 112x/menit.
 
@@ -297,7 +265,6 @@ c. ISDN sublingual → Kontraindikasi karena hemodinamik tidak stabil
 d. Norepinephrine → backup setelah loading diberikan
 e. Dopamine → backup untuk nadi <50x/menit
 
-<aside>
 **Penjelasan:**
 
 Loading DAPT merupakan tatalaksana yang tepat karena:
@@ -306,15 +273,12 @@ Loading DAPT merupakan tatalaksana yang tepat karena:
 - DAPT mengurangi risiko trombosis dan rekurensi infark
 - Kombinasi CPG+Aspirin lebih efektif dibanding monoterapi
 - Harus diberikan sedini mungkin untuk menurunkan mortalitas
-</aside>
 
-<aside>
 **Pertimbangan pilihan lain:**
 
 - Oksigenasi hanya untuk SpO2 <90% (pasien 93%)
 - ISDN kontraindikasi pada hipotensi (TD 80/40)
 - Vasopresor (norepinephrine/dopamine) bukan lini pertama
-</aside>
 
 Seorang pria, 52 tahun, diantar oleh keluarga ke IGD karena nyeri dada kiri sejak 1 jam yang lalu disertai sesak dan penurunan kesadaran. Nyeri dada menjalar ke lengan kiri. Pasien tampak pucat dan lemah. GCS E3V5M6, TD 80/60 mmHg, nadi 120x/menit, RR 26x/menit, SpO2 89%, akral dingin. Ronki basah halus 1/3 lapang paru. Pada pemeriksaan EKG didapatkan ST elevasi di lead II, III, dan aVF. Pada foto toraks didapatkan gambaran butterfly appearance.
 
@@ -325,7 +289,6 @@ b. Acute Coronary Syndrome
 d. Acute Lung Edema
 e. Infark Miokard Akut
 
-<aside>
 **Penjelasan jawaban (c. Cardiogenic Shock):**
 
 - Kriteria diagnostik syok kardiogenik:
@@ -342,4 +305,3 @@ e. Infark Miokard Akut
     - Angka mortalitas 40-50% meski dengan terapi optimal
     - Faktor risiko: usia >75 tahun, infark anterior luas, riwayat infark
     - Keterlambatan revaskularisasi memperburuk outcome
-</aside>

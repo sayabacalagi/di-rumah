@@ -1,10 +1,6 @@
 # Mini Cog dan Clock Drawing Test
 
-<aside>
-
 “Menilai fungsi kognitif dan memori visual-spasial.”
-
-</aside>
 
 ![image.png](Mini%20Cog%20dan%20Clock%20Drawing%20Test/image.png)
 

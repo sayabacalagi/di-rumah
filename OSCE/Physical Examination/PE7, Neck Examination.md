@@ -32,7 +32,7 @@
 
 ---
 
-[*PCD5, Jugular Venous Pressure (JVP)*](PCD,%20Pemeriksaan%20Jantung/%5BOSCE%5D%20Cardiovascular/PCD5,%20Jugular%20Venous%20Pressure%20(JVP)%2010c0fd6d807780afa63dc5cac1ca362f.md) 
+[*PCD5, Jugular Venous Pressure (JVP)*](PCD,%20Pemeriksaan%20Jantung/%5BOSCE%5D%20Cardiovascular/PCD5,%20Jugular%20Venous%20Pressure%20(JVP) 
 
 | Step | Procedure | Observations | Patient Position | Equipment Needed | Key Points |
 | --- | --- | --- | --- | --- | --- |

@@ -1,7 +1,5 @@
 # Anemia
 
-<aside>
-
 ## Pendahuluan
 
 Anemia adalah kondisi menurunnya jumlah sel darah merah dalam tubuh. Penting untuk diingat bahwa anemia merupakan manifestasi dari kondisi yang mendasarinya, bukan diagnosis akhir.
@@ -13,11 +11,7 @@ Anemia adalah kondisi menurunnya jumlah sel darah merah dalam tubuh. Penting unt
     - Kecepatan onset
     - Adanya komorbiditas (terutama penyakit kardiovaskular)
 
-<aside>
-
 **Catatan:** Kebanyakan pasien mulai mengalami gejala saat hemoglobin turun di bawah 7.0 g/dL
-
-</aside>
 
 ### Peran Eritropoietin (EPO)
 
@@ -56,9 +50,6 @@ Anemia dapat diklasifikasikan berdasarkan jumlah retikulosit terkoreksi:
     - Normositik (MCV 80-100 fl)
     - Makrositik (MCV >100 fl)
 - Anemia Hiperproliferatif (retikulosit >2%)
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -70,11 +61,7 @@ Lakukan CBC (Complete Blood Count) termasuk hitung jenis
 
 ### 2. Hitung Retikulosit Terkoreksi
 
-<aside>
-
 Rumus = % retikulosit × (HCT pasien/HCT normal)
-
-</aside>
 
 HCT normal: 
 
@@ -151,33 +138,26 @@ Pemeriksaan tambahan yang mungkin diperlukan:
     - Kolonoskopi untuk perdarahan saluran cerna bawah
     - Pencitraan bila dicurigai keganasan/perdarahan internal
     - USG pelvik untuk evaluasi mioma pada perdarahan vagina berat
-</aside>
-
-<aside>
 
 **Sematan:**
 
 **Hypoproliferative Microcytic Anemia (MCV < 80 fl)**
 
-[**Thalassemia**](Anemia/Thalassemia%20f9af7a858c60467a88ee72752862c3a2.md)
+**Thalassemia**
 
-[Anemia defisensi besi](Anemia/Anemia%20defisensi%20besi%207e64e4ac01934afbb7492f7e4cfee0e5.md)
+Anemia defisensi besi
 
-[**Lead Poisoning** ](Anemia/Lead%20Poisoning%201d32f5908f6642c98b06b406923bf174.md)
+**Lead Poisoning** 
 
 **Hypoproliferative Normocytic Anemia (MCV 80-100 fl)**
 
-[Myelofibrosis](Anemia/Myelofibrosis%201090fd6d80778001a168c03caecdfc01.md)
+Myelofibrosis
 
-[**Multiple myeloma**](Anemia/Multiple%20myeloma%20bac55e60e8874c81a5dacdeb38f16b80.md)
+**Multiple myeloma**
 
 **Hypoproliferative Macrocytic Anemia (MCV > 100 fl)**
 
 **Hemolytic Anemia**
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -208,9 +188,6 @@ Pemeriksaan tambahan yang mungkin diperlukan:
 • Nyeri tulang | • Pucat
 • Perdarahan mukosa
 • Hepatosplenomegali |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -245,9 +222,6 @@ Pemeriksaan tambahan yang mungkin diperlukan:
 • AIHA
 • Reaksi transfusi
 • MAHA/DIC |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -313,9 +287,6 @@ Manifestasi klinis bergantung pada kecepatan penurunan hemoglobin:
 • Defisiensi besi (penyakit Celiac)
 • Defisiensi besi |
 | Rektal dan Pelvik | Pemeriksaan fisik menyeluruh | Penting untuk evaluasi perdarahan rektal, hemoroid, atau massa neoplasma |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -366,4 +337,3 @@ Contoh: Anemia aplastik memerlukan transplantasi sumsum tulang
 • Hidroxyurea |
 | DIC | • Hilangkan pemicu
 • Antifibrinolitik jika perdarahan mengancam nyawa |
-</aside>

@@ -70,29 +70,27 @@ Setelah pelatihan, peserta mampu:
 | T | Toxins/Poisons |
 | S | Seizures |
 
-<aside>
 **Prinsip tatalaksana kegawatan tersering pada neonatus:**
 
 1. Mengenal tanda bahaya klinis (trauma lahir, sianosis, pucat, ikterus, kedaruratan saluran cerna, kejang)
 2. Melaksanakan resusitasi
 3. Stabilisasi
 4. Proses transportasi neonatus dalam keadaan gawat darurat
-</aside>
 
 ---
 
 **Sematan:**
 
-[Periode Transisi Sistem Pernapasan dan Sirkulasi Neonatal](Tatalaksana%20Kegawatan%20pada%20Neonatal/Periode%20Transisi%20Sistem%20Pernapasan%20dan%20Sirkulasi%20N%201140fd6d807780ed9fede8c873b20b33.md)
+Periode Transisi Sistem Pernapasan dan Sirkulasi Neonatal
 
-[**Kegawatan Neonatal Dengan Penampakan Kuning**](Tatalaksana%20Kegawatan%20pada%20Neonatal/Kegawatan%20Neonatal%20Dengan%20Penampakan%20Kuning%20200c78ab622a421dac2c46832d59e6f7.md)
+**Kegawatan Neonatal Dengan Penampakan Kuning**
 
-[**Kegawatan Neonatal Dengan Penampakan Pucat**](Tatalaksana%20Kegawatan%20pada%20Neonatal/Kegawatan%20Neonatal%20Dengan%20Penampakan%20Pucat%204d741de00e7d402d83ffeebcb70f2ae2.md)
+**Kegawatan Neonatal Dengan Penampakan Pucat**
 
-[**Kegawatan Neonatal Dengan Penampakan Klinis Biru**](Tatalaksana%20Kegawatan%20pada%20Neonatal/Kegawatan%20Neonatal%20Dengan%20Penampakan%20Klinis%20Biru%20758fd1215f874e799eab953b45d7869e.md)
+**Kegawatan Neonatal Dengan Penampakan Klinis Biru**
 
-[**Kegawatan Trauma Neonatal**](Tatalaksana%20Kegawatan%20pada%20Neonatal/Kegawatan%20Trauma%20Neonatal%200ff0fd6d807780edae14ed308397c5de.md)
+**Kegawatan Trauma Neonatal**
 
-[**Kegawatan Saluran Cerna Neonatal**](Tatalaksana%20Kegawatan%20pada%20Neonatal/Kegawatan%20Saluran%20Cerna%20Neonatal%2010e0fd6d807780bea86ac87dc394f98a.md)
+**Kegawatan Saluran Cerna Neonatal**
 
-[**Kejang Neonatal**](Tatalaksana%20Kegawatan%20pada%20Neonatal/Kejang%20Neonatal%2010e0fd6d80778000bfbdea4567d874d6.md)
+**Kejang Neonatal**

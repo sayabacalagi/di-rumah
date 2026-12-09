@@ -1,7 +1,5 @@
 # AN4, Riwayat Medis (PMH, RPD)
 
-<aside>
-
 ### Penyakit Masa Kecil
 
 - Penyakit umum:
@@ -16,9 +14,6 @@
 - Penyakit kronis:
     - Asma
     - Diabetes melitus
-</aside>
-
-<aside>
 
 ### Penilaian Kesehatan Mental
 
@@ -32,8 +27,6 @@ Pertanyaan yang diajukan:
     - *"Apakah Anda pernah dirawat karena masalah kesehatan mental?"*
     - *"Bagaimana dengan anggota keluarga Anda?"*
 
-<aside>
-
 Skrining Depresi:
 
 - *"Dalam 2 minggu terakhir, apakah Anda merasa sedih, tertekan, atau putus asa?"*
@@ -42,11 +35,6 @@ Skrining Depresi:
 Jika ada indikasi depresi, tanyakan risiko bunuh diri:
 
 - *"Apakah Anda pernah berpikir untuk menyakiti diri sendiri atau mengakhiri hidup?"*
-</aside>
-
-</aside>
-
-<aside>
 
 ### Penyakit Dewasa
 
@@ -74,9 +62,6 @@ Jika ada indikasi depresi, tanyakan risiko bunuh diri:
 • Kecemasan
 • Ide/upaya bunuh diri
 (termasuk waktu, diagnosis, rawat inap, dan pengobatan) |
-</aside>
-
-<aside>
 
 ### Pemeliharaan Kesehatan
 
@@ -105,5 +90,3 @@ Jika ada indikasi depresi, tanyakan risiko bunuh diri:
     - Tes kolesterol
 
 Untuk setiap pemeriksaan, tanyakan hasil dan kapan terakhir kali dilakukan.
-
-</aside>

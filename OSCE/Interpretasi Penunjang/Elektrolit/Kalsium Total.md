@@ -1,7 +1,5 @@
 # Kalsium Total
 
-<aside>
-
 ### **Kalsium (+)**
 
 Kalsium adalah elemen penting dalam tubuh yang tidak hanya berperan untuk tulang dan gigi yang kuat. Kalsium juga berfungsi mengontrol otot, mengirim sinyal saraf, mengatur irama jantung dan banyak lagi.
@@ -15,4 +13,3 @@ Kalsium adalah elemen penting dalam tubuh yang tidak hanya berperan untuk tulang
 | Tulang | Nyeri tulang dan sendi |  |
 | Hipokalsemia (kekurangan kalsium) | Otak | Kebingungan dan perubahan perilaku |
 | Otot | Refleks berlebihan, hilang kendali otot, kejang otot, kejang otot tenggorokan yang menyulitkan bicara/napas |  |
-</aside>

@@ -1,9 +1,6 @@
 # Urticaria (Hives, Bentol)
 
-<aside>
-👉 Urtikaria atau biasa dikenal sebagai biduran adalah **reaksi alergi pada kulit yang ditandai dengan munculnya bentol-bentol berwarna merah**. Penderita biduran akan merasa gatal pada area yang muncul bentol-bentol tersebut.
-
-</aside>
+Urtikaria atau biasa dikenal sebagai biduran adalah **reaksi alergi pada kulit yang ditandai dengan munculnya bentol-bentol berwarna merah**. Penderita biduran akan merasa gatal pada area yang muncul bentol-bentol tersebut.
 
 - **What is hives?**
     - Hives, also known as 'urticaria' or 'nettle rash', is a skin condition.

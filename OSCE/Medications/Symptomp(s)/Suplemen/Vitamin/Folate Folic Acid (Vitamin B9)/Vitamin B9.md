@@ -1,9 +1,6 @@
 # Vitamin B9
 
-<aside>
-💡 **The synthetic form of folate is folic acid**.
-
-</aside>
+**The synthetic form of folate is folic acid**.
 
 A folic acid deficiency can result in macrocytic megaloblastic anemia. This condition is characterized by the production of abnormally large red blood cells that are fewer in number and cannot carry oxygen efficiently. This deficiency usually arises from chronic alcoholism, malabsorption disorders, hemolytic anemia, or increased requirements during pregnancy. Symptoms of macrocytic megaloblastic anemia include fatigue, weakness, pale skin, shortness of breath, and irritability.
 

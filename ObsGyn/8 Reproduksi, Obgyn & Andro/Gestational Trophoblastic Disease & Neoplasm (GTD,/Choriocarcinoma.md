@@ -1,6 +1,6 @@
 # Choriocarcinoma
 
-[**G**estational Trophoblastic Disease & Neoplasm (GTD, GTN)](../Gestational%20Trophoblastic%20Disease%20&%20Neoplasm%20(GTD,%20965d1b0f0e2e4ddda8ab0a57d9bea59b.md) has a long history, first described by Hippocrates in 400 BC. Choriocarcinoma, a rare and aggressive subtype of gestational trophoblastic neoplasia (GTN), is characterized by abnormal trophoblastic growth, absence of chorionic villi, and invasive properties.
+**G**estational Trophoblastic Disease & Neoplasm (GTD, GTN) has a long history, first described by Hippocrates in 400 BC. Choriocarcinoma, a rare and aggressive subtype of gestational trophoblastic neoplasia (GTN), is characterized by abnormal trophoblastic growth, absence of chorionic villi, and invasive properties.
 
 ## Types of Choriocarcinoma
 

@@ -33,8 +33,6 @@ Penilaian fungsi dasar, terutama penting untuk lansia atau pasien dengan disabil
 
 ## Komponen Penilaian Tambahan
 
-<aside>
-
 ### A. Riwayat Penggunaan Zat
 
 | Jenis Zat | Aspek yang Dinilai |
@@ -48,9 +46,6 @@ Penilaian fungsi dasar, terutama penting untuk lansia atau pasien dengan disabil
 | Obat-obatan | • Jenis obat
 • Cara penggunaan
 • Riwayat ketergantungan |
-</aside>
-
-<aside>
 
 ### B. Pola Gaya Hidup
 
@@ -84,7 +79,6 @@ Tindakan Keselamatan
 • Pemasangan detektor asap |
 | Keamanan | • Penyimpanan senjata api
 • Protokol keselamatan rumah |
-</aside>
 
 ## **Ringkasan Riwayat Sosial**
 

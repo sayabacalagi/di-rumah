@@ -21,7 +21,6 @@ Ini adalah sendi bola-dan-soket di mana "bola" (kepala humerus) bersandar pada "
 
 Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan lunak untuk stabilitas.
 
-<aside>
 🐱
 
 ![image.png](Bahu/image%201.png)
@@ -33,9 +32,7 @@ Struktur fibrokartilago berbentuk cincin yang mengelilingi tepi soket glenoid. B
 - Memperdalam soket glenoid sehingga meningkatkan stabilitas sendi
 - Bertindak seperti bumper atau gasket pada persendian
 - Menciptakan efek hisap yang membantu mempertahankan posisi kepala humerus
-</aside>
 
-<aside>
 🐱
 
 ![image.png](Bahu/image%202.png)
@@ -48,9 +45,7 @@ Ini adalah tiga penebalan pada bagian depan kapsul yang bertindak seperti penaha
     - **"Spiral" GHL** adalah nama sebuah **cara kerja (konsep)**.
 - **GHL Tengah (MGHL):** Membatasi rotasi eksternal ketika lengan berada di samping tubuh.
 - **GHL Inferior (IGHL):** Ini adalah ligamen **paling penting** untuk stabilitas bahu. Berfungsi seperti hammock atau penopang di bagian bawah sendi. Ketika Anda mengangkat lengan ke posisi "melempar", ligamen ini mengencang dan menjadi struktur utama yang mencegah **dislokasi anterior**, yang merupakan jenis dislokasi bahu yang paling umum terjadi.
-</aside>
 
-<aside>
 🐱
 
 ![image.png](Bahu/image%203.png)
@@ -69,9 +64,7 @@ Ini adalah penstabil **paling kuat** untuk sendi AC. Ligamen ini terdiri dari 
 
 - **Lokasi:** Menghubungkan acromion langsung ke klavikula, membentuk atap sendi AC.
 - **Fungsi Utama:** Memberikan stabilitas horizontal (mencegah gerakan maju-mundur) pada sendi AC. Robeknya ligamen ini saja menyebabkan separasi bahu derajat ringan.
-</aside>
 
-<aside>
 🐱
 
 ![image.png](Bahu/image%204.png)
@@ -87,9 +80,6 @@ Ini adalah penstabil **paling kuat** untuk sendi AC. Ligamen ini terdiri dari 
 
 - **Lokasi:** Menghubungkan prosesus coracoideus ke humerus.
 - **Fungsi Utama:** Memberikan dukungan di bagian atas sendi dan membantu menahan berat lengan melawan gravitasi.
-</aside>
-
-<aside>
 
 ![image.png](Bahu/image%205.png)
 
@@ -122,8 +112,6 @@ Ini adalah kelompok otot yang paling penting untuk stabilitas bahu. Terdiri dari
 **Fungsi:** Melakukan **rotasi internal** (memutar lengan ke arah dalam).
 
 **Detail:** Ini adalah otot rotator cuff terbesar dan terkuat. Subscapularis terletak di permukaan depan (anterior) tulang belikat, di antara skapula dan tulang rusuk. Otot ini adalah penggerak utama untuk rotasi internal, gerakan yang Anda gunakan untuk meletakkan tangan di punggung bawah. Subscapularis memberikan stabilitas penting pada bagian depan bahu.
-
-</aside>
 
 ### **Saraf:** **Saraf Aksilaris (Axillary Nerve)**
 

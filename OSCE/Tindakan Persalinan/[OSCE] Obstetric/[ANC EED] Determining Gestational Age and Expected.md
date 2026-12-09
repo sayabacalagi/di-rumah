@@ -31,15 +31,11 @@ $$
 EDD = LMP + 7 days - 3 months + 1 year
 $$
 
-<aside>
-
 Example:
 
 EDD = November 26, 2020 + 7 days - 3 months + 1 year = September 2, 2021
 
 EDD = November 26, 2020 + 7 days + 9 months = September 2, 2021
-
-</aside>
 
 ## Calculation Tools
 
@@ -60,8 +56,4 @@ Recommendations:
 - Check LMP dating against physical examination markers (e.g., fundal height)
 - Use ultrasound evaluation for discrepancies
 
-<aside>
-
 Note: Ultrasound dating is widespread in clinical practice, though not currently endorsed by national guidelines.
-
-</aside>

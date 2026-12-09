@@ -1,10 +1,6 @@
 # Cor Pulmonale (CP)
 
-<aside>
-
 ## Pendahuluan
-
-<aside>
 
 **Karakteristik Utama:**
 
@@ -13,14 +9,11 @@
     - Dilatasi (pelebaran ruang jantung)
 - Dampak:
     - Mengakibatkan tekanan tinggi di pembuluh darah paru (hipertensi pulmonal)
-</aside>
 
 | Istilah | Keterangan |
 | --- | --- |
 | Asal Kata | Bahasa Latin yang berarti "jantung paru" |
 | Definisi | Perubahan struktur dan fungsi ventrikel kanan jantung akibat gangguan sistem pernapasan primer |
-
-<aside>
 
 Beberapa kondisi yang **bukan** termasuk cor pulmonale:
 
@@ -34,11 +27,6 @@ Contoh penyakit jantung bawaan:
 | --- | --- |
 | Defek Septum Ventrikel (VSD) | Lubang pada sekat antar bilik bawah jantung |
 | Patent Ductus Arteriosus (PDA) | Saluran yang tetap terbuka antara aorta dan arteri pulmonal |
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -66,18 +54,12 @@ Pemeriksaan tambahan lainnya:
     - Menilai tingkat keparahan penyakit paru
     - Mengukur kapasitas latihan
 
-<aside>
 **Kateterisasi Jantung Kanan (Gold Standard)**
 
 - Kriteria diagnosis:
     - Tekanan arteri pulmonal rata-rata >25 mmHg
     - Tekanan baji kapiler pulmonal <15 mmHg
     - Menunjukkan disfungsi ventrikel kanan tanpa gangguan ventrikel kiri
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -101,9 +83,6 @@ Pilihan terapi yang tersedia:
 | Glikosida Jantung (Digitalis) | • Penggunaan masih kontroversial
 • Manfaat tidak sejelas pada gagal jantung kiri
 • Penelitian menunjukkan efek modest pada ventrikel kanan yang gagal |
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -159,9 +138,6 @@ Pilihan terapi yang tersedia:
 • Infeksi saluran napas berulang | • Murmur sistolik
 • Thrill prekordial
 • Kardiomegali |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -193,14 +169,7 @@ Pilihan terapi yang tersedia:
     - Tingkat hiperapnea
     - Seberapa parah hambatan aliran udara
 
-<aside>
 Catatan Penting: Pada kasus PPOK, biasanya disertai hipertensi pulmonal ringan dengan tekanan arteri pulmonal rata-rata ≤40 mmHg
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -216,11 +185,7 @@ Gejala yang sering ditemukan:
 | Gejala Edema | • Pembengkakan perut
 • Pembengkakan tungkai bawah |
 
-<aside>
-
 Perlu diketahui: Tanda-tanda klinis biasanya muncul terlambat, yaitu pada stadium lanjut setelah berkembangnya hipertensi pulmonal.
-
-</aside>
 
 Temuan pemeriksaan fisik meliputi:
 
@@ -247,4 +212,3 @@ Temuan pemeriksaan fisik meliputi:
 
 - Pembesaran hati (hepatomegali)
 - Penumpukan cairan di rongga perut (asites)
-</aside>

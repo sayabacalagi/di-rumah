@@ -12,7 +12,7 @@ Seorang wanita berusia 17 tahun datang ke praktek dokter umum dengan keluhan mud
 
 ### Dx
 
-[Anemia](../Anemia%20963d57046cbd4876b1639e887f86e039.md) — Anemia Defisiensi Besi
+Anemia — Anemia Defisiensi Besi
 
 **Etiologi:**
 

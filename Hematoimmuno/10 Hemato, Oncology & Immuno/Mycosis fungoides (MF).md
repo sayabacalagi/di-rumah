@@ -1,6 +1,6 @@
 # Mycosis fungoides (MF)
 
-**Mycosis fungoides (MF)** is the most common type of Cutaneous T-Cell [Lymphomas](Lymphomas%2083017579d26e4882bc1c5acd61f971d1.md) (CTCL), accounting for approximately 50-70% of all CTCL cases. It primarily affects the skin but can spread to lymph nodes, blood, and visceral organs in advanced stages.
+**Mycosis fungoides (MF)** is the most common type of Cutaneous T-Cell Lymphomas (CTCL), accounting for approximately 50-70% of all CTCL cases. It primarily affects the skin but can spread to lymph nodes, blood, and visceral organs in advanced stages.
 
 ## Origin and Characteristics
 

@@ -1,7 +1,7 @@
 # Chloroquine
 
 Created: August 28, 2024 9:15 AM
-Backlinks: Malaria (https://app.notion.com/p/Malaria-5c541063820d43638a8049b267ec437e?pvs=21) Rheumatoid arthritis (https://app.notion.com/p/Rheumatoid-arthritis-ed78c7cf58f14f26912afb3ec4381930?pvs=21) 
+Backlinks: Malaria ( Rheumatoid arthritis ( 
 Category: Quinolone
 Theurapeutic: Antibiotic, Antirheumatic
 

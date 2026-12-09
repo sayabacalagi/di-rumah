@@ -1,6 +1,6 @@
 # ADHD
 
-**Attention Deficit-Hyperactivity Disorder (ADHD)** is classified into three subtypes according to the [**Diagnostic and Statistical Manual of Mental Disorders (DSM)**](https://app.notion.com/p/Diagnostic-and-Statistical-Manual-of-Mental-Disorders-DSM-529ef12717ab49cab0b46b0b2531ce2a?pvs=21): predominantly inattentive, predominantly hyperactive, and combined type. These classifications help in understanding and addressing the specific symptoms and challenges faced by individuals with ADHD.
+**Attention Deficit-Hyperactivity Disorder (ADHD)** is classified into three subtypes according to the **Diagnostic and Statistical Manual of Mental Disorders (DSM)**: predominantly inattentive, predominantly hyperactive, and combined type. These classifications help in understanding and addressing the specific symptoms and challenges faced by individuals with ADHD.
 
 ### Classification of ADHD:
 

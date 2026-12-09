@@ -17,7 +17,6 @@
 
 ***—  Metode Penghitungan Denyut Jantung***
 
-<aside>
 **🐈 Rentang Denyut Jantung Normal Orang Dewasa**
 
 | Klasifikasi | Denyut per menit (dpm) | Deskripsi |
@@ -31,7 +30,6 @@ Irama jantung dapat diklasifikasikan berdasarkan asal:
 - Irama sinus: berasal dari nodus sinoatrial (SA)
 - Irama atrial: berasal dari atrium
 - Irama ventrikel: berasal dari ventrikel
-</aside>
 
 ### **Untuk Irama Jantung Teratur**
 
@@ -46,13 +44,9 @@ Ikuti langkah-langkah berikut:
 
 ![Screenshot 2024-10-08 at 20.17.18.png](ECG%20EKG%20Reading/Screenshot_2024-10-08_at_20.17.18.png)
 
-<aside>
-
 $$
 300 ÷ 4 = 75 dpm
 $$
-
-</aside>
 
 ### **Untuk Irama Jantung Tidak Teratur**
 
@@ -67,13 +61,9 @@ Gunakan metode alternatif ini:
 
 ![Screenshot 2024-10-08 at 20.23.04.png](ECG%20EKG%20Reading/Screenshot_2024-10-08_at_20.23.04.png)
 
-<aside>
-
 $$
 13 × 10 = 130 dpm
 $$
-
-</aside>
 
 ## **Sumbu Jantung** EKG
 

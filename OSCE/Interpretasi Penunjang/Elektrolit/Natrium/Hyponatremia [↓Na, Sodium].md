@@ -1,7 +1,5 @@
 # Hyponatremia [↓Na, Sodium]
 
-<aside>
-
 ## Definisi Hiponatremia
 
 | Aspek | Keterangan |
@@ -18,9 +16,6 @@
 - Cairan Intraselular (ICF)
     - Dua pertiga dari total air tubuh
     - Kalium sebagai solut utama
-</aside>
-
-<aside>
 
 ## Anamnesis dan Pemeriksaan Fisik
 
@@ -57,14 +52,7 @@
 - Status volume cairan
 - Status neurologis
 
-<aside>
 **PENTING:** Pasien dengan gejala neurologis memerlukan penanganan segera untuk mencegah kerusakan neurologis permanen.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Etiologi
 
@@ -82,8 +70,6 @@ Penyebab umum:
     - Asupan cairan berlebih
     - Hipotiroid
     - Insufisiensi adrenal
-
-<aside>
 
 ### Penyebab Hiponatremia Berdasarkan Status Volume
 
@@ -107,12 +93,7 @@ Penyebab umum:
 • Iatrogenik
 • Obat-obatan |
 
-<aside>
 **Catatan:** Pada hiponatremia euvolemik, pelepasan vasopresin patologis non-osmotik dapat terjadi meskipun status volume normal.
-
-</aside>
-
-</aside>
 
 Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 
@@ -123,9 +104,6 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 | Penghambat Pengenceran Urin | Diuretik thiazide |
 | Penyebab Hiponatremia Langsung | Carbamazepine, Vincristine, Nikotin, Antipsikotik, Chlorpropamide, Cyclophosphamide, NSAID |
 | Obat Terlarang | MDMA (Ekstasi) |
-</aside>
-
-<aside>
 
 ## Tatalaksana Hiponatremia
 
@@ -143,17 +121,12 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 • Berikan NaCl 3% (15-30 mL/jam)
 • Pertimbangkan desmopressin untuk mencegah koreksi terlalu cepat |
 
-<aside>
-
 ### 1. Hiponatremia Akut Simptomatik
 
 | Tingkat Keparahan | Tatalaksana |
 | --- | --- |
 | Gejala Berat | NaCl 3%; bolus 100 mL IV (dapat diulang hingga 2x jika gejala menetap) |
 | Gejala Ringan-Sedang | NaCl 3% infus lambat (hitung dengan rumus defisit natrium, evaluasi ulang dengan monitoring Na+ berkala) |
-</aside>
-
-<aside>
 
 ### 2. Hiponatremia Kronik Asimptomatik
 
@@ -165,11 +138,6 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 • Restriksi garam dan cairan
 • Diuretik loop |
 | Euvolemik | Restriksi cairan < 1L/hari |
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana Hiponatremia Berat dan Kronik
 
@@ -183,9 +151,6 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 • Gunakan infus vena sentral
 • Atau gunakan konsentrasi lebih rendah dengan kecepatan lebih tinggi |
 | Tolvaptan | Diindikasikan pada hiponatremia dengan aktivitas ADH tinggi |
-</aside>
-
-<aside>
 
 ## Obat yang Dipakai
 
@@ -198,32 +163,21 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 | Kontraindikasi | Gagal hati |
 | Waktu Pemberian | Setelah terapi lini pertama gagal |
 
-<aside>
 **Target Koreksi Natrium**
 
 - Maksimal 10-12 mEq/L dalam 24 jam pertama
-</aside>
 
-<aside>
 **Faktor Risiko ODS (Osmotic Demyelination Syndrome)**
 
 - Hipokalemia
 - Penyakit hati
 - Malnutrisi
 - Penggunaan alkohol
-</aside>
-
-<aside>
 
 ## Batas Koreksi Natrium
 
 - Risiko tinggi ODS: kurang dari 8 mEq/L dalam 24 jam
 - Risiko rata-rata ODS: kurang dari 10 mEq/L dalam 24 jam
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana SIADH (Syndrome of Inappropriate Antidiuretic Hormone Secretion)
 
@@ -251,9 +205,6 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 | Osmolalitas serum | <280 mOsm/kg |
 | Natrium urin | >20 mMol/L |
 | Osmolalitas urin | >100 mOsm/L |
-</aside>
-
-<aside>
 
 ## Formula Koreksi Natrium
 
@@ -270,19 +221,12 @@ Berikut adalah rumus untuk menghitung koreksi natrium dan kecepatan pemberian ca
 
 Contoh perhitungan sama seperti rumus di atas
 
-<aside>
-
 Penanganan hiponatremia bergantung pada beberapa faktor:
 
 - Tingkat keparahan hiponatremia
 - Durasi hiponatremia
 - Beratnya gejala
 - Status volume
-</aside>
-
-</aside>
-
-<aside>
 
 Koreksi natrium hanya dilakukan pada kondisi berikut:
 
@@ -301,7 +245,6 @@ Pertimbangan penting sebelum koreksi:
 - Ada tidaknya faktor risiko ODS (Osmotic Demyelination Syndrome)
 - Kapasitas monitoring ketat elektrolit
 
-<aside>
 **PERHATIAN:**
 
 Koreksi natrium yang terlalu cepat dapat menyebabkan komplikasi serius:
@@ -309,11 +252,6 @@ Koreksi natrium yang terlalu cepat dapat menyebabkan komplikasi serius:
 - Mielinolisis pontina sentral
 - Kerusakan neurologis permanen
 - Kematian
-</aside>
-
-</aside>
-
-<aside>
 
 ## Contoh
 
@@ -336,12 +274,8 @@ Koreksi natrium yang terlalu cepat dapat menyebabkan komplikasi serius:
     - Laju per jam: 6 ÷ 24 = 0,25 mEq/L/jam
     - Perhitungan: (1000 × 0,25) ÷ 13,0 = 19,2 mL/jam
 
-<aside>
 **Rekomendasi Tatalaksana:**
 
 - Berikan NaCl 3% dengan kecepatan 19 mL/jam
 - Lakukan pemantauan Na serum setiap 4-6 jam
 - Sesuaikan kecepatan pemberian berdasarkan hasil Na serum terbaru
-</aside>
-
-</aside>

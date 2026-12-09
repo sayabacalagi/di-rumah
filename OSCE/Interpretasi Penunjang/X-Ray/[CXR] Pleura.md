@@ -8,8 +8,6 @@ quiz: "Pre-Postest Interpretasi Foto Toraks (CXR)"
 
 # [CXR] Pleura
 
-<aside>
-
 ### **Cairan Pleura**
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a51502b5c7d19c_21-TEK-pleural-fluid.jpg/22ddcd6c6f701872652ce59ae98738ac.jpg)
@@ -21,8 +19,6 @@ Cairan pleura pada foto rontgen dada (CXR):
 | Volume Opasifikasi Total | 5 liter |
 
 Contoh: Perhatikan gambar di bawah yang menunjukkan bagaimana cairan pleura terlihat pada CXR.
-
-<aside>
 
 Opasifikasi total pada hemitoraks kanan pada pasien dengan pleuritis karsinomatosa di kedua sisi.
 
@@ -40,7 +36,6 @@ Contoh gambar di atas menunjukkan:
 | --- | --- |
 | Diagnosis | Pleuritis karsinomatosa bilateral |
 | Tanda radiologis | Air bronchogram, kompresi paru |
-</aside>
 
 Cairan pleura dapat menjadi terkurung (encysted).
 
@@ -48,26 +43,18 @@ Cairan pleura dapat menjadi terkurung (encysted).
 
 Contoh: Cairan yang terperangkap dalam fisura.
 
-<aside>
 **Vanishing Tumor**
 
 | Definisi | Cairan pleura terkurung yang tampak seperti massa |
 | --- | --- |
 | Lokasi | Biasanya di dalam fisura |
 | Karakteristik | Dapat menghilang setelah pengobatan |
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Pneumothorax**
 
 Penyakit paru kistik lain yang menyebabkan pneumotoraks adalah histiositosis sel Langerhans (LCH) yang sering ditemukan pada perokok.
 
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a5150426561ffd_23-TAB-pneu.png)
-
-</aside>
 
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a51502cba8b533_2-pneu.jpg)
 

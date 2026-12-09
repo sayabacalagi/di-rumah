@@ -30,10 +30,7 @@ Created: August 20, 2024 8:31 AM
 - Based on severity and prognosis
 - Limited capacity necessitates careful patient selection
 
-<aside>
-👉 Rumah Sakit Hasan Sadikin (RSHS) provides comprehensive critical care services through various specialized ICUs. These units are designed to handle complex medical cases and provide specialized care for critically ill patients.
-
-</aside>
+Rumah Sakit Hasan Sadikin (RSHS) provides comprehensive critical care services through various specialized ICUs. These units are designed to handle complex medical cases and provide specialized care for critically ill patients.
 
 ### 1. Main Function of ICUs
 

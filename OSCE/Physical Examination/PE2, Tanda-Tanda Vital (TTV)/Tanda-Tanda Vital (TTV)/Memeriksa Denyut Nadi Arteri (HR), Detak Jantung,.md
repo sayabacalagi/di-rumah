@@ -1,7 +1,5 @@
 # Memeriksa Denyut Nadi Arteri (HR), Detak Jantung, dan Irama
 
-<aside>
-
 ### Durasi Pengukuran Detak Jantung
 
 | Durasi | Penggunaan | Rekomendasi | Akurasi | Sensitivitas | Spesifisitas |
@@ -14,10 +12,6 @@
 
 **Catatan:** Evaluasi variabilitas detak jantung (HRV) untuk informasi tambahan tentang fungsi sistem saraf otonom dan kesehatan kardiovaskular.
 
-</aside>
-
-<aside>
-
 ### Lokasi Auskultasi
 
 - Area trikuspid dan mitral: S1 lebih keras
@@ -29,19 +23,12 @@
 
 **Catatan:** Perubahan intensitas atau waktu S1 dan S2 dapat mengindikasikan kondisi patologis. Korelasikan temuan auskultasi dengan data klinis lainnya.
 
-</aside>
-
-<aside>
-
 ### Langkah-langkah Menilai Detak Jantung
 
 Gunakan denyut nadi radial 
 
 - Tekan arteri radial dengan jari telunjuk dan jari tengah
 - Pastikan pasien dalam posisi rileks dan nyaman
-</aside>
-
-<aside>
 
 ### Rentang Normal Detak Jantung
 
@@ -57,13 +44,8 @@ Gunakan denyut nadi radial
 
 **Catatan Tambahan:** Integrasikan penilaian detak jantung dan irama dengan evaluasi klinis menyeluruh. Tindaklanjuti temuan abnormal dengan evaluasi lebih lanjut oleh spesialis kardiologi.
 
-</aside>
-
-<aside>
-
 ### Auskultasi Jantung
 
 - Bunyi jantung normal:
     - S1 (lub): Penutupan katup mitral dan trikuspid
     - S2 (dub): Penutupan katup aorta dan pulmonal
-</aside>

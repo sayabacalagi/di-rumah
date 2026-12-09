@@ -39,7 +39,6 @@ Glaukoma sudut terbuka (Open Angle Glaucoma) adalah jenis glaukoma yang paling u
 
 ## Pemeriksaan Penunjang
 
-<aside>
 **Mnemonic: TO FUN suka GOPEk**
 
 | **Singkatan** | **Arti** |
@@ -48,7 +47,6 @@ Glaukoma sudut terbuka (Open Angle Glaucoma) adalah jenis glaukoma yang paling u
 | FUNduskopi | Melihat diskus optic |
 | GOnioskopi | Melihat COA (sudut terbuka/tertutup) |
 | PErimetri | Melihat defeklapangan pandang |
-</aside>
 
 ## Tatalaksana Farmakologis
 

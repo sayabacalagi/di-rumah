@@ -2,8 +2,6 @@
 
 # Apakah Batuk dan Sesak Nafas Anak Saya Berarti Memiliki Asma?
 
-<aside>
-
 ## Pendahuluan
 
 Sebelum membahas lebih lanjut, mari kita lihat beberapa gejala yang mungkin menandakan asma pada anak:
@@ -33,9 +31,6 @@ Contoh kasus: Andi (6 tahun) sering mengalami batuk malam dan sesak nafas yang m
     - 50% kasus asma mulai pada masa anak-anak
     - Setengah dari anak-anak mengalami mengi sebelum usia sekolah (sering sementara)
     - Asma tidak menular tapi diturunkan secara genetik
-</aside>
-
-<aside>
 
 ## Pola Batuk pada Anak
 
@@ -46,9 +41,6 @@ Contoh kasus: Andi (6 tahun) sering mengalami batuk malam dan sesak nafas yang m
 • Tingkat keparahan batuk semakin memburuk |
 | Batuk Berulang | • Sering terjadi pada anak dengan asma
 • Episode batuk yang datang dan pergi |
-</aside>
-
-<aside>
 
 ## Faktor Risiko Asma
 
@@ -73,9 +65,6 @@ Contoh kasus: Andi (6 tahun) sering mengalami batuk malam dan sesak nafas yang m
 - Paparan asap rokok
 - Status ekonomi rendah
 - Masalah perilaku pada anak atau orangtua yang dapat mempengaruhi kepatuhan pengobatan
-</aside>
-
-<aside>
 
 ## Gambaran Klinis Asma
 
@@ -102,10 +91,6 @@ Berikut adalah tanda-tanda klinis asma yang perlu diperhatikan:
 
 Contoh kasus: Anak berusia 8 tahun mengalami batuk berulang dan mengi setiap malam, terutama saat cuaca dingin. Setelah diberi obat yang sesuai, gejala membaik dalam beberapa jam.
 
-</aside>
-
-<aside>
-
 ## Apa itu Asma
 
 Asma adalah penyakit peradangan kronis pada saluran pernapasan. Mari kita pahami lebih detail:
@@ -130,10 +115,6 @@ Asma adalah penyakit peradangan kronis pada saluran pernapasan. Mari kita pahami
     - Aliran udara terhambat
 
 Contoh: Saat Budi (8 tahun) terkena asma, saluran napasnya menyempit dan menghasilkan lendir berlebih, sehingga ia mengalami kesulitan bernapas dan batuk-batuk.
-
-</aside>
-
-<aside>
 
 ## Penyebab Terjadinya Asma
 
@@ -176,10 +157,6 @@ Asma terjadi karena kombinasi faktor keturunan dan lingkungan. Ketika anak memil
 
 Contoh: Ketika Andi (8 tahun) bermain terlalu aktif di cuaca yang dingin, dia mulai mengalami batuk dan sesak napas. Setelah beristirahat dan menggunakan obat yang diresepkan dokter, gejalanya berangsur membaik.
 
-</aside>
-
-<aside>
-
 ## Cara Mendiagnosis Asma
 
 Diagnosis asma pada anak dilakukan melalui 3 tahap utama:
@@ -196,5 +173,3 @@ Diagnosis asma pada anak dilakukan melalui 3 tahap utama:
 • Tes tambahan jika diperlukan: tes alergi, rontgen dada, tes darah |
 
 Contoh kasus: Andi (6 tahun) dibawa ke dokter karena sering batuk malam. Setelah dokter melakukan wawancara dengan orangtua, pemeriksaan fisik, dan tes fungsi paru dengan peak flow meter, diagnosis asma dapat ditegakkan dan pengobatan yang tepat bisa dimulai.
-
-</aside>

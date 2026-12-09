@@ -11,7 +11,7 @@ Inflammatory bowel disease (IBD) is characterized by repetitive episodes of infl
     - **Genetic Predisposition**: There is a genetic predisposition, although the role of genes is not as strong as in Crohn disease.
     - **Risk**: Increases the risk of colorectal cancer.
     - **Tobacco**: Smoking appears to protect against UC.
-- **[**Crohn's disease**](Crohn's%20disease%20a2c473f9a8cd4139860b5a3920a3ea3a.md) (CD)**
+- ****Crohn's disease** (CD)**
     - **Location**: Results in transmural ulceration of any part of the gastrointestinal tract, most often affecting the terminal ileum and colon.
     - **Extent**: Classified as mild, moderate, or severe based on the severity of the disease.
     - **Phenotype**: Classified by phenotype into inflammatory, stricturing, or penetrating.

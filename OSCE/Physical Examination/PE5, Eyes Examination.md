@@ -1,10 +1,6 @@
 # PE5, Eyes Examination
 
-<aside>
-
 ## Inspeksi mata
-
-<aside>
 
 ### Pemeriksaan Mata
 
@@ -27,14 +23,9 @@
 - Iris: Nempel ke kornea anterior
 - Inferior: Nempel ke lensa
 
-<aside>
 **Contoh dokumentasi lengkap:**
 
 Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan tenang. Kornea jernih. COA sedang. Pupil bulat dengan reaksi cahaya normal. Iris tanpa kelainan sinechia. Lensa jernih.
-
-</aside>
-
-</aside>
 
 **Sclera and Conjunctiva**
 
@@ -52,18 +43,11 @@ Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan t
 • Anemia konjungtiva
 • Mata kering |
 
-<aside>
 **Contoh:** Konjungtiva anemis (mata tampak pucat). Gejala ini biasanya muncul setelah penurunan kadar Hb berlangsung selama lebih dari 2-3 bulan.
-
-</aside>
 
 ![Screenshot 2024-10-20 at 16.37.48.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_16.37.48.png)
 
-<aside>
-
 **Konjungtiva anemis (mata tampak pucat).** Gejala ini biasanya muncul setelah penurunan kadar Hb berlangsung selama lebih dari 2-3 bulan.
-
-</aside>
 
 ### **Struktur Eksternal**
 
@@ -87,10 +71,7 @@ Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan t
 
 ***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)
 
-<aside>
 **Contoh:** Pasien yang datang dengan kemerahan dan pembengkakan pada tepi kelopak mata mungkin didiagnosis dengan blefaritis setelah pemeriksaan lebih dekat menggunakan lampu celah.
-
-</aside>
 
 ## Pemeriksaan Pupil
 
@@ -112,8 +93,6 @@ Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan t
     - Alternatif (misal pasien tidak sadar): posisi supine
 - **Prosedur Pemeriksaan**
 
-<aside>
-
 🐈 **Inspeksi**
 
 Hal-hal yang diperiksa saat inspeksi:
@@ -124,12 +103,10 @@ Hal-hal yang diperiksa saat inspeksi:
 - Bentuk (normal: bulat, reguler)
 - Kesimetrisan (normal: isokor)
 
-<aside>
 Catatan Penting:
 
 - Pupil putih (leukokoria) bisa mengindikasikan kelainan mata segmen posterior
 - Anisokoria: perbedaan ukuran pupil >2mm antara mata kanan dan kiri
-</aside>
 
 ![](https://res.cloudinary.com/dk0z4ums3/image/upload/v1666063242/attached_image/tindakan-medis/mata/pemeriksaan-pupil/teknik-0-alomedika.jpg)
 
@@ -138,8 +115,6 @@ Pemeriksaan lanjutan untuk anisokoria:
 1. Periksa refleks pupil pada cahaya terang dan redup
 2. Perhatikan adanya ptosis atau gangguan otot ekstraokular
 3. Evaluasi respon normal kedua pupil terhadap cahaya
-
-<aside>
 
 **—Tanda-tanda yang mengarah pada glaukoma akut sudut tertutup:**
 
@@ -155,16 +130,7 @@ Tindakan yang diperlukan:
 - Pemeriksaan tekanan bola mata
 - Terapi segera untuk mencegah kebutaan (*vision threatening*)
 
-<aside>
 ⚠️ Penting: Kondisi ini memerlukan penanganan segera karena dapat berakibat kebutaan.
-
-</aside>
-
-</aside>
-
-</aside>
-
-<aside>
 
 🐈 **Pemeriksaan Refleks Cahaya (Swinging Light Test)**
 
@@ -204,8 +170,6 @@ Jalur impuls:
 
 RAPD mengindikasikan adanya lesi asimetri atau unilateral pada jaras visual anterior.
 
-<aside>
-
 **—Pemeriksaan RAPD pada Anisokoria dan Kondisi Kritis**
 
 1. RAPD pada Anisokoria:
@@ -222,17 +186,7 @@ RAPD mengindikasikan adanya lesi asimetri atau unilateral pada jaras visual ante
 | Kematian otak (*brain death*) | Midriasis total bilateral, respon cahaya negatif |
 | Herniasi batang otak | Anisokoria (akibat penekanan saraf kranial III) |
 
-<aside>
-
 Catatan: Pemeriksaan pupil sangat penting dalam menilai kondisi neurologis kritis pasien.
-
-</aside>
-
-</aside>
-
-</aside>
-
-<aside>
 
 🐈 **Pemeriksaan Near Response**
 
@@ -259,11 +213,6 @@ Definisi: Kondisi dimana terjadi gangguan respon pupil terhadap cahaya, namun *n
 | Jaras aferen | Diperlukan agar pupil dapat memberikan respon terhadap cahaya |
 | Contoh defek | Gangguan pada nervus optikus |
 | Hasil | Pupil tidak bereaksi terhadap cahaya, tetapi tetap memberikan refleks akomodasi |
-</aside>
-
-</aside>
-
-<aside>
 
 ## **Penilaian Ketajaman Penglihatan**
 
@@ -303,12 +252,8 @@ Gunakan format berikut: [Jarak kartu] / [Baris terendah yang terbaca]
 - Jika salah lebih dari 2 huruf, catat baris sebelumnya (misalnya, 20/70 f+2)
 - Tentukan apakah penglihatan diuji tanpa alat bantu (UA), dengan kacamata, atau dengan lubang stenopeik (PH)
 
-<aside>
-
 **Cara membaca: 20/200** 
 Mampu melihat pada jarak 20 feet apa yang seharusnya terlihat pada jarak 200 feet
-
-</aside>
 
 ### Langkah Lanjutan untuk Penglihatan Buruk
 
@@ -335,9 +280,6 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 - Penurunan ketajaman
 - Kesalahan refraksi
 - Ambliopia
-</aside>
-
-<aside>
 
 ## **Penilaian Penglihatan Jarak Dekat**
 
@@ -360,17 +302,9 @@ Gunakan kartu uji penglihatan jarak dekat untuk menilai penglihatan jarak dekat 
 | Ukuran Font | 8-point |
 | Prosedur | Pasien membaca teks dengan satu mata tertutup, lalu ulangi untuk mata lainnya |
 
-<aside>
-
 ### **Contoh Teks untuk Dibaca**
 
 "Singa yang perkasa melompat dengan lincah melewati semak belukar"
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Penilaian Lapang Pandang**
 
@@ -437,14 +371,7 @@ Fingger Wiggle
 
 Untuk penilaian yang lebih akurat, perimetri otomatis seperti Humphrey Field Analyzer dapat digunakan.
 
-<aside>
 **Contoh dokumentasi:** "Lapang pandang sentral normal pada kedua mata menggunakan tes Amsler grid (jika perlu/belum snellen). Lapang pandang perifer dengan metode konfrontasi menunjukkan penurunan ringan pada kuadran temporal atas mata kanan. Direkomendasikan perimetri otomatis untuk evaluasi lebih lanjut."
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## **Penilaian Penglihatan Warna (Lempeng Ishihara)**
 
@@ -464,24 +391,15 @@ Lempeng Ishihara adalah alat untuk menilai penglihatan warna, terdiri dari lingk
 | Langkah 5 | Dokumentasikan hasil |
 | Langkah 6 | Ulangi prosedur untuk mata lainnya |
 
-<aside>
 **Catatan:** Jika pasien tidak dapat membaca lempeng uji, dokumentasikan hal tersebut.
 
-</aside>
-
 **Contoh dokumentasi:** "13/13 lempeng teridentifikasi dengan benar"
-
-</aside>
-
-<aside>
 
 ## **Posisi dan Keselarasan Mata**
 
 - Detail: Periksa ketidakselarasan dan pergerakan mata
 - Alat/Metode: Uji tutup, uji tutup bergantian, tes Hirschberg, tes Krimsky
 - Temuan Potensial: Strabismus, foria, tropia, kelumpuhan saraf kranial
-
-<aside>
 
 ## Uji Refleks Cahaya Kornea (Tes Hirschberg & Tes Krimsky)
 
@@ -526,15 +444,7 @@ Mempertajam hasil tes Hirschberg dengan menggunakan prisma.
 
 ![Screenshot 2024-10-10 at 08.58.56.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-10_at_08.58.56.png)
 
-<aside>
-
-[Perangkat Lunak dalam Tes Hirschberg](PE5,%20Eyes%20Examination/Perangkat%20Lunak%20dalam%20Tes%20Hirschberg%2019a0fd6d807781fba228c688377e3e90.md)
-
-</aside>
-
-</aside>
-
-<aside>
+Perangkat Lunak dalam Tes Hirschberg
 
 ## Uji Tutup (Cover Test)
 
@@ -583,10 +493,6 @@ Catatan:
 
 ![Screenshot 2024-10-10 at 08.58.06.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-10_at_08.58.06.png)
 
-</aside>
-
-<aside>
-
 ## Pemeriksaan Subjektif — Penilaian dari Pasien (Batang Maddox)
 
 Pemeriksaan subjektif menggunakan batang Maddox adalah metode pemeriksaan binokuler untuk pasien yang mampu memberikan respon subjektif. Terdapat dua jenis pemeriksaan:
@@ -615,18 +521,9 @@ Pemeriksaan subjektif menggunakan batang Maddox adalah metode pemeriksaan binoku
 • Siklotropia: Garis tampak berotasi |
 | Pengukuran | Derajat rotasi lensa untuk membuat garis paralel |
 
-<aside>
 **Contoh:** Pada pemeriksaan Maddox Tunggal, jika pasien melihat garis merah di sebelah kanan cahaya, ini menunjukkan adanya deviasi mata ke arah esoforia atau esotropia.
 
-</aside>
-
 ![Screenshot 2024-10-10 at 08.57.43.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-10_at_08.57.43.png)
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Menulis Hasil Pemeriksaan Fisik untuk Motilitas Okular
 
@@ -692,10 +589,6 @@ Rencana: Rujuk ke spesialis strabismus untuk evaluasi dan penanganan lebih lanju
 
 Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyaratan sistem rekam medis elektronik.
 
-</aside>
-
-<aside>
-
 ### Pemeriksaan Segmen Anterior
 
 | Aspek | Rincian |
@@ -703,9 +596,6 @@ Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyarat
 | Struktur yang Diperiksa | Kornea, bilik mata depan, iris, lensa |
 | Alat/Metode | Pemeriksaan lampu celah, gonioskopi, pakimetri |
 | Temuan Potensial | Keratitis, iritis, katarak, penutupan sudut, ulkus kornea, uveitis anterior |
-</aside>
-
-<aside>
 
 ### Pengukuran Tekanan Intraokular
 
@@ -716,10 +606,6 @@ Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyarat
 | Temuan Potensial | Hipertensi okular, glaukoma, hipotoni |
 
 ![Screenshot 2024-10-20 at 17.40.44.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_17.40.44.png)
-
-</aside>
-
-<aside>
 
 ### Pemeriksaan Funduskopi
 
@@ -738,8 +624,6 @@ Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyarat
 |  | Degenerasi makula terkait usia |
 |  | Ablasio retina |
 |  | Retinopati hipertensi |
-
-<aside>
 
 ## **Langkah-langkah Penggunaan Oftalmoskop**
 
@@ -778,7 +662,3 @@ Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyarat
 ### 5. Tips
 
 Dengan latihan, Anda akan terbiasa menggunakan mata non-dominan Anda. Jika Anda rabun dekat dan telah melepas kacamata, sesuaikan roda fokus ke arah dioptri minus/merah untuk fokus pada struktur yang jauh.
-
-</aside>
-
-</aside>

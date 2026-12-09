@@ -1,6 +1,6 @@
 # Propofol
 
-Backlinks: Cirrhosis (https://app.notion.com/p/Cirrhosis-dad6c8c967e9488a8327e5eea1fdc9b9?pvs=21) 
+Backlinks: Cirrhosis ( 
 Category: General Anaesthetic
 Theurapeutic: Anaesthetic, Sedatif
 

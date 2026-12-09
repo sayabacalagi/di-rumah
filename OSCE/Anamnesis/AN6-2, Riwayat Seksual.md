@@ -66,10 +66,7 @@ Pusat Pengendalian dan Pencegahan Penyakit (CDC) merekomendasikan penggunaan skr
 
 Penting: Selalu rujuk ke pertanyaan SOGI (Sexual Orientation and Gender Identity) di bagian Riwayat Sosial untuk pendekatan yang menyeluruh.
 
-<aside>
 Dengan menggunakan pendekatan yang terstruktur dan bahasa yang tepat, tenaga kesehatan dapat mengumpulkan informasi penting sambil tetap menjaga kenyamanan dan kehormatan pasien.
-
-</aside>
 
 | **Umum** | "Apakah ada hal khusus atau pertanyaan yang ingin Anda bahas terlebih dahulu mengenai kesehatan atau praktik seksual Anda?" |
 | --- | --- |

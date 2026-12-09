@@ -1,25 +1,17 @@
 # Pendekatan kepada Pasien
 
-<aside>
-
 ### Interaksi Awal
 
 - Perkenalkan diri Anda sebagai mahasiswa
 - Tampil tenang dan terorganisir, meskipun Anda merasa belum berpengalaman
 - Tidak apa-apa jika lupa bagian-bagian pemeriksaan - cukup kembali ke bagian tersebut nanti
-</aside>
-
-<aside>
 
 ### Melakukan Pemeriksaan
 
 Sebagai pemula, Anda mungkin membutuhkan waktu lebih lama untuk pemeriksaan tertentu. Komunikasikan hal ini kepada pasien:
 
 > "Saya ingin mengambil waktu lebih untuk mendengarkan jantung dan bunyi jantung Anda, tetapi ini tidak berarti saya mendengar sesuatu yang tidak normal."
-> 
-</aside>
-
-<aside>
+>
 
 ### Memahami Kecemasan Pasien
 
@@ -28,9 +20,6 @@ Sebagai pemula, Anda mungkin membutuhkan waktu lebih lama untuk pemeriksaan tert
 | Paparan fisik | Kerentanan |
 | Potensi rasa sakit | Kekhawatiran |
 | Kemungkinan temuan | Ketidaknyamanan |
-</aside>
-
-<aside>
 
 ### Karakteristik Klinisi yang Terampil
 
@@ -38,13 +27,9 @@ Sebagai pemula, Anda mungkin membutuhkan waktu lebih lama untuk pemeriksaan tert
 - Sistematis tetapi fleksibel
 - Lembut, namun tidak takut menyebabkan ketidaknyamanan yang diperlukan
 - Perhatian pada keseluruhan pasien, memperhatikan reaksi dan memberikan ketenangan
-</aside>
-
-<aside>
 
 ### 5. Panduan untuk Pemula
 
 - Hindari menginterpretasikan temuan terlalu dini
 - Diskusikan kekhawatiran pasien dengan pengajar Anda
 - Pertahankan ekspresi netral saat menemukan kelainan
-</aside>

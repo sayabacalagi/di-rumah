@@ -1,16 +1,11 @@
 # Penatalaksanaan UGD
 
-<aside>
-
 ## Statistik Penting:
 
 - 75-80% kunjungan UGD disebabkan oleh nyeri akut
 - Sedasi dan analgesik prosedural sering dibutuhkan untuk:
     - Intervensi yang menyakitkan
     - Studi diagnostik
-</aside>
-
-<aside>
 
 ## Penilaian Nyeri yang Objektif:
 
@@ -19,9 +14,6 @@
     - Kurang akurat untuk pasien lansia
     - Kurang akurat untuk pasien trauma
 - Sangat efektif untuk menilai nyeri pada anak-anak
-</aside>
-
-<aside>
 
 ## Respon Tubuh Terhadap Nyeri:
 
@@ -34,11 +26,7 @@
 
 Catatan: Perubahan di atas hanya memiliki korelasi ringan dan tidak bisa dijadikan patokan utama.
 
-</aside>
-
 Saat penilaian awal, tentukan persepsi pasien terhadap tingkat nyeri dan terus evaluasi setelah setiap intervensi. Perhatikan bahwa anak-anak rentan terhadap oligoanalgesia karena beberapa alasan termasuk kesulitan menilai nyeri mereka dan ketidaknyamanan provider serta ketidakfamiliaran dengan dosis obat.
-
-<aside>
 
 ### Intervensi Non-Farmakologis & Farmakologis
 
@@ -52,9 +40,6 @@ Pemilihan agen farmakologis berdasarkan:
 - Tingkat keparahan nyeri
 - Rute pemberian
 - Durasi efek yang diinginkan
-</aside>
-
-<aside>
 
 ### Kontrol Nyeri Akut
 
@@ -65,9 +50,6 @@ Pemilihan agen farmakologis berdasarkan:
 | Morfin | 0.1 mg/kg IV | 0.1-0.2 mg/kg IV | Nyeri sedang-berat |
 | Fentanyl | 1 μg/kg IV | 1-2 μg/kg IV | Nyeri sedang-berat |
 | Hydromorphone | 0.2-1 mg IV | 0.01 mg IV | Nyeri sedang-berat |
-</aside>
-
-<aside>
 
 ### Efek Samping & Peringatan
 
@@ -83,12 +65,9 @@ Pemilihan agen farmakologis berdasarkan:
     - Kebingungan
     - Gatal
     - Retensi urin
-</aside>
 
-<aside>
 Perhatian Khusus:
 
 - Hindari aspirin pada anak-anak (risiko sindrom Reye)
 - Codeine tidak reliable (10% populasi AS tidak memiliki enzim pengaktif)
 - Tramadol dapat menyebabkan toksisitas SSP yang signifikan
-</aside>

@@ -25,10 +25,7 @@ Rational Prescribing and Rational Use of Drug (RUD) involve:
 
 Remember: Each prescription should be tailored to the individual patient.
 
-<aside>
-👉 P-drugs concept: Considering efficacy, safety, suitability and cost (ESSC)
-
-</aside>
+P-drugs concept: Considering efficacy, safety, suitability and cost (ESSC)
 
 ---
 
@@ -51,17 +48,11 @@ The concept of P-drugs is based on three underlying principles:
 
 ### Knowledge Gap
 
-<aside>
-👉 FRIEBEL (Pakistan) notes: 
+FRIEBEL (Pakistan) notes: 
 "The imbalance between the accessibility to potent drugs and the lack of professional training in their use is a major problem today."
 
-</aside>
-
-<aside>
-👉 PROF. MAHMUD AHMAD AKHTAR, LT. GEN (Pakistan) observes:
+PROF. MAHMUD AHMAD AKHTAR, LT. GEN (Pakistan) observes:
 A large percentage of drugs currently available were unknown or unavailable 15 years ago, when over half of practicing physicians were receiving their medical training. This necessitates <u>**continuous medical education (CME)**</u> for physicians to stay current with new drug information throughout their careers.
-
-</aside>
 
 ### Harms from Medicines in the UK
 
@@ -137,10 +128,7 @@ Dispenser could be:
 5. Important warnings
 6. Follow-up appointment
 
-<aside>
-👉 VERIFY PATIENT UNDERSTANDING
-
-</aside>
+VERIFY PATIENT UNDERSTANDING
 
 ## ADHERING TO THESE GUIDELINES WILL:
 
@@ -153,10 +141,7 @@ Dispenser could be:
 
 ## Clinical Case Study: Stable Angina Pectoris
 
-<aside>
-👉 [**Coronary Artery Disease (CAD, PJK (**SAP/SIDH & ACS)**)**](https://app.notion.com/p/Coronary-Artery-Disease-CAD-PJK-SAP-SIDH-ACS-1810fd6d807780f89f01fc35c9daed4e?pvs=21)
-
-</aside>
+**Coronary Artery Disease (CAD, PJK (**SAP/SIDH & ACS)**)**
 
 ### Patient Presentation
 
@@ -177,7 +162,7 @@ Effective drug groups:
 
 - 
 - 
-- [**Calcium Channel Blockers** (CCBs)](https://app.notion.com/p/Calcium-Channel-Blockers-CCBs-262cd44247824214bc082d556b5d2acc?pvs=21)
+- **Calcium Channel Blockers** (CCBs)
 - 
 
 | Group | Nitrates | Beta-Blockers | Ca-channel blockers | K-channel blockers |
@@ -195,10 +180,7 @@ In this case of stable angina pectoris, beta-blockers are preferred over nitrate
 - The patient has a history of hypertension, and beta-blockers can help manage both angina and hypertension simultaneously
 - Beta-blockers provide more consistent symptom control compared to the potential for nitrate tolerance that can develop with chronic nitrate use
 
-<aside>
-👉 While nitrates are still valuable for acute symptom relief, beta-blockers offer a more comprehensive approach to long-term management of stable angina, especially in a patient with coexisting hypertension.
-
-</aside>
+While nitrates are still valuable for acute symptom relief, beta-blockers offer a more comprehensive approach to long-term management of stable angina, especially in a patient with coexisting hypertension.
 
 ### Step 4: Choose a P-drug
 

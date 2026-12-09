@@ -6,7 +6,7 @@
     
 - **Symptoms**:
     
-    Legionnaires disease is an atypical [Bacterial Pneumonia](../Bacterial%20Pneumonia%20e52db0cd5bf84b54852e97c473697c91.md) that clinically differs from other bacterial pneumonias. Predominant symptoms include fever, cough, dyspnea, headache, and fatigue. The incubation period of *L. pneumophila* ranges from 2 to 10 days following exposure to contaminated water. Radiographic findings often show patchy, fluffy, and unilobar infiltrates with a tendency to consolidate. Unlike other bacterial pneumonias, purulent sputum, pleuritic chest pain, and pleural effusion are less common. Certain symptoms like diarrhea and confusion can increase suspicion for legionellosis. Laboratory abnormalities such as hyponatremia, acute kidney injury, and elevated transaminases, erythrocyte sedimentation rate, or C-reactive protein may indicate the disease.
+    Legionnaires disease is an atypical Bacterial Pneumonia that clinically differs from other bacterial pneumonias. Predominant symptoms include fever, cough, dyspnea, headache, and fatigue. The incubation period of *L. pneumophila* ranges from 2 to 10 days following exposure to contaminated water. Radiographic findings often show patchy, fluffy, and unilobar infiltrates with a tendency to consolidate. Unlike other bacterial pneumonias, purulent sputum, pleuritic chest pain, and pleural effusion are less common. Certain symptoms like diarrhea and confusion can increase suspicion for legionellosis. Laboratory abnormalities such as hyponatremia, acute kidney injury, and elevated transaminases, erythrocyte sedimentation rate, or C-reactive protein may indicate the disease.
     
 - **Diagnosis**:
     

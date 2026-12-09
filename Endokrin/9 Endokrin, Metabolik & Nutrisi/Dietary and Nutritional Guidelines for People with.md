@@ -1,7 +1,5 @@
 # Dietary and Nutritional Guidelines for People with Diabetes
 
-<aside>
-
 ## A. Panduan Komposisi Makanan untuk Penderita Diabetes
 
 ### 1. Karbohidrat
@@ -77,10 +75,6 @@ Sumber natrium yang perlu diperhatikan:
 
 Catatan: Fruktosa alami dalam buah dan sayur tetap aman dikonsumsi
 
-</aside>
-
-<aside>
-
 ## B. Kebutuhan Kalori
 
 Kebutuhan kalori untuk pasien DM dihitung berdasarkan kalori basal 25-30 kal/kgBB ideal, dengan penyesuaian berdasarkan faktor seperti jenis kelamin, umur, aktivitas, dan berat badan.
@@ -91,20 +85,14 @@ Kebutuhan kalori untuk pasien DM dihitung berdasarkan kalori basal 25-30 kal/kgB
 
 Rumus umum:
 
-<aside>
 Berat Badan Ideal = 90% × (Tinggi Badan dalam cm - 100) × 1 kg
-
-</aside>
 
 Khusus untuk:
 
 - Pria dengan TB < 160 cm
 - Wanita dengan TB < 150 cm
 
-<aside>
 Berat Badan Ideal = (Tinggi Badan dalam cm - 100) × 1 kg
-
-</aside>
 
 ### 2. Klasifikasi Berat Badan
 
@@ -117,10 +105,7 @@ Berat Badan Ideal = (Tinggi Badan dalam cm - 100) × 1 kg
 
 Rumus IMT:
 
-<aside>
 IMT = Berat Badan (kg) / [Tinggi Badan (m)]²
-
-</aside>
 
 Klasifikasi IMT (menurut standar Asia Pasifik):
 
@@ -133,10 +118,6 @@ Klasifikasi IMT (menurut standar Asia Pasifik):
 | Obesitas II | ≥ 30 |
 
 Sumber: WHO WPR/IASO/IOTF - The Asia-Pacific Perspective: Redefining Obesity and its Treatment
-
-</aside>
-
-<aside>
 
 ## C. Faktor-Faktor yang Mempengaruhi Kebutuhan Kalori
 
@@ -190,10 +171,6 @@ Penambahan 10-30% tergantung tingkat stres metabolik (sepsis, operasi, trauma)
 
 Catatan: Untuk pasien DM dengan penyakit penyerta, pola makan disesuaikan dengan kondisi penyakitnya.
 
-</aside>
-
-<aside>
-
 ## III.2.2.3 Latihan Fisik untuk Penderita Diabetes
 
 Latihan fisik adalah komponen penting dalam mengelola Diabetes Melitus tipe 2.
@@ -225,11 +202,8 @@ Latihan aerobik intensitas sedang (50-70% denyut jantung maksimal), contoh:
 - Jogging
 - Berenang
 
-<aside>
 Cara menghitung denyut jantung maksimal:
 220 - usia pasien
-
-</aside>
 
 ### Panduan Khusus
 
@@ -257,11 +231,6 @@ Untuk pasien tanpa kontraindikasi seperti:
 | --- | --- |
 | Latihan beban | 2-3 kali per minggu (dengan petunjuk dokter) |
 
-<aside>
 Penting: Intensitas latihan harus disesuaikan dengan kondisi pasien:
 • Pasien sehat: intensitas bisa ditingkatkan
 • Pasien dengan komplikasi: intensitas dikurangi dan disesuaikan individu
-
-</aside>
-
-</aside>

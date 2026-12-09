@@ -1,7 +1,5 @@
 # AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PMH, RPD)
 
-<aside>
-
 PMH biasanya didokumentasikan dalam beberapa kategori utama berikut:
 
 | **Kategori** | **Deskripsi** |
@@ -10,9 +8,6 @@ PMH biasanya didokumentasikan dalam beberapa kategori utama berikut:
 | Riwayat Pembedahan | Semua operasi yang pernah dilakukan |
 | Riwayat Kebidanan dan Kandungan | Informasi kehamilan dan kesehatan wanita |
 | Riwayat Kejiwaan | Kondisi dan pengobatan kesehatan mental |
-</aside>
-
-<aside>
 
 ## Pemeliharaan Kesehatan
 
@@ -25,9 +20,6 @@ Bagian ini mencakup informasi tentang imunisasi dan tindakan pencegahan sesuai u
 - Tes skrining:
     - Pap smear terakhir: 2018, normal
     - Mamogram: 2019, normal
-</aside>
-
-<aside>
 
 ## Pengobatan
 
@@ -46,10 +38,6 @@ Saat mendokumentasikan pengobatan:
 
 Pendekatan komprehensif ini memastikan riwayat medis yang menyeluruh dan akurat.
 
-</aside>
-
-<aside>
-
 ## **Contoh Dokumentasi PMH:**
 
 **Penyakit Masa Kanak-kanak:** 
@@ -66,15 +54,7 @@ G3P3 (3-0-0-3), dengan persalinan normal per vagina. Tiga anak hidup. Menstruasi
 
 **Kejiwaan:** Tidak ada.
 
-<aside>
-
 **Catatan:** Gravida (G) mengacu pada jumlah kehamilan, sedangkan Paritas (P) menunjukkan jumlah persalinan (cukup bulan, prematur, keguguran, dan anak hidup).
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Alergi
 
@@ -93,5 +73,3 @@ Definisi:
 | Efek samping | Efek yang diharapkan dan diketahui dari suatu obat yang bukan merupakan hasil terapeutik yang diinginkan | Mengantuk dari antihistamin |
 
 **Catatan:** Pasien mungkin melaporkan "alergi" padahal sebenarnya itu adalah efek samping, yang dapat mempengaruhi keputusan pengobatan di masa depan.
-
-</aside>

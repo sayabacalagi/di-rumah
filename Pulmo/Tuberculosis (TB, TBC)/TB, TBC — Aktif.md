@@ -1,7 +1,5 @@
 # TB, TBC — Aktif
 
-<aside>
-
 ## Pemeriksaan Penunjang
 
 | Aspek | Keterangan |
@@ -15,9 +13,6 @@
 • Hasil pencitraan
 • Pemeriksaan molekuler
 • Penanda biologis |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -49,4 +44,3 @@ Penatalaksanaan TB memerlukan pendekatan menyeluruh. Berikut panduan lengkap dar
 • Lansia
 • Ibu hamil dan menyusui
 • Pasien dengan penyakit penyerta |
-</aside>

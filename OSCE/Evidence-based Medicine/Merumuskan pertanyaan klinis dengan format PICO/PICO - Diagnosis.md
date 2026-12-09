@@ -9,8 +9,6 @@
 
 Catatan: Ukuran hasil (O) biasanya tidak perlu dimasukkan dalam pencarian database.
 
-<aside>
-
 ### Masalah Klinis
 
 Seorang anak laki-laki berusia 10 tahun merupakan kontak serumah dari seorang pasien TB paru dewasa yang baru saja didiagnosa. Sesuai rekomendasi program TB nasional, semua kontak serumah dari pasien TB harus dilakukan skrining untuk infeksi TB laten dan TB aktif. Anak tersebut tidak mempunyai gejala TB, sehingga disarankan untuk melakukan pemeriksaan infeksi TB laten. Pemeriksaan ini dilakukan untuk mengetahui apakah anak tersebut harus diberikan terapi pencegahan TB atau tidak. 
@@ -27,4 +25,3 @@ Apakah penggunaan tes IGRA lebih akurat dibandingkan dengan tes tuberkulin dalam
 - I: Tes IGRA
 - C: Tes Tuberkulin
 - O: Diagnosis akurasi (sensitivitas, spesifisitas, dll)
-</aside>

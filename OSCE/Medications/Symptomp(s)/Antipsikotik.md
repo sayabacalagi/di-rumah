@@ -1,6 +1,5 @@
 # Antipsikotik
 
-<aside>
 🐱
 
 **Reseptor Dopamin D₂**
@@ -27,15 +26,9 @@
 
 **Mekanisme Obat:** <u>Obat psikiatri dan antiemetik</u> bekerja dengan sengaja memodifikasi keseimbangan ini untuk mendapatkan efek terapeutik yang diinginkan.
 
-</aside>
-
 # **🌃 Typical (First-Generation) Antipsychotics (FGAs)**
 
-<aside>
-
 These primarily work by blocking dopamine D₂ receptors in the brain.
-
-</aside>
 
 ## ~ **Chlorpromazine (CPZ)**
 
@@ -51,11 +44,7 @@ These primarily work by blocking dopamine D₂ receptors in the brain.
 
 # **🌃 Atypical (Second-Generation) Antipsychotics (SGAs)**
 
-<aside>
-
 These block dopamine D₂ receptors and also have a strong effect on serotonin receptors (5-HT₂A), which reduces the risk of movement disorders.
-
-</aside>
 
 ## ~ Risperidone
 

@@ -25,10 +25,7 @@
 3. Trend tropes
 4. Work up other causes (ortho VS, BMP etc)
 
-<aside>
 ⚡ Presyncope = Syncope! Treat as the same. Because if it’s V-Tach, it can cause them to pass out next time.
-
-</aside>
 
 ## Ddx: VV O M E N - P E
 
@@ -85,4 +82,4 @@
 
 → Tx replete
 
-[Loss of consciousness (LOC)](Syncope/Loss%20of%20consciousness%20(LOC)%201070fd6d8077808e903efc92f09197cf.md)
+[Loss of consciousness (LOC)](Syncope/Loss%20of%20consciousness%20(LOC)

@@ -2,10 +2,7 @@
 
 ### Tujuan (2 jam post-intervensi)
 
-<aside>
 Pasien menunjukkan perbaikan pertukaran gas dengan kriteria hasil berikut:
-
-</aside>
 
 | Parameter | Target Perbaikan |
 | --- | --- |

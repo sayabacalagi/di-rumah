@@ -2,8 +2,6 @@
 
 VBAC refers to a vaginal delivery following a previous cesarean section. Patients attempting VBAC undergo a trial of labor (TOL) or trial of labor after cesarean (TOLAC).
 
-<aside>
-
 VBAC and TOLAC are related but distinct concepts in obstetrics:
 
 - VBAC (Vaginal Birth After Cesarean) refers to a successful vaginal delivery following a previous cesarean section.
@@ -12,8 +10,6 @@ VBAC and TOLAC are related but distinct concepts in obstetrics:
 - TOLAC success rates vary, with studies reporting 60-80% of attempts resulting in successful VBAC.
 
 The American College of Obstetricians and Gynecologists (ACOG) recommends that most women with one previous cesarean delivery with a low-transverse incision are candidates for TOLAC and should be counseled about VBAC and offered a TOLAC.
-
-</aside>
 
 ### Key Points
 

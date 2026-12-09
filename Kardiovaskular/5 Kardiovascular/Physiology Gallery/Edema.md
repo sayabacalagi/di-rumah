@@ -9,8 +9,6 @@ Edema adalah pembengkakan dalam jaringan yang umumnya disebabkan oleh peningkata
 3. Protein plasma, terutama albumin, menciptakan tekanan onkotik (πc) yang menarik cairan kembali ke kapiler.
 4. Keseimbangan Starling menentukan pergerakan cairan neto: 
     
-    <aside>
-    
     $$
     Jv = Kf[(Pc - Pi) - σ(πc - πi)]
     $$
@@ -29,13 +27,7 @@ Edema adalah pembengkakan dalam jaringan yang umumnya disebabkan oleh peningkata
     
     πc: tekanan onkotik kapiler
     
-    <aside>
-    
     Persamaan Starling ini menggambarkan keseimbangan gaya yang mengatur pergerakan cairan antara kapiler dan ruang interstisial.
-    
-    </aside>
-    
-    </aside>
     
 5. Sistem limfatik mengambil kelebihan cairan dan protein dari ruang interstisial, mengembalikannya ke sirkulasi.
 6. Ginjal berperan penting dalam mengatur volume cairan tubuh melalui ekskresi dan reabsorpsi.
@@ -52,15 +44,9 @@ Edema adalah pembengkakan dalam jaringan yang umumnya disebabkan oleh peningkata
 |  | Sel pecah mengeluarkan histamin dan prostaglandin, menyebabkan dilatasi pembuluh darah dan memperbesar celah kapiler, memungkinkan protein keluar | Peradangan sel |
 | Gangguan sistem limfatik | Cairan dari interstisial yang seharusnya mengalir ke vena tidak mengalir dan menumpuk | Kerusakan, penyumbatan, pengangkatan bedah, tumor, limfedema |
 
-<aside>
-
 Gagal jantung kanan menyebabkan edema perifer—darah mengalir mundur ke vena cava.
 
 Gagal jantung kiri mengakibatkan edema paru—darah mengalir mundur ke paru-paru.
-
-</aside>
-
-<aside>
 
 Sebagai respons terhadap penurunan volume cairan intravaskular, tubuh mengaktifkan beberapa mekanisme kompensasi:
 
@@ -80,16 +66,10 @@ Sebagai respons terhadap penurunan volume cairan intravaskular, tubuh mengaktifk
 
 Hasil akhirnya adalah peningkatan retensi air dan natrium oleh ginjal, yang bertujuan untuk memulihkan volume cairan intravaskular. Namun, mekanisme kompensasi ini dapat menjadi maladaptif dalam kondisi patologis seperti gagal jantung kronis. Peningkatan volume cairan yang berkepanjangan dapat memperburuk edema, meningkatkan beban jantung, dan memicu siklus yang merugikan. Oleh karena itu, intervensi terapeutik seperti diuretik sering diperlukan untuk mengelola edema dan mencegah komplikasi lebih lanjut.
 
-</aside>
-
 ## Contoh Kasus
 
 Seorang pasien dengan gagal jantung kanan mungkin mengalami edema di kaki karena darah menumpuk di vena, meningkatkan tekanan hidrostatik dan mendorong lebih banyak cairan ke jaringan.
 
-<aside>
-
 **Ingat:** Edema terjadi ketika keseimbangan antara cairan yang keluar dan masuk terganggu, menyebabkan akumulasi cairan di jaringan.
-
-</aside>
 
 ![Screenshot 2024-10-29 at 17.11.32.png](Edema/Screenshot_2024-10-29_at_17.11.32.png)

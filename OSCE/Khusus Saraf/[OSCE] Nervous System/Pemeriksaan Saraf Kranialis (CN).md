@@ -1,7 +1,5 @@
 # Pemeriksaan Saraf Kranialis (CN)
 
-<aside>
-
 **I (Olfactorius)** 
 
 - Fungsi: Mendeteksi dan membedakan berbagai bau (Membau)
@@ -35,19 +33,9 @@ Pemahaman yang baik tentang saraf kranial I dan cara pemeriksaannya sangat penti
 
 ![image.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/image.png)
 
-<aside>
-
 Catatan: Disfungsi olfaktori dapat mengindikasikan berbagai kondisi, termasuk infeksi saluran napas atas, trauma kepala, penyakit neurodegeneratif, atau gangguan endokrin. Evaluasi lebih lanjut mungkin diperlukan jika ditemukan abnormalitas.
 
-</aside>
-
-</aside>
-
-<aside>
-
-[‣](https://app.notion.com/p/1250fd6d8077805d8961c85581709910?pvs=21) 
-
-<aside>
+ 
 
 **II (Optikus)**
 
@@ -78,10 +66,6 @@ Catatan: Disfungsi olfaktori dapat mengindikasikan berbagai kondisi, termasuk in
 ·Refleks akomodasi |
 
 ![Screenshot 2024-10-19 at 13.09.36.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.09.36.png)
-
-</aside>
-
-<aside>
 
 **III (Okulomotor), IV (Trochlearis), VI (Abducen)**
 
@@ -116,12 +100,6 @@ VI (Abducen):
 
 ![Screenshot 2024-09-24 at 18.15.43.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-09-24_at_18.15.43.png)
 
-</aside>
-
-</aside>
-
-<aside>
-
 **V (Trigeminus)**
 
 - Fungsi:
@@ -135,11 +113,7 @@ VI (Abducen):
     - Herpes zoster oftalmikus: Infeksi virus pada cabang oftalmikus
     - Gangguan pengunyahan jika ada kerusakan pada komponen motorik
 
-<aside>
-
 Penting untuk menilai sensasi wajah secara bilateral dan membandingkannya.
-
-</aside>
 
 | Sensorik | Motorik |
 | --- | --- |
@@ -158,10 +132,6 @@ Penting untuk menilai sensasi wajah secara bilateral dan membandingkannya.
 • Tes tambahan: Jaw jerk |
 
 ![Screenshot 2024-10-19 at 13.32.16.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.32.16.png)
-
-</aside>
-
-<aside>
 
 **VII (Facialis)**
 
@@ -192,10 +162,6 @@ Pemeriksaan saraf fasialis meliputi evaluasi fungsi motorik otot-otot wajah dan 
 ·Chvostek's sign: Penekanan pada 2/3 sudut bibir dan zygomatic arch |
 
 ![Screenshot 2024-10-19 at 13.47.30.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.47.30.png)
-
-</aside>
-
-<aside>
 
 **VIII (Vestibulo-Choclearis)**
 
@@ -229,10 +195,6 @@ audiometry | • Tes Romberg:
 
 ![Screenshot 2024-10-19 at 13.59.47.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.59.47.png)
 
-</aside>
-
-<aside>
-
 **IX (Glossofaringeus) dan X (Vagus)**
 
 IX (Glossopharyngeal):
@@ -260,10 +222,6 @@ Pemeriksaan kedua saraf ini meliputi evaluasi kualitas suara, kemampuan menelan,
 
 ![Screenshot 2024-10-19 at 14.07.25.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.07.25.png)
 
-</aside>
-
-<aside>
-
 **XI (Accesorius)**
 
 - Fungsi:
@@ -290,10 +248,6 @@ Pemeriksaan saraf accessorius melibatkan evaluasi kekuatan otot SCM dan trapeziu
 · Pasien menahan |
 
 ![Screenshot 2024-10-19 at 14.12.06.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.12.06.png)
-
-</aside>
-
-<aside>
 
 **XII (Hipoglossus)**
 
@@ -323,10 +277,4 @@ Pemeriksaan saraf hipoglosus melibatkan evaluasi pergerakan lidah, seperti yang 
 
 ![Screenshot 2024-10-19 at 14.15.52.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.15.52.png)
 
-</aside>
-
-<aside>
-
 Catatan: Untuk pemeriksaan lebih lanjut, lakukan inspeksi Postur, Habitus, dan Gerakan Involunter, serta periksa Trofi dan Tonus (Pasif dan Aktif) pada Lengan dan Tungkai.
-
-</aside>

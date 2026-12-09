@@ -8,8 +8,6 @@ quiz: "Pre-Postest Hipertensi"
 
 # Hypertension (HTN, Arterial hypertension)
 
-<aside>
-
 ## Pendahuluan
 
 Hipertensi, yang dikenal sebagai *the silent killer* atau pembunuh tersembunyi, memiliki karakteristik unik yang perlu dipahami:
@@ -81,9 +79,6 @@ Untuk mendukung pengendalian hipertensi, telah disusun berbagai pedoman dan petu
 |  | Stres kronis | Pelepasan hormon stres |
 |  | Gangguan tidur | Terutama sleep apnea |
 |  | Polusi udara | Paparan jangka panjang |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -105,14 +100,7 @@ Diagnosis hipertensi memerlukan pengukuran tekanan darah yang akurat dan konsist
     - Ankle-brachial index (jika ada gejala PAD)
     - Pencitraan (Doppler karotis, ekokardiografi, CT otak bila diperlukan)
 
-<aside>
 **Catatan:** Pemeriksaan tekanan darah ambulatori 24 jam adalah metode paling akurat untuk diagnosis hipertensi dan membantu mengidentifikasi hipertensi terselubung serta efek jas putih.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -143,9 +131,6 @@ Diagnosis hipertensi memerlukan pengukuran tekanan darah yang akurat dan konsist
 • Pusing | • Bising sistolik
 • Tekanan nadi melebar
 • Denyut apeks menguat |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -163,9 +148,6 @@ Diagnosis hipertensi memerlukan pengukuran tekanan darah yang akurat dan konsist
 | --- | --- | --- |
 | Hipertensi Jas Putih | TD ≥140/90 mmHg di klinik, normal di luar klinik | Dapat disebabkan oleh kecemasan saat pemeriksaan |
 | Hipertensi Terselubung | TD <140/90 mmHg di klinik, memenuhi kriteria hipertensi di luar klinik | Sulit terdeteksi, memerlukan pemantauan tekanan darah di rumah |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -192,9 +174,6 @@ Pemeriksaan fisik mungkin tidak menunjukkan kelainan selain edema kaki atau teka
 | --- | --- |
 | Bunyi jantung S4 | Menunjukkan ventrikel kiri kaku dan tidak komplian, kemungkinan hipertrofi ventrikel kiri dan disfungsi diastolik |
 | Ronki paru dan/atau edema perifer | Menunjukkan disfungsi jantung dan memberikan petunjuk kronis hipertensi |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -211,16 +190,12 @@ Tujuan utama penanganan hipertensi terbagi menjadi penatalaksanaan farmakologis 
     - Kombinasi obat berdasarkan komorbid dan faktor risiko
     - Beta blocker untuk kasus spesifik (post MI, gagal jantung)
 
-<aside>
 Target Pengobatan:
 
 - Tekanan darah <140/90 mmHg untuk populasi umum
 - Tekanan darah <130/80 mmHg untuk pasien diabetes atau risiko kardiovaskular tinggi
 - Evaluasi rutin kepatuhan dan efek samping obat
 - Pemantauan komplikasi organ target secara berkala
-</aside>
-
-<aside>
 
 ### Pemeriksaan Rutin
 
@@ -228,34 +203,24 @@ Target Pengobatan:
 - Evaluasi fungsi ginjal dan elektrolit setiap 6-12 bulan
 - EKG tahunan
 - Skrining faktor risiko kardiovaskular
-</aside>
-
-<aside>
 
 ### Kriteria Rujukan
 
 - Hipertensi resisten (tidak terkontrol dengan 3 obat)
 - Hipertensi sekunder yang dicurigai
 - Komplikasi organ target yang berat
-</aside>
-
-</aside>
-
-<aside>
 
 **Sematan:**
 
 **Nutrisi**
 
-[Natrium, Kalium, dan Hipertensi](../9%20Endokrin,%20Metabolik%20&%20Nutrisi/Natrium,%20Kalium,%20dan%20Hipertensi%20ee29d17af2db45a3a5113c0eec8a275e.md) 
+Natrium, Kalium, dan Hipertensi 
 
 **Bahasan lain**
 
-[Hipertensi Krisis (Hipertensi Emergensi dan Urgensi)](Hypertension%20(HTN,%20Arterial%20hypertension)/Hipertensi%20Krisis%20(Hipertensi%20Emergensi%20dan%20Urgens%2012d0fd6d807780829734ed8ddce499d1.md)
+[Hipertensi Krisis (Hipertensi Emergensi dan Urgensi)](Hypertension%20(HTN,%20Arterial%20hypertension)/Hipertensi%20Krisis%20(Hipertensi%20Emergensi%20dan%20Urgens
 
-</aside>
-
-[**Increased Intracranial Pressure (ICP)**](Hypertension%20(HTN,%20Arterial%20hypertension)/Increased%20Intracranial%20Pressure%20(ICP)%201060fd6d807780b3bec7f96db1ee4298.md)
+[**Increased Intracranial Pressure (ICP)**](Hypertension%20(HTN,%20Arterial%20hypertension)/Increased%20Intracranial%20Pressure%20(ICP)
 
 ---
 

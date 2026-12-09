@@ -58,22 +58,11 @@ Created: August 20, 2024 8:09 AM
     - Unlike open surgery, laparoscopy involves making a small incision.
     - A tube-like instrument is inserted through the created opening to examine internal issues.
 
-<aside>
-👉
-
 **Cost Efficiency**: The lowest cost for surgery is 10 million, indicating that operating rooms are crucial revenue generators for hospitals. They require significant and expensive investments.
 
-</aside>
+**Importance of Operating Rooms**: Operating rooms, or "Ruang OK," are essential spaces in hospitals due to their role in generating income and justifying high investment costs.
 
-<aside>
-👉 **Importance of Operating Rooms**: Operating rooms, or "Ruang OK," are essential spaces in hospitals due to their role in generating income and justifying high investment costs.
-
-</aside>
-
-<aside>
-👉 **Investment Needs**: Due to the financial implications, operating rooms involve substantial investments, highlighting their importance in hospital operations and financial planning.
-
-</aside>
+**Investment Needs**: Due to the financial implications, operating rooms involve substantial investments, highlighting their importance in hospital operations and financial planning.
 
 - **Operating Room Complex Area**: This is the outer zone where children remove their clothes before entering the changing room. It serves as an initial preparation area before proceeding to the intermediate zone.
 - **Operating Room Area**: This is the intermediate zone where the operating room is situated. It is a clean zone, requiring all individuals, including students, to wear masks and special clothing, such as head caps, to maintain hygiene standards.

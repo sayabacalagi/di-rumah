@@ -29,17 +29,12 @@
 
 Sebagai tenaga medis, akses Anda ke tubuh pasien adalah sebuah hak istimewa yang datang dengan tanggung jawab besar. Mengutamakan kenyamanan dan privasi pasien sangat penting untuk membangun kepercayaan dan memberikan perawatan yang berkualitas.
 
-<aside>
-
 ## Panduan Komunikasi
 
 | Bersikap sopan | Gunakan instruksi yang jelas |
 | --- | --- |
 | Jelaskan setiap langkah | Beri peringatan tentang kemungkinan ketidaknyamanan |
 | Tawarkan informasi tentang temuan | Tanggapi keingintahuan pasien |
-</aside>
-
-<aside>
 
 ## Mengakhiri Pemeriksaan
 
@@ -50,8 +45,6 @@ Sebagai tenaga medis, akses Anda ke tubuh pasien adalah sebuah hak istimewa yang
     - Cuci tangan dan bersihkan peralatan
 
 Dengan mengikuti panduan ini, Anda dapat menciptakan lingkungan yang nyaman dan penuh rasa hormat bagi pasien selama pemeriksaan, memupuk kepercayaan dan meningkatkan kualitas perawatan secara keseluruhan.
-
-</aside>
 
 ## Posisi dan Penutupan
 

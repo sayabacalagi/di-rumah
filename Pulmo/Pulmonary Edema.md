@@ -1,7 +1,5 @@
 # Pulmonary Edema
 
-<aside>
-
 ## Pendahuluan
 
 **Edema paru** adalah kondisi penumpukan cairan abnormal di jaringan paru. Berikut penjelasan lengkapnya:
@@ -19,9 +17,6 @@ Penumpukan cairan abnormal di jaringan paru (parenkima) yang mengganggu pertukar
 | • Sesak napas progresif
 • Hipoksia memburuk | • Ronki basah pada auskultasi paru
 • Tanda gagal napas |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -79,9 +74,6 @@ Berikut adalah berbagai alat diagnostik yang digunakan untuk membantu diagnosis 
     - Untuk operasi jantung, vaskular, toraks mayor
     - Digunakan pada syok septik
     - Memantau indeks hemodinamik
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -114,15 +106,7 @@ Auskultasi merupakan pemeriksaan utama pada pasien dengan gejala respiratori:
     - Terdengar saat inspirasi
     - Terjadi saat saluran napas kecil yang tertutup saat ekspirasi terbuka mendadak
 
-<aside>
-
 *Catatan: Temuan di atas merupakan contoh klasik dan dapat bervariasi pada setiap pasien*
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -160,9 +144,6 @@ Auskultasi merupakan pemeriksaan utama pada pasien dengan gejala respiratori:
 • Uremia berat | • Overload cairan
 • Hipertensi refrakter
 • Efusi pleura |
-</aside>
-
-<aside>
 
 ## Patologi
 
@@ -182,10 +163,6 @@ Patologi edema paru ditandai dengan peningkatan cairan ekstravaskular di paru-pa
 • Peningkatan tekanan negatif interstisial |
 
 Hubungan antara tekanan hidrostatik dan onkotik dalam filtrasi cairan dijelaskan melalui persamaan Starling. Laju filtrasi cairan ditentukan oleh perbedaan tekanan hidrostatik dan onkotik antara kapiler paru dan ruang interstisial.
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -246,4 +223,3 @@ Tujuan pemberian bantuan pernapasan:
 - Mengeluarkan cairan dari paru-paru
 - Menormalkan kadar CO2 dan asam basa
 - Membantu pernapasan jadi lebih ringan
-</aside>

@@ -41,7 +41,6 @@ Dua kelompok otot utama yang menggerakkan lutut:
 
 ---
 
-<aside>
 🐱
 
 ### Cedera "Unhappy Triad"
@@ -59,7 +58,6 @@ Mekanisme cedera "unhappy triad":
 1. Benturan pada sisi lateral mendorong kaki bagian bawah ke arah luar, meregangkan **Ligamen Kolateral Medial (MCL)** hingga robek
 2. **Meniskus Medial** yang melekat pada MCL ikut tertarik dan robek
 3. Gerakan memutar dan meregang ini memberikan tekanan besar pada **Ligamen Krusiata Anterior (ACL)** hingga mengalami ruptur
-</aside>
 
 ### Tes Fisik pada Lutut
 

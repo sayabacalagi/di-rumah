@@ -8,27 +8,17 @@ quiz: "Pre-Postest Tanda-Tanda Vital (TTV)"
 
 # PE2, Tanda-Tanda Vital (TTV)
 
-<aside>
-
 Persiapkan pasien dan lingkungan
 
 - Posisi: **Duduk** atau berbaring, tergantung pada kondisi pasien dan tanda vital spesifik yang akan diukur
 - Pastikan lingkungan yang tenang dan nyaman dengan pencahayaan yang memadai
 - Biarkan pasien beristirahat selama 3-5 menit sebelum pengukuran
 
-<aside>
-
 Catatan: Selalu pastikan kenyamanan pasien, gunakan teknik yang tepat, dan pertimbangkan faktor-faktor individual pasien saat mengukur tanda vital. Interpretasikan hasil dalam konteks gambaran klinis pasien secara keseluruhan dan nilai-nilai yang berkembang.
-
-</aside>
-
-</aside>
 
 [Tanda-Tanda Vital (TTV)](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Tanda-Tanda%20Vital%20(TTV)%2019b0fd6d8077803e9b29f325cdf5e776.csv)
 
 [Pemeriksaan Tekanan Darah Dewasa](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Pemeriksaan%20Tekanan%20Darah%20Dewasa%2019b0fd6d807780b2a6b1fd544137c786.csv)
-
-<aside>
 
 Ukur tanda-tanda vital dengan urutan berikut:
 
@@ -50,7 +40,6 @@ Ukur tanda-tanda vital dengan urutan berikut:
 - Pertimbangkan variasi diurnal dan aktivitas terkini |
 | Penilaian nyeri | Sering disebut sebagai "tanda vital kelima" | - Gunakan skala nyeri terstandar sesuai usia
 - Nilai intensitas, lokasi, kualitas, dan faktor-faktor yang mempengaruhi |
-</aside>
 
 ---
 

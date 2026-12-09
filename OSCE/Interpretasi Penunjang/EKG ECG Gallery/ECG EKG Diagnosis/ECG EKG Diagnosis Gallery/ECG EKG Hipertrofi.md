@@ -2,19 +2,9 @@
 
 ## Pembesaran/Hipertrofi Atrium Kiri (LAH, LAE)
 
-<aside>
-
 ![Screenshot 2025-01-14 at 19.21.49.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.21.49.png)
 
-<aside>
-
 **Definisi:** Pembesaran ruang atrium kiri akibat tekanan atau volume berlebih yang dapat menyebabkan fibrilasi atrium.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Gambaran EKG
 
@@ -33,10 +23,6 @@
 
 ![Screenshot 2025-01-14 at 19.24.41.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.24.41.png)
 
-</aside>
-
-<aside>
-
 ### Penyebab
 
 - Stenosis mitral
@@ -45,9 +31,6 @@
     - Stenosis aorta
     - Insufisiensi mitral
     - Hipertensi sistemik
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -60,23 +43,12 @@
 - Antikoagulan |
 | Fibrilasi Atrium | - Kardioversi elektrik
 - Pemasangan alat pacu jantung |
-</aside>
 
 ## Pembesaran/Hipertrofi Atrium Kanan (RAH, RAE)
 
-<aside>
-
 ![Screenshot 2025-01-14 at 19.37.14.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.37.14.png)
 
-<aside>
-
 Definisi: Pembesaran ruang atrium kanan yang dapat disebabkan oleh berbagai kondisi jantung dan paru.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Gambaran EKG
 
@@ -89,19 +61,12 @@ Contoh: Gelombang P tinggi dan runcing (lead II)
 
 ![Screenshot 2025-01-14 at 19.37.32.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.37.32.png)
 
-</aside>
-
-<aside>
-
 ### Penyebab
 
 - Penyakit paru kronik (contoh: Cor pulmonale)
 - Hipertensi pulmonal primer
 - Penyakit jantung bawaan
 - Stenosis trikuspid
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -110,27 +75,16 @@ Contoh: Gelombang P tinggi dan runcing (lead II)
 | Hipertensi pulmonal | - Obat antihipertensi |
 | Kelainan katup trikuspid | - Operasi katup
 - Penggantian katup jika diperlukan |
-</aside>
-
-<aside>
 
 **Tambahan:**
 
 ![Screenshot 2025-01-14 at 19.44.44.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.44.44.png)
 
-</aside>
-
 ## Hipertrofi Ventrikel Kiri (LVH & LVH Strain)
-
-<aside>
 
 ![Screenshot 2025-01-14 at 15.50.16.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_15.50.16.png)
 
-<aside>
-
 Definisi: **Pembesaran ventrikel** kiri yang disebabkan oleh tekanan berlebih dalam ruang jantung.
-
-</aside>
 
 Jika ada "Strain" berarti:
 
@@ -140,9 +94,6 @@ Jika ada "Strain" berarti:
 | --- | --- |
 | - Depresi segmen ST
 - Gelombang T terbalik | Menandakan **beban tekanan kronis pada ventrikel kiri** |
-</aside>
-
-<aside>
 
 Tanda-tanda tambahan:
 
@@ -153,10 +104,6 @@ Tanda-tanda tambahan:
 
 ![Screenshot 2025-01-14 at 19.56.00.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.56.00.png)
 
-</aside>
-
-<aside>
-
 ### Penyebab
 
 | Penyebab Utama | Penyebab Lainnya |
@@ -165,9 +112,6 @@ Tanda-tanda tambahan:
 - Regurgitasi mitral
 - Kardiomiopati hipertrofik
 - Koarktasio aorta |
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -177,9 +121,6 @@ Tanda-tanda tambahan:
 - Intervensi diet |
 | Sleep Apnea | - CPAP |
 | Stenosis Katup Aorta | - Operasi penggantian katup |
-</aside>
-
-<aside>
 
 ### Kriteria EKG
 
@@ -194,25 +135,14 @@ Perubahan EKG yang menunjukkan LVH dapat dilihat dari beberapa kriteria:
 | Kriteria Prekordial | Gelombang R di V4, V5, atau V6 > 26 mm |
 | Kriteria V5/V6 dan V1 | Gelombang R di V5/V6 + gelombang S di V1 > 35 mm |
 | Kriteria Prekordial Total | Gelombang R tertinggi + gelombang S tertinggi > 45 mm |
-</aside>
 
 ## Hipertrofi Ventrikel Kanan (RVH)
 
-<aside>
-
 ![Screenshot 2025-01-14 at 19.44.19.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.44.19.png)
-
-<aside>
 
 **Definisi:** Pembesaran ventrikel kanan yang dapat disebabkan oleh berbagai kondisi jantung dan paru.
 
 Contoh kasus: Irama tidak teratur, gelombang P tidak terlihat, dan deviasi aksis kanan.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Kriteria Diagnosis EKG
 
@@ -222,9 +152,6 @@ Contoh kasus: Irama tidak teratur, gelombang P tidak terlihat, dan deviasi aksis
 | Gelombang R di V1 | > 7 mm atau rasio R/S > 1 |
 | Gelombang S di V5/V6 | > 7 mm atau rasio R/S < 1 |
 | Durasi QRS | < 120 ms |
-</aside>
-
-<aside>
 
 ### Penyebab
 
@@ -236,10 +163,6 @@ Contoh kasus: Irama tidak teratur, gelombang P tidak terlihat, dan deviasi aksis
 
 Catatan: RVH dapat berkembang menjadi RBBB (Right Bundle Branch Block)
 
-</aside>
-
-<aside>
-
 ### Tanda Pendukung
 
 - Hipertrofi atrium kanan
@@ -248,9 +171,6 @@ Catatan: RVH dapat berkembang menjadi RBBB (Right Bundle Branch Block)
     - Inversi gelombang T di lead inferior dan prekordial kanan
 - Gelombang S dalam di lead lateral
 - Deviasi aksis kanan ekstrim dengan gelombang S dominan di lead I-III
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -260,4 +180,3 @@ Catatan: RVH dapat berkembang menjadi RBBB (Right Bundle Branch Block)
 | Hipertensi sistemik | ACE inhibitor, beta bloker, diuretik |
 | Defek struktural | Intervensi bedah (mis: defek septum ventrikel) |
 | Gangguan irama | Pemasangan alat pacu jantung |
-</aside>

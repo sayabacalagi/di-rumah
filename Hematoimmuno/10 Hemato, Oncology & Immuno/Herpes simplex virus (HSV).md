@@ -1,9 +1,6 @@
 # Herpes simplex virus (HSV)
 
-<aside>
-💡 **The varicella-zoster virus (VZV) causes [**Herpes Zoster (Shingles)**](Herpes%20Zoster%20(Shingles)%207e9448aa8975488abfb5fa1d05181852.md), which is also known as herpes zoster.** **Conversely, the herpes simplex viruses (HSV) causes herpes**.
-
-</aside>
+**The varicella-zoster virus (VZV) causes [**Herpes Zoster (Shingles)**](Herpes%20Zoster%20(Shingles), which is also known as herpes zoster.** **Conversely, the herpes simplex viruses (HSV) causes herpes**.
 
 Herpes simplex virus (HSV) belongs to the family Herpesviridae, which is divided into three subfamilies: Alphaherpesvirinae, Betaherpesvirinae, and Gammaherpesvirinae. HSV-1 and HSV-2 are members of the Alphaherpesvirinae subfamily, characterized by their ability to establish latent infections primarily in neurons and reactivate periodically.
 

@@ -58,4 +58,4 @@ Lymphomas are a diverse group of cancers that originate from lymphocytes, which 
 
 **Sematan:**
 
-[**Non-Hodgkin Lymphoma (NHL)**](Lymphomas/Non-Hodgkin%20Lymphoma%20(NHL)%209467af8375fc4daa86c7ee8be169fe44.md)
+[**Non-Hodgkin Lymphoma (NHL)**](Lymphomas/Non-Hodgkin%20Lymphoma%20(NHL)

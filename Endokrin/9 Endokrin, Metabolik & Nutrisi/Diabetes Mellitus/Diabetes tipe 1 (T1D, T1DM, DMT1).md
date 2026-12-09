@@ -8,8 +8,6 @@ quiz: "Pre-Postest Diabetes Mellitus Tipe 1"
 
 # Diabetes tipe 1 (T1D, T1DM, DMT1)
 
-<aside>
-
 ## Pendahuluan
 
 Diabetes tipe 1 (T1D) adalah kondisi yang ditandai dengan kerusakan sel β pankreas penghasil insulin yang dimediasi oleh sistem imun, yang mengakibatkan defisiensi insulin absolut. Karakteristik metabolik, genetik, dan imunogenetik T1D bersifat heterogen, dengan perbedaan terkait usia yang memerlukan pendekatan personal untuk setiap individu.
@@ -34,9 +32,6 @@ Diabetes tipe 1 (T1D) adalah kondisi yang ditandai dengan kerusakan sel β pankr
 - Poliuria (sering buang air kecil)
 - Polidipsia (sering haus)
 - Penurunan berat badan yang tidak disengaja
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -52,13 +47,8 @@ Diagnosis T1D ditegakkan berdasarkan tahapan perkembangan penyakit:
     - Hiperglikemia simtomatik (gula darah acak ≥200 mg/dL)
     - GDP ≥126 mg/dL atau TTGO ≥200 mg/dL atau HbA1c ≥6.5%
 
-<aside>
-
 **Catatan penting:** Pemeriksaan antibodi GAD65 direkomendasikan sebagai tes awal untuk diagnosis T1D pada dewasa. Jika negatif, lakukan pemeriksaan IA2 atau ZNT8.
 
-</aside>
-
-<aside>
 **Pemeriksaan Laboratorium Tambahan**
 
 | Pemeriksaan | Interpretasi pada T1D |
@@ -67,12 +57,6 @@ Diagnosis T1D ditegakkan berdasarkan tahapan perkembangan penyakit:
 | Insulin puasa | Rendah saat glukosa plasma tinggi |
 
 Pemeriksaan C-peptide membantu menentukan fungsi sel β dan tingkat ketergantungan insulin ketika diagnosis belum jelas.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -102,18 +86,12 @@ Pengelolaan T1D membutuhkan terapi insulin seumur hidup dan pemantauan glukosa d
     - Penanganan hipoglikemia
     - Aktivitas fisik
 
-<aside>
 **Perhatian terkait hipoglikemia:**
 
 - Gejala: keringat dingin, jantung berdebar, pusing, bingung
 - Terjadi pada glukosa darah <70 mg/dL
 - Penanganan: konsumsi 15-20 gram glukosa oral
 - Glucagon untuk hipoglikemia berat
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -143,9 +121,6 @@ Pengelolaan T1D membutuhkan terapi insulin seumur hidup dan pemantauan glukosa d
 | Diabetes akibat Steroid | • Penggunaan kortikosteroid
 • Onset setelah terapi | • Cushingoid features
 • Hiperglikemia |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -180,9 +155,6 @@ Pengelolaan T1D membutuhkan terapi insulin seumur hidup dan pemantauan glukosa d
 • Napas berbau buah
 • Letargi
 • Koma (kasus berat) |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -222,7 +194,6 @@ Setelah diagnosis awal dan stabilisasi medis, pengelolaan T1D yang berhasil meli
 | Neurologis | • Sensasi vibrasi
 • Sensasi protektif
 • Tes monofilamen 10-g |
-</aside>
 
 ---
 

@@ -2,8 +2,6 @@
 
 ### General Motorik
 
-<aside>
-
 **Inspeksi Umum**
 
 | Prosedur | Penilaian |
@@ -13,9 +11,6 @@
 · Gerakan Involunter | Catat abnormalitas yang terlihat:
 · Postur habitual: Kelemahan otot pada pasien
 · Gerakan involunter: Tremor, chorea, athetosis, distonia, tics, diskinesia, dan hemiballismus |
-</aside>
-
-<aside>
 
 **Trofi**
 
@@ -31,10 +26,6 @@
 
 ![Screenshot 2024-10-19 at 14.25.52.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_14.25.52.png)
 
-</aside>
-
-<aside>
-
 **Tonus**
 
 | Prosedur | Penilaian |
@@ -44,10 +35,6 @@
 · Aktif: Merasakan tonus sambil menggerakkan sendi pasien |
 
 ![Screenshot 2024-10-19 at 14.26.14.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_14.26.14.png)
-
-</aside>
-
-<aside>
 
 **Kekuatan**
 
@@ -67,13 +54,10 @@ Skoring:
 2 - Dapat menggerakkan sendi, hanya geser-geser saja
 1 - Kontraksi (kedutan) saja, tapi tidak bergerak
 0 - Lumpuh |
-</aside>
 
 ---
 
 ### Fisiologis Motorik
-
-<aside>
 
 **Biceps**
 
@@ -86,10 +70,6 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 14.41.57.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/e97cc3f0-b2ef-44a8-8b87-5704d84a4d73.png)
 
-</aside>
-
-<aside>
-
 **Triceps**
 
 | Prosedur | Penilaian |
@@ -100,10 +80,6 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 14.43.25.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/e3554637-6e5d-4035-a505-3618ad542964.png)
 
-</aside>
-
-<aside>
-
 **Brachioradialis (Pergelangan)**
 
 | Prosedur | Penilaian |
@@ -113,10 +89,6 @@ Skoring:
 · Normal: +2 |
 
 ![Screenshot 2024-10-19 at 14.44.24.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/fb510f8c-ea22-45cf-8a34-9dac50a35292.png)
-
-</aside>
-
-<aside>
 
 **Patella**
 
@@ -129,10 +101,6 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 14.45.01.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_14.45.01.png)
 
-</aside>
-
-<aside>
-
 **Achilles**
 
 | Reflex | Prosedur | Penilaian |
@@ -143,8 +111,6 @@ Skoring:
 · Normal: +2 |
 
 ![Screenshot 2024-10-19 at 14.45.24.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_14.45.24.png)
-
-</aside>
 
 | Derajat | Klasifikasi | Deskripsi |
 | --- | --- | --- |
@@ -157,18 +123,12 @@ Skoring:
 
 ### Patologis Motorik
 
-<aside>
-
 **Hoffman-Tomner**
 
 | Fiksasi Jari III pasien dengan jari telunjuk dan tengah Pmx, lalu jempol gores di ujung jari ke atas (Hoffman) dan bawah (Tromner) | (+) Saat di gores jempol dan telunjuk fleksi |
 | --- | --- |
 
 ![Screenshot 2024-10-19 at 15.01.43.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.01.43.png)
-
-</aside>
-
-<aside>
 
 **Babinski**
 
@@ -177,20 +137,12 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 15.01.53.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.01.53.png)
 
-</aside>
-
-<aside>
-
 **Chaddock**
 
 | Pergelangan Kaki dipegang, Ujung tajam palu refleks diarahkan dari maleollus lateral ke arah medial | (+) Jari-jari kaki abduksi dan dorsofleksi ibu jari |
 | --- | --- |
 
 ![Screenshot 2024-10-19 at 15.02.03.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.02.03.png)
-
-</aside>
-
-<aside>
 
 **Schaefer**
 
@@ -199,20 +151,12 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 15.02.16.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.02.16.png)
 
-</aside>
-
-<aside>
-
 **Gordon**
 
 | Cubit M. Gastrocnimeus | (+) Jari-jari kaki abduksi dan dorsofleksi ibu jari |
 | --- | --- |
 
 ![Screenshot 2024-10-19 at 15.02.27.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.02.27.png)
-
-</aside>
-
-<aside>
 
 **Oppenheim**
 
@@ -221,20 +165,12 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 15.02.42.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.02.42.png)
 
-</aside>
-
-<aside>
-
 **Klonus paha**
 
 | T. Kanan : Bawah Patela, T. Kiri : Atas Patela, Lalu mendorong cepat ke bawah | (+) Gerakan Ritmik berulang pada M. Quadriceps Femoris > 8 kali |
 | --- | --- |
 
 ![Screenshot 2024-10-19 at 15.02.52.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.02.52.png)
-
-</aside>
-
-<aside>
 
 **Klonus kaki**
 
@@ -243,13 +179,10 @@ Skoring:
 
 ![Screenshot 2024-10-19 at 15.03.01.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.03.01.png)
 
-</aside>
-
 ---
 
 ### Refleks Primitif Motorik
 
-<aside>
 **Snout Reflex**
 
 | Prosedur | Disentuh di area mulut |
@@ -258,9 +191,6 @@ Skoring:
 
 ![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image.png)
 
-</aside>
-
-<aside>
 **Rooting Reflex**
 
 | Prosedur | Disentuh pipinya |
@@ -269,9 +199,6 @@ Skoring:
 
 ![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image%201.png)
 
-</aside>
-
-<aside>
 **Grasp Reflex**
 
 | Prosedur | Sentuh telapak tangan |
@@ -280,9 +207,6 @@ Skoring:
 
 ![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image%202.png)
 
-</aside>
-
-<aside>
 **Glabela**
 
 | Prosedur | Disentuh di glabela |
@@ -291,9 +215,6 @@ Skoring:
 
 ![image.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/image%203.png)
 
-</aside>
-
-<aside>
 **Palmomental**
 
 | Prosedur | Diusap di palmar sesuai gambar |
@@ -301,5 +222,3 @@ Skoring:
 | Interpretasi | Ada kontraksi di daerah mental, normalnya (-) |
 
 ![Screenshot 2024-10-19 at 15.13.40.png](Reflex%20Motorik%20General,%20Fisiologis%20&%20Patologis/Screenshot_2024-10-19_at_15.13.40.png)
-
-</aside>

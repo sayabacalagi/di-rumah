@@ -1,6 +1,6 @@
 # Lamotrigine
 
-Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Bipolar (https://app.notion.com/p/Bipolar-5edec421737a44008ac419dcefa49f54?pvs=21) 
+Backlinks: Epilepsy & Seizure ( Bipolar ( 
 Category: Phenyltriazine
 Theurapeutic: Anticonvulsant
 

@@ -8,13 +8,13 @@
 
 - Gluten is a protein found in many common foods and drinks, including pasta, cereal, and beer. It can also be present in non-food items such as vitamins, cosmetics, and certain medications.
 
-**Difference from [Celiac disease](Celiac%20disease%2030c5f7b7a3ac4148834fda16a87877c9.md):**
+**Difference from Celiac disease:**
 
-- While both [Celiac disease](Celiac%20disease%2030c5f7b7a3ac4148834fda16a87877c9.md) and gluten intolerance cause similar symptoms, they are different conditions. [Celiac disease](Celiac%20disease%2030c5f7b7a3ac4148834fda16a87877c9.md) involves an autoimmune response to gluten, where the body attacks the gluten as if it were a harmful substance, causing inflammation and damage to the digestive tract. [Celiac disease](Celiac%20disease%2030c5f7b7a3ac4148834fda16a87877c9.md) is associated with an abnormal gene and high levels of certain antibodies. Gluten intolerance, on the other hand, does not involve an abnormal gene or antibodies.
+- While both Celiac disease and gluten intolerance cause similar symptoms, they are different conditions. Celiac disease involves an autoimmune response to gluten, where the body attacks the gluten as if it were a harmful substance, causing inflammation and damage to the digestive tract. Celiac disease is associated with an abnormal gene and high levels of certain antibodies. Gluten intolerance, on the other hand, does not involve an abnormal gene or antibodies.
 
 **Difference from Gluten Allergy:**
 
-- Gluten intolerance is not the same as a gluten allergy. A food allergy, such as a [**Wheat Allergy**](Wheat%20Allergy%20c9839d3381d145728737077491d0cc32.md), triggers an immune response that can cause symptoms like itching, vomiting, or shortness of breath. Gluten intolerance does not involve an allergic reaction.
+- Gluten intolerance is not the same as a gluten allergy. A food allergy, such as a **Wheat Allergy**, triggers an immune response that can cause symptoms like itching, vomiting, or shortness of breath. Gluten intolerance does not involve an allergic reaction.
 
 **Prevalence:**
 

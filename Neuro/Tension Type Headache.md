@@ -1,7 +1,5 @@
 # Tension Type Headache
 
-<aside>
-
 *Tension Headache* atau *Tension Type Headache* (TTH) atau nyeri kepala tipe tegang adalah bentuk sakit kepala yang paling sering dijumpai. Kondisi ini sering dihubungkan dengan peningkatan stres dan durasi yang panjang.
 
 ### Karakteristik Umum
@@ -21,9 +19,6 @@
 | Jenis Kelamin | Perempuan : Laki-laki = 3 : 1 |
 | --- | --- |
 | Usia | Semua usia, terutama dewasa muda (20-40 tahun) |
-</aside>
-
-<aside>
 
 ### Hasil Pemeriksaan Fisik dan Penunjang Sederhana *(Objective)*
 
@@ -44,9 +39,6 @@ Catatan: Tidak ada pemeriksaan fisik yang patognomonik untuk mendiagnosis nyeri 
 | Tanda Vital | Normal |
 | Status Neurologis | Normal |
 | Pemeriksaan Penunjang | Tidak diperlukan |
-</aside>
-
-<aside>
 
 ### Penatalaksanaan Komprehensif *(Plan)*
 
@@ -71,10 +63,6 @@ Catatan: Tidak ada pemeriksaan fisik yang patognomonik untuk mendiagnosis nyeri 
     | Ibuprofen 200-400 mg | 7,5 |
     
     *Respon terapi dalam 2 jam (nyeri kepala residual menjadi ringan atau hilang dalam 2 jam)
-    
-</aside>
-
-<aside>
 
 ### Hasil Anamnesis *(Subjective)*
 
@@ -108,10 +96,6 @@ Catatan: Tidak ada pemeriksaan fisik yang patognomonik untuk mendiagnosis nyeri 
 
 **Faktor Risiko:** -
 
-</aside>
-
-<aside>
-
 ### Penegakan Diagnostik *(Assessment)*
 
 ### Diagnosis Klinis
@@ -137,22 +121,14 @@ Diagnosis ditegakkan berdasarkan:
 
 ### Komplikasi: -
 
-</aside>
-
-<aside>
-
 ### Konseling dan Edukasi
 
 - Peran keluarga
     - Membantu meyakinkan pasien tentang tidak adanya kelainan fisik intrakranialMembantu meyakinkan pasien tentang tidak adanya kelainan fisik intrakranial
     - Mendukung pasien dalam mengurangi kecemasan atau depresiMendukung pasien dalam mengurangi kecemasan atau depresi
-</aside>
-
-<aside>
 
 ### Kriteria Rujukan
 
 - Kondisi untuk rujukan ke spesialis
     - Nyeri kepala tidak membaik → rujuk ke dokter spesialis sarafNyeri kepala tidak membaik → rujuk ke dokter spesialis saraf
     - Depresi berat dengan risiko bunuh diri → rujuk ke dokter spesialis jiwaDepresi berat dengan risiko bunuh diri → rujuk ke dokter spesialis jiwa
-</aside>

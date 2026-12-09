@@ -22,14 +22,12 @@ Perban kalsium alginat adalah perban yang terutama digunakan untuk luka dengan e
 
 ### Perhatian Khusus
 
-<aside>
 **Tidak Sesuai Untuk:**
 
 - Luka dengan eksudat minimal
 - Luka yang sangat kering
 - Perdarahan berat
 - Jaringan yang mudah rusak
-</aside>
 
 ### Panduan Penggunaan
 

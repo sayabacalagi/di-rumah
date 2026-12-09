@@ -2,10 +2,7 @@
 
 Created: August 19, 2024 9:06 AM
 
-<aside>
-👉 UGD dan IGD adalah dua hal yang berbeda.
-
-</aside>
+UGD dan IGD adalah dua hal yang berbeda.
 
 - **Triase atau triage IGD**:
     - A system used to prioritize patient treatment in the emergency department (IGD).

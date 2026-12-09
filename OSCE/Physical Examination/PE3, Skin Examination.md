@@ -1,12 +1,6 @@
 # PE3, Skin Examination
 
-<aside>
-
 ## **1. Keluhan Utama (CC) :** Gejala utama yang dirasakan
-
-</aside>
-
-<aside>
 
 ## **2. Riwayat Penyakit Sekarang**
 
@@ -68,8 +62,6 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - Apakah mengganggu tidur?
 
 *Contoh: "Gatal sangat mengganggu, sulit tidur nyenyak"*
-
-<aside>
 
 ## **2.1** Status Dermatologikus
 
@@ -251,12 +243,6 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 
 ![Screenshot 2024-11-12 at 17.53.02.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.53.02.png)
 
-</aside>
-
-</aside>
-
-<aside>
-
 ## **3. Riwayat Penyakit Dahulu**
 
 ### **Konsumsi Obat**
@@ -284,10 +270,6 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 
 *Contoh: "Saya alergi terhadap kacang dan udang"*
 
-</aside>
-
-<aside>
-
 ## **4. Riwayat Penyakit Keluarga**
 
 ### **Riwayat Keluarga**
@@ -303,10 +285,6 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - Apakah ada riwayat kanker dalam keluarga?
 
 *Contoh: "Nenek dari pihak ibu pernah didiagnosis kanker kulit"*
-
-</aside>
-
-<aside>
 
 ## **5. Riwayat Sosial & Ekonomi**
 
@@ -351,5 +329,3 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - Apakah Anda memiliki riwayat kontak seksual berisiko?
 
 *Contoh: "Saya melakukan hubungan seksual tidak aman dengan pasangan baru bulan lalu"*
-
-</aside>

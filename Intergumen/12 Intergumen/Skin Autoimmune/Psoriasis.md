@@ -2,10 +2,7 @@
 
 Created: August 8, 2024 10:35 PM
 
-<aside>
-💡 Named for the Greek word *psōra* meaning "itch," psoriasis is a chronic, non-contagious disease characterized by inflamed lesions covered with silvery-white scabs of dead skin.
-
-</aside>
+Named for the Greek word *psōra* meaning "itch," psoriasis is a chronic, non-contagious disease characterized by inflamed lesions covered with silvery-white scabs of dead skin.
 
 **Psoriasis** is a chronic proliferative and inflammatory skin condition. It is characterized by erythematous plaques covered with silvery scales, especially on the extensor surfaces, scalp, and lumbosacral region. The disorder can also affect the joints and eyes. Psoriasis has no cure and fluctuates with flare-ups. Many patients with psoriasis develop depression due to a poor quality of life. There are several subtypes of psoriasis, but the plaque type is the most common, appearing on the trunk, extremities, and scalp. Close examination of the plaques usually reveals white silvery scales.
 

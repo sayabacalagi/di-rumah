@@ -52,12 +52,7 @@ Berdasarkan Peraturan Menteri Kesehatan Nomor 9 Tahun 2014, klinik adalah fasili
 | Klinik Pratama | 2 dokter dan 1 dokter gigi |
 | Klinik Utama | 1 dokter spesialis dan 1 dokter umum |
 
-<aside>
-👉
-
 Pada klinik rawat jalan, pelayanan kefarmasian dan laboratorium tidak wajib tersedia, namun manajer klinik wajib bekerja sama dengan apotek dan laboratorium klinik.
-
-</aside>
 
 ## Jenis Pelayanan Kesehatan
 

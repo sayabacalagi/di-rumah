@@ -10,12 +10,7 @@
 - Tidak menahan buang air
 - Tidak mengenakan pakaian ketat di lengan
 
-<aside>
-👉
-
 **Penting:** Catat penggunaan obat-obatan yang mengandung stimulan adrenergik (misalnya fenilefrin atau pseudoefedrin).
-
-</aside>
 
 **Sumber Potensial Ketidakakuratan dalam Pengukuran Tekanan Darah Orang Dewasa di Lingkungan Klinis**
 

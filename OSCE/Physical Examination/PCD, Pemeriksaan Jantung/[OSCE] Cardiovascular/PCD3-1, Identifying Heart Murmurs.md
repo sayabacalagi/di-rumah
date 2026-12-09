@@ -1,7 +1,5 @@
 # PCD3-1, Identifying Heart Murmurs
 
-<aside>
-
 ## Langkah-Langkah Penting
 
 - Bandingkan temuan dengan dokter berpengalaman
@@ -9,9 +7,6 @@
     - Pelajari karakteristik murmur
     - Analisis tabel referensi
     - Latihan dengan rekaman suara jantung
-</aside>
-
-<aside>
 
 ## Karakteristik Murmur yang Perlu Dinilai
 
@@ -23,9 +18,6 @@
 | Intensitas | Seberapa keras murmur terdengar |
 | Pitch | Tinggi rendahnya nada murmur |
 | Kualitas | Karakteristik bunyi murmur |
-</aside>
-
-<aside>
 
 ## Panduan Identifikasi Murmur Jantung
 
@@ -39,6 +31,5 @@
 | Pitch dan Kualitas | Nilai pitch (tinggi, sedang, rendah) dan kualitas (berhembus, kasar, bergemuruh, musikal) |
 | Fitur Terkait | Perhatikan kualitas S1 dan S2, keberadaan suara tambahan (S3, S4, OS), atau murmur tambahan |
 | Lingkungan | Pastikan auskultasi dilakukan di ruangan yang tenang |
-</aside>
 
 [Identifying Heart Murmurs](PCD3-1,%20Identifying%20Heart%20Murmurs/Identifying%20Heart%20Murmurs%2019b0fd6d8077802c8dbce805bee711ee.csv)

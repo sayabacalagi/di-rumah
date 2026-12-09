@@ -2,14 +2,9 @@
 
 ## Blok AV Derajat 1 / First-Degree Heart Block
 
-<aside>
 Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
 
 ![Screenshot 2025-01-14 at 21.44.54.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.44.54.png)
-
-</aside>
-
-<aside>
 
 ### Penyebab:
 
@@ -22,9 +17,6 @@ Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
     - Ketidakseimbangan elektrolit
 - Efek samping operasi katup mitral
 - Dapat terjadi pada atlet
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -35,9 +27,6 @@ Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
 | Gelombang P | Normal, rasio 1:1 dengan QRS |
 | Lebar QRS | Normal |
 | Karakteristik lain | Tidak ada hilangnya denyut atau pengelompokan |
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -50,18 +39,12 @@ Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
     - Hindari dan hentikan penggunaan obat penghambat nodus AV
     - Koreksi ketidakseimbangan elektrolit
     - Rawat inap jika disertai infark miokard
-</aside>
 
 ## Blok AV Derajat 2, Mobitz II
 
-<aside>
 Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok jantung komplit.
 
 ![Screenshot 2025-01-14 at 21.52.32.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.52.32.png)
-
-</aside>
-
-<aside>
 
 ### Penyebab:
 
@@ -77,9 +60,6 @@ Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok
     - Operasi jantung
     - Hiperkalemia
     - Toksisitas obat
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -90,9 +70,6 @@ Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok
 | Gelombang P | Rasio P:QRS bervariasi |
 | Kompleks QRS | Dapat lebar (bila blok distal dari Berkas His) atau sempit (bila di Berkas His) |
 | Pola denyut | Berkelompok dengan hilangnya denyut antar kelompok |
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -103,24 +80,14 @@ Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok
     - Epinefrin
     - Atau kombinasi keduanya
 - Alat pacu jantung permanen untuk kasus berat
-</aside>
 
 ## Blok AV Derajat 2, Mobitz 1 (Wenckebach)
 
-<aside>
 Blok AV 2:1 dimana setiap gelombang P kedua terkonduksi; tidak dapat dikategorikan sebagai pola Mobitz tipe I atau II
 
 ![Screenshot 2025-01-14 at 21.48.08.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.48.08.png)
 
-<aside>
-
 Definisi: Kondisi ini disebabkan oleh nodus AV yang sakit dengan periode refrakter yang memanjang. Meskipun demikian, blok konduksi ini bersifat reversibel dan umumnya jinak.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Penyebab:
 
@@ -131,9 +98,6 @@ Definisi: Kondisi ini disebabkan oleh nodus AV yang sakit dengan periode refrakt
     - Perbaikan katup mitral
     - Perbaikan Tetralogi Fallot
 - Efek obat-obatan tertentu
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -146,7 +110,6 @@ Definisi: Kondisi ini disebabkan oleh nodus AV yang sakit dengan periode refrakt
 | Rasio P:QRS | Bervariasi (2:1, 5:4, 4:3, dll) |
 | Lebar QRS | Normal |
 
-<aside>
 Perbedaan Utama Mobitz I dan II:
 
 | Karakteristik | Mobitz I (Wenckebach) | Mobitz II |
@@ -157,11 +120,6 @@ Perbedaan Utama Mobitz I dan II:
 | Tingkat Keparahan | Lebih jinak | Lebih serius |
 | Risiko Progresi | Jarang menjadi blok total | Sering menjadi blok total |
 | Kebutuhan Pacu Jantung | Jarang diperlukan | Sering diperlukan |
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -172,33 +130,20 @@ Perbedaan Utama Mobitz I dan II:
     - Hentikan/kurangi dosis obat seperti digoksin, beta blocker, calcium channel blocker
     - Pemberian atropin, isoproterenol
     - Pacu jantung transkutan bila diperlukan
-</aside>
 
 ## Blok AV Derajat 3 (Blok Jantung Komplit)
 
-<aside>
 Blok total pada nodus AV dimana atrium dan ventrikel berdenyut secara independen. Irama sinus bisa normal, lebih cepat, atau lebih lambat dari yang diharapkan. Denyut escape bisa berasal dari junction atau ventrikel.
 
 ![image.png](ECG%20EKG%20Block/image.png)
 
-</aside>
-
-<aside>
-
 ### Penyebab:
 
 - Infark miokard inferior
-</aside>
-
-<aside>
 
 ### Penting Diingat:
 
 Jika jumlah gelombang P dan kompleks QRS sama tapi tidak berhubungan, ini merupakan disosiasi AV, bukan blok jantung derajat 3.
-
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -209,9 +154,6 @@ Jika jumlah gelombang P dan kompleks QRS sama tapi tidak berhubungan, ini merupa
 | Interval PR | Bervariasi tanpa pola yang jelas |
 | Kompleks QRS | Bisa lebar atau normal |
 | Pola Denyut | Tidak ada dropped beats atau pengelompokan |
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -229,18 +171,12 @@ Jika jumlah gelombang P dan kompleks QRS sama tapi tidak berhubungan, ini merupa
     - Kontraindikasi bila ada denyut escape ventrikel dengan kompleks lebar
 - Diberikan pada pasien tidak stabil hemodinamik
 - Kontraindikasi bila ada denyut escape ventrikel dengan kompleks lebar
-</aside>
 
 ## Blok Berkas Cabang Kiri (LBBB, Left Bundle Branch Block)
 
-<aside>
 LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bukan kiri ke kanan seperti biasanya).
 
 ![Screenshot 2025-01-15 at 12.37.04.png](ECG%20EKG%20Block/Screenshot_2025-01-15_at_12.37.04.png)
-
-</aside>
-
-<aside>
 
 ### Penyebab:
 
@@ -252,9 +188,6 @@ LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bu
 - Hipertensi
 - Hiperkalemia
 - Toksisitas digoksin
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -267,9 +200,6 @@ LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bu
 | Waktu Puncak R | >60 ms di V5-V6 |
 | Segmen ST dan T | Berlawanan dengan vektor utama QRS |
 | Aksis | Deviasi aksis kiri |
-</aside>
-
-<aside>
 
 ### Karakteristik Tambahan:
 
@@ -281,9 +211,6 @@ LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bu
 - Sadapan V1:
     - Gelombang R kecil, S dalam
     - Gelombang Q/S dalam tanpa R
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -295,9 +222,6 @@ LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bu
     - Pemasangan alat pacu jantung bila ada gejala sinkop
     - Terapi resinkronisasi jantung untuk gagal jantung
     - Pertimbangkan pacu jantung biventrikuler bila QRS >150ms
-</aside>
-
-<aside>
 
 ### Kriteria Sgarbossa (Diagnosis Infark Miokard dengan LBBB):
 
@@ -310,18 +234,12 @@ Tatalaksana Infark Miokard:
 
 - Terapi awal: aspirin, oksigen, nitrogliserin
 - Terapi lanjutan: fibrinolitik, CABG atau angioplasti
-</aside>
 
 ## Blok Berkas Cabang Kanan (RBBB, Right Bundle Branch Block)
 
-<aside>
 RBBB terjadi ketika aktivasi ventrikel kanan tertunda karena depolarisasi terpaksa menyeberang septum untuk mencapai ventrikel kiri.
 
 ![Screenshot 2025-01-14 at 21.41.16.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.41.16.png)
-
-</aside>
-
-<aside>
 
 ### Penyebab:
 
@@ -333,9 +251,6 @@ RBBB terjadi ketika aktivasi ventrikel kanan tertunda karena depolarisasi terpak
 - Emboli paru
 - Kardiomiopati
 - Miokarditis
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -345,9 +260,6 @@ RBBB terjadi ketika aktivasi ventrikel kanan tertunda karena depolarisasi terpak
 | Pola di V1-V3 | RSR' dengan kompleks QRS berbentuk M; atau gelombang R lebar dan monofasik di V1 membentuk kompleks qR |
 | Sadapan Lateral | Gelombang S lebar (slurred) di I, aVL, dan V5-V6 |
 | Sadapan Prekordial Kanan | Inversi gelombang T dan depresi ST di V1-V3 |
-</aside>
-
-<aside>
 
 ### RBBB Inkomplit:
 
@@ -357,9 +269,6 @@ RBBB dianggap inkomplit bila terdapat pola RSR' di V1-V3 dengan QRS < 120 ms.
 
 - Normal pada anak-anak
 - Perlu waspadai kemungkinan sindrom Brugada yang dapat menyebabkan aritmia ventrikel berbahaya
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -371,4 +280,3 @@ RBBB dianggap inkomplit bila terdapat pola RSR' di V1-V3 dengan QRS < 120 ms.
     - Obat gagal jantung
     - Angioplasti koroner jika diperlukan
     - Pemasangan alat pacu jantung bila diindikasikan
-</aside>

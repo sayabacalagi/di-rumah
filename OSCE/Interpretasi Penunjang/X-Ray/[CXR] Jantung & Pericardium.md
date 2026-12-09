@@ -1,7 +1,5 @@
 # [CXR] Jantung & Pericardium
 
-<aside>
-
 ### Anatomi Ruang Jantung pada Foto Posteroanterior (PA)
 
 ![image.png](%5BCXR%5D%20Jantung%20&%20Pericardium/image.png)
@@ -17,9 +15,6 @@
 - Lateral: Penonjolan kontur posterior bawah |
 | Ventrikel Kanan | Struktur paling anterior, di belakang sternum | - PA: Pembesaran ke kiri
 - Dapat membentuk batas kiri jantung |
-</aside>
-
-<aside>
 
 ### Pembesaran Ventrikel Kanan
 
@@ -39,9 +34,6 @@ Perhatikan gambaran PA dan lateral berikut sebagai contoh kasus.
 - Shunt kiri ke kanan dengan komplikasi:
     - Hipertensi pulmonal
     - Pembesaran ventrikel kanan sekunder
-</aside>
-
-<aside>
 
 ### **Cardiac Incisura (Lekuk Jantung)**
 
@@ -60,8 +52,6 @@ Perhatikan gambaran PA dan lateral berikut sebagai contoh kasus.
     - Jangan salah mengartikan sebagai kelainan di lingula atau lobus tengah
     - Dapat memiliki berbagai variasi bentuk
 
-<aside>
-
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a518e2d0a4a260_ct-incisura.jpg)
 
 Penjelasan cardiac incisura dapat dilihat pada gambar CT berikut.
@@ -71,12 +61,6 @@ Penjelasan cardiac incisura dapat dilihat pada gambar CT berikut.
 | Bagian Inferior Jantung | Lobus bawah paru kanan terlihat lebih anterior dibandingkan lobus bawah paru kiri |
 
 *Catatan: Perhatikan gambaran CT di atas sebagai contoh anatomis.*
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Kalsifikasi Jantung
 
@@ -101,10 +85,6 @@ Pada kasus ini terdapat kalsifikasi yang tampak seperti kalsifikasi perikardium,
 
 *Contoh: Perhatikan bagaimana kalsifikasi mengikuti kontur ventrikel kiri pada gambar di atas.*
 
-</aside>
-
-<aside>
-
 ### **Lemak Perikardium (Pericardial Fatpad)**
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a509797933384d_pericard3-fatpad.jpg/adc1812af3d2ab4778a17127ef8fca45.jpg)
@@ -117,10 +97,6 @@ Pada kasus ini terdapat kalsifikasi yang tampak seperti kalsifikasi perikardium,
 | Manifestasi Klinis | Kondisi jinak yang jarang terjadi, ditandai dengan nyeri dada pleuritik akut pada orang sehat sebelumnya |
 
 **Contoh kasus:** Seperti terlihat pada gambar, terdapat area lemak perikardium yang membesar
-
-</aside>
-
-<aside>
 
 ### **Kista Perikardium**
 
@@ -139,9 +115,6 @@ Pada kasus ini terdapat kalsifikasi yang tampak seperti kalsifikasi perikardium,
 
 - Pada foto toraks: Tampak elevasi hemidiafragma kiri
     - Konfirmasi CT Scan: Menunjukkan adanya kista yang terhubung dengan perikardium
-</aside>
-
-<aside>
 
 ### Anatomi Ruang Jantung pada Foto Lateral
 
@@ -156,9 +129,6 @@ Pada kasus ini terdapat kalsifikasi yang tampak seperti kalsifikasi perikardium,
 - Ventrikel Kanan
     - Mengisi ruang retrosternal bawah
     - Pembesaran menyebabkan pengisian lebih superior pada ruang retrosternal
-</aside>
-
-<aside>
 
 ### Pembesaran Atrium Kiri
 
@@ -172,9 +142,6 @@ Pada kasus ini terdapat kalsifikasi yang tampak seperti kalsifikasi perikardium,
 | --- | --- |
 | Manifestasi | Dilatasi atrium kiri ekstrem |
 | Tanda radiologis | Penonjolan kontur jantung |
-</aside>
-
-<aside>
 
 ### Lokasi Katup Jantung pada Foto Lateral
 
@@ -189,10 +156,6 @@ Lokasi katup jantung paling baik dilihat pada foto lateral dengan panduan beriku
 | Di Bawah Garis | Katup trikuspid dan mitral |
 
 Contoh: Pada foto lateral ini dapat terlihat jelas pembesaran atrium kiri.
-
-</aside>
-
-<aside>
 
 ### Alat Pacu Jantung (Pacemaker)
 
@@ -219,9 +182,6 @@ Terdapat beberapa jenis alat pacu jantung dengan fungsi berbeda.
 - Stimulasi kedua ventrikel secara bersamaan menghasilkan:
     - Kontraksi yang lebih sinkron
     - Curah jantung yang lebih baik
-</aside>
-
-<aside>
 
 ### **Efusi Perikardium**
 
@@ -237,8 +197,6 @@ Terdapat beberapa jenis alat pacu jantung dengan fungsi berbeda.
 
 - Pada foto toraks: Tampak gambaran pembesaran jantung
     - Namun pada pemeriksaan CT Scan: Terlihat jelas bahwa pembesaran tersebut disebabkan oleh efusi perikardium
-
-<aside>
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a5140419e9b811_pericard-bleeding.jpg/6f8b085114848b897140354ec4f5a5b8.jpg)
 
@@ -264,9 +222,6 @@ Pada kasus efusi perikardium pasca operasi jantung:
 
 - Pada sisi anterior hanya terdapat sedikit cairan perikardium
     - Hal ini menjelaskan mengapa pemeriksaan USG tidak mendeteksi volume cairan perikardium yang sebenarnya
-</aside>
-
-<aside>
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a514046b98d12e_pericard-bleeding-2a.jpg/969e4a78a411571a478d56c5ad527604.jpg)
 
@@ -288,6 +243,3 @@ Gambar CT menunjukkan adanya efusi perikardium yang besar.
 | Pemeriksaan Foto Toraks | Selalu bandingkan foto toraks pasca operasi dengan foto sebelum operasi |
 | Tujuan | Membantu mendeteksi perubahan yang terjadi setelah operasi |
 | Contoh | Seperti pada gambar CT di atas yang menunjukkan efusi perikardium besar |
-</aside>
-
-</aside>

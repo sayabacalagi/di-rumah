@@ -53,14 +53,12 @@ Catatan: Penggunaan steroid topikal hanya untuk kasus berat dan dalam pengawasan
 ·Tipe Campuran |  |
 | **Sekret** | Mukoid | Serous |
 
-<aside>
 **Perbedaan Penting:**
 
 ![Screenshot 2025-06-24 at 10.40.57.png](Konjungtivitis%20Berdasarkan%20Riwayat%20Alergi/Screenshot_2025-06-24_at_10.40.57.png)
 
 - Horner Trantas dot → ditemukan pada Konjungtivitis Vernal
 - Herbert's pits → ditemukan pada infeksi Chlamydia trachomatis
-</aside>
 
 ### Varian Konjungtivitis Alergi Lainnya
 

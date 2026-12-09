@@ -21,12 +21,12 @@
 | Family History | Less associated with family history | At least one parent with T2DM is common |
 | Other Features | Rapid onset of symptoms | Gradual onset of symptoms |
 
-[Diabetes tipe 1 (T1D, T1DM, DMT1)](Diabetes%20Mellitus/Diabetes%20tipe%201%20(T1D,%20T1DM,%20DMT1)%2016a0fd6d8077804fbbe1e39361c698c1.md)
+[Diabetes tipe 1 (T1D, T1DM, DMT1)](Diabetes%20Mellitus/Diabetes%20tipe%201%20(T1D,%20T1DM,%20DMT1)
 
-[Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)](Diabetes%20Mellitus/Diabetes%20Mellitus%20Tipe%202%20(T2D,%20T2DM,%20DMT2)%2016a0fd6d80778018a081e24a0cb785b2.md)
+[Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)](Diabetes%20Mellitus/Diabetes%20Mellitus%20Tipe%202%20(T2D,%20T2DM,%20DMT2)
 
-[Tes Toleransi Glukosa Oral (TTGO)](Diabetes%20Mellitus/Tes%20Toleransi%20Glukosa%20Oral%20(TTGO)%2016a0fd6d807780ffb382d4a46d1b611d.md)
+[Tes Toleransi Glukosa Oral (TTGO)](Diabetes%20Mellitus/Tes%20Toleransi%20Glukosa%20Oral%20(TTGO)
 
-[MODY (Maturity-Onset Diabetes of the Young)](Diabetes%20Mellitus/MODY%20(Maturity-Onset%20Diabetes%20of%20the%20Young)%2016a0fd6d8077800e828fe1dbac93ba69.md)
+[MODY (Maturity-Onset Diabetes of the Young)](Diabetes%20Mellitus/MODY%20(Maturity-Onset%20Diabetes%20of%20the%20Young)
 
-[Diabetes gestasional (GDM)](Diabetes%20Mellitus/Diabetes%20gestasional%20(GDM)%2016a0fd6d807780399561fb0ac93c4801.md)
+[Diabetes gestasional (GDM)](Diabetes%20Mellitus/Diabetes%20gestasional%20(GDM)

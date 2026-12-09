@@ -2,10 +2,7 @@
 
 - **Status epilepticus** is a neurological emergency requiring immediate evaluation and management.
 
-<aside>
-💡 Status epilepticus (SE) occurs when a person has a continuous seizure or multiple seizures without enough time to recover between them. **While it's more likely to happen to people with epilepsy, many conditions can cause continuous or repeated seizures in people who don't have epilepsy**.
-
-</aside>
+Status epilepticus (SE) occurs when a person has a continuous seizure or multiple seizures without enough time to recover between them. **While it's more likely to happen to people with epilepsy, many conditions can cause continuous or repeated seizures in people who don't have epilepsy**.
 
 - Previously defined as a seizure lasting 30 minutes or more, or a series of seizures without regaining normal mental status.
 - 2012 Neurocritical Care Society guidelines revised the definition to:

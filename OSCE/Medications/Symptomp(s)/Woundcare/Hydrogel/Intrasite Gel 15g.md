@@ -42,7 +42,4 @@
 
 ### **Kesimpulan**
 
-<aside>
 Ideal untuk debridemen awal pada luka berair, namun perlu ditambah antiseptik (misal: silver/PHMB) untuk hasil optimal.
-
-</aside>

@@ -2,16 +2,11 @@
 
 Pemeriksaan rangsang meningeal dilakukan untuk mendeteksi tanda-tanda iritasi meningeal. Berikut adalah langkah-langkah dan tes yang dilakukan:
 
-<aside>
-
 **Persiapan**
 
 | Prosedur | Interpretasi |
 | --- | --- |
 | Pasien berbaring tanpa bantal, tungkai lurus rileks. Pastikan tidak ada cedera leher. | - |
-</aside>
-
-<aside>
 
 **Kaku Kuduk (Nuchal Rigidity)**
 
@@ -41,9 +36,6 @@ Catatan penting:
 | --- | --- |
 | Meningitis tahap awal | Kaku kuduk mungkin belum muncul |
 | Pasien immunocompromised | Kaku kuduk mungkin tidak ada |
-</aside>
-
-<aside>
 
 **Brudzinsky 1**
 
@@ -53,10 +45,6 @@ Catatan penting:
 
 ![Screenshot 2024-10-18 at 16.11.30.png](Rangsang%20Meningeal/f1fd4d45-78e8-41d7-ab1e-8f2bde7cf0f7.png)
 
-</aside>
-
-<aside>
-
 **Brudzinsky 2**
 
 | Prosedur | Interpretasi |
@@ -64,10 +52,6 @@ Catatan penting:
 | Fleksi maksimal sendi panggul, amati fleksi sendi lutut kontralateral. | (+) jika terjadi fleksi lutut kontralateral. |
 
 ![Screenshot 2024-10-18 at 16.20.31.png](Rangsang%20Meningeal/Screenshot_2024-10-18_at_16.20.31.png)
-
-</aside>
-
-<aside>
 
 **Brudzinsky 3**
 
@@ -77,15 +61,7 @@ Catatan penting:
 
 ![Screenshot 2024-10-18 at 17.06.13.png](Rangsang%20Meningeal/Screenshot_2024-10-18_at_17.06.13.png)
 
-<aside>
-
 Catatan: Tes Brudzinski 3 (atau tanda pipi) jarang digunakan dalam praktik klinis modern. Sensitivitas dan spesifisitasnya lebih rendah dibandingkan tanda Brudzinski lainnya atau tanda Kernig untuk mendeteksi meningitis. Namun, jika positif, dapat mendukung diagnosis meningitis bersama dengan tanda dan gejala lainnya.
-
-</aside>
-
-</aside>
-
-<aside>
 
 **Brudzinsky 4**
 
@@ -100,14 +76,7 @@ Spesifisitas: Tinggi (lebih dari 95% untuk meningitis) |
 
 ![Screenshot 2024-10-18 at 17.26.13.png](Rangsang%20Meningeal/Screenshot_2024-10-18_at_17.26.13.png)
 
-<aside>
 Catatan: Tanda Brudzinski 4 (juga dikenal sebagai tanda simfisis pubis) jarang digunakan dalam praktik klinis modern karena sensitivitasnya yang rendah. Namun, jika positif, dapat mendukung diagnosis meningitis bersama dengan tanda dan gejala lainnya. Harus diinterpretasikan dengan hati-hati dan dalam konteks presentasi klinis secara keseluruhan.
-
-</aside>
-
-</aside>
-
-<aside>
 
 **Lasègue (Lasek)**
 
@@ -123,15 +92,7 @@ Catatan: Tanda Brudzinski 4 (juga dikenal sebagai tanda simfisis pubis) jarang d
 
 ![Screenshot 2024-10-18 at 17.11.13.png](Rangsang%20Meningeal/Screenshot_2024-10-18_at_17.11.13.png)
 
-<aside>
-
 Catatan: Tes Lasègue (juga dikenal sebagai Straight Leg Raise Test) digunakan untuk mengevaluasi iritasi akar saraf lumbosakral, terutama pada kasus herniasi diskus. Sensitivitasnya berkisar 91%, tetapi spesifisitasnya hanya sekitar 26%.
-
-</aside>
-
-</aside>
-
-<aside>
 
 **Kernig**
 
@@ -148,18 +109,8 @@ Spesifisitas: 95% untuk meningitis |
 
 ![Screenshot 2024-10-18 at 17.19.47.png](Rangsang%20Meningeal/Screenshot_2024-10-18_at_17.19.47.png)
 
-<aside>
-
 Catatan: Tanda Kernig memiliki sensitivitas rendah namun spesifisitas tinggi untuk meningitis. Harus diinterpretasikan bersama tanda dan gejala lain serta hasil pemeriksaan laboratorium.
-
-</aside>
-
-</aside>
 
 Setelah melakukan semua tes di atas, laporkan hasil pemeriksaan meningeal.
 
-<aside>
-
 Catatan: Tes-tes ini dapat mengindikasikan kondisi seperti meningitis, spondilosis servikalis, tetanus, dan dystonia.
-
-</aside>

@@ -8,8 +8,6 @@ quiz: "Pre-Postest Dispepsia Fungsional"
 
 # Functional Dyspepsia (FD)
 
-<aside>
-
 ## Pendahuluan
 
 Dispepsia fungsional merupakan gangguan pencernaan yang sering dijumpai, dengan prevalensi lebih dari 20% dari total populasi.
@@ -47,14 +45,7 @@ Faktor psikologis seperti kecemasan dan depresi dapat mempengaruhi sistem pencer
 | Endokrin | Peningkatan kortisol |
 | Gastrointestinal | Peningkatan permeabilitas usus |
 
-<aside>
 Catatan: Trauma masa kecil meningkatkan risiko gangguan pencernaan fungsional.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -80,9 +71,6 @@ Berdasarkan panduan American College of Gastroenterology (ACG), terdapat dua ind
 | --- | --- |
 | Usia ≥60 tahun | Direkomendasikan terlepas dari ada/tidaknya gejala alarm |
 | Usia <60 tahun | Direkomendasikan jika terdapat gejala alarm |
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -96,9 +84,6 @@ Berdasarkan panduan American College of Gastroenterology (ACG), terdapat dua ind
 | IBS | Nyeri perut hilang timbul, perubahan BAB, stress | Nyeri tekan abdomen difus |
 | Gastroparesis | Mual, muntah, kenyang cepat, riwayat DM | Distensi abdomen, succussion splash |
 | Gastric Carcinoma | Penurunan BB signifikan, disfagia progresif, anoreksia | Massa epigastrium, limfadenopati |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -124,9 +109,6 @@ Berdasarkan panduan American College of Gastroenterology (ACG), terdapat dua ind
 • Dapat mempengaruhi pola makan normal
 • Penurunan berat badan <10% |
 | Overlap EPS-PDS | Kombinasi gejala EPS dan PDS yang terjadi bersamaan |  |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -152,9 +134,6 @@ Perlu evaluasi lebih lanjut jika ditemukan:
 
 - Muntah terus-menerus
 - Gejala yang membaik dengan flatus/BAB (kemungkinan bukan dispepsia)
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -200,9 +179,6 @@ Beberapa pilihan terapi tambahan yang dapat dipertimbangkan:
 - Modifikasi gaya hidup
     - Perubahan pola makan
     - Manajemen stres
-</aside>
-
-<aside>
 
 PPI (Proton Pump Inhibitor)
 
@@ -213,9 +189,6 @@ PPI (Proton Pump Inhibitor)
 | Pantoprazole | 40 mg | Panza, Controloc |
 | Rabeprazole | 20 mg | Pariet, Rabezol |
 | Esomeprazole | 20 mg | Nexium, Eso |
-</aside>
-
-<aside>
 
 TCA (Tricyclic Antidepressants)
 
@@ -239,17 +212,10 @@ Dosis Awal (diminum malam hari):
     - Tidak boleh dihentikan mendadak
     - Dosis diturunkan bertahap
     - Bisa diulang jika gejala muncul kembali
-</aside>
-
-<aside>
 
 Mirtazapin
 
 Efektif untuk mengatasi kenyang dini, toleransi nutrisi, kecemasan terkait pencernaan, dan penurunan berat badan. Dosis awal 7,5 mg 1 jam sebelum tidur, dapat ditingkatkan hingga 45 mg per hari.
-
-</aside>
-
-<aside>
 
 Agen Prokinetik
 
@@ -264,7 +230,6 @@ Prokinetik dapat diberikan jika pengobatan awal tidak berhasil atau gejala kemba
 Diminum 30 menit sebelum makan dan sebelum tidur | • Dapat menyebabkan gangguan gerakan (tardive dyskinesia)
 • Jangan gunakan lebih dari 12 minggu
 • Harus hati-hati pada pasien demensia |
-</aside>
 
 ---
 

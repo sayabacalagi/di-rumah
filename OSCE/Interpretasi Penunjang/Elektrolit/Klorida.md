@@ -1,7 +1,5 @@
 # Klorida
 
-<aside>
-
 ### **Klorida (-)**
 
 Klorida adalah ion terbanyak kedua dalam tubuh. Berperan penting dalam menjaga keseimbangan cairan sel dan pH tubuh.
@@ -17,4 +15,3 @@ Klorida adalah ion terbanyak kedua dalam tubuh. Berperan penting dalam menjaga k
 • Kebingungan
 • Aritmia
 • Kejang otot/hilang kendali | - |
-</aside>

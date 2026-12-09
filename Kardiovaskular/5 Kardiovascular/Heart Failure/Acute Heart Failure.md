@@ -1,7 +1,5 @@
 # Acute Heart Failure
 
-<aside>
-
 ## Pendahuluan
 
 Gagal Jantung Akut adalah **kondisi medis** yang ditandai dengan perubahan **cepat atau bertahap** pada tanda dan gejala gagal jantung yang **cukup parah** sehingga memerlukan **rawat inap** atau kunjungan **darurat** yang tidak direncanakan.
@@ -17,7 +15,6 @@ Gagal Jantung Akut adalah **kondisi medis** yang ditandai dengan perubahan **cep
 • Hipertensi emergensi
 • Gangguan irama jantung (takikardi) |
 
-<aside>
 **Penyebab Utama (CHAMP):**
 
 - C - acute **C**oronary syndrome
@@ -25,21 +22,10 @@ Gagal Jantung Akut adalah **kondisi medis** yang ditandai dengan perubahan **cep
 - A - **A**rrythmia
 - M - acute **M**echanical cause
 - P - **P**ulmonary embolism
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
-</aside>
-
-<aside>
-
 ## Anamnesis & Pemeriksaan Fisik
-
-<aside>
 
 ### Kriteria Framingham
 
@@ -60,10 +46,6 @@ Gagal Jantung Akut adalah **kondisi medis** yang ditandai dengan perubahan **cep
 ·Penurunan berat badan 2-4,5 kg dalam 5 hari |
 
 Gagal jantung didiagnosis jika terdapat **dua kriteria mayor** atau **satu kriteria mayor dan dua kriteria minor**.
-
-</aside>
-
-<aside>
 
 ### Skor Brest untuk Menentukan Risiko Gagal Jantung
 
@@ -90,17 +72,8 @@ Digunakan untuk menilai pasien yang datang ke IGD dengan keluhan dispnea baru.
 | ≤ 3 | 2/30 (6,7%) |
 | 4-8 | 55/94 (58,5%) |
 | ≥ 8 | 75/82 (91,5%) |
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
-
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -147,10 +120,6 @@ Digunakan untuk menilai pasien yang datang ke IGD dengan keluhan dispnea baru.
 
 *Catatan: Pasien dapat menunjukkan kombinasi tanda dan gejala dari kedua jenis kongesti.*
 
-</aside>
-
-<aside>
-
 ## Penanganan
 
 Berikut adalah algoritma pendekatan pasien dengan gagal jantung akut:
@@ -188,4 +157,3 @@ Berikut adalah algoritma pendekatan pasien dengan gagal jantung akut:
         - Vasodilator
         - Diuretik
         - Pertimbangkan inotropik pada kasus refrakter
-</aside>

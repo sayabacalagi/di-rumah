@@ -1,7 +1,5 @@
 # [CXR] Pendekatan Sistematis dalam Membaca Foto Toraks
 
-<aside>
-
 Dalam membaca foto toraks (chest x-ray), gunakan pendekatan sistematis berikut:
 
 ![](https://radiologyassistant.nl/assets/_1-tab-1646559080.png)
@@ -23,10 +21,6 @@ Hal-hal penting yang perlu diperhatikan:
     - Tentukan diagnosis banding
 
 *Contoh: Bila terdapat konsolidasi di lingula, akan terlihat hilangnya batas jantung kiri (tanda siluet positif)*
-
-</aside>
-
-<aside>
 
 ### **Tanda Siluet (Silhouette Sign)**
 
@@ -51,8 +45,6 @@ Contoh Kasus:
     - Siluet normal ventrikel kiri akan menghilang
     - Ini menandakan kelainan berada di bagian anterior dada
 
-<aside>
-
 ### **Tanda Siluet (2)**
 
 ![](https://radiologyassistant.nl/assets/_1-silhouette-2.jpg)
@@ -64,9 +56,6 @@ Contoh kasus tanda siluet pada foto toraks PA:
 | Hilangnya batas jantung kiri | Terdapat tanda siluet positif pada batas jantung kiri |
 | Lokasi kelainan | Kelainan berada di bagian anterior paru kiri |
 | Diagnosis | Konsolidasi akibat pneumonia yang disebabkan Streptococcus pneumoniae |
-</aside>
-
-<aside>
 
 ### **Tanda Siluet (3)**
 
@@ -76,9 +65,6 @@ Contoh kasus tanda siluet pada foto toraks PA:
 | --- | --- |
 | Observasi | Batas jantung kiri masih terlihat normal (tanda panah biru) |
 | Interpretasi | Tidak adanya tanda siluet menunjukkan bahwa kelainan berada di lobus bawah kiri, bukan di lingula |
-</aside>
-
-<aside>
 
 ### **Tanda Siluet (4)**
 
@@ -112,10 +98,6 @@ Pada foto lateral ini terlihat peningkatan densitas di bagian bawah tulang belak
 
 Lanjutkan dengan melihat foto PA pasien yang sama...
 
-</aside>
-
-<aside>
-
 Pada film PA terlihat siluet batas jantung kanan normal, yang menunjukkan tidak ada kelainan di bagian anterior dada. Hal ini sesuai dengan hasil pengamatan pada foto lateral sebelumnya.
 
 ![](https://radiologyassistant.nl/assets/_1-silhouette-4.jpg)
@@ -125,12 +107,6 @@ Pada film PA terlihat siluet batas jantung kanan normal, yang menunjukkan tidak 
 | Mengapa kita masih bisa melihat siluet diafragma kanan pada film PA? | Yang terlihat sebenarnya adalah titik tertinggi diafragma kanan yang berada di anterior dari pneumonia di lobus bawah kanan. Karena pneumonia tidak berbatasan dengan titik tertinggi diafragma kanan, maka tidak terjadi tanda siluet. |
 
 *Contoh kasus di atas menunjukkan bahwa tidak selalu hilangnya siluet menandakan adanya kelainan, karena bergantung pada posisi anatomis struktur yang berdekatan.*
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Film Lama**
 
@@ -150,8 +126,6 @@ Contoh Kasus:
     - Perlu dibandingkan dengan film lama untuk konfirmasi
     - Penilaian akan lebih mudah setelah membandingkan dengan film sebelumnya
 
-<aside>
-
 Bandingkan dengan film lama untuk analisis yang lebih akurat.
 
 ![](https://radiologyassistant.nl/assets/_1-old-1.jpg)
@@ -165,11 +139,6 @@ Saat membandingkan film toraks dengan yang lama, beberapa tanda gagal jantung ko
 | Pembuluh Darah Paru | Diameter meningkat, menandakan tekanan paru yang meningkat |
 | Tanda Interstitial | Terlihat samar akibat edema interstitial |
 | Cairan Pleura | Terdapat bilateral, perhatikan perubahan batas infero-posterior lobus bawah |
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Area Tersembunyi pada Foto Toraks**
 
@@ -192,8 +161,6 @@ Beberapa area pada foto toraks memerlukan perhatian khusus karena kelainan di ar
 
 Perhatikan bahwa terdapat volume paru yang cukup besar di bawah kubah diafragma yang memerlukan perhatian khusus Anda (area biru).
 
-<aside>
-
 ### Area Tersembunyi (2)
 
 ![](https://radiologyassistant.nl/img/containers/main/_1-hidden-areas-2.jpg/2cb140d7407b2b491b28c423ae6a439c.jpg)
@@ -205,9 +172,6 @@ Berikut contoh kasus lesi besar di lobus bawah kanan yang sulit terdeteksi pada 
 | Lokasi | Lobus bawah kanan |
 | Tantangan | Sulit terdeteksi pada foto PA standar |
 | Solusi | Perlu perhatian khusus pada area tersembunyi |
-</aside>
-
-<aside>
 
 ### **Area Tersembunyi (3)**
 
@@ -219,9 +183,6 @@ Contoh kasus pneumonia yang tersembunyi di lobus bawah kanan, terutama di bawah 
 | --- | --- |
 | Lokasi | Di bawah kubah diafragma |
 | Temuan | Peningkatan densitas pada film lateral di area vertebra bawah |
-</aside>
-
-<aside>
 
 ### Area Tersembunyi (4)
 
@@ -239,12 +200,6 @@ Perhatikan contoh kasus berikut:
 
 *Catatan: Area di belakang jantung memerlukan perhatian khusus karena kelainan di area ini sering terlewatkan.*
 
-</aside>
-
-</aside>
-
-<aside>
-
 Mari kita pelajari kasus berikut:
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a50979793098cf_3-hidden-areas.jpg/3f486f3b89b7220bf810a7f4c2957e06.jpg)
@@ -260,8 +215,6 @@ Mari kita pelajari kasus berikut:
 
 *Contoh ini menunjukkan pentingnya pemeriksaan teliti pada area-area tersembunyi dalam foto toraks.*
 
-<aside>
-
 Hasil pemeriksaan PET-CT menunjukkan:
 
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a514e344b1b95a_3b-hidden-CTpunktie-areas.jpg)
@@ -275,7 +228,6 @@ Diagnosis akhir:
 
 - Dikonfirmasi melalui biopsi
     - Sampel diambil dari metastasis osteolitik di tulang ilium
-</aside>
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a514ff4584d556_20-hidden-areas.jpg/482527b71451ae2c00fb0b3580d49f73.jpg)
 
@@ -285,5 +237,3 @@ Diagnosis akhir:
 | Tanda Tambahan | Peningkatan densitas di area vertebra bagian bawah |
 
 *Catatan: Kasus ini menunjukkan pentingnya memperhatikan area tersembunyi saat membaca foto toraks.*
-
-</aside>

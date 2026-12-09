@@ -23,23 +23,17 @@
 
 Dalam atrial flutter, laju atrial berkisar antara 250-400 denyut per menit (dpm). Laju ventrikel biasanya sekitar sepertiga dari laju atrial karena adanya blok AV dengan rasio 3:1, yang berarti hanya satu dari tiga impuls atrial yang mencapai ventrikel.
 
-<aside>
 **🐈 Sifat refrakter nodus AV:**
 
 - Memblokir beberapa impuls atrial agar tidak mencapai ventrikel
 - Contoh: Hanya 1 dari 3 impuls atrial yang mencapai ventrikel
 - Hasil: Laju ventrikel 3 kali lebih lambat daripada laju atrial
-</aside>
 
 ![Flutter waves (f-waves) present in saw-tooth patterns](ECG%20EKG%20Arrhythmia/98bfcd81-8cc0-44bc-bf65-e588ec68605c.png)
 
 Flutter waves (f-waves) present in saw-tooth patterns
 
-<aside>
-
 P Wave = Waktu impuls dari nodus SA ke nodus AV = Laju atrial
-
-</aside>
 
 ### **AV Nodal Re-entrant Tachycardia (AVNRT)**
 
@@ -53,10 +47,7 @@ Pada AVNRT, impuls membentuk sirkuit re-entrant yang melibatkan nodus AV:
     - Laju atrial dan ventrikel identik
     - Detak jantung teratur dan cepat
 
-<aside>
 🐈 Impulsnya berasal dari situs ektopik yang dekat dengan nodus AV dan mengalami re-entrant, bukan dari nodus SA. Karena lokasinya yang lebih dekat, laju atrial (P Wave) dan ventrikel (QRS Complex) hampir identik waktunya.
-
-</aside>
 
 | Karakteristik | Deskripsi |
 | --- | --- |
@@ -93,26 +84,13 @@ Karakteristik AF pada EKG:
 
 ![image.png](ECG%20EKG%20Arrhythmia/image%202.png)
 
-<aside>
 🐈 Contoh: Semakin banyak situs ektopik, semakin datar garis dasarnya. Situs ektopik adalah lokasi di luar jalur konduksi normal jantung yang menghasilkan impuls listrik
-
-</aside>
 
 ### Denyut Atrium Ektopik/Denyut Atrium Prematur/**Supraventricular Extrasystole** (PAC, SVES)
 
-<aside>
-
 ![Screenshot 2025-01-14 at 15.41.32.png](ECG%20EKG%20Arrhythmia/Screenshot_2025-01-14_at_15.41.32.png)
 
-<aside>
-
 Definisi: Kondisi dimana gelombang **P abnormal muncul sebelum denyut ektopik diikuti jeda kompensasi kecil.** Juga dikenal sebagai depolarisasi atrium prematur atau Premature Atrial Contraction (PAC).
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -126,9 +104,6 @@ Definisi: Kondisi dimana gelombang **P abnormal muncul sebelum denyut ektopik di
     - Obat anti-aritmia
 - Beta bloker
 - Obat anti-aritmia
-</aside>
-
-<aside>
 
 ### Karakteristik EKG
 
@@ -141,17 +116,10 @@ Definisi: Kondisi dimana gelombang **P abnormal muncul sebelum denyut ektopik di
 - Rasio P:QRS = 1:1 dengan interval PR bervariasi
 - QRS normal
 - Kadang terjadi pengelompokan tanpa denyut yang hilang
-</aside>
-
-<aside>
 
 ### Mekanisme
 
 PAC terjadi ketika sel pacemaker lain di atrium memicu denyut lebih cepat dari nodus SA. Ini menyebabkan kompleks muncul lebih awal dari normal dan mereset nodus SA, sehingga irama terganggu.
-
-</aside>
-
-<aside>
 
 ### Faktor Pencetus
 
@@ -163,7 +131,6 @@ PAC terjadi ketika sel pacemaker lain di atrium memicu denyut lebih cepat dari n
 - Toksisitas digoksin | - Iskemia miokard
 - Hipokalemia
 - Hipomagnesemia |
-</aside>
 
 ## Ventricular Rhythm EKG
 
@@ -184,17 +151,11 @@ V-tach dapat muncul dalam dua bentuk:
 - V-tach berkelanjutan (>30 detik)
     - Membutuhkan perawatan segera untuk mencegah henti jantung
 
-<aside>
 **Penting:** Takikardia ventrikel dapat berkembang menjadi fibrilasi ventrikel, aritmia yang lebih parah.
-
-</aside>
 
 ![image.png](ECG%20EKG%20Arrhythmia/image%203.png)
 
-<aside>
 🐈 Kompleks QRS yang lebar dan terlihat aneh, gelombang P tidak ada karena tertutup oleh kencangnya Laju ventrikel
-
-</aside>
 
 Contoh: Seorang pria berusia 60 tahun dengan riwayat infark miokard datang dengan keluhan jantung berdebar. EKG-nya menunjukkan kompleks QRS yang lebar dengan kecepatan 180 detak per menit, sesuai dengan V-tach.
 
@@ -229,10 +190,7 @@ Definisi: Kondisi ketika sel ventrikel berkontraksi lebih awal dari nodus SA ata
 - Gejala berat yang tidak respon terhadap pengobatan:
     - Ablasi frekuensi radio
 
-<aside>
 🌟 Contoh: Seorang pasien mengeluhkan jantung berdebar sesekali. EKG menunjukkan denyut prematur dengan QRS lebar yang muncul lebih awal dari yang diharapkan, diikuti dengan jeda kompensasi.
-
-</aside>
 
 ### Ventricular fibrillation **(V**-fib**)**
 
@@ -257,17 +215,10 @@ Karakteristik EKG V-fib:
 
 ![image.png](ECG%20EKG%20Arrhythmia/image%204.png)
 
-<aside>
 🐈 Sama seperti V-tach tapi lebih ***chaos***
-
-</aside>
 
 Perkembangan V-fib:
 
 - V-fib kasar (amplitudo tinggi) → V-fib halus (amplitudo rendah) → Garis datar (asistol)
 
-<aside>
-
 Contoh: Pasien dengan riwayat penyakit jantung koroner tiba-tiba pingsan. EKG menunjukkan gelombang acak tanpa kompleks QRS yang dapat diidentifikasi, menunjukkan V-fib.
-
-</aside>

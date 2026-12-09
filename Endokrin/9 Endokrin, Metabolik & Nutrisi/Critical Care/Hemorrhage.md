@@ -1,46 +1,18 @@
 # Hemorrhage
 
-<aside>
-
 ## Pendahuluan
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
-</aside>
-
-<aside>
-
 ## Patofisiologi
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
-</aside>
-
-<aside>
-
 ## Klasifikasi
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
-</aside>
-
-<aside>
-
 ## Pemeriksaan Fisik
-
-</aside>
 
 **Hemorrhage** is an acute loss of blood from a damaged blood vessel. This can range from minor bleeding, such as damage to superficial vessels in the skin, to significant bleeding that affects vital signs and mental status. Hemorrhage can be external, where blood exits the body through an orifice or wound, or internal, requiring clinical suspicion and diagnostic tools to identify. It is a major cause of preventable death, particularly in trauma cases.
 

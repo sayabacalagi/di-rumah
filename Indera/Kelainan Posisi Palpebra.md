@@ -34,14 +34,12 @@ Operatif | Atasi penyebab
 Injeksi botulinum
 Operasi |
 
-<aside>
 **Mnemonic:** TOTO suka ngantuk
 
 | **Singkatan** | **Arti** |
 | --- | --- |
 | TOTO | Ptosis |
 | suka ngantuk | Sulit diangkat seperti ngantuk |
-</aside>
 
 ### 2. Kelainan Lipatan Palpebra
 

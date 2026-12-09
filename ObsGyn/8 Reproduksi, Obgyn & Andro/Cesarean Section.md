@@ -67,8 +67,6 @@ Cesarean delivery may be indicated for various maternal, fetal, or obstetric rea
 
 It's important to note that the decision for cesarean delivery should be individualized based on the specific clinical scenario, weighing the risks and benefits for both mother and fetus. The increasing rate of cesarean deliveries globally has led to efforts to reduce unnecessary procedures while ensuring optimal outcomes for high-risk situations.
 
-<aside>
-
 ### Risk Tolerance and Cesarean Rates
 
 Recent studies have updated our understanding of cesarean section (CS) risks. While CS can be life-saving, it's associated with higher maternal risks compared to vaginal birth. A 2018 systematic review in PLOS Medicine found CS increased risks of:
@@ -79,8 +77,6 @@ Recent studies have updated our understanding of cesarean section (CS) risks. Wh
 - Cardiac arrest (5x higher)
 
 These findings underscore the importance of careful consideration when recommending CS. However, the difficulty in reducing CS rates persists due to various factors, including low risk tolerance among patients and providers, and high expectations for delivery outcomes.
-
-</aside>
 
 ## Contraindications for Cesarean Delivery
 
@@ -160,13 +156,9 @@ graph TD
 
 This team structure ensures efficient and safe execution of the cesarean section, from pre-operative preparation to post-delivery care of both mother and newborn.
 
-<aside>
-
 ### Emergency Preparedness
 
 In addition to the standard cesarean instrument tray, a hysterectomy instrument tray should be available for rare but potentially life-threatening complications.
-
-</aside>
 
 ## Preparation for Cesarean Delivery
 
@@ -430,4 +422,4 @@ Additionally, nurses play a key role in:
 
 ---
 
-[Vaginal Birth After Cesarean (VBAC) & Trial of Labor After Cesarean (TOLAC)](Cesarean%20Section/Vaginal%20Birth%20After%20Cesarean%20(VBAC)%20&%20Trial%20of%20Lab%201110fd6d807780989fafdfe483b4b0bc.md)
+[Vaginal Birth After Cesarean (VBAC) & Trial of Labor After Cesarean (TOLAC)](Cesarean%20Section/Vaginal%20Birth%20After%20Cesarean%20(VBAC)%20&%20Trial%20of%20Lab

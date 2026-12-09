@@ -1,3 +1,11 @@
+---
+title: "Sasaran Keselamatan Pasien (IPSG)"
+authors:
+- "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Sasaran Keselamatan Pasien (IPSG)"
+---
+
 # Sasaran Keselamatan Pasien (IPSG)
 
 Ada enam **sasaran keselamatan pasien** yaitu:

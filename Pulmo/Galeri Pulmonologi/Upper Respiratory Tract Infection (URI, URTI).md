@@ -1,7 +1,5 @@
 # Upper Respiratory Tract Infection (URI, URTI)
 
-<aside>
-
 ## Pendahuluan
 
 Infeksi Saluran Pernapasan Atas (ISPA) adalah kondisi medis yang menyerang saluran napas bagian atas.
@@ -27,9 +25,6 @@ Infeksi Saluran Pernapasan Atas (ISPA) adalah kondisi medis yang menyerang salur
 - Iritasi saluran napas
 - Pembengkakan sementara
 - Batuk tanpa tanda pneumonia
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -40,13 +35,7 @@ Diagnosis common cold dapat ditegakkan berdasarkan:
     - Tidak ada tanda infeksi bakteri
     - Tidak ada tanda penyakit pernapasan serius
 
-<aside>
-
 Catatan penting: Common cold adalah diagnosis klinis - tidak memerlukan tes diagnostik/lab
-
-</aside>
-
-<aside>
 
 ### Pengambilan Spesimen untuk Tes Influenza
 
@@ -57,12 +46,6 @@ Catatan penting: Common cold adalah diagnosis klinis - tidak memerlukan tes diag
 
 Rapid strep test dapat digunakan untuk menyingkirkan faringitis bakterial, sehingga membantu mengurangi penggunaan antibiotik yang tidak perlu.
 
-</aside>
-
-</aside>
-
-<aside>
-
 ## Penanganan
 
 Tujuan utama adalah mengurangi gejala dengan:
@@ -72,16 +55,12 @@ Tujuan utama adalah mengurangi gejala dengan:
     - Antihistamin H1 untuk mengurangi pilek dan bersin (2 hari pertama)
     - Dekongestan topikal dan oral (oxymetazoline, pseudoephedrine)
 
-<aside>
 Perhatian:
 
 - Hindari obat batuk untuk anak-anak
 - Antihistamin generasi pertama menyebabkan kantuk
 - Antibiotik tidak efektif untuk common cold
 - Dextromethorphan belum terbukti efektif untuk batuk akut
-</aside>
-
-<aside>
 
 ### Penggunaan Vitamin C
 
@@ -90,9 +69,6 @@ Perhatian:
 | Pencegahan (≥0.2 gram/hari) | • Dewasa: Durasi berkurang 8%
 • Anak: Durasi berkurang 13% |
 | Pengobatan (setelah gejala) | Manfaat belum terbukti jelas |
-</aside>
-
-<aside>
 
 ### Penanganan Influenza
 
@@ -101,9 +77,6 @@ Pengobatan antivirus untuk influenza efektif jika diberikan:
 - Dalam 48 jam sejak gejala muncul
 - Bisa bermanfaat setelah 48 jam untuk pasien risiko tinggi dan ibu hamil
 - Tidak perlu menunggu hasil laboratorium untuk memulai pengobatan
-</aside>
-
-<aside>
 
 ### Pencegahan Influenza
 
@@ -112,11 +85,6 @@ Pengobatan antivirus untuk influenza efektif jika diberikan:
     - Pasien risiko tinggi yang tidak bisa divaksinasi
     - Pengendalian wabah di lingkungan institusi
     - Pasien risiko tinggi yang terpapar influenza
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -146,9 +114,6 @@ Pengobatan antivirus untuk influenza efektif jika diberikan:
 • Kelompok usia dewasa muda | • Pembesaran KGB signifikan
 • Splenomegali
 • Eksudat tonsil |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -173,17 +138,10 @@ Pengobatan antivirus untuk influenza efektif jika diberikan:
 • Metapneumovirus (5-10%)
 • Enterovirus (1-3%)
 • Multiple viruses (10-30% of cases) |
-</aside>
-
-<aside>
 
 ## Anamnesis & Pemeriksaan Fisik
 
-<aside>
-
 Gejala biasanya muncul 1-3 hari setelah terpapar dan berlangsung 7-10 hari, dapat bertahan hingga 3 minggu.
-
-</aside>
 
 | Gejala | Penyebab |
 | --- | --- |
@@ -213,4 +171,3 @@ Gejala biasanya muncul 1-3 hari setelah terpapar dan berlangsung 7-10 hari, dapa
 • Membran menutup kavum nasi bagian bawah
 • Membran lengket
 • Mudah berdarah jika diangkat |
-</aside>

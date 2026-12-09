@@ -2,11 +2,7 @@
 
 # Anticonvulsant (CNS Depressants)
 
-<aside>
-
-[Antikonvulsan](Antikonvulsan%20Antiparkinson/Antikonvulsan%20be30863400f444bb96f0ba16b2e59dde.md)
-
-</aside>
+Antikonvulsan
 
 [Sodium Channel Blockers](Antikonvulsan%20Antiparkinson/Sodium%20Channel%20Blockers%201960fd6d8077803390cfd63b9b6e7dfb.csv)
 

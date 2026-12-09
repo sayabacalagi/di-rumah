@@ -37,7 +37,7 @@ Pemeriksaan BBL sangat penting untuk mendeteksi kelainan sedini mungkin. Risiko 
 - Riwayat buang air besar dan kecil
 - Frekuensi dan kemampuan menyusui
 
-[[PD.AN] Anamnesis Anak](%5BPD%20AN%5D%20Anamnesis%20Anak%208166484be2b045a299f64e6d3c0b8f72.md) 
+[[PD.AN] Anamnesis Anak](%5BPD%20AN%5D%20Anamnesis%20Anak 
 
 ### 2. Pemeriksaan Fisik
 
@@ -86,6 +86,6 @@ Catat hasil pemeriksaan di formulir bayi baru lahir dan buku KIA. Jika ada kelai
 
 **Sematan:**
 
-[**Kelainan Bawaan Pada Bayi Baru Lahir**](%5BNN%20PE%5D%20Pemeriksaan%20Fisik%20Neonatal/Kelainan%20Bawaan%20Pada%20Bayi%20Baru%20Lahir%20d3b6901372a54deab3f5945cabc7d345.md)
+**Kelainan Bawaan Pada Bayi Baru Lahir**
 
-[Penentuan Usia Gestasi](%5BNN%20PE%5D%20Pemeriksaan%20Fisik%20Neonatal/Penentuan%20Usia%20Gestasi%200ff0fd6d807780f9818bc0a11bf5e5c3.md)
+Penentuan Usia Gestasi

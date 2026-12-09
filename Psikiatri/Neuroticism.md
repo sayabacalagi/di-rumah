@@ -1,6 +1,6 @@
 # Neuroticism
 
-Neuroticism, one of the Big 5 personality traits, is typically defined as a tendency toward [Generalized Anxiety Disorder](Generalized%20Anxiety%20Disorder%207e538890921042c0a3ccd3c5eb732130.md), [Depression](Depression%2098ac5ba77c96445f82dea0fbb1cd10ef.md), self-doubt, and other negative feelings. All personality traits, including neuroticism, exist on a spectrum—some people are just much more neurotic than others. In the context of the Big 5, neuroticism is sometimes described as low emotional stability or negative emotionality.
+Neuroticism, one of the Big 5 personality traits, is typically defined as a tendency toward Generalized Anxiety Disorder, Depression, self-doubt, and other negative feelings. All personality traits, including neuroticism, exist on a spectrum—some people are just much more neurotic than others. In the context of the Big 5, neuroticism is sometimes described as low emotional stability or negative emotionality.
 
 Some self-deprecating comedians and complainers wear their neuroticism as a badge of honor, but in truth, people with neurotic dispositions are more prone to anxiety, mood disorders, and additional unfavorable social and emotional outcomes.
 

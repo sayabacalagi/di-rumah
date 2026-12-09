@@ -1,7 +1,5 @@
 # [CXR] Hilum, Hili
 
-<aside>
-
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a5152f693108a1_31-hili-vessels.jpg)
 
 Bayangan hilum normal 99% terdiri dari pembuluh darah - terutama arteri pulmonal dan sebagian kecil vena.
@@ -15,9 +13,6 @@ Bayangan hilum normal 99% terdiri dari pembuluh darah - terutama arteri pulmonal
 
 - Hilum kiri tidak boleh lebih rendah dari hilum kanan
 - Contoh: Jika hilum kanan berada di ketinggian rib ke-6, maka hilum kiri minimal harus sejajar atau lebih tinggi
-</aside>
-
-<aside>
 
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a5097979306d9d_3b-hilus.jpg)
 
@@ -31,10 +26,6 @@ Arteri dan vena pulmonalis dapat diidentifikasi pada pandangan lateral dan tidak
 
 *Contoh:* Gambar-gambar berikut adalah rekonstruksi sagital tebal dari CT toraks untuk memberikan gambaran yang lebih baik tentang struktur hilus.
 
-</aside>
-
-<aside>
-
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a50d96142e8baa_11-rll-atelectasis.jpg/d64354d07c23da42323cc950d11ac266.jpg)
 
 Kasus: Pria 70 tahun dengan riwayat jatuh dari tangga dan nyeri hebat di sisi kanan.
@@ -45,10 +36,6 @@ Kasus: Pria 70 tahun dengan riwayat jatuh dari tangga dan nyeri hebat di sisi ka
 | Foto Lateral | Peningkatan densitas di atas kolumna vertebralis bagian bawah |
 
 *Apa diagnosis Anda?*
-
-</aside>
-
-<aside>
 
 ### **Pembesaran Hilum**
 
@@ -65,9 +52,6 @@ Kasus: Pria 70 tahun dengan riwayat jatuh dari tangga dan nyeri hebat di sisi ka
 - Hilum kanan tidak boleh lebih tinggi dari hilum kiri
 - Densitas harus seimbang antara kedua sisi
 - Pola percabangan pembuluh darah harus teratur
-</aside>
-
-<aside>
 
 **Contoh-contoh Tambahan Sarkoidosis**
 
@@ -89,9 +73,6 @@ Klik untuk memperbesar gambar
 - Sarkoidosis dapat menunjukkan berbagai manifestasi radiologis
 - Tanda 1-2-3 merupakan temuan karakteristik
 - Tidak semua kasus menunjukkan limfadenopati
-</aside>
-
-<aside>
 
 ![Screenshot 2025-01-23 at 17.48.56.png](%5BCXR%5D%20Hilum,%20Hili/Screenshot_2025-01-23_at_17.48.56.png)
 
@@ -106,9 +87,6 @@ Arteri pulmonalis kiri berjalan di atas bronkus utama kiri, sementara arteri pul
 
 - Hilum kanan tidak pernah lebih tinggi dari hilum kiri
 - Dalam kasus yang jarang, hilum kanan bisa sejajar dengan hilum kiri
-</aside>
-
-<aside>
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a514dd8f10621a_LATERAL-hilus-4.jpg/50e2eaf780e0c134cfb0ed2e7bf022ff.jpg)
 
@@ -121,10 +99,6 @@ Pada ilustrasi ini, arteri lobus bawah diberi warna biru karena mengandung darah
 
 *Catatan:* Atrium kiri terletak di bawah level arteri pulmonalis utama
 
-</aside>
-
-<aside>
-
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a514ed8874375d_4-little-finger.jpg/f7ac328b058c9bb84ab7472d506ab581.jpg)
 
 Arteri pulmonalis lobus bawah memanjang ke arah inferior dari hilum.
@@ -136,10 +110,6 @@ Arteri pulmonalis lobus bawah memanjang ke arah inferior dari hilum.
 | Visibilitas sisi kiri | Terlihat pada 62% CXR normal |
 
 *Contoh: Bayangan arteri pulmonalis lobus bawah sering disebut sebagai "little finger sign" karena ukurannya yang mirip jari kelingking.*
-
-</aside>
-
-<aside>
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a50d998498e4df_11b-rll-atelectasis.jpg/d679294b670cb2b24d7effb680aca581.jpg)
 
@@ -156,10 +126,6 @@ Terdapat ateletaksis lobus bawah kanan pada kasus ini.
 - Penyebab: Diduga akibat ventilasi yang buruk pasca trauma dengan sumbatan mukus
 
 *Contoh:* Perhatikan munculnya kembali tanda "little finger" (panah merah) dan batas jantung kanan yang normal (panah biru)
-
-</aside>
-
-<aside>
 
 ### Pembesaran Hilus
 
@@ -182,4 +148,3 @@ Pembesaran hilus biasanya disebabkan oleh dua hal utama:
 - Pembesaran hilus kiri (1)
 - Pembesaran hilus kanan (2)
 - Pembesaran paratrakeal (3)
-</aside>

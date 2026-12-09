@@ -1,7 +1,5 @@
 # Pulmonary Embolism (PE)
 
-<aside>
-
 ## Pendahuluan
 
 Emboli paru (PE) adalah kondisi yang mengancam jiwa dimana bekuan darah menyumbat arteri paru. Bekuan ini biasanya berasal dari trombosis vena dalam (DVT) di tungkai bawah.
@@ -40,10 +38,6 @@ Emboli paru (PE) adalah kondisi yang mengancam jiwa dimana bekuan darah menyumba
 - Pencitraan diagnostik
 
 Untuk meningkatkan hasil pengobatan, dokter perlu mahir dalam mengidentifikasi faktor risiko, strategi diagnosis, dan memulai pengobatan berbasis bukti.
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -190,11 +184,7 @@ MRA adalah teknik pencitraan non-radiasi untuk mengevaluasi PE.
 | MRPA + MR venografi (48% gambar adekuat) | • Sensitivitas: 92%
 • Spesifisitas: 96% |
 
-<aside>
-
 Catatan: MRA dapat dipertimbangkan jika CTPA dan V/Q scan tidak dapat dilakukan.
-
-</aside>
 
 ### 10. Ekokardiografi
 
@@ -269,15 +259,7 @@ Lakukan CTPA segera dengan syarat:
     - Probabilitas tinggi: PE dapat didiagnosis
     - Probabilitas sedang: perlu USG kompresi ekstremitas bawah
 
-<aside>
-
 Untuk pasien tidak stabil yang tidak dapat menjalani pencitraan definitif, ekokardiografi atau USG kompresi vena dapat digunakan untuk diagnosis presumptif PE dan membenarkan pemberian terapi penyelamat nyawa.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -306,11 +288,7 @@ Diagnosis dini PE sangat penting karena tingginya angka kematian yang bisa diceg
     - Menandakan PE sentral/luas
     - Cadangan hemodinamik sangat berkurang
 
-<aside>
-
 Penting untuk diingat: Pasien dengan PE besar terkadang bisa asimptomatik atau hanya menunjukkan gejala ringan. PE juga sering ditemukan secara tidak sengaja saat pemeriksaan untuk penyakit lain. Oleh karena itu, selain memperhatikan gejala, dokter harus mencari faktor risiko VTE untuk menentukan probabilitas klinis PE.
-
-</aside>
 
 ### Temuan Pemeriksaan Fisik
 
@@ -344,15 +322,7 @@ Pada pemeriksaan, pasien dengan PE dapat menunjukkan:
         - Sianosis
         - Syok
 
-<aside>
-
 Penting: PE harus dipertimbangkan pada pasien dengan hipotensi disertai distensi vena jugularis setelah menyingkirkan infark miokard akut, tamponade perikardial, atau pneumotoraks tension.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -390,9 +360,6 @@ Penting: PE harus dipertimbangkan pada pasien dengan hipotensi disertai distensi
 • Pemicu jelas | • Bradikardia
 • Hipotensi
 • Pemulihan cepat |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -409,15 +376,7 @@ Penting: PE harus dipertimbangkan pada pasien dengan hipotensi disertai distensi
 - Disfungsi ventrikel kanan | • Spektrum luas dari PE ringan hingga sedang
 • Prognosis lebih baik dibanding PE tidak stabil |
 
-<aside>
-
 Contoh: Pasien dengan PE masif datang dengan tekanan darah 80/50 mmHg, membutuhkan norepinefrin untuk stabilisasi, dan menunjukkan tanda-tanda gagal ventrikel kanan berat pada ekokardiografi.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -435,12 +394,9 @@ Contoh: Pasien dengan PE masif datang dengan tekanan darah 80/50 mmHg, membutuhk
 | Dukungan Hemodinamik | • Vasopressor bila diperlukan
 • ECMO untuk kasus tidak stabil berat |
 
-<aside>
 **Contoh Kasus:**
 
 Pasien PE masif dengan gagal ventrikel kanan akut. Pemberian cairan agresif dihindari karena dapat memperburuk fungsi ventrikel. Vasopressor diberikan untuk stabilisasi hemodinamik.
-
-</aside>
 
 ### Antikoagulasi
 
@@ -457,10 +413,7 @@ Antikoagulasi merupakan pengobatan utama untuk PE akut.
 | NOACs & VKA | • Dapat digunakan sebagai alternatif
 • Pemberian oral |
 
-<aside>
 **Contoh Kasus:** Pasien PE dengan fungsi ginjal normal diberikan LMWH sebagai pilihan pertama karena risiko komplikasi yang lebih rendah dibandingkan UFH.
-
-</aside>
 
 ### Antikoagulasi dan Stabilitas Hemodinamik
 
@@ -487,11 +440,8 @@ Penanganan pasien dengan dugaan PE dibagi berdasarkan:
     - Embolektomi paru bedah
     - Terapi kateter terarah perkutan
 
-<aside>
 **Contoh Kasus:**
 Pasien dengan PE risiko tinggi yang telah stabil setelah trombolisis dapat beralih dari antikoagulasi parenteral ke oral.
-
-</aside>
 
 **Reperfusion Strategies**
 
@@ -549,13 +499,8 @@ Catatan: Tidak ada perbedaan mortalitas dengan trombolisis, namun risiko stroke 
     - VTE berulang meski antikoagulasi
 - Jenis yang direkomendasikan: Filter yang bisa diambil kembali
 
-<aside>
 **Contoh Kasus:**
 Pasien dengan PE berulang meski sudah mendapat antikoagulasi adekuat. Filter vena kava dipasang untuk mencegah emboli lebih lanjut, dengan rencana pengambilan filter setelah kondisi membaik.
-
-</aside>
-
-<aside>
 
 ## **Pengobatan Jangka Panjang dan Pencegahan Kekambuhan**
 
@@ -590,11 +535,6 @@ Tujuan antikoagulasi setelah penanganan PE akut adalah untuk menyelesaikan pengo
 - Rekomendasi:
     - Antikoagulasi diperpanjang jika risiko perdarahan rendah/sedang
     - LMWH dan antikoagulan oral langsung (apixaban, rivaroxaban) lebih disukai daripada VKA
-</aside>
-
-</aside>
-
-<aside>
 
 ## **Kriteria Diagnosis Emboli Paru Akut**
 
@@ -673,9 +613,4 @@ Karena gejala PE sangat tidak spesifik, Kriteria PERC dikembangkan untuk pasien 
 | 7. Tidak ada pembengkakan tungkai unilateral |
 | 8. Tidak ada riwayat operasi/trauma yang memerlukan rawat inap dalam 4 minggu terakhir |
 
-<aside>
 **Penting:** PERC hanya valid pada kondisi dengan prevalensi PE rendah (<15%). Tidak boleh digunakan pada pasien dengan kecurigaan PE sedang/tinggi atau pasien rawat inap.
-
-</aside>
-
-</aside>

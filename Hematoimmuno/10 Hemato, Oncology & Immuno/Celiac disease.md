@@ -5,10 +5,7 @@
     - Requires permanent gluten exclusion from the diet.
     - Symptoms include diarrhea and failure to thrive, though some individuals may be asymptomatic.
 
-<aside>
-👉 When a celiac person ingests gluten, his or her immune system will attack against its own body's tissue. Whereas, if a person is [Non-celiac gluten sensitivity (NCGS)](Non-celiac%20gluten%20sensitivity%20(NCGS)%2056e89fc21aa54cdaa2d49b65b58ebf0a.md), the consumption of gluten will cause short-term bloating and belly pain. **Unlike celiac disease, gluten intolerance doesn't usually cause long-term harm to the body**
-
-</aside>
+When a celiac person ingests gluten, his or her immune system will attack against its own body's tissue. Whereas, if a person is [Non-celiac gluten sensitivity (NCGS)](Non-celiac%20gluten%20sensitivity%20(NCGS), the consumption of gluten will cause short-term bloating and belly pain. **Unlike celiac disease, gluten intolerance doesn't usually cause long-term harm to the body**
 
 - **Classification and Explanation:**
     - **Etiology:**
@@ -37,10 +34,7 @@
         - Symptoms include diarrhea and failure to thrive.
         - Some individuals may be asymptomatic
     
-    <aside>
-    👉 **Celiac disease is not an allergy or food intolerance** – people with the condition do not go into anaphylactic shock if they eat gluten-containing food. Instead, celiac disease is an autoimmune disease – the body's immune system attacks healthy cells, causing a reaction that is sometimes severe and immediate.
-    
-    </aside>
+    **Celiac disease is not an allergy or food intolerance** – people with the condition do not go into anaphylactic shock if they eat gluten-containing food. Instead, celiac disease is an autoimmune disease – the body's immune system attacks healthy cells, causing a reaction that is sometimes severe and immediate.
     
 - **Additional Insights on Celiac Disease:**
     - Late or atypical presentation may be linked to cereal introduction timing or breastfeeding.

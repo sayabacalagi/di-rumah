@@ -1,7 +1,5 @@
 # Pain atau Nyeri
 
-<aside>
-
 *Nyeri* adalah salah satu gejala yang paling sering ditemui dalam praktik medis.
 
 ### Penyebab Umum Nyeri
@@ -14,8 +12,6 @@
 | Leher | Ketegangan, Radiculopathy |
 
 Catatan: Prevalensi bervariasi berdasarkan etnis dan status sosial ekonomi.
-
-<aside>
 
 ### Komponen Penting dalam Penilaian Nyeri
 
@@ -33,6 +29,3 @@ Catatan: Prevalensi bervariasi berdasarkan etnis dan status sosial ekonomi.
 | Riwayat Psikososial | Faktor stres |
 |  | Dukungan sosial |
 |  | Riwayat kejiwaan |
-</aside>
-
-</aside>

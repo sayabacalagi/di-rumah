@@ -1,10 +1,6 @@
 # Activity of Daily Living (ADL)
 
-<aside>
-
 “Mengukur kemampuan lansia dalam melakukan aktivitas dasar sehari-hari.”
-
-</aside>
 
 Instrument pengkajian ADL dengan Indeks Barthel
 

@@ -1,7 +1,7 @@
 # Ciprofloxacin
 
 Created: February 11, 2025 3:22 AM
-Backlinks: Diarrhea (https://app.notion.com/p/Diarrhea-ebcb938eddb54645a88c65c52a1e821a?pvs=21) 
+Backlinks: Diarrhea ( 
 Category: Quinolone
 Theurapeutic: Antibiotic
 

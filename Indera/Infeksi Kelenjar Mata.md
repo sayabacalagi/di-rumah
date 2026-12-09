@@ -13,14 +13,12 @@ Kelenjar mata lainnya:
 - Gland of Wolfring
 - Gland of Krause
 
-<aside>
 **Mnemonic: I**teM EMeZ
 
 | **Singkatan** | **Arti** |
 | --- | --- |
 | IteM | Internal: Meibom |
 | EMeZ | Eksternal: Moll dan Zeis |
-</aside>
 
 ![Screenshot 2025-06-24 at 09.09.40.png](Infeksi%20Kelenjar%20Mata/Screenshot_2025-06-24_at_09.09.40.png)
 
@@ -51,8 +49,6 @@ Bintik kekuningan (Stadium Supurasi) |
 | Arah penonjolan | Ke arah luar |
 | Gejala tambahan | Pseudoptosis |
 
-<aside>
-
 ### Penanganan Hordeolum
 
 - Fase Infiltratif
@@ -69,7 +65,6 @@ Bintik kekuningan (Stadium Supurasi) |
         - Hordeolum interna: Insisi secara vertikal
         - Hordeolum eksterna: Insisi secara horizontal
     - Kompres hangat 2-4 kali sehari selama 15 menit
-</aside>
 
 ### 3. Chalazion (3A)
 
@@ -85,8 +80,6 @@ Bintik kekuningan (Stadium Supurasi) |
 
 *Catatan: Chalazion bersifat steril dan biasanya berkembang dalam waktu sekitar 1 bulan*
 
-<aside>
-
 ### Penanganan Chalazion
 
 - **Terapi Lini Pertama:**
@@ -96,13 +89,10 @@ Bintik kekuningan (Stadium Supurasi) |
     - Terapi sistemik: Doksisiklin 2x100mg
 - **Terapi Lini Ketiga:**
     - Tindakan bedah: Ekokleasi chalazion
-</aside>
 
-<aside>
 **Mnemonic: I**teM EMeZ
 
 | **Singkatan** | **Arti** |
 | --- | --- |
 | HOrdeolum | Hot |
 | Chalazion | Cold |
-</aside>

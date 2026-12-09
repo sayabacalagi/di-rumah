@@ -1,7 +1,5 @@
 # PE4, Head Examination
 
-<aside>
-
 ### **Examine Hair**
 
 **Visual Inspection and Palpation**
@@ -16,10 +14,6 @@
 ![Tinea capitis: Scaly, erythematous patches with broken hairs](PE4,%20Head%20Examination/d414cb3d-b1eb-47fe-82ae-3e4441109d9a.png)
 
 Tinea capitis: Scaly, erythematous patches with broken hairs
-
-</aside>
-
-<aside>
 
 ### Examine Scalp & Skull
 
@@ -45,9 +39,6 @@ Tinea capitis: Scaly, erythematous patches with broken hairs
 - Vascular lesions: Hemangiomas, arteriovenous malformations
 - Autoimmune conditions: Alopecia areata, discoid lupus erythematosus
 - Neurological signs: Localized pain, altered sensation, or palpable defects indicating underlying conditions
-</aside>
-
-<aside>
 
 ### Inspect Facial Skin
 
@@ -71,4 +62,3 @@ Tinea capitis: Scaly, erythematous patches with broken hairs
 - Endocrine disorders: Cushing's syndrome, thyroid dysfunction
 - Systemic diseases: Lupus erythematosus, scleroderma
 - Neoplasms: Basal cell carcinoma, melanoma, lipomas
-</aside>

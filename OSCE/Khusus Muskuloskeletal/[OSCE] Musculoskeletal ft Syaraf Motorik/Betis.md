@@ -40,11 +40,8 @@ Fungsi utama tendon Achilles adalah **plantarfleksi** kaki di sendi pergelangan 
 
 - Ini adalah tes historis dimana menekuk kaki ke atas secara paksa (dorsifleksi) menyebabkan nyeri betis, yang diduga menunjukkan DVT.
 
-<aside>
 🐱
 
 **Catatan: Tanda ini dianggap tidak reliabel dan tidak lagi digunakan dalam praktik modern** karena sensitivitas dan spesifisitasnya yang rendah.
-
-</aside>
 
 [[OSCE] Calves](Betis/%5BOSCE%5D%20Calves%2026d0fd6d807780328166e4d5cd05ccdf.csv)

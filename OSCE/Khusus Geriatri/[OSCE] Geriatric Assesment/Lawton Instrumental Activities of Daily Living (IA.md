@@ -1,10 +1,6 @@
 # Lawton Instrumental Activities of Daily Living (IADLs)
 
-<aside>
-
 “Menilai kemampuan lansia dalam melakukan aktivitas yang lebih kompleks.”
-
-</aside>
 
 | FUNGSI | NILAI | KETERANGAN |
 | --- | --- | --- |

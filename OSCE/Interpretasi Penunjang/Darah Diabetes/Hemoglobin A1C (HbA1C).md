@@ -1,7 +1,5 @@
 # Hemoglobin A1C (HbA1C)
 
-<aside>
-
 ## Pendahuluan
 
 Tes Hemoglobin A1c (HbA1c) adalah pemeriksaan untuk mengukur kontrol glukosa dalam darah. Berikut adalah informasi penting tentang tes ini:
@@ -24,9 +22,6 @@ Bagaimana cara kerjanya:
 - Hemoglobin dapat mengalami glikasi (terikat glukosa) dari aliran darah
 - Semakin tinggi kadar glukosa darah, semakin banyak hemoglobin yang terglikasi
 - Hal ini menyebabkan nilai A1c yang lebih tinggi
-</aside>
-
-<aside>
 
 ## Patofisiologi
 
@@ -36,9 +31,6 @@ Pasien dengan diabetes mellitus memerlukan pemeriksaan A1c rutin untuk memastika
 | --- | --- |
 | 2 kali setahun | Pasien stabil dan terkontrol baik |
 | Setiap 3 bulan | Pasien dengan perubahan obat atau kontrol buruk |
-</aside>
-
-<aside>
 
 ## Penelitian dan Standarisasi
 
@@ -59,9 +51,6 @@ Studi lanjutan EDIC membuktikan manfaat jangka panjang HbA1c rendah terhadap:
 
 - Penurunan risiko kardiovaskular
 - Penurunan angka kematian
-</aside>
-
-<aside>
 
 ## Spesimen dan Prosedur Pemeriksaan
 
@@ -74,9 +63,6 @@ Ada beberapa metode pemeriksaan HbA1c:
     - Menggunakan sampel darah vena (1 sendok teh)
     - Ditampung dalam tabung K2 EDTA (tutup ungu)
     - Diproses sebagai whole blood (darah lengkap)
-</aside>
-
-<aside>
 
 ## Tes Diagnostik
 
@@ -104,9 +90,6 @@ Beberapa poin penting dalam penggunaan tes HbA1c untuk diagnosis:
 | 12 | 298 |
 | 13 | 326 |
 | 14 | 355 |
-</aside>
-
-<aside>
 
 ## Prosedur Pemeriksaan
 
@@ -119,9 +102,6 @@ Perbandingan metode pemeriksaan HbA1c:
     - Menggunakan sampel vena
     - Hasil lebih akurat dan terstandarisasi
     - Variasi antar laboratorium dapat mencapai 0.5%
-</aside>
-
-<aside>
 
 ## Faktor-Faktor yang Mempengaruhi
 
@@ -157,10 +137,4 @@ Penting untuk diperhatikan:
     - Hasil HbA1c harus diinterpretasi dengan hati-hati
     - Perlu konfirmasi dengan pemeriksaan glukosa plasma untuk diagnosis diabetes mellitus
 
-<aside>
-
 Catatan tambahan: Suplementasi vitamin C dapat meningkatkan atau menurunkan kadar HbA1c tergantung metode pemeriksaan yang digunakan.
-
-</aside>
-
-</aside>

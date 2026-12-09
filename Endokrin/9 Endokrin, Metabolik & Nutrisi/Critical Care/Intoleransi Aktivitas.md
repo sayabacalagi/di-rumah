@@ -1,9 +1,6 @@
 # Intoleransi Aktivitas
 
-<aside>
 Setelah dilakukan intervensi keperawatan selama 2 jam, intoleransi aktivitas menunjukkan peningkatan dengan kriteria hasil:
-
-</aside>
 
 - ✓ Nyeri berkurang
 - ✓ Dispneu (sesak napas) menurun
@@ -28,7 +25,4 @@ Setelah dilakukan intervensi keperawatan selama 2 jam, intoleransi aktivitas men
     | 7 | Berikan lingkungan yang tenang dan batasi jumlah pengunjung |
 - C. Kolaborasi
     
-    <aside>
     Konsultasi dengan bagian rehabilitasi jantung
-    
-    </aside>

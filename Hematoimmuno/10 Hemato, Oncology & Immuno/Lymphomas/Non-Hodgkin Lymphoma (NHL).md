@@ -2,10 +2,7 @@
 
 **Non-Hodgkin lymphoma (NHL)** is a cancer that originates in the lymphoid tissues, which include the lymph nodes, spleen, and other organs of the immune system. It arises from various types of lymphocytes, such as B cell precursors, mature B cells, T cell precursors, and mature T cells. NHL encompasses a diverse group of blood cancers that vary significantly in their epidemiology, causes, cellular characteristics, clinical presentation, and response to treatment. The disease can be broadly categorized into indolent (slow-growing) and aggressive (fast-growing) types, each with different prognoses.
 
-<aside>
-💡 **Lymphoma is also known as lymphosarcoma or non-Hodgkin's lymphoma**.
-
-</aside>
+**Lymphoma is also known as lymphosarcoma or non-Hodgkin's lymphoma**.
 
 ### Classification and Explanation:
 

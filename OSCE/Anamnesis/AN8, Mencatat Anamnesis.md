@@ -13,14 +13,10 @@ Laporan ditujukan kepada:
 - Konsultan Kesehatan
 - Anggota Tim Kesehatan Lainnya
 
-<aside>
 Format ini memastikan pendekatan yang terstruktur dan menyeluruh dalam penilaian pasien.
-
-</aside>
 
 Contoh kasus pasien dapat dilihat di bawah ini.
 
-<aside>
 **25/8/20 11:00 AM**
 
 MN, 54 tahun, perempuan
@@ -79,4 +75,3 @@ Dibesarkan sebagai Katolik, MN berhenti ke gereja setelah kematian suaminya. Mes
 - **Neurologis:** Tidak ada pingsan, kejang, kehilangan fungsi motorik/sensorik, atau masalah memori.
 - **Hematologis:** Tidak mudah berdarah atau memar.
 - **Endokrin:** Tidak ada intoleransi panas atau dingin. Tidak ada poliuria atau polidipsia.
-</aside>

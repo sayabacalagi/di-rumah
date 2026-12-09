@@ -1,6 +1,6 @@
 # Amphotericin B
 
-Backlinks: Candidiasis (https://app.notion.com/p/Candidiasis-2e54681c921942438bfd9c582bcd395f?pvs=21) Aspergillosis (https://app.notion.com/p/Aspergillosis-ae5bdf591c9d483d98afe7c2142222d3?pvs=21) 
+Backlinks: Candidiasis ( Aspergillosis ( 
 Category: Polyene
 Theurapeutic: Antifungal
 

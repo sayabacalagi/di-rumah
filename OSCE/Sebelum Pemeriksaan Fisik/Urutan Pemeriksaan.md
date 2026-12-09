@@ -1,7 +1,5 @@
 # Urutan Pemeriksaan
 
-<aside>
-
 ![Screenshot 2024-09-23 at 12.40.53.png](Urutan%20Pemeriksaan/Screenshot_2024-09-23_at_12.40.53.png)
 
 Saat Anda memulai pemeriksaan fisik, fokus pada empat teknik utama:
@@ -23,10 +21,6 @@ Keempat teknik ini merupakan dasar pemeriksaan fisik. Teknik khusus tambahan dap
 
 Urutan dan kombinasi teknik-teknik ini dapat bervariasi tergantung pada kondisi pasien dan fokus pemeriksaan.
 
-</aside>
-
-<aside>
-
 ## Urutan Pemeriksaan
 
 Kembangkan pendekatan sistematis untuk memastikan pemeriksaan yang menyeluruh dan akurat:
@@ -37,16 +31,11 @@ Kembangkan pendekatan sistematis untuk memastikan pemeriksaan yang menyeluruh da
 
 Alur pemeriksaan yang direkomendasikan:
 
-<aside>
-
 **Poin-poin penting yang perlu diingat:**
 
 - Umumnya bergerak dari <u>kepala ke kaki</u>
     - Sesuaikan posisi berdasarkan kebutuhan pemeriksaan (misalnya, duduk untuk kepala dan leher, terlentang untuk perut)
     - Pendekatan sisi kanan adalah standar, tetapi sesuaikan bila perlu
     - Dengan latihan, kembangkan urutan efisien Anda sendiri
-</aside>
 
 Ingat, tujuannya adalah menciptakan pengalaman yang nyaman bagi pasien sambil melakukan pemeriksaan yang menyeluruh. Teknik Anda akan membaik seiring waktu dan latihan.
-
-</aside>

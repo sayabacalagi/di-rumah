@@ -11,8 +11,6 @@ Perlu diperhatikan bahwa contoh pertanyaan di atas hanya berlaku untuk desain pe
 | C (Comparison) | Kelompok kontrol | Tidak terpapar pada kondisi atau perilaku berbahaya tersebut |
 | O (Outcome) | Yang dinilai/diukur (biasanya merupakan I/E pada studi cohort) | Hasil yang diminati (misalnya perkembangan penyakit atau kondisi tertentu) |
 
-<aside>
-
 ### Contoh Kasus Klinis - Studi Cohort
 
 Seorang pasien perempuan berusia 49 tahun dengan diagnosa kanker payudara, sedang menjalani kemoterapi. Riwayat penggunaan pil KB selama sekitar 15 tahun. Pasien menanyakan hubungan penggunaan pil KB dengan kanker payudara yang dideritanya.
@@ -27,5 +25,3 @@ Seorang pasien perempuan berusia 49 tahun dengan diagnosa kanker payudara, sedan
 ### Pertanyaan Klinis
 
 Apakah wanita dengan riwayat penggunaan pil KB hormonal dapat meningkatkan risiko terjadinya kanker payudara?
-
-</aside>

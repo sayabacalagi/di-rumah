@@ -42,14 +42,11 @@
 
 ### Riwayat Kanker dalam Keluarga
 
-<aside>
 Perhatikan khususnya:
 • Kanker payudara
 • Kanker ovarium
 • Kanker usus besar
 • Kanker prostat
-
-</aside>
 
 ### Catatan Dokumentasi
 

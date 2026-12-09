@@ -1,21 +1,11 @@
 # Suhu Inti Tubuh
 
-<aside>
-
 *Mengukur suhu inti tubuh:* Sekitar 37°C (98,6°F), berfluktuasi sekitar 1°C setiap hari.
 
 - Terendah: Pagi hari
 - Tertinggi: Siang dan sore hari
 
-<aside>
-
 Catatan: Wanita memiliki rentang suhu normal yang lebih lebar dibandingkan pria.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Metode Pengukuran Suhu
 
@@ -33,9 +23,6 @@ Catatan:
 - Variasi suhu normal: ±0.5°C (0.9°F) tergantung waktu hari dan siklus menstruasi
 - Faktor yang mempengaruhi: usia, aktivitas, hormon, dan kondisi medis
 - Konversi umum: Oral ≈ Timpani < Rektal; Aksila paling rendah
-</aside>
-
-<aside>
 
 ### Penyebab Demam
 
@@ -44,9 +31,6 @@ Catatan:
 - Keganasan
 - Reaksi obat
 - Gangguan imun (misalnya, penyakit jaringan ikat)
-</aside>
-
-<aside>
 
 ### Kelainan Suhu
 
@@ -55,7 +39,6 @@ Catatan:
 | Demam (Pireksia) | Peningkatan suhu tubuh | Di atas normal |
 | Hiperpireksia | Peningkatan suhu yang ekstrem | Di atas 41,1°C (106°F) |
 | Hipotermia | Suhu abnormal rendah | Di bawah 35°C (95°F) secara rektal |
-</aside>
 
 ![Screenshot 2025-02-16 at 01.56.43.png](Suhu%20Inti%20Tubuh/Screenshot_2025-02-16_at_01.56.43.png)
 
@@ -88,8 +71,6 @@ Catatan: Orang dewasa yang lebih tua sangat rentan terhadap hipotermia dan cende
 
 ## Metode Pengukuran Suhu Tubuh
 
-<aside>
-
 ### 1. Suhu Oral
 
 | Jenis Termometer | Persiapan | Penempatan | Prosedur | Waktu Pengukuran |
@@ -98,10 +79,6 @@ Catatan: Orang dewasa yang lebih tua sangat rentan terhadap hipotermia dan cende
 | Kaca (jarang digunakan) | Goyangkan hingga ≤35°C | Masukkan di bawah lidah | Ulangi pengukuran | 3-5 menit |
 
 Catatan: Tunda pengukuran 10-15 menit setelah minum cairan panas/dingin atau merokok.
-
-</aside>
-
-<aside>
 
 ### 3. Suhu Membran Timpani
 
@@ -112,9 +89,6 @@ Catatan: Tunda pengukuran 10-15 menit setelah minum cairan panas/dingin atau mer
     - Anak >1 tahun & dewasa: ke atas dan belakang
 - Arahkan probe ke membran timpani
 - Tunggu 2-3 detik untuk hasil
-</aside>
-
-<aside>
 
 ### Dasar Anatomis:
 
@@ -129,10 +103,6 @@ graph TD
     D --> E[Pindai belakang cuping telinga]
     E --> F[Baca hasil tertinggi]
 ```
-
-</aside>
-
-<aside>
 
 ### 2. Suhu Rektal
 
@@ -150,12 +120,6 @@ graph TD
 
 Catatan: Lebih akurat saat laju pernapasan cepat.
 
-</aside>
-
-<aside>
-
 ### 4. Pengukuran Suhu Arteri Temporal
 
 Memanfaatkan kedekatan arteri temporal dengan permukaan kulit.
-
-</aside>

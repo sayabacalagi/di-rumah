@@ -8,8 +8,6 @@ quiz: "Pre-Postest Pemeriksaan Fisik Jantung"
 
 # PCD0, Cardiac Examination
 
-<aside>
-
 ### Posisi Pasien dalam Pemeriksaan Jantung
 
 Urutan pemeriksaan jantung yang optimal:
@@ -18,11 +16,8 @@ Urutan pemeriksaan jantung yang optimal:
 2. Posisikan pasien terlentang (supine) dengan bagian atas tubuh dan kepala terangkat 30°
 3. Untuk pemeriksaan PMI, S3, S4: Posisi left lateral decubitus
 4. Untuk regurgitasi aorta: Pasien duduk, condong ke depan, menghembuskan nafas
-</aside>
 
 ![Screenshot 2024-09-25 at 17.23.58.png](PCD0,%20Cardiac%20Examination/Screenshot_2024-09-25_at_17.23.58.png)
-
-<aside>
 
 ### Lokasi dan Waktu Temuan Jantung
 
@@ -49,8 +44,6 @@ Panduan Posisi Pasien dan Temuan:
 | Duduk, condong ke depan, setelah ekshalasi | Dengarkan sepanjang tepi sternum kiri dan apeks | Regurgitasi aorta |
 
 Catatan: S1 menurun pada blok jantung derajat pertama; S2 menurun pada stenosis aorta.
-
-</aside>
 
 ---
 

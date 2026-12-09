@@ -8,8 +8,6 @@ quiz: "Pre-Postest CAD dan Sindrom Koroner Akut"
 
 # Coronary Artery Disease (CAD, PJK (SAP/SIDH & ACS))
 
-<aside>
-
 ## Pendahuluan
 
 **Penyakit Arteri Koroner** (CAD) adalah kondisi dimana terjadi pembentukan plak <u>aterosklerosis</u> di arteri koroner yang dapat menghambat aliran darah ke jantung. 
@@ -18,9 +16,6 @@ quiz: "Pre-Postest CAD dan Sindrom Koroner Akut"
 
 - Aterosklerosis: Penumpukan plak yang terdiri dari kolesterol, lemak, dan zat lain di dinding arteri koroner
 - Faktor risiko: Hipertensi, diabetes, merokok, obesitas, dislipidemia
-</aside>
-
-<aside>
 
 ## Patofisiologi
 
@@ -50,9 +45,6 @@ Ciri khas patofisiologi PJK adalah pembentukan plak aterosklerosis. Plak adalah 
 - Penyempitan 90%
     - Angina saat istirahat
     - Risiko ACS meningkat
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -68,10 +60,6 @@ Nyeri pada PJK dikenal sebagai <u>angina pektoris</u>, dengan karakteristik seba
 
 **Angina Varian (Prinzmetal)**: Terkait dengan spasme arteri koroner. Hanya terjadi saat istirahat. Pada pemeriksaan dapat menunjukkan elevasi segmen ST pada EKG.
 
-</aside>
-
-<aside>
-
 ## Klasifikasi
 
 ### Klasifikasi PJK (SAP/SIDH & ACS)
@@ -82,9 +70,6 @@ Nyeri pada PJK dikenal sebagai <u>angina pektoris</u>, dengan karakteristik seba
     - Infark miokard tanpa elevasi ST (NSTEMI)
     - Angina tidak stabil NSTEMI tanpa Troponin
         - Jika belum diperiksa troponin sebutnya NSTEACS
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -117,11 +102,7 @@ Beberapa modalitas pemeriksaan penunjang yang sangat berguna dalam mengevaluasi 
 - Step D: Pengukuran aliran koroner dengan Doppler
 - Step E: Evaluasi heart rate reserve berbasis EKG
 
-<aside>
-
 *Catatan: Pemeriksaan ini bergantung pada keahlian operator dan biayanya lebih mahal dibanding EKG.*
-
-</aside>
 
 ### Uji Stres (Stress Test)
 
@@ -131,7 +112,6 @@ Beberapa modalitas pemeriksaan penunjang yang sangat berguna dalam mengevaluasi 
 
 **Kriteria Penghentian Uji Stres:** Tes dihentikan jika terjadi hipotensi saat aktivitas, hipertensi (>200/110 mmHg), perubahan segmen ST, atau aritmia ventrikel/supraventrikel.
 
-<aside>
 **Contoh Protokol Treadmill:**
 
 - Target: mencapai 85% dari prediksi denyut jantung maksimal sesuai usia
@@ -139,7 +119,6 @@ Beberapa modalitas pemeriksaan penunjang yang sangat berguna dalam mengevaluasi 
     - Gejala angina
     - Perubahan EKG abnormal
     - Gangguan irama jantung
-</aside>
 
 ### Foto Toraks (Chest X-Ray)
 
@@ -188,9 +167,6 @@ Kateterisasi jantung adalah standar emas dan modalitas paling akurat untuk menge
 - Tingkat stenosis dan aliran darah:
     - Pengurangan aliran dimulai pada stenosis >50%
     - Aliran berkurang drastis pada stenosis >70%
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -233,9 +209,6 @@ Kateterisasi jantung adalah standar emas dan modalitas paling akurat untuk menge
 
 - Anamnesis: Nyeri pleuritik dan memburuk saat inspirasi
 - Pemeriksaan Fisik: Friction rub pleura, suara napas melemah, dan perkusi redup
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -245,20 +218,18 @@ Terapi farmakologis untuk Angina Pectoris Stabil dibagi menjadi beberapa kelompo
 
 ### Obat Anti-Iskemia
 
-- **Nitrat:** Vasodilator short-acting yang menurunkan kebutuhan oksigen miokardium secara cepat. Contoh: [‣](https://app.notion.com/p/bdc5a4df729949f38870bb5cf90e6bbe?pvs=21) sublingual.
-    - [‣](https://app.notion.com/p/1970fd6d807780f49860f12d2c9951b1?pvs=21)
-- **Betablocker (BB):** Menurunkan heart rate dan kontraktilitas jantung, menjadi first-line therapy. Contoh: [‣](https://app.notion.com/p/1ae0fd6d807780d8b42dd501ab8d789b?pvs=21) [‣](https://app.notion.com/p/1ae0fd6d8077807b901bea7ae06cb3e0?pvs=21) [‣](https://app.notion.com/p/1ae0fd6d807780cf9f22f5b55ceac314?pvs=21)
-    - [‣](https://app.notion.com/p/1970fd6d80778049b94fd912d995a4b5?pvs=21)
-- **Calcium Channel Blocker (CCB):** Menurunkan heart rate dan kebutuhan oksigen miokardium. Contoh: [‣](https://app.notion.com/p/1ae0fd6d8077804dadebcf99bfd38bac?pvs=21)  (CCB non-DHP).
-    - [‣](https://app.notion.com/p/1ae0fd6d80778028a42ff55ff6b5e0e8?pvs=21)
+- **Nitrat:** Vasodilator short-acting yang menurunkan kebutuhan oksigen miokardium secara cepat. Contoh:  sublingual.
+    - 
+- **Betablocker (BB):** Menurunkan heart rate dan kontraktilitas jantung, menjadi first-line therapy. Contoh:   
+    - 
+- **Calcium Channel Blocker (CCB):** Menurunkan heart rate dan kebutuhan oksigen miokardium. Contoh:   (CCB non-DHP).
+    - 
 
 ### Obat Antiplatelet dan Lipid-Lowering
 
-- **[‣](https://app.notion.com/p/f4891d6a4f194707a2c1ae3e99abc80f?pvs=21) :** Dosis maintenance 75-80 mg, bekerja dengan menghambat enzim COX, menurunkan risiko oklusi graft dan adverse cardiac events.
-- **[‣](https://app.notion.com/p/1ab0fd6d807781328765fcade8a1cdb9?pvs=21) :** Bekerja menekan platelet-derived growth factor, menurunkan risiko oklusi graft dan adverse cardiac events. Dosis 75 mg/hari.
-- **[HMG-CoA Reductase Inhibitors (Statin)](https://app.notion.com/p/1aa0fd6d80778040b999c95a46275641?pvs=21) :** Diberikan untuk masalah dislipidemia dan menurunkan risiko pembentukan trombus.
-
-<aside>
+- ** :** Dosis maintenance 75-80 mg, bekerja dengan menghambat enzim COX, menurunkan risiko oklusi graft dan adverse cardiac events.
+- ** :** Bekerja menekan platelet-derived growth factor, menurunkan risiko oklusi graft dan adverse cardiac events. Dosis 75 mg/hari.
+- **HMG-CoA Reductase Inhibitors (Statin) :** Diberikan untuk masalah dislipidemia dan menurunkan risiko pembentukan trombus.
 
 ### Strategi Terapi Berdasarkan Heart Rate
 
@@ -273,9 +244,6 @@ Terapi farmakologis untuk Angina Pectoris Stabil dibagi menjadi beberapa kelompo
 - Anti-iskemia jangka panjang: CCB non-DHP seperti verapamil
 - Anti-iskemia jangka pendek: ISDN
 - Terapi jangka panjang: aspirin 1x75 mg ATAU clopidogrel 1x75 mg, plus statin
-</aside>
-
-</aside>
 
 ---
 

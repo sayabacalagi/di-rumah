@@ -1,12 +1,6 @@
 # Arterial Blood Gas (ABG, AGD)
 
-<aside>
-
 Analisis Gas Darah (AGD) adalah alat diagnostik yang umum digunakan untuk mengevaluasi tekanan parsial gas dalam darah dan kandungan asam-basa. Pemahaman tentang analisis ini membantu tenaga medis dalam menginterpretasi gangguan pernapasan, sirkulasi, dan metabolisme.
-
-</aside>
-
-<aside>
 
 ### Parameter Utama AGD
 
@@ -19,9 +13,6 @@ Analisis Gas Darah (AGD) adalah alat diagnostik yang umum digunakan untuk mengev
         - Hiperventilasi (napas cepat/dalam)
         - Hipoventilasi (napas lambat/dangkal)
         - Status asam-basa
-</aside>
-
-<aside>
 
 ### Penggunaan Klinis
 
@@ -30,9 +21,6 @@ Analisis Gas Darah (AGD) adalah alat diagnostik yang umum digunakan untuk mengev
     - Unit Perawatan Intensif
     - Anestesiologi
     - Pulmonologi
-</aside>
-
-<aside>
 
 ### Spesimen Dasar
 
@@ -40,9 +28,6 @@ Darah lengkap (whole blood) diperlukan untuk sampel AGD. Pengambilan dilakukan m
 
 - Pungsi arteri
 - Kateter arteri yang terpasang
-</aside>
-
-<aside>
 
 ### Pengambilan Spesimen
 
@@ -51,18 +36,11 @@ Darah lengkap (whole blood) diperlukan untuk sampel AGD. Pengambilan dilakukan m
     - Harus anaerob (tanpa paparan udara)
     - Menggunakan heparin liofilisasi sebagai antikoagulan
 
-<aside>
-
 ### Hal yang Perlu Diperhatikan
 
 - Tabung vakum lithium heparin tidak boleh digunakan karena:
     - Masih mengandung oksigen
     - Mempengaruhi akurasi pengukuran PO2
-</aside>
-
-</aside>
-
-<aside>
 
 ### Efek Paparan Udara pada Sampel
 
@@ -76,9 +54,6 @@ Paparan sampel terhadap udara akan menyebabkan:
 - Penurunan kadar CO2
 - Peningkatan pH
 - Perubahan nilai PO2
-</aside>
-
-<aside>
 
 ### Penanganan Sampel Darah
 
@@ -96,10 +71,6 @@ PCO2 ↓ 4 mmHg |
 
 Sebelum analisis, homogenkan sampel dengan menggulirkan syringe di antara telapak tangan.
 
-</aside>
-
-<aside>
-
 ### Komponen AGD
 
 | Parameter | Jenis Pengukuran | Keterangan |
@@ -110,9 +81,6 @@ Sebelum analisis, homogenkan sampel dengan menggulirkan syringe di antara telapa
 | HCO3 | Dihitung | Konsentrasi bikarbonat |
 | Base excess/deficit | Dihitung | Kelebihan/kekurangan basa |
 | SaO2 | Dihitung/Diukur* | Saturasi oksigen (*diukur jika menggunakan co-oximetry) |
-</aside>
-
-<aside>
 
 ### Jenis Pengambilan Sampel
 
@@ -122,8 +90,6 @@ Sebelum analisis, homogenkan sampel dengan menggulirkan syringe di antara telapa
 | Vena | Alternatif pengambilan sampel |
 | Kapiler | Pilihan terakhir jika diperlukan |
 
-<aside>
-
 ### Perbedaan Nilai Gas Darah
 
 | Parameter | Darah Vena vs Arteri |
@@ -131,11 +97,6 @@ Sebelum analisis, homogenkan sampel dengan menggulirkan syringe di antara telapa
 | PO2 | 60 mmHg lebih rendah di vena |
 | PCO2 | 2-8 mmHg lebih tinggi di vena |
 | pH | 0.02-0.05 unit lebih rendah di vena |
-</aside>
-
-</aside>
-
-<aside>
 
 ### Pengukuran Asam-Basa
 
@@ -152,9 +113,6 @@ Catatan penting:
 - Perhitungan HCO3 bisa berbeda dengan nilai sebenarnya karena:
     - Beberapa faktor CO2 dalam darah tidak masuk perhitungan
     - Kompleksitas interaksi kimia dalam darah
-</aside>
-
-<aside>
 
 ### Kondisi yang Dievaluasi
 
@@ -165,7 +123,7 @@ Catatan penting:
     | --- | --- |
     | Sindrom Gangguan Pernapasan Akut (ARDS) |  |
     | Gagal Napas Akut |  |
-    | Asma | [Asthma](https://app.notion.com/p/Asthma-a6fa32f6d799478bb7310af4d8042e38?pvs=21)  |
+    | Asma | Asthma  |
 - Gangguan Metabolik:
     
     
@@ -179,13 +137,10 @@ Catatan penting:
     | Kondisi | Link |
     | --- | --- |
     | Sepsis Berat |  |
-    | Syok Septik | [‣](https://app.notion.com/p/e02f5c744d344c1595033fc8fca5eaa6?pvs=21)  |
+    | Syok Septik |   |
     | Syok Hipovolemik |  |
-    | Gagal Jantung | [**Heart Failure**](https://app.notion.com/p/Heart-Failure-b166e20eb9334ad7a0a6410e495edfbe?pvs=21)  |
+    | Gagal Jantung | **Heart Failure**  |
     | Henti Jantung |  |
-</aside>
-
-<aside>
 
 ### Pengambilan dan Analisis Sampel
 
@@ -194,27 +149,16 @@ Catatan penting:
     - Darah kapiler terarterialisasi: alternatif jika:
         - Tidak tersedia kanula arteri
         - Perlu menghindari tusukan arteri berulang
-</aside>
-
-<aside>
 
 ### Analisis AGD
 
 Menggunakan analyzer otomatis dengan waktu hasil 10-15 menit.
 
-</aside>
-
-<aside>
-
 ### Tes Allen Modifikasi
 
 Diperlukan sebelum pengambilan AGD dari ekstremitas atas untuk memeriksa aliran kolateral yang adekuat. 
 
-<aside>
-
 Alternatif: gunakan pulse oximetry dan USG duplex.
-
-</aside>
 
 - Lokasi Pengambilan:
     - Utama: Arteri radialis (superfisial, mudah dipalpasi di atas prosesus stiloideus radialis)
@@ -231,11 +175,8 @@ Prosedur Tes Allen Modifikasi:
 3. Lepaskan tekanan pada arteri ulnaris, pertahankan tekanan pada arteri radialis
     - Dalam 10-15 detik, warna telapak tangan kembali normal = tes normal
     - Jika warna tidak kembali = tes abnormal, tidak aman untuk puncture arteri radialis
-</aside>
 
 ## Hasil, Pelaporan, dan Temuan Penting
-
-<aside>
 
 Nilai normal komponen AGD adalah sebagai berikut (catatan: rentang nilai normal dapat bervariasi antar laboratorium dan kelompok usia):
 
@@ -247,9 +188,6 @@ Nilai normal komponen AGD adalah sebagai berikut (catatan: rentang nilai normal 
 | HCO3 | 22-26 mEq/L |
 | Base excess/deficit | -4 sampai +2 |
 | SaO2 | 95-100% |
-</aside>
-
-<aside>
 
 ### Interpretasi AGD dengan Metode Romanski
 
@@ -258,9 +196,6 @@ Metode Romanski adalah cara paling sederhana untuk menginterpretasi AGD bagi sem
 - Ada tidaknya gangguan asam-basa
 - Penyebab utama gangguan
 - Ada tidaknya kompensasi
-</aside>
-
-<aside>
 
 ### Langkah-langkah Interpretasi
 
@@ -277,9 +212,6 @@ Metode Romanski adalah cara paling sederhana untuk menginterpretasi AGD bagi sem
 4. Cari tanda kompensasi
     - Perhatikan nilai PaCO2 atau HCO3 yang tidak sesuai dengan pH
 5. Evaluasi PaO2 untuk gangguan oksigenasi
-</aside>
-
-<aside>
 
 Contoh 1: Analisis AGD
 
@@ -300,9 +232,6 @@ Interpretasi:
     - Ditunjukkan oleh HCO3 yang meningkat (30 mEq/L)
     - Menandakan kondisi kronik karena kompensasi metabolik membutuhkan waktu beberapa hari
 - Oksigenasi menurun (PaO2 59 mmHg, dibawah normal)
-</aside>
-
-<aside>
 
 Contoh 2: Analisis AGD
 
@@ -324,10 +253,4 @@ Interpretasi:
     - HCO3 masih dalam rentang normal (23 mEq/L)
 - Oksigenasi normal (PaO2 138 mmHg)
 
-<aside>
-
 Penting: Dalam mengevaluasi status asam-basa pasien, perlu juga memperhatikan ketidakseimbangan elektrolit atau anion gap. Sebagai contoh, pada pasien dengan ketoasidosis diabetik, meskipun keton sudah dieliminasi dan anion gap sudah tertutup, asidosis metabolik bisa tetap ada karena hiperkloremia.
-
-</aside>
-
-</aside>

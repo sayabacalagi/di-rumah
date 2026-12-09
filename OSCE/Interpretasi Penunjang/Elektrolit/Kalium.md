@@ -1,7 +1,5 @@
 # Kalium
 
-<aside>
-
 ### **Kalium (+)**
 
 Kalium bekerja bersama natrium dalam sel. Ketika ion natrium masuk ke sel, ion kalium keluar, dan sebaliknya. Kalium sangat penting untuk fungsi jantung.
@@ -14,4 +12,3 @@ Kalium bekerja bersama natrium dalam sel. Ketika ion natrium masuk ke sel, ion k
 • Pusing atau pingsan saat berdiri terlalu cepat
 • Pada tingkat parah: kerusakan jaringan otot (rhabdomyolysis) yang dapat merusak ginjal
 • Risiko aritmia jantung yang serius |
-</aside>

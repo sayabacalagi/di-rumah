@@ -1,6 +1,6 @@
 # Diazepam
 
-Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Generalized Anxiety Disorder (https://app.notion.com/p/Generalized-Anxiety-Disorder-7e538890921042c0a3ccd3c5eb732130?pvs=21) Status epilepticus (https://app.notion.com/p/Status-epilepticus-2932bcd6d4ef45e5864278c6d1e7121c?pvs=21) 
+Backlinks: Epilepsy & Seizure ( Generalized Anxiety Disorder ( Status epilepticus ( 
 Category: Benzodiazepine
 Theurapeutic: Anticonvulsant, Antipsychotics, Anxiolytics, Hypnotics, Sedatif
 

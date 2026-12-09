@@ -1,7 +1,5 @@
 # Bicarbonat
 
-<aside>
-
 ### **Bikarbonat (-)**
 
 Tidak semua karbon dioksida yang diproduksi tubuh dikirim ke paru-paru untuk dikeluarkan. Sebagian diubah menjadi bikarbonat yang digunakan tubuh untuk menjaga kadar pH darah tetap normal.
@@ -16,4 +14,3 @@ Tidak semua karbon dioksida yang diproduksi tubuh dikirim ke paru-paru untuk dik
 • Apatis
 • Aritmia
 • Kejang otot |
-</aside>

@@ -1,7 +1,5 @@
 # Pulmonary Hypertension (PH)
 
-<aside>
-
 ## Pendahuluan
 
 Hipertensi pulmonal adalah sekelompok kondisi yang ditandai dengan tekanan tinggi pada pembuluh darah paru. WHO mengklasifikasikannya menjadi 5 kelompok berdasarkan patofisiologi, karakteristik hemodinamik, gambaran klinis, dan tatalaksana.
@@ -21,9 +19,6 @@ Hipertensi pulmonal adalah sekelompok kondisi yang ditandai dengan tekanan tingg
 - Sel otot polos mengatur tonus pembuluh darah
 - Berjalan paralel dengan sirkulasi sistemik
 - Mendukung pertukaran gas dan oksigenasi yang efektif
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -60,7 +55,6 @@ Meskipun teknologi telah maju, deteksi hipertensi pulmonal masih membutuhkan wak
 • Trombositemia esensial
 • Dosis tinggi pengganti tiroid |
 
-<aside>
 Rujukan segera ke pusat hipertensi pulmonal diperlukan jika ditemukan:
 
 - Gagal ventrikel kanan yang cepat memburuk
@@ -68,11 +62,6 @@ Rujukan segera ke pusat hipertensi pulmonal diperlukan jika ditemukan:
 - Tanda curah jantung rendah
 - Dekompensasi hemodinamik
 - Aritmia yang tidak tertoleransi dengan baik
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -115,11 +104,7 @@ Obat-obatan yang digunakan menargetkan 3 jalur berbeda untuk perbaikan penyakit:
 | mPAP abnormal | ≥25 mmHg | >20 mmHg |
 | PVR abnormal | >3 Wood units | >2 Wood units |
 
-<aside>
-
 Catatan: Efektivitas obat-obatan pada pasien dengan mPAP 21-24 mmHg dan PVR 2-3 Wood units masih belum pasti, karena penelitian sebelumnya dilakukan pada pasien dengan nilai yang lebih tinggi.
-
-</aside>
 
 Berdasarkan pengalaman global dan uji klinis terkontrol, pedoman ESC/ERS terbaru merekomendasikan strategi pengobatan spesifik sebagai berikut:
 
@@ -136,9 +121,6 @@ Berdasarkan pengalaman global dan uji klinis terkontrol, pedoman ESC/ERS terbaru
 | Pasien dengan Komorbiditas Kardiopulmonal | • Terapi awal: PDE5i atau ERA
 • Follow-up rutin
 • Terapi individual sesuai kebutuhan |
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -174,9 +156,6 @@ Berdasarkan pengalaman global dan uji klinis terkontrol, pedoman ESC/ERS terbaru
 • Edema | • Murmur katup
 • Tanda gagal jantung
 • Irama gallop |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -224,9 +203,6 @@ PVR ≤ 2 Wood units | 2 and 5 |
 | Combined pre capillary and post capillary PH (CpcPH) | mPAP > 20 mm Hg
 PAWP > 15 mm Hg
 PVR > 2 Wood units | 2 and 5 |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -293,4 +269,3 @@ PVR > 2 Wood units | 2 and 5 |
     - Tanda refluks gastroesofageal
     - Ronki/mengi pada auskultasi paru
     - Pembengkakan dan kemerahan sendi
-</aside>

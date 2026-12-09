@@ -59,13 +59,13 @@ Ikterus neonatal dapat diklasifikasikan menjadi beberapa jenis berdasarkan penye
 
 Berdasarkan jenis hiperbilirubinemia, ikterus neonatal dapat dibagi menjadi:
 
-[Hiperbilirubinemia Tidak Terkonjugasi (Indirek, UHB)](Kegawatan%20Neonatal%20Dengan%20Penampakan%20Kuning/Hiperbilirubinemia%20Tidak%20Terkonjugasi%20(Indirek,%20UH%201140fd6d807780aa8343e417f4a41c2c.md)
+Hiperbilirubinemia Tidak Terkonjugasi (Indirek, UHB)
 
-[Peningkatan Produksi Bilirubin](Kegawatan%20Neonatal%20Dengan%20Penampakan%20Kuning/Peningkatan%20Produksi%20Bilirubin%201140fd6d807780d3a7a4c13ba02a75a9.md)
+Peningkatan Produksi Bilirubin
 
-[Hiperbilirubinemia Terkonjugasi (Direk)](Kegawatan%20Neonatal%20Dengan%20Penampakan%20Kuning/Hiperbilirubinemia%20Terkonjugasi%20(Direk)%201140fd6d80778008816dc3c94a2b9476.md)
+[Hiperbilirubinemia Terkonjugasi (Direk)](Kegawatan%20Neonatal%20Dengan%20Penampakan%20Kuning/Hiperbilirubinemia%20Terkonjugasi%20(Direk)
 
-[Penurunan Clearance Bilirubin](Kegawatan%20Neonatal%20Dengan%20Penampakan%20Kuning/Penurunan%20Clearance%20Bilirubin%201140fd6d8077800b9891fa4192250b62.md)
+Penurunan Clearance Bilirubin
 
 | **Karakteristik** | **Hiperbilirubinemia Direk (Terkonjugasi)** | **Hiperbilirubinemia Indirek (Tidak Terkonjugasi)** |
 | --- | --- | --- |

@@ -1,14 +1,10 @@
 # Migraine
 
-<aside>
-
 ## Deskripsi
 
 Migrain adalah gangguan yang dipengaruhi genetik yang ditandai dengan episode sakit kepala sedang hingga berat, sering pada satu sisi kepala, dan biasanya disertai dengan mual dan peningkatan sensitivitas terhadap cahaya dan suara. Kata "migrain" berasal dari kata Yunani "hemikrania," yang kemudian diubah menjadi bahasa Latin sebagai "hemigranea." Terjemahan Prancis dari istilah ini adalah "migraine." 
 
 Migrain merupakan penyebab umum kecacatan dan kehilangan pekerjaan. Serangan migrain adalah peristiwa kompleks pada otak yang berlangsung selama berjam-jam hingga berhari-hari secara berulang. Jenis migrain yang paling umum adalah tanpa aura (75% kasus).
-
-</aside>
 
 | Subtipe | Deskripsi |
 | --- | --- |

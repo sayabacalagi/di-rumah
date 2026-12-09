@@ -30,8 +30,6 @@ Pemeriksaan penunjang pada trimester pertama kehamilan sangat penting untuk meni
 - Evaluasi perkembangan plasenta dan volume cairan ketuban
 - Skrining malformasi struktural janin
 
-<aside>
-
 Berdasarkan panduan terbaru NCBI:
 
 - USG transvaginal direkomendasikan pada usia kehamilan 6-10 minggu untuk konfirmasi kehamilan intrauterin dan viabilitas
@@ -39,8 +37,6 @@ Berdasarkan panduan terbaru NCBI:
 - USG morfologi detail pada 18-22 minggu untuk evaluasi komprehensif anatomi janin
 
 Catatan: Frekuensi dan jenis pemeriksaan USG dapat disesuaikan berdasarkan faktor risiko individual dan penilaian klinis.
-
-</aside>
 
 ## 4. Skrining Kromosom Non-Invasif
 

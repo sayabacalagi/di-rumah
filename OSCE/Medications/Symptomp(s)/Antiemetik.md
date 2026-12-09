@@ -1,6 +1,5 @@
 # Antiemetik
 
-<aside>
 🐱
 
 **Reseptor Dopamin D₂**
@@ -27,8 +26,6 @@
 
 **Mekanisme Obat:** <u>Obat psikiatri dan antiemetik</u> bekerja dengan sengaja memodifikasi keseimbangan ini untuk mendapatkan efek terapeutik yang diinginkan.
 
-</aside>
-
 # **🎀** Antagonist of **dopamine D₂ receptors**
 
 ## ~ **Metoclopramide**
@@ -41,11 +38,7 @@
 
 # **🎀 5-HT₃ receptor antagonist**
 
-<aside>
-
 Metoklopramid (penghambat D₂) efektif untuk berbagai jenis mual (migren, gastroparesis) namun dapat menyebabkan gangguan gerakan dan perubahan hormon. Sementara itu, Ondansetron (penghambat 5-HT₃) sangat ampuh mengatasi mual akibat kemoterapi dengan efek samping yang berbeda, terutama sakit kepala dan sembelit.
-
-</aside>
 
 ## ~ **Ondansetron**
 

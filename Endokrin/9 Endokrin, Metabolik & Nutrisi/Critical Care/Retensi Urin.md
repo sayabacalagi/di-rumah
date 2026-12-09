@@ -2,13 +2,11 @@
 
 ### Tujuan (Setelah Intervensi 2 Jam)
 
-<aside>
 Retensi urin membaik dengan kriteria hasil:
 
 - ✓ Nyeri berkurang
 - ✓ Distensi kandung kemih menurun
 - ✓ BAK kembali normal
-</aside>
 
 ### Rencana Intervensi Keperawatan
 

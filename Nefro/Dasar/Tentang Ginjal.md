@@ -12,6 +12,7 @@ tags:
   - penyakit-dalam
   - harrisons-20th
   - fisiologi-ginjal
+quiz: "Pre-Postest Tentang Ginjal"
 ---
 ## Pendahuluan
 Ginjal berkembang dari mesoderm intermediet dan mengatur volume cairan ekstraseluler, tonisitas plasma, keseimbangan elektrolit, status asam–basa, serta ekskresi sisa metabolisme melalui integrasi filtrasi glomerulus, reabsorpsi tubulus, dan sekresi tubulus. Aliran darah ginjal menerima **~20% dari curah jantung** ($\sim 1.000\text{ mL/menit}$), dengan **fraksi filtrasi** (*filtration fraction* = $\text{GFR} / \text{Renal Plasma Flow}$) sekitar **20%** ke dalam ruang Bowman.

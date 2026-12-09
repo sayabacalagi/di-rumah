@@ -40,21 +40,18 @@
 | Tahun Terbit | 5 tahun terakhir, 2000-2023 |
 | Bahasa | Inggris, Indonesia |
 
-<aside>
-💡 Tips: Pahami dengan baik topik dan literatur yang tersedia sebelum menentukan kriteria inklusi dan eksklusi.
-
-</aside>
+Tips: Pahami dengan baik topik dan literatur yang tersedia sebelum menentukan kriteria inklusi dan eksklusi.
 
 ---
 
 **Sematan:**
 
-[Inklusi dan ekslusi - Periode Publikasi](Kriteria%20Inklusi%20dan%20Eksklusi%20dalam%20EBM/Inklusi%20dan%20ekslusi%20-%20Periode%20Publikasi%207ecc380c10f04d42b58143e4af96372c.md)
+Inklusi dan ekslusi - Periode Publikasi
 
-[Inklusi dan ekslusi - Bahasa Publikasi](Kriteria%20Inklusi%20dan%20Eksklusi%20dalam%20EBM/Inklusi%20dan%20ekslusi%20-%20Bahasa%20Publikasi%20a5cdfae636f6453e9fb3e287ad8794e4.md)
+Inklusi dan ekslusi - Bahasa Publikasi
 
-[Inklusi dan ekslusi - Jenis Penelitian](Kriteria%20Inklusi%20dan%20Eksklusi%20dalam%20EBM/Inklusi%20dan%20ekslusi%20-%20Jenis%20Penelitian%2052240e61d8974d1eab6a060656e11e59.md)
+Inklusi dan ekslusi - Jenis Penelitian
 
-[Inklusi dan ekslusi - PICO](Kriteria%20Inklusi%20dan%20Eksklusi%20dalam%20EBM/Inklusi%20dan%20ekslusi%20-%20PICO%206d58941bc4b6469bb85fe8eee9a3ea31.md)
+Inklusi dan ekslusi - PICO
 
-[Inklusi dan ekslusi - Tipe publikasi](Kriteria%20Inklusi%20dan%20Eksklusi%20dalam%20EBM/Inklusi%20dan%20ekslusi%20-%20Tipe%20publikasi%20fff0fd6d8077808dac1fc4888d50bb93.md)
+Inklusi dan ekslusi - Tipe publikasi

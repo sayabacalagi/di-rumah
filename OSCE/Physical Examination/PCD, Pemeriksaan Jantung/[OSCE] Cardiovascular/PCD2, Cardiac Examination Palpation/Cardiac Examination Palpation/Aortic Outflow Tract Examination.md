@@ -1,7 +1,5 @@
 # Aortic Outflow Tract Examination
 
-<aside>
-
 Ruang antar tulang rusuk ini berada di atas saluran keluar aorta (aortic outflow tract).
 
 ## Pemeriksaan Fisik
@@ -17,9 +15,6 @@ Ruang antar tulang rusuk ini berada di atas saluran keluar aorta (aortic outflow
     - Lakukan inspeksi area untuk mencari denyutan abnormal
     - Palpasi untuk merasakan bunyi jantung yang mungkin teraba
     - Catat semua temuan abnormal untuk evaluasi lebih lanjut
-</aside>
-
-<aside>
 
 Diagnostic flowchart:
 
@@ -34,5 +29,3 @@ E -- No --> D
 ```
 
 Example: A 65-year-old patient presents with a visible pulsation in the aortic outflow tract area, suggesting further investigation for possible aortic dilation.
-
-</aside>

@@ -1,14 +1,9 @@
 # Koordinasi
 
-<aside>
-
 **Inspeksi Cara Jalan**
 
 | Pasien berjalan lurus ke depan dan ke belakang, dengan mata terbuka dan tertutup | Panjang langkah, jarak antar kaki, abnormalitas gaya berjalan |
 | --- | --- |
-</aside>
-
-<aside>
 
 **Shallow Knee Bend**
 
@@ -17,20 +12,12 @@
 
 ![Screenshot 2024-10-19 at 15.33.25.png](Koordinasi/Screenshot_2024-10-19_at_15.33.25.png)
 
-</aside>
-
-<aside>
-
 **Telunjuk-Hidung (Finger-to-Nose)**
 
 | Pasien menyentuh hidungnya dengan jari telunjuk, lalu menyentuh jari pemeriksa | Akurasi dan kelancaran gerakan |
 | --- | --- |
 
 ![Screenshot 2024-10-19 at 15.33.33.png](Koordinasi/Screenshot_2024-10-19_at_15.33.33.png)
-
-</aside>
-
-<aside>
 
 **Tumit-Lutut (Heel-to-Knee)**
 
@@ -39,15 +26,9 @@
 
 ![Screenshot 2024-10-19 at 15.33.44.png](Koordinasi/Screenshot_2024-10-19_at_15.33.44.png)
 
-</aside>
-
-<aside>
-
 **Tes Diadokokinesis**
 
 | Gerakan Bolak-balik Cepat (RAM) supinasi dan pronasi tangan | Akurasi, kecepatan, dan kelancaran gerakan |
 | --- | --- |
 
 ![Screenshot 2024-10-19 at 15.33.57.png](Koordinasi/Screenshot_2024-10-19_at_15.33.57.png)
-
-</aside>

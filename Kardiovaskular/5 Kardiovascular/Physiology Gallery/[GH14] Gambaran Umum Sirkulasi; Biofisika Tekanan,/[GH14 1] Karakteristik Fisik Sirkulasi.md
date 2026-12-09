@@ -17,8 +17,6 @@ Sistem sirkulasi dibagi menjadi dua bagian utama:
 | Venula | Mengumpulkan darah dari kapiler | Secara bertahap bergabung menjadi vena yang lebih besar |
 | Vena | Mengangkut darah kembali ke jantung, berfungsi sebagai reservoir darah | Dinding tipis namun berotot, dapat berkontraksi atau mengembang |
 
-<aside>
-
 ## Distribusi Volume Darah
 
 - Sirkulasi sistemik: 84%
@@ -29,13 +27,7 @@ Sistem sirkulasi dibagi menjadi dua bagian utama:
     - Jantung: 7%
     - Pembuluh darah pulmoner: 9%
 
-<aside>
-
 Catatan: Meskipun volume darahnya rendah, kapiler memainkan peran penting dalam difusi zat antara darah dan jaringan (dijelaskan secara rinci di Bab 16).
-
-</aside>
-
-</aside>
 
 ## Luas Penampang Pembuluh Darah
 
@@ -81,8 +73,6 @@ Meskipun kecepatannya lambat, darah hanya berada di kapiler selama 1-3 detik kar
 
 ## Tekanan di Berbagai Bagian Sirkulasi
 
-<aside>
-
 ### Sirkulasi Sistemik:
 
 - Aorta (rata-rata): ~100 mm Hg
@@ -91,9 +81,6 @@ Meskipun kecepatannya lambat, darah hanya berada di kapiler selama 1-3 detik kar
 - Kapiler sistemik: 10-35 mm Hg
     - Tekanan "fungsional" rata-rata: ~17 mm Hg
 - Vena cava (terminasi): ~0 mm Hg
-</aside>
-
-<aside>
 
 ### Sirkulasi Pulmoner:
 
@@ -102,6 +89,5 @@ Meskipun kecepatannya lambat, darah hanya berada di kapiler selama 1-3 detik kar
     - Diastolik: ~8 mm Hg
     - Rata-rata: 16 mm Hg
 - Kapiler pulmoner (rata-rata): 7 mm Hg
-</aside>
 
 Tekanan yang lebih rendah dalam sistem pulmoner sudah cukup untuk mengekspos darah ke oksigen dan gas lainnya di alveoli paru-paru, sambil mempertahankan aliran darah total yang sama dengan sirkulasi sistemik.

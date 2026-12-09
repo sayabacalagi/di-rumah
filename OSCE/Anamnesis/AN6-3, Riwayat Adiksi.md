@@ -11,10 +11,7 @@
 
 Penggunaan rokok biasanya dilaporkan dalam pack-years (bungkus-tahun), dihitung sebagai berikut:
 
-<aside>
 Contoh: 1½ bungkus sehari selama 12 tahun = 18 pack-years
-
-</aside>
 
 Catatan: Untuk mantan perokok, catat sudah berapa lama berhenti.
 

@@ -1,7 +1,7 @@
 # Ofloxacin
 
 Created: February 11, 2025 3:25 AM
-Backlinks: Chronic Suppurative Otitis (CSOM, OMSK) (https://app.notion.com/p/Chronic-Suppurative-Otitis-CSOM-OMSK-fff0fd6d807780968225e92f9a09f275?pvs=21) Bacterial Pneumonia (https://app.notion.com/p/Bacterial-Pneumonia-e52db0cd5bf84b54852e97c473697c91?pvs=21) Urinary Tract Infection (UTI, ISK) (https://app.notion.com/p/Urinary-Tract-Infection-UTI-ISK-e94cec06844b49e3bd807fdf0e19ec94?pvs=21) 
+Backlinks: Chronic Suppurative Otitis (CSOM, OMSK) ( Bacterial Pneumonia ( Urinary Tract Infection (UTI, ISK) ( 
 Category: Quinolone
 Theurapeutic: Antibiotic
 

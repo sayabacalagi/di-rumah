@@ -1,12 +1,12 @@
 # Gastrointestinal Tuberculosis
 
-Gastrointestinal tuberculosis (GI TB) is a form of [**Tuberculosis (TB, TBC)**](../4%20Respirasi/Tuberculosis%20(TB,%20TBC)%20583ec0847434464c9b5680c3ae9690ba.md) that affects the gastrointestinal tract. It accounts for 1% to 3% of all TB cases worldwide. The disease can occur in the context of [‣](https://app.notion.com/p/6e512b0e031f4d0dbeefc6a7885a21fe?pvs=21) or as a primary infection without pulmonary involvement. Diagnosis is often challenging due to its non-specific presentation, but it generally responds well to standard antituberculous drugs. Surgery may be required in cases with complications like strictures or obstructions that do not respond to medical therapy. High clinical suspicion and early initiation of treatment are crucial for reducing morbidity and mortality.
+Gastrointestinal tuberculosis (GI TB) is a form of [**Tuberculosis (TB, TBC)**](../4%20Respirasi/Tuberculosis%20(TB,%20TBC) that affects the gastrointestinal tract. It accounts for 1% to 3% of all TB cases worldwide. The disease can occur in the context of  or as a primary infection without pulmonary involvement. Diagnosis is often challenging due to its non-specific presentation, but it generally responds well to standard antituberculous drugs. Surgery may be required in cases with complications like strictures or obstructions that do not respond to medical therapy. High clinical suspicion and early initiation of treatment are crucial for reducing morbidity and mortality.
 
 ## Points for Classification and Explanation
 
 ### **Etiology**
 
-1. **Sputum Ingestion**: Ingestion of sputum from a patient with [‣](https://app.notion.com/p/6e512b0e031f4d0dbeefc6a7885a21fe?pvs=21).
+1. **Sputum Ingestion**: Ingestion of sputum from a patient with .
 2. **Hematogenous Spread**: Spread through the bloodstream from a distant focus.
 3. **Lymphatic Spread**: Spread through infected lymph nodes.
 4. **Direct Extension**: Direct spread from a contiguous infected site.

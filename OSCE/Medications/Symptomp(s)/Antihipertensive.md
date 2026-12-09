@@ -1,15 +1,10 @@
 # Antihipertensive
 
-<aside>
 🐱
 
 Terapi gagal jantung menggunakan kombinasi ABCD: ACE inhibitor/ARB, Beta blocker, **Antagonis Reseptor Mineralokortikoid**, Diuretik, dan SGLT2 inhibitor (Dapagliflozin).
 
-</aside>
-
 # 🩸 **Penghambat Sistem Renin-Angiotensin-Aldosteron (RAAS)**
-
-<aside>
 
 Dalam kondisi normal, RAAS berfungsi sebagai **sistem penyelamat** untuk stabilitas hemodinamik. Namun pada **hipertensi, gagal jantung, dan penyakit ginjal kronis**, sistem ini **teraktivasi berlebihan**.
 
@@ -23,9 +18,6 @@ Aktivasi berlebihan merusak:
 
 ![Screenshot 2025-08-30 at 23.02.06.png](Antihipertensive/Screenshot_2025-08-30_at_23.02.06.png)
 
-</aside>
-
-<aside>
 ✅
 
 **Angiotensin-Converting Enzyme Inhibitors**: Menghambat konversi <u>angiotensin II</u>
@@ -37,7 +29,6 @@ Aktivasi berlebihan merusak:
     - Penurunan tekanan darah
     - Penurunan **Aldosterone** → Ekskresi air/garam meningkat
     - **Efek Samping:** <u>Batuk kering (akumulasi bradykinin) dan angioedema (jarang)</u>
-</aside>
 
 ## ~ Ramipril
 
@@ -79,7 +70,6 @@ Aktivasi berlebihan merusak:
 
 *Memiliki aplikasi terbatas dengan ekskresi utama melalui **empedu dan feses** (50%), serta sebagian lewat urin. Menguntungkan untuk pasien **gangguan ginjal ringan-sedang**. Namun, **aturan pemberian tidak praktis** (harus dikonsumsi jauh dari makanan) dan **bukti klinis terbatas** untuk penggunaan di luar hipertensi.*
 
-<aside>
 ✅
 
 **Angiotensin II Receptor Blocker:** Memblok reseptor <u>angiotensin II</u> dan pelepasan aldosteron
@@ -91,7 +81,6 @@ Aktivasi berlebihan merusak:
     - **Tidak mempengaruhi bradykinin** → **Tanpa batuk** (keunggulan vs ACEi).
 - Disebut "ACEi tanpa batuk".
 - Memiliki **efek nefroprotektif** (melindungi ginjal) pada pasien diabetes tipe 2 dengan mikroalbuminuria.
-</aside>
 
 ## ~ Losartan
 
@@ -121,7 +110,6 @@ Aktivasi berlebihan merusak:
 
 *Bioavailabilitas tinggi. Dosis sekali sehari.Memiliki struktur kimia dan cara berikatan yang sedikit berbeda. **Kurang bukti** untuk outcomes kardiovaskular jangka panjang dibandingkan lainnya. Penggunaannya sangat terbatas dan niche.*
 
-<aside>
 🔴
 
 **Direct Renin Inhibitors (DRI)**: Menghambat langsung enzim renin pada awal kaskade RAAS, mencegah konversi angiotensinogen menjadi angiotensin I (jadi tidak ada konversi <u>angiotensin II</u> dan pelepasan aldosteron)
@@ -146,13 +134,11 @@ Penggunaan Aliskiren sangat **terbatas** pada:
 
 - Pasien **hipertensi** yang **intoleran** terhadap ACEi dan ARB.
 - Sebagai **monoterapi**, bukan kombinasi dengan ACEi/ARB.
-</aside>
 
 ## ~ Aliskiren
 
 *Aliskiren hampir selalu menempati peringkat **terakhir** dalam pemilihan obat penghambat RAAS. Ia bukanlah pilihan pertama, kedua, ataupun ketiga. Penggunaannya sangat-sangat terbatas.*
 
-<aside>
 🟡
 
 **Antagonis Reseptor Aldosterone**
@@ -160,8 +146,6 @@ Penggunaan Aliskiren sangat **terbatas** pada:
 Obat ini memiliki peran ganda: sebagai **penghambat RAAS** untuk menurunkan mortalitas pada gagal jantung dan sebagai **diuretik hemat kalium** untuk mengatasi edema. Sering digunakan bersamaan dengan ACEi/ARB untuk memaksimalkan blokade RAAS, terutama pada gagal jantung berat. Efek anti-remodeling penting pada gagal jantung, sementara pada hiperaldosteronisme primer, obat ini langsung mengatasi penyebab hipertensi.
 
 Masuk juga ke Diuretik Hemat Kalium
-
-</aside>
 
 ## ~ Spironolactone
 
@@ -172,8 +156,6 @@ Masuk juga ke Diuretik Hemat Kalium
 *Pada pasien (terutama **pria**) yang **tidak toleran** terhadap Spironolactone karena mengalami ginekomastia atau nyeri payudara.*
 
 # 🩸 **Penghambat Saluran Kalsium (Calcium Channel Blockers - CCB)**
-
-<aside>
 
 **Cara Kerja Calcium Channel Blockers (CCB)**
 
@@ -190,9 +172,6 @@ Masuk juga ke Diuretik Hemat Kalium
 
 **Perumpamaan Sederhana:** Bayangkan pembuluh darah seperti tenda yang ditarik oleh banyak orang (ion kalsium). Saat CCB bekerja, sebagian besar "penarik" melepaskan tali, membuat tenda mengendur dan pembuluh darah melebar.
 
-</aside>
-
-<aside>
 ✅
 
 **Dihidropiridin (DHP): vasodilator murni**
@@ -203,7 +182,6 @@ Mereka terutama melebarkan pembuluh darah untuk menurunkan tekanan darah, dengan
 - **Angina vasospastik** (Prinzmetal's).
 - **Pasien dengan denyut jantung yang sudah rendah**.
 - Hindari pada pasien dengan edema kaki berat atau hipotensi. DHP CCB menyebabkan pelebaran arteri lebih dominan dibanding vena, menciptakan ketidakseimbangan tekanan kapiler yang memperparah edema.
-</aside>
 
 ## ~ Amlodipine (**The King of DHP)**
 
@@ -233,7 +211,6 @@ Mereka terutama melebarkan pembuluh darah untuk menurunkan tekanan darah, dengan
 
 *Tersedia sebagai sediaan lepas lambat dengan selektivitas tinggi pada arteri koroner. Dipakai terbatas untuk kasus angina. Meski memiliki profil menarik, Nisoldipine belum menunjukkan hasil klinis superior dibanding Amlodipine. Penggunaannya hanya pada pasien angina tertentu atau berdasarkan pilihan dokter spesialis kardiologi.*
 
-<aside>
 🟡
 
 **Non-dihidropiridin (Non-DHP): penstabil jantung dan vasodilator**
@@ -245,7 +222,6 @@ Mereka tidak hanya melebarkan pembuluh darah, tetapi juga **secara langsung menu
 - **Menghentikan atau mencegah aritmia supraventricular (SVT)**.
 - **Angina** (kombinasi vasodilatasi dan pengurangan beban kerja jantung).
 - **Hindari** pada pasien dengan **bradikardia, blok AV, atau gagal jantung sistolik** yang sudah ada.
-</aside>
 
 ## ~ Verapamil
 
@@ -257,40 +233,32 @@ Mereka tidak hanya melebarkan pembuluh darah, tetapi juga **secara langsung menu
 
 # 🩸 Diuretics
 
-<aside>
-
 **Diuretik** adalah obat yang menurunkan tekanan darah dengan cara:
 
 - Mengurangi kadar natrium dalam tubuh
 - Menurunkan volume darah
 - Bekerja melalui mekanisme lainnya
-</aside>
 
-<aside>
 ✅
 
 **Thiazide Diuretics:**
 
 - Lokasi Kerja: Bekerja di tubulus distal awal
 - Mekanisme Aksi: Menghambat co-transporter Na⁺-Cl⁻
-</aside>
 
 ## ~ Hydrochlorothiazide (HCT, HCTZ)
 
-<aside>
 🟡
 
 **Loop Diuretics:**
 
 - Lokasi Kerja: Bekerja di Loop of Henle (segmen ascenden tebal)
 - Mekanisme Aksi: Menghambat co-transporter Na⁺-K⁺-2Cl⁻
-</aside>
 
 ## ~ Furosemide
 
 *Buat treatment CHF kalo belum di echo (belum ada ejeksi fraksi).*
 
-<aside>
 🟡
 
 **Diuretik Hemat Kalium:**
@@ -300,15 +268,12 @@ Mereka tidak hanya melebarkan pembuluh darah, tetapi juga **secara langsung menu
 
 Masuk juga ke Antagonis Reseptor Aldosterone
 
-</aside>
-
 ## ~ Spironolactone
 
 ## ~ Eplerenone
 
 # 🩸 **Sympatholytics, Beta-Blocking Agents**
 
-<aside>
 🟡
 
 **Pilihan #1 untuk Sympathoplegic**
@@ -337,14 +302,10 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
 - Beta blocker "mengistirahatkan" jantung dengan memblokir reseptor ini
 - Menurunkan beban kerja jantung yang berlebihan
 - Mencegah kerusakan jangka panjang pada sistem kardiovaskular
-</aside>
-
-<aside>
 
 **Kardioselektif**: Terutama memblokir reseptor β1 
 
 - MOA: Menghambat terutama efek kardiak (β1) dengan efek minimal pada bronkus, ideal untuk pasien dengan penyakit paru
-</aside>
 
 ## ~ Bisoprolol
 
@@ -358,12 +319,9 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
 
 *Kerja sangat singkat, untuk setting intravena di rumah sakit*
 
-<aside>
-
 **Non-selektif**: Memblokir reseptor β1 dan β2 (propranolol, nadolol)
 
 - MOA: Menghambat efek kardiak (β1) dan bronkus/vaskular (β2), menyebabkan penurunan denyut jantung, kontraktilitas, dan bronkokonstriksi
-</aside>
 
 ## ~ Propanolol
 
@@ -372,8 +330,6 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
 ## ~ Nadolol
 
 ## ~ **Timolol**
-
-<aside>
 
 **Dengan aktivitas simpatomimetik intrinsik (ISA)**: Efek beta-blocker parsial
 
@@ -385,7 +341,6 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
 - **Fatigue dan letih**
 - **Disfungsi seksual** (risiko lebih rendah)
 - **Gangguan lipid:** Pengaruh minimal pada kolesterol dan trigliserida
-</aside>
 
 ## ~ **Pindolol**
 
@@ -403,12 +358,9 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
 
 *Selektif beta-1 + ISA*
 
-<aside>
-
 **Dengan efek vasodilator tambahan**
 
 - MOA: Generasi newer yang tidak hanya memblokir reseptor beta, tetapi juga melebarkan pembuluh darah melalui mekanisme lain.
-</aside>
 
 ## ~ **Carvedilol**
 
@@ -424,7 +376,6 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
 
 # 🩸 **Sympatholytics, Penghambat Reseptor Alpha-Adrenergik (Alpha Blockers)**
 
-<aside>
 🔴
 
 **Indikasi Alpha Blocker dalam Hipertensi**
@@ -450,15 +401,10 @@ Beta blocker direkomendasikan untuk pengelolaan hipertensi terutama pada pasien 
     - Menghambat vasokonstriksi dari norepinefrin.
     - Menyebabkan **vasodilasi**.
     - **Menurunkan resistensi pembuluh darah** → Tekanan darah turun.
-</aside>
-
-<aside>
 
 **Alpha-1 Selective Blockers:** Memblokir reseptor alfa-1 di pembuluh darah, prostat, dan kandung kemih.
 
 Mekanisme untuk BPH: Blokade reseptor alpha-1 di leher kandung kemih dan prostat melemaskan otot, melancarkan aliran urin.
-
-</aside>
 
 ## ~ Prazosin
 
@@ -472,11 +418,7 @@ Mekanisme untuk BPH: Blokade reseptor alpha-1 di leher kandung kemih dan prostat
 
 ***BPH** (sangat umum). Hipertensi. Efek samping: hipotensi ortostatik dan retensi cairan.*
 
-<aside>
-
 **Alpha-Adrenoceptor Blocking Agents**: Memblokir reseptor alfa-1 dan alfa-2. Reseptor alfa-2 di terminal saraf presinaptik berperan dalam umpan balik negatif untuk menghambat pelepasan norepinefrin. Blokadennya justru dapat meningkatkan denyut jantung dan curah jantung. **Jarang digunakan untuk hipertensi primer.**
-
-</aside>
 
 ## ~ Phentolamine
 
@@ -488,7 +430,6 @@ Mekanisme untuk BPH: Blokade reseptor alpha-1 di leher kandung kemih dan prostat
 
 # 🩸 **Sympatholytics, Alpha-2 <u>Agonists</u>**
 
-<aside>
 🔴
 
 **Penggunaan Alpha-2 Agonist sangat terbatas, hanya dipertimbangkan bila opsi lain tidak memungkinkan:**
@@ -515,8 +456,6 @@ Risiko hipertensi rebound (*rebound hypertension*) yang berbahaya jika pengobata
 
 Obat-obat ini adalah peninggalan dari era awal pengobatan hipertensi. Mereka digantikan oleh obat-obat yang **lebih baru, lebih aman, dan lebih ditoleransi dengan baik** seperti:
 
-</aside>
-
 ## ~ Methyldopa
 
 ***"Prodrug"** diubah menjadi alpha-methylnorepinephrine di otak yang mengaktivasi reseptor alpha-2. **Digunakan untuk hipertensi pada kehamilan** karena riwayat keamanan panjang. Efek: mengantuk, mulut kering, tes Coombs positif.*
@@ -527,7 +466,6 @@ Obat-obat ini adalah peninggalan dari era awal pengobatan hipertensi. Mereka dig
 
 # 🩸 **Sympatholytics, Agen Adrenergic Neuron–Blocking**
 
-<aside>
 🔴
 
 **Status Penggunaan:** Obat-obat dalam kategori ini sudah hampir tidak pernah digunakan lagi dalam praktik klinis modern (obsolete).
@@ -550,8 +488,6 @@ Obat-obat ini adalah peninggalan dari era awal pengobatan hipertensi. Mereka dig
 - **Kelemahan:** Risiko hipotensi ortostatik
 
 Obat-obat ini adalah peninggalan dari era awal pengobatan hipertensi. Mereka digantikan oleh obat-obat yang **lebih baru, lebih aman, dan lebih ditoleransi dengan baik** seperti:
-
-</aside>
 
 ## ~ Guanethidine
 

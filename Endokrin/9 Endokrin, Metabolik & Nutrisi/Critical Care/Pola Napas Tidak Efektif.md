@@ -27,8 +27,4 @@ C. Edukasi Pasien:
 1. Teknik relaksasi pernapasan
 2. Pentingnya kebutuhan oksigen
 
-<aside>
-
 *Catatan: Contoh kasus di atas sebagai referensi pembelajaran*
-
-</aside>

@@ -1,9 +1,6 @@
 # What Are Rheumatic Diseases?
 
-<aside>
-👉 The English term rheumatism in the current sense has been in use since the late 17th century, as it was believed that **chronic joint pain was caused by excessive flow of rheum which means bodily fluids into a joint**.
-
-</aside>
+The English term rheumatism in the current sense has been in use since the late 17th century, as it was believed that **chronic joint pain was caused by excessive flow of rheum which means bodily fluids into a joint**.
 
 ## **What Are Rheumatic Diseases?**
 

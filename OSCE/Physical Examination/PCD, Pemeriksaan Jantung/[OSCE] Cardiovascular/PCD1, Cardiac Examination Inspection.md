@@ -1,7 +1,5 @@
 # PCD1, Cardiac Examination: Inspection
 
-<aside>
-
 ## 1. Temuan Utama yang Perlu Diperhatikan
 
 | Apical Impulse/PMI | • Lokasi normal: ICS 5, midclavicular line
@@ -14,9 +12,6 @@
 • Bekas operasi sebelumnya |
 | Distensi Vena | • Distensi vena jugularis
 • Vena kolateral yang tampak di dinding dada |
-</aside>
-
-<aside>
 
 ## 2. Teknik Pemeriksaan
 
@@ -30,5 +25,3 @@
     - Catat asimetri/pulsasi abnormal untuk evaluasi palpasi selanjutnya
 
 Ingat: Inspeksi adalah langkah awal yang penting dalam pemeriksaan jantung dan memberikan petunjuk awal adanya kelainan kardiak.
-
-</aside>

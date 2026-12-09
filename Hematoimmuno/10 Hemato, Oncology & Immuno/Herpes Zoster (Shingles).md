@@ -1,9 +1,6 @@
 # Herpes Zoster (Shingles)
 
-<aside>
-💡 **The varicella-zoster virus (VZV) causes shingles, which is also known as herpes zoster.** **Conversely, the [Herpes simplex virus (HSV)](Herpes%20simplex%20virus%20(HSV)%204afd466efe7e43f6b7af8ec3d1c9852e.md) (HSV) causes herpes**.
-
-</aside>
+**The varicella-zoster virus (VZV) causes shingles, which is also known as herpes zoster.** **Conversely, the [Herpes simplex virus (HSV)](Herpes%20simplex%20virus%20(HSV) (HSV) causes herpes**.
 
 **Herpes zoster**, commonly known as shingles, is a viral disease caused by the reactivation of the varicella-zoster virus. This virus remains dormant in the sensory ganglia of the cranial nerve or the dorsal root ganglia after an initial varicella infection, which is commonly known as chickenpox and typically occurs in children. Herpes zoster, on the other hand, usually affects adults or the elderly.
 

@@ -8,25 +8,19 @@ quiz: "Pre-Postest Gagal Jantung"
 
 # Heart Failure
 
-<aside>
-
 **Sematan:**
 
-[Sistolic Heart Failure](Heart%20Failure/Sistolic%20Heart%20Failure%201a90fd6d807780eaad83de8dd0111414.md)
+Sistolic Heart Failure
 
-[Diastolic Heart Failure](Heart%20Failure/Diastolic%20Heart%20Failure%201a90fd6d807780fda7fdf02cf87e826b.md)
+Diastolic Heart Failure
 
-[**Left Ventricular/Heart Failure (LVF, LHF)**](Heart%20Failure/Left%20Ventricular%20Heart%20Failure%20(LVF,%20LHF)%201810fd6d807780f0bddfc24eee61ea20.md)
+[**Left Ventricular/Heart Failure (LVF, LHF)**](Heart%20Failure/Left%20Ventricular%20Heart%20Failure%20(LVF,%20LHF)
 
-[**Right Ventricular/Heart Failure (RVF, RHF)**](Heart%20Failure/Right%20Ventricular%20Heart%20Failure%20(RVF,%20RHF)%201810fd6d807780608ad6d94ef73b6112.md)
+[**Right Ventricular/Heart Failure (RVF, RHF)**](Heart%20Failure/Right%20Ventricular%20Heart%20Failure%20(RVF,%20RHF)
 
-[Acute Heart Failure](Heart%20Failure/Acute%20Heart%20Failure%201a90fd6d80778031826bfba6b63dbee0.md)
+Acute Heart Failure
 
-[Chronic Heart Failure](Heart%20Failure/Chronic%20Heart%20Failure%201a90fd6d8077803a8e7fc6f9f4797e4e.md)
-
-</aside>
-
-<aside>
+Chronic Heart Failure
 
 ## Pendahuluan
 
@@ -38,20 +32,9 @@ Heart Failure adalah:
     - Bukti objektif adanya kongesti paru dan/atau sistemik
 - Kondisi dimana **jantung gagal memompa darah ke seluruh tubuh** secara adekuat sehingga menyebabkan penurunan perfusi jaringan
 
-<aside>
 **Konsep Sederhana:** Jantung yang gagal untuk bekerja (memompa darah ke seluruh tubuh) sehingga kebutuhan di jaringan berkurang
 
-</aside>
-
-</aside>
-
-<aside>
-
 ## Pemeriksaan Penunjang
-
-</aside>
-
-<aside>
 
 ## Anamnesis & Pemeriksaan Fisik
 
@@ -104,8 +87,6 @@ Heart Failure adalah:
 - Oliguria
 - Tekanan nadi sempit
 
-<aside>
-
 ### Kriteria Framingham
 
 ### Kriteria Mayor
@@ -130,23 +111,9 @@ Heart Failure adalah:
 
 Gagal jantung didiagnosis jika terdapat **dua kriteria mayor** atau **satu kriteria mayor dan dua kriteria minor**.
 
-</aside>
-
-</aside>
-
-<aside>
-
 ## Emergensi Dekompensasi Akut
 
-</aside>
-
-<aside>
-
 ## Differential Diagnosis
-
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -164,13 +131,8 @@ Gagal jantung didiagnosis jika terdapat **dua kriteria mayor** atau **satu krite
 
 - Gagal jantung Akut
 - Gagal Jantung Kronis
-</aside>
-
-<aside>
 
 ## Penanganan
-
-</aside>
 
 ---
 

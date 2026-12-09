@@ -15,8 +15,6 @@ quiz: "Pre-Postest Dasar Membaca EKG"
 - ST depresi di V2-V6
 - PR interval: Tidak dapat diinterpretasikan
 
-<aside>
-
 **QRS complex:** 
 
 Durasi 1 kotak kecil
@@ -27,8 +25,6 @@ $$
 
 → Normal *(4 — 12ms)*
 
-</aside>
-
 - Amplitudo 10 mm, Kecepatan 25 mm/s
 - Layak baca:
     - Ada identitas pasien
@@ -36,13 +32,7 @@ $$
     - P wave aVR (-)
     - Tidak ada artefak
 
-<aside>
-
 **Irama:** Waktu antara <u>komplek QRS</u> → Tidak teratur
-
-</aside>
-
-<aside>
 
 **HR:** Dalam 6 detik/30 kotak besar ada 8 <u>komplek QRS</u>
 
@@ -52,17 +42,9 @@ $$
 
 → Normal *(60 — 100dpm)*
 
-</aside>
-
-<aside>
-
 **Axis:** Lead 1 (+) & Lead aVF (+) 
 
 → Normal *(-30° — 90°)*, tidak ada deviasi
-
-</aside>
-
-<aside>
 
 **Kesan:** Atrial Fibrillation (AF) dengan ventricular rate 80x/menit, normoaxis, dengan perubahan ST-T (ST depresi di V2-V6) menunjukkan gambaran strain pattern yang konsisten dengan iskemia miokard. Karakteristik AF ditandai dengan tidak adanya gelombang P yang jelas dan irama QRS yang ireguler. Ventricular rate terkontrol dalam batas normal (80 bpm) menunjukkan respon ventrikel yang adekuat. Perubahan ST-T berupa depresi horizontal/downsloping di V2-V6 (≥0.5mm) mengindikasikan strain pattern yang sering ditemukan pada iskemia subendokardial. Tidak ditemukan tanda-tanda infark miokard akut atau hipertrofi ventrikel.
 
@@ -73,7 +55,6 @@ Dasar interpretasi:
 3. QRS complex duration normal (72ms)
 4. Axis normal berdasarkan lead I dan aVF yang positif
 5. ST depresi di V2-V6 mengindikasikan kemungkinan iskemia miokard
-</aside>
 
 ### Paper 2
 
@@ -82,8 +63,6 @@ Dasar interpretasi:
 - ST depresi di V2-V6
 - PR interval: 12ms
 
-<aside>
-
 **V2 dan V6:**
 
 $$
@@ -91,10 +70,6 @@ V2+V6=23 + 16 = 39
 $$
 
 → Sokolov Lyon *(>35mm)*
-
-</aside>
-
-<aside>
 
 **QRS complex:** 
 
@@ -106,8 +81,6 @@ $$
 
 → Normal *(4 — 12ms)*
 
-</aside>
-
 - Amplitudo 10mm, Kecepatan 25mm/s
 - Layak baca:
     - Ada identitas pasien
@@ -115,13 +88,7 @@ $$
     - P wave aVR (-)
     - Tidak ada artefak
 
-<aside>
-
 **Irama:** Waktu antara <u>komplek QRS</u> → Teratur
-
-</aside>
-
-<aside>
 
 **HR:** R — R ada 4 kotak besar 
 
@@ -131,17 +98,9 @@ $$
 
 → Normal *(60 — 100dpm)*
 
-</aside>
-
-<aside>
-
 **Axis:** Lead 1 (-) & Lead aVF (+) 
 
 → Normal *(90° — 180°)*, RAD
-
-</aside>
-
-<aside>
 
 **Kesan:** Sinus rhythm dengan heart rate 75x/menit, right axis deviation (RAD), dengan kriteria LVH (Sokolov Lyon > 35mm) dan perubahan ST-T (ST depresi di V2-V6) yang menunjukkan kemungkinan iskemia miokard.
 
@@ -153,13 +112,10 @@ Dasar interpretasi:
 4. Right axis deviation berdasarkan lead I negatif dan aVF positif
 5. Kriteria Sokolov Lyon terpenuhi (V2 + V6 = 40mm > 35mm) menunjukkan LVH
 6. ST depresi di V2-V6 mengindikasikan kemungkinan iskemia miokard
-</aside>
 
 ### Paper 3
 
 ![image.png](Tugas%20ECG%20EKG/image%202.png)
-
-<aside>
 
 **V2 dan V6:**
 
@@ -177,10 +133,6 @@ $$
 
 → Sokolov Lyon *(>35mm)*
 
-</aside>
-
-<aside>
-
 **Kesan:** Sinus rhythm dengan heart rate 100x/menit, normal axis, dengan kriteria LVH (Sokolov Lyon >35mm)
 
 Dasar interpretasi:
@@ -190,7 +142,6 @@ Dasar interpretasi:
 3. QRS complex duration normal (4ms)
 4. Normal axis berdasarkan lead I positif dan aVF positif
 5. Kriteria Sokolov Lyon terpenuhi (V2 + V6 = 40mm > 35mm) menunjukkan LVH
-</aside>
 
 - Amplitudo
     - Limb leads 10mm
@@ -206,13 +157,7 @@ Dasar interpretasi:
 - ST depresi tidak ada
 - PR interval: 12ms
 
-<aside>
-
 **Irama:** Waktu antara <u>komplek QRS</u> → Teratur
-
-</aside>
-
-<aside>
 
 **HR:** R — R ada 3 kotak besar 
 
@@ -222,17 +167,9 @@ $$
 
 → Normal *(60 — 100dpm)*
 
-</aside>
-
-<aside>
-
 **Axis:** Lead 1 (+) & Lead aVF (+) 
 
 → Normal *(-30° — 90°)*, tidak ada deviasi
-
-</aside>
-
-<aside>
 
 **QRS complex:** 
 
@@ -243,8 +180,6 @@ $$
 $$
 
 → Normal *(4 — 12ms)*
-
-</aside>
 
 ### Paper 4
 
@@ -252,8 +187,6 @@ $$
 
 - PR interval: 6ms
 
-<aside>
-
 **QRS complex:** 
 
 Horizontal: Durasi 1 kotak kecil
@@ -263,8 +196,6 @@ $$
 $$
 
 → Normal *(4 — 12ms)*
-
-</aside>
 
 - Amplitudo 10mm, Kecepatan 25mm/s
 - Layak baca:
@@ -273,13 +204,7 @@ $$
     - P wave aVR <u>**tidak**</u> (-)
     - Ada artefak
 
-<aside>
-
 **Irama:** Waktu antara <u>komplek QRS</u> → Teratur
-
-</aside>
-
-<aside>
 
 **HR:** R — R ada 3 kotak besar 
 
@@ -289,17 +214,9 @@ $$
 
 → Normal *(60 — 100dpm)*
 
-</aside>
-
-<aside>
-
 **Axis:** Lead 1 (+) & Lead aVF (+) 
 
 → Normal *(-30° — 90°)*, tidak ada deviasi
-
-</aside>
-
-<aside>
 
 **Kesan:** Sinus rhythm dengan heart rate 100x/menit, normal axis, dengan P wave aVR yang tidak negatif
 
@@ -309,13 +226,10 @@ Dasar interpretasi:
 2. Heart rate rata-rata 100 dpm masih dalam batas normal
 3. QRS complex duration normal (4ms)
 4. Normal axis berdasarkan lead I positif dan aVF positif
-</aside>
 
 ### Paper 5
 
 ![image.png](Tugas%20ECG%20EKG/image%204.png)
-
-<aside>
 
 **V2 dan V6:**
 
@@ -333,10 +247,6 @@ $$
 
 → Sokolov Lyon *(>35mm)*
 
-</aside>
-
-<aside>
-
 **Kesan:** Irama sinus dengan detak jantung 120x/menit (takikardi), left axis deviation (LAD), dengan tanda LVH (Sokolov Lyon >35mm) dan perubahan ST-T (ST depresi di V5-V6)
 
 **Interpretasi Lengkap:**
@@ -347,7 +257,6 @@ $$
 4. Left axis deviation berdasarkan lead I positif dan aVF negatif
 5. Kriteria Sokolov Lyon terpenuhi (V2 + V6 = 76mm > 35mm) menunjukkan LVH
 6. Terdapat ST depresi di V5-V6 yang mengindikasikan perubahan ST-T
-</aside>
 
 - Amplitudo
     - Limb leads
@@ -365,13 +274,7 @@ $$
 - ST depresi V5-V6
 - PR interval: 8ms
 
-<aside>
-
 **Irama:** Waktu antara <u>komplek QRS</u> → Teratur
-
-</aside>
-
-<aside>
 
 **HR:** R — R ada 3 kotak besar 
 
@@ -381,17 +284,9 @@ $$
 
 → Takikardi *(>100dpm)*
 
-</aside>
-
-<aside>
-
 **Axis:** Lead 1 (+) & Lead aVF (-) 
 
 → Normal *(-30° — -90°)*, LAD
-
-</aside>
-
-<aside>
 
 **QRS complex:** 
 
@@ -402,8 +297,6 @@ $$
 $$
 
 → Normal *(4 — 12ms)*
-
-</aside>
 
 ---
 

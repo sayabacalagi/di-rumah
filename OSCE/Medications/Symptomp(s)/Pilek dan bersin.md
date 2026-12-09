@@ -2,11 +2,7 @@
 
 # 🪀 **Alpha-Adrenergic Agonist**
 
-<aside>
-
 Dekongestan Alpha-Adrenergic Agonist adalah sympathomimetic amines yang menyerupai efek adrenalin. Mereka **menyempitkan pembuluh darah** pada selaput hidung bengkak akibat peradangan, mengurangi aliran darah dan **membuka hidung tersumbat**. Pseudoephedrine lebih kuat dan bekerja sistemik di seluruh tubuh, sementara Phenylephrine kurang efektif dan biasanya digunakan sebagai semprotan hidung untuk efek lokal.
-
-</aside>
 
 ## ~ **Pseudoephedrine**
 
@@ -33,21 +29,13 @@ Dekongestan Alpha-Adrenergic Agonist adalah sympathomimetic amines yang menyerup
 
 # 🪀 Antihistamine H1
 
-<aside>
-
 Antihistamin generasi pertama bekerja dengan cara menghambat reseptor H1 secara **non-selektif**, baik di perifer maupun **sistem saraf pusat**. Obat ini dapat melewati sawar darah otak, sehingga menimbulkan **sedasi** yang kuat. Meskipun **lebih efektif** untuk meredakan pilek dan bersin, obat ini juga memiliki efek **antikolinergik** yang mengeringkan ingus dan menyebabkan kantuk, namun **tidak langsung mengatasi batuk**.
-
-</aside>
 
 ## ~ Chlorpheniramine Maleat (CTM)
 
 ## ~ Diphenhydramine
 
-<aside>
-
 Antihistamin generasi kedua memiliki efek sedasi minimal karena selektif menghambat **reseptor H1 perifer**. Sulit menembus **Blood-Brain Barrier (BBB)**, obat ini dirancang untuk memblokir reseptor H1 **tanpa** efek antikolinergik. Bersifat "non-drowsy" dan efektif untuk gejala pilek akibat rhinitis alergi.
-
-</aside>
 
 ## ~ Cetrizine DA = DD/4
 

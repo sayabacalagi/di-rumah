@@ -1,20 +1,12 @@
 # Morse Fall Scale (MFS)
 
-<aside>
-
 “Menilai risiko jatuh pada lansia.”
-
-</aside>
-
-<aside>
 
 **Nama Lansia:**
 
 **Umur:**
 
 **Tanggal:**
-
-</aside>
 
 | NO | PENGKAJIAN | SKALA |
 | --- | --- | --- |

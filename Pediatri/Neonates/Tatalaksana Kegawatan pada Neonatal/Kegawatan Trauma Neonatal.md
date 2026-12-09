@@ -46,12 +46,7 @@ D: Tingkat kesadaran bayi, jika kejang lakukan pemberian obat kejang
 E: Stabilisasi suhu
 F: Keseimbangan cairan |
 
-<aside>
-👉
-
-Refer: [Station 1, Emergensi Trauma: Jadwal dan Informasi Modul](https://app.notion.com/p/Station-1-Emergensi-Trauma-Jadwal-dan-Informasi-Modul-cafe9b2db55144c4b7f4f155fe9192db?pvs=21) 
-
-</aside>
+Refer: Station 1, Emergensi Trauma: Jadwal dan Informasi Modul
 
 ---
 

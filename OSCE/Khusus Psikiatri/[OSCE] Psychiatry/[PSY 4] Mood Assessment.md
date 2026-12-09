@@ -2,10 +2,7 @@
 
 **Definition:** Mood is the pervasive and sustained emotion that colors a person's perception of the world. It differs from affect, which is more transient.
 
-<aside>
 Analogy: Affect is to mood as weather is to climate.
-
-</aside>
 
 ## Assessing Mood
 
@@ -44,10 +41,7 @@ If depression is suspected, evaluate its severity and suicide risk with the foll
 - Have you thought about how or when you would try to kill yourself? Do you have a plan?
 - What do you expect is going to happen after you die?
 
-<aside>
 Important: It is your responsibility to ask directly about suicidal thoughts. This may be the only way to uncover suicidal ideation and plans that require immediate intervention and treatment.
-
-</aside>
 
 Note: Studies show that asking at-risk individuals if they are suicidal does not increase suicides or suicidal thoughts.
 

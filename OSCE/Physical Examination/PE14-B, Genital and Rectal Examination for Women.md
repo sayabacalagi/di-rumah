@@ -1,7 +1,5 @@
 # PE14-B, Genital and Rectal Examination for Women
 
-<aside>
-
 ### A. Tahapan Pemeriksaan
 
 1. Pemeriksaan Eksternal
@@ -12,9 +10,6 @@
     - Ambil sampel Pap smear
     - Palpasi uterus dan adneksa secara bimanual
 3. Pemeriksaan Rektal (jika diindikasikan)
-</aside>
-
-<aside>
 
 ### B. Posisi dan Teknis
 
@@ -25,11 +20,7 @@ Posisi Pasien: **Terlentang dengan posisi litotomi** (hal. 119)
 | Pemeriksaan spekulu | Duduk |
 | Pemeriksaan bimanual (uterus, adneksa, rektum) | Berdiri |
 
-<aside>
 Catatan Penting:
 
 - Lakukan pemeriksaan sesuai urutan di atas untuk efisiensi optimal
 - Utamakan kenyamanan pasien selama prosedur
-</aside>
-
-</aside>

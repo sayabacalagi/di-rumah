@@ -34,9 +34,6 @@ H --> |Left-sided| J["Increases with expiration"]
 
 ### Example of a Fully Described Murmur
 
-<aside>
 "Medium-pitched, grade 2/4, blowing decrescendo diastolic murmur, best heard in the fourth left intercostal space, with radiation to the apex" (aortic regurgitation)
-
-</aside>
 
 This example demonstrates how all components come together to provide a comprehensive description of a murmur, aiding in accurate diagnosis and classification.

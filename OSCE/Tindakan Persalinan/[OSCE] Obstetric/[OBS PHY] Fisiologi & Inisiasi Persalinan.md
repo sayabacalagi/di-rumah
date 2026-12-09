@@ -33,13 +33,9 @@ Dua proses penting yang terjadi:
 | Pelunakan serviks | • Berfungsi sebagai barrier terhadap infeksi
 • Menginduksi perubahan matriks ekstraselular |
 
-<aside>
-
 ### Fase Quiescence Rahim
 
-Fase quiescence rahim, juga dikenal sebagai fase tenang, adalah periode penting selama kehamilan di mana rahim tetap dalam keadaan relaksasi. 
-
-</aside>
+Fase quiescence rahim, juga dikenal sebagai fase tenang, adalah periode penting selama kehamilan di mana rahim tetap dalam keadaan relaksasi.
 
 ```mermaid
 graph TD

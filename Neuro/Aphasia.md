@@ -1,9 +1,6 @@
 # Aphasia
 
-<aside>
-💡 **Aphasia - Inability to Speak**
-
-</aside>
+**Aphasia - Inability to Speak**
 
 ### Classification:
 

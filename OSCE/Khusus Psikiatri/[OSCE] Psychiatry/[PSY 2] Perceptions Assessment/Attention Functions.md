@@ -23,10 +23,7 @@ Tips for choosing digits:
 
 Normal performance: At least five digits forward and four backward
 
-<aside>
 Causes of poor performance: delirium, dementia, intellectual disability, and performance anxiety
-
-</aside>
 
 ### 2. Serial 7s
 
@@ -36,10 +33,7 @@ Normal performance: Complete in 1½ minutes with fewer than four errors
 
 Alternative: If patient struggles, try 3s or counting backward
 
-<aside>
 Factors affecting performance: delirium, late-stage dementia, intellectual disability, anxiety, depression, educational level
-
-</aside>
 
 ### 3. Spelling Backward
 

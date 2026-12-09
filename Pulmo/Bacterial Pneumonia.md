@@ -1,16 +1,10 @@
 # Bacterial Pneumonia
 
-<aside>
-
 **Sematan:**
 
-[Pneumonia Komunitas (CAP)](Bacterial%20Pneumonia/Pneumonia%20Komunitas%20(CAP)%2017d0fd6d807780b8944cc7b42b0c619a.md)
+[Pneumonia Komunitas (CAP)](Bacterial%20Pneumonia/Pneumonia%20Komunitas%20(CAP)
 
-[Pneumonia Nosokomial (HAP, HCAP)](Bacterial%20Pneumonia/Pneumonia%20Nosokomial%20(HAP,%20HCAP)%2017d0fd6d807780f2b3b1d093951c0d46.md)
-
-</aside>
-
-<aside>
+[Pneumonia Nosokomial (HAP, HCAP)](Bacterial%20Pneumonia/Pneumonia%20Nosokomial%20(HAP,%20HCAP)
 
 ## Pendahuluan
 
@@ -45,9 +39,6 @@ Pneumonia bakterial adalah inflamasi (peradangan) pada paru-paru yang disebabkan
 | Jamur | • Candida
 • Aspergillus | Umumnya pada imunokompromis |
 | Parasit | • Pneumocystis | Terutama pada pasien HIV/AIDS |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -141,10 +132,6 @@ Pencitraan diagnostik sangat penting dalam evaluasi pneumonia, dengan foto rontg
 
 Bronchoalveolar lavage dilakukan pada pasien yang terintubasi untuk mendapatkan sampel kultur.
 
-</aside>
-
-<aside>
-
 ## Penanganan
 
 Setelah diagnosis pneumonia ditegakkan, langkah awal penanganan melibatkan penilaian risiko untuk menentukan apakah pasien membutuhkan rawat jalan atau rawat inap. Pada semua kasus pneumonia bakterial berat, terapi empiris harus segera dimulai untuk mencegah sepsis yang dapat menyebabkan perawatan ICU dan kematian.
@@ -195,8 +182,6 @@ Setelah diagnosis pneumonia ditegakkan, langkah awal penanganan melibatkan penil
 - Terapi kombinasi dapat meningkatkan survival pada CAP dengan syok
 - Durasi antibiotik 5 hari cukup untuk kasus tanpa komplikasi (sesuai pedoman IDSA/ATS)
 
-<aside>
-
 Penggunaan kortikosteroid pada pneumonia bakterial masih kontroversial. Berikut beberapa pertimbangan penggunaannya:
 
 | Indikasi | Manfaat |
@@ -204,7 +189,6 @@ Penggunaan kortikosteroid pada pneumonia bakterial masih kontroversial. Berikut 
 | Hipotensi persisten dengan dugaan insufisiensi adrenal | Dapat dipertimbangkan penggunaan kortikosteroid |
 | Pasien ICU dengan CAP berat (dalam 24 jam pertama) | • Mencegah progresi ke ventilasi mekanik
 • Menurunkan mortalitas dalam 28 hari |
-</aside>
 
 ### Terapi tambahan lainnya
 
@@ -240,9 +224,6 @@ Tindakan pendukung lain yang terbukti efektif:
 - Dukungan ventilasi mekanik bila ada gagal napas akut
 - Nutrisi yang optimal
 - Mobilisasi bertahap
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -318,9 +299,6 @@ Tindakan pendukung lain yang terbukti efektif:
 • Sesak progresif | • Ronki halus
 • Hipoksemia
 • Takipnea |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -332,8 +310,6 @@ National Institutes of Health (NIH) membagi pneumonia menjadi beberapa kategori 
 | Pneumonia Nosokomial (HAP) | Infeksi yang didapat dari lingkungan rumah sakit |
 | Pneumonia Atipikal | Infeksi yang disebabkan patogen khusus |
 
-<aside>
-
 ### Perubahan Klasifikasi HCAP
 
 Catatan: HCAP (Healthcare-Associated Pneumonia) sekarang tidak lagi digunakan dalam pedoman Amerika karena tidak ada perbedaan mikrobiologis yang signifikan dengan CAP.
@@ -344,7 +320,6 @@ Catatan: HCAP (Healthcare-Associated Pneumonia) sekarang tidak lagi digunakan da
 | Pneumonia dari unit dialisis | Pasien yang menjalani hemodialisis rutin |
 | Pneumonia dari panti lansia | Penghuni panti jompo/wreda |
 | Pneumonia terkait ventilator (VAP) | Pasien dengan ventilator mekanik |
-</aside>
 
 | Jenis | Definisi |
 | --- | --- |
@@ -380,9 +355,6 @@ Catatan: HCAP (Healthcare-Associated Pneumonia) sekarang tidak lagi digunakan da
 | --- | --- |
 | *Mycobacterium tuberculosis* | Imunokompromis, malnutrisi |
 | *Nocardia*species | Transplantasi organ, terapi steroid |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -569,4 +541,3 @@ Pada kasus berat, pasien dapat mengalami sepsis atau gagal organ multipel.
 | Bullous myringitis | *Mycoplasma*species |
 | Skrofula dan deformitas tulang belakang | Tuberkulosis |
 | Osteomielitis dengan pneumonia lobus bawah | Aktinomikosis |
-</aside>

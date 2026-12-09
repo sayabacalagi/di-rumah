@@ -60,11 +60,7 @@ The palpation and chest expansion assessment are crucial steps in evaluating lun
 
 ![Screenshot 2024-09-24 at 21.34.52.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.34.52.png)
 
-<aside>
-
 *Example:* This movement is sometimes called *lung excursion*.
-
-</aside>
 
 ```mermaid
 flowchart TD
@@ -133,8 +129,6 @@ Auscultation is the most important technique for assessing air flow. It involves
 - Identifying adventitious (added) sounds
 - Assessing transmitted voice sounds
 
-<aside>
-
 Key points:
 
 - Use the diaphragm of the stethoscope
@@ -145,5 +139,3 @@ Key points:
 - Assess transmitted voice sounds (egophony, bronchophony, pectoriloquy) if abnormalities are suspected
 
 Remember to maintain the original examples and figures as referenced in the text.
-
-</aside>

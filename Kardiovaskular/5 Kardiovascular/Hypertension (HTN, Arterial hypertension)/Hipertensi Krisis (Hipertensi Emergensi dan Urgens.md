@@ -1,7 +1,5 @@
 # Hipertensi Krisis (Hipertensi Emergensi dan Urgensi)
 
-<aside>
-
 ## KASUS
 
 Seorang pria berusia 53 tahun dengan riwayat hipertensi yang panjang telah diobati dengan beberapa macam obat. Pasien juga memiliki riwayat kepatuhan yang buruk terhadap pengobatan. Saat ini dia dilaporkan mengonsumsi Maxzide-25 mg (triamteren 37,5 mg dan hidroklorotiazid 25 mg/hari); Bertek Pharmaceuticals, Research Triangle Park, NY, dan atenolol 50 mg dua kali sehari, dengan tekanan darah yang berkisar antara 160-175/90-100 mmHg. Penghambat enzim pengubah angiotensin baru-baru ini diresepkan, tetapi resep tersebut tidak ditebus.
@@ -10,13 +8,7 @@ Pada kunjungan terakhir ke dokter, elektrokardiogram menunjukkan bukti hipertrof
 
 Dalam 3 minggu terakhir, pasien mengalami sesak napas progresif saat beraktivitas dan edema kaki sedang; akhirnya dia datang ke IGD setempat dalam keadaan edema paru.
 
-<aside>
-
 Pertanyaan: Apakah pasien ini mengalami urgensi hipertensi atau emergensi hipertensi?
-
-</aside>
-
-</aside>
 
 ## DEFINISI KRISIS HIPERTENSI
 
@@ -41,11 +33,7 @@ Hipertensi krisis dibagi menjadi dua kategori utama:
 - Sakit kepala parah
 - Sesak napas tanpa edema paru
 
-<aside>
-
 Catatan: Perbedaan utama terletak pada ada tidaknya kerusakan organ target yang progresif dan urgensi penanganan.
-
-</aside>
 
 ## PREVALENSI KRISIS HIPERTENSI DI INDONESIA
 
@@ -58,10 +46,7 @@ Berdasarkan data RISKESDAS 2018 dan estimasi global:
 | Kasus hipertensi terkontrol | 8,8% |
 | Estimasi kasus krisis hipertensi | 0,3-1,3% dari penderita hipertensi |
 
-<aside>
 Catatan: Data spesifik mengenai krisis hipertensi di Indonesia masih terbatas. Angka di atas merupakan estimasi berdasarkan studi RISKESDAS 2018 dan ekstrapolasi data global.
-
-</aside>
 
 ## TUJUH KOMPLIKASI UTAMA KRISIS HIPERTENSI
 
@@ -75,12 +60,9 @@ Catatan: Data spesifik mengenai krisis hipertensi di Indonesia masih terbatas. A
 | 6. Eklampsia | 4,5% |
 | 7. Diseksi aorta akut | 2% |
 
-<aside>
 Penting: Diagnosis hipertensi emergensi lebih bergantung pada kondisi klinis pasien, bukan hanya tingkat tekanan darah absolut.
 
 Contoh Kasus: Seorang pasien didiagnosis hipertensi emergensi meskipun tekanan darahnya tidak terlalu tinggi, karena mengalami penurunan fungsi ventrikel kiri yang signifikan dan gagal jantung kongestif yang jelas secara klinis.
-
-</aside>
 
 ## PENILAIAN AWAL DAN ANAMNESIS
 
@@ -147,11 +129,7 @@ Algoritma terlampir (Tabel II) dapat membantu klinisi mengidentifikasi pasien ya
 | Terapi | Observasi 1-3 jam, mulai/lanjutkan obat, tingkatkan dosis agen yang tidak adekuat | Observasi 3-6 jam, turunkan TD dengan agen oral kerja singkat, sesuaikan terapi saat ini | Tes lab awal, jalur IV, pantau TD, dapat memulai terapi parenteral di UGD |
 | Rencana | Atur tindak lanjut <72 jam, jika belum ada evaluasi sebelumnya, jadwalkan janji | Atur evaluasi tindak lanjut <24 jam | Segera masuk unit perawatan intensif, obati hingga TD sasaran awal, studi diagnostik tambahan |
 
-<aside>
-
 **Gunakan istilah "tekanan darah tidak terkontrol" daripada "hipertensi urgensi"**
-
-</aside>
 
 ## PENANGANAN AWAL EMERGENSI HIPERTENSI
 
@@ -175,13 +153,7 @@ Pada hipertensi berat, rentang autoregulasi bergeser ke atas sehingga level TD y
 | Alternatif penurunan tekanan arteri rata-rata | 110-115 mmHg dalam 30-60 menit pertama |
 | Penurunan selanjutnya | Bertahap menuju TD normal dalam 24 jam berikutnya |
 
-<aside>
-
 Perhatian: Penurunan TD yang terlalu cepat dapat menyebabkan gangguan fungsi ginjal, kejadian iskemik jantung atau otak, oklusi arteri retina, dan kebutaan akut.
-
-</aside>
-
-<aside>
 
 ### Pengecualian: Pasien dengan Stroke Iskemik
 
@@ -189,7 +161,6 @@ Perhatian: Penurunan TD yang terlalu cepat dapat menyebabkan gangguan fungsi gin
 - Tidak ada bukti jelas dari uji klinis yang mendukung penggunaan antihipertensi selama stroke akut
 - Pengobatan antihipertensi dapat mempengaruhi autoregulasi serebral secara negatif
 - Hipertensi terkait stroke iskemik akut biasanya menurun spontan ke level pra-stroke dalam beberapa hari
-</aside>
 
 ## SEBERAPA "URGEN" HIPERTENSI URGENSI?
 
@@ -207,11 +178,7 @@ Hipertensi urgensi didefinisikan sebagai peningkatan TD yang parah, sering denga
 - Pastikan tindak lanjut terkonfirmasi untuk pengamatan rawat jalan
 - Tangani secara efisien dan hemat biaya di lingkungan rawat jalan
 
-<aside>
-
 Catatan: Pasien yang dipulangkan tanpa tindak lanjut terkonfirmasi atau yang tetap tidak patuh berisiko kembali ke UGD dalam beberapa minggu, dan beberapa dapat berkembang menjadi emergensi hipertensi jika tidak ditangani dengan tepat.
-
-</aside>
 
 ## AGEN PARENTERAL UNTUK EMERGENSI HIPERTENSI
 
@@ -300,6 +267,6 @@ Pasien yang datang ke UGD atau klinik dengan hipertensi tidak terkontrol memerlu
 
 **Sematan:**
 
-[Hipertensi Urgensi](Hipertensi%20Krisis%20(Hipertensi%20Emergensi%20dan%20Urgens/Hipertensi%20Urgensi%2012d0fd6d807780519a1cc0c9d17be20c.md)
+Hipertensi Urgensi
 
-[Hipertensi Emergensi](Hipertensi%20Krisis%20(Hipertensi%20Emergensi%20dan%20Urgens/Hipertensi%20Emergensi%2012d0fd6d8077805d9c47ed41e86fcc05.md)
+Hipertensi Emergensi

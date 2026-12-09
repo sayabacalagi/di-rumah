@@ -21,20 +21,14 @@ In Indonesia, the drugs are generally classified into 4 groups, which are:
 1. **Over-the-Counter Drugs - Obat bebas**
 Over-the-counter drugs, or OTC, are marked with a circular green logo with black edges.
     
-    <aside>
-    👉 As the name suggests, these drugs are sold over the counter and can be purchased at pharmacies, supermarkets, and drugstores **without a doctor's prescription.**
-    
-    </aside>
+    As the name suggests, these drugs are sold over the counter and can be purchased at pharmacies, supermarkets, and drugstores **without a doctor's prescription.**
     
     OTC drugs are typically used to alleviate medical conditions with mild symptoms, such as common cold, gastritis, and others. Over-the-counter drugs usually contain relatively safe ingredients with a low risk of side effects. However, these drugs still need to be consumed according to the instructions on the packaging, as they can cause health problems if used improperly. 
     
 2. **Limited Over-the-Counter Drugs - Obat bebas terbatas**
 Limited over-the-counter drugs are marked with a circular blue logo with black edges. 
     
-    <aside>
-    👉 Essentially, these drugs are a type of prescription drug that can still be obtained without a doctor's prescription in certain quantities. Nevertheless, there are specific **warnings on their packaging.**
-    
-    </aside>
+    Essentially, these drugs are a type of prescription drug that can still be obtained without a doctor's prescription in certain quantities. Nevertheless, there are specific **warnings on their packaging.**
     
     Limited over-the-counter drug packaging always includes special warning signs, which are rectangular in shape and black in color with white instructions. Instructions on the warning signs of limited over-the-counter drugs are divided into 6 types, namely:
     
@@ -47,18 +41,15 @@ Limited over-the-counter drugs are marked with a circular blue logo with black e
     
     Some examples of limited over-the-counter drug categories include:
     
-    - [‣](https://app.notion.com/p/c19882dacd71414c8baca210d7b8fba5?pvs=21)
-    - [Mebendazole](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Tubulin%20Modulators/Mebendazole%20de6cd4e710654842b7d437bb39e90f2d.md)
-    - [‣](https://app.notion.com/p/c4e8010ba3294bb6a1fe5c04f91dba0e?pvs=21)
+    - 
+    - [Mebendazole](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Tubulin%20Modulators/Mebendazole
+    - 
     - Terbinafine
     - Dextromethorphan
 3. **Prescription Drugs and Psychotropics - Obat keras**
 Prescription drugs are indicated by a red circle with black edges and the letter K in the middle that is touching the edges. 
     
-    <aside>
-    👉 This type of drug cannot be obtained carelessly and **can only be purchased with a doctor's prescription** to avoid the risk of drug abuse or worsening conditions due to the side effects.
-    
-    </aside>
+    This type of drug cannot be obtained carelessly and **can only be purchased with a doctor's prescription** to avoid the risk of drug abuse or worsening conditions due to the side effects.
     
     Drugs that fall into the prescription category include:
     
@@ -69,19 +60,16 @@ Prescription drugs are indicated by a red circle with black edges and the letter
     
     Some examples of drugs in this category are:
     
-    - [**Amoxicillin (A*moksisilin)***](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/%CE%B2-lactams%20(Beta-lactams,%20Bacterial%20Cell%20Wall%20synth/Amoxicillin%20(Amoksisilin)%2079be5d7a8b70455797666ae5881e23e9.md)
-    - [‣](https://app.notion.com/p/d3164958697549a7acafcb32637d4ee2?pvs=21)
-    - [‣](https://app.notion.com/p/1c4df396ba6b444e939176a2ea968f44?pvs=21)
+    - [**Amoxicillin (A*moksisilin)***](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/%CE%B2-lactams%20(Beta-lactams,%20Bacterial%20Cell%20Wall%20synth/Amoxicillin%20(Amoksisilin)
+    - 
+    - 
     
     Psychotropics are a type of prescription drug that is a substance or medication affecting the central nervous system or decreasing brain activity, causing behavioral changes and accompanied by hallucinations, illusions, mood changes, and disturbances in thinking. These drugs also have stimulating effects on their users.
     
-    <aside>
-    👉 The use of psychotropic drugs is **closely monitored** because they can cause drug dependence in users.
-    
-    </aside>
+    The use of psychotropic drugs is **closely monitored** because they can cause drug dependence in users.
     
     - Examples of psychotropic drugs include:
-        - [Phenobarbital](../Symptomp(s)/Antikonvulsan%20Antiparkinson/Barbiturat/Phenobarbital%2028aad0c5836e4465b0c2b48fdb05a87e.md)
+        - [Phenobarbital](../Symptomp(s)/Antikonvulsan%20Antiparkinson/Barbiturat/Phenobarbital
         - 
 4. **Narcotic Drugs**
 The next drug classification is narcotics. These drugs have a circular logo in red with a symbol resembling a plus sign in the middle.
@@ -94,10 +82,7 @@ The next drug classification is narcotics. These drugs have a circular logo in r
     - Morphine
     - Tramadol
     
-    <aside>
-    👉 These types of drugs can only be obtained with a doctor's prescription, along with the doctor's signature and practice license number.
-    
-    </aside>
+    These types of drugs can only be obtained with a doctor's prescription, along with the doctor's signature and practice license number.
     
     Patients also cannot redeem narcotic drugs using a copy of the prescription. Similar to psychotropic drugs, narcotic drugs cannot be consumed carelessly as they can lead to drug abuse and dependency.
     
@@ -115,7 +100,7 @@ Satuan dosis (kekuatan) obat dinyatakan dalam:
 
 | Obat | Bentuk Sediaan | Kekuatan |
 | --- | --- | --- |
-| [**Amoxicillin (A*moksisilin)***](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/%CE%B2-lactams%20(Beta-lactams,%20Bacterial%20Cell%20Wall%20synth/Amoxicillin%20(Amoksisilin)%2079be5d7a8b70455797666ae5881e23e9.md)  | Tablet/Kaplet/Kapsul | 250 mg, 500 mg |
+| [**Amoxicillin (A*moksisilin)***](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/%CE%B2-lactams%20(Beta-lactams,%20Bacterial%20Cell%20Wall%20synth/Amoxicillin%20(Amoksisilin)  | Tablet/Kaplet/Kapsul | 250 mg, 500 mg |
 |  | Sirup | 125 mg/5 ml |
 |  | Injeksi | 1 gr/5 ml |
 
@@ -147,11 +132,11 @@ Jenis cara pemberian obat:
 
 | Obat | Bentuk Sediaan | Kekuatan |
 | --- | --- | --- |
-| [**Amoxicillin (A*moksisilin)***](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/%CE%B2-lactams%20(Beta-lactams,%20Bacterial%20Cell%20Wall%20synth/Amoxicillin%20(Amoksisilin)%2079be5d7a8b70455797666ae5881e23e9.md)  | Tablet/Kaplet/Kapsul | 250 mg, 500 mg |
+| [**Amoxicillin (A*moksisilin)***](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/%CE%B2-lactams%20(Beta-lactams,%20Bacterial%20Cell%20Wall%20synth/Amoxicillin%20(Amoksisilin)  | Tablet/Kaplet/Kapsul | 250 mg, 500 mg |
 |  | Sirup | 125 mg/5 ml |
 |  | Injeksi | 1 gr/5 ml |
-| [‣](https://app.notion.com/p/ab1d7c62814248aa87e12407c1080ee5?pvs=21)  | Injeksi | 100 IU/ml |
-| [‣](https://app.notion.com/p/f214082d53f04205a2b1de22ad344d22?pvs=21)  | Aerosol | 100µ/semprot |
+|   | Injeksi | 100 IU/ml |
+|   | Aerosol | 100µ/semprot |
 
 ## Blanko Resep & Elemen Resep
 
@@ -239,11 +224,11 @@ R/ & dispensing error dapat menyebabkan AE!! (halusinasi, letargi, kejang, hingg
 
 ### Hindari Singkatan
 
-- Beberapa sudah ada yang resmi [Isoniazid (INH)](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Antitubercular%20Agents/Isoniazid%20(INH)%209c8a9fdfaaca4b2fa195d6dd8bb2fa2a.md), [‣](https://app.notion.com/p/c19882dacd71414c8baca210d7b8fba5?pvs=21), [‣](https://app.notion.com/p/a397a1ab094a42dab1e8bf2ba9197c08?pvs=21)
+- Beberapa sudah ada yang resmi [Isoniazid (INH)](../Symptomp(s)/Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Antitubercular%20Agents/Isoniazid%20(INH), , 
 - Namun, bisa keliru/salah baca
 - Contoh:
-    - [‣](https://app.notion.com/p/a397a1ab094a42dab1e8bf2ba9197c08?pvs=21) atau [‣](https://app.notion.com/p/2ab0061026ea488794052b1cf503a01c?pvs=21)
-    - [**Magnesium Sulphate (MgSO4)**](../Symptomp(s)/Antikonvulsan%20Antiparkinson/Calcium%20Channel%20Blockers/Magnesium%20Sulphate%20(MgSO4)%203e1418d8c4514b2d9bbf3387e1036b60.md) atau [‣](https://app.notion.com/p/388bde7192f04e1286de99c1ae9b6b38?pvs=21)
+    -  atau 
+    - [**Magnesium Sulphate (MgSO4)**](../Symptomp(s)/Antikonvulsan%20Antiparkinson/Calcium%20Channel%20Blockers/Magnesium%20Sulphate%20(MgSO4) atau 
 
 Mirip namun sangat berbeda efeknya
 
@@ -253,13 +238,13 @@ Utamakan keamanan!!
 
 Ada yang berbeda-beda
 
-Contoh [‣](https://app.notion.com/p/4279caf3bf4542a79c421e6583c68f02?pvs=21):
+Contoh :
 
 - Kekuatan: 12.5, 25 dan 50 mg
 - Hanya tablet → p.o (Tidak ada injeksi)
 - Jika tidak ditulis: diberikan kekuatan terkecil
 
-Contoh [‣](https://app.notion.com/p/bdc5a4df729949f38870bb5cf90e6bbe?pvs=21):
+Contoh :
 
 - Kekuatan: 5, 10 dan 20mg (?)
 - Tersedia tablet dan injeksi
@@ -283,10 +268,7 @@ Bentuk dan jumlah obat:
     - Krim – ditulis cream
 - Jumlah obat (nomor Roman(umumnya)/Arabik)
     
-    <aside>
-    👉 Numero = lama terapi x frekuensi/hari
-    
-    </aside>
+    Numero = lama terapi x frekuensi/hari
     
     - XV atau 15
     - C atau 100

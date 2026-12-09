@@ -1,3 +1,11 @@
+---
+title: "Urinary Tract Infection (UTI / ISK)"
+authors:
+- "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Urinary Tract Infection (UTI, ISK)"
+---
+
 # Urinary Tract Infection (UTI, ISK)
 
 | Aspect | Uncomplicated UTI | Complicated UTI |

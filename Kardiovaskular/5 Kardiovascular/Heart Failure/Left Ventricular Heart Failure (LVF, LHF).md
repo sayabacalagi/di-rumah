@@ -1,7 +1,5 @@
 # Left Ventricular/Heart Failure (LVF, LHF)
 
-<aside>
-
 ## Pendahuluan
 
 Jantung memiliki struktur berlapis yang terdiri dari:
@@ -25,9 +23,6 @@ Klasifikasi Gagal Ventrikel Kiri berdasarkan Ejection Fraction (EF):
 | HFpEF (Heart Failure with preserved EF) | >50% |
 | HFmrEF (Heart Failure with mid-range EF) | 41-49% |
 | HFrEF (Heart Failure with reduced EF) | <40% |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -51,9 +46,6 @@ Diagnosis gagal jantung bersifat klinis, namun beberapa pemeriksaan penunjang di
 | Angiografi Koroner | Diindikasikan pada:
 • Pasien dengan gejala angina
 • Gejala gagal jantung yang memburuk |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -84,9 +76,6 @@ Temuan pada pemeriksaan fisik meliputi:
 - Tanda Dekompensasi Berat:
     - Tekanan darah rendah
     - Denyut jantung cepat
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -108,9 +97,6 @@ Temuan pada pemeriksaan fisik meliputi:
 • DVT: Homan's sign positif
 • Sirosis: spider nevi
 • Nefrotik: hipertensi, edema pitting |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -143,4 +129,3 @@ Pasien harus diedukasi mengenai pentingnya modifikasi gaya hidup untuk meningkat
 - Indikasi alat bantu:
     - EF < 35% dengan gejala berat: pertimbangkan ICD atau CRT (tergantung lebar QRS)
     - Kasus lanjut: LVAD, infus inotropik kontinyu (dobutamine/milrinone), transplantasi jantung
-</aside>

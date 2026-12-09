@@ -11,8 +11,6 @@ Berikut adalah struktur anatomi yang dapat menyebabkan mata merah:
 |  | Bilik mata anterior (CoA) |
 |  | Uvea (iris, badan silier) |
 
-<aside>
-
 ### **Mata Merah dengan Visus Normal (6/6)**
 
 Kelopak Mata:
@@ -52,7 +50,6 @@ Vitreus:
 Lainnya:
 
 - Glaukoma akut sudut tertutup
-</aside>
 
 ## Mekanisme:
 

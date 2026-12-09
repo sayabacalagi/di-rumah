@@ -8,8 +8,6 @@ quiz: "Pre-Postest Kateterisasi Urin"
 
 # Uremia [↑Ureum, Urin]
 
-<aside>
-
 ## Pendahuluan
 
 **Uremia** adalah kondisi klinis yang terkait dengan penurunan fungsi ginjal. Istilah ini secara harfiah berarti <u>"urin dalam darah".</u>
@@ -27,9 +25,6 @@ quiz: "Pre-Postest Kateterisasi Urin"
 | --- | --- |
 | Penyakit ginjal kronis | Cedera ginjal akut |
 | Penyakit ginjal stadium akhir | Kerusakan ginjal mendadak |
-</aside>
-
-<aside>
 
 ### Penanganan
 
@@ -39,9 +34,6 @@ Penting untuk:
 - Inisiasi terapi pengganti ginjal tepat waktu
 - Rujukan transplantasi jika diperlukan
 - Pemantauan rutin untuk mencegah komplikasi
-</aside>
-
-<aside>
 
 ### Toksin Uremik
 
@@ -56,9 +48,6 @@ Contoh toksin uremik:
 - Homosistein
 - Asam urat
 - β-2 mikroglobulin
-</aside>
-
-<aside>
 
 ### Gejala dan Manifestasi
 
@@ -70,15 +59,10 @@ Gejala yang umum terjadi:
 - Kram otot
 - Gatal-gatal
 - Perubahan mental
-</aside>
-
-<aside>
 
 ## Etiologi
 
 Penyebab **uremia** dapat dibagi menjadi dua kategori utama:
-
-<aside>
 
 ### 1. Gangguan Ginjal Primer
 
@@ -86,9 +70,6 @@ Penyebab **uremia** dapat dibagi menjadi dua kategori utama:
 - Glomerulosklerosis fokal segmental
 - Glomerulonefritis membranoproliferatif
 - Penyakit ginjal polikistik
-</aside>
-
-<aside>
 
 ### 2. Gangguan Sistemik
 
@@ -99,11 +80,6 @@ Penyebab **uremia** dapat dibagi menjadi dua kategori utama:
 - Penyakit membran basal antiglomerular
 - Purpura trombotik trombositopenik
 - Sindrom uremik hemolitik
-</aside>
-
-</aside>
-
-<aside>
 
 ### Penyebab Berdasarkan Prevalensi
 
@@ -113,9 +89,6 @@ Penyebab **uremia** dapat dibagi menjadi dua kategori utama:
 | 2. Hipertensi | 2. Diabetes |
 | 3. Glomerulonefritis | 3. Hipertensi |
 | 4. Penyakit interstisial | 4. Penyakit interstisial |
-</aside>
-
-<aside>
 
 ### Mekanisme Patofisiologi
 
@@ -131,13 +104,8 @@ Catatan: Toksin uremia memiliki karakteristik berbeda dalam hal:
 - Kelarutan dalam air
 - Pengikatan protein
 - Berat molekul
-</aside>
-
-<aside>
 
 ## Tatalaksana / Penanganan
-
-<aside>
 
 ### 1. Dialisis
 
@@ -153,10 +121,6 @@ Dialisis direkomendasikan untuk pasien dengan gejala uremia yang tidak dapat dit
 • Ensefalopati uremik |
 
 Catatan Penting: Dialisis harus dimulai secara perlahan untuk mencegah sindrom disequilibrium dialisis yang dapat menyebabkan gejala neurologis.
-
-</aside>
-
-<aside>
 
 ### 2. Transplantasi Ginjal
 
@@ -174,10 +138,6 @@ Catatan Penting: Dialisis harus dimulai secara perlahan untuk mencegah sindrom d
 
 Persiapan terapi pengganti ginjal sebaiknya dimulai beberapa bulan sebelum dibutuhkan untuk menghindari komplikasi. Keputusan memulai dialisis berdasarkan tanda dan gejala klinis, bukan hanya angka GFR. Uremia adalah indikasi tersering untuk memulai dialisis.
 
-</aside>
-
-<aside>
-
 ### Penanganan Anemia
 
 | Terapi Zat Besi | • Diberikan saat dialisis atau oral/IV
@@ -185,9 +145,6 @@ Persiapan terapi pengganti ginjal sebaiknya dimulai beberapa bulan sebelum dibut
 | --- | --- |
 | Agen Stimulasi Eritropoiesis | • Eritropoietin atau darbepoetin
 • Diberikan saat Hb < 10 g/dL |
-</aside>
-
-<aside>
 
 ### Penanganan Gangguan Mineral
 
@@ -196,11 +153,6 @@ Persiapan terapi pengganti ginjal sebaiknya dimulai beberapa bulan sebelum dibut
     - Terapi vitamin D oral
     - Pengikat fosfat oral
     - Calcitriol untuk CKD dan ESRD
-</aside>
-
-</aside>
-
-<aside>
 
 ### Perhatian Khusus untuk Obat-obatan
 
@@ -215,27 +167,17 @@ Pasien dengan bersihan kreatinin kurang dari 20 mL/menit memerlukan perhatian kh
 • Beta blocker
 • NSAID |
 
-<aside>
-
 ### Risiko Perdarahan
 
 - Pertimbangan khusus diperlukan untuk:
     - Antikoagulan oral
     - Obat antiplatelet
-</aside>
-
-<aside>
 
 ### Obat yang Harus Dihindari
 
 - Obat nefrotoksik:
     - NSAID
     - Antibiotik aminoglikosida
-</aside>
-
-</aside>
-
-<aside>
 
 ### Pengaturan Diet
 
@@ -249,17 +191,11 @@ Konsultasi dengan ahli gizi diperlukan untuk:
 
 Diet rendah protein terbukti dapat memperlambat progresivitas CKD. Meskipun ada kekhawatiran tentang malnutrisi, pemantauan nutrisi yang ketat dengan suplementasi dapat memenuhi kebutuhan metabolik.
 
-<aside>
 Manfaat Diet Nabati:
 
 - Memperlambat progresivitas CKD
 - Menunda kebutuhan dialisis
 - Mengurangi uremia (protein hewani meningkatkan limbah nitrogen)
-</aside>
-
-</aside>
-
-<aside>
 
 ### Pencitraan Radiologi
 
@@ -267,7 +203,6 @@ Untuk mengurangi risiko nefrotoksisitas:
 
 - Pemberian *N*-asetilsistein sebelum kontras IV
 - Lebih disarankan menggunakan MRI sebagai alternatif untuk mencegah cedera ginjal akut
-</aside>
 
 ---
 

@@ -12,8 +12,6 @@
 
 [Nitroimidazole](Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Nitroimidazole%201f70fd6d807780c48ec3edc7fc5db80f.csv)
 
-<aside>
-
 ## Antitubercular Agents (Obat Anti-TB)
 
 Kombinasi Dosis Tetap (KDT) dibedakan untuk dewasa dan anak-anak:
@@ -36,7 +34,6 @@ Berdasarkan berat badan:
 - 12 kg: 3 tablet
 - 17 kg: 4 tablet
 - 23 kg: 5 tablet
-</aside>
 
 [Antitubercular Agents](Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Antitubercular%20Agents%201960fd6d80778004aaa6f44906d8f698.csv)
 

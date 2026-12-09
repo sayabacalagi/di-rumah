@@ -2,13 +2,9 @@
 
 # 🛞 Antasida
 
-<aside>
-
 **Menetralkan** asam lambung yang sudah diproduksi (bukan menghambat produksinya). Mereka adalah basa yang bereaksi dengan asam klorida (HCl) di lambung.
 
 Kerja sangat **cepat**, tetapi efeknya **singkat**. Digunakan untuk meredakan gejala heartburn dan dispepsia secara occasional.
-
-</aside>
 
 ## ~ Aluminum hydroxide
 
@@ -20,8 +16,6 @@ Kerja sangat **cepat**, tetapi efeknya **singkat**. Digunakan untuk meredakan 
 
 # 🛞 **Agen Cytoprotektif**
 
-<aside>
-
 Melindungi mukosa lambung dan memberikan penghalang fisik terhadap asam dan pepsin. **Tidak mengurangi produksi asam**.
 
 - Membentuk kompleks yang mengikat eksudat kaya protein pada permukaan ulkus
@@ -29,17 +23,12 @@ Melindungi mukosa lambung dan memberikan penghalang fisik terhadap asam dan peps
 - Meningkatkan kadar faktor pertumbuhan fibroblas dan faktor pertumbuhan epidermal di jaringan
 - Menyebabkan peningkatan prostaglandin pada lapisan saluran gastrointestinal
 - Mempromosikan penyembuhan ulkus gastrointestinal
-</aside>
 
 ## ~ Sukralfat
 
 # 🛞 Proton Pump Inhibitor
 
-<aside>
-
 **PPI MoA: Acid Secretion Reduction**: PPIs decrease stomach acid secretion by targeting the H+/K+ ATPase enzyme in parietal cells.
-
-</aside>
 
 ## ~ Omeprazole
 
@@ -49,8 +38,6 @@ Melindungi mukosa lambung dan memberikan penghalang fisik terhadap asam dan peps
 
 # 🛞 Antihistamine H2
 
-<aside>
-
 **Antagonis Histamin H2 (Mekanisme Kerja):**
 
 - Bekerja dengan cara **memblokir secara kompetitif dan reversibel reseptor H2 histamin pada sel parietal lambung**
@@ -59,7 +46,5 @@ Melindungi mukosa lambung dan memberikan penghalang fisik terhadap asam dan peps
 - Menurunkan volume total asam dan konsentrasi ion hidrogen di dalam lambung
 
 *Bukan Antihistamin H1 seperti Cetrizine*
-
-</aside>
 
 ## ~ Ranitidine

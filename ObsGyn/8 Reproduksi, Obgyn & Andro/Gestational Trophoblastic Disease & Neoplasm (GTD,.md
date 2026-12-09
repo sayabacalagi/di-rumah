@@ -65,4 +65,4 @@ Research focuses on improving risk stratification, developing targeted therapies
 
 **Sematan:**
 
-[Choriocarcinoma](Gestational%20Trophoblastic%20Disease%20&%20Neoplasm%20(GTD,/Choriocarcinoma%20e4692ba51358447e9540d5593db51050.md)
+Choriocarcinoma

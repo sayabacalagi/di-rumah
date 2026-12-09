@@ -2,15 +2,11 @@
 
 Sedasi prosedural adalah penggunaan obat-obatan untuk menginduksi penurunan kesadaran sambil mempertahankan fungsi kardiorespirasi agar prosedur yang menyakitkan dapat dilakukan.
 
-<aside>
 Tingkat Sedasi & Risiko:
 
 - Semakin dalam tingkat sedasi:
     - Risiko depresi pernapasan meningkat
     - Risiko kehilangan patensi jalan napas meningkat
-</aside>
-
-<aside>
 
 ### Persiapan PSA
 
@@ -22,7 +18,6 @@ Tingkat Sedasi & Risiko:
     - Cadangan fisiologis pasien
     - Penyakit kronis/akut yang ada
 
-<aside>
 Pertimbangkan Konsultasi Anestesi untuk:
 
 - Pasien dengan cadangan fisiologis terbatas
@@ -30,11 +25,6 @@ Pertimbangkan Konsultasi Anestesi untuk:
 - Penyakit sistemik berat
 - Usia ekstrem
 - Prediksi jalan napas sulit
-</aside>
-
-</aside>
-
-<aside>
 
 ### Peralatan dan Monitoring Wajib:
 
@@ -45,9 +35,6 @@ Pertimbangkan Konsultasi Anestesi untuk:
 | Alat Resusitasi | Sesuai ukuran, segera tersedia |
 | Informed Consent | Harus didapatkan |
 | Observasi | Kontinyu oleh tenaga terlatih |
-</aside>
-
-<aside>
 
 ### Prinsip Pemberian Obat:
 
@@ -56,9 +43,6 @@ Pertimbangkan Konsultasi Anestesi untuk:
 - Tunggu efek puncak sebelum dosis berikutnya
 - Monitor terus-menerus
 - Depresi napas sementara: tangani dengan ventilasi bag-mask
-</aside>
-
-<aside>
 
 ### Sedasi pada Kelompok Khusus
 
@@ -92,9 +76,6 @@ Pertimbangkan Konsultasi Anestesi untuk:
     - Harus didampingi orang dewasa
     - Tidak boleh mengemudi/mengoperasikan mesin selama 24 jam
     - Instruksi pulang diberikan ke pendamping (karena efek amnesia)
-</aside>
-
-<aside>
 
 ### Tingkat Sedasi dan Analgesia
 
@@ -118,9 +99,6 @@ Catatan penting tentang tingkat sedasi:
     - Perlu pengawasan ketat
     - Risiko gangguan jalan nafas
     - Respon hanya pada stimulus kuat
-</aside>
-
-<aside>
 
 ### Parameter Monitoring:
 
@@ -129,9 +107,6 @@ Catatan penting tentang tingkat sedasi:
 - Laju pernapasan
 - Tingkat kesadaran
 - Kapnografi (direkomendasikan)
-</aside>
-
-<aside>
 
 ### Agen Sedasi Utama
 
@@ -173,7 +148,6 @@ Durasi: 15 menit |
 Midazolam: 0.1 mg/kg | Sedasi moderat-dalam
 Rute: IV |
 
-<aside>
 Panduan Dosis Ketamine
 
 - IV: 1 mg/kg
@@ -183,13 +157,8 @@ Panduan Dosis Ketamine
     - Hipersalivasi
     - Risiko laryngospasm
     - Kontraindikasi: bayi < 3 bulan
-</aside>
-
-</aside>
 
 ## OBAT SEDASI DAN ANALGESIA PROSEDURAL
-
-<aside>
 
 ### 1. Golongan Anxiolytik
 
@@ -202,10 +171,6 @@ Panduan Dosis Ketamine
 Keuntungan: Fleksibel dalam pemberian
 Kerugian: Tidak memberikan analgesia, bisa terjadi reaksi paradoksikal
 
-</aside>
-
-<aside>
-
 ### 3. Golongan Disosiatif
 
 **Ketamine**
@@ -217,9 +182,6 @@ Kerugian: Tidak memberikan analgesia, bisa terjadi reaksi paradoksikal
     - Analgesik
     - Bronkodilator
     - Stimulan kardiovaskular
-</aside>
-
-<aside>
 
 ### 2. Golongan Hipnotik/Sedatif
 
@@ -232,9 +194,6 @@ Kerugian: Tidak memberikan analgesia, bisa terjadi reaksi paradoksikal
     - Dosis: 0.2-0.3 mg/kg
     - Onset: Detik
     - Penggunaan: CT scan, prosedur singkat
-</aside>
-
-<aside>
 
 ### 4. Kombinasi Obat
 
@@ -245,12 +204,8 @@ Kerugian: Tidak memberikan analgesia, bisa terjadi reaksi paradoksikal
     - Dosis: Propofol 1 mg/kg + Ketamine 0.5 mg/kg
     - Keuntungan: Efek samping saling melengkapi
 
-<aside>
 Catatan Penting:
 
 - Selalu monitor tanda vital
 - Pertimbangkan premedikasi dengan ondansetron
 - Siapkan obat reversal (flumazenil, naloxone)
-</aside>
-
-</aside>

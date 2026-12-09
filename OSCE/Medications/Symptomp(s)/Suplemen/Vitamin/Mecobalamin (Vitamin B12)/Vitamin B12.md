@@ -31,10 +31,7 @@ The oral formulation of cobalamin can be absorbed through the intestine even wit
 
 In the systemic circulation, cobalamin binds with a transporter protein called transcobalamin II (TCII) and enters tissues with the receptor of transcobalamin II. 
 
-<aside>
-👉 Cobalamin has numerous cellular effects, significantly impacting new blood cell generation and neurological function.
-
-</aside>
+Cobalamin has numerous cellular effects, significantly impacting new blood cell generation and neurological function.
 
 At the cellular level, cobalamin acts as a cofactor in two enzymatic reactions involving methionine synthase and methylmalonyl-CoA mutase.
 

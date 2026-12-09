@@ -8,8 +8,6 @@ quiz: "Pre-Postest PPOK (COPD)"
 
 # Chronic Obstructive Pulmonary Disease (COPD, PPOK)
 
-<aside>
-
 ## Pendahuluan
 
 Penyakit Paru Obstruktif Kronik (PPOK/COPD) adalah penyakit umum yang dapat diobati, ditandai dengan keterbatasan aliran udara progresif dan kerusakan jaringan paru.
@@ -31,8 +29,6 @@ Penyakit Paru Obstruktif Kronik (PPOK/COPD) adalah penyakit umum yang dapat diob
 • Produksi dahak
 • Bisa asimtomatik hingga gagal napas
 
-<aside>
-
 ### Emfisema
 
 Emfisema adalah kondisi kerusakan kantung udara (alveoli) pada paru-paru yang merupakan bagian dari PPOK. Mari kita pahami prosesnya:
@@ -48,8 +44,6 @@ Emfisema adalah kondisi kerusakan kantung udara (alveoli) pada paru-paru yang me
 **Akibat:** Saluran napas kolaps saat mengeluarkan napas
 
 Contoh: Seperti balon karet yang kehilangan elastisitasnya, paru-paru tidak bisa mengembang dan mengempis dengan baik.
-
-</aside>
 
 ### Eksaserbasi Akut (Pemburukan Mendadak)
 
@@ -81,9 +75,6 @@ Eksaserbasi adalah kondisi memburuknya gejala PPOK secara mendadak yang memerluk
 - Kelelahan yang sangat berat
 - Penurunan aktivitas sehari-hari
 - Gangguan tidur
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -93,9 +84,6 @@ Eksaserbasi adalah kondisi memburuknya gejala PPOK secara mendadak yang memerluk
 - Pencitraan:
     - Rontgen dada: hiperinflasi, diafragma rata
     - CT Scan: emfisema sentrilobular, bula subpleura
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -205,9 +193,6 @@ Tujuan utama pengobatan PPOK adalah mengendalikan gejala, meningkatkan kualitas 
 - Berhenti merokok
 - Pola hidup sehat
 - Manajemen stress
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -248,10 +233,6 @@ Tujuan utama pengobatan PPOK adalah mengendalikan gejala, meningkatkan kualitas 
 **Anamnesis:** Batuk >2 minggu, penurunan berat badan
 
 **Pemeriksaan Fisik:** Ronki apeks, demam, limfadenopati
-
-</aside>
-
-<aside>
 
 ## Klasifikasi  — GOLD 2024
 
@@ -309,9 +290,6 @@ GOLD (Global Initiative for Chronic Obstructive Lung Disease) merupakan pedoman 
 - Grup B: Gejala berat (CAT ≥ 10 atau mMRC ≥ 2), Eksaserbasi 0-1 kali
 - Grup C: Gejala ringan, Eksaserbasi ≥ 2 atau ≥ 1 rawat inap
 - Grup D: Gejala berat, Eksaserbasi ≥ 2 atau ≥ 1 rawat inap
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -333,11 +311,7 @@ GOLD (Global Initiative for Chronic Obstructive Lung Disease) merupakan pedoman 
 | Dahak | Produksi berlebih |
 | Dada | Mengi dan rasa tertekan |
 
-<aside>
-
 PPOK umumnya terjadi pada orang dewasa dengan gejala yang memburuk saat cuaca dingin.
-
-</aside>
 
 ### Anamnesis Penting
 
@@ -370,7 +344,6 @@ PPOK umumnya terjadi pada orang dewasa dengan gejala yang memburuk saat cuaca di
 | Kulit | • Sianosis sentral saat oksigenasi rendah |
 | Ekstremitas | • Jari tabuh
 • Edema tungkai bawah pada gagal jantung kanan |
-</aside>
 
 ---
 

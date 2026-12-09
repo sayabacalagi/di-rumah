@@ -1,7 +1,5 @@
 # Keratitis
 
-<aside>
-
 ## Anatomi Kornea
 
 ![Screenshot 2025-06-24 at 11.19.58.png](Keratitis/Screenshot_2025-06-24_at_11.19.58.png)
@@ -15,8 +13,6 @@
 | Endothelium | Kerusakan pada semua lapisan kornea menyebabkan ulkus kornea |
 
 Catatan: Keratitis terjadi saat inflamasi pada lapisan epithelium, sedangkan ulkus kornea melibatkan kerusakan pada seluruh lapisan kornea.
-
-</aside>
 
 Inflamasi pada kornea yang disertai dengan edema kornea, infiltrasi sel inflamasi, dan kongesti siliaris.
 
@@ -82,8 +78,8 @@ Semua jenis keratitis infeksi umumnya menyebabkan:
 
 **More:**
 
-[Keratitis Bakterial](Keratitis/Keratitis%20Bakterial%2021c0fd6d80778032a00beb670f595873.md)
+Keratitis Bakterial
 
-[Keratitis Viral](Keratitis/Keratitis%20Viral%2021c0fd6d8077808bbbefe935032bc2f8.md)
+Keratitis Viral
 
-[ Keratitis Fungal & Protozoa](Keratitis/Keratitis%20Fungal%20&%20Protozoa%2021c0fd6d8077807ab953eb1998ad49da.md)
+ Keratitis Fungal & Protozoa

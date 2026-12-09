@@ -1,7 +1,5 @@
 # Allergic Contact Dermatitis (ACD)
 
-<aside>
-
 ## Pendahuluan
 
 Dermatitis Kontak Alergi (DKA) adalah reaksi hipersensitivitas tipe 4 atau delayed-type yang terjadi ketika sistem imun bereaksi terhadap molekul kecil (hapten) yang menyentuh kulit seseorang yang sudah tersensitisasi.
@@ -33,9 +31,6 @@ DKA adalah penyakit inflamasi kulit akibat reaksi hipersensitivitas tipe 4. Terj
 | Nikel | Dermatitis di area kontak perhiasan (kalung, anting) |
 | Sarung tangan karet | Dermatitis kronis di tangan |
 | Lainnya | Pewarna rambut, bahan tekstil, pengawet, parfum, tabir surya |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -52,9 +47,6 @@ Evaluasi klinis yang baik untuk dermatitis kontak alergi meliputi anamnesis dan 
 | --- | --- |
 | Gejala persisten | Direkomendasikan untuk konfirmasi diagnosis dan identifikasi alergen |
 | Gejala ringan/self-limited | Tidak rutin direkomendasikan karena pertimbangan biaya |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -66,9 +58,6 @@ Evaluasi klinis yang baik untuk dermatitis kontak alergi meliputi anamnesis dan 
 • Prednison 0.5-1 mg/kgBB/hari | Tappering off 2-3 minggu |
 | Calcineurin inhibitor | • Tacrolimus 0.1%
 • Untuk area lipatan/wajah | 2x sehari sampai perbaikan |
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -82,9 +71,6 @@ Evaluasi klinis yang baik untuk dermatitis kontak alergi meliputi anamnesis dan 
 | Dermatitis Seboroik | Riwayat ketombe, berminyak | Skuama kekuningan, predileksi area berminyak |
 | Dermatitis Perioral | Riwayat penggunaan kortikosteroid topikal | Papul eritematosa perioral |
 | Rosasea | Flushing, fotosensitif | Eritema sentrofasial, papulopustul |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -110,9 +96,6 @@ Evaluasi klinis yang baik untuk dermatitis kontak alergi meliputi anamnesis dan 
 • Fisura
 • Kulit tebal
 • Gatal persisten |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -141,9 +124,6 @@ Perhatikan bahwa:
 
 - Produk bilas seperti sampo dapat menyebabkan lesi tersebar luas
 - Konsumsi alergen sistemik dapat menimbulkan reaksi kulit yang difus
-</aside>
-
-<aside>
 
 ## Penanganan **Suportif & Pencegahan**
 
@@ -162,4 +142,3 @@ Perhatikan bahwa:
 | --- | --- |
 | Identifikasi & Hindari Alergen | • Lakukan patch test untuk konfirmasi• Edukasi pasien tentang alergen spesifik |
 | Modifikasi Gaya Hidup | • Gunakan alat pelindung seperti sarung tangan• Pilih produk hipoalergenik |
-</aside>

@@ -2,10 +2,7 @@
 
 Created: August 20, 2024 9:45 AM
 
-<aside>
-👉 UGD dan IGD adalah dua hal yang berbeda.
-
-</aside>
+UGD dan IGD adalah dua hal yang berbeda.
 
 ## 1. Patient Care Process
 

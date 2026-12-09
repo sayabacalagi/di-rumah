@@ -1,7 +1,5 @@
 # Nephrotic syndrome (Nephrosis)
 
-<aside>
-
 ## Pendahuluan
 
 **Sindrom Nefrotik** (SN) adalah kondisi klinis yang ditandai dengan:
@@ -38,15 +36,7 @@ Manifestasi Klinis berdasarkan Usia:
     - Fatigue
     - Kehilangan nafsu makan
 
-<aside>
-
 Catatan: Sindrom nefrotik dapat terjadi dalam bentuk tipikal atau dengan sindrom nefritik (ditandai dengan peradangan glomerulus yang menyebabkan hematuria dan gangguan fungsi ginjal).
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -106,9 +96,6 @@ Diindikasikan pada:
 | Manfaat | • Monitoring aktivitas penyakit
 • Evaluasi efektivitas pengobatan |
 | Interpretasi | Antibodi negatif bisa mengindikasikan nefropati membranous sekunder |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -175,9 +162,6 @@ Imunisasi rutin ditunda sampai:
 
 - Tidak ada kekambuhan
 - Minimal 3 bulan setelah penghentian imunosupresan
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -218,9 +202,6 @@ Imunisasi rutin ditunda sampai:
 • Bronkospasme
 • Hipotensi
 • Ruam kulit |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -275,15 +256,7 @@ Terdapat beberapa jenis glomerulonefritis yang menyebabkan sindrom nefrotik, mas
 • Imunofluoresensi: pola granular
 • Mikroskop elektron: gambaran "spike and dome" |
 
-<aside>
-
 Contoh: Seperti pada gambaran di atas, setiap jenis memiliki karakteristik mikroskopis yang khas untuk penegakan diagnosis.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -319,15 +292,7 @@ Pada sindrom nefrotik, manifestasi klinis bervariasi berdasarkan usia dan penyeb
 - Diabetes >10 tahun dengan neuropati: kemungkinan nefropati diabetik
 - Diabetes lama: dapat ditemukan retinopati diabetik
 
-<aside>
-
 **Contoh:** Pasien dengan riwayat diabetes 15 tahun datang dengan keluhan bengkak pada kedua kaki, tekanan darah tinggi, dan gangguan penglihatan.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan Anak
 
@@ -372,4 +337,3 @@ Penanganan meliputi:
     - Pengobatan dini infeksi bakteri
     - Imunoglobulin untuk pasien non-imun yang terpapar varisela
     - Asiklovir jika terjadi infeksi varisela
-</aside>

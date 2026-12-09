@@ -14,8 +14,6 @@ Hipertensi urgensi adalah kondisi tekanan darah yang sangat tinggi tanpa adanya 
 | Keluhan fisik | Nyeri dada berat |
 | Faktor psikologis | Stres psikis berat |
 
-<aside>
-
 Simpatomimetik adalah obat-obatan yang meniru efek stimulasi sistem saraf simpatis. Obat-obat ini dapat meningkatkan tekanan darah dengan cara:
 
 - Meningkatkan denyut jantung
@@ -30,19 +28,13 @@ Contoh obat simpatomimetik yang dapat menyebabkan hipertensi urgensi termasuk:
 
 Penting untuk selalu berkonsultasi dengan dokter sebelum menggunakan obat-obatan ini, terutama jika Anda memiliki riwayat hipertensi.
 
-</aside>
-
 ## Penanganan:
 
 - Atasi keluhan utama
 - Tekanan darah biasanya membaik setelah keluhan teratasi
 - Umumnya tidak memerlukan penanganan khusus untuk tekanan darah
 
-<aside>
-
 Catatan: Meskipun hipertensi urgensi tidak memerlukan perawatan intensif seperti hipertensi emergensi, tetap perlu penanganan yang tepat untuk mencegah komplikasi lebih lanjut.
-
-</aside>
 
 ## Tata Laksana Hipertensi Emergensi
 
@@ -86,13 +78,9 @@ Keterangan: MAP (Mean Arterial Pressure), TDS (Tekanan Darah Sistolik), TDD (Tek
 - Mulai dengan dosis rendah karena pasien mungkin sensitif
 - Lakukan penanganan di rumah sakit untuk pemantauan ketat
 
-<aside>
-
 ### Contoh Kasus
 
 Pasien datang dengan tekanan darah 220/120 mmHg disertai nyeri dada. Setelah pemberian nitrogliserin 5 mg/jam IV, dalam 15 menit tekanan darah turun menjadi 180/100 mmHg dan nyeri dada berkurang.
-
-</aside>
 
 ### Prognosis dan Follow-Up
 
@@ -112,8 +100,4 @@ Prognosis pasien dengan hipertensi emergensi telah membaik secara signifikan dal
 | Pemantauan Awal | Kontrol bulanan ke dokter spesialis |
 | Jangka Panjang | Pemantauan berkelanjutan dan penyesuaian terapi |
 
-<aside>
-
 Contoh: Pasien Tn. A (55 tahun) pasca hipertensi emergensi, melakukan kontrol rutin setiap bulan. Setelah 6 bulan, tekanan darahnya stabil pada 130/80 mmHg dengan kombinasi obat antihipertensi.
-
-</aside>

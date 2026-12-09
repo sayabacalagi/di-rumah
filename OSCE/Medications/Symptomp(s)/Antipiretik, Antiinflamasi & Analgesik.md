@@ -1,15 +1,11 @@
 # Antipiretik, Antiinflamasi & Analgesik
 
-<aside>
 🐱
 
 - **Obat Antiinflamasi** adalah seperti pemadam kebakaran yang datang untuk memadamkan api secara langsung (mengurangi bengkak, kemerahan, dan nyeri di sumbernya).
 - **Obat Antipiretik** adalah seperti seseorang yang **hanya mematikan alarm kebakaran** yang berbunyi keras (demam) di rumah tersebut, **tanpa memadamkan apinya**. Api (peradangan) di dalam masih bisa menyala.
-</aside>
 
 # 📛 Corticosteroid (Glucocorticoids, Steroids)
-
-<aside>
 
 Kortikosteroid atau glukokortikoid adalah obat yang meniru efek hormon kortisol yang diproduksi oleh kelenjar adrenal. 
 
@@ -17,7 +13,6 @@ Kortikosteroid atau glukokortikoid adalah obat yang meniru efek hormon kortisol 
 - **Imunosupresi:** Mengurangi aktivitas sel imun dan produksi sitokin
 - **Anti-alergi:** Mengurangi reaksi hipersensitivitas
 - **Anti-proliferatif:** Menghambat pertumbuhan sel dan jaringan abnormal
-</aside>
 
 ## ~ Prednisone (Intermediate)
 
@@ -56,8 +51,6 @@ Kortikosteroid atau glukokortikoid adalah obat yang meniru efek hormon kortisol 
 ## ~ **Fluticasone**
 
 # 📛 COX Inhibitor, Non-Steroidal Anti-Inflammatory Drugs (NSAID, Pain Killer)
-
-<aside>
 
 **NSAID bekerja** dengan menghambat enzim siklooksigenase (COX), sehingga menghentikan konversi asam arakidonat menjadi eikosanoid. Hal ini menyebabkan berkurangnya adhesi trombosit, vasodilatasi, demam, dan nyeri.
 
@@ -99,13 +92,7 @@ Ketika enzim COX dihambat, produksi prostaglandin akan terhenti. Efeknya bervari
 
 **(Increased gastrointestinal effects) More COX-1 Selective** > **Nonselective** > **5-50—fold COX-2 Selective** > **>50-fold COX-2 Selective (Increased cardiovascular effects)**
 
-</aside>
-
-<aside>
-
-**NSAID More COX-1 Selective** Menghambat >COX-1 dan COX-2 
-
-</aside>
+**NSAID More COX-1 Selective** Menghambat >COX-1 dan COX-2
 
 ## ~ Mefenamic Acid DA = DD/50
 
@@ -138,11 +125,7 @@ Ketika enzim COX dihambat, produksi prostaglandin akan terhenti. Efeknya bervari
 
 ## ~ Piroxicam
 
-<aside>
-
-**NSAID Nonselektif** Menghambat COX-1 dan COX-2 
-
-</aside>
+**NSAID Nonselektif** Menghambat COX-1 dan COX-2
 
 ## ~ Ibuprofen DA = DD/20
 
@@ -154,13 +137,9 @@ Ketika enzim COX dihambat, produksi prostaglandin akan terhenti. Efeknya bervari
 - Dewasa: 400mg-800mg
 - Anak: 20mg/KgBB/Hari, dalam 3-4 dosis terbagi
 
-<aside>
-
 **Preferensial/Semi-Selektif COX-2 Inhibitor** 
 
 Memprioritaskan penghambatan COX-2 daripada COX-1 pada dosis terapi, namun tetap menghambat COX-1 sebagian. Memberikan risiko gangguan pencernaan lebih rendah dibanding NSAID non-selektif, dengan risiko kardiovaskular setara.
-
-</aside>
 
 ## ~ Natrium Diclofenac (NaDic)
 
@@ -170,19 +149,13 @@ Memprioritaskan penghambatan COX-2 daripada COX-1 pada dosis terapi, namun tetap
 
 ## ~ Celecoxib (Kontraindikasi Jantung)
 
-<aside>
-
 **NSAID Selektif COX-2 (COXIBs)** 
 
 Spesifik menargetkan COX-2, memberikan efek anti-inflamasi dengan risiko kerusakan lambung minimal. NSAID ini memiliki risiko ulkus/perdarahan GI paling rendah dan lebih aman dibanding Meloxicam, namun perlu diperhatikan risiko kardiovaskularnya yang potensial lebih tinggi dibandingkan beberapa NSAID non-selektif (selain diklofenac).
 
-</aside>
-
 ## ~ Etoricoxib (Kontraindikasi Jantung)
 
 # 📛 **Analgesik Opioid, Narkotik**
-
-<aside>
 
 Opioid bekerja dengan cara berikatan dengan reseptor opioid yang tersebar di berbagai bagian tubuh, terutama di sistem saraf pusat dan perifer. Ada tiga jenis utama reseptor opioid:
 
@@ -203,7 +176,6 @@ Ketiga proses ini menghasilkan efek analgesik yang efektif untuk meredakan rasa 
 - **Tidak Memiliki "Ceiling Effect":** Dosis yang lebih tinggi umumnya menghasilkan analgesia yang lebih kuat (berbeda dengan NSAID atau parasetamol)
 - **Tidak Memiliki Efek Anti-inflamasi:** Opioid murni bekerja sebagai analgesik tanpa mengurangi peradangan
 - **Penggunaan Terbatas:** Karena risiko ketergantungan, penggunaan opioid biasanya dibatasi untuk nyeri sedang hingga berat yang tidak dapat dikontrol dengan analgesik non-opioid
-</aside>
 
 ## ~ Codein
 
@@ -215,8 +187,6 @@ Ketiga proses ini menghasilkan efek analgesik yang efektif untuk meredakan rasa 
 
 # 📛 Analgesik Non-Opioid Non-NSAID
 
-<aside>
-
 **Analgesik Non-Opioid Non-NSAID** tidak menghambat COX-1/COX-2 di sistem perifer, sehingga **tanpa efek anti-inflamasi signifikan**.
 
 **Keuntungan:**
@@ -224,9 +194,6 @@ Ketiga proses ini menghasilkan efek analgesik yang efektif untuk meredakan rasa 
 - Bebas ketergantungan seperti opioid
 - Tanpa efek samping gastrointestinal
 - Efektif untuk nyeri neuropatik
-</aside>
-
-<aside>
 
 **Paracetamol** hambat **COX-2** di **sistem saraf pusat** dan **COX-3**. Efek anti-inflamasi **sangat lemah**.
 
@@ -235,7 +202,6 @@ Hanya analgesik dan antipiretik. **Bebas** (OTC)
 - Tidak iritasi lambung
 - Tidak pengaruhi agregasi trombosit
 - Utama sebagai pereda nyeri dan demam
-</aside>
 
 ## ~ Acetaminophen, APAP (Paracetamol) DA = DD/50
 
@@ -248,13 +214,9 @@ Hanya analgesik dan antipiretik. **Bebas** (OTC)
 - Dewasa: 500 mg per pemberian
 - Anak: 10 mg/KgBB per pemberian
 
-<aside>
-
 **Metamizole** hambat **prostaglandin** di sistem saraf pusat. Memiliki **efek spasmolitik** kuat. Anti-inflamasi **minimal/tidak ada. Obat Keras** dengan **resep dokter**.
 
 **Analgesik, antipiretik, SPASMOLITIK.** Unggul untuk **nyeri kolik** (ginjal, empedu, menstruasi).
-
-</aside>
 
 ## ~ Metamizole, **Dipyrone**
 
@@ -262,10 +224,6 @@ Hanya analgesik dan antipiretik. **Bebas** (OTC)
 
 *More on Antigout*
 
-<aside>
-
 Kolkisin bekerja dengan mengikat protein intrasel **tubulin**, mencegah polimerisasi menjadi **mikrotubulus**. Gangguan ini menghambat pergerakan neutrofil ke tempat peradangan (kemotaksis) dan proses fagositosis, serta menekan pelepasan sitokin pro-inflamasi dan pembentukan inflammasome NLRP3 yang mengaktifkan interleukin-1β. Secara sederhana, kolkisin tidak menurunkan kadar asam urat, tetapi menghentikan reaksi inflamasi akibat kristal asam urat pada sendi.
-
-</aside>
 
 ## ~ Colchicine (Kolkisin)

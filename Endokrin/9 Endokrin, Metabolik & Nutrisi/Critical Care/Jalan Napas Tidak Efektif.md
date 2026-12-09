@@ -2,7 +2,6 @@
 
 Tujuan (setelah intervensi 2 jam):
 
-<aside>
 Meningkatkan bersihan jalan napas dengan kriteria hasil:
 
 | Kondisi | Target |
@@ -11,7 +10,6 @@ Meningkatkan bersihan jalan napas dengan kriteria hasil:
 | Produksi sputum | Menurun |
 | Mengi | Menurun |
 | Wheezing | Menurun |
-</aside>
 
 ### Rencana Keperawatan:
 

@@ -43,14 +43,14 @@ Understanding these concepts helps in identifying and addressing abnormal percep
 
 **Sematan:**
 
-[Cognitive Functions](%5BPSY%202%5D%20Perceptions%20Assessment/Cognitive%20Functions%2010b0fd6d8077805bbee9c30f8c91ea7e.md)
+Cognitive Functions
 
-[Judgment Functions](%5BPSY%202%5D%20Perceptions%20Assessment/Judgment%20Functions%2010b0fd6d807780d49200dcd6d00a462f.md)
+Judgment Functions
 
-[Insight Functions](%5BPSY%202%5D%20Perceptions%20Assessment/Insight%20Functions%2010b0fd6d8077807b9251d1dda0436759.md)
+Insight Functions
 
-[Orientation Functions](%5BPSY%202%5D%20Perceptions%20Assessment/Orientation%20Functions%2010b0fd6d8077803aaf80d7d1c65bcc8f.md)
+Orientation Functions
 
-[Attention Functions](%5BPSY%202%5D%20Perceptions%20Assessment/Attention%20Functions%2010b0fd6d807780b080d8d3d44cc33b03.md)
+Attention Functions
 
-[Memory Functions](%5BPSY%202%5D%20Perceptions%20Assessment/Memory%20Functions%2010b0fd6d807780d981b7d395c362b0ce.md)
+Memory Functions

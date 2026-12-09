@@ -3,7 +3,7 @@
 AI summary: - The recommended daily dose for adults is 400 mcg, with higher doses for pregnancy and anemia.
 - Pediatric dosing varies by age, starting from 30 to 45 mcg daily for infants up to 11 months.
 - No known risks of fetal harm during pregnancy or adverse effects on breastfeeding infants.
-Backlinks: Anemia (https://app.notion.com/p/Anemia-963d57046cbd4876b1639e887f86e039?pvs=21) Vitamin B9 (Folate%20Folic%20Acid%20(Vitamin%20B9)/Vitamin%20B9%20ce5356c5b5b44930a678aecce1e5b460.md) Untitled (https://app.notion.com/p/2ca1196b2f4046e6b7ed88fb3d636ec9?pvs=21) 
+Backlinks: Anemia ( Vitamin B9 (Folate%20Folic%20Acid%20(Vitamin%20B9)/Vitamin%20B9 Untitled ( 
 Category: Vitamin
 Theurapeutic: Supplement
 
@@ -13,7 +13,7 @@ Theurapeutic: Supplement
 |  | Adults (Pregnancy) | 400 to 800 mcg daily | Oral | To prevent neural tube defects; usually included in prenatal vitamins (1 mg folate) |
 |  | Adults (Anemia) | 1 mg to 5 mg daily (up to 15 mg) | Oral, IV, Subcutaneous | For macrocytic anemia |
 |  | Adults (Hemodialysis) | 1 mg to 5 mg daily | Oral | To avoid deficiency; IV: 5 mg or less undiluted over 1 min or with NS/D5W over 30 mins |
-|  | Adults (Methotrexate Therapy) | Variable dose | Oral | To reduce adverse events associated with [‣](https://app.notion.com/p/2ca1196b2f4046e6b7ed88fb3d636ec9?pvs=21)  |
+|  | Adults (Methotrexate Therapy) | Variable dose | Oral | To reduce adverse events associated with   |
 | **Renal and Hepatic Dosing** | Adults | Undefined |  | For impaired renal or hepatic function |
 | **Pediatric Dosing** | 1 to 11 months | 30 to 45 mcg daily | Oral, Subcutaneous, IM, IV | Start at 15 mcg/kg/dose daily until achieving hematological correction |
 |  | 1 to 10 years | 0.1 to 4 mg daily | Oral, IM, Subcutaneous, IV | Start at 15 mcg/kg/dose daily until achieving hematological correction; Max 5 mg daily |
@@ -21,4 +21,4 @@ Theurapeutic: Supplement
 | **Pregnancy and Breastfeeding** | Pregnancy | 600 mcg daily | Oral | No known risk of fetal harm |
 |  | Breastfeeding | 500 mcg daily | Oral | No known risk of infant harm or adverse effects on milk production |
 
-[Vitamin B9](Folate%20Folic%20Acid%20(Vitamin%20B9)/Vitamin%20B9%20ce5356c5b5b44930a678aecce1e5b460.md)
+[Vitamin B9](Folate%20Folic%20Acid%20(Vitamin%20B9)/Vitamin%20B9

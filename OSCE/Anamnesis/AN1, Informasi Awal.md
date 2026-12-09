@@ -31,8 +31,6 @@ Kategori Sumber Informasi:
 
 Waktu Penilaian: Penilaian keandalan biasanya dilakukan setelah wawancara selesai
 
-<aside>
-
 ### Contoh Dokumentasi KeandalanContoh Dokumentasi Keandalan
 
 - Contoh Tidak Dapat Diandalkan:Contoh Tidak Dapat Diandalkan:
@@ -40,9 +38,4 @@ Waktu Penilaian: Penilaian keandalan biasanya dilakukan setelah wawancara selesa
 - Contoh Dapat Diandalkan:Contoh Dapat Diandalkan:
     - Pasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkan
 
-<aside>
 Penting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medisPenting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medis
-
-</aside>
-
-</aside>

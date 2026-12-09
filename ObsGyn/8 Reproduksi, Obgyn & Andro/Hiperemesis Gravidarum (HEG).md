@@ -86,14 +86,11 @@ Beberapa tatalaksana yang dapat diberikan:
     
     For refractory cases, consider combination therapy or step-up to second-line treatments such as methylprednisolone or gabapentin [5].
     
-    <aside>
     [1] Boelig RC, et al. Interventions for treating hyperemesis gravidarum. Cochrane Database Syst Rev. 2016;5:CD010607.
     [2] Tan PC, et al. Metoclopramide compared with promethazine in hyperemesis gravidarum: a randomized controlled trial. Obstet Gynecol. 2010;115(5):975-981.
     [3] Fejzo MS, et al. Antihistamines and other prognostic factors for adverse outcomes in hyperemesis gravidarum. Eur J Obstet Gynecol Reprod Biol. 2013;170(1):71-76.
     [4] Madjunkova S, et al. The delayed-release combination of doxylamine and pyridoxine (Diclegis®/Diclectin®) for the treatment of nausea and vomiting of pregnancy. Paediatr Drugs. 2017;19(3):223-235.
     [5] Grooten IJ, et al. Treating hyperemesis gravidarum and nausea and vomiting in pregnancy: a systematic review and meta-analysis. Nat Rev Endocrinol. 2019;15(7):411-428.
-    
-    </aside>
     
 - **Vitamin:**
     - Thiamine (vitamin B1): 100 mg intravenously daily for 3 days, then 50 mg orally daily. Crucial for preventing Wernicke's encephalopathy [1].
@@ -101,13 +98,10 @@ Beberapa tatalaksana yang dapat diberikan:
     - Folic acid: 1 mg orally daily. Important for fetal neural tube development [3].
     - Multivitamin complex: Intravenous administration during hospitalization, then oral supplements after discharge [4].
 
-<aside>
 [1] Chiossi G, et al. Treatment of Hyperemesis Gravidarum. Arch Gynecol Obstet. 2018;297(6):1477-1482.
 [2] Tan PC, et al. Dextrose saline compared with normal saline rehydration of hyperemesis gravidarum: a randomized controlled trial. Obstet Gynecol. 2013;121(2 Pt 1):291-298.
 [3] ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy. Obstet Gynecol. 2018;131(1):e15-e30.
 [4] Fejzo MS, et al. Antihistamines and other prognostic factors for adverse outcomes in hyperemesis gravidarum. Eur J Obstet Gynecol Reprod Biol. 2013;170(1):71-76.
-
-</aside>
 
 - **Antacids:** Diberikan bila terdapat nyeri epigastrik.
 - **Total Parenteral Nutrition (TPN):** Jarang diperlukan, hanya untuk kasus yang mengancam nyawa.

@@ -1,10 +1,6 @@
 # Mini Mental State Examination (MMSE)
 
-<aside>
-
 “Mengevaluasi fungsi kognitif secara lebih menyeluruh.”
-
-</aside>
 
 - **1. Orientasi Waktu (5 poin)**
     - Tahun

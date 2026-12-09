@@ -1,7 +1,5 @@
 # Drug-Resistant Tuberculosis
 
-<aside>
-
 ## Penanganan
 
 Dibandingkan dengan pengobatan TB yang sensitif terhadap obat, TB yang resistan terhadap obat memiliki risiko kegagalan pengobatan yang jauh lebih tinggi dan memerlukan pengobatan alternatif dengan durasi yang lebih panjang.
@@ -37,10 +35,6 @@ Dibandingkan dengan pengobatan TB yang sensitif terhadap obat, TB yang resistan 
 Dalam beberapa kasus, pembedahan mungkin diperlukan untuk menghilangkan rongga dan jaringan paru yang tidak viable.[[66]](https://www.ncbi.nlm.nih.gov/books/NBK441916/#)
 
 WHO dan American Thoracic Society/European Respiratory Society/Infectious Diseases Society of America telah menyediakan panduan detail tentang penanganan TB resistan obat. Tenaga medis disarankan untuk berkonsultasi dengan dinas kesehatan setempat saat menangani pasien dengan dugaan atau konfirmasi TB resistan obat.
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Diagnostik TB dengan Uji Resistensi Obat
 
@@ -82,9 +76,6 @@ Spesifisitas lebih rendah karena dapat mendeteksi TB nonviabel pada pasien yang 
     - Hasil cepat dan akurat
     - Volume pengujian tinggi
     - Direkomendasikan WHO untuk deteksi TB paru dan resistensi obat
-</aside>
-
-<aside>
 
 ## Pemeriksaan Lanjutan untuk Deteksi Resistensi Obat setelah Konfirmasi TB
 
@@ -117,5 +108,3 @@ Spesifisitas lebih rendah karena dapat mendeteksi TB nonviabel pada pasien yang 
 | Cairan serebrospinal | 85% | 90% |
 
 Keunggulan: Sederhana, murah, dan cepat. Juga bermanfaat untuk diagnosis TB di cairan peritoneal dan perikardial.
-
-</aside>

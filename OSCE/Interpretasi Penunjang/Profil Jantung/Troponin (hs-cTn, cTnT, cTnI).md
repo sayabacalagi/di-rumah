@@ -1,7 +1,5 @@
 # Troponin (hs-cTn, cTnT, cTnI)
 
-<aside>
-
 ## Pendahuluan
 
 Mendiagnosis kegawatdaruratan jantung merupakan salah satu tugas terpenting yang diberikan kepada dokter gawat darurat. Dalam menangani nyeri dada, diagnosis banding yang luas harus dapat dipersempit dengan cepat dan akurat untuk memberikan penanganan yang tepat dan menyelamatkan nyawa pasien.
@@ -19,9 +17,6 @@ Sejarah Troponin:
 | 1995 | Troponin T jantung (cTnT) pertama kali disetujui untuk penggunaan klinis |
 | Setelah 1995 | Pengembangan tes dengan spesifisitas dan sensitivitas yang lebih baik |
 | Saat ini | Penggunaan tes troponin sensitifitas tinggi (hs-cTn) yang lebih akurat dalam mendiagnosis kelainan kardiovaskular |
-</aside>
-
-<aside>
 
 ## Patofisiologi
 
@@ -53,14 +48,7 @@ Infark miokard terjadi ketika aliran darah ke pembuluh koroner yang memasok otot
     - Spesifisitas jantung sempurna
     - Tidak ditemukan pada otot rangka sehat/sakit
 
-<aside>
 Catatan Penting: Pada pasien dengan distrofi otot, polimiositis, dermatomiositis, dan penyakit ginjal stadium akhir, isoform cTnT dapat terdeteksi pada otot rangka. Hal ini dapat menyebabkan hasil positif palsu, sehingga diperlukan kehati-hatian dalam pemilihan antibodi untuk uji cTnT.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Tes Diagnostik
 
@@ -87,14 +75,7 @@ Tantangan dalam Diagnosis NSTEMI:
     - Peningkatan troponin baru terlihat 2-3 jam setelah serangan
     - Diperlukan pemeriksaan serial tiap 3-6 jam
 
-<aside>
 Penting: Pada kasus nyeri dada dengan troponin awal normal namun dicurigai iskemik, pemeriksaan troponin serial wajib dilakukan untuk konfirmasi diagnosis.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Faktor-Faktor yang Mempengaruhi
 
@@ -127,10 +108,7 @@ Penting untuk PGK:
     - Level troponin PGK biasanya stabil
     - Perubahan 20% pada tes serial menunjukkan kemungkinan penyebab kardiak
 
-<aside>
 Catatan: Hemolisis dapat mengganggu prosedur pemeriksaan troponin dan menyebabkan hasil false-positive/negative
-
-</aside>
 
 ### 4. Gangguan Terkait Spesimen
 
@@ -185,9 +163,6 @@ Contoh mekanisme gangguan: RF dapat berikatan dengan kompleks antigen-antibodi d
     - Berat molekul 100-200 kDa
     - Kemungkinan berupa protein
     - Efek terbesar pada konsentrasi troponin rendah
-</aside>
-
-<aside>
 
 ## Etilogi dan Epidemiologi
 
@@ -226,9 +201,6 @@ Keunggulan pemeriksaan troponin:
 - Sensitivitas hampir 100% jika diperiksa 6-12 jam setelah nyeri dada
 - Spesifisitas lebih baik dibanding biomarker sebelumnya
 - Dimasukkan dalam Fourth Universal Definition of Myocardial Infarction
-</aside>
-
-<aside>
 
 ## Spesimen dan Prosedur Pemeriksaan
 
@@ -257,10 +229,6 @@ Faktor yang mempengaruhi hasil:
     - Adanya fibrin akibat pembekuan tidak sempurna
 
 Penting: Waktu selesai pemeriksaan (turnaround time) untuk troponin pada kasus nyeri dada harus 60 menit.
-
-</aside>
-
-<aside>
 
 ## Prosedur Pemeriksaan
 
@@ -304,9 +272,6 @@ Berbagai jenis pemeriksaan troponin tersedia secara komersial. Berikut adalah me
 - Hasil tidak konsisten antar metode karena:
     - Troponin beredar dalam berbagai bentuk
     - Antibodi mengenali epitop yang berbeda
-</aside>
-
-<aside>
 
 ## Hasil, Pelaporan, dan Temuan Kritis
 
@@ -330,7 +295,6 @@ Definisi Universal MI (Infark Miokard) yang keempat memperbarui definisi MI untu
 
 ### Cedera & Infark Miokard Terkait Prosedur
 
-<aside>
 **Cedera Miokard Prosedural:**
 
 - Kenaikan cTn >99th persentil pada baseline normal, atau
@@ -353,6 +317,3 @@ Ditambah salah satu:
 - Gelombang Q patologis baru
 - Oklusi graft/arteri koroner baru
 - Bukti pencitraan kehilangan miokardium viable
-</aside>
-
-</aside>

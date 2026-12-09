@@ -1,7 +1,5 @@
 # Diabetes gestasional (GDM)
 
-<aside>
-
 ## Pendahuluan
 
 Diabetes gestasional (GDM) adalah kondisi hiperglikemia yang didiagnosis atau berkembang selama kehamilan. GDM dibagi menjadi dua kelas utama: GDM yang terkontrol dengan diet (kelas A1) dan GDM yang memerlukan pengobatan farmakologis (kelas A2).
@@ -38,9 +36,6 @@ Kombinasi hormon-hormon ini menyebabkan resistensi insulin yang ditandai dan dis
 | Obstetrik | Riwayat GDM | GDM pada kehamilan sebelumnya |
 | Metabolik | Sindrom metabolik | HDL rendah, trigliserida tinggi |
 | Endokrin | Sindrom ovarium polikistik | Meningkatkan resistensi insulin |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -64,14 +59,7 @@ Ada dua pendekatan utama untuk skrining dan diagnosis GDM:
     - 2 jam: ≥155 mg/dL
     - 3 jam: ≥140 mg/dL
 
-<aside>
 **Catatan Penting:** Pemilihan metode skrining perlu mempertimbangkan prevalensi faktor risiko GDM di komunitas dan preferensi klinis untuk sensitivitas dan spesifisitas tes.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan Non-Farmakologis
 
@@ -101,17 +89,11 @@ Manajemen GDM dimulai dengan pendekatan non-farmakologis, termasuk:
         - 1 jam post-prandial: <140 mg/dL
         - 2 jam post-prandial: <120 mg/dL
 
-<aside>
 **Catatan Penting:**
 
 - Konsultasi dengan ahli gizi direkomendasikan
 - Rencana diet disesuaikan dengan BMI pasien
 - Pantau berat badan sesuai rekomendasi berdasarkan BMI pre-kehamilan
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -141,9 +123,6 @@ Manajemen GDM dimulai dengan pendekatan non-farmakologis, termasuk:
 • Kelompok usia dewasa muda | • Pembesaran KGB signifikan
 • Splenomegali
 • Eksudat tonsil |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -161,17 +140,12 @@ Manajemen GDM dimulai dengan pendekatan non-farmakologis, termasuk:
 • Peningkatan glukoneogenesis hepar
 • Disfungsi sel beta pankreas
 • Peningkatan kadar trigliserida menyebabkan kerusakan sel beta |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
 ### Manifestasi Klinis dan Skrining
 
 GDM umumnya teridentifikasi melalui tes skrining selama kehamilan. Skrining awal diindikasikan berdasarkan riwayat klinis, termasuk riwayat medis, hasil kehamilan sebelumnya, dan riwayat keluarga dengan diabetes tipe 2.
-
-<aside>
 
 ### Faktor Risiko Utama (ACOG)
 
@@ -188,16 +162,7 @@ GDM umumnya teridentifikasi melalui tes skrining selama kehamilan. Skrining awal
 
 Penelitian menunjukkan bahwa faktor risiko yang paling signifikan adalah riwayat keluarga, GDM sebelumnya, etnis Asia Tenggara, paritas, dan BMI tinggi. Perbedaan etnis dan ras dalam faktor risiko ini perlu dipertimbangkan dalam pengembangan GDM.
 
-<aside>
 **Catatan:** Studi terbaru menunjukkan bahwa skrining GDM dini tidak selalu mencegah hasil yang merugikan dan bahkan dapat menyebabkan hasil yang lebih buruk pada pasien tertentu. Hal ini menunjukkan kompleksitas patogenesis dan manajemen GDM.
-
-</aside>
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan Farmakologis
 
@@ -222,12 +187,8 @@ Jika kontrol glikemik tidak adekuat dengan pendekatan non-farmakologis:
     - Metformin: 500-3000 mg/hari
     - Glyburide: 2.5-20 mg/hari (bukan pilihan pertama)
 
-<aside>
 **Perhatian:**
 
 - Metformin melewati plasenta
 - 50% kasus memerlukan tambahan insulin
 - Glyburide meningkatkan risiko komplikasi neonatal
-</aside>
-
-</aside>

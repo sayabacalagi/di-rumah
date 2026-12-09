@@ -76,7 +76,6 @@ Mekanisme terbentuknya glaukoma sudut tertutup:
 - Iridotomi
 - Iridektomi
 
-<aside>
 **Mnemonic: ABCDE**
 
 | **Singkatan** | **Arti** |
@@ -86,4 +85,3 @@ Mekanisme terbentuknya glaukoma sudut tertutup:
 | C | piloCarpin |
 | D | Diuretik |
 | E | anti-Emetik  |
-</aside>

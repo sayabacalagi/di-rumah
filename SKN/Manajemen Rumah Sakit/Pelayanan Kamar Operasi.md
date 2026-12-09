@@ -85,10 +85,7 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
     - Residen/PPDS I
     - Peserta PBL/PKL Institusi Lain
 
-<aside>
-👉 One Day Surgery (**ODS**) adalah pelayanan untuk memfasilitasi pasien yang akan dilakukan tindakan **operasi** tertentu dengan pengawasan kurang lebih 1-2 jam setelah **operasi** di ruang pemulihan tanpa memerlukan rawat inap di rumah sakit.
-
-</aside>
+One Day Surgery (**ODS**) adalah pelayanan untuk memfasilitasi pasien yang akan dilakukan tindakan **operasi** tertentu dengan pengawasan kurang lebih 1-2 jam setelah **operasi** di ruang pemulihan tanpa memerlukan rawat inap di rumah sakit.
 
 ![Screenshot 2024-08-24 at 18.51.34.png](Pelayanan%20Kamar%20Operasi/Screenshot_2024-08-24_at_18.51.34.png)
 

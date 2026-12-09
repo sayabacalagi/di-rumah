@@ -1,10 +1,6 @@
 # Geriatric Depression Scale (GDS-15)
 
-<aside>
-
 “Mendeteksi gejala depresi pada lansia.”
-
-</aside>
 
 | No. | Pertanyaan | Ya | Tidak |
 | --- | --- | --- | --- |

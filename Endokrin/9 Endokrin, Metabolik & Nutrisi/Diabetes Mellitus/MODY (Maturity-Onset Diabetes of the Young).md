@@ -1,7 +1,5 @@
 # MODY (Maturity-Onset Diabetes of the Young)
 
-<aside>
-
 ## Pendahuluan
 
 MODY adalah kondisi diabetes langka yang diturunkan secara genetik dan biasanya terdiagnosis sebelum usia 25 tahun. Pengelolaan utamanya adalah melalui diet seimbang dan olahraga teratur.
@@ -26,9 +24,6 @@ MODY adalah kondisi diabetes langka yang diturunkan secara genetik dan biasanya 
 - Beberapa individu dengan mutasi tidak mengembangkan MODY
 - Ada yang menunjukkan gejala tanpa mutasi teridentifikasi
 - Penetrasi gen bervariasi antar individu
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -47,10 +42,7 @@ Diagnosis MODY dapat ditegakkan berdasarkan:
     - HbA1C dan glukosa plasma puasa
     - C-peptide (umumnya >0.6 mg/dL saat hiperglikemia)
 
-<aside>
 **Catatan penting:** Tes genetik diperlukan untuk konfirmasi diagnosis MODY dan menentukan subtipenya
-
-</aside>
 
 ### Indikasi Tes Genetik
 
@@ -59,9 +51,6 @@ Diagnosis MODY dapat ditegakkan berdasarkan:
 | Riwayat Keluarga | Diabetes onset usia 20-50 tahun |
 | Fenotipe | Berat badan normal, sensitivitas insulin baik |
 | Laboratorium | Autoantibodi negatif, C-peptide terdeteksi |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -78,16 +67,13 @@ Tujuan utama penanganan MODY bervariasi berdasarkan mutasi gen yang terjadi:
 • Tidak responsif terhadap sulfonylurea
 • Perlu monitoring fungsi ginjal ketat |
 
-<aside>
 **Penanganan pada Usia Muda**
 
 - Obat yang disetujui:
     - Metformin
     - Insulin
     - Sulfonylurea (di beberapa negara)
-</aside>
 
-<aside>
 **Penanganan saat Kehamilan**
 
 Khusus untuk MODY 2 (GCK):
@@ -95,11 +81,6 @@ Khusus untuk MODY 2 (GCK):
 - Kebutuhan insulin ditentukan berdasarkan lingkar perut janin:
     - Jika >75 persentil: berikan insulin untuk mencegah makrosomia
     - Jika <75 persentil: tidak memerlukan insulin
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -175,9 +156,6 @@ Khusus untuk MODY 2 (GCK):
 • Onset bersamaan | • Tanda penyakit dasar
 • Hiperglikemia ringan
 • Status nutrisi bervariasi |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -200,9 +178,6 @@ Khusus untuk MODY 2 (GCK):
 • MODY 3: Sulfonylurea
 • MODY 5: Insulin
 • Monitoring komplikasi |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -231,10 +206,4 @@ Meski tidak ada temuan spesifik untuk MODY, pemeriksaan rutin tetap penting untu
 - Tes mikroalbumin urin
 - Profil lipid
 
-<aside>
-
 **Catatan:** Pasien MODY umumnya memiliki berat badan normal, namun obesitas dapat terjadi bersamaan.
-
-</aside>
-
-</aside>

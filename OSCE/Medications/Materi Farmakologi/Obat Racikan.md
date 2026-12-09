@@ -166,7 +166,6 @@ Penggerusan obat ini:
     - isosorbide mononitrate sustained release (ISMN SR) → angina
         - underdose yang tidak akan menyembuhkan
 
-<aside>
 🐱
 
 ### Penggerusan (Crushing)
@@ -176,7 +175,6 @@ Penggerusan obat ini:
     - Release di usus halus
 - SR/ER kalau digerus: tujuan/manfaat hilang
     - Keamanan!!! (overdose & then underdose)
-</aside>
 
 ### Desain Tablet
 
@@ -219,10 +217,7 @@ Contoh walau hanya 2 macam sediaan:
     - Pencampuran AB (antibiotik) dengan Obat simptomatik
 - Amoxicillin TIDAK BOLEH digerus → syok anafilaksis
 
-<aside>
 Memasukkan puyer obat flu ke dalam sirup AB atau sebaliknya ☺ → :( :( :( BIG NO
-
-</aside>
 
 ### Faktor-Faktor Lain
 

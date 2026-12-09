@@ -1,46 +1,18 @@
 # Cardiogenic Shock
 
-<aside>
-
 ## Pendahuluan
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
-</aside>
-
-<aside>
-
 ## Patofisiologi
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
-</aside>
-
-<aside>
-
 ## Klasifikasi
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
-</aside>
-
-<aside>
-
 ## Pemeriksaan Fisik
-
-</aside>
 
 **Cardiogenic shock** is a critical medical condition characterized by the heart's inability to pump sufficient blood to meet the body's needs, resulting in tissue hypoperfusion and hypoxia. This life-threatening state presents both clinical and biochemical evidence of inadequate tissue perfusion.
 

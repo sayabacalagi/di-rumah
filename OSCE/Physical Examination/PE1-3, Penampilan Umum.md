@@ -1,14 +1,8 @@
 # PE1-3, Penampilan Umum
 
-<aside>
-
 ### Keadaan Kesehatan yang Tampak
 
 Buat penilaian umum berdasarkan pengamatan selama pertemuan. Pertimbangkan apakah pasien sedang sakit akut atau kronis, lemah, atau sehat dan kuat.
-
-</aside>
-
-<aside>
 
 ### Pakaian, Perawatan Diri, dan Kebersihan Pribadi
 
@@ -18,9 +12,6 @@ Buat penilaian umum berdasarkan pengamatan selama pertemuan. Pertimbangkan apaka
 | Perhiasan | Perhatikan benda tidak biasa (misalnya, gelang tembaga menunjukkan nyeri sendi) |
 | Rambut, kuku, riasan | Petunjuk kepribadian, suasana hati, gaya hidup, dan penghargaan diri |
 | Kebersihan keseluruhan | Kesesuaian dengan usia, gaya hidup, dan pekerjaan |
-</aside>
-
-<aside>
 
 ### Ekspresi Wajah dan Penilaian Mata
 
@@ -53,17 +44,9 @@ Nilai pola kontak mata dan karakteristik pupil:
 
 Pengamatan ini dapat memberikan wawasan berharga tentang status neurologis pasien, keadaan emosional, dan kemungkinan penggunaan zat.
 
-</aside>
-
-<aside>
-
 ### Bau Badan dan Napas
 
 Perhatikan bau-bauan khas yang mungkin menunjukkan kondisi medis (misalnya, bau manis pada diabetes, alkohol, aseton).
-
-</aside>
-
-<aside>
 
 ### Postur, Cara Berjalan, dan Aktivitas Motorik
 
@@ -71,17 +54,10 @@ Perhatikan bau-bauan khas yang mungkin menunjukkan kondisi medis (misalnya, bau 
 - Kegelisahan atau ketenangan
 - Aktivitas motorik involunter atau imobilitas
 - Penilaian cara berjalan (kelancaran, kenyamanan, keseimbangan)
-</aside>
-
-<aside>
 
 ### Tingkat Kesadaran
 
 Nilai apakah pasien terjaga, waspada, dan responsif. Jika tidak, segera evaluasi tingkat kesadaran (lihat Bab 24, hal. 896-897).
-
-</aside>
-
-<aside>
 
 ### Keadaan Ketidaknyamanan atau Distres yang Tampak
 
@@ -90,14 +66,9 @@ Perhatikan tanda-tanda:
 - Distres jantung atau pernapasan (memegang dada, pucat, berkeringat, napas berat, mengi, batuk)
 - Nyeri (meringis, berkeringat, melindungi area yang sakit, meringis kesakitan, postur tidak biasa)
 - Kecemasan atau depresi (ekspresi wajah cemas, gerakan gelisah, telapak tangan dingin dan lembab, afek datar, kontak mata buruk, perlambatan psikomotor)
-</aside>
-
-<aside>
 
 ### Warna Kulit dan Lesi yang Tampak
 
-Periksa perubahan warna kulit, bekas luka, plak, atau tahi lalat. Perhatikan kepucatan, sianosis, jaundice, ruam, memar, atau bercak pada ekstremitas. 
-
-</aside>
+Periksa perubahan warna kulit, bekas luka, plak, atau tahi lalat. Perhatikan kepucatan, sianosis, jaundice, ruam, memar, atau bercak pada ekstremitas.
 
 ![image.png](PE1-3,%20Penampilan%20Umum/image.png)

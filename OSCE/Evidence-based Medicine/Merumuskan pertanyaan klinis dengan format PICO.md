@@ -45,22 +45,18 @@ Langkah pertama dan terpenting dalam proses EBM adalah merumuskan pertanyaan kli
 |  | Hasil subjektif | Kualitas hidup | Terukur | Primer vs sekunder |
 |  | Hasil keamanan | Efek samping | Sensitif terhadap perubahan | Pasien vs klinisi-sentris |
 
-<aside>
-
 Catatan: Untuk pertanyaan etiologi/faktor risiko, gunakan format PECO dengan E (Exposure) menggantikan I (Intervensi).
-
-</aside>
 
 ---
 
 **Sematan:**
 
-[PICO - Prognosis](Merumuskan%20pertanyaan%20klinis%20dengan%20format%20PICO/PICO%20-%20Prognosis%209e5058f2e1d849268c0d866bf2955ba8.md)
+PICO - Prognosis
 
-[PICO - Diagnosis](Merumuskan%20pertanyaan%20klinis%20dengan%20format%20PICO/PICO%20-%20Diagnosis%2017b3ba5fa9594001a7f5efc00d883eea.md)
+PICO - Diagnosis
 
-[PICO - Etiologi](Merumuskan%20pertanyaan%20klinis%20dengan%20format%20PICO/PICO%20-%20Etiologi%20d99b7a77d0b64ba58774b33741d7f078.md)
+PICO - Etiologi
 
-[PICO - Terapi](Merumuskan%20pertanyaan%20klinis%20dengan%20format%20PICO/PICO%20-%20Terapi%206b3d9a4f86a545c4a7348aceaa66b718.md)
+PICO - Terapi
 
-[Format DPSICO-TD](Merumuskan%20pertanyaan%20klinis%20dengan%20format%20PICO/Format%20DPSICO-TD%201600fd6d8077805f8fe0efc76c1e20fa.md)
+Format DPSICO-TD

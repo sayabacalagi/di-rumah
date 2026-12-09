@@ -62,4 +62,4 @@ Kolom D, kotak query, menampilkan sintaks pencarian, yang dapat disimpan dan dig
 
 **Sematan:**
 
-[MeSH (Medical Subject Headings)](Langkah-langkah%20Systematic%20Searching/MeSH%20(Medical%20Subject%20Headings)%20fff0fd6d8077806aaf5ffcb91a1e739c.md)
+[MeSH (Medical Subject Headings)](Langkah-langkah%20Systematic%20Searching/MeSH%20(Medical%20Subject%20Headings)

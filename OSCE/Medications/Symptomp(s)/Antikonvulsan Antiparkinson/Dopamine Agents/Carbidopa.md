@@ -1,6 +1,6 @@
 # Carbidopa
 
-Backlinks: Parkinsonism (https://app.notion.com/p/Parkinsonism-0550954bfe6c498b9a0a0deb37422578?pvs=21) 
+Backlinks: Parkinsonism ( 
 Category: Dopa Decarboxylase inhibitor
 Theurapeutic: Antiparkinson
 

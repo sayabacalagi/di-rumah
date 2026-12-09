@@ -2,10 +2,7 @@
 
 Psychosis is classified based on its underlying cause. It can result from primary psychiatric illnesses, substance use, or other neurologic or medical conditions. Here is a breakdown of the various classes and their characteristics:
 
-<aside>
-💡 **Psychosis** is an amalgamation of psychological symptoms resulting in a loss of contact with reality.
-
-</aside>
+**Psychosis** is an amalgamation of psychological symptoms resulting in a loss of contact with reality.
 
 - **Primary Psychiatric Illnesses:**
     - Neurodevelopmental abnormalities.

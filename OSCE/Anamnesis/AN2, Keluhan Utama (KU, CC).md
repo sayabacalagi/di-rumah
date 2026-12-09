@@ -1,10 +1,6 @@
 # AN2, Keluhan Utama (KU, CC)
 
-<aside>
-
 **Definisi:** Masalah atau kondisi utama yang membuat pasien datang ke dokter. Juga dikenal sebagai "keluhan yang disampaikan" atau "keluhan utama".
-
-</aside>
 
 ### Cara Pengumpulan Informasi
 

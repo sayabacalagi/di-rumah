@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Ankylosing spondylitis (AS) is a chronic, inflammatory disease that primarily affects the axial spine but can also show a variety of clinical signs and symptoms. The classification of AS can be broadly divided into skeletal involvement and extraarticular (outside the joints) manifestations. Ankylosing spondylitis is **a type of [Arthritis](Arthritis%204ce9a9f35dd0469fa73fa8d9cafafc29.md) that causes inflammation in the joints and ligaments of the spine**. It may also affect peripheral joints like the knees, ankles, and hips. Normally, the joints and ligaments in the spine help us move and bend.
+Ankylosing spondylitis (AS) is a chronic, inflammatory disease that primarily affects the axial spine but can also show a variety of clinical signs and symptoms. The classification of AS can be broadly divided into skeletal involvement and extraarticular (outside the joints) manifestations. Ankylosing spondylitis is **a type of Arthritis that causes inflammation in the joints and ligaments of the spine**. It may also affect peripheral joints like the knees, ankles, and hips. Normally, the joints and ligaments in the spine help us move and bend.
 
 ### Skeletal Involvement
 

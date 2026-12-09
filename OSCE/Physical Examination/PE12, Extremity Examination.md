@@ -1,7 +1,5 @@
 # PE12, Extremity Examination
 
-<aside>
-
 ### Pasien Terlentang
 
 Nilai tiga sistem berikut saat pasien berbaring:
@@ -34,9 +32,6 @@ Nilai tiga sistem berikut saat pasien berbaring:
     - Sensasi
     - Refleks
 - Amati gerakan abnormal
-</aside>
-
-<aside>
 
 ### Pasien Berdiri
 
@@ -59,5 +54,3 @@ Lanjutkan penilaian berikut:
     - Telapak kaki
 
 Catatan: Setiap sistem dapat dinilai lebih lanjut saat pasien beralih dari posisi terlentang ke posisi berdiri.
-
-</aside>

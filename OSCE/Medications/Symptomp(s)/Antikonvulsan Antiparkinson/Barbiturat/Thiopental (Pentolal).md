@@ -1,6 +1,6 @@
 # Thiopental (Pentolal)
 
-Backlinks: Status epilepticus (https://app.notion.com/p/Status-epilepticus-2932bcd6d4ef45e5864278c6d1e7121c?pvs=21) 
+Backlinks: Status epilepticus ( 
 Category: General Anaesthetic
 Theurapeutic: Anaesthetic
 

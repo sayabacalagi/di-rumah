@@ -8,8 +8,6 @@ quiz: "Pre-Postest Diabetes Mellitus Tipe 2"
 
 # Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)
 
-<aside>
-
 ## Pendahuluan
 
 Diabetes Mellitus Tipe 2 (DMT2) adalah gangguan metabolik kronis yang ditandai dengan hiperglikemia persisten akibat resistensi insulin atau penurunan sekresi insulin. Menurut International Diabetes Federation (IDF), sekitar 415 juta orang dewasa antara usia 20-79 tahun menderita diabetes pada tahun 2015, dengan proyeksi peningkatan 200 juta kasus baru pada tahun 2040.
@@ -35,9 +33,6 @@ Diabetes Mellitus Tipe 2 (DMT2) adalah gangguan metabolik kronis yang ditandai d
 - Poliuria (sering buang air kecil)
 - Polidipsia (sering haus)
 - Polifagia (sering lapar)
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -61,14 +56,7 @@ Skrining DMT2 direkomendasikan untuk:
     - Tes Toleransi Glukosa Oral (TTGO) 2 jam ≥200 mg/dL
     - Glukosa plasma sewaktu (GDS)  ≥200 mg/dL + gejala klasik
 
-<aside>
 **Catatan:** Diagnosis harus dikonfirmasi dengan pengulangan tes pada hari yang berbeda kecuali ada hiperglikemia yang jelas dengan dekompensasi metabolik akut atau gejala yang nyata.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -83,16 +71,12 @@ Tujuan utama penanganan adalah mengendalikan kadar gula darah melalui:
     - Lini kedua: Sulfonilurea, DPP-4 inhibitor, GLP-1 agonist
     - SGLT2 inhibitor untuk pasien dengan risiko kardiovaskular
 
-<aside>
 Perhatian:
 
 - Target HbA1c < 7% untuk mencegah komplikasi
 - Tekanan darah < 130/85 mmHg
 - Utamakan terapi yang tidak menyebabkan hipoglikemia
 - Perlu pemantauan komplikasi mikrovaskular secara berkala
-</aside>
-
-<aside>
 
 ### Pemeriksaan Rutin
 
@@ -100,9 +84,6 @@ Perhatian:
 - Pemeriksaan fungsi ginjal dan albuminuria 2x/tahun
 - Pemeriksaan mata tahunan
 - Pemeriksaan kaki dan neuropati berkala
-</aside>
-
-<aside>
 
 ### Target Pengobatan
 
@@ -110,11 +91,6 @@ Perhatian:
     - < 100 mg/dL tanpa ASCVD
     - < 70 mg/dL dengan ASCVD
 - Terapi statin sebagai pilihan utama
-</aside>
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -147,9 +123,6 @@ Perhatian:
 • Malabsorpsi | • Nyeri abdomen
 • Malnutrisi
 • Steatorea |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -172,17 +145,10 @@ Perhatian:
 • Normal: HbA1c <5.7%
 • Prediabetes: HbA1c 5.7-6.4%
 • Diabetes: HbA1c ≥6.5% |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
-<aside>
-
 Gejala DMT2 umumnya meliputi poliuria (sering buang air kecil), polidipsia (haus berlebihan), kelelahan, dan penurunan berat badan. Pasien juga dapat mengalami infeksi bakteri dan jamur berulang, serta penyembuhan luka yang lambat.
-
-</aside>
 
 | Gejala | Deskripsi |
 | --- | --- |
@@ -207,7 +173,6 @@ Gejala DMT2 umumnya meliputi poliuria (sering buang air kecil), polidipsia (haus
 | Neurologis | • Evaluasi neuropati perifer
 • Pemeriksaan refleks
 • Tes sensibilitas |
-</aside>
 
 ---
 

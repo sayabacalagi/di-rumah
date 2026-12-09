@@ -2,8 +2,6 @@
 
 # **Pandangan PA**
 
-<aside>
-
 ![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image.png)
 
 Pada foto toraks PA, penting untuk memeriksa semua area dimana paru berbatasan dengan diafragma, jantung dan struktur mediastinal lainnya.
@@ -35,10 +33,6 @@ Garis junction anterior dan posterior terbentuk dimana lobus atas bertemu di ant
 
 Interface mediastinal-paru yang penting untuk diperiksa adalah garis atau resesus azygoesofageal (tanda panah).
 
-</aside>
-
-<aside>
-
 ### **Vena Azigos Lobe**
 
 ![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%201.png)
@@ -56,9 +50,6 @@ Contoh kasus:
 
 - Normal: Garis halus di apeks paru kanan tanpa kelainan patologis
 - Varian: Dapat memiliki ukuran dan kedalaman fisura yang bervariasi
-</aside>
-
-<aside>
 
 ### **Pectus Excavatum**
 
@@ -72,17 +63,10 @@ Pectus excavatum adalah kelainan bawaan pada tulang rusuk dan sternum yang menye
 | Tanda Radiologis | Menghasilkan silhouette sign yang dapat menyerupai konsolidasi atau atelektasis lobus tengah kanan |
 | Pemeriksaan Tambahan | Foto toraks lateral sangat membantu dalam kasus ini |
 
-<aside>
-
 Contoh kasus:
 
 - Pasien dengan pectus excavatum menunjukkan batas jantung kanan yang tidak jelas pada foto toraks PA
 - Foto lateral membantu membedakan dari kondisi patologis lobus tengah
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Resesus Azigo-esofageal**
 
@@ -102,17 +86,10 @@ Di sisi kiri dibatasi oleh esofagus.
 | Limfadenopati Subkarina | Pembesaran kelenjar getah bening di area subkarina |
 | Kista Bronkogenik | Kelainan kongenital berupa kista berisi cairan di mediastinum |
 
-<aside>
-
 Contoh kasus deviasi garis azigo-esofageal:
 
 - Pasien dengan karsinoma esofagus menunjukkan deviasi ke lateral
 - Pembesaran atrium kiri dapat mendorong garis ke posterior
-</aside>
-
-</aside>
-
-<aside>
 
 ![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%204.png)
 
@@ -128,9 +105,6 @@ Perhatikan pada film PA:
 | --- | --- |
 | Penyebab | Hernia hiatal |
 | Bukti | Kontras barium terlihat dalam area hernia |
-</aside>
-
-<aside>
 
 Berikut contoh kasus lain pasien dengan lobus azigos:
 
@@ -146,11 +120,8 @@ Berikut contoh kasus lain pasien dengan lobus azigos:
 | --- | --- |
 | Variasi Anatomis | Pada beberapa pasien terdapat sendi tambahan di bagian anterior costa 1, tepat di pertemuan antara tulang dengan bagian kartilago yang mengalami kalsifikasi |
 | Catatan Penting | Variasi ini dapat menyerupai massa paru pada foto toraks |
-</aside>
 
 # **Pandangan Lateral**
-
-<aside>
 
 Pada pandangan lateral normal, kita dapat melihat:
 
@@ -171,15 +142,7 @@ Penting untuk diperhatikan:
     - Periksa kemungkinan patologi di lobus bawah
     - Perhatikan perubahan densitas yang tidak normal
 
-<aside>
-
 Contoh kasus: Pada foto lateral normal, terlihat gradasi yang baik dari area vertebra superior ke inferior (tanda panah putih), dengan ruang retrosternal yang jernih sampai ke batas ventrikel kanan (tanda panah hitam kecil).
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Pembuluh Darah Paru**
 
@@ -194,10 +157,6 @@ Contoh kasus: Pada foto lateral normal, terlihat gradasi yang baik dari area ver
 
 Pemahaman struktur hilus normal pada pandangan lateral memudahkan deteksi kelainan.
 
-</aside>
-
-<aside>
-
 ### Contoh Kasus 2: Spondilosis
 
 ![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image%209.png)
@@ -208,9 +167,6 @@ Pemahaman struktur hilus normal pada pandangan lateral memudahkan deteksi kelain
 - Karakteristik:
     - Biasanya terlihat di sisi kanan (tanda panah)
     - Sisi kiri jarang terbentuk osteofit karena pulsasi aorta
-</aside>
-
-<aside>
 
 ### **Diafragma**
 
@@ -225,17 +181,11 @@ Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 | Kiri | - Hanya terlihat sampai berbatasan dengan jantung (tanda panah biru)
 - Batas menghilang karena densitas jantung sama dengan struktur di bawah diafragma |
 
-<aside>
 **Contoh kasus:**
 
 - Pada foto lateral normal:
     - Diafragma kanan terlihat jelas sampai dinding dada anterior
     - Diafragma kiri terlihat sebagian karena tertutup bayangan jantung
-</aside>
-
-</aside>
-
-<aside>
 
 ### Contoh Kasus 1: Pembesaran Kelenjar Getah Bening
 
@@ -248,9 +198,6 @@ Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
     - Terlihat struktur bulat di area yang seharusnya tidak ada pembuluh darah
     - Menunjukkan adanya pembesaran kelenjar getah bening
     - Diagnosis: Sarkoidosis
-</aside>
-
-<aside>
 
 ### Contoh Kasus 3: Limfoma Hodgkin
 
@@ -261,9 +208,6 @@ Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 - Tampilan pada foto Lateral:
     - Terlihat densitas di ruang retrosternal atas
     - Mengarah ke massa mediastinum anterior (4T)
-</aside>
-
-<aside>
 
 ### Hernia Diafragmatika Kongenital
 
@@ -280,5 +224,3 @@ Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 - Lokasi di anterior | - |
 
 Contoh kasus: Pada foto toraks terlihat defek di diafragma posterior (tanda panah) yang merupakan hernia Bochdalek.
-
-</aside>

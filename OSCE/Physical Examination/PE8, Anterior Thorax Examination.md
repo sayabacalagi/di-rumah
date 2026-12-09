@@ -68,9 +68,9 @@ Palpate the anterior chest wall using the following techniques:
 
 ---
 
-[PCD2, Cardiac Examination: Palpation](PCD,%20Pemeriksaan%20Jantung/%5BOSCE%5D%20Cardiovascular/PCD2,%20Cardiac%20Examination%20Palpation%2010c0fd6d807780f89fa3fce904d113f9.md) 
+PCD2, Cardiac Examination: Palpation 
 
-[Ictus Cordis/Apical Impulse/Point of Maximal Impulse (PMI)](PCD,%20Pemeriksaan%20Jantung/%5BOSCE%5D%20Cardiovascular/PCD2,%20Cardiac%20Examination%20Palpation/Cardiac%20Examination%20Palpation/Ictus%20Cordis%20Apical%20Impulse%20Point%20of%20Maximal%20Impul%2010c0fd6d80778017bb74c46bc4be78ef.md) 
+Ictus Cordis/Apical Impulse/Point of Maximal Impulse (PMI) 
 
 ![Screenshot 2024-09-25 at 17.45.04.png](PE8,%20Anterior%20Thorax%20Examination/Screenshot_2024-09-25_at_17.45.04.png)
 
@@ -161,11 +161,7 @@ Auskultasi adalah langkah penting dalam pemeriksaan toraks anterior dan paru-par
 
 Untuk suara tambahan, periksa apakah mereka hilang dengan pernapasan dalam.
 
-<aside>
-
 *Contoh:* Paru-paru yang hiperinflasi pada PPOK sering menggeser batas atas hati ke bawah dan menurunkan tingkat ketumpulan diafragma posterior.
-
-</aside>
 
 | Posisi | Deskripsi | Catatan |
 | --- | --- | --- |

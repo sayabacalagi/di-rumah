@@ -8,14 +8,11 @@
 
 ## 📲 Alpha-Glucosidase Inhibitor
 
-<aside>
-
 - **Penggunaan:**
     - **Mengontrol lonjakan gula darah pasca-makan (postprandial).**
     - Terapi tambahan saat obat lain kurang efektif, terutama untuk diet tinggi karbohidrat.
     - Pilihan aman saat hipoglikemia menjadi perhatian utama.
 - **Catatan:** Terbatas karena efek samping pencernaan (gas, diare). Harus diminum bersamaan dengan gigitan pertama makanan.
-</aside>
 
 ## ~ Acarbose
 
@@ -34,8 +31,6 @@
 
 ## 📲 **Incretin-based Therapy,** GLP-1 Receptor Agonist
 
-<aside>
-
 **Indikasi Penggunaan:**
 
 - Pasien DM tipe 2 dengan penyakit kardiovaskular aterosklerotik
@@ -48,7 +43,6 @@
 
 - Risiko hipoglikemia rendah
 - Efektivitas dalam penurunan berat badan
-</aside>
 
 ## ~ Liraglutide
 
@@ -60,8 +54,6 @@
 
 ## 📲 **Incretin-based Therapy,** DPP-4 Inhibitor
 
-<aside>
-
 **Penggunaan DPP-4 Inhibitor:**
 
 - Digunakan sebagai terapi tambahan lini kedua/ketiga saat metformin tidak cukup efektif
@@ -70,7 +62,6 @@
 - Cocok untuk pasien yang lebih menyukai obat oral daripada suntikan
 - Beberapa jenis (seperti linagliptin) aman untuk pasien dengan gangguan ginjal tanpa perlu penyesuaian dosis
 - Jarang digunakan sebagai monoterapi lini pertama kecuali metformin dikontraindikasikan
-</aside>
 
 ## ~ Sitagliptin
 
@@ -87,14 +78,11 @@
 
 ## 📲 Biguanide
 
-<aside>
-
 - **Obat lini pertama untuk hampir semua pasien Diabetes Tipe 2** saat diagnosis, jika tidak ada kontraindikasi.
 - Digunakan pada tahap awal penyakit dan sering dilanjutkan sepanjang pengobatan.
 - **Diutamakan pada pasien kelebihan berat badan/obesitas** karena efeknya yang netral atau membantu penurunan berat badan.
 - Sering dikombinasikan dengan berbagai kelas obat diabetes lainnya.
 - Tidak menyebabkan hipoglikemia bila digunakan sendiri.
-</aside>
 
 ## ~ **Metformin**
 
@@ -105,22 +93,14 @@
     - 💊 Di pankreas, **Sulfonylureas** merangsang pelepasan insulin dengan menutup saluran potassium pada sel beta.
     - 💊 Pemberian **insulin** dari luar **menggantikan fungsi** ini. Pada diabetes tipe 2 yang parah, pankreas sudah tidak mampu menghasilkan cukup insulin, sehingga perlu tambahan dari luar. Insulin **memfasilitasi penggunaan gula** oleh sel.
 
-<aside>
 🐱
 
 **Sulfonylureas adalah pendekatan "lama" yang memaksa tubuh, sementara terapi Incretin adalah pendekatan "modern" yang meniru dan memperkuat cara alami tubuh sendiri, dengan profil keamanan yang jauh lebih baik.**
 
-</aside>
-
 ## 📲 Sulfonylureas (”keluarin insulin ga lu anjing”)
-
-<aside>
 
 - **Penggunaan:** <u>Terapi tambahan lini kedua/ketiga ketika metformin tidak cukup, terutama karena harganya terjangkau.</u> Berguna untuk pasien yang membutuhkan penurunan gula darah cepat.
 - **Perhatian:** Hati-hati pada lansia atau yang memiliki pola makan tidak teratur karena risiko hipoglikemia.
-</aside>
-
-<aside>
 
 **Generasi Pertama Sulfonylurea**
 
@@ -132,8 +112,6 @@
 
 **Status Penggunaan Saat Ini:** Secara umum **sudah jarang digunakan** dalam praktik klinis (terutama chlorpropamide) karena profil keamanannya yang kurang baik dibandingkan dengan sulfonylurea generasi kedua.
 
-</aside>
-
 ## ~ **Chlorpropamide**
 
 *Memiliki durasi kerja sangat panjang (hingga 60 jam), yang menyebabkan **risiko hipoglikemia berkepanjangan sangat tinggi.** Chlorpropamide dapat menyebabkan reaksi mirip disulfiram (mual dan wajah memerah saat mengonsumsi alkohol) serta hiponatremia (kadar natrium rendah dalam darah).*
@@ -141,8 +119,6 @@
 ## ~ **Tolbutamide**
 
 *Memiliki durasi kerja yang relatif pendek.*
-
-<aside>
 
 **Sulfonylurea Generasi Kedua**
 
@@ -159,8 +135,6 @@ Berdasarkan durasi kerja:
 - **Glipizide**: Durasi relatif pendek
 
 Dengan interaksi obat yang minimal, kelompok obat ini menjadi pilihan utama ketika Sulfonylurea diperlukan dalam pengobatan diabetes.
-
-</aside>
 
 ## ~ **Glibenclamide (Glyburide)**
 
@@ -180,8 +154,6 @@ Dengan interaksi obat yang minimal, kelompok obat ini menjadi pilihan utama keti
 
 ## 📲 Hormon Insulin Eksogen
 
-<aside>
-
 Indikasi Insulin:
 
 - Wajib untuk pasien Diabetes Tipe 1 (karena DMT1 tdk produksi insulin)
@@ -190,7 +162,6 @@ Indikasi Insulin:
 - Untuk penanganan diabetes gestasional jika diet dan olahraga tidak memberikan hasil yang memadai
 - Sebagai terapi awal pada pasien dengan nilai HbA1c yang sangat tinggi
 - Untuk mengatasi gejala hiperglikemia berat
-</aside>
 
 ## ~ **Insulin**
 
@@ -203,13 +174,10 @@ Indikasi Insulin:
 
 ## 📲 Thiazolidinedione (TZD, Glitazones)
 
-<aside>
-
 Meningkatkan sensitivitas insulin pada otot dan jaringan lemak dengan bekerja sebagai agonis reseptor PPAR-γ. Aktivasi reseptor ini mengatur transkripsi gen metabolisme glukosa dan lipid, membuat sel tubuh lebih responsif terhadap insulin.
 
 - **Kapan Digunakan:** Sebagai terapi tambahan saat pilihan lain tidak cocok dan pada pasien dengan resistensi insulin signifikan.
 - **Catatan:** Hindari pada pasien dengan riwayat gagal jantung atau risiko patah tulang. Dapat menyebabkan penambahan berat badan dan retensi cairan.
-</aside>
 
 ## ~ **Pioglitazone**
 
@@ -223,12 +191,9 @@ Ginjal terus-menerus memfiltrasi darah dan juga menyaring glukosa yang ada dalam
 
 ## 📲 SGLT2 Inhibitor (Gliflozin)
 
-<aside>
-
 Menghambat penyerapan kembali glukosa di ginjal. Bekerja dengan menghambat protein SGLT2 di tubulus proksimal nefron yang biasanya menyerap 90% glukosa. Dengan memblokir protein ini, obat ini mendorong pengeluaran glukosa melalui urin, sehingga menurunkan kadar gula darah secara langsung.
 
 - **Digunakan untuk:** pasien dengan penyakit kardiovaskular aterosklerotik, gagal jantung (terutama dengan fraksi ejeksi rendah), penyakit ginjal kronis, serta mereka yang perlu menurunkan berat badan atau membutuhkan opsi dengan risiko hipoglikemia rendah.
 - **Pertimbangan:** Sangat bermanfaat untuk perlindungan jantung dan ginjal.
-</aside>
 
 ## ~ **Canagliflozin**

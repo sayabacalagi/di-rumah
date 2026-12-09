@@ -8,47 +8,19 @@ quiz: "Pre-Postest Stroke"
 
 # Stroke
 
-<aside>
-
 ## Pendahuluan
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
-</aside>
-
-<aside>
-
 ## Patofisiologi
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
-</aside>
-
-<aside>
-
 ## Klasifikasi
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
-</aside>
-
-<aside>
-
 ## Pemeriksaan Fisik
-
-</aside>
 
 Acute stroke, or cerebrovascular accident (CVA), is a critical medical emergency characterized by sudden focal neurological deficits due to disrupted brain blood flow. There are two main types:
 
@@ -257,27 +229,27 @@ These age and gender-related risk factors highlight the need for tailored preven
 
 **Sematan:**
 
-[Smoking and Stroke](Stroke/Smoking%20and%20Stroke%201080fd6d807780d4a78efb955dcbcb4f.md) 
+Smoking and Stroke 
 
-[Diabetes and Stroke](Stroke/Diabetes%20and%20Stroke%20828f874cadef4637b10fcdb68f76d33a.md) 
+Diabetes and Stroke 
 
-[Liver Disease and Stroke](Stroke/Liver%20Disease%20and%20Stroke%20a7eee10575f44dbb974ea4ac4076fb27.md) 
+Liver Disease and Stroke 
 
-[Coma and Stroke](Stroke/Coma%20and%20Stroke%20fdd48e20a94f457eb85af3a822f6cab9.md) 
+Coma and Stroke 
 
 [Untitled](Stroke/Untitled%20d409e8dc9d2749aba9c6fcd4f0bae4b9.csv)
 
-[Coma and Stroke](Stroke/Coma%20and%20Stroke%20fdd48e20a94f457eb85af3a822f6cab9.md)
+Coma and Stroke
 
-[Liver Disease and Stroke](Stroke/Liver%20Disease%20and%20Stroke%20a7eee10575f44dbb974ea4ac4076fb27.md)
+Liver Disease and Stroke
 
-[Diabetes and Stroke](Stroke/Diabetes%20and%20Stroke%20828f874cadef4637b10fcdb68f76d33a.md)
+Diabetes and Stroke
 
-[Smoking and Stroke](Stroke/Smoking%20and%20Stroke%201080fd6d807780d4a78efb955dcbcb4f.md)
+Smoking and Stroke
 
-[**VAN Assessment**](Stroke/VAN%20Assessment%201070fd6d807780158bc7dbe5153028e6.md)
+**VAN Assessment**
 
-[**Cincinnati Stroke Scale**](Stroke/Cincinnati%20Stroke%20Scale%2019136ee7471c40cda793eaeb254c7e30.md)
+**Cincinnati Stroke Scale**
 
 ---
 

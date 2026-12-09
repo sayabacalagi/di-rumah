@@ -9,8 +9,6 @@
 | Comatose | ≤5 | Unarousable, no response to stimuli | Critical condition, requires immediate life support measures |
 | Brain Death | 3 | No brainstem reflexes, apnea, isoelectric EEG | Irreversible cessation of all brain function, organ donation consideration |
 
-<aside>
-
 🐈 **Komponen Glasgow Coma Scale (GCS)**
 
 | Komponen | Skor | Respons |
@@ -32,10 +30,4 @@
 | 2 | Membuka terhadap nyeri |  |
 | 1 | Tidak membuka |  |
 
-<aside>
-
 Catatan penting: Jika GCS < 8, pasien mungkin memerlukan jalan napas definitif karena penurunan refleks jalan napas.
-
-</aside>
-
-</aside>

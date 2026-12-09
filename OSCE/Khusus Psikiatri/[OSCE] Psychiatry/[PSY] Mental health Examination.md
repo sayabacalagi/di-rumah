@@ -44,4 +44,4 @@ When documenting your observations, provide a concise yet comprehensive summary.
 
 **Sematan:**
 
-[**Diagnostic and Statistical Manual of Mental Disorders (DSM)**](%5BPSY%5D%20Mental%20health%20Examination/Diagnostic%20and%20Statistical%20Manual%20of%20Mental%20Disord%20529ef12717ab49cab0b46b0b2531ce2a.md)
+**Diagnostic and Statistical Manual of Mental Disorders (DSM)**

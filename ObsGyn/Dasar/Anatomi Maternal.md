@@ -43,7 +43,6 @@ Dinding abdomen anterior menahan visera abdomen dan uterus yang membesar, serta 
 
 ![[FIGURE 2-1 Anterior abdominal wall anatomy.png]]
 
-
    > [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
    > [[Figure 2.png]]
    > *Fascia Scarpa* berkembang paling jelas di bagian lateral dan secara anatomis berlanjut ke arah kaudal di perineum sebagai **fascia Colles** (yang melekat pada rami iskiopubika dan tepi posterior membran perineum, namun terbuka ke arah anterior menuju dinding abdomen—sehingga hematoma/infeksi ruang perineum superfisial dapat menjalar naik ke dinding abdomen anterior, tetapi tertahan ke arah paha).[^2]
@@ -156,7 +155,6 @@ Perineum dibatasi oleh simfisis pubis di anterior, tuberositas iskiadika di late
 ### Anatomi Tulang dan Bidang Pelvis
 [[Figure 12.png]]
 Pelvis dibentuk oleh empat tulang: dua tulang koksa (ilium, iskium, pubis), sakrum, dan koksiks, yang dihubungkan oleh simfisis pubis dan sendi sakroiliaka.[^1] Pelvis dibagi oleh *linea terminalis* menjadi **false pelvis** (di atas) dan **true pelvis** (jalan lahir sejati di bawah).[^1]
-
 
 [[Figure 13.png]]
 

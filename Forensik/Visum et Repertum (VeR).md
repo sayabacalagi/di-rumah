@@ -55,15 +55,10 @@ Visum et Repertum umumnya mengikuti struktur berikut:
 
 Dicantumkan di kiri atas dokumen. Contoh:
 
-<aside>
-👉
-
 Pekanbaru, 24 Agustus 2008
 PRO JUSTITIA
 VISUM ET REPERTUM
 No. /TUM/VER/VIII/2008
-
-</aside>
 
 ### 2. Pendahuluan
 
@@ -78,9 +73,6 @@ Memuat informasi penting seperti:
 
 Contoh format pendahuluan:
 
-<aside>
-👉
-
 Yang bertandatangan di bawah ini, [Nama Dokter], dokter spesialis forensik pada [Nama Rumah Sakit], atas permintaan dari [Instansi Pemohon] dengan suratnya nomor [Nomor Surat] tertanggal [Tanggal Surat], menerangkan bahwa pada tanggal [Tanggal Pemeriksaan] pukul [Waktu Pemeriksaan] bertempat di [Tempat Pemeriksaan], telah melakukan pemeriksaan terhadap:
 
 Nama        : 
@@ -90,8 +82,6 @@ Warga Negara :
 Pekerjaan    :
 Agama        :
 Alamat       :
-
-</aside>
 
 ### 3. Pemberitaan (Hasil Pemeriksaan)
 
@@ -103,16 +93,11 @@ Bagian ini berisi:
 
 Contoh deskripsi luka:
 
-<aside>
-👉
-
 a. Pada belakang kepala kiri, dua sentimeter dari garis pertengahan belakang, empat sentimeter di atas batas dasar tulang, terdapat luka dengan karakteristik:
    - Dinding luka kotor
    - Sudut luka tumpul
    - Ukuran tiga sentimeter kali satu sentimeter
    - Dikelilingi benjolan berukuran empat sentimeter kali empat sentimeter
-
-</aside>
 
 ### 4. Kesimpulan
 
@@ -128,9 +113,6 @@ Berisi interpretasi medis dari temuan pemeriksaan, minimal mencakup:
 
 Contoh penutup:
 
-<aside>
-👉
-
 Demikianlah visum et repertum ini dibuat dengan sebenarnya dengan menggunakan keilmuan yang sebaik-baiknya, mengingat sumpah sesuai dengan Kitab Undang-Undang Hukum Acara Pidana.
 
 [Tempat, Tanggal]
@@ -138,8 +120,6 @@ Dokter Pemeriksa,
 
 [Tanda tangan]
 [Nama Dokter]
-
-</aside>
 
 ---
 

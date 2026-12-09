@@ -58,10 +58,7 @@ graph TD
 | 4 | 140/90 |
 | **Hasil Akhir** | **145/93** |
 
-<aside>
 **Catatan Penting:** Jika pengukuran pertama <130/85 mmHg, tidak perlu pengukuran lanjutan.
-
-</aside>
 
 **Catatan Tambahan:**
 
@@ -97,7 +94,4 @@ graph TD
 
 Pastikan untuk selalu mengikuti protokol yang ditetapkan oleh institusi kesehatan Anda dan memperhatikan kondisi khusus setiap pasien. Pertimbangkan penggunaan Ambulatory Blood Pressure Monitoring (ABPM) untuk evaluasi lebih lanjut pada kasus-kasus tertentu.
 
-<aside>
 **Catatan Penting:** Jika pengukuran pertama <130/85 mmHg, tidak perlu pengukuran lanjutan. Namun, untuk keakuratan diagnosis hipertensi, disarankan melakukan pengukuran berulang pada kunjungan yang berbeda.
-
-</aside>

@@ -22,6 +22,6 @@ Tenaga kesehatan yang menangani persalinan harus memiliki pengetahuan dan ketera
 
 **Sematan:**
 
-[Identifikasi Bayi yang Lahir dari Ibu yang Bermasalah](Pelayanan%20Neonatal%20Esensial%20Saat%20Lahir/Identifikasi%20Bayi%20yang%20Lahir%20dari%20Ibu%20yang%20Bermasa%201c1637ebb69c4876ba702a080158f71d.md)
+Identifikasi Bayi yang Lahir dari Ibu yang Bermasalah
 
-[Perawatan Rutin Bayi Baru Lahir](Pelayanan%20Neonatal%20Esensial%20Saat%20Lahir/Perawatan%20Rutin%20Bayi%20Baru%20Lahir%207fcbfe443c074b2c8b58aae3bd2c202c.md)
+Perawatan Rutin Bayi Baru Lahir

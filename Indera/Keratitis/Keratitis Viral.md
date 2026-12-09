@@ -38,8 +38,4 @@
 - Corneal Sensitivity test
 - Tzank smear: ditemukan sel raksasa multinuklear (multi nucleated giant cell)
 
-<aside>
-
 Catatan: HZO (Herpes Zoster Ophthalmicus) terjadi saat virus zoster menginfeksi cabang oftalmik dari nervus trigeminus.
-
-</aside>

@@ -44,10 +44,7 @@ graph TD
 
 Ibu harus dibantu untuk memilih posisi yang nyaman selama persalinan. Posisi tegak atau lithotomi dapat membantu memperluas apertura pelvis inferior.
 
-<aside>
 Catatan: Peningkatan indeks massa tubuh ibu tidak mengganggu tahap kedua persalinan secara signifikan.
-
-</aside>
 
 Proses kelahiran kepala janin melibatkan beberapa tahap penting:
 
@@ -105,10 +102,7 @@ Pasien dapat menarik tungkai atas atau menolak tiang-tiang palang tempat tidur d
 - Periksa bunyi jantung janin sesering mungkin, idealnya setelah setiap his
 - Awasi nadi ibu, nadi yang cepat dapat menunjukkan kelelahan
 
-<aside>
 Penting: Jaga kebersihan area persalinan. Jika tinja keluar, segera bersihkan dengan kapas yang dibasahi cairan antiseptik untuk mencegah kontaminasi.
-
-</aside>
 
 Asepsis dan antisepsis sangat penting dalam manajemen Kala II untuk mencegah infeksi pada ibu dan bayi.
 
@@ -135,10 +129,7 @@ graph TD
     D --> E
 ```
 
-<aside>
 Catatan: Meskipun ada durasi rata-rata, interval kala II dapat sangat bervariasi antar individu.
-
-</aside>
 
 ---
 
@@ -154,10 +145,7 @@ Dorongan meneran pada kala dua persalinan umumnya bersifat refleksif dan spontan
     - Durasi: Tidak melebihi setiap kontraksi
     - Istirahat: Diizinkan antara kontraksi untuk pemulihan ibu dan janin
 
-<aside>
 Penting: Pantau denyut jantung janin setelah setiap kontraksi. Pastikan kembali ke kisaran normal sebelum upaya meneran berikutnya.
-
-</aside>
 
 ### Posisi Meneran
 
@@ -172,10 +160,7 @@ Penelitian Eason dkk (2000) dan Berghella dkk (2008) menunjukkan hasil yang bera
 
 Schaffer dkk (2005) melaporkan bahwa ibu yang dipimpin saat meneran di kala dua memiliki kapasitas kandung kemih dan keinginan berkemih yang lebih rendah dibandingkan dengan ibu yang meneran secara spontan.
 
-<aside>
 Catatan: Dampak jangka panjang dari pimpinan persalinan masih memerlukan penelitian lebih lanjut.
-
-</aside>
 
 ### Tanda-tanda Kelahiran Segera
 
@@ -199,10 +184,7 @@ graph TD
 
 Penelitian Cohen (1977) dan Menticoglou dkk (1995) menantang batasan waktu kala dua yang kaku, menunjukkan bahwa perpanjangan kala dua tidak selalu berhubungan dengan peningkatan mortalitas neonatus.
 
-<aside>
 Perhatian: Meskipun perpanjangan kala dua hingga 6 jam atau lebih tidak selalu terkait dengan hasil luaran neonatus yang buruk, risiko komplikasi pada ibu meningkat seiring dengan perpanjangan durasi kala dua.
-
-</aside>
 
 Myles dan Santolaya (2003) melaporkan peningkatan hasil menyimpang pada ibu seiring dengan perpanjangan kala dua, meskipun tingkat mortalitas dan morbiditas neonatus tidak terkait langsung dengan durasi kala dua.
 
@@ -236,10 +218,7 @@ flowchart TD
     F --> G[Siap Membantu Kelahiran]
 ```
 
-<aside>
 Penting: Selalu prioritaskan sterilisasi dan perlindungan, namun sesuaikan dengan urgensi situasi kelahiran.
-
-</aside>
 
 ---
 
@@ -252,10 +231,7 @@ Penting: Selalu prioritaskan sterilisasi dan perlindungan, namun sesuaikan denga
 | Kateterisasi | Lakukan jika kandung kemih penuh |
 | Persiapan Pasien | Pasang kain steril |
 
-<aside>
 Perhatian: Kejang kaki mungkin terjadi akibat tekanan kepala anak pada saraf panggul. Antisipasi dan tangani dengan tepat.
-
-</aside>
 
 ### 2. Teknik Kateterisasi
 
@@ -361,10 +337,7 @@ flowchart TD
     - Ikat ±2 cm dari pusat
 - Alternatif: Gunakan penjepit plastik
 
-<aside>
 Penting: Jangan sampai tali pusat tertarik saat mengikat
-
-</aside>
 
 ### 13. Waktu Pemotongan Tali Pusat
 
@@ -447,10 +420,7 @@ Mulase adalah perubahan bentuk kepala bayi untuk menyesuaikan diri dengan bentuk
 
 Mulase sangat penting terutama pada persalinan dengan panggul sempit. Kemampuan mulase dapat menentukan apakah persalinan dapat berlangsung secara spontan atau tidak.
 
-<aside>
 Mulase yang terlalu kuat dapat berbahaya karena berpotensi menyebabkan perdarahan dalam tengkorak.
-
-</aside>
 
 ```mermaid
 graph TD

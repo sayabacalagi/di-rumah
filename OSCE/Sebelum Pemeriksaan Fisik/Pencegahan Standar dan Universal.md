@@ -1,7 +1,5 @@
 # Pencegahan Standar dan Universal
 
-<aside>
-
 ## Tindakan Pencegahan Standar
 
 Tindakan pencegahan standar berlaku untuk semua pasien di setiap fasilitas kesehatan dan didasarkan pada prinsip bahwa semua zat tubuh (kecuali keringat) mungkin mengandung agen infeksius.
@@ -17,10 +15,6 @@ Tindakan pencegahan standar berlaku untuk semua pasien di setiap fasilitas keseh
 | Pembersihan lingkungan | Bersihkan peralatan, mainan, permukaan, dan cucian dengan benar |
 
 Catatan: Jas putih, baju scrub, dan stetoskop harus sering dibersihkan karena dapat menjadi tempat berkembang bakteri.
-
-</aside>
-
-<aside>
 
 ## Tindakan Pencegahan Universal
 
@@ -44,15 +38,7 @@ Tindakan pencegahan universal dirancang untuk mencegah paparan patogen yang ditu
 
 **Catatan:** Pelindung mata (kacamata goggle atau pelindung wajah) harus digunakan ketika ada risiko percikan atau semprotan ke wajah, terlepas dari jenis tindakan pencegahan. Kebersihan tangan sangat penting sebelum dan sesudah semua kontak dengan pasien dan penggunaan APD.
 
-<aside>
-
 **Lingkungan Protektif (PE):** Digunakan untuk pasien immunocompromised (mis., penerima transplantasi sel punca hematopoietik) untuk meminimalkan risiko infeksi. Memerlukan filtrasi HEPA, tekanan udara ruangan positif, dan protokol ketat untuk staf dan pengunjung.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pedoman Kebersihan Tangan
 
@@ -80,5 +66,3 @@ Tindakan pencegahan universal dirancang untuk mencegah paparan patogen yang ditu
 - Edukasi staf untuk meningkatkan kepatuhan
 
 **Catatan:** Ikuti protokol khusus fasilitas Anda. Durasi dan teknik yang tepat sangat penting untuk kebersihan tangan yang efektif.
-
-</aside>

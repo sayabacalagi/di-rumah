@@ -1,18 +1,12 @@
 # Chlorhexidine
 
-Backlinks: Candidiasis (https://app.notion.com/p/Candidiasis-2e54681c921942438bfd9c582bcd395f?pvs=21) 
+Backlinks: Candidiasis ( 
 Category: Biguanide
 Theurapeutic: Antiseptic, Germicides
 
-<aside>
-👉 **Chlorhexidine is the most popular antiseptic of the biguanides**. It has potent antimicrobial activity against most gram-positive and some gram-negative bacteria but not against spores.
+**Chlorhexidine is the most popular antiseptic of the biguanides**. It has potent antimicrobial activity against most gram-positive and some gram-negative bacteria but not against spores.
 
-</aside>
-
-<aside>
-👉 **Mouthwash that contains chlorhexidine gluconate was especially effective at improving hyperglycemic status in younger patients with diabetes**. Gargling with mouthwash can improve glycemic control in patients with type 2 diabetes (T2D), according to findings from a recent study published in Scientific Reports.
-
-</aside>
+**Mouthwash that contains chlorhexidine gluconate was especially effective at improving hyperglycemic status in younger patients with diabetes**. Gargling with mouthwash can improve glycemic control in patients with type 2 diabetes (T2D), according to findings from a recent study published in Scientific Reports.
 
 | Tujuan | Bentuk Obat | Dosis |
 | --- | --- | --- |

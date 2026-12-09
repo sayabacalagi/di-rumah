@@ -68,4 +68,4 @@ Untuk informasi lebih rinci tentang teknik-teknik ini, silakan merujuk pada pedo
 
 **Sematan:**
 
-[**Hypertension (HTN, A**rterial hypertension)](https://app.notion.com/p/Hypertension-HTN-Arterial-hypertension-cde4662a9e164dd8adcf37c961ed9c6f?pvs=21)
+**Hypertension (HTN, A**rterial hypertension)

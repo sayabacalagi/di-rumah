@@ -1,7 +1,5 @@
 # Right Ventricular/Heart Failure (RVF, RHF)
 
-<aside>
-
 ## Pendahuluan
 
 Gagal jantung kanan adalah kondisi dimana ventrikel kanan tidak dapat memompa darah tanpa oksigen ke paru-paru secara efisien untuk proses oksigenasi sebelum kembali ke sisi kiri jantung untuk mensuplai seluruh tubuh.
@@ -18,10 +16,6 @@ Gagal jantung kanan adalah kondisi dimana ventrikel kanan tidak dapat memompa da
 • Mengakibatkan overload tekanan/volume pada ventrikel kanan |
 
 Pembahasan ini akan mengkaji struktur dan fungsi normal ventrikel kanan, patofisiologi, serta penatalaksanaan medis dan bedah pada gagal jantung kanan.
-
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -43,9 +37,6 @@ Pembahasan ini akan mengkaji struktur dan fungsi normal ventrikel kanan, patofis
 • DVT: nyeri betis, Homan's sign (+)
 • Sirosis: spider nevi, caput medusa
 • Nefrotik: hipertensi, edema pitting menyeluruh |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -143,9 +134,6 @@ Kateterisasi jantung kanan (RHC) atau arteri pulmonal sangat berguna dalam diagn
 • PVR >3 unit Woods = prognosis buruk
 • Komplians vaskular paru menurun = prognosis buruk pada LVF dan PAH
 (Komplians = volume sekuncup/tekanan nadi pulmonal) |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -177,9 +165,6 @@ Pada gagal jantung kanan berat, dapat terjadi presinkop atau sinkop ketika ventr
 - Pengisian kapiler lambat
 - Penurunan kesadaran
 - Oliguria
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -328,10 +313,6 @@ Untuk pasien kongenital dengan RVF dan sindrom Eisenmenger, dapat dilakukan:
 • Transplantasi paru dengan perbaikan shunt sederhana (seperti defek septum atrium)
 • Atau transplantasi jantung-paru kombinasi yang telah terbukti meningkatkan angka survival
 
-</aside>
-
-<aside>
-
 ## Etiologi
 
 Gagal jantung kanan (RVF) paling sering disebabkan oleh gagal jantung kiri (LVF), yang menyebabkan kongesti, peningkatan tekanan, dan beban volume di ventrikel kanan.
@@ -358,4 +339,3 @@ Gagal jantung kanan (RVF) paling sering disebabkan oleh gagal jantung kiri (LVF)
 • Tamponade jantung
 • Sindrom vena kava superior
 • Hipovolemia |
-</aside>

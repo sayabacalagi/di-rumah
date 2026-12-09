@@ -4,17 +4,12 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 
 ## Gambaran Klinis
 
-<aside>
-
 ### Ciri Khas Nyeri Dada Kardiak:
 
 - Lokasi: Retrosternal di dada anterior kiri
 - Karakteristik: Terasa berat, tertekan, terjepit, atau terasa tekanan
 - Pemicu: Sering muncul saat aktivitas
 - Meredakan: Berkurang saat istirahat
-</aside>
-
-<aside>
 
 ### Presentasi Non-klasik pada Kelompok Khusus:
 
@@ -25,9 +20,6 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 | Diabetes | Gejala bisa samar |
 | Lansia | Presentasi atipik |
 | Pasien kejiwaan | Sulit menggambarkan gejala |
-</aside>
-
-<aside>
 
 ### Gejala yang Meningkatkan Kemungkinan Infark Miokard Akut:
 
@@ -35,9 +27,6 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 - Dipicu aktivitas
 - Disertai keringat dingin
 - Mual dan muntah
-</aside>
-
-<aside>
 
 ### Gejala Penyerta:
 
@@ -49,26 +38,16 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
     - Rahang
     - Lengan
     - Tangan
-</aside>
-
-<aside>
 
 ### Durasi Nyeri:
 
 - Angina: 2-10 menit
 - Angina tidak stabil: 10-30 menit
 - Infark miokard akut: >30 menit
-</aside>
-
-<aside>
 
 ### Faktor Risiko Kardiak:
 
 Faktor risiko kardiak berguna untuk memprediksi penyakit arteri koroner pada populasi, namun mungkin kurang aplikatif untuk individu. Penyalahgunaan kokain dan infeksi HIV dapat mempercepat aterosklerosis.
-
-</aside>
-
-<aside>
 
 ### Gejala yang Menurunkan Kemungkinan Infark:
 
@@ -79,11 +58,7 @@ Faktor risiko kardiak berguna untuk memprediksi penyakit arteri koroner pada pop
 
 Penting: Tidak ada kombinasi gejala yang dapat memastikan diagnosis tanpa pemeriksaan objektif.
 
-</aside>
-
 ## DIAGNOSIS DAN PEMERIKSAAN
-
-<aside>
 
 ### Pemeriksaan Fisik pada SKA
 
@@ -92,13 +67,9 @@ Pasien dengan SKA sering memiliki pemeriksaan fisik normal, namun dapat disertai
 - Takikardia: Akibat peningkatan tonus simpatis dan penurunan stroke volume ventrikel kiri
 - Bradikardia: Akibat iskemia sistem konduksi
 - Instabilitas hemodinamik: Tergantung luas miokard yang terkena, disritmia, atau disfungsi katup/miokard
-</aside>
-
-<aside>
 
 ### Pemeriksaan Penunjang
 
-<aside>
 1. EKG
 
 - Harus dilakukan dalam 10 menit sejak kedatangan
@@ -109,9 +80,7 @@ Pasien dengan SKA sering memiliki pemeriksaan fisik normal, namun dapat disertai
     - Left bundle branch block
     - Inversi/normalisasi gelombang T
 - Bandingkan dengan EKG sebelumnya dan ulang pemeriksaan
-</aside>
 
-<aside>
 2. Pencitraan
 
 - Foto toraks: Umumnya normal pada SKA, tapi berguna menyingkirkan diagnosis lain:
@@ -122,9 +91,6 @@ Pasien dengan SKA sering memiliki pemeriksaan fisik normal, namun dapat disertai
 
 CT toraks dapat membantu diagnosis emboli paru atau diseksi aorta
 
-</aside>
-
-<aside>
 3. Pemeriksaan Darah
 
 - Troponin jantung (cTn):
@@ -137,11 +103,6 @@ CT toraks dapat membantu diagnosis emboli paru atau diseksi aorta
     - Diperlukan jika onset < 6 jam
     - Diperlukan jika gejala intermiten
     - Cukup 1x jika gejala > 8-12 jam
-</aside>
-
-</aside>
-
-<aside>
 
 ### Temuan Lain pada Iskemia Akut:
 
@@ -154,9 +115,6 @@ Catatan Penting:
 
 - Nyeri dinding dada ditemukan pada 15% pasien IMA - tidak dapat menyingkirkan SKA
 - Respon terhadap nitrogliserin/"GI cocktail" tidak dapat membedakan nyeri kardiak vs non-kardiak
-</aside>
-
-<aside>
 
 ### Diagnosis Banding: Emboli Paru
 
@@ -166,9 +124,6 @@ Karakteristik:
 - Disertai sesak, takipnea, takikardia, hipoksemia
 - Faktor risiko: immobilisasi, kanker, operasi/trauma, gangguan koagulasi, estrogen, riwayat tromboemboli
 - Pemeriksaan: Skor Wells/Geneva, kriteria PERC, D-dimer untuk risiko rendah
-</aside>
-
-<aside>
 
 Tabel 17-2 Gejala Klasik Penyebab Nyeri Dada yang Berpotensi Mengancam Jiwa*
 
@@ -185,10 +140,6 @@ Tabel 17-2 Gejala Klasik Penyebab Nyeri Dada yang Berpotensi Mengancam Jiwa*
 
 *Presentasi atipikal sering terjadi.
 Singkatan: kanan (ka), kiri (ki)
-
-</aside>
-
-<aside>
 
 ## Penyebab Umum Nyeri Dada Akut
 
@@ -215,10 +166,6 @@ Berdasarkan karakteristik nyeri, dapat dibagi menjadi:
  Fibromialgia |
 
 Catatan: Tabel di atas merupakan panduan umum, namun presentasi klinis dapat bervariasi pada setiap pasien.
-
-</aside>
-
-<aside>
 
 ## Diseksi Aorta
 
@@ -250,9 +197,6 @@ Pemeriksaan Penunjang:
 - Catatan penting:
     - Foto toraks normal + D-dimer negatif menurunkan probabilitas, tapi tidak menyingkirkan diagnosis
     - EKG dapat menunjukkan perubahan segmen ST/gelombang T non-spesifik
-</aside>
-
-<aside>
 
 ## Pneumotoraks Spontan
 
@@ -270,9 +214,6 @@ Pneumotoraks spontan adalah kondisi dimana udara masuk ke rongga pleura secara s
  Temuan bisa tidak konsisten |
 | Diagnosis | ·Foto toraks
  Sebagian kecil kasus berkembang menjadi tension pneumothorax |
-</aside>
-
-<aside>
 
 ## Nyeri Dada Muskuloskeletal
 
@@ -291,7 +232,6 @@ Karakteristik khas:
 - Nyeri tajam yang memberat saat gerakan dinding dada
     - Nyeri memberat saat ditekan/palpasi
 
-<aside>
 Catatan Penting:
 
 Meskipun nyeri tekan dinding dada juga bisa ditemukan pada SKA atau penyakit serius lainnya, diagnosis muskuloskeletal dapat ditegakkan bila:
@@ -299,15 +239,9 @@ Meskipun nyeri tekan dinding dada juga bisa ditemukan pada SKA atau penyakit ser
 - Ada penyebab muskuloskeletal yang jelas
 - Nyeri dapat direproduksi dengan sempurna
 - Pasien tidak memiliki gejala atau faktor risiko lain
-</aside>
-
-</aside>
-
-<aside>
 
 ## Ruptur Esofagus (Sindrom Boerhaave)
 
-<aside>
 Presentasi Klinis:
 
 - Gejala Utama:
@@ -319,18 +253,14 @@ Presentasi Klinis:
     - Demam
     - Sesak napas
     - Berkeringat dingin (diaforesis)
-</aside>
 
-<aside>
 Pemeriksaan Fisik:
 
 | Temuan | Keterangan |
 | --- | --- |
 | Krepitasi | Teraba di leher/dada akibat emfisema subkutan |
 | Hamman's crunch | Krepitasi yang terdengar saat auskultasi jantung (jarang) |
-</aside>
 
-<aside>
 Pemeriksaan Penunjang:
 
 Foto Toraks dapat menunjukkan:
@@ -344,17 +274,10 @@ Foto Toraks dapat menunjukkan:
 
 Diagnosis pasti: CT toraks dengan kontras oral water-soluble
 
-</aside>
-
-</aside>
-
-<aside>
-
 ## Perikarditis Akut
 
 Perikarditis adalah peradangan pada lapisan pembungkus jantung (perikardium).
 
-<aside>
 Karakteristik Nyeri:
 
 - Sifat: Tajam, berat, terus-menerus, retrosternal
@@ -362,7 +285,6 @@ Karakteristik Nyeri:
 - Khas:
     - Memburuk saat berbaring
     - Membaik saat duduk condong ke depan
-</aside>
 
 Temuan Diagnostik:
 
@@ -371,9 +293,6 @@ Temuan Diagnostik:
     - Depresi segmen PR
     - Elevasi segmen ST difus
     - Inversi gelombang T difus
-</aside>
-
-<aside>
 
 ## Penyebab Gastrointestinal
 
@@ -390,7 +309,6 @@ Contoh pemicu spasme esofagus:
 - Minum minuman dingin
     - Dapat membaik dengan nitrogliserin
 
-<aside>
 Catatan Penting:
 
 - Diagnosis harus berdasarkan:
@@ -400,13 +318,8 @@ Catatan Penting:
     - Antasida
     - Cocktail GI
     - Nitrogliserin
-</aside>
-
-</aside>
 
 ## TATALAKSANA DI UNIT GAWAT DARURAT
-
-<aside>
 
 ### A. Evaluasi dan Stabilisasi Awal
 
@@ -419,9 +332,6 @@ Catatan Penting:
     - Pasang akses IV
     - Berikan oksigen sesuai kebutuhan
     - Pantau tanda vital dan saturasi oksigen secara berkala
-</aside>
-
-<aside>
 
 ### D. Pemeriksaan Fisik Toraks
 
@@ -434,9 +344,6 @@ Catatan Penting:
     - Krepitasi
     - Suara napas
     - Bising jantung
-</aside>
-
-<aside>
 
 ### B. Pemeriksaan Diagnostik
 
@@ -444,9 +351,6 @@ Catatan Penting:
 | --- | --- |
 | Laboratorium | Troponin jantung bila masih curiga SKA |
 | Foto Toraks | Evaluasi pneumonia, pneumotoraks, diseksi aorta, pneumomediastinum |
-</aside>
-
-<aside>
 
 ### C. Anamnesis Terfokus
 
@@ -457,19 +361,12 @@ Tanyakan:
 - Karakteristik nyeri
 - Faktor yang memperburuk/memperbaiki
 - Gejala penyerta (muntah, keringat dingin, sesak)
-</aside>
-
-<aside>
 
 ### E. Tatalaksana dan Disposisi
 
-<aside>
 Pertimbangan penting:
 
 - Berikan aspirin jika dicurigai AMI
 - Skor TIMI/GRACE dapat membantu stratifikasi risiko SKA
 - Skor risiko rendah tidak menyingkirkan diagnosis SKA
 - Rawat inap jika etiologi belum jelas setelah evaluasi UGD
-</aside>
-
-</aside>

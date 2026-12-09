@@ -4,8 +4,6 @@
 
 ![Screenshot 2025-01-14 at 20.09.46.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-14_at_20.09.46.png)
 
-<aside>
-
 Lokasi EKG berdasarkan Lead:
 
 | LEAD | LOKASI |
@@ -16,9 +14,6 @@ Lokasi EKG berdasarkan Lead:
 | I & aVL atau V5 & V6 | Lateral |
 | II, III, aVF | Inferior |
 | V7-V9 atau ST depresi V1-V3 | Posterior |
-</aside>
-
-<aside>
 
 **Catatan Penting:**
 
@@ -28,23 +23,11 @@ Lokasi EKG berdasarkan Lead:
 
 *Contoh: Jika ada perubahan di lead II, harus ada perubahan juga di III dan aVF*
 
-</aside>
-
 ## Anterior STEMI
-
-<aside>
 
 ![Screenshot 2025-01-13 at 20.01.22.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-13_at_20.01.22.png)
 
-<aside>
-
 Definisi: STEMI Anterior adalah sumbatan pada arteri koroner desenden anterior kiri (LAD). Kondisi ini dianggap sebagai kasus infark yang **paling berbahaya.**
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -58,9 +41,6 @@ Prinsip utama: Reperfusi segera untuk menyelamatkan miokardium
     - Pengencer darah
     - Penghambat platelet
     - Pemberian oksigen
-</aside>
-
-<aside>
 
 ### Karakteristik EKG
 
@@ -76,9 +56,6 @@ Prinsip utama: Reperfusi segera untuk menyelamatkan miokardium
 
 - Elevasi segmen ST dengan gelombang Q di lead prekordial (V1-V6) dan/atau lead lateral tinggi (I dan aVL)
     - Depresi ST resiprokal di lead inferior (biasanya III dan aVF)
-</aside>
-
-<aside>
 
 ### Tanda-tanda Penting Lainnya
 
@@ -94,23 +71,12 @@ Prinsip utama: Reperfusi segera untuk menyelamatkan miokardium
 - Gelombang T De Winter:
     - Depresi ST yang menanjak dengan gelombang T simetris di lead prekordial
     - Tanda oklusi LAD akut
-</aside>
 
 ## Lateral STEMI
 
-<aside>
-
 ![Screenshot 2025-01-14 at 21.14.45.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-14_at_21.14.45.png)
 
-<aside>
-
 Definisi: STEMI Lateral adalah infark miokard dengan elevasi segmen ST yang terjadi pada bagian lateral jantung.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana:
 
@@ -123,9 +89,6 @@ Definisi: STEMI Lateral adalah infark miokard dengan elevasi segmen ST yang terj
     - Nitrogliserin
     - Akses IV
     - Oksigen suplementasi
-</aside>
-
-<aside>
 
 ### Karakteristik EKG:
 
@@ -133,7 +96,6 @@ Definisi: STEMI Lateral adalah infark miokard dengan elevasi segmen ST yang terj
 | --- | --- |
 | Lead Lateral (I, aVL, V5-V6) | Elevasi ST |
 | Lead Inferior (III, aVF) | Depresi ST |
-</aside>
 
 # **[NSTEMI vs UAP (Unstable Angina Perctoris) ]** *“rusak **parsial**: st depresi dibanding pq”*
 

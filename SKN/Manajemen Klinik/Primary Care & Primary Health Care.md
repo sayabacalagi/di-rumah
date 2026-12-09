@@ -2,12 +2,7 @@
 
 Created: August 30, 2024 4:10 PM
 
-<aside>
-👉
-
 Implementasi Deklarasi Alma-Ata tentang Primary Health Care (PHC) telah dilaksanakan oleh berbagai negara selama 10 tahun, termasuk Indonesia. Dalam perkembangannya, muncul istilah Primary Care (PC) yang sering dipertukarkan dengan PHC, meskipun keduanya memiliki pengertian berbeda.
-
-</aside>
 
 ## Primary Care (PC)
 
@@ -36,12 +31,7 @@ PHC lebih menekankan pada pelayanan kesehatan masyarakat, seperti tercantum dala
 
 ### Perbandingan PC dan PHC
 
-<aside>
-👉
-
 Primary Care (PC) dan Primary Health Care (PHC) memiliki komponen yang sama, yaitu kontak pertama, terjangkau, komprehensif, dan koordinasi.
-
-</aside>
 
 | Aspek | Primary Care (PC) | Primary Health Care (PHC) |
 | --- | --- | --- |
@@ -53,12 +43,7 @@ promotif. Kuratif terbatas. |
 | Partisipasi masyarakat | Provider-directed dan fokus pada individu/keluarga agar dapat merawat penyakitnya sendiri (selfcare) | Client-directed dan fokus pada
 masyarakat agar menjadi mandiri dan dapat menentukan sendiri kebutuhan kesehatan di masyarakat |
 
-<aside>
-👉
-
 Diperkirakan bahwa 75–85% populasi memerlukan pelayanan primer, sementara hanya 10–12% yang perlu dirujuk ke pelayanan sekunder, dan 5–10% ke pelayanan tersier.
-
-</aside>
 
 ---
 

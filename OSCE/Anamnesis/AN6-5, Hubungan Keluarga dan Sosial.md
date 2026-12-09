@@ -1,7 +1,5 @@
 # AN6-5, Hubungan Keluarga dan Sosial
 
-<aside>
-
 ## Dampak Hubungan Sosial
 
 Hubungan sosial memiliki pengaruh signifikan terhadap kesehatan mental, perilaku kesehatan, dan kesehatan fisik dalam jangka pendek maupun panjang.
@@ -14,9 +12,6 @@ Hubungan sosial memiliki pengaruh signifikan terhadap kesehatan mental, perilaku
 • Kenaikan berat badan berlebih
 • Penyalahgunaan obat-obatan
 • Konsumsi alkohol berlebihan |
-</aside>
-
-<aside>
 
 ## Menilai Dukungan Sosial
 
@@ -38,10 +33,6 @@ Poin Penting dalam Penilaian:
 
 Catatan: Fokus pada mengidentifikasi orang-orang yang memberikan dukungan sosial, menawarkan dukungan emosional dan memberikan rasa dicintai, diperhatikan, dan didengarkan.
 
-</aside>
-
-<aside>
-
 ## Mendeteksi Hubungan yang Mengancam
 
 Meskipun hubungan sosial umumnya bermanfaat, beberapa jenis hubungan dapat berdampak negatif pada kesehatan pasien jika bersifat:
@@ -62,8 +53,6 @@ Para ahli merekomendasikan pendekatan berikut:
 - Gunakan pertanyaan penjajakan diikuti pertanyaan langsung yang mendalam
 - Berikan respon yang empatik, memvalidasi, dan tidak menghakimi
 
-<aside>
-
 ### Contoh Pertanyaan
 
 Berikut adalah pertanyaan yang dapat diajukan:
@@ -72,11 +61,6 @@ Berikut adalah pertanyaan yang dapat diajukan:
 - "Pernahkah seseorang memperlakukan Anda dengan buruk atau memaksa Anda melakukan sesuatu yang tidak Anda inginkan?"
 - "Apakah ada seseorang yang Anda takuti?"
 - "Pernahkah Anda dipukul, ditendang, ditinju, atau disakiti oleh seseorang yang Anda kenal?"
-</aside>
-
-</aside>
-
-<aside>
 
 ## Tanda-tanda Kekerasan Fisik dan Seksual
 
@@ -103,9 +87,6 @@ Berikut adalah pertanyaan yang dapat diajukan:
 - Pasangan yang tidak biasa cemas
 - Kehamilan di usia muda
 - Berganti-ganti pasangan
-</aside>
-
-<aside>
 
 ## Penanganan Kasus Dugaan Kekerasan
 
@@ -114,4 +95,3 @@ Langkah-langkah yang perlu diambil:
 - Luangkan waktu untuk berbicara berdua saja dengan pasien
 - Gunakan alasan pemeriksaan fisik untuk meminta orang lain meninggalkan ruangan
 - Jika pasien menolak, jangan memaksa situasi
-</aside>

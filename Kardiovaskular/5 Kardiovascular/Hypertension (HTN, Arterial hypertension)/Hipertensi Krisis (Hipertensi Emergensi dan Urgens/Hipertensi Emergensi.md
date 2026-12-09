@@ -16,10 +16,7 @@ Hipertensi emergensi adalah kondisi tekanan darah yang sangat tinggi disertai ke
 
 Umumnya memerlukan pemberian obat intravena secara hati-hati dan terkontrol.
 
-<aside>
 Contoh: Pasien dengan TDS 200 mmHg dan TDD 120 mmHg disertai nyeri dada akut perlu segera dievaluasi untuk kemungkinan hipertensi emergensi.
-
-</aside>
 
 ### Jenis-jenis Hipertensi Emergensi
 
@@ -37,11 +34,7 @@ Contoh: Pasien dengan TDS 200 mmHg dan TDD 120 mmHg disertai nyeri dada akut per
 | Umum | Sakit kepala, gangguan penglihatan, nyeri dada, sesak napas, pusing |
 | Neurologis | Defisit neurologis, somnolen, letargi, kejang tonik klonik, kebutaan kortikal, gangguan kesadaran |
 
-<aside>
-
 Catatan: Lesi neurologis fokal jarang terjadi. Jika ada, curigai stroke.
-
-</aside>
 
 ### Pemeriksaan untuk Hipertensi Emergensi
 
@@ -61,8 +54,4 @@ Catatan: Lesi neurologis fokal jarang terjadi. Jika ada, curigai stroke.
     - USG ginjal (gangguan fungsi ginjal atau dicurigai stenosis arteri renalis)
     - Penapisan obat di urin (dicurigai penggunaan methamphetamine atau kokain)
 
-<aside>
-
 Penting: Penurunan tekanan darah pada hipertensi emergensi harus dilakukan dengan hati-hati, terutama pada kasus stroke akut.
-
-</aside>

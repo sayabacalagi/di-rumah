@@ -1,6 +1,6 @@
 # Natrium, Kalium, dan Hipertensi
 
-[**Hypertension (HTN, A**rterial hypertension)](../5%20Kardiovascular/Hypertension%20(HTN,%20Arterial%20hypertension)%20cde4662a9e164dd8adcf37c961ed9c6f.md) mempengaruhi sekitar 1,28 miliar orang dewasa berusia 30-79 tahun di seluruh dunia (data 2019). Ini merupakan faktor risiko utama untuk penyakit kardiovaskular, berdampak pada berbagai sistem organ.
+[**Hypertension (HTN, A**rterial hypertension)](../5%20Kardiovascular/Hypertension%20(HTN,%20Arterial%20hypertension) mempengaruhi sekitar 1,28 miliar orang dewasa berusia 30-79 tahun di seluruh dunia (data 2019). Ini merupakan faktor risiko utama untuk penyakit kardiovaskular, berdampak pada berbagai sistem organ.
 
 ### Patofisiologi Hipertensi
 

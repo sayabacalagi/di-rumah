@@ -6,12 +6,7 @@ Glaukoma adalah penyakit neuropati optik progresif yang ditandai dengan:
 - Defek lapang pandang irreversible ("tunnel vision") → seperti melihat terowongan
 - Dapat disertai peningkatan tekanan intraokular (TIO) (Normal: 10-21mmHg)
 
-<aside>
 **Catatan Klinis:** Pasien glaukoma sering menabrak benda di sekitarnya karena keterbatasan lapang pandang perifer.
-
-</aside>
-
-<aside>
 
 ## Aliran Aqueous Humor
 
@@ -53,11 +48,8 @@ Produksi ↓ oleh:
 
 **Bilik vitreous:** Ruang dibelakang lensa yang berisi vitreous humor
 
-</aside>
-
 ## Pemeriksaan Penunjang
 
-<aside>
 **Mnemonic: TO FUN suka GOPEk**
 
 | **Singkatan** | **Arti** |
@@ -66,20 +58,17 @@ Produksi ↓ oleh:
 | FUNduskopi | Melihat diskus optic |
 | GOnioskopi | Melihat COA (sudut terbuka/tertutup) |
 | PErimetri | Melihat defeklapangan pandang |
-</aside>
 
 ### Pemeriksaan Funduskopi pada Glaukoma
 
 Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus optik pada glaukoma.
 
-<aside>
 **Interpretasi C/D Ratio (Cup-to-Disc Ratio):**
 
 | **Nilai Normal** | < 0,5 |
 | --- | --- |
 | **Nilai Patologis** | > 0,5 (indikasi glaukoma) |
 | **Contoh** | 8mm/10mm = 0,8 (menunjukkan glaukoma) |
-</aside>
 
 **Orientasi Anatomi pada Funduskopi:**
 
@@ -88,7 +77,6 @@ Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus o
 - Inferior
 - Superior
 
-<aside>
 **Mnemonic: NBCL**
 
 | **Singkatan** | **Arti** |
@@ -97,7 +85,6 @@ Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus o
 | B | Bayonetting |
 | C | CD Ratio >0,5 |
 | L | Lamina cribrosa ter-expose |
-</aside>
 
 ## Klasifikasi Glaukoma
 
@@ -120,8 +107,6 @@ Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus o
 - Fakomorfik: katarak imatur/matur, penggunaan steroid
 - Fakolitik: Katarak hipermatur
 
-<aside>
-
 ### Terminologi Penting
 
 - Normotension Glaucoma (NTG)
@@ -133,13 +118,10 @@ Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus o
     - TIO meningkat (>21 mmHg)
     - C/D ratio normal
     - Tunnel vision (-)
-</aside>
 
 ---
 
 **More:**
-
-<aside>
 
 ### Glaukoma Primer
 
@@ -154,14 +136,12 @@ Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus o
 | Medikamentosa Utama | Timolol maleate 0,25%-0,5%; 1-2 kali/hari | Loading Acetazolamide 500mg IV/oral |
 | Tatalaksana Definitif | Trabekulektomi | Iridektomi |
 
-[Glaukoma Akut Sudut Tertutup](Glaukoma/Glaukoma%20Akut%20Sudut%20Tertutup%2021d0fd6d807780c19ec5de104b8adba2.md)
+Glaukoma Akut Sudut Tertutup
 
-[Glaukoma Kronik Sudut Terbuka](Glaukoma/Glaukoma%20Kronik%20Sudut%20Terbuka%2021d0fd6d807780beaa7bc0ca421d7f6c.md)
+Glaukoma Kronik Sudut Terbuka
 
-</aside>
+[Glaukoma Kongenital (Bayi)](Glaukoma/Glaukoma%20Kongenital%20(Bayi)
 
-[Glaukoma Kongenital (Bayi)](Glaukoma/Glaukoma%20Kongenital%20(Bayi)%2021c0fd6d8077807988dccf7e73876e27.md)
+[Glaukoma Absolute (Stadium Akhir)](Glaukoma/Glaukoma%20Absolute%20(Stadium%20Akhir)
 
-[Glaukoma Absolute (Stadium Akhir)](Glaukoma/Glaukoma%20Absolute%20(Stadium%20Akhir)%2021c0fd6d8077809aa715c08f089d2d9e.md)
-
-[Glaukoma Fakogenik](Glaukoma/Glaukoma%20Fakogenik%2021d0fd6d807780f29f1dc02fba3fad78.md)
+Glaukoma Fakogenik

@@ -45,7 +45,7 @@ Specific treatments:
 
 - Doxycycline for suspected rickettsial infection
 - Ampicillin for Listeria risk groups
-- [Acyclovir](https://app.notion.com/p/Acyclovir-bf089c96724f4d3d81c4b6423c7d874e?pvs=21) for suspected viral etiology
+- Acyclovir for suspected viral etiology
 - Steroids: Dexamethasone for suspected bacterial causes
 - Supportive care: Fluids, electrolytes, antipyretics, pain management, anti-nausea medications
 - Monitoring: Serial neurological checks

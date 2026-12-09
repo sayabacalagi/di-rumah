@@ -35,14 +35,11 @@
 - Koroid
 - Sklera (bagian posterior)
 
-<aside>
-
 ### Komplikasi Lensa Kontak
 
 - **Keratitis Acanthamoeba:** Infeksi parasit pada kornea, sering terjadi pada pengguna lensa kontak
 - **Keratitis Pseudomonas:** Infeksi bakteri yang dapat berkembang cepat dan merusak kornea
 - **Giant Papillary Conjunctivitis (GPC):** Reaksi alergi pada konjungtiva akibat protein yang menumpuk pada lensa kontak
-</aside>
 
 ## Iris dan Otot Siliaris
 
@@ -80,10 +77,7 @@ Stimulasi: Simpatik
 - Kondisi Serat Zonular: Rileks
 - Akomodasi: Titik dekat
 
-<aside>
-
 ### Cara Membedakan Injeksi Konjungtiva dan Injeksi Silier
 
 - **Injeksi Konjungtiva:** Pembuluh darah akan bergeser saat diusap dengan cotton bud
 - **Injeksi Silier:** Pembuluh darah tetap diam saat diusap dengan cotton bud
-</aside>

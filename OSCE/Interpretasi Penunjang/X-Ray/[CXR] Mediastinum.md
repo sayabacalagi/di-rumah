@@ -1,7 +1,5 @@
 # [CXR] Mediastinum
 
-<aside>
-
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a5152c56be62e2_35-TAB-mediast.png)
 
 Massa mediastinal dibahas lebih detail di artikel Mediastinal masses.
@@ -19,8 +17,6 @@ Berikut ringkasan singkatnya:
 | Tengah | Terletak di bagian tengah |
 | Posterior | Terletak di bagian belakang |
 
-<aside>
-
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a514ef9918c13d_7-TEK-anter-middle.jpg/f0b9a5910a11f9e23800376cf689bc02.jpg)
 
 Mediastinum dapat dibagi menjadi 3 kompartemen utama:
@@ -32,12 +28,6 @@ Mediastinum dapat dibagi menjadi 3 kompartemen utama:
 | Posterior | Berada di bagian belakang, sering terkait dengan patologi esofagus |
 
 Contoh patologi yang dapat ditemukan pada kasus sebelumnya tetap sama seperti di atas.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### **Jendela Aortopulmonal**
 
@@ -56,8 +46,6 @@ Contoh kasus abnormal:
     - Penyebab: Massa yang mengisi ruang retrosternal pada pandangan lateral
     - Signifikansi: Perubahan bentuk ini mengindikasikan adanya kelainan patologis
 
-<aside>
-
 Pada gambaran CT terlihat:
 
 ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a5152f5c893a60_33b-mediast-mass.jpg)
@@ -72,9 +60,6 @@ Poin penting:
 - Massa teridentifikasi jelas pada pemeriksaan CT
     - Lokasi spesifik di mediastinum anterior
     - Konfirmasi diagnosis melalui pemeriksaan patologi: Limfoma Hodgkin
-</aside>
-
-<aside>
 
 Mari kita lihat contoh kasus lainnya:
 
@@ -97,12 +82,6 @@ Hasil pemeriksaan PET scan menunjukkan:
 
 Diagnosis akhir: Karsinoma paru jenis sel kecil (small cell lung carcinoma)
 
-</aside>
-
-</aside>
-
-<aside>
-
 ### **Garis Mediastinal**
 
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a5152cdc672d4a_37-mediastinal-lines.jpg/9750b94b80e876d06ac31a8a303e861f.jpg)
@@ -120,9 +99,6 @@ Pergeseran garis-garis ini dapat membantu mengidentifikasi patologi mediastinal,
 | Tumor Mediastinum | Pergeseran ke lateral |
 | Limfadenopati | Pergeseran tidak beraturan |
 | Hernia Hiatal | Pergeseran ke inferior |
-</aside>
-
-<aside>
 
 ### **Rongga Azygoesophageal**
 
@@ -144,8 +120,6 @@ Beberapa penyebab pergeseran garis ini antara lain:
     - Menyebabkan pergeseran bagian atas garis
     - Terlihat di bawah area karina
 
-<aside>
-
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a5152c5eb660dd_27-es-az-recess-HD.jpg/b4accb992d2c2e12bf331a3642a3278e.jpg)
 
 Hernia hiatal adalah penyebab tersering pergeseran garis azygoesophageal. Berikut karakteristiknya:
@@ -159,9 +133,6 @@ Contoh kasus:
 
 - Pada foto thorax AP: Terlihat pergeseran garis azygoesophageal
     - Pandangan lateral: Tampak gambaran udara dalam hernia
-</aside>
-
-<aside>
 
 Penyebab umum lainnya pergeseran garis azygoesophageal adalah limfadenopati subkarinal. Mari kita pelajari contoh kasusnya:
 
@@ -195,10 +166,6 @@ Berikut adalah gambaran CT dari kasus ini.
 | Komplikasi | Penekanan pada atrium kiri |
 
 Diagnosis akhir: Kanker paru jenis sel kecil (small cell lung cancer), dikonfirmasi melalui biopsi kelenjar getah bening di leher.
-
-</aside>
-
-<aside>
 
 Mari kita pelajari gambaran radiologis berikut:
 
@@ -237,6 +204,3 @@ Contoh kasus di atas menunjukkan beberapa temuan penting:
 - Komplikasi yang terjadi
     - Dilatasi esofagus masif
     - Aspirasi ke paru
-</aside>
-
-</aside>

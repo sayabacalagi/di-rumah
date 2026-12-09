@@ -1,6 +1,13 @@
+---
+title: "Pencegahan dan Pengendalian Infeksi (PPI)"
+authors:
+- "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest Pencegahan dan Pengendalian Infeksi (PPI)"
+---
+
 # Pencegahan dan Pengendalian Infeksi (PPI)
 
-Created: March 10, 2025 2:05 PM
 
 ### Pencegahan dan Pengendalian Infeksi (PPI)
 

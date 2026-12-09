@@ -7,8 +7,6 @@
 | Vitreus Humor | Memberikan bentuk pada bola mata |
 | Saraf Optik | Mengirim sinyal visual ke otak |
 
-<aside>
-
 ### **Mata Tenang dengan Visus Turun Perlahan**
 
 Glaukoma:
@@ -47,4 +45,3 @@ Nervus Optik:
 
 - Optic neuritis
 - Papilloedema
-</aside>

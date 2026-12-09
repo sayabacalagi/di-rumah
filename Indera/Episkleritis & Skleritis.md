@@ -38,7 +38,6 @@ Berhubungan dengan penyakit sistemik |
 ·Kortikosteroid topikal | ·NSAID
 ·Kortikosteroid sistemik |
 
-<aside>
 **Mnemonic:**
 
 Wanita: "bete" → suka menghilang
@@ -49,12 +48,11 @@ Pria: "bete" → menetap
 | --- | --- |
 | PInk | ePIskleritis (Pinkish sclera) |
 | Blue | Skleritis (Blueish sclera) |
-</aside>
 
 ---
 
 **More:**
 
-[Episkleritis](Episkleritis%20&%20Skleritis/Episkleritis%2021c0fd6d807780c5810ed3aed2b01a6f.md)
+Episkleritis
 
-[Skleritis](Episkleritis%20&%20Skleritis/Skleritis%2021c0fd6d8077802d92f9d9dc8a347049.md)
+Skleritis

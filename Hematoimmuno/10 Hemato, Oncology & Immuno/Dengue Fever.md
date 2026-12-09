@@ -8,8 +8,6 @@ quiz: "Pre-Postest Demam Dengue (DHF)"
 
 # Dengue Fever
 
-<aside>
-
 ## Pendahuluan
 
 Demam berdarah (DBD) adalah penyakit yang disebabkan oleh virus dan ditularkan melalui nyamuk, menjadi penyebab utama penyakit virus yang ditularkan arthropoda di seluruh dunia.
@@ -39,10 +37,6 @@ Fakta Penting:
 
 Komplikasi serius dapat terjadi pada kasus Demam Berdarah Dengue (DBD), terutama pada pasien yang sebelumnya pernah terinfeksi jenis virus dengue yang berbeda. Kondisi ini dapat menyebabkan peningkatan permeabilitas pembuluh darah dan perdarahan.
 
-</aside>
-
-<aside>
-
 ## Pemeriksaan Penunjang
 
 Temuan laboratorium yang umum pada DBD meliputi trombositopenia, leukopenia, dan peningkatan kadar aspartate aminotransferase (AST). Penyakit ini diklasifikasikan menjadi dengue biasa atau dengue berat.
@@ -55,15 +49,7 @@ Temuan laboratorium yang umum pada DBD meliputi trombositopenia, leukopenia, dan
 - Serologi untuk melihat peningkatan immunoglobulin
 - Kultur, deteksi antigen, atau tes serologis untuk konfirmasi diagnosis
 
-<aside>
-
 Catatan penting: Pada pasien hamil dengan dengue perlu evaluasi hati-hati karena gejalanya dapat menyerupai preeklamsia.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -103,15 +89,7 @@ Tindakan:
     - Jika trombosit <20.000/μL
     - Ada risiko perdarahan tinggi
 
-<aside>
-
 Penting: Hindari pemberian aspirin, NSAID, dan antikoagulan. Tidak ada antivirus yang direkomendasikan. Belum ada tes laboratorium yang dapat memprediksi progresivitas penyakit dengan akurat.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## AnamPemFis
 
@@ -161,9 +139,6 @@ Karakteristik: Reabsorpsi cairan
     - Sindrom gangguan pernapasan akut
     - Gagal ginjal akut
     - Sindrom hemolitik uremik
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -202,10 +177,6 @@ Pemeriksaan Fisik: Splenomegali, anemia, ikterus
 Anamnesis: Demam, nyeri otot, mual muntah
 
 Pemeriksaan Fisik: Ikterus, perdarahan, bradikardi relatif
-
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -247,8 +218,6 @@ Pemeriksaan Fisik: Ikterus, perdarahan, bradikardi relatif
 - Muntah persisten
 - Tekanan darah menyempit atau tidak terukur
 
-<aside>
-
 Demam berdarah memiliki 3 tingkat keparahan utama:
 
 **Tingkat 1: Demam Dengue Biasa**
@@ -278,15 +247,7 @@ Tahap paling kritis dari DBD
 - Gangguan organ
 - Syok
 
-<aside>
-
 Catatan: DBD merupakan manifestasi yang lebih parah dari demam dengue biasa, sementara SSD adalah komplikasi paling mengancam jiwa dari DBD.
-
-</aside>
-
-</aside>
-
-</aside>
 
 ---
 

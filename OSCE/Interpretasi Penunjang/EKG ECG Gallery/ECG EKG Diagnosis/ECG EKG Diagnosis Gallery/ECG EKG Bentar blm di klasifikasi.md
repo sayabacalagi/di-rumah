@@ -4,19 +4,9 @@
 
 ## Irama Idioventrikular Dipercepat (AIVR, Accelerated Idioventricular Rhythm)
 
-<aside>
-
 ![Screenshot 2025-01-13 at 19.48.43.png](ECG%20EKG%20Bentar%20blm%20di%20klasifikasi/Screenshot_2025-01-13_at_19.48.43.png)
 
-<aside>
-
 Definisi: Irama yang terjadi ketika pacemaker ventrikular ektopik bekerja lebih cepat dari nodus sinus.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana AIVR
 
@@ -37,10 +27,6 @@ Prinsip Umum:
 
 Perhatian: Hindari penggunaan obat anti-aritmia, dapat menyebabkan perburukan hemodinamik
 
-</aside>
-
-<aside>
-
 ### Karakteristik ECG:
 
 | Irama | Teratur 40-100 BPM |
@@ -48,9 +34,6 @@ Perhatian: Hindari penggunaan obat anti-aritmia, dapat menyebabkan perburukan he
 | QRS | Lebar dan berubah bentuk (≥120 ms) |
 | Gelombang P | Tidak ada (kecuali pada disosiasi AV atau blok jantung derajat tiga) |
 | Tambahan | Mungkin terdapat fusi dan tangkapan detak |
-</aside>
-
-<aside>
 
 ### Penyebab:
 
@@ -68,28 +51,13 @@ Perhatian: Hindari penggunaan obat anti-aritmia, dapat menyebabkan perburukan he
     - Kembalinya sirkulasi spontan (ROSC) setelah henti jantung
     - Pasca trombolisis (pemecahan gumpalan darah)
 
-<aside>
 Catatan: Pada atlet, irama ini bisa terjadi dan umumnya tidak berbahaya.
-
-</aside>
-
-</aside>
 
 ## Irama **Junctional** Dipercepat (AJR, Accelerated Junctional Rhythm)
 
-<aside>
-
 ![Screenshot 2025-01-13 at 19.56.58.png](ECG%20EKG%20Bentar%20blm%20di%20klasifikasi/Screenshot_2025-01-13_at_19.56.58.png)
 
-<aside>
-
 Definisi: Irama yang terjadi ketika pacemaker AV junction bekerja lebih cepat dari pacemaker normal (nodus sinus). Nodus AV mengalami peningkatan automatisitas, sementara nodus sinus mengalami penurunan.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -99,18 +67,12 @@ Definisi: Irama yang terjadi ketika pacemaker AV junction bekerja lebih cepat da
     - Blok AV/disfungsi nodus sinus: Mungkin memerlukan alat pacu jantung
     - Toksisitas digoksin: Diberikan Digibind dan atropin
     - Kasus berat: Dapat dilakukan ablasi frekuensi radio
-</aside>
-
-<aside>
 
 ### Klasifikasi
 
 - Berdasarkan penyebab:
     - Irama Junctional Otomatis: Disebabkan peningkatan automatisitas sel nodus AV
     - Irama Junctional Re-entrant: Disebabkan loop re-entrant di nodus AV
-</aside>
-
-<aside>
 
 ### Karakteristik ECG:
 
@@ -123,9 +85,6 @@ Definisi: Irama yang terjadi ketika pacemaker AV junction bekerja lebih cepat da
 - Muncul sebelum, selama, atau setelah kompleks QRS
 - Terbalik di lead II, III, aVF
 - Tegak di aVR dan V1 |
-</aside>
-
-<aside>
 
 ### Penyebab
 
@@ -134,23 +93,12 @@ Definisi: Irama yang terjadi ketika pacemaker AV junction bekerja lebih cepat da
 - Miokarditis
 - Iskemia miokard
 - Efek samping operasi jantung
-</aside>
 
 ## Displasia/Cardiomiopati Ventrikel Kanan Aritmogenik (ARVD, ARVC)
 
-<aside>
-
 ![Screenshot 2025-01-13 at 20.09.18.png](ECG%20EKG%20Bentar%20blm%20di%20klasifikasi/Screenshot_2025-01-13_at_20.09.18.png)
 
-<aside>
-
 Definisi: Displasia Ventrikel Kanan Aritmogenik (ARVD) atau Kardiomiopati Ventrikel Kanan Aritmogenik (ARVC) adalah kelainan otot jantung yang diturunkan, di mana otot normal diganti oleh jaringan lemak fibrosa.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Tatalaksana
 
@@ -162,9 +110,6 @@ Definisi: Displasia Ventrikel Kanan Aritmogenik (ARVD) atau Kardiomiopati Ventri
     - Cardioverter-defibrillator implan (ICD) untuk gejala berat
     - Ablasi frekuensi radio untuk kasus persisten
     - Transplantasi jantung untuk kerusakan luas
-</aside>
-
-<aside>
 
 ### Karakteristik Utama
 
@@ -173,9 +118,6 @@ Definisi: Displasia Ventrikel Kanan Aritmogenik (ARVD) atau Kardiomiopati Ventri
 | Epidemiologi | Penyebab kedua tersering kematian jantung mendadak pada usia < 35 tahun |
 | Faktor Risiko | Riwayat keluarga dengan kematian jantung mendadak |
 | Diagnosis | Kombinasi EKG, MRI, CT scan, dan angiografi kontras ventrikel kanan |
-</aside>
-
-<aside>
 
 ### Manifestasi Klinis
 
@@ -185,9 +127,6 @@ Definisi: Displasia Ventrikel Kanan Aritmogenik (ARVD) atau Kardiomiopati Ventri
     - Palpitasi
     - Henti jantung
     - Dapat berkembang menjadi gagal jantung kanan atau biventrikel
-</aside>
-
-<aside>
 
 ### Temuan EKG
 
@@ -196,4 +135,3 @@ Definisi: Displasia Ventrikel Kanan Aritmogenik (ARVD) atau Kardiomiopati Ventri
 - Inversi gelombang T di V1-V3
 - Pelebaran kompleks QRS lokal (110 ms) di V1-V3
 - Takikardia ventrikel dengan morfologi LBBB yang paroksismal
-</aside>

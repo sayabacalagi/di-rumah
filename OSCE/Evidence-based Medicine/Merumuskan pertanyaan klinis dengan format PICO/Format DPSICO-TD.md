@@ -13,21 +13,15 @@ Selain format PICO atau PECO yang standar, kita bisa menggunakan format DPSICO-T
 | T (Time) | Waktu pengamatan | 6 bulan |
 | D (Design) | Desain penelitian | RCT |
 
-<aside>
-
 ### Pentingnya Komponen Waktu (T)
 
 - Terapi: Mengukur hasil dalam periode tertentu
     - Contoh: 5-year survival rate pada kanker
 - Etiologi: Waktu antara paparan dan kejadian
     - Contoh: Paparan asbestos membutuhkan 10 tahun untuk berkembang menjadi kanker paru
-</aside>
-
-<aside>
 
 ### Pentingnya Desain Penelitian (D)
 
 - Jenis penelitian menentukan desain yang sesuai:
     - Terapi: RCT (Randomized Controlled Trial)
     - Etiologi: Penelitian cohort atau case-control
-</aside>

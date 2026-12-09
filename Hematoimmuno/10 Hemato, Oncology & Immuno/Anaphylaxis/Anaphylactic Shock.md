@@ -2,10 +2,7 @@
 
 # Anaphylactic Shock
 
-<aside>
-👉 **Anaphylactic shock is a severe rapidly progressing anaphylactic reaction (anaphylaxis) resulting in a life-threatening drop in blood pressure**.
-
-</aside>
+**Anaphylactic shock is a severe rapidly progressing anaphylactic reaction (anaphylaxis) resulting in a life-threatening drop in blood pressure**.
 
 - **Definition**: A severe allergic reaction leading to a drop in blood pressure and narrowed airways, making breathing difficult. Immediate treatment is crucial as it is life-threatening.
 - **Cause**: Triggered by the immune system's overreaction to allergens, releasing chemicals that flood the body.

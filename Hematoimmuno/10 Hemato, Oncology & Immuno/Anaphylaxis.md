@@ -50,7 +50,7 @@ Understanding and recognizing the triggers and classification of anaphylaxis is 
 
 **Sematan:**
 
-[**Anaphylactic Shock**](Anaphylaxis/Anaphylactic%20Shock%205aa795b61bed449b9937698643ca360f.md)
+**Anaphylactic Shock**
 
 ---
 

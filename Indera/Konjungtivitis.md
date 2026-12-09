@@ -31,7 +31,6 @@ Contoh: Mukopurulen, Serous
 - Papil (bintil merah): alergi dan bakteri
 - Giant papil: konjungtivitis giant papillary
 
-<aside>
 **Mnemonic: BAPil**
 
 | **Singkatan** | **Arti** |
@@ -39,7 +38,6 @@ Contoh: Mukopurulen, Serous
 | B | Bakteri |
 | A | Alergi |
 | Pil | Papil |
-</aside>
 
 ## Pemeriksaan Penunjang
 
@@ -53,8 +51,8 @@ Contoh: Mukopurulen, Serous
 
 **More:**
 
-[Konjungtivitis Berdasarkan Riwayat Kontak](Konjungtivitis/Konjungtivitis%20Berdasarkan%20Riwayat%20Kontak%2021c0fd6d80778073be68e17ea28a2911.md)
+Konjungtivitis Berdasarkan Riwayat Kontak
 
-[Konjungtivitis Berdasarkan Riwayat Alergi](Konjungtivitis/Konjungtivitis%20Berdasarkan%20Riwayat%20Alergi%2021c0fd6d807780b4a79df63f3d37a784.md)
+Konjungtivitis Berdasarkan Riwayat Alergi
 
-[Konjungtivitis Neonatal](Konjungtivitis/Konjungtivitis%20Neonatal%2021c0fd6d8077806d8a91db6aea0d7238.md)
+Konjungtivitis Neonatal

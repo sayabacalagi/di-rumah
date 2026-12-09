@@ -4,8 +4,6 @@ Aliran darah biasanya dinyatakan dalam ml/menit atau L/menit. Curah jantung oran
 
 ![Screenshot 2024-10-28 at 13.15.13.png](%5BGH14%202%201%5D%20Aliran%20Darah/1a3f9dcf-909f-4aeb-b0f4-d6444b614847.png)
 
-<aside>
-
 ### Flowmeter Elektromagnetik
 
 Alat ini mengukur aliran darah tanpa membuka pembuluh:
@@ -22,10 +20,6 @@ Flowmeter elektromagnetik bekerja dengan cara:
 4. Merekam tegangan dengan voltmeter atau peralatan elektronik
 
 ![Screenshot 2024-10-28 at 13.15.30.png](%5BGH14%202%201%5D%20Aliran%20Darah/Screenshot_2024-10-28_at_13.15.30.png)
-
-</aside>
-
-<aside>
 
 ### Flowmeter Doppler Ultrasonik
 
@@ -56,7 +50,6 @@ Mirip dengan peluit kereta yang melintas: nada menurun saat menjauh dari pendeng
 - Non-invasif (diterapkan di luar pembuluh)
 - Merekam perubahan cepat, berdenyut dan aliran stabil
 - Secara langsung menghubungkan kecepatan aliran dengan aliran darah (jika diameter pembuluh konstan)
-</aside>
 
 ### Perbandingan Aliran Darah Laminar dan Turbulen
 
@@ -78,8 +71,6 @@ Kecepatan aliran darah maksimum di tengah pembuluh, menurun bertahap ke tepi
 - Lapisan berikutnya: Meluncur lebih cepat
 - Bagian tengah: Kecepatan tertinggi (hambatan minimal)
 - Gradien kecepatan: Meningkat dari tepi ke pusat
-
-<aside>
 
 ### Aliran Turbulen Darah
 
@@ -119,15 +110,7 @@ Di mana:
 - ρ = Densitas darah
 - η = Viskositas darah
 
-<aside>
-
 Catatan: η (viskositas) dalam poise. Viskositas darah normal ≈ 1/30 poise, densitas sedikit > 1.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ### Hubungan Bilangan Reynolds dengan Aliran Turbulen
 
@@ -148,10 +131,4 @@ Catatan: η (viskositas) dalam poise. Viskositas darah normal ≈ 1/30 poise, de
 3. Perubahan diameter mendadak
 4. Diameter besar
 
-<aside>
-
 Catatan: Pembuluh kecil jarang mengalami turbulensi (Bilangan Reynolds rendah).
-
-</aside>
-
-</aside>

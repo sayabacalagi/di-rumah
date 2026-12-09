@@ -1,7 +1,5 @@
 # TB, TBC — Laten
 
-<aside>
-
 ## Pendahuluan
 
 ### Risiko Perkembangan Penyakit
@@ -15,9 +13,6 @@
 - Reinfeksi eksogen dapat terjadi pada:
     - Paparan dosis tinggi
     - Sistem imun lemah
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -42,13 +37,10 @@
 • Ketersediaan terbatas | • Alternatif baru
 • Ideal jika dana mencukupi |
 
-<aside>
-
 - **Negara Maju:**
     - IGRA sebagai pilihan utama & TST sebagai alternatif jika IGRA tidak tersedia/terlalu mahal
 - **Negara Berkembang:**
     - TST atau IGRA sesuai rekomendasi WHO
-</aside>
 
 ### Kelompok yang Perlu Skrining TB Laten
 
@@ -60,9 +52,6 @@
 - Pasien dengan silikosis/riwayat paparan silika
 - Populasi di daerah dengan prevalensi TB ≥0.5%
 - Kelompok berisiko struktural (miskin, tunawisma, migran, tahanan)
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -90,5 +79,3 @@ Tes TST dan IGRA tidak dapat memprediksi perkembangan dari infeksi laten menjadi
     - Pendekatan individual untuk kontak MDR-TB
 
 Saat ini sedang berlangsung uji klinis untuk fluoroquinolone dan delamanid. Tantangan utama adalah menyusun protokol pencegahan yang aman dan efektif untuk berbagai pola resistensi obat dan kelompok pasien (anak-anak, dewasa, ODHA, imunosupresi, dll).
-
-</aside>

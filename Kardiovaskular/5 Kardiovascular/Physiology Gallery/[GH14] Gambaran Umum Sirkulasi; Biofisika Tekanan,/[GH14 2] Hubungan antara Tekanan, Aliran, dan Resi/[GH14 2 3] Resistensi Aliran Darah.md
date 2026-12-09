@@ -1,20 +1,10 @@
 # [GH14.2.3] Resistensi Aliran Darah
 
-<aside>
-
 ## Unit Resistensi
 
 Resistensi adalah hambatan aliran darah dalam pembuluh, dihitung dari pengukuran aliran darah dan perbedaan tekanan antara dua titik. 
 
-<aside>
-
 1 PRU (peripheral resistance unit) = 1 mm Hg tekanan per 1 mL/detik aliran.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Resistensi Vaskular Total
 
@@ -28,15 +18,7 @@ Rentang resistensi sistemik:
 - Dilatasi maksimal: 0.2 PRU
 - Konstriksi maksimal: 4 PRU
 
-<aside>
-
 Contoh: Saat berolahraga, pembuluh darah mengalami dilatasi, menurunkan resistensi dan meningkatkan aliran darah ke otot.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Konduktansi
 
@@ -44,15 +26,7 @@ $$
 Konduktansi = 1 / Resistensi
 $$
 
-<aside>
-
 Mengukur aliran darah per perbedaan tekanan (ml/detik/mmHg)
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pengaruh Diameter Pembuluh Darah
 
@@ -68,10 +42,6 @@ $$
 Konduktansi ∝ Diameter⁴
 $$
 
-</aside>
-
-<aside>
-
 ## Hukum Poiseuille
 
 Hukum Poiseuille menggambarkan hubungan antara laju aliran darah dengan faktor-faktor yang mempengaruhinya dalam pembuluh darah. Persamaan ini sangat penting dalam memahami dinamika aliran darah dalam sistem sirkulasi:
@@ -80,18 +50,11 @@ $$
 F = (πΔPr⁴) / (8ηl)
 $$
 
-<aside>
-
 - F = laju aliran darah
 - ΔP = perbedaan tekanan
 - r = jari-jari pembuluh
 - l = panjang pembuluH
 - η = viskositas darah
-</aside>
-
-</aside>
-
-<aside>
 
 ## Resistensi Seri dan Paralel
 
@@ -109,10 +72,6 @@ $$
 
 ![Screenshot 2024-10-28 at 13.43.30.png](%5BGH14%202%203%5D%20Resistensi%20Aliran%20Darah/Screenshot_2024-10-28_at_13.43.30.png)
 
-</aside>
-
-<aside>
-
 ## Pengaruh Hematokrit dan Viskositas
 
 Hematokrit dan viskositas darah memiliki pengaruh signifikan terhadap aliran darah dan resistensi vaskular:
@@ -121,11 +80,7 @@ Hematokrit dan viskositas darah memiliki pengaruh signifikan terhadap aliran dar
     - Pria: 40.7-50.3%
     - Wanita: 36.1-44.3%
 
-<aside>
-
 Viskositas darah normal: 3.5-5.5 centipoise (cP) pada 37°C
-
-</aside>
 
 - Faktor yang mempengaruhi viskositas darah:
     - Hematokrit: Peningkatan hematokrit meningkatkan viskositas
@@ -136,5 +91,3 @@ Viskositas darah normal: 3.5-5.5 centipoise (cP) pada 37°C
     - Hematokrit 70%: viskositas ~10 cP
 
 Peningkatan viskositas darah dapat meningkatkan resistensi vaskular dan menurunkan aliran darah, yang berpotensi mempengaruhi perfusi jaringan.
-
-</aside>

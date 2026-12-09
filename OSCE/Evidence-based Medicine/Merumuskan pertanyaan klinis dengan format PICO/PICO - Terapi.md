@@ -7,8 +7,6 @@
 | C (Comparison) | Intervensi perbandingan atau tanpa pengobatan |
 | O (Outcome) | Hasil yang diminati seperti pengelolaan penyakit atau kondisi |
 
-<aside>
-
 ## Masalah Klinis
 
 Anda diminta oleh dokter yang mensupervisi untuk mencari suatu literatur. Dia tertarik apakah acetaminophen lebih baik daripada ibuprofen dalam menurunkan demam pada anak-anak kecil.
@@ -23,5 +21,3 @@ Anda diminta oleh dokter yang mensupervisi untuk mencari suatu literatur. Dia te
 ### Pertanyaan Klinis
 
 Apakah acetaminophen lebih efektif daripada ibuprofen dalam menurunkan demam pada anak-anak kecil?
-
-</aside>

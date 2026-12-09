@@ -1,7 +1,5 @@
 # Fosfor Anorganik
 
-<aside>
-
 ### **Fosfat (-)**
 
 Fosfat adalah molekul berbasis fosfor yang berperan penting dalam transportasi senyawa kimia dan molekul di luar sel. Fosfat membantu sel-sel memetabolisme nutrisi dan merupakan bagian penting dari molekul nukleotida yang membentuk DNA.
@@ -16,4 +14,3 @@ Fosfat adalah molekul berbasis fosfor yang berperan penting dalam transportasi s
 • Kejang
 • Fungsi jantung menurun
 • Kesulitan bernapas |
-</aside>

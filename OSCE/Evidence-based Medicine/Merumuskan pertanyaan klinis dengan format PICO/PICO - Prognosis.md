@@ -9,8 +9,6 @@
 
 Catatan: Banyak pertanyaan prognosis hanya memerlukan populasi (P) dan hasil (O) saja karena lebih sering terkait dengan populasi yang lebih luas daripada perbandingan subkelompok.
 
-<aside>
-
 ## Masalah Klinis
 
 Di puskesmas sedang diadakan kegiatan vaksinasi Covid gratis. Seorang pasien DM tipe 2 yang berusia 66 tahun dengan riwayat pengobatan yang teratur dan gula darah terkontrol menanyakan apakah penggunaan vaksin covid bisa mengurangi risiko terjadinya Covid-19.
@@ -25,5 +23,3 @@ Di puskesmas sedang diadakan kegiatan vaksinasi Covid gratis. Seorang pasien DM 
 ### Pertanyaan Klinis
 
 Pada pasien berusia 65 tahun ke atas, bagaimana pengaruh penggunaan vaksin Covid dibandingkan dengan tidak menerima vaksin terhadap risiko terjadinya Covid-19?
-
-</aside>

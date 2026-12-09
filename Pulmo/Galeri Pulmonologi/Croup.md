@@ -1,7 +1,5 @@
 # Croup
 
-<aside>
-
 ## Pendahuluan
 
 Croup adalah penyakit saluran pernapasan yang mempengaruhi trakea, laring, dan bronkus dengan gejala khas:
@@ -35,9 +33,6 @@ Croup adalah penyakit saluran pernapasan yang mempengaruhi trakea, laring, dan b
 | Semua Kasus | Kortikosteroid |
 | --- | --- |
 | Croup Sedang-Berat | Kortikosteroid + Epinefrin |
-</aside>
-
-<aside>
 
 ## Pemeriksaan Penunjang
 
@@ -102,15 +97,7 @@ Sistem yang paling umum digunakan untuk mengklasifikasikan tingkat keparahan **c
 | Abses Retrofaring | Infeksi di belakang faring |
 | Trakeitis Bakterial | Infeksi bakteri pada trakea |
 
-<aside>
-
 **Catatan:** Pertimbangkan kemungkinan infeksi bakteri jika tidak ada respons terhadap pengobatan standar
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -135,9 +122,6 @@ Gejala dan tanda khas croup meliputi:
 - Demam ringan
 - Tidak ada air liur berlebih atau kesulitan menelan
 - Berlangsung 3-7 hari (puncak gejala hari ke 3-4)
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -174,9 +158,6 @@ Gejala dan tanda khas croup meliputi:
 • Stridor | • Massa subglotis
 • Stridor biphasic
 • Tidak ada demam |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
@@ -206,9 +187,6 @@ Catatan: Trakeitis bakterial, laringotrakeobronkitis, dan laringotrakeobronkopne
 - *Streptococcus pneumoniae*
 - *Hemophilus influenzae*
 - *Moraxella catarrhalis*
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -267,4 +245,3 @@ Penanganan croup bergantung pada tingkat keparahan berdasarkan skor Westley:
 - Rekomendasi Antibiotik:
     - Infeksi bakteri sekunder: kombinasi vancomycin dan cefotaxime
     - Kasus berat dengan influenza A/B: dapat diberikan antivirus inhibitor neuraminidase
-</aside>

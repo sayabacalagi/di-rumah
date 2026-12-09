@@ -3,10 +3,10 @@
 ## Classification and Etiology
 
 1. **Degenerative Causes**
-    - [Osteoarthritis (OA)](Osteoarthritis%20(OA)%2046833ae0fe954f5ba75a4cffb7c7b7d4.md): Degeneration of the SI joint leads to pathological articulation and motion, causing inflammation and pain.
+    - [Osteoarthritis (OA)](Osteoarthritis%20(OA): Degeneration of the SI joint leads to pathological articulation and motion, causing inflammation and pain.
 2. **Inflammatory Diseases**
-    - **Spondyloarthropathies**: Conditions like [Spondyloarthritis (Ankylosing spondylitis)](Spondyloarthritis%20(Ankylosing%20spondylitis)%201d2e5db8872943c0a0575b19be1268f6.md) can cause significant inflammation of the SI joint.
-    - **Psoriatic Arthropathy**: A form of arthritis affecting some people with [**Psoriasis**](../12%20Intergumen/Skin%20Autoimmune/Psoriasis%2026cf8673741e43b99f81863d056e2de8.md).
+    - **Spondyloarthropathies**: Conditions like [Spondyloarthritis (Ankylosing spondylitis)](Spondyloarthritis%20(Ankylosing%20spondylitis) can cause significant inflammation of the SI joint.
+    - **Psoriatic Arthropathy**: A form of arthritis affecting some people with **Psoriasis**.
 3. **Hormonal Causes**
     - **Pregnancy**: The hormone relaxin causes the relaxation, stretching, and possible widening of the SI joints, increasing mechanical stress on the joint.
 4. **Traumatic Causes**

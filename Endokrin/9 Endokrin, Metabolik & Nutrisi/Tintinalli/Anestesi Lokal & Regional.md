@@ -1,16 +1,11 @@
 # Anestesi Lokal & Regional
 
-<aside>
-
 ## Metode Pemberian
 
 - Topikal (dioleskan ke permukaan)
 - Intravena (melalui pembuluh darah)
 - Infiltrasi langsung ke area yang akan dianestesi
 - Infiltrasi ke area saraf perifer
-</aside>
-
-<aside>
 
 ## Tips Mengurangi Nyeri saat Pemberian
 
@@ -19,9 +14,6 @@
 - Suntik melalui tepi luka
 - Gunakan larutan hangat
 - Tambahkan buffer (sodium bikarbonat)
-</aside>
-
-<aside>
 
 ## Jenis Anestesi Lokal Utama
 
@@ -31,9 +23,6 @@
 | Durasi efek | 1-2 jam | 90 menit - 6 jam |
 | Dosis maksimum tanpa epinefrin | 4.5 mg/kg | 2 mg/kg |
 | Dosis maksimum dengan epinefrin | 7 mg/kg | 3 mg/kg |
-</aside>
-
-<aside>
 
 ## Blok Regional
 
@@ -71,10 +60,6 @@ Tujuan: Anestesi lokasi fraktur
 Posisi: Terlentang dengan akses ke lokasi fraktur
 Teknik: Pendekatan steril, konfirmasi dengan aspirasi darah
 
-</aside>
-
-<aside>
-
 ## Toksisitas dan Risiko
 
 | Faktor Risiko | Efek Toksik |
@@ -86,9 +71,6 @@ Teknik: Pendekatan steril, konfirmasi dengan aspirasi darah
 - Asidosis | - Efek pada SSP hingga koma
 - Efek kardiovaskular hingga kolaps
 - Reaksi alergi (jarang) |
-</aside>
-
-<aside>
 
 ## Penggunaan Epinefrin
 
@@ -97,9 +79,6 @@ Epinefrin (1:100.000) sering ditambahkan untuk:
 - Memperpanjang durasi anestesi
 - Memberikan hemostasis luka
 - Memperlambat penyerapan sistemik
-</aside>
-
-<aside>
 
 ## Teknik Infiltrasi Anestesi Lokal
 
@@ -107,9 +86,6 @@ Dapat diberikan langsung ke area atau di sekitar saraf perifer. Infiltrasi saraf
 
 - Membutuhkan lebih sedikit anestesi
 - Mengurangi nyeri di lokasi suntikan
-</aside>
-
-<aside>
 
 ## Anestesi Topikal
 
@@ -130,4 +106,3 @@ Keuntungan:
     - Onset: 45-60 menit
     - Durasi: 60 menit setelah dihentikan
     - Perhatian: Hati-hati pada bayi < 3 bulan karena risiko methemoglobinemia
-</aside>

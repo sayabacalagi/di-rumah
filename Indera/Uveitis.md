@@ -56,8 +56,8 @@ Uveitis dapat disebabkan oleh:
 
 **More:**
 
-[Uveitis Anterior (**Iridosiklitis)**](Uveitis/Uveitis%20Anterior%20(Iridosiklitis)%2021c0fd6d807780018db9e55cd1c6f23e.md)
+[Uveitis Anterior (**Iridosiklitis)**](Uveitis/Uveitis%20Anterior%20(Iridosiklitis)
 
-[Uveitis Intermediate](Uveitis/Uveitis%20Intermediate%2021c0fd6d807780d3a6bbda458b16b943.md)
+Uveitis Intermediate
 
-[Uveitis Posterior](Uveitis/Uveitis%20Posterior%2021c0fd6d80778072b3c0d07f20476c7d.md)
+Uveitis Posterior

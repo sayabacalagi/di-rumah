@@ -1,7 +1,5 @@
 # PE1-2, Tinggi, Berat & BMI
 
-<aside>
-
 ### Pengukuran Tinggi dan Berat Badan
 
 Pengukuran tinggi dan berat badan sangat penting untuk:
@@ -17,9 +15,6 @@ Saat menilai tinggi dan berat badan pasien, pertimbangkan hal-hal berikut:
 - Amati postur tubuh pasien (kurus, berotot, atau gempal)
 - Periksa simetri dan proporsi tubuh
 - Nilai distribusi lemak (merata, bagian atas tubuh, atau pinggul)
-</aside>
-
-<aside>
 
 ### Pertimbangan Tinggi Badan
 
@@ -42,10 +37,6 @@ F --> G[Bring headplate down to crown of head];
 G --> H[Read measurement to nearest 1 mm];
 H --> I[Record and assist patient off stadiometer];
 ```
-
-</aside>
-
-<aside>
 
 ### Pertimbangan Berat Badan
 
@@ -79,9 +70,6 @@ Penyebab penurunan berat badan meliputi:
 - Depresi
 - Diuresis
 - Diet yang berhasil
-</aside>
-
-<aside>
 
 ### Menghitung IMT/BMI
 
@@ -101,10 +89,6 @@ $$
 
 Note: BMI may not accurately reflect body fat in very muscular individuals or older adults with low muscle mass.
 
-</aside>
-
-<aside>
-
 ### Pertimbangan Penting
 
 | Aspek | Pertimbangan |
@@ -115,10 +99,6 @@ Note: BMI may not accurately reflect body fat in very muscular individuals or ol
 | Dokumentasi | Catat berat badan pada dokumentasi yang sesuai |
 
 **Contoh:** Seorang pasien yang mengenakan mantel tebal dan sepatu bot diminta untuk melepaskan barang-barang tersebut sebelum naik timbangan. Kantong kateternya dikosongkan, dan pasien dibantu naik ke timbangan yang sudah diseimbangkan. Pasien berdiri diam saat ditimbang, dan perawat memastikan baju rumah sakit pasien tidak menyentuh bagian mana pun dari timbangan. Setelah mencatat berat badan, perawat membantu pasien turun dengan aman.
-
-</aside>
-
-<aside>
 
 ### Klasifikasi IMT
 
@@ -141,5 +121,3 @@ Untuk IMT di atas 25 kg/m², nilai faktor risiko tambahan untuk penyakit jantung
 | Genetik | Riwayat keluarga dengan penyakit jantung dini |
 
 **Catatan:** Lakukan pengukuran pada waktu yang sama setiap harinya untuk pengukuran berulang, karena tinggi badan berkurang sepanjang hari akibat kompresi tulang belakang.
-
-</aside>

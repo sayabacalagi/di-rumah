@@ -19,7 +19,6 @@ Ada dua fitur penting yang memberikan stabilitas luar biasa pada sendi panggul:
 2. Struktur **ligamen**, yaitu serangkaian pita yang sangat kuat yang membungkus sendi
 3. Struktur **otot**
 
-<aside>
 🐱
 
 ![image.png](Panggul/image%201.png)
@@ -33,9 +32,6 @@ Labrum memiliki dua fungsi utama:
 
 "Robekan labrum," cedera umum pada atlet, mengganggu segel ini, menyebabkan nyeri, bunyi klik, dan sensasi ketidakstabilan pada panggul.
 
-</aside>
-
-<aside>
 🐱
 
 ![image.png](Panggul/image%202.png)
@@ -50,9 +46,6 @@ Ligamen-ligamen ini melingkar di sekitar sendi panggul. Ketika Anda berdiri tega
 
 Yang paling penting untuk diingat adalah **ligamen iliofemoral**. Berbentuk seperti "Y" dan terkenal sebagai **ligamen terkuat dalam tubuh manusia**.
 
-</aside>
-
-<aside>
 🐱
 
 ![image.png](Panggul/image%203.png)
@@ -85,7 +78,6 @@ Otot-otot ini terletak di samping panggul dan sangat penting untuk stabilitas. F
 Ini adalah otot-otot pada bagian dalam paha, sering disebut otot "selangkangan". Fungsinya menarik kaki kembali ke garis tengah tubuh.
 
 - **Kelompok Adduktor:** Termasuk beberapa otot (adductor magnus, longus, dan brevis, serta lainnya). Penting untuk menstabilkan pelvis dan sering cedera dalam olahraga, menyebabkan "cedera selangkangan".
-</aside>
 
 ### Gerakan Utama Panggul
 
@@ -149,7 +141,6 @@ Observasi dilakukan saat pasien berjalan untuk mendeteksi pincang atau penurunan
 
 **Tes Thomas** digunakan untuk menilai adanya **kontraktur fleksi panggul**, yaitu kekakuan pada otot **iliopsoas** yang mencegah ekstensi penuh panggul. Pemeriksaan ini membantu mengidentifikasi keterbatasan gerak pasien saat meluruskan kaki.
 
-<aside>
 🐱
 
 ### Interpretasi Hasil Tes Ligamen
@@ -158,6 +149,5 @@ Hasil tes ligamen dianggap "positif" jika terdapat:
 
 - **Kelonggaran** - sendi terasa lebih longgar saat diperiksa
 - **Nyeri** - pasien merasakan nyeri saat dilakukan manuver pemeriksaan
-</aside>
 
 [[OSCE] Hip](Panggul/%5BOSCE%5D%20Hip%2026d0fd6d80778080bd43cc0d18d41c68.csv)

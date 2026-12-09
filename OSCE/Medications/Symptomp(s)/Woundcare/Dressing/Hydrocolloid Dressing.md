@@ -28,14 +28,12 @@ Hydrocolloid dressing adalah jenis perban khusus yang digunakan untuk merawat lu
 
 ### Hal Penting yang Perlu Diperhatikan
 
-<aside>
 **TIDAK BOLEH DIGUNAKAN untuk:**
 
 - Luka dengan cairan berlebih
 - Luka terinfeksi
 - Luka dalam
 - Luka dengan tendon atau tulang terekspos
-</aside>
 
 **Perhatian Khusus:**
 

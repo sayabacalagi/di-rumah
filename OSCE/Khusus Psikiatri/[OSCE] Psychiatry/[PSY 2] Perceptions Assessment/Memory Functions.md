@@ -46,7 +46,4 @@ Example words: "83, Water Street, and blue" or "table, flower, green, and hambur
 
 Note: Normally, a person should be able to remember the words.
 
-<aside>
 Important: Amnestic disorders impair memory or new learning ability and reduce social or occupational functioning but lack the global features of delirium or dementia.
-
-</aside>

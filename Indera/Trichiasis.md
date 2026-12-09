@@ -32,7 +32,6 @@ Bulu mata yang menggosok kornea dalam jangka waktu lama dapat menyebabkan [abras
 
 Pengobatan trichiasis melibatkan pengangkatan bulu mata, folikel, atau keduanya, atau mengarahkan ulang pertumbuhan bulu mata.
 
-<aside>
 **Metode Pengobatan:**
 
 - Pencabutan dengan pinset (untuk beberapa bulu mata)
@@ -40,6 +39,5 @@ Pengobatan trichiasis melibatkan pengangkatan bulu mata, folikel, atau keduanya,
 - **Elektrolisis**: Menggunakan listrik untuk menghilangkan rambut secara permanen (efektif tetapi memakan waktu, bisa menyakitkan, dan sering perlu diulang)
 - **Kriosurgeri**: Menghilangkan bulu mata dan folikel dengan cara membekukannya (efektif tetapi berpotensi menimbulkan komplikasi)
 - Pembedahan untuk mengubah posisi atau mengangkat beberapa bulu mata (untuk kasus yang terkait dengan kelainan kelopak mata lainnya)
-</aside>
 
 Contoh kasus: Seorang pasien berusia 55 tahun dengan trichiasis pada mata kanan mengalami iritasi terus-menerus. Setelah menjalani elektrolisis untuk beberapa bulu mata yang tumbuh ke dalam, gejala pasien membaik secara signifikan.

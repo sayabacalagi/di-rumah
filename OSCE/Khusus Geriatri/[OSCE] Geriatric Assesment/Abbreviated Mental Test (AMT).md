@@ -1,10 +1,6 @@
 # Abbreviated Mental Test (AMT)
 
-<aside>
-
 “Menilai fungsi kognitif pada lansia secara singkat.”
-
-</aside>
 
 | Pertanyaan | Benar |
 | --- | --- |

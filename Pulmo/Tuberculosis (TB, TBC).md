@@ -8,23 +8,17 @@ quiz: "Pre-Postest Tuberkulosis Paru (TB)"
 
 # Tuberculosis (TB, TBC)
 
-<aside>
-
 **Sematan:**
 
-[TB, TBC — Aktif](Tuberculosis%20(TB,%20TBC)/TB,%20TBC%20%E2%80%94%20Aktif%2017d0fd6d80778001bf1af933cfc94ab1.md)
+[TB, TBC — Aktif](Tuberculosis%20(TB,%20TBC)/TB,%20TBC%20%E2%80%94%20Aktif
 
-[TB, TBC — Laten](Tuberculosis%20(TB,%20TBC)/TB,%20TBC%20%E2%80%94%20Laten%2017d0fd6d80778081874aec8c03b0aba0.md)
+[TB, TBC — Laten](Tuberculosis%20(TB,%20TBC)/TB,%20TBC%20%E2%80%94%20Laten
 
-[**Drug-Resistant Tuberculosis**](Tuberculosis%20(TB,%20TBC)/Drug-Resistant%20Tuberculosis%2017d0fd6d807780e98db6f3f790d629b8.md)
+[**Drug-Resistant Tuberculosis**](Tuberculosis%20(TB,%20TBC)/Drug-Resistant%20Tuberculosis
 
-[DOTS (Directly Observed Treatment, Short-course)](Tuberculosis%20(TB,%20TBC)/DOTS%20(Directly%20Observed%20Treatment,%20Short-course)%209069d2b4a4b446d28a4de4e060594ec5.md)
-
-</aside>
+[DOTS (Directly Observed Treatment, Short-course)](Tuberculosis%20(TB,%20TBC)/DOTS%20(Directly%20Observed%20Treatment,%20Short-course)
 
 [Untitled](Tuberculosis%20(TB,%20TBC)/Untitled%20eec1bb4e3bff4e51a1a4c5ed6ab32b65.csv)
-
-<aside>
 
 ## Pendahuluan
 
@@ -45,9 +39,6 @@ Tuberkulosis (TB) adalah penyakit infeksi yang disebabkan oleh bakteri *Mycobact
 • Fibrosis paru
 • Aneurisma Rasmussen
 • Hemoptisis masif |
-</aside>
-
-<aside>
 
 ## Penanganan
 
@@ -75,9 +66,6 @@ Pencegahan TB masih menjadi tantangan global karena:
 - Antibiotik utama dikembangkan pada pertengahan abad ke-20
     - Baru ada 2 antibiotik baru dalam 40 tahun terakhir
     - Durasi pengobatan yang panjang
-</aside>
-
-<aside>
 
 ## **Tuberculosis and HIV Coinfection**
 
@@ -123,9 +111,6 @@ Pada CD4+ <200 sel/μL sering ditemukan:
 - Infiltrat lobus tengah dan bawah
 - Limfadenopati intratoraks
 - Efusi pleura
-</aside>
-
-<aside>
 
 ## Differential Diagnosis
 
@@ -161,17 +146,12 @@ Pada CD4+ <200 sel/μL sering ditemukan:
 • Nyeri dada | • Limfadenopati hilier
 • Lesi kulit
 • Uveitis |
-</aside>
-
-<aside>
 
 ## Klasifikasi
 
 ### TB Laten vs TB Aktif
 
 TB laten tidak selalu berarti bakteri *Mtb* dalam keadaan dormant. Penderita TB laten dapat mengalami siklus antara fase dormant dan penyakit TB sub-klinis.
-
-<aside>
 
 ### **TB Primer**
 
@@ -185,9 +165,6 @@ TB laten tidak selalu berarti bakteri *Mtb* dalam keadaan dormant. Penderita TB 
     - Bayi
     - Lansia
     - Pasien immunocompromised berat
-</aside>
-
-<aside>
 
 ### **TB Post-primer (Reaktivasi/Reinfeksi)**
 
@@ -199,18 +176,12 @@ TB laten tidak selalu berarti bakteri *Mtb* dalam keadaan dormant. Penderita TB 
     - Jarang pada anak dan immunocompromised
 - Adenopati: jarang pada dewasa, sering pada anak dan ODHA
 - Pola tree-in-bud: terlihat jelas dengan CT
-</aside>
-
-<aside>
 
 ### **Koinfeksi HIV-TB (CD4 <200)**
 
 - Limfadenopati intratoraks sering ditemukan
 - Kavitasi jarang
 - TB ekstrapulmoner sering
-</aside>
-
-<aside>
 
 ### **TB Kronik**
 
@@ -219,11 +190,6 @@ TB laten tidak selalu berarti bakteri *Mtb* dalam keadaan dormant. Penderita TB 
     - Fibrosis
     - Bronkiektasis
     - Fistula bronkopleura (jarang)
-</aside>
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan Fisik
 
@@ -263,11 +229,8 @@ TB laten tidak selalu berarti bakteri *Mtb* dalam keadaan dormant. Penderita TB 
     - Riwayat keluarga
     - Paparan di tempat kerja/tinggal
     - Status sistem kekebalan tubuh
-</aside>
 
 ## Pemeriksaan Penunjang
-
-<aside>
 
 ## **Pencitraan (Imaging)**
 
@@ -284,15 +247,7 @@ Teknik pencitraan pada TB perlu mempertimbangkan tahap penyakit. Proses patologi
 | PET-CT | • Berguna untuk menilai respons terapi
 • Masih dalam tahap penelitian |
 
-<aside>
-
 Catatan: Gambaran TB bersifat tidak spesifik dan dapat menyerupai penyakit lain. CT scan umumnya memberikan sensitivitas yang lebih baik dibanding foto toraks dalam mendiagnosis TB.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Metode Deteksi Molekuler
 
@@ -335,10 +290,6 @@ WHO telah menerbitkan laporan berbasis bukti tahun 2021 yang menjelaskan teknolo
 
 Rekomendasi WHO tentang metode deteksi molekuler akan terus berkembang seiring bertambahnya bukti kegunaan dalam berbagai situasi.
 
-</aside>
-
-<aside>
-
 ## **Pemeriksaan Mikrobiologi**
 
 Jika diduga TB aktif, diperlukan pemeriksaan mikrobiologi untuk konfirmasi diagnosis.
@@ -351,10 +302,6 @@ Jika diduga TB aktif, diperlukan pemeriksaan mikrobiologi untuk konfirmasi diagn
 • Probe biomarker |
 
 Sebelumnya, diagnosis TB hanya dapat dikonfirmasi melalui pewarnaan dan kultur dari sampel sputum, cairan, atau jaringan. Namun kini tersedia metode diagnosis molekuler yang lebih canggih.
-
-</aside>
-
-<aside>
 
 ## Pemeriksaan BTA (Basil Tahan Asam)
 
@@ -385,9 +332,6 @@ Sensitivitas pemeriksaan BTA bervariasi antara 34-80%, dengan beberapa keterbata
 
 - Harus dilakukan pada semua spesimen (BTA positif maupun negatif) jika kecurigaan klinis sedang-tinggi
 - NAAT negatif tidak menyingkirkan diagnosis TB
-</aside>
-
-<aside>
 
 ### Kultur TB
 
@@ -408,15 +352,7 @@ Kultur merupakan metode diagnostik TB dengan:
 - Dapat dilakukan uji kepekaan obat (DST) secara cepat
 - Identifikasi dengan metode probe DNA
 
-<aside>
-
 **Catatan:** Metode DST konvensional (fenotipik) membutuhkan waktu lebih lama dan sumber daya yang lebih besar.
-
-</aside>
-
-</aside>
-
-<aside>
 
 ## Tes Diagnostik TB tanpa Uji Resistensi Obat
 
@@ -447,8 +383,6 @@ Kultur merupakan metode diagnostik TB dengan:
     - CD4+ <100 sel/μL tanpa memandang ada/tidaknya gejala TB
 
 ** Data sensitivitas dan spesifisitas lengkap tersedia berdasarkan jumlah CD4+*
-
-</aside>
 
 ---
 

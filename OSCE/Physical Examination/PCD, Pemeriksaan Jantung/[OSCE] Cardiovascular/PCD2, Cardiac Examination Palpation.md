@@ -1,7 +1,5 @@
 # PCD2, Cardiac Examination: Palpation
 
-<aside>
-
 Palpation of the chest wall provides crucial information and should not be overlooked. Follow these steps for a thorough examination:
 
 - Begin with general palpation of the chest wall
@@ -15,10 +13,6 @@ Palpate in the following areas:
 - Second left intercostal space
 - Along the sternal border
 - At the apex
-
-</aside>
-
-<aside>
 
 During palpation, assess for the following:
 
@@ -37,6 +31,5 @@ During palpation, assess for the following:
 
 - Thickened chest wall (obesity)
 - Increased AP diameter (obstructive lung disease)
-</aside>
 
 [Cardiac Examination: Palpation](PCD2,%20Cardiac%20Examination%20Palpation/Cardiac%20Examination%20Palpation%2019b0fd6d807780aa811cd6a9c1736db7.csv)

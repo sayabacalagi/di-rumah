@@ -1,6 +1,6 @@
 # Non-cancerous Breast Conditions
 
-Benign (non-cancerous) breast conditions are very common, and most women have them. In fact, most breast changes are benign. Unlike breast cancers, benign breast conditions are not life-threatening. But some are linked with a higher risk of getting [Breast cancer](../Breast%20cancer%20fd54d6b733004997a632bb0559a04441.md) later on.
+Benign (non-cancerous) breast conditions are very common, and most women have them. In fact, most breast changes are benign. Unlike breast cancers, benign breast conditions are not life-threatening. But some are linked with a higher risk of getting Breast cancer later on.
 
 Some benign breast changes may cause signs or symptoms (such as breast lumps, pain, or nipple discharge), while others might be found during a mammogram. In either case, sometimes they can be hard to tell apart from breast cancer, so other exams or tests might be needed to find out for sure.
 
@@ -12,7 +12,7 @@ Some benign breast changes may cause signs or symptoms (such as breast lumps, pa
 - **Hyperplasia (Ductal or Lobular)**
     - Ductal Hyperplasia: An increase in the number of cells lining the breast ducts.
     - Lobular Hyperplasia: An increase in the number of cells in the lobules, where milk is produced.
-- [**Lobular Carcinoma in Situ (LCIS)**](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)%200dc241a905e748328e42c095bbe13620.md)
+- [**Lobular Carcinoma in Situ (LCIS)**](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)
     - LCIS is a condition where abnormal cells form in the lobules. While not cancer, it indicates a higher risk of developing breast cancer.
 - **Adenosis**
     - A condition characterized by enlarged lobules due to an increased number of glandular components. It may cause lumpiness and pain.
@@ -39,4 +39,4 @@ Understanding these conditions and their characteristics can help in distinguish
 
 **Sematan:**
 
-[**Lobular Carcinoma in Situ (LCIS)**](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)%200dc241a905e748328e42c095bbe13620.md)
+[**Lobular Carcinoma in Situ (LCIS)**](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)

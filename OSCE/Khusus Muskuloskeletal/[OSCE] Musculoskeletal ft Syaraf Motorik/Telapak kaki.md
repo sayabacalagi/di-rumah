@@ -21,7 +21,6 @@ Tulang metatarsal adalah kelompok tulang panjang yang terletak di bagian tengah 
 
 Tulang falang membentuk jari-jari kaki.
 
-<aside>
 🐱
 
 ![image.png](Telapak%20kaki/image%201.png)
@@ -39,9 +38,6 @@ Fungsi lengkungan ini sangat penting:
 
 Masalah pada lengkungan ini dapat menyebabkan kondisi umum seperti **kaki rata (flat feet)** jika lengkungannya terlalu rendah, atau **kaki dengan lengkungan tinggi (high arches)** jika terlalu tinggi.
 
-</aside>
-
-<aside>
 🐱
 
 ![image.png](Telapak%20kaki/image%202.png)
@@ -63,7 +59,6 @@ Plantar fasciitis adalah kondisi peradangan pada jaringan plantar fascia akibat 
 - **Nyeri Tumit:** Menjadi penyebab utama sakit tumit yang sering dijumpai.
 - **Gejala Khas:** Nyeri tajam seperti ditusuk, terutama saat melangkah pertama kali di pagi hari.
 - **Pemicu:** Umumnya disebabkan oleh aktivitas berlebihan, penggunaan sepatu yang tidak sesuai, atau masalah struktur kaki.
-</aside>
 
 ### Pemeriksaan Fisik Telapak Kaki
 

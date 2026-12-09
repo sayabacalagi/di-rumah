@@ -53,7 +53,7 @@
 
 | Class | Agent | Formulations Available |
 | --- | --- | --- |
-| Dihydropyridine | [‣](https://app.notion.com/p/d0c6698da3f143758a87426b5431e1c5?pvs=21)  | Oral tablets |
+| Dihydropyridine |   | Oral tablets |
 |  | Felodipine | Extended-release (ER) oral tablet |
 |  | Nicardipine | Oral capsules, Injectable formulations |
 |  | Nisoldipine | ER oral tablet |
