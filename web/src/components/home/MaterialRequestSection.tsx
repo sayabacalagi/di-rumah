@@ -62,7 +62,7 @@ export function MaterialRequestSection({
   }
 
   return (
-    <div className="space-y-12 border-t pt-10" style={{ borderColor: "var(--dr-border)" }}>
+    <div className="space-y-12">
       <section className="grid grid-cols-1 gap-6 lg:grid-cols-12" id="tentang-di-rumah">
         <div className="lg:col-span-5">
           <p
