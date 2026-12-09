@@ -1,0 +1,799 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const CONTENT_ROOT = path.resolve(process.cwd(), "..");
+const IGNORE_DIRS = new Set([
+  ".git",
+  ".obsidian",
+  ".backup_images_orig",
+  ".notebook_bundle",
+  "scripts",
+  "assets",
+  "public",
+  "node_modules",
+  "__pycache__",
+  "MEDIA",
+  "web",
+  "supabase",
+]);
+const IMAGE_EXTS = new Set([".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"]);
+
+export interface ServerQuizQuestion {
+  num: number;
+  question: string;
+  options: Record<string, string>;
+  answer: string;
+}
+
+export interface PublicQuizQuestion {
+  num: number;
+  question: string;
+  options: Record<string, string>;
+}
+
+export interface LessonMeta {
+  title: string;
+  authors: string;
+  updated: string;
+  quiz?: string;
+  sectionEditors?: string;
+}
+
+export interface LessonItem {
+  systemSlug: string;
+  systemName: string;
+  slug: string;
+  fullSlug: string;
+  stem: string;
+  title: string;
+  group: string;
+  meta: LessonMeta;
+  html: string;
+  questionCount: number;
+}
+
+export interface OrganSystem {
+  slug: string;
+  name: string;
+  lessons: LessonItem[];
+  landingHtml: string | null;
+}
+
+function slugify(text: string): string {
+  return (
+    text
+      .toLowerCase()
+      .trim()
+      .replace(/[^a-z0-9\s-]/g, "")
+      .replace(/[\s_-]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "item"
+  );
+}
+
+function normImgKey(name: string): string {
+  return name.trim().toLowerCase().replace(/[\s_-]+/g, " ").trim();
+}
+
+function escapeHtml(raw: string): string {
+  return raw
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function buildImageMap(): Map<string, string> {
+  const map = new Map<string, string>();
+  const imgDir = path.join(process.cwd(), "public", "images");
+  if (!fs.existsSync(imgDir)) return map;
+
+  for (const file of fs.readdirSync(imgDir)) {
+    const ext = path.extname(file).toLowerCase();
+    if (!IMAGE_EXTS.has(ext)) continue;
+    const stem = path.basename(file, ext);
+    const url = `/images/${file}`;
+    map.set(file.toLowerCase(), url);
+    map.set(stem.toLowerCase(), url);
+    map.set(normImgKey(file), url);
+    map.set(normImgKey(stem), url);
+  }
+  return map;
+}
+
+function parseFrontmatter(raw: string): { meta: Record<string, string | string[]>; body: string } {
+  const meta: Record<string, string | string[]> = {};
+  let body = raw;
+
+  if (raw.startsWith("---\n") || raw.startsWith("---\r\n")) {
+    const normalized = raw.replace(/\r\n/g, "\n");
+    const splitIdx = normalized.indexOf("\n---\n", 4);
+    if (splitIdx !== -1) {
+      const fmLines = normalized.slice(4, splitIdx).split("\n");
+      body = normalized.slice(splitIdx + 5);
+      let currKey: string | null = null;
+
+      for (const line of fmLines) {
+        if (/^\s*-\s+/.test(line) && currKey) {
+          const val = line.replace(/^\s*-\s+/, "").trim().replace(/^["']|["']$/g, "");
+          const existing = meta[currKey];
+          if (Array.isArray(existing)) {
+            existing.push(val);
+          } else {
+            meta[currKey] = [val];
+          }
+        } else if (line.includes(":")) {
+          const idx = line.indexOf(":");
+          const k = line.slice(0, idx).trim();
+          const v = line.slice(idx + 1).trim().replace(/^["']|["']$/g, "");
+          currKey = k;
+          meta[k] = v ? v : [];
+        }
+      }
+    }
+  }
+  return { meta, body };
+}
+
+function resolveImage(rawTarget: string, imgMap: Map<string, string>): string | null {
+  const base = path.basename(rawTarget);
+  const ext = path.extname(base);
+  const stem = ext ? path.basename(base, ext) : base;
+  for (const k of [base.toLowerCase(), stem.toLowerCase(), normImgKey(base), normImgKey(stem)]) {
+    const found = imgMap.get(k);
+    if (found) return found;
+  }
+  return null;
+}
+
+const SEYA_FALLBACK_EMOS = [
+  "explaining",
+  "encouraging",
+  "thinking",
+  "happy",
+  "determined",
+  "proud",
+] as const;
+
+function detectSeyaEmotion(text: string): { emo: string; label: string } {
+  const t = text.toLowerCase();
+  if (/awas|hati-hati|bahaya|emergensi|red flag|fatal|jangan sampai|jebakan|trap|kaget|waspada/.test(t)) {
+    return { emo: "shocked", label: "Seya mengingatkan dengan tegas" };
+  }
+  if (/osce|ujian|remedial|takut|gugup|sering salah|sering tertukar|lupa|keliru/.test(t)) {
+    return { emo: "worried", label: "Seya gugup tapi peduli" };
+  }
+  if (/pusing|rumit|kompleks|hafal|siklus|jalur|patofisiologi|panjang/.test(t)) {
+    return { emo: "dizzy", label: "Seya ikut pusing" };
+  }
+  if (/jaga malam|begadang|ngantuk|lelah|capek|istirahat/.test(t)) {
+    return { emo: "sleepy", label: "Seya mode jaga malam" };
+  }
+  if (/selamat|keren|mantap|hebat|juara|mudah|bonus/.test(t)) {
+    return { emo: "celebrate", label: "Seya ikut senang" };
+  }
+  if (/fokus|wajib|kunci|inti|ingat|prioritas|target|skdi/.test(t)) {
+    return { emo: "determined", label: "Seya fokus penuh" };
+  }
+  if (/semangat|tenang|pelan-pelan|tips|trik|jembatan keledai|mnemonik|mudah diingat/.test(t)) {
+    return { emo: "encouraging", label: "Seya menyemangati" };
+  }
+  if (/klinis|koas|dokter|stase|pasien|diagnosis|tatalaksana/.test(t)) {
+    return { emo: "proud", label: "Seya mode klinis" };
+  }
+  if (/kenapa|mengapa|bayangkan|perhatikan|bedakan|bandingkan/.test(t)) {
+    return { emo: "thinking", label: "Seya sedang berpikir" };
+  }
+  let hash = 0;
+  for (let idx = 0; idx < t.length; idx++) {
+    hash = (hash * 31 + t.charCodeAt(idx)) >>> 0;
+  }
+  const emo = SEYA_FALLBACK_EMOS[hash % SEYA_FALLBACK_EMOS.length];
+  return { emo, label: "Seya menjelaskan" };
+}
+
+function replaceBrotyKaomoji(html: string): string {
+  return html.replace(
+    /꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g,
+    '<span class="dr-broty-inline-emoji" role="img" aria-label="Seya" title="Seya"></span>'
+  );
+}
+
+function formatInline(raw: string, imgMap: Map<string, string>): string {
+  const imgTokens: string[] = [];
+  const linkTokens: string[] = [];
+
+  let text = raw.replace(/!\[\[([^\]]+)\]\]/g, (_, inner: string) => {
+    const target = inner.split("|")[0].trim();
+    const src = resolveImage(target, imgMap);
+    if (!src) return "";
+    const alt = escapeHtml(path.basename(target, path.extname(target)));
+    const idx = imgTokens.length;
+    imgTokens.push(
+      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+    );
+    return `@@IMG${idx}@@`;
+  });
+
+  text = text.replace(/\[\[([^\]]+)\]\]/g, (_, inner: string) => {
+    const target = inner.split("|")[0].trim();
+    const src = resolveImage(target, imgMap);
+    if (src) {
+      const alt = escapeHtml(path.basename(target, path.extname(target)));
+      const idx = imgTokens.length;
+      imgTokens.push(
+        `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+      );
+      return `@@IMG${idx}@@`;
+    }
+    const label = inner.split("|").pop()?.trim() ?? target;
+    return `<strong>${escapeHtml(label)}</strong>`;
+  });
+
+  // Gambar Markdown standar ![alt](path) dari catatan eks-Notion
+  text = text.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, altRaw: string, rawPath: string) => {
+    const cleaned = decodeURIComponent(rawPath.split(" ")[0].trim());
+    if (/^https?:\/\//i.test(cleaned)) {
+      const idx = imgTokens.length;
+      imgTokens.push(
+        `<figure class="my-4"><img src="${escapeHtml(cleaned)}" alt="${escapeHtml(altRaw || "Ilustrasi")}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+      );
+      return `@@IMG${idx}@@`;
+    }
+    const src = resolveImage(cleaned, imgMap);
+    if (!src) return altRaw ? escapeHtml(altRaw) : "";
+    const alt = escapeHtml(altRaw || path.basename(cleaned, path.extname(cleaned)));
+    const idx = imgTokens.length;
+    imgTokens.push(
+      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+    );
+    return `@@IMG${idx}@@`;
+  });
+
+  // Tautan Markdown standar [label](url)
+  text = text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, labelRaw: string, urlRaw: string) => {
+    const href = urlRaw.trim();
+    const label = labelRaw.replace(/\s+[0-9a-f]{32}$/i, "").trim() || labelRaw;
+    if (/^https?:\/\//i.test(href)) {
+      const idx = linkTokens.length;
+      linkTokens.push(
+        `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" class="underline decoration-[var(--dr-forest)] underline-offset-2 hover:opacity-80">${escapeHtml(label)}</a>`
+      );
+      return `@@LNK${idx}@@`;
+    }
+    return `**${label}**`;
+  });
+
+  text = escapeHtml(text);
+  text = text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  text = text.replace(/\*(.+?)\*/g, "<em>$1</em>");
+  text = text.replace(/`([^`]+)`/g, '<code class="rounded bg-black/5 px-1.5 py-0.5 text-[0.88em]">$1</code>');
+  text = text.replace(/==(.+?)==/g, '<mark class="rounded bg-amber-200/60 px-1">$1</mark>');
+  text = text.replace(/\[\^([^\]]+)\]/g, (_, id: string) => {
+    const clean = id.trim();
+    const safeId = clean.replace(/[^a-zA-Z0-9_-]/g, "");
+    return `<sup class="dr-cite"><a href="#fn-${safeId}">${clean}</a></sup>`;
+  });
+
+  imgTokens.forEach((htmlTag, idx) => {
+    text = text.replace(`@@IMG${idx}@@`, htmlTag);
+  });
+  linkTokens.forEach((htmlTag, idx) => {
+    text = text.replace(`@@LNK${idx}@@`, htmlTag);
+  });
+
+  return replaceBrotyKaomoji(text);
+}
+
+function mdToHtml(md: string, imgMap: Map<string, string>): string {
+  const lines = md.replace(/\r\n/g, "\n").split("\n");
+  const out: string[] = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const stripped = lines[i].trim();
+    if (!stripped) {
+      i++;
+      continue;
+    }
+
+    if (/^---+$/.test(stripped)) {
+      out.push('<hr class="my-6 border-black/10" />');
+      i++;
+      continue;
+    }
+
+    const hm = stripped.match(/^(#{1,4})\s+(.+)$/);
+    if (hm) {
+      const level = hm[1].length;
+      const cls =
+        level === 1
+          ? "font-editorial text-2xl mt-6 mb-3"
+          : level === 2
+            ? "font-editorial text-xl mt-6 mb-2 border-b border-black/10 pb-1"
+            : "font-semibold text-base mt-4 mb-1.5";
+      out.push(`<h${level} class="${cls}">${formatInline(hm[2], imgMap)}</h${level}>`);
+      i++;
+      continue;
+    }
+
+    if (stripped.startsWith(">")) {
+      const quoteLines: string[] = [];
+      while (i < lines.length && lines[i].trim().startsWith(">")) {
+        quoteLines.push(lines[i].trim().replace(/^>\s?/, ""));
+        i++;
+      }
+      const first = quoteLines[0] ?? "";
+      const isBroty = /\[!tip\]|broty|seya/i.test(first);
+      const bodyLines = first.startsWith("[!") ? quoteLines.slice(1) : quoteLines;
+      const title = first.startsWith("[!")
+        ? first.replace(/^\[![^\]]+\]\s*/, "").trim() || "Catatan Seya"
+        : "";
+      if (isBroty) {
+        const cleanTitle = (title || "Kata Seya")
+          .replace(/broty/gi, "Seya")
+          .replace(/꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g, "")
+          .trim() || "Kata Seya";
+        const combinedText = cleanTitle + " " + bodyLines.join(" ");
+        const { emo, label } = detectSeyaEmotion(combinedText);
+        out.push(
+          `<aside class="dr-seya-callout" aria-label="${escapeHtml(cleanTitle)}"><div class="dr-seya-portrait dr-seya-emo-${emo}" role="img" aria-label="${label}" title="${label}"></div><div class="dr-seya-callout-body"><p class="dr-seya-callout-title">${escapeHtml(cleanTitle)}</p><p class="dr-seya-callout-text">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></div></aside>`
+        );
+      } else {
+        out.push(
+          `<blockquote class="my-4 rounded-xl border-l-4 border-amber-600 bg-amber-500/5 px-4 py-3">${title ? `<p class="mb-1 text-xs font-bold uppercase tracking-wide">${replaceBrotyKaomoji(escapeHtml(title))}</p>` : ""}<p class="dr-justify text-sm leading-relaxed">${bodyLines.map((l) => formatInline(l, imgMap)).join("<br />")}</p></blockquote>`
+        );
+      }
+      continue;
+    }
+
+    if (
+      stripped.includes("|") &&
+      i + 1 < lines.length &&
+      /^\|?[\s:-]+\|[\s|:-]+$/.test(lines[i + 1].trim())
+    ) {
+      const headers = stripped
+        .replace(/^\||\|$/g, "")
+        .split("|")
+        .map((c) => c.trim());
+      i += 2;
+      const rows: string[][] = [];
+      while (i < lines.length && lines[i].trim().includes("|")) {
+        rows.push(
+          lines[i]
+            .trim()
+            .replace(/^\||\|$/g, "")
+            .split("|")
+            .map((c) => c.trim())
+        );
+        i++;
+      }
+      const colTypes = headers.map((h) => {
+        const clean = h.replace(/\./g, "").trim().toLowerCase();
+        if (clean === "no" || clean === "#") return "no";
+        if (/^(skdi|tingkat|level|skor|nilai|kompetensi|jumlah)$/.test(clean)) return "num";
+        return "text";
+      });
+      const thead = headers
+        .map((h, idx) => {
+          const normalized = h.replace(/\bSKDI\./gi, "SKDI").trim();
+          const cls =
+            colTypes[idx] === "no"
+              ? "dr-col-no"
+              : colTypes[idx] === "num"
+                ? "dr-col-num"
+                : "";
+          return `<th scope="col"${cls ? ` class="${cls}"` : ""}>${formatInline(normalized, imgMap)}</th>`;
+        })
+        .join("");
+      const tbody = rows
+        .map((r) => {
+          const cells = r
+            .map((c, idx) => {
+              const cls =
+                colTypes[idx] === "no"
+                  ? "dr-col-no"
+                  : colTypes[idx] === "num"
+                    ? "dr-col-num"
+                    : "";
+              return `<td${cls ? ` class="${cls}"` : ""}>${formatInline(c, imgMap)}</td>`;
+            })
+            .join("");
+          return `<tr>${cells}</tr>`;
+        })
+        .join("");
+      out.push(
+        `<div class="dr-table-wrap my-6"><table class="dr-skdi-table"><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`
+      );
+      continue;
+    }
+
+    if (/^[-*]\s+/.test(stripped)) {
+      const items: string[] = [];
+      while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
+        items.push(`<li>${formatInline(lines[i].replace(/^\s*[-*]\s+/, ""), imgMap)}</li>`);
+        i++;
+      }
+      out.push(`<ul class="my-3 list-disc space-y-1 pl-5 text-sm leading-relaxed">${items.join("")}</ul>`);
+      continue;
+    }
+
+    if (/^\d+\.\s+/.test(stripped)) {
+      const items: string[] = [];
+      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
+        items.push(`<li>${formatInline(lines[i].replace(/^\s*\d+\.\s+/, ""), imgMap)}</li>`);
+        i++;
+      }
+      out.push(`<ol class="my-3 list-decimal space-y-1 pl-5 text-sm leading-relaxed">${items.join("")}</ol>`);
+      continue;
+    }
+
+    if (/^\[\^([^\]]+)\]:\s*/.test(stripped)) {
+      const fnItems: string[] = [];
+      while (i < lines.length && /^\[\^([^\]]+)\]:\s*/.test(lines[i].trim())) {
+        const m = lines[i].trim().match(/^\[\^([^\]]+)\]:\s*(.*)$/);
+        if (m) {
+          const rawId = m[1].trim();
+          const safeId = rawId.replace(/[^a-zA-Z0-9_-]/g, "");
+          fnItems.push(
+            `<li id="fn-${safeId}" class="flex gap-2"><span class="dr-fn-label">${escapeHtml(rawId)}.</span><span>${formatInline(m[2], imgMap)}</span></li>`
+          );
+        }
+        i++;
+      }
+      out.push(`<ol class="dr-footnotes my-4 space-y-1.5 border-t border-black/10 pt-3 text-xs leading-relaxed">${fnItems.join("")}</ol>`);
+      continue;
+    }
+
+    const para: string[] = [];
+    while (
+      i < lines.length &&
+      lines[i].trim() &&
+      !/^(#{1,4}\s|>|---+|\s*[-*]\s+|\s*\d+\.\s+|\[\^[^\]]+\]:)/.test(lines[i].trim())
+    ) {
+      para.push(lines[i].trim());
+      i++;
+    }
+    const renderedPara = formatInline(para.join(" "), imgMap).trim();
+    if (renderedPara) out.push(`<p class="my-3 text-sm leading-relaxed">${renderedPara}</p>`);
+  }
+
+  return out.join("\n");
+}
+
+interface ParsedQuizFile {
+  stem: string;
+  intro: string;
+  questions: ServerQuizQuestion[];
+}
+
+function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQuizFile {
+  const raw = fs.readFileSync(filePath, "utf-8");
+  const { body } = parseFrontmatter(raw);
+  const lines = body.replace(/\r\n/g, "\n").split("\n");
+
+  const introLines: string[] = [];
+  for (const l of lines) {
+    if (/^\s*1\.\s+/.test(l)) break;
+    introLines.push(l);
+  }
+
+  const splitParts = body.split(/\*\*Kunci Jawaban:?\*\*|Kunci Jawaban:?/i);
+  const qBlock = splitParts[0] ?? "";
+  const ansBlock = splitParts[1] ?? "";
+
+  const answers = new Map<number, string>();
+  const ansRegex = /^\s*(\d+)\.\s*([A-Ea-e])\b/gm;
+  let m: RegExpExecArray | null;
+  while ((m = ansRegex.exec(ansBlock)) !== null) {
+    answers.set(Number(m[1]), m[2].toUpperCase());
+  }
+
+  const questions: ServerQuizQuestion[] = [];
+  let curr: ServerQuizQuestion | null = null;
+
+  for (const line of qBlock.replace(/\r\n/g, "\n").split("\n")) {
+    const s = line.trim();
+    if (!s) continue;
+
+    const qm = s.match(/^(\d+)\.\s+(.+)$/);
+    if (qm) {
+      if (curr && Object.keys(curr.options).length > 0) {
+        questions.push(curr);
+      }
+      const qnum = Number(qm[1]);
+      curr = {
+        num: qnum,
+        question: formatInline(qm[2], imgMap),
+        options: {},
+        answer: answers.get(qnum) ?? "A",
+      };
+      continue;
+    }
+
+    const om = s.match(/^([A-Ea-e])\.\s+(.+)$/);
+    if (om && curr) {
+      curr.options[om[1].toUpperCase()] = formatInline(om[2], imgMap);
+    }
+  }
+  if (curr && Object.keys(curr.options).length > 0) {
+    questions.push(curr);
+  }
+
+  return {
+    stem: path.basename(filePath, ".md"),
+    intro: introLines.join(" "),
+    questions,
+  };
+}
+
+function walkMdFiles(dir: string): string[] {
+  const res: string[] = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith(".")) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      res.push(...walkMdFiles(full));
+    } else if (entry.isFile() && entry.name.endsWith(".md")) {
+      res.push(full);
+    }
+  }
+  return res.sort();
+}
+
+function matchQuiz(
+  meta: Record<string, string | string[]>,
+  raw: string,
+  title: string,
+  quizzes: ParsedQuizFile[]
+): ParsedQuizFile | null {
+  if (typeof meta.quiz === "string" && meta.quiz.trim()) {
+    const target = meta.quiz.toLowerCase().replace(/\.md$/, "");
+    const hit = quizzes.find((q) => q.stem.toLowerCase() === target);
+    if (hit) return hit;
+  }
+
+  const preTag = raw.match(/==NILAI PRETEST\s+([^\n=]+)/i);
+  if (preTag) {
+    const target = preTag[1].trim().toLowerCase();
+    const hit = quizzes.find((q) => q.stem.toLowerCase().includes(target));
+    if (hit) return hit;
+  }
+
+  const secEd = Array.isArray(meta.section_editors)
+    ? meta.section_editors.join(" ")
+    : String(meta.section_editors ?? "");
+  const chMatch = `${secEd} ${raw.slice(0, 400)}`.match(/Chapter\s+(\d+)/i);
+  if (chMatch) {
+    const chNum = chMatch[1];
+    const re = new RegExp(`\\b(?:Bab|Chapter)\\s+${chNum}\\b`, "i");
+    const hit = quizzes.find((q) => re.test(q.intro));
+    if (hit) return hit;
+  }
+
+  const titleClean = title.split(":").pop()?.trim().toLowerCase() ?? "";
+  if (titleClean.length >= 6) {
+    const hit = quizzes.find(
+      (q) =>
+        q.intro.toLowerCase().includes(titleClean) ||
+        q.intro.toLowerCase().includes(title.toLowerCase())
+    );
+    if (hit) return hit;
+  }
+
+  // Fallback: skor kemiripan kata kunci antara nama file/judul dengan nama/intro kuis
+  const stopWords = new Set(["dan", "yang", "pada", "dari", "untuk", "dengan", "pre", "postest", "pretest", "posttest", "soal", "the", "and", "of"]);
+  const tokenize = (str: string) =>
+    str
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, " ")
+      .split(/\s+/)
+      .filter((w) => w.length >= 3 && !stopWords.has(w));
+
+  const lessonTokens = new Set(tokenize(`${title} ${String(meta.slug ?? "")}`));
+  let bestQuiz: ParsedQuizFile | null = null;
+  let bestScore = 0;
+
+  const quizTokenScore = (q: ParsedQuizFile) => {
+    const qTokens = new Set(tokenize(`${q.stem} ${q.intro.slice(0, 260)}`));
+    let overlap = 0;
+    for (const t of lessonTokens) {
+      if (qTokens.has(t)) overlap++;
+    }
+    return overlap;
+  };
+
+  for (const q of quizzes) {
+    const score = quizTokenScore(q);
+    if (score > bestScore && score >= 2) {
+      bestScore = score;
+      bestQuiz = q;
+    }
+  }
+  if (bestQuiz) return bestQuiz;
+
+  return null;
+}
+
+interface InternalSystem extends OrganSystem {
+  quizMap: Map<string, ServerQuizQuestion[]>;
+}
+
+const STANDARD_SYSTEM_NAMES: Record<string, string> = {
+  endokrin: "Endokrinologi",
+  forensik: "Forensik & Medikolegal",
+  gastrointestinal: "Gastrointestinal",
+  hematoimmuno: "Hematoimunologi",
+  indera: "Indera (Mata & THT-KL)",
+  intergumen: "Integumen",
+  kardiovaskular: "Kardiovaskular",
+  muskuloskeletal: "Muskuloskeletal",
+  nefro: "Nefrologi & Urologi",
+  neuro: "Neurologi",
+  obsgyn: "Obstetri dan Ginekologi",
+  osce: "OSCE & Keterampilan Klinis",
+  pediatri: "Pediatri & Neonatal",
+  psikiatri: "Psikiatri",
+  pulmo: "Pulmonologi",
+  skn: "Sistem Kesehatan Nasional",
+};
+
+let cachedSystems: InternalSystem[] | null = null;
+
+function loadAllSystemsInternal(): InternalSystem[] {
+  if (cachedSystems) return cachedSystems;
+  if (!fs.existsSync(CONTENT_ROOT)) return [];
+  const imgMap = buildImageMap();
+  const systems: InternalSystem[] = [];
+
+  for (const entry of fs.readdirSync(CONTENT_ROOT, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+    if (!entry.isDirectory() || entry.name.startsWith(".") || IGNORE_DIRS.has(entry.name)) {
+      continue;
+    }
+
+    const folderPath = path.join(CONTENT_ROOT, entry.name);
+    const sysSlug = slugify(entry.name);
+    const mdFiles = walkMdFiles(folderPath);
+    const quizzes: ParsedQuizFile[] = [];
+    let landingHtml: string | null = null;
+    const rawLessons: {
+      filePath: string;
+      stem: string;
+      slug: string;
+      title: string;
+      group: string;
+      meta: Record<string, string | string[]>;
+      raw: string;
+      body: string;
+    }[] = [];
+
+    for (const f of mdFiles) {
+      const stem = path.basename(f, ".md");
+      const stemLower = stem.toLowerCase();
+      if (stemLower.includes("landing") || stemLower.includes("clinical reference hub")) {
+        const { body } = parseFrontmatter(fs.readFileSync(f, "utf-8"));
+        landingHtml = mdToHtml(body, imgMap);
+      } else if (stemLower.includes("pre-postest") || stemLower.includes("pretest")) {
+        const parsed = parseQuizFile(f, imgMap);
+        if (parsed.questions.length > 0) quizzes.push(parsed);
+      } else {
+        const raw = fs.readFileSync(f, "utf-8");
+        const { meta, body } = parseFrontmatter(raw);
+        const title = typeof meta.title === "string" && meta.title ? meta.title : stem;
+        const relDir = path.relative(folderPath, path.dirname(f));
+        rawLessons.push({
+          filePath: f,
+          stem,
+          slug: slugify(stem),
+          title,
+          group: !relDir || relDir === "." ? "Materi Utama" : relDir,
+          meta,
+          raw,
+          body,
+        });
+      }
+    }
+
+    const quizMap = new Map<string, ServerQuizQuestion[]>();
+    const lessons: LessonItem[] = rawLessons.map((rl) => {
+      const matched = matchQuiz(rl.meta, rl.raw, rl.title, quizzes);
+      const qList = matched ? matched.questions : [];
+      if (qList.length > 0) {
+        quizMap.set(rl.slug, qList);
+      }
+      const authors = Array.isArray(rl.meta.authors)
+        ? rl.meta.authors.join(", ")
+        : String(rl.meta.authors || "Tim di-rumah");
+      return {
+        systemSlug: sysSlug,
+        systemName: entry.name,
+        slug: rl.slug,
+        fullSlug: `${sysSlug}/${rl.slug}`,
+        stem: rl.stem,
+        title: rl.title,
+        group: rl.group,
+        meta: {
+          title: rl.title,
+          authors,
+          updated: String(rl.meta.topic_last_updated || "2026-12"),
+        },
+        html: mdToHtml(rl.body, imgMap),
+        questionCount: qList.length,
+      };
+    });
+
+    if (lessons.length > 0 || landingHtml) {
+      systems.push({
+        slug: sysSlug,
+        name: entry.name,
+        lessons,
+        landingHtml,
+        quizMap,
+      });
+    }
+  }
+
+  for (const sys of systems) {
+    const standardName = STANDARD_SYSTEM_NAMES[sys.slug];
+    if (standardName) {
+      sys.name = standardName;
+      for (const ls of sys.lessons) {
+        ls.systemName = standardName;
+      }
+    }
+  }
+  systems.sort((a, b) => a.name.localeCompare(b.name, "id"));
+
+  cachedSystems = systems;
+  return systems;
+}
+
+export function getAllOrganSystems(): OrganSystem[] {
+  return loadAllSystemsInternal().map(({ slug, name, lessons, landingHtml }) => ({
+    slug,
+    name,
+    lessons,
+    landingHtml,
+  }));
+}
+
+export function getOrganSystem(systemSlug: string): OrganSystem | null {
+  return getAllOrganSystems().find((s) => s.slug === systemSlug) ?? null;
+}
+
+export function getLessonWithPublicQuiz(
+  systemSlug: string,
+  lessonSlug: string
+): { lesson: LessonItem; publicQuiz: PublicQuizQuestion[] } | null {
+  const sys = loadAllSystemsInternal().find((s) => s.slug === systemSlug);
+  if (!sys) return null;
+  const lesson = sys.lessons.find((l) => l.slug === lessonSlug);
+  if (!lesson) return null;
+
+  const serverQuiz = sys.quizMap.get(lessonSlug) ?? [];
+  const publicQuiz: PublicQuizQuestion[] = serverQuiz.map(({ num, question, options }) => ({
+    num,
+    question,
+    options,
+  }));
+  return { lesson, publicQuiz };
+}
+
+export function getServerQuizAnswers(
+  systemSlug: string,
+  lessonSlug: string
+): ServerQuizQuestion[] | null {
+  const sys = loadAllSystemsInternal().find((s) => s.slug === systemSlug);
+  if (!sys) return null;
+  return sys.quizMap.get(lessonSlug) ?? null;
+}
+
+
+export function buildSerializedSystems() {
+  return loadAllSystemsInternal().map(({ slug, name, lessons, landingHtml, quizMap }) => ({
+    slug,
+    name,
+    lessons,
+    landingHtml,
+    quizzes: Object.fromEntries(quizMap.entries()),
+  }));
+}
