@@ -111,18 +111,18 @@ D. Kortikosteroid sistemik jangka panjang
 E. Operasi gastrektomi parsial
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. A
-5. A
-6. A
-7. A
-8. A
-9. A
-10. A
-11. A
-12. A
-13. A
-14. A
-15. A
+1. A — Sindrom dispepsia mencakup keluhan utama dari saluran cerna atas: nyeri epigastrium, rasa terbakar di epigastrium, rasa penuh postprandial, dan cepat kenyang (early satiation).
+2. A — Dispepsia fungsional ditegakkan bila keluhan dispepsia tidak memiliki penyebab struktural/organik yang dapat menjelaskan gejala (termasuk pada endoskopi bila dilakukan).
+3. A — Kriteria Roma IV membagi Dispepsia Fungsional menjadi dua subtipe utama: Postprandial Distress Syndrome (PDS) dan Epigastric Pain Syndrome (EPS).
+4. A — Subtipe PDS didominasi gangguan makan berupa rasa penuh mengganggu setelah makan porsi normal dan/atau cepat kenyang sehingga tidak mampu menyelesaikan porsi biasa.
+5. A — Subtipe EPS ditandai nyeri epigastrium dan/atau rasa terbakar di epigastrium yang cukup mengganggu aktivitas sehari-hari.
+6. A — Menurut Roma IV, gejala harus aktif minimal 3 bulan terakhir dengan awitan sekurang-kurangnya 6 bulan sebelum diagnosis ditegakkan.
+7. A — Patofisiologi dispepsia fungsional melibatkan gangguan akomodasi fundus, keterlambatan pengosongan lambung, hipersensitivitas viseral, dan disregulasi aksis otak-usus (gut-brain interaction).
+8. A — Infeksi Helicobacter pylori perlu diperiksa dan dieradikasi bila positif karena sebagian pasien membaik setelah eradikasi sebelum disimpulkan sebagai dispepsia fungsional murni.
+9. A — NSAID dan aspirin adalah penyebab tersering dispepsia organik (gastritis erosif/ulkus peptikum) dan wajib digali pada anamnesis.
+10. A — Porsi kecil namun lebih sering, menghindari makanan tinggi lemak/pedas pemicu, berhenti merokok, serta manajemen stres membantu mengurangi keluhan dispepsia fungsional.
+11. A — Tanpa alarm features pada usia muda, pendekatan awal di layanan primer adalah test-and-treat non-invasif H. pylori atau uji terapi empiris PPI (dengan prokinetik bila dominan PDS).
+12. A — Nyeri ulkus duodenum secara klasik mereda sementara saat makan karena penyanggaan asam lalu muncul kembali 2–3 jam postprandial atau membangunkan pasien tengah malam.
+13. A — Alarm features (usia awitan baru >= 55–60 tahun, penurunan BB tak terjelaskan, disfagia, muntah persisten, anemia defisiensi besi, atau perdarahan GI) mewajibkan rujukan EGD segera.
+14. A — Di daerah dengan resistensi klaritromisin >= 15%, bismuth quadruple therapy (14 hari) direkomendasikan; konfirmasi eradikasi dilakukan >= 4 minggu pasca-antibiotik dan >= 2 minggu bebas PPI.
+15. A — Pada EPS refrakter terhadap PPI 8 minggu, neuromodulator gut-brain seperti antidepresan trisiklik dosis rendah (amitriptilin 10–25 mg malam) efektif memodulasi hipersensitivitas viseral.

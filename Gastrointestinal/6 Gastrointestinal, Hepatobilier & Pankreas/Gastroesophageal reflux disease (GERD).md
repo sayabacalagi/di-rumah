@@ -8,6 +8,13 @@ quiz: "Pre-Postest GERD"
 
 # Gastroesophageal reflux disease (GERD)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan mekanisme **TLESR**, gejala kardinal (**heartburn & regurgitasi**), serta manifestasi ekstraesofageal **GERD**.
+2. Menerapkan modifikasi gaya hidup, skrining **GERD-Q**, serta pemberian **PPI** (30–60 menit sebelum makan) dan penyesuaian aman pada **kehamilan**.
+3. Mengenali komplikasi dan indikasi **EGD** akibat *alarm symptoms* serta alur evaluasi lanjutan (**pH-impedans 24 jam & manometri**) pada gejala refrakter dan **Barrett's esophagus**.
+
 Gastroesophageal reflux disease (GERD) esophagitis is classified based on the presence of symptoms and whether there are esophageal erosions visible upon endoscopic examination. There are two main types of GERD esophagitis:
 
 1. **Nonerosive Reflux Disease (NERD)**

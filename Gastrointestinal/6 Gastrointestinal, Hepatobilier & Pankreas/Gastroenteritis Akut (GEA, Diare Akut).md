@@ -8,6 +8,13 @@ quiz: "Pre-Postest Gastroenteritis Akut (GEA)"
 
 # Gastroenteritis Akut (GEA, Diare Akut)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **diare akut (< 14 hari)** cair (seperti *Rotavirus* dan *Vibrio cholerae*) dari **disentri** berdarah/berlendir serta menilai derajat dehidrasi.
+2. Menerapkan rehidrasi **Oralit (berbasis SGLT1)** / **cairan IV** pada dehidrasi berat, suplementasi **Zinc (10–14 hari)**, dan pencegahan primer.
+3. Menghindari penggunaan obat yang berisiko (**loperamid** pada disentri/demam tinggi dan **antibiotik** pada **STEC**) serta memilih terapi tepat pada **C. difficile**.
+
 ## Definisi
 
 Gastroenteritis akut adalah peradangan pada saluran pencernaan yang berlangsung kurang dari 14 hari, ditandai dengan gejala seperti diare, mual, muntah, dan nyeri perut.

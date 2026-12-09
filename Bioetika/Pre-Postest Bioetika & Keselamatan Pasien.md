@@ -111,18 +111,18 @@ D. Skor Alvarado
 E. Metode *free-text* acak tanpa urutan
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. C
-4. B
-5. C
-6. B
-7. B
-8. D
-9. A
-10. B
-11. B
-12. B
-13. B
-14. B
-15. A
+1. A — Empat kaidah dasar bioetika Beauchamp & Childress adalah Autonomy (Otonomi), Beneficence (Berbuat Baik), Non-Maleficence (Tidak Merugikan), dan Justice (Keadilan).
+2. B — Autonomy menghormati hak pasien dewasa yang kompeten untuk memutuskan sendiri tindakan medisnya setelah mendapat informasi memadai, termasuk hak menolak tindakan.
+3. C — Primum Non Nocere (first, do no harm) adalah inti kaidah Non-Maleficence—mencegah bahaya dan tidak merugikan pasien.
+4. B — Informed consent yang sah mensyaratkan penjelasan memadai (diagnosis, prosedur, tujuan, risiko, alternatif, prognosis), pemahaman pasien, kesukarelaan tanpa paksaan, dan kompetensi mengambil keputusan.
+5. C — Triase IGD mencerminkan prinsip Justice karena mendahulukan pasien berdasarkan tingkat kegawatdaruratan medis tanpa membedakan status sosial, suku, agama, atau kemampuan bayar.
+6. B — SKP 1 mewajibkan identifikasi aktif minimal 2 identitas pasien (mis. Nama Lengkap & Tanggal Lahir / No. RM) dan melarang penggunaan nomor kamar/tempat tidur.
+7. B — Lima Momen Cuci Tangan WHO: sebelum menyentuh pasien, sebelum prosedur bersih/aseptik, setelah risiko terpapar cairan tubuh, setelah menyentuh pasien, dan setelah menyentuh lingkungan sekitar pasien.
+8. D — Kejadian Sentinel adalah insiden yang mengenai pasien dan menyebabkan cedera berat, cacat permanen, atau kematian yang tidak diharapkan (mis. operasi salah sisi).
+9. A — Kejadian Nyaris Cedera (KNC / Near Miss) adalah insiden kesalahan yang sempat terjadi namun berhasil dicegah sebelum sampai mengenai pasien.
+10. B — Time Out adalah fase Surgical Safety Checklist WHO tepat sebelum insisi kulit untuk memastikan benar pasien, benar prosedur, benar sisi, profilaksis antibiotik, dan kesiapan tim.
+11. B — Bila pasien dewasa kompeten menolak tindakan setelah memahami risiko penuh, dokter wajib menghormati otonominya, mengeksplorasi alasan dengan empati, dan mendokumentasikan Informed Refusal secara tertulis.
+12. B — Pada kondisi gawat darurat mengancam nyawa dengan pasien tidak sadar tanpa keluarga, tindakan life-saving wajib segera dilakukan atas dasar presumed/implied consent (Non-Maleficence & Beneficence).
+13. B — Dokter wajib menjaga kerahasiaan medis (Confidentiality) terlebih dahulu sambil mengonseling dan memotivasi pasien melakukan partner notification; pembukaan tanpa izin hanya opsi terakhir sesuai koridor hukum/etik.
+14. B — Budaya keselamatan pasien modern (Just Culture / Swiss Cheese Model) menggunakan RCA untuk memperbaiki celah sistem (seperti penyimpanan LASA dan tall-man lettering), bukan sekadar menghukum individu.
+15. A — Komunikasi terstruktur SBAR (Situation, Background, Assessment, Recommendation) disertai teknik Read-Back (TBAK) terbukti menurunkan kesalahan komunikasi medis saat handover atau laporan telepon.

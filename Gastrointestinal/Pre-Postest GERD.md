@@ -111,18 +111,18 @@ D. Ultrasonografi kandung empedu
 E. Pengukuran kadar amilase serum
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. A
-5. A
-6. A
-7. A
-8. A
-9. A
-10. A
-11. A
-12. B
-13. A
-14. A
-15. B
+1. A — GERD didefinisikan sebagai refluks isi lambung ke esofagus yang menyebabkan gejala yang mengganggu dan/atau komplikasi mukosa esofagus.
+2. A — Mekanisme tersering terjadinya refluks asam pada GERD adalah Transient Lower Esophageal Sphincter Relaxation (TLESR) yang terjadi di luar proses menelan.
+3. A — Dua gejala kardinal GERD adalah rasa panas terbakar di dada (heartburn) dan regurgitasi asam atau isi lambung ke rongga mulut/faring.
+4. A — Makanan tinggi lemak, cokelat, kafein, alkohol, merokok, serta langsung berbaring setelah makan menurunkan tonus sfingter esofagus bawah (LES) dan memicu refluks.
+5. A — Manifestasi ekstraesofageal GERD meliputi batuk kronis, suara serak (laringitis refluks), asma yang sulit terkontrol, dan erosi gigi.
+6. A — Meninggikan kepala tempat tidur 15–20 cm, tidak makan 2–3 jam sebelum tidur, dan penurunan berat badan pada obesitas terbukti efektif menurunkan refluks nokturnal.
+7. A — Proton Pump Inhibitor (PPI) merupakan terapi lini pertama paling efektif untuk mengontrol gejala dan menyembuhkan esofagitis erosif pada GERD.
+8. A — PPI menghambat pompa proton aktif (H+/K+-ATPase) yang terstimulasi makan, sehingga paling optimal diminum 30–60 menit sebelum makan (terutama sebelum sarapan).
+9. A — Kuesioner GERD-Q (skor >= 8 menunjukkan probabilitas tinggi GERD) praktis digunakan di layanan primer untuk skrining awal dan pemantauan respons terapi.
+10. A — Peradangan dan penyembuhan berulang pada esofagitis erosif kronis dapat memicu striktur peptik esofagus dengan keluhan disfagia.
+11. A — Pada pasien dengan gejala tipikal GERD tanpa alarm features, edukasi gaya hidup dan terapi empiris PPI sekali sehari selama 8 minggu adalah langkah awal yang tepat.
+12. B — Disfagia progresif, penurunan berat badan, dan anemia adalah alarm symptoms yang mewajibkan EGD segera untuk menyingkirkan striktur atau keganasan esofagus.
+13. A — Pada kehamilan, pendekatan bertahap dimulai dari modifikasi gaya hidup, diikuti antasida bebas natrium bikarbonat atau sukralfat sebelum penekan asam bila perlu.
+14. A — Barrett's esophagus adalah metaplasia epitel skuamosa esofagus distal menjadi epitel kolumnar intestinal bergoblet yang meningkatkan risiko adenokarsinoma esofagus.
+15. B — Bila keluhan menetap meski PPI 8 minggu optimal dan EGD normal, pemantauan pH-impedans esofagus 24 jam dan manometri esofagus membantu membedakan GERD refrakter, hipersensitivitas refluks, dan functional heartburn.

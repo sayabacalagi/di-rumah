@@ -108,18 +108,18 @@ D. Kadar hormon tiroid
 E. Fungsi ovarium
 
 **Kunci Jawaban:**  
-1. B  
-2. A  
-3. A  
-4. A  
-5. A  
-6. A  
-7. A  
-8. A  
-9. A  
-10. A  
-11. A  
-12. A  
-13. A  
-14. A  
-15. A
+1. B — Banyak organ nonendokrin juga memproduksi hormon dan berinteraksi dengan sistem endokrin (mis. jantung menghasilkan ANP, ginjal EPO, saluran cerna inkretin, dan jaringan adiposa leptin), sehingga endokrinologi tidak dibatasi garis anatomis kelenjar klasik saja.
+2. A — Secara patofisiologis, kelainan endokrin dikelompokkan menjadi tiga kategori utama: hiperfungsi (kelebihan hormon), hipofungsi (defisiensi hormon), dan resistensi hormon pada reseptor/pascareseptor.
+3. A — Sindrom MEN1 ditandai oleh triad tumor klasik pada 3P: Paratiroid (hiperparatiroidisme primer tersering), pulau Pankreas (gastrinoma, insulinoma), dan hipofisis anterior (Pituitary, tersering prolaktinoma).
+4. A — Gen supresor tumor MEN1 terletak pada kromosom 11q13 dan menyandi protein nuklear menin.
+5. A — MEN2 (MEN2A dan MEN2B) disebabkan oleh mutasi gain-of-function (aktivasi) pada protoonkogen RET (kromosom 10q11.2), yang memicu karsinoma tiroid meduler dan feokromositoma.
+6. A — Penyakit Graves merupakan penyakit autoimun akibat autoantibodi stimulator reseptor TSH (TRAb/TSI) yang berikatan dan mengaktifkan reseptor TSH secara terus-menerus.
+7. A — Mutasi aktivasi pada reseptor LH memicu produksi testosteron otonom oleh sel Leydig tanpa bergantung gonadotropin, menyebabkan pubertas prekoks terbatas pada laki-laki (testotoksikosis).
+8. A — Pada Complete Androgen Insensitivity Syndrome (CAIS, kariotipe 46,XY), mutasi inaktivasi reseptor androgen menghasilkan fenotip perempuan eksternal dengan testis intraabdomen/inguinal serta kadar LH dan testosteron tinggi akibat hilangnya umpan balik negatif.
+9. A — Imunoassay sandwich (two-site immunometric) memakai dua antibodi yang mengenali dua epitop berbeda pada hormon sehingga meningkatkan afinitas serta spesifisitas analitik.
+10. A — Kortisol bebas urin 24 jam mencerminkan fraksi kortisol tidak terikat protein (CBG) yang aktif secara biologis dan terintegrasi selama 24 jam, sehingga tidak terpengaruh fluktuasi diurnal.
+11. A — Testosteron rendah disertai LH tinggi menunjukkan hipogonadisme hipergonadotropik akibat kegagalan primer pada gonad (testis), sehingga umpan balik negatif ke hipofisis berkurang.
+12. A — TSH serum adalah pemeriksaan skrining lini pertama paling sensitif untuk menilai fungsi tiroid karena perubahan kecil hormon tiroid bebas menghasilkan perubahan logaritmik pada sekresi TSH.
+13. A — Kalsium serum tinggi yang disertai kadar PTH meningkat (atau tidak tertekan) khas untuk hiperparatiroidisme primer/tersier, berbeda dari hiperkalsemia malignansi yang menekan PTH.
+14. A — Hiperkortisolemia dengan kadar ACTH tertekan menunjukkan proses independen-ACTH, paling sering adenoma atau karsinoma korteks adrenal yang menyekresi kortisol secara otonom.
+15. A — Uji stimulasi ACTH (cosyntropin test) menilai cadangan kapasitas korteks adrenal untuk menyekresi kortisol guna menegakkan atau menyingkirkan insufisiensi adrenal.

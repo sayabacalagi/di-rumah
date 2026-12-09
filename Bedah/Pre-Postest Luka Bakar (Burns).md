@@ -111,18 +111,18 @@ D. **Hipokalsemia berat dan hipomagnesemia** (karena ion fluorida menembus jarin
 E. Keracunan sianida — berikan hidroksokobalamin tunggal
 
 **Kunci Jawaban:**
-1. C
-2. B
-3. A
-4. D
-5. E
-6. B
-7. A
-8. C
-9. D
-10. B
-11. A
-12. C
-13. E
-14. B
-15. D
+1. C — Luka bakar derajat II superfisial mengenai epidermis dan dermis superfisial; khas berupa bula, dasar merah muda lembap, memucat saat ditekan (blanching), dan sangat nyeri.
+2. B — Luka bakar derajat III (full-thickness) merusak seluruh ketebalan dermis hingga ujung saraf, sehingga tampak kering seperti kulit samak (leathery eschar), tidak memucat, dan tidak nyeri (anestesi).
+3. A — Menurut Rule of Nines pada dewasa: kepala-leher 9%, tiap ekstremitas atas 9%, tiap ekstremitas bawah 18%, badan depan 18%, badan belakang 18%, dan perineum 1%.
+4. D — Luka bakar derajat I (eritema murni tanpa bula seperti sunburn) tidak dimasukkan dalam perhitungan %TBSA untuk menentukan volume resusitasi cairan.
+5. E — Luka bakar wajah, bulu hidung/alis hangus, jelaga di orofaring atau sputum berjelaga (carbonaceous sputum), suara serak, dan stridor adalah tanda bahaya trauma inhalasi.
+6. B — Separuh (50%) dari total volume cairan 24 jam pertama diberikan dalam 8 jam pertama, dan 50% sisanya diberikan dalam 16 jam berikutnya.
+7. A — Jam ke-0 selalu dihitung sejak waktu kejadian luka bakar (bukan saat tiba di IGD), sehingga keterlambatan kedatangan mengurangi sisa waktu pemberian separuh volume pertama.
+8. C — Produksi urin (urine output) adalah parameter objektif utama untuk mentitrasi cairan resusitasi: target 0,5 mL/kgBB/jam pada dewasa dan ~1 mL/kgBB/jam pada anak < 30 kg.
+9. D — Pertolongan pertama yang benar adalah menghentikan proses pembakaran, melepaskan pakaian/perhiasan yang tidak melekat, dan mendinginkan luka dengan air bersih mengalir bersuhu ruang/sejuk selama 15–20 menit (hindari es batu/pasta gigi).
+10. B — Kristaloid seimbang—terutama Ringer Laktat (RL)—adalah cairan lini pertama untuk resusitasi awal luka bakar luas.
+11. A — Rumus Parkland: 4 mL × 70 kg × 30% = 8.400 mL untuk 24 jam pertama; 50% diberikan pada 8 jam pertama = 4.200 mL (525 mL/jam).
+12. C — Suara serak dan jelaga orofaring menandakan edema jalan napas atas yang dapat memburuk cepat; intubasi endotrakeal (ETT) dini secara terencana adalah prioritas utama sebelum jalan napas tertutup total.
+13. E — Luka bakar derajat III sirkumferensial membentuk eschar kaku yang menekan perfusi distal (sindrom kompartemen); tindakan daruratnya adalah eskarotomi memanjang hingga lemak subkutan untuk membebaskan tekanan.
+14. B — Luka bakar listrik tegangan tinggi menyebabkan nekrosis otot dalam (rabdomiolisis) dan mioglobinuria yang berisiko AKI; target produksi urin dinaikkan menjadi 1–1,5 mL/kgBB/jam (~75–100 mL/jam) hingga urin jernih.
+15. D — Ion fluorida dari asam fluorida (HF) menembus jaringan dalam dan mengikat kalsium/magnesium sehingga memicu hipokalsemia berat dan aritmia fatal; antidotum spesifiknya adalah gel Kalsium Glukonas topikal dan Kalsium Glukonas IV.

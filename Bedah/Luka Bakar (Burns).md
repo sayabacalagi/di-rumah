@@ -8,6 +8,13 @@ quiz: "Pre-Postest Luka Bakar (Burns)"
 
 # Luka Bakar (Burns)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menentukan **derajat kedalaman luka bakar** (derajat I, II superfisial/dalam, III) dan menghitung **%TBSA** menggunakan ***Rule of Nines***.
+2. Menghitung dan memantau resusitasi cairan luka bakar (**Rumus Parkland** / target ***urine output***) sejak **jam ke-0 kejadian**.
+3. Mengenali kegawatdaruratan khusus: **trauma inhalasi** (indikasi intubasi dini), **luka bakar sirkumferensial** (indikasi **eskarotomi**), **luka bakar listrik** (rabdomiolisis), dan **luka bakar asam fluorida (HF)**.
+
 Ringkasan *high-yield* modul **Luka Bakar (Burns)** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

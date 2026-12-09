@@ -8,6 +8,13 @@ quiz: "Pre-Postest Kedokteran Forensik & Visum"
 
 # Visum et Repertum (VeR)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan dasar hukum, pihak yang berwenang meminta SPV, dan struktur 5 bagian baku ***Visum et Repertum* (VeR)** termasuk perumusan kesimpulan tanpa menyebut pasal KUHP.
+2. Memperkirakan saat kematian (*Post-Mortem Interval*) dari tanda pasti kematian (**lebam mayat, kaku mayat, dan tanda awal pembusukan**).
+3. Membedakan karakteristik luka **trauma tumpul vs benda tajam**, **luka tembak masuk**, **kualifikasi luka (Pasal 90 KUHP)**, **asfiksia mekanik & tenggelam (*Diatom*)**, serta pengambilan sampel forensik pada kekerasan seksual.
+
 Visum et Repertum is a crucial medical-legal document in emergency cases, particularly those involving trauma. It serves as a bridge between medical findings and legal proceedings.
 
 ### Key Points

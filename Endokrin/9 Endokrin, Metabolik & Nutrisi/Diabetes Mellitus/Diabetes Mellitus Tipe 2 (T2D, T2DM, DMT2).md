@@ -8,6 +8,13 @@ quiz: "Pre-Postest Diabetes Mellitus Tipe 2"
 
 # Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan patofisiologi resistensi insulin dan disfungsi sel beta pada **DMT2** serta kriteria diagnosis berdasarkan **GDP, GD2PP, GDS, dan HbA1c**.
+2. Memilih terapi lini pertama (**Metformin**) dan terapi tambahan berbasis komorbiditas kardiovaskular/ginjal (**SGLT2 inhibitor** pada gagal jantung dan PGK).
+3. Menangani kegawatdaruratan **hipoglikemia (Aturan 15)** dan **Status Hiperglikemia Hiperosmolar (HHS)** serta skrining komplikasi mikrovaskular tahunan (**UACR & eGFR**).
+
 ## Pendahuluan
 
 Diabetes Mellitus Tipe 2 (DMT2) adalah gangguan metabolik kronis yang ditandai dengan hiperglikemia persisten akibat resistensi insulin atau penurunan sekresi insulin. Menurut International Diabetes Federation (IDF), sekitar 415 juta orang dewasa antara usia 20-79 tahun menderita diabetes pada tahun 2015, dengan proyeksi peningkatan 200 juta kasus baru pada tahun 2040.

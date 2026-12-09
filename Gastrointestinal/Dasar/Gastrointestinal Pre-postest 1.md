@@ -108,18 +108,18 @@ D. Defisiensi laktase sekunder
 E. Peningkatan asam empedu di kolon
 
 **Kunci Jawaban:**  
-1. C  
-2. C  
-3. C  
-4. B  
-5. A  
-6. C  
-7. B  
-8. A  
-9. B  
-10. A  
-11. B  
-12. C  
-13. A  
-14. A  
-15. B
+1. C — Secara kuantitatif, steatorrhea didefinisikan sebagai ekskresi lemak tinja melebihi 7% dari asupan lemak diet harian (atau > 7 g/hari pada diet 100 g lemak).
+2. C — Defisiensi laktase primer menyebabkan malabsorpsi karbohidrat (laktosa) yang memicu diare osmotik tanpa gangguan pencernaan maupun penyerapan lemak (tanpa steatorrhea).
+3. C — Diare didefinisikan secara objektif sebagai peningkatan berat atau volume air tinja melebihi 200–225 g (atau mL) per 24 jam.
+4. B — Diare osmotik akibat malabsorpsi nutrien diet berhenti secara bermakna saat pasien berpuasa (> 24 jam), sedangkan diare sekretorik (enterotoksin, VIPoma) tetap berlangsung meski puasa.
+5. A — Stool osmotic gap dihitung dengan rumus 300 − 2([Na+] + [K+]) untuk memperkirakan apakah diare didominasi elektrolit (gap < 50 mOsm/kg, sekretorik) atau solut tak terserap (gap > 100 mOsm/kg, osmotik).
+6. C — Reabsorpsi aktif asam empedu terkonjugasi melalui transporter ASBT yang bergantung Na+ terjadi secara eksklusif di ileum terminalis (bagian sirkulasi enterohepatik).
+7. B — Penyakit atau reseksi ileum terbatas (< 100 cm) mengganggu reabsorpsi asam empedu sehingga asam empedu masuk ke kolon dan merangsang sekresi air/elektrolit (bile-acid diarrhea) tanpa menguras pool asam empedu secara bermakna.
+8. A — Disfungsi/reseksi ileum luas (> 100 cm) menguras pool asam empedu melampaui kapasitas sintesis hati sehingga terjadi steatorrhea dan fatty acid diarrhea; diet rendah lemak membantu mengurangi beban asam lemak di kolon.
+9. B — Kolipase pankreas berikatan dengan trigliserida dan menjangkarkan lipase pankreas di permukaan droplet lemak meskipun terdapat garam empedu yang cenderung menggeser lipase.
+10. A — Pembentukan misel campuran memerlukan konsentrasi asam empedu terkonjugasi di atas critical micellar concentration (CMC) untuk melarutkan produk lipolisis hidrofobik menuju brush border.
+11. B — Medium-chain triglycerides (MCT) lebih larut air dibanding LCT, dapat diserap efisien tanpa membutuhkan pembentukan misel maupun kilomikron, dan langsung masuk ke sirkulasi vena porta.
+12. C — Abetalipoproteinemia disebabkan mutasi gen MTTP yang menggagalkan sintesis/perakitan apolipoprotein B sehingga enterosit tidak mampu membentuk dan mengekspor kilomikron, berujung steatorrhea berat.
+13. A — Defisiensi laktase primer merupakan penurunan aktivitas enzim laktase yang diprogram secara genetik setelah masa penyapihan dengan struktur mukosa usus dan enzim brush border lain yang sepenuhnya normal.
+14. A — Malabsorpsi glukosa-galaktosa kongenital disebabkan defek/absen bawaan kotransporter Na+-glukosa apikal SGLT1 pada enterosit usus halus (fruktosa tetap terserap normal lewat GLUT5).
+15. B — Sebagian besar diare terkait antibiotik non-C. difficile terjadi karena antibiotik menekan bakteri komensal kolon sehingga produksi asam lemak rantai pendek (SCFA) turun dan absorpsi Na+/air di kolon berkurang.

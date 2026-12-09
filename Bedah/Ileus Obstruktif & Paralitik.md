@@ -8,6 +8,13 @@ quiz: "Pre-Postest Ileus Obstruktif & Paralitik"
 
 # Ileus Obstruktif & Paralitik
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **Ileus Obstruktif (mekanis)** dan **Ileus Paralitik (adinamik)** dari anamnesis, auskultasi bising usus, serta foto polos abdomen 3 posisi.
+2. Menerapkan tatalaksana konservatif awal di IGD (**NPO, NGT, kristaloid IV, koreksi elektrolit**) dan mengenali tanda bahaya **strangulasi/iskemia usus** yang memerlukan laparotomi cito.
+3. Mengenali entitas khusus seperti **Volvulus Sigmoid** (*coffee-bean sign*), risiko perforasi **sekum** pada *closed-loop LBO*, dan **Trias Rigler**.
+
 Ringkasan *high-yield* modul **Ileus Obstruktif & Paralitik** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

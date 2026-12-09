@@ -111,18 +111,18 @@ D. Koma miksedema — berikan levotiroksin dosis tinggi
 E. Sindrom nefrotik akut — berikan furosemid IV bolus segera
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. D
-5. D
-6. A
-7. B
-8. C
-9. B
-10. C
-11. A
-12. A
-13. B
-14. C
-15. A
+1. B — DMT2 berakar dari kombinasi resistensi insulin di jaringan perifer (otot rangka, hati, jaringan adiposa) dan disfungsi/penurunan progresif sekresi insulin oleh sel beta pankreas.
+2. A — Hiperglikemia melewati ambang ginjal memicu glukosuria dan diuresis osmotik (poliuria), dehidrasi hiperosmolar (polidipsia), serta defisiensi energi intraseluler (polifagia dan penurunan berat badan).
+3. C — Berdasarkan konsensus PERKENI dan ADA, kadar Gula Darah Puasa (GDP) >= 126 mg/dL setelah puasa kalori minimal 8 jam memenuhi kriteria diagnosis Diabetes Mellitus.
+4. D — HbA1c mengukur persentase hemoglobin terglikasi dan mencerminkan rerata glukosa darah selama 2–3 bulan terakhir sesuai masa hidup eritrosit (~120 hari).
+5. D — Ambang diagnostik HbA1c untuk Diabetes Mellitus adalah >= 6,5% dengan metode pemeriksaan terstandarisasi NGSP/DCCT.
+6. A — Metformin merupakan terapi farmakologis lini pertama bagi sebagian besar pasien DMT2 baru selama tidak ada kontraindikasi (seperti eGFR < 30 mL/menit/1,73 m2).
+7. B — Metformin bekerja terutama dengan menekan produksi glukosa hati (glukoneogenesis) melalui aktivasi AMPK dan meningkatkan sensitivitas insulin perifer tanpa memicu hipoglikemia sebagai monoterapi.
+8. C — Efek samping tersering di awal terapi metformin adalah keluhan saluran cerna (mual, kembung, diare ringan) yang dapat dikurangi dengan diminum bersama makan, titrasi bertahap, atau sediaan lepas lambat (XR).
+9. B — Sulfonilurea (glimepirid, glibenklamid) merangsang sekresi insulin sel beta secara independen terhadap kadar glukosa sehingga berisiko menyebabkan hipoglikemia dan kenaikan berat badan.
+10. C — Komplikasi mikrovaskular klasik akibat hiperglikemia kronis meliputi retinopati diabetik, nefropati diabetik, dan neuropati diabetik.
+11. A — Pasien DMT2 baru dengan HbA1c 7,6% tanpa dekompensasi metabolik akut ditatalaksana dengan intervensi gaya hidup (nutrisi & aktivitas fisik >= 150 menit/minggu) ditambah monoterapi Metformin bertahap menuju target umum HbA1c < 7%.
+12. A — Pada hipoglikemia sadar (GDS 46 mg/dL), terapkan Aturan 15: berikan 15–20 gram karbohidrat kerja cepat oral lalu cek ulang GDS 15 menit kemudian (dilanjutkan karbohidrat kompleks bila sudah pulih karena efek sulfonilurea panjang).
+13. B — Skrining nefropati diabetik tahunan pada DMT2 dilakukan dengan memeriksa rasio albumin-kreatinin urin (UACR) untuk mendeteksi albuminuria dini serta menghitung estimasi LFG (eGFR).
+14. C — Pada pasien DMT2 yang disertai gagal jantung (HFrEF) dan PGK (eGFR 48, UACR 180 mg/g), SGLT2 inhibitor (empagliflozin/dapagliflozin) terbukti memberikan proteksi kardiovaskular dan nefroproteksi terbaik.
+15. A — Hiperglikemia ekstrem (780 mg/dL) dan hiperosmolalitas (338 mOsm/kg) dengan dehidrasi berat tanpa ketoasidosis bermakna (pH 7,34, HCO3- 21, keton minimal) khas untuk HHS; prioritas utamanya resusitasi cairan NaCl 0,9%, koreksi kalium, dan insulin IV dosis rendah setelah K+ >= 3,3 mEq/L.

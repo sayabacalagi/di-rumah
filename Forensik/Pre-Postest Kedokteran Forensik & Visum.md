@@ -111,18 +111,18 @@ D. Diperiksa tekanan darahnya
 E. Diberikan konseling psikologis
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. A
-4. B
-5. A
-6. B
-7. B
-8. C
-9. B
-10. B
-11. B
-12. B
-13. A
-14. C
-15. B
+1. B — Visum et Repertum (VeR) adalah alat bukti surat sah berupa keterangan tertulis dokter atas permintaan resmi penyidik mengenai hasil pemeriksaan medis terhadap manusia hidup atau mati di bawah sumpah untuk kepentingan peradilan.
+2. B — Sesuai KUHAP, permintaan pembuatan VeR (Surat Permintaan Visum / SPV) hanya sah diajukan secara tertulis oleh penyidik yang berwenang (Polri/PPNS), bukan keluarga, pengacara, atau wartawan.
+3. A — Struktur baku VeR terdiri atas lima bagian berurutan: Pro Justitia, Pendahuluan, Pemberitaan (hasil pemeriksaan objektif), Kesimpulan, dan Penutup.
+4. B — Livor mortis (lebam mayat) timbul akibat pengendapan sel darah merah oleh gaya gravitasi di kapiler bagian tubuh terbawah setelah sirkulasi berhenti; mulai tampak 20–30 menit dan menetap (fixed) setelah 8–12 jam.
+5. A — Rigor mortis (kaku mayat) terjadi karena cadangan ATP otot habis pascakematian sehingga jembatan silang aktin-miosin gagal terlepas; mulai muncul 2–4 jam, menyeluruh sekitar 12 jam, dan menghilang saat pembusukan (24–36 jam).
+6. B — Luka trauma tumpul (vulnus laceratum) memiliki tepi tidak rata, sudut tumpul, memar/lecet di sekitarnya, serta jembatan jaringan (tissue bridging), sedangkan luka benda tajam bertepi rata, sudut lancip, dan tanpa jembatan jaringan.
+7. B — Kelim tato (tattooing/stippling) adalah bintik hitam kehitaman akibat butiran mesiu yang tidak terbakar sempurna dan menancap di dermis kulit sekitar luka tembak masuk jarak dekat (tidak hilang bila diusap, berbeda dari kelim jelaga).
+8. C — Pasal 90 KUHP mendefinisikan luka berat mencakup penyakit/luka tak tersembuhkan, bahaya maut, hilangnya panca indera, cacat berat, kelumpuhan, gangguan daya pikir > 4 minggu, atau gugurnya kandungan.
+9. B — Lebam mayat berwarna merah terang seperti buah ceri (cherry-red lividity) khas pada keracunan Karbon Monoksida (CO) akibat pembentukan karboksihemoglobin (serta dapat dijumpai pada sianida atau hipotermia berat).
+10. B — Uji Apung Paru (hydrostatic lung test) menilai apakah alveoli paru neonatus sudah terisi udara pernapasan (mengapung = pernah bernapas/lahir hidup) atau masih atelektasis total (tenggelam).
+11. B — Dalam Kesimpulan VeR, dokter hanya mencantumkan jenis luka, jenis kekerasan penyebab, dan rumusan dampak klinis sesuai gradasi KUHP tanpa menulis nomor pasal hukum maupun menyimpulkan identitas pelaku.
+12. B — Penemuan alga mikroskopis Diatom di organ dalam tertutup (sumsum tulang femur, ginjal, otak) membuktikan air aspirasi masuk ke sirkulasi paru saat jantung masih memompa darah (tenggelam antemortem).
+13. A — Pada gantung diri (hanging), jejas jerat berjalan miring ke atas menuju titik simpul (sering di belakang telinga), sedangkan pada penjeratan (strangulation) jejas umumnya mendatar (horizontal) melingkar penuh.
+14. C — Lebam mayat yang sudah menetap (>8–12 jam) dan kaku mayat menyeluruh (12–24 jam) tanpa tanda awal pembusukan perut kanan bawah (yang muncul ~24–36 jam) menunjukkan perkiraan waktu kematian 12–24 jam.
+15. B — Sampel swab biologis forensik (spermatozoa, asam fosfatase, DNA) pada kasus kekerasan seksual paling optimal diambil sebelum korban mandi, membasuh area genital, berkemih, atau mengganti pakaian, idealnya < 72 jam dengan menjaga chain of custody.

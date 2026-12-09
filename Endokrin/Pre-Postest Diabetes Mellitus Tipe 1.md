@@ -111,18 +111,18 @@ D. Kadar natrium serum > 150 mEq/L
 E. Produksi urin < 0,2 mL/kgBB/jam
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. A
-5. A
-6. C
-7. C
-8. A
-9. A
-10. A
-11. A
-12. B
-13. B
-14. A
-15. C
+1. B — DMT1 disebabkan oleh destruksi autoimun yang dimediasi sel T terhadap sel beta pulau Langerhans pankreas, mengakibatkan defisiensi insulin absolut.
+2. A — DMT1 secara klasik muncul pada anak-anak, remaja, dan dewasa muda, meskipun bentuk autoimun lambat (LADA) dapat terdiagnosis pada usia dewasa.
+3. C — Karena sel beta pankreas mengalami kerusakan ireversibel dan tidak memproduksi insulin endogen, terapi insulin eksogen seumur hidup bersifat mutlak pada DMT1.
+4. A — Autoantibodi spesifik pulau Langerhans—anti-GAD65, anti-IA2, anti-insulin (IAA), dan anti-ZnT8—sering terdeteksi pada DMT1 dan membantu membedakannya dari DMT2.
+5. A — Defisiensi insulin absolut memicu lipolisis masif dan ketogenesis tak terkendali di hati, menjadikan Ketoasidosis Diabetik (KAD) komplikasi akut paling khas dan mengancam nyawa pada DMT1.
+6. C — Pernapasan Kussmaul adalah pola napas cepat dan dalam sebagai kompensasi respiratorik paru untuk mengeluarkan CO2 dan melawan asidosis metabolik berat pada KAD.
+7. C — Aseton (salah satu dari tiga badan keton bersama asetoasetat dan beta-hidroksibutirat) bersifat volatil dan diekskresikan lewat paru sehingga menimbulkan bau napas khas seperti buah/aseton.
+8. A — Trias biokimia KAD mencakup hiperglikemia (umumnya > 200–250 mg/dL), ketonemia/ketonuria, dan asidosis metabolik anion gap tinggi (pH < 7,30 dan HCO3- < 18 mEq/L).
+9. A — Infeksi akut dan penghentian/kelalaian penyuntikan insulin (sering terjadi saat pasien sakit dan mengira tidak perlu insulin karena nafsu makan turun) adalah pencetus tersering KAD.
+10. A — C-peptide dilepaskan dalam jumlah ekuimolar bersama insulin endogen dari pemecahan proinsulin dan tidak ada dalam insulin eksogen, sehingga kadarnya sangat rendah/tak terdeteksi pada DMT1.
+11. A — Langkah paling prioritas di IGD pada KAD adalah resusitasi cairan kristaloid IV (NaCl 0,9%) untuk memulihkan perfusi jaringan dan volume intravaskular sambil mengecek kalium serum sebelum memulai insulin.
+12. B — Pasien KAD mengalami defisit kalium total tubuh meski kadar serum awal tampak normal/tinggi; insulin mendorong K+ masuk ke dalam sel sehingga dapat mencetuskan hipokalemia berat dan aritmia fatal bila K+ < 3,3 mEq/L.
+13. B — Ketika GDS turun mencapai <= 200–250 mg/dL sebelum ketosis dan asidosis tuntas, cairan infus ditambahkan dekstrosa (mis. D5% dalam NaCl 0,45%) sementara insulin IV tetap dilanjutkan hingga anion gap menutup.
+14. A — Nyeri kepala hebat, penurunan kesadaran, bradikardia, dan hipertensi (Trias Cushing) selama terapi KAD anak menandakan edema serebri; segera kurangi laju cairan, elevasi kepala 30°, dan berikan manitol atau NaCl 3% IV.
+15. C — Resolusi KAD ditandai GDS < 200 mg/dL disertai minimal dua kriteria: bikarbonat >= 15–18 mEq/L, pH vena > 7,30, dan anion gap <= 12 mEq/L; beri insulin subkutan 1–2 jam sebelum infus IV dihentikan.

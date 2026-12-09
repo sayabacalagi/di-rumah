@@ -111,18 +111,18 @@ D. Trias Virchow
 E. Trias Cushing
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. E
-6. A
-7. C
-8. B
-9. D
-10. A
-11. B
-12. D
-13. C
-14. E
-15. A
+1. A — Ileus obstruktif terjadi akibat sumbatan mekanis fisik pada lumen usus, sedangkan ileus paralitik (adinamik) adalah gangguan motilitas/peristaltik tanpa sumbatan mekanis.
+2. C — Empat gejala kardinal obstruksi usus mekanis adalah nyeri perut kolik, muntah, distensi abdomen, dan obstipasi (tidak bisa BAB maupun flatus).
+3. B — Pada dewasa dengan riwayat pembedahan abdomen, adhesi (perlengketan) intraabdomen pascaoperasi adalah penyebab tersering obstruksi usus halus (SBO).
+4. D — Karsinoma kolorektal merupakan penyebab tersering obstruksi usus besar (LBO) pada pasien usia lanjut (> 60 tahun), diikuti volvulus dan striktur divertikulitis.
+5. E — Fase awal ileus obstruktif menunjukkan bising usus meningkat bernada tinggi (metallic sound/borborygmi) akibat usaha mendorong sumbatan, sedangkan ileus paralitik menunjukkan bising usus melemah hingga menghilang (silent abdomen).
+6. A — Foto polos abdomen posisi tegak pada SBO klasik memperlihatkan dilatasi lengkung usus halus di sentral, lipatan valvulae conniventes, dan air-fluid level multipel bertingkat (step-ladder pattern).
+7. C — Hipokalemia (dan hipomagnesemia) mengganggu depolarisasi otot polos usus sehingga menjadi pemicu elektrolit tersering ileus paralitik.
+8. B — Tatalaksana awal konservatif di IGD meliputi puasa total (NPO), dekompresi NGT, resusitasi kristaloid IV, koreksi elektrolit, serta pemantauan produksi urin.
+9. D — Usus halus berada di sentral dengan lipatan valvulae conniventes yang melintang penuh dari dinding ke dinding, sedangkan kolon di perifer dengan lipatan haustra yang tidak melintang penuh.
+10. A — Laksatif stimulan dikontraindikasikan pada ileus obstruktif karena memicu peristaltik kuat melawan sumbatan mekanis, meningkatkan tekanan intraluminal, dan berisiko menyebabkan perforasi.
+11. B — Distensi lunak pascaoperasi tanpa nyeri kolik hebat disertai bising usus melemah dan K+ 2,7 mEq/L adalah ileus paralitik; terapinya konservatif dengan cairan IV, koreksi kalium, kurangi opioid, dan mobilisasi dini.
+12. D — Demam tinggi, takikardia, nyeri kontinu dengan defans muskular, leukositosis berat, dan peningkatan laktat adalah tanda strangulasi/iskemia usus yang merupakan indikasi mutlak laparotomi eksplorasi cito.
+13. C — Gambaran coffee-bean sign mengarah ke kuadran kanan atas khas untuk volvulus sigmoid; bila stabil tanpa tanda peritonitis/iskemia, tindakan awal pilihan adalah dekompresi endoskopi (flexible sigmoidoscopy + rectal tube).
+14. E — Sesuai Hukum Laplace, sekum memiliki diameter terbesar dan dinding tertipis sehingga mengalami tegangan dinding tertinggi dan paling berisiko perforasi pada closed-loop LBO (>= 9–12 cm).
+15. A — Trias Rigler (Rigler's triad) terdiri dari pneumobilia, obstruksi usus halus (SBO), dan batu empedu ektopik radioopak (gallstone ileus).

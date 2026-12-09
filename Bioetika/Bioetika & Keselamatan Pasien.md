@@ -8,6 +8,13 @@ quiz: "Pre-Postest Bioetika & Keselamatan Pasien"
 
 # Bioetika & Keselamatan Pasien
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menerapkan 4 kaidah dasar bioetika (**Autonomy, Beneficence, Non-Maleficence, Justice**) dalam dilema klinis sehari-hari (*Informed Consent*, *Informed Refusal*, gawat darurat tak sadar, dan kerahasiaan medis).
+2. Menerapkan **6 Sasaran Keselamatan Pasien (IPSG)**, **5 Momen Cuci Tangan WHO**, dan komunikasi efektif **SBAR + TBAK**.
+3. Membedakan klasifikasi insiden (**KNC, KTC, KTD, Sentinel**) serta pendekatan **Just Culture & Root Cause Analysis (RCA)**.
+
 Ringkasan *high-yield* modul **Bioetika & Keselamatan Pasien** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

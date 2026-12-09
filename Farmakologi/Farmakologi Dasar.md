@@ -8,6 +8,13 @@ quiz: "Pre-Postest Farmakologi Dasar"
 
 # Farmakologi Dasar
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan konsep **Farmakokinetik (ADME)** dan **Farmakodinamik** termasuk bioavailabilitas ($F$), *first-pass metabolism*, waktu paruh ($t_{1/2}$), *steady state*, serta perhitungan *Loading Dose* ($V_d$) vs *Maintenance Dose* ($CL$).
+2. Membandingkan **potensi ($EC_{50}$)** dan **efikasi ($E_{\max}$)**, membedakan **antagonis kompetitif vs non-kompetitif**, serta memahami risiko obat berindeks terapi sempit dan **kinetika orde nol**.
+3. Menganalisis interaksi obat melalui **induksi dan inhibisi CYP450** serta prinsip ***ion trapping*** pada tata laksana keracunan obat.
+
 Ringkasan *high-yield* modul **Farmakologi Dasar** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

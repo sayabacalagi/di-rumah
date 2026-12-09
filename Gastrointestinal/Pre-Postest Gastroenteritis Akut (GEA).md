@@ -111,18 +111,18 @@ D. Karena antibiotik memicu hipernatremia berat dalam 1 jam
 E. Karena STEC hanya merespons terapi kortikosteroid
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. B
-4. B
-5. A
-6. B
-7. B
-8. A
-9. B
-10. A
-11. A
-12. B
-13. C
-14. A
-15. B
+1. A — Diare akut didefinisikan sebagai buang air besar cair >= 3 kali per hari yang berlangsung kurang dari 14 hari.
+2. A — Rotavirus adalah penyebab tersering gastroenteritis akut dengan diare cair berat pada bayi dan anak di seluruh dunia.
+3. B — Tinja cair keruh profus menyerupai air cucian beras (rice-water stool) tanpa darah paling khas pada infeksi Vibrio cholerae akibat enterotoksin kolera.
+4. B — Disentri adalah diare akut berdarah dan berlendir yang umumnya disebabkan invasi mukosa kolon oleh patogen seperti Shigella atau Entamoeba histolytica.
+5. A — Dehidrasi pada GEA tampak dari mata cekung, mukosa bibir kering, rasa haus atau letargi, serta turgor kulit yang kembali lambat.
+6. B — Rehidrasi cairan dan elektrolit yang adekuat (terutama oralit / ORS) adalah pilar utama tata laksana seluruh kasus gastroenteritis akut.
+7. B — Glukosa memicu transpor aktif natrium bersama air melalui kotransporter SGLT1 pada enterosit usus halus yang tetap berfungsi baik saat diare.
+8. A — Zinc (10–14 hari pada anak) memperpendek durasi dan keparahan diare serta menurunkan risiko kekambuhan diare dalam 2–3 bulan berikutnya.
+9. B — Sebagian besar diare cair akut bersifat viral dan self-limiting sehingga antibiotik rutin tidak bermanfaat dan justru mendorong resistensi antimikroba.
+10. A — Kebersihan tangan pakai sabun, air bersih, sanitasi layak, ASI eksklusif, dan imunisasi Rotavirus adalah intervensi pencegahan paling efektif di masyarakat.
+11. A — Pada dehidrasi ringan–sedang (Rencana Terapi B), berikan oralit 75 mL/kgBB (±900 mL pada BB 12 kg) dalam 3–4 jam, teruskan ASI/makanan, dan berikan Zinc 20 mg/hari selama 10–14 hari.
+12. B — Pada dehidrasi berat dengan syok/letargi, resusitasi cairan kristaloid intravena cepat (Ringer Laktat atau NaCl 0,9%) dengan pemantauan hemodinamik dan diuresis adalah prioritas utama.
+13. C — Loperamid (antimotilitas) dikontraindikasikan pada disentri/demam tinggi karena dapat memperlambat klirens patogen invasif dan memicu megakolon toksik.
+14. A — Infeksi Clostridioides difficile pasca-antibiotik (seperti klindamisin) diterapi lini pertama dengan vankomisin oral (125 mg 4x/hari selama 10 hari) atau fidaksomisin oral.
+15. B — Pada infeksi STEC O157:H7, antibiotik dapat meningkatkan pelepasan toksin Shiga akibat lisis bakteri dan memicu Hemolytic Uremic Syndrome (HUS).

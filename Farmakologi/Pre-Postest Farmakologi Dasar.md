@@ -111,18 +111,18 @@ D. Penurunan volume distribusi di hati
 E. Peningkatan ikatan protein plasma
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. A
-4. B
-5. C
-6. B
-7. A
-8. C
-9. B
-10. B
-11. B
-12. B
-13. A
-14. A
-15. B
+1. A — Farmakokinetik mempelajari nasib obat di dalam tubuh (ADME: Absorpsi, Distribusi, Metabolisme, Ekskresi), sedangkan farmakodinamik mempelajari mekanisme kerja dan efek biokimia/fisiologis obat pada reseptor tubuh.
+2. C — Pemberian intravena (IV) memasukkan seluruh dosis obat langsung ke sirkulasi sistemik tanpa melewati proses absorpsi saluran cerna maupun metabolisme lintas pertama, sehingga bioavailabilitasnya (F) = 100%.
+3. A — Obat oral diserap melalui vena porta menuju hati sebelum mencapai sirkulasi sistemik; degradasi awal di dinding usus dan enzim hati inilah yang disebut efek lintas pertama (first-pass metabolism).
+4. B — Waktu paruh eliminasi (t1/2) adalah waktu yang diperlukan agar konsentrasi obat di dalam plasma turun menjadi separuhnya (50%).
+5. C — Pada pemberian dosis tetap dengan interval tetap (kinetika orde pertama), keadaan tunak (steady state, >90–97% kadar target) tercapai setelah 4–5 kali waktu paruh tanpa dipengaruhi besarnya dosis.
+6. B — Hati (melalui sistem enzim sitokrom P450 / CYP450) merupakan organ utama biotransformasi obat, sedangkan ginjal merupakan jalur utama ekskresi sebagian besar metabolit polar.
+7. A — Potensi menggambarkan jumlah/dosis obat (EC50) yang dibutuhkan untuk menghasilkan efek tertentu (semakin kecil EC50 semakin poten), sedangkan efikasi (Emax) menunjukkan respons maksimal tertinggi yang dapat dicapai obat.
+8. C — Antagonis kompetitif berikatan secara reversibel pada situs aktif reseptor yang sama dengan agonis tanpa mengaktifkannya, sehingga menggeser kurva dosis-respons ke kanan namun Emax tetap dapat dicapai bila dosis agonis dinaikkan.
+9. B — Digoksin, warfarin, litium, fenitoin, teofilin, dan vankomisin memiliki indeks terapi sempit (jarak ED50 dan TD50 sangat dekat) sehingga rentan toksisitas dan sering memerlukan pemantauan kadar obat darah (TDM).
+10. B — Reaksi konjugasi Fase II (glukuronidasi, sulfasi, asetilasi) menempelkan gugus polar endogen sehingga obat menjadi jauh lebih larut air dan mudah diekskresikan lewat urin atau empedu.
+11. B — Rifampisin adalah penginduksi kuat enzim CYP450 hati sehingga mempercepat klirens metabolik warfarin, menurunkan kadar aktifnya, dan membuat nilai INR anjlok (risiko trombosis).
+12. B — Inhibitor kuat CYP450 (klaritromisin, ketokonazol, ritonavir, amiodaron, jus grapefruit) menghambat pemecahan obat substrat CYP3A4 sehingga kadar plasma melonjak dan memicu toksisitas berat.
+13. A — Loading dose ditentukan oleh Volume Distribusi (Vd) untuk segera mengisi kompartemen tubuh mencapai kadar target, sedangkan maintenance dose ditentukan oleh Klirens (CL) untuk mengganti obat yang dieliminasi.
+14. A — Pada kinetika orde nol (etanol, fenitoin dosis tinggi, aspirin toksik), enzim eliminasi jenuh sehingga jumlah obat yang dibersihkan per satuan waktu konstan; kenaikan dosis sedikit saja dapat melonjakkan kadar plasma secara tidak proporsional.
+15. B — Alkalinisasi urin dengan NaHCO3 membuat obat asam lemah (salisilat) terionisasi menjadi bentuk bermuatan/polar di lumen tubulus (ion trapping), sehingga tidak dapat berdifusi kembali masuk darah dan segera terbuang lewat urin.
