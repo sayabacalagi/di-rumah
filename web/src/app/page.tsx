@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import Link from "next/link";
-import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
 import { ScrollChapterReveal } from "@/components/home/ScrollChapterReveal";
+import { SeyaEmotionsShowcase } from "@/components/home/SeyaEmotionsShowcase";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
 import { HippocraticOathSection } from "@/components/home/HippocraticOathSection";
 import {
@@ -34,9 +34,9 @@ export default async function HomePage() {
   const initialRequests = (reqRes.data ?? []) as MaterialRequestItem[];
 
   return (
-    <div className="space-y-24 pb-10 sm:space-y-32">
-      {/* 1. HERO: CENTERED EDITORIAL DISPLAY + DOMINANT VISUAL STAGE */}
-      <section className="dr-reveal space-y-12 pt-6 sm:space-y-16 sm:pt-12">
+    <div className="space-y-24 pb-12 sm:space-y-36">
+      {/* 1. HERO: ONE MESSAGE, ONE VISUAL (FRAMELESS SEYA FULL BODY) */}
+      <section className="dr-reveal space-y-10 pt-6 sm:space-y-14 sm:pt-12">
         <div className="mx-auto max-w-4xl space-y-6 text-center">
           <p className="dr-eyebrow">Ruang Belajar &amp; Komunitas Sejawat</p>
           <h1 className="font-editorial dr-hero-display">
@@ -65,16 +65,20 @@ export default async function HomePage() {
           </div>
         </div>
 
-        <figure className="dr-hero-stage overflow-hidden rounded-[28px] p-5 sm:p-10">
-          <div className="mx-auto max-w-3xl overflow-hidden rounded-2xl bg-[#FAF8F3] p-4 sm:p-6">
-            <img
-              src="/images/seya-full.png"
-              alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
-              loading="eager"
-              className="mx-auto max-h-[420px] w-full object-contain"
-            />
-          </div>
-        </figure>
+        {/* Dominant frameless visual — Seya full body directly on canvas */}
+        <div className="relative mx-auto flex max-w-3xl items-center justify-center pt-2">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute h-72 w-72 rounded-full blur-3xl opacity-30 sm:h-96 sm:w-96"
+            style={{ backgroundColor: "var(--dr-sage)" }}
+          />
+          <img
+            src="/images/seya-full.png"
+            alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
+            loading="eager"
+            className="dr-seya-frameless relative max-h-[440px] w-auto object-contain sm:max-h-[520px]"
+          />
+        </div>
       </section>
 
       {/* 2. TENTANG DI-RUMAH: FULL-BLEED DARK CONTRAST EDITORIAL BAND */}
@@ -103,7 +107,7 @@ export default async function HomePage() {
         </section>
       </ScrollChapterReveal>
 
-      {/* 3. USULAN MATERI: CLEAN ELEVATED EDITORIAL SURFACE */}
+      {/* 3. USULAN MATERI: CLEAN EDITORIAL SURFACE */}
       <ScrollChapterReveal>
         <section className="dr-card dr-card-elevated rounded-[28px] p-6 sm:p-10 lg:p-12">
           <MaterialRequestSection initialRequests={initialRequests} />
@@ -125,61 +129,53 @@ export default async function HomePage() {
         </section>
       </ScrollChapterReveal>
 
-      {/* 5. KOTAK PERKENALAN SEYA (BUDI PANASEA): WARM SPLIT-SCREEN SPOTLIGHT */}
+      {/* 5. KENALAN DULU — SEYA & EMOSINYA (FRAMELESS APPLE-STYLE SPOTLIGHT) */}
       <ScrollChapterReveal
         className="border-t pt-16 sm:pt-24"
         style={{ borderColor: "var(--dr-divider)" }}
       >
-        <section className="dr-card dr-card-elevated overflow-hidden rounded-[28px]">
-          <div className="grid grid-cols-1 lg:grid-cols-12">
-            <div
-              className="flex flex-col items-center justify-center gap-4 border-b p-8 text-center lg:col-span-4 lg:border-b-0 lg:border-r lg:p-10"
-              style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-paper)" }}
-            >
-              <BrotyPortrait
-                emotion="thinking"
-                size={112}
-                className="shrink-0 border"
-                style={{ borderColor: "var(--dr-border)" }}
-              />
-              <p className="dr-eyebrow">Kenalan dulu</p>
-            </div>
+        <section className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">
+          <div className="lg:col-span-5">
+            <SeyaEmotionsShowcase />
+          </div>
 
-            <div className="flex flex-col justify-center space-y-4 p-7 sm:p-10 lg:col-span-8 lg:p-12">
-              <h2 className="font-editorial text-2xl leading-snug sm:text-4xl">
+          <div className="space-y-5 lg:col-span-7">
+            <div className="space-y-2">
+              <p className="dr-eyebrow">Kenalan dulu</p>
+              <h2 className="font-editorial dr-chapter-display">
                 Ayo belajar bersama Seya — Budi Panasea.
               </h2>
+            </div>
 
-              <p
-                className="dr-justify text-sm leading-[1.8] sm:text-[15.5px]"
-                style={{ color: "var(--dr-muted)" }}
+            <p
+              className="dr-justify text-sm leading-[1.85] sm:text-base"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              Nama panjangnya <strong style={{ color: "var(--dr-ink)" }}>Budi Panasea</strong>.
+              Orang tuanya memberi nama <em>Panasea</em> karena dalam mitologi, Panasea adalah
+              lambang obat dari segala penyakit—harapan besar supaya kelak ia bisa menolong banyak
+              orang.
+            </p>
+
+            <p
+              className="dr-justify text-sm leading-[1.85] sm:text-base"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              Kenapa ia ada di sini? Jujur saja, Seya sebenarnya sangat takut menghadapi{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>OSCE</strong> dan sering lupa materi
+              yang baru semalam dibaca. Karena itu ia ingin belajar bersama kalian semua di
+              di-rumah. Yuk, bantu Seya mengulang blok, menaklukkan soal, dan pelan-pelan jadi
+              sejawat yang lebih siap.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-3.5 pt-2">
+              <Link
+                href="/materi"
+                className="dr-btn-primary inline-block rounded-full px-6 py-3 text-xs font-semibold sm:text-sm"
               >
-                Nama panjangnya <strong style={{ color: "var(--dr-ink)" }}>Budi Panasea</strong>.
-                Orang tuanya memberi nama <em>Panasea</em> karena dalam mitologi, Panasea adalah
-                lambang obat dari segala penyakit—harapan besar supaya kelak ia bisa menolong banyak
-                orang.
-              </p>
-
-              <p
-                className="dr-justify text-sm leading-[1.8] sm:text-[15.5px]"
-                style={{ color: "var(--dr-muted)" }}
-              >
-                Kenapa ia ada di sini? Jujur saja, Seya sebenarnya sangat takut menghadapi{" "}
-                <strong style={{ color: "var(--dr-ink)" }}>OSCE</strong> dan sering lupa materi
-                yang baru semalam dibaca. Karena itu ia ingin belajar bersama kalian semua di
-                di-rumah. Yuk, bantu Seya mengulang blok, menaklukkan soal, dan pelan-pelan jadi
-                sejawat yang lebih siap.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-3.5 pt-3">
-                <Link
-                  href="/materi"
-                  className="dr-btn-primary inline-block rounded-full px-6 py-3 text-xs font-semibold sm:text-sm"
-                >
-                  Bantu Seya belajar
-                </Link>
-                <TrakteerButton />
-              </div>
+                Bantu Seya belajar
+              </Link>
+              <TrakteerButton />
             </div>
           </div>
         </section>

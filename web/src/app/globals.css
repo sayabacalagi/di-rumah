@@ -746,3 +746,27 @@ a:hover > .dr-arrow-glide {
   background-color: var(--dr-surface);
   border-color: var(--dr-forest);
 }
+
+/* === Frameless Seya Hero & Spotlight === */
+.dr-seya-frameless {
+  filter: drop-shadow(0 28px 42px rgba(20, 30, 26, 0.16));
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1), filter 650ms ease;
+}
+
+.dr-seya-frameless:hover {
+  transform: translateY(-4px) scale(1.015);
+  filter: drop-shadow(0 34px 52px rgba(20, 30, 26, 0.22));
+}
+
+[data-theme="dark"] .dr-seya-frameless {
+  filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.45));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-seya-frameless {
+    transition: none !important;
+  }
+  .dr-seya-frameless:hover {
+    transform: none !important;
+  }
+}
