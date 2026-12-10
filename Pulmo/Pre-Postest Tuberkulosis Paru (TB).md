@@ -1,9 +1,9 @@
 # Pre-Postest Tuberkulosis Paru (TB)
 
-Tuberkulosis (TB) paru adalah penyakit infeksi kronik menular yang disebabkan oleh kompleks Mycobacterium tuberculosis, ditularkan terutama melalui droplet nuclei udara dari pasien TB paru aktif yang tidak/belum mendapat terapi efektif.
+Tuberkulosis (TB) paru adalah infeksi kronik menular akibat Mycobacterium tuberculosis yang menyebar terutama melalui droplet nuclei udara dari penderita TB paru aktif.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Tuberkulosis (TB) paru adalah penyakit infeksi kronik menular yang disebabkan oleh kompleks Mycobacterium tuberculosis, ditularkan terutama melalui droplet nuclei udara dari pasien TB paru aktif yang tidak/belum mendapat terapi efektif.
-- **Evaluasi & diagnosis klinis:** Curigai TB paru pada batuk >= 2 minggu (atau durasi lebih singkat bila disertai gejala sistemik/faktor risiko), batuk berdahak/hemoptisis, demam subfebris/keringat malam, penurunan berat badan/nafsu makan turun, atau lemas; tegakkan diagnosis dengan pemeriksaan mikrobiologis cepat/TCM (Tes Cepat Molekuler), BTA sputum, biakan, dan foto toraks serta uji kepekaan obat bila ada indikasi.
-- **Tatalaksana, pemantauan & tanda bahaya:** Mulai paduan Obat Anti Tuberkulosis (OAT) standar sesuai pedoman nasional dan pola resistensi dengan pengawasan minum obat (PMO), perhatikan efek samping (hepatotoksisitas, neuritis optik etambutol, neuropati perifer isoniazid, perubahan warna cairan tubuh rifampisin), terapkan etika batuk/pencegahan penularan, serta pantau konversi dahak dan kepatuhan hingga tuntas.
+- **Konsep & patofisiologi:** Tuberkulosis (TB) paru adalah infeksi kronik menular akibat Mycobacterium tuberculosis yang menyebar terutama melalui droplet nuclei udara dari penderita TB paru aktif.
+- **Evaluasi & diagnosis klinis:** Curigai pada batuk >= 2 minggu atau gejala sistemik (demam subfebris, keringat malam, berat badan turun, nafsu makan turun, lemas), konfirmasi dengan TCM/BTA/biakan dan foto toraks serta nilai resistensi obat.
+- **Tatalaksana, pemantauan & tanda bahaya:** Berikan paduan OAT standar secara teratur sampai tuntas dengan PMO, pantau efek samping dan konversi dahak, terapkan pencegahan penularan udara, dan tangani kontak erat sesuai pedoman.
