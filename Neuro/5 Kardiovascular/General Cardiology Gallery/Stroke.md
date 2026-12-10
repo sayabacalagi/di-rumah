@@ -23,4 +23,4 @@
 
 - **Perbedaan Awal:** Pencitraan otak darurat (CT kepala non-kontras) wajib dilakukan untuk menyingkirkan perdarahan intrakranial sebelum pemberian trombolisis IV atau antiplatelet/antikoagulan.
 - **Tanda Bahaya (*Red Flags*):** GCS turun cepat/koma, anisokoria/tanda herniasi, gangguan jalan napas/pernapasan, nyeri kepala hebat mendadak (*thunderclap* pada curiga SAH), atau TD ekstrem.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada Pedoman Nasional Pelayanan Kedokteran / konsensus stroke **PERDOSSI** serta pedoman internasional terkini (**AHA/ASA Acute Ischemic Stroke & Intracerebral Hemorrhage Guidelines**).
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada pedoman/konsensus stroke **PERDOSSI** serta pedoman internasional terkini (**AHA/ASA Acute Ischemic Stroke & Intracerebral Hemorrhage Guidelines**).
