@@ -366,12 +366,12 @@ export function LessonRunner({
   }
 
   const canOpenMaterial = !hasQuiz || Boolean(preResult) || Boolean(postResult);
-  const canOpenPosttest = Boolean(preResult) || Boolean(postResult);
+  const canOpenPosttest = !hasQuiz || (Boolean(preResult) || Boolean(postResult));
 
   return (
     <div className="dr-reveal space-y-12">
       {/* Stepper 1 baris tipis gaya Apple */}
-      {hasQuiz && (
+      
         <div
           role="tablist"
           aria-label="Tahap belajar"
@@ -463,9 +463,86 @@ export function LessonRunner({
             )}
           </button>
         </div>
-      )}
 
       {/* TAHAP 1: PRETEST (hanya jika belum terkunci) */}
+      {/* PLACEHOLDER TAHAP 1: PRETEST (format seragam saat bank soal sedang disusun) */}
+      {!hasQuiz && stage === "pretest" && (
+        <section aria-label="Pretest segera hadir" className="mx-auto max-w-2xl space-y-8">
+          <header className="space-y-2.5 text-center sm:text-left">
+            <p className="dr-eyebrow">Pretest · {lesson.systemName}</p>
+            <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
+              {lesson.title}
+            </h1>
+            <p
+              className="text-sm leading-relaxed sm:text-base"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              Bank soal pretest untuk submateri ini sedang disusun. Kamu bisa langsung membaca
+              ringkasan materinya terlebih dahulu.
+            </p>
+          </header>
+
+          <div
+            className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+            }}
+          >
+            <div>
+              <p className="dr-eyebrow">Jumlah Soal</p>
+              <p className="mt-1 text-base font-semibold sm:text-lg" style={{ color: "var(--dr-muted)" }}>
+                Segera
+              </p>
+            </div>
+            <div>
+              <p className="dr-eyebrow">Format</p>
+              <p className="mt-1 text-sm font-semibold sm:text-base">Pilihan ganda</p>
+            </div>
+            <div>
+              <p className="dr-eyebrow">Status</p>
+              <p className="mt-1 text-sm font-semibold sm:text-base" style={{ color: "var(--dr-forest)" }}>
+                Disusun
+              </p>
+            </div>
+          </div>
+
+          <div
+            className="space-y-2 border-y py-5 text-sm leading-relaxed"
+            style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
+          >
+            <p className="font-semibold" style={{ color: "var(--dr-ink)" }}>
+              Informasi latihan
+            </p>
+            <p>
+              Seluruh materi di di-rumah mengikuti alur yang sama: Pretest, Baca Materi, lalu
+              Posttest. Begitu paket soal selesai ditinjau, latihan untuk submateri ini akan aktif
+              otomatis di halaman ini.
+            </p>
+          </div>
+
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <button
+              type="button"
+              onClick={() => {
+                setStage("material");
+                setErrorMsg("");
+              }}
+              className="dr-btn-primary w-full rounded-full px-6 py-3 text-sm font-semibold sm:w-auto"
+              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+            >
+              Lanjut baca materi
+            </button>
+            <Link
+              href="/#request-materi"
+              className="dr-btn-secondary inline-flex w-full items-center justify-center rounded-full px-5 py-2.5 text-xs font-medium sm:w-auto sm:text-sm"
+            >
+              Usulkan paket soal
+            </Link>
+          </div>
+        </section>
+      )}
+
       {hasQuiz && stage === "pretest" && !preResult && (
         <section aria-label="Pretest" className="mx-auto max-w-2xl space-y-8">
           {!preStarted ? (
@@ -812,6 +889,43 @@ export function LessonRunner({
               )}
             </div>
           )}
+          {!hasQuiz && (
+            <div
+              className="mx-auto flex max-w-3xl flex-col gap-3 border-t pt-6 sm:flex-row sm:items-center sm:justify-between"
+              style={{ borderColor: "var(--dr-divider)" }}
+            >
+              <div className="space-y-0.5">
+                <p className="text-sm font-semibold" style={{ color: "var(--dr-ink)" }}>
+                  Posttest sedang disusun
+                </p>
+                <p className="text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+                  Paket soal latihan untuk submateri ini akan segera tersedia.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setStage("posttest");
+                    setErrorMsg("");
+                  }}
+                  className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium sm:text-sm"
+                >
+                  Lihat status posttest
+                </button>
+                <Link
+                  href="/#request-materi"
+                  className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-85 sm:text-sm"
+                  style={{
+                    backgroundColor: "var(--dr-forest)",
+                    color: "var(--dr-on-primary)",
+                  }}
+                >
+                  Usulkan soal
+                </Link>
+              </div>
+            </div>
+          )}
         </section>
       )}
 
@@ -990,6 +1104,83 @@ export function LessonRunner({
       )}
 
       {/* TAHAP 3: POSTTEST (atau HASIL TERKUNCI jika sudah dikerjakan) */}
+      {/* PLACEHOLDER TAHAP 3: POSTTEST (format seragam saat bank soal sedang disusun) */}
+      {!hasQuiz && stage === "posttest" && (
+        <section aria-label="Posttest segera hadir" className="mx-auto max-w-2xl space-y-8">
+          <header className="space-y-2.5 text-center sm:text-left">
+            <p className="dr-eyebrow">Posttest · {lesson.systemName}</p>
+            <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
+              {lesson.title}
+            </h1>
+            <p
+              className="text-sm leading-relaxed sm:text-base"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              Bank soal posttest untuk submateri ini belum tersedia dan sedang dalam proses
+              penyusunan.
+            </p>
+          </header>
+
+          <div
+            className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+            }}
+          >
+            <div>
+              <p className="dr-eyebrow">Jumlah Soal</p>
+              <p className="mt-1 text-base font-semibold sm:text-lg" style={{ color: "var(--dr-muted)" }}>
+                Segera
+              </p>
+            </div>
+            <div>
+              <p className="dr-eyebrow">Pembahasan</p>
+              <p className="mt-1 text-sm font-semibold sm:text-base">Lengkap</p>
+            </div>
+            <div>
+              <p className="dr-eyebrow">Status</p>
+              <p className="mt-1 text-sm font-semibold sm:text-base" style={{ color: "var(--dr-forest)" }}>
+                Disusun
+              </p>
+            </div>
+          </div>
+
+          <div
+            className="space-y-2 border-y py-5 text-sm leading-relaxed"
+            style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
+          >
+            <p className="font-semibold" style={{ color: "var(--dr-ink)" }}>
+              Ingin submateri ini diprioritaskan?
+            </p>
+            <p>
+              Sampaikan usulan paket soal melalui halaman Usulan Materi agar kami mendahulukan
+              penyusunan Pretest, Posttest, dan pembahasannya.
+            </p>
+          </div>
+
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <button
+              type="button"
+              onClick={() => {
+                setStage("material");
+                setErrorMsg("");
+              }}
+              className="dr-btn-primary w-full rounded-full px-6 py-3 text-sm font-semibold sm:w-auto"
+              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+            >
+              Kembali baca materi
+            </button>
+            <Link
+              href="/#request-materi"
+              className="dr-btn-secondary inline-flex w-full items-center justify-center rounded-full px-5 py-2.5 text-xs font-medium sm:w-auto sm:text-sm"
+            >
+              Usulkan paket soal
+            </Link>
+          </div>
+        </section>
+      )}
+
       {hasQuiz && stage === "posttest" && (
         <section aria-label="Posttest" className="mx-auto max-w-2xl space-y-8">
           {!postStarted && !postResult ? (
