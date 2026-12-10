@@ -1,4 +1,4 @@
-# 101 Manajemen
+# Manajemen
 
 **101 Manajemen** merupakan topik materi kedokteran/kesehatan pada ranah **Manajemen Klinik** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
