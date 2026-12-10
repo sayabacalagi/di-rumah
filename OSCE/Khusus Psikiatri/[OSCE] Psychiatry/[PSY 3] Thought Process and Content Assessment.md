@@ -1,49 +1,18 @@
-# [PSY.3] Thought Process and Content Assessment
+# Penilaian Proses dan Isi Pikiran (*Thought Process and Content Assessment*)
 
-## Thought Process
+Penilaian **proses pikiran (*thought process*)** mengevaluasi bagaimana ide dan kalimat pasien saling terhubung serta mengalir, sedangkan **isi pikiran (*thought content*)** mengevaluasi apa yang sebenarnya dipikirkan, diyakini, atau dikhawatirkan pasien.
 
-**Thought process** refers to the logic, organization, coherence, and relevance of a patient's thoughts as they lead to selected goals (*how* people think). It's crucial to assess the patient's thought processes throughout the interview.
+## Proses Pikiran (*Thought Process*)
 
-Key questions to consider:
+- **Linear / Terarah (*Linear / Goal-directed*):** Jawaban dan alur gagasan mengikuti pertanyaan secara logis dan kembali ke tujuan utama pembicaraan.
+- **Sirkumstansial (*Circumstantial*):** Menyertakan banyak detail latar belakang atau informasi tambahan yang kurang relevan sebelum akhirnya sampai ke inti jawaban.
+- **Tangensial (*Tangential*):** Menyimpang dari topik utama ke gagasan terkait namun tidak pernah mencapai tujuan atau jawaban akhir yang ditanyakan.
+- **Asosiasi Longgar / *Derailment*:** Perpindahan antar-gagasan yang terputus atau kurang memiliki benang merah logis yang jelas.
+- ***Flight of Ideas*:** Aliran pikiran yang sangat cepat dengan perpindahan topik yang sering dipicu oleh rima, bunyi kata, atau asosiasi superfisial (sering tampak pada episode manik).
+- **Perseverasi / *Blocking*:** Pengulangan kata/tema yang sama secara menetap (*perseveration*) atau terhentinya alur bicara secara mendadak di tengah kalimat (*thought blocking*).
 
-- Does speech progress logically toward a goal?
-- Are there patterns of speech that suggest disorders of thought processes?
+## Isi Pikiran (*Thought Content*)
 
-### Common Thought Process Abnormalities
-
-| **Abnormality** | **Description** | **Associated Conditions** |
-| --- | --- | --- |
-| Blocking | Sudden interruption of speech midsentence, attributed to "losing the thought." | Can occur in normal people, striking in schizophrenia |
-| Circumstantiality | Mildest thought disorder; speech with unnecessary detail and indirection. | May occur in people without mental disorders, common in those with obsessions |
-| Clanging | Speech based on sound rather than meaning, involving rhyming and punning. | Schizophrenia, manic episodes |
-| Confabulation | Fabrication of facts or events to fill gaps from impaired memory. | Korsakoff syndrome from alcoholism |
-| Derailment | Tangential speech with loosely connected or unrelated topics. Patient unaware of lack of association. | Schizophrenia, manic episodes, other psychotic disorders |
-| Echolalia | Repetition of others' words and phrases. | Manic episodes, schizophrenia |
-| Flight of ideas | Continuous flow of accelerated speech with abrupt topic changes, based on associations or distractions. | Most frequently noted in manic episodes |
-| Incoherence | Incomprehensible, illogical speech lacking meaningful connections. | Severe psychotic disturbances (usually schizophrenia) |
-| Neologisms | Invented or distorted words, or words with new and highly idiosyncratic meanings. | Schizophrenia, psychotic disorders, aphasia |
-| Perseveration | Persistent repetition of words or ideas. | Schizophrenia, other psychotic disorders |
-
-## Thought Content
-
-**Thought content** is *what* the patient thinks about, including level of insight and judgment. To assess thought content, follow the patient's leads and cues rather than asking direct questions.
-
-### Techniques for Assessing Thought Content
-
-- Follow up on patient's statements: "You mentioned that a neighbor caused your entire illness. Can you tell me more about that?"
-- Ask open-ended questions: "What do you think about at times like these?"
-- Use tactful and accepting language: "When people are upset like this, sometimes they can't keep certain thoughts out of their minds" or "... things seem unreal. Have you experienced anything like this?"
-
-### Common Thought Content Abnormalities
-
-| **Abnormality** | **Description** | **Associated Conditions** |
-| --- | --- | --- |
-| Anxieties | Apprehensive anticipation of future danger or misfortune with worry, distress, and/or somatic symptoms of tension | Anxiety disorders |
-| Compulsions | Repetitive behaviors performed to prevent or reduce anxiety; excessive and unrealistically connected to the provoking stimulus |  |
-| Obsessions | Recurrent persistent thoughts, images, or urges experienced as intrusive and unwanted |  |
-| Phobias | Persistent irrational fears with a compelling desire to avoid the provoking stimulus |  |
-| Delusions | False fixed personal beliefs not amenable to change despite conflicting evidence | Psychotic disorders, delirium, severe mood disorders, dementia |
-| Depersonalization | Sense that one's self or identity is different, changed, unreal, or detached | Often associated with psychotic disorders |
-| Derealization | Sense that the environment is strange, unreal, or remote |  |
-
-For official diagnostic criteria of psychotic and anxiety disorders, refer to the *DSM-5*.
+- **Waham (*Delusions*):** Keyakinan palsu yang dipegang teguh secara tidak realistis dan tidak sesuai dengan latar belakang budaya/pendidikan pasien, meskipun diberikan bukti yang bertentangan (misalnya waham kejar/paranoid, kebesaran, somatik, atau rujukan/*referential*).
+- **Preokupasi / Obsesi:** Pikiran, bayangan, atau dorongan berulang yang muncul intrusif dan menimbulkan distres atau kecemasan (*obsessions*), atau fokus berlebihan pada tema tertentu.
+- **Ide Bunuh Diri atau menyakiti diri (*Suicidal / Self-harm Ideation*):** Selalu gali adanya pikiran, rencana, niat, atau riwayat percobaan menyakiti diri maupun orang lain secara langsung, empatik, dan sistematis dalam wawancara klinis.
