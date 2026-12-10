@@ -1,9 +1,9 @@
 # Neuro Landing
 
-**Neuro Landing** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Modul Neurologi membahas lokalisasi lesi dan perjalanan klinis penyakit sistem saraf pusat dan tepi, termasuk stroke, kejang/epilepsi, infeksi SSP (meningitis), nyeri kepala primer, gangguan neuromuskular, dan gangguan gerak.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Neuro Landing**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Modul Neurologi membahas lokalisasi lesi dan perjalanan klinis penyakit sistem saraf pusat dan tepi, termasuk stroke, kejang/epilepsi, infeksi SSP (meningitis), nyeri kepala primer, gangguan neuromuskular, dan gangguan gerak.
+- **Evaluasi & penerapan klinis:** Padukan riwayat kronologi gejala dengan pemeriksaan saraf terfokus (kesadaran/fungsi luhur, CN, motorik/refleks, sensorik, koordinasi, meningeal, gait) dan penunjang sesuai indikasi.
+- **Tatalaksana, keselamatan & tindak lanjut:** Tangani kegawatdaruratan neurologis secara cepat, pilih terapi spesifik sesuai diagnosis, dan dukung rehabilitasi serta pencegahan kekambuhan.

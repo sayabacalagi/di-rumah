@@ -1,9 +1,9 @@
 # Menjaga Kesehatan Mental
 
-**Menjaga Kesehatan Mental** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Kesehatan mental mencakup kesejahteraan emosional, psikologis, dan sosial yang memengaruhi cara berpikir, merasa, bertindak, mengelola stres, berhubungan dengan orang lain, serta mengambil keputusan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Menjaga Kesehatan Mental**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Kesehatan mental mencakup kesejahteraan emosional, psikologis, dan sosial yang memengaruhi cara berpikir, merasa, bertindak, mengelola stres, berhubungan dengan orang lain, serta mengambil keputusan.
+- **Evaluasi & penerapan klinis:** Kenali tanda awal kelelahan emosional/burnout, gangguan tidur, kecemasan atau suasana hati tertekan yang menetap, serta faktor protektif dan risiko (termasuk ide menyakiti diri).
+- **Tatalaksana, keselamatan & tindak lanjut:** Terapkan kebiasaan sehat (tidur cukup, aktivitas fisik, dukungan sosial, batas kerja/stres yang sehat) dan cari bantuan profesional sejak dini bila keluhan menetap atau mengganggu fungsi.

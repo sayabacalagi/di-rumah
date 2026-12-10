@@ -1,9 +1,9 @@
 # Endokrin Landing
 
-**Endokrin Landing** merupakan topik materi kedokteran/kesehatan pada ranah **Endokrin** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Modul Endokrin, Metabolik & Nutrisi membahas regulasi hormonal, aksis neuroendokrin, gangguan metabolisme glukosa/lipid/tulang, serta kelainan kelenjar tiroid, paratiroid, adrenal, hipofisis, dan pankreas endokrin.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Endokrin Landing**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Modul Endokrin, Metabolik & Nutrisi membahas regulasi hormonal, aksis neuroendokrin, gangguan metabolisme glukosa/lipid/tulang, serta kelainan kelenjar tiroid, paratiroid, adrenal, hipofisis, dan pankreas endokrin.
+- **Evaluasi & penerapan klinis:** Hubungkan manifestasi klinis (metabolik, pertumbuhan, reproduksi, cairan-elektrolit, atau kelenjar) dengan aksis hormon terkait, perhatikan faktor perancu hasil uji endokrin, dan kenali kegawatdaruratan seperti krisis tiroid, krisis adrenal, hipoglikemia berat, atau KAD/HHS.
+- **Tatalaksana, keselamatan & tindak lanjut:** Sesuaikan terapi substitusi/supresi/antihiperglikemia secara terpantau, edukasi kepatuhan dan gejala krisis, serta lakukan pemantauan laboratorium dan komplikasi jangka panjang.

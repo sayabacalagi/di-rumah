@@ -1,9 +1,9 @@
 # Pulmo Landing
 
-**Pulmo Landing** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Modul Pulmonologi & Respirasi membahas ventilasi, difusi/perfusi gas, kelainan obstruktif (asma, PPOK), infeksi paru (pneumonia, tuberkulosis), efusi pleura, dan edema paru.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pulmo Landing**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Modul Pulmonologi & Respirasi membahas ventilasi, difusi/perfusi gas, kelainan obstruktif (asma, PPOK), infeksi paru (pneumonia, tuberkulosis), efusi pleura, dan edema paru.
+- **Evaluasi & penerapan klinis:** Evaluasi sesak napas, batuk, dahak, hemoptisis, nyeri dada pleuritik, saturasi oksigen, pemeriksaan toraks, spirometri, foto toraks, dan analisis gas darah.
+- **Tatalaksana, keselamatan & tindak lanjut:** Atasi hipoksemia/gagal napas segera, obati penyebab infeksi/inflamasi/kongesti sesuai pedoman, dan edukasi teknik inhaler, kepatuhan terapi, serta tanda bahaya.

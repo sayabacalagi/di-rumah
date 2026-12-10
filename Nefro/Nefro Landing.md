@@ -1,9 +1,9 @@
 # Nefro Landing
 
-**Nefro Landing** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Modul Nefrologi, Cairan & Elektrolit membahas fisiologi nefron, keseimbangan cairan-elektrolit-asam basa, gangguan ginjal akut maupun kronik, glomerulopati, infeksi saluran kemih, dan batu saluran kemih.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Nefro Landing**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Modul Nefrologi, Cairan & Elektrolit membahas fisiologi nefron, keseimbangan cairan-elektrolit-asam basa, gangguan ginjal akut maupun kronik, glomerulopati, infeksi saluran kemih, dan batu saluran kemih.
+- **Evaluasi & penerapan klinis:** Evaluasi status volume, tekanan darah, diuresis, kreatinin/eGFR, elektrolit, analisis gas darah, dan urinalisis untuk menentukan tata laksana yang aman bagi ginjal.
+- **Tatalaksana, keselamatan & tindak lanjut:** Sesuaikan cairan, elektrolit, dan dosis obat dengan fungsi ginjal, hindari nefrotoksin yang tidak perlu, serta tangani komplikasi mengancam jiwa segera.

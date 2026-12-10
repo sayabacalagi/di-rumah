@@ -1,9 +1,9 @@
 # What Are Rheumatic Diseases
 
-**What Are Rheumatic Diseases** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Penyakit reumatik mencakup lebih dari seratus kondisi inflamasi, autoimun, degeneratif, atau metabolik yang memengaruhi sendi, otot, tendon, tulang, dan jaringan ikat sistemik.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **What Are Rheumatic Diseases**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Penyakit reumatik mencakup lebih dari seratus kondisi inflamasi, autoimun, degeneratif, atau metabolik yang memengaruhi sendi, otot, tendon, tulang, dan jaringan ikat sistemik.
+- **Evaluasi & penerapan klinis:** Bedakan nyeri mekanik vs inflamasi, pola jumlah/distribusi sendi, kaku pagi hari, dan manifestasi ekstraartikular/sistemik bersama pemeriksaan penunjang yang tepat.
+- **Tatalaksana, keselamatan & tindak lanjut:** Kombinasikan farmakoterapi terarah (analgesik/NSAID, DMARD/imunosupresan, atau terapi kristal sesuai diagnosis) dengan rehabilitasi fisik dan proteksi sendi.

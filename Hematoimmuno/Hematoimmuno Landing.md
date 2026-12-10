@@ -1,9 +1,9 @@
 # Hematoimmuno Landing
 
-**Hematoimmuno Landing** merupakan topik materi kedokteran/kesehatan pada ranah **Hematoimmuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Modul Hematologi, Onkologi & Imunologi membahas sel darah, hemostasis dan koagulasi, mekanisme imun bawaan-adaptif, anemia, infeksi sistemik/tropis tertentu, serta reaksi hipersensitivitas berat.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hematoimmuno Landing**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Modul Hematologi, Onkologi & Imunologi membahas sel darah, hemostasis dan koagulasi, mekanisme imun bawaan-adaptif, anemia, infeksi sistemik/tropis tertentu, serta reaksi hipersensitivitas berat.
+- **Evaluasi & penerapan klinis:** Interpretasikan darah lengkap, apusan darah tepi, koagulasi, dan penanda imun/inflamasi secara kontekstual, sambil mendeteksi kondisi kritis seperti anafilaksis, sepsis/syok septik, atau perdarahan/sitopenia berat.
+- **Tatalaksana, keselamatan & tindak lanjut:** Berikan terapi spesifik sesuai mekanisme/etiologi (seperti epinefrin IM segera pada anafilaksis atau antibiotik/resusitasi pada sepsis) dan pantau respons serta efek samping.
