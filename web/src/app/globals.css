@@ -770,3 +770,115 @@ a:hover > .dr-arrow-glide {
     transform: none !important;
   }
 }
+
+/* Editorial Reading Polish — Baca Materi */
+.dr-article-content > * + * {
+  margin-top: 1.05em;
+}
+
+.dr-article-content h1,
+.dr-article-content h2 {
+  font-family: var(--font-editorial), Georgia, serif;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  color: var(--dr-ink);
+  scroll-margin-top: 5.5rem;
+}
+
+.dr-article-content h2 {
+  font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.65rem);
+  margin-top: 2.35rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--dr-divider);
+}
+
+.dr-article-content h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.dr-article-content h3 {
+  font-size: 1.08rem;
+  font-weight: 650;
+  line-height: 1.38;
+  color: var(--dr-forest);
+  margin-top: 1.65rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.dr-article-content h4 {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--dr-ink);
+  margin-top: 1.25rem;
+}
+
+.dr-article-content ul,
+.dr-article-content ol {
+  padding-left: 1.35rem;
+}
+
+.dr-article-content li + li {
+  margin-top: 0.4rem;
+}
+
+.dr-article-content blockquote {
+  border-left: 3px solid var(--dr-forest);
+  background: var(--dr-surface-soft);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 0.9rem 0.9rem 0;
+  color: var(--dr-ink);
+  font-size: 0.95em;
+}
+
+.dr-article-content hr {
+  border: 0;
+  border-top: 1px solid var(--dr-divider);
+  margin: 2rem 0;
+}
+
+.dr-article-content table {
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  margin: 1.5rem 0;
+}
+
+.dr-article-content thead th {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.65rem 0.85rem;
+  background: var(--dr-surface-soft);
+  border-bottom: 1.5px solid var(--dr-border);
+  color: var(--dr-ink);
+  white-space: nowrap;
+}
+
+.dr-article-content tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--dr-divider);
+  vertical-align: top;
+}
+
+.dr-article-content tbody tr:hover {
+  background: color-mix(in srgb, var(--dr-surface-soft) 45%, transparent);
+}
+
+.dr-article-content img {
+  border-radius: 0.9rem;
+  border: 1px solid var(--dr-divider);
+  margin: 1.25rem 0;
+}
+
+.dr-article-content code {
+  font-size: 0.88em;
+  padding: 0.12em 0.38em;
+  border-radius: 0.35rem;
+  background: var(--dr-surface-soft);
+}

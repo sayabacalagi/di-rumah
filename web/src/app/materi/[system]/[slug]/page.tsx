@@ -97,8 +97,10 @@ export default async function LessonDetailPage({
       if (hasPost && typeof progress.posttest_score === "number") {
         const serverQuestions = getServerQuizAnswers(system, slug) ?? [];
         const answerKey: Record<number, string> = {};
+        const explanationMap: Record<number, string> = {};
         for (const q of serverQuestions) {
           answerKey[q.num] = q.answer;
+          if (q.explanation) explanationMap[q.num] = q.explanation;
         }
 
         const postWrong = Array.isArray(raw.posttestWrongNums)
@@ -120,6 +122,7 @@ export default async function LessonDetailPage({
           saved: true,
           alreadyLocked: true,
           correctAnswers: Object.keys(answerKey).length > 0 ? answerKey : undefined,
+          explanations: Object.keys(explanationMap).length > 0 ? explanationMap : undefined,
         };
       }
     }

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, Lock, Share2 } from "lucide-react";
 import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPortrait";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
@@ -87,6 +87,39 @@ function DifficultyPill({ level }: { level: "Mudah" | "Sedang" | "Sulit" | null 
   );
 }
 
+interface TocItem {
+  id: string;
+  text: string;
+  level: 2 | 3;
+}
+
+function buildArticleWithToc(rawHtml: string): { html: string; toc: TocItem[] } {
+  const toc: TocItem[] = [];
+  let idx = 0;
+  const html = rawHtml.replace(
+    /<h([23])([^>]*)>([\s\S]*?)<\/h>/gi,
+    (match, levelStr: string, attrs: string, inner: string) => {
+      const plain = inner
+        .replace(/<[^>]+>/g, "")
+        .replace(/&amp;/g, "&")
+        .replace(/&nbsp;/g, " ")
+        .trim();
+      if (!plain) return match;
+      idx += 1;
+      const slugBase = plain
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "")
+        .slice(0, 42);
+      const id = `sec-${idx}-${slugBase || "bagian"}`;
+      toc.push({ id, text: plain, level: levelStr === "3" ? 3 : 2 });
+      const cleanAttrs = attrs.replace(/\s+id=(["']).*?/i, "");
+      return `<h${levelStr}${cleanAttrs} id="${id}">${inner}</h${levelStr}>`;
+    }
+  );
+  return { html, toc };
+}
+
 export function LessonRunner({
   lesson,
   quiz,
@@ -141,6 +174,29 @@ export function LessonRunner({
   const [postQuestionIdx, setPostQuestionIdx] = useState(0);
   const [postNavOpen, setPostNavOpen] = useState(false);
   const [postReviewMode, setPostReviewMode] = useState(false);
+  const [tocOpen, setTocOpen] = useState(false);
+  const [readProgress, setReadProgress] = useState(0);
+
+  const { html: articleHtml, toc: articleToc } = useMemo(
+    () => buildArticleWithToc(lesson.html),
+    [lesson.html]
+  );
+
+  useEffect(() => {
+    if (stage !== "material") {
+      setReadProgress(0);
+      return;
+    }
+    const onScroll = () => {
+      const doc = document.documentElement;
+      const maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+      const pct = Math.min(100, Math.max(0, Math.round((window.scrollY / maxScroll) * 100)));
+      setReadProgress(pct);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [stage]);
 
   const [shareNote, setShareNote] = useState("");
   const [shareIdentity, setShareIdentity] = useState<"pseudonymous" | "professional">(
@@ -812,13 +868,78 @@ export function LessonRunner({
             </div>
           )}
 
-          <article className="space-y-6">
+          {/* Reading progress bar tipis di tepi atas layar */}
+          <div
+            aria-hidden="true"
+            className="fixed inset-x-0 top-0 z-40 h-[3px] bg-transparent"
+          >
             <div
-              className="flex flex-wrap items-center justify-between gap-2 text-xs"
-              style={{ color: "var(--dr-muted)" }}
+              className="h-full transition-[width] duration-150"
+              style={{
+                width: `${readProgress}%`,
+                backgroundColor: "var(--dr-forest)",
+              }}
+            />
+          </div>
+
+          <article className="mx-auto max-w-3xl space-y-6">
+            <div
+              className="flex flex-wrap items-center justify-between gap-3 border-b pb-3 text-xs"
+              style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
             >
-              <span>Estimasi baca ~{readingMinutes} menit · Klik gambar untuk memperbesar</span>
+              <span className="dr-tabular">
+                Estimasi baca ~{readingMinutes} menit · Klik gambar untuk memperbesar
+                {readProgress > 0 ? ` · ${readProgress}%` : ""}
+              </span>
+
+              {articleToc.length >= 3 && (
+                <button
+                  type="button"
+                  onClick={() => setTocOpen((v) => !v)}
+                  aria-expanded={tocOpen}
+                  className="rounded-full border px-3 py-1 text-xs font-medium transition-colors"
+                  style={{
+                    borderColor: tocOpen ? "var(--dr-forest)" : "var(--dr-border)",
+                    backgroundColor: tocOpen ? "var(--dr-surface-soft)" : "var(--dr-surface)",
+                    color: tocOpen ? "var(--dr-forest)" : "var(--dr-ink)",
+                  }}
+                >
+                  {tocOpen ? "Tutup daftar isi" : `Daftar isi (${articleToc.length})`}
+                </button>
+              )}
             </div>
+
+            {tocOpen && articleToc.length >= 3 && (
+              <nav
+                aria-label="Daftar isi materi"
+                className="rounded-2xl border p-4 sm:p-5"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
+              >
+                <p className="dr-eyebrow mb-2.5">Lompat ke bagian</p>
+                <ol className="grid grid-cols-1 gap-1.5 text-sm sm:grid-cols-2 sm:gap-x-6">
+                  {articleToc.map((item) => (
+                    <li
+                      key={item.id}
+                      className={item.level === 3 ? "pl-3.5 text-xs" : "font-medium"}
+                    >
+                      <a
+                        href={`#${item.id}`}
+                        onClick={() => setTocOpen(false)}
+                        className="block truncate py-0.5 transition-colors hover:underline"
+                        style={{
+                          color: item.level === 3 ? "var(--dr-muted)" : "var(--dr-ink)",
+                        }}
+                      >
+                        {item.text}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
 
             <div
               className="dr-article-content dr-landing-editorial pt-2 [&_img]:cursor-zoom-in"
@@ -829,7 +950,7 @@ export function LessonRunner({
                   setZoomImg({ src: img.src, alt: img.alt || lesson.title });
                 }
               }}
-              dangerouslySetInnerHTML={{ __html: lesson.html }}
+              dangerouslySetInnerHTML={{ __html: articleHtml }}
             />
 
             <div
