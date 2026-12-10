@@ -1,9 +1,9 @@
 # Pre-Postest Pneumonia Komunitas (CAP)
 
-**Pre-Postest Pneumonia Komunitas (CAP)** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Pneumonia Komunitas (Community-Acquired Pneumonia / CAP) adalah infeksi akut parenkim paru yang didapat di luar lingkungan rumah sakit/fasilitas pelayanan kesehatan, ditandai infiltrat baru pada pencitraan toraks disertai gejala/tanda infeksi saluran napas bawah akut.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Pneumonia Komunitas (CAP)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Pneumonia Komunitas (Community-Acquired Pneumonia / CAP) adalah infeksi akut parenkim paru yang didapat di luar lingkungan rumah sakit/fasilitas pelayanan kesehatan, ditandai infiltrat baru pada pencitraan toraks disertai gejala/tanda infeksi saluran napas bawah akut.
+- **Evaluasi & diagnosis klinis:** Keluhan sering meliputi batuk (produktif atau kering), demam/menggigil, sesak napas, nyeri dada pleuritik, atau perubahan status mental terutama pada lansia; auskultasi dapat menemukan ronki basah, bronkofoni/egofoni, atau redup perkusi, dikonfirmasi foto toraks serta penilaian derajat keparahan (seperti CURB-65 atau PSI) dan saturasi oksigen.
+- **Tatalaksana, pemantauan & tanda bahaya:** Pilih antibiotik empiris sesuai perkiraan patogen, derajat keparahan, tempat perawatan (rawat jalan, rawat inap non-ICU, atau ICU), alergi/komorbid, dan pedoman lokal, disertai oksigenasi/terapi suportif, skrining sepsis bila berat, serta evaluasi respons klinis dalam 48–72 jam dan pencegahan (vaksinasi/berhenti merokok).

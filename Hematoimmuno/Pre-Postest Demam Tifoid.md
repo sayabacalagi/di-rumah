@@ -1,9 +1,9 @@
 # Pre-Postest Demam Tifoid
 
-**Pre-Postest Demam Tifoid** merupakan topik materi kedokteran/kesehatan pada ranah **Hematoimmuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Evaluasi klinis demam tifoid menekankan pengenalan manifestasi demam enterik, pembedaan dengan infeksi akut tropis lain, serta deteksi dini komplikasi gastrointestinal dan sistemik.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Demam Tifoid**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Evaluasi klinis demam tifoid menekankan pengenalan manifestasi demam enterik, pembedaan dengan infeksi akut tropis lain, serta deteksi dini komplikasi gastrointestinal dan sistemik.
+- **Evaluasi & diagnosis klinis:** Nilai lama demam, pola keluhan saluran cerna, tanda vital, status hidrasi, serta pemeriksaan abdomen dan penunjang relevan, sekaligus perhatikan tanda bahaya seperti nyeri perut hebat mendadak/defans muskular (curiga perforasi), hematokezia/melena, atau penurunan kesadaran.
+- **Tatalaksana, pemantauan & tanda bahaya:** Terapkan terapi antibiotik sesuai pedoman, rehidrasi dan dukungan nutrisi, edukasi pencegahan penularan fekal-oral, serta rujukan/tindakan bedah segera bila muncul komplikasi berat.

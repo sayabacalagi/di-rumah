@@ -1,9 +1,9 @@
 # Pre-Postest Tuberkulosis Paru (TB)
 
-**Pre-Postest Tuberkulosis Paru (TB)** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Tuberkulosis (TB) paru adalah penyakit infeksi kronik menular yang disebabkan oleh kompleks Mycobacterium tuberculosis, ditularkan terutama melalui droplet nuclei udara dari pasien TB paru aktif yang tidak/belum mendapat terapi efektif.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Tuberkulosis Paru (TB)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Tuberkulosis (TB) paru adalah penyakit infeksi kronik menular yang disebabkan oleh kompleks Mycobacterium tuberculosis, ditularkan terutama melalui droplet nuclei udara dari pasien TB paru aktif yang tidak/belum mendapat terapi efektif.
+- **Evaluasi & diagnosis klinis:** Curigai TB paru pada batuk >= 2 minggu (atau durasi lebih singkat bila disertai gejala sistemik/faktor risiko), batuk berdahak/hemoptisis, demam subfebris/keringat malam, penurunan berat badan/nafsu makan turun, atau lemas; tegakkan diagnosis dengan pemeriksaan mikrobiologis cepat/TCM (Tes Cepat Molekuler), BTA sputum, biakan, dan foto toraks serta uji kepekaan obat bila ada indikasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Mulai paduan Obat Anti Tuberkulosis (OAT) standar sesuai pedoman nasional dan pola resistensi dengan pengawasan minum obat (PMO), perhatikan efek samping (hepatotoksisitas, neuritis optik etambutol, neuropati perifer isoniazid, perubahan warna cairan tubuh rifampisin), terapkan etika batuk/pencegahan penularan, serta pantau konversi dahak dan kepatuhan hingga tuntas.

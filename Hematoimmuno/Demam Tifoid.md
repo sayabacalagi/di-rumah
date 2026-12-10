@@ -1,9 +1,9 @@
 # Demam Tifoid
 
-**Demam Tifoid** merupakan topik materi kedokteran/kesehatan pada ranah **Hematoimmuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Demam tifoid adalah infeksi sistemik akut yang disebabkan bakteri Salmonella enterica serovar Typhi (dan paratifoid oleh S. Paratyphi), umumnya ditularkan secara fekal-oral melalui makanan atau minuman yang terkontaminasi.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Demam Tifoid**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Demam tifoid adalah infeksi sistemik akut yang disebabkan bakteri Salmonella enterica serovar Typhi (dan paratifoid oleh S. Paratyphi), umumnya ditularkan secara fekal-oral melalui makanan atau minuman yang terkontaminasi.
+- **Evaluasi & diagnosis klinis:** Gejala berkembang bertahap berupa demam step-ladder atau persisten, nyeri kepala, malaise, anoreksia, nyeri abdomen, serta konstipasi atau diare; pemeriksaan fisik dapat menemukan lidah kotor bertepi hiperemis, nyeri tekan abdomen, hepatosplenomegali, atau rose spots, didukung darah rutin, kultur darah/feses/urin, atau uji serologis sesuai konteks klinis dan hari sakit.
+- **Tatalaksana, pemantauan & tanda bahaya:** Berikan antibiotik yang tepat sesuai pola kepekaan lokal dan pedoman klinis, jaga hidrasi dan nutrisi adekuat, edukasi higiene sanitasi/cuci tangan/pengolahan makanan, serta waspadai tanda komplikasi seperti perdarahan saluran cerna, perforasi usus, atau ensefalopati/syok.
