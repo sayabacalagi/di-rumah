@@ -109,9 +109,7 @@ export default async function HomePage() {
 
       {/* 3. USULAN MATERI: CLEAN EDITORIAL SURFACE */}
       <ScrollChapterReveal>
-        <section className="dr-card dr-card-elevated rounded-[28px] p-6 sm:p-10 lg:p-12">
-          <MaterialRequestSection initialRequests={initialRequests} />
-        </section>
+        <MaterialRequestSection initialRequests={initialRequests} />
       </ScrollChapterReveal>
 
       {/* 4. SUMPAH HIPOKRATES: SPACIOUS CEREMONIAL READING CHAPTER */}
