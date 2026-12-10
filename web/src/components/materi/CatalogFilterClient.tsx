@@ -5,9 +5,9 @@ import { useMemo, useState } from "react";
 import { ArrowLeft, ChevronRight, Search, X } from "lucide-react";
 import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
 import {
-  cleanOsceSubtitle,
   clusterSystems,
   formatSubgroupLabel,
+  getCleanOsceCopy,
   parseOsceItem,
 } from "@/lib/content/catalogFormat";
 import { OSCE_CATEGORIES, PREKLINIK_PHASES } from "@/lib/content/curriculum";
@@ -22,9 +22,9 @@ export interface CatalogSystemCard {
 }
 
 const VIEW_TABS = [
-  { id: "all", label: "Modul Aktif" },
-  { id: "osce", label: "OSCE & Keterampilan" },
-  { id: "preklinik", label: "Peta Preklinik" },
+  { id: "all", label: "Modul" },
+  { id: "osce", label: "OSCE" },
+  { id: "preklinik", label: "Preklinik" },
 ] as const;
 
 type ViewTabId = (typeof VIEW_TABS)[number]["id"];
@@ -33,17 +33,12 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
   const [viewTab, setViewTab] = useState<ViewTabId>("all");
   const [query, setQuery] = useState("");
 
-  // Tab 1: Modul Aktif cluster filter
   const [clusterFilter, setClusterFilter] = useState<string>("all");
-
-  // Tab 2: OSCE Master–Detail state
   const [selectedOsceId, setSelectedOsceId] = useState<string>(
     OSCE_CATEGORIES[0]?.id ?? ""
   );
   const [mobileOsceOpen, setMobileOsceOpen] = useState(false);
   const [osceSubgroupIdx, setOsceSubgroupIdx] = useState<number>(0);
-
-  // Tab 3: Preklinik year switcher
   const [selectedYear, setSelectedYear] = useState<string>(
     PREKLINIK_PHASES[0]?.year ?? "all"
   );
@@ -54,7 +49,6 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
     [systems]
   );
 
-  // Filtered Modul Aktif
   const filteredSystems = useMemo(() => {
     if (!q) return systems;
     return systems.filter(
@@ -75,11 +69,14 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
     return systemClusters.filter((c) => c.id === clusterFilter);
   }, [systemClusters, clusterFilter, q]);
 
-  // Filtered OSCE
   const filteredOsce = useMemo(() => {
     return OSCE_CATEGORIES.map((cat) => {
+      const clean = getCleanOsceCopy(cat.title, cat.subtitle);
       const directItems = (cat.items ?? []).filter(
-        (it) => !q || it.toLowerCase().includes(q) || cat.title.toLowerCase().includes(q)
+        (it) =>
+          !q ||
+          it.toLowerCase().includes(q) ||
+          clean.title.toLowerCase().includes(q)
       );
       const subgroups = (cat.subgroups ?? [])
         .map((sg) => ({
@@ -89,23 +86,31 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
               !q ||
               it.toLowerCase().includes(q) ||
               sg.title.toLowerCase().includes(q) ||
-              cat.title.toLowerCase().includes(q)
+              clean.title.toLowerCase().includes(q)
           ),
         }))
         .filter((sg) => sg.items.length > 0);
 
       const catMatches =
         !q ||
-        cat.title.toLowerCase().includes(q) ||
-        cat.subtitle.toLowerCase().includes(q) ||
+        clean.title.toLowerCase().includes(q) ||
+        clean.subtitle.toLowerCase().includes(q) ||
         directItems.length > 0 ||
         subgroups.length > 0;
 
       const totalCount =
-        directItems.length + subgroups.reduce((sum, sg) => sum + sg.items.length, 0);
+        directItems.length +
+        subgroups.reduce((sum, sg) => sum + sg.items.length, 0);
 
       return catMatches
-        ? { ...cat, filteredItems: directItems, filteredSubgroups: subgroups, totalCount }
+        ? {
+            ...cat,
+            cleanTitle: clean.title,
+            cleanSubtitle: clean.subtitle,
+            filteredItems: directItems,
+            filteredSubgroups: subgroups,
+            totalCount,
+          }
         : null;
     }).filter((item): item is NonNullable<typeof item> => item !== null);
   }, [q]);
@@ -115,7 +120,6 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
     return filteredOsce.find((c) => c.id === selectedOsceId) ?? filteredOsce[0];
   }, [filteredOsce, selectedOsceId]);
 
-  // Filtered Preklinik
   const filteredPhases = useMemo(() => {
     return PREKLINIK_PHASES.map((phase) => ({
       ...phase,
@@ -148,7 +152,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
 
   return (
     <div className="space-y-8">
-      {/* Discovery Bar — Clean underline tabs + standardized search */}
+      {/* Top Bar — Minimal segmented tabs + clean search */}
       <div
         className="flex flex-col gap-4 border-b pb-4 lg:flex-row lg:items-end lg:justify-between"
         style={{ borderColor: "var(--dr-divider)" }}
@@ -156,17 +160,10 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
         <div
           role="tablist"
           aria-label="Mode tampilan katalog"
-          className="-mb-[17px] flex items-center gap-6 overflow-x-auto"
+          className="-mb-[17px] flex items-center gap-7 overflow-x-auto"
         >
           {VIEW_TABS.map((tab) => {
             const active = viewTab === tab.id;
-            const badgeCount =
-              tab.id === "all"
-                ? filteredSystems.length
-                : tab.id === "osce"
-                  ? filteredOsce.length
-                  : preklinikMatchCount;
-
             return (
               <button
                 key={tab.id}
@@ -177,19 +174,13 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                   setViewTab(tab.id);
                   setMobileOsceOpen(false);
                 }}
-                className="relative shrink-0 pb-4 text-sm transition-colors focus-visible:outline-none"
+                className="relative shrink-0 pb-4 text-sm tracking-tight transition-colors focus-visible:outline-none"
                 style={{
                   color: active ? "var(--dr-ink)" : "var(--dr-muted)",
                   fontWeight: active ? 600 : 500,
                 }}
               >
-                <span>{tab.label}</span>
-                <span
-                  className="dr-tabular ml-1.5 text-xs"
-                  style={{ color: active ? "var(--dr-forest)" : "var(--dr-muted)" }}
-                >
-                  {badgeCount}
-                </span>
+                {tab.label}
                 {active && (
                   <span
                     className="absolute inset-x-0 bottom-0 h-[2px] rounded-full"
@@ -203,7 +194,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
 
         <div className="relative w-full lg:max-w-xs">
           <label htmlFor="catalog-search" className="sr-only">
-            Cari modul, blok preklinik, atau stasiun OSCE
+            Cari materi
           </label>
           <Search
             aria-hidden="true"
@@ -215,8 +206,8 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Cari modul, EKG, anamnesis, lab…"
-            className="w-full rounded-xl border py-2.5 pl-10 pr-9 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
+            placeholder="Cari materi…"
+            className="w-full rounded-full border py-2 pl-10 pr-9 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
             style={{
               borderColor: "var(--dr-border)",
               backgroundColor: "var(--dr-surface)",
@@ -237,10 +228,10 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
         </div>
       </div>
 
-      {/* Cross-tab search helper */}
+      {/* Cross-tab search jump */}
       {q && (
         <div
-          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border px-4 py-2.5 text-xs"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-4 py-2.5 text-xs"
           style={{
             borderColor: "var(--dr-divider)",
             backgroundColor: "var(--dr-surface)",
@@ -253,13 +244,13 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
               <button
                 type="button"
                 onClick={() => setViewTab("all")}
-                className="dr-tabular rounded-full px-2.5 py-0.5 font-medium transition-opacity hover:opacity-80"
+                className="dr-tabular rounded-full px-2.5 py-0.5 font-medium"
                 style={{
                   backgroundColor: "var(--dr-surface-soft)",
                   color: "var(--dr-forest)",
                 }}
               >
-                {filteredSystems.length} Modul Aktif
+                {filteredSystems.length} Modul
               </button>
             )}
             {viewTab !== "osce" && filteredOsce.length > 0 && (
@@ -269,26 +260,26 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                   setViewTab("osce");
                   setMobileOsceOpen(false);
                 }}
-                className="dr-tabular rounded-full px-2.5 py-0.5 font-medium transition-opacity hover:opacity-80"
+                className="dr-tabular rounded-full px-2.5 py-0.5 font-medium"
                 style={{
                   backgroundColor: "var(--dr-surface-soft)",
                   color: "var(--dr-forest)",
                 }}
               >
-                {filteredOsce.length} Kategori OSCE
+                {filteredOsce.length} OSCE
               </button>
             )}
             {viewTab !== "preklinik" && preklinikMatchCount > 0 && (
               <button
                 type="button"
                 onClick={() => setViewTab("preklinik")}
-                className="dr-tabular rounded-full px-2.5 py-0.5 font-medium transition-opacity hover:opacity-80"
+                className="dr-tabular rounded-full px-2.5 py-0.5 font-medium"
                 style={{
                   backgroundColor: "var(--dr-surface-soft)",
                   color: "var(--dr-forest)",
                 }}
               >
-                {preklinikMatchCount} Blok Preklinik
+                {preklinikMatchCount} Preklinik
               </button>
             )}
           </div>
@@ -304,7 +295,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
       )}
 
       {/* ================================================================= */}
-      {/* TAB 1: MODUL AKTIF — Clustered Editorial Numbered Index           */}
+      {/* TAB 1: MODUL                                                      */}
       {/* ================================================================= */}
       {viewTab === "all" && (
         <div className="space-y-10">
@@ -313,7 +304,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
               <button
                 type="button"
                 onClick={() => setClusterFilter("all")}
-                className="dr-tabular shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
+                className="shrink-0 rounded-full border px-4 py-1.5 text-xs font-medium transition-colors"
                 style={{
                   borderColor:
                     clusterFilter === "all" ? "var(--dr-forest)" : "var(--dr-border)",
@@ -323,7 +314,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                     clusterFilter === "all" ? "var(--dr-on-primary)" : "var(--dr-muted)",
                 }}
               >
-                Semua ({systems.length})
+                Semua
               </button>
               {systemClusters.map((cl) => {
                 const active = clusterFilter === cl.id;
@@ -332,14 +323,14 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                     key={cl.id}
                     type="button"
                     onClick={() => setClusterFilter(cl.id)}
-                    className="dr-tabular shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
+                    className="shrink-0 rounded-full border px-4 py-1.5 text-xs font-medium transition-colors"
                     style={{
                       borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
                       backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
                       color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
                     }}
                   >
-                    {cl.label} ({cl.items.length})
+                    {cl.label}
                   </button>
                 );
               })}
@@ -349,9 +340,9 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
           {visibleClusters.length === 0 ? (
             <div className="flex flex-col items-center gap-3 py-16 text-center">
               <BrotyPortrait emotion="thinking" size={64} />
-              <p className="font-editorial text-2xl">Tidak ada modul yang cocok.</p>
+              <p className="font-editorial text-2xl">Tidak ditemukan.</p>
               <p className="max-w-sm text-sm" style={{ color: "var(--dr-muted)" }}>
-                Coba bersihkan kata kunci atau cek hasil pada tab OSCE &amp; Keterampilan.
+                Coba kata kunci lain atau bersihkan pencarian.
               </p>
               <button
                 type="button"
@@ -361,7 +352,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                 }}
                 className="dr-btn-secondary mt-2 rounded-full px-5 py-2 text-xs font-medium"
               >
-                Reset pencarian
+                Reset
               </button>
             </div>
           ) : (
@@ -369,24 +360,21 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
               {visibleClusters.map((cluster) => (
                 <section key={cluster.id} className="space-y-3">
                   <div
-                    className="flex flex-wrap items-baseline justify-between gap-2 border-b pb-2.5"
+                    className="flex flex-wrap items-baseline justify-between gap-2 border-b pb-3"
                     style={{ borderColor: "var(--dr-divider)" }}
                   >
                     <div>
                       <h2 className="font-editorial text-2xl tracking-tight">
                         {cluster.label}
                       </h2>
-                      <p className="text-xs sm:text-sm" style={{ color: "var(--dr-muted)" }}>
+                      <p className="mt-0.5 text-sm" style={{ color: "var(--dr-muted)" }}>
                         {cluster.description}
                       </p>
                     </div>
-                    <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
-                      {cluster.items.length} modul
-                    </span>
                   </div>
 
-                  <ol className="grid grid-cols-1 md:grid-cols-2 md:gap-x-12">
-                    {cluster.items.map((sys, idx) => (
+                  <ul className="grid grid-cols-1 md:grid-cols-2 md:gap-x-12">
+                    {cluster.items.map((sys) => (
                       <li
                         key={sys.slug}
                         className="border-b"
@@ -394,16 +382,9 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                       >
                         <Link
                           href={`/materi/${sys.slug}`}
-                          className="group -mx-3 flex items-start gap-4 rounded-xl px-3 py-5 transition-colors hover:bg-[var(--dr-surface-soft)]/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--dr-forest)]"
+                          className="group -mx-3 flex items-center justify-between gap-4 rounded-xl px-3 py-4 transition-colors hover:bg-[var(--dr-surface-soft)]/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--dr-forest)]"
                         >
-                          <span
-                            className="dr-tabular w-6 shrink-0 pt-1 text-xs font-semibold tracking-wider"
-                            style={{ color: "var(--dr-terracotta)" }}
-                          >
-                            {String(idx + 1).padStart(2, "0")}
-                          </span>
-
-                          <div className="min-w-0 flex-1 space-y-1">
+                          <div className="min-w-0 flex-1 space-y-0.5">
                             <div className="flex items-baseline justify-between gap-3">
                               <h3 className="font-editorial text-xl leading-snug tracking-tight transition-colors group-hover:text-[var(--dr-forest)]">
                                 {sys.name}
@@ -412,11 +393,11 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                                 className="dr-tabular shrink-0 text-xs"
                                 style={{ color: "var(--dr-muted)" }}
                               >
-                                {sys.lessonCount} materi
+                                {sys.lessonCount}
                               </span>
                             </div>
                             <p
-                              className="line-clamp-2 text-sm leading-relaxed"
+                              className="line-clamp-1 text-sm"
                               style={{ color: "var(--dr-muted)" }}
                             >
                               {sys.focusSummary}
@@ -425,13 +406,13 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
 
                           <ChevronRight
                             aria-hidden="true"
-                            className="mt-1.5 h-4 w-4 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+                            className="h-4 w-4 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
                             style={{ color: "var(--dr-muted)" }}
                           />
                         </Link>
                       </li>
                     ))}
-                  </ol>
+                  </ul>
                 </section>
               ))}
             </div>
@@ -440,96 +421,76 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
       )}
 
       {/* ================================================================= */}
-      {/* TAB 2: OSCE & KETERAMPILAN — Master–Detail (Zero Wall of Text)    */}
+      {/* TAB 2: OSCE — Apple-Clean Master–Detail (No Codes, No Numbers)    */}
       {/* ================================================================= */}
       {viewTab === "osce" && (
         <>
           {filteredOsce.length === 0 || !activeOsce ? (
             <div className="flex flex-col items-center gap-3 py-16 text-center">
               <BrotyPortrait emotion="thinking" size={64} />
-              <p className="font-editorial text-2xl">Tidak ada topik OSCE yang cocok.</p>
+              <p className="font-editorial text-2xl">Topik tidak ditemukan.</p>
               <button
                 type="button"
                 onClick={() => setQuery("")}
                 className="dr-btn-secondary mt-2 rounded-full px-5 py-2 text-xs font-medium"
               >
-                Bersihkan pencarian
+                Bersihkan
               </button>
             </div>
           ) : (
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
-              {/* MASTER LIST (Sidebar on Desktop, Full List on Mobile when closed) */}
+              {/* MASTER LIST */}
               <aside
-                aria-label="Daftar kategori OSCE"
+                aria-label="Kategori OSCE"
                 className={`lg:col-span-4 lg:block ${mobileOsceOpen ? "hidden" : "block"}`}
               >
-                <p className="mb-3 text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-                  Pilih 1 kategori untuk melihat daftar keterampilan ({filteredOsce.length})
-                </p>
-                <ul
-                  className="divide-y border-y"
-                  style={{ borderColor: "var(--dr-divider)" }}
-                >
-                  {filteredOsce.map((cat, idx) => {
+                <ul className="space-y-1">
+                  {filteredOsce.map((cat) => {
                     const isSelected = cat.id === activeOsce.id;
-                    const hasModule = Boolean(
-                      cat.systemSlug && activeSlugSet.has(cat.systemSlug)
-                    );
                     return (
-                      <li key={cat.id} style={{ borderColor: "var(--dr-divider)" }}>
+                      <li key={cat.id}>
                         <button
                           type="button"
                           onClick={() => selectOsceCategory(cat.id)}
                           aria-current={isSelected ? "true" : undefined}
-                          className="group flex w-full items-center justify-between gap-3 px-3 py-3.5 text-left transition-colors"
+                          className="group flex w-full items-center justify-between gap-3 rounded-xl px-3.5 py-3 text-left transition-colors"
                           style={{
                             backgroundColor: isSelected
                               ? "var(--dr-surface-soft)"
                               : "transparent",
                           }}
                         >
-                          <div className="flex min-w-0 items-baseline gap-3">
+                          <div className="min-w-0">
+                            <p
+                              className="truncate text-sm tracking-tight"
+                              style={{
+                                color: isSelected
+                                  ? "var(--dr-forest)"
+                                  : "var(--dr-ink)",
+                                fontWeight: isSelected ? 600 : 500,
+                              }}
+                            >
+                              {cat.cleanTitle}
+                            </p>
+                          </div>
+
+                          <div className="flex shrink-0 items-center gap-1.5">
                             <span
-                              className="dr-tabular w-5 shrink-0 text-[11px] font-semibold"
+                              className="dr-tabular text-xs"
+                              style={{ color: "var(--dr-muted)" }}
+                            >
+                              {cat.totalCount}
+                            </span>
+                            <ChevronRight
+                              aria-hidden="true"
+                              className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
                               style={{
                                 color: isSelected
                                   ? "var(--dr-forest)"
                                   : "var(--dr-muted)",
                               }}
-                            >
-                              {String(idx + 1).padStart(2, "0")}
-                            </span>
-                            <div className="min-w-0">
-                              <p
-                                className="truncate text-sm font-medium leading-snug"
-                                style={{
-                                  color: isSelected
-                                    ? "var(--dr-forest)"
-                                    : "var(--dr-ink)",
-                                  fontWeight: isSelected ? 600 : 500,
-                                }}
-                              >
-                                {cat.title}
-                              </p>
-                              <p
-                                className="dr-tabular mt-0.5 text-xs"
-                                style={{ color: "var(--dr-muted)" }}
-                              >
-                                {cat.totalCount} topik
-                                {hasModule ? " · Modul aktif" : ""}
-                              </p>
-                            </div>
+                            />
                           </div>
-
-                          <ChevronRight
-                            aria-hidden="true"
-                            className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5"
-                            style={{
-                              color: isSelected
-                                ? "var(--dr-forest)"
-                                : "var(--dr-muted)",
-                            }}
-                          />
                         </button>
                       </li>
                     );
@@ -537,15 +498,14 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                 </ul>
               </aside>
 
-              {/* DETAIL PANEL (Right column on Desktop, Focused View on Mobile) */}
+              {/* DETAIL PANEL */}
               <section
-                aria-label={`Detail ${activeOsce.title}`}
-                className={`space-y-6 lg:col-span-8 lg:block lg:border-l lg:pl-8 ${
+                aria-label={activeOsce.cleanTitle}
+                className={`space-y-6 lg:col-span-8 lg:block lg:border-l lg:pl-10 ${
                   mobileOsceOpen ? "block" : "hidden"
                 }`}
                 style={{ borderColor: "var(--dr-divider)" }}
               >
-                {/* Mobile back button */}
                 <button
                   type="button"
                   onClick={() => setMobileOsceOpen(false)}
@@ -553,45 +513,38 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                   style={{ color: "var(--dr-forest)" }}
                 >
                   <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Semua kategori OSCE</span>
+                  <span>OSCE</span>
                 </button>
 
-                {/* Focused Category Header + Top CTA */}
                 <header
-                  className="flex flex-col gap-4 border-b pb-5 sm:flex-row sm:items-start sm:justify-between"
+                  className="flex flex-col gap-4 border-b pb-6 sm:flex-row sm:items-end sm:justify-between"
                   style={{ borderColor: "var(--dr-divider)" }}
                 >
-                  <div className="space-y-1">
-                    <h2 className="font-editorial text-2xl leading-tight sm:text-3xl">
-                      {activeOsce.title}
+                  <div className="space-y-1.5">
+                    <h2 className="font-editorial text-3xl leading-tight tracking-tight">
+                      {activeOsce.cleanTitle}
                     </h2>
-                    <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
-                      {cleanOsceSubtitle(activeOsce.subtitle)}
-                    </p>
-                    <p
-                      className="dr-tabular pt-0.5 text-xs"
-                      style={{ color: "var(--dr-muted)" }}
-                    >
-                      {activeOsce.totalCount} topik keterampilan
+                    <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+                      {activeOsce.cleanSubtitle}
                     </p>
                   </div>
 
                   {activeOsce.systemSlug && activeSlugSet.has(activeOsce.systemSlug) && (
                     <Link
                       href={`/materi/${activeOsce.systemSlug}`}
-                      className="dr-btn-primary inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-xs font-semibold sm:text-sm"
+                      className="dr-btn-primary inline-flex shrink-0 items-center justify-center gap-1 rounded-full px-5 py-2 text-xs font-semibold sm:text-sm"
                       style={{
                         backgroundColor: "var(--dr-forest)",
                         color: "var(--dr-on-primary)",
                       }}
                     >
-                      <span>Buka modul terkait</span>
+                      <span>Buka modul</span>
                       <ChevronRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                   )}
                 </header>
 
-                {/* Subgroup Pills (when category has > 1 subgroup, e.g., Interpretasi Penunjang) */}
+                {/* Subgroup Pills */}
                 {activeOsce.filteredSubgroups.length > 1 && !q && (
                   <div className="flex flex-wrap gap-1.5">
                     {activeOsce.filteredSubgroups.map((sg, idx) => {
@@ -605,7 +558,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                           key={sg.title}
                           type="button"
                           onClick={() => setOsceSubgroupIdx(idx)}
-                          className="dr-tabular rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
+                          className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
                           style={{
                             borderColor: active
                               ? "var(--dr-forest)"
@@ -618,14 +571,14 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                               : "var(--dr-muted)",
                           }}
                         >
-                          {formatSubgroupLabel(sg.title)} ({sg.items.length})
+                          {formatSubgroupLabel(sg.title)}
                         </button>
                       );
                     })}
                     <button
                       type="button"
                       onClick={() => setOsceSubgroupIdx(-1)}
-                      className="dr-tabular rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
+                      className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
                       style={{
                         borderColor:
                           osceSubgroupIdx === -1
@@ -641,12 +594,12 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                             : "var(--dr-muted)",
                       }}
                     >
-                      Semua ({activeOsce.totalCount})
+                      Semua
                     </button>
                   </div>
                 )}
 
-                {/* Vertical Structured Rows (NO dot-separated wall of text) */}
+                {/* Clean Vertical List — No AN1/PE1/Numbers */}
                 {activeOsce.filteredSubgroups.length > 0 ? (
                   <div className="space-y-8">
                     {(q || osceSubgroupIdx === -1
@@ -660,21 +613,16 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                           ],
                         ]
                     ).map((sg) => (
-                      <div key={sg.title} className="space-y-3">
-                        <div className="flex items-baseline justify-between gap-2">
-                          <h3 className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--dr-ink)" }}>
-                            {cleanOsceSubtitle(sg.title)}
-                          </h3>
-                          <span
-                            className="dr-tabular text-xs"
-                            style={{ color: "var(--dr-muted)" }}
-                          >
-                            {sg.items.length} item
-                          </span>
-                        </div>
+                      <div key={sg.title} className="space-y-2.5">
+                        <h3
+                          className="text-xs font-semibold tracking-wide"
+                          style={{ color: "var(--dr-muted)" }}
+                        >
+                          {formatSubgroupLabel(sg.title)}
+                        </h3>
 
-                        <ol
-                          className="divide-y border-y"
+                        <ul
+                          className="divide-y border-t"
                           style={{ borderColor: "var(--dr-divider)" }}
                         >
                           {sg.items.map((rawItem, idx) => {
@@ -682,32 +630,17 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                             return (
                               <li
                                 key={`${sg.title}-${idx}`}
-                                className="flex items-baseline justify-between gap-4 py-3"
+                                className="flex items-baseline justify-between gap-4 py-3.5"
                                 style={{ borderColor: "var(--dr-divider)" }}
                               >
-                                <div className="flex min-w-0 items-baseline gap-3.5">
-                                  <span
-                                    className="dr-tabular w-14 shrink-0 text-xs font-semibold"
-                                    style={{
-                                      color: parsed.code
-                                        ? "var(--dr-forest)"
-                                        : "var(--dr-muted)",
-                                    }}
-                                  >
-                                    {parsed.code ?? String(idx + 1).padStart(2, "0")}
-                                  </span>
-                                  <span className="text-sm leading-relaxed sm:text-[15px]">
-                                    {parsed.title}
-                                  </span>
-                                </div>
+                                <span className="text-[15px] leading-relaxed">
+                                  {parsed.title}
+                                </span>
 
                                 {parsed.badge && (
                                   <span
-                                    className="shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-medium"
-                                    style={{
-                                      backgroundColor: "var(--dr-surface-soft)",
-                                      color: "var(--dr-terracotta)",
-                                    }}
+                                    className="shrink-0 text-xs"
+                                    style={{ color: "var(--dr-muted)" }}
                                   >
                                     {parsed.badge}
                                   </span>
@@ -715,13 +648,13 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                               </li>
                             );
                           })}
-                        </ol>
+                        </ul>
                       </div>
                     ))}
                   </div>
                 ) : (
-                  <ol
-                    className="divide-y border-y"
+                  <ul
+                    className="divide-y"
                     style={{ borderColor: "var(--dr-divider)" }}
                   >
                     {activeOsce.filteredItems.map((rawItem, idx) => {
@@ -729,32 +662,17 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                       return (
                         <li
                           key={`${activeOsce.id}-${idx}`}
-                          className="flex items-baseline justify-between gap-4 py-3"
+                          className="flex items-baseline justify-between gap-4 py-3.5"
                           style={{ borderColor: "var(--dr-divider)" }}
                         >
-                          <div className="flex min-w-0 items-baseline gap-3.5">
-                            <span
-                              className="dr-tabular w-14 shrink-0 text-xs font-semibold"
-                              style={{
-                                color: parsed.code
-                                  ? "var(--dr-forest)"
-                                  : "var(--dr-muted)",
-                              }}
-                            >
-                              {parsed.code ?? String(idx + 1).padStart(2, "0")}
-                            </span>
-                            <span className="text-sm leading-relaxed sm:text-[15px]">
-                              {parsed.title}
-                            </span>
-                          </div>
+                          <span className="text-[15px] leading-relaxed">
+                            {parsed.title}
+                          </span>
 
                           {parsed.badge && (
                             <span
-                              className="shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-medium"
-                              style={{
-                                backgroundColor: "var(--dr-surface-soft)",
-                                color: "var(--dr-terracotta)",
-                              }}
+                              className="shrink-0 text-xs"
+                              style={{ color: "var(--dr-muted)" }}
                             >
                               {parsed.badge}
                             </span>
@@ -762,7 +680,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                         </li>
                       );
                     })}
-                  </ol>
+                  </ul>
                 )}
               </section>
             </div>
@@ -771,7 +689,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
       )}
 
       {/* ================================================================= */}
-      {/* TAB 3: PETA PREKLINIK — Segmented Year Switcher                   */}
+      {/* TAB 3: PREKLINIK                                                  */}
       {/* ================================================================= */}
       {viewTab === "preklinik" && (
         <div className="space-y-8">
@@ -784,21 +702,21 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                     key={phase.year}
                     type="button"
                     onClick={() => setSelectedYear(phase.year)}
-                    className="dr-tabular shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
+                    className="shrink-0 rounded-full border px-4 py-1.5 text-xs font-medium transition-colors"
                     style={{
                       borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
                       backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
                       color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
                     }}
                   >
-                    {phase.year} ({phase.blocks.length})
+                    {phase.year}
                   </button>
                 );
               })}
               <button
                 type="button"
                 onClick={() => setSelectedYear("all")}
-                className="shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors"
+                className="shrink-0 rounded-full border px-4 py-1.5 text-xs font-medium transition-colors"
                 style={{
                   borderColor:
                     selectedYear === "all" ? "var(--dr-forest)" : "var(--dr-border)",
@@ -808,7 +726,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                     selectedYear === "all" ? "var(--dr-on-primary)" : "var(--dr-muted)",
                 }}
               >
-                Semua Tahun
+                Semua
               </button>
             </div>
           )}
@@ -816,13 +734,13 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
           {visiblePhases.length === 0 ? (
             <div className="flex flex-col items-center gap-3 py-16 text-center">
               <BrotyPortrait emotion="thinking" size={64} />
-              <p className="font-editorial text-2xl">Tidak ada blok preklinik yang cocok.</p>
+              <p className="font-editorial text-2xl">Blok tidak ditemukan.</p>
               <button
                 type="button"
                 onClick={() => setQuery("")}
                 className="dr-btn-secondary mt-2 rounded-full px-5 py-2 text-xs font-medium"
               >
-                Bersihkan pencarian
+                Bersihkan
               </button>
             </div>
           ) : (
@@ -830,52 +748,41 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
               {visiblePhases.map((phase) => (
                 <section key={phase.year} className="space-y-4">
                   <div
-                    className="flex flex-wrap items-baseline justify-between gap-2 border-b pb-3"
+                    className="space-y-1 border-b pb-3"
                     style={{ borderColor: "var(--dr-divider)" }}
                   >
-                    <div>
-                      <p className="dr-eyebrow">{phase.year}</p>
-                      <h2 className="font-editorial mt-0.5 text-2xl sm:text-3xl">
-                        {phase.title}
-                      </h2>
-                    </div>
-                    <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
-                      {phase.blocks.length} blok
-                    </span>
+                    <p className="dr-eyebrow">{phase.year}</p>
+                    <h2 className="font-editorial text-2xl sm:text-3xl">
+                      {phase.title}
+                    </h2>
+                    <p
+                      className="max-w-2xl text-sm leading-relaxed"
+                      style={{ color: "var(--dr-muted)" }}
+                    >
+                      {phase.summary}
+                    </p>
                   </div>
 
-                  <p className="max-w-2xl text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                    {phase.summary}
-                  </p>
-
-                  <ol className="divide-y border-b" style={{ borderColor: "var(--dr-divider)" }}>
-                    {phase.blocks.map((block, idx) => {
+                  <ul className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
+                    {phase.blocks.map((block) => {
                       const hasActive = Boolean(
                         block.systemSlug && activeSlugSet.has(block.systemSlug)
                       );
                       const rowContent = (
-                        <div className="flex items-start justify-between gap-4">
-                          <div className="flex min-w-0 items-baseline gap-4">
-                            <span
-                              className="dr-tabular w-6 shrink-0 text-xs font-medium"
+                        <div className="flex items-center justify-between gap-4">
+                          <div className="min-w-0 space-y-0.5">
+                            <h3 className="font-editorial text-lg leading-snug sm:text-xl">
+                              {block.name}
+                            </h3>
+                            <p
+                              className="text-xs leading-relaxed sm:text-sm"
                               style={{ color: "var(--dr-muted)" }}
                             >
-                              {String(idx + 1).padStart(2, "0")}
-                            </span>
-                            <div className="min-w-0 space-y-1">
-                              <h3 className="font-editorial text-lg leading-snug sm:text-xl">
-                                {block.name}
-                              </h3>
-                              <p
-                                className="text-xs leading-relaxed sm:text-sm"
-                                style={{ color: "var(--dr-muted)" }}
-                              >
-                                {block.description}
-                              </p>
-                            </div>
+                              {block.description}
+                            </p>
                           </div>
 
-                          <div className="flex shrink-0 items-center gap-1.5 pt-1 text-xs font-medium">
+                          <div className="flex shrink-0 items-center gap-1 text-xs font-medium">
                             {hasActive ? (
                               <>
                                 <span style={{ color: "var(--dr-forest)" }}>Buka</span>
@@ -886,7 +793,7 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                                 />
                               </>
                             ) : (
-                              <span style={{ color: "var(--dr-muted)" }}>Rencana</span>
+                              <span style={{ color: "var(--dr-muted)" }}>Segera</span>
                             )}
                           </div>
                         </div>
@@ -905,12 +812,12 @@ export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] 
                               {rowContent}
                             </Link>
                           ) : (
-                            <div className="py-4 opacity-70">{rowContent}</div>
+                            <div className="py-4 opacity-60">{rowContent}</div>
                           )}
                         </li>
                       );
                     })}
-                  </ol>
+                  </ul>
                 </section>
               ))}
             </div>

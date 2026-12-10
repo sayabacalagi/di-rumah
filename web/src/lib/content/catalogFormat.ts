@@ -1,96 +1,113 @@
 export interface ParsedOsceItem {
-  code: string | null;
   title: string;
   badge: string | null;
 }
 
-const KEEP_UPPER = new Set([
-  "OSCE",
-  "EKG",
-  "ECG",
-  "ANC",
-  "PICO",
-  "PRISMA",
-  "EBM",
-  "EBCR",
-  "CXR",
-  "GCS",
-  "BMI",
-  "TTV",
-  "ENT",
-  "LAB",
-  "AGD",
-  "ABG",
-  "TDM",
-  "PCR",
-  "TB",
-  "BTA",
-  "ZN",
-  "KOH",
-  "AMT",
-  "MMSE",
-  "GDS-15",
-  "ADL",
-  "MFS",
-  "CN",
-  "OBS",
-  "PD",
-  "NN",
-  "PSY",
-  "SKDI",
-  "ATLS",
-  "BLS",
-  "ACLS",
-  "IKM",
-  "SKN",
-  "X-RAY",
-  "P-DRUGS",
-  "I–IV",
-  "I–XII",
-]);
+const SUBGROUP_OVERRIDES: Record<string, string> = {
+  "SEBELUM PEMERIKSAAN FISIK": "Persiapan",
+  "PEMERIKSAAN FISIK SISTEMATIS (PE0–PE14)": "Pemeriksaan Sistematis",
+  "X-RAY (FOTO RONTGEN DADA)": "Foto Toraks",
+  "EKG / ECG": "EKG",
+  "LAB — HEMATOLOGI": "Hematologi",
+  "LAB — FAAL HATI": "Faal Hati",
+  "LAB — FAAL GINJAL": "Faal Ginjal",
+  "LAB — DARAH DIABETES & PROFIL PANKREAS": "Diabetes & Pankreas",
+  "LAB — PROFIL LIPID [PUASA 8–10 JAM]": "Profil Lipid",
+  "LAB — PROFIL JANTUNG": "Profil Jantung",
+  "LAB — ELEKTROLIT, AGD, PROSTAT, OSTEOPOROSIS, TDM & LAINNYA": "Elektrolit, AGD & Lainnya",
+  "LAB — MIKROBIOLOGI": "Mikrobiologi",
+  "PERSALINAN ([OBS])": "Persalinan",
+  "ANTENATAL CARE ([ANC])": "Antenatal Care",
+  "MATERI FARMAKOLOGI & PERESEPAN": "Farmakologi & Peresepan",
+  "GOLONGAN OBAT & SIMTOMATIK": "Golongan Obat",
+};
 
-function normalizeCapsWord(word: string): string {
-  const clean = word.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, "");
-  if (!clean) return word;
-  if (KEEP_UPPER.has(clean.toUpperCase())) return word.toUpperCase();
-  if (/^(AN|PE)\d+/i.test(clean)) return word.toUpperCase();
-  if (clean.length <= 2 && /^[A-Z]+$/.test(clean)) return word;
-  return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
-}
+export function getCleanOsceCopy(
+  title: string,
+  fallbackSubtitle: string
+): { title: string; subtitle: string } {
+  const t = title.toLowerCase();
 
-export function cleanOsceSubtitle(raw: string): string {
-  const stripped = raw.replace(/^\[OSCE\]\s*/i, "").trim();
-  const letters = stripped.replace(/[^A-Za-z]/g, "");
-  const upperRatio =
-    letters.length > 0
-      ? (stripped.replace(/[^A-Z]/g, "").length / letters.length)
-      : 0;
+  if (t.includes("anamnesis")) {
+    return {
+      title: "Anamnesis",
+      subtitle: "Wawancara klinis yang terarah dan menyeluruh.",
+    };
+  }
+  if (t.includes("pemeriksaan fisik")) {
+    return {
+      title: "Pemeriksaan Fisik",
+      subtitle: "Pemeriksaan sistematis dari kepala hingga kaki.",
+    };
+  }
+  if (t.includes("anak") || t.includes("pediatri")) {
+    return {
+      title: "Pediatri & Neonatal",
+      subtitle: "Evaluasi tumbuh kembang, imunisasi, dan bayi baru lahir.",
+    };
+  }
+  if (t.includes("psikiatri")) {
+    return {
+      title: "Psikiatri",
+      subtitle: "Pemeriksaan status mental dan fungsi kognitif.",
+    };
+  }
+  if (t.includes("penunjang")) {
+    return {
+      title: "Interpretasi Penunjang",
+      subtitle: "Foto toraks, EKG, dan panel laboratorium klinis.",
+    };
+  }
+  if (t.includes("persalinan") || t.includes("antenatal")) {
+    return {
+      title: "Obstetri & ANC",
+      subtitle: "Asuhan kehamilan dan pemantauan persalinan Kala I–IV.",
+    };
+  }
+  if (t.includes("farmakologi") || t.includes("medications")) {
+    return {
+      title: "Farmakologi & Resep",
+      subtitle: "Peresepan rasional, P-drugs, dan golongan obat.",
+    };
+  }
+  if (t.includes("muskuloskeletal")) {
+    return {
+      title: "Muskuloskeletal",
+      subtitle: "Pemeriksaan sendi, otot, dan saraf motorik.",
+    };
+  }
+  if (t.includes("geriatri")) {
+    return {
+      title: "Geriatri",
+      subtitle: "Asesmen fungsional, kognitif, dan risiko jatuh lansia.",
+    };
+  }
+  if (t.includes("saraf") || t.includes("neurologi")) {
+    return {
+      title: "Neurologi",
+      subtitle: "Saraf kranialis, refleks, sensorik, dan koordinasi.",
+    };
+  }
+  if (t.includes("evidence")) {
+    return {
+      title: "Evidence-Based Medicine",
+      subtitle: "PICO, pencarian literatur, PRISMA, dan telaah kritis.",
+    };
+  }
 
-  if (upperRatio < 0.7) return stripped;
-  return stripped
-    .split(/\s+/)
-    .map(normalizeCapsWord)
-    .join(" ");
+  const cleanSub = fallbackSubtitle.replace(/^\[OSCE\]\s*/i, "").trim();
+  return { title, subtitle: cleanSub };
 }
 
 export function formatSubgroupLabel(raw: string): string {
+  const key = raw.trim().toUpperCase();
+  if (SUBGROUP_OVERRIDES[key]) return SUBGROUP_OVERRIDES[key];
+
   let s = raw.trim();
   s = s.replace(/^LAB\s*[—–-]\s*/i, "");
   s = s.replace(/\s*\[PUASA[^\]]*\]/i, "");
   s = s.replace(/\s*\([^)]*\)\s*$/g, "").trim();
-
-  const letters = s.replace(/[^A-Za-z]/g, "");
-  const upperRatio =
-    letters.length > 0 ? s.replace(/[^A-Z]/g, "").length / letters.length : 0;
-
-  if (upperRatio >= 0.7) {
-    s = s
-      .split(/\s+/)
-      .map(normalizeCapsWord)
-      .join(" ");
-  }
-
-  return s.length > 34 ? `${s.slice(0, 33).trim()}…` : s;
+  return s.length > 32 ? `${s.slice(0, 31).trim()}…` : s;
 }
 
 export function parseOsceItem(raw: string): ParsedOsceItem {
@@ -103,27 +120,13 @@ export function parseOsceItem(raw: string): ParsedOsceItem {
     text = text.replace(fastingMatch[0], "").trim();
   }
 
-  // Format: [PD.AN] Anamnesis Anak | [OBS.1] Proses Persalinan | [CXR] Paru-paru
-  const bracketCode = text.match(/^\[([A-Za-z0-9._-]+)\]\s+(.+)$/);
-  if (bracketCode) {
-    return {
-      code: bracketCode[1],
-      title: bracketCode[2].trim(),
-      badge,
-    };
-  }
+  // Hapus prefix kode dalam kurung siku: [PD.AN], [OBS.1], [CXR], [PSY.1], dll.
+  text = text.replace(/^\[[A-Za-z0-9._-]+\]\s+/, "");
 
-  // Format: AN1, Informasi Awal | PE14-A, Genital... | PCD, Pemeriksaan Jantung
-  const commaCode = text.match(/^([A-Z]{2,4}\d*(?:-[A-Z0-9]+)?),\s+(.+)$/);
-  if (commaCode) {
-    return {
-      code: commaCode[1],
-      title: commaCode[2].trim(),
-      badge,
-    };
-  }
+  // Hapus prefix kode + koma: AN1, AN3-1, PE0, PE14-A, PCD, dll.
+  text = text.replace(/^[A-Z]{2,4}\d*(?:-[A-Z0-9]+)?,\s+/, "");
 
-  return { code: null, title: text, badge };
+  return { title: text.trim(), badge };
 }
 
 export interface SystemCluster<T extends { slug: string; name: string }> {
@@ -134,80 +137,21 @@ export interface SystemCluster<T extends { slug: string; name: string }> {
 }
 
 const ORGAN_KEYWORDS = [
-  "kardio",
-  "pulmo",
-  "respir",
-  "neuro",
-  "saraf",
-  "gastro",
-  "digest",
-  "hepato",
-  "nefro",
-  "ginjal",
-  "uro",
-  "endokrin",
-  "metab",
-  "hemato",
-  "imun",
-  "muskulo",
-  "intergumen",
-  "integumen",
-  "kulit",
-  "dermat",
-  "indera",
-  "mata",
-  "oftal",
-  "tht",
-  "reprod",
+  "kardio", "pulmo", "respir", "neuro", "saraf", "gastro", "digest", "hepato",
+  "nefro", "ginjal", "uro", "endokrin", "metab", "hemato", "imun", "muskulo",
+  "intergumen", "integumen", "kulit", "dermat", "indera", "mata", "oftal", "tht", "reprod",
 ];
 
 const CLINICAL_KEYWORDS = [
-  "bedah",
-  "obsgyn",
-  "obstet",
-  "ginek",
-  "pediatri",
-  "anak",
-  "psikiatri",
-  "jiwa",
-  "osce",
-  "anestesi",
-  "emergen",
-  "gawat",
-  "radiologi",
-  "geriatri",
-  "gizi",
-  "nutrisi",
-  "rehab",
-  "onkologi",
-  "infeksi",
-  "tropis",
+  "bedah", "obsgyn", "obstet", "ginek", "pediatri", "anak", "psikiatri", "jiwa",
+  "osce", "anestesi", "emergen", "gawat", "radiologi", "geriatri", "gizi",
+  "nutrisi", "rehab", "onkologi", "infeksi", "tropis",
 ];
 
 const BASIC_KEYWORDS = [
-  "farmako",
-  "bioetik",
-  "etik",
-  "forensik",
-  "ikm",
-  "skn",
-  "kesehatan",
-  "komunitas",
-  "epidemi",
-  "biostat",
-  "ebm",
-  "riset",
-  "metodologi",
-  "anatomi",
-  "fisiologi",
-  "biokimia",
-  "histologi",
-  "patologi",
-  "mikrobio",
-  "parasit",
-  "genetik",
-  "biologi",
-  "sel",
+  "farmako", "bioetik", "etik", "forensik", "ikm", "skn", "kesehatan", "komunitas",
+  "epidemi", "biostat", "ebm", "riset", "metodologi", "anatomi", "fisiologi",
+  "biokimia", "histologi", "patologi", "mikrobio", "parasit", "genetik", "biologi", "sel",
 ];
 
 export function clusterSystems<T extends { slug: string; name: string }>(
@@ -231,32 +175,30 @@ export function clusterSystems<T extends { slug: string; name: string }>(
     }
   }
 
-  const all: SystemCluster<T>[] = [
+  return [
     {
       id: "organ",
       label: "Sistem Organ",
-      description: "Fisiologi, patofisiologi, dan pendekatan klinis berbasis sistem organ.",
+      description: "Pendekatan klinis dan patofisiologi per sistem tubuh.",
       items: organ,
     },
     {
       id: "clinical",
-      label: "Klinis, Stase & OSCE",
-      description: "Keterampilan klinis, kegawatdaruratan, dan persiapan stase koas.",
+      label: "Klinis & Stase",
+      description: "Keterampilan klinis, kegawatdaruratan, dan persiapan koas.",
       items: clinical,
     },
     {
       id: "basic",
-      label: "Ilmu Dasar, Farmakologi & Komunitas",
-      description: "Fondasi biomedis, terapi rasional, bioetika, dan kesehatan masyarakat.",
+      label: "Ilmu Dasar & Komunitas",
+      description: "Fondasi biomedis, farmakologi, bioetika, dan kesehatan masyarakat.",
       items: basic,
     },
     {
       id: "other",
-      label: "Modul Lainnya",
-      description: "Topik pelengkap lintas blok dan persiapan ujian.",
+      label: "Lainnya",
+      description: "Materi pelengkap lintas blok.",
       items: other,
     },
-  ];
-
-  return all.filter((c) => c.items.length > 0);
+  ].filter((c) => c.items.length > 0);
 }
