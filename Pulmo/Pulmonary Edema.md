@@ -1,9 +1,9 @@
 # Pulmonary Edema
 
-**Pulmonary Edema** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Edema paru adalah penumpukan cairan abnormal di ruang interstisial dan alveolus paru yang mengganggu pertukaran gas, paling sering berupa edema paru kardiogenik (peningkatan tekanan hidrostatik kapiler paru akibat gagal jantung kiri/iskemia) atau non-kardiogenik (peningkatan permeabilitas kapiler/ARDS).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pulmonary Edema**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Edema paru adalah penumpukan cairan abnormal di ruang interstisial dan alveolus paru yang mengganggu pertukaran gas, paling sering berupa edema paru kardiogenik (peningkatan tekanan hidrostatik kapiler paru akibat gagal jantung kiri/iskemia) atau non-kardiogenik (peningkatan permeabilitas kapiler/ARDS).
+- **Evaluasi & diagnosis klinis:** Pasien umumnya datang dengan sesak napas berat mendadak, ortopnea, paroxysmal nocturnal dyspnea, batuk berdahak encer/merah muda berbusa, takipnea, ronki basah halus bilateral, dan hipoksemia; evaluasi EKG, foto toraks, biomarker jantung/natriuretik, dan ekokardiografi membantu mengidentifikasi penyebab.
+- **Tatalaksana, pemantauan & tanda bahaya:** Tangani sebagai kegawatdaruratan dengan posisi tegak, terapi oksigen/ventilasi non-invasif (NIV) atau intubasi bila gagal napas, diuretik loop IV (pada overload cairan kardiogenik), vasodilator/nitrat bila tekanan darah mendukung, serta koreksi penyebab dasar (seperti sindrom koroner akut atau aritmia).

@@ -1,9 +1,9 @@
 # Apendisitis Akut
 
-**Apendisitis Akut** merupakan topik materi kedokteran/kesehatan pada ranah **Bedah** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Apendisitis akut adalah peradangan akut pada apendiks vermiformis, umumnya dipicu obstruksi lumen (fekolit, hiperplasia limfoid, benda asing, atau tumor) yang meningkatkan tekanan intraluminal, mengganggu aliran limfa dan vena, lalu berlanjut ke iskemia, nekrosis/gangren, dan perforasi.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Apendisitis Akut**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Apendisitis akut adalah peradangan akut pada apendiks vermiformis, umumnya dipicu obstruksi lumen (fekolit, hiperplasia limfoid, benda asing, atau tumor) yang meningkatkan tekanan intraluminal, mengganggu aliran limfa dan vena, lalu berlanjut ke iskemia, nekrosis/gangren, dan perforasi.
+- **Evaluasi & diagnosis klinis:** Nyeri abdomen yang klasik dimulai di periumbilikus/epigastrium dan berpindah ke kuadran kanan bawah (titik McBurney), disertai mual/muntah, anoreksia, demam ringan, serta tanda rangsang peritoneum (nyeri tekan lepas/Blumberg, Rovsing sign, psoas sign, obturator sign); skor klinis (seperti Alvarado) dan USG abdomen/CT scan membantu evaluasi pada kasus meragukan.
+- **Tatalaksana, pemantauan & tanda bahaya:** Tatalaksana definitif utama adalah apendektomi (laparoskopik atau terbuka) disertai resusitasi cairan, koreksi elektrolit, analgesia adekuat, dan antibiotik perioperatif/terapeutik sesuai indikasi (terutama pada apendisitis komplikata/perforasi); waspadai tanda perforasi/peritonitis difus atau abses apendiks.

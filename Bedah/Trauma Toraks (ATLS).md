@@ -1,9 +1,9 @@
 # Trauma Toraks (ATLS)
 
-**Trauma Toraks (ATLS)** merupakan topik materi kedokteran/kesehatan pada ranah **Bedah** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Trauma toraks mencakup cedera tumpul maupun tajam pada dinding dada, pleura, paru, mediastinum, jantung, atau pembuluh darah besar yang dapat mengganggu ventilasi, oksigenasi, dan aliran balik vena/curah jantung.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Trauma Toraks (ATLS)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Trauma toraks mencakup cedera tumpul maupun tajam pada dinding dada, pleura, paru, mediastinum, jantung, atau pembuluh darah besar yang dapat mengganggu ventilasi, oksigenasi, dan aliran balik vena/curah jantung.
+- **Evaluasi & diagnosis klinis:** Dalam pendekatan ATLS, segera identifikasi dan tangani kondisi mengancam nyawa pada Primary Survey: obstruksi jalan napas, tension pneumothorax, open pneumothorax, massive hemothorax, flail chest/kontusio paru berat, dan tamponade jantung.
+- **Tatalaksana, pemantauan & tanda bahaya:** Lakukan oksigenasi/ventilasi, dekompresi atau pemasangan chest tube (WSD) sesuai indikasi, perikardiosentesis/tatalaksana tamponade, serta resusitasi cairan/darah terkontrol dan torakotomi bila memenuhi indikasi, sambil memantau ketat tanda syok obstruktif atau hipovolemik.

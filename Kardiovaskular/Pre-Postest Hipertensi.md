@@ -1,9 +1,9 @@
 # Pre-Postest Hipertensi
 
-**Pre-Postest Hipertensi** merupakan topik materi kedokteran/kesehatan pada ranah **Kardiovaskular** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Hipertensi adalah peningkatan tekanan darah persisten yang meningkatkan risiko penyakit kardiovaskular, serebrovaskular, dan ginjal; sebagian besar bersifat esensial/primer, sedangkan sebagian kecil sekunder akibat kelainan ginjal, endokrin, atau vaskular.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Hipertensi**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Hipertensi adalah peningkatan tekanan darah persisten yang meningkatkan risiko penyakit kardiovaskular, serebrovaskular, dan ginjal; sebagian besar bersifat esensial/primer, sedangkan sebagian kecil sekunder akibat kelainan ginjal, endokrin, atau vaskular.
+- **Evaluasi & diagnosis klinis:** Sering asimtomatik hingga terdeteksi saat skrining atau muncul komplikasi/krisis hipertensi; lakukan pengukuran tekanan darah yang terstandar dengan manset sesuai dan ulangi pada kunjungan terpisah, disertai evaluasi faktor risiko kardiovaskular, kerusakan organ target, dan tanda kegawatdaruratan hipertensi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Kombinasi modifikasi gaya hidup (diet sehat/rendah garam, aktivitas fisik teratur, penurunan berat badan, berhenti merokok, batasi alkohol) dan terapi antihipertensi yang sesuai profil pasien (misalnya ACEi/ARB, CCB, atau diuretik tiazid/mirip tiazid), dengan target tekanan darah dan pemantauan berkala.

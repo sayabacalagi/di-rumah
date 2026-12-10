@@ -1,9 +1,9 @@
 # Ileus Obstruktif & Paralitik
 
-**Ileus Obstruktif & Paralitik** merupakan topik materi kedokteran/kesehatan pada ranah **Bedah** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Ileus obstruktif terjadi akibat hambatan mekanis pasase isi usus (seperti adhesi pascaoperasi, hernia strangulata/inkarserata, volvulus, atau massa), sedangkan ileus paralitik/adinamik disebabkan gangguan motilitas usus tanpa sumbatan mekanis (sering pascaoperasi abdomen, gangguan elektrolit seperti hipokalemia, sepsis, atau obat).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ileus Obstruktif & Paralitik**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Ileus obstruktif terjadi akibat hambatan mekanis pasase isi usus (seperti adhesi pascaoperasi, hernia strangulata/inkarserata, volvulus, atau massa), sedangkan ileus paralitik/adinamik disebabkan gangguan motilitas usus tanpa sumbatan mekanis (sering pascaoperasi abdomen, gangguan elektrolit seperti hipokalemia, sepsis, atau obat).
+- **Evaluasi & diagnosis klinis:** Ileus obstruktif umumnya ditandai nyeri kolik abdomen, muntah (makin fekulen pada obstruksi distal), distensi abdomen, dan tidak ada flatus/BAB, dengan bising usus meningkat/metalik pada fase awal lalu menurun; ileus paralitik cenderung menampilkan distensi abdomen dan nyeri difus yang kurang kolik dengan bising usus menurun/menghilang; foto polos abdomen 3 posisi dan/atau CT scan membantu membedakan.
+- **Tatalaksana, pemantauan & tanda bahaya:** Stabilisasi awal meliputi puasa (NPO), dekompresi nasogastrik (NGT) bila muntah/distensi berat, resusitasi cairan intravena, dan koreksi elektrolit; tindakan bedah darurat diperlukan pada strangulasi, iskemia usus, perforasi, atau obstruksi mekanis yang tidak membaik.

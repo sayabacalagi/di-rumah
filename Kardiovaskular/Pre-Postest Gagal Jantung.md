@@ -1,9 +1,9 @@
 # Pre-Postest Gagal Jantung
 
-**Pre-Postest Gagal Jantung** merupakan topik materi kedokteran/kesehatan pada ranah **Kardiovaskular** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Gagal jantung adalah sindrom klinis akibat kelainan struktural dan/atau fungsional jantung yang menyebabkan peningkatan tekanan intrakardiak dan/atau ketidakmampuan memompa darah adekuat untuk kebutuhan metabolik jaringan saat istirahat maupun aktivitas.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Gagal Jantung**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Gagal jantung adalah sindrom klinis akibat kelainan struktural dan/atau fungsional jantung yang menyebabkan peningkatan tekanan intrakardiak dan/atau ketidakmampuan memompa darah adekuat untuk kebutuhan metabolik jaringan saat istirahat maupun aktivitas.
+- **Evaluasi & diagnosis klinis:** Gejala kongesti dan hipoperfusi meliputi sesak napas saat aktivitas, ortopnea, PND, edema tungkai, kelelahan, dan intoleransi latihan; periksa tanda vital, JVP, kardiomegali/ictus bergeser, suara jantung S3, ronki paru, dan asites/edema perifer, didukung ekokardiografi dan peptida natriuretik.
+- **Tatalaksana, pemantauan & tanda bahaya:** Penatalaksanaan mencakup diuretik untuk mengatasi kongesti cairan, terapi modifikasi penyakit/GDMT sesuai tipe gagal jantung (seperti ARNI/ACEi/ARB, beta-blocker, MRA, SGLT2i sesuai indikasi dan toleransi), pembatasan natrium/cairan sesuai anjuran, rehabilitasi jantung, serta pemantauan berat badan dan fungsi ginjal/elektrolit.
