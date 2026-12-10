@@ -1,9 +1,9 @@
 # Panic disorder
 
-**Panic disorder** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Gangguan panik ditandai serangan panik berulang dan tak terduga (lonjakan takut/ketidaknyamanan intens yang memuncak dalam hitungan menit) disertai kekhawatiran berlanjut akan serangan berikutnya atau perubahan perilaku maladaptif.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Panic disorder**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Gangguan panik ditandai serangan panik berulang dan tak terduga (lonjakan takut/ketidaknyamanan intens yang memuncak dalam hitungan menit) disertai kekhawatiran berlanjut akan serangan berikutnya atau perubahan perilaku maladaptif.
+- **Evaluasi & diagnosis klinis:** Kenali gejala serangan panik (palpitasi/jantung berdebar, berkeringat, gemetar, sesak napas/tercekik, nyeri/tidak nyaman di dada, mual/pusing, derealisasi/depersonalisasi, takut kehilangan kendali/gila atau takut mati) dan singkirkan kondisi medis akut (seperti sindrom koroner akut, aritmia, asma, atau hipertiroidisme) serta efek zat.
+- **Tatalaksana, pemantauan & tanda bahaya:** Berikan psikoedukasi bahwa serangan panik tidak mengancam nyawa secara langsung meski terasa sangat menakutkan, tawarkan CBT dan/atau antidepresan (SSRI/SNRI) sesuai pedoman, serta pantau kepatuhan dan perbaikan gejala.

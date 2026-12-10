@@ -1,9 +1,9 @@
 # Renal calculi Nephrolithiasis
 
-**Renal calculi Nephrolithiasis** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Nefrolitiasis/batu saluran kemih terbentuk akibat supersaturasi zat pembentuk kristal (seperti kalsium oksalat/fosfat, asam urat, struvit, atau sistin) dan penurunan inhibitor kristalisasi dalam urin.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Renal calculi Nephrolithiasis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Nefrolitiasis/batu saluran kemih terbentuk akibat supersaturasi zat pembentuk kristal (seperti kalsium oksalat/fosfat, asam urat, struvit, atau sistin) dan penurunan inhibitor kristalisasi dalam urin.
+- **Evaluasi & diagnosis klinis:** Sering bermanifestasi sebagai nyeri kolik ginjal/pinggang hebat yang dapat menjalar ke lipat paha/genitalia, hematuria (makroskopik atau mikroskopik), mual/muntah, atau gejala infeksi saluran kemih; evaluasi urinalisis, fungsi ginjal, dan pencitraan (USG/CT non-kontras).
+- **Tatalaksana, pemantauan & tanda bahaya:** Atasi nyeri akut dengan analgesik/NSAID sesuai kontraindikasi, jaga hidrasi cukup, saring urin bila memungkinkan, lakukan dekompresi/rujukan urologi segera bila disertai infeksi/urosepsis, obstruksi total, atau gangguan ginjal berat, dan cegah kekambuhan sesuai analisis batu/risiko metabolik.

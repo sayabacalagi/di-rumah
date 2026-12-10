@@ -1,9 +1,9 @@
 # Osteoarthritis (OA)
 
-**Osteoarthritis (OA)** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Osteoartritis (OA) adalah kelainan sendi kronik yang ditandai degradasi kartilago artikular, remodeling tulang subkondral, pembentukan osteofit, dan peradangan sinovial ringan, paling sering mengenai lutut, panggul, tangan, dan tulang belakang.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Osteoarthritis (OA)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Osteoartritis (OA) adalah kelainan sendi kronik yang ditandai degradasi kartilago artikular, remodeling tulang subkondral, pembentukan osteofit, dan peradangan sinovial ringan, paling sering mengenai lutut, panggul, tangan, dan tulang belakang.
+- **Evaluasi & diagnosis klinis:** Evaluasi nyeri sendi yang memburuk saat beraktivitas dan membaik dengan istirahat, kaku sendi pagi singkat (< 30 menit), krepitasi, atau pembesaran tulang, serta bedakan dari artritis inflamasi (seperti rheumatoid arthritis atau gout) menggunakan pemeriksaan klinis dan penunjang sesuai indikasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Utamakan edukasi pasien, latihan penguatan otot dan mobilitas sendi, penurunan berat badan bila berlebih, serta terapi analgesik/NSAID topikal atau oral yang disesuaikan komorbid GI/ginjal/kardiovaskular, dengan rujukan ortopedi bila gejala berat/refrakter.

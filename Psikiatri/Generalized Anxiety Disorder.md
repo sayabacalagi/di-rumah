@@ -1,9 +1,9 @@
 # Generalized Anxiety Disorder
 
-**Generalized Anxiety Disorder** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Gangguan cemas menyeluruh (Generalized Anxiety Disorder / GAD) ditandai kecemasan dan kekhawatiran berlebihan yang sulit dikendalikan mengenai berbagai aktivitas atau peristiwa sehari-hari selama sebagian besar hari dalam minimal 6 bulan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Generalized Anxiety Disorder**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Gangguan cemas menyeluruh (Generalized Anxiety Disorder / GAD) ditandai kecemasan dan kekhawatiran berlebihan yang sulit dikendalikan mengenai berbagai aktivitas atau peristiwa sehari-hari selama sebagian besar hari dalam minimal 6 bulan.
+- **Evaluasi & diagnosis klinis:** Nilai pola kekhawatiran kronik bersama gejala somatik/otonom seperti gelisah, mudah lelah, sulit berkonsentrasi, mudah tersinggung, ketegangan otot, dan gangguan tidur, sambil menyingkirkan gangguan cemas lain, depresi, penggunaan zat/kafein, atau kondisi medis (seperti hipertiroidisme atau aritmia).
+- **Tatalaksana, pemantauan & tanda bahaya:** Kombinasikan psikoterapi (terutama Cognitive Behavioral Therapy / CBT) dan/atau farmakoterapi lini pertama (seperti SSRI atau SNRI sesuai profil pasien), edukasi teknik relaksasi dan manajemen stres, serta pantau respons terapi dan efek samping.

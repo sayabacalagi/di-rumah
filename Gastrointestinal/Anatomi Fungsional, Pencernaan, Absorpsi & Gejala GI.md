@@ -1,9 +1,9 @@
 # Anatomi Fungsional, Pencernaan, Absorpsi & Gejala GI
 
-**Anatomi Fungsional, Pencernaan, Absorpsi & Gejala GI** merupakan topik materi kedokteran/kesehatan pada ranah **Gastrointestinal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Saluran cerna bekerja terintegrasi melalui motilitas, sekresi pencernaan, pencernaan enzimatik/empedu, serta absorpsi air, elektrolit, dan makronutrien, sementara gangguan pada jalur ini menimbulkan gejala seperti disfagia, nyeri abdomen, mual/muntah, diare, konstipasi, atau perdarahan GI.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi Fungsional, Pencernaan, Absorpsi & Gejala GI**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Saluran cerna bekerja terintegrasi melalui motilitas, sekresi pencernaan, pencernaan enzimatik/empedu, serta absorpsi air, elektrolit, dan makronutrien, sementara gangguan pada jalur ini menimbulkan gejala seperti disfagia, nyeri abdomen, mual/muntah, diare, konstipasi, atau perdarahan GI.
+- **Evaluasi & diagnosis klinis:** Hubungkan lokasi dan karakter gejala dengan segmen saluran cerna yang terlibat (esofagus, gaster, usus halus, kolon, atau hepatobilier-pankreas), perhatikan tanda bahaya (disfagia progresif, perdarahan saluran cerna, penurunan berat badan tanpa sebab, anemia, atau nyeri tekan/defans abdomen), dan pilih penunjang yang sesuai.
+- **Tatalaksana, pemantauan & tanda bahaya:** Stabilisasi hidrasi dan nutrisi, hindari obat/pemicu yang memperburuk mukosa atau motilitas, serta lakukan rujukan atau tindakan segera bila dicurigai perdarahan aktif, obstruksi, perforasi, iskemia mesenterika, atau infeksi berat.

@@ -1,9 +1,9 @@
 # Bacterial Pneumonia
 
-**Bacterial Pneumonia** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Pneumonia bakterialis adalah infeksi akut parenkim paru yang disebabkan bakteri patogen yang mencapai alveoli dan memicu eksudasi cairan serta sel inflamasi yang mengganggu pertukaran gas.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Bacterial Pneumonia**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Pneumonia bakterialis adalah infeksi akut parenkim paru yang disebabkan bakteri patogen yang mencapai alveoli dan memicu eksudasi cairan serta sel inflamasi yang mengganggu pertukaran gas.
+- **Evaluasi & diagnosis klinis:** Evaluasi batuk, demam/menggigil, sesak napas, atau nyeri dada pleuritik bersama pemeriksaan fisik paru (ronki basah, pekak perkusi, atau peningkatan fremitus/egofoni), saturasi oksigen, foto toraks, dan penilaian derajat keparahan serta tanda sepsis.
+- **Tatalaksana, pemantauan & tanda bahaya:** Mulai antibiotik empiris yang sesuai pedoman dan profil risiko pasien sedini mungkin, dukung oksigenasi/cairan/nutrisi, pantau respons klinis dalam 48–72 jam, dan rujuk atau rawat inap bila memenuhi kriteria berat atau komplikasi.
