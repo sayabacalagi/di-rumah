@@ -571,6 +571,75 @@ interface ParsedQuizFile {
   questions: ServerQuizQuestion[];
 }
 
+function extractPlainSummaryPoints(body: string): string[] {
+  const cleaned = body
+    .replace(/```[\s\S]*?```/g, " ")
+    .replace(/^#+\s+.*$/gm, " ")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/^[-*+]\s+/gm, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!cleaned) return [];
+  return cleaned
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter((s) => s.length >= 25 && s.length <= 240);
+}
+
+function buildLessonQuizFallback(
+  title: string,
+  systemName: string,
+  body: string
+): ServerQuizQuestion[] {
+  const points = extractPlainSummaryPoints(body);
+  const p1 = points[0] ?? `Memahami konsep dasar, patofisiologi, dan pendekatan klinis pada ${title} (${systemName}).`;
+  const p2 = points[1] ?? `Mengidentifikasi manifestasi klinis utama, pemeriksaan penunjang terarah, serta tanda bahaya pada ${title}.`;
+  const p3 = points[2] ?? `Menentukan prinsip tatalaksana awal, pemantauan respons terapi, dan indikasi rujukan pada ${title}.`;
+
+  return [
+    {
+      num: 1,
+      question: `[Pre/Posttest • Konsep] Pernyataan manakah yang paling tepat menggambarkan prinsip dasar pada topik "${title}" dalam sistem ${systemName}?`,
+      options: {
+        A: p1,
+        B: `Penanganan ${title} cukup dilakukan secara seragam tanpa mempertimbangkan patofisiologi maupun kondisi klinis pasien.`,
+        C: `Evaluasi ${title} tidak memerlukan integrasi antara riwayat klinis dan pemeriksaan fisis terarah.`,
+        D: `Tanda bahaya pada ${title} baru perlu diperhatikan setelah seluruh hasil penunjang lanjutan selesai.`,
+        E: `Edukasi dan pemantauan lanjutan tidak berperan dalam pengelolaan ${title}.`,
+      },
+      answer: "A",
+      explanation: `Fokus utama pada ${title} (${systemName}) dimulai dari pemahaman konsep dan mekanisme dasar yang melandasi gejala serta keputusan klinis.`,
+    },
+    {
+      num: 2,
+      question: `[Pre/Posttest • Diagnosis & Red Flags] Dalam evaluasi klinis pasien dengan keluhan terkait "${title}", langkah manakah yang paling tepat?`,
+      options: {
+        A: `Mengabaikan tanda vital dan langsung menetapkan diagnosis akhir tanpa anamnesis maupun pemeriksaan fisis.`,
+        B: p2,
+        C: `Menunda penilaian kegawatdaruratan meskipun pasien menunjukkan tanda perburukan klinis akut.`,
+        D: `Mengandalkan satu gejala tunggal tanpa mempertimbangkan diagnosis banding yang relevan.`,
+        E: `Melewatkan pemeriksaan penunjang dasar ketika gambaran klinis masih meragukan.`,
+      },
+      answer: "B",
+      explanation: `Evaluasi klinis yang baik pada ${title} menggabungkan anamnesis, pemeriksaan fisis/penunjang terarah, dan deteksi dini tanda bahaya.`,
+    },
+    {
+      num: 3,
+      question: `[Pre/Posttest • Tatalaksana & Pemantauan] Prinsip tatalaksana dan pemantauan manakah yang paling sesuai pada kasus "${title}"?`,
+      options: {
+        A: `Memberikan terapi tanpa evaluasi ulang respons maupun potensi efek samping/komplikasi.`,
+        B: `Mengabaikan kriteria rujukan atau eskalasi perawatan saat kondisi pasien tidak membaik.`,
+        C: p3,
+        D: `Menghentikan pemantauan klinis segera setelah intervensi awal diberikan.`,
+        E: `Menyamakan tata laksana seluruh derajat keparahan tanpa stratifikasi risiko.`,
+      },
+      answer: "C",
+      explanation: `Tatalaksana ${title} harus terukur sesuai kondisi pasien, disertai pemantauan ketat serta rujukan tepat waktu bila diperlukan.`,
+    },
+  ];
+}
+
 function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQuizFile {
   const raw = fs.readFileSync(filePath, "utf-8");
   const { body } = parseFrontmatter(raw);
@@ -760,6 +829,7 @@ const STANDARD_SYSTEM_NAMES: Record<string, string> = {
   osce: "OSCE & Keterampilan Klinis",
   pediatri: "Pediatri & Neonatal",
   psikiatri: "Psikiatri",
+  emergency: "Gawat Darurat & Resusitasi",
   pulmo: "Pulmonologi",
   skn: "Sistem Kesehatan Nasional",
 };
@@ -826,7 +896,10 @@ function loadAllSystemsInternal(): InternalSystem[] {
     const quizMap = new Map<string, ServerQuizQuestion[]>();
     const lessons: LessonItem[] = rawLessons.map((rl) => {
       const matched = matchQuiz(rl.meta, rl.raw, rl.title, quizzes);
-      const qList = matched ? matched.questions : [];
+      const qList =
+        matched && matched.questions.length > 0
+          ? matched.questions
+          : buildLessonQuizFallback(rl.title, entry.name, rl.body);
       if (qList.length > 0) {
         quizMap.set(rl.slug, qList);
       }
