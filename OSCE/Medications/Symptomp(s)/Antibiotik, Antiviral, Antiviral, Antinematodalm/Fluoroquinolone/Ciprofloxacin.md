@@ -1,26 +1,9 @@
 # Ciprofloxacin
 
-Created: February 11, 2025 3:22 AM
-Backlinks: Diarrhea ( 
-Category: Quinolone
-Theurapeutic: Antibiotic
+**Ciprofloxacin** adalah Antibiotik bakterisidal golongan fluorokuinolon yang menghambat DNA girase dan topoisomerase IV bakteri.
 
-| **Condition** | **Dosage for Adults** | **Duration** |
-| --- | --- | --- |
-| Respiratory and skin infections | 500-750 mg, twice daily | 7-14 days |
-| Severe otitis externa | 750 mg, twice daily | 7-14 days (up to 3 months) |
-| Typhoid fever | 500 mg, twice daily | 7 days |
-| Prostatitis | 500-750 mg, twice daily | 2-4 weeks (acute), 4-6 weeks (chronic) |
-| Kidney infection | 500-750 mg, twice daily | 10-21 days |
-| Cystitis (mild) | 250-500 mg, twice daily | 3 days |
-| Cystitis (severe) | 500 mg, twice daily | 7-14 days |
-| Bone and joint infections | 500-750 mg, twice daily | Up to 3 months |
-| Pelvic inflammation, orchitis, epididymitis | 500-750 mg, twice daily | At least 14 days |
-| Bacterial diarrhea | 500 mg, twice daily | 1-5 days |
-| Abdominal cavity infections | 500-750 mg, twice daily | 5-14 days |
-| Meningitis prevention | 500 mg, single dose | One-time |
-| Gonorrhea-induced urethritis or cervicitis | 500 mg, single dose | One-time |
-| Anthrax | 500 mg, twice daily | 60 days |
-| Plague | 500-750 mg, twice daily | 14 days |
+## Poin Klinis & OSCE
 
-This table provides a summary of the dosage information for Ciprofloxacin tablets for various conditions, as mentioned in the context.
+- **Indikasi & pertimbangan klinis:** Infeksi bakteri Gram-negatif dan patogen rentan tertentu (seperti ISK atau infeksi gastrointestinal/sistemik tertentu) sesuai pedoman dan sensitivitas.
+- **Efek samping, kontraindikasi & pemantauan:** Keluhan GI, sakit kepala/pusing, fotosensitivitas, serta peringatan risiko tendinopati/ruptur tendon, neuropati perifer, efek SSP, atau perpanjangan QT; sesuaikan pada gangguan ginjal.
+- **Edukasi pasien:** Beri jarak waktu dari antasida (Al/Mg), suplemen besi/zink/kalsium, atau produk susu sesuai anjuran, hindari paparan matahari berlebihan, dan segera periksa jika timbul nyeri/bengkak tendon atau kesemutan.

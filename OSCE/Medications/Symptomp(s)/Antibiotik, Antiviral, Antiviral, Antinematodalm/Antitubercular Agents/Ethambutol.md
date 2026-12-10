@@ -1,8 +1,9 @@
 # Ethambutol
 
--: Menyebabkan retinopathy
+**Ethambutol** adalah Agen antituberkulosis lini pertama yang menghambat sintesis dinding sel mikobakteri (arabinosil transferase).
 
-| Kelompok | Dosis Utama | Dosis Alternatif atau Pencegahan |
-| --- | --- | --- |
-| **Dewasa** | 15 mg/kg berat badan (BB) 1 kali sehari selama 2 bulan | 30 mg/kgBB, 3 kali per minggu selama 2 bulan |
-| **Anak-anak** | 20 mg/kgBB 1 kali sehari selama 2 bulan | 15-25 mg/kgBB 1 kali sehari untuk pencegahan tuberkulosis, dikombinasikan dengan levofloxacin, selama 6 bulan |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Komponen regimen kombinasi tuberkulosis (TB) aktif sesuai pedoman nasional; dosis disesuaikan berat badan.
+- **Efek samping, kontraindikasi & pemantauan:** Neuritis optik (penurunan ketajaman penglihatan atau gangguan persepsi warna merah-hijau, bersifat dose-dependent dan reversibel bila segera dihentikan); sesuaikan pada gangguan ginjal.
+- **Edukasi pasien:** Minum rutin setiap hari sesuai panduan OAT, periksakan ketajaman penglihatan/warna sejak awal dan segera lapor bila pandangan kabur atau warna tampak berubah.

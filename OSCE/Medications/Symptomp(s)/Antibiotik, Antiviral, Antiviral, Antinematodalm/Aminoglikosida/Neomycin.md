@@ -1,11 +1,9 @@
 # Neomycin
 
-+: Tp, TTs
+**Neomycin** adalah Antibiotik aminoglikosida yang mengikat subunit ribosom 30S bakteri dan menghambat sintesis protein.
 
-| **Kondisi** | **Cara Penggunaan** | **Frekuensi** |
-| --- | --- | --- |
-| Infeksi kulit | Oleskan salep, krim, atau gel secukupnya pada area yang terinfeksi | 1-3 kali sehari |
-| Infeksi mata | Teteskan obat yang mengandung neomycin 1-2 tetes pada mata yang terinfeksi | 6 kali sehari |
-| Otitis eksterna | Teteskan obat yang mengandung neomycin pada telinga yang sudah dibersihkan dan dikeringkan | 3-4 kali sehari |
+## Poin Klinis & OSCE
 
-Catatan: Untuk otitis eksterna, jika gejala tidak membaik setelah 7 hari pengobatan, disarankan untuk segera menemui dokter.
+- **Indikasi & pertimbangan klinis:** Indikasi topikal/lokal atau persiapan usus tertentu sesuai pedoman; absorpsi sistemik melalui saluran cerna/kulit normal sangat terbatas.
+- **Efek samping, kontraindikasi & pemantauan:** Waspadai nefrotoksisitas dan ototoksisitas bila terjadi absorpsi berlebih (misalnya luka terbuka luas/inflamasi berat atau gangguan ginjal) serta dermatitis kontak alergi.
+- **Edukasi pasien:** Gunakan hanya sesuai rute dan area/durasi yang dianjurkan, hindari pemakaian jangka panjang tanpa pengawasan, dan laporkan tanda iritasi berat atau gangguan pendengaran.

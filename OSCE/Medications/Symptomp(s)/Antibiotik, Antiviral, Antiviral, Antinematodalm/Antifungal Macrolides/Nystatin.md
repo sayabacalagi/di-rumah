@@ -1,12 +1,9 @@
 # Nystatin
 
-Backlinks: Candidiasis ( 
-Category: Polyene
-Theurapeutic: Antifungal
+**Nystatin** adalah Antijamur golongan poliena yang mengikat ergosterol membran jamur dengan absorpsi sistemik minimal sehingga bekerja lokal.
 
-| Condition | Group | Dosage |
-| --- | --- | --- |
-| Oral candidiasis | Adults | 1-2 tab four times daily, usually for 7 days, and continued for 48 hours after lesions have resolved |
-|  | Children | 1 ml four times daily, usually for 7 days, and continued for 48 hours after lesions have resolved |
-| Oesophageal and intestinal candidiasis | Adults | 1-2 tab four times daily, or suspension 5 ml four times daily, usually for 7 days, and continued for 48 hours after lesions have resolved |
-|  | Children | 1 ml four times daily, usually for 7 days, and continued for 48 hours after lesions have resolved |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Kandidiasis mukokutan lokal seperti kandidiasis orofaringeal (suspensi oral/kumur-telan sesuai petunjuk) atau kandidiasis kulit/lipatan (topikal).
+- **Efek samping, kontraindikasi & pemantauan:** Umumnya ditoleransi baik; dapat menimbulkan iritasi lokal ringan, mual, atau gangguan pencernaan ringan pada sediaan oral.
+- **Edukasi pasien:** Kocok suspensi sebelum dipakai, ikuti cara pemakaian (kumur/telan atau oles tipis merata) sesuai sediaan, dan selesaikan durasi terapi meski gejala mulai membaik.

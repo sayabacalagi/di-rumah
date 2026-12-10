@@ -1,14 +1,9 @@
 # Isoniazid (INH)
 
--: Mual, muntah, dan kencing merah
+**Isoniazid (INH)** adalah Agen antituberkulosis bakterisidal lini pertama yang menghambat sintesis asam mikolat pada dinding sel Mycobacterium tuberculosis.
 
-| Kondisi | Usia | Dosis | Frekuensi | Lama Pengobatan |
-| --- | --- | --- | --- | --- |
-| TBC aktif dan TB ekstra paru | Dewasa | 5 mg/kgBB hingga maksimal 300 mg | 1 kali sehari, dosis tunggal atau dosis terbagi | - |
-| TBC aktif dan TB ekstra paru | Dewasa | 10 mg/kgBB hingga maksimal 900 mg | 3 kali seminggu | - |
-| TBC aktif dan TB ekstra paru | Anak-anak | 10–15 mg/kgBB hingga maksimal 300 mg | 1 kali sehari, dosis tunggal atau dosis terbagi | - |
-| TB laten | Dewasa | 300 mg | 1 kali sehari | 6 bulan |
-| TB laten | Dewasa | 5 mg/kgBB hingga maksimal 300 mg | 1 kali sehari | 6–9 bulan |
-| TB laten | Dewasa | 15 mg/kgBB hingga maksimal 900 mg | 2 kali seminggu | 6–9 bulan |
-| TB laten | Anak-anak | 10 mg/kgBB hingga maksimal 300 mg | 1 kali sehari | 6–9 bulan |
-| TB laten | Anak-anak | 20–40 mg/kgBB hingga maksimal 900 mg | 2 kali seminggu | 6–9 bulan |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Komponen utama regimen terapi TB aktif maupun terapi pencegahan tuberkulosis (TPT) sesuai pedoman klinis.
+- **Efek samping, kontraindikasi & pemantauan:** Hepatotoksisitas (peningkatan enzim hati/ikterus) dan neuropati perifer (terutama pada risiko defisiensi piridoksin/vitamin B6); perhatikan interaksi metabolisme obat.
+- **Edukasi pasien:** Patuhi jadwal minum obat setiap hari, hindari alkohol berlebih, dan segera periksakan diri bila muncul mual muntah menetap, nyeri perut kanan atas, urin gelap, mata/kulit kuning, atau kesemutan/baal.

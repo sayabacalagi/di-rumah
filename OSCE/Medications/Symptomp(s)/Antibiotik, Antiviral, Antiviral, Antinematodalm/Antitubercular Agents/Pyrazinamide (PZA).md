@@ -1,13 +1,9 @@
 # Pyrazinamide (PZA)
 
--: Bikin pegal, menaikan asam urat
+**Pyrazinamide (PZA)** adalah Agen antituberkulosis lini pertama (prodrug yang diaktifkan menjadi asam pirazinoat) yang aktif terhadap basil TB dalam suasana asam.
 
-| **Kategori** | **Dosis** |
-| --- | --- |
-| Dewasa dengan berat badan <33 kg | 750 mg per hari |
-| Dewasa dengan berat badan 33–50 kg | 500 mg |
-| Dewasa dengan berat badan >50–70 kg | 2.000 mg |
-| Dewasa dengan berat badan >70 kg | 2.000 mg |
-| Anak-anak | 35 mg/kgBB per hari |
+## Poin Klinis & OSCE
 
-Penggunaan pyrazinamide pada pengobatan tuberkulosis umumnya membutuhkan waktu minimal 2 bulan. Sementara untuk tuberkulosis resisten obat, dibutuhkan waktu setidaknya 4 bulan.
+- **Indikasi & pertimbangan klinis:** Komponen fase intensif regimen terapi TB aktif sesuai pedoman klinis (umumnya tidak digunakan untuk TPT rutin).
+- **Efek samping, kontraindikasi & pemantauan:** Hepatotoksisitas dan hiperurisemia (dapat memicu artralgia/serangan gout); sesuaikan/pantau pada gangguan fungsi hati atau asam urat tinggi.
+- **Edukasi pasien:** Minum sesuai anjuran regimen OAT, jaga hidrasi cukup, dan laporkan segera tanda gangguan hati (mual berat, ikterus, urin gelap) atau nyeri sendi mendadak.

@@ -1,55 +1,9 @@
 # TB preventive treatment
 
-TB infection, also known as latent TB infection (LTBI), is caused by the bacterium *Mycobacterium tuberculosis*. If left untreated, TB infection can progress into active TB disease, the contagious form that makes people sick and can be transmitted from one person to another.
+**TB preventive treatment** adalah Pemberian regimen obat antituberkulosis pada individu berisiko tinggi terinfeksi/sakit TB setelah TB aktif disingkirkan.
 
-**TB Preventive Treatment (TPT):**
+## Poin Klinis & OSCE
 
-- **Purpose:** TPT aims to prevent TB infection from developing into active TB disease, thereby protecting individuals and communities.
-- **Regimens:** Several TPT regimens are recommended by the World Health Organization (WHO):
-    - **3HP:** 12 weeks of [Isoniazid (INH)](Isoniazid%20(INH) and Rifapentine taken once a week.
-    - **1HP:** One month of [Isoniazid (INH)](Isoniazid%20(INH) and Rifapentine taken once a day.
-    - **3HR:** Three months of [Isoniazid (INH)](Isoniazid%20(INH) and [Rifampicin (**Rifampin)**](Rifampicin%20(Rifampin) taken once a day.
-    - **4R:** Four months of daily [Rifampicin (**Rifampin)**](Rifampicin%20(Rifampin).
-    - **IPT:** [Isoniazid (INH)](Isoniazid%20(INH) taken daily for six, nine, 12, or up to 36 months.
-
-**Explanation of TB Preventive Treatment Regimens Classification:**
-
-**H indicating to [Isoniazid (INH)](Isoniazid%20(INH)**:
-
-- *Isoniazid (INH)* is an antibiotic used to prevent and treat tuberculosis. It is often used in various TPT regimens to inhibit the growth of the TB bacteria.
-
-**P indicating to Rifapentine**:
-
-- *Rifapentine* is another antibiotic that is used in combination with Isoniazid in TPT regimens. It helps to kill TB bacteria and is known for its long-acting properties, allowing for less frequent dosing.
-
-**R indicating to [Rifampicin (**Rifampin)**](Rifampicin%20(Rifampin)**:
-
-- *Rifampicin (Rifampin)* is an antibiotic used in the treatment of TB. It is often used daily in TPT regimens to help eliminate TB bacteria. The lower case 'r' is used to denote this medication.
-
-**The number indicating how many months**:
-
-- The number associated with each regimen (e.g., 3HP, 1HP, 3HR, 4R) indicates the duration of the treatment in months. It shows how long the patient needs to follow the specific regimen to effectively prevent the progression of latent TB infection to active TB disease.
-
-**Efficacy of TPT Regimens:**
-
-- **3HP:** Proven to be as effective as nine months of daily [Isoniazid (INH)](Isoniazid%20(INH) (9H) in preventing TB disease, with higher treatment completion rates.
-    - **Clinical Trials:** PREVENT-TB trial showed noninferiority to 9H. Effective in people living with HIV (PLHIV) and children as young as two years old.
-    - **NONINFERIOR** means that the intervention being studied is no worse than the control by a prespecified amount (called a noninferiority margin).
-- **1HP:** Also shown to be noninferior to 9H in preventing TB and death from TB or unknown causes.
-    - **Clinical Trials:** BRIEF-TB trial demonstrated high efficacy and better treatment completion rates compared to 9H. Further studies are ongoing for various populations.
-
-**Implementation and Real-World Effectiveness:**
-
-- **3HP:** Demonstrated safety, acceptance, and high completion rates in various settings, including HIV clinics, prisons, large cities, small villages, migrant health programs, homeless shelters, and TB-affected households.
-- **1HP:** Growing programmatic experience in countries like India, Nigeria, Pakistan, and Zambia indicates promising results.
-
-**Advocacy and Education:**
-
-- **Objective:** Equip advocates with the knowledge to educate communities about TB prevention through 3HP and 1HP.
-- **Actions:** Promote equitable access to these regimens to ensure people at risk of TB can make informed choices about their preventive treatment options.
-
-**Key Components for Advocacy:**
-
-- **Availability:** Ensuring rifapentine-based TPT regimens are available, accessible, and affordable.
-- **Education:** Educating communities about the benefits and availability of 3HP and 1HP regimens.
-- **Government Accountability:** Holding governments accountable for providing the highest standard of TB prevention.
+- **Indikasi & pertimbangan klinis:** Kontak serumah/erat pasien TB paru, ODHA/immunocompromised, atau kelompok risiko lain sesuai pedoman TPT nasional setelah evaluasi menyingkirkan TB aktif.
+- **Efek samping, kontraindikasi & pemantauan:** Potensi hepatotoksisitas, neuropati perifer (pada isoniazid), ruam/hipersensitivitas, serta interaksi obat pada regimen berbasis rifamisin/rifapentin.
+- **Edukasi pasien:** Pastikan kepatuhan hingga tuntas, ketahui jadwal kontrol, dan segera periksa bila muncul gejala TB aktif maupun tanda efek samping obat.

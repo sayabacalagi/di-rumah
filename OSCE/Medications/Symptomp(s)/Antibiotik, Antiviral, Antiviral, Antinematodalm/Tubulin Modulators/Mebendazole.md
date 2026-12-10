@@ -1,16 +1,9 @@
----
-title: "Mebendazole"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Mebendazole
 
-Backlinks: Enterobius vermicularis (Pin worm) ( Ascariasis ( Trichuriasis ( 
-Category: Benzimidazole
-Theurapeutic: Antihelmintic
+**Mebendazole** adalah Agen antihelmintik golongan benzimidazol yang berikatan dengan beta-tubulin parasit sehingga menghambat pengambilan glukosa dan motilitas cacing.
 
-| Kondisi | Dosis |
-| --- | --- |
-| Infeksi cacing kremi (*enterobiasis*) | 100 mg sebagai dosis tunggal. Konsumsi dapat diulang 2–3 minggu setelah pengobatan awal. |
-| Infeksi cacing gelang (*ascariasis*), cacing cambuk (*trichuriasis*), dan cacing tambang | 100 mg, 2 kali sehari, selama 3 hari berturut-turut, atau 500 mg sebagai dosis tunggal. |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Infeksi cacing nematoda usus (seperti cacing kremi/Enterobius, cacing gelang/Ascaris, cacing cambuk/Trichuris, dan cacing tambang) sesuai pedoman.
+- **Efek samping, kontraindikasi & pemantauan:** Umumnya ditoleransi baik karena absorpsi sistemik rendah; dapat menimbulkan nyeri perut ringan, mual, atau diare sementara.
+- **Edukasi pasien:** Ikuti jadwal dosis (termasuk dosis ulangan bila dianjurkan untuk mencegah reinfeksi, misalnya pada cacing kremi) dan terapkan higiene tangan, kuku, serta sanitasi keluarga.
