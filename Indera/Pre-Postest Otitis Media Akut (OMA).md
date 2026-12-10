@@ -1,9 +1,9 @@
 # Pre-Postest Otitis Media Akut (OMA)
 
-**Pre-Postest Otitis Media Akut (OMA)** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Otitis Media Akut (OMA) adalah peradangan akut mukosa telinga tengah yang sering mengikuti infeksi saluran napas atas akibat disfungsi tuba Eustachius dan invasi patogen (seperti Streptococcus pneumoniae, Haemophilus influenzae, atau Moraxella catarrhalis), paling sering terjadi pada anak.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Otitis Media Akut (OMA)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Otitis Media Akut (OMA) adalah peradangan akut mukosa telinga tengah yang sering mengikuti infeksi saluran napas atas akibat disfungsi tuba Eustachius dan invasi patogen (seperti Streptococcus pneumoniae, Haemophilus influenzae, atau Moraxella catarrhalis), paling sering terjadi pada anak.
+- **Evaluasi & diagnosis klinis:** Gejala meliputi otalgia/nyeri telinga akut, demam, rewel/menarik telinga pada anak, atau otorea bila membran timpani perforasi; pemeriksaan otoskopi menilai perubahan membran timpani (bombans/menonjol, eritema jelas, penurunan mobilitas, atau perforasi dengan sekret) sambil menyingkirkan otitis eksterna atau komplikasi mastoiditis.
+- **Tatalaksana, pemantauan & tanda bahaya:** Berikan analgesik/antipiretik adekuat untuk nyeri dan demam, tentukan pemberian antibiotik (seperti amoksisilin sesuai pedoman) berdasarkan usia, derajat berat gejala, bilateralitas, atau adanya otorea/risiko tinggi, edukasi perawatan telinga dan kontrol otoskopi, serta waspadai tanda komplikasi intrakranial/mastoid.

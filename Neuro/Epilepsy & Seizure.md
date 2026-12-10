@@ -1,9 +1,9 @@
 # Epilepsy & Seizure
 
-**Epilepsy & Seizure** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Bangkitan kejang (seizure) adalah manifestasi klinis sementara akibat aktivitas listrik neuron otak yang berlebihan dan/atau hipersinkron, sedangkan epilepsi adalah gangguan otak kronik yang ditandai kecenderungan berulang untuk mengalami bangkitan kejang tanpa provokasi akut.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Epilepsy & Seizure**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Bangkitan kejang (seizure) adalah manifestasi klinis sementara akibat aktivitas listrik neuron otak yang berlebihan dan/atau hipersinkron, sedangkan epilepsi adalah gangguan otak kronik yang ditandai kecenderungan berulang untuk mengalami bangkitan kejang tanpa provokasi akut.
+- **Evaluasi & diagnosis klinis:** Bedakan bangkitan fokal (dengan atau tanpa gangguan kesadaran, dapat berkembang menjadi tonik-klonik bilateral) dan bangkitan umum, singkirkan mimikri kejang (seperti sinkop, TIA, psikogenik/PNES, gangguan tidur, atau gangguan metabolik/hipoglikemia), serta catat kronologi, aura, post-ictal state, EEG, dan pencitraan otak (MRI kepala) sesuai indikasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Saat kejang akut, lindungi pasien dari cedera, posisikan miring aman, hindari memasukkan benda ke mulut, dan tangani status epileptikus sebagai gawat darurat; pada epilepsi terdiagnosis, pilih obat antiepilepsi (OAE) sesuai jenis bangkitan dan profil pasien, edukasi pemicu (kurang tidur, putus obat mendadak, alkohol), serta patuhi aturan berkendara/keselamatan.

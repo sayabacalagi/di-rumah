@@ -1,9 +1,9 @@
 # Pre-Postest Konjungtivitis & Mata Merah
 
-**Pre-Postest Konjungtivitis & Mata Merah** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Mata merah merupakan keluhan oftalmologis yang dapat berasal dari kondisi superfisial yang relatif ringan (seperti konjungtivitis virus/bakteri/alergi, blefaritis, atau perdarahan subkonjungtiva) maupun kondisi mata merah berat yang mengancam penglihatan (seperti keratitis/ulkus kornea, uveitis anterior, glaukoma sudut tertutup akut, atau trauma/endftalmitis).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Konjungtivitis & Mata Merah**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Mata merah merupakan keluhan oftalmologis yang dapat berasal dari kondisi superfisial yang relatif ringan (seperti konjungtivitis virus/bakteri/alergi, blefaritis, atau perdarahan subkonjungtiva) maupun kondisi mata merah berat yang mengancam penglihatan (seperti keratitis/ulkus kornea, uveitis anterior, glaukoma sudut tertutup akut, atau trauma/endftalmitis).
+- **Evaluasi & diagnosis klinis:** Segera periksa visus/ketajaman penglihatan dan cari red flags mata merah (penurunan visus bermakna, nyeri mata berat, fotofobia, sekret purulen banyak, kekeruhan/defek kornea, pupil anisokor/tidak reaktif, atau riwayat trauma/lensa kontak); bedakan pola injeksi konjungtiva vs siliar.
+- **Tatalaksana, pemantauan & tanda bahaya:** Obati sesuai etiologi setelah tanda bahaya disingkirkan: kompres dingin/antihistamin/menghindari alergen pada alergi, higiene/lubrikasi atau antibiotik topikal sesuai indikasi pada konjungtivitis bakteri, edukasi kebersihan tangan dan tidak berbagi handuk/lensa kontak, serta rujuk segera ke spesialis mata bila ada red flags.

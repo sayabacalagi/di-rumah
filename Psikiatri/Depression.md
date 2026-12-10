@@ -1,9 +1,9 @@
 # Depression
 
-**Depression** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Gangguan depresi adalah kondisi psikiatrik yang ditandai suasana hati tertekan (depressed mood) atau hilangnya minat/kesenangan (anhedonia) yang persisten (umumnya >= 2 minggu) disertai gejala kognitif, somatik, dan psikomotor yang mengganggu fungsi sehari-hari.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Depression**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Gangguan depresi adalah kondisi psikiatrik yang ditandai suasana hati tertekan (depressed mood) atau hilangnya minat/kesenangan (anhedonia) yang persisten (umumnya >= 2 minggu) disertai gejala kognitif, somatik, dan psikomotor yang mengganggu fungsi sehari-hari.
+- **Evaluasi & diagnosis klinis:** Lakukan wawancara klinis empatik untuk menilai durasi dan keparahan gejala (tidur, nafsu makan/berat badan, energi, konsentrasi, rasa bersalah/tidak berharga, agitasi/retardasi psikomotor), singkirkan riwayat mania/hipomania (gangguan bipolar), kondisi medis/obat pemicu, dan selalu skrining risiko bunuh diri atau menyakiti diri sendiri.
+- **Tatalaksana, pemantauan & tanda bahaya:** Sesuaikan tatalaksana dengan derajat keparahan menggunakan psikoterapi berbasis bukti (seperti CBT/IPT), farmakoterapi antidepresan (misalnya SSRI sebagai lini pertama pada banyak kasus) atau kombinasi, edukasi bahwa efek antidepresan memerlukan waktu beberapa minggu, pemantauan ketat awal terapi/risiko bunuh diri, serta dukungan sosial.

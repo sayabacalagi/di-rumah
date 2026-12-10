@@ -1,9 +1,9 @@
 # Bioetika & Keselamatan Pasien
 
-**Bioetika & Keselamatan Pasien** merupakan topik materi kedokteran/kesehatan pada ranah **Bioetika** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Bioetika kedokteran memandu pengambilan keputusan klinis yang beretika melalui empat kaidah dasar (beneficence, non-maleficence, autonomy, dan justice) yang berpadu dengan prinsip keselamatan pasien (patient safety) untuk mencegah kejadian tidak diharapkan (KTD) dalam pelayanan kesehatan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Bioetika & Keselamatan Pasien**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Bioetika kedokteran memandu pengambilan keputusan klinis yang beretika melalui empat kaidah dasar (beneficence, non-maleficence, autonomy, dan justice) yang berpadu dengan prinsip keselamatan pasien (patient safety) untuk mencegah kejadian tidak diharapkan (KTD) dalam pelayanan kesehatan.
+- **Evaluasi & diagnosis klinis:** Terapkan komunikasi terbuka, informed consent yang valid setelah menjelaskan diagnosis, pilihan tindakan, risiko/manfaat, dan alternatif, penghormatan terhadap kerahasiaan medis (confidentiality) dan privasi, serta identifikasi risiko keselamatan pasien (ketepatan identifikasi pasien, keamanan obat/alergi, pencegahan infeksi, dan pelaporan insiden).
+- **Tatalaksana, pemantauan & tanda bahaya:** Utamakan keselamatan pasien di atas ego klinis maupun kelalaian prosedural: akui keterbatasan/kesalahan secara jujur dan profesional, libatkan pasien/keluarga dalam keputusan, patuhi standar prosedur operasional, serta dorong budaya keselamatan dan pembelajaran sistemik.

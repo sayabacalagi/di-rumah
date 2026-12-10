@@ -1,9 +1,9 @@
 # Schizophrenia
 
-**Schizophrenia** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Skizofrenia adalah gangguan psikiatrik kronik dan heterogen yang ditandai gangguan persepsi, proses/isi pikir, afek, motivasi, dan fungsi sosial/okupasional, umumnya melibatkan gejala positif, gejala negatif, dan defisit kognitif.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Schizophrenia**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Skizofrenia adalah gangguan psikiatrik kronik dan heterogen yang ditandai gangguan persepsi, proses/isi pikir, afek, motivasi, dan fungsi sosial/okupasional, umumnya melibatkan gejala positif, gejala negatif, dan defisit kognitif.
+- **Evaluasi & diagnosis klinis:** Tegakkan diagnosis secara cermat setelah menyingkirkan gangguan mood dengan ciri psikotik, gangguan psikotik akibat kondisi medis umum/zat, serta gangguan perkembangan saraf; lakukan Pemeriksaan Status Mental (MSE) menyeluruh termasuk tilikan (insight), penilaian risiko bahaya pada diri/orang lain, dan dukungan keluarga.
+- **Tatalaksana, pemantauan & tanda bahaya:** Terapi inti menggabungkan antipsikotik dengan pemantauan efek samping (ekstrapiramidal/EPS, akatisia, distonia, tardive dyskinesia, sindrom metabolik, hiperprolaktinemia, atau perpanjangan QT), intervensi psikososial dan rehabilitasi fungsional, serta edukasi kepatuhan jangka panjang dan deteksi dini relaps.
