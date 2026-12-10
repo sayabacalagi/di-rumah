@@ -99,11 +99,15 @@ export function getCleanOsceCopy(
   return { title, subtitle: cleanSub };
 }
 
+function stripLeadingNumberPrefix(value: string): string {
+  return value.replace(/^\s*\d+[\.\)\-\s:]+/, "").replace(/\s{2,}/g, " ").trim();
+}
+
 export function formatSubgroupLabel(raw: string): string {
   const key = raw.trim().toUpperCase();
   if (SUBGROUP_OVERRIDES[key]) return SUBGROUP_OVERRIDES[key];
 
-  let s = raw.trim();
+  let s = stripLeadingNumberPrefix(raw);
   s = s.replace(/^LAB\s*[—–-]\s*/i, "");
   s = s.replace(/\s*\[PUASA[^\]]*\]/i, "");
   s = s.replace(/\s*\([^)]*\)\s*$/g, "").trim();

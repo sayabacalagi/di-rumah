@@ -196,12 +196,6 @@ export function SystemLessonsClient({
                       href={`/materi/${systemSlug}/${ls.slug}`}
                       className="group -mx-3 flex min-h-[56px] items-center gap-4 rounded-xl px-3 py-3.5 transition-colors hover:bg-[var(--dr-surface-soft)]/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--dr-forest)]"
                     >
-                      <span
-                        className="dr-tabular w-6 shrink-0 text-xs font-medium"
-                        style={{ color: "var(--dr-muted)" }}
-                      >
-                        {String(itemIdx + 1).padStart(2, "0")}
-                      </span>
 
                       <div className="min-w-0 flex-1">
                         <h4 className="text-sm font-medium leading-snug transition-colors group-hover:text-[var(--dr-forest)] sm:text-[15.5px]">
