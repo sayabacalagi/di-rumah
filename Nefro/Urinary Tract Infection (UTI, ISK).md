@@ -1,9 +1,9 @@
 # Urinary Tract Infection (UTI, ISK)
 
-**Urinary Tract Infection (UTI, ISK)** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Infeksi saluran kemih (ISK) adalah kolonisasi dan invasi mikroba pada saluran kemih bawah (sistitis) atau atas (pielonefritis), paling sering disebabkan Escherichia coli.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Urinary Tract Infection (UTI, ISK)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Infeksi saluran kemih (ISK) adalah kolonisasi dan invasi mikroba pada saluran kemih bawah (sistitis) atau atas (pielonefritis), paling sering disebabkan Escherichia coli.
+- **Evaluasi & diagnosis klinis:** Bedakan gejala iritatif/obstruktif saluran kemih bawah (disuria, frekuensi, urgensi, nyeri suprapubik) dengan tanda pielonefritis/sistemik (demam, menggigil, nyeri sudut kostovertebra, mual/muntah) serta faktor komplikasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Pilih antibiotik empiris sesuai pedoman, lokasi infeksi, dan kondisi pasien, anjurkan hidrasi cukup, serta waspadai tanda urosepsis atau obstruksi.

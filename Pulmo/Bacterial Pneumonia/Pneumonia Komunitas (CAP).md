@@ -1,9 +1,9 @@
 # Pneumonia Komunitas (CAP)
 
-**Pneumonia Komunitas (CAP)** merupakan topik materi kedokteran/kesehatan pada ranah **Bacterial Pneumonia** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Pneumonia Komunitas (CAP) adalah infeksi akut parenkim paru yang didapat di luar fasilitas kesehatan dengan infiltrat baru pada pencitraan toraks dan gejala/tanda infeksi saluran napas bawah akut.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pneumonia Komunitas (CAP)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Pneumonia Komunitas (CAP) adalah infeksi akut parenkim paru yang didapat di luar fasilitas kesehatan dengan infiltrat baru pada pencitraan toraks dan gejala/tanda infeksi saluran napas bawah akut.
+- **Evaluasi & diagnosis klinis:** Evaluasi batuk, demam, sesak napas, atau nyeri dada pleuritik bersama pemeriksaan fisik paru, saturasi oksigen, foto toraks, dan penilaian derajat keparahan.
+- **Tatalaksana, pemantauan & tanda bahaya:** Mulai antibiotik empiris sesuai pedoman dan derajat keparahan sedini mungkin, dukung oksigenasi/cairan, pantau respons dalam 48–72 jam, dan rujuk bila berat atau ada komplikasi.

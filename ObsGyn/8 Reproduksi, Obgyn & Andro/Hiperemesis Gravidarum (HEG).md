@@ -1,9 +1,9 @@
 # Hiperemesis Gravidarum (HEG)
 
-**Hiperemesis Gravidarum (HEG)** merupakan topik materi kedokteran/kesehatan pada ranah **8 Reproduksi, Obgyn & Andro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Hiperemesis gravidarum (HEG) adalah mual muntah berat pada kehamilan yang menyebabkan dehidrasi, gangguan elektrolit/asam-basa, ketonuria, dan penurunan berat badan signifikan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hiperemesis Gravidarum (HEG)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Hiperemesis gravidarum (HEG) adalah mual muntah berat pada kehamilan yang menyebabkan dehidrasi, gangguan elektrolit/asam-basa, ketonuria, dan penurunan berat badan signifikan.
+- **Evaluasi & diagnosis klinis:** Singkirkan penyebab lain mual muntah berat atau nyeri abdomen pada kehamilan serta nilai status hidrasi, elektrolit, keton urin, dan kondisi kehamilan.
+- **Tatalaksana, pemantauan & tanda bahaya:** Lakukan rehidrasi dan koreksi elektrolit IV, berikan antiemetik aman pada kehamilan serta tiamin bila muntah berkepanjangan, atur asupan bertahap, dan rujuk bila refrakter.
