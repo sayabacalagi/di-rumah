@@ -1,9 +1,9 @@
 # Osteoarthritis (OA)
 
-Osteoartritis (OA) adalah kelainan sendi kronik yang ditandai degradasi kartilago artikular, remodeling tulang subkondral, pembentukan osteofit, dan peradangan sinovial ringan, paling sering mengenai lutut, panggul, tangan, dan tulang belakang.
+Osteoartritis (OA) adalah penyakit sendi degeneratif kronik dengan degradasi kartilago artikular, perubahan tulang subkondral, osteofit, dan inflamasi sinovial ringan.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Osteoartritis (OA) adalah kelainan sendi kronik yang ditandai degradasi kartilago artikular, remodeling tulang subkondral, pembentukan osteofit, dan peradangan sinovial ringan, paling sering mengenai lutut, panggul, tangan, dan tulang belakang.
-- **Evaluasi & diagnosis klinis:** Evaluasi nyeri sendi yang memburuk saat beraktivitas dan membaik dengan istirahat, kaku sendi pagi singkat (< 30 menit), krepitasi, atau pembesaran tulang, serta bedakan dari artritis inflamasi (seperti rheumatoid arthritis atau gout) menggunakan pemeriksaan klinis dan penunjang sesuai indikasi.
-- **Tatalaksana, pemantauan & tanda bahaya:** Utamakan edukasi pasien, latihan penguatan otot dan mobilitas sendi, penurunan berat badan bila berlebih, serta terapi analgesik/NSAID topikal atau oral yang disesuaikan komorbid GI/ginjal/kardiovaskular, dengan rujukan ortopedi bila gejala berat/refrakter.
+- **Konsep & patofisiologi:** Osteoartritis (OA) adalah penyakit sendi degeneratif kronik dengan degradasi kartilago artikular, perubahan tulang subkondral, osteofit, dan inflamasi sinovial ringan.
+- **Evaluasi & diagnosis klinis:** Nilai nyeri sendi mekanik (bertambah saat aktivitas, membaik saat istirahat), kaku sendi pagi < 30 menit, krepitasi, dan pembesaran tulang, sambil membedakannya dari artritis inflamasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Utamakan edukasi, latihan penguatan otot/mobilitas, penurunan berat badan bila berlebih, serta analgesik/NSAID sesuai profil risiko pasien dan rujukan ortopedi bila refrakter.

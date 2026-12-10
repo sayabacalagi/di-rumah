@@ -1,9 +1,9 @@
 # Pre-Postest Dispepsia Fungsional
 
-Dispepsia fungsional adalah keluhan dispepsia kronik/berulang (nyeri atau rasa terbakar di epigastrium, rasa penuh setelah makan/postprandial fullness, atau cepat kenyang/early satiation) tanpa bukti kelainan struktural pada pemeriksaan endoskopi saluran cerna atas yang dapat menjelaskan gejala.
+Dispepsia fungsional adalah keluhan nyeri/rasa terbakar epigastrium, rasa penuh setelah makan, atau cepat kenyang yang berulang/kronik tanpa bukti kelainan struktural pada endoskopi saluran cerna atas.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Dispepsia fungsional adalah keluhan dispepsia kronik/berulang (nyeri atau rasa terbakar di epigastrium, rasa penuh setelah makan/postprandial fullness, atau cepat kenyang/early satiation) tanpa bukti kelainan struktural pada pemeriksaan endoskopi saluran cerna atas yang dapat menjelaskan gejala.
-- **Evaluasi & diagnosis klinis:** Bedakan sindrom nyeri epigastrik (EPS) dan sindrom distres postprandial (PDS), lakukan anamnesis obat (terutama NSAID), evaluasi infeksi Helicobacter pylori bila relevan, dan periksa tanda bahaya (alarm features) untuk menentukan kebutuhan endoskopi atau rujukan segera.
-- **Tatalaksana, pemantauan & tanda bahaya:** Edukasi bahwa kondisi ini bersifat fungsional namun nyata dirasakan, atur pola makan porsi kecil teratur dan kurangi pemicu, berikan terapi supresi asam (PPI/H2RA) atau prokinetik/neuromodulator dosis rendah sesuai profil gejala, serta pantau respons terapi.
+- **Konsep & patofisiologi:** Dispepsia fungsional adalah keluhan nyeri/rasa terbakar epigastrium, rasa penuh setelah makan, atau cepat kenyang yang berulang/kronik tanpa bukti kelainan struktural pada endoskopi saluran cerna atas.
+- **Evaluasi & diagnosis klinis:** Bedakan sindrom nyeri epigastrik (EPS) dan sindrom distres postprandial (PDS), kaji penggunaan NSAID atau infeksi H. pylori bila relevan, serta singkirkan tanda bahaya (alarm symptoms).
+- **Tatalaksana, pemantauan & tanda bahaya:** Berikan edukasi, pengaturan pola makan teratur, serta terapi supresi asam/prokinetik/neuromodulator sesuai profil gejala dan pantau responsnya.

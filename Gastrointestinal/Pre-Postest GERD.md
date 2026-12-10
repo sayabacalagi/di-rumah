@@ -1,9 +1,9 @@
 # Pre-Postest GERD
 
-Gastroesophageal Reflux Disease (GERD) adalah refluks isi lambung ke esofagus yang menimbulkan gejala mengganggu (seperti heartburn dan regurgitasi) dan/atau komplikasi mukosa (esofagitis erosif, striktur, atau Barrett's esophagus) akibat relaksasi sfingter esofagus bawah (LES) transien atau gangguan barrier antirefluks.
+Gastroesophageal Reflux Disease (GERD) terjadi akibat refluks asam/isi lambung ke esofagus yang menimbulkan gejala mengganggu (heartburn dan regurgitasi) atau komplikasi mukosa.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Gastroesophageal Reflux Disease (GERD) adalah refluks isi lambung ke esofagus yang menimbulkan gejala mengganggu (seperti heartburn dan regurgitasi) dan/atau komplikasi mukosa (esofagitis erosif, striktur, atau Barrett's esophagus) akibat relaksasi sfingter esofagus bawah (LES) transien atau gangguan barrier antirefluks.
-- **Evaluasi & diagnosis klinis:** Evaluasi gejala tipikal (rasa terbakar retrosternal/heartburn, regurgitasi asam/makanan) maupun atipikal (batuk kronik, laringitis, nyeri dada non-kardiak), sambil menyingkirkan alarm symptoms (disfagia progresif, odinofagia, perdarahan GI/melena/hematemesis, anemia defisiensi besi, penurunan berat badan tanpa sebab, atau muntah berulang) dan nyeri dada kardiak.
-- **Tatalaksana, pemantauan & tanda bahaya:** Terapi lini pertama mencakup modifikasi gaya hidup (menurunkan berat badan bila berlebih, menghindari makan menjelang tidur/berbaring, membatasi makanan/minuman pemicu seperti lemak berlebih/kopi/alkohol/cokelat/pedas, menghentikan rokok, dan meninggikan kepala tempat tidur bila gejala malam) serta PPI (proton pump inhibitor) sesuai durasi pedoman, dengan rujukan/endoskopi bila ada tanda bahaya atau refrakter.
+- **Konsep & patofisiologi:** Gastroesophageal Reflux Disease (GERD) terjadi akibat refluks asam/isi lambung ke esofagus yang menimbulkan gejala mengganggu (heartburn dan regurgitasi) atau komplikasi mukosa.
+- **Evaluasi & diagnosis klinis:** Identifikasi gejala tipikal dan atipikal, singkirkan tanda bahaya atau nyeri dada kardiak, serta tentukan indikasi evaluasi lanjutan/endoskopi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Kombinasikan modifikasi gaya hidup dan terapi supresi asam (PPI) sesuai pedoman, lalu evaluasi perbaikan gejala serta tanda bahaya.
