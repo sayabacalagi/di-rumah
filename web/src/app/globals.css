@@ -199,7 +199,16 @@ li {
 .dr-article-content ul,
 .dr-article-content ol,
 .dr-article-content blockquote {
-  max-width: var(--dr-reading-max);
+  max-width: 100%;
+  width: 100%;
+}
+
+.dr-article-content p,
+.dr-article-content li,
+.dr-article-content blockquote {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .dr-article-content table {
@@ -838,16 +847,21 @@ a:hover > .dr-arrow-glide {
   margin: 2rem 0;
 }
 
-.dr-article-content table {
-  display: block;
+.dr-table-wrap {
+  width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+}
+
+.dr-article-content table {
+  display: table;
   width: 100%;
   border-collapse: collapse;
   font-size: 0.88rem;
   line-height: 1.55;
   font-variant-numeric: tabular-nums;
-  margin: 1.5rem 0;
+  margin: 0;
 }
 
 .dr-article-content thead th {

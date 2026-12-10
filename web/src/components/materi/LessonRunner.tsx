@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { CheckCircle2, Lock, Share2 } from "lucide-react";
 import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPortrait";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
@@ -117,7 +118,11 @@ function buildArticleWithToc(rawHtml: string): { html: string; toc: TocItem[] } 
       return `<h${levelStr}${cleanAttrs} id="${id}">${inner}</h${levelStr}>`;
     }
   );
-  return { html, toc };
+  const wrappedHtml = html.replace(
+    /<table\b[\s\S]*?<\/table>/gi,
+    (tableHtml) => `<div class="dr-table-wrap">${tableHtml}</div>`
+  );
+  return { html: wrappedHtml, toc };
 }
 
 export function LessonRunner({
@@ -868,19 +873,23 @@ export function LessonRunner({
             </div>
           )}
 
-          {/* Reading progress bar tipis di tepi atas layar */}
-          <div
-            aria-hidden="true"
-            className="fixed inset-x-0 top-0 z-40 h-[3px] bg-transparent"
-          >
-            <div
-              className="h-full transition-[width] duration-150"
-              style={{
-                width: `${readProgress}%`,
-                backgroundColor: "var(--dr-forest)",
-              }}
-            />
-          </div>
+          {/* Reading progress bar menempel penuh di tepi paling atas viewport */}
+          {typeof document !== "undefined" &&
+            createPortal(
+              <div
+                aria-hidden="true"
+                className="pointer-events-none fixed inset-x-0 top-0 z-[70] h-[3px] bg-transparent"
+              >
+                <div
+                  className="h-full transition-[width] duration-150"
+                  style={{
+                    width: `${readProgress}%`,
+                    backgroundColor: "var(--dr-forest)",
+                  }}
+                />
+              </div>,
+              document.body
+            )}
 
           <article className="mx-auto max-w-3xl space-y-6">
             <div
