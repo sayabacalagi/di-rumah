@@ -108,18 +108,18 @@ D. Pemeriksaan neurologis tidak perlu sistematis
 E. Pemeriksaan neurologis hanya untuk spesialis saraf
 
 **Kunci Jawaban:**  
-1. B  
-2. B  
-3. B  
-4. B  
-5. A  
-6. B  
-7. B  
-8. B  
-9. B  
-10. B  
-11. B  
-12. B  
-13. B  
-14. B  
-15. B
+1. B — Pendekatan neurologis dimulai dengan menentukan lokalisasi anatomi lesi (neuroanatomi) berdasarkan anamnesis dan pemeriksaan fisik sebelum menelusuri etiologi.
+2. B — Awitan mendadak (detik hingga menit) mengarah pada kejadian vaskular (iskemia/perdarahan), kejang (seizure), atau fenomena episodik seperti migrain.
+3. B — Gejala sensorik positif yang menyebar bertahap disertai nyeri kepala/gangguan visual lebih khas untuk aura migrain dibanding awitan defisit fokal mendadak pada TIA.
+4. B — Informasi dari saksi mata atau keluarga sangat penting pada episode penurunan/kehilangan kesadaran untuk mengetahui awitan, aktivitas motorik, durasi, dan fase pasca-kejadian.
+5. A — Aminoglikosida (serta beberapa obat lain seperti blokade neuromuskular atau fluoroquinolon/makrolid tertentu) dapat mengganggu transmisi neuromuskular dan memperburuk miastenia gravis.
+6. B — Pemeriksaan status mental minimal menilai komunikasi, atensi/memori, dan insight/orientasi terhadap peristiwa terkini maupun masa lalu.
+7. B — Pemeriksaan saraf kranial dasar mencakup funduskopi, lapang pandang, ukuran/reaktivitas pupil, gerak ekstraokular, dan simetri/gerak wajah.
+8. B — Kelemahan dua pertiga bawah wajah dengan dahi/sepertiga atas tetap intak (karena persarafan kortikobulbar bilateral ke inti wajah atas) menunjukkan lesi upper motor neuron (UMN).
+9. B — Pemeriksaan motorik dasar meliputi inspeksi atrofi, tonus, pronator drift, kekuatan ekstensor pergelangan/tangan dan dorsofleksi/ekstensor ibu jari kaki, serta gaya berjalan (gait).
+10. B — Refleks tendon dalam dasar yang rutin diperiksa meliputi refleks biseps, patela (kuadriseps), dan Achilles.
+11. B — Respons plantar ekstensor (tanda Babinski positif) menandakan gangguan jaras kortikospinal / upper motor neuron di atas segmen S1.
+12. B — Pemeriksaan sensorik dasar menilai raba ringan/suhu distal, stimulasi simultan ganda (extinction), dan tes Romberg.
+13. B — Koordinasi serebelar dinilai melalui gerakan bergantian cepat (rapid alternating movements), finger-to-nose, dan heel-knee-shin.
+14. B — Langkah pendek-pendek (shuffling/festinating), postur membungkuk, dan penurunan ayunan lengan (arm swing) khas pada sindrom parkinsonisme.
+15. B — Pemeriksaan neurologis dapat tampak normal di luar episode pada kondisi seperti kejang/epilepsi, TIA, atau meningitis kronis tertentu, sehingga anamnesis tetap krusial.

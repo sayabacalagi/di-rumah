@@ -4,7 +4,7 @@ Inflamasi pada kelopak mata tanpa gangguan visus, umumnya terjadi bilateral.
 
 ## Perbandingan Klasifikasi Blefaritis
 
-![Screenshot 2025-06-24 at 09.39.34.png](Blefaritis/Screenshot_2025-06-24_at_09.39.34.png)
+![Screenshot 2025-06-24 at 09.39.34.png](/images/Screenshot_2025-06-24_at_09.39.34.png)
 
 | **Karakteristik** | **Anterior Ulseratif/Stafilokokus** | **Anterior Seboroik/Skuamosa** | **Posterior (MGD)** |
 | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Inflamasi pada kelopak mata tanpa gangguan visus, umumnya terjadi bilateral.
 
 ### Blefaritis Anterior
 
-![Screenshot 2025-06-24 at 09.46.14.png](Blefaritis/Screenshot_2025-06-24_at_09.46.14.png)
+![Screenshot 2025-06-24 at 09.46.14.png](/images/Screenshot_2025-06-24_at_09.46.14.png)
 
 | **Aspek** | **Blefaritis Ulseratif** | **Blefaritis Skuamosa/Seboroik** |
 | --- | --- | --- |
@@ -36,9 +36,9 @@ Inflamasi pada kelopak mata tanpa gangguan visus, umumnya terjadi bilateral.
 
 ### Blefaritis Posterior
 
-![Screenshot 2025-06-24 at 09.46.29.png](Blefaritis/Screenshot_2025-06-24_at_09.46.29.png)
+![Screenshot 2025-06-24 at 09.46.29.png](/images/Screenshot_2025-06-24_at_09.46.29.png)
 
-![Screenshot 2025-06-24 at 09.46.39.png](Blefaritis/Screenshot_2025-06-24_at_09.46.39.png)
+![Screenshot 2025-06-24 at 09.46.39.png](/images/Screenshot_2025-06-24_at_09.46.39.png)
 
 ### Patofisiologi
 

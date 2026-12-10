@@ -17,7 +17,7 @@
 
 ### Konjungtivitis Bakterial Non Gonokokal & Gonokokal
 
-![Screenshot 2025-06-24 at 10.36.38.png](Konjungtivitis%20Berdasarkan%20Riwayat%20Kontak/Screenshot_2025-06-24_at_10.36.38.png)
+![Screenshot 2025-06-24 at 10.36.38.png](/images/Screenshot_2025-06-24_at_10.36.38.png)
 
 | **Perbandingan** | **Konjungtivitis Bakterial Non Gonokokal** | **Konjungtivitis Gonokokal** |
 | --- | --- | --- |
@@ -46,7 +46,7 @@
 
 ### Konjungtivitis Bakterial akibat Chlamydia
 
-![Screenshot 2025-06-24 at 10.38.00.png](Konjungtivitis%20Berdasarkan%20Riwayat%20Kontak/Screenshot_2025-06-24_at_10.38.00.png)
+![Screenshot 2025-06-24 at 10.38.00.png](/images/Screenshot_2025-06-24_at_10.38.00.png)
 
 | **Perbandingan** | **Trachoma** | **Chlamydia (Paratrachoma)** |
 | --- | --- | --- |
@@ -65,7 +65,7 @@
 
 ### Konjungtivitis Viral
 
-![Screenshot 2025-06-24 at 10.39.17.png](Konjungtivitis%20Berdasarkan%20Riwayat%20Kontak/Screenshot_2025-06-24_at_10.39.17.png)
+![Screenshot 2025-06-24 at 10.39.17.png](/images/Screenshot_2025-06-24_at_10.39.17.png)
 
 | **Karakteristik** | **Adenovirus** | **Herpes Simplex** | **Herpes Zoster** |
 | --- | --- | --- | --- |

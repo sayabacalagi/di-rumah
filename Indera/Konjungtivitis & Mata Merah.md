@@ -8,6 +8,13 @@ quiz: "Pre-Postest Konjungtivitis & Mata Merah"
 
 # Konjungtivitis & Mata Merah
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **konjungtivitis bakterial, viral (Adenovirus), alergi, dan klamidia** serta mengenali pola **injeksi konjungtiva** dan mata merah dengan visus normal.
+2. Mengidentifikasi ***red flags* mata merah** dan kegawatdaruratan oftalmologi (**keratitis lensa kontak, ophthalmia neonatorum gonokokal, glaukoma akut sudut tertutup, uveitis anterior akut, dan keratitis HSV**).
+3. Menerapkan terapi topikal/sistemik yang tepat dan menghindari pantangan mutlak seperti **kortikosteroid topikal pada keratitis HSV**.
+
 Ringkasan *high-yield* modul **Konjungtivitis & Mata Merah** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

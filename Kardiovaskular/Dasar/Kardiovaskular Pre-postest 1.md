@@ -110,35 +110,35 @@ Berikut 15 soal pilihan ganda dalam bahasa Indonesia berdasarkan **Bab 22: Atopi
 
 **Kunci Jawaban:**
 
-1. B
+1. B — Progenitor kardiak awal terbentuk dari mesoderm splanknik lateral membentuk tabung jantung linear awal.
     
-2. B
+2. B — Second heart field di mesoderm faringeal (ditandai Islet-1) berkontribusi terutama pada atrium kanan, ventrikel kanan, dan outflow tract.
     
-3. B
+3. B — Sel neural crest dari neural tube dorsalis berperan penting dalam remodeling arkus aorta dan septasi truncus arteriosus.
     
-4. B
+4. B — Otot polos tunika media aorta desendens berasal dari mesoderm lempeng lateral, berbeda dari otot polos arkus aorta/karotis yang berasal dari neural crest.
     
-5. B
+5. B — Proepicardial organ (turunan septum transversum) bermigrasi membentuk epikardium serta menyumbangkan otot polos arteri koroner dan fibroblast jantung.
     
-6. A
+6. A — Nodus SA berkembang dari bagian sinus venosus, sedangkan nodus AV berasal dari jaringan kanal atrioventrikular.
     
-7. A
+7. A — Kapiler tersusun atas satu lapis sel endotel (monolayer) di atas membran basalis dengan perisit diskontinu.
     
-8. A
+8. A — Arteri elastis besar (seperti aorta) memiliki tunika media dengan pita konsentris otot polos di antara matriks kaya elastin serta lamina elastika interna dan eksterna.
     
-9. A
+9. A — Endotel yang teraktivasi oleh sitokin, endotoksin, atau angiotensin II meningkatkan PAI-1 dan tissue factor sehingga menggeser keseimbangan ke arah prokoagulan.
     
-10. B
+10. B — Endotel mengontrol otot polos vaskular: heparan sulfat menghambat proliferasi otot polos, sedangkan PDGF memicu migrasi dan proliferasi otot polos.
     
-11. A
+11. A — Kontraksi otot polos vaskular diatur oleh fosforilasi myosin light chain yang ditentukan keseimbangan MLCK (diaktifkan Ca2+-kalmodulin) dan MLCP.
     
-12. A
+12. A — Pada sebagian besar pembuluh darah, norepinefrin memicu vasokonstriksi melalui reseptor alfa-1 (arteri besar) dan alfa-2 (arteri kecil/arteriol).
     
-13. A
+13. A — Menurut model sliding filament pada sarkomer, pita A tetap konstan panjangnya, sedangkan pita I memendek dan garis Z saling mendekat saat kontraksi.
     
-14. A
+14. A — Pelepasan Ca2+ dari retikulum sarkoplasma (SR) kardiomiosit dimediasi oleh kanal reseptor rianodin tipe 2 (RyR2) melalui calcium-induced calcium release.
     
-15. B
+15. B — Peningkatan afterload meningkatkan tegangan dinding/beban ejeksi ventrikel sehingga menurunkan derajat pemendekan serat miokard pada preload dan kontraktilitas tertentu.
     
 
 We need answer likely user wants MCQs in Indonesian based on provided chapter. Need create questions. Need ensure from text. Need produce 15? Previous pattern 15. Need answer. We need parse content. User only uploaded file no explicit ask, but prior pattern: "buat soal pilihan ganda indonesia". Need produce Indonesian MCQs based on file. Need include 15 with key. Need be accurate. Need note file has title "NILAI PRETEST Pre-postest kardiovascular 1" but content Chapter 232 Basic Biology of Cardiovascular System. Need generate. Desired oververbosity 5. Need maybe 15 soal. Need cover developmental, vascular, endothelial, smooth muscle, cardiac contraction, preload/afterload/contractility, metabolism, regeneration. Need answer.
@@ -343,32 +343,32 @@ Berikut 15 soal pilihan ganda dalam bahasa Indonesia berdasarkan **Bab 232: Basi
 
 **Kunci Jawaban:**
 
-1. B
+1. B — Progenitor kardiak awal terbentuk dari mesoderm splanknik lateral membentuk tabung jantung linear awal.
     
-2. B
+2. B — Second heart field di mesoderm faringeal (ditandai Islet-1) berkontribusi terutama pada atrium kanan, ventrikel kanan, dan outflow tract.
     
-3. B
+3. B — Sel neural crest dari neural tube dorsalis berperan penting dalam remodeling arkus aorta dan septasi truncus arteriosus.
     
-4. B
+4. B — Otot polos tunika media aorta desendens berasal dari mesoderm lempeng lateral, berbeda dari otot polos arkus aorta/karotis yang berasal dari neural crest.
     
-5. B
+5. B — Proepicardial organ (turunan septum transversum) bermigrasi membentuk epikardium serta menyumbangkan otot polos arteri koroner dan fibroblast jantung.
     
-6. A
+6. A — Nodus SA berkembang dari bagian sinus venosus, sedangkan nodus AV berasal dari jaringan kanal atrioventrikular.
     
-7. B
+7. B — Kapiler tersusun atas satu lapis sel endotel (monolayer) di atas membran basalis dengan perisit diskontinu.
     
-8. B
+8. B — Arteri elastis besar (seperti aorta) memiliki tunika media dengan pita konsentris otot polos di antara matriks kaya elastin serta lamina elastika interna dan eksterna.
     
-9. B
+9. B — Endotel yang teraktivasi oleh sitokin, endotoksin, atau angiotensin II meningkatkan PAI-1 dan tissue factor sehingga menggeser keseimbangan ke arah prokoagulan.
     
-10. A
+10. A — Endotel mengontrol otot polos vaskular: heparan sulfat menghambat proliferasi otot polos, sedangkan PDGF memicu migrasi dan proliferasi otot polos.
     
-11. A
+11. A — Kontraksi otot polos vaskular diatur oleh fosforilasi myosin light chain yang ditentukan keseimbangan MLCK (diaktifkan Ca2+-kalmodulin) dan MLCP.
     
-12. A
+12. A — Pada sebagian besar pembuluh darah, norepinefrin memicu vasokonstriksi melalui reseptor alfa-1 (arteri besar) dan alfa-2 (arteri kecil/arteriol).
     
-13. B
+13. B — Menurut model sliding filament pada sarkomer, pita A tetap konstan panjangnya, sedangkan pita I memendek dan garis Z saling mendekat saat kontraksi.
     
-14. A
+14. A — Pelepasan Ca2+ dari retikulum sarkoplasma (SR) kardiomiosit dimediasi oleh kanal reseptor rianodin tipe 2 (RyR2) melalui calcium-induced calcium release.
     
-15. B
+15. B — Peningkatan afterload meningkatkan tegangan dinding/beban ejeksi ventrikel sehingga menurunkan derajat pemendekan serat miokard pada preload dan kontraktilitas tertentu.

@@ -1,32 +1,18 @@
-# Systemic lupus erythematosus
+# Lupus Eritematosus Sistemik (*Systemic Lupus Erythematosus* / SLE)
 
-[Untitled](Systemic%20lupus%20erythematosus/Untitled%20bef1e1fd7a304c50a25448013a9d4afe.csv)
+![Screenshot 2024-08-29 at 13.07.57.png](/images/Screenshot_2024-08-29_at_13.07.57.png)
 
-![Screenshot 2024-08-29 at 13.07.57.png](Systemic%20lupus%20erythematosus/Screenshot_2024-08-29_at_13.07.57.png)
+***Systemic lupus erythematosus* (SLE)** adalah penyakit autoimun sistemik yang dapat menyerang berbagai sistem organ. Manifestasinya sangat beragam—mulai dari gejala mukokutan ringan hingga keterlibatan organ vital dan sistem saraf pusat yang berat. Berbagai jalur imunopatogenik turut berperan, sementara penyebab pastinya belum diketahui dan melibatkan interaksi faktor genetik, hormonal, serta lingkungan. Diagnosis sering menantang karena variabilitas klinis yang luas sehingga berbagai kriteria klasifikasi digunakan sebagai panduan, dan tatalaksana disesuaikan dengan organ yang terlibat karena penyakit ini tetap membawa risiko morbiditas serta mortalitas yang bermakna.
 
-Systemic lupus erythematosus (SLE) is a systemic autoimmune disease that affects multiple organ systems. The disease manifests in various phenotypes, ranging from mild mucocutaneous symptoms to severe central nervous system involvement. Several immunopathogenic pathways contribute to the development of SLE. While the exact cause of SLE remains unknown, numerous genetic, hormonal, and environmental factors play a role. Diagnosis is often challenging due to the disease's complexity and variability, and multiple classification criteria have been proposed to aid in its diagnosis. Treatment and management of SLE depend on the specific organ systems involved, and despite available treatments, the disease carries a significant risk of morbidity and mortality.
+## Poin Utama SLE
 
-### Classification Points
-
-1. **Phenotypes and Clinical Presentation**
-    - Mild mucocutaneous manifestations
-    - Multi-organ involvement
-    - Severe central nervous system involvement
-2. **Immunopathogenic Pathways**
-    - Various immune pathways contribute to SLE
-    - Identification of pathogenic autoantibodies
-3. **Historical Background**
-    - LE cell described by Hargraves in 1948
-    - Advances in technology and understanding of SLE
-4. **Etiological Factors**
-    - Genetic factors: Over 100 gene loci associated with SLE
-    - Hormonal factors: Estrogen and prolactin promote autoimmunity
-    - Environmental factors: Drugs, UV exposure, viral infections, smoking
-5. **Diagnosis**
-    - Challenging due to variability in clinical presentation
-    - Multiple classification criteria proposed
-6. **Management**
-    - Dictated by organ system involvement
-    - Various efficacious agents available for treatment
-7. **Morbidity and Mortality**
-    - Significant risk despite treatment options
+1. **Fenotipe dan Presentasi Klinis:** Bervariasi dari manifestasi mukokutan ringan hingga keterlibatan multi-organ dan sistem saraf pusat berat.
+2. **Jalur Imunopatogenik:** Melibatkan berbagai mekanisme imun dan produksi autoantibodi patogenik.
+3. **Latar Belakang Historis:** Sel LE (*lupus erythematosus cell*) diuraikan oleh Hargraves pada tahun 1948, diikuti kemajuan pesat pemahaman imunopatogenesis dan diagnostik SLE.
+4. **Faktor Etiologis:**
+   - *Genetik:* Lebih dari 100 lokus gen berkaitan dengan kerentanan SLE.
+   - *Hormonal:* Estrogen dan prolaktin berperan memodulasi/mendorong reaktivitas autoimun.
+   - *Lingkungan:* Paparan sinar ultraviolet (UV), obat-obatan tertentu, infeksi virus, dan kebiasaan merokok.
+5. **Diagnosis:** Menantang akibat heterogenitas gejala; dibantu kriteria klasifikasi dan pemeriksaan klinis-laboratoris terpadu.
+6. **Tatalaksana:** Disesuaikan dengan sistem organ yang terdampak menggunakan beragam agen imunomodulator/imunosupresif yang efektif.
+7. **Morbiditas dan Mortalitas:** Tetap memiliki risiko morbiditas dan mortalitas bermakna meskipun pilihan terapi terus berkembang.

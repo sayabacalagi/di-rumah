@@ -2,7 +2,7 @@
 
 ## Pembesaran/Hipertrofi Atrium Kiri (LAH, LAE)
 
-![Screenshot 2025-01-14 at 19.21.49.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.21.49.png)
+![Screenshot 2025-01-14 at 19.21.49.png](/images/Screenshot_2025-01-14_at_19.21.49.png)
 
 **Definisi:** Pembesaran ruang atrium kiri akibat tekanan atau volume berlebih yang dapat menyebabkan fibrilasi atrium.
 
@@ -17,11 +17,11 @@
 - Komponen negatif terminal > 40 ms
 - Kedalaman > 1 mm |
 
-![Screenshot 2025-01-14 at 19.32.24.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.32.24.png)
+![Screenshot 2025-01-14 at 19.32.24.png](/images/Screenshot_2025-01-14_at_19.32.24.png)
 
-![Screenshot 2025-01-14 at 19.32.13.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.32.13.png)
+![Screenshot 2025-01-14 at 19.32.13.png](/images/Screenshot_2025-01-14_at_19.32.13.png)
 
-![Screenshot 2025-01-14 at 19.24.41.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.24.41.png)
+![Screenshot 2025-01-14 at 19.24.41.png](/images/Screenshot_2025-01-14_at_19.24.41.png)
 
 ### Penyebab
 
@@ -46,7 +46,7 @@
 
 ## Pembesaran/Hipertrofi Atrium Kanan (RAH, RAE)
 
-![Screenshot 2025-01-14 at 19.37.14.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.37.14.png)
+![Screenshot 2025-01-14 at 19.37.14.png](/images/Screenshot_2025-01-14_at_19.37.14.png)
 
 Definisi: Pembesaran ruang atrium kanan yang dapat disebabkan oleh berbagai kondisi jantung dan paru.
 
@@ -59,7 +59,7 @@ Contoh: Gelombang P tinggi dan runcing (lead II)
 | Lead II, III, aVF | Gelombang P > 2.5 mm |
 | Lead V1 dan V2 | Gelombang P > 1.5 mm |
 
-![Screenshot 2025-01-14 at 19.37.32.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.37.32.png)
+![Screenshot 2025-01-14 at 19.37.32.png](/images/Screenshot_2025-01-14_at_19.37.32.png)
 
 ### Penyebab
 
@@ -78,17 +78,17 @@ Contoh: Gelombang P tinggi dan runcing (lead II)
 
 **Tambahan:**
 
-![Screenshot 2025-01-14 at 19.44.44.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.44.44.png)
+![Screenshot 2025-01-14 at 19.44.44.png](/images/Screenshot_2025-01-14_at_19.44.44.png)
 
 ## Hipertrofi Ventrikel Kiri (LVH & LVH Strain)
 
-![Screenshot 2025-01-14 at 15.50.16.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_15.50.16.png)
+![Screenshot 2025-01-14 at 15.50.16.png](/images/Screenshot_2025-01-14_at_15.50.16.png)
 
 Definisi: **Pembesaran ventrikel** kiri yang disebabkan oleh tekanan berlebih dalam ruang jantung.
 
 Jika ada "Strain" berarti:
 
-![IMG_6619.jpeg](ECG%20EKG%20Hipertrofi/IMG_6619.jpeg)
+![IMG_6619.jpeg](/images/IMG_6619.jpeg)
 
 | Tanda EKG | Makna Klinis |
 | --- | --- |
@@ -102,7 +102,7 @@ Tanda-tanda tambahan:
 - Elevasi ST di lead prekordial kanan (V1-V3) yang berlawanan dengan gelombang S dalam
 - Gelombang U yang menonjol sebanding dengan peningkatan amplitudo QRS
 
-![Screenshot 2025-01-14 at 19.56.00.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.56.00.png)
+![Screenshot 2025-01-14 at 19.56.00.png](/images/Screenshot_2025-01-14_at_19.56.00.png)
 
 ### Penyebab
 
@@ -138,7 +138,7 @@ Perubahan EKG yang menunjukkan LVH dapat dilihat dari beberapa kriteria:
 
 ## Hipertrofi Ventrikel Kanan (RVH)
 
-![Screenshot 2025-01-14 at 19.44.19.png](ECG%20EKG%20Hipertrofi/Screenshot_2025-01-14_at_19.44.19.png)
+![Screenshot 2025-01-14 at 19.44.19.png](/images/Screenshot_2025-01-14_at_19.44.19.png)
 
 **Definisi:** Pembesaran ventrikel kanan yang dapat disebabkan oleh berbagai kondisi jantung dan paru.
 

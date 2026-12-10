@@ -1,60 +1,46 @@
-# Compartment Syndrome
+# Sindrom Kompartemen (*Compartment Syndrome*)
 
-## Pendahuluan
-
-## Pemeriksaan Penunjang
+**Definisi:** Kondisi serius yang ditandai oleh peningkatan tekanan di dalam kompartemen otot tertutup, yang menyebabkan gangguan perfusi jaringan serta potensi kerusakan jaringan permanen.
 
 ## Patofisiologi
 
-## Differential Diagnosis
+- Peningkatan tekanan intrakompartemen mengganggu mikrosirkulasi.
+- Menyebabkan iskemia jaringan dan berpotensi menimbulkan kerusakan otot serta saraf ireversibel.
+- Dapat terjadi pada ruang fasia tertutup mana pun, paling sering di **tungkai bawah** dan **lengan bawah**.
 
-## Klasifikasi
+## Etiologi
 
-## Penanganan
+- Trauma (fraktur, *crush injury*, luka bakar)
+- Cedera vaskular
+- Pemasangan gips atau balutan yang terlalu ketat
+- Penekanan ekstremitas dalam waktu lama
 
-## Pemeriksaan Fisik
+## Manifestasi Klinis (6P)
 
-**Definition:** A serious condition characterized by increased pressure within a muscle compartment, leading to impaired tissue perfusion and potential tissue damage.
+- **Pain** (nyeri hebat yang tidak sebanding dengan cedera / *out of proportion* dan bertambah saat peregangan pasif)
+- **Pallor** (kulit tampak pucat)
+- **Paresthesia** (kesemutan atau baal)
+- **Pulselessness** (denyut nadi melemah atau menghilang — sering merupakan tanda lanjut)
+- **Paralysis** (kelemahan atau ketidakmampuan menggerakkan ekstremitas terdampak)
+- **Poikilothermia** (suhu kulit teraba dingin)
 
-**Pathophysiology:**
+## Diagnosis
 
-- Increased intracompartmental pressure compromises microcirculation
-- Leads to tissue ischemia, potentially causing irreversible muscle and nerve damage
-- Can occur in any enclosed fascial space, most common in the lower leg and forearm
+- Kecurigaan klinis berdasarkan gejala dan pemeriksaan fisik.
+- Pengukuran tekanan intrakompartemen (diagnostik bila > 30 mmHg atau selisih tekanan diastolik dengan tekanan kompartemen ≤ 30 mmHg).
 
-**Etiology:**
+## Tatalaksana
 
-- Trauma (fractures, crush injuries, burns)
-- Vascular injuries
-- Tight casts or bandages
-- Prolonged limb compression
+- **Fasiotomi segera** pada kasus yang terkonfirmasi.
+- Lepaskan seluruh balutan atau gips yang bersifat menekan.
+- Posisikan ekstremitas setinggi jantung (tidak ditinggikan melebihi level jantung agar tidak menurunkan tekanan perfusi).
+- Pertahankan tekanan darah normal untuk menjaga perfusi jaringan.
 
-**Clinical Presentation (6 P's):**
+## Komplikasi Bila Tidak Ditangani
 
-- Pain (disproportionate to injury)
-- Pallor (pale skin)
-- Paresthesia (numbness or tingling)
-- Pulselessness (diminished pulses)
-- Paralysis (weakness or inability to move the affected limb)
-- Poikilothermia (cool skin temperature)
+- Kerusakan saraf permanen
+- Nekrosis otot dan kontraktur
+- Potensi amputasi ekstremitas
+- Efek sistemik (misalnya *acute kidney injury* akibat rabdomiolisis)
 
-**Diagnosis:**
-
-- Clinical suspicion based on symptoms and physical examination
-- Compartment pressure measurement (diagnostic if >30 mmHg or within 30 mmHg of diastolic blood pressure)
-
-**Management:**
-
-- Immediate fasciotomy for confirmed cases
-- Remove any constrictive dressings or casts
-- Elevate the limb to heart level (not above)
-- Maintain normal blood pressure
-
-**Complications if left untreated:**
-
-- Permanent nerve damage
-- Muscle necrosis and contracture
-- Potential need for amputation
-- Systemic effects (e.g., acute kidney injury from rhabdomyolysis)
-
-**Note:** Early recognition and prompt surgical intervention are crucial for preventing long-term complications.
+**Catatan:** Pengenalan dini dan tindakan bedah segera sangat krusial untuk mencegah komplikasi jangka panjang.

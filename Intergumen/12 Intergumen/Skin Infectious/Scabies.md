@@ -1,351 +1,207 @@
-# Scabies
+# Skabies (*Scabies*)
 
-Created: October 7, 2024 9:19 PM
+**Skabies** adalah penyakit kulit menular yang disebabkan oleh tungau mikroskopis *Sarcoptes scabiei*. Arthropoda ini menggali terowongan di lapisan epidermis kulit dan menimbulkan rasa gatal hebat, terutama pada malam hari (*pruritus nokturna*). WHO menetapkan skabies sebagai penyakit kulit terabaikan (*neglected tropical skin disease*) sejak 2009 karena dampaknya yang besar di negara berkembang.
 
-**Scabies** is a contagious skin condition caused by the *Sarcoptes scabiei* mite. This microscopic arthropod burrows into the skin, causing intense itching, especially at night. The World Health Organization (WHO) declared scabies a neglected skin disease in 2009, recognizing its significant impact in developing countries.
+## Fakta Utama Skabies
 
-## Key Facts about Scabies
+- **Penularan:** Terutama melalui kontak kulit langsung yang erat dan cukup lama.
+- **Kelompok berisiko tinggi:** Anggota keluarga serumah dan kontak erat (asrama, panti, pesantren).
+- **Pentingnya penanganan cepat:** Identifikasi dan pengobatan serentak sangat krusial untuk mencegah wabah lokal serta menekan beban morbiditas.
 
-- Transmission: Primarily through prolonged skin-to-skin contact
-- High-risk groups: Family members and close contacts
-- Importance: Prompt identification and treatment are crucial to prevent outbreaks and reduce economic burden
+## Etiologi
 
-## Etiology
+Agen penyebabnya adalah *Sarcoptes scabiei* var. *hominis*:
 
-The causative agent of scabies is *Sarcoptes scabiei* var. *Hominis*, an arthropod with the following classification:
-
-| Class | Arachnida |
+| Taksonomi | Klasifikasi |
 | --- | --- |
-| Order | Astigmata |
-| Family | *Sarcoptidae* |
+| Kelas | Arachnida |
+| Ordo | Astigmata |
+| Famili | *Sarcoptidae* |
 
-## Clinical Presentations
+## Bentuk Manifestasi Klinis
 
-Scabies manifests in three distinct forms:
+Skabies bermanifestasi dalam tiga bentuk utama: **skabies klasik**, **skabies nodular**, dan **skabies berkrusta (skabies Norwegia)**.
 
-- Classic scabies
-- Nodular scabies
-- Crusted (Norwegian) scabies
-
-## Lifecycle and Transmission
+### Siklus Hidup dan Penularan
 
 ```mermaid
 graph TD
-    A[Female mite burrows into stratum corneum] --> B[Lays eggs]
-    B --> C[Eggs hatch]
-    C --> D[Larvae develop]
-    D --> E[Nymphs form]
-    E --> F[Adults emerge]
-    F --> A
+A[Tungau betina menggali stratum korneum] --> B[Bertelur 2-3 butir/hari]
+B --> C[Telur menetas dalam 2-3 minggu]
+C --> D[Larva berkembang]
+D --> E[Membentuk nimfa]
+E --> F[Menjadi tungau dewasa]
+F --> A
 ```
 
-## Forms of Scabies
+### Perbandingan Bentuk Skabies
 
-| Form of Scabies | Key Characteristics |
+| Bentuk Skabies | Karakteristik Utama |
 | --- | --- |
-| 1. Classic Scabies | Mite population: 10-15 organisms per host |
-|  | Transmission: About 10 minutes of skin-to-skin contact |
-|  | Alternative transmission: Via fomites (clothing, bed sheets) |
-|  | Presentation: Hyperkeratotic plaques on palms, soles, under fingernails |
-| 2. Nodular Scabies | Variant of classic form |
-|  | Presentation: Erythematous nodules in axilla and groin |
-|  | Cause: Hypersensitivity reaction to female mite |
-| 3. Crusted (Norwegian) Scabies | Mite population: Up to millions per host |
-|  | High-risk groups: Immunocompromised individuals |
-|  | Transmission: Brief contact with patients or contaminated materials |
-|  | Severity: Varies based on host's immune status and infestation extent |
+| 1. Skabies Klasik | Populasi tungau 10–15 ekor per inang; menular melalui ~10 menit kontak kulit langsung atau perantara fomit (pakaian, seprai); dapat tampak plak hiperkeratotik di telapak tangan/kaki atau bawah kuku |
+| 2. Skabies Nodular | Varian dari bentuk klasik; nodul eritematosa gatal di aksila dan lipat paha akibat reaksi hipersensitivitas terhadap tungau betina |
+| 3. Skabies Berkrusta (Norwegia) | Populasi tungau dapat mencapai jutaan ekor; terjadi pada pasien imunokompromais; sangat menular bahkan melalui kontak singkat atau benda terkontaminasi |
 
-### Demographic Trends
+### Tren Demografi dan Komplikasi
 
-- More common among children and young adults
-- Associated with significant morbidity in developing countries
-- Complications include:
-    - Abscesses
-    - Lymphadenopathy
-    - Post-streptococcal glomerulonephritis
+- Lebih sering mengenai anak-anak dan dewasa muda di negara berkembang.
+- Komplikasi infeksi sekunder meliputi abses, limfadenopati, dan **glomerulonefritis pascastreptokokus**.
 
-## Pathophysiology
+## Patofisiologi
 
-| Stage | Description | Duration/Size |
+| Tahap | Deskripsi | Durasi / Ukuran |
 | --- | --- | --- |
-| Burrowing | Adult female mites burrow into epidermis | 1-10 mm tunnels |
-| Egg Laying | Females lay eggs | 2-3 eggs daily |
-| Hatching | Eggs hatch | After 2-3 weeks |
-| Adult Lifespan | Adult mites die | After 30-60 days |
-| Papule Appearance | Visible skin reaction | 2-5 weeks post-infestation |
-| Tunnel/Papule Size | Length of visible signs | Few mm to 1 cm |
+| Penggalian terowongan | Tungau betina dewasa menggali epidermis | Terowongan 1–10 mm |
+| Peletakan telur | Tungau betina bertelur | 2–3 telur per hari |
+| Penetasan | Telur menetas menjadi larva | 2–3 minggu |
+| Lama hidup dewasa | Tungau dewasa mati | 30–60 hari |
+| Munculnya papul | Reaksi hipersensitivitas kulit tampak | 2–5 minggu pascainfestasi |
+| Ukuran terowongan/papul | Panjang lesi yang terlihat | Beberapa mm hingga 1 cm |
 
-Note: Not all treatments can penetrate eggs in the skin.
+**Catatan:** Tidak semua obat skabisida mampu menembus telur tungau di dalam kulit sehingga pengulangan terapi diperlukan.
 
-### Common Infestation Sites
+### Lokasi Predileksi Utama
 
-- Interdigital folds
-- Areolae
-- Navel region
-- Shaft of penis (in men)
+- Sela jari tangan dan kaki (*interdigital folds*)
+- Areola mammae
+- Sekitar umbilikus
+- Batang penis (pada pria)
 
-## Histopathology
+## Histopatologi
 
-Scabies is primarily a clinical diagnosis. A punch biopsy is rarely needed and often ineffective due to the scarcity of mites (except in crusted scabies).
+Skabies pada dasarnya merupakan diagnosis klinis; biopsi kulit jarang diperlukan dan sering tidak menemukan tungau karena jumlahnya sedikit (kecuali pada skabies berkrusta). Bila tampak pada sediaan biopsi, ditemukan tungau atau telur pada lapisan kulit disertai infiltrat inflamasi, skuama dan krusta tebal, eksudat serosa, neutrofil, serta eosinofil.
 
-### Biopsy Findings (if lucky)
+## Anamnesis dan Pemeriksaan Fisik
 
-- Mite and egg in reticular dermis
-- Inflammatory infiltrate
-- Epidermal changes:
-    - Significant scale and crust
-    - Serous exudate
-    - Neutrophils
-    - Eosinophils
+### Temuan Pemeriksaan Kunci
 
-```mermaid
-graph TD
-    A[Scabies Mite Lifecycle] --> B[Female burrows into epidermis]
-    B --> C[Lays 2-3 eggs daily]
-    C --> D[Eggs hatch after 2-3 weeks]
-    D --> E[Mites mature]
-    E --> F[Adults die after 30-60 days]
-    F --> B
-```
+- Garis putih berkelok-kelok (*serpiginous white lines* / terowongan tungau atau *kunikulus*).
+- Papul eritematosa akibat reaksi hipersensitivitas tipe IV.
+- Bekas garukan (ekskoriasi), krusta, dan kemungkinan impetiginisasi sekunder.
 
-## History and Physical
+### Lokasi Terowongan Tersering
 
-### Key Examination Findings
-
-- Serpiginous white lines (mite burrows)
-- Erythematous papules (Type IV hypersensitivity reaction)
-- Scratching marks, encrustation, possible impetiginization
-
-### Common Burrowing Sites
-
-| Body Area | Specific Locations |
+| Area Tubuh | Lokasi Spesifik |
 | --- | --- |
-| Upper Body | Axillae, areolae of female breasts, between digits |
-| Torso | Umbilicus, beltline, nipples |
-| Lower Body | Buttocks, penile shaft |
-| Other | Intertriginous areas, flexural surfaces of wrists |
+| Tubuh Atas | Aksila, areola payudara wanita, sela jari |
+| Batang Tubuh | Umbilikus, garis ikat pinggang, puting |
+| Tubuh Bawah | Bokong, batang penis |
+| Lainnya | Area intertriginosa, permukaan fleksor pergelangan tangan |
 
-### Secondary Infections
+### Infeksi Sekunder
 
-Impetigo is common due to a synergistic relationship between scabies mites and *Streptococcus pyogenes*. Mites release complement-inhibiting proteins, allowing bacterial proliferation.
+Impetigo sering menyertai skabies akibat hubungan sinergis antara tungau skabies dan *Streptococcus pyogenes*—tungau melepaskan protein penghambat komplemen yang memudahkan proliferasi bakteri.
 
-### Diagnostic Challenges
+### Petunjuk Diagnostik Klasik
 
 ```mermaid
 graph TD
-    A[Subtle Presentations] --> B{Classic Clues}
-    B --> |Yes| C[Easier Diagnosis]
-    B --> |No| D[Challenging Diagnosis]
-    C --> E[Treatment]
-    D --> F[Consider scabies if multiple family members have pruritus]
-    F --> E
+A[Presentasi Klinis Samar] --> B{Ada Petunjuk Klasik?}
+B -->|Ya| C[Diagnosis Lebih Mudah]
+B -->|Tidak| D[Diagnosis Menantang]
+C --> E[Tatalaksana]
+D --> F[Curigai skabies bila beberapa anggota keluarga ikut gatal]
+F --> E
 ```
 
-Classic clues include:
+Petunjuk klasik meliputi riwayat kontak, **gatal hebat terutama malam hari**, serta anggota keluarga atau kontak erat dengan keluhan serupa.
 
-- History of exposure
-- Severe pruritus at night
-- Close contacts with similar symptoms
+## Evaluasi dan Diagnosis
 
-## Evaluation and Diagnosis
-
-### Diagnostic Methods
-
-| Method | Description | Advantages | Disadvantages |
+| Metode | Deskripsi | Kelebihan | Kekurangan |
 | --- | --- | --- | --- |
-| Visual Inspection | Examining rash and patient history | Quick, non-invasive | May be inconclusive |
-| Skin Scraping | Visualizing mites in stratum corneum | Direct evidence | High sampling error risk |
-| Videodermatoscopy | High-magnification digital imaging | Non-invasive, detailed view | Limited availability |
-| Dermoscopy | Handheld magnification device | Widely available, shows "jetliner trail" | Lower magnification than videodermatoscopy |
-| Skin Biopsy | Microscopic examination of skin sample | Definitive diagnosis | Invasive |
-| Serologic Test | Blood test for scabies antibodies | Non-invasive | Not commonly used in US |
+| Inspeksi Visual | Menilai pola ruam dan anamnesis | Cepat, non-invasif | Dapat meragukan |
+| Kerokan Kulit (*Skin Scraping*) | Melihat langsung tungau/telur di stratum korneum | Bukti langsung | Risiko *sampling error* tinggi |
+| Videodermatoskopi | Pencitraan digital pembesaran tinggi | Non-invasif, sangat detail | Ketersediaan terbatas |
+| Dermoskopi | Alat pembesar genggam | Tersedia luas, tampak tanda *"jetliner trail"* | Pembesaran lebih rendah dari videodermatoskopi |
+| Biopsi Kulit | Pemeriksaan mikroskopis jaringan kulit | Diagnosis definitif | Invasif |
+| Uji Serologi | Tes darah antibodi skabies | Non-invasif | Jarang digunakan rutin |
 
-### Diagnostic Flow
-
-```mermaid
-graph TD
-    A[Suspect Scabies] --> B{Visual Inspection}
-    B -->|Inconclusive| C{Dermoscopy Available?}
-    C -->|Yes| D[Perform Dermoscopy]
-    C -->|No| E{Skin Scraping}
-    E -->|Negative| F{Consider Other Methods}
-    F --> G[Videodermatoscopy]
-    F --> H[Skin Biopsy]
-    F --> I[Serologic Test]
-    D -->|Positive| J[Diagnose Scabies]
-    E -->|Positive| J
-    G -->|Positive| J
-    H -->|Positive| J
-    I -->|Positive| J
-```
-
-## Treatment and Management
-
-### Treatment Options
-
-- Topical permethrin 5% cream
-    - Applied once a week for two weeks
-    - Effective but may lead to resistance or poor compliance
-- Oral ivermectin
-    - Given to individuals 10 years and older
-    - Two doses, two weeks apart
-    - Higher compliance rates than topical treatments
-- Other options:
-    - Topical lindane
-    - 5% precipitated sulfur
-    - Malathion
-    - Topical ivermectin
-
-### Treatment Considerations
-
-Treatment choices may be limited due to:
-
-- S. scabiei resistance
-- Cost constraints
-- Availability issues
-- Potential toxicity (especially for pregnant women and children)
-
-### Preventing Treatment Failure
-
-- Treat close contacts simultaneously
-- Decontaminate beddings and clothes
-- Ensure adherence to treatment regimen
-- Consider moxidectin for ivermectin-resistant cases
-
-## Differential Diagnosis
-
-Scabies may be mistaken for:
-
-- Bacterial infections
-- Fungal infections
-- Parasitic infections
-- Viral infections
-- Eczema
-- Dermatitis prurigo nodularis
-- Lupus erythematosus
-
-## Prognosis and Complications
-
-### Prognosis and Complications
-
-| Aspect | Details |
-| --- | --- |
-| Prognosis with Treatment | Good, full recovery expected |
-| Prognosis without Treatment | Potential community outbreak |
-
-### Potential Complications
-
-| Complication | Description |
-| --- | --- |
-| Persistent itching | Can lead to skin damage and discomfort |
-| Insomnia | Due to intense itching, especially at night |
-| Secondary bacterial infection | Can occur due to scratching and skin damage |
-| Community outbreaks | Rapid spread in close-contact environments |
-| Crusted scabies | Severe form in immunocompromised individuals |
-
-## Deterrence and Patient Education
-
-**Scabies Transmission:** Person-to-person via skin contact or through contaminated items
-
-### Management Steps
-
-- Prompt treatment of infected persons and close contacts
-- Decontamination of bedding, towels, and clothing
-- Isolation in crowded settings (e.g., hospitals)
-
-### Decontamination Process
+### Alur Diagnostik
 
 ```mermaid
 graph TD
-    A[Collect contaminated items] --> B[Machine wash in hot water]
-    B --> C[Hot water temperature: ≥75°C]
-    C --> D[Dry with hot air]
-    D --> E[Consider topical medication for close contacts]
+A[Suspek Skabies] --> B{Inspeksi Visual}
+B -->|Belum Jelas| C{Dermoskopi Tersedia?}
+C -->|Ya| D[Lakukan Dermoskopi]
+C -->|Tidak| E{Kerokan Kulit}
+E -->|Negatif| F{Pertimbangkan Metode Lain}
+F --> G[Videodermatoskopi]
+F --> H[Biopsi Kulit]
+F --> I[Uji Serologi]
+D -->|Positif| J[Diagnosis Skabies]
+E -->|Positif| J
+G -->|Positif| J
+H -->|Positif| J
+I -->|Positif| J
 ```
 
-Note: Topical medication may be given to close contacts for prophylactic therapy.
+## Tatalaksana
 
-## Pearls and Other Issues
+### Pilihan Terapi
 
-### Common Challenges in Scabies Management
+- **Krim Permetrin 5% Topikal (Lini Pertama):** Dioleskan sekali seminggu selama 2 minggu; sangat efektif, namun dapat terkendala kepatuhan atau resistensi.
+- **Ivermektin Oral:** Diberikan pada individu usia ≥ 10 tahun dalam 2 dosis berjarak 2 minggu; tingkat kepatuhan lebih tinggi dibanding obat topikal.
+- **Pilihan Lain:** Lindan topikal, salep sulfur presipitat 5%, malation, atau ivermektin topikal.
 
-- Treatment failure
-    - Causes: Misdiagnosis, non-adherence, incomplete treatment of contacts
-    - Solution: Identify cause to prevent further infection and limit outbreaks
-- Persistent itching after treatment
-    - Possible reasons: Treatment failure, misdiagnosis, cutaneous irritation
-    - Other post-scabietic issues: Id reaction (auto-eczematization), epidermal changes
+### Mencegah Kegagalan Terapi
 
-### Treatment Protocol
+- Obati seluruh kontak erat secara **serentak** (meskipun belum bergejala).
+- Dekontaminasi seprai, handuk, dan pakaian pada hari pengobatan.
+- Pastikan kepatuhan penuh terhadap jadwal pengulangan terapi; pertimbangkan moksidektin pada kasus resisten ivermektin.
 
-| Who to Treat | All close contacts, regardless of symptoms |
-| --- | --- |
-| Decontamination | Beddings, towels, and clothing at time of treatment |
-| Application (Permethrin) | Entire body from neck down (adults/children), whole body including head (infants) |
-| Duration | Leave on for 8 hours, rinse off |
-| Frequency | Reapply after one week |
+## Diagnosis Banding
 
-### Expedited Partner Therapy
+Infeksi bakteri, infeksi jamur, infeksi parasit lain, infeksi virus, eksim (dermatitis atopik), prurigo nodularis, dan lupus eritematosus.
 
-Many states allow physicians to prescribe for close contacts if scabies is considered an STI in that state.
+## Prognosis dan Komplikasi
 
-### Treatment Side Effects
+Dengan terapi yang tepat, prognosis sangat baik dan pasien umumnya pulih total; tanpa terapi, skabies mudah memicu wabah komunitas. Komplikasi meliputi gatal persisten, insomnia akibat pruritus nokturna, infeksi bakteri sekunder, penyebaran massal di lingkungan padat, dan skabies berkrusta pada pasien imunokompromais.
 
-- Permethrin cream: Potential allergens include formaldehyde, permethrin, cream base components
-- Oral ivermectin: Transient pruritus due to mass antigen release from mite destruction
-
-### Treatment Adherence Flowchart
+## Pencegahan, Dekontaminasi, dan Edukasi Pasien
 
 ```mermaid
 graph TD
-    A[Diagnose Scabies] --> B[Prescribe Treatment]
-    B --> C{Patient Adheres?}
-    C -->|Yes| D[Successful Treatment]
-    C -->|No| E[Treatment Failure]
-    E --> F[Identify Non-adherence Cause]
-    F --> G[Re-educate Patient]
-    G --> B
+A[Kumpulkan pakaian, handuk, & seprai terkontaminasi] --> B[Cuci mesin dengan air panas]
+B --> C[Suhu air panas >= 75 C]
+C --> D[Keringkan dengan udara panas]
+D --> E[Pertimbangkan terapi topikal profilaksis bagi kontak erat]
 ```
 
-## Enhancing Healthcare Team Outcomes
+### Protokol Terapi Permetrin 5%
 
-### Key Points in Scabies Management
-
-- Interprofessional team approach is crucial
-    - Early detection and communication among team members
-    - Proper isolation and contact precautions in healthcare facilities
-
-### Challenges in Diagnosis
-
-Accurate diagnosis is essential. A study revealed that 45% of patients diagnosed with scabies actually had other skin conditions.
-
-### Role of Healthcare Professionals
-
-| Professional | Role in Scabies Management |
+| Parameter | Protokol |
 | --- | --- |
-| Primary Care, Emergency Medicine, Urgent Care | Education about scabies and its presentations |
-| Pharmacists | Awareness of topical treatments, compounding medications |
-| Nurses | Monitoring treatment adherence, patient education, identifying contacts for treatment |
-| Nurse Practitioners | Educating patients on home eradication methods |
+| Siapa yang Diobati | Seluruh kontak erat serentak, baik bergejala maupun tidak |
+| Dekontaminasi | Cuci seprai, handuk, dan pakaian bersamaan saat pengobatan |
+| Area Pengolesan | Seluruh tubuh dari leher ke bawah (dewasa/anak); seluruh tubuh termasuk kepala dan wajah (bayi) |
+| Durasi Kontak | Diamkan selama 8 jam lalu bilas bersih |
+| Pengulangan | Ulangi pengolesan setelah 1 minggu |
 
-### Treatment Adherence Flowchart
+### Efek Samping dan Tantangan Klinis
+
+- **Gatal persisten pascaterapi:** Dapat disebabkan kegagalan terapi, salah diagnosis, iritasi kulit, atau reaksi *id* (autoeksematisasi).
+- **Efek samping:** Krim permetrin berpotensi memicu alergi kontak pada individu sensitif; ivermektin oral dapat menimbulkan gatal sementara akibat pelepasan massal antigen tungau yang mati.
+
+## Kolaborasi Tim Kesehatan
+
+Penanganan skabies memerlukan pendekatan interprofesional karena akurasi diagnosis sering menantang (studi menunjukkan sekitar 45% pasien yang didiagnosis skabies ternyata mengalami kondisi kulit lain).
+
+| Profesi | Peran dalam Tatalaksana Skabies |
+| --- | --- |
+| Dokter Layanan Primer & IGD | Deteksi dini, diagnosis akurat, dan edukasi klinis |
+| Apoteker | Memastikan ketersediaan obat topikal dan ketepatan cara pemakaian |
+| Perawat & Tenaga Kesehatan Komunitas | Memantau kepatuhan terapi, edukasi dekontaminasi rumah, dan pelacakan kontak erat |
 
 ```mermaid
 graph TD
-    A[Diagnosis of Scabies] --> B{Prescribe Treatment}
-    B --> C{Patient Adheres to Treatment?}
-    C -->|Yes| D[Successful Treatment]
-    C -->|No| E[Treatment Failure]
-    E --> F{Identify Reason for Non-adherence}
-    F --> G[Educate Patient]
-    G --> B
+A[Diagnosis Skabies] --> B[Resepkan Terapi]
+B --> C{Pasien Patuh?}
+C -->|Ya| D[Terapi Berhasil]
+C -->|Tidak| E[Kegagalan Terapi]
+E --> F[Identifikasi Penyebab Ketidakpatuhan]
+F --> G[Edukasi Ulang Pasien & Kontak]
+G --> B
 ```
 
-### Public Health Considerations
-
-- Scabies is a significant public health problem
-    - Non-adherence to treatment is a common cause of failure
-    - Improving living conditions and avoiding overcrowding can help prevent persistence
-    - Avoid sharing personal care products
-
-While some individuals obtain relief from symptoms, recurrences are frequent. The level of interprofessional collaboration outlined above is critical to treatment success and optimal outcomes. [Level 5]
+Perbaikan sanitasi lingkungan, menghindari hunian terlalu padat, tidak berbagi barang pribadi, serta kepatuhan pengobatan serentak adalah kunci memutus rantai penularan skabies.

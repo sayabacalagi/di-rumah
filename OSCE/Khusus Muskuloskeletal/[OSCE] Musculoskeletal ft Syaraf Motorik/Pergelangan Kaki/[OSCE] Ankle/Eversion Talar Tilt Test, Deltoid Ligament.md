@@ -7,6 +7,6 @@
 
 A positive is production of pain over the anterior and/or posterior tibiofibular ligaments and over the interosseous membrane.
 
-![Screenshot 2025-09-13 at 12.00.09.png](Eversion%20Talar%20Tilt%20Test,%20Deltoid%20Ligament/Screenshot_2025-09-13_at_12.00.09.png)
+![Screenshot 2025-09-13 at 12.00.09.png](/images/Screenshot_2025-09-13_at_12.00.09.png)
 
 [https://youtu.be/q6HYxNV28Vg](https://youtu.be/q6HYxNV28Vg)

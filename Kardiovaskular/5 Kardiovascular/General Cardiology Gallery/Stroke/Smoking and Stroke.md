@@ -1,26 +1,25 @@
-# Smoking and Stroke
+# Merokok dan Stroke
 
-Smoking is a significant risk factor for both ischemic and hemorrhagic strokes. According to recent studies from the National Center for Biotechnology Information (NCBI), the relationship between smoking and stroke is complex and multifaceted:
+Merokok merupakan faktor risiko utama bagi stroke iskemik maupun stroke hemoragik. Berdasarkan berbagai studi yang terindeks di *National Center for Biotechnology Information* (NCBI), keterkaitan antara paparan asap rokok dan stroke berlangsung melalui beberapa mekanisme patofisiologi berikut:
 
-### Ischemic Stroke
+## Mekanisme pada Stroke Iskemik
 
-- Inflammation and Atherosclerosis:
-    - Smoking triggers inflammatory responses, promoting the formation of atherosclerotic plaques.
-    - Cigarette smoke toxins activate leukocytes, stimulating the release of pro-coagulants and von Willebrand Factor.
-- Endothelial Dysfunction:
-    - Smoking damages the endothelial lining of blood vessels, reducing their flexibility and function.
-    - This dysfunction increases the risk of plaque rupture and thrombus formation.
-- Free Radical Formation:
-    - Nicotine and other tobacco components induce oxidative stress by generating free radicals.
-    - This oxidative damage contributes to vascular inflammation and atherosclerosis progression.
+- **Inflamasi dan Aterosklerosis:**
+  - Merokok memicu respons inflamasi vaskular yang mempercepat pembentukan plak aterosklerosis.
+  - Toksin asap rokok mengaktivasi leukosit dan merangsang pelepasan faktor pro-koagulan serta *von Willebrand Factor* (vWF).
+- **Disfungsi Endotel:**
+  - Asap rokok merusak lapisan endotel pembuluh darah sehingga menurunkan elastisitas dan fungsi vasodilatasinya.
+  - Disfungsi endotel memperbesar risiko ruptur plak dan pembentukan trombus.
+- **Pembentukan Radikal Bebas:**
+  - Nikotin dan komponen tembakau lainnya memicu stres oksidatif melalui pembentukan radikal bebas yang memperberat inflamasi pembuluh darah dan progresivitas aterosklerosis.
 
-### Hemorrhagic Stroke
+## Mekanisme pada Stroke Hemoragik
 
-- Arterial Wall Weakening:
-    - Smoking compromises arterial wall integrity by damaging elastin fibers.
-    - It reduces the activity of alpha-1 antitrypsin, a protein that protects elastin.
-- Aneurysm Formation:
-    - The weakened arterial walls are more prone to developing aneurysms.
-    - Smoking significantly increases the risk of aneurysm rupture in the brain.
+- **Pelemahan Dinding Arteri:**
+  - Merokok merusak integritas dinding arteri dengan mendegradasi serat elastin.
+  - Aktivitas *alpha-1 antitrypsin* (protein pelindung elastin) menurun akibat paparan asap rokok.
+- **Pembentukan dan Ruptur Aneurisma:**
+  - Dinding arteri serebral yang melemah lebih rentan membentuk aneurisma.
+  - Kebiasaan merokok meningkatkan risiko ruptur aneurisma intrakranial secara signifikan.
 
-Recent NCBI studies have also highlighted that smoking cessation can rapidly reduce stroke risk, with benefits observed within months of quitting. However, complete risk reduction may take several years, emphasizing the importance of early smoking cessation interventions in stroke prevention strategies.
+Berhenti merokok terbukti menurunkan risiko stroke secara cepat, dengan manfaat yang mulai tampak dalam beberapa bulan pertama. Penurunan risiko secara penuh membutuhkan waktu beberapa tahun, sehingga intervensi berhenti merokok sejak dini menjadi pilar penting pencegahan stroke.

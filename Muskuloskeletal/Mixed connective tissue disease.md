@@ -1,31 +1,27 @@
-# Mixed connective tissue disease
+# *Mixed Connective Tissue Disease* (MCTD)
 
-Mixed connective tissue disease (MCTD) is a rare systemic autoimmune disorder characterized by overlapping features of at least two connective tissue diseases (CTD). These include systemic lupus erythematosus (SLE), systemic sclerosis (SSc), polymyositis (PM), dermatomyositis (DM), and rheumatoid arthritis (RA). A distinctive antibody known as anti-U1-ribonucleoprotein (RNP), previously referred to as an antibody to extractable nuclear antigen (ENA), is also present in individuals with MCTD. While most experts consider MCTD an independent entity, some believe it may represent an early stage of a definitive connective tissue disease or an overlap syndrome. MCTD lacks unique clinical features, and there is significant variation in clinical manifestations among patients.
+***Mixed connective tissue disease* (MCTD)** adalah kelainan autoimun sistemik langka yang ditandai oleh gambaran tumpang tindih (*overlapping features*) dari setidaknya dua penyakit jaringan ikat (*connective tissue disease* / CTD), seperti *systemic lupus erythematosus* (SLE), *systemic sclerosis* (SSc), polimiositis (PM), dermatomiositis (DM), dan *rheumatoid arthritis* (RA). Ciri khas imunologisnya adalah adanya antibodi **anti-U1-ribonukleoprotein (anti-U1-RNP)** (dahulu disebut bagian dari antibodi *extractable nuclear antigen* / ENA). Sebagian besar pakar memandang MCTD sebagai entitas tersendiri, sementara lainnya menganggapnya sebagai fase awal CTD definitif atau *overlap syndrome* dengan variasi gejala yang luas antarindividu.
 
-### Classification Criteria
+## Kriteria Klasifikasi / Diagnosis
 
-1. **Alarcon-Segovia Diagnostic Criteria**
-    - **Positive Anti-U1-RNP Antibody**: A high titer of positive anti-U1-RNP (over 1 per 1600).
-    - **Clinical Manifestations**: Three or more of the following:
-        - Raynaud phenomenon
-        - Hand edema
-        - Synovitis
-        - Histologically proven myositis
-        - Acrosclerosis
-2. **2019 Revised Diagnostic Criteria by a Consensus Panel in Japan**
-    - **Raynaud Phenomenon**
-    - **Immunologic Manifestation**: Presence of anti–U1-RNP antibody.
-    - **Organ Involvement**:
-        - Pulmonary arterial hypertension
-        - Aseptic meningitis
-        - Trigeminal neuropathy
-    - **Overlapping Manifestations**: Features similar to SLE, systemic sclerosis, polymyositis, and dermatomyositis.
+1. **Kriteria Alarcón-Segovia:**
+   - **Antibodi Anti-U1-RNP Positif:** Titer tinggi anti-U1-RNP positif (misalnya > 1:1600).
+   - **Manifestasi Klinis (≥ 3 kriteria):**
+     - Fenomena Raynaud
+     - Edema tangan (*hand edema*)
+     - Sinovitis
+     - Miositis yang terbukti secara histologis
+     - Akrosklerosis
+2. **Kriteria Revisi 2019 (Panel Konsensus Jepang):**
+   - **Fenomena Raynaud**
+   - **Manifestasi Imunologis:** Positivitas antibodi anti-U1-RNP.
+   - **Keterlibatan Organ:** Hipertensi arteri pulmonal (*pulmonary arterial hypertension*), meningitis aseptik, atau neuropati trigeminal.
+   - **Manifestasi Tumpang Tindih:** Gambaran menyerupai SLE, *systemic sclerosis*, polimiositis, atau dermatomiositis.
 
-### Explanation of Classification Criteria
+### Makna Kriteria
 
-- **Alarcon-Segovia Diagnostic Criteria**: This set of criteria requires a high titer of the anti-U1-RNP antibody and at least three specific clinical manifestations. This helps in identifying patients who exhibit significant overlap with other connective tissue diseases.
-- **2019 Revised Diagnostic Criteria by a Consensus Panel in Japan**: This updated set categorizes the features of MCTD into four main areas, emphasizing Raynaud phenomenon, specific immunologic markers, organ involvement, and overlapping features of other connective tissue diseases. This comprehensive approach helps in better diagnosing and managing MCTD by highlighting various systemic involvements.
+Kriteria ini membantu mengidentifikasi pasien dengan tumpang tindih manifestasi jaringan ikat serta memantau keterlibatan organ sistemik yang berpotensi serius (seperti hipertensi pulmonal).
 
-### Etiology
+## Etiologi
 
-The exact cause of MCTD remains unclear, and no specific risk factors have been identified. It is believed that immune activation due to environmental factors in genetically predisposed individuals plays a role. Certain viruses and chemicals have been found to correlate with the disease, suggesting that these factors may trigger the autoimmune response in susceptible individuals.
+Penyebab pasti MCTD belum diketahui dan belum ada faktor risiko tunggal yang spesifik; diduga dipicu oleh aktivasi imun akibat faktor lingkungan (seperti infeksi virus atau paparan zat kimia tertentu) pada individu dengan kerentanan genetik.

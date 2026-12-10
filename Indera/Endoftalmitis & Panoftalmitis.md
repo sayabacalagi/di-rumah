@@ -25,7 +25,7 @@ Perbedaan: Panoftalmitis ditandai dengan adanya nyeri saat pasien menggerakkan b
 
 ## Manifestasi Klinis
 
-![Screenshot 2025-06-24 at 11.39.43.png](Endoftalmitis%20&%20Panoftalmitis/Screenshot_2025-06-24_at_11.39.43.png)
+![Screenshot 2025-06-24 at 11.39.43.png](/images/Screenshot_2025-06-24_at_11.39.43.png)
 
 - Nyeri, iritasi, dan kemerahan pada mata
 - Kelopak mata bengkak dan hangat
@@ -36,7 +36,7 @@ Perbedaan: Panoftalmitis ditandai dengan adanya nyeri saat pasien menggerakkan b
 
 ## Temuan Pemeriksaan
 
-![Screenshot 2025-06-24 at 11.40.10.png](Endoftalmitis%20&%20Panoftalmitis/Screenshot_2025-06-24_at_11.40.10.png)
+![Screenshot 2025-06-24 at 11.40.10.png](/images/Screenshot_2025-06-24_at_11.40.10.png)
 
 | **Struktur** | **Temuan** |
 | --- | --- |

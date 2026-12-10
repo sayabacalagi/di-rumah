@@ -1,82 +1,60 @@
-# Food Labels, Understanding Food Labels and Smart Shopping Guide
+# Label Gizi (*Food Labels*) dan Panduan Belanja Cerdas
 
-### Recent Nutrition Label Changes
+## Perubahan Label Gizi Terkini
 
-| Change | Description |
+| Perubahan | Keterangan |
 | --- | --- |
-| Font | Larger, bolder for serving size and calories |
-| Serving sizes | Updated to reflect typical consumption |
-| Added Sugars | Distinguished from naturally occurring sugars |
-| New nutrients | Vitamin D and Potassium information added |
-| Daily Values | Updated based on newer scientific evidence |
+| Ukuran & Tebal Huruf | Lebih besar dan tebal untuk ukuran saji (*serving size*) dan kalori |
+| Ukuran Saji | Diperbarui agar lebih mencerminkan porsi konsumsi nyata |
+| Gula Tambahan (*Added Sugars*) | Dipisahkan dari gula alami pada bahan makanan |
+| Zat Gizi Baru | Penambahan informasi Vitamin D dan Kalium |
+| *Daily Values* (DV) | Diperbarui berdasarkan bukti ilmiah terkini |
 
-### Interpreting Daily Values (DV)
+## Interpretasi *Daily Values* (DV)
 
-- Low: 5% DV or less
-- Good source: 10-19% DV
-- High: 20% DV or more
+- **Rendah:** ≤ 5% DV
+- **Sumber baik:** 10–19% DV
+- **Tinggi:** ≥ 20% DV
 
-### Smart Shopping Strategies
+## Strategi Belanja Cerdas
 
-1. Plan ahead with a shopping list
-    - Use grocery store apps for lists and deals
-2. Shop when not hungry to avoid impulse buys
-3. Compare unit prices for better value
-4. Be wary of free samples (often high in sugar)
+1. Susun rencana dan daftar belanja sebelumnya (manfaatkan aplikasi toko untuk daftar dan promo).
+2. Berbelanja saat tidak lapar untuk menghindari pembelian impulsif.
+3. Bandingkan harga per satuan (*unit price*) agar lebih hemat.
+4. Berhati-hati terhadap sampel gratis yang sering tinggi gula atau kalori.
 
-### Understanding Food Labels
+## Memahami Label Pangan
 
-"Organic" foods (USDA standards):
+- **Organik (standar USDA):** Tanpa pupuk sintetis, pestisida sintetis, atau lumpur limbah; tanpa rekayasa genetik maupun iradiasi.
+- **Non-GMO:** Tidak mengalami modifikasi genetik.
 
-- No synthetic fertilizers, pesticides, or sewage sludge
-- Not genetically engineered or irradiated
+## Pertimbangan Residu Pestisida dan Tips Memilih Produk Segar
 
-"Non-GMO": Not genetically modified
+Kelompok *"Dirty Dozen"* merujuk pada komoditas hasil bumi yang cenderung menyimpan residu pestisida lebih tinggi; namun **manfaat kesehatan buah dan sayur tetap jauh melebihi risiko pestisida**. Untuk mengurangi residu pestisida: cuci bersih di bawah air mengalir, gunakan sikat khusus untuk bahan berkulit keras, dan kupas bila sesuai.
 
-### Pesticide Concerns
+**Tips memilih sayur dan buah segar:**
 
-"Dirty Dozen": Produce most likely to retain pesticides
-Remember: Benefits of fruits and vegetables outweigh pesticide risks
+1. Waspadai penyemprotan air (*misting*) yang menambah berat dan biaya.
+2. Pilih produk musiman agar kualitas lebih baik dan harga lebih terjangkau.
+3. Simpan dengan cara yang tepat untuk memperpanjang masa simpan.
+4. Kenali tingkat kematangan yang sesuai kebutuhan.
 
-- Reduce pesticide residue:
-    - Wash thoroughly under running water
-    - Use produce brush for firm items
-    - Peel when appropriate
+## Sumber Protein di Luar Daging Merah
 
-### Produce Shopping Tips
-
-1. Be aware of misting (increases weight and cost)
-2. Buy seasonal for better value and quality
-3. Use proper storage to extend shelf life
-4. Learn to identify ripeness
-
-### Protein Sources Beyond Meat
-
-| Category | Examples |
+| Kategori | Contoh |
 | --- | --- |
-| Legumes | Chickpeas, black beans, lentils |
-| Nuts and seeds | Almonds, chia seeds, flax seeds |
-| Whole grains | Quinoa, oatmeal |
-| Plant-based options | Tofu, tempeh, edamame |
+| Kacang-Kacangan (*Legumes*) | *Chickpeas* (buncis/garbanzo), kacang hitam, lentil |
+| Kacang Pohon & Biji-Bijian | Almon, biji *chia*, biji rami (*flax seeds*) |
+| Biji-Bijian Utuh (*Whole Grains*) | *Quinoa*, *oatmeal* |
+| Pilihan Nabati | Tahu, tempe, edamame |
 
-### Choosing Meat and Dairy
+## Memilih Daging, Produk Susu, dan Roti
 
-Watch for added ingredients in meat (e.g., saline solutions increasing sodium)
+- **Daging dan Produk Susu:** Perhatikan bahan tambahan pada daging olahan/kemasan (seperti larutan garam yang meningkatkan natrium); pada susu, bandingkan kadar lemak serta pertimbangkan alternatif nabati tanpa pemanis (*unsweetened*).
+- **Roti:** Pilih produk dengan tepung gandum utuh (*whole grain flour*) di urutan pertama komposisi, minimal **2 g serat per porsi**, dan berlabel *"100% whole wheat"* atau *"100% whole grain"*.
 
-- For dairy:
-    - Compare fat content in milk varieties
-    - Consider unsweetened plant-based alternatives
+## Memahami Kandungan Gula
 
-### Selecting Bread
-
-Look for:
-
-- Whole grain flour as the first ingredient
-- At least 2g fiber per serving
-- "100% whole wheat" or "100% whole grain" label
-
-### Understanding Sugar Content
-
-- 4g sugar ≈ 1 teaspoon
-- Learn various names for added sugars
-- Compare total and added sugar between products
+- Sekitar **4 g gula ≈ 1 sendok teh**.
+- Kenali berbagai istilah gula tambahan pada label komposisi.
+- Bandingkan total gula dan gula tambahan antarproduk sebelum membeli.

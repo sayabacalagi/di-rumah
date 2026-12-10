@@ -271,7 +271,7 @@ graph TD
 
 Perhatikan kaput suksedaneum yang dapat mempersulit penentuan. Pastikan ukuran terbesar kepala sudah melewati pintu atas panggul.
 
-![image.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/image.png)
+![image.png](/images/image.png)
 
 
 
@@ -400,7 +400,7 @@ graph TD
     F --> G[Denyut jantung janin]
 ```
 
-![Screenshot 2024-10-01 at 22.48.17.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.48.17.png)
+![Screenshot 2024-10-01 at 22.48.17.png](/images/Screenshot_2024-10-01_at_22.48.17.png)
 
 ### Perubahan Kadar Oksigen
 
@@ -467,7 +467,7 @@ DJJ basalis/frekuensi dasar: nilai rata-rata DJJ dalam keadaan stabil (tidak ter
 | Bradikardia | 100-110 bpm |
 | Gawat janin | >180 bpm atau <100 bpm |
 
-![Screenshot 2024-10-01 at 22.47.31.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.47.31.png)
+![Screenshot 2024-10-01 at 22.47.31.png](/images/Screenshot_2024-10-01_at_22.47.31.png)
 
 ### Variabilitas DJJ
 
@@ -480,7 +480,7 @@ Fluktuasi pada frekuensi dasar janin, dinilai dari perbedaan titik tertinggi dan
 | Normal | 10-25 |
 | Meningkat (Saltatory/Sanatory) | >25 |
 
-![Screenshot 2024-10-01 at 22.50.17.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.50.17.png)
+![Screenshot 2024-10-01 at 22.50.17.png](/images/Screenshot_2024-10-01_at_22.50.17.png)
 
 ### Penyebab Penurunan Variabilitas
 
@@ -505,7 +505,7 @@ Peningkatan DJJ > 15 kali dengan durasi > 15 detik. Pada kehamilan prematur, amp
 
 Penurunan DJJ > 15 kali dengan durasi > 15 detik. Merupakan tanda adanya permasalahan dalam oksigenasi janin.
 
-![Screenshot 2024-10-01 at 22.51.16.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.51.16.png)
+![Screenshot 2024-10-01 at 22.51.16.png](/images/Screenshot_2024-10-01_at_22.51.16.png)
 
 | Jenis Deselerasi | Karakteristik | Penyebab |
 | --- | --- | --- |
@@ -520,7 +520,7 @@ Penurunan DJJ > 15 kali dengan durasi > 15 detik. Merupakan tanda adanya permasa
 • Tidak berhubungan dengan kontraksi
 • Bentuk bervariasi (U, V, atau W) | Lilitan, oklusi, kompresi, prolaps tali pusat, atau oligohidramnion |
 
-![Screenshot 2024-10-01 at 22.51.36.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.51.36.png)
+![Screenshot 2024-10-01 at 22.51.36.png](/images/Screenshot_2024-10-01_at_22.51.36.png)
 
 ### Derajat Deselerasi Variabel
 
@@ -534,7 +534,7 @@ graph TD
     D --> G[Penurunan DJJ < 70 dpm, > 60 detik]
 ```
 
-![Screenshot 2024-10-01 at 22.53.58.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.53.58.png)
+![Screenshot 2024-10-01 at 22.53.58.png](/images/Screenshot_2024-10-01_at_22.53.58.png)
 
 ### Deselerasi Variabel Tidak Berbahaya
 
@@ -542,7 +542,7 @@ graph TD
 - Variabilitas DJJ masih normal
 - Terdapat akselerasi DJJ
 
-![Screenshot 2024-10-01 at 22.54.47.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.54.47.png)
+![Screenshot 2024-10-01 at 22.54.47.png](/images/Screenshot_2024-10-01_at_22.54.47.png)
 
 ### Kriteria Patologi Deselerasi Variabel
 
@@ -554,7 +554,7 @@ graph TD
 - Perubahan frekuensi dasar DJJ setelah deselerasi
 - Deselerasi bifasik
 
-![Screenshot 2024-10-01 at 22.55.16.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.55.16.png)
+![Screenshot 2024-10-01 at 22.55.16.png](/images/Screenshot_2024-10-01_at_22.55.16.png)
 
 ### Deselerasi Memanjang
 
@@ -591,15 +591,15 @@ Gambaran DJJ reguler dengan periode 2-5 siklus per menit, amplitudo 5-15 dpm. Ti
 |  | Bradikardia |
 |  | Pola sinusoid |
 
-![Screenshot 2024-10-01 at 22.55.58.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.55.58.png)
+![Screenshot 2024-10-01 at 22.55.58.png](/images/Screenshot_2024-10-01_at_22.55.58.png)
 
-![Screenshot 2024-10-01 at 22.56.28.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.56.28.png)
+![Screenshot 2024-10-01 at 22.56.28.png](/images/Screenshot_2024-10-01_at_22.56.28.png)
 
-![Screenshot 2024-10-01 at 22.57.02.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.57.02.png)
+![Screenshot 2024-10-01 at 22.57.02.png](/images/Screenshot_2024-10-01_at_22.57.02.png)
 
-![Screenshot 2024-10-01 at 22.57.20.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.57.20.png)
+![Screenshot 2024-10-01 at 22.57.20.png](/images/Screenshot_2024-10-01_at_22.57.20.png)
 
-![Screenshot 2024-10-01 at 22.57.47.png](%5BOBS%202%5D%20Pemantauan%20&%20Tindakan%20Selama%20Proses%20Persal/Screenshot_2024-10-01_at_22.57.47.png)
+![Screenshot 2024-10-01 at 22.57.47.png](/images/Screenshot_2024-10-01_at_22.57.47.png)
 
 ```mermaid
 graph TD

@@ -1,6 +1,6 @@
 # Infeksi Kelenjar Mata
 
-![Screenshot 2025-06-23 at 14.00.22.png](Infeksi%20Kelenjar%20Mata/Screenshot_2025-06-23_at_14.00.22.png)
+![Screenshot 2025-06-23 at 14.00.22.png](/images/Screenshot_2025-06-23_at_14.00.22.png)
 
 | **Nama Kelenjar** | **Karakteristik** | **Produk Sekresi** |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Kelenjar mata lainnya:
 | IteM | Internal: Meibom |
 | EMeZ | Eksternal: Moll dan Zeis |
 
-![Screenshot 2025-06-24 at 09.09.40.png](Infeksi%20Kelenjar%20Mata/Screenshot_2025-06-24_at_09.09.40.png)
+![Screenshot 2025-06-24 at 09.09.40.png](/images/Screenshot_2025-06-24_at_09.09.40.png)
 
 ### 1. Hordeolum Interna (4)
 

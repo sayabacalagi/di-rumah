@@ -1,6 +1,6 @@
 # Pergelangan Kaki
 
-![image.png](Pergelangan%20Kaki/image.png)
+![image.png](/images/image.png)
 
 ### Anatomi Pergelangan Kaki
 

@@ -1,44 +1,30 @@
-# Ascariasis
+# Askariasis (*Ascariasis*)
 
-## Overview
+## Gambaran Umum
 
-- Around one billion people worldwide are infected with *Ascaris lumbricoides*.
-- The disease causes over 60,000 deaths annually.
-- It mainly affects tropical and subtropical regions.
-- Commonly reported in Sub-Saharan Africa, Latin America, China, and East Asia.
-- Classified as a neglected tropical disease.
-- Results in an estimated loss of 1.2 to 1.5 disability-adjusted life years.
+- Sekitar satu miliar orang di dunia terinfeksi *Ascaris lumbricoides*.
+- Menyebabkan lebih dari **60.000 kematian** setiap tahunnya.
+- Terutama menyerang wilayah tropis dan subtropis, paling sering dilaporkan di Afrika Sub-Sahara, Amerika Latin, Tiongkok, dan Asia Timur.
+- Tergolong *neglected tropical disease* dengan estimasi beban penyakit sekitar **1,2–1,5 *disability-adjusted life years* (DALYs)**.
 
-## Etiology
+## Etiologi dan Morfologi
 
-- *Ascaris lumbricoides* is a large soil-transmitted nematode.
-- Causes the disease Ascariasis.
-- Female worms can grow up to 20-30 cm; males up to 15-20 cm.
-- Worms are pink, yellow, or white and exhibit sexual dimorphism.
-- Females are thicker with a straight rear end.
-- Males are slender with a curved rear end and two retractile copulating spicules.
-- Average lifespan of the adult parasite is one year.
-- Parasites are expelled through the digestive system after death.
-- Adult worms do not reproduce within the human host.
+- *Ascaris lumbricoides* adalah nematoda besar yang ditularkan melalui tanah (*soil-transmitted helminth*) dan menyebabkan askariasis.
+- Cacing betina dewasa dapat tumbuh hingga **20–30 cm**, sedangkan jantan **15–20 cm**.
+- Berwarna merah muda, kekuningan, atau putih dengan dimorfisme seksual yang jelas: betina lebih tebal dengan ujung posterior lurus, sedangkan jantan lebih ramping dengan ujung posterior melengkung dan dua spikula kopulasi retraktil.
+- Rata-rata lama hidup cacing dewasa sekitar **1 tahun**, dikeluarkan melalui saluran cerna setelah mati, dan tidak bereproduksi di dalam tubuh inang manusia.
 
-## Epidemiology
+## Epidemiologi
 
-- Ascariasis is a common human parasitic infection worldwide.
-- Evidence of the disease dates back to ancient Egyptian civilization.
-- Described by historical figures such as Hippocrates and Aristotle.
-- Prevalent in regions with poor sanitation and hygiene.
-- Found in areas using human feces as fertilizer.
-- Increased infection risk in nonendemic areas due to migration and travel.
+- Merupakan salah satu infeksi parasit manusia paling umum di dunia, dengan bukti sejarah sejak peradaban Mesir kuno dan catatan tokoh klasik seperti Hippokrates serta Aristoteles.
+- Prevalensi tinggi di daerah dengan sanitasi dan higiene yang kurang memadai, termasuk wilayah yang menggunakan tinja manusia sebagai pupuk.
+- Risiko penularan di daerah non-endemik dapat meningkat seiring mobilitas penduduk, migrasi, dan perjalanan.
 
-## Pathophysiology
+## Patofisiologi dan Siklus Hidup
 
-- Infection occurs through ingestion of eggs in contaminated soil.
-- Eggs hatch in the duodenum, releasing larvae.
-- Larvae enter the bloodstream and travel to the liver and lungs.
-- In the lungs, larvae damage the alveolar membrane and mature.
-- Larvae are coughed up, swallowed, and return to the gastrointestinal tract.
-- Larvae mature into adult worms in the small intestine in about 20 days.
-- Adult worms mate, and females produce up to 200,000 eggs per day.
-- Eggs are excreted in feces.
-- Under suitable conditions, eggs mature to an infective form in 2-8 weeks.
-- Eggs remain viable for up to 17 months, ready to restart the infection cycle.
+- Infeksi terjadi melalui **tertelannya telur infektif** dari tanah yang terkontaminasi.
+- Telur menetas di duodenum melepaskan larva yang menembus dinding usus ke aliran darah menuju **hati dan paru-paru**.
+- Di paru-paru, larva merusak membran alveolus dan mengalami pematangan, lalu naik ke saluran napas atas, terbatukkan, tertelan kembali, dan masuk ke saluran pencernaan.
+- Dalam waktu sekitar **20 hari** di usus halus, larva berkembang menjadi cacing dewasa.
+- Cacing dewasa kawin dan betina menghasilkan hingga **200.000 telur per hari** yang keluar bersama tinja.
+- Pada kondisi lingkungan yang sesuai, telur berkembang menjadi bentuk infektif dalam **2–8 minggu** dan dapat bertahan viabel hingga **17 bulan** untuk memulai siklus infeksi berikutnya.

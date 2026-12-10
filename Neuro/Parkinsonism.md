@@ -1,29 +1,28 @@
-# Parkinsonism
+# Parkinsonisme (*Parkinsonism*)
 
-Parkinsonism is classified into primary and secondary causes. Primary parkinsonism primarily refers to Parkinson's disease, which accounts for 80% of cases. Secondary parkinsonism encompasses other neurodegenerative disorders, brain lesions, head trauma, medications, metabolic conditions, and exposure to toxins that exhibit similar motor symptoms.
+**Parkinsonisme** adalah sindrom klinis yang ditandai oleh gejala motorik utama berupa bradikinesia, rigiditas, tremor istirahat (*resting tremor*), dan instabilitas postural. Secara garis besar, parkinsonisme diklasifikasikan menjadi penyebab primer, penyebab sekunder, serta sindrom *Parkinson-plus* (parkinsonisme atipikal).
 
-Parkinson's disease treatment focuses on increasing dopamine levels in the brain using Levodopa , which is enhanced by Carbidopa . The disease is caused by damage to the substantia nigra, which produces dopamine, crucial for controlling movement and coordination, leading to symptoms dominated by movement and coordination disorders.
+Penatalaksanaan **penyakit Parkinson** berfokus pada pemulihan aktivitas dopaminergik di otak—terutama menggunakan **levodopa** yang dikombinasikan dengan **karbidopa** (penghambat dekarboksilase perifer)—karena penyakit ini disebabkan oleh degenerasi neuron penghasil dopamin di **substansia nigra** pars kompakta yang berperan penting dalam kendali gerakan dan koordinasi.
 
-### Classification of Parkinsonism:
+## Klasifikasi Parkinsonisme
 
-### Primary Parkinsonism:
+### 1. Parkinsonisme Primer
 
-- **Parkinson's disease:** The most common cause of parkinsonism, characterized by dopaminergic neuronal loss in the midbrain.
+- **Penyakit Parkinson (*Parkinson's Disease*):** Penyebab tersering parkinsonisme (~80% kasus), ditandai hilangnya neuron dopaminergik di mesensefalon (substansia nigra) disertai badan Lewy.
 
-### Secondary Parkinsonism:
+### 2. Parkinsonisme Sekunder
 
-- **Normal pressure hydrocephalus (NPH):** Characterized by ataxia, urinary incontinence, and dementia.
-- **Vascular parkinsonism:** Resulting from subcortical infarcts, white matter ischemia, or large vessel infarcts.
-- **Drug-induced parkinsonism:** Caused by medications that block dopamine receptors.
-- **Toxin-induced parkinsonism:** Due to prolonged exposure to heavy metals and industrial toxins.
-- **Chronic traumatic encephalopathy:** Resulting from repeated head injuries.
-- **Brain tumors:** Including meningioma, astrocytoma, craniopharyngioma, and metastatic brain tumors.
-- **Juvenile parkinsonism:** A rare condition in individuals aged 21 or younger.
-- **Other causes:** Including hypoxia, postencephalitis conditions, and metabolic disorders.
-- **Genetically determined causes:** Such as juvenile-onset Huntington disease and certain spinocerebellar ataxias.
+- ***Normal Pressure Hydrocephalus* (NPH):** Ditandai trias gangguan berjalan/ataksia, inkontinensia urin, dan demensia.
+- **Parkinsonisme Vaskular:** Akibat infark lakunar subkortikal, iskemia substansia alba, atau infark pembuluh darah besar.
+- **Parkinsonisme Akibat Obat (*Drug-Induced Parkinsonism*):** Dipicu obat yang memblokade reseptor dopamin (misalnya antipsikotik dan antiemetik seperti metoklopramid).
+- **Parkinsonisme Akibat Toksin:** Paparan kronis logam berat (seperti mangan) atau toksin industri tertentu.
+- **Ensefalopati Traumatik Kronis (*Chronic Traumatic Encephalopathy*):** Akibat cedera kepala berulang.
+- **Tumor Otak:** Termasuk meningioma, astrositoma, kraniofaringioma, dan tumor metastasis otak.
+- **Parkinsonisme Juvenil:** Kondisi jarang dengan awitan pada usia ≤ 21 tahun.
+- **Penyebab Lain dan Genetik:** Hipoksia serebri, kondisi pascaensefalitis, kelainan metabolik (misalnya penyakit Wilson), serta kelainan genetik seperti penyakit Huntington awitan juvenil dan ataksia spinoserebelar tertentu.
 
-### Parkinson-plus Syndromes:
+### 3. Sindrom *Parkinson-Plus* (Parkinsonisme Atipikal)
 
-- **Multiple system atrophy**
-- **Corticobasal degeneration**
-- **Progressive supranuclear palsy**
+- ***Multiple System Atrophy* (MSA)**
+- ***Corticobasal Degeneration* (CBD)**
+- ***Progressive Supranuclear Palsy* (PSP)**

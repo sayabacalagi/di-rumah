@@ -80,10 +80,10 @@ Poor performance may indicate:
 - Parietal lobe damage
 - Intellectual disability
 
-![Screenshot 2024-09-24 at 10.56.34.png](%5BPSY%201%5D%20Higher%20Cognitive%20Functions%20Assessment/Screenshot_2024-09-24_at_10.56.34.png)
+![Screenshot 2024-09-24 at 10.56.34.png](/images/Screenshot_2024-09-24_at_10.56.34.png)
 
-![Screenshot 2024-09-24 at 10.56.52.png](%5BPSY%201%5D%20Higher%20Cognitive%20Functions%20Assessment/Screenshot_2024-09-24_at_10.56.52.png)
+![Screenshot 2024-09-24 at 10.56.52.png](/images/Screenshot_2024-09-24_at_10.56.52.png)
 
-![Screenshot 2024-09-24 at 10.57.08.png](%5BPSY%201%5D%20Higher%20Cognitive%20Functions%20Assessment/Screenshot_2024-09-24_at_10.57.08.png)
+![Screenshot 2024-09-24 at 10.57.08.png](/images/Screenshot_2024-09-24_at_10.57.08.png)
 
-![Screenshot 2024-09-24 at 10.57.31.png](%5BPSY%201%5D%20Higher%20Cognitive%20Functions%20Assessment/Screenshot_2024-09-24_at_10.57.31.png)
+![Screenshot 2024-09-24 at 10.57.31.png](/images/Screenshot_2024-09-24_at_10.57.31.png)

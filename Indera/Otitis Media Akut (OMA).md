@@ -8,6 +8,13 @@ quiz: "Pre-Postest Otitis Media Akut (OMA)"
 
 # Otitis Media Akut (OMA)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan patofisiologi **OMA** (peran tuba Eustachius pada anak dan bakteri tersering) serta urutan **5 stadium OMA** (**oklusi, hiperemis, supurasi, perforasi, resolusi**) pada otoskopi.
+2. Memilih antibiotik lini pertama (**Amoksisilin dosis tinggi**) dan lini kedua (**Amoksisilin-Klavulanat**), serta perawatan stadium perforasi (termasuk tetes non-ototoksik).
+3. Mengenali komplikasi **Mastoiditis Akut** dan tanda **OMSK tipe bahaya (kolesteatoma)** yang memerlukan rujukan bedah.
+
 Ringkasan *high-yield* modul **Otitis Media Akut (OMA)** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

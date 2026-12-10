@@ -1,30 +1,12 @@
-# Tourette Syndrome (TS)
+# Sindrom Tourette (*Tourette Syndrome* / TS)
 
-**Tourette syndrome** (referred to as **Tourette disorder** in the DSM-5) is classified as a neurodevelopmental disorder. It is characterized by multiple motor and vocal tics that begin in childhood. This condition affects up to 1% of the population and frequently co-occurs with other neuropsychiatric conditions such as ADHD, OCD, anxiety disorder, or oppositional defiant disorder (ODD).
+**Sindrom Tourette** (disebut ***Tourette disorder*** pada DSM-5) diklasifikasikan sebagai gangguan *neurodevelopmental* yang ditandai oleh **tik motorik multipel** dan **satu atau lebih tik vokal/fonik** yang muncul pada masa kanak-kanak dan berlangsung > 1 tahun. Kondisi ini memengaruhi hingga sekitar **1%** populasi dan sering muncul bersamaan dengan kondisi neuropsikiatrik lain seperti ADHD, *obsessive-compulsive disorder* (OCD), gangguan kecemasan, atau *oppositional defiant disorder* (ODD).
 
-### Key Points:
+## Poin Kunci
 
-- **Definition**:
-    - Tourette syndrome is a neurodevelopmental disorder with multiple motor and vocal tics.
-- **Prevalence**:
-    - Affects up to 1% of the population.
-- **Onset**:
-    - Begins in childhood.
-- **Co-occurring Conditions**:
-    - Often coexists with ADHD, OCD, anxiety disorder, or ODD.
-- **Symptoms**:
-    - Motor and vocal tics, physical pain, social isolation, emotional disturbance, risk of underachievement.
-- **Pathophysiology**:
-    - The exact cause and genetic basis are not well understood.
-    - Highly polygenic with significant environmental contributors.
-- **Treatment**:
-    - Pharmacological treatment is not usually indicated.
-    - Children respond well to Comprehensive Behavioral Intervention for Tics (CBIT).
-    - Education for teachers and caregivers can improve social experiences.
-- **Prognosis**:
-    - Variable; tics usually remit by adulthood, but other neuropsychiatric conditions may persist.
-- **Etiology**:
-    - Family history in 52% of cases.
-    - High concordance in monozygotic twins (5:1 compared to dizygotic twins).
-    - One of the most heritable, non-Mendelian neuropsychiatric disorders.
-    - Environmental factors such as infection, autoimmunity, or perinatal injury may contribute.
+- **Definisi dan Awitan:** Gangguan *neurodevelopmental* dengan tik motorik multipel dan tik vokal yang dimulai pada masa kanak-kanak.
+- **Prevalensi:** Mencapai hingga sekitar **1%** populasi.
+- **Kondisi Penyerta:** Sering berdampingan dengan ADHD, OCD, gangguan kecemasan, atau ODD.
+- **Manifestasi dan Dampak:** Tik motorik dan vokal, nyeri fisik otot/sendi terkait tik, isolasi sosial, distres emosional, serta risiko penurunan prestasi akademik/sosial.
+- **Etiologi dan Patofisiologi:** Mekanisme pasti dan dasar genetiknya kompleks (sangat poligenik dengan kontribusi faktor lingkungan); riwayat keluarga ditemukan pada sekitar 52% kasus, konkordansi lebih tinggi pada kembar monozigot dibanding dizigot, serta tergolong gangguan neuropsikiatrik non-Mendelian dengan heritabilitas tinggi, dengan potensi kontribusi faktor lingkungan seperti infeksi, proses autoimun, atau cedera perinatal.
+- **Tatalaksana dan Prognosis:** Terapi obat tidak selalu diperlukan pada gejala ringan; intervensi perilaku terstruktur seperti ***Comprehensive Behavioral Intervention for Tics* (CBIT)** serta edukasi bagi guru dan pengasuh sangat membantu. Perjalanan penyakit bervariasi: tik sering mereda atau membaik menjelang dewasa, meskipun komorbiditas neuropsikiatrik dapat menetap.

@@ -48,4 +48,4 @@ Sistem perekaman tekanan darah presisi tinggi:
 
 Contoh penggunaan: Lihat Gambar 14-7C untuk ilustrasi perekaman tekanan darah menggunakan sistem presisi tinggi.
 
-![Screenshot 2024-10-28 at 13.30.15.png](%5BGH14%202%202%5D%20Tekanan%20Darah/Screenshot_2024-10-28_at_13.30.15.png)
+![Screenshot 2024-10-28 at 13.30.15.png](/images/Screenshot_2024-10-28_at_13.30.15.png)

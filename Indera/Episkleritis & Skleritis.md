@@ -2,7 +2,7 @@
 
 ## Anatomi Sklera dan Episklera
 
-![Screenshot 2025-06-24 at 10.46.31.png](Episkleritis%20&%20Skleritis/Screenshot_2025-06-24_at_10.46.31.png)
+![Screenshot 2025-06-24 at 10.46.31.png](/images/Screenshot_2025-06-24_at_10.46.31.png)
 
 Struktur anatomi mata dari luar ke dalam:
 

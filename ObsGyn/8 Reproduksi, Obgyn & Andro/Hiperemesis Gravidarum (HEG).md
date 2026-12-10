@@ -8,6 +8,13 @@ quiz: "Pre-Postest Hiperemesis Gravidarum (HEG)"
 
 # Hiperemesis Gravidarum (HEG)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **Hiperemesis Gravidarum (HEG)** (penurunan BB > 5%, dehidrasi, ketonuria, gangguan elektrolit/asam-basa) dari mual-muntah kehamilan biasa, mengenali peran **hCG/estrogen**, faktor risiko (**kehamilan multipel, mola hidatidosa**), serta skor **PUQE** dan **USG obstetri**.
+2. Menerapkan terapi suportif, diet porsi kecil sering, **vitamin B6**, rehidrasi IV, antiemetik parenteral, dan pemberian **Tiamin (Vitamin B1)** sebelum glukosa untuk mencegah **Ensefalopati Wernicke**.
+3. Mengenali **hipertiroidisme gestasional transien** (hindari antitiroid rutin) serta mempertimbangkan **kortikosteroid jangka pendek** pada HEG refrakter.
+
 HEG (Hiperemesis Gravidarum) adalah kondisi mual dan muntah yang parah selama kehamilan, biasanya terjadi <u>**sebelum usia kehamilan 20 minggu</u>.** Kondisi ini tidak berkaitan dengan penyakit lain dan seringkali memerlukan perawatan di rumah sakit karena tingkat keparahannya.
 
 Karakteristik utama HEG:

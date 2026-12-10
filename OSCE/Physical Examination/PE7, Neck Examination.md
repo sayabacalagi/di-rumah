@@ -4,13 +4,13 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **Inspection** | Observe neck from all angles | Look for asymmetry, masses, scars, skin changes | Standing or Sitting | Good lighting | Visible masses, skin lesions, surgical scars | Note any visible pulsations or swelling |
 
-![Screenshot 2024-09-24 at 17.52.57.png](PE7,%20Neck%20Examination/84b848e7-2038-411e-bb24-f6585a2625da.png)
+![Screenshot 2024-09-24 at 17.52.57.png](/images/84b848e7-2038-411e-bb24-f6585a2625da.png)
 
 | Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Cervical Lymph Nodes** | Systematically palpate all lymph node groups | Assess size, consistency, mobility, tenderness | Standing or Sitting | Gloves | Lymphadenopathy, tenderness, fixation | Check size, consistency, mobility, tenderness |
 
-![Screenshot 2025-02-16 at 02.08.42.png](PE7,%20Neck%20Examination/Screenshot_2025-02-16_at_02.08.42.png)
+![Screenshot 2025-02-16 at 02.08.42.png](/images/Screenshot_2025-02-16_at_02.08.42.png)
 
 ---
 
@@ -18,7 +18,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Trachea | Palpate for position and mobility | Check for midline position and any deviation | Standing or Sitting | None specific | Tracheal deviation, decreased mobility | Check position and mobility |
 
-![Screenshot 2024-09-24 at 18.00.47.png](PE7,%20Neck%20Examination/Screenshot_2024-09-24_at_18.00.47.png)
+![Screenshot 2024-09-24 at 18.00.47.png](/images/Screenshot_2024-09-24_at_18.00.47.png)
 
 ---
 
@@ -26,9 +26,9 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | **Thyroid Gland** | Inspect, palpate from front and behind, observe during swallowing | Assess size, symmetry, nodules, consistency | Sitting for posterior palpation | Glass of water, Gloves | Goiter, nodules, tenderness, asymmetry | Check size, symmetry, nodules, consistency, movement during swallowing |
 
-![Screenshot 2025-02-16 at 02.10.46.png](PE7,%20Neck%20Examination/Screenshot_2025-02-16_at_02.10.46.png)
+![Screenshot 2025-02-16 at 02.10.46.png](/images/Screenshot_2025-02-16_at_02.10.46.png)
 
-![Screenshot 2024-09-24 at 18.01.43.png](PE7,%20Neck%20Examination/06648da3-5ebb-4cd1-a1bf-eec98aaefa83.png)
+![Screenshot 2024-09-24 at 18.01.43.png](/images/06648da3-5ebb-4cd1-a1bf-eec98aaefa83.png)
 
 ---
 

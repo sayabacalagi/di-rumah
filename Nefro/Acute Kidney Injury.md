@@ -6,7 +6,7 @@ topic_last_updated: "2026-12-09"
 quiz: "Pre-Postest Acute Kidney Injury"
 ---
 
-# Acute Kidney Injury
+# Gangguan Ginjal Akut (*Acute Kidney Injury* / AKI)
 
 ## Tujuan Pembelajaran
 
@@ -15,67 +15,73 @@ Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
 2. Membedakan etiologi **prerenal, intrinsik (renal), dan postrenal** menggunakan anamnesis, sedimen urin, serta parameter urin (FENa/FEUrea).
 3. Mengenali kegawatdaruratan elektrolit (**hiperkalemia**) dan indikasi hemodialisis darurat (**AEIOU**).
 
-**Acute kidney injury (AKI)**, previously known as acute renal failure (ARF), represents a sudden and often reversible decline in kidney function, as measured by glomerular filtration rate (GFR). Initially, blood urea nitrogen (BUN) or creatinine (Cr) levels may remain within normal ranges, with a decrease in urine output being the only early sign of AKI. This condition can lead to the accumulation of water, sodium, and other metabolic products, as well as other electrolyte disturbances. AKI is common, particularly among hospitalized patients, affecting up to 7% of hospital admissions and 30% of ICU admissions. Various criteria, such as RIFLE, AKIN (Acute Kidney Injury Network), and KDIGO (Kidney Disease: Improving Global Outcomes), are used to identify AKI, with KDIGO being the most recent and widely used tool.
+## Pendahuluan
 
-### Classification of AKI:
+**Gangguan ginjal akut (*Acute Kidney Injury* / AKI)**—sebelumnya dikenal sebagai gagal ginjal akut (*acute renal failure* / ARF)—adalah penurunan fungsi ginjal secara mendadak dan sering kali bersifat reversibel, yang tercermin dari penurunan laju filtrasi glomerulus (*glomerular filtration rate* / GFR). Pada fase awal, kadar *blood urea nitrogen* (BUN) maupun kreatinin serum bisa saja masih dalam rentang normal, sehingga penurunan produksi urin menjadi satu-satunya tanda dini AKI.
 
-### KDIGO Criteria:
+Kondisi ini dapat menyebabkan akumulasi cairan, natrium, dan produk sisa metabolisme serta berbagai gangguan elektrolit. AKI sering dijumpai terutama pada pasien rawat inap, memengaruhi hingga 7% pasien rawat inap umum dan 30% pasien ICU. Berbagai kriteria digunakan untuk mendeteksi AKI—seperti **RIFLE**, **AKIN** (*Acute Kidney Injury Network*), dan **KDIGO** (*Kidney Disease: Improving Global Outcomes*)—dengan **KDIGO** sebagai standar terkini dan paling luas digunakan.
 
-1. **Increase in serum creatinine by 0.3 mg/dL or more (26.5 μmol/L or more) within 48 hours**
-2. **Increase in serum creatinine to 1.5 times or more than the baseline of the prior 7 days**
-3. **Urine volume less than 0.5 mL/kg/h for at least 6 hours**
+## Klasifikasi AKI
 
-### RIFLE Criteria:
+### Kriteria KDIGO
+
+1. **Peningkatan kreatinin serum ≥ 0,3 mg/dL (≥ 26,5 μmol/L) dalam 48 jam**, atau
+2. **Peningkatan kreatinin serum ≥ 1,5 kali nilai dasar (*baseline*)** yang diketahui atau diperkirakan terjadi dalam 7 hari terakhir, atau
+3. **Volume urin < 0,5 mL/kgBB/jam selama minimal 6 jam**.
+
+### Kriteria RIFLE
 
 1. **Risk:**
-    - Creatinine increase of 1.5 times baseline
-    - GFR decrease of 25%
-    - Urine output less than 0.5 mL/kg/h for 6 hours
+   - Peningkatan kreatinin 1,5 kali nilai dasar
+   - Penurunan GFR sebesar 25%
+   - Produksi urin < 0,5 mL/kgBB/jam selama 6 jam
 2. **Injury:**
-    - Creatinine increase of 2 times baseline
-    - GFR decrease of 50%
-    - Urine output less than 0.5 mL/kg/h for 12 hours
+   - Peningkatan kreatinin 2 kali nilai dasar
+   - Penurunan GFR sebesar 50%
+   - Produksi urin < 0,5 mL/kgBB/jam selama 12 jam
 3. **Failure:**
-    - Creatinine increase of 3 times baseline
-    - GFR decrease of 75%
-    - Creatinine greater than or equal to 4.0
-    - Urine output less than 0.5 mL/kg/h for 12 hours
+   - Peningkatan kreatinin 3 kali nilai dasar (atau kreatinin ≥ 4,0 mg/dL)
+   - Penurunan GFR sebesar 75%
+   - Produksi urin < 0,5 mL/kgBB/jam selama 12 jam
 4. **Loss:**
-    - Loss of kidney function for over 4 weeks
+   - Hilangnya fungsi ginjal selama lebih dari 4 minggu
 5. **End-Stage Renal Disease (ESRD):**
-    - Loss of kidney function for over 3 months
+   - Hilangnya fungsi ginjal selama lebih dari 3 bulan
 
-### AKIN Criteria:
+### Kriteria AKIN
 
-- Based on the RIFLE criteria and also called the "modified RIFLE" criteria.
-- All three criteria (RIFLE, AKIN, KDIGO) have similar predictive abilities for in-hospital mortality, although RIFLE and KDIGO are more sensitive than AKIN.
+- Dikembangkan dari kriteria RIFLE dan sering disebut sebagai kriteria *modified RIFLE*.
+- Ketiga kriteria (RIFLE, AKIN, dan KDIGO) memiliki kemampuan prediksi mortalitas rawat inap yang sebanding, meskipun RIFLE dan KDIGO lebih sensitif dibandingkan AKIN.
 
-AKI can be classified into three main categories based on pathophysiological mechanisms:
+## Etiologi AKI
 
-### Etiology of AKI:
+Berdasarkan mekanisme patofisiologinya, AKI dibagi menjadi tiga kategori utama:
 
-### 1. Pre-renal AKI:
+### 1. AKI Prerenal
 
-- **Causes Reduced Blood Flow to the Kidney:**
-    - **Hypovolemia** (e.g., **Hemorrhage**, severe burns, Diarrhea, vomiting)
-    - **Hypotension from Decreased Cardiac Output** (e.g., Cardiogenic Shock, massive pulmonary embolism)
-    - **Hypotension from Systemic Vasodilation** (e.g., , **Anaphylaxis**)
-    - **Renal Vasoconstriction** (e.g., NSAIDs, iodinated contrast, Amphotericin B)
-    - **Glomerular Efferent Arteriolar Vasodilation** (e.g., ACE inhibitors, angiotensin receptor blockers)
+Disebabkan oleh penurunan aliran darah (perfusi) ke ginjal:
 
-### 2. Intrinsic Renal AKI:
+- **Hipovolemia:** Perdarahan (*hemorrhage*), luka bakar berat, diare, muntah.
+- **Hipotensi akibat penurunan curah jantung:** Syok kardiogenik, emboli paru masif.
+- **Hipotensi akibat vasodilatasi sistemik:** Sepsis, anafilaksis.
+- **Vasokonstriksi renal:** Obat antiinflamasi nonsteroid (OAINS / NSAID), kontras beryodium, amfoterisin B.
+- **Vasodilatasi arteriol eferen glomerulus:** *ACE inhibitor* (ACEi) dan *angiotensin receptor blocker* (ARB).
 
-- **Conditions Affecting the Glomerulus or Tubule:**
-    - **Acute Tubular Necrosis (ATN):** Prolonged prerenal injury, drugs (aminoglycosides, vancomycin), iodinated contrast, rhabdomyolysis
-    - **Acute Interstitial Nephritis (AIN):** Drugs (beta-lactam antibiotics, NSAIDs), infection, autoimmune conditions (SLE)
-    - **Glomerulonephritis:** Anti-glomerular basement membrane disease, immune complex-mediated diseases (SLE, post-infectious glomerulonephritis)
-    - **Intratubular Obstruction:** Monoclonal gammopathy, tumor lysis syndrome, hemolytic anemia
+### 2. AKI Intrinsik (Renal)
 
-### 3. Post-renal AKI:
+Kondisi yang secara langsung merusak parenkim ginjal (glomerulus, tubulus, interstisium, atau pembuluh darah ginjal):
 
-- **Obstructive Causes Leading to Urinary Backflow:**
-    - ****Urolithiasis**:** Stones in renal calyces, renal pelvis, bladder, or urethra
-    - **Mechanical Ureteral Outlet Obstruction:** Tumors, blood clots, neurogenic bladder
-    - **Urethral Obstruction:** Prostate enlargement in older men, retroperitoneal fibrosis, pregnancy, fecal impaction
+- **Nekrosis Tubular Akut (*Acute Tubular Necrosis* / ATN):** Hipoperfusi prerenal berkepanjangan, obat nefrotoksik (aminoglikosida, vankomisin), kontras beryodium, rabdomiolisis.
+- **Nefritis Interstisial Akut (*Acute Interstitial Nephritis* / AIN):** Obat-obatan (antibiotik beta-laktam, OAINS), infeksi, penyakit autoimun (SLE).
+- **Glomerulonefritis:** Penyakit anti-membran basal glomerulus (anti-GBM), penyakit diperantarai kompleks imun (SLE, glomerulonefritis pasca-infeksi).
+- **Obstruksi Intratubular:** Gamopati monoklonal, sindrom lisis tumor (*tumor lysis syndrome*), anemia hemolitik.
 
-Understanding these classifications and their etiologies is crucial for the diagnosis and management of AKI, allowing for targeted interventions to restore and preserve kidney function.
+### 3. AKI Postrenal
+
+Disebabkan oleh sumbatan saluran kemih yang menimbulkan aliran balik urin (*urinary backflow*):
+
+- **Urolitiasis:** Batu pada kaliks ginjal, pelvis renalis, kandung kemih, atau uretra.
+- **Obstruksi mekanis ureter:** Tumor, bekuan darah, *neurogenic bladder*.
+- **Obstruksi uretra:** Pembesaran prostat (BPH) pada pria lanjut usia, fibrosis retroperitoneal, kehamilan, impaksi feses.
+
+Pemahaman klasifikasi dan etiologi ini sangat penting dalam penegakan diagnosis serta penentuan intervensi terarah untuk memulihkan dan menjaga fungsi ginjal.

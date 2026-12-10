@@ -1,255 +1,207 @@
 ---
 title: "Stroke (Iskemik & Hemoragik)"
 authors:
-  - "Tim di-rumah"
+- "Tim di-rumah"
 topic_last_updated: "2026-12-09"
 quiz: "Pre-Postest Stroke"
 ---
 
 # Stroke
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **stroke iskemik vs hemoragik** dan **TIA**, menerapkan skrining **FAST** serta **NIHSS**, dan menggunakan **CT scan kepala non-kontras** serta **glukosa darah sewaktu** di IGD.
+2. Mengidentifikasi sindrom klinis seperti oklusi **MCA** dan faktor risiko kardioemboli (**Fibrilasi Atrium**), serta menentukan indikasi **trombolisis IV (<= 4,5 jam)** dan **EVT (LVO hingga 24 jam)**.
+3. Menerapkan kontrol tekanan darah yang tepat (**< 185/110 mmHg** sebelum trombolisis; ***permissive hypertension*** bila tanpa trombolisis; target terkendali pada **ICH**).
+
 ## Pendahuluan
 
-## Pemeriksaan Penunjang
+Stroke akut (*cerebrovascular accident* / CVA) adalah kegawatdaruratan medis kritis yang ditandai oleh defisit neurologis fokal mendadak akibat terganggunya aliran darah ke otak. Terdapat dua jenis utama stroke:
 
-## Patofisiologi
-
-## Differential Diagnosis
-
-## Klasifikasi
-
-## Penanganan
-
-## Pemeriksaan Fisik
-
-Acute stroke, or cerebrovascular accident (CVA), is a critical medical emergency characterized by sudden focal neurological deficits due to disrupted brain blood flow. There are two main types:
-
-| Type | Description | Prevalence |
+| Jenis Stroke | Deskripsi | Prevalensi |
 | --- | --- | --- |
-| Ischemic | Blood clot obstructs a cerebral artery | 87% of cases |
-| Hemorrhagic | Bleeding into brain tissue | 13% of cases |
+| Iskemik | Bekuan darah menyumbat arteri serebral | 87% kasus |
+| Hemoragik | Perdarahan ke dalam jaringan otak | 13% kasus |
 
-Both types can lead to significant morbidity and mortality, making stroke a major global health concern.
+Keduanya dapat menimbulkan morbiditas dan mortalitas bermakna sehingga stroke menjadi salah satu masalah kesehatan global utama.
 
-### Epidemiology
+### Epidemiologi
 
-- Second leading cause of death worldwide
-- Primary cause of long-term disability
-- In the U.S.:
-    - 795,000 new or recurrent strokes annually
-    - One stroke every 40 seconds
-    - Economic burden: $45.5 billion annually
+- Penyebab kematian kedua terbanyak di dunia.
+- Penyebab utama disabilitas jangka panjang.
+- Data di Amerika Serikat:
+  - 795.000 kasus stroke baru atau berulang setiap tahun.
+  - Satu kasus stroke terjadi setiap 40 detik.
+  - Beban ekonomi mencapai $45,5 miliar per tahun.
 
 ---
 
-### History & Physical Examination
+## Anamnesis & Pemeriksaan Fisik
 
-A comprehensive history and physical examination are crucial for the diagnosis and management of stroke patients. The following key components should be assessed:
+Anamnesis dan pemeriksaan fisik yang menyeluruh sangat penting dalam penegakan diagnosis dan tatalaksana pasien stroke.
 
-### 1. History
+### 1. Anamnesis
 
-| History Component | Description |
+| Komponen Anamnesis | Deskripsi |
 | --- | --- |
-| Symptom Onset and Duration | Determine when symptoms began and how long they've lasted |
-| Risk Factors | Assess for hypertension, diabetes, smoking, and other relevant factors |
-| Previous Cerebrovascular Events | Inquire about any history of stroke or transient ischemic attack (TIA) |
-| Current Medications | Document all medications, with special attention to anticoagulants |
-| Recent Medical Events | Ask about any recent trauma or surgical procedures |
+| Onset dan Durasi Gejala | Tentukan waktu pasti gejala mulai muncul (*last known well*) dan berapa lama berlangsung |
+| Faktor Risiko | Evaluasi hipertensi, diabetes melitus, kebiasaan merokok, serta faktor risiko vaskular lain |
+| Riwayat Serebrovaskular Sebelumnya | Tanyakan riwayat stroke atau *transient ischemic attack* (TIA) sebelumnya |
+| Obat-obatan Saat Ini | Dokumentasikan seluruh obat yang dikonsumsi, terutama antikoagulan dan antiplatelet |
+| Kejadian Medis Terkini | Tanyakan riwayat trauma atau tindakan pembedahan dalam waktu dekat |
 
-### 2. Physical Examination
+### 2. Pemeriksaan Fisik
 
-**Vital Signs:**
+**Tanda-Tanda Vital:**
 
-| Vital Sign | Description |
+| Tanda Vital | Keterangan Klinis |
 | --- | --- |
-| Blood Pressure | Often elevated in acute stroke |
-| Heart Rate | Check for arrhythmias |
-| Respiratory Rate | Assess for respiratory distress |
-| Temperature | Rule out fever which may indicate infection |
-| Oxygen Saturation | Ensure adequate oxygenation |
+| Tekanan Darah | Sering meningkat pada fase akut stroke |
+| Frekuensi Nadi | Periksa kemungkinan aritmia (terutama fibrilasi atrium) |
+| Frekuensi Napas | Nilai adanya distres pernapasan |
+| Suhu Tubuh | Singkirkan demam yang dapat menandakan infeksi |
+| Saturasi Oksigen | Pastikan oksigenasi jaringan adekuat |
 
-**Neurological Examination:**
+**Pemeriksaan Neurologis:**
 
-| Neurological Examination Component | Description | Technique | Significance |
+| Komponen Pemeriksaan | Deskripsi | Teknik | Makna Klinis |
 | --- | --- | --- | --- |
-| Level of Consciousness | Use Glasgow Coma Scale | Assess eye opening, verbal response, and motor response | Indicates severity of brain injury |
-| Cranial Nerve Examination | Assess pupillary reflexes, extraocular movements, facial symmetry | Test each cranial nerve individually | Localizes lesion in brain or brainstem |
-| Motor Function | Check strength in all limbs, test for pronator drift | Grade muscle strength on a scale of 0-5 | Identifies weakness or paralysis |
-| Sensory Function | Test light touch and pinprick sensation | Compare sensation bilaterally | Detects sensory deficits |
-| Coordination | Perform finger-to-nose and heel-to-shin tests | Observe for tremor or past-pointing | Assesses cerebellar function |
-| Gait | Assess if patient is able to walk | Observe patient walking, if safe to do so | Evaluates balance and coordination |
-| Language | Evaluate for aphasia or dysarthria | Ask patient to repeat phrases, name objects | Identifies speech or language disorders |
+| Tingkat Kesadaran | Gunakan *Glasgow Coma Scale* (GCS) | Nilai respons membuka mata, verbal, dan motorik | Menunjukkan derajat keparahan cedera otak |
+| Saraf Kranialis | Nilai refleks pupil, gerak bola mata, dan simetri wajah | Uji tiap saraf kranialis secara sistematis | Membantu melokalisasi lesi di otak atau batang otak |
+| Fungsi Motorik | Periksa kekuatan seluruh ekstremitas dan uji *pronator drift* | Nilai kekuatan otot pada skala 0–5 | Mengidentifikasi kelemahan (paresis) atau kelumpuhan (plegia) |
+| Fungsi Sensorik | Uji sensasi raba halus dan nyeri (*pinprick*) | Bandingkan kedua sisi tubuh secara bilateral | Mendeteksi defisit sensorik |
+| Koordinasi | Lakukan tes jari-hidung dan tumit-lutut | Amati adanya tremor atau *past-pointing* | Menilai fungsi serebelum |
+| Gaya Berjalan (*Gait*) | Nilai kemampuan berjalan bila kondisi aman | Amati pasien saat berjalan | Mengevaluasi keseimbangan dan koordinasi |
+| Bahasa & Bicara | Evaluasi afasia atau disartria | Minta pasien mengulang kalimat dan menamai benda | Mengidentifikasi gangguan bicara atau bahasa |
 
-**Sensory Deficits in Stroke:**
+**Defisit Sensorik pada Stroke:**
 
-| Deficit | Description | Affected Area | Consequence |
+| Jenis Defisit | Deskripsi | Area Terdampak | Konsekuensi Klinis |
 | --- | --- | --- | --- |
-| Hypoesthesia
-Anesthesia | Decreased or lost sensation | Contralateral to brain lesion | Affects various sensations (touch, pain, temperature, vibration) |
-| Hemisensory Loss | Loss of sensation on one side of body | Face, arm, leg on contralateral side | Due to damage in sensory pathways (cortex, brainstem, or thalamus) |
-| Proprioceptive Loss | Difficulty sensing limb position and movement | Affected limbs | Causes balance issues and impairs fine motor skills |
+| Hipoestesia / Anestesia | Penurunan atau hilangnya sensasi | Kontralateral terhadap lesi otak | Memengaruhi berbagai modalitas (raba, nyeri, suhu, getar) |
+| Kehilangan Hemisensorik | Hilangnya sensasi pada satu sisi tubuh | Wajah, lengan, dan tungkai sisi kontralateral | Akibat kerusakan jaras sensorik di korteks, batang otak, atau talamus |
+| Kehilangan Propriosepsi | Kesulitan merasakan posisi dan gerak anggota tubuh | Ekstremitas yang terdampak | Menimbulkan gangguan keseimbangan dan motorik halus |
 
-**Cardiovascular Examination:**
+**Pemeriksaan Kardiovaskular:**
 
-| Examination Component | Description |
+| Komponen Pemeriksaan | Tujuan |
 | --- | --- |
-| Heart sounds | Listen for murmurs or arrhythmias |
-| Carotid auscultation | Check for bruits |
-| Peripheral pulses | Assess for atrial fibrillation |
+| Bunyi jantung | Mendengarkan adanya murmur atau irama tidak teratur |
+| Auskultasi karotis | Mencari adanya *bruit* karotis |
+| Denyut nadi perifer | Menilai iregularitas nadi (kecurigaan fibrilasi atrium) |
 
-**Other Systems:**
+**Sistem Lain:**
 
-- Respiratory: Check for signs of aspiration
-- Abdominal: Rule out other causes of neurological symptoms
+- **Respirasi:** Periksa tanda-tanda aspirasi.
+- **Abdomen:** Singkirkan penyebab non-neurologis yang dapat menyerupai gejala neurologis.
 
-### 3. Stroke Scales
+### 3. Skala Penilaian Stroke
 
-Utilize standardized stroke scales for assessment and monitoring:
+Gunakan skala terstandar untuk penilaian awal dan pemantauan luaran:
 
-- National Institutes of Health Stroke Scale (NIHSS)
-- Modified Rankin Scale (mRS)
+- *National Institutes of Health Stroke Scale* (NIHSS)
+- *Modified Rankin Scale* (mRS)
 
-### 4. Meningeal Signs
+### 4. Tanda Rangsang Meningeal
 
-**While not typically present in ischemic stroke,** meningeal signs should be assessed to rule out subarachnoid hemorrhage or meningitis:
+**Meskipun biasanya tidak muncul pada stroke iskemik**, tanda rangsang meningeal tetap perlu diperiksa untuk menyingkirkan perdarahan subaraknoid (SAH) atau meningitis:
 
-| Meningeal Sign | Description | Positive Sign |
+| Tanda Meningeal | Deskripsi | Hasil Positif |
 | --- | --- | --- |
-| Nuchal rigidity | Stiffness of the neck muscles | Inability to flex the neck forward due to muscle rigidity |
-| Kernig's sign | Pain and resistance when attempting to straighten the leg while the hip is flexed | Patient experiences pain in lower back or posterior thigh when leg is extended beyond 135 degrees |
-| Brudzinski's sign | Involuntary flexion of the hips and knees when the neck is flexed | Spontaneous flexion of the patient's hips and knees when the examiner flexes the patient's neck |
+| Kaku kuduk (*Nuchal rigidity*) | Kekakuan otot-otot leher | Leher tidak dapat difleksikan ke depan karena tahanan otot |
+| Tanda Kernig | Nyeri dan tahanan saat meluruskan tungkai bawah ketika panggul difleksikan | Timbul nyeri di punggung bawah atau paha belakang saat tungkai diekstensikan > 135° |
+| Tanda Brudzinski | Fleksi involunter panggul dan lutut saat leher difleksikan | Panggul dan lutut terfleksi spontan ketika pemeriksa memfleksikan leher pasien |
 
-### 5. Cranial Nerve Involvement in Stroke
+### 5. Keterlibatan Saraf Kranialis pada Stroke
 
-Cranial nerve examination is crucial in stroke assessment, as various nerves can be affected depending on the stroke location:
+Pemeriksaan saraf kranialis sangat penting karena pola defisitnya membantu menentukan lokasi lesi:
 
-| Cranial Nerve | Affected in Stroke | Symptoms/Signs | Associated Stroke Type |
+| Saraf Kranialis | Frekuensi | Gejala / Tanda | Jenis / Lokasi Stroke Terkait |
 | --- | --- | --- | --- |
-| Facial Nerve (CN VII) | Most common | Unilateral facial weakness, often sparing forehead | Various types |
-| Glossopharyngeal (CN IX) and Vagus (CN X) | Often | Dysphagia, dysarthria, impaired gag reflex, palatal asymmetry | Brainstem strokes |
-| Optic Nerve (CN II) | Sometimes | Visual field defects, central retinal artery occlusion | Strokes involving visual pathways |
-| Oculomotor (CN III), Trochlear (CN IV), Abducens (CN VI) | Variable | Diplopia, ptosis, abnormal eye movements | Brainstem and midbrain strokes |
-| Trigeminal Nerve (CN V) | Sometimes | Ipsilateral facial sensory loss | Lateral medullary syndrome |
-| Vestibulocochlear Nerve (CN VIII) | Sometimes | Vertigo, hearing loss, tinnitus | Cerebellar or brainstem strokes |
+| Nervus Fasialis (CN VII) | Paling sering | Kelemahan wajah unilateral (umumnya dahi tetap utuh pada lesi UMN) | Berbagai jenis stroke |
+| Glosofaringeus (CN IX) & Vagus (CN X) | Sering | Disfagia, disartria, penurunan refleks muntah, asimetri palatum | Stroke batang otak |
+| Nervus Optikus (CN II) | Kadang | Defek lapang pandang, oklusi arteri retina sentral | Stroke yang melibatkan jaras visual |
+| Okulomotor (CN III), Troklearis (CN IV), Abdusens (CN VI) | Bervariasi | Diplopia, ptosis, gangguan gerak bola mata | Stroke batang otak dan mesensefalon |
+| Nervus Trigeminus (CN V) | Kadang | Hilangnya sensasi wajah ipsilateral | Sindrom medula lateral (Wallenberg) |
+| Vestibulokoklearis (CN VIII) | Kadang | Vertigo, penurunan pendengaran, tinitus | Stroke serebelum atau batang otak |
 
-In brainstem strokes, multiple cranial nerves may be simultaneously affected, leading to complex combinations of motor and sensory symptoms. This can result in distinctive stroke syndromes such as Wallenberg syndrome or Weber syndrome.
-
-It's important to note that cranial nerve examination findings may evolve over time, necessitating repeated assessments. Prompt and accurate evaluation of cranial nerve function is crucial for determining the location and extent of the stroke, guiding appropriate management strategies, and improving patient outcomes.
+Pada stroke batang otak, beberapa saraf kranialis dapat terganggu bersamaan sehingga menimbulkan kombinasi gejala motorik dan sensorik khas seperti **sindrom Wallenberg** atau **sindrom Weber**. Temuan pemeriksaan saraf kranialis juga dapat berkembang seiring waktu sehingga memerlukan evaluasi ulang berkala untuk memandu tatalaksana dan memperbaiki luaran pasien.
 
 ---
 
-### Management Guidelines
+## Prinsip Tatalaksana
 
-- Rapid recognition and assessment (e.g., NIHSS scale)
-- Timely neuroimaging
-- Ischemic stroke treatment:
-    - Intravenous thrombolysis (time-dependent)
-    - Mechanical thrombectomy (for eligible patients)
-- Hemorrhagic stroke management:
-    - Blood pressure control
-    - Anticoagulation reversal (if applicable)
-    - Potential surgical interventions
-- Specialized stroke units
-- Early rehabilitation initiation
+- Pengenalan gejala dan penilaian cepat (misalnya menggunakan skor NIHSS).
+- Pencitraan otak (*neuroimaging*) segera.
+- **Tatalaksana stroke iskemik:**
+  - Trombolisis intravena (bergantung pada jendela waktu).
+  - Trombektomi mekanik (untuk pasien oklusi pembuluh besar yang memenuhi kriteria).
+- **Tatalaksana stroke hemoragik:**
+  - Pengendalian tekanan darah terkendali.
+  - Reversal antikoagulasi (bila relevan).
+  - Pertimbangan intervensi bedah saraf.
+- Perawatan di unit stroke khusus (*stroke unit*).
+- Inisiasi rehabilitasi dini.
 
-### Recent Advancements
+### Perkembangan Terkini
 
-- Extended time windows for mechanical thrombectomy
-- Improved imaging techniques for patient selection
-- Ongoing neuroprotective strategies research
-- Enhanced post-stroke care:
-    - Secondary prevention measures
-    - Long-term rehabilitation focus
+- Perluasan jendela waktu trombektomi mekanik pada pasien terpilih.
+- Peningkatan teknik pencitraan perfusi untuk seleksi pasien.
+- Penelitian strategi neuroprotektif berkelanjutan.
+- Penguatan perawatan pasca-stroke melalui pencegahan sekunder dan rehabilitasi jangka panjang.
 
-Effective stroke management requires a multidisciplinary approach involving neurologists, emergency physicians, radiologists, neurosurgeons, rehabilitation specialists, and specialized nursing staff.
+Tatalaksana stroke yang efektif membutuhkan pendekatan multidisiplin melibatkan dokter saraf, dokter IGD, radiologi, bedah saraf, rehabilitasi medik, serta tim perawat khusus stroke.
 
----
+### Catatan Praktis Klinis
 
-stroke harus dinaikin tensi nya dengan cara sirkulasi — penambahan cariran dan vasoconstrictor
-
-stroke jangan dikasi minum takutnya ke paru-paru
-
-ditemukan saat istirahat biasanya ischemic
-
-wake-up stroke mempunyai unknown onset
+- Pada kondisi hipotensi dengan hipoperfusi serebral, perfusi sirkulasi perlu dijaga melalui optimalisasi cairan dan dukungan vasokonstriktor sesuai indikasi klinis.
+- **Jangan berikan minum atau makanan per oral** sebelum skrining disfagia dinyatakan aman karena berisiko tinggi menimbulkan aspirasi ke paru.
+- Gejala yang muncul saat beristirahat cenderung mengarah pada stroke iskemik.
+- *Wake-up stroke* (gejala baru disadari saat bangun tidur) dikategorikan memiliki waktu onset tidak diketahui (*unknown onset*).
 
 ---
 
-### Risk Factors for Stroke
+## Faktor Risiko Stroke
 
-Understanding these factors is crucial for developing effective prevention strategies:
+Memahami faktor risiko sangat penting dalam menyusun strategi pencegahan primer maupun sekunder:
 
-| Modifiable Risk Factors | Description | Non-modifiable Risk Factors | Description |
+| Faktor Risiko Dapat Dimodifikasi | Deskripsi | Faktor Risiko Tidak Dapat Dimodifikasi | Deskripsi |
 | --- | --- | --- | --- |
-| Hypertension | High blood pressure | Age | Risk increases with age |
-| Smoking | Tobacco use | Gender | Differences in risk between men and women |
-| Diabetes | High blood sugar levels | Race/ethnicity | Some groups have higher risk |
-| Atrial fibrillation | Irregular heartbeat | Family history | Genetic predisposition |
-| High cholesterol | Elevated blood lipids |  |  |
-| Physical inactivity | Lack of regular exercise |  |  |
-| Obesity | Excess body weight |  |  |
+| Hipertensi | Tekanan darah tinggi | Usia | Risiko meningkat seiring bertambahnya usia |
+| Merokok | Penggunaan tembakau | Jenis kelamin | Perbedaan profil risiko antara pria dan wanita |
+| Diabetes melitus | Kadar gula darah tinggi | Ras / etnis | Kelompok populasi tertentu memiliki risiko lebih tinggi |
+| Fibrilasi atrium | Irama jantung tidak teratur | Riwayat keluarga | Predisposisi genetik |
+| Hiperkolesterolemia | Peningkatan kadar lipid darah |  |  |
+| Kurang aktivitas fisik | Minimnya olahraga teratur |  |  |
+| Obesitas | Kelebihan berat badan |  |  |
 
-### Age-Related Stroke Risk
+### Risiko Stroke Terkait Usia
 
-- Stroke incidence doubles every decade after age 55
-- Increasing ischemic stroke rates in younger adults (20-54 years)
-    - More prevalent in high-income countries
-    - Contributing factors: obesity, diabetes, substance abuse
-- Hemorrhagic stroke risk rises significantly after age 45
-    - Partly due to increased hypertension prevalence
+- Insidensi stroke berlipat ganda setiap dekade setelah usia 55 tahun.
+- Angka stroke iskemik pada dewasa muda (20–54 tahun) cenderung meningkat, terutama di negara berpendapatan tinggi, dipicu oleh obesitas, diabetes, dan penyalahgunaan zat.
+- Risiko stroke hemoragik meningkat bermakna setelah usia 45 tahun, sebagian besar seiring meningkatnya prevalensi hipertensi.
 
-Age-related factors contributing to stroke risk:
+Faktor penuaan yang berkontribusi meliputi penurunan elastisitas pembuluh darah, penurunan fungsi ginjal, meningkatnya prevalensi fibrilasi atrium, dan akumulasi faktor risiko kardiovaskular.
 
-- Decreased blood vessel elasticity
-- Reduced kidney function
-- Increased atrial fibrillation prevalence
-- Accumulation of cardiovascular risk factors
+### Perbedaan Risiko Berdasarkan Jenis Kelamin
 
-### Gender Differences in Stroke Risk
+- **Secara keseluruhan:** Kasus stroke lebih banyak terjadi pada wanita karena angka harapan hidup yang lebih panjang; stroke pada usia lanjut umumnya memiliki luaran yang lebih berat.
+- **Sebelum usia 50 tahun:** Risiko stroke lebih tinggi pada pria akibat prevalensi hipertensi dan merokok yang lebih tinggi serta pengaruh hormonal.
+- **Pasca-menopause:** Risiko stroke pada wanita meningkat pesat, diduga berkaitan dengan hilangnya efek protektif estrogen.
 
-- Overall: More strokes occur in women
-    - Due to longer life expectancy
-    - Later-age strokes lead to worse outcomes
-- Before age 50: Higher stroke risk in men
-    - Higher prevalence of hypertension and smoking
-    - Potential testosterone influence
-- Post-menopause: Rapid increase in women's stroke risk
-    - Possibly due to loss of estrogen's protective effects
-
-Recent European research findings:
-
-| Gender | Annual Stroke Risk Increase |
-| --- | --- |
-| Men | Approximately 9% |
-| Women | Approximately 10% |
-
-These age and gender-related risk factors highlight the need for tailored prevention strategies and targeted awareness campaigns for specific demographic groups.
+Temuan riset Eropa terkini menunjukkan peningkatan risiko stroke tahunan seiring pertambahan usia sekitar **9% pada pria** dan **10% pada wanita**.
 
 ---
 
-**Sematan:**
+### Topik Terkait
 
-Smoking and Stroke 
-
-Diabetes and Stroke 
-
-Liver Disease and Stroke 
-
-Coma and Stroke 
-
-[Untitled](Stroke/Untitled%20d409e8dc9d2749aba9c6fcd4f0bae4b9.csv)
-
-Coma and Stroke
-
-Liver Disease and Stroke
-
-Diabetes and Stroke
-
-Smoking and Stroke
-
-**VAN Assessment**
-
-**Cincinnati Stroke Scale**
+- Merokok dan Stroke (*Smoking and Stroke*)
+- Diabetes dan Stroke (*Diabetes and Stroke*)
+- Penyakit Hati dan Stroke (*Liver Disease and Stroke*)
+- Koma dan Stroke (*Coma and Stroke*)
+- Penilaian VAN (*VAN Assessment*)
+- *Cincinnati Prehospital Stroke Scale*
 
 ---
 

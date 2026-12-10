@@ -111,18 +111,18 @@ D. Menghentikan seluruh obat diabetes sebagai hukuman
 E. Menyerahkan brosur tanpa penjelasan lisan
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. D
-4. C
-5. B
-6. E
-7. A
-8. C
-9. B
-10. B
-11. A
-12. B
-13. C
-14. B
-15. B
+1. B — Sesi anamnesis dimulai dengan salam, perkenalan diri, verifikasi identitas pasien, dan membangun rapport agar komunikasi berjalan aman dan terbuka.
+2. C — Autoanamnesis didapat langsung dari pasien, sedangkan alloanamnesis didapat dari keluarga/pendamping/saksi bila pasien tidak dapat memberi riwayat secara mandiri.
+3. D — Pertanyaan terbuka (open-ended) di awal membantu pasien menyampaikan keluhan utama secara alami tanpa diarahkan oleh asumsi pemeriksa.
+4. C — Faktor memperberat dan memperingan (aggravating and relieving factors) menilai hal yang memicu/memperburuk maupun meredakan keluhan.
+5. B — Dalam SOCRATES, huruf 'R' (Radiation) mengacu pada penjalaran nyeri ke lokasi lain.
+6. E — Menanyakan riwayat alergi obat/makanan secara eksplisit wajib dilakukan untuk mencegah reaksi alergi berat/anafilaksis atau reaksi kutaneus berat akibat terapi.
+7. A — Dalam model ICE, huruf 'C' (Concerns) menggali kekhawatiran atau ketakutan pasien terkait penyakit/gejalanya.
+8. C — Merangkum (summarizing) dan cross-checking di akhir membantu mengonfirmasi akurasi riwayat dan memastikan tidak ada poin penting yang terlewat.
+9. B — Respons empatik memvalidasi emosi pasien secara tulus sekaligus memberi struktur langkah pemeriksaan yang jelas dan menenangkan.
+10. B — Fundamental Four mencakup Riwayat Penyakit Sekarang (RPS), Riwayat Penyakit Dahulu (RPD), Riwayat Penyakit Keluarga (RPK), dan Riwayat Sosial/Kebiasaan.
+11. A — Pertinent positives and negatives menggali gejala penyerta yang ada maupun tidak ada serta red flags untuk menyaring diagnosis banding.
+12. B — Menjaga privasi dan kerahasiaan (confidentiality) dengan menawarkan ruang bicara yang nyaman/izin pendamping secara sopan membantu pasien menyampaikan informasi sensitif secara akurat.
+13. C — Protokol SPIKES (Setting, Perception, Invitation, Knowledge, Emotions/Empathy, Strategy/Summary) adalah kerangka komunikasi terstruktur untuk menyampaikan berita buruk.
+14. B — Langkah 'P' (Perception) pada SPIKES menggali pemahaman atau persepsi pasien mengenai kondisinya sebelum menyampaikan informasi medis lanjutan.
+15. B — Pendekatan OARS (Open questions, Affirmation, Reflective listening, Summarizing) dalam motivational interviewing membantu menggali motivasi intrinsik dan menyepakati perubahan perilaku realistis.

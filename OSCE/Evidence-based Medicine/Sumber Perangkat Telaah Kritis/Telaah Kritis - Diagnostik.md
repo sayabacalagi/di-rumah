@@ -55,7 +55,7 @@ Ada dua jenis hasil yang biasa dilaporkan dalam studi tes diagnostik:
 
 Contoh: Dalam studi 1000 orang tua dengan dugaan demensia, prevalensi demensia 25%. 240 orang positif pada tes indeks dan standar referensi, 600 orang negatif pada kedua tes. Langkah pertama adalah membuat tabel 2x2. Kita dapat mengisi baris total (250 dengan demensia, 750 tanpa) dan dua sel lainnya dari informasi yang diberikan.
 
-![image.png](Telaah%20Kritis%20-%20Diagnostik/image.png)
+![image.png](/images/image.png)
 
 | Pengukuran | Definisi | Rumus | Contoh | Interpretasi |
 | --- | --- | --- | --- | --- |

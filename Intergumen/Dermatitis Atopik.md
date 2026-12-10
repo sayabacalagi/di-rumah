@@ -8,6 +8,13 @@ quiz: "Pre-Postest Dermatitis Atopik"
 
 # Dermatitis Atopik
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan patofisiologi **Dermatitis Atopik (DA)** (mutasi **FLG**, gangguan sawar kulit, dominasi **Th2**, dan **trias atopi**) serta membedakan distribusi lesi pada bayi vs anak/dewasa dan kriteria **Hanifin–Rajka**.
+2. Menerapkan perawatan harian berbasis **emolien** dan **kortikosteroid topikal** sesuai potensi/lokasi serta **TCI** pada area sensitif.
+3. Mengenali komplikasi infeksi sekunder (*S. aureus* / impetiginisasi) dan kegawatdaruratan ***Eczema Herpeticum*** serta peran **dupilumab** pada kasus sedang–berat refrakter.
+
 Ringkasan *high-yield* modul **Dermatitis Atopik** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

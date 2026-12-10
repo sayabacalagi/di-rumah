@@ -1,7 +1,5 @@
-# Familial Mediterranean fever
+# *Familial Mediterranean Fever* (FMF)
 
-## Description
+## Gambaran Umum
 
-Familial Mediterranean fever (FMF) is an autoinflammatory genetic disorder affecting mainly people of Mediterranean origin, characterized by recurrent fever and serositis. Early treatment with colchicine can improve symptoms and prevent the fatal complication of amyloidosis. The document reviews the evaluation and management of FMF and emphasizes the healthcare team's role in prompt diagnosis and treatment.
-
-[Untitled](Familial%20Mediterranean%20fever/Untitled%20414af6f26fd9477990c426c5ed57b175.csv)
+***Familial Mediterranean fever* (FMF)** adalah kelainan genetik autoinflamatorik yang terutama mengenai individu dengan latar belakang keturunan Mediterania, ditandai oleh **episode demam berulang** dan **serositis** (peradangan membran serosa seperti pleura, peritoneum, atau sendi). Terapi dini menggunakan **kolkisin (*colchicine*)** dapat memperbaiki gejala serta mencegah komplikasi fatal berupa **amiloidosis** (terutama amiloidosis AA/ginjal). Penegakan diagnosis cepat, edukasi kepatuhan terapi, dan kerja sama tim kesehatan sangat penting untuk mencegah komplikasi jangka panjang.

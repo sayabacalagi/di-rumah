@@ -8,6 +8,13 @@ quiz: "Pre-Postest Sepsis & Syok Septik"
 
 # Sepsis & Syok Septik
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menerapkan kriteria **Sepsis-3** (**SOFA >= 2**, **qSOFA**, dan definisi **syok septik** sebagai syok distributif dengan vasopresor untuk MAP >= 65 mmHg dan laktat > 2 mmol/L).
+2. Menjalankan **Hour-1 Bundle** (laktat, kultur darah, antibiotik empiris spektrum luas IV segera, kristaloid >= 30 mL/kgBB, dan **source control**).
+3. Memilih **Norepinefrin** sebagai vasopresor lini pertama, **Vasopresin** lini kedua, **Hidrokortison IV** pada syok refrakter, **kristaloid seimbang**, dan menghindari **HES**.
+
 Ringkasan *high-yield* modul **Sepsis & Syok Septik** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

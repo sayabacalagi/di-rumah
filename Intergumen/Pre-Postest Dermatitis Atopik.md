@@ -111,18 +111,18 @@ D. Lesi target (*target lesions*) di telapak tangan
 E. **Lipatan ganda di bawah kelopak mata bawah (*Dennie-Morgan infraorbital fold*), hiperlinearitas palmar, xerosis, dan pitiriasis alba**
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. D
-5. B
-6. E
-7. A
-8. C
-9. D
-10. B
-11. A
-12. C
-13. D
-14. B
-15. E
+1. B — Dermatitis atopik (DA) adalah penyakit peradangan kulit kronis-residif yang ditandai pruritus intens, xerosis, dan gangguan sawar kulit akibat kombinasi faktor genetik serta disregulasi imun dominan Th2.
+2. A — Trias atopi (atopic march) terdiri atas dermatitis atopik, rinitis alergi, dan asma bronkial.
+3. C — Mutasi loss-of-function pada gen filaggrin (FLG) paling kuat berkaitan dengan kerusakan sawar epidermis dan peningkatan transepidermal water loss (TEWL) pada DA.
+4. D — Pada bayi, lesi cenderung mengenai wajah/pipi, kulit kepala, dan sisi ekstensor ekstremitas; pada anak dan dewasa lebih khas di lipatan fleksor (fosa kubiti, poplitea, leher, pergelangan).
+5. B — Likenifikasi adalah penebalan kulit dan penegasan garis kulit (skin markings) akibat garukan kronis berulang.
+6. E — Penggunaan pelembap (emolien) secara rutin dan melimpah (terutama segera setelah mandi air suam-suam kuku) adalah terapi dasar untuk memulihkan sawar kulit bahkan saat remisi.
+7. A — Kortikosteroid topikal merupakan antiinflamasi lini pertama pada flare akut DA, dengan potensi disesuaikan menurut usia, lokasi, dan derajat keparahan.
+8. C — Di area kulit tipis/sensitif (wajah, kelopak mata, lipatan), pilih steroid potensi rendah jangka pendek atau penghambat kalsineurin topikal untuk menghindari atrofi dan telangiektasia.
+9. D — Kriteria Hanifin dan Rajka mengombinasikan kriteria mayor dan minor untuk diagnosis klinis klasik dermatitis atopik.
+10. B — Krusta tebal kekuningan seperti madu (honey-colored crust) pada lesi DA yang eksudatif menandakan impetiginisasi sekunder akibat Staphylococcus aureus.
+11. A — Tata laksana komprehensif DA mencakup penghindaran pencetus, mandi singkat air suam-suam kuku dengan pembersih lembut, emolien rutin, dan steroid topikal potensi sesuai pada lesi aktif.
+12. C — Topical Calcineurin Inhibitors (TCI—takrolimus atau pimekrolimus) bersifat steroid-sparing tanpa memicu atrofi kulit sehingga cocok untuk area sensitif/pemeliharaan.
+13. D — Vesikel berumbilikasi dan erosi punched-out nyeri pada pasien DA menandakan Eczema Herpeticum (HSV); segera beri antivirus sistemik (asiklovir) dan hentikan steroid/TCI di area lesi.
+14. B — Dupilumab memblokir subunit IL-4Ralpha sehingga menghambat jalur sinyal IL-4 dan IL-13 pada DA sedang-berat refrakter.
+15. E — Dennie-Morgan infraorbital fold, hiperlinearitas palmar, xerosis, dan pitiriasis alba merupakan bagian dari kriteria minor Hanifin-Rajka pada DA.

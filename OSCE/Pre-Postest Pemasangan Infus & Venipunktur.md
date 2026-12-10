@@ -111,18 +111,18 @@ D. Kalsium glukonas 10%
 E. Asam traneksamat
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. B
-4. C
-5. B
-6. B
-7. B
-8. B
-9. C
-10. B
-11. B
-12. B
-13. B
-14. B
-15. B
+1. B — Pada skala Gauge (G), semakin kecil angka Gauge, semakin besar diameter lumen kanul (mis. 16G–18G lebih besar alirannya daripada 22G–24G).
+2. C — Kanul berukuran besar seperti 16G atau 18G dipilih untuk resusitasi cairan cepat atau transfusi darah pada dewasa di IGD.
+3. B — Torniket dipasang sekitar 7–10 cm proksimal dari lokasi tusukan dan dilepas segera/tidak terlalu lama (< 1 menit) agar tidak memicu stasis dan hemokonsentrasi.
+4. C — Antiseptik kulit (alkohol 70% atau klorheksidin 2%) harus dibiarkan mengering sempurna secara alami dan area tusukan tidak disentuh kembali dengan jari tidak steril.
+5. B — Insersi vena perifer dilakukan dengan sudut 15°–30° terhadap kulit dan bevel jarum menghadap ke atas.
+6. B — Setelah tampak flashback darah, turunkan sedikit sudut jarum, majukan unit ~1–2 mm agar ujung kanul masuk lumen vena, lalu dorong kanul plastik masuk sambil menarik/menahan stilet jarum.
+7. B — Stilet logam tidak boleh dimasukkan kembali ke kanul plastik di dalam vena karena dapat memotong kanul dan memicu emboli kateter.
+8. B — Vena mediana kubiti di fosa antekubiti adalah lokasi paling umum dan mudah untuk venipunktur rutin pada dewasa.
+9. C — Buang jarum langsung ke wadah benda tajam (safety box) tahan tusuk tanpa melakukan recapping dua tangan untuk mencegah needlestick injury.
+10. B — Flebitis ditandai kemerahan, hangat, nyeri tekan, dan teraba jalur vena yang mengeras (palpable venous cord) di sepanjang vena.
+11. B — Pada infiltrasi (cairan merembes ke jaringan sekitar), hentikan infus segera, cabut kanul, elevasi ekstremitas, beri kompres sesuai cairan, dan pasang akses baru di tempat lain.
+12. B — Hindari pemasangan infus/torniket pada ekstremitas dengan AV shunt hemodialisis atau sisi diseksi aksila/limfedema untuk melindungi akses dialisis dan mencegah limfedema/komplikasi.
+13. B — Kecepatan tetesan = (Volume mL x Faktor tetes) / (Waktu jam x 60) = (500 x 20) / (8 x 60) = 10.000 / 480 ≈ 21 tetes/menit.
+14. B — Akses intraoseus (IO) adalah jalur darurat yang cepat dan andal bila akses IV perifer gagal pada kondisi resusitasi kritis.
+15. B — Fentolamin (antagonis alfa-adrenergik) diinfiltrasikan secara lokal untuk membalikkan vasokonstriksi hebat akibat ekstravasasi vasopresor seperti norepinefrin.

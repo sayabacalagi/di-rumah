@@ -1,9 +1,9 @@
-# Dysmenorrhea
+# Dismenore (*Dysmenorrhea*)
 
-## Description
+## Gambaran Umum
 
-Dysmenorrhea, meaning "painful monthly bleeding," can be primary or secondary. Primary dysmenorrhea is lower abdominal pain during menstruation without other diseases. Secondary dysmenorrhea involves identifiable pathology. It is common and can have significant emotional, psychological, and functional impacts.
+**Dismenore (*dysmenorrhea*)**—yang secara harfiah berarti nyeri menstruasi—dibagi menjadi **dismenore primer** dan **dismenore sekunder**. **Dismenore primer** adalah nyeri perut bawah siklik saat menstruasi tanpa kelainan patologi pelvis yang mendasari, sedangkan **dismenore sekunder** berkaitan dengan kondisi patologis yang dapat teridentifikasi (seperti endometriosis, adenomiosis, atau mioma uteri). Kondisi ini sering dijumpai dan dapat memengaruhi aspek emosional, psikologis, maupun fungsi aktivitas harian.
 
-Primary dysmenorrhea usually starts within 2 years of menarche or once ovulatory cycles are established. It is often diagnosed in adolescents and young adults. The cyclic pain begins within a few hours of menses onset and resolves within 72 hours. The pain is midline in the pelvis and may radiate to the lumbar back or upper legs. It may be crampy and episodic, consistent in each cycle. Concomitant symptoms include nausea, vomiting, headaches, dizziness, fatigue, and sleep difficulties.
+## Karakteristik Dismenore Primer
 
-[Untitled](Dysmenorrhea/Untitled%2081bd88cbb48e4bd8b6449f6070a8dcee.csv)
+Dismenore primer umumnya mulai muncul dalam **2 tahun pertama setelah menars** atau ketika siklus ovulasi telah mapan, paling sering pada remaja dan dewasa muda. Nyeri siklik biasanya timbul dalam beberapa jam sejak awal haid dan mereda dalam **72 jam**, berlokasi di garis tengah pelvis/perut bawah serta dapat menjalar ke punggung bawah (lumbal) atau paha atas. Nyeri bersifat kram dan episodik dengan pola yang konsisten tiap siklus, serta dapat disertai mual, muntah, nyeri kepala, pusing, kelelahan, dan gangguan tidur.

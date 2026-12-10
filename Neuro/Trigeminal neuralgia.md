@@ -1,15 +1,15 @@
-# Trigeminal neuralgia
+# Neuralgia Trigeminal (*Trigeminal Neuralgia*)
 
-**Trigeminal neuralgia**, previously known as tic douloureux, is a chronic pain condition characterized by recurrent, brief episodes of electric shock-like pains affecting the areas innervated by the fifth cranial nerve (CN V). The trigeminal nerve innervates the forehead, cheek, and lower jaw. Trigeminal neuralgia is most frequently unilateral but can involve one or more divisions of the trigeminal nerve.
+**Neuralgia trigeminal**—dahulu dikenal sebagai *tic douloureux*—adalah kondisi nyeri kronis yang ditandai oleh **episode nyeri berulang dan singkat menyerupai sengatan listrik (*electric shock-like pain*)** pada area persarafan nervus trigeminus (**CN V**). Nervus trigeminus mempersarafi sensorik wajah serta motorik dan sensorik otot-otot mastikasi; neuralgia trigeminal tersering bersifat **unilateral** dan dapat melibatkan satu atau lebih cabang saraf ini.
 
-## Etiology
+## Anatomi dan Etiologi
 
-The trigeminal nerve is the largest cranial nerve, responsible for the sensory supply of the face and the motor and sensory supply to the muscles of mastication. It has peripheral sensory components converging at the trigeminal ganglia that relay touch, pain, and temperature information from the ipsilateral face to the contralateral thalamus via the trigeminothalamic tract.
+Nervus trigeminus merupakan saraf kranial terbesar dengan tiga cabang utama:
 
-The trigeminal nerve has three divisions: ophthalmic (V1), maxillary (V2), and mandibular (V3). The anatomical areas innervated by each division are as follows:
+- **Oftalmikus (V1):** Mata, kelopak mata atas, dan dahi.
+- **Maksilaris (V2):** Kelopak mata bawah, pipi, cuping hidung, bibir atas, dan gingiva atas.
+- **Mandibularis (V3):** Bibir bawah, gingiva bawah, rahang bawah, dan otot-otot mastikasi.
 
-- Ophthalmic (V1): eye, upper eyelid, and forehead
-- Maxillary (V2): lower eyelid, cheek, nostril, upper lip, and upper gingivae
-- Mandibular (V3): lower lip, lower gingivae, jaw, and the muscles of mastication.
+Serabut sensorik perifer menyatu pada ganglion trigeminus dan menyalurkan informasi raba, nyeri, serta suhu dari wajah ipsilateral menuju talamus kontralateral melalui traktus trigeminotalamikus.
 
-Most cases of trigeminal neuralgia are secondary to compression of the trigeminal nerve root within a few millimeters of its entry into the pons. In 80% to 90% of these cases, the nerve root is compressed by an adjacent artery or vein, with the superior cerebellar artery implicated in 75% to 80% of these instances. Other blood vessels known to compress the trigeminal nerve root and cause trigeminal neuralgia include the petrosal vein and the anterior inferior cerebellar or vertebral arteries. Trigeminal nerve compression may also be secondary to space-occupying lesions such as meningioma, acoustic neuroma, epidermoid cyst, arteriovenous malformation, or saccular aneurysm. Multiple sclerosis is a risk factor for developing trigeminal neuralgia and is the underlying etiology in approximately 2% to 4% of symptomatic patients due to demyelination of the trigeminal nerve nucleus.
+Sebagian besar kasus neuralgia trigeminal bersifat **sekunder akibat kompresi pangkal nervus trigeminus (*root entry zone*)** beberapa milimeter sebelum masuk ke pons. Pada sekitar **80%–90%** kasus kompresi vaskular, penekanan berasal dari arteri atau vena yang berdekatan—dengan **arteri serebelaris superior** terlibat pada sekitar **75%–80%** kasus tersebut (serta pembuluh darah lain seperti vena petrosal, arteri serebelaris inferior anterior, atau arteri vertebralis). Kompresi juga dapat disebabkan oleh lesi desak ruang seperti meningioma, *acoustic neuroma* (*vestibular schwannoma*), kista epidermoid, malformasi arteriovena (AVM), atau aneurisma sakular, sementara ***multiple sclerosis*** menjadi etiologi pada sekitar **2%–4%** pasien simtomatik akibat demielinisasi serabut/nukleus trigeminus.

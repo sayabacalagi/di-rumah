@@ -1,70 +1,49 @@
-# Geriatric Diet: Essential Guide
+# Panduan Gizi Geriatri (*Geriatric Diet*)
 
-## Importance of Geriatric Nutrition
+## Pentingnya Gizi pada Lansia
 
-Proper nutrition in older adults is vital for:
+Asupan gizi yang tepat pada usia lanjut sangat penting untuk mempertahankan kesehatan, memperpanjang usia harapan hidup, meningkatkan kualitas hidup, serta membantu mengelola perubahan terkait usia dan penyakit kronis.
 
-- Maintaining health
-- Prolonging life
-- Improving quality of life
-- Managing age-related changes and chronic diseases
+## Perubahan Terkait Usia yang Memengaruhi Gizi
 
-## Age-Related Changes Affecting Nutrition
-
-| Physiological Changes | Psychosocial Factors |
+| Perubahan Fisiologis | Faktor Psikososial |
 | --- | --- |
-| • Decreased muscle mass and bone density
-• Reduced metabolic rate
-• Altered gastrointestinal function
-• Changes in taste and smell perception | • Social isolation
-• Depression
-• Financial constraints |
+| Penurunan massa otot dan kepadatan tulang; penurunan laju metabolisme basal; perubahan fungsi saluran cerna; perubahan persepsi pengecapan dan penciuman | Isolasi sosial; depresi; keterbatasan finansial |
 
-## Nutritional Requirements for Older Adults
+## Kebutuhan Gizi Lansia
 
-Energy needs decrease with age, but nutrient requirements remain similar or increase:
+Meskipun kebutuhan energi total cenderung menurun seiring usia, kebutuhan zat gizi mikro dan protein tetap sama atau justru meningkat:
 
-- Protein: 1.0-1.2 g/kg body weight/day (higher in illness or injury)
-- Fiber: 20-35 g/day
-- Fats: 20-35% of total calories, emphasizing unsaturated fats
-- Key micronutrients: Vitamins B12, D, B6; Calcium, Magnesium, Potassium
+- **Protein:** **1,0–1,2 g/kgBB/hari** (lebih tinggi saat sakit atau cedera).
+- **Serat:** **20–35 g/hari**.
+- **Lemak:** **20–35% dari total kalori**, dengan mengutamakan lemak tak jenuh.
+- **Mikronutrien kunci:** Vitamin B12, Vitamin D, Vitamin B6, Kalsium, Magnesium, dan Kalium.
 
-## Common Nutritional Issues in Older Adults
+## Masalah Gizi yang Sering Dijumpai pada Lansia
 
-- Malnutrition
-- Sarcopenia (loss of muscle mass)
+- Malnutrisi
+- Sarkopenia (penurunan massa dan kekuatan otot)
 - Osteoporosis
-- Dehydration
-- Anorexia of aging
+- Dehidrasi
+- *Anorexia of aging* (penurunan nafsu makan terkait penuaan)
 
-## Strategies for Improving Nutrition
+## Strategi Perbaikan Asupan Gizi
 
-- Individualized meal planning
-- Focus on nutrient-dense foods
-- Offer frequent, smaller meals
-- Use oral nutritional supplements when necessary
-- Address eating barriers (e.g., dental issues, medication side effects)
-- Encourage social eating
+- Perencanaan makan yang dipersonalisasi (*individualized meal planning*).
+- Fokus pada makanan padat gizi (*nutrient-dense*).
+- Berikan porsi lebih kecil namun lebih sering.
+- Gunakan suplemen gizi oral (*oral nutritional supplements*) bila diperlukan.
+- Atasi hambatan makan (seperti masalah gigi/protesa atau efek samping obat).
+- Dorong kebiasaan makan bersama (*social eating*).
 
-## Dietary Approaches for Specific Conditions
+## Pendekatan Diet pada Kondisi Khusus
 
-| Condition | Dietary Approach |
+| Kondisi Medis | Pendekatan Diet |
 | --- | --- |
-| Cardiovascular disease | Mediterranean or DASH diet |
-| Diabetes | Consistent carbohydrate intake, low glycemic index foods |
-| Renal disease | Protein and electrolyte modifications as needed |
+| Penyakit Kardiovaskular | Diet Mediterania atau diet DASH |
+| Diabetes Melitus | Asupan karbohidrat konsisten dan makanan berindeks glikemik rendah |
+| Penyakit Ginjal | Modifikasi protein dan elektrolit sesuai indikasi klinis |
 
-## The Role of Exercise
+## Peran Aktivitas Fisik dan Pemantauan
 
-- Regular physical activity, especially resistance training, is crucial for:
-    - Maintaining muscle mass
-    - Preserving bone density
-    - Promoting overall health
-
-## Monitoring and Assessment
-
-Regular nutritional screening and assessment are essential for early detection and management of nutritional issues.
-
-## Conclusion
-
-A comprehensive, individualized approach to geriatric nutrition is key to promoting health and well-being in older adults.
+Aktivitas fisik teratur—khususnya **latihan resistansi/kekuatan**—sangat penting untuk menjaga massa otot, mempertahankan kepadatan tulang, dan menunjang kesehatan menyeluruh. Skrining serta penilaian status gizi secara rutin diperlukan untuk deteksi dan penanganan dini masalah gizi pada lansia.

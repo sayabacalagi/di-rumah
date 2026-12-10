@@ -1,14 +1,12 @@
-# Ulcerative colitis
+# Kolitis Ulserativa (*Ulcerative Colitis*)
 
-Ulcerative colitis is classified as an idiopathic inflammatory condition of the colon, meaning its cause is unknown. It is a type of inflammatory bowel disease that primarily affects the mucosa and submucosa of the colon, leading to inflammation, friability, and superficial erosions.
+**Kolitis ulserativa (*ulcerative colitis*)** diklasifikasikan sebagai penyakit inflamasi kolon idiopatik (penyebab pastinya belum diketahui) dan merupakan salah satu bentuk utama *inflammatory bowel disease* (IBD). Kondisi ini terutama mengenai lapisan **mukosa dan submukosa kolon**, memicu peradangan difus, kerapuhan mukosa (*friability*), dan erosi superfisial.
 
-- Idiopathic inflammatory condition of the colon
-- Results in diffuse friability and superficial erosions on the colonic wall
-- Associated with bleeding
-- Most common form of inflammatory bowel disease worldwide
-- Involves inflammation restricted to the mucosa and submucosa of the colon
-- Typically starts in the rectum and extends proximally in a continuous manner
-- Accounts for a quarter-million provider visits annually in the United States
-- Medical costs exceed four billion dollars annually in the United States
-- Has no cure and is a lifelong disorder
-- Significant impact on both physical and mental health
+## Karakteristik Utama
+
+- Penyakit inflamasi kronis idiopatik pada kolon yang belum memiliki obat penyembuhan permanen dan berlangsung seumur hidup.
+- Menimbulkan kerapuhan dinding kolon difus, erosi superfisial, serta perdarahan (diare berdarah/hematokezia).
+- Merupakan salah satu bentuk *inflammatory bowel disease* yang paling sering dijumpai di dunia.
+- Peradangan terbatas pada lapisan **mukosa dan submukosa** kolon (berbeda dengan inflamasi transmural pada penyakit Crohn).
+- Umumnya dimulai dari **rektum** dan meluas ke arah proksimal secara **berkesinambungan (*continuous*)**.
+- Membawa beban klinis dan ekonomi yang besar (mencakup ratusan ribu kunjungan medis dan biaya miliaran dolar per tahun di AS) serta berdampak bermakna pada kesehatan fisik maupun mental pasien.

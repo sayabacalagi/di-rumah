@@ -1,16 +1,14 @@
-# Myasthenia gravis
+# Miastenia Gravis (*Myasthenia Gravis* / MG)
 
-**Myasthenia gravis (MG)** is classified as a neuromuscular disorder that primarily affects the neuromuscular junction (NMJ) of skeletal muscles. It is characterized by fluctuating muscle weakness, which is more pronounced in the afternoon and typically involves the muscles of the eyes, throat, and extremities.
+**Miastenia gravis (MG)** adalah gangguan autoimun neuromuskular yang terutama menyerang **taut neuromuskular (*neuromuscular junction* / NMJ)** otot rangka. Penyakit ini ditandai oleh **kelemahan otot yang berfluktuasi dan mudah lelah (*fatigable muscle weakness*)**, umumnya memberat pada sore/malam hari atau setelah aktivitas berulang, serta sering melibatkan otot **okular** (ptosis, diplopia), **bulbar/tenggorokan** (disartria, disfagia), dan **ekstremitas proksimal**.
 
-### Key Points:
+## Poin Kunci
 
-- **Disorder:** Myasthenia gravis (MG)
-- **Affected Area:** Neuromuscular junction (NMJ) of skeletal muscles
-- **Symptoms:** Fluctuating muscle weakness, particularly in the afternoon
-- **Commonly Affected Muscles:** Eyes, throat, and extremities
-- **Cause:** Autoantibodies against postsynaptic membrane proteins, leading to reduced transmission of electrical impulses
-- **Precipitating Factors:** Infections, immunization, surgeries, drugs
-- **Complications:**
-    - Myasthenic crisis (acute respiratory paralysis)
-    - Adverse events from long-term medication treatment (opportunistic infections, lymphoproliferative malignancies)
-- **Importance of Understanding:** Pathophysiologic mechanisms, clinical manifestations, treatment strategies, and complications for better patient care and outcomes
+- **Area Terdampak:** Taut neuromuskular (*neuromuscular junction*) otot rangka.
+- **Pola Gejala:** Kelemahan otot fluktuatif yang memburuk menjelang sore hari dan membaik setelah istirahat.
+- **Kelompok Otot Tersering:** Otot ekstraokular (kelopak mata dan gerak bola mata), otot bulbar/faring, serta otot ekstremitas.
+- **Patogenesis:** Autoantibodi terhadap protein membran pascasinaptik (tersering **reseptor asetilkolin / AChR** atau **MuSK**) menurunkan jumlah reseptor fungsional dan menghambat transmisi impuls saraf ke otot.
+- **Faktor Pencetus Eksaserbasi:** Infeksi, stres fisiologis, pembedahan, kehamilan, serta obat-obatan tertentu (misalnya aminoglikosida, fluorokuinolon, makrolida, beta-bloker, dan agen penghambat neuromuskular).
+- **Komplikasi Utama:**
+  - **Krisis Miastenik (*Myasthenic Crisis*):** Kelemahan otot pernapasan akut yang mengancam nyawa dan memerlukan bantuan ventilasi mekanik.
+  - **Efek Samping Terapi Imunosupresif Jangka Panjang:** Peningkatan kerentanan infeksi oportunistik dan risiko keganasan limfoproliferatif.

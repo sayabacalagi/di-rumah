@@ -2,7 +2,7 @@
 
 Uveitis merupakan peradangan yang terjadi pada Uvea atau lapisan tengah mata.
 
-![Screenshot 2025-06-24 at 11.29.06.png](Uveitis/Screenshot_2025-06-24_at_11.29.06.png)
+![Screenshot 2025-06-24 at 11.29.06.png](/images/Screenshot_2025-06-24_at_11.29.06.png)
 
 ## Anatomi
 

@@ -111,18 +111,18 @@ D. Trombosis vena dalam akut
 E. *Fluid overload* dan **edema paru akut**
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. A
-4. D
-5. B
-6. E
-7. C
-8. A
-9. D
-10. B
-11. C
-12. A
-13. D
-14. B
-15. E
+1. B — Vektor utama penularan virus Dengue adalah nyamuk betina Aedes aegypti (dan Aedes albopictus).
+2. C — Virus Dengue memiliki 4 serotipe antigenik berbeda: DENV-1, DENV-2, DENV-3, dan DENV-4.
+3. A — Demam Dengue umumnya menimbulkan demam tinggi mendadak selama 2–7 hari, sering kali berpola bifasik (pelana kuda / saddleback).
+4. D — Nyeri kepala hebat, nyeri retro-orbital, mialgia/artralgia berat, dan ruam kulit menjadi ciri khas yang melatarbelakangi istilah breakbone fever.
+5. B — Uji Tourniquet (Rumple-Leede) menilai kerapuhan kapiler di tempat tidur dengan munculnya >= 10–20 petekie per inci persegi.
+6. E — Perjalanan infeksi Dengue terbagi atas tiga fase berurutan: fase demam (febrile), fase kritis (critical), dan fase pemulihan (recovery).
+7. C — DBD/DHF ditandai kebocoran plasma (plasma leakage) akibat peningkatan permeabilitas kapiler, terlihat dari kenaikan hematokrit >= 20%, efusi pleura, atau asites.
+8. A — Temuan darah rutin khas pada Dengue adalah leukopenia dan trombositopenia, diikuti hemokonsentrasi (kenaikan hematokrit) saat kebocoran plasma di fase kritis.
+9. D — Antigen NS1 Dengue (atau RT-PCR) paling sensitif pada hari ke-1 hingga ke-5 demam sebelum antibodi IgM/IgG terdeteksi.
+10. B — Parasetamol adalah pilihan antipiretik/analgesik yang aman; aspirin dan NSAID dihindari karena risiko perdarahan dan gastritis.
+11. C — Suhu turun sekitar hari ke-3–7 disertai nyeri perut hebat, muntah persisten, perdarahan mukosa, dan kenaikan hematokrit menandakan fase kritis dengan warning signs—perlu rawat inap dan cairan kristaloid IV terpantau.
+12. A — Tekanan nadi menyempit (<= 20 mmHg), takikardia, akral dingin lembap, dan CRT memanjang menandakan syok terkompensasi (DSS) dini.
+13. D — Transfusi trombosit profilaksis tidak diindikasikan pada pasien tanpa perdarahan bermakna karena tidak terbukti mencegah perdarahan dan menambah risiko fluid overload.
+14. B — Antibody-Dependent Enhancement (ADE) terjadi saat antibodi heterolog non-netralisasi membantu masuknya virus serotipe baru ke sel mieloid via reseptor Fc sehingga memperberat respons imun.
+15. E — Pada fase pemulihan, reabsorpsi cairan ekstravaskular dapat memicu fluid overload dan edema paru akut bila laju cairan infus IV tidak diturunkan/dihentikan tepat waktu.

@@ -1,425 +1,195 @@
-# Cesarean Section
+# Seksio Sesarea (*Cesarean Section* / SC)
 
-A cesarean section is a surgical procedure for delivering a baby through incisions in the abdomen and uterus. Here's a brief overview:
+**Seksio sesarea (*cesarean section* / SC)** adalah prosedur pembedahan untuk melahirkan janin melalui insisi pada dinding abdomen (**laparotomi**) dan dinding uterus (**histerotomi**). Prosedur ini telah berkembang pesat sejak dokumentasi historis awalnya dan kini menjadi salah satu tindakan bedah tersering di dunia obstetri—sering kali menjadi pilihan teraman atau satu-satunya jalan melahirkan bayi secara sehat pada indikasi tertentu.
 
-- Definition: Fetal delivery via laparotomy (abdominal incision) and hysterotomy (uterine incision)
-- History: First documented in 1020 AD, evolved significantly since then
-- Current status: Most common surgery in the United States
-- Statistics:
-    - Over 1 million cesarean deliveries annually in the US
-    - Rate increased from 5% in 1970 to 31.9% in 2016
-- Future outlook: Efforts to reduce rates, but significant drop not expected for 1-2 decades
-- Importance: Can be the safest or only option for delivering a healthy newborn in some cases
+## Anatomi dan Lapisan Pembedahan
 
-## Anatomy and Surgical Procedure
-
-The cesarean section involves navigating through several anatomical layers:
+Prosedur seksio sesarea melewati lapisan-lapisan anatomis dinding abdomen hingga kavum uteri secara berurutan:
 
 ```mermaid
 graph TD
-  A[Skin] --> B[Subcutaneous tissues]
-  B --> C[Anterior abdominal fascia]
-  C --> D[Rectus abdominis muscles]
-  D --> E[Parietal peritoneum]
+  A[Kulit] --> B[Jaringan Subkutan]
+  B --> C[Fasia Abdomen Anterior]
+  C --> D[Otot Rektus Abdominis]
+  D --> E[Peritoneum Parietale]
   E --> F[Uterus]
-  F --> G[Amniotic sac]
-  G --> H[Fetus]
+  F --> G[Kantung Ketuban / Amnion]
+  G --> H[Janin]
 ```
 
-Key anatomical considerations:
+### Pertimbangan Anatomis Utama
 
-| Structure | Description |
+| Struktur Anatomi | Keterangan Klinis & Bedah |
 | --- | --- |
-| Uterus | Often encountered immediately upon entering the abdomen in gravid women |
-| Vesicouterine peritoneum | Connects bladder and uterus; may be incised to create a bladder flap |
-| Uterine layers | Perimetrium (outer), myometrium (middle), endometrium (inner) |
-| Uterine vessels | Run along lateral aspects; care needed to avoid damage |
-| Amniotic sac | Two layers (chorion and amnion) fused early in pregnancy |
+| **Uterus** | Umumnya langsung tampak setelah peritoneum dibuka pada kehamilan aterm |
+| **Peritoneum Vesikouterina** | Menghubungkan kandung kemih dengan segmen bawah rahim; sering diinsisi untuk membuat *bladder flap* |
+| **Lapisan Uterus** | Perimetrium (luar), miometrium (tengah), endometrium/desidua (dalam) |
+| **Pembuluh Darah Uterina** | Berjalan di aspek lateral uterus; perlu kehati-hatian ekstra untuk mencegah cedera dan perdarahan |
+| **Kantung Ketuban** | Dua lapisan (korion dan amnion) yang menyatu sejak awal kehamilan |
 
-Post-delivery considerations:
-
-- Fallopian tubes and ovaries may become visible
-- Tubal ligation possible if patient consented
-- Broad ligament attaches uterus to pelvic sidewalls
-- Ureter may be found in medial leaf of broad ligament
-- Cervix and vagina not routinely visible
+**Pertimbangan pascapersalinan intraoperatif:** Tuba falopi dan ovarium dapat terlihat (ligasi tuba dapat dilakukan bila ada persetujuan tindakan sebelumnya), ligamentum latum melekatkan uterus ke dinding lateral pelvis dengan ureter berjalan di lembar medialnya, sementara serviks dan vagina tidak tampak secara rutin pada insisi abdomen.
 
 ---
 
-### Indications for Cesarean Delivery
+## Indikasi Seksio Sesarea
 
-Cesarean delivery may be indicated for various maternal, fetal, or obstetric reasons. The following table outlines common indications, categorized by urgency and rationale:
+Keputusan seksio sesarea harus bersifat individual berdasarkan kondisi klinis ibu dan janin:
 
-| **Category** | **Indication** | **Rationale** |
+| Kategori | Indikasi | Rasional Klinis |
 | --- | --- | --- |
-| Absolute (Urgent) | Placental abruption with fetal compromise | Immediate delivery needed to prevent fetal death |
-|  | Umbilical cord prolapse | High risk of fetal asphyxia |
-|  | Uterine rupture | Life-threatening for both mother and fetus |
-|  | Severe fetal distress | Prevents fetal hypoxia and potential brain damage |
-| Relative (Less Urgent) | Previous cesarean with unknown uterine scar | Risk of uterine rupture during vaginal delivery |
-|  | Breech presentation | Reduces risk of birth trauma and asphyxia |
-|  | Placenta previa | Prevents severe maternal hemorrhage |
-|  | Active genital herpes at term | Prevents neonatal herpes infection |
-| Elective | Maternal request | Patient autonomy, fear of vaginal birth |
-|  | Previous traumatic vaginal delivery | Psychological considerations |
-|  | Macrosomia | Reduces risk of shoulder dystocia |
-|  | HIV with high viral load | Reduces risk of vertical transmission |
+| **Absolut (Segera / Emergensi)** | Solusio plasenta dengan gawat janin | Persalinan segera diperlukan untuk mencegah kematian janin dan komplikasi maternal berat |
+| | Prolaps tali pusat | Risiko tinggi asfiksia akut janin akibat kompresi tali pusat |
+| | Ruptura uteri | Mengancam nyawa ibu maupun janin |
+| | Gawat janin berat (*severe fetal distress*) | Mencegah hipoksia berat dan cedera otak janin |
+| **Relatif (Kurang Mendesak)** | Riwayat SC sebelumnya dengan tipe parut uterus tidak diketahui | Risiko ruptura uteri saat persalinan pervaginam |
+| | Presentasi bokong (*breech presentation*) | Menurunkan risiko trauma lahir dan asfiksia perinatal pada kasus terpilih |
+| | Plasenta previa | Mencegah perdarahan antepartum/intrapartum maternal yang masif |
+| | Herpes genital aktif saat aterm | Mencegah penularan herpes neonatal berat |
+| **Elektif / Terencana** | Permintaan maternal (setelah konseling menyeluruh) | Menghormati otonomi pasien setelah edukasi risiko-manfaat |
+| | Riwayat persalinan pervaginam traumatik | Pertimbangan psikologis dan obstetrik individual |
+| | Makrosomia janin (perkiraan berat lahir sangat besar) | Menurunkan risiko distosia bahu dan cedera pleksus brakialis |
+| | Infeksi HIV dengan *viral load* tinggi | Menurunkan risiko transmisi vertikal ibu ke janin |
 
-It's important to note that the decision for cesarean delivery should be individualized based on the specific clinical scenario, weighing the risks and benefits for both mother and fetus. The increasing rate of cesarean deliveries globally has led to efforts to reduce unnecessary procedures while ensuring optimal outcomes for high-risk situations.
+### Pertimbangan Risiko Seksio Sesarea vs. Persalinan Pervaginam
 
-### Risk Tolerance and Cesarean Rates
+Meskipun menyelamatkan nyawa pada indikasi tepat, seksio sesarea memiliki risiko maternal yang lebih tinggi dibandingkan persalinan pervaginam (termasuk risiko mortalitas maternal lebih tinggi, morbiditas maternal berat, perdarahan pascapersalinan yang memerlukan histerektomi, serta henti jantung perioperatif), sehingga indikasi medis dan konseling menyeluruh sangat penting untuk menekan SC yang tidak diperlukan.
 
-Recent studies have updated our understanding of cesarean section (CS) risks. While CS can be life-saving, it's associated with higher maternal risks compared to vaginal birth. A 2018 systematic review in PLOS Medicine found CS increased risks of:
+## Kontraindikasi dan Pertimbangan Etis
 
-- Maternal mortality (3x higher)
-- Severe maternal morbidity (2x higher)
-- Postpartum hemorrhage requiring hysterectomy (3x higher)
-- Cardiac arrest (5x higher)
+Secara medis tidak terdapat kontraindikasi absolut mutlak bila nyawa ibu terancam, namun terdapat pertimbangan etis dan kontraindikasi relatif:
 
-These findings underscore the importance of careful consideration when recommending CS. However, the difficulty in reducing CS rates persists due to various factors, including low risk tolerance among patients and providers, and high expectations for delivery outcomes.
-
-## Contraindications for Cesarean Delivery
-
-While there are no absolute medical contraindications to cesarean section, there are important considerations:
-
-| Category | Considerations |
+| Kategori | Pertimbangan Utama |
 | --- | --- |
-| Ethical Considerations | Patient refusal is a contraindication |
-|  | Informed consent is crucial |
-|  | Patient autonomy must be respected |
-| Relative Contraindications | Severe coagulopathy (vaginal delivery may be preferable) |
-|  | Extensive history of abdominal surgery |
-|  | Fetal demise (cesarean exposes mother to risks without fetal benefit) |
-|  | Severe fetal anomalies incompatible with life |
-
-In emergency situations, a cesarean may still be performed even without ideal conditions (e.g., lack of anesthesia or antibiotics) if clinically necessary.
+| **Pertimbangan Etis** | Penolakan pasien kompeten; *informed consent* merupakan syarat utama dan otonomi pasien wajib dihormati |
+| **Kontraindikasi Relatif** | Koagulopati berat (persalinan pervaginam dapat lebih aman bila memungkinkan); riwayat operasi abdomen multipel dengan perlengketan berat; kematian janin dalam rahim (*intrauterine fetal demise* — SC memberi risiko operasi pada ibu tanpa manfaat bagi janin); kelainan kongenital janin berat yang tidak kompatibel dengan kehidupan |
 
 ```mermaid
 graph TD
-    A[Cesarean Delivery Decision] --> B{Is there a medical indication?}
-    B -->|Yes| C[Consider Cesarean]
-    B -->|No| D{Is there a relative contraindication?}
-    D -->|Yes| E[Consider Vaginal Delivery]
-    D -->|No| F{Patient's preference?}
-    F -->|Cesarean| G[Proceed with Cesarean]
-    F -->|Vaginal| H[Proceed with Vaginal Delivery]
-    C --> I{Patient consents?}
-    I -->|Yes| J[Perform Cesarean]
-    I -->|No| K[Respect patient's decision]
+    A[Keputusan Seksio Sesarea] --> B{Apakah Ada Indikasi Medis?}
+    B -->|Ya| C[Pertimbangkan Seksio Sesarea]
+    B -->|Tidak| D{Ada Kontraindikasi Relatif?}
+    D -->|Ya| E[Pertimbangkan Persalinan Pervaginam]
+    D -->|Tidak| F{Preferensi Pasien Setelah Konseling?}
+    F -->|SC| G[Lanjutkan Persiapan SC]
+    F -->|Pervaginam| H[Lanjutkan Persalinan Pervaginam]
+    C --> I{Pasien Memberikan Persetujuan?}
+    I -->|Ya| J[Lakukan Seksio Sesarea]
+    I -->|Tidak| K[Hormati Keputusan Pasien]
 ```
 
-## Personnel & Equipment for Cesarean Delivery
+## Tim Bedah dan Peralatan Seksio Sesarea
 
-The equipment required for a cesarean delivery varies based on the clinical scenario. While in extreme emergencies, a simple cutting instrument might suffice, standard procedures utilize various specialized tools and equipment.
-
-| Category | Equipment | Details |
+| Kategori | Peralatan | Rincian |
 | --- | --- | --- |
-| Essential Equipment | Surgical bed or table | Adjustable height, arm rests, safety strap, left lateral tilt capability |
-|  | Anesthesia equipment | Vital sign monitors, medications, airway management tools |
-|  | Surgical drapes | Sterile, fenestrated or non-fenestrated |
-|  | Lighting | Overhead surgical lights, headlamps |
-| Additional Equipment | Fluid warmer | For intravenous fluids and blood products |
-|  | Indwelling urinary catheter | For bladder decompression |
-|  | Consumables | Sutures, gloves, gowns, dressings, hemostatic agents |
-| Surgical Instruments | Scissors | Bandage (for cutting dressings), Metzenbaum, Mayo (straight and curved), Jorgenson |
-|  | Clamps | Kelly, Kocher, Allis, Babcock, Pennington |
-|  | Forceps | Adson, Russian, DeBakey, Tissue |
-|  | Other Instruments | Retractors (e.g., Richardson, Army-Navy), Scalpel handles, Needle drivers, Suction devices, Electrosurgical unit |
-| Neonatal Care | Umbilical cord clamp | For clamping the umbilical cord |
-|  | Neonatal warmer | For immediate care of the newborn |
-|  | Suction apparatus | For clearing newborn's airway if necessary |
-
-Note: Bandage scissors are included in the surgical set primarily for cutting dressings, tape, and other non-tissue materials. They are not typically used for the surgical procedure itself but are essential for wound care and dressing changes post-operatively.
+| **Peralatan Esensial** | Meja operasi | Tinggi dapat diatur, penyangga lengan, sabuk pengaman, kemampuan *left lateral tilt* (mencegah kompresi aortokaval) |
+| | Peralatan anestesi | Monitor tanda vital, obat-obatan anestesi, alat manajemen jalan napas |
+| | Kain duk steril & pencahayaan | Duk steril berlubang/non-berlubang, lampu operasi atas & *headlamp* |
+| **Peralatan Tambahan** | Penghangat cairan & kateter urin | *Fluid warmer* untuk cairan IV/darah; kateter urin menetap untuk dekompresi kandung kemih |
+| | Bahan habis pakai | Benang jahit, sarung tangan, gaun bedah steril, kasa/balutan, agen hemostatik |
+| **Instrumen Bedah** | Gunting | Gunting perban (*bandage*), Metzenbaum, Mayo (lurus & lengkung), Jorgenson |
+| | Klem & pinset | Klem Kelly, Kocher, Allis, Babcock, Pennington; pinset Adson, Russian, DeBakey, jaringan |
+| | Instrumen lain | Retraktor (Richardson, Army-Navy), gagang skalpel, *needle holder*, perangkat *suction*, unit elektrosurgikal |
+| **Perawatan Neonatus** | Resusitasi & penjepitan tali pusat | Klem tali pusat, *infant warmer*, alat *suction* jalan napas neonatus |
 
 ```mermaid
 graph TD
-    A[Cesarean Section Team] --> B[Surgical Team]
-    A --> C[Anesthesia Team]
-    A --> D[Nursing Team]
-    A --> E[Neonatal Care]
-    B --> F[Surgeon]
-    B --> G[Surgeon's Assistant]
-    C --> H[Anesthesiologist/Anesthetist]
-    D --> I[Scrub Nurse/Technician]
-    D --> J[Circulating Nurse]
-    E --> K[Neonatal Care Provider]
+    A[Tim Seksio Sesarea] --> B[Tim Bedah]
+    A --> C[Tim Anestesi]
+    A --> D[Tim Keperawatan]
+    A --> E[Tim Perawatan Neonatus]
+    B --> F[Dokter Operator / Sp.OG]
+    B --> G[Asisten Operator]
+    C --> H[Dokter / Penata Anestesi]
+    D --> I[Perawat Instrumen / Scrub]
+    D --> J[Perawat Sirkuler]
+    E --> K[Tim Resusitasi Neonatus]
 ```
 
-### Roles and Responsibilities
+**Kesiapsiagaan Emergensi:** Selain set instrumen seksio sesarea standar, set instrumen histerektomi harus tersedia di kamar operasi untuk mengantisipasi komplikasi perdarahan masif yang mengancam nyawa.
 
-- Surgeon: Performs the cesarean section (typically an obstetrician/gynecologist, sometimes a general surgeon or family practitioner)
-- Surgeon's Assistant: Aids the primary surgeon (can be another physician, nurse, or midwife)
-- Anesthesiologist/Anesthetist: Manages pain control, airway, and vital signs
-- Scrub Nurse/Technician: Provides instruments to the surgeon
-- Circulating Nurse: Retrieves additional supplies, documents procedure, ensures safety
-- Neonatal Care Provider: Assesses and cares for the newborn immediately after delivery
+## Persiapan Praoperatif
 
-This team structure ensures efficient and safe execution of the cesarean section, from pre-operative preparation to post-delivery care of both mother and newborn.
+- **Edukasi & Puasa Praoperatif:** Edukasi pasien dan pendamping mengenai alur pra-, intra-, dan pascaoperasi serta optimalisasi komorbiditas. Panduan puasa standar (*elective*): cairan bening hingga **2 jam** sebelum operasi, makanan padat dihentikan **6 jam** sebelumnya (status puasa dapat dikesampingkan pada kegawatdaruratan).
+- **Profilaksis Aspirasi & Manajemen Nyeri:** Antasida non-partikulat (natrium sitrat) dan antagonis reseptor H2 sesuai protokol anestesi; hindari sedasi praoperatif berlebihan karena risiko depresi napas dan hipotonia neonatus (*floppy baby*).
+- **Profilaksis Antibiotik (menurunkan risiko infeksi luka/endometritis hingga 60%–70%):**
+  - Diberikan praoperatif (sebelum insisi kulit) dengan cakupan gram-positif, gram-negatif, dan anaerob:
+    - Berat badan **< 80 kg:** Sefazolin **1 g IV**
+    - Berat badan **80–119 kg:** Sefazolin **2 g IV**
+    - Berat badan **≥ 120 kg:** Pertimbangkan sefazolin **3 g IV**
+  - Alergi berat penisilin/sefalosporin: Klindamisin 900 mg IV + aminoglikosida 5 mg/kg IV (tambahkan vankomisin dosis tunggal bila ada riwayat kolonisasi/infeksi MRSA).
+  - Pada SC yang dilakukan setelah proses persalinan aktif atau ketuban pecah: pertimbangkan tambahan **azitromisin 500 mg IV** untuk menurunkan morbiditas infeksi lebih lanjut.
+- **Preparasi Kulit & Vagina:** Antisepsis kulit dengan klorheksidin-alkohol atau povidon-iodin; pembersihan vagina (*vaginal cleansing*) dengan larutan antiseptik sesuai indikasi menurunkan risiko endometritis pascaoperasi. Pencukuran rambut pubis bersifat opsional (bila dilakukan, gunakan *clipper*, bukan pisau cukur).
 
-### Emergency Preparedness
+## Teknik dan Alur Pembedahan
 
-In addition to the standard cesarean instrument tray, a hysterectomy instrument tray should be available for rare but potentially life-threatening complications.
-
-## Preparation for Cesarean Delivery
-
-### Patient Education
-
-Enhanced recovery protocols emphasize educating patients and partners about:
-
-- Possibility of cesarean delivery
-- Expectations before, during, and after the procedure
-- Optimization of maternal comorbidities (if applicable)
-
-### Preoperative Measures
-
-To reduce aspiration risk:
-
-- Administer preoperative antacids (sodium citrate)
-- Administer histamine H2 antagonist
-
-### Fasting Guidelines
-
-| Item | Timing |
-| --- | --- |
-| Clear liquids | Until 2 hours before surgery |
-| Solid food | Prohibited 6 hours prior |
-| Carbohydrate fluid (non-diabetic patients) | Up to 2 hours before surgery |
-
-Note: NPO status may be superseded in emergencies.
-
-### Pain Management and Sedation
-
-- Preoperative gabapentin improves pain control after cesarean delivery
-- Avoid preoperative sedation due to risks:
-    - Impaired maternal psychomotor function
-    - Fetal risks (thermogenesis problems, low Apgar scores, "floppy baby syndrome")
-
-### Infection Prevention
-
-Cesarean section increases infection risk:
-
-- 20 times greater risk compared to vaginal delivery
-- Considered a clean-contaminated surgical wound
-
-### Antibiotic Prophylaxis
-
-- Decreases infection risk by 60-70%
-- Administer preoperatively
-- Coverage for gram-positive, gram-negative, and anaerobic bacteria
-
-### Antibiotic Dosing
-
-| Weight | Dosage |
-| --- | --- |
-| < 80kg | 1g cephazolin IV |
-| 80-119kg | 2g cephazolin IV |
-| ≥ 120kg | 3g cephazolin IV (consideration) |
-
-For cephazolin allergy: clindamycin 900 mg + aminoglycoside 5 mg/kg
-
-For patients with history of MRSA: Add single dose of vancomycin
-
-### Additional Antibiotic Considerations
-
-For cesarean after labor or membrane rupture:
-
-- Add 500mg azithromycin IV to reduce infectious morbidity
-
-### Skin and Vaginal Preparation
-
-- Skin: Both povidone-iodine and chlorhexidine are effective (chlorhexidine may be superior)
-- Vaginal: Reduces risk of endometritis (options: povidone-iodine or chlorhexidine solutions)
-
-## Cesarean Section Techniques and Procedures
-
-A cesarean section is a complex surgical procedure requiring careful tissue handling, hemostasis, and infection prevention. The surgeon's technique choices are based on various factors and should be evidence-based.
-
-### Common Cesarean Delivery Techniques
-
-| Technique | Key Features | Advantages | Disadvantages |
+| Teknik / Insisi | Ciri Utama | Keunggulan | Keterbatasan |
 | --- | --- | --- | --- |
-| Pfannenstiel-Kerr | Curved lower abdominal incision, blunt expansion of uterine incision | Cosmetically appealing, reduced blood loss | Longer operating time, increased postoperative pain |
-| Joel-Cohen | Straight transverse incision, blunt dissection of tissues | Shorter operating time, less postoperative pain | Potentially less cosmetically appealing |
-| Misgav-Ladach | Joel-Cohen incision with minimal sharp dissection | Faster, less blood loss, quicker recovery | May increase risk of adhesions |
-| Modified Misgav-Ladach | Combines elements of Misgav-Ladach and traditional techniques | Balances speed with meticulous tissue handling | Technique variability between surgeons |
-
-### Pre-operative Considerations
-
-Pubic hair removal is optional. If done, use clippers instead of razors to reduce infection risk.
-
-### Incision Types
-
-| Incision Type | Description | Advantages |
-| --- | --- | --- |
-| Vertical Midline | Faster abdominal access | Preferred for emergencies |
-| Transverse | Most common | Better wound healing, patient comfort |
-| Pfannenstiel | Curved, 2-3 cm above pubis | Cosmetically appealing |
-| Joel-Cohen | Straight, 3 cm below ASIS line | More cephalad than Pfannenstiel |
-
-### Surgical Procedure Flow
+| **Pfannenstiel-Kerr** | Insisi kulit melengkung 2–3 cm di atas simfisis pubis, pelebaran tumpul histerotomi | Hasil kosmetik baik, kehilangan darah relatif rendah | Waktu operasi sedikit lebih lama, nyeri pascaoperasi lebih terasa |
+| **Joel-Cohen** | Insisi kulit transversal lurus (~3 cm di bawah garis SIAS), diseksi tumpul jaringan | Waktu operasi lebih singkat, nyeri pascaoperasi lebih ringan | Letak insisi lebih tinggi (sefalad) dibanding Pfannenstiel |
+| **Misgav-Ladach / Modifikasi** | Insisi Joel-Cohen dengan diseksi tajam minimal dan penutupan selektif | Cepat, kehilangan darah minimal, pemulihan dini cepat | Variasi teknik antaroperator; potensi perlengketan bervariasi |
+| **Insisi Vertikal Garis Tengah (*Midline*)** | Akses abdomen vertikal cepat | Pilihan utama pada kegawatdaruratan ekstrem atau indikasi eksplorasi luas | Kosmetik kurang optimal dan risiko dehiscence/hernia insisional lebih tinggi |
 
 ```mermaid
 graph TD
-    A[Patient Preparation] --> B[Anesthesia Administration]
-    B --> C[Skin Preparation and Draping]
-    C --> D[Skin Incision]
-    D --> E[Subcutaneous Layer Dissection]
-    E --> F[Fascia Incision]
-    F --> G[Rectus Muscle Separation]
-    G --> H[Peritoneum Opening]
-    H --> I[Bladder Flap Creation]
-    I --> J[Uterine Incision]
-    J --> K[Fetal Delivery]
-    K --> L[Cord Clamping]
-    L --> M[Placenta Delivery]
-    M --> N[Uterine Exploration]
-    N --> O[Uterine Closure]
-    O --> P[Peritoneal Closure]
-    P --> Q[Fascial Closure]
-    Q --> R[Subcutaneous Layer Closure]
-    R --> S[Skin Closure]
-    S --> T[Post-operative Care]
-
-    %% Additional steps and details
-    A --> AA[Pre-op Antibiotics]
-    A --> AB[Thromboprophylaxis]
-    B --> BA[Regional vs. General]
-    D --> DA[Pfannenstiel vs. Joel-Cohen]
-    J --> JA[Low Transverse vs. Classical]
-    K --> KA[Vertex vs. Breech Extraction]
-    L --> LA[Delayed vs. Immediate]
-    M --> MA[Manual vs. Spontaneous]
-    O --> OA[Single vs. Double Layer]
-    S --> SA[Sutures vs. Staples]
-    T --> TA[Pain Management]
-    T --> TB[Wound Care]
-    T --> TC[Breastfeeding Support]
+    A[Persiapan Pasien & Antibiotik Profilaksis] --> B[Pemberian Anestesi Regional / Umum]
+    B --> C[Antisepsis Kulit & Draping Steril]
+    C --> D[Insisi Kulit]
+    D --> E[Diseksi Lapisan Subkutan]
+    E --> F[Insisi Fasia]
+    F --> G[Pemisahan Otot Rektus Abdominis]
+    G --> H[Pembukaan Peritoneum]
+    H --> I[Pembuatan Bladder Flap Bila Perlu]
+    I --> J[Insisi Uterus / Histerotomi]
+    J --> K[Kelahiran Janin]
+    K --> L[Penjepitan Tali Pusat]
+    L --> M[Pengeluaran Plasenta]
+    M --> N[Eksplorasi Kavum Uteri]
+    N --> O[Penjahitan Uterus]
+    O --> P[Penutupan Peritoneum / Fasia]
+    P --> Q[Penutupan Subkutan Bila Tebal ≥ 2 cm]
+    Q --> R[Penutupan Kulit]
+    R --> S[Pemantauan Pascaoperasi]
 ```
 
-### Key Surgical Considerations
+**Pertimbangan teknis penting:** Pelebaran insisi uterus secara tumpul lebih dianjurkan dibanding tajam untuk mengurangi perdarahan lateral; penutupan miometrium dua lapis (*double-layer*) umumnya dipertimbangkan pada pasien yang merencanakan kehamilan berikutnya; penutupan ruang subkutan dianjurkan bila ketebalan ≥ 2 cm; serta penjahitan subkutikuler kulit memberi hasil kosmetik dan risiko komplikasi luka yang lebih baik dibanding *staples*.
 
-- Minimize blood loss during subcutaneous dissection
-- Care needed when dissecting fascia from rectus muscles
-- Blunt extension of uterine incision preferred over sharp
-- Various techniques for breech delivery
-- Delayed cord clamping may be beneficial in certain cases
-- Two-layer uterine closure may be preferable for future pregnancies
-- Closure of subcutaneous space recommended if thickness ≥ 2 cm
-- Subcuticular suture closure may be superior to staples for skin
+## Komplikasi dan Risiko Kehamilan Berikutnya
 
-The choice of specific techniques at each step depends on the clinical scenario, surgeon preference, and evidence-based practices. Ongoing research continues to refine best practices in cesarean section procedures.
-
-### Complications of Cesarean Section
-
-### Maternal Mortality and Morbidity
-
-Cesarean sections carry higher risks compared to vaginal deliveries:
-
-| Delivery Type | Maternal Mortality Rate (per 100,000) |
-| --- | --- |
-| Cesarean delivery | 2.2 |
-| Vaginal delivery | 0.2 |
-
-Leading cause of serious maternal morbidity: Hemorrhage
-
-### Risk Factors for Hemorrhage
-
-- Preoperative conditions:
-    - Prolonged labor
-    - Fetal macrosomia
-    - Polyhydramnios
-- Intraoperative conditions:
-    - Significant adhesiolysis
-    - Lateral extension of hysterotomy
-
-### Infectious Complications
-
-| Complication | Rate without intervention | Rate with intervention |
-| --- | --- | --- |
-| Postoperative endometritis | 8.7% | 3.8% (with vaginal cleansing) |
-| Wound infection | 6.6% | 2.4% (with adjunctive azithromycin) |
-| Serious adverse events | 2.9% | 1.5% (with adjunctive azithromycin) |
-
-### Other Maternal Complications
-
-- Blood transfusion: 0.46%
-- Surgical injury: 0.3% to 0.6%
-- Hysterectomy: 0.16%
-- Thromboembolism
-- Anesthetic complications
-
-### Fetal and Neonatal Risks
-
-| Risk Category | Specific Risks | Incidence |
-| --- | --- | --- |
-| Fetal Trauma | Skin laceration | Part of 1% overall (lower than vaginal delivery) |
-|  | Fracture of clavicle or skull | Part of 1% overall (lower than vaginal delivery) |
-|  | Facial or brachial plexus nerve damage | Part of 1% overall (lower than vaginal delivery) |
-|  | Cephalohematoma | Part of 1% overall (lower than vaginal delivery) |
-| Respiratory Complications | Transient tachypnea | 4.2% in elective repeat cesareans |
-|  | Need for bag-and-mask ventilation | 2.5% |
-| Long-term Health Issues | Higher rates of asthma | Not specified |
-|  | Higher rates of allergy | Not specified |
-
-### Long-term Risks and Subsequent Pregnancy Complications
-
-Risks increase with each subsequent cesarean:
+- **Mortalitas & Morbiditas Maternal:** Angka kematian maternal lebih tinggi dibanding persalinan pervaginam (sekitar 2,2 vs. 0,2 per 100.000 persalinan pada studi populasi), dengan **perdarahan** sebagai penyebab utama morbiditas berat (dipicu partus lama, makrosomia, polihidramnion, adhesiolisis luas, atau ekstensi lateral histerotomi).
+- **Komplikasi Infeksi & Lainnya:** Endometritis pascaoperasi (~8,7% tanpa intervensi turun menjadi ~3,8% dengan pembersihan vagina), infeksi luka operasi (~6,6% turun menjadi ~2,4% dengan tambahan azitromisin), kebutuhan transfusi darah (~0,46%), cedera organ sekitar (~0,3%–0,6%), histerektomi peripartum (~0,16%), tromboemboli vena, serta komplikasi anestesi.
+- **Risiko Janin & Neonatus:** Trauma lahir rendah (~1% keseluruhan), namun risiko *transient tachypnea of the newborn* (TTN) lebih tinggi (~4,2% pada SC berulang elektif tanpa persalinan) dan kebutuhan ventilasi tekanan positif (~2,5%).
 
 ```mermaid
 flowchart TD
-    A[First Cesarean] --> B[Subsequent Cesareans]
-    B --> C[Increased Surgical Risks]
-    B --> D[Adhesion Formation]
-    B --> E[Abnormal Placentation]
-    E --> F[Placenta Accreta]
-    F --> G[Risk after 1 cesarean: 0.3%]
-    F --> H[Risk after 5+ cesareans: 6.74%]
-    F --> I[Significant Hemorrhage]
-    F --> J[Possible Hysterectomy]
+    A[Seksio Sesarea Pertama] --> B[Kehamilan & SC Berikutnya]
+    B --> C[Peningkatan Risiko Bedah & Perlengketan]
+    B --> D[Kelainan Implantasi Plasenta]
+    D --> E[Spektrum Plasenta Akreta]
+    E --> F[Risiko setelah 1x SC: ~0,3%]
+    E --> G[Risiko setelah ≥ 5x SC: ~6,74%]
+    E --> H[Perdarahan Masif & Risiko Histerektomi]
 ```
 
-Complications for subsequent pregnancies:
+- **Dampak pada Kehamilan Berikutnya:**
+  - *Plasenta previa:* Meningkat dari ~1,1% setelah satu kali SC menjadi ~2,8% setelah ≥ 3 kali SC.
+  - *Spektrum plasenta akreta:* Meningkat dari ~0,3% setelah satu kali SC menjadi ~6,74% setelah ≥ 5 kali SC.
+  - *Ruptura uteri:* Sekitar **0,5%–0,9%** saat *trial of labor after cesarean* (TOLAC) dibandingkan ~0,03% pada SC berulang elektif.
+  - *Keberhasilan VBAC:* Sekitar **60%–80%** pada kandidat yang memenuhi syarat.
 
-- Placental abnormalities:
-    - Placenta previa: 1.1% after one cesarean, rising to 2.8% after three or more
-    - Placenta accreta: Risk increases from 0.3% after one cesarean to 6.74% after five or more
-- Uterine rupture:
-    - During trial of labor after cesarean (TOLAC): 0.5% to 0.9%
-    - During elective repeat cesarean: 0.03%
-- Ectopic pregnancy: Odds ratio of 1.57 compared to vaginal delivery
-- Subsequent cesarean deliveries:
-    - Success rate of vaginal birth after cesarean (VBAC): 60% to 80%
-    - Risk of repeat cesarean increases with each additional cesarean
-- Fertility issues:
-    - Decreased probability of subsequent pregnancy
-    - Longer interpregnancy intervals
+## Pemantauan Keperawatan dan Tim Interprofesional Pascaoperasi
 
-These risks underscore the importance of careful consideration when deciding on primary cesarean delivery and the need for comprehensive counseling for patients with a history of cesarean section.
-
-## Nursing, Allied Health, and Interprofessional Team Monitoring
-
-Comprehensive post-operative monitoring by nurses includes:
-
-| Parameter | Frequency | Significance |
+| Parameter Pemantauan | Frekuensi | Makna Klinis |
 | --- | --- | --- |
-| Vital signs (mother and newborn) | Every 15 minutes for 2 hours, then every 4 hours | Detect early signs of complications |
-| Uterine fundus and lochia | Every 15 minutes for 2 hours, then every 4 hours | Assess uterine contraction and bleeding |
-| Incision site | Daily and as needed | Monitor for signs of infection or dehiscence |
-| Pain levels | Every 4 hours and as needed | Ensure adequate pain management |
-| Urinary output | Every 2 hours until normal | Assess renal function and fluid balance |
-| Bowel sounds and function | Daily | Monitor return of gastrointestinal function |
-| Deep vein thrombosis risk | Daily | Prevent thromboembolic complications |
+| Tanda vital ibu dan bayi | Setiap 15 menit selama 2 jam pertama, lalu setiap 4 jam | Deteksi dini perdarahan, syok, atau gangguan adaptasi |
+| Tinggi fundus uteri dan lokia | Setiap 15 menit selama 2 jam pertama, lalu setiap 4 jam | Menilai kontraksi uterus dan jumlah perdarahan |
+| Luka insisi operasi | Harian dan sesuai indikasi | Memantau tanda infeksi, hematoma, atau dehiscence |
+| Skala nyeri | Setiap 4 jam dan sesuai indikasi | Memastikan kontrol nyeri adekuat untuk mobilisasi dini |
+| Produksi urin | Setiap 2 jam hingga stabil/normal | Menilai keseimbangan cairan dan fungsi ginjal |
+| Bising usus & fungsi saluran cerna | Harian | Memantau pemulihan motilitas gastrointestinal |
+| Risiko trombosis vena dalam (DVT) | Harian | Pencegahan komplikasi tromboemboli (mobilisasi dini, profilaksis sesuai risiko) |
 
-Additionally, nurses play a key role in:
-
-- Patient education:
-    - Wound care
-    - Pain management
-    - Postpartum recovery instructions
-- Facilitating early ambulation
-- Monitoring psychological well-being:
-    - Particularly signs of postpartum depression
+Perawat dan bidan juga berperan penting dalam edukasi perawatan luka, manajemen nyeri, inisiasi menyusui dini dan dukungan laktasi, mobilisasi bertahap, serta skrining kesehatan mental pascapersalinan (termasuk tanda depresi postpartum).
 
 ---
 
-[Vaginal Birth After Cesarean (VBAC) & Trial of Labor After Cesarean (TOLAC)](Cesarean%20Section/Vaginal%20Birth%20After%20Cesarean%20(VBAC)%20&%20Trial%20of%20Lab
+**Topik Terkait:** [Persalinan Pervaginam Pascasesarea (VBAC) & *Trial of Labor After Cesarean* (TOLAC)](Cesarean%20Section/Vaginal%20Birth%20After%20Cesarean%20(VBAC)%20&%20Trial%20of%20Lab.md)

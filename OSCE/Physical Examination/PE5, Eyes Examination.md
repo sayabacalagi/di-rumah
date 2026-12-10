@@ -45,7 +45,7 @@ Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan t
 
 **Contoh:** Konjungtiva anemis (mata tampak pucat). Gejala ini biasanya muncul setelah penurunan kadar Hb berlangsung selama lebih dari 2-3 bulan.
 
-![Screenshot 2024-10-20 at 16.37.48.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_16.37.48.png)
+![Screenshot 2024-10-20 at 16.37.48.png](/images/Screenshot_2024-10-20_at_16.37.48.png)
 
 **Konjungtiva anemis (mata tampak pucat).** Gejala ini biasanya muncul setelah penurunan kadar Hb berlangsung selama lebih dari 2-3 bulan.
 
@@ -67,7 +67,7 @@ Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan t
 |  | Ektropion |
 |  | Entropion |
 
-![***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)](PE5,%20Eyes%20Examination/image.png)
+![***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)](/images/image.png)
 
 ***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)
 
@@ -222,7 +222,7 @@ Penilaian ketajaman penglihatan melibatkan evaluasi penglihatan jarak jauh dan d
 
 ### Alat dan Metode
 
-![image.png](PE5,%20Eyes%20Examination/fdc497c8-6b77-4419-8999-3db739900599.png)
+![image.png](/images/fdc497c8-6b77-4419-8999-3db739900599.png)
 
 
 
@@ -259,19 +259,19 @@ Mampu melihat pada jarak 20 feet apa yang seharusnya terlihat pada jarak 200 fee
 
 Jika pasien tidak dapat membaca baris teratas pada jarak 6 meter, lakukan langkah berikut:
 
-![Kurangi jarak menjadi 3 meter, kemudian 1 meter jika perlu → Penilaian menjadi 3/X](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_16.05.13.png)
+![Kurangi jarak menjadi 3 meter, kemudian 1 meter jika perlu → Penilaian menjadi 3/X](/images/Screenshot_2024-10-20_at_16.05.13.png)
 
 Kurangi jarak menjadi 3 meter, kemudian 1 meter jika perlu → Penilaian menjadi 3/X
 
-![Uji kemampuan menghitung jari (CF), 1 meter =1/60 ](PE5,%20Eyes%20Examination/cf6e5d95-cd01-4043-8d9c-fac9dc30e961.png)
+![Uji kemampuan menghitung jari (CF), 1 meter =1/60 ](/images/cf6e5d95-cd01-4043-8d9c-fac9dc30e961.png)
 
 Uji kemampuan menghitung jari (CF), 1 meter =1/60 
 
-![Periksa persepsi gerakan tangan (HM)](PE5,%20Eyes%20Examination/79c3e028-fc54-45e5-ab98-4e961d1d2308.png)
+![Periksa persepsi gerakan tangan (HM)](/images/79c3e028-fc54-45e5-ab98-4e961d1d2308.png)
 
 Periksa persepsi gerakan tangan (HM)
 
-![Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)](PE5,%20Eyes%20Examination/4a9dca3e-a04b-47dc-8384-fc221a09c3d0.png)
+![Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)](/images/4a9dca3e-a04b-47dc-8384-fc221a09c3d0.png)
 
 Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 
@@ -357,7 +357,7 @@ Penilaian lapang pandang perifer dilakukan setelah pemeriksaan lapang pandang se
 
 ### 3. Metode C
 
-![Fingger Wiggle](PE5,%20Eyes%20Examination/74628f86-6e33-486d-b278-aa5f585b4eff.png)
+![Fingger Wiggle](/images/74628f86-6e33-486d-b278-aa5f585b4eff.png)
 
 Fingger Wiggle
 
@@ -410,7 +410,7 @@ Uji refleks cahaya kornea adalah pemeriksaan untuk menilai kedudukan bola mata m
 - Kelebihan: Membutuhkan kooperasi minimal dari pasien
 - Kekurangan: Hasil pemeriksaan kurang akurat dibanding uji tutup
 
-![Screenshot 2024-09-24 at 18.15.09.png](PE5,%20Eyes%20Examination/Screenshot_2024-09-24_at_18.15.09.png)
+![Screenshot 2024-09-24 at 18.15.09.png](/images/Screenshot_2024-09-24_at_18.15.09.png)
 
 ### Jenis Pemeriksaan
 
@@ -442,7 +442,7 @@ Mempertajam hasil tes Hirschberg dengan menggunakan prisma.
 - Mengatur kekuatan prisma hingga terdapat netralisasi atau sentrasi dari refleks cahaya
 - Besar prisma yang digunakan untuk menetralisir adalah besaran dari deviasi bola mata
 
-![Screenshot 2024-10-10 at 08.58.56.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-10_at_08.58.56.png)
+![Screenshot 2024-10-10 at 08.58.56.png](/images/Screenshot_2024-10-10_at_08.58.56.png)
 
 Perangkat Lunak dalam Tes Hirschberg
 
@@ -491,7 +491,7 @@ Catatan:
 | Gerakan ke luar | Esotropia |
 | Gerakan ke dalam | Exotropia |
 
-![Screenshot 2024-10-10 at 08.58.06.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-10_at_08.58.06.png)
+![Screenshot 2024-10-10 at 08.58.06.png](/images/Screenshot_2024-10-10_at_08.58.06.png)
 
 ## Pemeriksaan Subjektif — Penilaian dari Pasien (Batang Maddox)
 
@@ -523,7 +523,7 @@ Pemeriksaan subjektif menggunakan batang Maddox adalah metode pemeriksaan binoku
 
 **Contoh:** Pada pemeriksaan Maddox Tunggal, jika pasien melihat garis merah di sebelah kanan cahaya, ini menunjukkan adanya deviasi mata ke arah esoforia atau esotropia.
 
-![Screenshot 2024-10-10 at 08.57.43.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-10_at_08.57.43.png)
+![Screenshot 2024-10-10 at 08.57.43.png](/images/Screenshot_2024-10-10_at_08.57.43.png)
 
 ## Menulis Hasil Pemeriksaan Fisik untuk Motilitas Okular
 
@@ -605,7 +605,7 @@ Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyarat
 | Alat/Metode | Tonometri (Goldmann, non-kontak, iCare), tonopen |
 | Temuan Potensial | Hipertensi okular, glaukoma, hipotoni |
 
-![Screenshot 2024-10-20 at 17.40.44.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_17.40.44.png)
+![Screenshot 2024-10-20 at 17.40.44.png](/images/Screenshot_2024-10-20_at_17.40.44.png)
 
 ### Pemeriksaan Funduskopi
 
@@ -627,7 +627,7 @@ Ingat untuk menyesuaikan dokumentasi dengan pedoman institusi Anda dan persyarat
 
 ## **Langkah-langkah Penggunaan Oftalmoskop**
 
-![Screenshot 2024-09-24 at 19.02.58.png](PE5,%20Eyes%20Examination/Screenshot_2024-09-24_at_19.02.58.png)
+![Screenshot 2024-09-24 at 19.02.58.png](/images/Screenshot_2024-09-24_at_19.02.58.png)
 
 ### 1. Persiapan
 

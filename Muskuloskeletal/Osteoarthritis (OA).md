@@ -1,152 +1,102 @@
 ---
 title: "Osteoartritis & Artritis Gout"
 authors:
-  - "Tim di-rumah"
+- "Tim di-rumah"
 topic_last_updated: "2026-12-09"
 quiz: "Pre-Postest Osteoartritis & Gout"
 ---
 
-# Osteoarthritis (OA)
+# Osteoartritis (*Osteoarthritis* / OA)
 
-Osteoarthritis dapat dibagi menjadi dua jenis berdasarkan penyebabnya:
+Osteoartritis dapat dibagi menjadi dua jenis berdasarkan penyebabnya:
 
-- OA Primer: Terjadi tanpa penyebab yang jelas (idiopatik)
-- OA Sekunder: Terjadi akibat kondisi atau cedera yang mendasari
+- **OA Primer:** Terjadi tanpa penyebab yang jelas (idiopatik).
+- **OA Sekunder:** Terjadi akibat kondisi atau cedera yang mendasari.
 
 ## Pendekatan Holistik Pasien OA
 
-| Aspek Penilaian | Detail |
+| Aspek Penilaian | Rincian |
 | --- | --- |
-| Medis | • Penyakit kronik penyerta
-• Respon terapi sebelumnya
-• Risiko pengobatan |
-| Fungsional | • Keterbatasan gerak dan fungsi
-• Kemampuan melakukan aktivitas
-• Dampak pada pekerjaan |
-| Psikososial | • Interaksi emosional
-• Kemampuan mengatasi nyeri
-• Kenyamanan pasien |
+| Medis | Penyakit kronik penyerta; respons terapi sebelumnya; risiko pengobatan |
+| Fungsional | Keterbatasan gerak dan fungsi; kemampuan melakukan aktivitas; dampak pada pekerjaan |
+| Psikososial | Interaksi emosional; kemampuan mengatasi nyeri; kenyamanan pasien |
 
 ## Algoritma Penatalaksanaan OA
 
-### 1. OA Ringan-Sedang
+### 1. OA Ringan–Sedang
 
-- Lini Pertama:
-    - Paracetamol (maksimal 4 gr/hari)
-    - Topikal Capsaicin
+- **Lini Pertama:**
+  - Parasetamol (maksimal 4 g/hari; perhatikan dosis optimal dan komorbiditas)
+  - Kapsaisin topikal
 
-### 2. OA Sedang-Berat
+### 2. OA Sedang–Berat
 
-- Pilihan Terapi:
-    - NSAID oral jangka pendek dengan monitoring ketat
-    - Viscosuplemen untuk OA lutut
-    - Injeksi kortikosteroid intraartikular
+- **Pilihan Terapi:**
+  - OAINS oral jangka pendek dengan pemantauan ketat
+  - Viskosuplemen untuk OA lutut
+  - Injeksi kortikosteroid intraartikular
 
 ### 3. Terapi Jangka Panjang
 
-- Pilihan Pengobatan:
-    - Paracetamol
-    - Opioid ringan dan berat
-    - Viskosuplemen (hyaluronan, 5-13 minggu untuk OA lutut)
+- **Pilihan Pengobatan:**
+  - Parasetamol
+  - Opioid ringan dan berat (hanya untuk nyeri berat jangka pendek / seleksi ketat)
+  - Viskosuplemen (hialuronan, 5–13 minggu untuk OA lutut)
 
 ### 4. Intervensi Non-Farmakologi
 
-- Optimalisasi Berat Badan:
-    - Target BMI: 18,5 - 25
-    - Kombinasi intervensi: edukasi nutrisi, diet rendah kalori, latihan
-    - Konsultasi dengan ahli nutrisi
+- **Optimalisasi Berat Badan:**
+  - Target IMT: 18,5–25 kg/m² (sesuaikan target klinis)
+  - Kombinasi intervensi: edukasi nutrisi, diet rendah kalori, latihan fisik
+  - Konsultasi dengan ahli gizi
 
 ### 5. Pertimbangan Bedah
 
-Dipertimbangkan pada OA berat yang tidak responsif terhadap pengobatan farmakologi dan non-farmakologi
+Dipertimbangkan pada OA berat yang tidak responsif terhadap pengobatan farmakologi dan non-farmakologi.
 
-## Pharmacological Treatment Options for Osteoarthritis (OA)
+## Pilihan Terapi Farmakologis untuk Osteoartritis (OA)
 
-| Drug Class | Examples | Dosage | Recommendations | Notes |
+| Golongan Obat | Contoh | Dosis Umum | Rekomendasi | Catatan Klinis |
 | --- | --- | --- | --- | --- |
-| Simple Analgesia | Acetaminophen (Paracetamol) | 1 g up to 3-4 times daily | First choice for mild-moderate OA | ·Safe for elderly with multiple comorbidities
-·No GI, cardiovascular, or renal toxicity
-·Avoid suboptimal dosing (500 mg/day)
-·Interaction: high doses with warfarin |
-| Topical NSAID | Various | As directed | Highly recommended for hand and knee OA pain | ·First choice (NICE), equivalent to paracetamol
-·Plasma levels <15% of oral NSAIDs
-·No increased risk of GI side effects |
-| Topical Capsaicin | Capsaicin cream | 3 times daily | Can reduce pain in hand and knee OA | ·Start with low dose
-·Side effects: local burning, redness
-·Also recommended for neuropathic pain |
-| Oral NSAIDs (including COX-2 inhibitors) | Various | See specific NSAID table | Recommended for patients unresponsive to analgesics | ·Life-threatening toxicity possible
-·GI complications increase with age and duration of use
-·Direct renal toxicity in elderly
-·Drug interactions (especially diuretics & antihypertensives)
-·Contraindicated for elderly OA patients |
-| Opioids | Oxymorphone, Oxycodone, Fentanyl, Morphine sulfate | As directed | Only for severe OA pain, short-term before surgery | Strong opioids should be used cautiously |
-| Antidepressants | Amitriptyline | Low dose | For refractory pain in OA patients with sleep disturbances | ·Can increase delta sleep
-·Treating depression may reduce OA pain and disability
-·Part of a holistic approach to OA management |
+| Analgesik Sederhana | Parasetamol (*Acetaminophen*) | 1 g hingga 3–4 kali/hari (maks. 4 g/hari) | Pilihan awal pada OA ringan–sedang | Relatif aman pada lansia dengan komorbiditas multipel; hindari dosis submaksimal (mis. 500 mg/hari) bila tidak adekuat; perhatikan interaksi warfarin pada dosis tinggi |
+| OAINS Topikal | Berbagai sediaan topikal | Sesuai petunjuk | Sangat dianjurkan untuk nyeri OA tangan dan lutut | Kadar plasma < 15% dibanding OAINS oral; risiko efek samping saluran cerna sistemik jauh lebih rendah |
+| Kapsaisin Topikal | Krim kapsaisin | 3 kali/hari | Dapat menurunkan nyeri pada OA lutut dan tangan | Mulai dosis rendah; dapat menimbulkan rasa panas/kemerahan lokal; juga digunakan pada nyeri neuropatik |
+| OAINS Oral (termasuk penghambat COX-2) | Berbagai OAINS oral | Sesuai indikasi & profil obat | Dipertimbangkan bila analgesik awal tidak memadai | Risiko toksisitas saluran cerna, ginjal, dan kardiovaskular meningkat pada lansia atau pemakaian lama; perhatikan interaksi antihipertensi/diuretik |
+| Opioid | Oksimorfon, Oksikodon, Fentanil, Morfin sulfat | Sesuai petunjuk | Hanya untuk nyeri OA berat jangka pendek (mis. menjelang operasi) | Opioid kuat digunakan sangat hati-hati |
+| Antidepresan | Amitriptilin | Dosis rendah | Untuk nyeri refrakter pada pasien OA dengan gangguan tidur | Dapat membantu tidur dan gejala depresi penyerta sebagai bagian pendekatan holistik |
 
-Note: Always consider individual patient factors, comorbidities, and potential drug interactions when selecting treatment options. Regular monitoring and follow-up are essential for optimal management of OA.
+**Catatan:** Selalu pertimbangkan faktor individual pasien, komorbiditas, serta potensi interaksi obat saat memilih terapi, disertai pemantauan dan evaluasi berkala.
 
-## **Klasifikasi OA berdasarkan Etiologi**
+## Klasifikasi OA Berdasarkan Etiologi
 
-### Primary Osteoarthritis
+### Osteoartritis Primer (*Primary Osteoarthritis*)
 
-- **Idiopathic**: No known cause
-- **Genetic Factors**: Genetic predisposition plays a significant role
-- **Age**: Strongest risk factor; decreased joint adaptability
-- **Gender**: Higher prevalence in females, especially post-menopausal
-- **Anatomical Factors**: Joint malalignment or congenital deformities
+- **Idiopatik:** Tanpa penyebab pasti yang teridentifikasi.
+- **Faktor Genetik:** Predisposisi genetik berperan bermakna.
+- **Usia:** Faktor risiko terkuat akibat penurunan adaptabilitas jaringan sendi.
+- **Jenis Kelamin:** Prevalensi lebih tinggi pada perempuan, terutama pascamenopause.
+- **Faktor Anatomis:** *Malalignment* sendi atau kelainan bawaan.
 
-### Secondary Osteoarthritis
+### Osteoartritis Sekunder (*Secondary Osteoarthritis*)
 
-| **Category** | **Causes** |
+| Kategori | Penyebab |
 | --- | --- |
-| Metabolic | ·Artritis kristal (Gout, calcium pyrophosphate dihydrate arthropathy/pseudogout)
-·Akromegali
-·Okronosis (alkaptonuria)
-·Hemokromatosis
-·Penyakit Wilson |
-| Kelainan Anatomi/Struktur Sendi | ·Slipped femoral epiphysis
-·Epiphyseal dysplasias
-·Penyakit Blount's
-·Penyakit Legg-Perthe
-·Dislokasi koksa kongenital
-·Panjang tungkai tidak sama
-·Deformitas valgus/varus
-·Sindroma hipermobiliti |
-| Trauma | ·Trauma sendi mayor
-·Fraktur pada sendi atau osteonekrosis
-·Bedah tulang (contoh: menisektomi)
-·Jejas kronik (artropati okupasional/terkait pekerjaan), beban mekanik kronik (obesitas) |
-| Inflamasi | ·Semua artropati inflamasi
-·Artritis septik |
+| Metabolik | Artritis kristal (*Gout*, *calcium pyrophosphate dihydrate arthropathy* / *pseudogout*), akromegali, okronosis (alkaptonuria), hemokromatosis, penyakit Wilson |
+| Kelainan Anatomi / Struktur Sendi | *Slipped capital femoral epiphysis*, displasia epifisis, penyakit Blount, penyakit Legg-Calvé-Perthes, dislokasi koksa kongenital, panjang tungkai tidak sama, deformitas valgus/varus, sindrom hipermobilitas |
+| Trauma | Trauma sendi mayor, fraktur intraartikular atau osteonekrosis, riwayat bedah sendi (misalnya menisektomi), jejas mekanik kronis (pekerjaan atau obesitas) |
+| Inflamasi | Artropati inflamatorik kronis, artritis septik |
 
-## **Klasifikasi Osteoartritis berdasarkan lokasi sendi yang terkena**
+## Klasifikasi Osteoartritis Berdasarkan Lokasi Sendi
 
-| Location | Specific Types/Characteristics |
+| Lokasi Sendi | Tipe / Karakteristik Khas |
 | --- | --- |
-| OA Tangan (Hand) | ·Nodus Heberden dan Bouchard (nodal)
-·Artritis erosif interfalang
-·Karpal-metakarpal I |
-| OA Vertebra (Spine) | ·Sendi apofiseal
-·Sendi intervertebral
-·Spondilosis (osteofit)
-·Ligamentum (hiperostosis, penyakit Forestier, DISH) |
-| OA Lutut (Knee) | ·Bony enlargement
-·Genu valgus
-·Genu varus |
-| OA Kaki (Foot) | ·Haluks valgus
-·Haluks rigidus
-·Jari kontraktur (hammer/cock-up toes)
-·Talonavikulare |
-| OA Koksa (Hip) | ·Eksentrik (superior)
-·Konsentrik (aksial, medial)
-·Difus (koksa senilis) |
-| OA di tempat lainnya | ·Glenohumeral
-·Akromioklavikular
-·Tibiotalar
-·Sakroiliaka
-·Temporomandibular |
-| OA generalisata/sistemik | Meliputi 3 atau lebih daerah yang tersebut di atas |
+| OA Tangan (*Hand*) | Nodus Heberden (DIP) dan Bouchard (PIP), artritis erosif interfalang, sendi karpometakarpal (CMC) I |
+| OA Vertebra (*Spine*) | Sendi apofiseal/faset, diskus intervertebral, spondilosis (osteofit), hiperostosis ligamen (DISH / penyakit Forestier) |
+| OA Lutut (*Knee*) | Pembesaran tulang (*bony enlargement*), *genu valgus*, *genu varus* |
+| OA Kaki (*Foot*) | *Hallux valgus*, *hallux rigidus*, kontraktur jari (*hammer/cock-up toes*), sendi talonavikular |
+| OA Koksa (*Hip*) | Pola eksentrik (superior), konsentrik (aksial/medial), difus (*coxarthrosis*) |
+| Lokasi Lainnya | Glenohumeral, akromioklavikular, tibiotalar, sakroiliaka, temporomandibular |
+| OA Generalisata / Sistemik | Melibatkan 3 atau lebih kelompok sendi yang disebutkan di atas |
 
 ---
 

@@ -1,90 +1,85 @@
-# Amino Acids and Protein
+# Asam Amino dan Protein (*Amino Acids and Protein*)
 
-Amino acids are the building blocks of proteins, consisting of:
+Asam amino merupakan unit penyusun dasar protein yang terdiri atas:
 
-- Amine group (-NH2)
-- Carboxyl group (-COOH)
-- Specific side chain (R group)
+- Gugus amina (-NH₂)
+- Gugus karboksil (-COOH)
+- Rantai samping spesifik (gugus R)
 
-Protein digestion process:
+## Proses Pencernaan Protein
 
-| Gastric phase | Intestinal phase |
+| Fase Lambung (*Gastric Phase*) | Fase Usus (*Intestinal Phase*) |
 | --- | --- |
-| Gastrin release → Pepsin activation and HCl secretion → Protein denaturation | Low pH → Secretin release → Pancreatic enzyme secretion (including trypsin) |
+| Pelepasan gastrin → Aktivasi pepsin dan sekresi HCl → Denaturasi protein | pH rendah → Pelepasan sekretin → Sekresi enzim pankreas (termasuk tripsin) |
 
-Key functions of amino acids:
+## Fungsi Utama Asam Amino
 
-- Neurotransmitter synthesis
-- Heme-related structure formation
+- Sintesis neurotransmiter
+- Pembentukan struktur terkait heme
 
-## Protein Requirements
+## Kebutuhan Protein Harian
 
-Daily protein intake recommendations:
+Rekomendasi asupan protein harian:
 
-| Average adult | Athletes | Injury or stress |
+| Dewasa Umum | Atlet | Cedera atau Stres Metabolik |
 | --- | --- | --- |
-| 0.8 g/kg body weight/day | 1.2-1.7 g/kg body weight/day | 1-2 g/kg body weight/day |
+| 0,8 g/kgBB/hari | 1,2–1,7 g/kgBB/hari | 1–2 g/kgBB/hari |
 
-## Healthy Eating Guidelines
+## Pedoman Makan Sehat
 
-Harvard Healthy Eating Plate recommends:
+*Harvard Healthy Eating Plate* menganjurkan:
 
-- Including water
-- Replacing dairy with healthy fats or oils
+- Menyertakan air putih sebagai minuman utama
+- Mengganti produk susu tinggi lemak dengan lemak atau minyak sehat (*healthy fats or oils*)
 
-## Protein Sources
+## Sumber Protein
 
-Seafood options:
+### Pilihan Makanan Laut (*Seafood*)
 
-| Low-fat | Higher-fat | High mercury | Moderate mercury |
+| Rendah Lemak | Lemak Lebih Tinggi | Merkuri Tinggi | Merkuri Sedang |
 | --- | --- | --- | --- |
-| Cod, flounder, snapper | Salmon, tuna, mackerel | Swordfish, bigeye tuna | Canned light tuna (limit to 3 times/week) |
+| *Cod*, *flounder*, *snapper* (kakap) | Salmon, tuna, makarel | *Swordfish* (ikan todak), *bigeye tuna* | Tuna kaleng jenis *light* (batasi maksimal 3 kali/minggu) |
 
-Mediterranean diet guideline: Men should consume <4 oz seafood/week (1 serving = 3-4 oz, size of a deck of cards)
+Pedoman diet Mediterania: pria dianjurkan mengonsumsi < 4 oz makanan laut/minggu (1 porsi = 3–4 oz, seukuran setumpuk kartu).
 
-Lean protein characteristics:
+### Karakteristik dan Pilihan Protein Rendah Lemak (*Lean Protein*)
 
-- Low fat content (≤10 g fat per serving)
-- Mediterranean diet emphasizes plant-based proteins (fiber-rich)
+- Kandungan lemak rendah (**≤ 10 g lemak per porsi**).
+- Diet Mediterania menekankan protein nabati yang kaya serat.
 
-Lean protein options:
-
-| Lean beef | Poultry | Plant-based complete proteins | Legumes |
+| Daging Sapi Tanpa Lemak (*Lean Beef*) | Unggas (*Poultry*) | Protein Nabati Lengkap | Kacang-Kacangan (*Legumes*) |
 | --- | --- | --- | --- |
-| 93% lean ground beef, top round, top sirloin, chuck | Skinless breast and thigh | Quinoa, whole soy products (tofu, edamame) | Beans, peas, lentils, okra |
+| Daging sapi giling *93% lean*, *top round*, *top sirloin*, *chuck* | Dada dan paha tanpa kulit (*skinless*) | *Quinoa*, produk kedelai utuh (tahu, edamame) | Kacang merah/hitam, kacang polong, lentil, okra |
 
-Avoid: 90/10 ground beef, T-bone, strip steak, skirt steak, ribeye, ribs
+**Sebaiknya dihindari:** Daging sapi giling *90/10*, *T-bone*, *strip steak*, *skirt steak*, *ribeye*, dan iga (*ribs*).
 
-## Vegetarian Diets
+## Pola Makan Vegetarian
 
-Benefits:
+**Manfaat:**
 
-- High in fiber and complex carbohydrates
-- Low in saturated fats (lowers LDL cholesterol)
-- Lower overall cholesterol levels
+- Tinggi serat dan karbohidrat kompleks.
+- Rendah lemak jenuh (menurunkan kolesterol LDL).
+- Menurunkan kadar kolesterol total.
 
-Potential nutrient deficiencies:
+**Potensi Defisiensi Zat Gizi:**
 
-- Iron (non-heme iron has lower bioavailability; vegetarians may need twice as much)
-- Vitamin B12
-- Zinc
-- Omega-3 fatty acids
+- Zat besi (zat besi non-heme memiliki bioavailabilitas lebih rendah; vegetarian mungkin memerlukan kebutuhan hingga dua kali lipat).
+- Vitamin B12.
+- Seng (*zinc*).
+- Asam lemak omega-3.
 
-Special considerations for pregnant vegetarians:
+**Pertimbangan Khusus:** Pada ibu hamil vegetarian perlu memantau asupan zat besi secara ketat, sedangkan pada ibu menyusui perlu memantau kalsium, vitamin B12, dan vitamin D.
 
-- Monitor iron intake
-- For lactating women, also monitor calcium, vitamin B12, and vitamin D
+## Gangguan Makan (*Eating Disorders*)
 
-## Eating Disorders
+Kuesioner **SCOFF** untuk skrining gangguan makan:
 
-SCOFF questionnaire for eating disorder screening:
+- Terdiri atas 5 item pertanyaan skrining.
+- Jawaban "Ya" pada ≥ 2 pertanyaan menunjukkan sensitivitas dan spesifisitas tinggi terhadap gangguan makan.
+- Hasil skrining positif perlu dirujuk ke ahli gizi terdaftar (*registered dietitian*) untuk evaluasi lanjutan.
 
-- 5-item screening tool
-- Yes to 2+ questions indicates high sensitivity and specificity for an eating disorder
-- Positive screen should prompt referral to a registered dietitian for further evaluation
+## Informasi Tambahan
 
-## Additional Information
-
-- Chicken should be cooked to an internal temperature of 165°F (74°C)
-- Vegetarian diets are associated with lower risk of cardiovascular disease (CVD)
-- MyPlate recommends that protein occupy approximately 1/4 of your plate
+- Daging ayam perlu dimasak hingga suhu internal **165 °F (74 °C)** untuk keamanan pangan.
+- Pola makan vegetarian berkaitan dengan risiko penyakit kardiovaskular (*cardiovascular disease* / CVD) yang lebih rendah.
+- *MyPlate* menyarankan porsi protein menempati sekitar **1/4 bagian piring makan**.

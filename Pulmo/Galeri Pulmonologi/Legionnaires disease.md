@@ -1,25 +1,35 @@
-# Legionnaires disease
+# Penyakit Legionnaires (*Legionnaires Disease*)
 
-- **Origin and Discovery**:
-    
-    A pneumonia outbreak occurred during the 58th Annual Convention of the American Legion in Philadelphia in 1976. In 1977, *Legionella pneumophila* was identified as the cause, and the disease was termed Legionnaires disease. The bacteria were aerosolized from the water in the air conditioning system and inhaled by the convention attendees. Affected patients developed symptoms ranging from flu-like illness to multisystem organ failure; 29 out of 182 patients died.
-    
-- **Symptoms**:
-    
-    Legionnaires disease is an atypical Bacterial Pneumonia that clinically differs from other bacterial pneumonias. Predominant symptoms include fever, cough, dyspnea, headache, and fatigue. The incubation period of *L. pneumophila* ranges from 2 to 10 days following exposure to contaminated water. Radiographic findings often show patchy, fluffy, and unilobar infiltrates with a tendency to consolidate. Unlike other bacterial pneumonias, purulent sputum, pleuritic chest pain, and pleural effusion are less common. Certain symptoms like diarrhea and confusion can increase suspicion for legionellosis. Laboratory abnormalities such as hyponatremia, acute kidney injury, and elevated transaminases, erythrocyte sedimentation rate, or C-reactive protein may indicate the disease.
-    
-- **Diagnosis**:
-    
-    The diagnosis of legionellosis is based on clinical features, laboratory tests, and imaging studies.
-    
-- **Treatment**:
-    
-    Treatment includes antibiotics effective against intracellular bacteria, such as fluoroquinolones, macrolides, or tetracyclines.
-    
-- **Public Health Concern**:
-    
-    Legionnaires disease remains a critical public health concern due to its potential for outbreaks, high mortality rates in untreated cases, and challenges in diagnosis and control. Preventive strategies include proper maintenance and disinfection of water systems to reduce bacterial growth and exposure.
-    
-- **Etiology**:
-    
-    Legionellae are diverse, gram-negative, facultatively intracellular bacilli, with more than 60 species identified. *Legionella pneumophila* serogroup 1 is the etiological agent in most clinical cases. Legionellae are found naturally in freshwater environments but can survive in various conditions and host organisms like protozoa and amoebae. They prefer warm water, between 20 °C and 42 °C, which facilitates growth and transmission. They can adapt to human-made water systems in buildings, including healthcare institutions, by forming biofilms and resisting disinfectants. Biofilm communities and a parasitic relationship with protozoa are critical for maintaining ecological reservoirs. Human infection occurs via inhalation of aerosolized contaminated water droplets.
+## Asal-Usul dan Penemuan
+
+Wabah pneumonia terjadi pada Konvensi Tahunan ke-58 American Legion di Philadelphia pada tahun 1976. Pada tahun 1977, *Legionella pneumophila* berhasil diidentifikasi sebagai agen penyebabnya dan penyakit tersebut dinamai *Legionnaires disease*.
+
+Bakteri tersebar melalui aerosol dari air sistem pendingin ruangan (AC) lalu terhirup oleh peserta konvensi. Pasien yang terdampak mengalami gejala mulai dari penyakit mirip flu hingga gagal organ multipel, dengan angka kematian 29 dari 182 kasus.
+
+## Gejala Klinis
+
+*Legionnaires disease* merupakan pneumonia bakterial atipikal yang secara klinis berbeda dari pneumonia bakterial tipikal lainnya. Gejala predominan meliputi demam, batuk, sesak napas (*dyspnea*), nyeri kepala, dan kelelahan (*fatigue*). Masa inkubasi *L. pneumophila* berkisar antara 2 hingga 10 hari setelah pajanan terhadap air yang terkontaminasi.
+
+Gambaran foto toraks sering menunjukkan infiltrat *patchy*, berbatas kabur (*fluffy*), dan unilobar dengan kecenderungan mengalami konsolidasi. Berbeda dengan pneumonia bakterial tipikal, sputum purulen, nyeri dada pleuritik, dan efusi pleura lebih jarang dijumpai.
+
+Gejala penyerta seperti diare dan kebingungan (*confusion*) meningkatkan kecurigaan klinis terhadap legionelosis. Kelainan laboratorium yang sering menyertai antara lain hiponatremia, gangguan ginjal akut (*acute kidney injury*), peningkatan enzim transaminase, laju endap darah (LED), serta *C-reactive protein* (CRP).
+
+## Diagnosis
+
+Diagnosis legionelosis ditegakkan berdasarkan kombinasi manifestasi klinis, pemeriksaan laboratorium, dan pencitraan radiologis.
+
+## Tatalaksana
+
+Terapi utama menggunakan antibiotik yang efektif terhadap bakteri intraseluler, seperti golongan fluorokuinolon, makrolida, atau tetrasiklin.
+
+## Aspek Kesehatan Masyarakat
+
+*Legionnaires disease* tetap menjadi perhatian penting kesehatan masyarakat karena berpotensi menimbulkan kejadian luar biasa (KLB), memiliki mortalitas tinggi bila tidak diobati, serta menantang dalam hal diagnosis dan pengendalian. Strategi pencegahan utama meliputi pemeliharaan berkala dan disinfeksi sistem saluran air untuk menekan pertumbuhan bakteri serta pajanan aerosol.
+
+## Etiologi dan Ekologi
+
+*Legionella* merupakan bakteri basil Gram-negatif yang bersifat intraseluler fakultatif dengan lebih dari 60 spesies teridentifikasi. *Legionella pneumophila* serogrup 1 adalah agen penyebab pada sebagian besar kasus klinis.
+
+Secara alami bakteri ini hidup di lingkungan air tawar dan mampu bertahan di berbagai kondisi maupun di dalam organisme inang seperti protozoa dan amuba. *Legionella* menyukai air hangat bersuhu 20 °C hingga 42 °C yang mendukung pertumbuhan serta transmisinya.
+
+Bakteri ini dapat beradaptasi pada sistem air buatan manusia di gedung-gedung, termasuk fasilitas pelayanan kesehatan, dengan membentuk biofilm dan bertahan terhadap disinfektan. Komunitas biofilm dan hubungan parasitiknya dengan protozoa berperan penting sebagai reservoir ekologis. Infeksi pada manusia terjadi melalui inhalasi droplet aerosol dari air yang terkontaminasi.

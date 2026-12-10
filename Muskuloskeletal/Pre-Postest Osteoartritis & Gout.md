@@ -111,18 +111,18 @@ D. < 10,0 mg/dL
 E. Tidak perlu memantau kadar asam urat serum
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. A
-4. A
-5. A
-6. B
-7. C
-8. B
-9. A
-10. A
-11. B
-12. B
-13. B
-14. B
-15. C
+1. B — Osteoartritis (OA) ditandai degenerasi kartilago artikular progresif disertai remodeling tulang subkondral dan pembentukan osteofit.
+2. B — Nyeri OA umumnya memberat saat menumpu beban (weight-bearing), membaik dengan istirahat, dan memiliki kekakuan pagi singkat (< 30 menit).
+3. A — OA sendi beban mekanik dan tangan paling sering mengenai lutut, panggul, tulang belakang, serta sendi DIP, PIP, dan CMC-1.
+4. A — Pembesaran tulang keras pada sendi DIP disebut nodus Heberden, sedangkan pada sendi PIP disebut nodus Bouchard.
+5. A — Empat tanda radiologis klasik OA (LOSS): penyempitan celah sendi asimetris, osteofit, sklerosis subkondral, dan kista subkondral.
+6. B — Serangan akut artritis gout dipicu pengendapan kristal monosodium urat (MSU) di dalam rongga sendi akibat hiperurisemia.
+7. C — Sendi metatarsofalangeal pertama (MTP-1 / pangkal ibu jari kaki) adalah lokasi klasik tersering serangan awal gout akut (podagra).
+8. B — Kristal MSU pada mikroskop cahaya terpolarisasi tampak berbentuk jarum (needle-shaped) dengan birefringens negatif kuat (kuning bila sejajar sumbu polarisasi).
+9. A — Serangan gout akut diterapi lini pertama dengan NSAID, kolkisin dosis rendah, atau kortikosteroid (oral/intraartikular).
+10. A — Alopurinol (dan febuksostat) adalah urate-lowering therapy (ULT) lini pertama jangka panjang yang menghambat enzim xantin oksidase.
+11. B — Saat serangan akut, fokus redakan nyeri/inflamasi dengan NSAID/kolkisin/steroid; memulai ULT saat serangan hanya bila disertai profilaksis antiinflamasi atau menunda hingga fase interkritikal agar fluktuasi urat tidak memperburuk serangan.
+12. B — Pada OA lutut, penurunan berat badan (bila overweight/obesitas) dan latihan penguatan otot kuadriseps / low-impact exercise memiliki bukti kuat memperbaiki nyeri dan fungsi.
+13. B — Nyeri sendi akut berat dengan demam tinggi dan keterbatasan gerak menuntut artrosentesis segera (hitung sel, Gram, kultur, kristal) untuk menyingkirkan artritis septik yang mengancam sendi/nyawa.
+14. B — Alel HLA-B*5801 berhubungan kuat dengan risiko Severe Cutaneous Adverse Reactions (SCARs: SJS/TEN) akibat alopurinol, terutama pada populasi Asia tertentu dan pasien PGK.
+15. C — Target asam urat serum pada gout bertofus adalah < 5,0 mg/dL (dan < 6,0 mg/dL pada gout tanpa tofus) untuk melarutkan deposit kristal secara bertahap.

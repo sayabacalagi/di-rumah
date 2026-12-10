@@ -16,7 +16,7 @@ Aktivasi berlebihan merusak:
 
 **Penghambat RAAS (ACEi, ARB)** bekerja dengan menekan sistem hiperaktif ini untuk melindungi organ vital.
 
-![Screenshot 2025-08-30 at 23.02.06.png](Antihipertensive/Screenshot_2025-08-30_at_23.02.06.png)
+![Screenshot 2025-08-30 at 23.02.06.png](/images/Screenshot_2025-08-30_at_23.02.06.png)
 
 ✅
 

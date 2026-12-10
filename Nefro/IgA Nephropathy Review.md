@@ -1,73 +1,65 @@
-# IgA Nephropathy Review
+# Nefropati IgA (*IgA Nephropathy*)
 
-## Intro
+## Pendahuluan
 
-- most common primary glomerular disease worldwide
-- highest prevalence in east asian countries
-- dominant cause of kidney failure in east asian countries (compared to diabetes in North America)
+- Merupakan penyakit glomerulus primer tersering di dunia.
+- Prevalensi tertinggi dijumpai pada negara-negara Asia Timur.
+- Menjadi penyebab dominan gagal ginjal di Asia Timur (berbeda dengan Amerika Utara yang didominasi nefropati diabetik).
 
-## Pathogenesis
+## Patogenesis
 
-- multihit hypothesis: genetic and sporadic abbarency in IgA gycosylation leads to development of galactose defficient IgA1 (gdIgA1) that are elevated in patients with IgAN
-- immune complex deposition in mesangium
-- alternative pathway and MBL pathway involved as well
+- **Hipotesis *multi-hit*:** Kelainan genetik maupun sporadis pada proses glikosilasi IgA menghasilkan *galactose-deficient IgA1* (gdIgA1) yang kadarnya meningkat pada pasien nefropati IgA (IgAN).
+- Pembentukan dan deposisi kompleks imun di area mesangium glomerulus.
+- Aktivasi jalur komplemen alternatif serta jalur *mannose-binding lectin* (MBL) turut berperan dalam kerusakan glomerulus.
 
-## Clinical Manifestations
+## Manifestasi Klinis
 
-1. **Asymptomatic Hematuria, Proteinuria**
-    1. no screening except in high risk places
-2. **Synpharyngetic microscopic hematuria**
-    1. Follow up important because they can get progressive kidney disease and HTN
-3. **RPGN** because they both have crescents on biopsy. Defined as >50% decline in eGFR over 3 months, with reversible causes ruled out
-    1. portends poor prognoisis
-4. IgAN if **RPGN or ATN from RBC cast obstruction → AKI**. If hematuria doesn't resolve with AKI w/in 1-2 weeks, consider biopsy
-5. **IgA Vasculitis** (Henoch Scholen Purpura) - purpuras, arthralgias, and GI vasculitis more common in kids and more severe in adults
+1. **Hematuria dan Proteinuria Asimtomatik:** Umumnya tidak dilakukan skrining massal, kecuali pada populasi atau wilayah berisiko tinggi.
+2. **Hematuria Mikroskopis / Makroskopis Sinfaringitik (*Synpharyngitic*):** Muncul bersamaan atau segera setelah infeksi saluran napas atas; pemantauan jangka panjang penting karena pasien berisiko mengalami penyakit ginjal progresif dan hipertensi.
+3. ***Rapidly Progressive Glomerulonephritis* (RPGN):** Ditandai oleh gambaran bulan sabit (*crescents*) pada biopsi ginjal serta penurunan eGFR > 50% dalam 3 bulan setelah penyebab reversibel disingkirkan; menandakan prognosis buruk.
+4. **AKI pada IgAN:** Dapat terjadi akibat RPGN atau nekrosis tubular akut (ATN) sekunder karena obstruksi silinder eritrosit (*RBC cast*). Bila hematuria tidak membaik bersamaan dengan AKI dalam 1–2 minggu, pertimbangkan biopsi ginjal.
+5. **Vaskulitis IgA (*Henoch-Schönlein Purpura*):** Ditandai purpura palpabel, artralgia, dan vaskulitis saluran cerna; lebih sering terjadi pada anak, namun cenderung lebih berat pada orang dewasa.
 
-## Pathology
+## Patologi
 
-- LM: Mesangial matrix expansion, endocapillary hypercellularity, sclerosis, tubular atrophy (MEST)
-    - if crescents without M, get ANCA serology to rule out coexistence of anca vasculitis
-- IF: dominant or codominant IgA deposits
+- **Mikroskop Cahaya (LM):** Dinilai dengan skor **MEST** — ekspansi matriks mesangial (*Mesangial*), hiperselularitas endokapiler (*Endocapillary*), sklerosis segmental (*Sclerosis*), dan atrofi tubular/fibrosis interstisial (*Tubular atrophy*). Bila ditemukan *crescents* tanpa ekspansi mesangial, periksa serologi ANCA untuk menyingkirkan koeksistensi vaskulitis ANCA.
+- **Imunofluoresensi (IF):** Deposit IgA dominan atau kodominan pada mesangium.
 
 ## Prognosis
 
-- Next steps after diagnosis are based on risk of progression
-- proteinuria >1g/d, assessed by 24 hour urine collections to discern smaller gradients
-- obesity, Smoking, HTN, decreased kidney function at presentation
-- assess risk of progression with [international IgAN prediction Tool qxmd.com/calculate](https://qxmd.com/calculate/calculator_499/international-igan-prediction-tool-at-biopsy-adults)
-- If risk is high, start conservative treatment with RAAS blockade, then try immunosuppressive therapy
+- Langkah terapi lanjutan setelah diagnosis ditentukan berdasarkan risiko progresivitas penyakit.
+- Faktor risiko progresivitas: proteinuria persisten > 1 g/hari (dinilai melalui tampung urin 24 jam), obesitas, merokok, hipertensi, dan penurunan fungsi ginjal saat presentasi awal.
+- Risiko progresivitas dapat dihitung menggunakan [International IgAN Prediction Tool (QxMD)](https://qxmd.com/calculate/calculator_499/international-igan-prediction-tool-at-biopsy-adults).
+- Pada risiko tinggi, mulai terapi suportif optimal dengan blokade RAAS sebelum mempertimbangkan terapi imunosupresif.
 
-## Treatment
+## Tatalaksana
 
-- STOP-IgAN Study showed that comprehensive supportive care is first line
-    - BP, HLD, low Na, Weight loss, smoking cessation, avoid nephrotoxic drugs
-    - Don't combine ACEi and ARB lol
-- Sparsentan (ARB + endothelin Type A receptor blocker)
-- SGLT2i? - doesn't decrease proteinuria but decreases eGFR
+- **Terapi Suportif Komprehensif (Lini Pertama — Studi STOP-IgAN):**
+  - Pengendalian tekanan darah, dislipidemia, diet rendah natrium, penurunan berat badan, berhenti merokok, serta menghindari obat nefrotoksik.
+  - Blokade RAAS (ACEi atau ARB), **jangan mengombinasikan ACEi dan ARB secara bersamaan**.
+- **Sparsentan:** Antagonis ganda reseptor angiotensin II (ARB) dan reseptor endotelin tipe A.
+- **Inhibitor SGLT2 (SGLT2i):** Digunakan sebagai terapi suportif tambahan untuk memproteksi ginjal dan memperlambat progresivitas penurunan eGFR.
 
-### Corticosteroids
+### Kortikosteroid
 
-- patients with persistent proteinuria >1g/d depsite 3 months of optimized supportive therapy including RAS blockade are high risk of progression
-- 6 month course of sterids therapy, especially if eGFR is not <30, and the earlier the treatment, the better
-- side effects: severe infections, weight gain, impaired glucose tolerance
-- consider Pneumocystis Jerovicii ppx
-- Risk of steroids outweighs when patient has cirrhosis, active PUD, osteoporosis, clinically important psychiatric illness
-- if RPGN, combine cyclophosphomide with steroids
+- Dipertimbangkan pada pasien dengan proteinuria persisten > 1 g/hari meskipun telah menjalani terapi suportif optimal (termasuk blokade RAAS) selama 3 bulan karena berisiko tinggi mengalami progresivitas.
+- Umumnya diberikan selama 6 bulan, terutama bila eGFR tidak < 30 mL/menit/1,73 m²; inisiasi lebih dini memberikan hasil lebih baik.
+- **Efek samping:** Infeksi berat, peningkatan berat badan, dan gangguan toleransi glukosa. Pertimbangkan profilaksis *Pneumocystis jirovecii*.
+- **Kontraindikasi relatif (risiko melebihi manfaat):** Sirosis hati, ulkus peptikum aktif, osteoporosis, atau gangguan psikiatri berat.
+- Bila bermanifestasi sebagai RPGN, kombinasikan siklofosfamid dengan kortikosteroid.
 
-[](https://storage.googleapis.com/glass-uploads-production/1028-production-1680721888463)
+### Imunosupresan Lain
 
-### Other immunosupressives
+- Pada populasi Tiongkok, kombinasi mikofenolat mofetil (MMF) 1,5 g dengan prednison dosis rendah selama 6 bulan menunjukkan efektivitas sebanding dengan prednison dosis penuh.
+- Hidroksiklorokuin juga diteliti pada populasi Tiongkok, namun masih berbasis uji klinis berskala kecil dan berdurasi singkat.
 
-- Full dose prednisone same as mycofenolate mofetil 1.5 with lowdose prednisonefor 6 months (in chinese population specfically)
-- Hydroxycholoquine in chinese but based on small and short duration trial
+### Terapi Eksperimental dan Terbaru
 
-### Experimental
+- ***Targeted-release budesonide*:** Menargetkan jaringan limfoid mukosa (MALT) di ileum distal; menunjukkan penurunan rasio protein-kreatinin urin (UPCR) sekitar 24% pada pasien dengan eGFR > 45.
+- **Inhibitor komplemen:** Sedang dalam pengembangan klinis.
 
-- Target release budesonide - aimed at MALT in distal ileum, helped in white patients with eGFR >45, 24% reduction in UPCR
-- Complement inhibitors
+### Penanganan Kondisi Khusus (Sindrom Nefrotik & RPGN)
 
-### Treating if you have Nephrotic Syndrome and RPGN
-
-- Nephrotic Syndrome: treat as minimal change with corticosteroid tapering
-- RPGN (IgA Vasculitis): IV methylprednisolone, followed by PO or IV cyclophosphamide and corticosteroids
-- Rituximab and plasmapharesis hasn't shown benefit in small trials
+- **Sindrom Nefrotik:** Ditatalaksana menyerupai *minimal change disease* dengan kortikosteroid yang diturunkan bertahap (*tapering*).
+- **RPGN (termasuk Vaskulitis IgA berat):** Metilprednisolon intravena dilanjutkan siklofosfamid oral atau IV bersama kortikosteroid.
+- **Rituksimab dan plasmaferesis:** Belum menunjukkan manfaat bermakna pada uji klinis berskala kecil.

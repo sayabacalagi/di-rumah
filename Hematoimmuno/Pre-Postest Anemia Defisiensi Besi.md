@@ -111,18 +111,18 @@ D. Semua pasien anak usia 5 tahun dengan ADB ringan
 E. Intoleransi berat terhadap besi oral, gangguan absorpsi saluran cerna (IBD aktif, penyakit seliak, pasca-bedah bariatrik), penyakit ginjal kronis, atau kebutuhan koreksi cepat
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. A
-4. D
-5. B
-6. E
-7. C
-8. A
-9. D
-10. B
-11. C
-12. A
-13. D
-14. B
-15. E
+1. B — Defisiensi besi menghambat sintesis heme sehingga pembelahan eritroblas berlanjut lebih lama dan menghasilkan eritrosit kecil (mikrositik, MCV < 80 fL) dengan hemoglobin kurang (hipokrom, MCH turun).
+2. C — Penyerapan zat besi terjadi terutama di duodenum dan jejunum proksimal (bantuan asam lambung dan brush border).
+3. A — Feritin serum adalah indikator cadangan besi tubuh yang paling sensitif; kadar feritin rendah (< 15–30 ng/mL) memastikan defisiensi besi pada kondisi non-inflamasi.
+4. D — Koilonychia (spoon nails — kuku cekung seperti sendok dan rapuh) merupakan tanda trofik klasik pada defisiensi besi kronis.
+5. B — Pada wanita usia reproduktif, perdarahan menstruasi berlebih (menoragia) dan peningkatan kebutuhan besi saat hamil adalah penyebab tersering ADB.
+6. E — Vitamin C (asam askorbat) membantu mereduksi Fe3+ menjadi Fe2+ yang lebih mudah diserap di lumen usus halus.
+7. C — Teh dan kopi mengandung tanin/polifenol yang mengikat zat besi di lumen usus dan menghambat absorpsinya.
+8. A — Pada ADB murni, besi serum rendah, feritin rendah, saturasi transferin rendah, dan TIBC meningkat sebagai kompensasi.
+9. D — Pica adalah keinginan mengonsumsi zat non-nutritif (seperti es batu / pagophagia, tanah, atau pati) yang khas berkaitan dengan defisiensi besi.
+10. B — Terapi lini pertama ADB stabil tanpa komplikasi adalah suplementasi besi oral (seperti sulfas ferosus) sambil mencari dan menangani sumber perdarahan/penyebab dasarnya.
+11. C — Retikulosit mulai naik dalam 7–10 hari, Hb meningkat ~1–2 g/dL dalam 2–4 minggu, dan terapi besi oral diteruskan 3–6 bulan setelah Hb normal untuk memulihkan cadangan feritin.
+12. A — Pada pria dewasa (atau wanita pascamenopause) dengan ADB baru tanpa sebab jelas, endoskopi saluran cerna atas dan kolonoskopi wajib dipertimbangkan untuk menyingkirkan lesi/keganasan GI.
+13. D — ADB khas dengan RDW tinggi dan Indeks Mentzer (MCV/RBC) > 13, sedangkan trait talasemia beta khas dengan RDW normal dan Indeks Mentzer < 13.
+14. B — Hepsidin diproduksi hati dan menurunkan ekspresi feroportin pada enterosit/makrofag; kadarnya rendah pada ADB dan tinggi pada anemia inflamasi kronis.
+15. E — Zat besi IV diindikasikan bila intoleransi berat/gagal terapi oral, gangguan absorpsi saluran cerna, penyakit ginjal kronis, atau kebutuhan koreksi cepat.

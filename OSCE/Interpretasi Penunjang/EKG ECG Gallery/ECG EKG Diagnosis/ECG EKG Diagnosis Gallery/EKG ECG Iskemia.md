@@ -2,7 +2,7 @@
 
 # [STEMI] *“rusak **total**: st elevasi dibanding pq”*
 
-![Screenshot 2025-01-14 at 20.09.46.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-14_at_20.09.46.png)
+![Screenshot 2025-01-14 at 20.09.46.png](/images/Screenshot_2025-01-14_at_20.09.46.png)
 
 Lokasi EKG berdasarkan Lead:
 
@@ -25,7 +25,7 @@ Lokasi EKG berdasarkan Lead:
 
 ## Anterior STEMI
 
-![Screenshot 2025-01-13 at 20.01.22.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-13_at_20.01.22.png)
+![Screenshot 2025-01-13 at 20.01.22.png](/images/Screenshot_2025-01-13_at_20.01.22.png)
 
 Definisi: STEMI Anterior adalah sumbatan pada arteri koroner desenden anterior kiri (LAD). Kondisi ini dianggap sebagai kasus infark yang **paling berbahaya.**
 
@@ -74,7 +74,7 @@ Prinsip utama: Reperfusi segera untuk menyelamatkan miokardium
 
 ## Lateral STEMI
 
-![Screenshot 2025-01-14 at 21.14.45.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-14_at_21.14.45.png)
+![Screenshot 2025-01-14 at 21.14.45.png](/images/Screenshot_2025-01-14_at_21.14.45.png)
 
 Definisi: STEMI Lateral adalah infark miokard dengan elevasi segmen ST yang terjadi pada bagian lateral jantung.
 
@@ -101,4 +101,4 @@ Definisi: STEMI Lateral adalah infark miokard dengan elevasi segmen ST yang terj
 
 *NSTEMI vs UAP  —> **Troponin** naik vs Tidak*
 
-![Screenshot 2025-01-14 at 20.10.33.png](EKG%20ECG%20Iskemia/Screenshot_2025-01-14_at_20.10.33.png)
+![Screenshot 2025-01-14 at 20.10.33.png](/images/Screenshot_2025-01-14_at_20.10.33.png)

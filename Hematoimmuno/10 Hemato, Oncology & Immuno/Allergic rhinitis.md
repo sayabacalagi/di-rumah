@@ -1,15 +1,7 @@
-# Allergic rhinitis
+# Rinitis Alergi (*Allergic Rhinitis*)
 
-Allergic rhinitis (AR) can be classified into two main categories: seasonal (intermittent) and perennial (chronic). Seasonal AR occurs at specific times of the year, typically in response to airborne allergens like pollen. Perennial AR, on the other hand, is present year-round and is often due to indoor allergens like dust mites, pet dander, or mold. Some cases exhibit features of both seasonal and perennial AR.
+***Allergic rhinitis* (AR)** adalah peradangan mukosa hidung yang diperantarai respons imun alergi terhadap alergen, dengan gejala khas bersin, rinorea jernih, hidung tersumbat, dan gatal pada hidung/mata. Secara klasik, AR dibagi menjadi tipe **musiman (*seasonal* / intermiten)** dan **sepanjang tahun (*perennial* / kronis)**, serta pola campuran keduanya:
 
-- **Seasonal (Intermittent) AR**:
-    - Occurs at specific times of the year
-    - Triggered by airborne allergens such as pollen
-    - Approximately 20% of AR cases
-- **Perennial (Chronic) AR**:
-    - Present year-round
-    - Triggered by indoor allergens such as dust mites, pet dander, or mold
-    - Approximately 40% of AR cases
-- **Mixed Features**:
-    - Exhibits characteristics of both seasonal and perennial AR
-    - Approximately 40% of AR cases
+- **Rinitis Alergi Musiman (*Seasonal* / Intermiten — sekitar 20% kasus):** Muncul pada waktu atau musim tertentu akibat alergen luar ruangan yang terbawa udara seperti serbuk sari (*pollen*).
+- **Rinitis Alergi Sepanjang Tahun (*Perennial* / Kronis — sekitar 40% kasus):** Terjadi sepanjang tahun, umumnya dipicu alergen dalam ruangan seperti tungau debu rumah (*house dust mites*), serpihan kulit/bulu hewan peliharaan (*pet dander*), atau jamur (*mold*).
+- **Pola Campuran (*Mixed Features* — sekitar 40% kasus):** Memperlihatkan gabungan karakteristik alergen musiman maupun sepanjang tahun.

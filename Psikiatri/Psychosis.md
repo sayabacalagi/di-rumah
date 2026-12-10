@@ -1,23 +1,11 @@
-# Psychosis
+# Psikosis (*Psychosis*)
 
-Psychosis is classified based on its underlying cause. It can result from primary psychiatric illnesses, substance use, or other neurologic or medical conditions. Here is a breakdown of the various classes and their characteristics:
+**Psikosis** adalah kumpulan manifestasi psikiatrik yang ditandai oleh **gangguan penilaian realitas (*loss of contact with reality*)**, seperti halusinasi, waham, atau gangguan proses pikir/perilaku terdisorganisasi. Psikosis diklasifikasikan berdasarkan etiologi yang mendasarinya, mencakup gangguan psikiatrik primer, penggunaan zat, serta kondisi neurologis atau medis umum.
 
-**Psychosis** is an amalgamation of psychological symptoms resulting in a loss of contact with reality.
+## Klasifikasi Berdasarkan Etiologi dan Faktor Risiko
 
-- **Primary Psychiatric Illnesses:**
-    - Neurodevelopmental abnormalities.
-    - Often develop in utero.
-    - Includes schizophrenia spectrum and other psychotic disorders.
-- **Substance Use:**
-    - Triggered by the use of drugs or alcohol.
-    - Can lead to temporary or prolonged psychotic symptoms.
-- **Neurologic or Medical Conditions:**
-    - Associated with brain abnormalities.
-    - Conditions such as infections, postpartum period complications, or other medical causes.
-    - Includes neuropsychiatric and neurologic disorders.
-- **Genetic Risk Factors:**
-    - Significant evidence for genetic predisposition.
-    - Hereditary components influencing the likelihood of developing psychotic disorders.
-- **Epigenetic or Environmental Factors:**
-    - Influences such as substance abuse, stress, immigration, and infections.
-    - Can trigger the manifestation of psychotic symptoms.
+- **Gangguan Psikiatrik Primer:** Berkaitan dengan kerentanan neurodevelopmental dan spektrum gangguan psikotik (termasuk skizofrenia).
+- **Penggunaan Zat:** Dipicu oleh obat terlarang, zat psikoaktif, alkohol, atau putus/intoksikasi zat; dapat menimbulkan gejala psikotik sementara maupun berkepanjangan.
+- **Kondisi Neurologis atau Medis Umum:** Berkaitan dengan kelainan struktur/fungsi otak, infeksi sistem saraf pusat atau sistemik, komplikasi pascapersalinan (*postpartum*), gangguan metabolik/endokrin, atau kondisi medis lain.
+- **Faktor Risiko Genetik:** Terdapat bukti kuat mengenai predisposisi genetik dan komponen herediter yang memengaruhi kerentanan terhadap gangguan psikotik.
+- **Faktor Lingkungan dan Epigenetik:** Paparan seperti penyalahgunaan zat, stres berat, migrasi/faktor sosial, dan infeksi dapat memicu munculnya manifestasi psikotik pada individu rentan.

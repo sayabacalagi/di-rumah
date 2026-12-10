@@ -111,18 +111,18 @@ D. Misoprostol oral
 E. Warfarin oral
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. C
-4. A
-5. B
-6. B
-7. A
-8. B
-9. C
-10. C
-11. A
-12. B
-13. B
-14. B
-15. A
+1. A — Hiperemesis Gravidarum (HEG) adalah mual-muntah persisten berat pada kehamilan yang disertai penurunan berat badan > 5% dari BB prahamil, dehidrasi, ketonuria, dan/atau gangguan elektrolit/asam-basa.
+2. B — Peningkatan hCG dan estrogen (bersama faktor seperti GDF15) berperan utama dalam patogenesis mual-muntah kehamilan dan HEG.
+3. C — Gejala mual-muntah kehamilan dan HEG umumnya mulai pada trimester pertama (sebelum minggu ke-9), memuncak sekitar minggu ke-9–12, dan mereda menjelang minggu ke-16–20.
+4. A — Kehamilan multipel (kembar) dan penyakit trofoblas gestasional (seperti mola hidatidosa) meningkatkan kadar hCG secara bermakna sehingga menjadi faktor risiko kuat HEG.
+5. B — Muntah berulang kehilangan asam lambung (H+, Cl-) dan kalium sehingga menimbulkan hipokalemia, hipokloremia, dan alkalosis metabolik (serta ketonuria akibat kelaparan).
+6. B — Ketonuria positif dengan berat jenis urin meningkat menandakan lipolisis/katabolisme akibat asupan nutrisi dan cairan yang sangat kurang.
+7. A — Vitamin B6 (piridoksin), sering dikombinasikan dengan doksilamin, merupakan lini pertama farmakologis yang aman untuk mual-muntah kehamilan.
+8. B — Makan porsi kecil namun sering, memilih makanan kering/hambar rendah lemak, menghindari pemicu bau, dan memisahkan minum dari makanan padat membantu mengurangi mual.
+9. C — Skor PUQE (Pregnancy-Unique Quantification of Emesis) menilai derajat keparahan mual-muntah hamil berdasarkan durasi mual, frekuensi muntah, dan frekuensi retching.
+10. C — USG obstetri penting dilakukan pada HEG berat (terutama bila TFU lebih besar dari usia gestasi) untuk mengevaluasi viabilitas janin, kehamilan ganda, atau mola hidatidosa.
+11. A — HEG berat dengan dehidrasi dan ketonuria memerlukan rawat inap untuk rehidrasi IV, koreksi elektrolit, antiemetik parenteral (ondansetron/metoklopramid/prometazin), dan suplementasi tiamin.
+12. B — Pemberian cairan glukosa/dekstrosa tanpa tiamin pada pasien defisiensi tiamin dapat memicu atau memperberat Ensefalopati Wernicke, sehingga tiamin wajib diberikan terlebih dahulu.
+13. B — Ensefalopati Wernicke ditandai trias oftalmoplegia/nistagmus, ataksia, dan kebingungan akut (confusion) akibat defisiensi tiamin (Vitamin B1).
+14. B — Hipertiroidisme gestasional transien dipicu aktivitas tirotropik hCG, bersifat sementara/self-limiting, dan tidak memerlukan obat antitiroid (PTU/metimazol) bila tanpa hipertiroidisme sejati/Graves.
+15. A — Kortikosteroid jangka pendek (dengan tapering) dapat dipertimbangkan sebagai opsi lini akhir pada HEG refrakter yang tidak responsif terhadap terapi standar.

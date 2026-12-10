@@ -1,33 +1,26 @@
-# Schizophrenia
+# Skizofrenia (*Schizophrenia*)
 
-**Schizophrenia** is a complex psychiatric disorder characterized by a range of symptoms, which are typically classified into three main categories:
+**Skizofrenia** adalah gangguan psikiatrik kompleks dan kronis yang memengaruhi cara berpikir, merasakan, dan berperilaku. Manifestasinya umumnya dikelompokkan ke dalam tiga domain utama:
 
-1. **Positive Symptoms:** These symptoms represent an excess or distortion of normal functions and include:
-    - Hallucinations
-    - Delusions
-    - Disorganized speech
-    - Disorganized or catatonic behavior
-2. **Negative Symptoms:** These symptoms indicate a diminution or loss of normal functions and include:
-    - Reduced motivation
-    - Reduced expressiveness
-3. **Cognitive Symptoms:** These symptoms affect cognitive processes and include:
-    - Impairments in executive function
-    - Memory deficits
-    - Slowed mental processing speed
+1. **Gejala Positif:** Kelebihan atau distorsi fungsi normal, meliputi:
+   - Halusinasi
+   - Waham (*delusions*)
+   - Pembicaraan terdisorganisasi (*disorganized speech*)
+   - Perilaku terdisorganisasi atau katatonik
+2. **Gejala Negatif:** Penurunan atau hilangnya fungsi normal, meliputi:
+   - Penurunan motivasi / avolisi
+   - Penurunan ekspresi emosi (*affective flattening* / alogia)
+3. **Gejala Kognitif:** Gangguan fungsi kognitif, meliputi:
+   - Gangguan fungsi eksekutif
+   - Defisit memori
+   - Kecepatan pemrosesan mental yang melambat (*slowed processing speed*)
 
-### Key Points:
+## Poin Klinis dan Epidemiologi Utama
 
-- Schizophrenia affects around 1% of the global population.
-- Positive symptoms: Hallucinations, delusions, disorganized speech, disorganized or catatonic behavior.
-- Negative symptoms: Reduced motivation, reduced expressiveness.
-- Cognitive symptoms: Impairments in executive function, memory deficits, slowed mental processing speed.
-- High unemployment rates among those with schizophrenia.
-- Life expectancy is reduced by 13 to 15 years due to factors like poor diet, weight gain, smoking, and substance use.
-- The lifetime risk of suicide for patients with schizophrenia is 5% to 10%.
-- Diagnosed through psychiatric history, mental status examination, and ruling out other causes.
-- Risk factors include genetic predispositions, birthing complications, maternal malnutrition, and environmental influences like social isolation and urbanization.
-- Genetic factors account for about 80% of the risk.
-- Both genetic and environmental factors influence the onset and progression of schizophrenia.
-- Structural and functional brain abnormalities are present in patients with schizophrenia.
-- Cannabis use is a significant risk factor, especially among heavy users and those who start at a younger age.
-- The disorder involves disruptions in neurotransmitter systems, primarily dopaminergic and glutamatergic systems.
+- Prevalensi skizofrenia sekitar **1%** dari populasi global.
+- Angka pengangguran dan disabilitas fungsional cenderung tinggi akibat onset dini serta dampak gejala negatif dan kognitif.
+- Angka harapan hidup menurun sekitar **13–15 tahun** akibat faktor seperti pola makan kurang sehat, kenaikan berat badan/sindrom metabolik, merokok, dan penggunaan zat.
+- Risiko bunuh diri seumur hidup pada pasien skizofrenia berkisar **5%–10%**.
+- Diagnosis ditegakkan melalui anamnesis psikiatrik, pemeriksaan status mental, serta penyingkiran penyebab medis/zat lain.
+- Faktor risiko mencakup predisposisi genetik (berperan sekitar **80%** dari estimasi heritabilitas/risiko), komplikasi kelahiran, malnutrisi maternal, serta faktor lingkungan seperti isolasi sosial dan urbanisasi.
+- Penggunaan **kanabis** (terutama penggunaan berat dan usia mulai yang dini) merupakan faktor risiko bermakna, disertai kelainan struktur/fungsi otak serta disregulasi sistem neurotransmiter terutama **dopaminergik** dan **glutamatergik**.

@@ -14,4 +14,4 @@ The **anterior** **drawer** **test** is used to assess the integrity of the�
 
 **6.** Pull the tibia anteriorly and feel for any anterior movement of the tibia on the femur. With healthy cruciate ligaments, there should be little or no movement noted. Significant movement may suggest **anterior cruciate ligament laxity** or **rupture**.
 
-![image.png](Anterior%20drawer%20test,%20Anterior%20Cruciate%20Ligament%20(/image.png)
+![image.png](/images/image.png)

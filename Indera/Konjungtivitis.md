@@ -2,7 +2,7 @@
 
 Peradangan pada konjungtiva yang dapat terjadi pada konjungtiva palpebra, fornix, ataupun bulbi.
 
-![Screenshot 2025-06-24 at 10.33.55.png](Konjungtivitis/Screenshot_2025-06-24_at_10.33.55.png)
+![Screenshot 2025-06-24 at 10.33.55.png](/images/Screenshot_2025-06-24_at_10.33.55.png)
 
 ## Tanda-Tanda Konjungtivitis
 
@@ -13,7 +13,7 @@ Peradangan pada konjungtiva yang dapat terjadi pada konjungtiva palpebra, fornix
 
 ## Jenis Discharge
 
-![Screenshot 2025-06-24 at 10.34.19.png](Konjungtivitis/Screenshot_2025-06-24_at_10.34.19.png)
+![Screenshot 2025-06-24 at 10.34.19.png](/images/Screenshot_2025-06-24_at_10.34.19.png)
 
 | Serosa | Infeksi virus dan iritasi, alergi akut |
 | --- | --- |
@@ -25,7 +25,7 @@ Contoh: Mukopurulen, Serous
 
 ## Reaksi Konjungtiva
 
-![Screenshot 2025-06-24 at 10.35.24.png](Konjungtivitis/Screenshot_2025-06-24_at_10.35.24.png)
+![Screenshot 2025-06-24 at 10.35.24.png](/images/Screenshot_2025-06-24_at_10.35.24.png)
 
 - Folikel (bintil putih): virus/trachoma
 - Papil (bintil merah): alergi dan bakteri
@@ -41,7 +41,7 @@ Contoh: Mukopurulen, Serous
 
 ## Pemeriksaan Penunjang
 
-![Screenshot 2025-06-24 at 10.35.52.png](Konjungtivitis/Screenshot_2025-06-24_at_10.35.52.png)
+![Screenshot 2025-06-24 at 10.35.52.png](/images/Screenshot_2025-06-24_at_10.35.52.png)
 
 - Pemeriksaan tajam penglihatan → untuk menyingkirkan DD mata merah lainnya
 - Pemeriksaan slit lamp → untuk menyingkirkan DD

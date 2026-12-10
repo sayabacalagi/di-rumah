@@ -1,20 +1,13 @@
-# Leprosy (Hansen's disease)
+# Kusta (*Leprosy* / Penyakit Hansen)
 
-**Leprosy**, also known as Hansen disease, is a chronic granulomatous infection caused primarily by *Mycobacterium leprae* and *Mycobacterium lepromatosis*. These two types of mycobacteria are classified as different species due to differences in their DNA sequences, but they share many similar features and both cause the same clinical disease. They are obligate intracellular organisms, meaning they require a host cell to live and multiply.
+**Kusta (*leprosy*)**—dikenal juga sebagai **penyakit Hansen (*Hansen's disease*)**—adalah infeksi granulomatosa kronis yang terutama disebabkan oleh ***Mycobacterium leprae*** dan ***Mycobacterium lepromatosis***. Kedua spesies mikobakteria ini dibedakan berdasarkan sekuens DNA, namun memiliki banyak kesamaan biologis, bersifat obligat intraseluler (memerlukan sel inang untuk hidup dan bereplikasi), serta menimbulkan spektrum penyakit klinis yang sama.
 
-**Classification Points:**
+## Poin Klasifikasi dan Karakteristik Utama
 
-- **Mycobacterium leprae complex**:
-    - *Mycobacterium leprae*
-    - *Mycobacterium lepromatosis*
-- **Characteristics**:
-    - Both are obligate intracellular organisms.
-    - Cause similar clinical disease.
-    - Differences in DNA sequences classify them as different species.
-- **Disease Impact**:
-    - Affects the skin and peripheral nerves.
-    - Not highly contagious.
-    - Treatment is readily available.
-    - Early medical intervention can significantly reduce disability.
-    - Neuropathy damage is irreversible and may require lifelong care.
-    - Relapses are rare.
+- **Kompleks *Mycobacterium leprae*:** Mencakup *Mycobacterium leprae* dan *Mycobacterium lepromatosis*.
+- **Karakteristik Mikrobiologis:** Keduanya merupakan organisme obligat intraseluler dengan perbedaan sekuens DNA yang membedakannya sebagai dua spesies berbeda namun menyebabkan manifestasi klinis serupa.
+- **Dampak Klinis dan Tatalaksana:**
+  - Terutama memengaruhi **kulit** dan **saraf perifer**.
+  - Tingkat penularannya tergolong rendah (*not highly contagious*).
+  - Terapi obat tersedia dan efektif; intervensi medis dini dapat menekan risiko kecacatan secara bermakna.
+  - Kerusakan neuropati yang sudah terjadi dapat bersifat ireversibel dan memerlukan perawatan jangka panjang, sedangkan kekambuhan (*relapse*) pascaterapi adekuat tergolong jarang.

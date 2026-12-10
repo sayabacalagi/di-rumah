@@ -1,119 +1,84 @@
-# Epilepsy & Seizure
+# Epilepsi dan Kejang (*Epilepsy & Seizure*)
 
-# Understanding Seizures and Epilepsy
+## Apa Itu Kejang (*Seizure*)?
 
-## What is a Seizure?
+**Kejang (*seizure*)** adalah ledakan aktivitas listrik di otak yang terjadi secara mendadak dan tidak terkendali. Aktivitas abnormal ini dapat menimbulkan beragam manifestasi klinis bergantung pada area otak yang terlibat, antara lain:
 
-A **seizure** is a sudden, uncontrolled burst of electrical activity in the brain. This abnormal activity can lead to a variety of symptoms, which can vary widely depending on the area of the brain affected. Common symptoms include:
+- **Perubahan Perilaku:** Perubahan perilaku mendadak yang tidak lazim seperti agitasi, agresi, atau kebingungan.
+- **Gejala Motorik:** Gerakan involunter seperti menyentak (*jerking*), kedutan (*twitching*), atau kekakuan otot pada bagian tubuh tertentu maupun menyeluruh.
+- **Gejala Sensorik:** Sensasi tidak biasa seperti kesemutan, baal, atau gangguan penglihatan.
+- **Gejala Otonom:** Perubahan denyut jantung, pola napas, atau berkeringat.
+- **Gangguan Kesadaran:** Penurunan atau kehilangan kesadaran/kewaspadaan secara parsial maupun menyeluruh.
 
-- **Changes in Behavior**: Sudden, unexplained changes in behavior such as aggression or confusion.
-- **Motor Symptoms**: Involuntary movements like jerking or twitching, which can affect different parts of the body.
-- **Sensory Symptoms**: Unusual sensations such as tingling, numbness, or visual disturbances.
-- **Autonomic Symptoms**: Changes in heart rate, breathing, or sweating.
-- **Altered Consciousness**: Partial or complete loss of awareness or consciousness.
+**Berbagai faktor pemicu kejang (*provoked seizures*):**
+- Obat-obatan (efek samping, toksisitas, atau interaksi obat)
+- Ketidakseimbangan metabolik/elektrolit (seperti hipoglikemia atau hiponatremia)
+- Infeksi sistem saraf pusat (seperti meningitis atau ensefalitis)
+- Cedera kepala / trauma otak
+- Putus zat (*withdrawal*), misalnya dari alkohol atau benzodiazepin
 
-Seizures can be triggered by numerous factors, including:
+Satu kali episode kejang tidak selalu berarti seseorang menderita epilepsi.
 
-- **Medications**: Adverse reactions or interactions with other drugs.
-- **Electrolyte Imbalances**: Conditions like hypoglycemia (low blood sugar) or hyponatremia (low sodium levels).
-- **Infections**: Such as meningitis or encephalitis.
-- **Head Injuries**: Trauma to the brain.
-- **Substance Withdrawal**: From alcohol or drugs like benzodiazepines.
+## Apa Itu Epilepsi (*Epilepsy*)?
 
-It's important to note that experiencing a single seizure does not mean a person has epilepsy.
+**Epilepsi** adalah gangguan neurologis kronis yang ditandai kecenderungan terjadinya **kejang tanpa provokasi (*unprovoked seizures*) berulang**. Diagnosis epilepsi umumnya ditegakkan bila terpenuhi salah satu dari kriteria berikut:
 
-## What is Epilepsy?
+- **≥ 2 Kejang Tanpa Provokasi** yang terjadi dengan jarak > 24 jam.
+- **1 Kejang Tanpa Provokasi** dengan probabilitas kekambuhan tinggi (misalnya didukung temuan EEG epileptiform atau kelainan struktural/pencitraan yang bermakna).
+- **Terdiagnosis Sindrom Epilepsi Spesifik** dengan karakteristik klinis dan penunjang khas.
 
-**Epilepsy** is a chronic neurological disorder characterized by a tendency to have recurrent, unprovoked seizures. For a diagnosis of epilepsy, one or more of the following criteria must be met:
+## Klasifikasi Kejang
 
-- **Two or More Unprovoked Seizures**: Occurring more than 24 hours apart.
-- **One Unprovoked Seizure**: With a high likelihood of recurrence, evidenced by factors such as an abnormal EEG (electroencephalogram).
-- **Diagnosis of an Epilepsy Syndrome**: A specific syndrome recognized by its unique set of clinical and diagnostic features.
+Kejang dikelompokkan berdasarkan titik awal/asal aktivitas di otak dan karakteristik manifestasinya:
 
-## Classification of Seizures
+### 1. Kejang Fokal (*Focal Seizures*)
 
-Seizures are broadly categorized based on their origin and characteristics:
+Berasal dari jaringan/area terbatas pada **satu hemisfer otak**; diklasifikasikan berdasarkan awitan motorik/non-motorik serta tingkat kesadaran/kewaspadaan:
 
-### 1. Focal Seizures
+- **Awitan Motorik:**
+  - *Automatism:* Gerakan terkoordinasi berulang seperti mengecapkan bibir atau menelan.
+  - *Atonic:* Kehilangan tonus otot mendadak yang menyebabkan tubuh lemas.
+  - *Clonic:* Gerakan menyentak ritmis.
+  - *Myoclonic:* Sentakan otot singkat dan ireguler.
+  - *Epileptic spasms:* Fleksi atau ekstensi mendadak pada lengan atau batang tubuh.
+  - *Hyperkinetic:* Gerakan besar/berlebihan seperti meronta atau mengayuh.
+  - *Tonic:* Kekakuan/kontraksi otot menetap.
+- **Awitan Non-Motorik:**
+  - *Autonomic:* Perubahan denyut jantung, napas, atau sensasi gastrointestinal.
+  - *Behavior arrest:* Berhentinya aktivitas/gerakan secara mendadak.
+  - *Cognitive:* Gangguan proses pikir, bahasa, atau memori.
+  - *Emotional:* Perubahan emosi mendadak seperti takut atau euforia.
+  - *Sensory:* Sensasi abnormal (somatosensorik, visual, auditorik, olfaktorik, atau gustatorik).
+- **Status Kesadaran / Kewaspadaan:**
+  - *Intact awareness* (*focal aware seizure*): Kesadaran/kewaspadaan tetap terjaga.
+  - *Non-intact awareness* (*focal impaired awareness seizure*): Terjadi gangguan/penurunan kesadaran atau kewaspadaan.
 
-Focal seizures originate in a specific area of one hemisphere of the brain and can be further divided into:
+### 2. Kejang Umum (*Generalized Onset Seizures*)
 
-### Motor Onset
+Melibatkan jaringan pada **kedua hemisfer otak sejak awal** dan umumnya memengaruhi kesadaran:
 
-- **Automatism**: Repetitive, coordinated movements like lip-smacking or swallowing.
-- **Atonic**: Sudden loss of muscle tone, causing limpness.
-- **Clonic**: Rhythmic jerking movements.
-- **Myoclonic**: Brief, irregular jerking movements.
-- **Epileptic Spasms**: Sudden flexion or extension of the arms or trunk.
-- **Hyperkinetic**: Large, excessive movements like thrashing or pedaling.
-- **Tonic**: Sustained muscle stiffening.
+- **Motorik:**
+  - *Tonic-clonic* (dahulu *grand mal*): Fase tonik (kekakuan) diikuti fase klonik (sentakan berulang).
+  - *Clonic:* Sentakan ritmis berkelanjutan.
+  - *Tonic:* Kontraksi otot menetap.
+  - *Myoclonic:* Sentakan singkat mendadak.
+  - *Myoclonic-tonic-clonic:* Sentakan mioklonik diikuti fase tonik dan klonik.
+  - *Myoclonic-atonic:* Sentakan mioklonik diikuti kehilangan tonus otot mendadak.
+  - *Atonic:* Kehilangan tonus otot mendadak yang sering memicu jatuh (*drop attack*).
+  - *Epileptic spasms:* Kontraksi otot mendadak yang sering muncul berkelompok (*clusters*).
+- **Non-Motorik (*Absence*):**
+  - *Typical absence:* Kehilangan kesadaran singkat mendadak, sering tampak seperti melamun/tatapan kosong.
+  - *Atypical absence:* Menyerupai *absence* tipikal namun awitan dan pemulihannya lebih lambat.
+  - *Myoclonic absence:* Disertai sentakan mioklonik bersama gambaran *absence*.
+  - *Eyelid myoclonia:* Kedipan cepat dan deviasi bola mata ke atas.
 
-### Non-Motor Onset
+### 3. Kejang dengan Awitan Tidak Diketahui (*Seizures of Unknown Onset*)
 
-- **Autonomic**: Involves symptoms like changes in heart rate, breathing, or gastrointestinal sensations.
-- **Behavior Arrest**: Sudden cessation of all movement.
-- **Cognitive**: Impairments in thought processes or memory.
-- **Emotional**: Sudden changes in emotions, such as fear or joy.
-- **Sensory**: Unusual sensations involving the senses, like visual or auditory hallucinations.
+Digunakan apabila awitan kejang tidak terobservasi atau tidak dapat dipastikan:
+- **Motorik:** Menampilkan gejala motorik dengan awitan yang belum diketahui.
+- **Non-Motorik:** Menampilkan gejala non-motorik dengan awitan yang belum diketahui.
+- **Tidak Terklasifikasi (*Unclassified*):** Belum dapat dikategorikan akibat keterbatasan informasi.
 
-### Awareness
+## Pentingnya Diferensiasi dan Tatalaksana
 
-- **Intact Awareness**: The person remains conscious.
-- **Non-Intact Awareness**: The person experiences a loss of awareness.
-
-### 2. Generalized Onset Seizures
-
-These seizures involve both hemispheres of the brain from the onset and usually affect consciousness:
-
-### Motor
-
-- **Tonic-Clonic**: Known as "grand mal seizures," involve stiffening (tonic phase) followed by jerking (clonic phase).
-- **Clonic**: Sustained rhythmic jerking.
-- **Tonic**: Sustained muscle contractions.
-- **Myoclonic**: Sudden, brief jerking movements.
-- **Myoclonic-Tonic-Clonic**: Starts with myoclonic jerks, followed by tonic and clonic phases.
-- **Myoclonic-Atonic**: Myoclonic jerks followed by sudden loss of muscle tone.
-- **Atonic**: Sudden muscle tone loss, often causing falls.
-- **Epileptic Spasms**: Sudden muscle contractions, often in clusters.
-
-### Non-Motor (Absence)
-
-- **Typical Absence**: Brief loss of awareness, often with a blank stare.
-- **Atypical Absence**: Similar to typical absence but with a slower onset and recovery.
-- **Myoclonic Absence**: Involves myoclonic jerks along with typical absence features.
-- **Eyelid Myoclonia**: Rapid blinking and upward eye movement.
-
-### 3. Seizures of Unknown Onset
-
-When the onset of the seizure is not observed or cannot be determined:
-
-### Motor
-
-- Involves motor symptoms without a known onset.
-
-### Non-Motor
-
-- Involves non-motor symptoms without a known onset.
-
-### Unclassified
-
-- Seizures that do not fit into any other category due to insufficient information.
-
-## Importance of Differentiation
-
-Distinguishing between a single seizure and epilepsy is essential for appropriate diagnosis and treatment. While a single seizure might be a reaction to a specific cause, epilepsy indicates a chronic predisposition to recurrent seizures. Understanding the type and origin of seizures helps healthcare providers:
-
-- **Guide Treatment**: Tailor medication and therapeutic interventions.
-- **Understand Mechanisms**: Gain insights into the underlying brain activity.
-- **Facilitate Research**: Develop new treatments and improve existing ones.
-
-## Management
-
-Managing epilepsy often involves a comprehensive approach:
-
-- **Medication**: Antiepileptic drugs (AEDs) to control seizure activity.
-- **Lifestyle Adjustments**: Avoiding seizure triggers, ensuring regular sleep, and maintaining a balanced diet.
-- **Surgical Options**: In cases where medication is ineffective, surgical interventions may be considered.
-- **Support Systems**: Psychological support and counseling to help cope with the condition.
-
-By understanding the intricacies of seizures and epilepsy, individuals and healthcare providers can work together to manage the condition effectively and improve the quality of life for those affected.
+Membedakan kejang tunggal/terprovokasi dengan epilepsi serta mengidentifikasi tipe kejang sangat penting untuk menentukan **terapi obat antiepilepsi (OAE)**, memahami mekanisme neurofisiologis, mendukung riset, dan menyusun tata laksana menyeluruh (farmakoterapi, penghindaran pemicu, pola tidur teratur, pertimbangan bedah pada kasus refrakter, serta dukungan psikososial).

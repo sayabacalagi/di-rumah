@@ -1,26 +1,23 @@
-# Trichuriasis
+# Trikuriasis (*Trichuriasis* / Infeksi Cacing Cambuk)
 
-## Etiology
+## Etiologi
 
-- Trichuriasis is primarily caused by ingesting infected eggs found in soil.
-- Poor sanitary conditions, such as open defecation and using human feces as fertilizer, contribute to its spread.
-- Some studies suggest certain chromosomal traits may increase susceptibility to trichuriasis.
+- **Trikuriasis** terutama disebabkan oleh tertelannya telur infektif *Trichuris trichiura* (cacing cambuk / *whipworm*) yang terdapat pada tanah yang terkontaminasi.
+- Kondisi sanitasi yang buruk—seperti buang air besar sembarangan atau penggunaan tinja manusia sebagai pupuk—sangat berperan dalam penyebarannya.
+- Sejumlah studi mengisyaratkan adanya faktor kerentanan genetik/kromosomal tertentu yang memengaruhi kerentanan terhadap infeksi.
 
-## Epidemiology
+## Epidemiologi
 
-- Whipworm eggs become infective in warm and humid climates, prevalent in tropical regions.
-- Most cases are in Asia, less frequently in Africa and South America, and some in rural southeastern United States.
-- Estimated 450 million to 1 billion active cases worldwide, mostly in children.
-- Partial protective immunity may develop with age.
-- Nearly half of the 5 billion people in developing countries are infected with at least one soil-transmitted helminth, and 10% with multiple species.
-- Young boys are more affected due to outdoor play and pica behavior.
+- Telur cacing cambuk berkembang menjadi bentuk infektif di lingkungan hangat dan lembap sehingga paling banyak ditemukan di wilayah tropis.
+- Sebagian besar kasus berada di Asia, lebih jarang di Afrika dan Amerika Selatan, serta sebagian kecil di daerah pedesaan tenggara Amerika Serikat.
+- Diperkirakan terdapat **450 juta hingga 1 miliar kasus aktif** di seluruh dunia, terbanyak pada anak-anak.
+- Imunitas protektif parsial dapat berkembang seiring bertambahnya usia; sekitar separuh dari 5 miliar penduduk di negara berkembang terinfeksi sedikitnya satu jenis *soil-transmitted helminth* dan sekitar 10% terinfeksi multipel spesies.
+- Anak laki-laki usia dini lebih sering terkena karena aktivitas bermain di luar ruangan dan perilaku *pica*.
 
-## Pathophysiology
+## Patofisiologi dan Siklus Hidup
 
-- Infection occurs through fecal-oral transmission via contaminated food or water.
-- Ingested embryonated eggs hatch in the small intestine, larvae migrate to the large intestine.
-- Larvae lodge in the mucosa, causing cell destruction and immune response activation.
-- Symptoms include rectal bleeding and abdominal pain.
-- Parasites reside in the terminal ileum and cecum, but can infest the entire colon and rectum.
-- Worms can live 1-4 years without treatment.
-- Unembryonated eggs are expelled in feces, becoming infective in 2-4 weeks.
+- Penularan terjadi melalui jalur *fecal-oral* akibat konsumsi makanan atau air yang terkontaminasi.
+- Telur berembrio yang tertelan menetas di usus halus, lalu larva bermigrasi ke usus besar.
+- Larva menempel/membenamkan diri di mukosa usus sehingga memicu kerusakan sel lokal dan aktivasi respons imun; infeksi berat dapat menimbulkan nyeri abdomen dan perdarahan rektum (*trichuris dysentery syndrome*).
+- Cacing dewasa terutama menetap di sekum dan kolon asendens (dapat meluas ke seluruh kolon dan rektum) serta dapat bertahan hidup selama **1–4 tahun** bila tidak diobati.
+- Telur yang belum berembrio keluar bersama tinja dan menjadi infektif di tanah dalam waktu **2–4 minggu**.

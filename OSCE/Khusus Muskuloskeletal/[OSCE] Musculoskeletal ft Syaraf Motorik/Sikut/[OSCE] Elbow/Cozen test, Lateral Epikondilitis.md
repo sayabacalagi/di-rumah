@@ -15,4 +15,4 @@ Berikut adalah langkah-langkah untuk melakukan Cozen Test pada kasus Lateral Epi
 
 [https://youtu.be/8K7jzDIUpLI](https://youtu.be/8K7jzDIUpLI)
 
-![Screenshot 2025-09-14 at 17.06.59.png](Cozen%20test,%20Lateral%20Epikondilitis/Screenshot_2025-09-14_at_17.06.59.png)
+![Screenshot 2025-09-14 at 17.06.59.png](/images/Screenshot_2025-09-14_at_17.06.59.png)

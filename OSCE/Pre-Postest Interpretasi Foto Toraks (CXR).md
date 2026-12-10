@@ -111,18 +111,18 @@ D. *Bat-wing sign*
 E. *Hampton hump*
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. A
-4. B
-5. A
-6. C
-7. B
-8. B
-9. B
-10. C
-11. C
-12. A
-13. C
-14. B
-15. B
+1. B — Proyeksi PA tegak saat inspirasi penuh adalah standar utama karena meminimalkan magnifikasi jantung dan memperjelas lapang paru/sudut kostofrenikus.
+2. C — Pada proyeksi AP (terutama supine/portabel), bayangan jantung tampak membesar semu (magnifikasi) karena jarak jantung ke reseptor lebih jauh.
+3. A — Inspirasi adekuat umumnya terlihat minimal 5–6 iga anterior atau 8–10 iga posterior di atas puncak hemidiafragma kanan.
+4. B — Simetri/rotasi dinilai dari jarak ujung medial kedua klavikula yang sama jauhnya terhadap prosesus spinosus vertebra torakalis.
+5. A — Hemidiafragma kanan normalnya sedikit lebih tinggi (~1–2 cm) dibanding kiri karena letak hepar di bawahnya.
+6. C — Pada foto PA tegak dewasa, Cardiothoracic Ratio (CTR) > 50% (> 0,50) menunjukkan kardiomegali.
+7. B — Dalam pendekatan ABCDEF, evaluasi paru/pleura/sudut kostofrenikus termasuk B (Breathing/Lungs) dan diafragma/udara bebas subdiafragma termasuk D (Diaphragm).
+8. B — Efusi pleura sedang tampak sebagai penumpulan sudut kostofrenikus dan perselubungan homogen dengan batas atas cekung (meniscus sign).
+9. B — Air bronchogram adalah bronkus berisi udara (lusen bercabang) yang terlihat di dalam konsolidasi parenkim paru yang opak (seperti pada pneumonia).
+10. C — Garis lusen berbentuk bulan sabit di bawah hemidiafragma kanan pada foto tegak menandakan pneumoperitoneum (sering akibat perforasi organ berongga).
+11. C — Area hiperlusen avaskular tanpa corakan vaskular di perifer hemitoraks dengan garis pleura viseralis jelas khas untuk pneumotoraks.
+12. A — Pada tension pneumothorax, tekanan intratoraks tinggi mendorong trakea dan mediastinum ke sisi kontralateral serta mendepresi diafragma.
+13. C — Hilangnya batas tepi jantung kanan (silhouette sign) pada foto PA paling sering berkaitan dengan lesi di lobus medius kanan yang berbatasan langsung dengannya.
+14. B — Pada atelektasis total kiri, trakea/mediastinum tertarik ke sisi kiri (ipsilateral), sedangkan pada efusi pleura masif kiri terdorong ke kanan (kontralateral).
+15. B — Deep sulcus sign (sudut kostofrenikus tampak sangat dalam dan lusen) adalah tanda pneumotoraks pada foto toraks posisi supine.

@@ -1,6 +1,6 @@
 # Pergelangan Telapak Tangan
 
-![image.png](Pergelangan%20Telapak%20Tangan/image.png)
+![image.png](/images/image.png)
 
 ### Anatomi Pergelangan Telapak Tangan
 

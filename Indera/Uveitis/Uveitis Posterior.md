@@ -20,7 +20,7 @@ Inflamasi intraokular pada retina dan/atau koroid dengan ciri khas mata tenang d
 
 ## Temuan Funduskopi
 
-![Screenshot 2025-06-24 at 11.37.22.png](Uveitis%20Posterior/Screenshot_2025-06-24_at_11.37.22.png)
+![Screenshot 2025-06-24 at 11.37.22.png](/images/Screenshot_2025-06-24_at_11.37.22.png)
 
 - Retina
     - Vaskulitis retina

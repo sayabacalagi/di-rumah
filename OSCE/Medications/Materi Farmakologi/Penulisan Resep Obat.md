@@ -14,7 +14,7 @@ AI summary: - Obat dibagi menjadi empat kategori: Obat bebas, Obat bebas terbata
 
 Each drug has distinct characteristics, mechanisms of action, and purposes. Therefore, it is essential to know which of the drug classifications will be used to ensure the safety and optimal management of the condition being treated.
 
-![image.png](Penulisan%20Resep%20Obat/image.png)
+![image.png](/images/image.png)
 
 In Indonesia, the drugs are generally classified into 4 groups, which are:
 
@@ -194,7 +194,7 @@ Landasan hukum:
 - Bolpen dengan tinta biru/hitam
 - 1 Resep untuk 1 pasien. Jika tidak cukup, tulis di baliknya (verte) atau lembar kedua
 
-![Screenshot 2024-08-24 at 11.19.53.png](Penulisan%20Resep%20Obat/Screenshot_2024-08-24_at_11.19.53.png)
+![Screenshot 2024-08-24 at 11.19.53.png](/images/Screenshot_2024-08-24_at_11.19.53.png)
 
 **Elemen Resep**
 
@@ -394,7 +394,7 @@ Obat Amoxilin, sediaan sirup dengan kekuatan 125 mg/5ml (= 1 sdt)
 
 ## MASALAH DALAM PENULISAN RESEP
 
-![Screenshot 2024-08-24 at 16.15.28.png](Penulisan%20Resep%20Obat/Screenshot_2024-08-24_at_16.15.28.png)
+![Screenshot 2024-08-24 at 16.15.28.png](/images/Screenshot_2024-08-24_at_16.15.28.png)
 
 ### 1. RESEP TIDAK LENGKAP
 
@@ -404,7 +404,7 @@ DAPAT MENYEBABKAN:
 - Mengganggu efikasi
 - Patient safety issues
 
-![Screenshot 2024-08-24 at 16.17.13.png](Penulisan%20Resep%20Obat/Screenshot_2024-08-24_at_16.17.13.png)
+![Screenshot 2024-08-24 at 16.17.13.png](/images/Screenshot_2024-08-24_at_16.17.13.png)
 
 ### 2. TULISAN JELEK
 
@@ -414,7 +414,7 @@ DAPAT MENYEBABKAN:
 - Adverse Events (patient safety issue)
 - Contoh: Buspar 10 mg (anti-anxiety) vs. Prozac 10 mg (anti-depressant)
 
-![Screenshot 2024-08-24 at 16.17.55.png](Penulisan%20Resep%20Obat/Screenshot_2024-08-24_at_16.17.55.png)
+![Screenshot 2024-08-24 at 16.17.55.png](/images/Screenshot_2024-08-24_at_16.17.55.png)
 
 ### 3. KOMUNIKASI JELEK
 

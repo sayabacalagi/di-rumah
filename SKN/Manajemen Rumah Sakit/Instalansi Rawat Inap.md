@@ -1,48 +1,41 @@
 # Instalansi Rawat Inap
 
-Created: August 20, 2024 9:31 AM
+## Gambaran Umum Fasilitas Rawat Inap di RSHS
 
-## Overview of Inpatient Facilities at RSHS
+Rumah Sakit Hasan Sadikin (RSHS) memiliki sistem pelayanan rawat inap terstruktur untuk memenuhi berbagai kebutuhan medis. Fasilitas ditata agar pelayanan spesialis berjalan efisien sekaligus menjaga kenyamanan dan keselamatan pasien.
 
-Rumah Sakit Hasan Sadikin (RSHS) has a comprehensive inpatient care system designed to meet various medical needs. The facilities are structured to provide efficient, specialized care while ensuring patient comfort and safety.
+### 1. Klasifikasi Gedung
 
-### 1. Building Classification
+Fasilitas rawat inap RSHS terbagi ke dalam beberapa gedung perawatan:
 
-RSHS inpatient facilities are divided into specialized buildings:
+- **Gedung Kemuning:**
+  - Tujuan: Menampung pasien dengan kondisi medis tertentu.
+  - Fungsi: Memungkinkan perawatan yang lebih terarah sesuai kebutuhan pasien.
+- **Gedung Fresia:**
+  - Tujuan: Fasilitas pelayanan rawat inap utama.
+  - Fungsi: Menyelenggarakan layanan rawat inap secara komprehensif.
 
-- Gedung Kemuning:
-    - Purpose: Houses patients with specific medical conditions
-    - Function: Allows for targeted care based on patient needs
-- Gedung Fresia:
-    - Purpose: Primary inpatient care facility
-    - Function: Provides comprehensive inpatient services
+### 2. Kategorisasi Pasien
 
-### 2. Patient Categorization
+Rumah sakit memperbarui sistem klasifikasi pasien agar selaras dengan manajemen pelayanan kesehatan modern:
 
-The hospital has updated its patient classification system:
+- **Sistem terkini:** Tidak lagi menggunakan penggolongan lama berbasis ASM.
+- **Tujuan:** Menyesuaikan pengelolaan pasien dengan praktik tata kelola rumah sakit modern.
+- **Catatan:** Pembagian kelas perawatan tetap dipertahankan untuk kebutuhan administratif dan organisasi pelayanan.
 
-- Current system: No longer based on ASM (previous classification method)
-- Purpose: To align with modern healthcare management practices
-- Note: Despite changes, class divisions are still maintained for organizational purposes
+### 3. Distribusi Program Pendidikan Dokter Spesialis (PPDS)
 
-### 3. Specialist Doctor Education Program (PPDS) Distribution
+Peserta PPDS—khususnya dari departemen Ilmu Bedah—ditempatkan secara strategis di area perawatan:
 
-PPDS, particularly from the Surgery department, are strategically placed:
+- **Lokasi utama:**
+  - Kemuning
+  - Kana
+- **Catatan:** Pasien juga dapat dirawat di lokasi lain sesuai kebutuhan pelayanan.
+- **Tujuan:** Menunjang pelayanan spesialis sekaligus memperkuat proses pendidikan klinis residen.
 
-- Primary locations:
-    - Kemuning
-    - Kana
-- Note: Patients may be found in other locations as needed
-- Purpose: To provide specialized care and enhance training opportunities
+### 4. Fasilitas Pendukung
 
-### 4. Facilities
+- **Ruang Instalasi:** Ruangan berukuran besar yang berfungsi sebagai pusat penerimaan pasien atau tindakan/perawatan khusus.
+- **Lokasi Metodologi (Anturium):** Berada di area Anturium dalam kompleks Unit Gawat Darurat (UGD/IGD) untuk memusatkan prosedur metodologis di dekat layanan gawat darurat agar mudah dan cepat diakses.
 
-- Installation Room:
-    - Description: Described as a "very big room"
-    - Function: Likely serves as a central area for patient admission or specialized treatment
-- Methodology Location:
-    - Situated in Anturium
-    - Located within the UGD (Unit Gawat Darurat - Emergency Unit) building
-    - Purpose: To centralize methodological procedures near emergency services for quick access
-
-This detailed structure provides a comprehensive overview of the inpatient facilities at RSHS, highlighting the hospital's commitment to specialized care, efficient patient management, and educational opportunities for medical professionals in training.
+Struktur ini memberikan gambaran menyeluruh mengenai tata kelola rawat inap di RSHS, memadukan pelayanan klinis terfokus, manajemen pasien yang efisien, serta fungsi rumah sakit pendidikan.

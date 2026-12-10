@@ -1,27 +1,17 @@
-# Crohn's disease
+# Penyakit Crohn (*Crohn's Disease*)
 
-**Crohn's disease** is classified as a type of inflammatory bowel disease (IBD), similar to ulcerative colitis. It is an immunologically mediated inflammatory condition that can affect any part of the gastrointestinal tract, involving the entire thickness of the bowel wall.
+**Penyakit Crohn (*Crohn's disease*)** diklasifikasikan sebagai salah satu jenis *inflammatory bowel disease* (IBD), bersama kolitis ulserativa. Kondisi ini merupakan peradangan kronis yang diperantarai sistem imun dan dapat mengenai bagian mana pun di saluran pencernaan dengan melibatkan **seluruh ketebalan dinding usus (*transmural inflammation*)**.
 
-### Classification Points:
+## Karakteristik dan Klasifikasi Klinis
 
-- **Affected Areas:**
-    - Can involve any part of the gastrointestinal tract
-    - Typically presents with ileal, ileocolonic, or colonic involvement
-    - Upper gastrointestinal tract, ileal, or ileocolonic involvement has a higher risk of stricturing and fistulizing
-- **Disease Presentation:**
-    - 19% of patients present with stricturing or fistulizing disease within 90 days of diagnosis
-    - Half of patients experience complications like fistulae, phlegmons, strictures, and abscesses within 20 years of diagnosis
-- **Disease Migration:**
-    - Occurs in only 6% to 14% of patients
-- **Extraintestinal Manifestations:**
-    - Can affect eyes, skin, liver, and joints
-- **Symptoms:**
-    - Diarrhea
-    - Abdominal pain
-    - Nausea or vomiting
-    - Weight loss
-    - Fever
-    - Fatigue
-- **Progression:**
-    - Chronic and often progressive
-    - Early diagnosis and management are crucial for optimizing quality of life and outcomes
+- **Lokasi Keterlibatan:**
+  - Dapat mengenai segmen mana pun dari saluran pencernaan (mulut hingga anus).
+  - Tersering melibatkan ileum terminal, ileokolika, atau kolon.
+  - Keterlibatan saluran cerna atas, ileum, atau ileokolika memiliki risiko lebih tinggi mengalami **striktur** dan **fistula**.
+- **Presentasi dan Komplikasi:**
+  - Sekitar 19% pasien sudah menunjukkan bentuk striktur atau fistula dalam 90 hari sejak diagnosis.
+  - Separuh pasien mengalami komplikasi seperti fistula, flegmon, striktur, atau abses dalam 20 tahun sejak diagnosis.
+- **Migrasi Penyakit:** Perubahan pola lokasi anatomi dijumpai pada sekitar 6%–14% pasien.
+- **Manifestasi Ekstraintestinal:** Dapat memengaruhi mata, kulit, hati, dan sendi.
+- **Gejala Klinis:** Diare, nyeri abdomen, mual atau muntah, penurunan berat badan, demam, dan kelelahan (*fatigue*).
+- **Perjalanan Penyakit:** Bersifat kronis dan sering progresif; diagnosis dini serta tatalaksana terarah sangat penting untuk mengoptimalkan kualitas hidup dan luaran klinis.

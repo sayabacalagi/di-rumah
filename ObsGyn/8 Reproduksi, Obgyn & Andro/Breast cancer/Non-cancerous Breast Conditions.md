@@ -1,42 +1,27 @@
-# Non-cancerous Breast Conditions
+# Kondisi Payudara Jinak (*Non-Cancerous Breast Conditions*)
 
-Benign (non-cancerous) breast conditions are very common, and most women have them. In fact, most breast changes are benign. Unlike breast cancers, benign breast conditions are not life-threatening. But some are linked with a higher risk of getting Breast cancer later on.
+Kelainan payudara jinak (*benign / non-cancerous breast conditions*) sangat umum terjadi dan dialami oleh sebagian besar perempuan. Berbeda dari kanker payudara, kondisi jinak tidak mengancam nyawa secara langsung, meskipun beberapa di antaranya berkaitan dengan peningkatan risiko kanker payudara di kemudian hari.
 
-Some benign breast changes may cause signs or symptoms (such as breast lumps, pain, or nipple discharge), while others might be found during a mammogram. In either case, sometimes they can be hard to tell apart from breast cancer, so other exams or tests might be needed to find out for sure.
+Perubahan payudara jinak dapat menimbulkan keluhan klinis (seperti benjolan, nyeri payudara, atau keluarnya cairan dari puting) maupun ditemukan secara kebetulan pada mamografi, sehingga pemeriksaan lanjutan sering diperlukan untuk membedakannya secara pasti dari keganasan.
 
-## Types of non-cancerous breast conditions
+## Jenis-Jenis Kondisi Payudara Jinak
 
-- **Fibrosis and Simple Cysts**
-    - Fibrosis: This condition involves the presence of fibrous (scar-like) tissue in the breast, which can make the breast feel firm or rubbery.
-    - Simple Cysts: These are fluid-filled sacs within the breast tissue, which can cause lumps that are often tender.
-- **Hyperplasia (Ductal or Lobular)**
-    - Ductal Hyperplasia: An increase in the number of cells lining the breast ducts.
-    - Lobular Hyperplasia: An increase in the number of cells in the lobules, where milk is produced.
-- [**Lobular Carcinoma in Situ (LCIS)**](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)
-    - LCIS is a condition where abnormal cells form in the lobules. While not cancer, it indicates a higher risk of developing breast cancer.
-- **Adenosis**
-    - A condition characterized by enlarged lobules due to an increased number of glandular components. It may cause lumpiness and pain.
-- **Fibroadenomas**
-    - Non-cancerous tumors composed of both glandular and stromal tissue. They are usually firm, smooth, and mobile.
-- **Phyllodes Tumors**
-    - Rare fibroepithelial tumors that can be benign or malignant. They tend to grow quickly and can recur locally.
-- **Intraductal Papillomas**
-    - Small, wart-like growths in the lining of the mammary ducts near the nipple, causing nipple discharge or lumps.
-- **Fat Necrosis and Oil Cysts**
-    - Fat Necrosis: A benign condition where fatty breast tissue is damaged, leading to firm lumps.
-    - Oil Cysts: Fluid-filled sacs that may develop after fat necrosis.
-- **Mastitis**
-    - Infection of the breast tissue, commonly occurring in breastfeeding women. Symptoms include pain, swelling, warmth, and redness.
-- **Duct Ectasia**
-    - Dilation and thickening of the ducts, leading to blockage. It can cause nipple discharge, tenderness, and inflammation.
-- **Radial Scars and Other Non-cancerous Breast Conditions**
-    - Radial Scars: Abnormal tissue changes that can look similar to breast cancer on a mammogram but are benign.
-    - Other conditions include a variety of non-cancerous changes that may cause lumps or pain.
-
-Understanding these conditions and their characteristics can help in distinguishing them from breast cancer, though medical evaluation is often necessary for a definitive diagnosis.
+- **Fibrosis dan Kista Sederhana:**
+  - *Fibrosis:* Keberadaan jaringan ikat fibrosa yang membuat jaringan payudara terasa lebih padat atau kenyal.
+  - *Kista Sederhana:* Kantong berisi cairan di jaringan payudara yang dapat teraba sebagai benjolan dan terkadang terasa nyeri tekan.
+- **Hiperplasia (Duktal atau Lobular):**
+  - *Hiperplasia Duktal:* Peningkatan jumlah sel yang melapisi duktus payudara.
+  - *Hiperplasia Lobular:* Peningkatan jumlah sel di dalam lobulus penghasil susu.
+- **[Karsinoma Lobular *In Situ* (LCIS)](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS).md):** Pertumbuhan sel abnormal di lobulus; bukan kanker invasif, namun menandakan peningkatan risiko kanker payudara di masa mendatang.
+- **Adenosis:** Pembesaran lobulus akibat bertambahnya komponen kelenjar yang dapat memicu benjolan atau nyeri.
+- **Fibroadenoma:** Tumor jinak campuran komponen kelenjar dan stroma; umumnya teraba kenyal, berbatas tegas, permukaan licin, dan mudah digerakkan (*mobile*).
+- **Tumor Filoides (*Phyllodes Tumors*):** Tumor fibroepitelial yang jarang (dapat jinak, *borderline*, atau ganas) dengan kecenderungan tumbuh cepat dan kekambuhan lokal.
+- **Papiloma Intraduktal:** Pertumbuhan menyerupai papil/kutil kecil di dalam duktus dekat puting yang sering memicu *nipple discharge* atau benjolan.
+- **Nekrosis Lemak (*Fat Necrosis*) dan Kista Minyak (*Oil Cysts*):** Kerusakan jaringan lemak payudara (sering pascatrauma/operasi) yang membentuk benjolan padat atau kantong berisi minyak/cairan.
+- **Mastitis:** Peradangan/infeksi jaringan payudara (sering pada ibu menyusui) dengan tanda nyeri, bengkak, hangat, dan kemerahan.
+- **Ektasia Duktus (*Duct Ectasia*):** Pelebaran dan penebalan duktus disertai sumbatan yang dapat menimbulkan sekret puting, nyeri tekan, dan inflamasi.
+- **Jaringan Parut Radial (*Radial Scars*) dan Kondisi Jinak Lainnya:** Perubahan arsitektur jaringan yang dapat menyerupai keganasan pada mamografi namun bersifat jinak.
 
 ---
 
-**Sematan:**
-
-[**Lobular Carcinoma in Situ (LCIS)**](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)
+**Topik Terkait:** [Karsinoma Lobular *In Situ* (LCIS)](Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS).md)

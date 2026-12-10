@@ -108,18 +108,18 @@ D. Dopamin
 E. Adenosin
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. B
-4. B
-5. B
-6. B
-7. B
-8. C
-9. C
-10. B
-11. B
-12. D
-13. B
-14. C
-15. B
+1. B — Selama RJP berkualitas tinggi, nilai kapnografi gelombang kuantitatif (ETCO2) umumnya berada pada kisaran 10–20 mmHg (peningkatan mendadak >= 35–40 mmHg menandakan ROSC).
+2. C — ETCO2 yang menetap < 10 mmHg setelah 20 menit RJP pada pasien terintubasi menunjukkan perfusi/curah jantung sangat rendah dan dapat menjadi salah satu pertimbangan penghentian resusitasi bersama konteks klinis.
+3. B — Oropharyngeal Airway (OPA) dikontraindikasikan pada pasien sadar atau semisadar dengan refleks muntah/batuk karena dapat memicu muntah dan aspirasi.
+4. B — Panjang Nasopharyngeal Airway (NPA) diukur dari ujung hidung hingga daun telinga (earlobe) atau sudut mandibula.
+5. B — Setelah advanced airway (ETT/LMA) terpasang, berikan 1 napas setiap 6 detik (10 napas/menit) secara kontinu tanpa menghentikan kompresi dada.
+6. B — Bila akses IV perifer gagal setelah 2 kali upaya saat henti jantung, segera pasang akses intraoseus (IO) agar obat resusitasi tidak tertunda.
+7. B — Obat IV perifer saat RJP harus diikuti flush 20 mL salin (NaCl 0,9%) dan elevasi ekstremitas 10–20 detik untuk membantu obat masuk ke sirkulasi sentral.
+8. C — Irama shockable pada henti jantung adalah Ventricular Fibrillation (VF) dan Pulseless Ventricular Tachycardia (pVT).
+9. C — Blok AV derajat II tipe I (Mobitz I / Wenckebach) ditandai pemanjangan interval PR progresif hingga satu gelombang P tidak diikuti kompleks QRS (dropped beat).
+10. B — Pada bradiaritmia/blok derajat tinggi tidak stabil (seperti Mobitz II atau Blok AV derajat III), transcutaneous pacing (bersama epinefrin/dopamin bila perlu) adalah pilihan utama (atropin sering kurang efektif pada blok infranodal).
+11. B — Pada SVT kompleks sempit teratur yang stabil setelah manuver vagal gagal, adenosin 6 mg IV bolus cepat (diikuti flush cepat, dapat diulang 12 mg) adalah lini pertama.
+12. D — Dosis bolus awal Amiodaron IV/IO pada VF/pVT refrakter adalah 300 mg (dapat ditambah 150 mg).
+13. B — Epinefrin pada henti jantung dewasa diberikan 1 mg (1:10.000) IV/IO setiap 3–5 menit.
+14. C — Magnesium sulfat 1–2 g IV bolus (diencerkan dalam 10 mL D5W) adalah terapi pilihan untuk Torsades de Pointes.
+15. B — Prokainamid tidak diberikan bersamaan dengan amiodaron (keduanya memperpanjang interval QT) dan dikontraindikasikan pada pemanjangan interval QT / Torsades de Pointes.

@@ -1,11 +1,11 @@
-# Enterobius vermicularis (Pin worm)
+# *Enterobius vermicularis* (Cacing Kremi / *Pinworm*)
 
-*Enterobius vermicularis*, commonly known as pinworm, ranks among the most widespread nematode infections worldwide. Initially identified as Oxyuris vermicularis, this infection exclusively affects humans as natural hosts. It primarily spreads in crowded settings, often within family units. The worms themselves are small, thread-like, and whitish, with the distinctive pin-like tail of female worms giving rise to their name.
+***Enterobius vermicularis***—umumnya dikenal sebagai **cacing kremi (*pinworm*)**—merupakan salah satu infeksi nematoda paling luas penyebarannya di dunia. Dahulu dikenal sebagai *Oxyuris vermicularis*, parasit ini secara alami hanya menginfeksi manusia dan terutama menular di lingkungan padat serta dalam satu keluarga. Cacingnya berukuran kecil, menyerupai benang keputihan, dengan ekor cacing betina yang runcing menyerupai peniti sehingga dinamai *pinworm*.
 
-Pinworm infestations are most frequently observed in children. The transmission occurs through direct contact with contaminated surfaces or during sexual contact. Although most cases are asymptomatic, the infections are generally easy to treat, yet recurrences are quite common.
+Infestasi cacing kremi paling sering ditemukan pada anak-anak. Penularan terjadi melalui kontak langsung dengan permukaan terkontaminasi atau kontak seksual. Meskipun sebagian besar kasus asimtomatik dan relatif mudah diobati, kekambuhan cukup sering terjadi.
 
-## Etiology
+## Etiologi dan Faktor Risiko
 
-While children are the primary demographic for *E. vermicularis* infections, individuals of any age can be affected. Those living in tropical climates and school-aged children are particularly vulnerable. The infection is caused by the ingestion of pinworm eggs, with the fecal-oral route being the predominant mode of transmission.
+Meskipun anak-anak menjadi kelompok usia utama, infeksi *E. vermicularis* dapat mengenai usia berapa pun, terutama pada iklim tropis dan anak usia sekolah. Infeksi terjadi akibat **tertelannya telur cacing kremi** melalui jalur *fecal-oral*.
 
-Key risk factors for contracting pinworms include inadequate hygiene practices, consuming food after handling contaminated items, and cohabitating with an individual who has been identified as egg positive.
+Faktor risiko utama meliputi praktik higiene perorangan yang kurang baik, makan setelah memegang benda atau permukaan yang terkontaminasi, serta tinggal serumah dengan individu yang terinfeksi.

@@ -145,7 +145,7 @@ Contoh obatnya:
 - Voltaren
 - Depakote
 
-![Screenshot 2024-08-24 at 19.56.51.png](Obat%20Racikan/Screenshot_2024-08-24_at_19.56.51.png)
+![Screenshot 2024-08-24 at 19.56.51.png](/images/Screenshot_2024-08-24_at_19.56.51.png)
 
 ### Sustained Release
 
@@ -291,7 +291,7 @@ Dapat menggunakan 2 cara/pendekatan:
 
 Misal: pasien bayi 1 tahun (BB 10kg) akan diberikan obat A (5mg/kg/kali), obat B (1 mg/kg/kali) dan obat C (10 mg/kg/kali). Obat akan diberikan 3x sehari selama 5 hari
 
-![Screenshot 2024-08-24 at 20.27.25.png](Obat%20Racikan/Screenshot_2024-08-24_at_20.27.25.png)
+![Screenshot 2024-08-24 at 20.27.25.png](/images/Screenshot_2024-08-24_at_20.27.25.png)
 
 > R/
 Obat A 50 mg
@@ -310,7 +310,7 @@ S 3 d.d. pulv I (berikan 1 pulvus 3x sehari)
 
 Misal: pasien Anak umur 1 tahun (BB 10kg) akan diberikan obat D (10mg/kg/kali), obat E (1 mg/kali) dan obat F (5mg/hari). Obat akan diberikan 3x sehari selama 5 hari
 
-![Screenshot 2024-08-24 at 20.28.07.png](Obat%20Racikan/Screenshot_2024-08-24_at_20.28.07.png)
+![Screenshot 2024-08-24 at 20.28.07.png](/images/Screenshot_2024-08-24_at_20.28.07.png)
 
 Maka penulisan resepnya adalah:
 

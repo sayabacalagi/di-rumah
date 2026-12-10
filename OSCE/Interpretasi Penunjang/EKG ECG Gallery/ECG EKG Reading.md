@@ -42,7 +42,7 @@ Ikuti langkah-langkah berikut:
 
 4 kotak besar dalam interval R-R
 
-![Screenshot 2024-10-08 at 20.17.18.png](ECG%20EKG%20Reading/Screenshot_2024-10-08_at_20.17.18.png)
+![Screenshot 2024-10-08 at 20.17.18.png](/images/Screenshot_2024-10-08_at_20.17.18.png)
 
 $$
 300 ÷ 4 = 75 dpm
@@ -59,7 +59,7 @@ Gunakan metode alternatif ini:
 
 13 kompleks dalam 6 detik
 
-![Screenshot 2024-10-08 at 20.23.04.png](ECG%20EKG%20Reading/Screenshot_2024-10-08_at_20.23.04.png)
+![Screenshot 2024-10-08 at 20.23.04.png](/images/Screenshot_2024-10-08_at_20.23.04.png)
 
 $$
 13 × 10 = 130 dpm
@@ -69,7 +69,7 @@ $$
 
 ***—  Untuk menentukan sumbu jantung, Anda harus memeriksa sadapan I & aVF***
 
-![image.png](ECG%20EKG%20Reading/bf01fb1a-2e53-4913-aa04-13e9079117d6.png)
+![image.png](/images/bf01fb1a-2e53-4913-aa04-13e9079117d6.png)
 
 | Lead I | Lead aVF | QRS Deflection | Axis |
 | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ $$
 
 ### 1.  Mengulang Kembali Properti PQRST
 
-![Screenshot 2024-10-13 at 11.56.46.png](ECG%20EKG%20Reading/Screenshot_2024-10-13_at_11.56.46.png)
+![Screenshot 2024-10-13 at 11.56.46.png](/images/Screenshot_2024-10-13_at_11.56.46.png)
 
 | Komponen | Deskripsi |
 | --- | --- |
@@ -139,15 +139,15 @@ $$
 • Normal T-wave
 • HR: >100 BPM (at rest) | Reverse underlying condition, beta-blockers |
 
-![NSR](ECG%20EKG%20Reading/b07c38f6-470b-4609-8795-8b2a2154a950.png)
+![NSR](/images/b07c38f6-470b-4609-8795-8b2a2154a950.png)
 
 NSR
 
-![Sinus Bradycardia](ECG%20EKG%20Reading/d52633ac-33ad-4bd4-9ffc-6771a29108a2.png)
+![Sinus Bradycardia](/images/d52633ac-33ad-4bd4-9ffc-6771a29108a2.png)
 
 Sinus Bradycardia
 
-![Sinus Tachycardia](ECG%20EKG%20Reading/8eb4ddc8-a25c-4dbc-9a93-384a7d8c0e3b.png)
+![Sinus Tachycardia](/images/8eb4ddc8-a25c-4dbc-9a93-384a7d8c0e3b.png)
 
 Sinus Tachycardia
 
@@ -164,19 +164,19 @@ Sinus Tachycardia
 | 3rd Degree AV Block | • No P-wave and QRS wave relationship
 • Normal P-P intervals, unrelated to QRS | Transcutaneous pacing |
 
-![1st Degree Heart Block](ECG%20EKG%20Reading/2f14de1b-62f5-49e7-afc4-942edc8ca953.png)
+![1st Degree Heart Block](/images/2f14de1b-62f5-49e7-afc4-942edc8ca953.png)
 
 1st Degree Heart Block
 
-![2nd Degree AV Block Type I](ECG%20EKG%20Reading/9dfd77e3-5fed-4627-8bc6-c46ab3645009.png)
+![2nd Degree AV Block Type I](/images/9dfd77e3-5fed-4627-8bc6-c46ab3645009.png)
 
 2nd Degree AV Block Type I
 
-![2nd Degree AV Block Type II](ECG%20EKG%20Reading/6b7a5579-daae-4ab4-8279-a6ca310e6f52.png)
+![2nd Degree AV Block Type II](/images/6b7a5579-daae-4ab4-8279-a6ca310e6f52.png)
 
 2nd Degree AV Block Type II
 
-![3rd Degree AV Block](ECG%20EKG%20Reading/4f094faa-3291-4563-8707-40dfa63f0194.png)
+![3rd Degree AV Block](/images/4f094faa-3291-4563-8707-40dfa63f0194.png)
 
 3rd Degree AV Block
 
@@ -191,15 +191,15 @@ Sinus Tachycardia
 | Atrial Flutter | • Saw-toothed flutter appearance
 • Multiple P-waves per QRS complex | Synchronized cardioversion, beta-blockers, Ca++ channel blockers, Digoxin |
 
-![Supraventricular Tachycardia (SVT)](ECG%20EKG%20Reading/886493d1-82f8-4418-85a2-fb9b42b76603.png)
+![Supraventricular Tachycardia (SVT)](/images/886493d1-82f8-4418-85a2-fb9b42b76603.png)
 
 Supraventricular Tachycardia (SVT)
 
-![Atrial Fibrillation (aFib)](ECG%20EKG%20Reading/52c27cb3-998b-4137-b88b-dc4d0337959b.png)
+![Atrial Fibrillation (aFib)](/images/52c27cb3-998b-4137-b88b-dc4d0337959b.png)
 
 Atrial Fibrillation (aFib)
 
-![Atrial Flutter](ECG%20EKG%20Reading/28024ed1-0230-4ed2-99e5-08e4e4d63178.png)
+![Atrial Flutter](/images/28024ed1-0230-4ed2-99e5-08e4e4d63178.png)
 
 Atrial Flutter
 
@@ -214,11 +214,11 @@ Atrial Flutter
 | Pulseless Ventricular Fibrillation (vFib) | • Chaotic, disorganized wave pattern
 • No palpable pulse | Defibrillation, epinephrine, amiodarone, lidocaine HCl |
 
-![Ventricular Tachycardia (vTach)](ECG%20EKG%20Reading/cffdaa17-0d09-47da-ba49-5f5b60211283.png)
+![Ventricular Tachycardia (vTach)](/images/cffdaa17-0d09-47da-ba49-5f5b60211283.png)
 
 Ventricular Tachycardia (vTach)
 
-![Pulseless Ventricular Fibrillation (vFib)](ECG%20EKG%20Reading/152c125e-0aae-4c66-8d06-dab112242c62.png)
+![Pulseless Ventricular Fibrillation (vFib)](/images/152c125e-0aae-4c66-8d06-dab112242c62.png)
 
 Pulseless Ventricular Fibrillation (vFib)
 

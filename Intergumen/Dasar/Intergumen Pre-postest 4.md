@@ -108,18 +108,18 @@ D. Hes1
 E. Klf4
 
 **Kunci Jawaban:**  
-1. B  
-2. B  
-3. B  
-4. A  
-5. B  
-6. B  
-7. B  
-8. B  
-9. A  
-10. A  
-11. C  
-12. A  
-13. B  
-14. B  
-15. A
+1. B — Epidermis manusia mengalami pembaruan (turnover) dan menggantikan dirinya sekitar setiap 2 bulan (sekitar 40–60 hari, bergantung lokasi tubuh dan laju proliferasi/deskuamasi).
+2. B — Sel progenitor utama epidermis terletak di lapisan basal (stratum basale) yang mempertahankan proliferasi dan self-renewal.
+3. B — Transit-amplifying cells adalah sel keturunan sel punca basal yang berproliferasi aktif namun berumur pendek dan hanya menjalani beberapa putaran pembelahan sebelum berdiferensiasi.
+4. A — Sel basal dengan kapasitas self-renewal tinggi mengekspresikan penanda seperti beta-1 integrin, LRIG1, dan CD46.
+5. B — Keratin K5 dan K14 adalah pasangan keratin utama yang mengekspresikan sel basal epidermis.
+6. B — Saat sel basal berdiferensiasi menjadi sel spinosum, sel keluar dari siklus pembelahan (postmitotik) dan beralih mengekspresikan keratin suprabasal K1 dan K10.
+7. B — Selama diferensiasi epidermis ke arah lapisan atas, ekspresi desmoglein-3 (Dsg3) menurun sementara desmoglein-1 (Dsg1) meningkat.
+8. B — Gangguan autoantibodi terhadap Dsg3 pada pemfigus vulgaris menyebabkan akantolisis suprabasal—lepuh terbentuk tepat di atas lapisan basal (antara sel basal dan lapisan spinosum pertama).
+9. A — Granula keratohialin pada stratum granulosum terutama mengandung profilaggrin, loricrin, dan filamen keratin.
+10. A — Profilaggrin dipecah menjadi monomer filaggrin yang kemudian terdegradasi di stratum korneum menjadi asam amino bebas, asam piroglutamat, dan asam urokanat sebagai Natural Moisturizing Factor (NMF) untuk hidrasi dan proteksi UV.
+11. C — Tight junction pada epidermis terbentuk terutama di lapisan granular (stratum granulosum) untuk mengatur permeabilitas paraseluler.
+12. A — Claudin-1 adalah protein inti tight junction epidermis; mutasinya pada manusia menyebabkan sindrom NISCH / iktiosis neonatal dengan gangguan sawar kulit.
+13. B — Enzim transglutaminase (terutama TG1, TG3, TG5) mengkatalisis ikatan silang (crosslinking) isopeptida antarprotein struktural dan lipid untuk membentuk cornified envelope.
+14. B — Sinyal Notch berperan sebagai pemicu komitmen (commitment factor) penting bagi transisi sel basal menuju diferensiasi spinosum.
+15. A — MicroRNA miR-203 diekspresikan di lapisan suprabasal/spinosum dan menekan p63 untuk membatasi kapasitas proliferasi serta mendorong diferensiasi epidermis.

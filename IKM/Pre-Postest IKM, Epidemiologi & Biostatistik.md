@@ -111,18 +111,18 @@ D. Semua nilai (Sensitivitas, Spesifisitas, PPV, NPV) turun bersamaan
 E. Tidak ada parameter yang berubah sama sekali
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. B
-5. B
-6. B
-7. C
-8. B
-9. A
-10. B
-11. B
-12. B
-13. A
-14. B
-15. B
+1. A — Insidensi mengukur kasus BARU dalam periode waktu tertentu pada populasi berisiko, sedangkan prevalensi mengukur seluruh kasus (baru + lama) pada titik atau periode waktu tertentu.
+2. C — Studi kohort memulai dengan mengelompokkan subjek berdasarkan status paparan dan mengikutinya ke depan untuk menilai kejadian penyakit.
+3. B — Studi kasus-kontrol menghitung Odds Ratio (OR) sebagai ukuran asosiasi karena sampel dipilih berdasarkan status penyakit (kasus vs kontrol) sehingga insidensi langsung tidak diketahui.
+4. B — Sensitivitas = TP/(TP+FN), yaitu kemampuan tes mendeteksi individu sakit dengan benar; sensitivitas sangat tinggi berguna untuk menyingkirkan penyakit bila hasil negatif (SnNOut).
+5. B — Spesifisitas = TN/(TN+FP), yaitu kemampuan tes mendeteksi individu sehat dengan benar; spesifisitas sangat tinggi berguna untuk memastikan diagnosis bila hasil positif (SpPIn).
+6. B — Imunisasi pada individu sehat merupakan pencegahan primer tahap Specific Protection (perlindungan khusus terhadap agen penyakit tertentu).
+7. C — Skrining IVA atau Pap smear bertujuan mendeteksi lesi prakanker/penyakit secara dini pada tahap asimtomatik, sehingga termasuk pencegahan sekunder (Early Diagnosis and Prompt Treatment).
+8. B — Median (bersama IQR) adalah ukuran pemusatan paling tepat untuk data skewed atau ber-outlier karena tidak tertarik oleh nilai ekstrem seperti mean.
+9. A — Kesalahan Tipe I (alpha) terjadi saat peneliti menolak H0 yang sebenarnya benar (kesimpulan positif palsu adanya efek/perbedaan).
+10. B — Nilai p < 0,05 pada alpha = 5% (atau 95% CI untuk RR/OR tidak mencakup 1) menunjukkan hasil bermakna secara statistik sehingga H0 ditolak.
+11. B — Membandingkan rerata data numerik berdistribusi normal antara dua kelompok independen menggunakan uji T tidak berpasangan (Independent-samples t-test).
+12. B — Membandingkan dua pengukuran berulang/berpasangan pada subjek yang sama dengan distribusi selisih tidak normal menggunakan uji non-parametrik Wilcoxon Signed-Rank.
+13. A — ARR = 12% - 8% = 4% (0,04); NNT = 1 / ARR = 1 / 0,04 = 25 (perlu mengobati 25 pasien untuk mencegah 1 kejadian stroke).
+14. B — Variabel merokok berhubungan dengan paparan (kopi) sekaligus merupakan faktor risiko langsung outcome (kanker paru) tanpa berada di jalur kausal antara keduanya—ini adalah confounding bias.
+15. B — Sensitivitas dan spesifisitas adalah karakteristik intrinsik tes sehingga tidak berubah oleh prevalensi, sedangkan peningkatan prevalensi meningkatkan PPV dan menurunkan NPV.

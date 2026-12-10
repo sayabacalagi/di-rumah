@@ -8,9 +8,16 @@ quiz: "Pre-Postest Dasar Membaca EKG"
 
 # Tugas ECG/EKG
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membaca kalibrasi kertas EKG (**0,04 dtk / 0,20 dtk**), gelombang **P, QRS, T**, interval **PR (0,12–0,20 dtk)**, durasi **QRS (< 0,12 dtk)**, penempatan sadapan (**V1, V2, V4**), serta menghitung laju jantung dan **aksis** (sadapan I & aVF).
+2. Mengenali irama sinus normal, **Fibrilasi Atrium**, **Blok AV Mobitz I (Wenckebach)**, dan lokasi **STEMI anterior (V1–V4 / LAD)**.
+3. Mengenali perubahan EKG **hiperkalemia berat** (*peaked T*, pelebaran QRS) dan **Torsades de Pointes** (terapi **Magnesium Sulfat 2 g IV**).
+
 ### Paper 1
 
-![image.png](Tugas%20ECG%20EKG/image.png)
+![image.png](/images/image.png)
 
 - ST depresi di V2-V6
 - PR interval: Tidak dapat diinterpretasikan

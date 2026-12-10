@@ -13,6 +13,14 @@ tags:
   - harrisons-20th
   - fisiologi-paru
 ---
+
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan mekanika pernapasan (**FRC**, *elastic recoil*, *dynamic airflow limitation* ekspirasi vs inspirasi, dan *anatomic dead space*).
+2. Menganalisis gangguan pertukaran gas (**PaCO2 > 40 mmHg** hipoventilasi, **shunt** refrakter oksigen vs **V/Q mismatch** responsif oksigen).
+3. Membedakan pola faal paru (**TLC, FRC, RV, FEV1/FVC, Raw, DLCO**) pada **fibrosis paru, obesitas, miastenia gravis, asma akut, dan emfisema berat**.
+
 ## Pendahuluan
 Fungsi utama sistem pernapasan adalah mengoksigenasi darah dan mengeliminasi karbon dioksida ($\text{CO}_2$) melalui difusi gas melintasi membran alveolar–kapiler yang sangat tipis dengan luas permukaan total mencapai **$\sim 70\text{ m}^2$** di dalam rongga toraks bervolume $\sim 7\text{ L}$. Secara mekanis, sistem pernapasan dikonseptualisasikan sebagai tiga komponen independen: **paru** (termasuk saluran napas), **sistem neuromuskular** (gaya otot pernapasan), dan **dinding dada** (*chest wall*, mencakup massa otot pernapasan, abdomen, dan jantung).
 

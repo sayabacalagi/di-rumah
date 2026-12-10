@@ -111,18 +111,18 @@ D. Rifampisin dan Levofloksasin
 E. Isoniazid dan Pirazinamid
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. A
-5. B
-6. C
-7. B
-8. A
-9. D
-10. B
-11. A
-12. D
-13. B
-14. B
-15. C
+1. B — Tuberkulosis disebabkan oleh infeksi bakteri Mycobacterium tuberculosis.
+2. A — M. tuberculosis menular terutama lewat droplet nuklei di udara (airborne) saat penderita TB paru aktif batuk, bersin, atau berbicara.
+3. C — Pewarnaan tahan asam seperti Ziehl-Neelsen (ZN) digunakan untuk mendeteksi Basil Tahan Asam (BTA) pada spesimen dahak.
+4. A — Batuk berdahak selama >= 2 minggu merupakan gejala utama skrining suspek TB paru.
+5. B — Gejala sistemik klasik TB meliputi demam subfebris, keringat malam, dan penurunan berat badan/nafsu makan.
+6. C — Lesi reaktivasi TB paru dewasa tersering berada di apeks paru (segmen apikal dan posterior lobus superior) karena tegangan oksigen (PAO2) relatif tinggi.
+7. B — Granuloma kaseosa (dengan sel epiteloid dan sel datia Langhans) adalah gambaran histopatologis khas respons imun terhadap M. tuberculosis.
+8. A — Regimen fase intensif OAT lini pertama (2RHZE) terdiri dari Rifampisin (R), Isoniazid (H), Pirazinamid (Z), dan Etambutol (E).
+9. D — Rifampisin (R) secara khas menyebabkan urin, keringat, air mata, dan sekret tubuh berwarna kemerahan/jingga.
+10. B — Piridoksin (Vitamin B6) diberikan bersama Isoniazid untuk mencegah neuropati perifer.
+11. A — TB paru sensitif rifampisin (TCM: MTB detected, Rif resistance not detected) diterapi standar dengan regimen 2RHZE / 4RH (total 6 bulan).
+12. D — Etambutol (E) dapat menyebabkan neuritis optik (penurunan tajam penglihatan dan gangguan diskriminasi warna merah-hijau).
+13. B — Pada anak kontak erat TB aktif (terutama < 5 tahun) yang sudah disingkirkan TB aktifnya, Terapi Pencegahan Tuberkulosis (TPT) direkomendasikan sesuai pedoman nasional.
+14. B — Pada DILI akibat OAT (mis. ikterus atau transaminase meningkat >= 5x ULN, atau >= 3x ULN dengan gejala), hentikan sementara OAT hepatotoksik (R, H, Z), pantau fungsi hati, dan lakukan reintroduction bertahap / regimen jembatan sesuai pedoman.
+15. C — MDR-TB (Multidrug-Resistant TB) didefinisikan sebagai resistensi M. tuberculosis terhadap minimal Isoniazid dan Rifampisin sekaligus.

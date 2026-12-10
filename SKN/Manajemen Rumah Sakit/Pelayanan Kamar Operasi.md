@@ -43,7 +43,7 @@ Created: August 24, 2024 6:30 PM
 12. BEDAH OBGIN
 13. ENDOSKOPI/ERCP
 
-![Screenshot 2024-08-24 at 18.39.02.png](Pelayanan%20Kamar%20Operasi/Screenshot_2024-08-24_at_18.39.02.png)
+![Screenshot 2024-08-24 at 18.39.02.png](/images/Screenshot_2024-08-24_at_18.39.02.png)
 
 ---
 
@@ -63,7 +63,7 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
 - Merupakan tempat pendidikan tenaga kesehatan.
 - Merupakan tempat penelitian, pengembangan ilmu kedokteran klinis dan keperawatan dalam rangka meningkatkan derajat kesehatan masyarakat.
 
-![image.png](Pelayanan%20Kamar%20Operasi/image.png)
+![image.png](/images/image.png)
 
 
 
@@ -87,9 +87,9 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
 
 One Day Surgery (**ODS**) adalah pelayanan untuk memfasilitasi pasien yang akan dilakukan tindakan **operasi** tertentu dengan pengawasan kurang lebih 1-2 jam setelah **operasi** di ruang pemulihan tanpa memerlukan rawat inap di rumah sakit.
 
-![Screenshot 2024-08-24 at 18.51.34.png](Pelayanan%20Kamar%20Operasi/Screenshot_2024-08-24_at_18.51.34.png)
+![Screenshot 2024-08-24 at 18.51.34.png](/images/Screenshot_2024-08-24_at_18.51.34.png)
 
-![Screenshot 2024-08-24 at 18.58.19.png](Pelayanan%20Kamar%20Operasi/Screenshot_2024-08-24_at_18.58.19.png)
+![Screenshot 2024-08-24 at 18.58.19.png](/images/Screenshot_2024-08-24_at_18.58.19.png)
 
 ---
 
@@ -103,4 +103,4 @@ One Day Surgery (**ODS**) adalah pelayanan untuk memfasilitasi pasien yang akan 
     - Hampir 50% pasien RS perlu pembedahan
 - Unit yang sangat mahal (syarat ruangan/peralatan)
 
-![Screenshot 2024-08-24 at 18.59.37.png](Pelayanan%20Kamar%20Operasi/Screenshot_2024-08-24_at_18.59.37.png)
+![Screenshot 2024-08-24 at 18.59.37.png](/images/Screenshot_2024-08-24_at_18.59.37.png)

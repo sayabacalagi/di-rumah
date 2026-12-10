@@ -111,18 +111,18 @@ D. *Herpes zoster* — cukup tetes antihistamin
 E. ***Chlamydia trachomatis* (serotipe D–K)** — terapi sistemik **Azitromisin 1 gram oral dosis tunggal** (atau doksisiklin 100 mg 2x/hari selama 7 hari) disertai pengobatan pasangan seksual
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. A
-6. E
-7. C
-8. B
-9. D
-10. A
-11. C
-12. B
-13. D
-14. A
-15. E
+1. A — Konjungtivitis adalah peradangan pada konjungtiva, yaitu membran mukosa tipis jernih yang melapisi sklera anterior (konjungtiva bulbi) dan permukaan dalam kelopak mata (konjungtiva palpebralis/tarsalis).
+2. C — Konjungtivitis tergolong mata merah dengan visus normal karena tidak melibatkan media refraksi utama maupun kornea sentral/segmen posterior pada kasus sederhana.
+3. B — Injeksi konjungtiva berasal dari pembuluh darah konjungtiva superfisial yang merah terang, paling nyata di forniks, memudar ke arah limbus, dan ikut bergeser saat konjungtiva digerakkan.
+4. D — Konjungtivitis bakterial akut khas dengan sekret mukopurulen kekuningan/kehijauan yang menyebabkan bulu mata lengket saat bangun tidur.
+5. A — Adenovirus adalah penyebab tersering konjungtivitis viral akut dengan sekret encer/serosa, sering melibatkan mata kedua beberapa hari kemudian, dan kerap disertai limfadenopati preaurikuler.
+6. E — Rasa gatal bilateral menonjol adalah gejala kunci konjungtivitis alergi akibat pelepasan histamin sel mast konjungtiva, sering disertai mata berair, kemosis, dan papil.
+7. C — Penurunan visus, nyeri mata sedang-berat, fotofobia berat, infiltrat/kekeruhan kornea, atau kelainan bentuk/refleks pupil adalah red flags mata merah yang menandakan kelainan serius (keratitis, uveitis, glaukoma akut) dan memerlukan evaluasi segera/rujukan.
+8. B — Konjungtivitis bakterial akut tanpa komplikasi ditangani dengan antibiotik topikal spektrum luas (tetes/salep seperti kloramfenikol, gentamisin, atau fluorokuinolon) serta higienitas mata.
+9. D — Konjungtivitis viral (Adenovirus) umumnya self-limiting dalam 1–2 minggu sehingga terapi utamanya suportif (kompres dingin, artificial tears) dan pencegahan penularan ketat; hindari steroid topikal rutin.
+10. A — Nyeri mata hebat, fotofobia, visus turun, dan infiltrat kornea pada pengguna lensa kontak sangat mencurigakan keratitis bakterial (sering Pseudomonas) / ulkus kornea—segera lepas lensa kontak dan rujuk segera.
+11. C — Sekret purulen hiperakut pada neonatus usia 3 hari sangat mencurigakan konjungtivitis gonokokal (Neisseria gonorrhoeae) yang berisiko perforasi kornea cepat; wajib terapi antibiotik sistemik (seftriakson), irigasi salin, dan tata laksana pasangan.
+12. B — Nyeri mata mendadak berat, halo, kornea keruh, pupil mid-dilatasi non-reaktif, dan bola mata keras khas untuk Glaukoma Akut Sudut Tertutup—segera turunkan TIO dan rujuk untuk iridotomi perifer laser.
+13. D — Injeksi siliar, miosis, sel & flare di bilik mata depan, serta keratic precipitates pada pasien dengan nyeri punggung kronis (ankylosing spondylitis) khas untuk Uveitis Anterior Akut.
+14. A — Pewarnaan fluoresein yang menunjukkan dendritic ulcer dengan terminal bulbs khas untuk Keratitis HSV; kortikosteroid topikal KONTRAINDIKASI mutlak karena dapat memperluas ulkus hingga perforasi, terapi utamanya antivirus.
+15. E — Konjungtivitis kronis/subakut dengan folikel tarsalis dan riwayat uretritis/keputihan pada dewasa muda khas untuk infeksi Chlamydia trachomatis (D–K); terapi sistemik pilihan adalah Azitromisin 1 g dosis tunggal (atau doksisiklin 7 hari) dan obati pasangan.

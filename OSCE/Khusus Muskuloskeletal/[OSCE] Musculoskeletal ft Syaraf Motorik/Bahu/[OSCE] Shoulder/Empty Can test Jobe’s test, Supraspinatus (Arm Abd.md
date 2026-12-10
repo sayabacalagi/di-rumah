@@ -10,6 +10,6 @@
 
 Tes ini menilai adanya **kelemahan** dan/atau **impingement** pada **supraspinatus**. Kelemahan dapat menunjukkan adanya robekan pada tendon supraspinatus atau nyeri akibat impingement.
 
-![image.png](Empty%20Can%20test%20Jobe%E2%80%99s%20test,%20Supraspinatus%20(Arm%20Abd/image.png)
+![image.png](/images/image.png)
 
 [https://www.youtube.com/watch?v=5BjDQ-jcBek](https://www.youtube.com/watch?v=5BjDQ-jcBek)

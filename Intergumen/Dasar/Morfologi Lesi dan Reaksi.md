@@ -13,7 +13,11 @@ tags:
   - morfologi-lesi
 ---
 ## Pendahuluan
-Seperti prinsip yang dikemukakan oleh Wolff dan Johnson: *"untuk membaca kata, seseorang harus mengenali huruf; untuk membaca kulit, seseorang harus mengenali lesi dasar."* Dalam dermatologi klinis, "huruf" penyusun morfologi adalah **lesi primer (*primary lesion*)** dan **perubahan sekunder/epidermal (*secondary change*)**. Pemeriksaan makroskopis yang cermat memungkinkan klinisi mencapai **korelasi klinis–patologis** mengenai kedalaman dan jenis proses mikroskopis yang terjadi—misalnya papul/plak datar (*flat-topped*) umumnya melibatkan epidermis dan dermis superfisial, sedangkan lesi berbentuk kubah (*dome-shaped*) atau nodul menunjukkan infiltrasi yang lebih dalam ke dermis atau subkutis; adanya skuama (*scale*) atau krusta menandakan keterlibatan epidermis, sedangkan permukaan licin dan intak pada lesi yang teraba mencerminkan proses murni di dermis atau subkutis. Kombinasi lesi primer dan perubahan sekunder menentukan **pola reaksi (*reaction pattern*)**, yang kemudian dipersempit oleh warna, bentuk, konfigurasi, dan distribusi untuk menegakkan diagnosis banding.
+Seperti prinsip yang dikemukakan oleh Wolff dan Johnson: *"untuk membaca kata, seseorang harus mengenali huruf; untuk membaca kulit, seseorang harus mengenali lesi dasar."* Dalam dermatologi klinis, "huruf" penyusun morfologi adalah **lesi primer (*primary lesion*)** dan **perubahan sekunder/epidermal (*secondary change*)**.
+
+Pemeriksaan makroskopis yang cermat memungkinkan klinisi mencapai **korelasi klinis–patologis** mengenai kedalaman dan jenis proses mikroskopis yang terjadi—misalnya papul/plak datar (*flat-topped*) umumnya melibatkan epidermis dan dermis superfisial, sedangkan lesi berbentuk kubah (*dome-shaped*) atau nodul menunjukkan infiltrasi yang lebih dalam ke dermis atau subkutis; adanya skuama (*scale*) atau krusta menandakan keterlibatan epidermis, sedangkan permukaan licin dan intak pada lesi yang teraba mencerminkan proses murni di dermis atau subkutis.
+
+Kombinasi lesi primer dan perubahan sekunder menentukan **pola reaksi (*reaction pattern*)**, yang kemudian dipersempit oleh warna, bentuk, konfigurasi, dan distribusi untuk menegakkan diagnosis banding.
 
 ---
 

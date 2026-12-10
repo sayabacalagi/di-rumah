@@ -9,6 +9,6 @@ This clinical test assesses the function of the subscapularis muscle.
 Interpretation
 If the patient is unable to move their hand off their back this may indicate pathology of the subscapularis muscle (e.g. tendonitis/tear) or a subscapular nerve lesion.
 
-![image.png](Gerber%E2%80%99s%20Lift-off%20test,%20Subscapular/image.png)
+![image.png](/images/image.png)
 
 [https://www.youtube.com/watch?v=1HmvV7rjyww](https://www.youtube.com/watch?v=1HmvV7rjyww)

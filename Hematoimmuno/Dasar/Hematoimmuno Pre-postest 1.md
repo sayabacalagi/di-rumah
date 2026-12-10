@@ -18,7 +18,7 @@ E. Eritrosit
 
 3. [Mudah] Dendritik sel plasmacytoid (*plasmacytoid DC*) terutama berperan sebagai…
 A. APC yang sangat efisien  
-B. Produsen interferon tipe I yang poten, terutama IFN-αα  
+B. Produsen interferon tipe I yang poten, terutama IFN-ααα  
 C. Sel fagosit utama bakteri  
 D. Sel pembunuh alami  
 E. Produsen antibodi
@@ -108,18 +108,18 @@ D. CD4 merupakan penanda sel NK
 E. CD4 menghambat aktivasi sel T
 
 **Kunci Jawaban:**  
-1. B  
-2. C  
-3. B  
-4. A  
-5. B  
-6. B  
-7. A  
-8. C  
-9. C  
-10. A  
-11. B  
-12. C  
-13. B  
-14. B  
-15. B
+1. B — Sistem imun adaptif memiliki spesifisitas tinggi terhadap antigen tertentu dan membentuk memori imunologis (limfosit B dan T), berbeda dari respons bawaan yang cepat dan non-spesifik.
+2. C — Sel dendritik konvensional adalah Antigen-Presenting Cell (APC) profesional paling poten dalam mengaktivasi sel T naif melalui ekspresi tinggi MHC dan molekul ko-stimulatori.
+3. B — Sel dendritik plasmacytoid (pDC) merupakan penghasil utama interferon tipe I (terutama IFN-αalpha) dalam respons antivirus bawaan.
+4. A — Sebagian besar Toll-Like Receptors (TLR) menggunakan jalur adaptasi MyD88, kecuali TLR3 yang bekerja melalui jalur TRIF (dan TLR4 dapat memakai keduanya).
+5. B — Sel NK melakukan sitotoksisitas secara MHC-unrestricted (mengenali sel dengan MHC kelas I rendah/stres) serta memediasi ADCC melalui reseptor Fc (CD16/FcgammaRIII).
+6. B — Reseptor KIR (Killer-cell Immunoglobulin-like Receptor) dengan ekor sitoplasma panjang yang mengandung motif ITIM (Immunoreceptor Tyrosine-based Inhibitory Motif) berfungsi menghambat aktivasi sel NK.
+7. A — Jalur klasik komplemen dipicu terutama oleh kompleks imun antigen-antibodi (IgG1/IgG3/IgM) yang berikatan dengan C1q.
+8. C — Jalur lektin (MBL / Mannan-Binding Lectin) diaktivasi ketika MBL berikatan dengan residu manosa/glukan pada permukaan mikroba.
+9. C — Membrane Attack Complex (MAC) dibentuk oleh perakitan C5b, C6, C7, C8, dan polimerisasi C9 yang membentuk pori membran dan melisiskan sel target.
+10. A — Mutasi pada gen IL2RG yang menyandi rantai gamma common (gammac) reseptor sitokin (IL-2, IL-4, IL-7, IL-9, IL-15, IL-21) menyebabkan X-linked Severe Combined Immunodeficiency (X-SCID).
+11. B — Sel T helper 2 (Th2) mensekresi IL-4, IL-5, dan IL-13 untuk mendukung produksi IgE/respons humoral serta aktivasi dan perekrutan eosinofil.
+12. C — Sel T helper 17 (Th17) memproduksi sitokin IL-17 dan IL-22 yang berperan pada pertahanan mukosa terhadap bakteri/jamur ekstraseluler serta patogenesis inflamasi/autoimunitas.
+13. B — CD28 pada sel T berfungsi sebagai sinyal ko-stimulatori kedua yang berikatan dengan CD80 (B7.1) dan CD86 (B7.2) pada APC untuk aktivasi penuh dan produksi IL-2.
+14. B — Pada seleksi positif di korteks timus, timosit dengan TCR yang berikatan dengan kompleks self-MHC dengan afinitas rendah-sedang bertahan hidup (afinitas terlalu tinggi memicu seleksi negatif/apoptosis).
+15. B — Glikoprotein CD4 berikatan dengan molekul MHC kelas II pada APC dan juga berfungsi sebagai reseptor utama yang dikenali glikoprotein selubung HIV.

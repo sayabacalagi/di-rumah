@@ -10,7 +10,7 @@ Glaukoma adalah penyakit neuropati optik progresif yang ditandai dengan:
 
 ## Aliran Aqueous Humor
 
-![Screenshot 2025-06-24 at 11.48.37.png](Glaukoma/Screenshot_2025-06-24_at_11.48.37.png)
+![Screenshot 2025-06-24 at 11.48.37.png](/images/Screenshot_2025-06-24_at_11.48.37.png)
 
 | Komponen | Deskripsi | Dipengaruhi oleh |
 | --- | --- | --- |

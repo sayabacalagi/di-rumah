@@ -80,7 +80,7 @@ Pemeriksaan BBL sangat penting untuk mendeteksi kelainan sedini mungkin. Risiko 
 
 Catat hasil pemeriksaan di formulir bayi baru lahir dan buku KIA. Jika ada kelainan, gunakan formulir MTBS untuk pemeriksaan lebih lanjut.
 
-![Screenshot 2024-09-12 at 08.58.38.png](%5BNN%20PE%5D%20Pemeriksaan%20Fisik%20Neonatal/Screenshot_2024-09-12_at_08.58.38.png)
+![Screenshot 2024-09-12 at 08.58.38.png](/images/Screenshot_2024-09-12_at_08.58.38.png)
 
 ---
 

@@ -1,44 +1,44 @@
 ---
 title: "Sirosis Hati"
 authors:
-  - "Tim di-rumah"
+- "Tim di-rumah"
 topic_last_updated: "2026-12-08"
 quiz: "Pre-Postest Sirosis Hati"
 ---
 
-# Cirrhosis
+# Sirosis Hati (*Cirrhosis*)
 
-**Cirrhosis is scarring (fibrosis) of the liver caused by long-term liver damage. The scar tissue prevents the liver from working properly.**
+**Sirosis hati adalah jaringan parut (fibrosis) pada hati akibat kerusakan hati jangka panjang. Jaringan parut tersebut menghambat hati untuk berfungsi secara normal.**
 
-Cirrhosis is sometimes called end-stage liver disease because it happens after other stages of damage from conditions that affect the liver, such as hepatitis.
+Sirosis terkadang disebut sebagai penyakit hati stadium akhir (*end-stage liver disease*) karena berkembang setelah kerusakan hati berlangsung pada kondisi seperti hepatitis kronis atau penyakit hati lainnya.
 
-Your liver may keep working even when you have cirrhosis. However, cirrhosis can eventually lead to liver failure, and you can get serious complications, which can be life-threatening.
+Hati mungkin masih dapat menjalankan sebagian fungsinya pada tahap awal sirosis. Namun, sirosis pada akhirnya dapat berkembang menjadi gagal hati (*liver failure*) dan menimbulkan komplikasi serius yang mengancam nyawa.
 
-Treatment may be able to stop cirrhosis from getting worse.
+Penanganan yang tepat dapat membantu menghambat progresivitas sirosis agar tidak semakin memburuk.
 
-## Symptoms of cirrhosis
+## Gejala Sirosis Hati
 
-You may not have any symptoms during the early stages of cirrhosis.
+Pada stadium awal sirosis, gejala sering kali belum muncul.
 
-As your liver becomes more damaged, you may:
+Seiring kerusakan hati bertambah berat, dapat muncul keluhan berikut:
 
-- Feel very tired and weak
-- Feel sick (nausea)
-- Lose your appetite
-- Lose weight and muscle mass
-- Get red patches on your palms and small, spider-like blood vessels on your skin (spider angiomas) above waist level
+- Rasa sangat lelah dan lemah (*fatigue*)
+- Mual
+- Penurunan nafsu makan
+- Penurunan berat badan dan massa otot
+- Kemerahan pada telapak tangan (*palmar erythema*) serta pembuluh darah kecil menyerupai laba-laba pada kulit (*spider angiomas*) di atas batas pinggang
 
-If cirrhosis gets worse, some of the symptoms and complications include:
+Bila sirosis semakin memburuk, gejala dan komplikasi yang dapat terjadi antara lain:
 
-- Yellowing of the skin and whites of the eyes (jaundice)
-- Vomiting blood
-- Itchy skin
-- Dark pee and tarry-looking poo
-- Bleeding or bruising easily
-- Swollen legs (oedema) or tummy (ascites) from a build-up of fluid
-- Loss of sex drive (libido)
+- Kulit dan sklera mata tampak kuning (*jaundice*)
+- Muntah darah (*hematemesis*)
+- Kulit terasa gatal (*pruritus*)
+- Urin berwarna gelap dan tinja berwarna hitam pekat seperti aspal (*melena*)
+- Mudah berdarah atau mudah memar
+- Pembengkakan pada tungkai (*edema*) atau perut (*asites*) akibat penumpukan cairan
+- Penurunan gairah seksual (*libido*)
 
-See a GP if you think you may have cirrhosis.
+Segera periksakan diri ke dokter bila dicurigai mengalami tanda atau gejala sirosis hati.
 
 ---
 

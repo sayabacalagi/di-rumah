@@ -1,21 +1,21 @@
-# Papilledema
+# Papiledema
 
-Papilledema is the swelling of the optic nerve head due to increased intracranial pressure (ICP). It can be associated with various medical conditions, some of which are serious. Here are the primary conditions that can lead to papilledema:
+Papiledema adalah pembengkakan diskus optikus (papil saraf optik) akibat peningkatan tekanan intrakranial (TIK). Temuan klinis ini dapat berkaitan dengan berbagai kondisi medis yang sebagian di antaranya bersifat serius dan mengancam nyawa.
 
-## **Conditions Associated with Papilledema**
+## Kondisi yang Berhubungan dengan Papiledema
 
-1. **Idiopathic Intracranial Hypertension (IIH)**: The most common cause, characterized by elevated cerebrospinal fluid (CSF) pressure without an identifiable mass.
-2. **Brain Tumors**: Mass lesions such as tumors can increase ICP by occupying space in the cranial cavity.
-3. **Cerebral Hemorrhage**: Bleeding within the brain can lead to increased pressure and subsequently cause papilledema.
-4. **Meningitis**: Inflammation of the protective membranes covering the brain can lead to increased ICP, although papilledema is less common in cases of meningitis.
-5. **Hydrocephalus**: An accumulation of CSF in the brain ventricles can raise ICP and cause papilledema.
-6. **Head Trauma**: Injuries that result in bleeding or swelling in the brain can lead to increased intracranial pressure.
-7. **Cerebral Venous Sinus Thrombosis**: A clot in the venous sinuses can obstruct normal drainage of blood from the brain, causing increased pressure.
-8. **Severe Hypertension**: Extremely high blood pressure can lead to a hypertensive crisis, resulting in increased ICP.
-9. **Spinal Cord Lesions**: Conditions affecting the spinal cord can also influence CSF dynamics and contribute to papilledema.
-10. **Obstructive Conditions**: Any obstruction in CSF flow, such as a colloid cyst, can lead to increased intracranial pressure and papilledema.
-11. **Certain Medications**: Some drugs, like corticosteroids and lithium, may also contribute to elevated ICP and resultant papilledema.
+1. **Hipertensi Intrakranial Idiopatik (*Idiopathic Intracranial Hypertension* / IIH):** Penyebab tersering, ditandai oleh peningkatan tekanan cairan serebrospinal (CSS) tanpa adanya lesi massa yang teridentifikasi.
+2. **Tumor Otak:** Lesi massa seperti neoplasma intrakranial meningkatkan TIK karena menempati ruang di dalam rongga tengkorak.
+3. **Perdarahan Serebral:** Perdarahan di dalam parenkim atau ruang intrakranial meningkatkan volume dan tekanan intrakranial sehingga memicu papiledema.
+4. **Meningitis:** Peradangan pada selaput pelindung otak (meningen) dapat meningkatkan TIK, meskipun papiledema relatif lebih jarang muncul pada kasus meningitis.
+5. **Hidrosefalus:** Akumulasi CSS di dalam ventrikel otak meningkatkan TIK dan menyebabkan pembengkakan diskus optikus.
+6. **Trauma Kepala:** Cedera kepala yang disertai perdarahan intrakranial atau edema serebri dapat meningkatkan TIK.
+7. **Trombosis Sinus Venosus Serebral:** Bekuan darah pada sinus venosus menghambat aliran balik vena dari otak sehingga menaikkan tekanan intrakranial.
+8. **Hipertensi Berat:** Tekanan darah yang sangat tinggi dapat memicu krisis hipertensi dan ensefalopati hipertensif yang berujung pada peningkatan TIK.
+9. **Lesi Medula Spinalis:** Kelainan yang mengenai medula spinalis dapat memengaruhi dinamika aliran CSS dan berkontribusi terhadap terjadinya papiledema.
+10. **Kondisi Obstruktif:** Sumbatan aliran CSS, misalnya akibat kista koloid, dapat menyebabkan peningkatan TIK dan papiledema.
+11. **Obat-obatan Tertentu:** Beberapa obat, seperti kortikosteroid dan litium, dapat berkontribusi terhadap peningkatan TIK yang berujung pada papiledema.
 
-## **Summary**
+## Ringkasan
 
-Papilledema is a significant clinical finding that indicates increased intracranial pressure due to various underlying conditions, including IIH, brain tumors, hemorrhages, and infections like meningitis. Identifying the cause is crucial for appropriate management and treatment
+Papiledema merupakan tanda klinis penting yang menandakan peningkatan tekanan intrakranial akibat berbagai penyebab mendasar, mulai dari IIH, tumor otak, perdarahan serebral, hingga infeksi seperti meningitis. Identifikasi etiologi secara cepat sangat penting untuk menentukan tatalaksana yang tepat.

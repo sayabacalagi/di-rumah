@@ -1,42 +1,22 @@
-# Mycosis fungoides (MF)
+# *Mycosis Fungoides* (MF)
 
-**Mycosis fungoides (MF)** is the most common type of Cutaneous T-Cell Lymphomas (CTCL), accounting for approximately 50-70% of all CTCL cases. It primarily affects the skin but can spread to lymph nodes, blood, and visceral organs in advanced stages.
+***Mycosis fungoides* (MF)** adalah subtipe tersering dari ***cutaneous T-cell lymphoma* (CTCL)**, mencakup sekitar **50%–70%** dari seluruh kasus CTCL. Penyakit ini terutama mengenai kulit, namun pada stadium lanjut dapat menyebar ke kelenjar getah bening, darah, atau organ viseral.
 
-## Origin and Characteristics
+## Asal Sel dan Imunofenotip
 
-MF originates from mature, skin-homing CD4+ memory T cells with the following immunophenotype:
+MF berasal dari sel T memori **CD4+** matur yang memiliki tropisme kulit (*skin-homing*) dengan profil imunofenotip khas:
 
-| Markers | Expression |
+| Penanda (*Marker*) | Ekspresi |
 | --- | --- |
-| CD3, CD4, CD45RO | Positive |
-| CD8 | Typically Negative |
-| CLA (cutaneous lymphocyte antigen) | Positive |
-| CCR4 (CC chemokine receptor 4) | Positive |
+| **CD3, CD4, CD45RO** | Positif |
+| **CD8** | Umumnya negatif |
+| **CLA (*cutaneous lymphocyte antigen*)** | Positif |
+| **CCR4 (*CC chemokine receptor 4*)** | Positif |
 
-## Pathogenesis and Risk Factors
+## Patogenesis dan Faktor Risiko
 
-### 1. Genetic Alterations
+1. **Perubahan Genetik & Epigenetik:** Kelainan kromosom (seperti penambahan pada kromosom 7 dan 17 atau kehilangan pada kromosom 10), mutasi gen terkait jalur sinyal/onkogenesis (seperti `STAT3`, `STAT5B`, `TNFR2`, atau fusi kinase terkait CTCL), serta perubahan epigenetik (metilasi DNA dan modifikasi histon abnormal).
+2. **Disregulasi Imun:** Profil sitokin dominan **Th2** (peningkatan `IL-4`, `IL-5`, `IL-13`), penurunan respons imunitas seluler/Th1, serta penurunan aktivitas sel *natural killer* (NK).
+3. **Mikroorganisme & Lingkungan:** Stimulasi antigen kronis, perubahan mikrobioma kulit (termasuk potensi peran kolonisasi *Staphylococcus aureus*), paparan kerja/lingkungan (hidrokarbon aromatik/terhalogenasi, pestisida, industri tekstil), serta potensi kaitan dengan paparan radiasi ultraviolet (UV).
 
-- Chromosomal abnormalities: Gains in chromosomes 7 and 17, losses in chromosome 10
-- Gene mutations: STAT3, STAT5B, TNFR2, CTCL-associated fusion kinases
-- Epigenetic changes: Aberrant DNA methylation and histone modifications
-
-### 2. Immune Dysregulation
-
-- Th2-dominant cytokine profile (increased IL-4, IL-5, IL-13)
-- Impaired cell-mediated immunity and decreased Th1 responses
-- Reduced natural killer (NK) cell activity
-
-### 3. Microenvironmental Factors
-
-- Chronic antigen stimulation (possibly from infectious agents or environmental allergens)
-- Altered skin microbiome (potential role of Staphylococcus aureus)
-
-### 4. Environmental and Occupational Exposures
-
-- Increased risk associated with aromatic and halogenated hydrocarbons, pesticides, and textile industry
-- Potential link to ultraviolet (UV) radiation exposure
-
-Note: While previously suggested, a direct causal link between human T-lymphotropic virus type 1 (HTLV-1) and MF has not been consistently demonstrated in most populations.
-
-Understanding these complex interactions between genetic predisposition, immune dysfunction, and environmental factors is crucial for developing targeted therapies and improving outcomes in MF patients.
+**Catatan:** Hubungan kausal langsung antara HTLV-1 dan MF tidak terbukti konsisten pada sebagian besar populasi.

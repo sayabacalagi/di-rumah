@@ -8,6 +8,13 @@ quiz: "Pre-Postest Pneumonia Komunitas (CAP)"
 
 # Pneumonia Komunitas (CAP)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan definisi **CAP**, patogen tersering (**S. pneumoniae**), patogen atipikal (**Mycoplasma, Legionella**), pola aspirasi supinasi, serta temuan fisik & foto toraks konsolidasi.
+2. Menggunakan skor **CURB-65** untuk stratifikasi derajat keparahan dan penentuan lokasi perawatan (rawat jalan vs rawat inap/ICU).
+3. Memilih terapi antibiotik empiris sesuai stratifikasi, indikasi cakupan **MRSA/Pseudomonas**, serta pencegahan melalui vaksinasi **Pneumokokus & Influenza**.
+
 ### Etiologi CAP (Pneumonia Komunitas)
 
 CAP dapat disebabkan oleh beragam mikroorganisme, meliputi:

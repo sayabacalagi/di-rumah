@@ -40,7 +40,7 @@ Catatan:
 | Hiperpireksia | Peningkatan suhu yang ekstrem | Di atas 41,1°C (106°F) |
 | Hipotermia | Suhu abnormal rendah | Di bawah 35°C (95°F) secara rektal |
 
-![Screenshot 2025-02-16 at 01.56.43.png](Suhu%20Inti%20Tubuh/Screenshot_2025-02-16_at_01.56.43.png)
+![Screenshot 2025-02-16 at 01.56.43.png](/images/Screenshot_2025-02-16_at_01.56.43.png)
 
 ### Perbandingan Pengukuran Suhu
 

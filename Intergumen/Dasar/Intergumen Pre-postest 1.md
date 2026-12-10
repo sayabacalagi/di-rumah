@@ -108,18 +108,18 @@ D. Urtikaria dan dermatitis atopik
 E. Tinea korporis dan tinea versikolor  
 
 **Kunci Jawaban:**  
-1. A  
-2. D  
-3. B  
-4. A  
-5. B  
-6. C  
-7. C  
-8. B  
-9. B  
-10. A  
-11. B  
-12. A  
-13. B  
-14. C  
-15. B
+1. A — Tujuan utama anamnesis pada keluhan kulit baru adalah membantu menentukan diagnosis dengan menggali riwayat perjalanan lesi, gejala, paparan, obat, dan riwayat keluarga/sistemik.
+2. D — Pemeriksaan kulit menyeluruh perlu memeriksa area yang sering terlewat seperti kulit kepala, kelopak mata, telinga, genital, bokong, perineum, dan sela jari.
+3. B — Pemeriksaan kulit ideal menggunakan pencahayaan terang (sebaiknya cahaya alami/mendekati siang hari) dengan pakaian dilepas dan memakai gown medis.
+4. A — Lampu Wood yang direkomendasikan untuk membantu evaluasi kelainan pigmentasi memiliki panjang gelombang ultraviolet sekitar 365 nm.
+5. B — Morfologi lesi primer menguraikan ukuran, topografi (datar, meninggi, cekung), dan isi lesi (padat, cairan serosa/darah, atau pus).
+6. C — Makula adalah lesi datar, tidak teraba (non-palpable), hanya berupa perubahan warna kulit dengan diameter kurang dari 1 cm.
+7. C — Plak adalah peninggian permukaan kulit (elevasi plateau) yang padat/solid dengan diameter >= 1 cm.
+8. B — Vesikel adalah lesi berisi cairan berdiameter < 1 cm, sedangkan bula adalah lesi berisi cairan berdiameter >= 1 cm.
+9. B — Pustula adalah lesi meninggi berbatas tegas (sirkumskrip) yang berisi eksudat purulen (pus) yang tampak secara visual.
+10. A — Skala (skuama) adalah penumpukan/pelepasan stratum korneum epidermis, sedangkan krusta adalah cairan tubuh, darah, nanah, atau eksudat yang mengering di permukaan kulit.
+11. B — Likenifikasi adalah penebalan epidermis dan penegasan garis kulit (skin markings) akibat garukan atau gesekan kronis berulang.
+12. A — Melanin yang berada di dermis dapat tampak kebiruan atau keabu-abuan akibat efek Tyndall (penghamburan cahaya gelombang lebih pendek oleh partikel di dermis).
+13. B — Lesi targetoid klasik memiliki bagian tengah yang lebih gelap (sering berupa vesikel, krusta, atau nekrosis/purpura) dikelilingi zona pucat/edema dan tepi eritematosa.
+14. C — Distribusi dermatomal/zosteriform adalah susunan lesi unilateral yang mengikuti satu dermatom saraf aferen spinal (klasik pada herpes zoster).
+15. B — Tanda Nikolsky positif (terlepasnya epidermis saat gesekan ringan pada kulit tampak normal/perilesional) menonjol pada pemfigus vulgaris dan nekrolisis epidermal toksik (SJS/TEN).

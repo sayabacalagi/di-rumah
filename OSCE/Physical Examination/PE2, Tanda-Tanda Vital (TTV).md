@@ -8,6 +8,13 @@ quiz: "Pre-Postest Tanda-Tanda Vital (TTV)"
 
 # PE2, Tanda-Tanda Vital (TTV)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Mengukur dan menginterpretasikan empat **Tanda-Tanda Vital** utama (**TD, nadi, napas, suhu**) serta **SpO2** (95–100%) dan **MAP**.
+2. Menghindari kesalahan pengukuran (ukuran manset, penghitungan RR tersamar, *auscultatory gap*, serta keterbatasan *pulse oximeter* pada keracunan **CO**).
+3. Mengenali pola klinis penting seperti **hipotensi ortostatik** dan ***pulsus paradoxus***.
+
 Persiapkan pasien dan lingkungan
 
 - Posisi: **Duduk** atau berbaring, tergantung pada kondisi pasien dan tanda vital spesifik yang akan diukur

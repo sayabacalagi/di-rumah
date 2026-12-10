@@ -9,7 +9,7 @@
 
 ## Etiologi dan Karakteristik
 
-![Screenshot 2025-06-24 at 11.14.00.png](Keratitis%20Fungal%20&%20Protozoa/Screenshot_2025-06-24_at_11.14.00.png)
+![Screenshot 2025-06-24 at 11.14.00.png](/images/Screenshot_2025-06-24_at_11.14.00.png)
 
 | Tipe | Penyebab | Karakteristik Lesi |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Acanthamoeba
 
 ## Karakteristik Lesi
 
-![Screenshot 2025-06-24 at 11.15.28.png](Keratitis%20Fungal%20&%20Protozoa/f2aa01da-8b9a-44e3-99ef-2f409f1bd57b.png)
+![Screenshot 2025-06-24 at 11.15.28.png](/images/f2aa01da-8b9a-44e3-99ef-2f409f1bd57b.png)
 
 - Bentuk radial
 - Ring-shaped lesion sentral/parasentral

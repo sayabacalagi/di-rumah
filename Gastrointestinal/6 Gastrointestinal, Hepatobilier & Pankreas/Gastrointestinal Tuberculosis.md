@@ -1,56 +1,42 @@
-# Gastrointestinal Tuberculosis
+# Tuberkulosis Gastrointestinal (*Gastrointestinal Tuberculosis*)
 
-Gastrointestinal tuberculosis (GI TB) is a form of [**Tuberculosis (TB, TBC)**](../4%20Respirasi/Tuberculosis%20(TB,%20TBC) that affects the gastrointestinal tract. It accounts for 1% to 3% of all TB cases worldwide. The disease can occur in the context of  or as a primary infection without pulmonary involvement. Diagnosis is often challenging due to its non-specific presentation, but it generally responds well to standard antituberculous drugs. Surgery may be required in cases with complications like strictures or obstructions that do not respond to medical therapy. High clinical suspicion and early initiation of treatment are crucial for reducing morbidity and mortality.
+**Tuberkulosis gastrointestinal (TB GI)** adalah bentuk [**Tuberkulosis (TB, TBC)**](../4%20Respirasi/Tuberculosis%20(TB,%20TBC).md) yang mengenai saluran pencernaan, menyumbang sekitar **1%–3%** dari seluruh kasus TB di dunia. Penyakit ini dapat muncul bersamaan dengan TB paru maupun sebagai infeksi primer tanpa keterlibatan paru. Diagnosis sering menantang karena gejalanya tidak spesifik, namun umumnya memberikan respons baik terhadap obat antituberkulosis (OAT) standar; tindakan bedah diperlukan bila terjadi komplikasi seperti striktur atau obstruksi yang tidak membaik dengan terapi medikamentosa.
 
-## Points for Classification and Explanation
+## Etiologi dan Jalur Penularan
 
-### **Etiology**
+1. **Tertelan Sputum (*Sputum Ingestion*):** Menelan sputum yang mengandung kuman TB pada pasien dengan TB aktif.
+2. **Penyebaran Hematogen:** Penyebaran melalui aliran darah dari fokus infeksi di tempat lain.
+3. **Penyebaran Limfatik:** Penyebaran melalui kelenjar getah bening yang terinfeksi.
+4. **Ekstensi Langsung:** Perluasan langsung dari fokus infeksi organ yang berdekatan.
+5. **Konsumsi Susu Terinfeksi:** Mengonsumsi produk susu yang tercemar *Mycobacterium bovis*.
 
-1. **Sputum Ingestion**: Ingestion of sputum from a patient with .
-2. **Hematogenous Spread**: Spread through the bloodstream from a distant focus.
-3. **Lymphatic Spread**: Spread through infected lymph nodes.
-4. **Direct Extension**: Direct spread from a contiguous infected site.
-5. **Ingestion of Infected Milk**: Consumption of milk products infected with *Mycobacterium bovis*.
+## Epidemiologi
 
-### **Epidemiology**
+- **Insidensi:** Menyumbang **1%–3%** dari seluruh kasus TB dan **11%–16%** dari kasus TB ekstraparu.
+- **TB Paru Bersamaan:** Sekitar **6%–38%** pasien TB intraabdomen juga memiliki keterlibatan TB paru.
+- **Demografi:** Beberapa studi melaporkan predominansi wanita sedangkan lainnya menunjukkan proporsi setara; distribusi usia bervariasi antara usia dewasa muda dan dewasa menengah.
+- **Faktor Sosial-Ekonomi & Imun:** Lebih sering terjadi pada kelompok dengan status sosial-ekonomi rendah serta penderita HIV/AIDS.
+- **Variasi Geografis:** Insidensi lebih tinggi di negara berkembang, namun juga dijumpai di negara maju pada imigran dan pasien yang mendapat terapi anti-TNF-alfa.
 
-- **Incidence**: GI TB accounts for 1% to 3% of all TB cases and 11% to 16% of extra-pulmonary TB cases.
-- **Concomitant Pulmonary TB**: 6% to 38% of patients with intra-abdominal TB may also have pulmonary TB.
-- **Demographics**: Some studies show a female preponderance, while others show equal sex distribution. The age distribution is unclear, with some studies indicating higher incidence in middle-aged patients and others in younger patients.
-- **Socioeconomic Factors**: More common in populations with lower socioeconomic status and those with HIV/AIDS.
-- **Geographic Variations**: Higher incidence in developing countries, but also seen in developed countries among immigrants and patients treated with anti-TNF-alpha agents.
+## Patofisiologi dan Histopatologi
 
-### **Pathophysiology**
+- **TB Esofagus:** Jarang terjadi, umumnya mengenai sepertiga tengah esofagus.
+- **TB Gaster dan Gastroduodenal:** Relatif jarang karena faktor protektif lambung, namun dapat terjadi.
+- **TB Usus Halus dan Usus Besar (Ileosekal tersering):** Dapat bermanifestasi sebagai bentuk ulseratif, hipertrofik, ulsero-hipertrofik, atau striktur fibrotik.
+- **TB Rektum dan Anal:** Dapat muncul sebagai fistula multipel, lesi sulit sembuh, atau massa.
+- **TB Organ Padat:** Melibatkan kandung empedu dan hati, umumnya pada pasien imunokompromais.
+- **TB Peritoneal:** Dapat menyertai TB abdomen dalam bentuk asitik, *loculated*, plastik, purulen, atau nodular.
+- **Histopatologi:** Trombosis vaskular dapat memicu iskemia dan kerusakan jaringan, terutama pada tipe ulseratif yang berisiko perforasi.
 
-- **Esophageal TB**: Rare, usually involves the middle third of the esophagus.
-- **Gastric and Gastroduodenal TB**: Previously thought to be rare due to protective factors, but cases have been reported.
-- **Small and Large Intestine TB**: Can present in ulcerative, hypertrophic, ulcero-hypertrophic, and fibrous stricturing forms.
-- **Rectal and Anal TB**: May present with multiple fistulae, non-healing lesions, or masses.
-- **Solid Organ TB**: Involves organs like the gall bladder and liver, usually in immunocompromised patients.
-- **Peritoneal TB**: Occurs with other forms of abdominal TB, presenting in ascitic, loculated, plastic, purulent, or nodular forms.
+## Manifestasi Klinis, Diagnosis, dan Tatalaksana
 
-### **Histopathology**
+- **Gejala Utama:** Nyeri abdomen, anoreksia, demam, perubahan pola BAB, mual, muntah, dan melena.
+- **Tanda Fisik:** Penurunan berat badan, pucat/anemia, perdarahan rektum, distensi abdomen, hepatomegali, splenomegali, limfadenopati, dan massa abdomen.
+- **Pemeriksaan Penunjang:**
+  - *Laboratorium umum:* Penurunan hemoglobin dan albumin serum, serta peningkatan CRP.
+  - *Uji spesifik Mikobakterium:* Biakan basil tahan asam (BTA), *QuantiFERON* / *interferon-gamma release assay* (IGRA), kadar ADA (*adenosine deaminase*), dan pemeriksaan PCR/TCM.
+  - *Pencitraan & endoskopi:* CT scan, USG, dan kolonoskopi (dengan biopsi).
+  - *Terapi empiris:* Uji terapi OAT empiris dapat dipertimbangkan pada kasus dengan kecurigaan klinis tinggi.
+- **Tatalaksana & Komplikasi:** Regimen standar 4 obat (isoniazid, rifampisin, pirazinamid, etambutol) selama **6 bulan**. Respons klinis umumnya tampak dalam 2 minggu dan diikuti penyembuhan mukosa, meskipun striktur atau lesi hipertrofik dapat menetap—bahkan obstruksi terkadang tampak memburuk sementara selama proses penyembuhan dan pembentukan jaringan parut.
 
-- **Vascular Thrombosis**: Ischemia caused by vascular thrombosis may lead to tissue breakdown, especially in ulcerative types with perforation.
-
-### **Clinical Presentation**
-
-- **Common Symptoms**: Abdominal pain, anorexia, fever, changes in bowel habits, nausea, vomiting, and melena.
-- **Physical Signs**: Weight loss, pallor, anemia, rectal bleeding, abdominal distension, hepatomegaly, splenomegaly, lymphadenopathy, and abdominal mass.
-
-### **Diagnosis**
-
-- **General Laboratory Tests**: Lower hemoglobin, lower serum albumin, high CRP levels.
-- **Mycobacterium-specific Tests**: Acid-fast bacilli cultures, Quantiferon testing, interferon-gamma release assay, ADA levels, PCR testing.
-- **Imaging**: CT scan, ultrasound, colonoscopy.
-- **Therapeutic Trials**: Empirical antituberculosis therapy in high suspicion cases.
-
-### **Treatment and Management**
-
-- **Medical Therapy**: Standard four-drug regimen (isoniazid, rifampicin, pyrazinamide, ethambutol) for six months.
-- **Response to Therapy**: Rapid response, usually within two weeks. Healing is seen by mucosal healing, but strictures and hypertrophic lesions may persist.
-- **Complications**: Obstruction may worsen during therapy due to healing and scar formation.
-
-### **Conclusion**
-
-Gastrointestinal tuberculosis is a complex disease requiring a high index of suspicion for diagnosis and an interprofessional approach for effective management. Early diagnosis and treatment are pivotal for reducing complications and improving outcomes.
+Diagnosis dini, kewaspadaan klinis tinggi, serta kolaborasi interprofesional sangat penting untuk menekan komplikasi dan memperbaiki luaran pasien TB gastrointestinal.

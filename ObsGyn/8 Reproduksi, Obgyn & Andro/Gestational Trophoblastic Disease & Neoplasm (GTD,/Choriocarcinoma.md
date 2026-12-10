@@ -1,45 +1,44 @@
-# Choriocarcinoma
+# Koriokarsinoma (*Choriocarcinoma*)
 
-**G**estational Trophoblastic Disease & Neoplasm (GTD, GTN) has a long history, first described by Hippocrates in 400 BC. Choriocarcinoma, a rare and aggressive subtype of gestational trophoblastic neoplasia (GTN), is characterized by abnormal trophoblastic growth, absence of chorionic villi, and invasive properties.
+***Gestational trophoblastic disease & neoplasm* (GTD / GTN)** memiliki catatan historis panjang sejak era Hipokrates. **Koriokarsinoma** adalah subtipe *gestational trophoblastic neoplasia* (GTN) yang jarang namun agresif, ditandai oleh proliferasi trofoblastik abnormal, **tidak adanya vili korionik**, serta sifat invasif dan vaskularisasi tinggi.
 
-## Types of Choriocarcinoma
+## Perbandingan Koriokarsinoma Gestasional vs. Non-Gestasional
 
-| **Feature** | **Gestational** | **Non-Gestational** |
+| Aspek | Gestasional | Non-Gestasional |
 | --- | --- | --- |
-| Origin | Any gestational event | Germ cells |
-| Genetics | Contains paternal DNA | Only maternal DNA (females) or XY karyotype (males) |
-| Incidence | 1 in 40,000 pregnancies | Extremely rare (<1% of related tumors) |
-| Risk Factors | Advanced maternal age, previous molar pregnancy, long-term oral contraceptive use | Not well-established |
+| Asal Sel | Berbagai kejadian kehamilan (*gestational event*, termasuk kehamilan mola, abortus, kehamilan ektopik, atau persalinan cukup bulan) | Sel germinal (*germ cells*) |
+| Genetika | Mengandung DNA paternal | Hanya DNA maternal (pada perempuan) atau kariotipe XY (pada laki-laki) |
+| Insidensi | Sekitar 1 per 40.000 kehamilan | Sangat jarang (< 1% tumor terkait) |
+| Faktor Risiko | Usia ibu lanjut, riwayat kehamilan mola sebelumnya, penggunaan kontrasepsi oral jangka panjang | Belum mapan secara pasti |
 
-## Pathophysiology
+## Patofisiologi
 
-- Abnormal trophoblastic proliferation
-- Absence of chorionic villi
-- Hemorrhage and necrosis
-- Myometrial and vascular invasion
-- High hCG production (tumor marker)
+- Proliferasi trofoblastik abnormal (sitotrofoblas dan sinsitiotrofoblas)
+- Tidak ditemukan vili korionik (*absence of chorionic villi*)
+- Perdarahan dan nekrosis jaringan yang menonjol
+- Invasi miometrium dan pembuluh darah (berpotensi metastasis hematogen, misalnya ke paru, vagina, otak, atau hepar)
+- Produksi ***human chorionic gonadotropin* (hCG)** yang tinggi sebagai penanda tumor utama
 
-## Clinical Presentation
+## Presentasi Klinis
 
-- Abnormal vaginal bleeding
-- Enlarged uterus
-- Pelvic pain or pressure
-- Metastatic symptoms (e.g., hemoptysis, neurological symptoms)
-- Rare hyperthyroidism
+- Perdarahan pervaginam abnormal
+- Pembesaran uterus yang tidak sesuai usia gestasi atau menetap pascakehamilan
+- Nyeri atau rasa tertekan pada pelvis
+- Gejala metastasis (misalnya hemoptisis akibat metastasis paru atau defisit neurologis akibat metastasis otak)
+- Hipertiroidisme (jarang, akibat aktivitas tirotropik/stimulasi reseptor TSH oleh kadar $eta$-hCG yang sangat tinggi)
 
 ## Diagnosis
 
-- Clinical history and presentation
-- Elevated serum β-hCG levels
-- Imaging studies (ultrasound, MRI, CT scan)
-- Histopathological examination
+- Anamnesis obstetri/ginekologi dan pemeriksaan klinis
+- Peningkatan kadar **$eta$-hCG serum**
+- Pencitraan (USG pelvis/transvaginal, MRI, atau CT scan toraks/abdomen/kepala untuk evaluasi metastasis)
+- Pemeriksaan histopatologis bila tersedia spesimen jaringan
 
-## Treatment and Prognosis
+## Tatalaksana dan Prognosis
 
-Treatment is based on FIGO risk score:
+Tata laksana didasarkan pada skor risiko **FIGO**:
+- **Risiko rendah:** Kemoterapi agen tunggal (seperti metotreksat atau aktinomisin D)
+- **Risiko tinggi:** Kemoterapi multi-agen (misalnya regimen EMA-CO)
+- **Kasus resisten / komplikasi:** Pembedahan atau radioterapi sesuai indikasi
 
-- Low-risk: Single-agent chemotherapy (methotrexate or actinomycin D)
-- High-risk: Multi-agent chemotherapy (EMA-CO regimen)
-- Resistant cases: Surgery or radiation therapy
-
-Prognosis for gestational choriocarcinoma is excellent (>90% cure rate), while non-gestational types have poorer outcomes. Regular follow-up with serum hCG monitoring is crucial for recurrence detection and remission confirmation.
+Prognosis koriokarsinoma gestasional sangat baik (**angka kesembuhan > 90%** bila ditangani tepat), sedangkan tipe non-gestasional memiliki luaran yang lebih kurang menguntungkan. Pemantauan berkala kadar **$eta$-hCG serum** sangat penting untuk konfirmasi remisi dan deteksi dini kekambuhan.

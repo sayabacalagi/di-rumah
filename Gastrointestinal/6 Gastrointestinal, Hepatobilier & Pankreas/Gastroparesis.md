@@ -1,17 +1,17 @@
-# Gastroparesis
+# Gastroparesis (*Gastroparesis*)
 
-## Classification of Gastroparesis
+## Klasifikasi dan Etiologi Gastroparesis
 
-Gastroparesis can be classified based on its underlying cause. The primary classifications include idiopathic, diabetic, postsurgical, postinfectious, and other less common causes such as neurological conditions, rheumatological diseases, autoimmune responses, certain medications, and traumatic injuries.
+**Gastroparesis** (perlambatan pengosongan lambung tanpa obstruksi mekanis) diklasifikasikan berdasarkan penyebab yang mendasarinya, meliputi bentuk idiopatik, diabetik, pascabedah, pascainfeksi, serta penyebab yang lebih jarang seperti kelainan neurologis, penyakit reumatologis, respons autoimun, obat-obatan tertentu, dan cedera traumatik.
 
-### Classifications and Their Causes:
+### Kelompok Klasifikasi dan Penyebab
 
-- **Idiopathic**: The cause is unknown and accounts for approximately 50% of cases.
-- **Diabetic**: More frequent and severe in patients with type 1 diabetes but also seen in type 2 diabetes.
-- **Postsurgical**: Results from iatrogenic vagal nerve injury and altered stomach anatomy affecting gastric emptying.
-- **Viral infections**: Particularly Norwalk virus, rotavirus, and Epstein-Barr virus.
-- **Rheumatological diseases**: Such as amyloid neuropathy and systemic sclerosis (scleroderma).
-- **Autoimmune**: May benefit from plasmapheresis of autoantibodies.
-- **Neurological conditions**: Affecting gastrointestinal motility by altering nerve supply.
-- **Traumatic spinal cord injury**: Impacting nerve function.
-- **Medications**: Including opioids, cyclosporine, phenothiazines, dopamine agonists, octreotide, alpha-2-adrenergic agonists, tricyclic antidepressants, calcium channel blockers, GLP-1 agonists or analogs, lithium, and progesterone.
+- **Idiopatik:** Penyebab belum diketahui dan mencakup sekitar **50%** dari seluruh kasus.
+- **Diabetik:** Lebih sering dan lebih berat pada diabetes melitus tipe 1, namun juga terjadi pada diabetes melitus tipe 2.
+- **Pascabedah:** Akibat cedera iatrogenik nervus vagus dan perubahan anatomi lambung yang memengaruhi motilitas/pengosongan lambung.
+- **Pascainfeksi Virus:** Terutama infeksi *Norwalk virus* (norovirus), rotavirus, dan virus Epstein-Barr (EBV).
+- **Penyakit Reumatologis:** Misalnya neuropati amiloid dan sklerosis sistemik (*scleroderma*).
+- **Autoimun:** Pada kasus tertentu dapat merespons plasmaferesis untuk membersihkan autoantibodi.
+- **Kelainan Neurologis:** Gangguan persarafan yang memengaruhi motilitas saluran pencernaan.
+- **Cedera Medula Spinalis Traumatik:** Mengganggu fungsi regulasi saraf otonom/saluran cerna.
+- **Obat-Obatan:** Antara lain opioid, siklosporin, fenotiazin, agonis dopamin, oktreotid, agonis alfa-2 adrenergik, antidepresan trisiklik, *calcium channel blockers* (CCB), agonis/analog GLP-1, litium, dan progesteron.

@@ -1,71 +1,47 @@
-# Zollinger-Ellison syndrome
+# Sindrom Zollinger-Ellison (*Zollinger-Ellison Syndrome* / ZES)
 
-## Etiology
+## Etiologi
 
-- Zollinger-Ellison syndrome is caused by an ectopic neuroendocrine gastrin-secreting tumor.
-- The tumor stimulates the acid-secreting cells of the stomach.
-- Gastrin results in gastrointestinal mucosal ulceration.
+- **Sindrom Zollinger-Ellison (ZES)** disebabkan oleh tumor neuroendokrin penghasil gastrin (**gastrinoma**), umumnya berlokasi di pankreas atau duodenum.
+- Hipersekresi gastrin menstimulasi sel parietal penghasil asam di lambung secara berlebihan.
+- Kelebihan asam lambung yang terus-menerus memicu ulserasi berat pada mukosa saluran pencernaan.
 
-## Epidemiology
+## Epidemiologi
 
-- Difficulty in early diagnosis due to increased use of PPIs.
-- Only 0.1% to 1% of patients with peptic ulcer disease (PUD) have ZES.
-- Estimated 25% to 30% of patients with ZES have MEN1.
-- Gastrinomas are found in every 0.1 to 3 persons per million.
-- More females than males develop ZES.
-- All age groups have reported cases of ZES.
+- Diagnosis dini sering terlambat karena luasnya penggunaan *proton pump inhibitor* (PPI) yang menyamarkan gejala.
+- Hanya sekitar **0,1%–1%** pasien *peptic ulcer disease* (PUD) yang memiliki ZES.
+- Diperkirakan **25%–30%** kasus ZES berkaitan dengan **MEN1** (*multiple endocrine neoplasia type 1*).
+- Insidensi gastrinoma sekitar **0,1–3 kasus per juta penduduk** per tahun, dapat muncul pada berbagai usia, dan sedikit lebih sering pada wanita.
 
-## Pathophysiology
+## Patofisiologi
 
-- Excess gastrin secretion from gastrinoma causes symptoms like abdominal pain, diarrhea, and heartburn.
-- Excess gastrin leads to increased fundic mucosal thickness, increased parietal cell mass, prominent gastric folds, and proliferation of gastric enterochromaffin-like (ECL) cells.
-- Normally, gastric acid secretion is controlled by negative feedback mechanisms by somatostatin.
-- Due to unopposed gastrin release by the neuroendocrine tumor, gastrinoma results in severe PUD.
+- Sekresi gastrin berlebih dari gastrinoma menimbulkan gejala seperti nyeri abdomen, diare, dan *heartburn*.
+- Hipergastrinemia meningkatkan ketebalan mukosa fundus, massa sel parietal, lipatan mukosa lambung yang menonjol, serta proliferasi sel *enterochromaffin-like* (ECL) lambung.
+- Secara fisiologis, sekresi asam lambung dikendalikan oleh umpan balik negatif somatostatin; pada ZES, pelepasan gastrin yang tidak terkendali memicu PUD berat dan refrakter.
 
-## History and Physical
+## Anamnesis dan Pemeriksaan Fisik
 
-- Most common symptoms include abdominal pain, diarrhea, and heartburn.
-- Persistent symptoms due to unopposed gastrin secretion from a gastrinoma.
-- Malabsorption leads to hypersecretion of acid, weight loss, and chronic diarrhea.
-- Negative *Helicobacter pylori* testing despite PPI use.
-- Patients may have a family history of endocrinopathy or refractory PUD at an early age.
-- Examples of endocrinopathy include hypercalcemia and kidney stones from parathyroid hyperplasia and/or neoplasm.
+- Gejala tersering meliputi **nyeri abdomen**, **diare kronis**, dan ***heartburn*** yang persisten.
+- Hipersekresi asam masif dapat memicu malabsorpsi, penurunan berat badan, dan diare kronis.
+- Hasil uji *Helicobacter pylori* sering negatif meskipun terdapat ulkus peptikum berat.
+- Perlu digali riwayat keluarga endokrinopati atau ulkus peptikum refrakter pada usia muda, termasuk manifestasi MEN1 seperti hiperkalsemia dan batu ginjal akibat hiperplasia/neoplasma paratiroid.
 
-## Evaluation
+## Evaluasi Diagnostik
 
-- Patients must stop using PPIs for at least one week and/or cease using H2-receptor antagonists for 48 hours before laboratory tests.
-- Initial test involves measuring fasting serum gastrin levels.
-- Basal acid output test with 98% sensitivity.
-- Secretin stimulation test measuring fasting serum gastrin level after intravenous secretin administration.
-- Screening for MEN1 by ordering serum calcium, parathyroid hormone level, prolactin, and pancreatic polypeptide.
-- Noninvasive imaging like CT and MRI to assess primary tumor or metastases.
-- Somatostatin receptor scintigraphy (SRS) is more sensitive than conventional imaging studies.
-- Invasive modalities like endoscopic ultrasound and esophagogastroduodenoscopy (EGD) to evaluate abnormalities.
+- Pasien umumnya perlu menghentikan PPI minimal **1 minggu** dan/atau antagonis reseptor H2 selama **48 jam** sebelum pemeriksaan laboratorium tertentu (atas arahan dokter spesialis).
+- Pemeriksaan awal meliputi pengukuran kadar **gastrin serum puasa**, uji *basal acid output* (sensitivitas ~98%), dan **uji stimulasi sekretin** (mengukur gastrin serum puasa setelah pemberian sekretin intravena).
+- Skrining MEN1 dilakukan melalui pemeriksaan kalsium serum, hormon paratiroid (PTH), prolaktin, dan polipeptida pankreas.
+- Pencitraan non-invasif (CT scan dan MRI) serta *somatostatin receptor scintigraphy* (SRS) membantu menilai tumor primer maupun metastasis, dilengkapi *endoscopic ultrasound* (EUS) dan EGD.
 
-## Treatment / Management
+## Tatalaksana
 
-- Before H2-receptor antagonists and PPIs, total gastrectomy was the treatment option.
-- PPIs like oral omeprazole and intravenous pantoprazole must be adjusted to normalize basal acid output levels.
-- H2-receptor antagonists are an option for patients intolerant to PPIs.
-- Subtotal parathyroidectomy precedes resection of primary tumor in patients with hypercalcemia.
-- Surgical exploration is an option in patients with sporadic gastrinomas.
-- Advanced disease management includes chemotherapy and other nonsurgical options.
+- Sebelum era antagonis reseptor H2 dan PPI, gastrektomi total sering menjadi pilihan terapi; kini **PPI dosis tinggi** (misalnya omeprazol oral atau pantoprazol intravena) dititrasi untuk mengendalikan sekresi asam dan menormalkan *basal acid output*.
+- Antagonis reseptor H2 menjadi alternatif bila pasien tidak toleran terhadap PPI.
+- Pada pasien dengan hiperkalsemia terkait MEN1, paratiroidektomi subtotal umumnya dilakukan sebelum reseksi tumor primer.
+- Eksplorasi bedah dapat dipertimbangkan pada gastrinoma sporadik yang resektabel, sedangkan kasus lanjut dapat memerlukan kemoterapi atau terapi nonbedah lainnya.
 
-## Differential Diagnosis
+## Diagnosis Banding, Prognosis, dan Komplikasi
 
-- Hypergastrinemia can be due to vagotomy, PUD secondary to *Helicobacter pylori* infection, NSAIDs use, gastric outlet obstruction, renal insufficiency, short bowel syndrome, and autoimmune gastritis (Type A).
-- Distinguishing abdominal pain from PUD and ZES; ZES causes more diarrhea and esophageal disease.
-- Patients with chronic kidney disease have elevated serum gastrin.
-- Gastric outlet obstruction causes antral distention, activating parietal cells via acetylcholine.
-
-## Prognosis
-
-- Prognosis depends on the cancer stage of gastrinoma.
-- 60% to 90% of gastrinomas are malignant with metastasis.
-- Liver metastases directly affect overall survival rates.
-- Duodenal gastrinomas have higher lymph node metastases incidence but no decrease in survival without liver metastases.
-
-## Complications
-
-- Complications include bleeding and perforation of GI tracts.
-- Significant complications include death from surgery to remove gastrinoma or other cancers from MEN1.
+- **Diagnosis banding hipergastrinemia / nyeri ulkus:** Pascavagotomi, PUD akibat *H. pylori* atau OAINS, obstruksi saluran keluar lambung, gagal ginjal kronis, *short bowel syndrome*, dan gastritis autoimun (Tipe A). ZES cenderung disertai diare dan penyakit esofagus yang lebih menonjol.
+- **Prognosis:** Sangat bergantung pada stadium tumor; sekitar **60%–90%** gastrinoma bersifat ganas dengan metastasis, dan **metastasis hati** secara langsung memengaruhi angka kelangsungan hidup (gastrinoma duodenum lebih sering bermetastasis ke kelenjar getah bening, namun tanpa metastasis hati kelangsungan hidupnya relatif lebih baik).
+- **Komplikasi:** Perdarahan saluran cerna, perforasi traktus gastrointestinal, serta komplikasi/mortalitas pascaoperasi pengangkatan tumor atau keganasan terkait MEN1.

@@ -1,32 +1,15 @@
-# Restless legs syndrome (RLS)
+# *Restless Legs Syndrome* (RLS / Penyakit Willis-Ekbom)
 
-- **Definition**: Restless legs syndrome (RLS) is a condition characterized by a strong urge to move the legs, usually due to uncomfortable sensations.
-- **Timing**: The urge to move typically occurs in the evening or at night when sitting or lying down.
-- **Temporary Relief**: Moving the legs temporarily eases the discomfort.
-- **Age of Onset**: RLS can begin at any age and tends to worsen with age.
-- **Impact on Sleep**: The condition can disrupt sleep, affecting daily activities.
-- **Alternate Name**: RLS is also known as Willis-Ekbom disease.
-- **Management**: Simple self-care steps, lifestyle changes, and medications can help relieve symptoms.
+***Restless legs syndrome* (RLS)**—dikenal juga sebagai **penyakit Willis-Ekbom**—adalah gangguan neurologis/sensorimotor yang ditandai oleh **dorongan kuat yang sulit ditahan untuk menggerakkan tungkai**, umumnya disertai sensasi tidak nyaman pada tungkai. Keluhan terutama muncul pada sore atau malam hari saat duduk atau berbaring, mereda sementara dengan menggerakkan tungkai, serta dapat mengganggu tidur dan aktivitas harian.
 
-### Products & Services
+## Karakteristik Klinis dan Gejala
 
-- Reference to Mayo Clinic Family Health Book.
+- **Keluhan Utama:** Dorongan kuat untuk menggerakkan tungkai yang muncul saat beristirahat (duduk lama atau berbaring).
+- **Peredaan dengan Gerakan:** Gerakan seperti meregangkan kaki, menggoyangkan tungkai, berjalan mondar-mandir, atau peregangan membantu meredakan gejala untuk sementara.
+- **Pola Nokturnal / Sore-Malam:** Gejala memberat pada sore hingga malam hari dan kerap berkaitan dengan *periodic limb movements of sleep* (gerakan menyentak/menendang tungkai saat tidur).
+- **Sifat Sensasi:** Sensasi dirasakan **di bagian dalam tungkai** (bukan di permukaan kulit), sering digambarkan sebagai merayap (*crawling/creeping*), ditarik, berdenyut, ngilu, gatal dari dalam, atau sensasi seperti tersetrum ringan—lebih khas berupa dorongan bergerak daripada sekadar kram otot atau baal.
+- **Perjalanan Gejala:** Dapat muncul pada usia berapa pun, cenderung memburuk seiring bertambahnya usia, dan berfluktuasi (dapat membaik atau menghilang sementara lalu kambuh kembali).
 
-## Symptoms
+## Tatalaksana Umum
 
-- **Chief Symptom**: The primary symptom is an urge to move the legs.
-- **Uncomfortable Sensations**: These begin while resting, such as when lying down or sitting for extended periods.
-- **Relief with Movement**: Movement like stretching, jiggling the legs, pacing, or walking improves symptoms.
-- **Worsening in the Evening**: Symptoms mainly occur at night.
-- **Nighttime Leg Twitching**: Associated with periodic limb movement of sleep, causing twitching and kicking during sleep.
-
-### Description of Sensations
-
-- **Location**: Sensations are felt within the leg rather than on the skin.
-- **Types of Sensations**: Common descriptions include crawling, creeping, pulling, throbbing, aching, itching, and electric.
-- **Unique Description**: People with RLS consistently describe a desire to move the legs rather than muscle cramps or numbness.
-
-### Symptoms Variability
-
-- **Fluctuation**: Symptoms can get better and worse over time.
-- **Intermittent Disappearance**: Symptoms may disappear for periods and then return.
+Gejala dapat dibantu melalui perawatan mandiri, perbaikan higiene tidur/gaya hidup, evaluasi faktor pemicu (seperti defisiensi zat besi/feritin rendah atau obat tertentu), serta terapi farmakologis sesuai indikasi medis.

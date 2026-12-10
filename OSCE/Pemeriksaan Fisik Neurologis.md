@@ -8,6 +8,13 @@ quiz: "Pre-Postest Pemeriksaan Fisik Neurologis"
 
 # Pemeriksaan Fisik Neurologis
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menilai kesadaran dengan **GCS (E-V-M)**, memeriksa saraf kranial (**N. III, N. VII perifer vs sentral, N. XII**), serta menguji kekuatan otot (**MRC 0–5**) dan refleks tendon/patologis (**Babinski**).
+2. Membedakan pola lesi **UMN vs LMN**, menilai koordinasi serebelum (*finger-to-nose, heel-to-shin*), propriosepsi/vestibular (**Uji Romberg**), dan **kaku kuduk**.
+3. Mengenali sindrom neuroanatomi klasik seperti **Brown-Séquard** dan **Horner / Wallenberg**.
+
 Ringkasan *high-yield* modul **Pemeriksaan Fisik Neurologis** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

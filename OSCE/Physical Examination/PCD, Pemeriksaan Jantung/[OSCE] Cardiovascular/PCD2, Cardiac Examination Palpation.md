@@ -5,7 +5,7 @@ Palpation of the chest wall provides crucial information and should not be overl
 - Begin with general palpation of the chest wall
 - For women, gently lift the breast or ask the patient to do so, keeping the right chest draped
 
-![Screenshot 2024-09-25 at 17.36.48.png](PCD2,%20Cardiac%20Examination%20Palpation/Screenshot_2024-09-25_at_17.36.48.png)
+![Screenshot 2024-09-25 at 17.36.48.png](/images/Screenshot_2024-09-25_at_17.36.48.png)
 
 Palpate in the following areas:
 

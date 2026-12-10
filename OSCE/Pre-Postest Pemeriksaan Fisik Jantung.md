@@ -111,18 +111,18 @@ D. Stenosis mitral dan tanda Osler
 E. Diseksi aorta dan tanda Murphy
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. A
-4. D
-5. B
-6. B
-7. C
-8. B
-9. B
-10. B
-11. B
-12. A
-13. A
-14. C
-15. B
+1. B — Urutan standar pemeriksaan fisik jantung adalah Inspeksi -> Palpasi -> Perkusi -> Auskultasi.
+2. C — Iktus kordis (PMI) normal dewasa umumnya terletak di ruang interkostal (ICS) ke-5 garis midklavikula kiri (sekitar 1–2 cm medial dari garis midklavikula kiri).
+3. A — Bunyi S1 ('lub') terjadi akibat penutupan katup atrioventrikular (mitral dan trikuspid), sedangkan S2 ('dub') terjadi akibat penutupan katup semilunar (aorta dan pulmonal).
+4. D — Area auskultasi katup aorta berada di ICS ke-2 tepi sternum kanan.
+5. B — Area auskultasi katup pulmonal berada di ICS ke-2 tepi sternum kiri.
+6. B — Bell stetoskop yang ditempelkan ringan paling baik menangkap bunyi bernada rendah seperti S3, S4, dan murmur mid-diastolik stenosis mitral.
+7. C — Pemeriksaan JVP paling optimal dilakukan dengan pasien berbaring dengan elevasi kepala 30°–45° dan kepala sedikit menoleh ke kiri.
+8. B — Tinggi JVP diukur secara vertikal dari angulus sternalis (Sudut Louis), yang letaknya sekitar 5 cm di atas atrium kanan.
+9. B — Getaran halus yang teraba pada palpasi prekordial disebut thrill (umumnya menandakan murmur derajat >= 4/6).
+10. B — Meraba pulsasi arteri karotis saat auskultasi membantu menentukan fase murmur: bunyi yang bersamaan dengan denyut karotis adalah sistolik.
+11. B — Murmur sistolik ejeksi (crescendo-decrescendo) di ICS II kanan yang menjalar ke karotis disertai pulsus parvus et tardus khas pada stenosis aorta.
+12. A — Opening snap diikuti mid-diastolic rumble di apeks (posisi left lateral decubitus dengan bell) khas pada stenosis mitral (sering pasca-demam reumatik).
+13. A — Bunyi S3 gallop pada dewasa > 40 tahun berkaitan dengan kelebihan volume ventrikel kiri (volume overload) dan disfungsi sistolik gagal jantung.
+14. C — Pada HOCM, manuver Valsalva menurunkan preload sehingga mempersempit obstruksi LV outflow tract dan memperkeras murmur (sebaliknya squatting meningkatkan preload dan melemahkan murmur).
+15. B — Trias Beck (bunyi jantung menjauh, distensi vena jugularis, hipotensi) khas pada tamponade jantung, sedangkan tanda Kussmaul (kenaikan/gagal turunnya JVP saat inspirasi) khas pada perikarditis konstriktif.

@@ -1,36 +1,29 @@
-# Osteosarcoma
+# Osteosarkoma (*Osteosarcoma*)
 
-Created: September 22, 2024 2:51 PM
+## Pendahuluan
 
-**Osteosarcoma** is the most common primary pediatric bone malignancy, originating from primitive bone-forming mesenchymal cells. It can occur in primary forms (without underlying bone pathology) and secondary forms (with underlying pathology that has undergone malignant degeneration). Osteosarcoma accounts for about 20% of all primary bone tumors. The disease is highly heterogeneous, allowing for classification into several subtypes based on differentiation, location within the bone, and histological variations. These subtypes have differences in imaging appearance, demographics, and biological behavior. Significant improvements in treatment options and survivability have been made through the efforts of medical, surgical, and scientific professionals.
+**Osteosarkoma** merupakan keganasan tulang primer tersering pada anak dan remaja yang berasal dari sel mesenkimal primitif pembentuk tulang. Tumor ini dapat muncul dalam bentuk primer (tanpa kelainan tulang sebelumnya) maupun sekunder (berkembang dari kelainan tulang yang mengalami degenerasi maligna).
 
-### Classification of Osteosarcoma
+Osteosarkoma mencakup sekitar 20% dari seluruh tumor tulang primer. Penyakit ini sangat heterogen sehingga diklasifikasikan ke dalam berbagai subtipe berdasarkan derajat diferensiasi, lokasi di dalam tulang, serta variasi histologisnya. Masing-masing subtipe memiliki perbedaan gambaran pencitraan, demografi, dan perilaku biologis. Kemajuan kolaborasi medis, bedah, dan riset ilmiah telah meningkatkan pilihan terapi serta angka kesintasan secara bermakna.
 
-- **Degree of Differentiation**
-    - **High-Grade Osteosarcoma:** These are aggressive and poorly differentiated tumors that exhibit rapid growth and a high potential for metastasis.
-    - **Intermediate-Grade Osteosarcoma:** These tumors have a moderate degree of differentiation and a variable prognosis depending on the specific characteristics.
-    - **Low-Grade Osteosarcoma:** These are well-differentiated tumors with a slower growth rate and a lower potential for metastasis.
-- **Location Within the Bone**
-    - **Intramedullary Osteosarcoma:** Tumors that originate within the medullary cavity of the bone. These are the most common type and include various subtypes such as conventional osteosarcoma.
-    - **Surface Osteosarcoma:** Tumors that arise on the surface of the bone. These include parosteal osteosarcoma, periosteal osteosarcoma, and high-grade surface osteosarcoma.
-    - **Extraskeletal Osteosarcoma:** Rare tumors that occur in the soft tissues rather than in the bone itself.
-- **Histological Variation**
-    - **Osteoblastic Osteosarcoma:** Characterized by the production of bone matrix by the tumor cells.
-    - **Chondroblastic Osteosarcoma:** Characterized by the production of cartilage by the tumor cells.
-    - **Fibroblastic Osteosarcoma:** Characterized by the production of fibrous tissue by the tumor cells.
-    - **Telangiectatic Osteosarcoma:** Characterized by blood-filled spaces within the tumor, resembling an aneurysm.
-    - **Small Cell Osteosarcoma:** Characterized by small, round cells that can be confused with other small round cell tumors.
+## Klasifikasi Osteosarkoma
 
-### Explanation
+### 1. Berdasarkan Derajat Diferensiasi
 
-- **High-Grade Osteosarcoma:** These tumors are aggressive and poorly differentiated, meaning that the cancer cells do not look like normal bone cells and tend to grow rapidly. They are more likely to spread (metastasize) to other parts of the body, making them more challenging to treat.
-- **Intermediate-Grade Osteosarcoma:** Tumors in this category have a moderate level of differentiation, meaning they have some characteristics of normal bone cells, but also some malignant features. The prognosis for these tumors can vary widely depending on their specific characteristics.
-- **Low-Grade Osteosarcoma:** These tumors are well-differentiated and resemble normal bone cells more closely than high-grade tumors. They grow more slowly and are less likely to metastasize, generally resulting in a better prognosis.
-- **Intramedullary Osteosarcoma:** These are the most common type of osteosarcoma and occur within the central cavity of the bone where bone marrow is located. Conventional osteosarcoma, a subtype of intramedullary osteosarcoma, is the most frequently diagnosed.
-- **Surface Osteosarcoma:** This type arises on the outer surface of the bone. Parosteal osteosarcoma grows on the surface and is typically low-grade, periosteal osteosarcoma arises from the periosteum and is usually of intermediate grade, while high-grade surface osteosarcoma is aggressive and arises from the outer bone layers.
-- **Extraskeletal Osteosarcoma:** These rare tumors occur in soft tissues rather than in the bones themselves. They are similar in their cellular makeup to primary bone osteosarcoma but are located outside the skeletal system.
-- **Osteoblastic Osteosarcoma:** In this subtype, the tumor cells produce a bone-like matrix. It is the most common histological subtype.
-- **Chondroblastic Osteosarcoma:** Here, the tumor cells produce cartilage. This subtype can sometimes be mistaken for other cartilage-producing tumors.
-- **Fibroblastic Osteosarcoma:** This subtype involves the production of fibrous tissue by the tumor cells and can resemble fibrosarcoma, another type of cancer.
-- **Telangiectatic Osteosarcoma:** This subtype contains large, blood-filled spaces within the tumor, giving it an aneurysm-like appearance. It can be confused with benign bone cysts.
-- **Small Cell Osteosarcoma:** Characterized by small, round cells, this subtype can be mistaken for other small round cell tumors such as Ewing's sarcoma. It requires careful diagnostic techniques to differentiate.
+- **Osteosarkoma Derajat Tinggi (*High-Grade*):** Tumor agresif dengan diferensiasi buruk—sel kanker tidak lagi menyerupai sel tulang normal, tumbuh sangat cepat, dan memiliki potensi metastasis tinggi sehingga lebih menantang untuk ditangani.
+- **Osteosarkoma Derajat Menengah (*Intermediate-Grade*):** Memiliki tingkat diferensiasi sedang dengan sebagian ciri sel tulang normal dan sebagian ciri keganasan; prognosisnya bervariasi bergantung pada karakteristik spesifik tumor.
+- **Osteosarkoma Derajat Rendah (*Low-Grade*):** Tumor berdiferensiasi baik yang lebih menyerupai sel tulang normal, tumbuh lebih lambat, dan lebih jarang bermetastasis sehingga umumnya memiliki prognosis lebih baik.
+
+### 2. Berdasarkan Lokasi di Dalam Tulang
+
+- **Osteosarkoma Intramedular:** Berasal dari rongga medular di bagian tengah tulang tempat sumsum tulang berada. Merupakan tipe tersering, termasuk subtipe osteosarkoma konvensional yang paling banyak didiagnosis.
+- **Osteosarkoma Permukaan (*Surface Osteosarcoma*):** Tumbuh pada permukaan luar tulang. Mencakup **osteosarkoma parosteal** (umumnya derajat rendah), **osteosarkoma periosteal** (berasal dari periosteum, umumnya derajat menengah), dan **osteosarkoma permukaan derajat tinggi** (agresif, berasal dari lapisan luar tulang).
+- **Osteosarkoma Ekstraskeletal:** Tumor langka yang muncul di jaringan lunak di luar sistem rangka, namun memiliki susunan seluler menyerupai osteosarkoma tulang primer.
+
+### 3. Berdasarkan Variasi Histologis
+
+- **Osteosarkoma Osteoblastik:** Sel tumor memproduksi matriks menyerupai tulang; merupakan subtipe histologis yang paling sering ditemukan.
+- **Osteosarkoma Kondroblastik:** Sel tumor menghasilkan matriks tulang rawan (kartilago) sehingga kadang menyerupai tumor penghasil kartilago lainnya.
+- **Osteosarkoma Fibroblastik:** Sel tumor memproduksi jaringan fibrosa dan secara mikroskopis dapat menyerupai fibrosarkoma.
+- **Osteosarkoma Telangiektatik:** Ditandai oleh rongga-rongga besar berisi darah di dalam tumor yang menyerupai aneurisma dan dapat menyerupai kista tulang jinak.
+- **Osteosarkoma Sel Kecil (*Small Cell Osteosarcoma*):** Tersusun atas sel-sel kecil bulat sehingga dapat menyerupai tumor sel bulat kecil lainnya seperti sarkoma Ewing dan membutuhkan pemeriksaan diagnostik yang cermat untuk membedakannya.

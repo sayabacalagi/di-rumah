@@ -12,7 +12,7 @@
 | --- |
 | Irama atrial cepat dan teratur akibat sirkuit re-entrant di atrium |
 
-![image.png](ECG%20EKG%20Arrhythmia/d6d3b1bc-70e0-494a-8ae8-2434fc1ad7e6.png)
+![image.png](/images/d6d3b1bc-70e0-494a-8ae8-2434fc1ad7e6.png)
 
 **Setiap siklus loop menghasilkan satu <u>kontraksi atrial</u>**
 
@@ -29,7 +29,7 @@ Dalam atrial flutter, laju atrial berkisar antara 250-400 denyut per menit (dpm)
 - Contoh: Hanya 1 dari 3 impuls atrial yang mencapai ventrikel
 - Hasil: Laju ventrikel 3 kali lebih lambat daripada laju atrial
 
-![Flutter waves (f-waves) present in saw-tooth patterns](ECG%20EKG%20Arrhythmia/98bfcd81-8cc0-44bc-bf65-e588ec68605c.png)
+![Flutter waves (f-waves) present in saw-tooth patterns](/images/98bfcd81-8cc0-44bc-bf65-e588ec68605c.png)
 
 Flutter waves (f-waves) present in saw-tooth patterns
 
@@ -57,7 +57,7 @@ Pada AVNRT, impuls membentuk sirkuit re-entrant yang melibatkan nodus AV:
 
 Contoh: Seorang pasien dengan AVNRT mungkin memiliki detak jantung 180 detak per menit, dengan atrium dan ventrikel yang berkontraksi pada kecepatan cepat dan teratur ini.
 
-![image.png](ECG%20EKG%20Arrhythmia/image.png)
+![image.png](/images/image.png)
 
 ### **Atrial Fibrillation (AF, A-Fib)**
 
@@ -88,7 +88,7 @@ Karakteristik AF pada EKG:
 
 ### Denyut Atrium Ektopik/Denyut Atrium Prematur/**Supraventricular Extrasystole** (PAC, SVES)
 
-![Screenshot 2025-01-14 at 15.41.32.png](ECG%20EKG%20Arrhythmia/Screenshot_2025-01-14_at_15.41.32.png)
+![Screenshot 2025-01-14 at 15.41.32.png](/images/Screenshot_2025-01-14_at_15.41.32.png)
 
 Definisi: Kondisi dimana gelombang **P abnormal muncul sebelum denyut ektopik diikuti jeda kompensasi kecil.** Juga dikenal sebagai depolarisasi atrium prematur atau Premature Atrial Contraction (PAC).
 
@@ -161,7 +161,7 @@ Contoh: Seorang pria berusia 60 tahun dengan riwayat infark miokard datang denga
 
 ### Kontraksi Ventrikel Prematur (PVC)
 
-![Screenshot 2025-01-14 at 20.27.34.png](ECG%20EKG%20Arrhythmia/Screenshot_2025-01-14_at_20.27.34.png)
+![Screenshot 2025-01-14 at 20.27.34.png](/images/Screenshot_2025-01-14_at_20.27.34.png)
 
 Definisi: Kondisi ketika sel ventrikel berkontraksi lebih awal dari nodus SA atau pacemaker supraventrikular.
 

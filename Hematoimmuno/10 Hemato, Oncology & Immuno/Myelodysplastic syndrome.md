@@ -1,32 +1,14 @@
-# Myelodysplastic syndrome
+# Sindrom Mielodisplastik (*Myelodysplastic Syndrome* / MDS)
 
-**Myelodysplastic syndrome (MDS)** is a group of hematologic neoplasms characterized as a clonal disorder of hematopoietic stem cells. This disorder leads to dysplasia and ineffective hematopoiesis in the bone marrow. MDS is typically diagnosed in older patients, usually over the age of 65, and presents with clinical manifestations such as decreased red blood cells (RBC), platelets, and white blood cells (WBC). The disease course is highly variable, and not all patients require immediate treatment. Treatment is reserved for symptomatic patients, particularly those needing frequent blood transfusions. Prognosis and survival depend on several factors, including the severity of cytopenias, the percentage of blasts in the peripheral blood and bone marrow, and karyotype.
+***Myelodysplastic syndrome* (MDS)** adalah kelompok neoplasma hematologi yang merupakan kelainan klonal sel punca hematopoietik (*hematopoietic stem cells*), ditandai oleh **displasia** morfologis dan **hematopoiesis inefektif** di sumsum tulang. MDS umumnya terdiagnosis pada usia lanjut (> 65 tahun) dan bermanifestasi sebagai penurunan jumlah sel darah merah (eritrosit), trombosit, dan/atau sel darah putih (leukosit) yang memicu sitopenia. Perjalanan penyakitnya sangat bervariasi; tidak semua pasien memerlukan terapi langsung, sedangkan prognosis dan kesintasan bergantung pada derajat sitopenia, persentase blas di darah tepi/sumsum tulang, kariotipe sitogenetik, serta mutasi genetik.
 
-### Classification and Explanation
+## Etiologi dan Klasifikasi
 
-- **Etiology:**
-    - MDS is a clonal disorder of myeloid stem cells.
-    - It can occur de novo or secondary to insults to the bone marrow such as chemotherapy, radiation, or environmental toxins like benzene.
-    - Familial MDS is rare.
-    - Advances in gene sequencing have identified mutations in up to 80%-90% of patients, with common mutations in genes like *SF3B1, TET2, SRSF2, ASXL1, DNMT3A, RUNX1, U2AF1, TP53*, and *EZH2*.
-- **De Novo MDS:**
-    - Occurs spontaneously without prior exposure to chemotherapy or radiation.
-    - The exact cause is not fully understood but is thought to be due to oncogenic processes resulting in somatic mutations.
-    - Genetic mutations are identified in a large majority of cases, influencing clinical features such as cytopenias severity, blast percentage, cytogenetics, and overall survival.
-- **Treatment-Related MDS (t-MDS):**
-    - Linked to prior chemotherapy or radiation therapy.
-    - Has a poorer prognosis compared to de novo MDS.
-    - Typically occurs 5 to 7 years after chemotherapy.
-    - Often associated with chromosome 5 or 7 monosomies and complex cytogenetics.
-    - More likely to transform into acute myeloid leukemia (AML).
-    - Median overall survival for t-MDS is around 30 weeks.
-- **Clinical Features and Prognostic Factors:**
-    - Includes decreased RBC, platelets, and WBC.
-    - Severity of cytopenias, percentage of blasts in the blood and bone marrow, and karyotype affect prognosis and survival.
-    - Genetic mutations, although not included in prognostic scoring systems, influence overall survival in some cases. For example, TP53 mutations are associated with a poorer prognosis.
-- **Transformation to AML:**
-    - Some patients with MDS may progress to acute myeloid leukemia (AML).
-    - The transformation rate is higher in t-MDS compared to de novo MDS.
-    - In a study, 55% of t-MDS cases transformed into AML, compared to around 30% for de novo MDS.
+- **Kelainan Klonal & Mutasi Somatik:** Bersumber dari sel punca mieloid klonal; sekuensing genetik menemukan mutasi somatik pada **80%–90%** kasus MDS, antara lain pada gen `SF3B1`, `TET2`, `SRSF2`, `ASXL1`, `DNMT3A`, `RUNX1`, `U2AF1`, `TP53`, dan `EZH2`.
+- **MDS *De Novo*:** Muncul spontan tanpa riwayat paparan kemoterapi atau radioterapi sebelumnya akibat proses onkogenik dan mutasi somatik.
+- **MDS Terkait Terapi (*Treatment-Related MDS* / t-MDS):** Berhubungan dengan riwayat kemoterapi (terutama agen alkilasi atau inhibitor topoisomerase II) atau radioterapi sebelumnya; umumnya muncul beberapa tahun pascaterapi, lebih sering disertai kelainan sitogenetik kompleks atau monosomi kromosom 5/7, memiliki risiko transformasi ke **leukemia mieloid akut (*acute myeloid leukemia* / AML)** yang lebih tinggi, serta prognosis yang lebih kurang menguntungkan dibanding MDS *de novo*.
 
-Overall, MDS is a complex and variable disease with multiple factors influencing its progression and prognosis. The understanding of genetic mutations has provided insight into its pathogenesis and potential therapeutic targets.
+## Manifestasi Klinis, Prognosis, dan Transformasi AML
+
+- **Gambaran Klinis & Faktor Prognostik:** Sitopenia (anemia dengan lemas/sesak, trombositopenia dengan risiko perdarahan, neutropenia dengan risiko infeksi); derajat sitopenia, persentase blas, kariotipe, serta mutasi gen tertentu (misalnya mutasi `TP53`) memengaruhi stratifikasi risiko dan kesintasan keseluruhan.
+- **Transformasi ke AML:** Sebagian pasien MDS dapat berkembang menjadi AML, dengan proporsi transformasi yang lebih tinggi pada t-MDS dibandingkan MDS *de novo*. Tata laksana disesuaikan dengan stratifikasi risiko dan gejala—mencakup terapi suportif/transfusi, manajemen komplikasi sitopenia, serta terapi modifikasi penyakit pada kandidat yang sesuai.

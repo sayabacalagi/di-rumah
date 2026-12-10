@@ -1,71 +1,70 @@
-# Renal calculi/Nephrolithiasis
+# Batu Ginjal (*Renal Calculi* / Nefrolitiasis)
 
-Renal calculi, also known as kidney stones, are a common cause of blood in the urine (hematuria) and pain in the abdomen, flank, or groin. They occur in approximately 1 out of every 11 people in the United States at some point in their lifetime, with men being affected twice as often as women. The development of these stones is associated with decreased urine volume or increased excretion of stone-forming components such as calcium, oxalate, uric acid, cystine, xanthine, and phosphate. Other contributing factors include low urinary citrate levels (an inhibitor of stone formation) or excessive urinary acidity.
+## Pendahuluan
 
-Renal calculi can present with excruciating pain, and most patients visit the emergency department in agony. Although a single event does not typically cause kidney failure, recurrent renal calculi can damage tubular epithelial cells, leading to functional loss of the renal parenchyma.
+Batu ginjal (*renal calculi* atau nefrolitiasis) merupakan penyebab umum hematuria (darah dalam urin) serta nyeri kolik pada abdomen, pinggang (*flank*), atau lipat paha. Kondisi ini dialami sekitar 1 dari 11 orang di Amerika Serikat sepanjang hidupnya, dengan kejadian pada pria dua kali lebih sering dibandingkan wanita.
 
-## Classification of Renal Calculi
+Pembentukan batu berkaitan dengan rendahnya volume urin atau meningkatnya ekskresi zat pembentuk batu seperti kalsium, oksalat, asam urat, sistin, xantin, dan fosfat. Faktor lain yang berperan meliputi rendahnya kadar sitrat urin (penghambat kristalisasi alami) atau keasaman urin yang berlebihan.
 
-### Calcium Stones
+Batu ginjal sering menimbulkan nyeri sangat hebat sehingga pasien datang ke IGD dalam kondisi kesakitan berat. Meskipun satu episode tunggal jarang langsung menyebabkan gagal ginjal, batu ginjal berulang dapat merusak sel epitel tubulus dan menurunkan fungsi parenkim ginjal secara progresif.
 
-- **Causes**: Hyperparathyroidism, renal calcium leak, absorptive or idiopathic hypercalciuria, hyperoxaluria, hypomagnesemia, and hypocitraturia.
-- **Prevalence**: Most common type, accounting for 75%-85% of cases.
-- **Composition**: Primarily composed of calcium oxalate (monohydrate or dihydrate) or calcium phosphate.
+## Klasifikasi Batu Ginjal
 
-### Uric Acid Stones
+### 1. Batu Kalsium
 
-- **Causes**: Associated with a pH of less than 5.5, high intake of purine-rich foods (fish, legumes, meat), cancer, and gout.
-- **Prevalence**: Accounts for 8%-10% of cases.
+- **Penyebab:** Hiperparatiroidisme, kebocoran kalsium renal (*renal calcium leak*), hiperkalsiuria absorptif atau idiopatik, hiperoksaluria, hipomagnesemia, dan hipositraturia.
+- **Prevalensi:** Jenis paling sering, mencakup **75%–85%** kasus.
+- **Komposisi:** Terutama tersusun atas kalsium oksalat (monohidrat atau dihidrat) atau kalsium fosfat.
 
-### Struvite Stones
+### 2. Batu Asam Urat
 
-- **Causes**: Caused by Gram-negative, urease-producing organisms that break down urea into ammonia. Common organisms include *Pseudomonas, Proteus,* and *Klebsiella*.
-- **Prevalence**: Accounts for 7%-8% of cases.
-- **Note**: *E. coli* does not produce urease and is not associated with struvite stones.
+- **Penyebab:** Berkaitan dengan pH urin asam (< 5,5), asupan tinggi makanan kaya purin (ikan, kacang-kacangan, daging merah), keganasan, dan penyakit gout.
+- **Prevalensi:** Mencakup **8%–10%** kasus.
 
-### Cystine Stones
+### 3. Batu Struvit
 
-- **Causes**: Due to an intrinsic metabolic defect causing the failure of the renal tubules to reabsorb cystine, lysine, ornithine, and arginine.
-- **Prevalence**: Accounts for 1%-2% of cases.
-- **Characteristics**: Visually opaque and amber.
+- **Penyebab:** Infeksi oleh bakteri Gram-negatif penghasil enzim urease yang memecah urea menjadi amonia (sehingga urin menjadi basa). Patogen tersering meliputi *Pseudomonas*, *Proteus*, dan *Klebsiella*.
+- **Prevalensi:** Mencakup **7%–8%** kasus.
+- **Catatan:** *Escherichia coli* tidak menghasilkan urease sehingga tidak berkaitan dengan pembentukan batu struvit.
 
-## Other Contributing Factors
+### 4. Batu Sistin
 
-### Risk Factors
+- **Penyebab:** Kelainan metabolik genetik berupa kegagalan tubulus ginjal mereabsorpsi asam amino sistin, lisin, ornitin, dan arginin (sistinuria).
+- **Prevalensi:** Mencakup **1%–2%** kasus.
+- **Karakteristik:** Tampak keruh (*opaque*) dan berwarna kuning kecokelatan (*amber*).
 
-- Positive family history of urolithiasis increases the incidence of new stone formation 2.5-fold.
-- A prior personal history of urolithiasis increases the risk of new renal stones by 15% during the first year and an average of 50% over the following 10 years.
-- Conditions like diabetes, hypertension, gout, male sex, metabolic syndrome, and obesity increase the risk.
-- Increased urinary acidity (pH ≤5) promotes uric acid stone formation, often associated with chronic diarrhea, gout, and metabolic acidosis.
-- Increased oxalate absorption from conditions like malabsorption syndromes or gastro bypass surgery increases urinary oxalate levels and calcium oxalate stone production.
-- Low urinary volume due to inadequate fluid intake leads to relative dehydration with increased urinary concentrations and crystal formation.
-- Urinary tract infections increase urinary pH in the presence of bacteria that produce urease, predisposing the patient to struvite calculi formation.
+## Faktor Risiko dan Pencegahan
 
-### Dietary Risk Factors
+### Faktor Risiko Klinis
 
-- High salt intake increases urinary osmolarity and promotes hypercalciuria.
-- High animal protein intake increases uric acid production and hyperuricosuria, leading to low urinary pH, hypocitraturia, and hypercalciuria.
-- High oxalate foods lead to hyperoxaluria.
-- Very low dietary calcium intake increases oxalate absorption; excessive calcium intake should also be avoided.
-- Inadequate fluid intake is a risk factor.
-- Higher sugar-sweetened beverages increase urinary stone production.
-- Lower coffee consumption is a dietary risk factor for nephrolithiasis.
-- Fruit juices do not confer substantial benefits, though lemon juice may be beneficial due to its high citrate content. Cranberry juice has not been confirmed to be helpful.
+- Riwayat urolitiasis dalam keluarga meningkatkan risiko pembentukan batu baru hingga **2,5 kali lipat**.
+- Riwayat batu ginjal sebelumnya meningkatkan risiko kekambuhan sebesar **15% pada tahun pertama** dan rata-rata **50% dalam 10 tahun berikutnya**.
+- Diabetes melitus, hipertensi, gout, jenis kelamin pria, sindrom metabolik, dan obesitas meningkatkan risiko nefrolitiasis.
+- Keasaman urin tinggi (pH ≤ 5) memicu batu asam urat, sering dijumpai pada diare kronis, gout, dan asidosis metabolik.
+- Peningkatan absorpsi oksalat pada sindrom malabsorpsi atau pasca-operasi *gastric bypass* menaikkan kadar oksalat urin dan risiko batu kalsium oksalat.
+- Volume urin rendah akibat kurangnya asupan cairan menyebabkan dehidrasi relatif, urin lebih pekat, dan memudahkan kristalisasi.
+- Infeksi saluran kemih oleh bakteri penghasil urease menaikkan pH urin dan memicu pembentukan batu struvit.
 
-### Medications Known to Cause Renal Stones
+### Faktor Risiko Diet
+
+- **Asupan garam (natrium) tinggi:** Meningkatkan osmolaritas urin dan memicu hiperkalsiuria.
+- **Asupan protein hewani tinggi:** Meningkatkan produksi asam urat dan hiperurikosuria, menurunkan pH urin, memicu hipositraturia dan hiperkalsiuria.
+- **Makanan tinggi oksalat:** Memicu hiperoksaluria.
+- **Asupan kalsium:** Asupan kalsium diet yang terlalu rendah justru meningkatkan penyerapan oksalat di usus, sedangkan asupan berlebihan juga perlu dihindari—dianjurkan asupan kalsium sedang (termasuk dari produk susu).
+- **Kurang minum air:** Faktor risiko utama kristalisasi urin.
+- **Minuman tinggi gula:** Meningkatkan risiko pembentukan batu ginjal.
+- **Konsumsi kopi dan jus:** Konsumsi kopi yang rendah dikaitkan dengan risiko nefrolitiasis lebih tinggi. Jus buah umumnya tidak memberi manfaat besar, kecuali **air perasan lemon** yang kaya sitrat; jus *cranberry* belum terbukti membantu mencegah batu ginjal.
+- **Serat, buah, dan sayur:** Pola makan tinggi serat, buah, dan sayur disertai pembatasan protein hewani dan natrium membantu menurunkan risiko nefrolitiasis.
+
+### Obat-obatan Pemicu Batu Ginjal
 
 - Atazanavir
 - Guaifenesin
 - Indinavir
-- Silicate overuse
-- Sulfonamide
-- Triamterene
+- Penggunaan silikat berlebihan
+- Sulfonamida
+- Triamteren
 
-### Genetic Factors
+### Faktor Genetik
 
-- Some families may have mutations causing defects in renal tubular handling of calcium and other substrates, leading to an increased risk of stone formation.
-
-### Higher Total Dietary Fiber, Fruit, and Vegetable Intake
-
-- Reduced animal meat protein and low sodium diet tend to reduce nephrolithiasis.
-- A moderate calcium (dairy) intake is recommended.
+Beberapa keluarga memiliki mutasi genetik yang mengganggu transpor kalsium maupun substrat lain pada tubulus ginjal sehingga meningkatkan kecenderungan pembentukan batu ginjal.

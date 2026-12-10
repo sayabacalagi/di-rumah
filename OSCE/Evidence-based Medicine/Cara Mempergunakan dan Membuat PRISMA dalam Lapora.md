@@ -43,4 +43,4 @@ Diagram PRISMA mencatat seluruh proses penelusuran sistematis, termasuk:
 - Berikan alasan/justifikasi untuk artikel yang dikeluarkan pada tahap telaah
 - Bedakan antara membaca judul/abstrak (kesesuaian dengan PICO) dan telaah artikel utuh (kriteria inklusi/eksklusi)
 
-![image.png](Cara%20Mempergunakan%20dan%20Membuat%20PRISMA%20dalam%20Lapora/image.png)
+![image.png](/images/image.png)

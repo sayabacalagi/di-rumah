@@ -1,34 +1,28 @@
-# Autism Spectrum Disorder (ASD)
+# Gangguan Spektrum Autisme (*Autism Spectrum Disorder* / ASD)
 
-Autism spectrum disorder (ASD) encompasses a broad range of neurodevelopmental disabilities that manifest in various ways, primarily through repetitive behaviors, interests, activities, and difficulties in social interactions. Among the various subtypes of ASD is Childhood Disintegrative Disorder (CDD), a rare and severe form characterized by a significant regression of previously acquired skills.
+***Autism spectrum disorder* (ASD)** mencakup spektrum luas kondisi *neurodevelopmental* yang bermanifestasi terutama melalui pola perilaku, minat, dan aktivitas yang berulang/terbatas serta kesulitan interaksi sosial dan komunikasi. Salah satu entitas yang dahulu dibahas secara khusus adalah ***Childhood Disintegrative Disorder* (CDD)**, kondisi langka dan berat yang ditandai regresi bermakna pada keterampilan yang sebelumnya telah dikuasai.
 
-### Classification of ASD and CDD
+## Klasifikasi ASD dan CDD
 
-**Autism Spectrum Disorder (ASD):**
+### *Autism Spectrum Disorder* (ASD)
 
-- **Definition:** ASD represents a wide spectrum of neurodevelopmental conditions that affect behavioral, communicative, and social functioning.
-- **Characteristics:**
-    - Repetitive patterns of behavior, interests, and activities
-    - Significant challenges in social interactions and communication
-    - Symptoms are typically noticeable from early childhood and persist throughout life, affecting daily functioning
-- **Associated Conditions:**
-    - Higher rates of co-occurring conditions such as language problems, intellectual disabilities, and epilepsy compared to the general population
-- **Impact:** Children with ASD often struggle with changes in their environment due to limited adaptive capabilities, leading to distress.
+- **Definisi:** Spektrum kondisi *neurodevelopmental* yang memengaruhi fungsi perilaku, komunikasi, dan interaksi sosial.
+- **Karakteristik:**
+  - Pola perilaku, minat, atau aktivitas yang repetitif dan terbatas
+  - Tantangan bermakna pada komunikasi dan interaksi sosial
+  - Gejala umumnya tampak sejak masa kanak-kanak awal dan menetap sepanjang hidup dengan memengaruhi fungsi harian
+- **Kondisi Penyerta:** Angka komorbiditas seperti gangguan bahasa, disabilitas intelektual, dan epilepsi lebih tinggi dibandingkan populasi umum.
+- **Dampak:** Anak dengan ASD sering mengalami kesulitan saat menghadapi perubahan lingkungan akibat keterbatasan adaptasi sehingga dapat memicu distres.
 
-****Childhood Disintegrative Disorder** (CDD):**
+### *Childhood Disintegrative Disorder* (CDD)
 
-- **Definition:** A rare subtype of ASD, also known as disintegrative psychosis and Heller syndrome.
-- **Integration in **Diagnostic and Statistical Manual of Mental Disorders (DSM)**-5:** In the *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition* (DSM-5), CDD is included within the broader category of autism spectrum disorder.
-- **Characteristics:**
-    - Marked by a significant regression of previously acquired skills in areas such as social interaction, language, and motor functioning
-    - Regression typically occurs after a period of normal development, usually after the age of three
-    - The onset is variable and insidious, without a clearly demarcated starting point
-- **Symptoms:**
-    - Children may initially achieve normal developmental milestones before experiencing a rapid loss of skills
-    - Some children may be aware of their regression and may initially question what is happening to them
-    - Hallucinations may occur, but the most distinct feature is the complete loss of previously attained skills
-- **Associated Diseases:**
-    - **Subacute Sclerosing Panencephalitis**: A chronic brain infection caused by a form of the **Rubeola/Measles/Campak** virus, leading to inflammation and nerve cell death.
-    - [**Tuberous Sclerosis Complex (TSC)**](Tuberous%20Sclerosis%20Complex%20(TSC) (TSC): A genetic disorder that causes benign tumors to form in the brain and other organs such as the eyes, kidneys, heart, skin, and lungs.
-    - **Leukodystrophy**: A condition involving the maldevelopment of the myelin sheath, resulting in the disintegration of white matter in the brain.
-    - Lipid storage diseases/Lipidoses: Conditions characterized by the toxic accumulation of excessive fats (lipids) in the brain and nervous system.
+- **Definisi:** Kondisi regresi perkembangan berat yang dahulu dikenal juga sebagai *disintegrative psychosis* atau sindrom Heller.
+- **Integrasi dalam DSM-5:** Dalam *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition* (DSM-5), CDD diintegrasikan ke dalam kategori payung *autism spectrum disorder* (ASD).
+- **Karakteristik dan Gejala:**
+  - Ditandai kemunduran/regresi nyata pada keterampilan yang sebelumnya telah dicapai (interaksi sosial, bahasa, atau fungsi motorik) setelah periode perkembangan awal yang tampak normal (sering terjadi setelah usia 2–3 tahun).
+  - Onset dapat bervariasi atau bertahap (*insidious*), dengan kehilangan keterampilan yang menonjol (terkadang disertai halusinasi).
+- **Penyakit / Kondisi Terkait yang Perlu Dievaluasi:**
+  - ***Subacute Sclerosing Panencephalitis* (SSPE):** Infeksi otak kronis akibat varian virus campak (*Rubeola/Measles*) yang memicu inflamasi dan kematian neuron.
+  - **[Kompleks Sklerosis Tuberosa (*Tuberous Sclerosis Complex* / TSC)](Tuberous%20Sclerosis%20Complex%20(TSC).md):** Kelainan genetik yang memicu tumor jinak/hamartoma pada otak dan organ lain (mata, ginjal, jantung, kulit, paru).
+  - **Leukodistrofi:** Kelainan pembentukan/pemeliharaan selubung mielin yang menyebabkan kerusakan substansia alba otak.
+  - **Penyakit Penyimpanan Lipid (*Lipidoses*):** Kelainan metabolik akibat penumpukan lipid berlebih yang toksik pada otak dan sistem saraf.

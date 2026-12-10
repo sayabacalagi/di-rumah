@@ -1,31 +1,14 @@
-# Rubeola/Measles/Campak
+# Campak / Rubeola (*Rubeola* / *Measles*)
 
-Rubeola, also known as **measles**, is a type of infectious disease caused by a virus. This virus is highly contagious and can be transmitted via person-to-person contact and airborne spread. Because of its transmission method and its ability to remain airborne for a prolonged period, individuals can become easily infected. Measles is especially prevalent in unvaccinated populations, resulting in multiple outbreaks worldwide each year. When exposed to measles, individuals not only develop clinical symptoms but are also at risk for various complications. Measles continues to be a leading cause of death in children under five years of age globally, and survivors can face neurologic, pulmonary, and gastrointestinal complications. There is no specific antiviral therapy for measles; only supportive care is available. Therefore, clinicians play a crucial role in prevention through immunization, early evaluation, and treatment to reduce the risk of spreading the disease.
+**Campak (*measles* / *rubeola*)** adalah penyakit infeksi virus yang sangat menular melalui percikan pernapasan (*droplet*) dan penularan melalui udara (*airborne*, dengan virus yang dapat bertahan melayang di udara dalam jangka waktu tertentu). Karena daya tularnya yang sangat tinggi, wabah mudah terjadi pada populasi dengan cakupan imunisasi yang belum optimal.
 
-### Classification and Explanation
+Infeksi campak dapat menimbulkan komplikasi serius—terutama pada balita, malnutrisi, atau individu imunokompromais—meliputi pneumonia, otitis media, diare berat/dehidrasi, ensefalitis, hingga kematian, serta komplikasi neurologis jangka panjang yang jarang namun fatal seperti ***subacute sclerosing panencephalitis* (SSPE)**. Tidak ada terapi antivirus spesifik untuk campak; tatalaksana berfokus pada **perawatan suportif** yang adekuat (termasuk suplementasi vitamin A sesuai rekomendasi klinis), sementara **imunisasi** merupakan pencegahan paling efektif.
 
-- **Virus Characteristics**
-    - **Type**: Helical symmetry virus
-    - **Genomic Material**: Non-segmented negative polarity RNA
-    - **Family**: Paramyxoviridae
-    - **Genus**: Morbillivirus
-    - **Nucleotides**: Approximately 15,894
-- **Viral Proteins Encoded**
-    - **Nucleoprotein (H)**
-    - **Phosphoprotein (P)**
-    - **Matrix (M)**
-    - **Fusion Protein (F)**
-    - **Hemagglutinin (H)**
-    - **Polymerase (L)**
-- **Viral Functions and Structure**
-    - The virus has an RNA-bound RNA polymerase.
-    - The HN glycoprotein exhibits neuraminidase and hemagglutinating activities, enabling the virus to absorb and lyse host receptors.
-    - The fusion glycoprotein facilitates viral penetration into the host cell by stimulating the fusion of viral and cellular membranes.
-    - The matrix forms the lipid coat’s basis.
-    - The gene of phosphoprotein (P) encodes mRNAs for C and V proteins, which play roles in regulating the host cell's immune response.
+## Karakteristik dan Struktur Virus Campak
+
+- **Klasifikasi & Genom:** Virus bersimetri helikal dalam genus ***Morbillivirus*** (famili *Paramyxoviridae*) dengan genom **RNA untai tunggal polaritas negatif tidak bersegmen** (~15.894 nukleotida).
+- **Protein Struktural & Fungsional:** Menyandi protein nukleokapsid (**N**), fosfoprotein (**P** — yang juga menyandi protein aksesori C dan V pengatur respons imun pejamu), matriks (**M**), protein fusi (**F** — memediasi fusi membran virus dan sel pejamu), hemaglutinin (**H** — perlekatan reseptor sel pejamu), serta polimerase (**L**) yang berasosiasi dengan RNA polimerase dependen-RNA.
 
 ---
 
-**Sematan:**
-
-**Subacute Sclerosing Panencephalitis**
+**Topik Terkait:** [Panensefalitis Sklerotik Subakut (*Subacute Sclerosing Panencephalitis* / SSPE)](Subacute%20Sclerosing%20Panencephalitis.md)

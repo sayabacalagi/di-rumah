@@ -108,18 +108,18 @@ D. Ekkrin
 E. Sebum
 
 **Kunci Jawaban:**  
-1. A  
-2. E  
-3. D  
-4. A  
-5. A  
-6. C  
-7. B  
-8. A  
-9. A  
-10. B  
-11. A  
-12. B  
-13. B  
-14. B  
-15. C
+1. A — Kelenjar sebasea menyekresi sebum secara holokrin (sel hancur melepaskan isinya), sedangkan kelenjar keringat ekrin dan apokrin menyekresi produknya secara merokrin.
+2. E — Unit pilosebasea (pilosebaceous unit) adalah struktur standar kelenjar sebasea yang berasosiasi dengan folikel rambut, berbeda dari kelenjar sebasea ektopik/bebas folikel seperti Meibomian, Montgomery, Tyson, dan Fordyce spots.
+3. D — Kelenjar sebasea tidak terdapat pada kulit berambut-glabrous di telapak tangan dan telapak kaki.
+4. A — Kepadatan kelenjar sebasea tertinggi berada pada kulit wajah (terutama dahi dan hidung) serta kulit kepala bagian atas.
+5. A — Sinyal SOX9 merupakan faktor awal esensial untuk perkembangan/spesifikasi kelenjar sebasea.
+6. C — Sekresi holokrin pada sebosit terjadi melalui mekanisme kematian sel terprogram yang diperantarai DNase2 lisosomal.
+7. B — Asam sapienat (16:1 delta-6) merupakan asam lemak khas dan dominan pada sebum manusia dewasa.
+8. A — DHEAS (dehydroepiandrosterone sulfate) adalah androgen adrenal lemah yang bertindak sebagai prekursor utama dan dikonversi secara lokal di kulit menjadi testosteron dan DHT untuk merangsang kelenjar sebasea.
+9. A — Isotretinoin (retinoid sistemik) merupakan penghambat farmakologis sekresi sebum paling poten dengan mengecilkan ukuran kelenjar sebasea dan menekan proliferasi sebosit.
+10. B — Pada bagian koil sekretori kelenjar ekrin, sel terang (clear cells) terutama mensekresi air dan elektrolit.
+11. A — Reabsorpsi Na+ pada duktus ekrin terjadi melalui kanal ENaC di membran apikal dan dipompa keluar oleh Na+/K+-ATPase di membran basolateral.
+12. B — Kelenjar keringat ekrin dipersarafi oleh serabut simpatis kolinergik dengan asetilkolin sebagai neurotransmiter utama.
+13. B — Toksin botulinum menghambat pelepasan asetilkolin dari ujung saraf kolinergik sehingga menghentikan stimulasi kelenjar keringat ekrin.
+14. B — Sekret apokrin awalnya relatif tidak berbau, lalu menimbulkan bau badan khas akibat degradasi oleh bakteri residen kulit, terutama Corynebacterium.
+15. C — Berdasarkan bukti histologis dan ultrastruktur terkini, kelenjar keringat apokrin manusia menyekresi cairannya secara merokrin.

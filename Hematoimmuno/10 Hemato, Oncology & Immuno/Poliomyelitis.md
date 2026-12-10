@@ -1,22 +1,11 @@
-# Poliomyelitis
+# Poliomielitis (*Poliomyelitis*)
 
-Poliomyelitis, or polio, is an infectious disease transmitted by fecal-oral contamination with lymphatic replication. Before global health efforts, polio caused widespread morbidity and mortality in children during multiple epidemics between 1900 and 1950. Due to worldwide vaccination efforts in the 1980s, polio has been almost completely eradicated. This disease primarily impacts developing countries with poor sanitation. Healthcare providers in endemic regions or those caring for patients with recent travel to endemic regions should have a high suspicion of polio in patients with viral prodrome symptoms and new-onset paralysis. Early serologic testing is crucial because this disease can cause static flaccid paralysis in a minority of those infected if undetected. Postpolio syndrome (PPS) is a progressive syndrome of muscular weakness that may occur later in life. In light of the recent increase in poliolike illnesses in the US, it is important to differentiate between poliomyelitis and other viruses such as enterovirus-D68.
+**Poliomielitis (*poliomyelitis* / polio)** adalah penyakit infeksi virus akut yang ditularkan terutama melalui jalur **fekal-oral** dengan replikasi awal di jaringan limfoid saluran cerna/faring dan potensi penyebaran ke sistem saraf pusat. Sebelum program imunisasi global luas, polio menimbulkan morbiditas dan mortalitas berat pada anak; berkat kampanye vaksinasi global, transmisi virus polio liar telah menurun drastis dan tetap memerlukan kewaspadaan surveilans serta imunisasi hingga eradikasi tuntas tercapai.
 
-### Classification and Explanation
+Klinisi perlu waspada terhadap kemungkinan paralisis flaksid akut (*acute flaccid paralysis*) pada anak atau individu berisiko (termasuk di daerah dengan cakupan imunisasi rendah atau riwayat perjalanan ke wilayah endemik/wabah), serta membedakannya dari penyebab paralisis/penyakit mirip polio lainnya (seperti enterovirus non-polio tertentu). Sebagian penyintas polio paralitik di kemudian hari dapat mengalami ***post-polio syndrome* (PPS)** berupa kelemahan otot progresif baru atau kelelahan neuromuskular bertahun-tahun setelah infeksi akut.
 
-- **Etiology**
-    - *Poliovirus*, the virus causing acute polio and postpolio syndrome, belongs to the Picornaviridae family and the Enterovirus C species.
-    - There are three serotypes of wild poliovirus: types 1, 2, and 3.
-    - Wild poliovirus 1 was the primary cause of most of the world’s paralytic polio cases until vaccines became widespread.
-    - Wild types 2 and 3 are considered eradicated as of 2015.
-- **Vaccine-Associated Paralytic Poliovirus (VAPP)**
-    - VAPP occurs due to a loss of viral attenuation in the oral polio vaccine (OPV).
-    - It is extremely rare, occurring approximately 3.8 times per million cases in countries using the OPV.
-    - VAPP is associated with serotype 3 and is most common in patients with immunodeficiency.
-    - Circulating maternal antibodies and the timing of the first OPV dose may affect the risk of developing VAPP.
-- **Vaccine-Derived Paralytic Poliomyelitis**
-    - Caused by mutations of the attenuated virus within the OPV that can lead to increased virulence.
-    - These mutations may allow for naturally selective proliferation in populations with low herd immunity.
-    - Due to this risk, there is a worldwide movement to increase the use of inactivated polio vaccine (IPV).
-    - The goal is to remove attenuated type 2 polio within the OPV formulation to create a bivalent OPV (containing only types 1 and 3).
-    - In the United States, IPV is the only vaccine available, with the CDC recommending a 4-dose schedule.
+## Etiologi dan Klasifikasi Terkait Vaksin
+
+- **Virus Polio Liar (*Wild Poliovirus*):** Disebabkan oleh *poliovirus* (genus *Enterovirus*, famili *Picornaviridae*) yang memiliki tiga serotipe (**tipe 1, 2, dan 3**); tipe 2 dan tipe 3 telah dinyatakan tereradikasi secara global, sementara surveilans ketat tetap berlanjut terhadap tipe 1 dan seluruh jenis virus polio.
+- ***Vaccine-Associated Paralytic Poliovirus* (VAPP):** Kasus paralisis langka yang berkaitan dengan virus vaksin hidup yang dilemahkan pada *oral polio vaccine* (OPV), paling sering dikaitkan dengan serotipe 3 dan lebih berisiko pada individu dengan imunodefisiensi.
+- ***Vaccine-Derived Poliovirus* (VDPV):** Strain virus vaksin OPV yang mengalami mutasi genetik/replikasi berkelanjutan pada populasi dengan imunitas kelompok (*herd immunity*) rendah sehingga memperoleh kembali neurovirulensi dan transmisibilitas menyerupai virus liar. Karena risiko ini, transisi global menuju penguatan penggunaan ***inactivated polio vaccine* (IPV)** serta penyesuaian formulasi OPV terus dijalankan sesuai jadwal imunisasi nasional dan rekomendasi WHO.

@@ -42,7 +42,7 @@ Studi etiologi pendekatan studi kasus kontrol
 
 Contoh Tabel 3. Telaah kritis: validitas dan level of evidence
 
-![image.png](Modifikasi%20Penilaian%20Kualitas%20Evidence/image.png)
+![image.png](/images/image.png)
 
 ## 2. ****Studi etiologi pendekatan studi kohor
 

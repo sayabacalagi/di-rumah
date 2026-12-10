@@ -1,105 +1,97 @@
-# Weight Management & Portion Control
+# Pengelolaan Berat Badan dan Kontrol Porsi (*Weight Management & Portion Control*)
 
-### 1. Safety and Sanitation
+## 1. Keamanan Pangan dan Sanitasi Dapur
 
-- Knife safety:
-    - Keep knives sharp to prevent accidents
-    - Use chef knife with curved, rocking motion
-    - Pair with small paring knife for versatility
-- Avoid cross-contamination:
-    - Clean surfaces after contact with raw meat
-    - Keep foods separate
-    - Use a thermometer for safe cooking
-- Kitchen best practices:
-    - Mise en place: Prepare everything before starting
-    - Clean as you go
-    - Label and date opened products
+- **Keselamatan penggunaan pisau:** Jaga ketajaman pisau untuk mencegah kecelakaan; gunakan pisau koki dengan gerakan mengayun melengkung dan padukan dengan pisau kupas kecil sesuai kebutuhan.
+- **Mencegah kontaminasi silang:** Bersihkan permukaan kerja setelah kontak dengan daging mentah, pisahkan bahan mentah dan matang, serta gunakan termometer makanan untuk memastikan kematangan yang aman.
+- **Praktik terbaik dapur:** Terapkan *mise en place* (siapkan bahan sebelum mulai memasak), bersihkan bertahap saat bekerja (*clean as you go*), serta beri label dan tanggal pada kemasan yang telah dibuka.
 
-### 2. Metabolic Health
+## 2. Kesehatan Metabolik
 
-| Metabolic syndrome risks | High BMI, body shape, dyslipidemia, hypertension, CVD, T2DM |
+| Parameter / Risiko | Acuan |
 | --- | --- |
-| Waist-to-hip ratio | Men: > 0.85, Women: > 0.9 |
+| Risiko Sindrom Metabolik | IMT tinggi, distribusi lemak tubuh/obesitas sentral, dislipidemia, hipertensi, CVD, DMT2 |
+| Rasio Lingkar Pinggang-Panggul (*Waist-to-hip ratio*) | Pria: > 0,85; Wanita: > 0,90 *(sesuaikan dengan standar antropometri klinis yang digunakan)* |
 
-### 3. Weight Loss Basics
+## 3. Dasar Penurunan Berat Badan
 
-- 3500 kcal deficit = 1 lb fat loss
-- 500 kcal daily deficit = 1 lb per week
-- BMR decreases with weight loss, requiring adjustment
-- Gradual weight loss is more effective long-term
+- Defisit sekitar **3.500 kkal** setara dengan penurunan lemak tubuh sekitar **1 lb (~0,45 kg)**.
+- Defisit harian **500 kkal** setara dengan penurunan sekitar **1 lb per minggu**.
+- *Basal Metabolic Rate* (BMR) menurun seiring berkurangnya berat badan sehingga target kalori perlu disesuaikan berkala.
+- Penurunan berat badan secara bertahap lebih efektif dipertahankan dalam jangka panjang.
 
-### 4. Calorie Content
+## 4. Kandungan Kalori per Gram Makronutrien & Alkohol
 
-| Protein & Carbs | 4 calories/gram |
+| Komponen | Kalori per Gram |
 | --- | --- |
-| Fats | 9 calories/gram |
-| Alcohol | 7 calories/gram |
+| Protein & Karbohidrat | ~4 kkal/gram |
+| Lemak | ~9 kkal/gram |
+| Alkohol | ~7 kkal/gram |
 
-### 5. Appetite Regulation
+## 5. Pengaturan Nafsu Makan
 
-- Appetite increasers: Ghrelin, PYY, low GLP-1, NE
-- Appetite decreasers: Leptin, melanocyte stimulating hormone
+- **Hormon/sinyal pemicu rasa lapar:** Ghrelin, norepinefrin (NE), kadar GLP-1 rendah (catatan: PYY dan GLP-1 umumnya berperan meningkatkan rasa kenyang pada regulasi fisiologis).
+- **Hormon/sinyal penekan nafsu makan:** Leptin, *melanocyte-stimulating hormone* ($lpha$-MSH).
 
-### 6. Obesity Complications
+## 6. Komplikasi Obesitas dan Siklus Tidur
 
-Obesity → Sleep apnea → Hormonal imbalance → Poor sleep → Weight gain cycle
+Obesitas → *Obstructive sleep apnea* (OSA) → Gangguan keseimbangan hormonal → Kualitas tidur buruk → Siklus kenaikan berat badan.
 
-### 7. Surgical Interventions
+## 7. Intervensi Bedah Bariatrik
 
-- Types:
-    - Restrictive: Band Gastroplasty
-    - Malabsorptive: Roux-en-Y gastric bypass
-    - Biliopancreatic diversion
-- Complications: Short bowel syndrome, dumping syndrome, dyspepsia, GERD, mineral deficiencies, weight gain
+- **Jenis prosedur:**
+  - *Restrictive* (restriktif): *Band gastroplasty*
+  - *Malabsorptive* (malabsorptif): *Roux-en-Y gastric bypass*
+  - *Biliopancreatic diversion*
+- **Potensi komplikasi:** *Short bowel syndrome*, *dumping syndrome*, dispepsia, GERD, defisiensi mikronutrien/mineral, dan kenaikan berat badan kembali (*weight regain*).
 
-### 8. Post-Surgery Diet Changes
+## 8. Perubahan Pola Makan Pascaoperasi Bariatrik
 
-- Consume beverages before or after meals, not during
-- Increase chews per bite to slow eating
-- Eat until 80% full
+- Minum cairan sebelum atau sesudah makan, bukan bersamaan saat makan.
+- Tingkatkan jumlah kunyahan per suapan untuk memperlambat makan.
+- Berhenti makan saat kenyang sekitar **80%**.
 
-### 9. Portion Control
+## 9. Kontrol Porsi (*Portion Control*)
 
-- Serving size ≠ portion size
-- Smaller, frequent meals aid weight loss
-- Choose nutrient-dense, low-calorie foods
+- *Serving size* (ukuran saji acuan label) tidak sama dengan *portion size* (jumlah makanan yang diambil/dikonsumsi).
+- Porsi lebih kecil dengan frekuensi teratur serta pemilihan makanan padat gizi rendah kalori membantu pengendalian berat badan.
 
-### 10. Meal Planning
+## 10. Perencanaan Makan (*Meal Planning*)
 
-- 6 steps:
-    1. Plan for 21 meals per week + snacks
-    2. Prepare for busy days in advance
-    3. Cross-utilize ingredients
-    4. Include favorite meals
-    5. Batch cook
-    6. Use a shopping list
+Enam langkah praktis perencanaan makan:
+1. Rencanakan 21 waktu makan utama per minggu ditambah camilan sehat.
+2. Persiapkan lebih awal untuk hari-hari sibuk.
+3. Gunakan bahan baku secara lintas menu (*cross-utilize ingredients*).
+4. Sertakan menu favorit agar tetap berkelanjutan.
+5. Masak dalam jumlah terencana (*batch cooking*).
+6. Gunakan daftar belanja yang terstruktur.
 
-### 11. Quick Meal Ideas
+## 11. Ide Sarapan Cepat (< 10 Menit)
 
-- Breakfast (under 10 minutes):
-    - Scrambled eggs with leftover veggies
-    - Cereal with milk
-    - Yogurt with fruits
-    - Peanut butter on toast with fruit
-    - Peanut butter banana smoothie
+- Telur orak-arik (*scrambled eggs*) dengan sisa sayuran
+- Sereal dengan susu
+- Yogurt dengan buah segar
+- Selai kacang di atas roti gandum dengan buah
+- *Smoothie* pisang dan selai kacang
 
-### 12. Healthy Pantry Essentials
+## 12. Bahan Pangan Sehat Utama di Dapur (*Pantry Essentials*)
 
-- Lean proteins: Canned tuna, beans, lentils, peanut butter
-- Whole grains: Brown rice, whole wheat flour, cornmeal, quinoa, whole grain pasta
-- Nuts and nut butters
-- Canned tomato products (low or no salt)
-- Vinegars, olive oil, vegetable oil
-- Frozen fruits and vegetables
-- Fresh or dried herbs and spices
-- Citrus fruits
+- **Protein rendah lemak:** Tuna kaleng, kacang-kacangan, lentil, selai kacang.
+- **Biji-bijian utuh:** Beras merah (*brown rice*), tepung gandum utuh, tepung jagung (*cornmeal*), *quinoa*, pasta gandum utuh.
+- **Kacang dan selai kacang.**
+- **Produk tomat kaleng** rendah atau tanpa garam tambahan.
+- **Cuka, minyak zaitun, dan minyak nabati.**
+- **Buah dan sayur beku.**
+- **Rempah dan herba segar atau kering.**
+- **Buah sitrus.**
 
-### 13. Sample 1500 Calorie Plan
+## 13. Contoh Susunan Menu 1.500 Kalori
 
-| Breakfast | 300 calories |
+| Waktu Makan | Alokasi Kalori |
 | --- | --- |
-| Lunch | 450 calories |
-| Dinner | 550 calories |
-| Snacks | 150 calories |
+| Sarapan (*Breakfast*) | 300 kkal |
+| Makan Siang (*Lunch*) | 450 kkal |
+| Makan Malam (*Dinner*) | 550 kkal |
+| Camilan (*Snacks*) | 150 kkal |
 
-Note: This guide provides a general overview. For personalized advice, consult a healthcare professional or registered dietitian.
+**Catatan:** Panduan ini bersifat umum; untuk penyesuaian gizi individual, konsultasikan dengan tenaga kesehatan atau ahli gizi.

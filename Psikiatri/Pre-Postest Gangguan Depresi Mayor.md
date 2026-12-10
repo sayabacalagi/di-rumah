@@ -111,18 +111,18 @@ D. Depresi psikotik — naikkan dosis sertralin dua kali lipat
 E. **Sindrom Serotonin** — segera **hentikan seluruh agen serotonergik**, berikan terapi suportif (cairan IV, pendinginan), **benzodiazepin** untuk agitasi/rigiditas, dan pertimbangkan antidotum **Siproheptadin** (antagonis reseptor 5-HT2A)
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. A
-6. E
-7. B
-8. C
-9. D
-10. A
-11. B
-12. C
-13. D
-14. B
-15. E
+1. A — Gangguan Depresi Mayor (MDD) ditandai afek tertekan/sedih dan/atau anhedonia/kehilangan minat yang menetap hampir sepanjang hari selama minimal 2 minggu disertai gangguan fungsi.
+2. C — Anhedonia adalah hilangnya kemampuan merasakan kesenangan atau ketertarikan pada aktivitas yang biasanya dinikmati.
+3. B — Kriteria DSM-5 maupun PPDGJ-III mempersyaratkan durasi gejala minimal 2 minggu berturut-turut untuk episode depresi.
+4. D — Sistem neurotransmiter monoamina—serotonin (5-HT), norepinefrin (NE), dan dopamin (DA)—berperan penting pada patofisiologi depresi dan mekanisme antidepresan.
+5. A — Menurut PPDGJ-III, tiga gejala utama depresi adalah afek depresif, kehilangan minat dan kegembiraan (anhedonia), serta berkurangnya energi yang mudah menimbulkan kelelahan (anergia).
+6. E — SIGECAPS mencakup Sleep, Interest, Guilt, Energy, Concentration, Appetite, Psychomotor, dan Suicidal ideation.
+7. B — PHQ-9 (Patient Health Questionnaire-9) adalah instrumen skrining dan pemantauan derajat gejala depresi yang praktis di layanan primer.
+8. C — SSRI (seperti sertralin, fluoksetin, atau escitalopram) menjadi lini pertama MDD karena efikasi baik, tolerabilitas lebih tinggi, dan profil keamanan overdosis lebih baik dibanding TCA.
+9. D — Efek antidepresan SSRI umumnya mulai terasa dalam 2–4 minggu (optimal 4–8 minggu) dan perlu diteruskan minimal 6–9 bulan setelah remisi untuk menurunkan risiko relaps.
+10. A — Cognitive Behavioral Therapy (CBT) adalah psikoterapi terstruktur lini pertama yang membantu mengenali dan memodifikasi pikiran otomatis negatif serta perilaku maladaptif.
+11. B — MDD tanpa risiko bunuh diri akut atau riwayat mania/hipomania ditatalaksana awal dengan antidepresan lini pertama (SSRI) dikombinasikan psikoterapi (CBT), psikoedukasi, dan follow-up rutin.
+12. C — Hipotiroidisme (periksa TSH serum) dan kondisi medis umum lain perlu disingkirkan karena gejalanya (lelah, murung, sulit konsentrasi, penambahan BB, intoleransi dingin) dapat menyerupai depresi.
+13. D — Rencana bunuh diri aktif dengan surat perpisahan merupakan kegawatdaruratan psikiatri: jamin keselamatan segera, hindari membiarkan pasien sendiri, libatkan keluarga/dukungan, dan rujuk/rawat inap darurat.
+14. B — Riwayat mania/hipomania wajib digali karena monoterapi antidepresan pada spektrum bipolar dapat memicu manic switch atau rapid cycling.
+15. E — Agitasi, hipertermia, diaphoresis, takikardia, diare, hiperrefleksia, dan klonus setelah kombinasi obat serotonergik (sertralin + tramadol) khas untuk Sindrom Serotonin—hentikan agen serotonergik, beri suportif/benzodiazepin, dan pertimbangkan siproheptadin.

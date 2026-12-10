@@ -70,7 +70,7 @@ $$
 1/Rtotal = 1/R1 + 1/R2 + 1/R3 + 1/R4
 $$
 
-![Screenshot 2024-10-28 at 13.43.30.png](%5BGH14%202%203%5D%20Resistensi%20Aliran%20Darah/Screenshot_2024-10-28_at_13.43.30.png)
+![Screenshot 2024-10-28 at 13.43.30.png](/images/Screenshot_2024-10-28_at_13.43.30.png)
 
 ## Pengaruh Hematokrit dan Viskositas
 

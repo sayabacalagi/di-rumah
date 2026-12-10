@@ -17,7 +17,7 @@ Tidak seperti beberapa bentuk uveitis lainnya, kondisi ini umumnya tidak menimbu
 
 ### Snowballs dan Snowbanking
 
-![Screenshot 2025-06-24 at 11.34.34.png](Uveitis%20Intermediate/Screenshot_2025-06-24_at_11.34.34.png)
+![Screenshot 2025-06-24 at 11.34.34.png](/images/Screenshot_2025-06-24_at_11.34.34.png)
 
 Uveitis intermediet sering ditandai dengan fenomena snowballs dan snowbanking. "Snowballs" adalah kumpulan sel inflamasi yang terlihat mengapung di vitreous, sementara "snowbanking" adalah deposit inflamasi berwarna putih-kekuningan yang terlihat di pars plana (bagian mata di belakang iris).
 

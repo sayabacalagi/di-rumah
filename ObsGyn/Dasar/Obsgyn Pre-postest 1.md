@@ -108,18 +108,18 @@ D. Prolaktin
 E. Aldosteron
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. B
-4. B
-5. A
-6. B
-7. C
-8. C
-9. C
-10. D
-11. A
-12. C
-13. B
-14. B
-15. B
+1. B — Menjelang akhir trimester pertama (~12 minggu), uterus keluar dari pelvis dan mengalami dekstrorotasi karena keberadaan kolon rektosigmoid di sisi kiri pelvis.
+2. C — Aliran darah uteroplasenta meningkat progresif hingga sekitar 500–750 mL/menit menjelang aterm (~36 minggu).
+3. B — Di bawah dominasi progesteron kehamilan, mukus serviks mengental dan menunjukkan kristalisasi buruk (tidak membentuk pola ferning daun pakis yang jelas).
+4. B — Korpus luteum menyokong produksi progesteron awal; pengangkatannya sebelum usia gestasi ~7 minggu berisiko tinggi memicu penurunan progesteron dan abortus spontan.
+5. A — Tanda Chadwick adalah warna kebiruan/keunguan pada mukosa vagina dan serviks akibat hiperemia serta kongesti vaskular kehamilan.
+6. B — pH vagina selama kehamilan umumnya asam (sekitar 3,5–6,0) akibat produksi asam laktat oleh Lactobacillus acidophilus dari glikogen epitel.
+7. C — Telogen effluvium pascapersalinan terjadi ketika banyak folikel rambut beralih serentak ke fase telogen (istirahat) lalu rontok beberapa bulan setelah melahirkan.
+8. C — Sebagian besar faktor koagulasi meningkat pada kehamilan normal, kecuali Faktor XI dan Faktor XIII yang cenderung menurun atau tidak meningkat.
+9. C — Peningkatan LED (ESR) yang mencolok pada kehamilan normal terutama didorong oleh kenaikan kadar fibrinogen plasma (~50%).
+10. D — Hipertrofi/peningkatan massa ventrikel kiri yang terjadi pada kehamilan normal umumnya kembali ke kondisi prakehamilan sekitar 3 bulan pascapersalinan.
+11. A — Refrakteritas vaskular terhadap efek presor angiotensin II pada kehamilan normotensif menghilang dengan cepat (sekitar 15–30 menit) setelah pelahiran plasenta.
+12. C — Berbaring lateral recumbency selama 45–60 menit sebelum mengosongkan kandung kemih awal membantu meminimalkan artefak stasis/dilatasi saluran kemih saat memulai koleksi urin 24 jam.
+13. B — Peningkatan TBG akibat estrogen kehamilan menaikkan kadar T4 total dan T3 total, sementara kadar free T4 dan free T3 tetap dalam rentang normal.
+14. B — Kelenjar tiroid janin mulai dapat mengonsentrasikan yodium pada usia gestasi sekitar 10–12 minggu.
+15. B — Peningkatan kalsitriol (1,25-dihidroksivitamin D) dan absorpsi kalsium usus pada kehamilan/laktasi berkaitan dengan sinyal PTH dan PTH-related protein (PTH-rP) yang diproduksi plasenta/jaringan maternal.

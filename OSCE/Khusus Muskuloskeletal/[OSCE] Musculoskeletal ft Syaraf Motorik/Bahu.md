@@ -1,6 +1,6 @@
 # Bahu
 
-![image.png](Bahu/image.png)
+![image.png](/images/image.png)
 
 Anatomi bahu merupakan keseimbangan antara rentang gerak yang luas dan stabilitas yang dibutuhkan untuk menjaganya tetap pada tempatnya.
 
@@ -87,7 +87,7 @@ Ini adalah penstabil **paling kuat** untuk sendi AC. Ligamen ini terdiri dari 
 
 Ini adalah kelompok otot yang paling penting untuk stabilitas bahu. Terdiri dari empat otot (disingkat **SITS**) yang mengelilingi kepala humeral dan bertindak seperti manset dinamis untuk menjaga agar tulang tetap terpusat pada soketnya.
 
-![Screenshot 2025-09-13 at 13.51.06.png](Bahu/Screenshot_2025-09-13_at_13.51.06.png)
+![Screenshot 2025-09-13 at 13.51.06.png](/images/Screenshot_2025-09-13_at_13.51.06.png)
 
 ### 1. Supraspinatus
 

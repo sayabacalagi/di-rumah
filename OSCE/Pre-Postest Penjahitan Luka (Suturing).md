@@ -111,18 +111,18 @@ D. Karena jahitan kulit luar menjadi tidak perlu dilepas
 E. Karena mempercepat pertumbuhan rambut di atas luka
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. A
-4. B
-5. C
-6. A
-7. B
-8. A
-9. B
-10. A
-11. B
-12. A
-13. B
-14. B
-15. B
+1. B — Irigasi luka bertekanan cukup dengan NaCl 0,9% volume banyak bersama debridemen jaringan mati paling efektif menurunkan beban bakteri dan risiko infeksi sebelum penjahitan.
+2. B — Pada ukuran benang USP/metrik ber-nol (seperti 2-0, 4-0, 6-0), semakin banyak angka nol berarti benang makin tipis/halus (mis. 5-0/6-0 untuk wajah, 3-0/4-0 untuk badan/ekstremitas).
+3. A — Benang monofilamen non-absorbable (seperti Nylon atau polipropilen/Prolene) menimbulkan reaksi jaringan minimal dan tidak menarik bakteri ke dalam luka, ideal untuk penutupan kulit luar.
+4. B — Jahitan simpul tunggal terputus (simple interrupted suture) paling serbaguna dan memudahkan membuka satu jahitan bila ada infeksi/hematoma lokal tanpa membuka seluruh luka.
+5. C — Jarum lengkung dijepit needle holder pada sepertiga belakang hingga pertengahan badan jarum (~2/3 dari ujung runcing) agar stabil dan tidak mudah bengkok/patah.
+6. A — Sudut tusuk jarum 90 derajat (tegak lurus) terhadap kulit membantu menghasilkan eversi tepi luka sehingga bekas luka sembuh rata dan tidak mencekung.
+7. B — Pelepasan jahitan kulit umumnya 3–5 hari pada wajah (vaskularisasi tinggi, cegah bekas alur jahitan) dan 10–14 hari pada ekstremitas bawah/sendi.
+8. A — Dosis maksimum aman lidokain infiltrasi tanpa epinefrin sekitar 4,5 mg/kgBB (maks ~300 mg) dan dengan epinefrin sekitar 7 mg/kgBB (maks ~500 mg).
+9. B — Status imunisasi tetanus wajib dievaluasi pada setiap luka traumatik untuk menentukan kebutuhan vaksin TT/Tdap dan/atau TIG.
+10. A — Penutupan segera tepi luka bersih dan teraproksimasi baik dalam periode awal disebut penyembuhan intensi primer (primary intention).
+11. B — Luka gigitan hewan (seperti anjing) memiliki risiko infeksi polimikrobial tinggi: irigasi masif, debridemen hati-hati, hindari menutup rapat primer luka tusuk/terkontaminasi tinggi, beri antibiotik profilaksis (amoksisilin-klavulanat), dan evaluasi profilaksis rabies serta tetanus.
+12. A — Jahitan matras vertikal (vertical mattress / Donati) dengan prinsip far-far, near-near sangat efektif mengatasi tegangan tinggi dan memaksimalkan eversi tepi luka.
+13. B — Bila terjadi infeksi luka dengan pus/abses terlokalisasi pasca-penjahitan, buka/lepas jahitan di area terinfeksi untuk drainase pus, bersihkan/irigasi luka, evaluasi kultur, dan beri antibiotik sesuai indikasi.
+14. B — Gejala neurotoksik (baal perioral, rasa logam, tinitus, kejang) dan kardiotoksisitas pasca-anestesi lokal menandakan LAST—segera hentikan obat, amankan jalan napas/atasi kejang/ACLS, dan berikan Emulsi Lipid Intravena 20%.
+15. B — Jahitan dermis dalam/subkutikular absorbable (buried dermal suture) menutup dead space dan menahan tegangan mekanis sehingga jahitan kulit luar bebas tegangan dan hasil kosmetik lebih baik.

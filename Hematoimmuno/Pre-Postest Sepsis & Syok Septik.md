@@ -111,18 +111,18 @@ D. Karena NaCl 0,9% langsung menyebabkan hiponatremia berat
 E. Karena kristaloid seimbang mengandung hemoglobin
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. A
-4. B
-5. C
-6. A
-7. B
-8. B
-9. B
-10. B
-11. A
-12. B
-13. A
-14. A
-15. B
+1. B — Sepsis-3 mendefinisikan sepsis sebagai disfungsi organ yang mengancam nyawa akibat disregulasi respons host terhadap infeksi.
+2. B — Kriteria Sepsis-3 memakai peningkatan skor SOFA >= 2 poin sebagai indikator objektif disfungsi organ akut.
+3. A — qSOFA menilai tiga parameter cepat di samping tempat tidur: RR >= 22x/menit, perubahan status mental (GCS < 15), dan TD sistolik <= 100 mmHg.
+4. B — Syok septik (Sepsis-3) adalah sepsis dengan hipotensi refrakter cairan yang memerlukan vasopresor untuk mempertahankan MAP >= 65 mmHg DAN laktat serum > 2 mmol/L.
+5. C — Syok septik tergolong syok distributif karena vasodilatasi sistemik masif, penurunan resistensi vaskular sistemik, dan kebocoran kapiler.
+6. A — Laktat serum mencerminkan hipoperfusi jaringan/metabolisme anaerob dan dipakai untuk stratifikasi risiko serta memantau klirens laktat selama resusitasi.
+7. B — Surviving Sepsis Campaign (Hour-1 Bundle) menganjurkan pemberian antimikroba empiris spektrum luas IV sesegera mungkin (ideal <= 1 jam) setelah pengenalan sepsis/syok septik.
+8. B — Resusitasi cairan awal pada sepsis dengan hipotensi atau laktat >= 4 mmol/L menggunakan minimal 30 mL/kgBB kristaloid sambil memantau respons cairan secara dinamis.
+9. B — Norepinefrin IV adalah vasopresor lini pertama pilihan untuk mempertahankan MAP >= 65 mmHg pada syok septik.
+10. B — Source control (drainase abses, debridemen nekrosis, pencabutan kateter terinfeksi) wajib dilakukan sesegera mungkin setelah diagnosis ditegakkan untuk menghentikan sumber infeksi.
+11. A — Hour-1 Bundle pada suspek urosepsis berat mencakup cek laktat, ambil kultur darah (>= 2 set) tanpa menunda antibiotik, beri antibiotik IV luas segera, kristaloid 30 mL/kgBB, dan Norepinefrin untuk target MAP >= 65 mmHg.
+12. B — Cairan koloid sintetis Hydroxyethyl Starch (HES) dikontraindikasikan pada sepsis karena meningkatkan risiko AKI, kebutuhan dialisis, dan mortalitas.
+13. A — Vasopresin (hingga 0,03 unit/menit) direkomendasikan sebagai vasopresor lini kedua yang ditambahkan pada Norepinefrin bila target MAP >= 65 mmHg belum tercapai.
+14. A — Hidrokortison IV 200 mg/hari direkomendasikan pada syok septik refrakter yang tetap memerlukan vasopresor dosis sedang-tinggi.
+15. B — Kristaloid seimbang (Ringer Laktat / Plasma-Lyte) sering dipilih dibanding NaCl 0,9% volume besar karena kadar klorida tinggi (154 mEq/L) pada NaCl 0,9% berisiko memicu asidosis hiperkloremik dan AKI.

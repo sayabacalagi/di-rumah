@@ -10,4 +10,4 @@ Mekanisme teknik ini dijelaskan sebagai berikut: dorsofleksi pergelangan kaki se
 
 [https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s](https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s)
 
-![Screenshot 2025-09-13 at 12.54.21.png](Homan%E2%80%99s%20sign,%20Deep%20Vein%20Thrombosis/Screenshot_2025-09-13_at_12.54.21.png)
+![Screenshot 2025-09-13 at 12.54.21.png](/images/Screenshot_2025-09-13_at_12.54.21.png)

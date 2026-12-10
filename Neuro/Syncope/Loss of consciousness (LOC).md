@@ -1,33 +1,33 @@
-# Loss of consciousness (LOC)
+# Gangguan Kesadaran (*Loss of Consciousness* / LOC)
 
-Loss of consciousness (LOC) can be classified into several categories based on the duration, underlying causes, and clinical presentation:
+Gangguan kesadaran (*loss of consciousness* / LOC) dapat diklasifikasikan berdasarkan durasi, penyebab yang mendasari, serta presentasi klinisnya:
 
 ```mermaid
 graph TD
-    A[Loss of Consciousness LOC]
-    B[Transient LOC]
-    C[Prolonged LOC]
-    D[Altered Level of Consciousness]
+    A[Gangguan Kesadaran / LOC]
+    B[LOC Transien / Singkat]
+    C[LOC Berkepanjangan]
+    D[Penurunan Kesadaran Kualitatif / Kuantitatif]
     
     A --> B
     A --> C
     A --> D
     
-    B1[Syncope]
-    B2[Seizures Postictal State]
+    B1[Sinkop]
+    B2[Kejang & Fase Post-Iktal]
     
     B --> B1
     B --> B2
     
-    B1a[Vasovagal Syncope]
-    B1b[Orthostatic Hypotension]
-    B1c[Cardiac Causes]
+    B1a[Sinkop Vasovagal]
+    B1b[Hipotensi Ortostatik]
+    B1c[Penyebab Kardiak]
     
     B1 --> B1a
     B1 --> B1b
     B1 --> B1c
     
-    C1[Coma]
+    C1[Koma]
     C2[Vegetative State]
     C3[Minimally Conscious State]
     C4[Locked-in Syndrome]
@@ -37,15 +37,15 @@ graph TD
     C --> C3
     C --> C4
     
-    C1a[Structural Causes]
-    C1b[Metabolic Causes]
+    C1a[Penyebab Struktural]
+    C1b[Penyebab Metabolik]
     
     C1 --> C1a
     C1 --> C1b
     
-    D1[Confusion]
+    D1[Kebingungan / Confusion]
     D2[Delirium]
-    D3[Somnolence]
+    D3[Somnolen]
     D4[Stupor]
     
     D --> D1
@@ -54,42 +54,42 @@ graph TD
     D --> D4
 ```
 
-## **Categories of Loss of Consciousness (LOC)**
+## Kategori Gangguan Kesadaran (LOC)
 
-| **Category** | **Description** | **Subtypes** | **Characteristics** | **Common Causes** |
+| Kategori | Deskripsi | Subtipe | Karakteristik | Penyebab Umum |
 | --- | --- | --- | --- | --- |
-| Transient LOC | Brief episodes that resolve quickly | Syncope | Sudden, temporary loss of consciousness | Reduced brain blood flow |
-|  |  | Vasovagal responses | Fainting due to overactive vagus nerve | Emotional stress, pain, standing for long periods |
-|  |  | Orthostatic hypotension | Drop in blood pressure upon standing | Dehydration, certain medications |
-|  |  | Cardiac issues | Heart-related fainting | Arrhythmias, structural heart problems |
-| Prolonged LOC | Extended impairment of consciousness | Coma | Unresponsive for >6 hours | Severe brain injury, drug overdose |
-|  |  | Vegetative State | Sleep-wake cycles, no awareness | Severe brain damage |
-|  |  | Minimally Conscious State | Intermittent awareness | Partial recovery from coma |
-|  |  | Locked-in Syndrome | Conscious but unable to move/communicate | Brainstem stroke |
-| Altered Level of Consciousness | Impaired awareness without complete unresponsiveness | Confusion | Disorientation, unclear thinking | Infections, metabolic imbalances |
-|  |  | Delirium | Acute confusion with fluctuating course | Medications, severe illness |
-|  |  | Somnolence | Excessive sleepiness | Sleep deprivation, certain medications |
-|  |  | Stupor | Deep sleep-like state, arousable with vigorous stimulation | Severe metabolic disturbances, drug intoxication |
+| **LOC Transien** | Episode singkat yang pulih relatif cepat | Sinkop | Hilang kesadaran mendadak dan sementara | Penurunan aliran darah otak sementara |
+| | | Respons vasovagal | Pingsan akibat respons vagal berlebihan | Stres emosional, nyeri, berdiri terlalu lama |
+| | | Hipotensi ortostatik | Penurunan tekanan darah saat berdiri | Dehidrasi, obat-obatan tertentu |
+| | | Penyebab kardiak | Sinkop terkait kelainan jantung | Aritmia, kelainan jantung struktural |
+| **LOC Berkepanjangan** | Gangguan kesadaran durasi panjang | Koma | Tidak responsif terhadap rangsangan | Cedera otak berat, overdosis obat, kelainan metabolik |
+| | | *Vegetative State* | Siklus tidur-bangun ada, tanpa kesadaran diri/lingkungan | Kerusakan otak difus berat |
+| | | *Minimally Conscious State* | Kesadaran minimal/intermiten yang dapat dibuktikan | Pemulihan parsial dari koma atau cedera otak |
+| | | *Locked-in Syndrome* | Sadar penuh namun lumpuh hampir seluruh otot (gerak mata/kedipan dapat dipertahankan) | Lesi/stroke pons ventral (batang otak) |
+| **Perubahan Tingkat Kesadaran** | Gangguan kewaspadaan/kognisi tanpa koma penuh | *Confusion* | Disorientasi, alur pikir kurang jernih | Infeksi, ketidakseimbangan metabolik |
+| | | Delirium | Kebingungan akut dengan fluktuasi dan gangguan atensi | Obat-obatan, penyakit akut berat |
+| | | Somnolen | Rasa kantuk berlebihan, mudah dibangunkan | Kurang tidur, sedasi/obat tertentu |
+| | | Stupor | Kondisi menyerupai tidur dalam, hanya merespons rangsangan kuat | Gangguan metabolik berat, intoksikasi obat |
 
-Note: Coma can result from structural or metabolic causes.
+**Catatan:** Koma dapat disebabkan oleh kelainan struktural maupun metabolik/toksik.
 
 ---
 
-Sudden loss of consciousness (LOC) can indicate various causes, both vascular and non-vascular. Understanding the underlying etiology is crucial for appropriate management. Here's a comprehensive overview based on current medical knowledge:
+Hilangnya kesadaran mendadak dapat bersumber dari penyebab vaskular maupun non-vaskular. Memahami etiologi yang mendasari sangat penting untuk menentukan tatalaksana yang tepat:
 
-| **Category** | **Cause** | **Subtype** | **Description** | **Characteristics** |
+| Kategori | Penyebab | Subtipe | Deskripsi | Karakteristik Klinis |
 | --- | --- | --- | --- | --- |
-| Vascular Causes | Syncope | Vasovagal | Triggered by emotional stress or pain | **Sudden**, brief loss of consciousness |
-|  |  | Orthostatic | Due to sudden blood pressure drop upon standing | Dizziness, fainting when standing up quickly |
-|  |  | Cardiac | Arrhythmias, structural heart problems | May be accompanied by chest pain or palpitations |
-|  | Stroke | Ischemic | Blood clot obstructing blood flow | **Sudden** onset, focal neurological deficits |
-|  |  | Hemorrhagic | Bleeding in the brain | Severe headache, **rapid** loss of consciousness |
-|  | Transient Ischemic Attack (TIA) | - | Brief interruption of blood flow to the brain | Temporary symptoms, resolves within 24 hours |
-| Non-Vascular Causes | Seizures | - | Abnormal electrical activity in the brain | May involve convulsions, altered awareness |
-|  | Metabolic Disturbances | Hypoglycemia | Low blood sugar | Sweating, confusion, rapid heartbeat |
-|  |  | Electrolyte imbalances | Abnormal levels of electrolytes in the blood | Weakness, confusion, irregular heartbeat |
-|  | Toxicological | - | Drug or alcohol intoxication | Altered mental status, unsteady gait |
-|  | Psychiatric | - | Conversion disorder, panic attacks | No organic cause found, psychological factors |
-|  | Neurological | - | Migraine with aura, narcolepsy | Visual disturbances, sudden sleep attacks |
+| **Penyebab Vaskular** | Sinkop | Vasovagal | Dipicu stres emosional, nyeri, atau refleks vagal | Hilang kesadaran **mendadak** dan singkat |
+| | | Ortostatik | Akibat penurunan tekanan darah saat berdiri | Pusing/melayang atau pingsan saat berdiri cepat |
+| | | Kardiak | Aritmia atau penyakit jantung struktural | Dapat disertai nyeri dada atau palpitasi |
+| | Stroke | Iskemik | Sumbatan aliran darah otak (trombus/emboli) | Awitan **mendadak**, defisit neurologis fokal |
+| | | Hemoragik | Perdarahan di dalam parenkim/rongga otak | Nyeri kepala hebat, penurunan kesadaran **cepat** |
+| | *Transient Ischemic Attack* (TIA) | — | Gangguan aliran darah otak sementara tanpa infark permanen | Defisit neurologis sementara, membaik < 24 jam |
+| **Penyebab Non-Vaskular** | Kejang | — | Aktivitas listrik otak abnormal berlebihan | Dapat disertai kejang motorik atau gangguan kesadaran |
+| | Gangguan Metabolik | Hipoglikemia | Kadar glukosa darah rendah | Berkeringat, bingung, takikardia, penurunan kesadaran |
+| | | Ketidakseimbangan elektrolit | Kadar natrium/elektrolit darah abnormal | Lemah, bingung, aritmia |
+| | Toksikologi | — | Intoksikasi obat atau alkohol | Perubahan status mental, ataksia/gaya berjalan tidak stabil |
+| | Psikiatrik | — | Gangguan konversi/fungsional, serangan panik | Tanpa kelainan organik yang mendasari, faktor psikologis |
+| | Neurologis | — | Migrain dengan aura, narkolepsi | Gangguan visual/sensorik atau serangan tidur mendadak |
 
-Rapid assessment of vital signs, neurological status, and obtaining a detailed history are crucial in differentiating between these causes. Diagnostic tests such as ECG, brain imaging, and laboratory studies may be necessary for definitive diagnosis and appropriate treatment.
+Penilaian cepat tanda vital, status neurologis, dan anamnesis rinci sangat penting untuk membedakan berbagai penyebab LOC, didukung pemeriksaan penunjang seperti EKG, pencitraan otak, dan uji laboratorium sesuai indikasi.

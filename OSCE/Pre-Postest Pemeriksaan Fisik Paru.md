@@ -111,18 +111,18 @@ D. Efusi pleura masif menyebabkan fremitus taktil sangat meningkat
 E. Atelektasis tidak pernah mengubah posisi trakea
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. C
-4. A
-5. B
-6. A
-7. A
-8. C
-9. B
-10. C
-11. C
-12. B
-13. A
-14. B
-15. B
+1. B — Pemeriksaan paru membandingkan sisi kanan dan kiri secara simetris dalam pola zig-zag (tangga) dari apeks ke basal.
+2. B — Fremitus taktil (vokal) diperiksa dengan kedua telapak/sisi ulnar tangan simetris sambil pasien mengucapkan kata bergetar seperti 'tujuh puluh tujuh'.
+3. C — Bunyi perkusi normal pada paru berisi udara sehat adalah sonor.
+4. A — Suara napas vesikuler terdengar di sebagian besar lapang paru perifer dengan fase inspirasi lebih panjang daripada fase ekspirasi.
+5. B — Mengi (wheezing) adalah bunyi musikal bernada tinggi (terutama ekspirasi) akibat penyempitan saluran napas kecil seperti pada asma atau PPOK.
+6. A — Stridor adalah bunyi bernada tinggi keras (sering dominan inspirasi) yang menandakan obstruksi saluran napas atas (laring/trakea).
+7. A — Ronki basah halus (fine crackles) berupa bunyi terputus-putus (seperti gesekan rambut/velcro) saat inspirasi, sering pada edema paru, pneumonia, atau fibrosis.
+8. C — Barrel chest adalah peningkatan diameter anteroposterior dada akibat hiperinflasi kronis pada PPOK/emfisema.
+9. B — Tertinggalnya gerak satu sisi dada saat inspirasi dalam menandakan kelainan patologis pada sisi yang tertinggal (efusi, pneumotoraks, atelektasis, atau konsolidasi luas).
+10. C — Perkusi hipersonor dengan suara napas melemah/menghilang unilateral khas pada pneumotoraks (atau bula besar).
+11. C — Fremitus meningkat, perkusi redup, dan suara napas bronkial/ronki basah pada satu area khas untuk konsolidasi paru (seperti pneumonia lobaris).
+12. B — Efusi pleura sedang–masif umumnya menunjukkan fremitus menurun/menghilang, perkusi redup–pekak, dan suara napas melemah/menghilang (trakea terdorong ke sisi berlawanan bila masif).
+13. A — Egofoni ('E-to-A change') terjadi saat bunyi 'I/ee' terdengar sengau seperti 'A/ay' di atas parenkim paru yang mengalami konsolidasi.
+14. B — Flail chest terjadi akibat fraktur multipel beberapa iga berurutan (>= 2 patahan per iga) yang menimbulkan gerakan paradoksal dinding dada.
+15. B — Keduanya menurunkan fremitus dan memberi perkusi redup–pekak, tetapi atelektasis total menarik trakea ke sisi lesi (ipsilateral) sedangkan efusi pleura masif mendorong trakea ke sisi berlawanan (kontralateral).

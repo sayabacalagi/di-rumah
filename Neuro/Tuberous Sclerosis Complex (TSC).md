@@ -1,50 +1,36 @@
-# Tuberous Sclerosis Complex (TSC)
+# Kompleks Sklerosis Tuberosa (*Tuberous Sclerosis Complex* / TSC)
 
-**Tuberous sclerosis complex (TSC)** is a multisystem genetic disorder characterized by the growth of benign tumors in various organs, including the brain, kidneys, heart, lungs, and skin. It is caused by mutations in either the *TSC1* or *TSC2* gene, which are tumor suppressor genes. TSC follows an autosomal dominant inheritance pattern, but approximately two-thirds of cases result from de novo mutations.
+***Tuberous sclerosis complex* (TSC)** adalah kelainan genetik multisistem yang ditandai oleh pertumbuhan tumor jinak/hamartoma di berbagai organ, termasuk otak, ginjal, jantung, paru, dan kulit. Kondisi ini disebabkan oleh mutasi pada gen supresor tumor ***TSC1*** atau ***TSC2*** dengan pola pewarisan **resesif/dominan autosom** (*autosomal dominant*), meskipun sekitar dua pertiga kasus muncul akibat mutasi *de novo*.
 
-The prevalence of TSC is estimated to be 1 in 6,000 to 1 in 10,000 live births. The condition affects multiple organ systems and can lead to a wide range of clinical manifestations, including:
+Prevalensi TSC diperkirakan sekitar **1 per 6.000 hingga 1 per 10.000 kelahiran hidup**, dengan manifestasi klinis luas di berbagai sistem organ:
 
-- **Neurological manifestations:**
-    - Epilepsy (occurs in up to 90% of patients)
-    - Cognitive impairment and developmental delays
-    - Autism spectrum disorders
-    - Subependymal giant cell astrocytomas (SEGAs)
-    - Cortical tubers and subependymal nodules
-- **Dermatological manifestations:**
-    - Hypomelanotic macules (ash-leaf spots)
-    - Facial angiofibromas
-    - Shagreen patches
-    - Ungual fibromas
-- **Renal manifestations:**
-    - Angiomyolipomas
-    - Renal cysts
-    - Increased risk of renal cell carcinoma
-- **Pulmonary manifestations:**
-    - Lymphangioleiomyomatosis (LAM), primarily affecting women
-    - Multifocal micronodular pneumocyte hyperplasia
-- **Cardiac manifestations:**
-    - Cardiac rhabdomyomas (often regress with age)
-    - Arrhythmias
+- **Manifestasi Neurologis:**
+  - Epilepsi (terjadi pada hingga **90%** pasien)
+  - Gangguan kognitif dan keterlambatan perkembangan
+  - Gangguan spektrum autisme (*autism spectrum disorders*)
+  - *Subependymal giant cell astrocytomas* (SEGAs)
+  - *Cortical tubers* dan *subependymal nodules*
+- **Manifestasi Dermatologis:**
+  - Makula hipomelanotik (*ash-leaf spots*)
+  - Angiofibroma wajah (*facial angiofibromas*)
+  - *Shagreen patches* dan fibroma subungual/ungual (*ungual fibromas*)
+- **Manifestasi Ginjal:**
+  - Angiomiolipoma, kista ginjal, dan peningkatan risiko *renal cell carcinoma*
+- **Manifestasi Paru:**
+  - *Lymphangioleiomyomatosis* (LAM — terutama pada wanita) dan *multifocal micronodular pneumocyte hyperplasia*
+- **Manifestasi Jantung:**
+  - *Cardiac rhabdomyomas* (sering mengalami regresi seiring bertambahnya usia) dan aritmia
 
-### Pathophysiology and Molecular Mechanisms
+## Patofisiologi dan Mekanisme Molekuler
 
-The *TSC1* and *TSC2* genes encode the proteins hamartin and tuberin, respectively. These proteins form a complex that inhibits the mammalian target of rapamycin (mTOR) pathway, which regulates cell growth, proliferation, and metabolism. Mutations in either gene lead to hyperactivation of the mTOR pathway, resulting in uncontrolled cell growth and tumor formation.
+Gen *TSC1* dan *TSC2* menyandi protein **hamartin** dan **tuberin**, yang membentuk kompleks penghambat jalur ***mammalian target of rapamycin* (mTOR)** pengatur pertumbuhan, proliferasi, dan metabolisme sel. Mutasi pada *TSC1* atau *TSC2* memicu hiperaktivasi jalur mTOR sehingga terjadi pertumbuhan sel tidak terkendali dan pembentukan tumor, selain memengaruhi regulasi autofagi/fungsi lisosom, eksitabilitas neuron/plastisitas sinaps, serta migrasi dan diferensiasi sel.
 
-Recent research has elucidated additional roles of the TSC1/TSC2 complex:
+## Diagnosis dan Tatalaksana
 
-- Regulation of autophagy and lysosomal function
-- Modulation of neuronal excitability and synaptic plasticity
-- Involvement in cell migration and differentiation
+Diagnosis TSC didasarkan pada kriteria klinis konsensus internasional (fitur mayor dan minor; diagnosis definitif umumnya memerlukan dua fitur mayor atau satu fitur mayor ditambah ≥ 2 fitur minor) serta pengujian genetik.
 
-### Diagnosis and Management
-
-Diagnosis of TSC is based on clinical criteria and genetic testing. The 2012 International Tuberous Sclerosis Complex Consensus Conference established updated diagnostic criteria, which include major and minor features. Definite diagnosis requires either two major features or one major feature with two or more minor features.
-
-Management of TSC is multidisciplinary and focuses on:
-
-- Symptomatic treatment of manifestations (e.g., anti-epileptic drugs for seizures)
-- mTOR inhibitors (e.g., everolimus, sirolimus) for specific indications, including SEGAs, renal angiomyolipomas, and epilepsy
-- Regular surveillance to monitor disease progression and complications
-- Genetic counseling for affected individuals and their families
-
-Recent advances in understanding the molecular mechanisms of TSC have led to the development of targeted therapies and improved management strategies, offering better quality of life for patients with this complex disorder.
+Penatalaksanaan bersifat **multidisiplin**, meliputi:
+- Terapi simptomatik (seperti obat antiepilepsi untuk kejang)
+- Penghambat **mTOR** (*mTOR inhibitors*, misalnya everolimus atau sirolimus) untuk indikasi tertentu seperti SEGA, angiomiolipoma ginjal, dan epilepsi refrakter
+- Pemantauan berkala (*surveillance*) terhadap progresivitas penyakit dan komplikasi organ
+- Konseling genetik bagi pasien dan keluarga

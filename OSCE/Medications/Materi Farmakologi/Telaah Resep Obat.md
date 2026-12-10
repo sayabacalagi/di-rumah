@@ -4,7 +4,7 @@ AI summary: - Persyaratan telaah resep mencakup administratif, farmasetik, dan k
 - Tantangan dalam peresepan termasuk banyaknya jenis obat, risiko LASA, dan pentingnya kejelasan dalam penulisan resep.
 - Risiko medication error dapat merugikan pasien; solusi adalah komunikasi yang baik antara pembuat dan pembaca resep.
 
-![Screenshot 2024-08-24 at 18.23.50.png](Telaah%20Resep%20Obat/Screenshot_2024-08-24_at_18.23.50.png)
+![Screenshot 2024-08-24 at 18.23.50.png](/images/Screenshot_2024-08-24_at_18.23.50.png)
 
 ## Persyaratan Telaah Resep
 

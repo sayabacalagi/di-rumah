@@ -111,18 +111,18 @@ D. Plasenta previa totalis — berikan magnesium sulfat IV
 E. Inversio uteri — tarik tali pusat lebih keras lagi
 
 **Kunci Jawaban:**
-1. C
-2. B
-3. B
-4. B
-5. B
-6. A
-7. B
-8. B
-9. C
-10. B
-11. B
-12. B
-13. A
-14. B
-15. B
+1. C — Persalinan normal dipantau melalui 4 kala: Kala I (pembukaan serviks), Kala II (pengeluaran bayi), Kala III (pengeluaran plasenta), dan Kala IV (observasi ketat 2 jam pascapersalinan).
+2. B — Kala I berlangsung mulai dari kontraksi teratur dengan perubahan serviks hingga pembukaan serviks lengkap (10 cm).
+3. B — Fase laten adalah fase awal pembukaan yang berlangsung lebih lambat (< 4–6 cm), sedangkan fase aktif ditandai laju pembukaan lebih cepat hingga 10 cm dengan kontraksi makin kuat.
+4. B — Kala II dimulai saat pembukaan serviks lengkap (10 cm) dan berakhir saat bayi lahir seluruhnya.
+5. B — Kala III berlangsung sejak bayi lahir hingga seluruh plasenta dan selaput ketuban lahir.
+6. A — Tanda pelepasan plasenta meliputi uterus menjadi globuler dan keras, tali pusat memanjang, serta semburan darah tiba-tiba dari vagina.
+7. B — Kala IV (2 jam pertama pascapersalinan) bertujuan mendeteksi dan menangani dini komplikasi awal nifas, terutama perdarahan postpartum akibat atonia uteri.
+8. B — Partograf adalah grafik standar pemantauan kemajuan persalinan fase aktif, kesejahteraan janin (DJJ, ketuban, molase), dan kondisi ibu.
+9. C — Rentang normal Denyut Jantung Janin (DJJ) intrapartum adalah 110–160 kali/menit.
+10. B — Oksitosin merangsang kontraksi ritmis otot polos uterus selama persalinan dan membantu kontraksi miometrium pascapersalinan untuk mencegah perdarahan.
+11. B — Pembukaan lengkap (10 cm) dengan dorongan meneran menandakan Kala II persalinan; pimpin persalinan dan pantau DJJ secara ketat setiap selesai kontraksi.
+12. B — Manajemen Aktif Kala III (MAK III) terdiri dari oksitosin 10 IU IM dalam 1 menit setelah bayi lahir, penegangan tali pusat terkendali (PTT) saat kontraksi, dan masase fundus setelah plasenta lahir.
+13. A — Uterus lembek (tidak berkontraksi) dengan perdarahan aktif pascaplasenta khas untuk atonia uteri; segera lakukan masase fundus (kompresi bimanual bila perlu), uterotonika, cairan IV, dan kosongkan kandung kemih.
+14. B — Urutan 7 gerakan kardinal pada presentasi verteks: engagement -> descent -> flexion -> internal rotation -> extension -> external rotation (restitution) -> expulsion.
+15. B — Bila plasenta belum lahir > 30 menit meski sudah dilakukan MAK III (retensio plasenta), evaluasi/kosongkan kandung kemih, berikan oksitosin ulang sesuai protokol, dan lakukan manual plasenta aseptik atau rujuk segera.

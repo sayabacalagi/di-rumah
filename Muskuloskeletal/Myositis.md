@@ -1,41 +1,25 @@
-# Myositis
+# Miositis (*Myositis*)
 
-Myositis refers to any condition that causes inflammation or swelling in the muscles. The symptoms of this condition include swelling, pain, and weakness. There are numerous potential causes of myositis, such as infections, injuries, autoimmune diseases, electrolyte imbalances, and more. The disease can be challenging to diagnose, and sometimes the cause remains unknown.
+**Miositis** merujuk pada kondisi apa pun yang menyebabkan peradangan atau pembengkakan pada jaringan otot. Gejala utamanya meliputi kelemahan otot, nyeri, dan pembengkakan. Penyebabnya sangat beragam—mulai dari infeksi, cedera, penyakit autoimun, hingga ketidakseimbangan elektrolit—dan pada sebagian kasus penyebab pastinya belum diketahui.
 
-## Causes and Risk Factors of Myositis
+## Penyebab dan Faktor Risiko
 
-There are differing opinions regarding the causes of myositis. It is considered an autoimmune condition where the body attacks its own muscles. However, in most cases, the cause is unknown. Some potential causes of myositis include:
+- **Penyakit Autoimun:** Misalnya *rheumatoid arthritis*, lupus eritematosus sistemik, atau miopati inflamatorik idiopatik.
+- **Infeksi Virus:** Seperti infeksi saluran napas atas/flu atau HIV.
+- **Toksisitas Obat:** Obat-obatan tertentu dapat memicu inflamasi otot.
+- **Faktor Risiko:** Trauma fisik/cedera dan **rabdomiolisis** (kerusakan jaringan otot yang melepaskan protein seperti mioglobin ke sirkulasi).
 
-- **Autoimmune diseases**: Conditions like rheumatoid arthritis and lupus.
-- **Viruses**: Infections such as the common cold, flu, and HIV.
-- **Drug toxicity**: Certain medications can lead to muscle inflammation.
+## Gejala Klinis
 
-Risk factors that may increase the likelihood of developing myositis include:
+Keluhan utama miositis adalah **kelemahan otot** yang umumnya mengenai kelompok otot besar secara simetris (leher, bahu, panggul, punggung), sehingga pasien mudah jatuh atau kesulitan berdiri dari kursi; **nyeri otot (mialgia)** dapat ada maupun tidak. Gejala lain dapat berupa ruam kulit, kelelahan (*fatigue*), penebalan kulit tangan, kesulitan menelan (disfagia), atau sesak napas bila otot pernapasan terlibat. Bila dipicu infeksi virus, gejala flu/demam dapat muncul beberapa hari sebelum kelemahan otot.
 
-- **Injury**: Physical trauma can trigger the condition.
-- **Rhabdomyolysis**: Breakdown of muscle tissue that releases a damaging protein into the blood.
+## Diagnosis
 
-## Symptoms of Myositis
+Diagnosis ditegakkan melalui kombinasi penilaian klinis dan pemeriksaan penunjang:
 
-The primary symptom of myositis is muscle weakness. This weakness can be noticeable or detected through medical examinations. Muscle pain (myalgia) may or may not be present. The condition typically affects large muscle groups, including the neck, shoulders, hips, and back, and usually impacts both sides of the body. Muscle weakness from myositis can lead to falls and difficulties in rising from a chair or after a fall. Other symptoms may include:
-
-- **Rash**
-- **Fatigue**
-- **Thickening of the skin on the hands**
-- **Difficulty swallowing**
-- **Difficulty breathing**
-
-If myositis is caused by a virus, additional symptoms may include cold-like symptoms, fever, cough, and sore throat. These symptoms may resolve a few days before the myositis symptoms appear.
-
-## Diagnosis of Myositis
-
-Diagnosing myositis can be challenging due to its rarity and the commonality of its primary symptoms with other conditions. Several methods are used to diagnose myositis, including:
-
-- **Physical examination**: Initial assessment of muscle strength and symptoms.
-- **Muscle biopsy**: Taking a small sample of muscle tissue for analysis.
-- **Electromyography (EMG)**: Measuring the electrical activity of muscles.
-- **Magnetic Resonance Imaging (MRI)**: Imaging to look for muscle inflammation.
-- **Blood tests for CPK levels**: Checking for elevated creatine phosphokinase, an enzyme that indicates muscle damage.
-- **Antinuclear antibody test**: Testing for antibodies that attack the body's own tissues.
-- **Genetic testing**: Identifying possible hereditary factors.
-- **MRI**: Detailed imaging to assess muscle condition.
+- **Pemeriksaan Fisik:** Menilai kekuatan otot dan keluhan terkait.
+- **Kadar Kreatin Kinase (CK / CPK) Darah:** Menilai kenaikan enzim yang menandakan kerusakan otot.
+- **Elektromiografi (EMG):** Mengukur aktivitas listrik otot.
+- ***Magnetic Resonance Imaging* (MRI):** Menilai peradangan otot secara terarah.
+- **Biopsi Otot:** Pemeriksaan histopatologis sampel jaringan otot untuk konfirmasi.
+- **Uji *Antinuclear Antibody* (ANA) dan Genetik:** Membantu evaluasi kelainan autoimun atau faktor herediter bila diindikasikan.

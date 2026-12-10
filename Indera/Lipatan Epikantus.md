@@ -20,7 +20,7 @@ Lipatan epikantus merupakan lipatan kulit yang miring atau vertikal dari kelopak
 | Pseudoesotopia atau pseudostrabismus | Mata tampak juling padahal tidak |
 | Tes Hirschberg | Menilai jatuhnya cahaya, pada lipatan epikantus, cahaya akan jatuh tepat di tengah kornea mata kiri dan kanan (orthoporia) |
 
-![Screenshot 2025-06-23 at 14.47.46.png](Lipatan%20Epikantus/Screenshot_2025-06-23_at_14.47.46.png)
+![Screenshot 2025-06-23 at 14.47.46.png](/images/Screenshot_2025-06-23_at_14.47.46.png)
 
 ### Klasifikasi
 
@@ -31,7 +31,7 @@ Lipatan epikantus merupakan lipatan kulit yang miring atau vertikal dari kelopak
 | Tipe III (Epikantus tarsalis) | Lipatan paling menonjol di sepanjang kelopak mata atas |
 | Tipe IV (Epikantus inversus) | Lipatan paling menonjol di sepanjang kelopak mata bawah |
 
-![Screenshot 2025-06-23 at 14.48.53.png](Lipatan%20Epikantus/Screenshot_2025-06-23_at_14.48.53.png)
+![Screenshot 2025-06-23 at 14.48.53.png](/images/Screenshot_2025-06-23_at_14.48.53.png)
 
 ### Tata Laksana
 

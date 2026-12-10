@@ -13,6 +13,14 @@ tags:
   - defibrilasi
   - aed
 ---
+
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan prinsip dasar defibrilasi (**monofasik vs bifasik**), posisi penempelan **pad AED** dewasa dan anak (< 8 tahun / < 25 kg), serta meminimalkan jeda kompresi (<= 10 detik).
+2. Melaksanakan langkah keselamatan sebelum *shock* ('CLEAR!', jauhkan oksigen) dan segera melanjutkan RJP 2 menit setelah *shock* atau *'No Shock Advised'*.
+3. Menangani kondisi khusus saat menggunakan AED: **air/tenggelam**, **koyo transdermal**, **pacemaker/ICD**, dan **malfunction AED**.
+
 ## Pendahuluan
 Semakin cepat defibrilasi dilakukan pada aritmia mematikan (*ventricular fibrillation* [VF] atau *pulseless ventricular tachycardia* [pVT]), semakin tinggi tingkat kelangsungan hidup pasien. RJP (*cardiopulmonary resuscitation*) mampu mempertahankan aliran darah minimal ke jantung dan otak, tetapi tidak dapat secara langsung mengembalikan irama listrik yang terorganisasi; tujuan defibrilasi adalah mendepolarisasi seluruh sel otot jantung secara serentak untuk menghentikan irama yang kacau sehingga *pacemaker* alami jantung dapat mengambil alih kembali aktivitas listrik yang efektif.
 

@@ -13,6 +13,14 @@ tags:
   - harrisons-20th
   - fisiologi-jantung
 ---
+
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan embriologi jantung dan pembuluh darah (**mesoderm splanknik lateral, *second heart field*, *neural crest*, *proepicardial organ*, sinus venosus/kanal AV**).
+2. Membedakan ultrastruktur vaskular (**kapiler vs arteri elastis**), fungsi endotel (**NO/prostasiklin/EDHF, endotelin, PAI-1/tissue factor, heparan sulfat vs PDGF**), serta kontraksi otot polos (**MLCK/MLCP** dan reseptor adrenergik).
+3. Menjelaskan fisiologi sarkomer, siklus kalsium (**RyR2, SERCA2A, fosfolamban**), serta hubungan **preload, afterload, kontraktilitas, dan metabolisme miokard**.
+
 ## Pendahuluan
 Sistem kardiovaskular mulai berfungsi sangat dini selama embriogenesis untuk menyirkulasikan darah, nutrien, dan oksigen ke organ yang sedang berkembang sembari menjalani perubahan morfogenetik kompleks. Pemahaman mengenai asal-usul embriologis sel jantung dan pembuluh darah, biologi sel endotel dan otot polos vaskular, mekanisme kopling eksitasi–kontraksi kardiomiosit, determinan curah jantung (*preload*, *afterload*, kontraktilitas), serta metabolisme energi miokard merupakan fondasi utama dalam memahami patofisiologi penyakit jantung kongenital maupun didapat.[^1]
 

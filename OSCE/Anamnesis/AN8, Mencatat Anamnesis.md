@@ -41,7 +41,7 @@ MN, 54 tahun, perempuan
 
 **Riwayat Keluarga:** Ayah (m. 43, kecelakaan), Ibu (m. 67, stroke, riwayat sakit kepala), Saudara laki-laki (61 - hipertensi, 58 - artritis ringan), Saudari (meninggal saat bayi). Suami (m. 54, infark miokard). Anak-anak: anak perempuan (33, migrain), anak laki-laki (31 - sakit kepala, 27 - sehat). Tidak ada riwayat keluarga diabetes, penyakit jantung/ginjal, kanker, epilepsi, atau penyakit mental.
 
-![Screenshot 2024-09-23 at 18.01.31.png](AN8,%20Mencatat%20Anamnesis/Screenshot_2024-09-23_at_18.01.31.png)
+![Screenshot 2024-09-23 at 18.01.31.png](/images/Screenshot_2024-09-23_at_18.01.31.png)
 
 **Riwayat Pribadi dan Sosial**
 

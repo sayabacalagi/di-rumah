@@ -8,6 +8,13 @@ quiz: "Pre-Postest PPOK (COPD)"
 
 # Chronic Obstructive Pulmonary Disease (COPD, PPOK)
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan mekanika pernapasan (**FRC**, *elastic recoil*, *dynamic airflow limitation* ekspirasi vs inspirasi, dan *anatomic dead space*).
+2. Menganalisis gangguan pertukaran gas (**PaCO2 > 40 mmHg** hipoventilasi, **shunt** refrakter oksigen vs **V/Q mismatch** responsif oksigen).
+3. Membedakan pola faal paru (**TLC, FRC, RV, FEV1/FVC, Raw, DLCO**) pada **fibrosis paru, obesitas, miastenia gravis, asma akut, dan emfisema berat**.
+
 ## Pendahuluan
 
 Penyakit Paru Obstruktif Kronik (PPOK/COPD) adalah penyakit umum yang dapat diobati, ditandai dengan keterbatasan aliran udara progresif dan kerusakan jaringan paru.

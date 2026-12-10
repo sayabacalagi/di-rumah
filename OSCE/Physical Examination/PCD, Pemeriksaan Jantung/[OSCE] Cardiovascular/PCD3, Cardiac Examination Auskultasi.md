@@ -9,9 +9,9 @@ Review six key areas (Figure 16-29), but remember:
 - Avoid using terms like "aortic area" as murmurs may be loudest elsewhere
 - These areas may not apply to patients with cardiac abnormalities or dextrocardia
 
-![Screenshot 2024-10-12 at 12.23.21.png](PCD3,%20Cardiac%20Examination%20Auskultasi/Screenshot_2024-10-12_at_12.23.21.png)
+![Screenshot 2024-10-12 at 12.23.21.png](/images/Screenshot_2024-10-12_at_12.23.21.png)
 
-![image.png](PCD3,%20Cardiac%20Examination%20Auskultasi/image.png)
+![image.png](/images/image.png)
 
 ### Stethoscope Technique
 

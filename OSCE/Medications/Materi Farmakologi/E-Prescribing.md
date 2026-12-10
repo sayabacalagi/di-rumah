@@ -4,7 +4,7 @@ AI summary: - E-prescribing allows doctors to electronically create prescription
 - Prescriptions can be refilled, with specific guidelines for narcotics and psychotropic medications, including a maximum of 5 refills within 6 months.
 - The process involves doctors filling out a server form for medications, which pharmacists then read and prepare for patients.
 
-![Screenshot 2024-08-24 at 16.11.01.png](E-Prescribing/Screenshot_2024-08-24_at_16.11.01.png)
+![Screenshot 2024-08-24 at 16.11.01.png](/images/Screenshot_2024-08-24_at_16.11.01.png)
 
 INFORMASI REFILL
 
@@ -16,7 +16,7 @@ INFORMASI REFILL
 - Psikotropik
 - Maks refil 5x dalam 6 bulan
 - Resep Valid hanya 6 bulan sejak tanggal
-- Jumlah obat harus dalam bentuk: nomor (kata) � No. 20 (duapuluh)
+- Jumlah obat harus dalam bentuk: nomor (kata) → No. 20 (duapuluh)
 
 DEFINISI & PATHWAY/ALUR
 

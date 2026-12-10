@@ -2,7 +2,7 @@
 
 Aliran darah biasanya dinyatakan dalam ml/menit atau L/menit. Curah jantung orang dewasa saat istirahat sekitar 5000 ml/menit.
 
-![Screenshot 2024-10-28 at 13.15.13.png](%5BGH14%202%201%5D%20Aliran%20Darah/1a3f9dcf-909f-4aeb-b0f4-d6444b614847.png)
+![Screenshot 2024-10-28 at 13.15.13.png](/images/1a3f9dcf-909f-4aeb-b0f4-d6444b614847.png)
 
 ### Flowmeter Elektromagnetik
 
@@ -19,13 +19,13 @@ Flowmeter elektromagnetik bekerja dengan cara:
 3. Menghasilkan tegangan yang sebanding dengan laju aliran darah
 4. Merekam tegangan dengan voltmeter atau peralatan elektronik
 
-![Screenshot 2024-10-28 at 13.15.30.png](%5BGH14%202%201%5D%20Aliran%20Darah/Screenshot_2024-10-28_at_13.15.30.png)
+![Screenshot 2024-10-28 at 13.15.30.png](/images/Screenshot_2024-10-28_at_13.15.30.png)
 
 ### Flowmeter Doppler Ultrasonik
 
 Metode non-invasif lain untuk mengukur aliran darah, mirip dengan flowmeter elektromagnetik.
 
-![Screenshot 2024-10-28 at 13.19.24.png](%5BGH14%202%201%5D%20Aliran%20Darah/Screenshot_2024-10-28_at_13.19.24.png)
+![Screenshot 2024-10-28 at 13.19.24.png](/images/Screenshot_2024-10-28_at_13.19.24.png)
 
 ### Komponen Utama dan Mekanisme
 
@@ -63,7 +63,7 @@ Mirip dengan peluit kereta yang melintas: nada menurun saat menjauh dari pendeng
 
 Kecepatan aliran darah maksimum di tengah pembuluh, menurun bertahap ke tepi 
 
-![Screenshot 2024-10-28 at 13.20.45.png](%5BGH14%202%201%5D%20Aliran%20Darah/Screenshot_2024-10-28_at_13.20.45.png)
+![Screenshot 2024-10-28 at 13.20.45.png](/images/Screenshot_2024-10-28_at_13.20.45.png)
 
 ### Karakteristik Profil Parabolik:
 

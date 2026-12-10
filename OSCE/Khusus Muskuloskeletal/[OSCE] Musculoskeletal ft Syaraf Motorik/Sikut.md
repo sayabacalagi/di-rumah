@@ -1,6 +1,6 @@
 # Sikut
 
-![image.png](Sikut/image.png)
+![image.png](/images/image.png)
 
 ### Tulang Sikut
 

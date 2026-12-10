@@ -1,49 +1,43 @@
-# Diabetes and Stroke
+# Diabetes Melitus dan Stroke
 
-Diabetes is a significant risk factor for stroke, with complex mechanisms linking the two conditions. Here's a comprehensive look at the relationship between diabetes and stroke based on recent research:
+Diabetes melitus merupakan faktor risiko bermakna untuk terjadinya stroke dengan mekanisme patofisiologi yang kompleks dan saling berkaitan.
 
-### Pathophysiological Mechanisms
+## Mekanisme Patofisiologi
 
-- Hyperglycemia: Causes endothelial dysfunction and oxidative stress
-    - Impairs vascular reactivity
-    - Promotes inflammation
-- Insulin Resistance: Contributes to atherosclerosis
-    - Increases plaque formation
-    - Enhances thrombosis risk
-- Metabolic Syndrome: Often accompanies diabetes
-    - Hypertension
-    - Dyslipidemia
-    - Abdominal obesity
+- **Hiperglikemia:** Memicu disfungsi endotel dan stres oksidatif.
+  - Mengganggu reaktivitas pembuluh darah.
+  - Mendorong proses inflamasi vaskular.
+- **Resistensi Insulin:** Berkontribusi terhadap progresivitas aterosklerosis.
+  - Meningkatkan pembentukan plak aterosklerotik.
+  - Meningkatkan kecenderungan trombosis.
+- **Sindrom Metabolik:** Sering menyertai diabetes dan memperbesar risiko serebrovaskular.
+  - Hipertensi.
+  - Dislipidemia.
+  - Obesitas sentral (abdominal).
 
-### Vascular Complications
+## Komplikasi Vaskular
 
-- Macrovascular: Large artery atherosclerosis
-    - Carotid artery disease
-    - Intracranial atherosclerosis
-- Microvascular: Small vessel disease
-    - Lacunar infarcts
-    - White matter hyperintensities
+- **Makrovaskular:** Aterosklerosis arteri besar.
+  - Penyakit arteri karotis.
+  - Aterosklerosis intrakranial.
+- **Mikrovaskular:** Penyakit pembuluh darah kecil (*small vessel disease*).
+  - Infark lakunar.
+  - Hiperintensitas substansia alba (*white matter hyperintensities*).
 
-### Stroke Subtypes in Diabetes
+## Subtipe Stroke pada Diabetes
 
-- Ischemic Stroke: Most common
-    - Atherothrombotic
-    - Cardioembolic
-    - Lacunar
-- Hemorrhagic Stroke: Less frequent but more severe
-    - Intracerebral hemorrhage
-    - Subarachnoid hemorrhage
+- **Stroke Iskemik (Paling Sering):**
+  - Aterotrombotik.
+  - Kardioemboli.
+  - Lakunar.
+- **Stroke Hemoragik (Lebih Jarang, Namun Lebih Berat):**
+  - Perdarahan intraserebral (ICH).
+  - Perdarahan subaraknoid (SAH).
 
-### Risk Factors and Prevention
+## Pengendalian Faktor Risiko dan Pencegahan
 
-- Glycemic Control: HbA1c management
-    - Reduces microvascular complications
-    - May lower macrovascular risk
-- Blood Pressure Control: Critical for stroke prevention
-    - Target <140/90 mmHg in most patients
-    - Lower targets may benefit some individuals
-- Lipid Management: Statin therapy
-    - Reduces atherosclerotic cardiovascular risk
-    - May have pleiotropic effects
+- **Kontrol Glikemik:** Pengelolaan target HbA1c menurunkan komplikasi mikrovaskular dan berpotensi menekan risiko makrovaskular.
+- **Kontrol Tekanan Darah:** Kunci utama pencegahan stroke, umumnya dengan target < 140/90 mmHg (atau target lebih rendah pada pasien terpilih).
+- **Manajemen Lipid:** Terapi statin menurunkan risiko kardiovaskular aterosklerotik serta memberikan efek pleiotropik protektif pada endotel.
 
-Understanding these connections is crucial for developing effective prevention strategies and improving outcomes for patients with diabetes at risk of stroke.
+Pemahaman keterkaitan antara diabetes dan stroke menjadi dasar penyusunan strategi pencegahan yang menyeluruh guna memperbaiki luaran pasien berisiko tinggi.

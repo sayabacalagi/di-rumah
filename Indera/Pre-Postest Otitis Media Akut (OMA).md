@@ -111,18 +111,18 @@ D. Bercak kapur putih kecil (timpanosklerosis) tanpa perforasi
 E. **Perforasi di daerah atik (*pars flaccida*) atau marginal, disertai massa putih seperti mutiara/skuama keratin (kolesteatoma) dan sekret berbau sangat busuk**
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. D
-4. C
-5. B
-6. E
-7. A
-8. C
-9. D
-10. B
-11. A
-12. C
-13. C
-14. B
-15. E
+1. B — Otitis Media Akut (OMA) adalah infeksi dan peradangan akut mukosa telinga tengah disertai efusi/cairan di belakang membran timpani.
+2. A — Pada bayi dan anak, tuba Eustachius lebih pendek, lebih lebar, dan lebih horizontal sehingga patogen nasofaring mudah masuk ke telinga tengah saat ISPA.
+3. D — Tiga patogen bakteri tersering penyebab OMA adalah Streptococcus pneumoniae, Haemophilus influenzae, dan Moraxella catarrhalis.
+4. C — Urutan 5 stadium OMA yang klasik adalah: Oklusi tuba -> Hiperemis (Presupurasi) -> Supurasi -> Perforasi -> Resolusi.
+5. B — Pada Stadium Oklusi tuba, tekanan negatif telinga tengah menarik membran timpani ke dalam (retraksi) dengan refleks cahaya memendek atau hilang.
+6. E — Stadium Supurasi ditandai otalgia hebat, demam tinggi, anak rewel, serta membran timpani menonjol keluar (bulging) akibat akumulasi eksudat purulen.
+7. A — Pada Stadium Perforasi, gendang telinga ruptur sehingga cairan/nanah keluar ke liang telinga dan nyeri serta demam mereda karena tekanan intratimpani menurun.
+8. C — Otoskopi (terutama otoskopi pneumatik) adalah pemeriksaan utama untuk menilai warna, posisi (bulging/retraksi), perforasi, dan mobilitas membran timpani.
+9. D — Amoksisilin dosis tinggi (80–90 mg/kgBB/hari terbagi 2 dosis pada anak) merupakan antibiotik oral lini pertama OMA bila tidak ada alergi penisilin berat atau paparan beta-laktam baru.
+10. B — Miringotomi (parasentesis membran timpani) adalah sayatan kecil pada kuadran posterior-inferior membran timpani untuk drainase pus pada stadium supurasi berat bila diperlukan.
+11. A — OMA stadium supurasi/bulging dengan nyeri dan demam ditangani dengan analgesik-antipiretik (parasetamol/ibuprofen) + Amoksisilin dosis tinggi oral serta kontrol dalam 48–72 jam.
+12. C — Pada Stadium Perforasi, lakukan pembersihan sekret (ear toilet dengan H2O2 3% atau salin), tetes telinga non-ototoksik (seperti ofloksasin), dan antibiotik oral sesuai indikasi; hindari tetes ototoksik jangka panjang.
+13. C — Bila gagal membaik setelah 48–72 jam Amoksisilin dosis tinggi, pilih antibiotik yang mencakup penghasil beta-laktamase seperti Amoksisilin-Klavulanat (atau sefalosporin generasi II/III).
+14. B — Pembengkakan retroaurikuler nyeri yang mendorong daun telinga ke depan-bawah pasca-OMA menandakan Mastoiditis Akut; perlu rawat inap, antibiotik IV spektrum luas, CT tulang temporal, dan drainase/mastoidektomi bila perlu.
+15. E — Perforasi atik/marginal disertai massa putih keratin (kolesteatoma) dan sekret sangat berbau pada OMSK menandakan tipe bahaya (maligna) dengan risiko komplikasi intrakranial dan memerlukan rujukan bedah.

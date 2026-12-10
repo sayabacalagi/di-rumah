@@ -2,7 +2,7 @@
 
 # **Pandangan PA**
 
-![image.png](%5BCXR%5D%20Normal%20dan%20Variasi/image.png)
+![image.png](/images/image.png)
 
 Pada foto toraks PA, penting untuk memeriksa semua area dimana paru berbatasan dengan diafragma, jantung dan struktur mediastinal lainnya.
 

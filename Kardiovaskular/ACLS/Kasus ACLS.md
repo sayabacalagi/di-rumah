@@ -16,6 +16,14 @@ tags:
   - acs
   - stroke
 ---
+
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menerapkan algoritma ACLS pada henti jantung (*shockable* vs *non-shockable* / *H's and T's*), ventilasi napas bantuan (1 napas tiap 5–6 detik), deteksi **ROSC** lewat **PETCO2 >= 40 mmHg**, serta **perawatan pasca-ROSC & TTM**.
+2. Mengelola **bradikardia simtomatik** (**Atropin 1 mg IV** hingga 3 mg, lalu *TCP/dopamin/epinefrin*) dan **takikardia tidak stabil** (**kardioversi tersinkronisasi**) serta **Torsades de Pointes** (**Magnesium sulfat**).
+3. Menerapkan target waktu reperfusi **STEMI** (**PCI < 90 mnt / fibrinolitik < 30 mnt**), kontraindikasi **nitrogliserin**, serta **NINDS Time Goals & kontraindikasi tPA** pada stroke akut.
+
 ## Pendahuluan
 Bab kasus ACLS (*ACLS Cases*) mengintegrasikan keterampilan BLS dan Survei ACLS (A–B–C–D) ke dalam algoritma tata laksana kegawatdaruratan kardiovaskular dan serebrovaskular utama: **henti napas (*respiratory arrest*)**, **henti jantung dewasa** (jalur *shockable* VF/pVT vs. *non-shockable* Asistol/PEA), **perawatan pasca-henti jantung (*post-ROSC care*)**, **bradikardia dengan nadi**, **takikardia dengan nadi**, **sindrom koroner akut (ACS)**, serta **stroke iskemik akut**.
 

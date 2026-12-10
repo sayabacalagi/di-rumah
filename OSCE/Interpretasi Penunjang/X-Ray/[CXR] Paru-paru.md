@@ -8,6 +8,13 @@ quiz: "Pre-Postest Pemeriksaan Fisik Paru"
 
 # [CXR] Paru-paru
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Melakukan pemeriksaan paru simetris zig-zag, menilai **fremitus taktil**, perkusi **sonor** vs **hipersonor** vs **redup–pekak**, ekspansi dada, dan suara napas dasar (**vesikuler**).
+2. Membedakan bunyi napas tambahan (**mengi/wheezing, stridor, ronki basah halus**), **barrel chest**, **egofoni**, dan **flail chest**.
+3. Membedakan **konsolidasi**, **pneumotoraks**, **efusi pleura masif**, dan **atelektasis total** melalui fremitus, perkusi, suara napas, dan pergeseran trakea.
+
 ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a50d9a1c5033c5_Chest-basis-blauw2.jpg/5d29af3430d3149f39603ed0f1a79803.jpg)
 
 Kelainan paru-paru pada foto rontgen dada umumnya terlihat sebagai area dengan *densitas meningkat*, yang dapat dibagi menjadi beberapa pola:

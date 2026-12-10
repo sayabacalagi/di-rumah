@@ -111,18 +111,18 @@ D. Hanya memberikan vitamin K oral dan memantau di ruang rawat biasa
 E. Memberikan antikoagulan heparin untuk melancarkan aliran vena porta
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. A
-5. A
-6. A
-7. A
-8. A
-9. A
-10. A
-11. A
-12. A
-13. A
-14. A
-15. A
+1. A — Sirosis hati ditandai secara histopatologis oleh fibrosis difus yang membentuk pita jaringan ikat dan nodul regeneratif sehingga merusak arsitektur lobulus hati normal dan aliran darah intrahepatik.
+2. A — Penyebab tersering sirosis hati meliputi infeksi kronis virus Hepatitis B (HBV) dan C (HCV), penyakit hati alkoholik, serta MASLD/NAFLD.
+3. A — Sel stelata hepatik (sel Ito) di ruang Disse teraktivasi akibat cedera hati kronis menjadi miofibroblas penghasil kolagen utama (terutama kolagen tipe I dan III) pada fibrosis/sirosis.
+4. A — Stigmata penyakit hati kronis mencakup spider nevi, eritema palmaris, ikterus, ginekomastia, dan caput medusae (akibat pirau portosistemik).
+5. A — Asites pada sirosis dipicu hipertensi portal dengan vasodilatasi splanknik, aktivasi RAAS/ADH (retensi Na+ dan air), serta penurunan tekanan onkotik plasma akibat hipoalbuminemia.
+6. A — Pemeriksaan fisik klasik untuk mendeteksi cairan asites bebas adalah shifting dullness (pekak beralih) dan fluid wave (tes gelombang cairan).
+7. A — Hipertensi portal meningkatkan tekanan pada pleksus vena kolateral portosistemik seperti varises esofagus/gaster yang rawan ruptur dan menyebabkan hematemesis masif.
+8. A — Asterixis (flapping tremor) adalah tremor negatif berupa gerakan mengepak tidak beraturan pada pergelangan tangan yang diekstensikan, khas pada ensefalopati hepatik dan gagal hati/ginjal/napas.
+9. A — Albumin serum dan faktor koagulasi (kecuali faktor VIII) disintesis di hati, sehingga hipoalbuminemia dan pemanjangan PT/INR mencerminkan penurunan fungsi sintesis hati.
+10. A — Pasien sirosis menjalani skrining surveilans Karsinoma Hepatoseluler (HCC) setiap 6 bulan menggunakan USG abdomen (dengan atau tanpa AFP).
+11. A — Asites derajat 2 tanpa infeksi ditangani dengan restriksi natrium (< 2 g/hari) dan kombinasi spironolakton + furosemid (rasio 100 mg : 40 mg) sambil memantau berat badan, elektrolit, dan kreatinin.
+12. A — Hitung neutrofil (PMN) cairan asites >= 250 sel/mm3 pada pasien sirosis menandakan Spontaneous Bacterial Peritonitis (SBP) dan memerlukan sefalosporin generasi ketiga IV (seftriakson/sefotaksim) + albumin IV.
+13. A — Laktulosa oral adalah terapi lini pertama ensefalopati hepatik (menurunkan absorpsi/pembentukan amonia kolon dengan target BAB lunak 2–3x/hari), dapat dikombinasikan dengan rifaksimin.
+14. A — SAAG (Serum-Ascites Albumin Gradient = albumin serum − albumin asites) >= 1,1 g/dL menunjukkan hipertensi portal dengan akurasi tinggi (~97%), tersering akibat sirosis hati.
+15. A — Perdarahan varises akut ditangani dengan stabilisasi ABC, transfusi restriktif (target Hb 7–8 g/dL), vasoaktif splanknik (oktreotid/terlipresin IV), antibiotik profilaksis (seftriakson IV), dan EVL endoskopi <= 12 jam.

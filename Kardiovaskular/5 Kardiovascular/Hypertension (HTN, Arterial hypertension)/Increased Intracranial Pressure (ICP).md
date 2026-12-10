@@ -1,176 +1,164 @@
-# Increased Intracranial Pressure (ICP)
+# Peningkatan Tekanan Intrakranial (TIK / ICP)
 
-## Introduction to Intracranial Hypertension (IH)
+## Pendahuluan Hipertensi Intrakranial
 
-Intracranial hypertension (IH) is a clinical condition characterized by elevated pressure within the cranium. Normal intracranial pressure is less than 20 mm Hg.
+Hipertensi intrakranial adalah kondisi klinis yang ditandai oleh meningkatnya tekanan di dalam rongga tengkorak. Nilai tekanan intrakranial (TIK) normal adalah kurang dari 20 mmHg.
 
-### The Monroe-Kellie Doctrine
+### Doktrin Monro-Kellie
 
-The cranium contains three main components: brain, cerebrospinal fluid (CSF), and blood. The Monroe-Kellie Doctrine states that these components exist in a state of volume equilibrium.
+Rongga tengkorak yang kaku berisi tiga komponen utama: parenkim otak, cairan serebrospinal (CSS), dan darah. **Doktrin Monro-Kellie** menyatakan bahwa ketiga komponen ini berada dalam keseimbangan volume yang konstan.
 
-| Component | Effect of Increased Volume |
+| Komponen | Kompensasi Saat Volume Meningkat |
 | --- | --- |
-| Brain | Decreased CSF or blood volume |
-| CSF | Decreased brain or blood volume |
-| Blood | Decreased brain or CSF volume |
+| Parenkim Otak | Penurunan volume CSS atau darah |
+| Cairan Serebrospinal (CSS) | Penurunan volume darah atau penekanan parenkim otak |
+| Darah | Penurunan volume CSS atau penekanan parenkim otak |
 
-Clinical implications of volume changes include decreased cerebral blood flow or brain herniation.
+Apabila mekanisme kompensasi terlampaui, perubahan volume intrakranial akan menurunkan aliran darah serebral atau memicu herniasi otak.
 
-### Cerebrospinal Fluid (CSF) Pathway
+### Jalur Aliran Cairan Serebrospinal (CSS)
 
-- Secreted by choroid plexus in lateral ventricles
-- Travels to third ventricle via foramen of Monroe
-- Reaches fourth ventricle through aqueduct of Sylvius
-- Flows into subarachnoid space via foramina of Magendie and Luschka
-- Reabsorbed into dural venous sinuses by arachnoid granulation
+- Diproduksi oleh pleksus koroid di ventrikel lateral.
+- Mengalir ke ventrikel ketiga melalui foramen Monro.
+- Menuju ventrikel keempat melalui akuaduktus Sylvius.
+- Keluar ke ruang subaraknoid melalui foramen Magendie dan Luschka.
+- Diserap kembali ke sinus venosus dura melalui granulasi araknoid.
 
-## Etiology of Increased Intracranial Pressure (ICP)
+## Etiologi Peningkatan Tekanan Intrakranial
 
-Causes of increased ICP can be categorized based on the affected intracranial component:
+Penyebab peningkatan TIK dikelompokkan berdasarkan komponen intrakranial yang bertambah volumenya:
 
-### 1. Increase in Brain Volume
+### 1. Peningkatan Volume Parenkim Otak
 
-| Cause | Examples | Definition |
+| Penyebab | Contoh | Definisi |
 | --- | --- | --- |
-| Cerebral edema | Trauma, ischemia, hyperammonemia, uremic encephalopathy, hyponatremia | Swelling of brain tissue due to excess fluid accumulation |
-| Mass effect | Hematoma, tumor, abscess, infarct | Pressure exerted by a space-occupying lesion within the cranium |
+| Edema serebri | Trauma, iskemia, hiperamonemia, ensefalopati uremikum, hiponatremia | Pembengkakan jaringan otak akibat akumulasi cairan berlebih |
+| Efek massa (*mass effect*) | Hematoma, tumor, abses, infark luas | Penekanan akibat lesi desak ruang (*space-occupying lesion*) di dalam kranium |
 
-| Condition | Description | Effect on Brain Volume |
+| Kondisi | Deskripsi | Mekanisme terhadap Volume Otak |
 | --- | --- | --- |
-| Trauma | Physical injury to brain tissue | Causes swelling (edema) due to inflammatory response |
-| Ischemia | Inadequate blood supply to the brain | Leads to cytotoxic edema from metabolic dysfunction |
-| Hyperammonemia | Elevated ammonia levels in blood | Causes astrocyte swelling, leading to cerebral edema |
-| Uremic encephalopathy | Brain dysfunction due to kidney failure | Results in cerebral edema from toxin accumulation |
-| Hyponatremia | Low sodium levels in blood | Causes osmotic shifts, increasing water content in brain cells |
-| Hematoma | Blood collection outside vessels | Directly increases intracranial volume |
-| Tumor | Abnormal tissue growth | Takes up space within the skull |
-| Abscess | Localized pus collection | Occupies space and causes surrounding edema |
-| Infarct | Area of tissue death from lack of blood supply | Leads to cytotoxic and vasogenic edema |
+| Trauma | Cedera fisik pada jaringan otak | Memicu edema serebri akibat respons inflamasi |
+| Iskemia | Suplai darah ke otak tidak memadai | Menyebabkan edema sitotoksik akibat kegagalan metabolisme sel |
+| Hiperamonemia | Peningkatan kadar amonia darah | Menyebabkan pembengkakan astrosit dan edema serebri |
+| Ensefalopati uremikum | Disfungsi otak akibat gagal ginjal | Akumulasi toksin uremik memicu edema serebri |
+| Hiponatremia | Kadar natrium darah rendah | Pergeseran osmotik meningkatkan kadar air intraseluler otak |
+| Hematoma | Penumpukan darah di luar pembuluh darah | Langsung menambah volume intrakranial |
+| Tumor | Pertumbuhan jaringan neoplastik abnormal | Menempati ruang di dalam rongga tengkorak |
+| Abses | Kumpulan pus terlokalisasi | Menempati ruang sekaligus menimbulkan edema di sekitarnya |
+| Infark | Kematian jaringan akibat kurangnya aliran darah | Memicu edema sitotoksik dan vasogenik |
 
-### 2. Increase in Cerebrospinal Fluid
+### 2. Peningkatan Volume Cairan Serebrospinal (CSS)
 
-- Decreased CSF reabsorption (obstructive hydrocephalus, meningeal inflammation)
-
-| Condition | Definition | Example |
+| Kondisi | Definisi | Contoh |
 | --- | --- | --- |
-| Increased CSF production | Abnormal increase in the rate of CSF formation | Choroid plexus tumor |
-| Decreased CSF reabsorption | Impaired ability to reabsorb CSF into the bloodstream | Obstructive hydrocephalus, meningeal inflammation |
+| Peningkatan produksi CSS | Pembentukan CSS berlebihan secara abnormal | Tumor pleksus koroid |
+| Penurunan resorpsi CSS | Gangguan penyerapan kembali CSS ke sirkulasi vena | Hidrosefalus obstruktif, inflamasi meningen |
 
-| Condition | Definition | Why it increases CSF |
+| Kondisi | Deskripsi | Alasan Peningkatan CSS |
 | --- | --- | --- |
-| Choroid plexus tumor | A rare, usually benign tumor that develops from choroid plexus tissue in the ventricles of the brain | These tumors can overproduce CSF, leading to excess fluid accumulation in the ventricles and subarachnoid space |
-| Obstructive hydrocephalus | A condition where the flow of CSF is blocked within the ventricular system | Blockage prevents normal CSF circulation and reabsorption, causing fluid buildup in the ventricles |
-| Meningeal inflammation | Inflammation of the protective membranes covering the brain and spinal cord | Inflammation can interfere with CSF reabsorption at the arachnoid granulations, leading to CSF accumulation |
+| Tumor pleksus koroid | Tumor langka (umumnya jinak) yang berasal dari jaringan pleksus koroid ventrikel otak | Memproduksi CSS secara berlebihan sehingga menumpuk di ventrikel dan ruang subaraknoid |
+| Hidrosefalus obstruktif | Sumbatan aliran CSS di dalam sistem ventrikel | Menghambat sirkulasi dan resorpsi normal CSS sehingga cairan menumpuk di ventrikel |
+| Inflamasi meningen | Peradangan selaput pelindung otak dan medula spinalis | Mengganggu penyerapan CSS di granulasi araknoid |
 
-### 3. Increase in Blood Volume
+### 3. Peningkatan Volume Darah Serebral
 
-| Cause | Definition | Examples |
+| Penyebab | Definisi | Contoh |
 | --- | --- | --- |
-| Increased cerebral blood flow | Elevated blood flow to the brain | Hypercarbia, aneurysms |
-| Venous stasis | Slowed blood flow in veins | Venous sinus thromboses, elevated central venous pressures |
+| Peningkatan aliran darah serebral | Aliran darah menuju otak meningkat | Hiperkarbia, aneurisma |
+| Stasis vena | Perlambatan aliran balik vena dari otak | Trombosis sinus venosus, peningkatan tekanan vena sentral |
 
-| Condition | Definition | Why it increases blood volume |
+| Kondisi | Deskripsi | Alasan Peningkatan Volume Darah |
 | --- | --- | --- |
-| Hypercarbia | Elevated levels of carbon dioxide in the blood | Causes cerebral vasodilation, leading to increased cerebral blood flow |
-| Aneurysms | Abnormal bulging or ballooning in the wall of a blood vessel | Can cause local increase in blood volume and potentially rupture, leading to hemorrhage |
-| Venous sinus thromboses | Blood clots in the dural venous sinuses | Impairs venous drainage, causing blood to accumulate in the brain |
-| Elevated central venous pressures | Increased pressure in the large veins that return blood to the heart | Reduces the pressure gradient for cerebral venous outflow, leading to increased cerebral blood volume |
+| Hiperkarbia | Peningkatan kadar CO₂ darah | Memicu vasodilatasi serebral sehingga aliran darah otak meningkat |
+| Aneurisma | Pelebaran abnormal dinding pembuluh darah | Menambah volume darah lokal dan berisiko ruptur memicu perdarahan |
+| Trombosis sinus venosus | Bekuan darah di sinus venosus dura | Menghambat drainase vena sehingga darah menumpuk di intrakranial |
+| Peningkatan tekanan vena sentral | Tekanan tinggi pada vena besar menuju jantung | Menurunkan gradien aliran keluar vena serebral |
 
-### 4. Other Causes
+### 4. Penyebab Lain
 
-- Idiopathic or benign intracranial hypertension
-- Skull deformities (e.g., craniosynostosis)
-- Hypervitaminosis A, tetracycline use
+- Hipertensi intrakranial idiopatik (*idiopathic intracranial hypertension* / IIH).
+- Kelainan bentuk tulang tengkorak (misalnya kraniosinostosis).
+- Hipervitaminosis A dan penggunaan tetrasiklin.
 
-## Epidemiology
+## Epidemiologi
 
-The true incidence of intracranial hypertension is unknown. However:
+Insidensi pasti hipertensi intrakranial sulit ditentukan secara menyeluruh, namun beberapa data penting meliputi:
 
-- In 2010, the CDC estimated 2.5 million people sustained a traumatic brain injury (TBI)
-- Idiopathic intracranial hypertension (IIH) incidence: 0.9 to 1.0 per 100,000 in the general population
-- IIH incidence increases in overweight women
+- Pada 2010, CDC memperkirakan 2,5 juta orang mengalami cedera otak traumatik (*traumatic brain injury* / TBI).
+- Insidensi hipertensi intrakranial idiopatik (IIH) sekitar 0,9–1,0 per 100.000 populasi umum.
+- Insidensi IIH meningkat bermakna pada wanita dengan berat badan berlebih (*overweight*/obesitas).
 
-## Pathophysiology
+## Patofisiologi
 
-The primary harmful effect of intracranial hypertension is brain injury caused by cerebral ischemia, resulting from decreased brain perfusion secondary to increased ICP.
+Dampak paling berbahaya dari hipertensi intrakranial adalah cedera otak sekunder akibat iskemia serebral karena menurunnya perfusi otak.
 
-### Key Concepts
+### Konsep Kunci
 
 $$
-Cerebral Perfusion Pressure (CPP) = Mean Arterial Pressure (MAP) - Intracranial Pressure (ICP)
+	ext{Cerebral Perfusion Pressure (CPP)} = 	ext{Mean Arterial Pressure (MAP)} - 	ext{Intracranial Pressure (ICP)}
 $$
 
-- CPP target for adults with severe TBI: > 60-70 mm Hg
-- CPP target for infants: > 40 mm Hg
-- Cerebral autoregulation maintains adequate cerebral perfusion through vasoconstriction or vasodilation
+- Target CPP pada dewasa dengan TBI berat: **> 60–70 mmHg**.
+- Target CPP pada bayi: **> 40 mmHg**.
+- Autoregulasi serebral menjaga perfusi otak tetap stabil melalui mekanisme vasokonstriksi dan vasodilatasi.
 
-## Clinical Presentation
+## Manifestasi Klinis
 
-Signs and symptoms of intracranial hypertension include:
+Tanda dan gejala peningkatan TIK meliputi:
 
-- Headaches
-- Vomiting
-- Altered mental status (drowsiness to coma)
-- Visual changes (blurred vision, double vision, photophobia, optic disc edema, optic atrophy)
-- Bulging anterior fontanelle in infants
+- Nyeri kepala.
+- Muntah (sering proyektil).
+- Perubahan status mental (mengantuk hingga koma).
+- Gangguan penglihatan (penglihatan kabur, diplopia, fotofobia, edema diskus optikus / papiledema, hingga atrofi optik).
+- Ubun-ubun besar menonjol (*bulging anterior fontanelle*) pada bayi.
 
-### Cushing Triad
+### Trias Cushing
 
-A clinical syndrome indicating impending brain herniation, characterized by:
+Sindrom klinis yang menandakan ancaman herniasi otak:
 
-- Hypertension
-- Bradycardia
-- Irregular respiration
+- Hipertensi (dengan tekanan nadi melebar).
+- Bradikardia.
+- Pola pernapasan ireguler.
 
-## Evaluation
+## Evaluasi dan Diagnosis
 
-The evaluation of increased ICP should include:
+Evaluasi peningkatan TIK mencakup anamnesis terarah, pemeriksaan fisik neurologis, dan pemeriksaan penunjang:
 
-- Detailed history taking
-- Physical examination
-- Ancillary studies
+- CT scan atau MRI kepala.
+- Pemeriksaan funduskopi untuk mendeteksi papiledema.
+- Pungsi lumbal (tekanan pembukaan > 20 mmHg mengarah pada peningkatan TIK; hanya dilakukan bila aman dan tidak ada kontraindikasi efek massa).
+- Pemantauan TIK invasif (*ICP monitoring*).
+- Pengukuran *Optic Nerve Sheath Diameter* (ONSD) menggunakan ultrasonografi (USG).
 
-### Diagnostic Procedures
+## Tatalaksana
 
-- CT scan or MRI of the brain
-- Funduscopic exam (to detect papilledema)
-- Lumbar puncture (opening pressure > 20 mm Hg suggests raised ICP)
-- ICP monitoring devices
-- Optic Nerve Sheath Diameter (ONSD) measurement via ultrasound
+Prinsip penatalaksanaan berfokus pada tiga pilar: mempertahankan tekanan perfusi serebral (CPP) dengan menjaga MAP, mengatasi penyebab dasar, dan menurunkan TIK.
 
-## Treatment and Management
+### Langkah Menurunkan TIK
 
-Management principles should target:
+- Elevasi kepala tempat tidur > 30°.
+- Pertahankan posisi leher lurus di garis tengah (*midline*) agar aliran vena jugularis lancar.
+- Hiperventilasi terkontrol (hanya sementara pada kondisi darurat).
+- Agen osmotik (misalnya manitol atau salin hipertonik).
+- Inhibitor karbonat anhidrase (misalnya asetazolamid, terutama pada IIH).
+- Drainase CSS (pungsi lumbal terapeutik atau *external ventricular drain* / EVD).
+- Intervensi bedah (fenestrasi selubung saraf optik, *shunt* bedah saraf, hingga kraniektomi dekompresif).
+- Terapi investigasional (misalnya gliburid IV untuk edema pasca-stroke).
+- Barbiturat pada kasus refrakter.
+- Hipotermia terapeutik (32–35 °C; penggunaannya kini banyak dikaji ulang karena keterbatasan bukti manfaat).
 
-- Maintenance of cerebral perfusion pressure by raising MAP
-- Treatment of the underlying cause
-- Lowering of ICP
+## Diagnosis Banding
 
-### Measures to Lower ICP
-
-- Elevation of the head of the bed > 30 degrees
-- Keeping the neck midline
-- Hyperventilation (transient use)
-- Osmotic agents (e.g., mannitol, hypertonic saline)
-- Carbonic anhydrase inhibitors (e.g., acetazolamide)
-- CSF drainage (lumbar puncture, external ventricular drain)
-- Surgical interventions (optic nerve fenestrations, neurosurgical shunts, decompressive craniectomy)
-- Investigational treatments (e.g., IV glyburide for stroke edema)
-- Barbiturates (in refractory cases)
-- Therapeutic hypothermia (32-35°C, use questioned recently)
-
-## Differential Diagnosis
-
-- Acute nerve injury
-- Blood dyscrasias and stroke
-- Hydrocephalus
-- Intracranial hemorrhage
-- Intracranial epidural abscess
-- Lyme disease
-- Meningioma
-- Migraine variants
-- Subarachnoid hemorrhage
+- Cedera saraf akut.
+- Kelainan darah (*blood dyscrasias*) dan stroke.
+- Hidrosefalus.
+- Perdarahan intrakranial.
+- Abses epidural intrakranial.
+- Penyakit Lyme.
+- Meningioma.
+- Varian migrain.
+- Perdarahan subaraknoid.
 
 ## Prognosis
 
-Prognosis depends on the underlying etiology and severity of the presentation. Benign intracranial hypertension does not directly increase mortality risk, but associated morbid obesity may increase death rates. Visual loss is a significant morbidity in idiopathic intracranial hypertension (IIH).
+Prognosis sangat bergantung pada etiologi mendasar dan derajat keparahan klinis saat presentasi. Hipertensi intrakranial idiopatik tidak secara langsung meningkatkan angka kematian, tetapi obesitas morbid yang menyertainya dapat meningkatkan risiko mortalitas; kehilangan penglihatan permanen merupakan morbiditas utama pada IIH.

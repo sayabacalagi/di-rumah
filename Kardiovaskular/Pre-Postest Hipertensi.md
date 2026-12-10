@@ -111,18 +111,18 @@ D. Tidak menurunkan tekanan darah sama sekali selama 24 jam
 E. Hanya memberikan antihipertensi oral dan langsung memulangkan pasien
 
 **Kunci Jawaban:**
-1. C
-2. D
-3. A
-4. B
-5. C
-6. A
-7. B
-8. B
-9. A
-10. C
-11. B
-12. D
-13. B
-14. A
-15. C
+1. C — Diagnosis hipertensi dewasa di klinik ditegakkan bila tekanan darah >= 140/90 mmHg (terkonfirmasi pada >= 2 kunjungan berbeda).
+2. D — Hipertensi primer (esensial) mencakup ~90–95% kasus tanpa satu penyebab organik tunggal yang mendasari.
+3. A — Secara fisiologis, MAP = Curah Jantung (CO) x Resistensi Vaskular Sistemik (SVR) (bersama CVP pada persamaan lengkap).
+4. B — Hipertensi sering disebut 'the silent killer' karena umumnya asimtomatik selama bertahun-tahun hingga memicu kerusakan organ target.
+5. C — Diet DASH menekankan pembatasan natrium (< 2 g/hari atau < 5 g garam), tinggi buah, sayur, biji-bijian utuh, serta rendah lemak jenuh untuk menurunkan tekanan darah.
+6. A — Empat kelas antihipertensi lini pertama utama pada hipertensi tanpa komplikasi adalah ACE inhibitor, ARB, CCB, dan diuretik tiazid/thiazide-like.
+7. B — Batuk kering persisten adalah efek samping khas ACE inhibitor akibat akumulasi bradikinin dan substansi P.
+8. B — Edema perifer (terutama di pergelangan kaki) adalah efek samping umum CCB dihidropiridin (seperti amlodipin) akibat vasodilatasi arteriol prekapiler.
+9. A — Organ target utama yang terdampak hipertensi kronis adalah jantung, otak, ginjal, dan retina mata (serta vaskular perifer).
+10. C — Hipertensi emergensi (TD >= 180/120 mmHg) ditandai adanya kerusakan organ target akut, sedangkan hipertensi urgensi tidak disertai kerusakan organ target akut.
+11. B — Pada pasien DM tipe 2 dengan albuminuria dan hipertensi, ACE inhibitor atau ARB (jangan dikombinasikan) menjadi pilihan lini pertama karena proteksi ginjal/albuminuria.
+12. D — ACE inhibitor dan ARB dikontraindikasikan mutlak selama kehamilan karena risiko teratogenik dan disgenesis/gagal ginjal janin.
+13. B — Nifedipin kerja cepat sublingual tidak digunakan karena dapat menurunkan TD terlalu cepat/drastis sehingga memicu hipoperfusi serebral dan iskemia koroner.
+14. A — Hipertensi resisten dengan hipokalemia spontan mengarahkan kecurigaan hiperaldosteronisme primer (Sindrom Conn), yang diskrining awal dengan rasio Aldosteron-Renin Plasma (ARR).
+15. C — Pada hipertensi emergensi non-diseksi aorta, turunkan MAP maksimal 20–25% dalam 1 jam pertama menggunakan obat IV titrasi untuk menjaga autoregulasi perfusi organ.

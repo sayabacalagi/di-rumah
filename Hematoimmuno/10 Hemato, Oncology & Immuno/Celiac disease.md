@@ -1,49 +1,21 @@
-# Celiac disease
+# Penyakit Celiac (*Celiac Disease*)
 
-- **Celiac Disease Overview:**
-    - A chronic enteropathy of the small intestine caused by gluten exposure in genetically susceptible individuals.
-    - Requires permanent gluten exclusion from the diet.
-    - Symptoms include diarrhea and failure to thrive, though some individuals may be asymptomatic.
+## Gambaran Umum
 
-When a celiac person ingests gluten, his or her immune system will attack against its own body's tissue. Whereas, if a person is [Non-celiac gluten sensitivity (NCGS)](Non-celiac%20gluten%20sensitivity%20(NCGS), the consumption of gluten will cause short-term bloating and belly pain. **Unlike celiac disease, gluten intolerance doesn't usually cause long-term harm to the body**
+***Celiac disease*** adalah enteropati autoimun kronis pada usus halus yang dipicu oleh paparan **gluten** pada individu dengan kerentanan genetik. Kondisi ini memerlukan **penghindaran gluten secara permanen seumur hidup (*lifelong gluten-free diet*)**. Gejala klasik dapat berupa diare kronis dan gagal tumbuh (*failure to thrive*), meskipun sebagian penderita dapat menunjukkan gejala atipikal atau asimtomatik.
 
-- **Classification and Explanation:**
-    - **Etiology:**
-        - Damage to enterocytes in the small intestine leads to symptoms.
-        - Involves chronic inflammation and villi atrophy.
-        - Requires presence of HLA DQ2 or DQ8 genes.
-        - An immune reaction to gluten, with tissue transglutaminase antibodies playing a role.
-        - Gliadin in gluten has a direct toxic effect on enterocytes via IL-15 production.
-        - Early childhood gastrointestinal infections may contribute to development.
-    - **Diagnosis:**
-        - Involves detecting IgA antibodies to endomysium and tissue transglutaminase.
-        - 5% of patients may have immunoglobulin deficiencies.
-    - **Pathophysiology:**
-        - Characterized by chronic inflammation and intestinal villi atrophy.
-        - Gluten induces damaging immune responses in the small intestine.
-    - **Genetic Factors:**
-        - Genetic predisposition with HLA DQ2 or DQ8 genes is necessary.
-    - **Immune Response:**
-        - Involves antibodies to tissue transglutaminase.
-        - Other pathways also play a role.
-    - **Toxic Effects:**
-        - Gliadin triggers IL-15 production, causing direct enterocyte toxicity.
-    - **Infections:**
-        - Early childhood gastrointestinal infections may influence disease onset.
-    - **Clinical Presentation:**
-        - Symptoms include diarrhea and failure to thrive.
-        - Some individuals may be asymptomatic
-    
-    **Celiac disease is not an allergy or food intolerance** – people with the condition do not go into anaphylactic shock if they eat gluten-containing food. Instead, celiac disease is an autoimmune disease – the body's immune system attacks healthy cells, causing a reaction that is sometimes severe and immediate.
-    
-- **Additional Insights on Celiac Disease:**
-    - Late or atypical presentation may be linked to cereal introduction timing or breastfeeding.
-    - Extraintestinal symptoms include vitamin D deficiency, psychiatric issues, arthritis, osteoporosis, anemia, ataxia, headaches, infertility, and myocarditis.
-    - Latent form: positive serology, negative biopsy.
-    - Silent form: no symptoms, positive serology, and biopsy.
-    - IgA antigliadin is less sensitive/specific than IgA anti-TTG and anti-endomysial.
-    - HLA DQ2 and 8 are highly sensitive but not specific; used for ruling out disease.
-    - 1-2% have IgA deficiency but may still show symptoms; IgG can aid diagnosis.
-    - Complications include intestinal lymphoma, anemia, osteoporosis, infertility; nutritional deficiencies should be tested.
-    - Dexa scans and pneumococcal vaccinations are recommended due to hyposplenism.
-    - Non-responsiveness may indicate other conditions like intolerance or IBS.
+Berbeda dari **[Sensitivitas Gluten Non-Celiac (*Non-Celiac Gluten Sensitivity* / NCGS)](Non-celiac%20gluten%20sensitivity%20(NCGS).md)**—yang umumnya menimbulkan keluhan jangka pendek seperti kembung atau nyeri perut setelah konsumsi gluten tanpa kerusakan autoimun usus halus permanen—pada *celiac disease*, paparan gluten memicu respons imun yang merusak jaringan mukosa usus halus sendiri.
+
+## Etiologi, Patofisiologi, dan Diagnosis
+
+- **Etiologi & Faktor Genetik:** Memerlukan kerentanan genetik—terutama alel **HLA-DQ2 atau HLA-DQ8**—yang bersifat sangat sensitif namun tidak spesifik (sehingga lebih bermanfaat untuk menyingkirkan diagnosis bila negatif). Infeksi saluran cerna pada masa kanak-kanak awal juga dapat berkontribusi terhadap awitan penyakit.
+- **Patofisiologi:** Gluten (termasuk fraksi gliadin) memicu respons imun yang melibatkan antibodi terhadap *tissue transglutaminase* (tTG) dan endomisium serta aktivasi jalur sitokin seperti **IL-15** yang berkontribusi pada kerusakan enterosit, inflamasi kronis mukosa, dan **atrofi vili usus halus**.
+- **Diagnosis:** Pemeriksaan serologis utama meliputi **IgA anti-tissue transglutaminase (IgA anti-tTG)** dan **IgA anti-endomysial** (lebih sensitif/spesifik dibanding IgA antigliadin), disertai konfirmasi biopsi duodenum/usus halus bila terindikasi. Karena defisiensi IgA selektif dapat terjadi pada sebagian kecil pasien (~1%–5%), pemeriksaan kadar IgA total dan serologi berbasis **IgG** membantu mencegah hasil negatif palsu.
+
+## Presentasi Klinis, Bentuk Khusus, dan Komplikasi
+
+- **Manifestasi Klinis:** Dapat berupa gejala gastrointestinal (diare, malabsorpsi, kembung, nyeri perut, gagal tumbuh) maupun manifestasi **ekstraintestinal** seperti defisiensi vitamin D/zat besi, anemia, osteoporosis/osteopenia, artralgia/artritis, ataksia, nyeri kepala, gangguan psikiatrik, infertilitas, atau miokarditis.
+- **Bentuk Klinis:**
+  - *Bentuk laten:* Serologi positif namun histologi biopsi masih normal/negatif.
+  - *Bentuk senyap (*silent*):* Tidak bergejala secara nyata, namun serologi dan biopsi menunjukkan kelainan khas.
+- **Komplikasi & Pemantauan:** Dapat terjadi limfoma usus halus, anemia defisiensi nutrisi, osteoporosis, infertilitas, serta hiposplenisme fungsional. Evaluasi defisiensi mikronutrien, pemantauan kepadatan tulang (*DEXA scan*) sesuai indikasi, vaksinasi yang dianjurkan (termasuk pneumokokus bila relevan), serta evaluasi penyebab lain (seperti intoleransi makanan atau IBS) bila gejala tidak membaik dengan diet bebas gluten sangat dianjurkan.

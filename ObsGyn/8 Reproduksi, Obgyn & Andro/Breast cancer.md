@@ -1,31 +1,23 @@
-# Breast cancer
+# Kanker Payudara (*Breast Cancer*)
 
-Breast cancer is the most common cancer diagnosed in women and the second most common cause of cancer-related death among women worldwide.
+**Kanker payudara (*breast cancer*)** merupakan keganasan yang paling sering terdiagnosis pada perempuan dan menjadi salah satu penyebab utama kematian terkait kanker pada perempuan secara global.
 
-- The breasts are paired glands of variable size and density, lying superficial to the pectoralis major muscle, containing milk-producing cells arranged in lobules.
-- Multiple lobules are aggregated into lobes with interspersed fat, and milk is produced in acini and extruded through lactiferous ducts that exit at the nipple.
-- Breasts are anchored to the underlying muscular fascia by Cooper ligaments, which provide support.
-- Breast cancer most commonly arises in the ductal epithelium (ductal carcinoma) but can also develop in the breast lobules (lobular carcinoma).
-- Several risk factors for breast cancer have been well described.
-- In Western countries, screening programs identify most breast cancers through screening rather than symptoms.
-- In much of the developing world, a breast mass or abnormal nipple discharge is often the presenting symptom.
-- Breast cancer is diagnosed through physical examination, breast imaging, and tissue biopsy.
-- Treatment options include surgery, chemotherapy, radiation, hormonal therapy, and immunotherapy.
-- Individualized treatment decisions are guided by factors such as histology, stage, tumor markers, and genetic abnormalities.
+- Payudara merupakan kelenjar berpasangan dengan ukuran dan densitas bervariasi di sebelah superfisial muskulus pektoralis mayor, tersusun atas lobulus penghasil susu yang terhimpun dalam lobus dengan jaringan lemak di antaranya; air susu diproduksi di asinus dan dialirkan melalui duktus laktiferus menuju puting, dengan penopang ligamen Cooper ke fasia muskularis di bawahnya.
+- Kanker payudara tersering berasal dari epitel duktus (**karsinoma duktal**), namun juga dapat berkembang dari lobulus payudara (**karsinoma lobular**).
+- Di negara maju dengan program skrining terorganisasi, banyak kasus terdeteksi melalui skrining sebelum menimbulkan gejala, sedangkan di banyak negara berkembang keluhan tersering saat datang adalah **benjolan payudara** atau **keluarnya cairan abnormal dari puting (*nipple discharge*)**.
+- Diagnosis ditegakkan melalui pemeriksaan fisik, pencitraan payudara (mamografi, USG, atau MRI sesuai indikasi), dan **biopsi jaringan**.
+- Tatalaksana bersifat individual berdasarkan histologi, stadium, penanda tumor (seperti reseptor hormon dan HER2), serta profil genetik—mencakup pembedahan, kemoterapi, radioterapi, terapi hormonal, dan imunoterapi.
 
-## Classification and Explanation of Breast Cancer Risk Factors:
+## Faktor Risiko Kanker Payudara
 
-- **Age**: The age-adjusted incidence of breast cancer continues to increase with the advancing age of the female population. Older women are at higher risk.
-- **Gender**: Most breast cancers occur in women, although men can also develop the disease.
-- **Personal History**: A history of cancer in one breast increases the likelihood of a second primary cancer in the contralateral breast.
-- **Histologic Abnormalities**: Diagnosed by breast biopsy, these abnormalities include [**Lobular Carcinoma in Situ (LCIS)**](Breast%20cancer/Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS) and proliferative changes with atypia, which are significant risk factors.
-- 
-- **Reproductive Factors**: Milestones that increase a woman’s lifetime estrogen exposure, such as early menarche (before age 12), first live childbirth after age 30 years, nulliparity, and late menopause (after age 55), are thought to increase breast cancer risk.
-- **Exogenous Hormone Use**: Therapeutic or supplemental estrogen and progesterone, commonly used for contraception in premenopausal women or hormone replacement therapy in postmenopausal women, are associated with increased risk.
-- **Other Factors**: Radiation exposure, environmental exposures, obesity, and excessive alcohol consumption are other factors associated with an increased risk of breast cancer.
+- **Usia:** Insidensi meningkat seiring bertambahnya usia; perempuan usia lanjut memiliki risiko lebih tinggi.
+- **Jenis Kelamin:** Terutama terjadi pada perempuan, meskipun laki-laki juga dapat mengalami kanker payudara.
+- **Riwayat Pribadi:** Riwayat kanker pada satu payudara meningkatkan risiko terjadinya kanker primer baru pada payudara kontralateral.
+- **Kelainan Histologis:** Kelainan yang ditemukan pada biopsi payudara seperti **[Karsinoma Lobular *In Situ* (LCIS)](Breast%20cancer/Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS).md)** dan hiperplasia proliferatif dengan atipia merupakan penanda peningkatan risiko.
+- **Faktor Reproduksi:** Paparan estrogen kumulatif seumur hidup yang lebih lama—seperti menars dini (< 12 tahun), kehamilan cukup bulan pertama pada usia > 30 tahun, nuliparitas, atau menopause terlambat (> 55 tahun)—berkaitan dengan peningkatan risiko.
+- **Penggunaan Hormon Eksogen:** Terapi estrogen-progesteron eksogen (kontrasepsi hormonal atau terapi sulih hormon pascamenopause) berkaitan dengan peningkatan risiko pada konteks tertentu.
+- **Faktor Lain:** Paparan radiasi, faktor lingkungan, obesitas, dan konsumsi alkohol berlebih turut meningkatkan risiko kanker payudara.
 
 ---
 
-**Sematan:**
-
-**Non-cancerous Breast Conditions**
+**Topik Terkait:** [Kondisi Payudara Jinak (*Non-cancerous Breast Conditions*)](Breast%20cancer/Non-cancerous%20Breast%20Conditions.md)

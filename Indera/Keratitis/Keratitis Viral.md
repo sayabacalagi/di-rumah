@@ -30,9 +30,9 @@
 
 ## Pemeriksaan Penunjang
 
-![Screenshot 2025-06-24 at 11.08.17.png](Keratitis%20Viral/Screenshot_2025-06-24_at_11.08.17.png)
+![Screenshot 2025-06-24 at 11.08.17.png](/images/Screenshot_2025-06-24_at_11.08.17.png)
 
-![Screenshot 2025-06-24 at 11.08.55.png](Keratitis%20Viral/Screenshot_2025-06-24_at_11.08.55.png)
+![Screenshot 2025-06-24 at 11.08.55.png](/images/Screenshot_2025-06-24_at_11.08.55.png)
 
 - Fluorescin test
 - Corneal Sensitivity test

@@ -30,4 +30,4 @@ Karena intensitas nyeri tidak secara akurat mencerminkan tingkat kerusakan jarin
 
 Pastikan untuk membandingkan sisi yang terkena dan tidak terkena dan dokumentasikan **asimetri** dalam rentang gerakan.
 
-![image.png](Patrick%20FABER%20test,%20Sendi%20Panggul/0b27878d-bad7-4ec3-8048-83d8f4e23539.png)
+![image.png](/images/0b27878d-bad7-4ec3-8048-83d8f4e23539.png)

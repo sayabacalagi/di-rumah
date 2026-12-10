@@ -1,38 +1,40 @@
-# Acute liver failure
+# Gagal Hati Akut (*Acute Liver Failure* / ALF)
 
-Acute liver failure (ALF) is a rare and often heterogeneous presentation of severe liver dysfunction in a patient with no prior history of liver disease. This critical condition is characterized by the rapid deterioration in liver function, leading to coagulopathy (impaired blood clotting) and encephalopathy (a decline in brain function). Despite its high morbidity and mortality, advancements in intensive care management and emergency liver transplantation have significantly improved patient outcomes. Early recognition is crucial, as is the timely referral to a specialist liver transplantation center. ALF management primarily involves supportive care and addressing the underlying cause, with the hope of recovery or stabilization until liver transplantation is possible.
+**Gagal hati akut (*acute liver failure* / ALF)** adalah presentasi klinis disfungsi hati berat yang jarang namun sering heterogen pada pasien tanpa riwayat penyakit hati sebelumnya. Kondisi kritis ini ditandai oleh perburukan fungsi hati yang cepat sehingga memicu **koagulopati** (gangguan pembekuan darah) dan **ensefalopati hepatikum** (penurunan fungsi otak).
 
-### Key Points for Understanding ALF:
+Meskipun morbiditas dan mortalitasnya tinggi, kemajuan tatalaksana perawatan intensif dan transplantasi hati darurat telah memperbaiki luaran pasien secara bermakna. Pengenalan dini dan rujukan tepat waktu ke pusat transplantasi hati sangat krusial. Tatalaksana ALF berfokus pada perawatan suportif dan penanganan penyebab dasar sambil menstabilkan pasien hingga transplantasi hati dapat dilakukan (atau tercapai pemulihan spontan).
 
-- **Definition**: ALF is defined as the development of severe acute liver injury, accompanied by encephalopathy and impaired synthetic function (international normalized ratio, INR, of 1.5 or higher) in a patient without pre-existing liver disease, with the illness lasting fewer than 26 weeks.
-- **Symptoms and Signs**: Patients typically present with jaundice, coagulopathy, and varying degrees of encephalopathy. Other symptoms may include nausea, vomiting, abdominal pain, and confusion.
+## Poin Kunci Memahami ALF
 
-### Classification of ALF by O'Grady and Collaborators:
+- **Definisi:** Kerusakan hati akut berat yang disertai ensefalopati hepatikum dan gangguan fungsi sintesis hati (*International Normalized Ratio* / **INR ≥ 1,5**) pada pasien tanpa penyakit hati kronis yang sudah ada sebelumnya, dengan durasi penyakit **kurang dari 26 minggu**.
+- **Gejala dan Tanda Klinis:** Pasien umumnya datang dengan ikterus (*jaundice*), koagulopati, dan berbagai derajat ensefalopati; gejala lain dapat berupa mual, muntah, nyeri abdomen, dan kebingungan (*confusion*).
 
-The classification of ALF by O'Grady and collaborators is based on the time interval between the onset of jaundice and the onset of encephalopathy. This classification helps in understanding the progression and severity of the condition, which is essential for guiding treatment strategies.
+## Klasifikasi ALF oleh O'Grady dkk.
 
-| Category | Timeframe | Clinical Features |
+Klasifikasi O'Grady didasarkan pada rentang waktu antara munculnya ikterus (*jaundice*) hingga timbulnya ensefalopati, membantu menilai progresivitas serta menentukan urgensi terapi:
+
+| Kategori | Rentang Waktu (Ikterus → Ensefalopati) | Karakteristik Klinis |
 | --- | --- | --- |
-| **Hyperacute liver failure** | Encephalopathy occurs within 7 days of jaundice development | Pronounced cerebral edema, higher likelihood of spontaneous recovery if managed promptly |
-| **Acute liver failure** | Encephalopathy occurs within 1 to 4 weeks of jaundice development | Significant coagulopathy, moderate risk of cerebral edema, high urgency for liver transplantation |
-| **Subacute liver failure** | Encephalopathy occurs within 5 to 12 weeks of jaundice development | Less cerebral edema, higher incidence of ascites and renal failure, often less responsive to medical therapy, critical need for liver transplantation |
+| **Gagal Hati Hiperakut** | Dalam **7 hari** sejak muncul ikterus | Edema serebri menonjol; peluang pemulihan spontan lebih tinggi bila ditangani cepat |
+| **Gagal Hati Akut** | Dalam **1–4 minggu** sejak muncul ikterus | Koagulopati bermakna; risiko edema serebri sedang; urgensi tinggi untuk transplantasi hati |
+| **Gagal Hati Subakut** | Dalam **5–12 minggu** sejak muncul ikterus | Edema serebri lebih ringan; insidensi asites dan gagal ginjal lebih tinggi; kurang responsif terhadap terapi medikamentosa; kebutuhan kritis transplantasi hati |
 
-### Etiology
+## Etiologi
 
-An extensive workup for the etiology of ALF is crucial, as it guides directed therapy and helps determine the prognosis. The two most common causes of ALF worldwide are viral hepatitis and drug-induced hepatitis. Other causes include:
+Penelusuran etiologi ALF sangat penting untuk memandu terapi spesifik dan menentukan prognosis. Dua penyebab tersering di dunia adalah **hepatitis virus** dan **hepatitis akibat obat (*drug-induced liver injury* / DILI)**.
 
-- **Hypoxia-induced liver injury**
-- **Acute Budd-Chiari syndrome**
-- **Veno-occlusive disease**
-- **Wilson disease**
-- **Mushroom ingestion**
-- **Sepsis**
-- **Autoimmune hepatitis**
-- **Acute fatty liver of pregnancy**
-- **HELLP (hemolysis, elevated liver enzymes, low platelet) syndrome**
-- **Heatstroke**
-- **Malignant infiltration of the liver** (e.g., metastasis from breast cancer, small cell lung cancer, and lymphoma)
+**Penyebab lain yang perlu dipertimbangkan:**
 
-In the United States, drug-induced hepatitis is responsible for nearly half of the ALF cases, with acetaminophen toxicity being the most common cause. Acetaminophen toxicity is dose-dependent, but unintentional overdose is more common in patients with concurrent alcohol abuse and malnutrition. Hepatitis A and E are leading causes of liver failure, particularly in developing countries. Hepatitis B can cause ALF from both acute infections and reactivation following immunosuppressive therapy. Co-infection with hepatitis B and C can also lead to ALF, though it is rare with hepatitis C alone. Other viral etiologies include herpes simplex virus, cytomegalovirus (CMV), Epstein-Barr virus (EBV), parvoviruses, adenovirus, and varicella-zoster virus.
+- Kerusakan hati akibat hipoksia (*ischemic hepatitis* / *shock liver*)
+- Sindrom Budd-Chiari akut
+- *Veno-occlusive disease* (*sinusoidal obstruction syndrome*)
+- Penyakit Wilson (*Wilson disease*)
+- Keracunan jamur beracun (*mushroom ingestion*, misalnya *Amanita phalloides*)
+- Sepsis
+- Hepatitis autoimun
+- *Acute fatty liver of pregnancy* (AFLP)
+- Sindrom **HELLP** (*hemolysis, elevated liver enzymes, low platelet*)
+- *Heatstroke*
+- Infiltrasi maligna pada hati (misalnya metastasis kanker payudara, *small cell lung cancer*, atau limfoma)
 
-Understanding the classification and underlying causes of ALF is essential for effective management and improving patient outcomes.
+**Variasi geografis dan virologis:** Di Amerika Serikat, hepatitis akibat obat menyumbang hampir separuh kasus ALF dengan toksisitas **asetaminofen (parasetamol)** sebagai penyebab tersering (bersifat *dose-dependent*, dengan overdosis tak disengaja lebih sering terjadi pada penyalahgunaan alkohol dan malnutrisi). **Hepatitis A dan E** merupakan penyebab utama gagal hati akut terutama di negara berkembang, sedangkan **hepatitis B** dapat memicu ALF baik pada infeksi akut maupun reaktivasi pascaterapi imunosupresif; koinfeksi hepatitis B dan C juga dapat memicu ALF (jarang pada hepatitis C tunggal). Etiologi virus lain meliputi *herpes simplex virus* (HSV), sitomegalovirus (CMV), virus Epstein-Barr (EBV), parvovirus, adenovirus, dan *varicella-zoster virus* (VZV).

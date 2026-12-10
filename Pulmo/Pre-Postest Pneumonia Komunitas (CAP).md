@@ -111,18 +111,18 @@ D. Pada setiap pasien dengan suhu > 38°C hari pertama
 E. Bila foto toraks menunjukkan infiltrat lobus tunggal tanpa faktor risiko
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. A
-5. A
-6. B
-7. A
-8. B
-9. B
-10. A
-11. A
-12. B
-13. A
-14. B
-15. C
+1. A — Community-Acquired Pneumonia (CAP) adalah infeksi akut parenkim paru yang didapat di luar rumah sakit atau dalam 48 jam pertama perawatan.
+2. A — Streptococcus pneumoniae adalah patogen bakteri tersering penyebab CAP pada orang dewasa.
+3. A — Pneumonia bakterial akut sering bermanifestasi sebagai demam, batuk berdahak purulen, sesak napas, dan nyeri dada pleuritik.
+4. A — Konsolidasi parenkim paru pada pneumonia umumnya menimbulkan ronki basah (crackles) lokal dan suara napas bronkial.
+5. A — Foto polos toraks (X-ray dada) merupakan pemeriksaan pencitraan utama untuk mengonfirmasi adanya infiltrat atau konsolidasi baru pada suspek pneumonia.
+6. B — Konsolidasi jaringan paru yang padat berisi eksudat memberikan bunyi perkusi redup (dullness).
+7. A — Mycoplasma pneumoniae adalah patogen pneumonia atipikal klasik yang sering menimbulkan batuk kering berkepanjangan dan gejala konstitusional.
+8. B — Skor CURB-65 membantu menilai tingkat keparahan CAP dan mendukung keputusan rawat jalan vs rawat inap/ICU.
+9. B — Pada CURB-65, 'C' adalah Confusion (kebingungan akut terkait pneumonia) dan 'R' adalah Respiratory rate >= 30 kali/menit.
+10. A — Vaksinasi Pneumokokus dan Influenza dianjurkan pada kelompok berisiko (lansia >= 65 tahun dan komorbid kronis) untuk mencegah CAP berat.
+11. A — Pada CAP rawat jalan tanpa komorbid (CURB-65 = 0), amoksisilin 1 g 3 kali/hari (atau doksisiklin/makrolida sesuai pola resistensi lokal) merupakan pilihan empiris yang tepat.
+12. B — Skor CURB-65 = 5 menandakan CAP sangat berat dengan hipotensi/syok dan gagal napas/kebingungan—memerlukan perawatan intensif/rawat inap, resusitasi, dan antibiotik IV spektrum CAP berat.
+13. A — Pada posisi supinasi, aspirasi sering mengenai segmen posterior lobus superior kanan dan segmen superior lobus inferior kanan.
+14. B — Demam tinggi, gejala gastrointestinal/diare, hiponatremia, dan riwayat pajanan air/pendingin (hotel) mengarah pada Legionella pneumophila; tes antigen urin Legionella cepat dan diterapi makrolida atau fluorokuinolon respirasi.
+15. C — Cakupan empiris MRSA atau Pseudomonas aeruginosa ditambahkan bila ada riwayat infeksi/kolonisasi sebelumnya atau riwayat rawat inap + antibiotik parenteral dalam 90 hari terakhir, terutama pada CAP berat.

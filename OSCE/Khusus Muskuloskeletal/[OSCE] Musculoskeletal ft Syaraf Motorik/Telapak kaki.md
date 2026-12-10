@@ -1,6 +1,6 @@
 # Telapak kaki
 
-![image.png](Telapak%20kaki/image.png)
+![image.png](/images/image.png)
 
 ### Tulang Telapak Kaki
 

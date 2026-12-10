@@ -111,18 +111,18 @@ D. Amoksisilin IV dosis tinggi
 E. Oralit melalui sonde lambung
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. A
-4. A
-5. B
-6. B
-7. A
-8. B
-9. B
-10. A
-11. A
-12. B
-13. B
-14. A
-15. A
+1. B — Kejang demam (IDAI) terjadi pada anak usia 6 bulan–5 tahun dengan suhu > 38 derajat Celsius tanpa infeksi SSP, gangguan metabolik/elektrolit akut, atau riwayat kejang tanpa demam.
+2. A — Kejang Demam Sederhana (KDS) berlangsung < 15 menit, bersifat umum (tonik dan/atau klonik), dan tidak berulang dalam 24 jam.
+3. A — Kejang Demam Kompleks (KDK) ditandai durasi > 15 menit, kejang fokal/parsial, atau berulang > 1 kali dalam 24 jam.
+4. A — Infeksi virus ekstrakranial ringan (seperti ISPA, roseola/HHV-6, OMA, gastroenteritis) adalah pemicu demam tersering pada kejang demam anak.
+5. B — Di rumah saat kejang aktif > 5 menit, diazepam rektal (5 mg untuk BB < 12 kg; 10 mg untuk BB >= 12 kg) adalah lini pertama pre-hospital.
+6. B — Pertolongan pertama yang benar: tetap tenang, posisikan miring (recovery position), longgarkan pakaian di leher, jangan masukkan apa pun ke mulut, dan catat durasi kejang.
+7. A — Antipiretik (parasetamol/ibuprofen) membantu menurunkan demam dan meningkatkan kenyamanan anak, tetapi tidak terbukti mencegah rekurensi kejang demam.
+8. B — Pada KDS pertama dengan kesadaran pulih penuh dan tanpa tanda infeksi SSP, EEG maupun neuroimaging (CT/MRI) tidak diperlukan secara rutin.
+9. B — Prognosis KDS sangat baik: perkembangan kognitif normal dan risiko epilepsi hanya sedikit lebih tinggi dari populasi umum (~2–5%).
+10. A — Faktor risiko berulangnya kejang demam meliputi usia awal < 12–15 bulan, riwayat keluarga derajat pertama, suhu relatif rendah saat kejang, dan interval demam-kejang singkat.
+11. A — Pada kejang aktif di IGD tanpa akses IV, amankan jalan napas/oksigen, beri diazepam rektal 5 mg (BB 10 kg; ~0,5 mg/kgBB) segera sambil pasang akses IV (atau diazepam IV 0,2–0,5 mg/kgBB perlahan bila jalur IV siap).
+12. B — Punksi lumbal sangat dianjurkan pada anak < 12 bulan dengan kecurigaan meningitis atau imunisasi Hib/PCV tidak lengkap, apalagi bila disertai letargi atau ubun-ubun membonjol.
+13. B — Terapi rumatan antiepilepsi harian jangka panjang tidak dianjurkan pada KDS karena efek samping melebihi manfaatnya; cukup edukasi, antipiretik, dan diazepam rektal bila perlu.
+14. A — Pada indikasi profilaksis intermiten selektif sesuai IDAI, diazepam oral (0,3 mg/kgBB tiap 8 jam) atau rektal (0,5 mg/kgBB tiap 8 jam) dapat diberikan saat demam > 38,5 derajat Celsius.
+15. A — Bila kejang berlanjut setelah 2 dosis benzodiazepin (status epileptikus), lini kedua IV sesuai IDAI adalah Fenitoin IV (20 mg/kgBB, maks 1 mg/kgBB/menit), Fenobarbital IV, atau Levetirasetam IV.

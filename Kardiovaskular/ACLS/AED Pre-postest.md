@@ -108,18 +108,18 @@ D. Menunggu AED cadangan sebelum memulai kompresi dada
 E. Hanya melakukan pengecekan nadi berulang
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. B
-4. B
-5. B
-6. B
-7. B
-8. B
-9. B
-10. A
-11. C
-12. B
-13. B
-14. B
-15. B
+1. B — Defibrilasi memberikan arus listrik untuk mendepolarisasi miokardium secara serentak sehingga menghentikan VF/pVT dan memberi kesempatan pacemaker alami memulihkan irama terorganisasi.
+2. C — Defibrilator monofasik menggunakan energi 360 J untuk kejut pertama maupun kejut berikutnya.
+3. B — Defibrilator bifasik mengikuti rekomendasi energi pabrikan (umumnya 120–200 J), atau energi maksimal bila tidak diketahui.
+4. B — Saat defibrilator mengisi daya (charging), kompresi dada tetap dilanjutkan hingga alat siap memberi kejut agar jeda kompresi (CCF) tetap minimal.
+5. B — Jeda kompresi dada saat menilai irama/pemberian kejut harus dijaga sesingkat mungkin, maksimal <= 10 detik.
+6. B — Segera setelah shock diberikan, lanjutkan RJP selama 2 menit (5 siklus) dimulai dengan kompresi dada tanpa menunda ke pemeriksaan nadi.
+7. B — Sebelum menekan tombol Shock ('CLEAR!'), pastikan tidak ada penolong yang menyentuh pasien dan aliran oksigen dijauhkan dari dada untuk mencegah percikan/api.
+8. B — AED segera dipasang bila korban tidak responsif, tidak bernapas normal / hanya gasping, dan tidak ada nadi (henti jantung).
+9. B — Posisi standar pad AED dewasa adalah satu pad di infraclavicular kanan dan satu pad di midaxillary kiri (apeks/dada kiri bawah).
+10. A — Pad/attenuator pediatrik digunakan pada anak usia < 8 tahun dan berat < 25 kg (bila tidak tersedia, pad dewasa tetap boleh digunakan).
+11. C — Bila muncul 'No Shock Advised', segera lanjutkan RJP dimulai dari kompresi dada selama 2 menit.
+12. B — Pindahkan korban dari genangan air dan keringkan dada terlebih dahulu sebelum menempelkan pad AED agar kejutan aman dan kontak elektroda baik.
+13. B — Lepaskan koyo obat transdermal dan bersihkan residu/keringat di kulit sebelum menempelkan pad AED.
+14. B — AED tetap dapat digunakan pada pasien dengan pacemaker/ICD, tetapi pad ditempelkan minimal 2,5 cm (1 inci) dari tonjolan perangkat.
+15. B — Jika AED mengalami gangguan fungsi (malfunction), jangan buang waktu—segera lanjutkan RJP berkualitas tinggi sambil mencari unit pengganti bila tersedia.

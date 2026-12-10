@@ -1,89 +1,69 @@
-# Gastritis
+# Gastritis (*Gastritis*)
 
-**Definition:** Gastritis is the inflammation of the gastric mucosa, often identified through abnormal appearance on endoscopy or radiology.
+**Definisi:** **Gastritis** adalah peradangan pada mukosa lambung yang sering dicurigai dari gambaran abnormal pada endoskopi atau radiologi, namun secara definitif memerlukan konfirmasi histopatologis adanya inflamasi mukosa.
 
-### Key Characteristics
+## Karakteristik dan Klasifikasi
 
-- Encompasses infectious or immunological inflammation of gastric mucosa
-- Requires histopathological evidence of inflammation for diagnosis
-- May coexist with gastropathy (mucosal disorder without inflammation)
+- Mencakup inflamasi mukosa lambung akibat proses infeksi maupun imunologis.
+- Memerlukan bukti inflamasi pada pemeriksaan histopatologi untuk diagnosis pasti; dapat berdampingan dengan gastropati (kelainan mukosa tanpa inflamasi bermakna).
 
-### Classification
-
-| **Basis** | **Types** |
+| Dasar Klasifikasi | Jenis / Subtipe |
 | --- | --- |
-| Acuity | Acute vs. Chronic |
-| Histological Features | Various inflammatory patterns |
-| Etiology | Diverse causative factors |
+| Akuitas | Akut vs. Kronis |
+| Gambaran Histologis | Berbagai pola inflamasi mukosa |
+| Etiologi | Beragam faktor penyebab spesifik |
 
-### Important Considerations
+**Pertimbangan penting:** Tidak ada satu klasifikasi tunggal yang berlaku mutlak di seluruh kasus; pemahaman pola histologis dan faktor etiologi sangat krusial untuk menentukan tatalaksana serta memperbaiki luaran pasien melalui intervensi dini.
 
-- Classification not universally accepted
-- Understanding histological characteristics and etiological factors is crucial
-- Proper histological evaluation essential for management
-- Primary goal: Improve patient outcomes through early intervention
+## Etiologi Utama
 
-Note: For detailed information, refer to: [[1]](https://www.ncbi.nlm.nih.gov/books/NBK544250/#)
-
-## Etiology
-
-| Type of Gastritis | Characteristics | Causes |
+| Jenis Gastritis | Karakteristik | Penyebab Utama |
 | --- | --- | --- |
-| Acute Gastritis | Temporary stomach lining inflammation; can be hemorrhagic or non-hemorrhagic | Stress on gastric mucosa, uremia, ischemia, shock, corrosive agents, medications, radiation, trauma, severe burns, sepsis, alkaline-bile reflux, certain infections |
-| Chronic Gastritis | Two forms: atrophic and non-atrophic | Primary cause: Helicobacter pylori infection; Autoimmune gastritis (for atrophic form) |
-| Reactive Gastritis | Low-grade inflammation of gastric mucosa; usually asymptomatic | Specific medications, alcohol consumption, radiation exposure, duodenal (bile) reflux, immune checkpoint inhibitors |
+| **Gastritis Akut** | Peradangan sementara lapisan mukosa lambung; dapat hemoragik maupun non-hemoragik | Stres mukosa lambung, uremia, iskemia, syok, zat korosif, obat-obatan, radiasi, trauma, luka bakar luas, sepsis, refluks empedu/alkali, serta infeksi tertentu |
+| **Gastritis Kronis** | Terbagi menjadi bentuk atrofik dan non-atrofik | Penyebab utama: infeksi *Helicobacter pylori*; gastritis autoimun (untuk bentuk atrofik) |
+| **Gastritis Reaktif** | Peradangan derajat rendah pada mukosa lambung; umumnya asimtomatik | Obat tertentu, konsumsi alkohol, paparan radiasi, refluks duodenum (empedu), serta *immune checkpoint inhibitors* |
 
-**The Sydney System of Classification for Gastritis**
+### Sistem Klasifikasi Sydney (*The Sydney System*)
 
-Introduced in 1990, the Histological Division of the Sydney System is the most widely used classification system for gastritis in endoscopic biopsies. It provides information on:
+Diperkenalkan pada tahun 1990, divisi histologis **Sistem Sydney** merupakan klasifikasi biopsi endoskopik gastritis yang paling luas digunakan, mencakup informasi tipe, derajat keparahan, luas patologi, topografi (antrum, korpus, atau pangastritis), serta etiologi (bila diketahui).
 
-- Type, severity, and extent of gastric pathology
-- Topography of gastritis (antrum, corpus, or pan-gastritis)
-- Etiology (if known, added as a prefix)
-
-The system includes 5 graded morphological variables:
-
-| Variable | Description |
+| Variabel Morfologis | Keterangan |
 | --- | --- |
-| 1. Inflammation type/chronicity | Acute or chronic |
-| 2. Gastritis activity | Presence of neutrophils |
-| 3. Intestinal metaplasia | Presence of intestinal-type epithelium |
-| 4. Atrophy extent | Loss of appropriate glands |
-| 5.*Helicobacter pylori* presence | Detected or not detected |
+| 1. Tipe / Kronisitas Inflamasi | Akut atau kronis |
+| 2. Aktivitas Gastritis | Keberadaan infiltrasi neutrofil |
+| 3. Metaplasia Intestinal | Perubahan epitel lambung menjadi tipe intestinal |
+| 4. Luas Atrofi | Hilangnya kelenjar gaster yang sesuai |
+| 5. Keberadaan *Helicobacter pylori* | Terdeteksi atau tidak terdeteksi |
 
-Key points:
+**Poin penting Sistem Sydney:**
+- Variabel morfologis dinilai dalam gradasi tidak ada, ringan, sedang, atau berat.
+- Dianjurkan pengambilan minimal 2 biopsi acak dari antrum dan 2 dari korpus, ditambah 1 dari *incisura angularis*.
+- Memberikan dokumentasi terstandar mengenai luas dan derajat keparahan gastritis, meskipun tidak dapat memprediksi perubahan morfologis di masa depan.
 
-- Morphological features are graded as absent, mild, moderate, or severe
-- Recommends at least 2 random biopsies from both antrum and corpus, plus one from incisura angularis
-- Provides standardized documentation of gastritis extent and severity
-- Cannot predict future morphological changes
+## Klasifikasi Berdasarkan Etiologi dan Konsensus Kyoto (2015)
 
-### Classification of Gastritis Based on Etiological Factors
+### 1. Gastritis Infeksi
 
-An alternative approach to classifying gastritis considers the etiology and chronicity of the inflammation. This approach categorizes gastritis into three main subtypes: acute, chronic, and special.
-
-### 1. Infectious Gastritis
-
-| Type | Causative Agents |
+| Jenis Patogen | Agen Penyebab |
 | --- | --- |
-| Bacterial | H. pylori (most common), pyogenic bacteria, Mycobacterium tuberculosis, Enterococcus |
-| Viral | Cytomegalovirus, herpes simplex virus, enterovirus |
-| Parasitic | Anisakis, Cryptosporidium, Ascaris lumbricoides, Giardia, Toxoplasma, Schistosoma, Strongyloides stercoralis |
-| Fungal | Candida, Aspergillus, Mucor, Coccidioides, Histoplasma, Cryptococcus neoformans, Pneumocystis carinii, Torulopsis glabrata |
+| Bakteri | *Helicobacter pylori* (tersering), bakteri piogenik, *Mycobacterium tuberculosis*, *Enterococcus* spp. |
+| Virus | *Cytomegalovirus* (CMV), *herpes simplex virus* (HSV), enterovirus |
+| Parasit | *Anisakis*, *Cryptosporidium*, *Ascaris lumbricoides*, *Giardia*, *Toxoplasma*, *Schistosoma*, *Strongyloides stercoralis* |
+| Jamur | *Candida*, *Aspergillus*, *Mucor*, *Coccidioides*, *Histoplasma*, *Cryptococcus neoformans*, *Pneumocystis jirovecii* (*P. carinii*), *Candida glabrata* (*Torulopsis glabrata*) |
 
-### 2. Special Types of Gastritis
+### 2. Bentuk Gastritis Khusus
 
-- Granulomatous gastritis (associated with Crohn's disease and sarcoidosis)
-- Lymphocytic gastritis
-- Collagenous gastritis
-- Eosinophilic gastritis (linked to atopic conditions and food allergens)
+- Gastritis granulomatosa (berkaitan dengan penyakit Crohn dan sarkoidosis)
+- Gastritis limfositik
+- Gastritis kolagenosa
+- Gastritis eosinofilik (berkaitan dengan kondisi atopik dan alergen makanan)
 
-### 3. 2015 Kyoto Consensus Conference Classification
+### 3. Klasifikasi Konsensus Kyoto (2015)
 
-- Autoimmune gastritis
-- Infectious gastritis (including subtypes mentioned above)
-- Gastritis due to other diseases (Crohn's disease, sarcoidosis, vasculitis)
-- Gastritis due to external causes (alcoholism, radiation, chemicals)
-- Special gastritis types (allergic, biliary reflux, lymphocytic, Ménétrier disease, eosinophilic)
+- Gastritis autoimun
+- Gastritis infeksi (mencakup subtipe bakteri, virus, parasit, dan jamur di atas)
+- Gastritis akibat penyakit sistemik/lain (penyakit Crohn, sarkoidosis, vaskulitis)
+- Gastritis akibat faktor eksternal (alkoholisme, radiasi, zat kimia)
+- Jenis gastritis khusus (alergi, refluks bilier, limfositik, penyakit Ménétrier, eosinofilik)
 
-This classification system provides a comprehensive framework for understanding the various etiological factors contributing to gastritis, aiding in accurate diagnosis and targeted treatment approaches.
+Kerangka klasifikasi ini membantu klinisi mengidentifikasi faktor etiologi secara sistematis guna menegakkan diagnosis yang akurat dan memilih terapi yang tepat sasaran.

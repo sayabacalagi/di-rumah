@@ -39,7 +39,7 @@ dengan manset lebar |
 | Peripheral vascular: | Trace edema at both ankles. No varicosities in lower extremities. No stasis pigmentation or ulcers. Pulses (2+ = brisk, or normal): |
 | --- | --- |
 
-![Screenshot 2024-09-23 at 15.31.01.png](PE0,%20Contoh%20Laporan%20Klinis/Screenshot_2024-09-23_at_15.31.01.png)
+![Screenshot 2024-09-23 at 15.31.01.png](/images/Screenshot_2024-09-23_at_15.31.01.png)
 
 | Kepala, Mata, Telinga, Hidung, Tenggorokan (HEENT): | Pengamatan |
 | --- | --- |
@@ -66,7 +66,7 @@ dengan manset lebar |
 
 Reflexes:
 
-![Screenshot 2024-09-23 at 15.31.36.png](PE0,%20Contoh%20Laporan%20Klinis/Screenshot_2024-09-23_at_15.31.36.png)
+![Screenshot 2024-09-23 at 15.31.36.png](/images/Screenshot_2024-09-23_at_15.31.36.png)
 
 | Muskuloskeletal: | Tidak ada deformitas atau pembengkakan sendi pada inspeksi dan palpasi. Rentang gerak baik pada tangan, pergelangan tangan, siku, bahu, tulang belakang, pinggul, lutut, pergelangan kaki. |
 | --- | --- |

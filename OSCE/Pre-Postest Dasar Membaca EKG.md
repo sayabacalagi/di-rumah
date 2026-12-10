@@ -111,18 +111,18 @@ D. Sinus bradikardia — observasi saja
 E. Takikardia supraventrikular stabil — lakukan manuver Valsalva
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. B
-4. B
-5. B
-6. B
-7. B
-8. A
-9. B
-10. B
-11. B
-12. B
-13. B
-14. C
-15. B
+1. B — Pada kecepatan 25 mm/detik, 1 kotak kecil (1 mm) = 0,04 detik dan 1 kotak besar (5 mm) = 0,20 detik.
+2. B — Gelombang P merepresentasikan depolarisasi atrium (kanan dan kiri).
+3. B — Kompleks QRS merepresentasikan depolarisasi ventrikel, sedangkan gelombang T merepresentasikan repolarisasi ventrikel.
+4. B — Sadapan V1 diletakkan di ICS ke-4 tepi sternum kanan dan V2 di ICS ke-4 tepi sternum kiri.
+5. B — Sadapan V4 diletakkan di ICS ke-5 garis midklavikula kiri.
+6. B — Pada irama teratur, HR = 300 / jumlah kotak besar antar R-R (atau 1.500 / jumlah kotak kecil).
+7. B — Interval PR normal pada dewasa adalah 0,12–0,20 detik (3–5 kotak kecil).
+8. A — Durasi kompleks QRS normal pada dewasa adalah < 0,12 detik (< 3 kotak kecil).
+9. B — Irama sinus normal memiliki gelombang P positif di I, II, aVF (negatif di aVR), setiap P diikuti QRS dengan interval PR konstan normal, dan laju 60–100x/menit.
+10. B — Aksis jantung normal (-30° hingga +90°) ditunjukkan oleh kompleks QRS dominan positif di sadapan I dan sadapan aVF.
+11. B — Irama irregularly irregular tanpa gelombang P diskret (gelombang fibrilasi) dengan QRS sempit khas untuk Fibrilasi Atrium (AF).
+12. B — Pemanjangan interval PR progresif hingga satu gelombang P tidak diikuti QRS (dropped beat) adalah ciri Blok AV derajat 2 tipe Mobitz I (Wenckebach).
+13. B — ST elevasi pada sadapan V1–V4 mengarah ke infark dinding anteroseptal/anterior akibat oklusi arteri Left Anterior Descending (LAD).
+14. C — Gelombang T tinggi lancip (peaked/tented T waves), pemanjangan PR, pendataran P, dan pelebaran QRS khas untuk hiperkalemia berat—segera beri Kalsium Glukonas 10% IV untuk stabilisasi membran.
+15. B — Torsades de Pointes (takikardia ventrikel polimorfik dengan QTc memanjang) ditangani dengan defibrilasi segera bila tanpa nadi/tidak stabil serta Magnesium Sulfat 2 g IV dan koreksi elektrolit/penghentian obat pemanjang QT.

@@ -10,8 +10,8 @@
 | Tes Patrick (Fig. 4) | Lakukan di 2 kaki | Apakah ada nyeri di sendi panggul? |
 | Tes Kontra-Patrick | Lakukan di 2 kaki | Apakah ada nyeri di sendi panggul? |
 
-![Screenshot 2024-10-19 at 15.35.04.png](Tulang%20Belakang/266ee532-615d-4afa-bd2b-96533c27af20.png)
+![Screenshot 2024-10-19 at 15.35.04.png](/images/266ee532-615d-4afa-bd2b-96533c27af20.png)
 
-![image.png](Tulang%20Belakang/7d731222-df2f-4dea-8f22-74e0cfe8327e.png)
+![image.png](/images/7d731222-df2f-4dea-8f22-74e0cfe8327e.png)
 
-![Screenshot 2024-10-19 at 15.39.29.png](Tulang%20Belakang/Screenshot_2024-10-19_at_15.39.29.png)
+![Screenshot 2024-10-19 at 15.39.29.png](/images/Screenshot_2024-10-19_at_15.39.29.png)

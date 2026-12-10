@@ -1,6 +1,6 @@
 # Lutut
 
-![image.png](Lutut/image.png)
+![image.png](/images/image.png)
 
 ### Struktur Tulang
 

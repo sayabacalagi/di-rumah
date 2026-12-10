@@ -72,4 +72,4 @@ Seorang pasien dengan gagal jantung kanan mungkin mengalami edema di kaki karena
 
 **Ingat:** Edema terjadi ketika keseimbangan antara cairan yang keluar dan masuk terganggu, menyebabkan akumulasi cairan di jaringan.
 
-![Screenshot 2024-10-29 at 17.11.32.png](Edema/Screenshot_2024-10-29_at_17.11.32.png)
+![Screenshot 2024-10-29 at 17.11.32.png](/images/Screenshot_2024-10-29_at_17.11.32.png)

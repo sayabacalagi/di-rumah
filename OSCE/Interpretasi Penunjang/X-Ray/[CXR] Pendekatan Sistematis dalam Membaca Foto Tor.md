@@ -72,7 +72,7 @@ Pada foto lateral ini terlihat peningkatan densitas di bagian bawah tulang belak
 
 ![](https://radiologyassistant.nl/assets/naamloos-1.jpg)
 
-![image.png](%5BCXR%5D%20Pendekatan%20Sistematis%20dalam%20Membaca%20Foto%20Tor/image.png)
+![image.png](/images/image.png)
 
 
 

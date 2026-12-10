@@ -111,18 +111,18 @@ D. < 120/70 mmHg
 E. Tidak ada batas tekanan darah untuk trombolisis
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. B
-4. A
-5. B
-6. A
-7. B
-8. A
-9. B
-10. C
-11. A
-12. B
-13. C
-14. A
-15. C
+1. A — Stroke terbagi atas stroke iskemik (~80–85%, oklusi vaskular/iskemia fokal) dan stroke hemoragik (~15–20%, perdarahan intrakranial).
+2. B — FAST (Face drooping, Arm weakness, Speech difficulty, Time to call emergency) membantu deteksi cepat gejala stroke akut dan percepatan rujukan.
+3. B — Pada TIA, defisit neurologis fokal bersifat sementara dan pulih total tanpa bukti infark akut pada pencitraan otak.
+4. A — Hipertensi kronis tidak terkontrol adalah faktor risiko tunggal terkuat untuk stroke iskemik maupun stroke hemoragik.
+5. B — CT scan kepala non-kontras adalah pencitraan cepat lini pertama di IGD untuk membedakan stroke hemoragik (darah hiperdens) dari stroke iskemik.
+6. A — Perdarahan akut pada CT scan kepala non-kontras tampak hiperdens (putih terang) di parenkim otak atau ruang subarachnoid.
+7. B — Fibrilasi Atrium (AF) memicu stasis darah di atrium kiri (terutama apendiks atrium kiri) dan menjadi sumber emboli tersering pada stroke kardioemboli.
+8. A — Oklusi arteri serebri media (MCA) kiri menimbulkan kelemahan/baal kontralateral (wajah dan lengan lebih dominan) serta afasia (bila hemisfer dominan).
+9. B — Glukosa darah sewaktu (GDS) wajib diperiksa segera di IGD karena hipoglikemia berat dapat meniru defisit neurologis fokal akut (stroke mimic).
+10. C — NIHSS (National Institutes of Health Stroke Scale) adalah skala kuantitatif terstandar untuk menilai derajat keparahan defisit neurologis stroke akut.
+11. A — Trombolisis IV (Alteplase/r-tPA atau Tenekteplase) dapat diberikan pada stroke iskemik akut dalam jendela <= 4,5 jam setelah perdarahan disingkirkan pada CT scan dan tidak ada kontraindikasi.
+12. B — Pada stroke iskemik akut tanpa trombolisis IV, terapkan permissive hypertension: hindari penurunan agresif kecuali TD >= 220/120 mmHg (turunkan maksimal ~15% dalam 24 jam pertama).
+13. C — Pada perdarahan intraserebral (ICH), stabilisasi jalan napas, koreksi koagulopati/antikoagulan, penurunan TDS terkendali (target ~140 mmHg) dengan obat IV titrasi, kontrol TIK, dan evaluasi bedah saraf menjadi prioritas.
+14. A — Endovascular Thrombectomy (EVT) efektif pada stroke iskemik akibat oklusi pembuluh darah besar (LVO) dengan area penumbra luas yang masih dapat diselamatkan hingga 24 jam pada pasien terseleksi.
+15. C — Sebelum trombolisis IV (Alteplase), TD harus diturunkan < 185/110 mmHg dan dipertahankan < 180/105 mmHg selama 24 jam pertama untuk menurunkan risiko perdarahan intrakranial simtomatik.

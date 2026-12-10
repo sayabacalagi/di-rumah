@@ -1,17 +1,13 @@
-# Dermatomyositis
+# Dermatomiositis (*Dermatomyositis*)
 
-Dermatomyositis is a rare acquired immune-mediated muscle disease characterized by muscle weakness and skin rash. It is classified as one of the idiopathic inflammatory myopathies (IIM). While all idiopathic inflammatory myopathies share the common presentation of muscle weakness, they differ clinically in terms of muscle groups involved and histopathological findings. Dermatomyositis presents with characteristic skin findings and symmetric proximal skeletal muscle weakness. Additionally, it can affect other organ systems such as the pulmonary, cardiovascular, and gastrointestinal systems. A significant proportion of patients with dermatomyositis have an underlying malignancy, which can alter the prognosis of the condition. Although a majority of cases have muscular and cutaneous manifestations, other variants of the condition exist.
+**Dermatomiositis** adalah penyakit otot didapat yang diperantarai imun (*immune-mediated*) dan jarang terjadi, ditandai oleh **kelemahan otot** serta **ruam kulit khas**. Kondisi ini tergolong dalam kelompok *idiopathic inflammatory myopathies* (IIM). Seluruh IIM berbagi manifestasi kelemahan otot, namun berbeda dalam pola kelompok otot yang terlibat serta temuan histopatologis. Dermatomiositis khas menimbulkan kelemahan otot rangka proksimal simetris dan kelainan kulit spesifik, serta dapat memengaruhi sistem paru, kardiovaskular, dan gastrointestinal. Sebagian pasien memiliki keganasan yang mendasari (*underlying malignancy*) yang memengaruhi prognosis.
 
-### Classification of Dermatomyositis
+## Klasifikasi Dermatomiositis
 
-1. **Clinically Amyopathic Dermatomyositis (CADM)**
-    - **Hypomyopathic Dermatomyositis**: Patients with hypomyopathic dermatomyositis exhibit the characteristic cutaneous findings of dermatomyositis but do not have muscle weakness. However, there is evidence of myositis based on laboratory investigations, electromyography, or muscle biopsy.
-    - **Amyopathic Dermatomyositis**: Patients with amyopathic dermatomyositis lack both clinical and laboratory evidence of muscle involvement.
+1. ***Clinically Amyopathic Dermatomyositis* (CADM):**
+   - ***Hypomyopathic Dermatomyositis*:** Pasien menunjukkan manifestasi kulit khas dermatomiositis tanpa kelemahan otot klinis, namun terdapat bukti miositis pada pemeriksaan laboratorium, elektromiografi (EMG), atau biopsi otot.
+   - ***Amyopathic Dermatomyositis*:** Pasien tidak menunjukkan kelemahan otot secara klinis maupun bukti keterlibatan otot pada pemeriksaan laboratorium/penunjang; hanya menampilkan manifestasi kutaneus dermatomiositis.
 
-### Explanation of Classification
+### Makna Klinis Klasifikasi
 
-- **Clinically Amyopathic Dermatomyositis (CADM)**: This classification is for patients who present with the skin manifestations typical of dermatomyositis but do not exhibit muscle weakness.
-    - **Hypomyopathic Dermatomyositis**: In this subtype, patients do not show muscle weakness clinically. However, myositis is evident through laboratory tests, electromyography, or muscle biopsy.
-    - **Amyopathic Dermatomyositis**: This subtype is characterized by the absence of both clinical muscle weakness and laboratory evidence of muscle involvement. Patients only show the cutaneous symptoms of dermatomyositis.
-
-Understanding these classifications is crucial for accurate diagnosis and management of dermatomyositis, as the presence or absence of muscle involvement can significantly impact the treatment approach and prognosis.
+Membedakan bentuk klasik dengan CADM (hipomiopatik maupun amiopatik) sangat penting dalam diagnosis dan tata laksana karena ada tidaknya keterlibatan otot—serta skrining keganasan terkait—memengaruhi strategi terapi dan prognosis pasien.

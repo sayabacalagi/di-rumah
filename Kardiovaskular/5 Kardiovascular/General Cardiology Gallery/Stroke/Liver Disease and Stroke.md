@@ -1,59 +1,54 @@
-# Liver Disease and Stroke
+# Penyakit Hati dan Stroke
 
-Liver disease can significantly impact stroke risk and outcomes. Here's a comprehensive look at the relationship between liver dysfunction and cerebrovascular events, based on recent research:
+Penyakit hati dapat memengaruhi risiko maupun luaran klinis stroke secara bermakna melalui gangguan hemostasis, metabolisme, inflamasi sistemik, dan hemodinamik.
 
-### 1. Coagulation Abnormalities
+## 1. Gangguan Koagulasi
 
-Liver disease can lead to both hypercoagulable and hypocoagulable states:
+Penyakit hati dapat menimbulkan kondisi hiperkoagulabilitas sekaligus hipokoagulabilitas:
 
-- Hypercoagulability: Increased risk of thrombotic events, including ischemic stroke
-    - Seen in early stages of liver disease and certain conditions like non-alcoholic fatty liver disease (NAFLD)
-- Hypocoagulability: Increased risk of hemorrhagic stroke
-    - More common in advanced liver disease due to decreased production of clotting factors
+- **Hiperkoagulabilitas:** Meningkatkan risiko kejadian trombotik, termasuk stroke iskemik—sering terlihat pada stadium awal penyakit hati atau pada penyakit perlemakan hati non-alkoholik (*non-alcoholic fatty liver disease* / NAFLD).
+- **Hipokoagulabilitas:** Meningkatkan risiko stroke hemoragik—lebih sering terjadi pada penyakit hati lanjut akibat menurunnya sintesis faktor-faktor pembekuan darah.
 
-### 2. Metabolic Dysfunction
+## 2. Disfungsi Metabolik
 
-Liver disease can cause metabolic abnormalities that increase stroke risk:
+Gangguan fungsi hati memicu kelainan metabolik yang memperbesar risiko stroke:
 
-- Dyslipidemia: Altered lipid metabolism leading to atherosclerosis
-- Insulin resistance: Associated with increased stroke risk
-- Hyperammonemia: Can lead to cerebral edema and increased intracranial pressure
+- **Dislipidemia:** Perubahan metabolisme lipid yang mempercepat aterosklerosis.
+- **Resistensi insulin:** Berkaitan erat dengan peningkatan risiko stroke iskemik.
+- **Hiperamonemia:** Dapat menyebabkan edema serebri dan peningkatan tekanan intrakranial.
 
-### 3. Inflammation and Oxidative Stress
+## 3. Inflamasi dan Stres Oksidatif
 
-Chronic liver disease promotes a pro-inflammatory state:
+Penyakit hati kronis mempertahankan kondisi pro-inflamasi sistemik:
 
-- Increased circulating inflammatory markers (e.g., C-reactive protein, interleukin-6)
-- Enhanced oxidative stress, contributing to endothelial dysfunction
-- Potential acceleration of atherosclerosis
+- Peningkatan penanda inflamasi sirkulasi (seperti CRP dan interleukin-6).
+- Peningkatan stres oksidatif yang memicu disfungsi endotel.
+- Percepatan proses aterosklerosis vaskular.
 
-### 4. Hemodynamic Changes
+## 4. Perubahan Hemodinamik
 
-Liver cirrhosis can lead to altered cerebral blood flow:
+Sirosis hati dapat mengganggu aliran darah serebral:
 
-- Portal hypertension: May affect cerebral perfusion
-- Hyperdynamic circulation: Can impact cerebral autoregulation
+- **Hipertensi portal:** Dapat memengaruhi perfusi serebral.
+- **Sirkulasi hiperdinamik:** Berpotensi mengganggu mekanisme autoregulasi pembuluh darah otak.
 
-### 5. Hepatic Encephalopathy
+## 5. Ensefalopati Hepatikum
 
-While not a direct cause of stroke, hepatic encephalopathy can complicate stroke diagnosis and management:
+Meskipun bukan penyebab langsung stroke, ensefalopati hepatikum dapat menyulitkan diagnosis dan penatalaksanaan stroke:
 
-- Altered mental status may mimic or mask stroke symptoms
-- Can affect treatment decisions and rehabilitation outcomes
+- Penurunan kesadaran atau perubahan status mental dapat menyerupai (*mimic*) atau menutupi gejala stroke.
+- Dapat memengaruhi keputusan terapi akut dan program rehabilitasi.
 
-### 6. Non-Alcoholic Fatty Liver Disease (NAFLD)
+## 6. Penyakit Perlemakan Hati Non-Alkoholik (NAFLD)
 
-NAFLD has been increasingly recognized as an independent risk factor for stroke:
+NAFLD semakin diakui sebagai faktor risiko independen stroke:
 
-- Associated with increased carotid intima-media thickness
-- Higher prevalence of cerebral small vessel disease
-- Potential shared pathophysiological mechanisms with metabolic syndrome
+- Berhubungan dengan peningkatan ketebalan intima-media arteri karotis.
+- Prevalensi penyakit pembuluh darah kecil serebral yang lebih tinggi.
+- Berbagi mekanisme patofisiologi bersama sindrom metabolik.
 
-### 7. Alcohol-Related Liver Disease
+## 7. Penyakit Hati Terkait Alkohol
 
-Chronic alcohol consumption, a common cause of liver disease, independently increases stroke risk:
+Konsumsi alkohol kronis secara independen meningkatkan risiko stroke melalui efek neurotoksik langsung pada pembuluh darah otak serta peningkatan risiko fibrilasi atrium sebagai faktor utama stroke kardioemboli.
 
-- Direct neurotoxic effects on cerebral vasculature
-- Increased risk of atrial fibrillation, a major risk factor for cardioembolic stroke
-
-Understanding these complex interactions between liver disease and stroke is crucial for comprehensive patient care. It highlights the need for interdisciplinary approaches in managing patients with liver disease to mitigate stroke risk and improve outcomes.
+Pemahaman interaksi kompleks ini menegaskan perlunya pendekatan multidisiplin dalam menangani pasien penyakit hati untuk menurunkan risiko stroke dan meningkatkan luaran perawatan.

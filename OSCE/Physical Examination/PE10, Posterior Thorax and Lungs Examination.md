@@ -58,7 +58,7 @@ The palpation and chest expansion assessment are crucial steps in evaluating lun
 
 ### Chest Expansion Test Procedure
 
-![Screenshot 2024-09-24 at 21.34.52.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.34.52.png)
+![Screenshot 2024-09-24 at 21.34.52.png](/images/Screenshot_2024-09-24_at_21.34.52.png)
 
 *Example:* This movement is sometimes called *lung excursion*.
 
@@ -74,7 +74,7 @@ flowchart TD
 
 Tactile fremitus refers to palpable vibrations transmitted through the bronchopulmonary tree to the chest wall during speech. It is normally symmetric and more prominent in the interscapular area.
 
-![Screenshot 2024-09-24 at 21.26.37.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.26.37.png)
+![Screenshot 2024-09-24 at 21.26.37.png](/images/Screenshot_2024-09-24_at_21.26.37.png)
 
 ### Technique for Detecting Fremitus
 
@@ -105,7 +105,7 @@ Tactile fremitus refers to palpable vibrations transmitted through the bronchopu
 
 ---
 
-![Screenshot 2024-09-24 at 21.28.43.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.28.43.png)
+![Screenshot 2024-09-24 at 21.28.43.png](/images/Screenshot_2024-09-24_at_21.28.43.png)
 
 ### Percussion
 
@@ -119,7 +119,7 @@ Percussion is crucial for assessing underlying tissues. Key points:
 
 ---
 
-![Screenshot 2024-09-24 at 21.28.43.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.28.43.png)
+![Screenshot 2024-09-24 at 21.28.43.png](/images/Screenshot_2024-09-24_at_21.28.43.png)
 
 ### Auscultation
 

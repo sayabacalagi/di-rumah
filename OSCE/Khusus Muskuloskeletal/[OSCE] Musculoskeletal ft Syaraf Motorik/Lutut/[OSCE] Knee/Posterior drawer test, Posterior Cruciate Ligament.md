@@ -14,4 +14,4 @@ The **anterior** **drawer** **test** is used to assess the integrity of the�
 
 **Repeat** steps **1-5** and then **push the tibia posteriorly**. With healthy cruciate ligaments, there should be little or no movement noted. Significant posterior movement may suggest **posterior cruciate ligament laxity** or **rupture**.
 
-![image.png](Posterior%20drawer%20test,%20Posterior%20Cruciate%20Ligament/image.png)
+![image.png](/images/image.png)

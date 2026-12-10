@@ -111,18 +111,18 @@ D. Kelenjar tiroid
 E. Otot kuadriseps
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. B
-4. B
-5. B
-6. B
-7. B
-8. B
-9. B
-10. A
-11. A
-12. C
-13. B
-14. A
-15. B
+1. B — Demam tifoid disebabkan oleh Salmonella enterica serovar Typhi (Salmonella typhi), bakteri batang Gram-negatif intraseluler fakultatif.
+2. B — Penularan berlangsung melalui jalur fekal-oral lewat makanan atau minuman yang tercemar tinja/urin penderita atau karier.
+3. B — Demam tifoid klasik meningkat bertahap seperti anak tangga (step-ladder fever), lebih tinggi sore/malam hari, dan berlangsung lebih dari seminggu.
+4. B — Lidah tifoid (coated tongue) tampak berselaput putih di tengah dengan tepi dan ujung kemerahan (hiperemis).
+5. B — Bradikardia relatif (Faget sign) adalah peningkatan nadi yang tidak sepadan dengan tingginya suhu tubuh.
+6. B — Rose spots adalah makulopapula merah muda (2–4 mm) yang memucat saat ditekan dan dapat muncul pada minggu kedua di dada/abdomen.
+7. B — Kultur bakteri (kultur darah pada minggu pertama atau kultur sumsum tulang yang paling sensitif) merupakan baku emas diagnosis demam tifoid.
+8. B — Tes Tubex TF mendeteksi antibodi IgM spesifik terhadap antigen lipopolisakarida O9 Salmonella typhi.
+9. B — Invasi Salmonella typhi pada plak Peyer di ileum terminalis memicu hiperplasia, nekrosis, dan ulserasi yang dapat berujung perdarahan atau perforasi usus.
+10. A — Sanitasi air dan makanan, cuci tangan pakai sabun, serta vaksinasi tifoid adalah pencegahan utama di masyarakat.
+11. A — Kasus tanpa komplikasi yang mampu makan/minum oral dapat diberi antibiotik oral (seperti siprofloksasin bila sensitif, azitromisin, atau sefiksim/kloramfenikol sesuai pola resistensi lokal) bersama terapi suportif.
+12. C — Pada kehamilan, seftriakson IV (atau azitromisin/amoksisilin bila sensitif) dipilih karena lebih aman dibanding fluorokuinolon dan kloramfenikol.
+13. B — Nyeri perut hebat mendadak, defans muskular, dan udara bebas di bawah diafragma menandakan perforasi ileum dengan peritonitis umum yang memerlukan resusitasi, antibiotik spektrum luas, dan laparotomi cito.
+14. A — Pada demam tifoid berat dengan ensefalopati tifoid (penurunan kesadaran/delirium) atau syok, deksametason IV dosis tinggi bersama antibiotik IV menurunkan mortalitas.
+15. B — Kandung empedu (terutama bila terdapat batu empedu) merupakan reservoir tersering tempat Salmonella typhi bertahan pada karier kronis.

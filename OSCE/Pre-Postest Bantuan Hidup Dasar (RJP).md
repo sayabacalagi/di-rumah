@@ -111,18 +111,18 @@ D. $	ext{ETCO}_2$ tidak dipengaruhi oleh curah jantung
 E. Lonjakan $	ext{ETCO}_2$ berarti pipa ETT masuk ke esofagus
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. B
-4. B
-5. C
-6. B
-7. B
-8. B
-9. B
-10. B
-11. B
-12. B
-13. B
-14. B
-15. B
+1. B — Langkah pertama sebelum menolong adalah memastikan keamanan lingkungan, diri penolong, dan pasien (3A / Scene Safety) agar tidak menimbulkan korban tambahan.
+2. A — Setelah aman dan cek respons, aktifkan bantuan/AED lalu periksa napas dan nadi karotis secara bersamaan dalam waktu <= 10 detik.
+3. B — Pedoman AHA menggunakan urutan C-A-B (Compressions - Airway - Breathing) untuk mempercepat inisiasi kompresi dada pada henti jantung.
+4. B — Kompresi dada dewasa berkualitas tinggi dilakukan dengan kecepatan 100–120x/menit dan kedalaman 5–6 cm (2–2,4 inci) disertai full chest recoil.
+5. C — Tumit tangan ditempatkan di bagian tengah dada pada separuh bawah sternum (hindari prosesus xifoideus).
+6. B — Rasio kompresi terhadap ventilasi pada RJP dewasa (sebelum advanced airway) adalah 30:2.
+7. B — Full chest recoil memungkinkan tekanan intratoraks turun sehingga venous return ke jantung optimal sebelum kompresi berikutnya.
+8. B — Pada RJP multi-penolong, rotasi pengompres dilakukan setiap 2 menit (5 siklus 30:2) dengan jeda pergantian < 10 detik untuk mencegah kelelahan.
+9. B — Napas agonal (gasping) bukan napas normal dan merupakan tanda henti jantung—segera mulai RJP.
+10. B — Pastikan tidak ada yang menyentuh korban ('Clear!') saat analisis/shock AED, lalu segera lanjutkan kompresi dada tepat setelah shock diberikan.
+11. B — Pada obstruksi jalan napas total sadar, lakukan abdominal thrusts (Heimlich maneuver) berulang; bila jatuh tidak sadar, mulai RJP dan cek mulut sebelum ventilasi.
+12. B — Pada suspek trauma servikal, gunakan jaw-thrust maneuver tanpa mengekstensikan atau menggerakkan leher.
+13. B — Asistol dan PEA adalah irama non-shockable: tidak di-shock, lanjutkan RJP berkualitas tinggi, beri Epinefrin 1 mg IV/IO sesegera mungkin (tiap 3–5 menit), dan cari/atasi penyebab reversibel (5H & 5T).
+14. B — Setelah advanced airway (ETT) terpasang, kompresi dada dilakukan kontinu (100–120x/menit) dengan ventilasi 1 napas setiap 6 detik (10 napas/menit).
+15. B — ETCO2 menetap < 10 mmHg menandakan kompresi/perfusi belum optimal, sedangkan lonjakan mendadak >= 35–40 mmHg menandakan indikator awal ROSC.

@@ -8,6 +8,13 @@ quiz: "Pre-Postest Anamnesis & Komunikasi Klinis"
 
 # [PD.AN] Anamnesis Anak
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membangun *rapport*, membedakan **autoanamnesis dan alloanamnesis**, menggunakan pertanyaan terbuka di awal, dan menggali riwayat secara sistematis (**SOCRATES**, **Fundamental Four**, riwayat alergi, serta *pertinent positives and negatives*).
+2. Menerapkan model **ICE**, **merangkum (*summarizing*)**, menunjukkan **empati**, menjaga **kerahasiaan/privasi**, dan menggunakan **OARS** dalam konseling perubahan perilaku.
+3. Menyampaikan berita buruk secara terstruktur menggunakan protokol **SPIKES** (termasuk langkah **Perception**).
+
 Anamnesis pediatrik adalah proses pengumpulan informasi medis menyeluruh tentang pasien anak. Berdasarkan penelitian terbaru NCBI, terdapat dua jenis utama anamnesis:
 
 | Jenis | Definisi | Aplikasi |
@@ -69,37 +76,37 @@ Berdasarkan rekomendasi terbaru NCBI, berikut adalah tabel komprehensif langkah-
 
 Catatan: Pendekatan anamnesis harus disesuaikan dengan usia anak, tingkat perkembangan, dan konteks budaya keluarga. Gunakan bahasa yang sesuai dan teknik komunikasi yang tepat untuk membangun rapport dengan anak dan orangtua/wali.
 
-![image.png](%5BPD%20AN%5D%20Anamnesis%20Anak/635e724e-79b8-40f1-b772-c29712cb6dda.png)
+![image.png](/images/635e724e-79b8-40f1-b772-c29712cb6dda.png)
 
-![Screenshot 2024-09-22 at 00.22.15.png](%5BPD%20AN%5D%20Anamnesis%20Anak/93a48fc3-478f-4ff0-88b2-434e27d67ac4.png)
+![Screenshot 2024-09-22 at 00.22.15.png](/images/93a48fc3-478f-4ff0-88b2-434e27d67ac4.png)
 
-![Screenshot 2024-09-22 at 00.23.26.png](%5BPD%20AN%5D%20Anamnesis%20Anak/c39e47c3-d8c4-48c0-b435-70384fd32519.png)
+![Screenshot 2024-09-22 at 00.23.26.png](/images/c39e47c3-d8c4-48c0-b435-70384fd32519.png)
 
-![Screenshot 2024-09-22 at 00.24.24.png](%5BPD%20AN%5D%20Anamnesis%20Anak/21a2e1f0-1ba7-4462-bf04-0f04e55e851a.png)
+![Screenshot 2024-09-22 at 00.24.24.png](/images/21a2e1f0-1ba7-4462-bf04-0f04e55e851a.png)
 
-![Screenshot 2024-09-22 at 00.25.33.png](%5BPD%20AN%5D%20Anamnesis%20Anak/c1fb918c-e11e-469d-8ade-d44b84439c41.png)
+![Screenshot 2024-09-22 at 00.25.33.png](/images/c1fb918c-e11e-469d-8ade-d44b84439c41.png)
 
-![Screenshot 2024-09-22 at 00.25.49.png](%5BPD%20AN%5D%20Anamnesis%20Anak/acd2bdf3-cc06-4586-96ea-21f9f2636e9a.png)
+![Screenshot 2024-09-22 at 00.25.49.png](/images/acd2bdf3-cc06-4586-96ea-21f9f2636e9a.png)
 
-![Screenshot 2024-09-22 at 00.26.48.png](%5BPD%20AN%5D%20Anamnesis%20Anak/44566fb9-7c6f-4519-9a65-9fd250e6b438.png)
+![Screenshot 2024-09-22 at 00.26.48.png](/images/44566fb9-7c6f-4519-9a65-9fd250e6b438.png)
 
-![Screenshot 2024-09-22 at 00.26.58.png](%5BPD%20AN%5D%20Anamnesis%20Anak/0eaf199d-3ac3-43c1-9761-1eab669c5182.png)
+![Screenshot 2024-09-22 at 00.26.58.png](/images/0eaf199d-3ac3-43c1-9761-1eab669c5182.png)
 
-![Screenshot 2024-09-22 at 00.30.17.png](%5BPD%20AN%5D%20Anamnesis%20Anak/b74c21d6-4910-49e5-bfb4-3c9cb6fb0a88.png)
+![Screenshot 2024-09-22 at 00.30.17.png](/images/b74c21d6-4910-49e5-bfb4-3c9cb6fb0a88.png)
 
-![Screenshot 2024-09-22 at 00.30.33.png](%5BPD%20AN%5D%20Anamnesis%20Anak/730a8551-da73-49ed-b75a-5e2958dc447c.png)
+![Screenshot 2024-09-22 at 00.30.33.png](/images/730a8551-da73-49ed-b75a-5e2958dc447c.png)
 
-![Screenshot 2024-09-22 at 00.32.42.png](%5BPD%20AN%5D%20Anamnesis%20Anak/4f2291a9-8bb9-473d-8efc-225ba27da8d5.png)
+![Screenshot 2024-09-22 at 00.32.42.png](/images/4f2291a9-8bb9-473d-8efc-225ba27da8d5.png)
 
-![Screenshot 2024-09-22 at 00.32.46.png](%5BPD%20AN%5D%20Anamnesis%20Anak/fdec35c6-1078-436d-ba98-fe2af8f57077.png)
+![Screenshot 2024-09-22 at 00.32.46.png](/images/fdec35c6-1078-436d-ba98-fe2af8f57077.png)
 
-![Screenshot 2024-09-22 at 00.34.50.png](%5BPD%20AN%5D%20Anamnesis%20Anak/7b82a4fa-474d-4ac6-aa1d-43ac5d4fdd2e.png)
+![Screenshot 2024-09-22 at 00.34.50.png](/images/7b82a4fa-474d-4ac6-aa1d-43ac5d4fdd2e.png)
 
-![Screenshot 2024-09-22 at 00.34.53.png](%5BPD%20AN%5D%20Anamnesis%20Anak/04eeadfb-b265-4607-ac70-6497025b3807.png)
+![Screenshot 2024-09-22 at 00.34.53.png](/images/04eeadfb-b265-4607-ac70-6497025b3807.png)
 
-![Screenshot 2024-09-22 at 00.34.57.png](%5BPD%20AN%5D%20Anamnesis%20Anak/247fc291-b60e-4161-864e-8ed09930264b.png)
+![Screenshot 2024-09-22 at 00.34.57.png](/images/247fc291-b60e-4161-864e-8ed09930264b.png)
 
-![Screenshot 2024-09-22 at 00.35.01.png](%5BPD%20AN%5D%20Anamnesis%20Anak/ccd0a81e-3f1a-4137-bcd6-6be10d42cc7d.png)
+![Screenshot 2024-09-22 at 00.35.01.png](/images/ccd0a81e-3f1a-4137-bcd6-6be10d42cc7d.png)
 
 ---
 

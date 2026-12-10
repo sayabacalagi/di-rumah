@@ -2,7 +2,7 @@
 
 ## Anatomi Kornea
 
-![Screenshot 2025-06-24 at 11.19.58.png](Keratitis/Screenshot_2025-06-24_at_11.19.58.png)
+![Screenshot 2025-06-24 at 11.19.58.png](/images/Screenshot_2025-06-24_at_11.19.58.png)
 
 | Lapisan | Informasi |
 | --- | --- |

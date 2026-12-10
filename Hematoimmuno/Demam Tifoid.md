@@ -8,6 +8,13 @@ quiz: "Pre-Postest Demam Tifoid"
 
 # Demam Tifoid
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan transmisi fekal-oral *Salmonella typhi*, gambaran klinis klasik (*step-ladder fever*, *coated tongue*, *Faget sign*, *rose spots*), dan keterlibatan **plak Peyer**.
+2. Menginterpretasikan pemeriksaan diagnostik (**kultur darah/sumsum tulang** dan **Tubex TF**) serta memilih antibiotik sesuai kondisi klinis dan **kehamilan**.
+3. Mengenali dan menangani komplikasi **perforasi ileum/peritonitis umum**, **ensefalopati tifoid** (deksametason IV), serta status **karier kronis** di kandung empedu.
+
 Ringkasan *high-yield* modul **Demam Tifoid** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

@@ -11,7 +11,7 @@ Berdasarkan pedoman terbaru dari American Academy of Pediatrics (AAP) 2017 dan E
 | Hipertensi Tingkat 1 | TD ≥ persentil ke-95 sampai < persentil ke-95 + 12 mmHg, atau 130/80 sampai 139/89 mmHg (mana yang lebih rendah) | 130-139/80-89 mmHg |
 | Hipertensi Tingkat 2 | TD ≥ persentil ke-95 + 12 mmHg, atau ≥ 140/90 mmHg (mana yang lebih rendah) | ≥ 140/90 mmHg |
 
-![image.png](Hipertensi%20pada%20Anak/image.png)
+![image.png](/images/image.png)
 
 Catatan penting:
 

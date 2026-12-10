@@ -1,135 +1,111 @@
 # Unit Gawat Darurat (UGD)
 
-Created: August 20, 2024 9:45 AM
-
 UGD dan IGD adalah dua hal yang berbeda.
 
-## 1. Patient Care Process
+## 1. Alur Pelayanan Pasien
 
-The Emergency Unit utilizes an efficient three-step process:
+Unit Gawat Darurat menerapkan alur pelayanan tiga langkah yang efisien:
 
-- Initial Assessment
-    - Rapid evaluation upon arrival
-    - Identification of critical conditions
-- Triage
-    - Patient categorization by urgency
-    - Red (Critical), Yellow (Urgent), Green (Non-urgent) classification
-- Targeted Treatment
-    - Allocation to appropriate care areas
-    - Personalized care plans
+- **Penilaian Awal (*Initial Assessment*):**
+  - Evaluasi cepat segera setelah pasien tiba.
+  - Identifikasi kondisi kritis atau mengancam nyawa.
+- **Triase (*Triage*):**
+  - Pengelompokan pasien berdasarkan tingkat kegawatan.
+  - Klasifikasi **Merah** (Kritis/Gawat Darurat), **Kuning** (Urgent), dan **Hijau** (Non-urgent).
+- **Penanganan Terarah:**
+  - Penempatan ke zona pelayanan yang sesuai.
+  - Penyusunan rencana perawatan individual sesuai kondisi klinis.
 
-## 2. Specialized Facilities
+## 2. Fasilitas Khusus
 
-The Emergency Unit is equipped with dedicated areas for various emergencies:
+Unit Gawat Darurat dilengkapi ruang tindakan khusus untuk berbagai kegawatdaruratan:
 
-- Resuscitation Room: For life-threatening situations
-- Medical Room: For general and neurological emergencies
-- Pediatric Room: For child-specific care
-- Obstetrics/Gynecology Room: For women's health emergencies
-- Isolation Room: For potentially contagious patients
-- Emergency Operating Room: For immediate surgical needs
+- **Ruang Resusitasi:** Untuk kondisi gawat darurat yang mengancam nyawa.
+- **Ruang Medis:** Untuk kegawatdaruratan penyakit dalam dan neurologi.
+- **Ruang Pediatri:** Untuk pelayanan gawat darurat anak.
+- **Ruang Obstetri dan Ginekologi (Obgyn):** Untuk kegawatdaruratan kesehatan ibu dan kandungan.
+- **Ruang Isolasi:** Untuk pasien dengan kecurigaan penyakit menular.
+- **Ruang Operasi Darurat (*Emergency OR*):** Untuk kebutuhan tindakan bedah segera.
 
-## 3. Comprehensive Services
+## 3. Layanan Spesialistik Terpadu
 
-The Emergency Unit provides specialized care in:
+Unit Gawat Darurat melayani kasus kegawatdaruratan di berbagai bidang spesialisasi, antara lain:
 
-- Orthopedics: Bone and joint emergencies
-- Thoracic Surgery: Chest and lung emergencies
-- Plastic Surgery: Severe burns and complex wounds
-- Otolaryngology: Ear, nose, and throat emergencies
+- **Ortopedi:** Cedera tulang dan sendi akut.
+- **Bedah Toraks:** Kegawatdaruratan dada dan paru.
+- **Bedah Plastik:** Luka bakar berat dan luka kompleks.
+- **THT-KL (*Otolaryngology*):** Kegawatdaruratan telinga, hidung, dan tenggorokan.
 
-## 4. Resource Management
+## 4. Manajemen Sumber Daya
 
-The Emergency Unit employs advanced management strategies:
+- **Evaluasi Pasien Menyeluruh:** Menilai derajat keparahan, kondisi umum, usia, dan risiko infeksi untuk menentukan jalur perawatan yang tepat.
+- **Protokol Pencegahan Infeksi:** Penilaian penggunaan masker, evaluasi risiko *airborne*, serta pemisahan alur untuk kasus berpotensi menular.
+- **Tata Ruang Fleksibel:** Pengaturan ruang yang adaptif terhadap dinamika situasi medis untuk mengoptimalkan alur pasien dan alokasi sumber daya.
 
-- Comprehensive Patient Evaluation
-    - Assessment of severity, overall condition, age, and infection risks
-    - Determination of appropriate care pathways
-- Infection Prevention Protocols
-    - Mask assessments and airborne risk evaluations
-    - Separate routes for potentially infectious cases
-- Flexible Layout
-    - Adaptable configuration for various health scenarios
-    - Optimization of patient flow and resource allocation
+## 5. Tanggung Jawab Utama
 
-## 5. Core Responsibilities
+- Memberikan pelayanan kegawatdaruratan yang cepat, akurat, dan mudah diakses.
+- Meningkatkan mutu layanan gawat darurat secara berkesinambungan.
+- Berpartisipasi dalam riset kedokteran gawat darurat.
+- Mengelola kesiapsiagaan dan penanggulangan bencana.
+- Berkolaborasi dalam pelatihan penanganan pasien gawat darurat.
 
-The Emergency Unit is committed to:
+## Kegiatan Operasional Instalasi Gawat Darurat
 
-- Providing prompt, accurate, and accessible emergency care
-- Continuous improvement of emergency care quality
-- Participating in emergency medicine research
-- Managing disaster preparedness and response
-- Collaborating on emergency patient care training
+### A. Pelayanan Medis Gawat Darurat
 
-## Emergency Department Activities:
+Mencakup layanan resusitasi, bedah, medis, kebidanan-kandungan, dan anak, meliputi:
 
-### A. Emergency Medical Services:
+- Pemantauan pelayanan medis di Ruang Tindakan dan Ruang Observasi.
+- Pengawasan dan penanganan keluhan pasien/keluarga.
+- Pelaksanaan audit pelayanan dan audit mortalitas.
+- Penanganan kasus bermasalah atau kompleks.
+- Pengawasan transportasi pasien gawat darurat ke kamar operasi (OK) atau ICU.
+- Penyelenggaraan layanan rawat jalan 24 jam untuk kasus non-emergensi.
 
-Includes resuscitation, surgical, medical, obstetric-gynecological, and pediatric services, covering:
+### B. Administrasi Umum dan Manajemen Sumber Daya Manusia
 
-- Monitoring medical services in Treatment and Observation Rooms
-- Supervising patient/customer complaints
-- Conducting service and mortality audits
-- Managing problematic cases
-- Overseeing emergency patient transport to OR or ICU
-- Providing 24-hour outpatient services for non-emergency cases
+- Perencanaan kegiatan unit.
+- Pengawasan rekam medis dan kegiatan kesekretariatan.
+- Dukungan proses akreditasi.
+- Pencatatan, pelaporan, dan pengolahan data.
+- Pengelolaan SDM serta koordinasi pengamanan bersama petugas keamanan.
 
-### B. General Administration and Human Resources Management:
+### C. Manajemen Keperawatan
 
-- Activity planning
-- Medical record supervision
-- Secretarial operations
-- Accreditation
-- Data recording, reporting, and processing
-- Human resource management
-- Security oversight and coordination with security personnel
+- Pengelolaan asuhan keperawatan.
+- Pembinaan, pemantauan, supervisi, dan evaluasi mutu asuhan keperawatan.
+- Pengawasan etika keperawatan serta koordinasi tenaga penunjang.
 
-### C. Nursing Management:
+### D. Pelayanan Penunjang dan Manajemen Pelatihan
 
-- Nursing care management
-- Guidance, monitoring, supervision, and evaluation of nursing care
-- Monitoring and supervising nursing ethics
-- Overseeing support services (staff coordination)
+- Pengelolaan peralatan medis dan nonmedis.
+- Pengawasan kebersihan lingkungan bersama unit *Cleaning Services*.
+- Pengawasan Depo Farmasi.
+- Pengelolaan pendidikan dan pelatihan kegawatdaruratan.
 
-### D. Support Services and Training Management:
+### E. Pelayanan Khusus dan Kesiapsiagaan Bencana
 
-- Managing medical and non-medical equipment
-- Supervising cleanliness (coordinating with Cleaning Services)
-- Overseeing Pharmacy Depot
-- Managing emergency education and training
+- Pelayanan penanggulangan gawat darurat bencana terpadu.
+- Pusat informasi/penanganan keracunan (*poison center*) tingkat Provinsi Jawa Barat.
+- Layanan siaga VVIP, komunikasi dan informasi, serta layanan ambulans.
+- Layanan siaga berbasis pemetaan kerentanan dan potensi sumber daya (*geomedic mapping*).
+- Pembentukan tim gerak cepat (*rapid response team*) untuk situasi bencana.
 
-### E. Special Services/Disaster Preparedness:
+## Sistem Informasi Kesehatan
 
-- Integrated disaster emergency response services
-- Poison treatment center for West Java Province
-- VVIP standby services
-- Communication and information services
-- Ambulance services
-- Standby services with vulnerability and resource potential mapping (geomedic mapping)
-- Preparation of rapid response teams for disaster situations
+- Masih dijumpai ketidaklengkapan pencatatan atau dokumentasi pada *e-medical record* (*e-medrec*).
+- Dokumentasi serta metode pencatatan hasil pemeriksaan program **Prolanis** belum optimal dan perlu diefektifkan.
 
-### Health Information Systems
+## Akses Obat Esensial
 
-- Ketidaklengkapan pencatatan atau dokumentasi pada e-medrec
-- Dokumentasi hasil pemeriksaan prolanis yang belum optimal. Metode pencatatan hasil pemeriksaan prolanis yang belum efektif
+- Ketersediaan alat emergensi dan obat-obatan tertentu untuk tatalaksana kegawatdaruratan masih terbatas di beberapa lini.
 
-### Access to Essential Medicines
+## Pembiayaan (*Financing*)
 
-- Terbatasnya alat emergensi dan obat-obatan yang tersedia untuk manajemen dalam setting emergensi
+- Pembiayaan pelayanan gawat darurat dan program penyakit kronis seperti Prolanis perlu diselaraskan dengan skema penjaminan dan anggaran operasional unit.
 
-### Financing
+## Kepemimpinan dan Tata Kelola (*Leadership and Governance*)
 
-### Leadership and Governance
-
-189 — 146 htn
-
-88 — 45 dm
-
-43 dm htn
-
-146 + 45 + 43
-
-190 44 — 200 34 — 234
-
-Program ini saat ini memiliki 234 anggota, terdiri dari 146 anggota dengan diagnosis hipertensi, 45 anggota dengan diagnosis diabetes, dan 43 anggota dengan diagnosis hipertensi dan diabetes.
+- Penguatan tata kelola dan kepemimpinan unit diperlukan untuk menjaga mutu layanan, kelengkapan dokumentasi klinis, serta kesinambungan program promotif-preventif.
+- **Contoh Rekap Anggota Prolanis:** Program ini memiliki **234 anggota**, terdiri atas **146 anggota** dengan diagnosis hipertensi, **45 anggota** dengan diagnosis diabetes melitus, dan **43 anggota** dengan kombinasi hipertensi dan diabetes melitus.

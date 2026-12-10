@@ -75,7 +75,7 @@ Pelayanan primer memiliki empat komponen utama yang saling terkait dan penting u
     - Hubungan berkelanjutan
     - Manajemen berkelanjutan
 
-![Screenshot 2024-08-30 at 23.13.05.png](Primary%20Care%20&%20Primary%20Health%20Care/Screenshot_2024-08-30_at_23.13.05.png)
+![Screenshot 2024-08-30 at 23.13.05.png](/images/Screenshot_2024-08-30_at_23.13.05.png)
 
 | Jenis | Deskripsi |
 | --- | --- |

@@ -8,6 +8,13 @@ quiz: "Pre-Postest Kejang Demam Anak"
 
 # Kejang Demam
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan definisi **Kejang Demam** (6 bulan–5 tahun, suhu > 38 derajat Celsius) serta membedakan **Kejang Demam Sederhana (KDS)** dari **Kejang Demam Kompleks (KDK)**.
+2. Menerapkan pertolongan pertama aman, **diazepam rektal** pada kejang aktif, antipiretik untuk kenyamanan, serta indikasi **punksi lumbal** (terutama usia < 12 bulan / imunisasi tidak lengkap).
+3. Menjelaskan prognosis baik KDS, faktor risiko rekurensi, tidak dianjurkannya rumatan harian rutin pada KDS, profilaksis intermiten selektif, serta obat lini kedua **status epileptikus** (**Fenitoin/Fenobarbital/Levetirasetam IV**).
+
 Bangkitan kejang yang terjadi pada kenaikan suhu tubuh (**suhu rektal >38°C**) yang tidak disebabkan oleh proses intrakranial maupun gangguan elektrolit.
 
 ### Klasifikasi
@@ -34,7 +41,7 @@ Kejang yang berlangsung lebih dari 30 menit termasuk dalam **STATUS EPILEPTIKUS!
 
 Terjadi pada anak usia **6 bulan – 60 bulan, > 60 bulan: Kejang Demam Plus**
 
-![Screenshot 2025-08-23 at 09.07.37.png](Kejang%20Demam/Screenshot_2025-08-23_at_09.07.37.png)
+![Screenshot 2025-08-23 at 09.07.37.png](/images/Screenshot_2025-08-23_at_09.07.37.png)
 
 ---
 

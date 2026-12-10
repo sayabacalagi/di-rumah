@@ -1,56 +1,32 @@
 ---
 title: "Anafilaksis & Syok Anafilaktik"
 authors:
-  - "Tim di-rumah"
+- "Tim di-rumah"
 topic_last_updated: "2026-12-09"
 quiz: "Pre-Postest Anafilaksis"
 ---
 
-# Anaphylaxis
+# Anafilaksis (*Anaphylaxis*)
 
-**Anaphylaxis** is a severe and life-threatening allergic reaction that occurs rapidly and affects multiple body systems. It is characterized by a sudden onset and can lead to respiratory collapse if not treated promptly. Historically, anaphylactic reactions were categorized as either IgE-mediated or IgE-independent (anaphylactoid) events. However, this distinction has been unified under the single diagnosis of **anaphylaxis** because the clinical presentation and treatment are the same, regardless of the underlying cause.
+**Anafilaksis** adalah reaksi alergi sistemik berat yang mengancam nyawa, berlangsung cepat, dan melibatkan berbagai sistem organ. Kondisi ini ditandai awitan mendadak dan dapat memicu kolaps jalan napas maupun sirkulasi bila tidak segera ditangani. Secara historis reaksi dibedakan menjadi diperantarai IgE dan non-IgE (*anaphylactoid*), namun dalam praktik klinis modern keduanya disatukan di bawah diagnosis **anafilaksis** karena presentasi klinis dan tatalaksana awalnya identik.
 
-### Classification and Explanation
+## Klasifikasi Anafilaksis
 
-- **IgE-mediated Anaphylaxis**
-    - Involves the immune system producing IgE antibodies in response to an allergen.
-    - Common triggers include certain foods, medications, and insect stings.
-    - Symptoms can include hives, swelling, difficulty breathing, and shock.
-- **IgE-independent Anaphylaxis (formerly Anaphylactoid Reactions)**
-    - Does not involve IgE antibodies.
-    - Can be triggered by factors such as exercise, temperature changes, or non-IgE mediated drugs.
-    - Symptoms are similar to IgE-mediated anaphylaxis but occur through different immunological pathways.
-- **Idiopathic Anaphylaxis**
-    - Refers to anaphylactic reactions where the triggering agent is not identified.
-    - Diagnosis is made based on the presence of anaphylactic symptoms without a known cause.
-    - Treatment and management are similar to other forms of anaphylaxis.
-- **Alpha-gal Anaphylaxis**
-    - Involves an IgE antibody response to the carbohydrate galactose-alpha-1,3-galactose (alpha-gal) found in mammalian meat.
-    - Triggered by the consumption of red meat or exposure to products containing alpha-gal.
-    - Symptoms may include gastrointestinal distress, hives, and anaphylactic shock, often delayed by several hours after exposure.
+- **Anafilaksis yang Diperantarai IgE (*IgE-Mediated*):** Melibatkan antibodi IgE spesifik terhadap alergen (seperti makanan tertentu, obat, atau sengatan serangga); dapat memicu urtikaria, angioedema, sesak napas, hingga syok.
+- **Anafilaksis Non-IgE (*IgE-Independent*, dahulu *Anaphylactoid*):** Tidak diperantarai ikatan IgE spesifik; dapat dipicu oleh aktivitas fisik, perubahan suhu, atau obat melalui jalur aktivasi sel mast/mediator alternatif dengan gambaran klinis serupa.
+- **Anafilaksis Idiopatik:** Reaksi anafilaksis yang terjadi tanpa agen pemicu spesifik yang dapat diidentifikasi, dengan pendekatan diagnosis dan tata laksana akut yang sama.
+- **Anafilaksis *Alpha-Gal*:** Berkaitan dengan antibodi IgE terhadap karbohidrat *galactose-alpha-1,3-galactose* (*alpha-gal*) pada daging mamalia; gejala (keluhan gastrointestinal, urtikaria, hingga syok anafilaktik) sering muncul **tertunda beberapa jam** setelah paparan.
 
-### Etiology
+## Etiologi Pemicu Utama
 
-- **Medications**
-    - Certain antibiotics, pain relievers, and contrast agents used in medical imaging can trigger anaphylaxis.
-    - Immunotherapy injections aimed at treating allergies can sometimes induce a severe reaction.
-- **Foods**
-    - Common food allergens include nuts, shellfish, milk, and eggs.
-    - Cross-reactivity with other allergens can also trigger anaphylaxis.
-- **Insect Stings**
-    - Stings from bees, wasps, and ants can cause anaphylaxis in susceptible individuals.
-    - Venom from these insects triggers an IgE-mediated response.
-- **Latex Hypersensitivity**
-    - Increasing prevalence of latex allergies has made this a significant risk factor for anaphylaxis.
-    - Common in healthcare settings where latex gloves and devices are frequently used.
-
-Understanding and recognizing the triggers and classification of anaphylaxis is crucial for prompt treatment and management of this potentially fatal condition.
+- **Obat-Obatan:** Antibiotik tertentu, analgesik, zat kontras pencitraan, maupun injeksi imunoterapi alergi.
+- **Makanan:** Alergen makanan umum seperti kacang-kacangan (*tree nuts* / kacang tanah), makanan laut (*shellfish*), susu, dan telur (termasuk potensi reaktivitas silang).
+- **Sengatan Serangga:** Bisa/racun sengatan lebah, tawon, atau semut pada individu tersensitisasi.
+- **Hipersensitivitas Lateks:** Risiko penting di fasilitas kesehatan maupun paparan produk lateks lainnya.
 
 ---
 
-**Sematan:**
-
-**Anaphylactic Shock**
+**Topik Terkait:** [Syok Anafilaktik (*Anaphylactic Shock*)](Anaphylaxis/Anaphylactic%20Shock.md)
 
 ---
 

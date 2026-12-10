@@ -35,7 +35,7 @@ Dalam EBM, pencarian artikel penelitian harus dilakukan secara komprehensif dan 
     - Kolom B (search box): Masukkan kata kunci pencarian, gunakan truncation/wildcards bila perlu
 - Pencarian manual di jurnal-jurnal spesifik sesuai pertanyaan klinis juga disarankan
 
-![dada.png](Langkah-langkah%20Systematic%20Searching/dada.png)
+![dada.png](/images/dada.png)
 
 ### 5. Teknik Pencarian Lanjutan
 

@@ -1,61 +1,28 @@
-# Lymphomas
+# Limfoma (*Lymphomas*)
 
-Lymphomas are a diverse group of cancers that originate from lymphocytes, which are a type of white blood cell. These malignancies arise from the uncontrolled growth of B cells, T cells, or natural killer (NK) cells at various stages of their development. Lymphomas represent about 5% of all malignancies, with an overall survival rate of approximately 72%.
+**Limfoma (*lymphomas*)** adalah kelompok keganasan sistem limfatik yang berasal dari limfosit—meliputi pertumbuhan sel B, sel T, atau sel *natural killer* (NK) pada berbagai tahap diferensiasi. Limfoma mencakup sekitar ~5% dari seluruh keganasan dengan angka kesintasan keseluruhan yang terus membaik seiring kemajuan terapi sistemik dan imunoterapi.
 
-### Classification and Explanation:
+## Klasifikasi Limfoma
 
-1. **Hodgkin Lymphoma (HL)**
-    - **Definition**: Defined by the presence of pathological Hodgkin Reed-Sternberg (HRS) cells of B-cell origin.
-    - **Subtypes**:
-        - Classical HL: Nodular sclerosing, mixed cellularity, lymphocyte-rich, and lymphocyte-depleted.
-        - Non-classical HL: Nodular lymphocyte-predominant.
-    - **Features**: Bimodal age distribution (early 20s and mid-60s), genetic predisposition, immunodeficiency states, environmental factors, and often associated with Epstein-Barr Virus (EBV).
-    - **Histology**: Presence of HRS cells within a background of inflammatory cells. Positive for CD30 and CD15 markers, but negative for CD20.
-2. **Non-Hodgkin Lymphoma (NHL)**
-    - **Diffuse Large B Cell Lymphoma (DLBCL)**
-        - **Prevalence**: Most common NHL, accounting for 25-30% of cases.
-        - **Characteristics**: Clinically aggressive, can arise in lymph nodes or extranodal sites like the gastrointestinal tract, testes, eyes, and CNS.
-        - **Subtypes**: Classified based on gene expression into germinal center B cell-like, activated B cell-like, and type 3.
-        - **Histology**: Large lymphoid cells with positive staining for B-cell markers CD20 and CD19. Moderate to high proliferation index.
-    - **Follicular Lymphoma (FL)**
-        - **Prevalence**: Accounts for about 20% of lymphoma diagnoses.
-        - **Characteristics**: Indolent lymphoma, originates from follicular cells in the lymph node, overexpression of BCL-2 protein.
-        - **Histology**: Follicular proliferation within lymph nodes with a mixture of small (centrocytes) and large cells (centroblasts).
-    - **Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT)**
-        - **Prevalence**: Constitutes 7% of all lymphomas.
-        - **Characteristics**: Slow-growing B-cell lymphoma, associated with chronic infections and autoimmune diseases.
-        - **Histology**: Aggregates of small lymphocytes positive for CD20 and negative for CD5 and CD10.
-    - **Mantle Cell Lymphoma**
-        - **Prevalence**: 6% of lymphomas.
-        - **Characteristics**: Poor prognosis, often presents as widespread disease, commonly involves bone marrow and gastrointestinal tract.
-        - **Histology**: Small lymphoid cells positive for cyclin D1 due to t(11;14) translocation.
-    - **Burkitt Lymphoma (BL)**
-        - **Types**: Endemic, sporadic, and immunodeficiency-associated.
-        - **Characteristics**: Very aggressive B-cell lymphoma, associated with EBV in endemic form, often presents with jaw or abdominal tumors.
-        - **Histology**: Medium to large B-cells with a high proliferation rate, "starry sky" appearance.
-    - **Peripheral T Cell Lymphomas (PTCL)**
-        - **Subtypes**:
-            - Leukemic phase: T-cell prolymphocytic leukemia, T-cell large granular lymphocytic leukemia, NK/T-cell leukemia, adult T cell leukemia/lymphoma.
-            - Nodal involvement: Angioimmunoblastic T-cell lymphoma, systemic anaplastic large cell lymphoma, peripheral T-cell lymphoma.
-            - Extranodal involvement: Mycosis fungoides, cutaneous ALCL, nasal NK/T-cell lymphoma.
-        - **Characteristics**: Diverse group with varying presentations and prognoses, often associated with EBV infection in certain types.
+### 1. Limfoma Hodgkin (*Hodgkin Lymphoma* / HL)
 
-### Etiology:
+- **Definisi & Histologi:** Ditandai oleh adanya sel **Hodgkin dan Reed-Sternberg (HRS)** patologis yang umumnya berasal dari sel B, di tengah latar belakang sel radang reaktif. Secara imunofenotip, sel HRS klasik umumnya mengekspresikan **CD30** dan **CD15**, namun biasanya negatif untuk **CD20**.
+- **Subtipe & Pola Klinis:** Terbagi menjadi HL klasik (*nodular sclerosing*, *mixed cellularity*, *lymphocyte-rich*, *lymphocyte-depleted*) dan HL non-klasik (*nodular lymphocyte-predominant*). Memperlihatkan distribusi usia bimodal (muda dan usia lanjut), berkaitan dengan faktor genetik, imunodefisiensi, faktor lingkungan, serta sering dikaitkan dengan ***Epstein-Barr virus* (EBV)**.
 
-- **Environmental Factors**: Herbicides, pesticides.
-- **Infectious Agents**: *Helicobacter pylori*, *Borrelia burgdorferi*, *Chlamydia psittaci*, *Campylobacter jejuni*, human T-cell lymphotropic virus, hepatitis C, human herpesvirus 8, Epstein-Barr virus, cytomegalovirus.
-- **Immunodeficiency**: HIV infection, transplant recipients, genetic immunodeficiency disorders.
-- **Drugs**: Tumor necrosis factor-alpha inhibitors, chronic immunosuppression.
-- **Autoimmune Diseases**: Inflammatory bowel disease, rheumatoid arthritis, Sjögren’s syndrome.
-- **Geographic Location**: High incidence of extranodal NK/T-cell lymphoma in Southern Asia and parts of Latin America.
+### 2. Limfoma Non-Hodgkin (*Non-Hodgkin Lymphoma* / NHL)
 
-### Diagnosis:
+- ***Diffuse Large B-Cell Lymphoma* (DLBCL):** Subtipe NHL tersering (~25%–30% kasus NHL), bersifat agresif secara klinis, dapat muncul di kelenjar getah bening maupun lokasi ekstranodal (saluran cerna, testis, mata, SSP), mengekspresikan penanda sel B seperti **CD20** dan **CD19**, serta dibagi berdasarkan profil ekspresi gen (seperti *germinal center B-cell-like* / GCB dan *activated B-cell-like* / ABC).
+- ***Follicular Lymphoma* (FL):** Sekitar ~20% kasus limfoma, umumnya bersifat *indolent* (tumbuh lebih lambat), berasal dari sel pusat germinal folikel limfoid dengan overekspresi **BCL-2** (sering terkait translokasi `t(14;18)`), serta terdiri atas campuran sentrosit dan sentroblas.
+- ***Extranodal Marginal Zone Lymphoma of MALT* (Limfoma MALT):** Sekitar ~7% limfoma, limfoma sel B tumbuh lambat yang sering berkaitan dengan stimulasi antigen kronis akibat infeksi (seperti *Helicobacter pylori* pada MALT gaster) atau penyakit autoimun, dengan sel limfosit kecil positif **CD20** dan negatif **CD5/CD10**.
+- ***Mantle Cell Lymphoma* (MCL):** Sekitar ~6% limfoma, sering terdiagnosis pada stadium lanjut dengan keterlibatan sumsum tulang/saluran cerna, ditandai ekspresi berlebih **siklin D1** akibat translokasi `t(11;14)`.
+- ***Burkitt Lymphoma* (BL):** Limfoma sel B sangat agresif dengan laju proliferasi tinggi dan gambaran histologis *"starry sky"*; dibedakan menjadi bentuk endemik (sangat berkaitan dengan EBV, sering mengenai rahang atau abdomen), sporadik, dan terkait imunodefisiensi.
+- ***Peripheral T-Cell Lymphomas* (PTCL):** Kelompok heterogen keganasan sel T/NK matur dengan variasi manifestasi dan prognosis—meliputi fase leukemik (*T-cell prolymphocytic leukemia*, *T-cell large granular lymphocytic leukemia*, *NK/T-cell leukemia*, *adult T-cell leukemia/lymphoma*), keterlibatan nodal (*angioimmunoblastic T-cell lymphoma*, *anaplastic large cell lymphoma*, *PTCL-NOS*), dan keterlibatan ekstranodal (*mycosis fungoides*, *cutaneous ALCL*, *nasal NK/T-cell lymphoma*).
 
-- **Methods**: Fine-needle aspiration, core biopsy, incision/wedge biopsy, excisional biopsy.
-- **Gold Standard**: Excisional biopsy for whole lymph node architecture assessment.
+## Etiologi dan Diagnosis
+
+- **Etiologi & Faktor Risiko:** Faktor lingkungan (herbisida, pestisida), agen infeksi (*Helicobacter pylori*, *Borrelia burgdorferi*, *Chlamydia psittaci*, *Campylobacter jejuni*, HTLV, hepatitis C, HHV-8, EBV, CMV), kondisi imunodefisiensi (HIV, pascatransplantasi, imunodefisiensi genetik), terapi imunosupresif jangka panjang/inhibitor TNF-$lpha$, penyakit autoimun (IBD, artritis reumatoid, sindrom Sjögren), serta variasi geografis tertentu (seperti insidensi lebih tinggi limfoma sel NK/T ekstranodal di sebagian Asia dan Amerika Latin).
+- **Diagnosis:** Penilaian klinis, pencitraan, dan pemeriksaan patologi jaringan melalui biopsi (*core biopsy*, biopsi insisional, atau **biopsi eksisional kelenjar getah bening** yang menjadi baku emas untuk menilai arsitektur kelenjar secara utuh).
 
 ---
 
-**Sematan:**
-
-[**Non-Hodgkin Lymphoma (NHL)**](Lymphomas/Non-Hodgkin%20Lymphoma%20(NHL)
+**Topik Terkait:** [Limfoma Non-Hodgkin (*Non-Hodgkin Lymphoma* / NHL)](Lymphomas/Non-Hodgkin%20Lymphoma%20(NHL).md)

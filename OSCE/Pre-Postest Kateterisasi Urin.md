@@ -111,18 +111,18 @@ D. Diabetes insipidus sentral
 E. Sistitis hemoragik akut
 
 **Kunci Jawaban:**
-1. B
-2. C
-3. C
-4. B
-5. B
-6. B
-7. B
-8. B
-9. B
-10. B
-11. B
-12. B
-13. B
-14. B
-15. B
+1. B — Pemasangan kateter urin menetap (Foley) wajib memakai teknik aseptik/steril penuh (sarung tangan steril, duk steril, antisepsis meatus, pelumas steril, dan sistem tertutup) untuk mencegah CAUTI.
+2. C — Balon fiksasi kateter Foley harus dikembangkan dengan air steril (aquabides/sterile water), bukan NaCl 0,9%, karena kristal garam dapat menyumbat saluran pengempis balon saat pencabutan.
+3. C — Ukuran standar kateter Foley dewasa rutin tanpa perdarahan bekuan/striktur umumnya 14–16 Fr.
+4. B — Pada pria, penis dipegang tegak lurus (90 derajat terhadap abdomen) dengan tarikan lembut untuk meluruskan kurvatura uretra anterior selama insersi kateter.
+5. B — Gel lidokain 2% steril berfungsi sebagai pelumas sekaligus anestesi lokal untuk mengurangi nyeri, spasme sfingter, dan trauma mukosa uretra.
+6. B — Balon baru dikembangkan setelah urin mengalir lancar dan kateter dimajukan hingga batas percabangan (hub/Y-bifurcation) agar balon berada di dalam kandung kemih, bukan di uretra.
+7. B — Kantong urin (urine bag) harus digantung di bawah level kandung kemih dan tidak menyentuh lantai dalam sistem tertutup untuk mencegah refluks dan kontaminasi.
+8. B — Indikasi tepat kateter menetap meliputi retensi urin akut, pemantauan ketat output urin pada pasien kritis/syok, atau indikasi perioperatif tertentu—bukan sekadar kenyamanan.
+9. B — Pencegahan CAUTI paling efektif adalah membatasi pemasangan hanya pada indikasi yang tepat, menjaga teknik aseptik/sistem tertutup, dan melepas kateter sesegera mungkin.
+10. B — Sebelum mencabut kateter Foley, balon harus dikempiskan sepenuhnya menggunakan spuit hingga seluruh volume cairan balon keluar agar tidak merobek uretra.
+11. B — Darah di meatus (blood at the meatus) atau hematom perineum pasca-trauma pelvis/fraktur panggul merupakan kontraindikasi kateterisasi uretra buta karena curiga ruptur uretra—konsul urologi / sistostomi suprapubik.
+12. B — Nyeri hebat saat mengembangkan balon menandakan balon kemungkinan berada di uretra; hentikan segera, kempiskan balon total, majukan kateter hingga hub dengan aliran urin lancar sebelum mencoba lagi.
+13. B — Pada pria tidak disirkumsisi, kulit preputium wajib dikembalikan menutupi glans penis setelah prosedur untuk mencegah parafimosis.
+14. B — Kateter Coudé (ujung melengkung agak kaku) dirancang membantu melewati pembesaran lobus prostat pada retensi urin akibat BPH (ujung lengkung diarahkan ke anterior/arah jam 12).
+15. B — Post-obstructive diuresis (> 200 mL/jam selama >= 2 jam berturut-turut setelah pelepasan obstruksi urin) memerlukan pemantauan ketat tanda vital, cairan, dan elektrolit (K+, Mg2+) untuk mencegah dehidrasi/gangguan elektrolit.

@@ -22,7 +22,7 @@
 
 ## Patomekanisme
 
-![Screenshot 2025-06-25 at 11.20.03.png](Glaukoma%20Akut%20Sudut%20Tertutup/Screenshot_2025-06-25_at_11.20.03.png)
+![Screenshot 2025-06-25 at 11.20.03.png](/images/Screenshot_2025-06-25_at_11.20.03.png)
 
 Mekanisme terbentuknya glaukoma sudut tertutup:
 
@@ -43,7 +43,7 @@ Mekanisme terbentuknya glaukoma sudut tertutup:
 
 ### Manifestasi Klinis
 
-![Screenshot 2025-06-25 at 11.20.16.png](Glaukoma%20Akut%20Sudut%20Tertutup/Screenshot_2025-06-25_at_11.20.16.png)
+![Screenshot 2025-06-25 at 11.20.16.png](/images/Screenshot_2025-06-25_at_11.20.16.png)
 
 | Kategori | Karakteristik |
 | --- | --- |
@@ -71,7 +71,7 @@ Mekanisme terbentuknya glaukoma sudut tertutup:
 
 ### Pembedahan
 
-![Screenshot 2025-06-25 at 11.20.32.png](Glaukoma%20Akut%20Sudut%20Tertutup/Screenshot_2025-06-25_at_11.20.32.png)
+![Screenshot 2025-06-25 at 11.20.32.png](/images/Screenshot_2025-06-25_at_11.20.32.png)
 
 - Iridotomi
 - Iridektomi

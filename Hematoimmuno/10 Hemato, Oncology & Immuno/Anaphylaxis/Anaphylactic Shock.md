@@ -1,40 +1,19 @@
-# Anaphylactic Shock
+# Syok Anafilaktik (*Anaphylactic Shock*)
 
-# Anaphylactic Shock
+**Syok anafilaktik** adalah manifestasi anafilaksis berat yang berkembang cepat dan menyebabkan **penurunan tekanan darah yang mengancam nyawa (syok distributif)** disertai gangguan jalan napas atau pernapasan. Kondisi ini merupakan kegawatdaruratan medis yang memerlukan intervensi segera akibat pelepasan mediator inflamasi secara masif ke sirkulasi.
 
-**Anaphylactic shock is a severe rapidly progressing anaphylactic reaction (anaphylaxis) resulting in a life-threatening drop in blood pressure**.
+## Gejala Klinis
 
-- **Definition**: A severe allergic reaction leading to a drop in blood pressure and narrowed airways, making breathing difficult. Immediate treatment is crucial as it is life-threatening.
-- **Cause**: Triggered by the immune system's overreaction to allergens, releasing chemicals that flood the body.
+- **Gejala Awal:** Reaksi kulit (urtikaria, kemerahan/eritema, gatal), rasa hangat mendadak, rasa tercekik/ketat di tenggorokan, mual, diare, nadi teraba lemah, pilek/bersin, dan *wheezing*.
+- **Gejala Lanjut / Berat:** Sesak napas berat/stridor/bronkospasme, hipotensi berat, pusing/sinkop, kebingungan, kelemahan mendadak, dan penurunan kesadaran.
 
-# Emergency Response
+## Etiologi, Faktor Risiko, dan Komplikasi
 
-- **Immediate Action**: Call 911 if experiencing symptoms like swollen lips, choking, difficulty breathing, confusion, or unconsciousness.
+- **Pemicu Umum:** Obat-obatan (seperti penisilin/antibiotik), sengatan serangga, makanan tertentu (seperti kacang-kacangan atau *shellfish*), agen imunoterapi, dan lateks.
+- **Faktor Risiko:** Riwayat anafilaksis sebelumnya, riwayat alergi atau asma (terutama asma yang kurang terkontrol), dan riwayat keluarga atopi/alergi.
+- **Komplikasi:** Obstruksi jalan napas total, gagal sirkulasi/henti jantung, hipoksia otak, gagal ginjal akut, serta perburukan penyakit kronis yang mendasari.
 
-# Symptoms of Anaphylactic Shock
+## Penanganan Darurat dan Tatalaksana
 
-- **Initial Symptoms**: Skin reactions, sudden warmth, throat tightness, nausea, diarrhea, weak pulse, runny nose, and wheezing.
-- **Progressed Symptoms**: Breathing difficulty, dizziness, confusion, sudden weakness, and loss of consciousness.
-
-# Causes and Risk Factors
-
-- **Common Triggers**: Medications like penicillin, insect stings, certain foods (e.g., tree nuts, shellfish), immunotherapy agents, and latex.
-- **Risk Factors**: Previous anaphylactic reactions, allergies or asthma, and family history.
-
-# Complications
-
-- **Potential Issues**: Airway blockage, heart failure, brain damage, kidney failure, and worsening of preexisting conditions like COPD and multiple sclerosis.
-
-# Immediate Actions in Anaphylactic Shock
-
-- **Emergency Steps**: Use an EpiPen at symptom onset, avoid oral medication if breathing is difficult, and seek medical attention even after using an EpiPen.
-- **If from Insect Sting**: Remove the stinger with a card; do not squeeze the stinger.
-
-# Treatment
-
-- **Initial Treatment**: Immediate injection of epinephrine to reduce the reaction's severity.
-- **Hospital Treatment**: Intravenous epinephrine, glucocorticoids, antihistamines, beta-agonists, and supplemental oxygen.
-
-# Outlook
-
-- **Prognosis**: Recovery depends on prompt medical intervention. Long-term management includes prescribed antihistamines, carrying an EpiPen, and avoiding known allergens.
+- **Langkah Awal Segera:** Segera berikan **epinefrin intramuskular** saat gejala anafilaksis dikenali, baringkan pasien dengan posisi yang aman (hindari posisi tegak mendadak), hindari obat oral bila ada gangguan napas/menelan, dan rujuk/evaluasi ke fasilitas gawat darurat meskipun gejala tampak membaik setelah dosis awal. Jika akibat sengatan serangga, angkat sengat dengan hati-hati tanpa memeras kantong racun.
+- **Tatalaksana di Rumah Sakit & Jangka Panjang:** Oksigen aliran tinggi, epinefrin IM berulang bila perlu (atau infus/titrasi sesuai protokol emergensi), resusitasi cairan kristaloid IV, serta terapi tambahan seperti glukokortikoid, antihistamin, dan bronkodilator/beta-agonis. Edukasi jangka panjang mencakup penghindaran alergen pemicu, rencana aksi darurat/autoinjektor epinefrin bila tersedia, serta pemantauan medis rutin.

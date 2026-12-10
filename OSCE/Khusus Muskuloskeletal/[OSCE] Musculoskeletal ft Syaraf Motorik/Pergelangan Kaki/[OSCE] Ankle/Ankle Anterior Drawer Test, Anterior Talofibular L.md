@@ -16,6 +16,6 @@ Interpretasi hasil:
     - 2: laksitas sedang
     - 3: laksitas berat
 
-![Screenshot 2025-09-13 at 10.59.39.png](Ankle%20Anterior%20Drawer%20Test,%20Anterior%20Talofibular%20L/Screenshot_2025-09-13_at_10.59.39.png)
+![Screenshot 2025-09-13 at 10.59.39.png](/images/Screenshot_2025-09-13_at_10.59.39.png)
 
 [https://www.youtube.com/watch?v=Z4rvAT3a7OY](https://www.youtube.com/watch?v=Z4rvAT3a7OY)

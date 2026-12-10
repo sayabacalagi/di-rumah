@@ -22,6 +22,6 @@ Posisikan pasien duduk dengan lutut menggantung di tepi meja pemeriksaan.
 
 Tes dianggap positif jika pasien melaporkan nyeri atau jika terdapat celah berlebihan dibandingkan dengan sisi yang tidak terkena.
 
-![Screenshot 2025-09-13 at 11.11.55.png](Talar%20Tilt%20Test,%20Lateral%20Ligament%20(Primarily%20CFL,%20/Screenshot_2025-09-13_at_11.11.55.png)
+![Screenshot 2025-09-13 at 11.11.55.png](/images/Screenshot_2025-09-13_at_11.11.55.png)
 
 [https://www.youtube.com/watch?v=UHNbm6Z3XK4](https://www.youtube.com/watch?v=UHNbm6Z3XK4)

@@ -1,26 +1,16 @@
-# Myelofibrosis
+# Mielofibrosis (*Myelofibrosis*)
 
-Myelofibrosis is a type of bone marrow cancer that affects the body's ability to produce blood cells. This condition causes the growth of scar tissue in the bone marrow, disrupting the production of blood cells.
+**Mielofibrosis (*myelofibrosis*)** adalah neoplasma mieloproliferatif / keganasan sumsum tulang yang mengganggu kemampuan tubuh memproduksi sel darah normal. Kondisi ini ditandai oleh terbentuknya jaringan parut/fibrosis di sumsum tulang sehingga mengganggu hematopoiesis normal dan dapat memicu hematopoiesis ekstramedular.
 
-In the early stages, individuals with myelofibrosis often do not experience symptoms. However, as the disorder in blood cell production worsens, they will experience symptoms of anemia, such as paleness and fatigue, and an increased tendency to bleed.
+Pada stadium awal, penderita mielofibrosis sering kali belum merasakan gejala. Seiring gangguan produksi sel darah memburuk, dapat muncul gejala anemia (seperti lemas dan pucat), pembesaran limpa, gejala sistemik, serta kecenderungan perdarahan.
 
-### Classification and Explanation of Myelofibrosis Symptoms
+## Manifestasi Klinis Berdasarkan Kelompok Gejala
 
-- **Early Stage Symptoms**
-    - Often asymptomatic
-    - Disease progression without noticeable symptoms
-- **Anemia Symptoms**
-    - Fatigue: A common symptom where individuals feel unusually tired.
-    - Pale skin: Lack of red blood cells causes the skin to appear pale.
-    - Shortness of breath: Reduced oxygen-carrying capacity of the blood.
-- **Enlarged Spleen (Splenomegaly) Symptoms**
-    - Pain near the ribcage: Due to the spleen becoming enlarged.
-- **Systemic Symptoms**
-    - Fever: Unexplained rise in body temperature.
-    - Excessive sweating: Particularly at night.
-    - Loss of appetite: Reduced desire to eat.
-    - Weight loss: Unintentional reduction in body weight.
-- **Bleeding Symptoms**
-    - Easy bruising: Skin bruises easily due to low platelet count.
-    - Nosebleeds (Epistaxis): Frequent or severe nosebleeds.
-    - Bleeding gums: Gums bleed easily, often while brushing teeth.
+- **Stadium Awal:** Sering asimtomatik; progresivitas penyakit dapat berlangsung sebelum gejala klinis yang jelas muncul.
+- **Gejala Anemia:**
+  - *Lemas / kelelahan (*fatigue*):* Keluhan umum akibat berkurangnya kapasitas angkut oksigen.
+  - *Kulit pucat:* Penurunan kadar hemoglobin/eritrosit.
+  - *Sesak napas:* Terutama saat beraktivitas akibat berkurangnya kapasitas angkut oksigen darah.
+- **Gejala Pembesaran Limpa (*Splenomegaly*):** Nyeri atau rasa penuh/tidak nyaman di perut kiri atas atau dekat lengkung iga akibat pembesaran limpa.
+- **Gejala Sistemik (*Constitutional Symptoms*):** Demam tanpa sebab jelas, keringat berlebih (terutama pada malam hari), penurunan nafsu makan, dan penurunan berat badan tanpa disengaja.
+- **Gejala Perdarahan:** Mudah memar (*easy bruising*), mimisan (*epistaxis*), dan gusi mudah berdarah (misalnya saat menyikat gigi), berkaitan dengan gangguan jumlah atau fungsi trombosit.

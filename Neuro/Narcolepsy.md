@@ -1,30 +1,26 @@
-# Narcolepsy
+# Narkolepsi (*Narcolepsy*)
 
-Narcolepsy is a chronic neurological disorder characterized by excessive daytime sleepiness and abnormal rapid eye movement (REM) sleep regulation. It significantly impacts a person's ability to maintain wakefulness and can severely affect daily functioning.
+**Narkolepsi** adalah gangguan neurologis kronis pada pengaturan siklus tidur-bangun yang ditandai oleh **rasa kantuk berlebihan di siang hari (*excessive daytime sleepiness* / EDS)** serta disregulasi tidur ***rapid eye movement* (REM)**, sehingga sangat memengaruhi kemampuan mempertahankan kewaspadaan dan fungsi sehari-hari.
 
-Narcolepsy is classified based on clinical features and the presence or absence of certain symptoms and deficiencies. The classifications help in understanding the different presentations of the disorder and tailoring treatment accordingly.
+Klasifikasi mutakhir membagi narkolepsi ke dalam dua tipe primer berdasarkan keberadaan **katapleksi** dan kadar **hipokretin (oreksin)** di CSF, ditambah kategori narkolepsi sekunder:
 
-The classification of narcolepsy has evolved over time as our understanding of the disorder has improved. Currently, narcolepsy is primarily classified into two main types, with a third category for secondary cases. This classification system is based on the presence or absence of specific symptoms and biomarkers, particularly hypocretin deficiency and cataplexy.
+## Klasifikasi Narkolepsi
 
-### Classification:
+### 1. Narkolepsi Tipe 1 (*Type 1 Narcolepsy* / NT1)
 
-- **Type 1 Narcolepsy (NT1)**
-    - Previously known as narcolepsy with cataplexy
-    - Characterized by hypocretin deficiency
-    - Symptoms include excessive daytime sleepiness (EDS) and cataplexy
-    - Often associated with sudden loss of muscle tone triggered by strong emotions
-- **Type 2 Narcolepsy (NT2)**
-    - Previously known as narcolepsy without cataplexy
-    - Normal hypocretin levels
-    - Characterized by EDS without cataplexy
-    - May include other symptoms like sleep paralysis and hypnagogic hallucinations
-- **Secondary Narcolepsy**
-    - Caused by medical conditions affecting the brain regions controlling sleep
-    - Can be due to traumatic brain injury, tumors, or neurodegenerative disorders
-    - May present with symptoms similar to NT1 or NT2
+- Dahulu dikenal sebagai **narkolepsi dengan katapleksi**.
+- Ditandai oleh **defisiensi hipokretin (oreksin)** akibat hilangnya neuron penghasil hipokretin di hipotalamus lateral.
+- Manifestasi utama berupa rasa kantuk berat di siang hari (EDS) disertai **katapleksi** (kehilangan tonus otot secara mendadak yang sering dipicu emosi kuat seperti tertawa, terkejut, atau marah, dengan kesadaran tetap terjaga).
 
-This classification simplifies the previous categories and aligns more closely with current clinical understanding. The main distinction is now between primary narcolepsy (Types 1 and 2) and secondary narcolepsy.
+### 2. Narkolepsi Tipe 2 (*Type 2 Narcolepsy* / NT2)
 
-It's worth noting that some previously mentioned specific types, such as those associated with cerebellar ataxia or diabetes, are now generally considered under the broader category of secondary narcolepsy or as comorbid conditions.
+- Dahulu dikenal sebagai **narkolepsi tanpa katapleksi**.
+- Kadar hipokretin dalam batas normal.
+- Ditandai oleh EDS tanpa katapleksi, dan dapat disertai gejala disregulasi tidur REM lainnya seperti ***sleep paralysis*** serta **halusinasi hipnagogik** (saat mulai tertidur) atau **hipnopompik** (saat bangun tidur).
 
-This updated information provides a clearer framework for diagnosis and treatment strategies, reflecting the most current understanding of narcolepsy types.
+### 3. Narkolepsi Sekunder (*Secondary Narcolepsy*)
+
+- Disebabkan oleh lesi atau kondisi medis yang merusak area otak pengatur tidur (terutama hipotalamus), seperti trauma kepala, tumor otak, stroke, atau penyakit neurodegeneratif.
+- Dapat menampilkan gejala menyerupai NT1 maupun NT2.
+
+Kerangka klasifikasi ini menyederhanakan pembagian lama dan membantu klinisi menegakkan diagnosis serta memilih tata laksana perilaku maupun farmakologis yang tepat.

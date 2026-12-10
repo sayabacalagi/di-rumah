@@ -1,13 +1,10 @@
-# Multiple myeloma
+# Mieloma Multipel (*Multiple Myeloma* / MM)
 
-**Multiple myeloma (MM)** is a clonal plasma cell proliferative disorder characterized by the abnormal increase of monoclonal immunoglobulins. This means that the body produces an excessive amount of a single type of antibody, which can lead to various health issues. If left unchecked, the overproduction of these plasma cells can cause specific end-organ damage. Common clinical manifestations of MM include hypercalcemia (high calcium levels in the blood), renal dysfunction, anemia, and bone pain with lytic lesions. It is important to consider MM in the differential diagnosis when these symptoms are present, as timely intervention can significantly improve outcomes.
+***Multiple myeloma* (MM)** adalah kelainan proliferatif sel plasma klonal yang ditandai oleh peningkatan abnormal imunoglobulin monoklonal (*paraprotein* / protein M). Produksi berlebih satu jenis antibodi monoklonal serta proliferasi sel plasma di sumsum tulang dapat menimbulkan kerusakan organ target (*end-organ damage*). Manifestasi klinis klasik MM meliputi **hiperkalsemia** (kadar kalsium darah tinggi), **disfungsi/gagal ginjal**, **anemia**, serta **nyeri tulang dengan lesi litik (*lytic bone lesions*)** (sering diringkas sebagai kriteria **CRAB**). Pertimbangan MM sejak dini pada diagnosis banding sangat penting agar intervensi terapi dapat diberikan tepat waktu.
 
-### Etiology
+## Etiologi dan Faktor yang Berperan
 
-- **Unknown Exact Cause**: The precise cause of multiple myeloma is not known.
-- **Genetic Alterations**: Frequent alterations and translocations in promoter genes, especially on chromosome 14, are commonly found in MM and likely play a role in its development.
-- **Oncogenes**: Other oncogenes such as NRAS, KRAS, and BRAF may also contribute to plasma cell proliferation.
-- **Contributing Factors**:
-    - Obesity
-    - Alcohol consumption
-    - Environmental causes like insecticides, organic solvents, agent orange, and radiation exposure
+- **Penyebab Pasti:** Belum diketahui secara pasti.
+- **Perubahan Genetik:** Translokasi dan kelainan genetik pada gen pengatur/promotor—terutama yang melibatkan **kromosom 14**—sering ditemukan dan berperan dalam patogenesis MM.
+- **Onkogen:** Aktivasi/mutasi onkogen seperti `NRAS`, `KRAS`, dan `BRAF` juga dapat berkontribusi terhadap proliferasi sel plasma ganas.
+- **Faktor Kontribusi / Risiko:** Obesitas, konsumsi alkohol, serta paparan lingkungan seperti insektisida, pelarut organik, *Agent Orange*, dan radiasi.

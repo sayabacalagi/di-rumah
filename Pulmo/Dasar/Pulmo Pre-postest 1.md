@@ -108,18 +108,18 @@ D. DLCO meningkat
 E. FEV1/FVC meningkat
 
 **Kunci Jawaban:**  
-1. A  
-2. B  
-3. A  
-4. A  
-5. B  
-6. B  
-7. A  
-8. B  
-9. B  
-10. B  
-11. A  
-12. A  
-13. A  
-14. A  
-15. A
+1. A — Functional Residual Capacity (FRC) adalah volume gas di paru pada akhir ekspirasi pasif saat tekanan alveolar sama dengan atmosfer dan recoil keluar dinding dada seimbang dengan recoil ke dalam paru.
+2. B — Elastic recoil pressure paru meningkat seiring bertambahnya volume paru karena peregangan serat elastin dan tegangan permukaan alveolar.
+3. A — Dynamic airflow limitation saat ekspirasi paksa terjadi akibat kompresi dinamis saluran napas kolapsibel dan penurunan tekanan intraluminal (efek Bernoulli/equal pressure point).
+4. A — Saat inspirasi, tekanan pleura menjadi lebih negatif sehingga meningkatkan transmural pressure yang menarik dan membuka saluran napas.
+5. B — Anatomic dead space adalah volume udara di saluran napas konduksi yang tidak ikut dalam pertukaran gas alveolar.
+6. B — PaCO2 > 40 mmHg (hiperkapnia) menunjukkan hipoventilasi alveolar.
+7. A — Berdasarkan persamaan gas alveolar, pada udara ruangan di permukaan laut, hipoksemia berat jarang terjadi murni akibat hipoventilasi saja tanpa disertai kenaikan PaCO2 yang sangat tinggi atau kelainan V/Q/shunt.
+8. B — Pada paru normal, ambilan oksigen umumnya perfusion-limited (keseimbangan PaO2/PO2 kapiler tercapai cepat sebelum darah meninggalkan kapiler alveolar).
+9. B — Hipoksemia akibat shunt sejati (darah melewati alveolus yang tidak terventilasi) relatif refrakter terhadap peningkatan FiO2 suplemental.
+10. B — Hipoksemia akibat ketidakseimbangan V/Q umumnya membaik dengan pemberian oksigen suplemental karena meningkatkan PO2 alveolar pada unit dengan V/Q rendah.
+11. A — Fibrosis paru idiopatik (restriktif intrinsik) menunjukkan penurunan TLC, FRC, RV, dan FVC serta penurunan DLCO akibat penebalan/kerusakan membran alveolokapiler.
+12. A — Obesitas sedang menurunkan FRC (karena beban dinding dada/abdomen), sementara TLC, RV, dan DLCO umumnya relatif normal.
+13. A — Kelemahan otot pernapasan seperti pada miastenia gravis menurunkan TLC, FVC, dan FEV1 dengan Raw dan DLCO normal.
+14. A — Asma akut meningkatkan resistensi saluran napas (Raw) dan sering meningkatkan RV (air trapping), dengan DLCO normal atau sedikit meningkat.
+15. A — Emfisema berat menyebabkan hiperinflasi (peningkatan TLC, FRC, dan RV sangat menonjol), penurunan FEV1, serta penurunan DLCO akibat hilangnya permukaan pertukaran gas dan kapiler.

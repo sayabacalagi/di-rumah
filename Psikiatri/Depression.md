@@ -1,33 +1,28 @@
 ---
 title: "Gangguan Depresi Mayor (MDD)"
 authors:
-  - "Tim di-rumah"
+- "Tim di-rumah"
 topic_last_updated: "2026-12-09"
 quiz: "Pre-Postest Gangguan Depresi Mayor"
 ---
 
-# Depression
+# Depresi (*Depressive Disorders*)
 
-The American Psychiatric Association’s Diagnostic Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) classifies depressive disorders into five main categories. These classifications help in accurately diagnosing and treating various forms of depression based on their unique characteristics.
+*Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition* (DSM-5) dari *American Psychiatric Association* mengklasifikasikan gangguan depresif ke dalam **lima kategori utama** untuk membantu penegakan diagnosis dan tatalaksana berdasarkan karakteristik klinisnya:
 
-1. **Disruptive mood dysregulation disorder**
-2. **Major depressive disorder**
-3. **Persistent depressive disorder (dysthymia)**
-4. **Premenstrual dysphoric disorder**
-5. **Depressive disorder due to another medical condition**
+1. ***Disruptive mood dysregulation disorder* (DMDD)**
+2. ***Major depressive disorder* (MDD / Gangguan Depresi Mayor)**
+3. ***Persistent depressive disorder* (Distimia)**
+4. ***Premenstrual dysphoric disorder* (PMDD)**
+5. ***Depressive disorder due to another medical condition***
 
-### Classification of Depressive Disorders:
+## Klasifikasi Gangguan Depresif
 
-1. **Disruptive mood dysregulation disorder**
-    - Characterized by severe temper outbursts and chronic irritability in children and adolescents.
-2. **Major depressive disorder**
-    - Involves episodes of severe depression with symptoms that affect daily functioning.
-3. **Persistent depressive disorder (dysthymia)**
-    - A chronic form of depression with long-lasting symptoms that are less severe than major depressive disorder.
-4. **Premenstrual dysphoric disorder**
-    - A severe form of premenstrual syndrome (PMS) with emotional and physical symptoms that disrupt daily life.
-5. **Depressive disorder due to another medical condition**
-    - Depression symptoms that are directly related to the effects of a medical condition or its treatment.
+1. ***Disruptive Mood Dysregulation Disorder*:** Ditandai ledakan amarah berat (*severe temper outbursts*) dan iritabilitas kronis pada anak dan remaja.
+2. ***Major Depressive Disorder* (MDD):** Melibatkan episode depresi berat dengan gejala yang memengaruhi fungsi sehari-hari.
+3. ***Persistent Depressive Disorder* (Distimia):** Bentuk depresi kronis dengan gejala jangka panjang yang intensitasnya lebih ringan dibanding MDD.
+4. ***Premenstrual Dysphoric Disorder* (PMDD):** Bentuk berat sindrom pramenstruasi (PMS) dengan gejala emosional dan fisik yang mengganggu aktivitas harian.
+5. ***Depressive Disorder Due to Another Medical Condition*:** Gejala depresi yang secara langsung berkaitan dengan efek kondisi medis lain atau terapinya.
 
 ---
 

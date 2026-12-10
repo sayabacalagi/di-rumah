@@ -8,6 +8,13 @@ quiz: "Pre-Postest IKM, Epidemiologi & Biostatistik"
 
 # IKM, Epidemiologi & Biostatistik
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Membedakan **insidensi vs prevalensi**, desain studi (**kohort, kasus-kontrol, potong lintang**), ukuran asosiasi (**RR vs OR**), serta **ARR dan NNT**.
+2. Menghitung dan menginterpretasikan **sensitivitas, spesifisitas, PPV, dan NPV** serta dampak perubahan prevalensi.
+3. Menerapkan lima tingkat pencegahan (**Leavell & Clark**), mengenali **confounding bias**, serta memilih uji statistik (**t-test independen, Wilcoxon**, interpretasi **$p < 0{,}05$**, dan **median/IQR**).
+
 Ringkasan *high-yield* modul **IKM, Epidemiologi & Biostatistik** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

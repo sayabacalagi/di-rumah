@@ -1,21 +1,16 @@
-# Sacroiliitis
+# Sakroiliitis (*Sacroiliitis*)
 
-## Classification and Etiology
+**Sakroiliitis** adalah peradangan pada satu atau kedua sendi sakroiliaka (*sacroiliac* / SI *joint*), yang menghubungkan sakrum dengan tulang pelvis dan dapat menimbulkan nyeri bokong/pinggang bawah yang terkadang menjalar ke tungkai.
 
-1. **Degenerative Causes**
-    - [Osteoarthritis (OA)](Osteoarthritis%20(OA): Degeneration of the SI joint leads to pathological articulation and motion, causing inflammation and pain.
-2. **Inflammatory Diseases**
-    - **Spondyloarthropathies**: Conditions like [Spondyloarthritis (Ankylosing spondylitis)](Spondyloarthritis%20(Ankylosing%20spondylitis) can cause significant inflammation of the SI joint.
-    - **Psoriatic Arthropathy**: A form of arthritis affecting some people with **Psoriasis**.
-3. **Hormonal Causes**
-    - **Pregnancy**: The hormone relaxin causes the relaxation, stretching, and possible widening of the SI joints, increasing mechanical stress on the joint.
-4. **Traumatic Causes**
-    - **Direct or Indirect Trauma**: Injury can cause stress and damage to the SI joint, resulting in inflammation and pain.
-5. **Infectious Causes**
-    - **Pyogenic Sacroiliitis**: The most frequently reported cause of acute sacroiliitis, where pain originates from the synovial joint or posterior sacral ligaments due to infection.
-6. **Other Medical Conditions**
-    - **Bechet Disease**: A rare disorder causing blood vessel inflammation throughout the body.
-    - **Hyperparathyroidism**: A condition where the parathyroid glands produce too much hormone, potentially affecting the SI joint.
-    - **Various Pyogenic Sources**: Infections that can lead to pus formation and joint inflammation.
+## Klasifikasi dan Etiologi
 
-By understanding these classifications and causes, healthcare providers can better diagnose and treat sacroiliitis, improving patient outcomes.
+1. **Penyebab Degeneratif:** [Osteoartritis (*Osteoarthritis* / OA)](Osteoarthritis%20(OA).md) — degenerasi sendi sakroiliaka memicu artikulasi/gerakan patologis, inflamasi, dan nyeri.
+2. **Penyakit Inflamatorik:**
+   - **Spondiloartropati:** Kondisi seperti [Spondiloartritis (*Ankylosing spondylitis*)](Spondyloarthritis%20(Ankylosing%20spondylitis).md) sering menimbulkan inflamasi sendi sakroiliaka yang bermakna.
+   - **Artropati Psoriatik:** Artritis inflamatorik yang dapat terjadi pada sebagian pasien [**Psoriasis**](../Intergumen/12%20Intergumen/Skin%20Autoimmune/Psoriasis.md).
+3. **Penyebab Hormonal:** **Kehamilan** — hormon relaksin meningkatkan kelonggaran/peregangan dan potensi pelebaran sendi sakroiliaka sehingga menambah beban mekanis sendi.
+4. **Penyebab Traumatik:** **Trauma langsung maupun tidak langsung** (seperti jatuh atau benturan) dapat memberi stres mekanis dan cedera pada sendi sakroiliaka.
+5. **Penyebab Infeksi:** **Sakroiliitis piogenik** merupakan penyebab tersering sakroiliitis akut, dengan nyeri bersumber dari sendi sinovial atau ligamen sakralis posterior akibat infeksi bakteri.
+6. **Kondisi Medis Lainnya:** Penyakit Behçet (vaskulitis sistemik), hiperparatiroidisme, serta sumber infeksi piogenik lain yang memicu pus dan inflamasi sendi.
+
+Memahami klasifikasi dan etiologi sakroiliitis membantu tenaga kesehatan menegakkan diagnosis yang tepat serta memilih tatalaksana yang sesuai.

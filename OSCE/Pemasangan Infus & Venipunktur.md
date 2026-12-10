@@ -8,6 +8,13 @@ quiz: "Pre-Postest Pemasangan Infus & Venipunktur"
 
 # Pemasangan Infus & Venipunktur
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Memahami skala **Gauge**, memilih kanul besar (**16G–18G**) untuk resusitasi cepat, memasang torniket dan antisepsis steril, serta insersi vena (sudut 15°–30°, *bevel* ke atas) tanpa memasukkan ulang stilet.
+2. Menerapkan pembuangan benda tajam aman ke *safety box* (tanpa *recapping*), menghitung tetesan infus, dan menggunakan akses **intraoseus (IO)** darurat.
+3. Mengenali dan menangani **flebitis**, **infiltrasi**, **ekstravasasi vasopresor** (**fentolamin**), serta menghindari ekstremitas dengan **AV shunt** atau diseksi aksila.
+
 Ringkasan *high-yield* modul **Pemasangan Infus & Venipunktur** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
 
 ## Konsep Dasar & Preklinik

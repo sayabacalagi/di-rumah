@@ -35,7 +35,7 @@ Temuan radiologis pada efusi pleura:
 - Sudut kostofrenikus tumpul, jika jumlah cairan sedikit dapat dilakukan foto lateral decubitus
 - Bila jumlah cairan banyak dapat membentuk meniscus sign (tanda meniskus) yang dikenal sebagai garis Ellis-Damoiseau
 
-![Screenshot 2025-08-22 at 10.15.11.png](Efusi%20Pleura/Screenshot_2025-08-22_at_10.15.11.png)
+![Screenshot 2025-08-22 at 10.15.11.png](/images/Screenshot_2025-08-22_at_10.15.11.png)
 
 ## Klasifikasi Jenis Cairan Efusi Pleura
 
@@ -94,4 +94,4 @@ Kriteria Light digunakan untuk membedakan transudat dan eksudat dengan lebih aku
 - Pemasangan WSD (Water Sealed Drainage): biasanya dipilih pada kasus yang berisiko mengalami reakumulasi
 - Penatalaksanaan sesuai dengan penyebab efusi pleura
 
-![Screenshot 2025-08-22 at 10.15.53.png](Efusi%20Pleura/Screenshot_2025-08-22_at_10.15.53.png)
+![Screenshot 2025-08-22 at 10.15.53.png](/images/Screenshot_2025-08-22_at_10.15.53.png)

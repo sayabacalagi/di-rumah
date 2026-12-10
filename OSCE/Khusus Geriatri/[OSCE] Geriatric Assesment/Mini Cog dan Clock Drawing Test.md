@@ -2,7 +2,7 @@
 
 “Menilai fungsi kognitif dan memori visual-spasial.”
 
-![image.png](Mini%20Cog%20dan%20Clock%20Drawing%20Test/image.png)
+![image.png](/images/image.png)
 
 # Mini-Cog and Clock Drawing Test
 

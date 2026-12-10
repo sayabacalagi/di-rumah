@@ -1,35 +1,30 @@
-# Spondyloarthritis (Ankylosing spondylitis)
+# Spondiloartritis (*Ankylosing Spondylitis*)
 
-## Introduction
+## Pendahuluan
 
-Ankylosing spondylitis (AS) is a chronic, inflammatory disease that primarily affects the axial spine but can also show a variety of clinical signs and symptoms. The classification of AS can be broadly divided into skeletal involvement and extraarticular (outside the joints) manifestations. Ankylosing spondylitis is **a type of Arthritis that causes inflammation in the joints and ligaments of the spine**. It may also affect peripheral joints like the knees, ankles, and hips. Normally, the joints and ligaments in the spine help us move and bend.
+***Ankylosing spondylitis* (AS)** adalah penyakit inflamatorik kronis yang terutama mengenai tulang belakang aksial (*axial spine*), namun juga dapat menampilkan beragam manifestasi klinis lain. Sebagai **jenis artritis yang menyebabkan peradangan pada sendi dan ligamen tulang belakang**, AS dapat memengaruhi mobilitas tulang belakang serta melibatkan sendi perifer seperti lutut, pergelangan kaki, dan panggul.
 
-### Skeletal Involvement
+### Keterlibatan Skeletal
 
-- **Axial Spine**: Chronic back pain and progressive spinal stiffness.
-- **Sacroiliac (SI) Joints**: Involvement leading to impaired spinal mobility and postural abnormalities.
-- **Peripheral Joints**: Arthritis affecting joints outside the spine.
-- **Digits**: Dactylitis, also known as "sausage digits".
-- **Entheses**: Inflammation of the entheses (the sites where tendons or ligaments insert into the bone).
+- **Tulang Belakang Aksial:** Nyeri punggung kronis (khas nyeri punggung inflamatorik) dan kekakuan tulang belakang progresif.
+- **Sendi Sakroiliaka (SI):** Peradangan sendi sakroiliaka yang dapat berujung pada keterbatasan gerak tulang belakang dan perubahan postur.
+- **Sendi Perifer:** Artritis pada sendi di luar tulang belakang.
+- **Jari Tangan / Kaki:** **Daktilitis** (*"sausage digits"* — pembengkakan menyeluruh pada satu jari).
+- **Entesis:** **Entesitis** (peradangan pada tempat perlekatan tendon atau ligamen ke tulang).
 
-### Extraarticular Manifestations
+### Manifestasi Ekstraartikular
 
-- **Inflammatory Bowel Disease**: Affects up to 50% of individuals with AS.
-- **Acute Anterior Uveitis**: Seen in 25%-35% of cases.
-- **Psoriasis**: Occurs in approximately 10% of individuals with AS.
-- **Cardiovascular Disease**: Increased risk due to systemic inflammation associated with AS.
-- **Pulmonary Complications**: Diminished chest wall expansion and limited spinal mobility can lead to a restrictive pulmonary pattern.
-- **Vertebral Fragility Fractures**: Individuals with AS are at least twice as likely to experience these fractures.
-- **Atlantoaxial Subluxation**: Increased risk of spinal cord injury and, rarely, cauda equina syndrome.
+- ***Inflammatory Bowel Disease* (IBD):** Terjadi pada hingga **50%** individu dengan AS.
+- **Uveitis Anterior Akut:** Dijumpai pada **25%–35%** kasus.
+- **Psoriasis:** Terjadi pada sekitar **10%** individu dengan AS.
+- **Penyakit Kardiovaskular:** Risiko meningkat akibat inflamasi sistemik kronis.
+- **Komplikasi Paru:** Penurunan ekspansi dinding dada dan keterbatasan gerak tulang belakang dapat memicu pola restriksi paru.
+- **Fraktur Fragilitas Vertebra:** Risiko fraktur vertebra pada pasien AS setidaknya dua kali lipat lebih tinggi.
+- **Subluksasi Atlantoaksial:** Meningkatkan risiko cedera medula spinalis dan (jarang) sindrom kauda ekuina.
 
-## Etiology
+## Etiologi dan Epidemiologi
 
-The cause of ankylosing spondylitis (AS) remains largely unknown. However, there is a notable correlation between the prevalence of AS and the presence of human leukocyte antigen (HLA)-B27 in a given population.
+Penyebab pasti *ankylosing spondylitis* belum sepenuhnya diketahui, namun terdapat kaitan erat antara prevalensi AS dan keberadaan antigen leukosit manusia ***human leukocyte antigen* (HLA)-B27**.
 
-### Points
-
-- **HLA-B27 Positive Prevalence**: Approximately 5% to 6% among individuals who are HLA-B27 positive.
-- **HLA-B27 Prevalence in the U.S.**:
-    - 7.5% among non-Hispanic Whites
-    - 4.6% among Mexican-Americans
-    - 1.1% among non-Hispanic Blacks
+- **Prevalensi pada Pembawa HLA-B27:** Sekitar **5%–6%** di antara individu yang positif `HLA-B27`.
+- **Contoh Prevalensi HLA-B27 di AS:** Sekitar **7,5%** pada populasi kulit putih non-Hispanik, **4,6%** pada Amerika-Meksiko, dan **1,1%** pada kulit hitam non-Hispanik.

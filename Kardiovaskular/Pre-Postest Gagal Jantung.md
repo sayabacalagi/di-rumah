@@ -111,18 +111,18 @@ D. Memulangkan pasien dengan furosemid oral
 E. Memberikan verapamil intravena
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. A
-4. B
-5. A
-6. C
-7. B
-8. C
-9. B
-10. A
-11. B
-12. A
-13. B
-14. B
-15. C
+1. A — Gagal jantung adalah sindrom klinis akibat kelainan struktural dan/atau fungsional jantung yang menyebabkan ketidakmampuan memompa darah secara adekuat untuk kebutuhan metabolisme jaringan atau hanya mampu melakukannya dengan peningkatan tekanan pengisian.
+2. B — Penyakit Jantung Koroner (iskemia/infark miokard) dan hipertensi kronis merupakan dua penyebab tersering gagal jantung kronis pada dewasa.
+3. A — Ortopnea adalah sesak napas yang memberat saat berbaring telentang akibat peningkatan aliran balik vena ke sirkulasi pulmonal dan membaik saat duduk atau menambah bantal.
+4. B — Paroxysmal Nocturnal Dyspnea (PND) adalah serangan sesak napas mendadak yang membangunkan pasien 1–2 jam setelah tertidur akibat reabsorpsi cairan interstitial ke intravaskular.
+5. A — Gagal jantung kanan menimbulkan kongesti vena sistemik berupa peningkatan JVP, hepatomegali, asites, dan edema pitting tungkai.
+6. C — Klasifikasi NYHA (New York Heart Association) membagi derajat keterbatasan fungsional gejala gagal jantung ke dalam Kelas I hingga IV.
+7. B — Ekokardiografi transtorakal (TTE) adalah modalitas pencitraan non-invasif utama untuk menilai LVEF, fungsi diastolik, ukuran ruang jantung, dan penyakit katup.
+8. C — HFrEF (Heart Failure with reduced Ejection Fraction) didefinisikan bila LVEF <= 40%.
+9. B — BNP dan NT-proBNP dilepaskan miosit ventrikel akibat regangan/tekanan dinding ventrikel dan sangat bernilai untuk menyingkirkan atau mendukung diagnosis gagal jantung akut.
+10. A — Diuretik loop (seperti furosemid) bekerja cepat mengurangi kongesti cairan dan memperbaiki sesak napas serta edema pada gagal jantung.
+11. B — Sesak berat, ortopnea, JVP meningkat, ronki basal, dan foto toraks dengan kardiomegali, sefalisasi, garis Kerley B, serta infiltrat perihiler khas untuk gagal jantung akut dengan edema paru kardiogenik.
+12. A — Empat pilar terapi GDMT pada HFrEF adalah ARNI (atau ACEi/ARB), beta-bloker spesifik gagal jantung (bisoprolol, karvedilol, metoprolol suksinat), MRA (spironolakton/eplerenon), dan SGLT2 inhibitor.
+13. B — NSAID menyebabkan retensi natrium/air dan penurunan perfusi ginjal, sedangkan CCB non-dihidropiridin (verapamil/diltiazem) memiliki efek inotropik negatif yang dapat memperburuk HFrEF.
+14. B — Pada profil 'Warm & Wet' dengan TD tinggi (168/98 mmHg), terapi awal mencakup posisi tegak, oksigen/NIV bila perlu, furosemid IV, dan vasodilator IV (nitrogliserin).
+15. C — Pada profil 'Cold & Wet' dengan hipoperfusi/syok (TD 80/50 mmHg, akral dingin, oliguria), gunakan dukungan inotropik/vasopresor sesuai TD, atasi penyebab dasar, dan lakukan diuresis hati-hati setelah perfusi membaik.

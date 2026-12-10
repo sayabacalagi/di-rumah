@@ -1,33 +1,10 @@
-# HIV & AIDS
+# HIV dan AIDS (*HIV & AIDS*)
 
-The text discusses the classification and impact of the human immunodeficiency virus (HIV), particularly focusing on HIV-1. HIV-1 and HIV-2 are the two types of HIV, with HIV-1 being the most common and widespread globally. The text provides an overview of the history, treatment, and current status of HIV, emphasizing the importance of antiretroviral therapies (ARTs) and the global effort to meet the United Nations General Assembly's 95-95-95 goals.
+***Human immunodeficiency virus* (HIV)** menyerang sel-sel sistem imun—terutama limfosit T **CD4+**—sehingga menurunkan imunitas seluler secara progresif dan bila tidak diobati dapat berkembang menjadi ***acquired immunodeficiency syndrome* (AIDS)** dengan kerentanan terhadap infeksi oportunistik dan keganasan tertentu. **HIV-1** dan **HIV-2** merupakan dua tipe utama HIV, dengan **HIV-1** sebagai tipe yang paling umum dan tersebar luas secara global. Terapi antiretroviral (**ART**) telah mengubah infeksi HIV dari kondisi fatal menjadi penyakit kronis yang dapat dikendalikan secara efektif.
 
-### Key Points:
+## Poin Utama
 
-- **History and Impact**:
-    - HIV identified in 1983
-    - Approximately 40.4 million lives claimed worldwide by 2022
-    - Advances in ARTs have made HIV a manageable chronic illness
-- **United Nations 95-95-95 Goals**:
-    - 95% of people living with HIV diagnosed by 2025
-    - 95% of diagnosed individuals receiving ART
-    - 95% of those on ART achieving suppressed viral load
-- **Current Statistics**:
-    - Steady decrease in global HIV infection and mortality rates
-    - Increase in people living with HIV: 37.7 million in 2020 to 39 million in 2022
-- **Challenges**:
-    - High cost to patients and healthcare systems
-    - Increased risk of chronic diseases (cardiac, neurological)
-    - Barriers to universal treatment: stigma, access to care, costs
-- **Clinical Guidelines and Recommendations**:
-    - Importance of local clinical guidelines for managing HIV
-    - Community-led organizations' involvement in HIV services
-    - Supportive social and policy environments to safeguard patients
-- **Focus on HIV-1**:
-    - Pathophysiology, clinical manifestations, and treatment options
-    - WHO, UNAIDS, CDC, and state legislatures' recommendations
-    - Example of Florida legislation
-
----
-
-hiv berjamur kulit abdomennya
+- **Sejarah & Dampak Global:** HIV diidentifikasi pada tahun 1983; perkembangan **ART** memungkinkan penekanan replikasi virus (*viral suppression*), pemulihan fungsi imun, harapan hidup yang jauh lebih baik, serta pencegahan penularan (*Undetectable = Untransmittable* / $	ext{U=U}$).
+- **Target Global 95-95-95:** Kerangka target kesehatan global menargetkan **95%** orang dengan HIV mengetahui status HIV-nya, **95%** dari yang terdiagnosis mendapatkan terapi ART berkelanjutan, dan **95%** dari yang menjalani ART mencapai supresi *viral load* (mendekati tidak terdeteksi).
+- **Tantangan & Determinan:** Biaya layanan/pemantauan, risiko komorbiditas kronis jangka panjang (kardiovaskular, metabolik, ginjal, neurokognitif), stigma sosial, kesenjangan akses layanan, serta kebutuhan dukungan komunitas dan kebijakan yang berpihak pada pasien.
+- **Pedoman Klinis:** Tata laksana berpedoman pada panduan klinis nasional dan internasional (WHO/UNAIDS/CDC), mencakup inisiasi ART sedini mungkin, pemantauan CD4 dan *viral load*, profilaksis infeksi oportunistik sesuai indikasi, serta edukasi kepatuhan minum obat seumur hidup.

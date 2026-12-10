@@ -108,18 +108,18 @@ D. Kadar trombosit 220.000/mm³
 E. Awitan gejala terkonfirmasi 2 jam sebelum tiba di UGD
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. B
-4. C
-5. B
-6. C
-7. B
-8. B
-9. C
-10. C
-11. C
-12. E
-13. A
-14. C
-15. C
+1. B — Pada pasien dengan nadi teraba namun tidak bernapas/hanya gasping (respiratory arrest), berikan ventilasi bantuan 1 napas setiap 5–6 detik (10–12 napas/menit) sambil mengevaluasi nadi tiap 2 menit.
+2. B — Pada irama shockable (VF/pVT), Epinefrin 1 mg IV/IO diberikan setelah kejut listrik kedua (selama siklus RJP berikutnya) dan diulang setiap 3–5 menit.
+3. B — Pada irama non-shockable (Asistol/PEA), Epinefrin 1 mg IV/IO diberikan sesegera mungkin (ASAP) dan diulang tiap 3–5 menit, disertai RJP berkualitas tinggi serta pencarian/koreksi H's and T's.
+4. C — Hipovolemia dan hipoksia merupakan dua penyebab reversibel yang paling sering mendasari PEA pada pasien gawat darurat.
+5. B — Peningkatan mendadak dan menetap PETCO2 >= 40 mmHg selama RJP merupakan indikator kapnografi paling awal dan andal terjadinya Return of Spontaneous Circulation (ROSC).
+6. C — Perawatan pasca-ROSC menargetkan oksigenasi moderat (SpO2 92–98%, hindari hiperoksia) dan hemodinamik adekuat (TDS > 90 mmHg atau MAP > 65 mmHg).
+7. B — Targeted Temperature Management (TTM) pada pasien koma pasca-ROSC umumnya menggunakan target suhu konstan antara 32°C–36°C selama minimal 24 jam.
+8. B — Pada bradikardia simtomatik tidak stabil, Atropin IV diberikan 1 mg bolus, dapat diulang tiap 3–5 menit hingga dosis maksimal total 3 mg.
+9. C — Bila bradikardia simtomatik tidak membaik dengan atropin, pilihan lini kedua adalah transcutaneous pacing (TCP) atau infus dopamin (5–20 mcg/kg/menit) atau epinefrin (2–10 mcg/menit).
+10. C — Takikardia tidak stabil (hipotensi, nyeri dada iskemik, penurunan kesadaran, atau tanda syok) merupakan indikasi kardioversi tersinkronisasi segera (50–100 J untuk SVT/atrial flutter teratur).
+11. C — Magnesium sulfat 1–2 g IV adalah terapi lini pertama untuk Torsades de Pointes (takikardia polimorfik terkait pemanjangan QT).
+12. E — Nitrogliserin sublingual dikontraindikasikan pada TDS < 90 mmHg, infark ventrikel kanan, dan penggunaan sildenafil (24 jam) atau tadalafil (48 jam); nyeri dada dengan TD 135/85 mmHg tanpa PDE-5 inhibitor bukan kontraindikasi.
+13. A — Reperfusi STEMI awitan <= 12 jam menargetkan primary PCI (door-to-balloon) < 90 menit atau fibrinolitik (door-to-needle) < 30 menit.
+14. C — Sesuai NINDS Time Goals pada stroke akut, CT scan kepala non-kontras dibaca <= 45 menit (idealnya <= 25 menit) dan terapi fibrinolitik (tPA) dimulai <= 60 menit sejak tiba di UGD.
+15. C — Infark multilobar luas (> 1/3 hemisfer serebri) pada CT scan atau awitan waktu yang tidak diketahui/di luar jendela terapi merupakan kontraindikasi/penghalang pemberian tPA.

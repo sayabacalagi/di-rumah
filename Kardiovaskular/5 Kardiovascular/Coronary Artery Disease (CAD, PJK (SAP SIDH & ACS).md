@@ -8,6 +8,13 @@ quiz: "Pre-Postest CAD dan Sindrom Koroner Akut"
 
 # Coronary Artery Disease (CAD, PJK (SAP/SIDH & ACS))
 
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Menjelaskan patogenesis **aterosklerosis**, **angina tipikal**, faktor risiko yang dapat dimodifikasi, serta spektrum **Sindrom Koroner Akut (STEMI, NSTEMI, Unstable Angina)** dan biomarker **Troponin**.
+2. Melakukan **EKG 12 sadapan <= 10 menit**, mengidentifikasi lokasi infark (seperti **inferior II, III, aVF**), dan memulai terapi awal (**Aspirin kunyah, DAPT, statin intensitas tinggi**, serta oksigen hanya bila **SpO2 < 90%**).
+3. Memilih strategi reperfusi (**Primary PCI vs fibrinolitik**) serta mengenali kewaspadaan **infark ventrikel kanan** (hindari nitrat/diuretik/morfin) dan **komplikasi mekanis pasca-MI**.
+
 ## Pendahuluan
 
 **Penyakit Arteri Koroner** (CAD) adalah kondisi dimana terjadi pembentukan plak <u>aterosklerosis</u> di arteri koroner yang dapat menghambat aliran darah ke jantung. 

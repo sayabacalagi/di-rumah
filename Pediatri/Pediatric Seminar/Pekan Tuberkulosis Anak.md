@@ -1,201 +1,107 @@
 # Pekan Tuberkulosis Anak
 
-- **History of Tuberculosis (TBC)**
-    - **Ancient Evidence**: TBC has existed for over 9000 years, with evidence found in the skeletons of a mother and child. Egyptian mummies dating back 5000 years also show signs of TBC.
-    - **Historical Names**: In ancient Greece, TBC was called phthisis; in ancient Rome, it was called tabes. In the 1700s, it was known as the white plague, and in the 1800s, it was referred to as consumption.
-    - **Peak Period**: Between the 1700s and 1800s, TBC reached its peak, affecting 1 in 4 people (25% incidence rate).
-- **Myths and Misconceptions**
-    - **Hereditary Disease**: There was a myth that TBC was hereditary because it often appeared in close family members.
-    - **Vampire Legend**: Another myth suggested that TBC sufferers who died could rise and bite others to spread the disease.
-- **Historical Treatment Methods**
-    - **Royal Touch**: In ancient times, an unusual treatment called the royal touch involved patients being touched by a king to be healed.
-- **Modern Understanding and Discoveries**
-    - **Naming and Identification**: In 1834, a German doctor named Johann Schonlein coined the term "tuberculosis" for the disease.
-    - **Causative Agent**: In 1882, Robert Koch discovered the microorganism responsible for TBC, named Mycobacterium tuberculosis. This discovery was crucial for the development of diagnostic methods, vaccines, and treatments.
-- **Current Statistics**
-    - **Global Impact**: TBC continues to infect 10 million people annually, with 1.5 million deaths.
-    - **Indonesia's Burden**: Indonesia ranks second in the world for TBC cases, with 824,000 cases per year, including 99,000 children. The mortality rate among these children is 12%.
-- **Current TB Situation**
-    - TB still infects 10 million people annually.
-    - The disease causes 1.5 million deaths each year.
-    - Indonesia ranks second in the world for TB cases, with 824,000 cases per year.
-    - Among these cases, 99,000 are children, with a mortality rate of 12%.
-- **Modes of TB Transmission**
-    1. **Close Contact**
-        - TB infection occurs after close contact with a TB patient.
-        - Commonly occurs in household settings but can also happen in schools, workplaces, tutoring centers, public places, and public transport.
-        - The longer and closer the contact, the higher the risk of transmission.
-        - Unfortunately, many transmission events go undetected.
-    2. **Infectious Particles or Droplets**
-        - Activities such as coughing, sneezing, blowing, or singing can produce millions of droplets containing TB bacteria.
-        - These droplets can be inhaled by people nearby, leading to infection.
-    3. **Individual Susceptibility**
-        - Personal factors reducing immunity:
-            - Age groups: young children, adolescents, young adults, and the elderly.
-            - Health conditions: malnutrition, diseases that lower immunity (HIV/AIDS, cancer).
-        - Environmental factors reducing immunity:
-            - Exposure to cigarette smoke.
-            - Crowded environments without ventilation.
-            - Dirty living conditions.
-- **Natural Course of Untreated Active TB**
-    - An untreated active TB patient will infect about 30-40% of the people around them.
-    - This means 60-70% of contacts will remain healthy.
-    - **Who can get infected?** It depends on individual susceptibility, which is influenced by personal and/or environmental factors affecting immunity, as well as the duration and closeness of contact.
-- **Infection and Symptoms**
-    - Of those infected with TB, only 5-10% will show symptoms of active TB.
-    - The majority, 90-95%, will have no symptoms or will have latent TB infection.
-- **Outcomes Without and With Treatment**
-    - If untreated, there is a 50% chance of death, and the body remains infectious.
-    - With treatment, there is a 95% chance of recovery and non-infectiousness.
-- **Latent TB**
-    - 5-10% of those with latent TB will experience reactivation and develop symptomatic active TB.
+## Sejarah dan Pemahaman Modern Tuberkulosis (TB)
 
-To break the cycle of TB transmission, it is essential to address three key areas:
+- **Bukti Kuno:** TB telah ada lebih dari 9.000 tahun (ditemukan pada kerangka ibu dan anak) serta tampak pada mumi Mesir berusia 5.000 tahun.
+- **Penamaan Historis:** Dikenal sebagai *phthisis* (Yunani kuno), *tabes* (Romawi kuno), *the white plague* (1700-an), dan *consumption* (1800-an). Puncaknya terjadi pada abad ke-18 hingga ke-19 dengan 1 dari 4 orang terdampak (25%).
+- **Mitos Masa Lalu:** Dahulu TB disangka penyakit keturunan karena sering menyerang anggota serumah, bahkan dikaitkan dengan legenda vampir dan terapi simbolis *royal touch* (sentuhan raja).
+- **Penemuan Modern:** Pada 1834, Johann Schönlein memperkenalkan istilah *tuberculosis*. Pada 1882, Robert Koch menemukan bakteri penyebabnya, *Mycobacterium tuberculosis*, yang menjadi tonggak diagnostik, vaksin, dan terapi TB.
 
-1. **Index Case or Source of Infection**:
-    - Identifying and treating the primary source of infection with TB medication.
-2. **Close Contacts with Active TB**:
-    - Treating individuals who have been in close contact with the infected person and have developed active TB with appropriate TB medication.
-3. **Latent TB Group**:
-    - Administering preventive medication to those with latent TB to prevent the activation of latent TB into active TB, which has a 60-90% effectiveness rate.
+## Situasi Epidemiologi TB Saat Ini
 
-### Symptoms of TB in Children
+- **Beban Global:** Menginfeksi sekitar 10 juta orang per tahun dengan 1,5 juta kematian setiap tahunnya.
+- **Beban Indonesia:** Menempati peringkat kedua tertinggi di dunia dengan sekitar 824.000 kasus per tahun—termasuk 99.000 kasus pada anak dengan angka kematian sekitar 12%. (Diperkirakan setiap jam terdapat 11 penduduk Indonesia meninggal akibat TB.)
 
-TB symptoms in children are categorized into two groups: general symptoms and specific symptoms. Specific symptoms are further divided into pulmonary symptoms and extra-pulmonary symptoms (outside the lungs).
+## Penularan dan Perjalanan Alamiah TB
 
-- **General Symptoms** are the first symptoms to appear in children but often go unnoticed because TB grows slowly. Symptoms do not appear in hours or days but over weeks, months, or even years, making it difficult for families to recognize that the child is ill.
-    1. **Weight Loss or Stagnant Weight**:
-        - This is usually due to a loss of appetite. Even with the administration of vitamins, the child’s weight remains unchanged, indicating TB.
-    2. **Prolonged Fever**:
-        - A fever lasting two weeks or more, typically a mild fever that does not hinder daily activities. The fever occurs almost every day, and parents might not consider it serious, though TB is spreading during this time. The fever will not subside until the child receives TB medication.
-    3. **Decreased Activity**:
-        - Due to a lack of energy, the child’s activity levels drop. However, TB will not cause extreme fatigue unless it has progressed to a severe stage. Notably, children who begin TB treatment often show a marked increase in energy levels, sometimes doubling their previous energy.
-- **Specific symptoms**, which depend on the organ that is heavily infected.
+### Mekanisme Penularan
 
-Usually, pulmonary TB symptoms in children under 5 years old start with general symptoms that become more noticeable over more than 2 weeks, with cough appearing in the later phase. The cough in TB is persistent regardless of time, and if untreated, it can spread outside the lungs, known as extra-pulmonary symptoms. The following points classify and explain these symptoms:
+1. **Kontak Erat:** Penularan terjadi melalui kontak erat dengan pasien TB aktif—paling sering di lingkungan rumah tangga, namun juga dapat terjadi di sekolah, tempat kerja, tempat les, ruang publik, dan transportasi umum. Semakin lama dan dekat kontak, semakin tinggi risikonya.
+2. **Percik Renik (*Droplet Nuclei*):** Batuk, bersin, berbicara keras, atau bernyanyi menghasilkan jutaan partikel halus berisi bakteri TB yang dapat terhirup orang di sekitarnya.
+3. **Kerentanan Individu:**
+   - **Faktor personal:** Kelompok usia rentan (balita, remaja, dewasa muda, lansia), malnutrisi, serta kondisi imunokompromais (HIV/AIDS, keganasan).
+   - **Faktor lingkungan:** Paparan asap rokok, hunian padat tanpa ventilasi memadai, dan sanitasi lingkungan yang buruk.
 
-1. **Pulmonary Symptoms in Children Under 5 Years Old**:
-    - **General Symptoms**: More noticeable over more than 2 weeks.
-    - **Persistent Cough**: Appears in the later phase and remains constant.
-2. **Extra-Pulmonary Symptoms**:
-    - **Pleura Involvement**: Because it is closest to the lungs, it can cause pleural effusion, making the child short of breath.
-    - **Lymph Nodes**: Often spreads to the lymph nodes in the neck, armpits, and groin, causing enlargement. If left untreated, it can create cavities that penetrate the skin, periodically discharging pus, known as scrofuloderma.
-    - **Brain and Meninges**: This severe form can lower consciousness, cause seizures, have a high mortality rate, and result in high disability rates that are often irreversible.
-    - **Joints and Muscles**: Affects joints like the hip and knee, causing swelling and pain, potentially leading to impaired function, such as limping.
-    - **Spine**: Infection in the spine can cause a protrusion known as gibbus, leading to a hunched back.
-    - **Gastrointestinal Tract**: Can cause abdominal TB with symptoms like pain, bloating, fluid accumulation in the abdominal cavity, and can spread to the kidneys and urinary tract, skin, and eyes.
+### Perjalanan Alamiah TB
 
-> These points highlight the complexity and severity of TB symptoms, emphasizing the importance of early detection and treatment.
-> 
+- Pasien TB aktif yang tidak diobati dapat menulari sekitar 30–40% kontak di sekitarnya (60–70% tetap sehat bergantung pada daya tahan tubuh dan durasi kontak).
+- Dari individu yang terinfeksi, hanya 5–10% berkembang langsung menjadi TB aktif bergejala, sedangkan 90–95% mengalami infeksi TB laten tanpa gejala (5–10% di antaranya berisiko mengalami reaktivasi di kemudian hari).
+- **Tanpa pengobatan:** Risiko kematian mencapai 50% dan penderita tetap menularkan penyakit.
+- **Dengan pengobatan adekuat:** Peluang sembuh mencapai 95% dan pasien menjadi tidak menular.
 
-**Further Examination for Tuberculosis (TB) Consists of:**
+### Tiga Pilar Memutus Rantai Penularan
 
-1. **Sputum Examination**:
-    - This test involves collecting a sample of mucus from the lungs (sputum) and examining it under a microscope to detect the presence of TB bacteria.
-    - It is a primary method for diagnosing pulmonary TB.
-2. **Tuberculin Skin Test (TST)**:
-    - Also known as the Mantoux test, this involves injecting a small amount of tuberculin purified protein derivative (PPD) into the skin.
-    - The area is checked after 48-72 hours for a reaction, which indicates TB infection.
-3. **Interferon-Gamma Release Assays (IGRA)**:
-    - This blood test measures the immune system's response to TB bacteria.
-    - It is used to detect latent TB infection and can be an alternative to the TST.
-4. **Chest X-Ray**:
-    - A chest radiograph is used to look for abnormalities in the lungs that are indicative of TB.
-    - It helps in identifying the extent and location of the infection.
+1. **Kasus Indeks (Sumber Penularan):** Temukan dan obati pasien TB aktif dengan OAT hingga tuntas.
+2. **Kontak Erat dengan TB Aktif:** Skrining dan obati kontak erat yang sudah menunjukkan TB aktif.
+3. **Kelompok TB Laten:** Berikan Terapi Pencegahan Tuberkulosis (TPT) untuk mencegah aktivasi menjadi TB aktif (efektivitas 60–90%).
 
-These points classify and explain the various methods used in the further examination of TB to ensure accurate diagnosis and effective treatment.
+## Gejala TB pada Anak
 
----
+Gejala TB anak dibagi menjadi **gejala umum** dan **gejala spesifik** (paru maupun ekstraparu). Gejala umum muncul lebih dulu namun sering tidak disadari karena perkembangan bakteri TB lambat (berminggu-minggu hingga berbulan-bulan):
 
-### Can Childhood TB Be Prevented or Treated?
+### Gejala Umum
 
-**Fun Fact**: Every hour, 11 Indonesians die from TB.
+1. **Berat Badan Turun atau Tidak Naik:** Umumnya disertai penurunan nafsu makan; berat badan tetap stagnan meski sudah diberi suplemen vitamin.
+2. **Demam Lama (≥ 2 Minggu):** Biasanya demam ringan hampir setiap hari yang tidak mengganggu aktivitas sehingga sering dianggap sepele, dan tidak kunjung mereda sebelum mendapat terapi OAT.
+3. **Aktivitas Menurun:** Anak tampak kurang berenergi (jarang langsung lemah berat kecuali stadium lanjut); setelah memulai OAT, energi anak biasanya meningkat pesat.
 
-### Prevention:
+### Gejala Spesifik (Paru dan Ekstraparu)
 
-1. **Before Exposure:**
-    - **BCG Vaccination**: Administered to newborns (0-2 months), providing antibodies against TB. However, risks still remain, so additional measures are necessary.
-    - **Healthy Living and Clean Environment**: Maintain cleanliness and hygiene, and practice <u>proper cough etiquette</u> to prevent the spread of TB bacteria.
-    
-    Respiratory infections are highly transmissible because bacteria can spread directly between individuals. That's why there are so many respiratory infection problems in pediatrics.
-    
-2. **Before Infection (Latent TB):**
-    - **Preventive Treatment**: Administer preventive medication to those at risk of latent TB to strengthen their immune system and help fight off the bacteria.
-3. **Before Illness (Active TB):**
-    - **Preventive Treatment**: Similar to the measures for latent TB, especially important for high-risk children (under 5 years old, children with low immunity, children with chronic diseases like HIV/AIDS or chronic kidney disease, and children living in environments with poor health practices).
+- **TB Paru pada Balita (< 5 Tahun):** Diawali gejala umum > 2 minggu diikuti **batuk persisten** yang menetap sepanjang waktu pada fase lebih lanjut.
+- **TB Ekstraparu:**
+  - **Pleura:** Efusi pleura yang menyebabkan sesak napas.
+  - **Kelenjar Getah Bening:** Pembesaran kelenjar leher, ketiak, atau lipat paha; bila tidak diobati dapat membentuk rongga yang menembus kulit dan mengeluarkan nanah (*skrofuloderma*).
+  - **Otak dan Meningen (Meningitis TB):** Bentuk berat yang menyebabkan penurunan kesadaran, kejang, mortalitas tinggi, serta kecacatan permanen.
+  - **Sendi dan Otot:** Pembengkakan dan nyeri sendi (panggul/lutut) hingga gangguan berjalan (pincang).
+  - **Tulang Belakang:** Destruksi vertebra yang membentuk tonjolan punggung (*gibbus*).
+  - **Saluran Cerna dan Organ Lain:** TB abdomen (nyeri perut, kembung, asites), serta dapat menyebar ke ginjal/saluran kemih, kulit, dan mata.
 
-TB therapy with [DOTS (Directly Observed Treatment, Short-course)](../../4%20Respirasi/Tuberculosis%20(TB,%20TBC)/DOTS%20(Directly%20Observed%20Treatment,%20Short-course)
+> Deteksi dini gejala umum maupun spesifik sangat menentukan keberhasilan terapi dan pencegahan kecacatan pada anak.
 
-### High-Risk Groups:
+## Pemeriksaan Penunjang TB Anak
 
-- Children under 5 years old.
-- Children with inherently low immunity.
-- Children with chronic diseases that lower immunity (HIV/AIDS, cancer, chronic kidney disease).
-- Children with epidemiological risk factors (living in refugee camps, attending poorly maintained daycare centers).
+1. **Pemeriksaan Sputum (Dahak):** Pemeriksaan mikroskopis (dan tes cepat molekuler) sampel dahak sebagai metode utama konfirmasi TB paru.
+2. **Uji Tuberkulin (*Tuberculin Skin Test* / Tes Mantoux):** Penyuntikan intrakutan PPD tuberkulin lalu dibaca setelah 48–72 jam untuk mendeteksi infeksi TB.
+3. ***Interferon-Gamma Release Assay* (IGRA):** Pemeriksaan darah untuk menilai respons imun terhadap bakteri TB, berguna mendeteksi TB laten dan sebagai alternatif uji tuberkulin.
+4. **Foto Toraks (Rontgen Dada):** Menilai kelainan parenkim paru, pembesaran kelenjar hilus, dan luas infeksi.
 
-By addressing these key areas through vaccination, maintaining a clean environment, and administering preventive medications, the cycle of TB transmission can be broken, thereby reducing the incidence of TB in children.
+### Tantangan Diagnosis TB pada Anak
 
-- **Effectiveness of Social Distancing for TB**:
-    - TB is transmitted via small droplets that are numerous and long-lasting, making social distancing less effective.
-    - Unlike TB, COVID-19 is spread through larger droplets, so social distancing is more effective for COVID-19.
-- **Importance of Prevention Over Treatment**:
-    - Prevention is better than cure; it is much cheaper and safer for children.
-    - Preventive treatment for TB depends on the medication used. There are 6-month and 3-month regimens.
-    - The 6-month regimen uses one drug, Isoniazid (INH), and is available in all public health centers.
-    - A new 3-month regimen involves once-weekly administration of isoniazid and rifapentine, totaling 12 doses. However, this is not yet widely available and not suitable for all children (e.g., under 2 years old).
-    - Another regimen involves isoniazid plus rifampicin daily for three months, available in some places.
-- **Monitoring During TB Prevention**:
-    - Clinical symptoms are monitored, even though the preventive treatment is given to healthy but at-risk children.
-    - Compliance with medication is crucial, and side effects need to be monitored monthly, though they are rare if guidelines and dosages are followed.
-    - Growth and development are also monitored.
-- **Treatment for TB in Children**:
-    - TB in children can be treated and cured almost completely without residual symptoms. Severe TB cases might leave minor residual symptoms.
-    - Treatment involves multiple drugs (at least three, sometimes four or more) and is lengthy (minimum 6 months, up to 12 months for severe cases, especially extrapulmonary TB).
-    - Dosages are adjusted according to weight, and combination drugs are available to simplify administration, although these can still be challenging due to their taste.
-- **Monitoring During TB Treatment**:
-    - Clinical improvement is monitored, including symptoms like fever, weight loss, cough, and reduced activity levels.
-    - Monthly visits to healthcare facilities are necessary to assess symptoms and growth.
-    - Medication adherence is crucial, and the total duration of treatment might be extended if needed.
-    - Side effects are monitored, with healthcare providers informing parents about potential harmless side effects (e.g., red urine) and serious ones (e.g., jaundice, vomiting, rash).
-- **Case 1**:
-    - Miliary TB is a severe form that is life-threatening in children.
-    - On ECG, white spots called infiltrates can be seen.
-- **Case 2**:
-    - A 4-year-7-month-old child was unable to walk due to pain after falling.
-    - Upon examination, abnormalities were found, leading to further tests related to tuberculosis (TB) as the child's weight was not increasing.
-    - It was discovered that a close contact had TB, prompting an MRI.
-    - The MRI revealed damage in the child's pelvis, necessitating surgery to clean the infected area.
-    - TB bacteria were found at the surgical site.
-    - The child was hospitalized for a month and underwent surgery.
-    - To maintain leg function, fixation and bracing were required.
-    - After three weeks, the child was discharged and prescribed a 12-month treatment.
-    - The child attended physical therapy every half month to restore pelvic function and gait.
-    - After 12 months, the child recovered and could play football and ride a bicycle.
-    - Both this case and a previous one could have been avoided with preventive measures.
+- **Ketidaksesuaian Hasil IGRA dan Mantoux:** Pada sekitar 75–80% kasus, hasil IGRA dan TST sejalan, namun pada 20–25% kasus hasilnya berbeda (sekitar sepertiga kasus menunjukkan IGRA negatif padahal Mantoux positif).
+- **Penyebab *False-Negative* IGRA:** Pemeriksaan IGRA bergantung pada produksi interferon-gamma oleh sel imun yang dimatangkan di kelenjar timus. Pada anak usia sangat muda, respons imun seluler belum sepenuhnya matang sehingga IGRA bisa tetap negatif meskipun skor TB tinggi (misal skor 8) dan uji tuberkulin positif kuat (misal 13 mm).
 
----
+## Pencegahan dan Terapi Pencegahan Tuberkulosis (TPT)
 
-**Principle of Anti-TB Medication Administration:**
+### Tiga Tingkat Pencegahan
 
-- **Empty Stomach Administration**: Anti-TB medication is most effective when taken on an empty stomach because the absorption rate is higher. An empty stomach typically means an acidic state, such as after waking up.
-- **Alternate Times**: If taking medication upon waking is not possible, find another time when the stomach is empty. Sometimes, the morning routine is misunderstood because some people eat 15 minutes after taking the medication. Ideally, there should be a 30-minute to one-hour gap between taking the medication and eating.
-- **Evening Option**: Another option is to take the medication at night before bedtime, which is also an empty stomach state.
-- **Flexibility**: If none of these options work, the key is to ensure the medication is taken. The main issue is absorption efficiency. Forcing a child can lead to bad moods and refusal to take medication, so morning on an empty stomach is preferred but not mandatory.
+1. **Sebelum Pajanan:** Vaksinasi **BCG** pada bayi baru lahir (0–2 bulan), pola hidup bersih dan sehat, ventilasi baik, serta **etika batuk yang benar**. (Penjarakan sosial kurang efektif untuk TB dibanding COVID-19 karena partikel TB jauh lebih halus dan melayang lebih lama di udara.)
+2. **Sebelum Infeksi / TB Laten:** Pemberian **Terapi Pencegahan Tuberkulosis (TPT)** bagi kontak berisiko.
+3. **Kelompok Risiko Tinggi:** Balita (< 5 tahun), anak dengan imunitas rendah, anak dengan penyakit kronis (HIV/AIDS, kanker, penyakit ginjal kronis), serta anak di lingkungan padat atau sanitasi buruk.
 
-**Efficacy of Preventive Therapy (TPT):**
+### Paduan dan Pemantauan TPT
 
-- **60% Efficacy**: Research indicates TPT has an efficacy of 60% in preventing TB infection or progression to active disease.
-- **Avoid Hospitalization**: Children given TPT may not need hospitalization.
-- **Monthly Monitoring**: Regular monthly monitoring post-treatment is crucial, as previously explained.
+- Pencegahan jauh lebih murah dan aman dibandingkan pengobatan TB aktif; TPT memiliki efektivitas sekitar **60%** dalam mencegah progresi menjadi TB aktif dan menghindarkan anak dari rawat inap.
+- **Pilihan paduan TPT:**
+  - **6 bulan Isoniazid (INH)** harian (tersedia di seluruh puskesmas).
+  - **3 bulan Isoniazid + Rifapentin** sekali seminggu (total 12 dosis; ketersediaan terbatas dan tidak untuk anak < 2 tahun).
+  - **3 bulan Isoniazid + Rifampisin** harian (tersedia di fasilitas tertentu).
+- **Pemantauan TPT:** Evaluasi bulanan mencakup gejala klinis, kepatuhan minum obat, efek samping (jarang bila sesuai dosis), serta pertumbuhan dan perkembangan anak.
 
-These points classify and explain the principles of anti-TB medication administration and the efficacy of preventive therapy to ensure effective treatment and prevention of tuberculosis.
+## Pengobatan TB Anak dan Prinsip Minum OAT
 
-**TB Diagnosis Challenges in Children**
+### Tatalaksana TB Aktif (Strategi DOTS)
 
-- **Discrepancy Between Tests**: One-third of TB cases show a negative IGRA (Interferon-Gamma Release Assay) and a positive Mantoux test (Tuberculin Skin Test). This discrepancy arises because diagnosing TB in children is particularly difficult.
-- **Consistency of Test Results**: The results of IGRA and TST (Tuberculin Skin Test) often do not match. In 75-80% of cases, the results are consistent (both IGRA and TST positive). However, in 20-25% of cases, the results differ between the two tests.
-- **Reasons for False-Negative IGRA**:
-    1. **False-Negative IGRA**: In some cases, IGRA can yield a false-negative result. For instance, a TB scoring of 8 and a tuberculin test result of 13 mm would suggest TB, but IGRA might still be negative.
-    2. **Mechanism of IGRA**: The IGRA test relies on the production of interferon-gamma, which is generated by the thymus gland. 
-    
-    In young children, their immune cells might not be developed enough to produce sufficient interferon-gamma, leading to a negative IGRA result.
+- TB anak dapat sembuh hampir sempurna tanpa gejala sisa (kasus berat mungkin menyisakan gejala ringan).
+- Menggunakan kombinasi minimal 3–4 jenis OAT berdasarkan berat badan selama minimal **6 bulan**, hingga **12 bulan** pada kasus berat (terutama TB ekstraparu seperti TB tulang atau meningitis TB).
+- **Pemantauan Bulanan:** Menilai perbaikan gejala (demam, nafsu makan, berat badan, batuk, aktivitas), kepatuhan minum obat, serta edukasi efek samping—membedakan efek samping tidak berbahaya (seperti urin berwarna kemerahan akibat rifampisin) dan tanda bahaya (ikterus/kuning, muntah hebat, ruam kulit).
+
+### Prinsip Pemberian OAT
+
+- **Saat Perut Kosong:** Penyerapan OAT paling optimal dalam suasana lambung kosong (misalnya pagi hari setelah bangun tidur) dengan jeda **30–60 menit** sebelum makan.
+- **Alternatif Waktu:** Bila pagi hari sulit diterapkan, dapat diberikan pada malam hari menjelang tidur saat perut kembali kosong.
+- **Fleksibilitas:** Prioritas utama adalah kepatuhan minum obat setiap hari; hindari memaksa anak secara berlebihan hingga menolak obat.
+
+### Pelajaran dari Kasus Klinis
+
+- **Kasus 1 (TB Milier):** Bentuk TB berat yang mengancam nyawa pada anak dengan gambaran bintik-bintik infiltrat halus merata pada foto toraks.
+- **Kasus 2 (TB Tulang Panggul):** Anak usia 4 tahun 7 bulan tidak bisa berjalan akibat nyeri pascajatuh disertai berat badan stagnan dan riwayat kontak TB. MRI menunjukkan kerusakan tulang panggul sehingga memerlukan pembedahan debridemen, rawat inap, fiksasi/penyangga (*bracing*), fisioterapi rutin, serta OAT selama 12 bulan. Setelah terapi tuntas, anak pulih dan kembali aktif bermain sepak bola serta bersepeda. Kedua kasus berat ini sejatinya dapat dicegah melalui skrining kontak dan TPT sejak dini.

@@ -18,10 +18,10 @@ Tes dinyatakan **positif** (abnormal) jika **paha yang terkena terangkat dari te
 
 Tes ini **tidak boleh dilakukan** pada pasien yang telah menjalani **penggantian pinggul (hip replacement)** karena dapat menyebabkan **dislokasi**.
 
-![image.png](Thomas%E2%80%99s%20test,%20Illiopsoas%20Muscle/image.png)
+![image.png](/images/image.png)
 
 
 
-![Screenshot 2025-09-12 at 18.52.56.png](Thomas%E2%80%99s%20test,%20Illiopsoas%20Muscle/Screenshot_2025-09-12_at_18.52.56.png)
+![Screenshot 2025-09-12 at 18.52.56.png](/images/Screenshot_2025-09-12_at_18.52.56.png)
 
 [https://www.youtube.com/watch?v=NMDd-4NspHs](https://www.youtube.com/watch?v=NMDd-4NspHs)

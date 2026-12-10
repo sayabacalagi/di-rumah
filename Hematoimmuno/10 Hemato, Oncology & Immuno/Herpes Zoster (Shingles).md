@@ -1,24 +1,11 @@
-# Herpes Zoster (Shingles)
+# Herpes Zoster (*Herpes Zoster* / *Shingles*)
 
-**The varicella-zoster virus (VZV) causes shingles, which is also known as herpes zoster.** **Conversely, the [Herpes simplex virus (HSV)](Herpes%20simplex%20virus%20(HSV) (HSV) causes herpes**.
+**Virus *varicella-zoster* (VZV)** menyebabkan **cacar air (*varicella*)** pada infeksi primer (sering pada masa kanak-kanak) dan **herpes zoster (*shingles*)** akibat reaktivasi virus laten tersebut di kemudian hari (lebih sering pada dewasa atau lansia). Sebaliknya, **[Virus Herpes Simpleks (*Herpes Simplex Virus* / HSV)](Herpes%20simplex%20virus%20(HSV).md)** merupakan kelompok virus berbeda yang menyebabkan infeksi herpes simpleks.
 
-**Herpes zoster**, commonly known as shingles, is a viral disease caused by the reactivation of the varicella-zoster virus. This virus remains dormant in the sensory ganglia of the cranial nerve or the dorsal root ganglia after an initial varicella infection, which is commonly known as chickenpox and typically occurs in children. Herpes zoster, on the other hand, usually affects adults or the elderly.
+Setelah infeksi varisela primer mereda, VZV tetap laten di ganglion sensorik saraf kranial atau ganglion akar dorsal (*dorsal root ganglia*). Herpes zoster muncul ketika imunitas seluler spesifik terhadap VZV menurun sehingga virus bereplikasi kembali, menyebar sepanjang serabut saraf sensorik ke kulit yang dipersarafinya, dan menimbulkan ruam vesikular dermatomal yang nyeri. Bahkan setelah ruam sembuh, sebagian pasien dapat mengalami nyeri saraf menetap yang disebut **neuralgia pascaherpetik (*postherpetic neuralgia*)**.
 
-The disease is believed to occur due to the failure of the immune defense system to control the latent replication of the virus. The incidence of herpes zoster is strongly correlated to the immune status of an individual; those with a high level of immunity rarely develop shingles. The infection is not benign and can present in various ways. Even after herpes zoster resolves, many patients continue to suffer from moderate to severe pain known as postherpetic neuralgia.
+## Etiologi, Patogenesis, dan Faktor Pemicu
 
-## Points for Classification and Explanation
-
-### Etiology
-
-- **Reactivation**: The virus replicates in neuronal cell bodies upon reactivation.
-- **Viral Shedding**: Virions shed from the cells and are carried down the nerve to the area of skin innervated by the affected ganglion.
-- **Skin Inflammation**: In the skin, the virus causes local inflammation and blistering.
-- **Nerve Pain**: The pain caused by zoster is due to inflammation of the affected nerves with the virus.
-
-### Triggers
-
-- **Emotional Stress**: High levels of emotional stress can trigger the reactivation of the virus.
-- **Medications**: The use of immunosuppressants can weaken the immune system and trigger the disease.
-- **Illness**: Both acute and chronic illnesses can act as triggers.
-- **Exposure**: Direct exposure to the varicella-zoster virus can lead to reactivation.
-- **Malignancy**: The presence of a malignancy can compromise the immune system and facilitate the onset of herpes zoster.
+- **Reaktivasi & Penyebaran Saraf:** Virus bereplikasi di badan sel neuron sensorik saat reaktivasi, lalu virion bergerak menyusuri akson saraf menuju dermatom kulit yang dipersarafi ganglion tersebut.
+- **Inflamasi Kulit & Saraf:** Pada kulit memicu eritema, nyeri/sensasi terbakar, serta kelompok vesikel; peradangan saraf perifer/ganglion menimbulkan nyeri neuropatik akut dan berisiko menjadi neuralgia pascaherpetik.
+- **Faktor Pencetus / Penurunan Imunitas:** Usia lanjut, stres emosional berat, penggunaan obat imunosupresan, penyakit akut maupun kronis, keganasan, atau kondisi imunokompromais yang menurunkan kendali imun terhadap latensi virus.

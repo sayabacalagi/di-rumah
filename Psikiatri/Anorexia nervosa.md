@@ -1,11 +1,11 @@
-# Anorexia nervosa
+# Anoreksia Nervosa (*Anorexia Nervosa*)
 
-**Anorexia nervosa** is classified as an eating disorder characterized by the restriction of energy intake relative to the body's requirements. This leads to a significantly low body weight. Patients typically have an intense fear of gaining weight, a distorted body image, and an inability to recognize the seriousness of their low body weight.
+**Anoreksia nervosa** diklasifikasikan sebagai gangguan makan (*eating disorder*) yang ditandai oleh pembatasan asupan energi relatif terhadap kebutuhan tubuh sehingga mengakibatkan **berat badan yang sangat rendah secara signifikan**. Pasien umumnya memiliki ketakutan intens terhadap kenaikan berat badan, distorsi citra tubuh (*body image distortion*), serta ketidakmampuan menyadari keseriusan kondisi berat badan rendah yang dialami.
 
-Points for classification:
+## Kriteria dan Karakteristik Utama
 
-- Restriction of energy intake relative to requirements
-- Significantly low body weight
-- Intense fear of gaining weight
-- Distorted body image
-- Inability to recognize the seriousness of low body weight
+- Pembatasan asupan energi relatif terhadap kebutuhan metabolik/tubuh
+- Berat badan sangat rendah secara bermakna
+- Ketakutan mendalam akan kenaikan berat badan
+- Distorsi persepsi bentuk atau berat badan (*body image*)
+- Ketidakmampuan mengenali keseriusan berat badan yang sangat rendah

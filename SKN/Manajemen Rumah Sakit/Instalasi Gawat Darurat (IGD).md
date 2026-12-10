@@ -1,16 +1,16 @@
-# Instalasi Gawat Darurat (IGD)
-
-Created: August 19, 2024 9:06 AM
+# Instalasi Gawat Darurat (IGD)
 
 UGD dan IGD adalah dua hal yang berbeda.
 
-- **Triase atau triage IGD**:
-    - A system used to prioritize patient treatment in the emergency department (IGD).
-    - Determines which patients receive medical attention first based on the severity of their condition.
-    - Takes into account available resources.
+## Triase dan Waktu Tanggap IGD
+
+- **Triase atau *triage* IGD:**
+  - Sistem yang digunakan untuk memprioritaskan penanganan pasien di Instalasi Gawat Darurat (IGD).
+  - Menentukan pasien mana yang mendapatkan pertolongan medis terlebih dahulu berdasarkan derajat kegawatan kondisinya.
+  - Mempertimbangkan ketersediaan sumber daya yang ada.
 
 ---
 
-- **Emergency response time**:
-    - The time taken from when a patient undergoes triage in the emergency department (IGD) to when they receive medical attention from a doctor.
-    - Approximately 5 minutes.
+- ***Emergency response time* (Waktu Tanggap Darurat):**
+  - Waktu yang dihitung sejak pasien menjalani triase di IGD hingga mendapatkan pemeriksaan atau penanganan medis dari dokter.
+  - Acuan waktu tanggap umumnya sekitar **5 menit**.

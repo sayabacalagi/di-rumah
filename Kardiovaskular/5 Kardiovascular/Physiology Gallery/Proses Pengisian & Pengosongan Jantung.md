@@ -1,6 +1,6 @@
 # Proses Pengisian & Pengosongan Jantung
 
-![image.png](Proses%20Pengisian%20&%20Pengosongan%20Jantung/image.png)
+![image.png](/images/image.png)
 
 ## Fase Siklus Jantung:
 

@@ -1,201 +1,112 @@
-# Intensive Care Unit (ICU)
+# *Intensive Care Unit* (ICU)
 
-Created: August 20, 2024 8:31 AM
+## 1. Spesialisasi Rumah Sakit
 
-## 1. Hospital Specialization
+- RSHS berperan sebagai rujukan untuk kasus dengan derajat keparahan tinggi.
+- Menangani kasus kompleks yang melampaui kapasitas rumah sakit dengan jenjang pelayanan di bawahnya.
 
-- RSHS specializes in high-severity cases
-    - Handles cases beyond the capabilities of lower-tier hospitals
+## 2. Definisi Pasien Kritis
 
-## 2. Critical Patient Definition
+- Pasien dengan gangguan fisiologis akut yang mengancam jiwa.
+- Memerlukan penanganan segera untuk mencegah kematian.
+- Sering melibatkan disfungsi atau gagal organ.
 
-- Patients with physiological disturbances threatening life
-    - Require immediate treatment to prevent death
-    - Often involve organ function failure or dysfunction
+## 3. Unit Perawatan Intensif di RSHS
 
-## 3. Intensive Care Units at RSHS
+- Terdiri atas dua tingkatan utama:
+  - *Intensive Care Unit* (ICU)
+  - *High Care Unit* / *Semi-Intensive Care Unit* (HCU)
 
-- Two main types:
-    - Intensive Care Unit (ICU)
-    - Semi-Intensive Care Unit (HCU)
+## 4. Karakteristik ICU (Mengacu pada Pedoman Kemenkes, 2010)
 
-## 4. ICU Characteristics (as per Ministry of Health, 2010)
+- Unit mandiri dengan tenaga dan peralatan khusus.
+- Didedikasikan untuk observasi, perawatan, dan terapi penyakit berat.
+- Berfokus pada pasien dengan kondisi kritis dan prognosis yang memerlukan pemantauan intensif.
 
-- Self-sufficient unit with specialized staff and equipment
-- Dedicated to observation, care, and treatment of severe illnesses
-- Focuses on patients with uncertain prognoses
+## 5. Kriteria Masuk Pasien
 
-## 5. Patient Admission Criteria
+- Ditentukan berdasarkan derajat keparahan klinis dan prognosis.
+- Keterbatasan kapasitas tempat tidur menuntut seleksi dan prioritas pasien yang cermat.
 
-- Based on severity and prognosis
-- Limited capacity necessitates careful patient selection
+Rumah Sakit Hasan Sadikin (RSHS) menyediakan pelayanan perawatan kritis terpadu melalui berbagai unit ICU khusus untuk menangani kasus medis kompleks pada pasien sakit kritis.
 
-Rumah Sakit Hasan Sadikin (RSHS) provides comprehensive critical care services through various specialized ICUs. These units are designed to handle complex medical cases and provide specialized care for critically ill patients.
+### 1. Fungsi Utama ICU
 
-### 1. Main Function of ICUs
+- Memberikan dukungan fungsi organ (*organ support*).
+- Menyediakan bantuan pernapasan khusus:
+  - Terapi oksigen untuk pasien dengan napas spontan.
+  - Dukungan ventilator mekanik untuk pasien yang tidak mampu bernapas mandiri.
+- Menangani kasus gagal organ dan melakukan evaluasi kondisi pasien secara rutin.
 
-- Provide support for organ dysfunction
-- Offer specialized breathing assistance:
-    - Oxygen support for patients with spontaneous breathing
-    - Ventilator support for patients unable to breathe independently
-- Manage organ failure cases
-- Conduct routine evaluations of patient conditions
+### 2. Perawatan Pasien Secara Menyeluruh
 
-### 2. Comprehensive Patient Care
+- Memberikan dukungan psikologis bagi pasien yang bergantung pada peralatan medis.
+- Memberikan pendampingan dan dukungan kepada keluarga pasien.
+- Menyelenggarakan perawatan holistik yang mencakup aspek medis maupun emosional.
 
-- Provide psychological support to patients dependent on medical equipment
-- Extend support to patients' families
-- Offer holistic care addressing both medical and emotional needs
+### 3. Jenis-Jenis ICU di RSHS
 
-### 3. Types of ICUs at RSHS
+- *General Intensive Care Unit* (GICU): Meliputi ICU 1, 2, dan 3 untuk berbagai kasus kritis.
+- *Cardiac Intensive Care Unit* (CICU): Spesialisasi kegawatdaruratan kardiovaskular.
+- *Pediatric Intensive Care Unit* (PICU): Khusus pasien anak sakit kritis.
+- *Neonatal Intensive Care Unit* (NICU): Berfokus pada perawatan bayi baru lahir kritis.
+- *Medical Intensive Care Unit* (MICU): Untuk kasus penyakit dalam yang dikelola tim spesialis.
+- *Maternal Intensive Care Unit*: Unit perawatan intensif maternal khusus untuk kasus kritis obstetri/maternal.
+- *Neurological Intensive Care Unit*: Perencanaan pengembangan layanan neurologi intensif.
+- *Surgical and Trauma Intensive Care Unit*: Tahap persiapan pengembangan layanan bedah dan trauma intensif.
 
-- General Intensive Care (GICU): Includes ICU 1, 2, and 3 for diverse critical cases
-- Cardiac Intensive Care Unit (CICU): Specializes in cardiovascular emergencies
-- Pediatric Intensive Care Unit (PICU): Dedicated to critically ill children
-- Neonatal Intensive Care Unit (NICU): Focuses on newborn care
-- Medical Intensive Care Unit (MICU): For internal medicine cases, run by specialists
-- Maternal Intensive Care Unit: First of its kind in Indonesia for critical maternal care
-- Neurological Intensive Care Unit: Planned for future implementation
-- Surgical and Trauma Intensive Care Unit: In preparation stages
+### 4. Aspek Spesialisasi Unit
 
-### 4. Specialization Aspects
+- Ruang perawatan dengan desain khusus sesuai kebutuhan tiap tipe ICU.
+- Tenaga kesehatan terlatih khusus untuk lingkungan perawatan intensif.
+- Peralatan medis yang disesuaikan dengan kebutuhan spesifik tiap unit.
 
-- Dedicated spaces with specific designs for each ICU type
-- Specialized staff trained for specific ICU environments
-- Customized equipment for each unit's needs
+## Klasifikasi, Prioritas Masuk, dan Kriteria Keluar ICU
 
-This structured approach ensures that RSHS can provide targeted, high-quality care for a wide range of critical conditions, adapting to the specific needs of each patient group.
+1. **Peralatan Khusus:** Dilengkapi perangkat medis mutakhir untuk dukungan organ dan pemantauan, seperti ventilator, monitor hemodinamik, dan mesin hemodialisis.
+2. **Dukungan Fungsi Organ:** Meliputi dukungan respirasi, kardiovaskular, dan ginjal.
+3. **Pendekatan Multidisiplin:** Melibatkan kolaborasi berbagai spesialis untuk menangani kondisi medis kompleks secara komprehensif.
+4. **Pemantauan Berkelanjutan:** Pasien ICU memerlukan pemantauan ketat dan berkesinambungan di lingkungan khusus.
+5. **Keterbatasan Kapasitas:** Jumlah tempat tidur terbatas sehingga seleksi dan prioritas pasien sangat penting.
+6. **Prioritas Masuk Pasien:**
+   - **Prioritas 1:** Pasien kritis tidak stabil yang membutuhkan terapi intensif dan dukungan organ.
+   - **Prioritas 2:** Pasien yang memerlukan pemantauan dan intervensi intensif segera (misalnya dengan gagal jantung, ginjal, atau hati).
+   - **Prioritas 3:** Pasien kritis tidak stabil dengan kemungkinan sembuh atau manfaat terapi ICU rendah; masuk hanya bila kapasitas tersedia dan tidak ada antrean prioritas 1 atau 2.
+7. **Kriteria Umum Masuk ICU:** Pasien datang dengan kondisi fisiologis tidak stabil yang membutuhkan tata laksana intensif.
+8. **Kriteria Umum Keluar ICU:** Pasien berada dalam kondisi fisiologis stabil dan dapat dialihkan ke ruang perawatan tingkat lebih rendah.
+9. **Klasifikasi ICU Berdasarkan Kelas Rumah Sakit:** Tingkatan ICU menyesuaikan kelas rumah sakit (Kelas A, B, dan C) serta mempertimbangkan karakteristik pasien termasuk kelompok usia lebih muda dengan penyakit multipel.
 
-This classification and explanation highlight the complex nature of intensive care units. Here are the key points for classification and explanation:
+## Gambaran ICU dan HCU di RSHS
 
-1. Specialized Equipment:
-    - ICUs are equipped with advanced medical devices for organ support and monitoring.
-    - Equipment includes ventilators, hemodynamic monitors, and dialysis machines.
-2. Organ Function Support:
-    - ICUs provide assistance for various organ dysfunctions.
-    - This includes respiratory support, cardiovascular support, and renal support.
-3. Multidisciplinary Approach:
-    - ICU care involves a team of specialists from different medical fields.
-    - This ensures comprehensive treatment for complex medical conditions.
-4. Continuous Monitoring:
-    - Patients in ICUs require strict and continuous monitoring.
-    - This is done using specialized equipment in a dedicated environment.
-5. Limited Capacity:
-    - ICUs have a limited number of beds due to the intensive nature of care provided.
-    - This necessitates careful patient selection and prioritization.
-6. Patient Prioritization:
-    - Not all critical patients can be admitted to the ICU due to limited capacity.
-    - Patients are prioritized based on their condition and need for organ support.
-7. Types of Patients:
-    - First priority: Unstable patients requiring organ support.
-    - Second priority: Patients needing intensive care, such as those with heart, kidney, or liver failure.
-    - Third priority: Critical patients with low chances of recovery, admitted only if space is available.
+ICU dan HCU di RSHS merepresentasikan tingkatan perawatan kritis yang berbeda sesuai kebutuhan klinis pasien.
 
-This comprehensive approach ensures that ICUs can effectively treat critically ill patients with severe conditions or organ dysfunction, while managing the challenges of limited resources.
+### ICU di RSHS
 
-Based on the selected text, here are the key points for classification and explanation of ICU admission criteria and general criteria:
+- **Klasifikasi:** Tingkat tersier dengan standar perawatan kritis tertinggi.
+- **Ketenagaan:** Personel kompeten di tiap peran, termasuk perawat terlatih ICU dan dokter spesialis serta tenaga pendukung.
+- **Peralatan:** Ventilasi mekanik lanjut, sistem pemantauan, alat invasif/semi-invasif, serta *blood gas analyzer* dan elektrolit.
+- **Layanan:** Penanganan gagal organ komprehensif, fisioterapi harian, prosedur isolasi, serta hemodialisis kontinu maupun intermiten.
 
-- **1. ICU Admission Criteria:**
-    - Priority-based system for patient admission
-    - Three levels of priority
-- **2. First Priority:**
-    - Unstable patients requiring organ support
-- **3. Second Priority:**
-    - Patients needing intensive care
-    - Examples: patients with heart, kidney, or liver failure
-- **4. Third Priority:**
-    - Critical patients who are unstable
-    - Low possibility of recovery or treatment benefits in the ICU
-    - Admitted only if space is available and no priority 1 or 2 patients are waiting
-- **5. General Criteria for ICU Admission:**
-    - Patient enters with an unstable physiological condition
-- **6. General Criteria for ICU Discharge:**
-    - Patient must be in a stable physiological condition when leaving the ICU
-- **7. Monitoring Requirement:**
-    - Continuous monitoring is necessary for ICU patients
-- **8. ICU Classification Based on Hospital Class:**
-    - ICUs vary depending on the class of the hospital
-    - Classifications: Class A, Class B, Class C
-- **9. Consideration for Younger Patients:**
-    - Younger patients may be affected by multiple diseases
-    - ICU classification takes this into account
+### HCU di RSHS
 
-## ICU and HCU at RSHS: A Comprehensive Overview
+- **Tujuan:** Unit *step-down* antara ICU dan ruang rawat inap biasa bagi pasien dengan hemodinamik stabil yang masih memerlukan observasi ketat tanpa dukungan organ atau ventilator penuh.
+- **Perawatan Pasien:** Pemantauan ketat terhadap potensi perburukan klinis serta kesiapan transfer cepat kembali ke ICU bila diperlukan.
 
-The Intensive Care Unit (ICU) and High Care Unit (HCU) at Rumah Sakit Hasan Sadikin (RSHS) represent different levels of critical care, each tailored to specific patient needs.
+## Konfigurasi Ruang dan Ketenagaan ICU/HCU
 
-### ICU at RSHS
+RSHS terutama menggunakan konfigurasi **ICU konvensional** (terpisah dari unit lain) untuk menjaga fokus pelayanan dan alokasi sumber daya. Konfigurasi lain di berbagai rumah sakit meliputi tipe *integrated* (berdekatan dengan ruang gawat darurat) dan *parallel* (ruang terpisah dalam jarak dekat untuk memudahkan mobilitas dan pemantauan).
 
-- Classification: Tertiary level, providing the highest standard of critical care
-    - Staffing: Highly qualified personnel across all roles
-        - 100% trained ICU nurses
-        - Specialized doctors and support staff
-    - Equipment: State-of-the-art and comprehensive
-        - Advanced ventilation, monitoring, and invasive/semi-invasive equipment
-        - Specialized machines like blood gas and electrolyte analyzers
-    - Services:
-        - Highest level of critical care for all types of organ dysfunction
-        - Additional services: daily physiotherapy, isolation procedures, continuous and intermittent hemodialysis
+Pengelolaan ketenagaan bersifat adaptif sesuai sumber daya dan kebutuhan pasien: seluruh staf memiliki sertifikasi bantuan hidup dasar/lanjut (BLS/ALS), dengan rasio perawat ideal sekitar **1:1–2 pada ICU** dan **1:3 pada HCU**. ICU dikelola oleh dokter spesialis dengan pelatihan ICU, sedangkan HCU idealnya diawasi dokter spesialis dengan pelatihan ICU atau dokter umum terlatih ICU sesuai jenjang rumah sakit.
 
-### HCU at RSHS
+### Perbandingan Singkat ICU dan HCU di RSHS
 
-- Purpose: Step-down unit between ICU and regular care
-    - For hemodynamically stable patients still requiring close observation
-    - No need for organ support or ventilator assistance
-- Patient Care:
-    - Strict monitoring for potential deterioration
-    - Capability to quickly transfer back to ICU if needed
+| Aspek | ICU | HCU |
+| --- | --- | --- |
+| Tingkat Perawatan | Perawatan intensif & dukungan organ penuh | *Step-down* / pemantauan ketat hemodinamik stabil |
+| Rasio Perawat (Acuan) | ~1 perawat : 1–2 pasien | ~1 perawat : 3 pasien |
+| Kebutuhan Ventilator / Dukungan Organ | Sering memerlukan dukungan organ / ventilator | Stabil tanpa dukungan organ berat (bantuan napas minimal) |
+| Unit Khusus di RSHS | GICU, CICU, PICU, NICU, MICU, Maternal ICU | HCU Umum, Cardiac HCU, Pediatric & Neonatal HCU |
 
-## ICU Configurations at RSHS
+### Rencana Pengembangan Fasilitas
 
-RSHS primarily utilizes conventional ICUs, which are separate from other hospital units. This setup allows for specialized care and focused resource allocation.
-
-### Types of ICU Configurations
-
-- Conventional: Most common at RSHS, offering dedicated spaces for critical care
-    - Integrated: Some hospitals combine ICU with emergency rooms, separated by minimal barriers
-    - Parallel: Separate rooms in close proximity, facilitating easy monitoring and staff movement
-
-### ICU and HCU Staffing
-
-Staffing in intensive care units is adaptable based on hospital resources and patient needs:
-
-- ICU care may be provided by specialists with basic ICU training
-    - In smaller hospitals, HCUs might be managed by general practitioners with ICU training
-    - Ideally, HCUs are overseen by specialists with ICU training, supported by a mix of specialist and junior doctors
-
-This flexible approach ensures that critical care services can be provided effectively across different hospital settings, always prioritizing patient safety and care quality.
-
-## Comparison of ICU and HCU at RSHS
-
-### 1. Staff Qualifications and Care Environment
-
-- All staff in both units are BLS and ALS certified
-    - ICU: 1 nurse per 1-2 patients
-    - HCU: 1 nurse per 3 patients
-- Similar monitoring setups, but HCU is less intensive
-- Comparable medical facilities for staff in both units
-
-### 2. Patient Care Criteria
-
-- ICU: For critically ill patients requiring intensive organ support
-- HCU: Suitable for:
-    - Stable patients recovering from organ failure
-    - Patients at risk of deterioration
-    - Those needing minimal respiratory support
-- Case-by-case placement decisions
-
-### 3. Specialized Units at RSHS
-
-- General HCU for diverse cases
-- Cardiac HCU in Diagnostic Center building
-- Pediatric and Neonatal HCUs
-
-### 4. Future Expansion Plans
-
-- New building relocation
-- VIP HCU opening in RIK
-- New Aceh Umar Ternal unit
-- Planned Unit luka Bakar
-
-This restructured overview showcases RSHS's dedication to providing comprehensive critical care services, with ongoing plans to enhance and expand their facilities to meet growing patient needs.
+Pengembangan fasilitas mencakup relokasi gedung baru, pembukaan HCU VIP di RIK, penguatan layanan unit maternal, serta rencana pengembangan Unit Luka Bakar.

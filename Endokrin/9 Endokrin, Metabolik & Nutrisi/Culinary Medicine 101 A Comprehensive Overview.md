@@ -1,20 +1,20 @@
-# Culinary Medicine 101: A Comprehensive Overview
+# *Culinary Medicine* 101: Tinjauan Menyeluruh
 
-Culinary medicine is an evidence-based field that combines the art of cooking with medical science. It aims to help people make informed decisions about their diet to prevent and treat diseases, as well as improve overall well-being.
+*Culinary medicine* adalah bidang berbasis bukti yang memadukan seni mengolah makanan dengan ilmu kedokteran. Pendekatan ini bertujuan membantu individu mengambil keputusan pola makan yang tepat untuk mencegah maupun membantu pengelolaan penyakit serta meningkatkan kesejahteraan secara menyeluruh.
 
-## Key Aspects of Culinary Medicine
+## Aspek Utama *Culinary Medicine*
 
-| Aspect | Description | Impact |
+| Aspek | Deskripsi | Dampak |
 | --- | --- | --- |
-| Diet-Related Illnesses | Interventions to reduce chronic diseases | Improved health outcomes for patients with chronic conditions |
-| Healthcare Providers' Role | Promoting healthy lifestyles | Better equipped to provide practical dietary advice |
-| Healthy Eating Principles | "Food as medicine" concept | Emphasis on plant-based diets and balanced nutrition |
-| Patient Communication | Practical demonstrations and relatable analogies | Improved adherence to dietary recommendations |
+| Penyakit Terkait Pola Makan | Intervensi gizi untuk menurunkan risiko penyakit kronis | Luaran kesehatan yang lebih baik pada pasien kondisi kronis |
+| Peran Tenaga Kesehatan | Mendorong gaya hidup sehat | Tenaga medis lebih siap memberikan saran gizi yang praktis |
+| Prinsip Makan Sehat | Konsep *"food as medicine"* | Penekanan pada pola makan berbasis nabati dan gizi seimbang |
+| Komunikasi Pasien | Demonstrasi praktis dan analogi yang mudah dipahami | Kepatuhan terhadap anjuran diet meningkat |
 
-### Evidence-Based Healthy Eating Principles:
+### Prinsip Makan Sehat Berbasis Bukti
 
-- Emphasize plant-based diets rich in fruits, vegetables, whole grains, and lean proteins
-- Reduce saturated and trans fats
-- Increase intake of omega-3 fatty acids
+- Mengutamakan pola makan berbasis nabati yang kaya buah, sayur, biji-bijian utuh (*whole grains*), dan protein tanpa lemak.
+- Mengurangi lemak jenuh (*saturated fat*) dan lemak trans (*trans fat*).
+- Meningkatkan asupan asam lemak omega-3.
 
-For more comprehensive information on culinary medicine, refer to peer-reviewed research articles and systematic reviews available on PubMed Central at NCBI.
+Untuk pendalaman lebih lanjut mengenai *culinary medicine*, rujuk artikel penelitian dan tinjauan sistematis *peer-reviewed* yang tersedia di *PubMed Central* (NCBI).

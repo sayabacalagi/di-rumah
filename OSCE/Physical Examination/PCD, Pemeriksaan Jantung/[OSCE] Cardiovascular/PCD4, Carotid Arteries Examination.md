@@ -83,9 +83,9 @@ Palpating the carotid pulse is crucial for assessing cardiac function, especiall
 
 **Warning:** Pressure on the carotid sinus may cause reflex bradycardia or blood pressure drop.
 
-![Screenshot 2024-09-25 at 17.21.56.png](PCD4,%20Carotid%20Arteries%20Examination/919087c0-f2d4-432c-9f71-dc5b6a616e0d.png)
+![Screenshot 2024-09-25 at 17.21.56.png](/images/919087c0-f2d4-432c-9f71-dc5b6a616e0d.png)
 
-![Screenshot 2024-09-25 at 17.22.04.png](PCD4,%20Carotid%20Arteries%20Examination/fe282e99-620e-40ce-afdb-95848b4ee180.png)
+![Screenshot 2024-09-25 at 17.22.04.png](/images/fe282e99-620e-40ce-afdb-95848b4ee180.png)
 
 ### Assessment Characteristics
 

@@ -1,63 +1,55 @@
 ---
 title: "GERD (Gastroesophageal Reflux Disease)"
 authors:
-  - "Tim di-rumah"
+- "Tim di-rumah"
 topic_last_updated: "2026-12-08"
 quiz: "Pre-Postest GERD"
 ---
 
-# Gastroesophageal reflux disease (GERD)
+# *Gastroesophageal Reflux Disease* (GERD)
 
 ## Tujuan Pembelajaran
 
 Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
 1. Menjelaskan mekanisme **TLESR**, gejala kardinal (**heartburn & regurgitasi**), serta manifestasi ekstraesofageal **GERD**.
 2. Menerapkan modifikasi gaya hidup, skrining **GERD-Q**, serta pemberian **PPI** (30–60 menit sebelum makan) dan penyesuaian aman pada **kehamilan**.
-3. Mengenali komplikasi dan indikasi **EGD** akibat *alarm symptoms* serta alur evaluasi lanjutan (**pH-impedans 24 jam & manometri**) pada gejala refrakter dan **Barrett's esophagus**.
+3. Mengenali komplikasi dan indikasi **EGD** akibat *alarm symptoms* serta alur evaluasi lanjutan (**pH-impedans 24 jam & manometri**) pada gejala refrakter dan *Barrett's esophagus*.
 
-Gastroesophageal reflux disease (GERD) esophagitis is classified based on the presence of symptoms and whether there are esophageal erosions visible upon endoscopic examination. There are two main types of GERD esophagitis:
+## Klasifikasi Esofagitis GERD
 
-1. **Nonerosive Reflux Disease (NERD)**
-2. **Erosive Reflux Disease (ERD)**
+Esofagitis terkait *gastroesophageal reflux disease* (GERD) diklasifikasikan berdasarkan keberadaan gejala klinis serta ada tidaknya erosi mukosa esofagus pada pemeriksaan endoskopi saluran cerna atas (EGD), terbagi menjadi dua tipe utama:
 
-### Nonerosive Reflux Disease (NERD)
+1. ***Nonerosive Reflux Disease* (NERD)**
+2. ***Erosive Reflux Disease* (ERD)**
 
-**Definition:**
-NERD is characterized by the presence of typical GERD symptoms without visible esophageal erosions on endoscopy.
+### *Nonerosive Reflux Disease* (NERD)
 
-**Key Points:**
+- **Definisi:** Ditandai adanya gejala khas GERD tanpa ditemukannya erosi mukosa esofagus yang tampak secara makroskopis pada endoskopi.
+- **Poin Utama:**
+  - **Gejala Klinis:** Pasien mengalami gejala khas GERD seperti rasa panas terbakar di dada (*heartburn*) dan regurgitasi asam.
+  - **Tanpa Erosi Esofagus:** Pemeriksaan endoskopi tidak memperlihatkan erosi atau kerusakan mukosa esofagus yang jelas.
+  - **Prevalensi:** Lebih sering dijumpai pada wanita.
+  - **Diagnosis:** Sering didasarkan pada manifestasi klinis dan respons terapi terhadap *proton pump inhibitor* (PPI).
 
-- **Symptoms Present:** Patients experience typical GERD symptoms such as heartburn and acid regurgitation.
-- **No Esophageal Erosions:** Endoscopic examination does not reveal any visible erosions or damage to the esophageal lining.
-- **Prevalence:** More common in women.
-- **Diagnosis:** Often based on clinical symptoms and patient response to proton pump inhibitors (PPIs).
+### *Erosive Reflux Disease* (ERD)
 
-### Erosive Reflux Disease (ERD)
+- **Definisi:** Ditandai adanya gejala khas GERD disertai erosi mukosa esofagus yang tampak pada pemeriksaan endoskopi.
+- **Poin Utama:**
+  - **Gejala Klinis:** Pasien mengalami gejala khas GERD seperti *heartburn* dan regurgitasi asam.
+  - **Terdapat Erosi Esofagus:** Endoskopi menunjukkan adanya erosi atau cedera mukosa esofagus.
+  - **Prevalensi:** Lebih sering dijumpai pada pria.
+  - **Diagnosis:** Dikonfirmasi melalui pemeriksaan endoskopi yang menemukan lesi erosif.
 
-**Definition:**
-ERD is characterized by the presence of typical GERD symptoms along with visible esophageal erosions on endoscopy.
+### Ringkasan Perbandingan NERD dan ERD
 
-**Key Points:**
+| Aspek | NERD | ERD |
+| --- | --- | --- |
+| Gejala Khas GERD | Ada | Ada |
+| Erosi Mukosa Esofagus (Endoskopi) | Tidak ada | Ada |
+| Kecenderungan Prevalensi | Lebih banyak pada wanita | Lebih banyak pada pria |
+| Dasar Diagnosis | Klinis & respons terhadap PPI | Konfirmasi endoskopi |
 
-- **Symptoms Present:** Patients experience typical GERD symptoms such as heartburn and acid regurgitation.
-- **Visible Esophageal Erosions:** Endoscopic examination reveals visible erosions or damage to the esophageal lining.
-- **Prevalence:** More common in men.
-- **Diagnosis:** Confirmed through endoscopic examination showing erosions.
-
-### Summary of Classification
-
-- **Nonerosive Reflux Disease (NERD)**
-    - **Symptoms:** Present
-    - **Esophageal Erosions:** Absent
-    - **Prevalence:** More common in women
-    - **Diagnosis:** Based on clinical symptoms and response to PPIs
-- **Erosive Reflux Disease (ERD)**
-    - **Symptoms:** Present
-    - **Esophageal Erosions:** Present
-    - **Prevalence:** More common in men
-    - **Diagnosis:** Confirmed through endoscopy
-
-Understanding the classification of GERD is crucial for determining the appropriate management and treatment strategies for patients. While NERD and ERD share common symptoms, their differentiation through endoscopic examination helps guide the clinical approach and potential need for more intensive treatment options.
+Pemahaman klasifikasi GERD membantu klinisi menentukan pendekatan diagnosis, intensitas terapi, serta pemantauan komplikasi yang tepat pada setiap pasien.
 
 ---
 

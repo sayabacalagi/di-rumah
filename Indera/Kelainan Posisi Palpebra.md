@@ -8,7 +8,7 @@
 | Kesulitan membuka palpebra | Kondisi kelopak mata yang turun atau sulit dibuka | Ptosis |
 | Penutupan involuntir palpebra | Kedutan atau kontraksi otot kelopak mata yang tidak disengaja | Blefarospasme |
 
-![Screenshot 2025-06-24 at 09.10.09.png](Kelainan%20Posisi%20Palpebra/Screenshot_2025-06-24_at_09.10.09.png)
+![Screenshot 2025-06-24 at 09.10.09.png](/images/Screenshot_2025-06-24_at_09.10.09.png)
 
 | Aspek | Lagoftalmos | Ptosis | Blefarospasme |
 | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Operasi |
 | Entropion (Inversi) | Palpebra melipat ke dalam (mengarah ke bola mata) | Sensasi benda asing, fotofobia, nyeri, dan lakrimasi |
 | Ektropion (Eversi) | Palpebra melipat ke luar (menjauh dari bola mata) | Mata kering, iritasi, epifora |
 
-![Screenshot 2025-06-24 at 09.10.32.png](Kelainan%20Posisi%20Palpebra/Screenshot_2025-06-24_at_09.10.32.png)
+![Screenshot 2025-06-24 at 09.10.32.png](/images/Screenshot_2025-06-24_at_09.10.32.png)
 
 ### Klasifikasi Entropion dan Ektropion
 

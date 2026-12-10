@@ -1,29 +1,19 @@
-# Lyme arthritis
+# Artritis Lyme (*Lyme Arthritis*)
 
-Lyme disease is a bacterial infection transmitted through the bite of certain types of ticks, specifically deer ticks. The bacteria responsible for Lyme disease is Borrelia burgdorferi. When left untreated, Lyme disease can lead to various late signs and symptoms, including Lyme arthritis. Lyme arthritis is a late symptom that primarily affects the knee but can also impact other joints. It causes noticeable joint pain, swelling, and warmth and can lead to permanent joint damage if untreated. Lyme arthritis is treatable with antibiotics.
+**Penyakit Lyme (*Lyme disease*)** adalah infeksi bakteri yang ditularkan melalui gigitan kutu tertentu (khususnya kutu rusa / *Ixodes* spp.) yang terinfeksi bakteri ***Borrelia burgdorferi***. Bila tidak diobati, infeksi ini dapat menimbulkan manifestasi tahap lanjut, termasuk **artritis Lyme (*Lyme arthritis*)**. Artritis Lyme merupakan manifestasi lanjut yang tersering mengenai **lutut** (meski dapat melibatkan sendi lain), menimbulkan nyeri, bengkak, dan hangat pada sendi, serta berisiko menyebabkan kerusakan sendi permanen bila tidak diterapi dengan antibiotik yang sesuai.
 
-### Classification and Explanation
+## Penyebab, Penularan, dan Faktor Risiko
 
-### Causes and Risk Factors
+- **Bakteri Penyebab:** *Borrelia burgdorferi* yang ditularkan melalui gigitan kutu terinfeksi.
+- **Penyebaran:** Bakteri dapat menyebar ke jaringan sendi sejak tahap awal, namun manifestasi artritis Lyme umumnya muncul pada tahap lanjut (sering setelah beberapa bulan).
+- **Inflamasi:** Memicu peradangan sendi yang nyata dan berpotensi merusak sendi bila dibiarkan tanpa terapi.
+- **Risiko Geografis, Pekerjaan, Rekreasi, dan Musim:** Lebih tinggi di wilayah endemik kutu, pada pekerja luar ruangan (kehutanan, konstruksi, pertamanan), aktivitas rekreasi alam (berkebun, *hiking*, berkemah), serta pada musim ketika aktivitas kutu meningkat (musim semi hingga gugur).
 
-- **Bacteria Involved**: Borrelia burgdorferi, found in the saliva of infected deer ticks, is the primary cause.
-- **Transmission**: The bacteria is transmitted to humans through tick bites.
-- **Early Spread**: B. burgdorferi bacteria spread to the joints and surrounding tissues early, but Lyme arthritis occurs in the later stages, typically after months.
-- **Inflammation**: Causes intense levels of inflammation in the joints, potentially leading to permanent joint damage.
-- **Geographical Risk**: Higher risk in areas where ticks are prevalent, such as the northeastern, mid-Atlantic, and north-central United States.
-- **Occupational Risk**: Increased risk for those working outdoors in forestry, construction, or landscaping.
-- **Recreational Risk**: Higher risk for individuals spending considerable time outdoors, such as gardening, hiking, or camping.
-- **Seasonal Risk**: Most common time for tick bites is from spring through fall when ticks are most active.
+## Gejala Klinis
 
-### Symptoms
+- **Sendi Terdampak:** Dapat mengenai satu atau beberapa sendi, dengan **lutut** sebagai lokasi tersering; dapat pula mengenai bahu, panggul, siku, pergelangan kaki, pergelangan tangan, atau rahang.
+- **Waktu Muncul:** Umumnya timbul beberapa bulan setelah infeksi awal penyakit Lyme.
+- **Gejala Khas:** Pembengkakan sendi, kekakuan atau nyeri sendi, kemerahan, dan teraba hangat.
+- **Perjalanan Bila Tidak Diobati:** Dapat menimbulkan episode bengkak dan nyeri sendi yang menetap atau berulang selama berminggu-minggu hingga berbulan-bulan.
 
-- **Affected Joints**: Lyme arthritis can affect one or several joints, with the knees being the most commonly impacted. Other potential joints include the shoulder, hip, elbow, ankle, wrist, and jaw.
-- **Timing**: Symptoms typically appear in the months following the initial Lyme disease infection.
-- **Characteristic Symptoms**:
-    - Swollen joints
-    - Stiff or painful joints
-    - Redness
-    - Warmth to the touch
-- **Potential Progression**: If untreated, can lead to persistent or recurring flares of joint swelling and pain, lasting from weeks to months.
-
-Understanding these classifications and explanations can aid in the diagnosis and treatment of Lyme arthritis, as well as in taking preventive measures against Lyme disease.
+Pemahaman mengenai perjalanan klinis dan faktor risiko artritis Lyme penting untuk menegakkan diagnosis tepat waktu, memberikan antibiotik yang adekuat, serta melakukan pencegahan paparan kutu.

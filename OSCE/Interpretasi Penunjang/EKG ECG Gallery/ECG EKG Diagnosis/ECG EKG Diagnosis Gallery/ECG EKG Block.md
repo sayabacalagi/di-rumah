@@ -4,7 +4,7 @@
 
 Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
 
-![Screenshot 2025-01-14 at 21.44.54.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.44.54.png)
+![Screenshot 2025-01-14 at 21.44.54.png](/images/Screenshot_2025-01-14_at_21.44.54.png)
 
 ### Penyebab:
 
@@ -44,7 +44,7 @@ Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
 
 Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok jantung komplit.
 
-![Screenshot 2025-01-14 at 21.52.32.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.52.32.png)
+![Screenshot 2025-01-14 at 21.52.32.png](/images/Screenshot_2025-01-14_at_21.52.32.png)
 
 ### Penyebab:
 
@@ -85,7 +85,7 @@ Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok
 
 Blok AV 2:1 dimana setiap gelombang P kedua terkonduksi; tidak dapat dikategorikan sebagai pola Mobitz tipe I atau II
 
-![Screenshot 2025-01-14 at 21.48.08.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.48.08.png)
+![Screenshot 2025-01-14 at 21.48.08.png](/images/Screenshot_2025-01-14_at_21.48.08.png)
 
 Definisi: Kondisi ini disebabkan oleh nodus AV yang sakit dengan periode refrakter yang memanjang. Meskipun demikian, blok konduksi ini bersifat reversibel dan umumnya jinak.
 
@@ -135,7 +135,7 @@ Perbedaan Utama Mobitz I dan II:
 
 Blok total pada nodus AV dimana atrium dan ventrikel berdenyut secara independen. Irama sinus bisa normal, lebih cepat, atau lebih lambat dari yang diharapkan. Denyut escape bisa berasal dari junction atau ventrikel.
 
-![image.png](ECG%20EKG%20Block/image.png)
+![image.png](/images/image.png)
 
 ### Penyebab:
 
@@ -176,7 +176,7 @@ Jika jumlah gelombang P dan kompleks QRS sama tapi tidak berhubungan, ini merupa
 
 LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bukan kiri ke kanan seperti biasanya).
 
-![Screenshot 2025-01-15 at 12.37.04.png](ECG%20EKG%20Block/Screenshot_2025-01-15_at_12.37.04.png)
+![Screenshot 2025-01-15 at 12.37.04.png](/images/Screenshot_2025-01-15_at_12.37.04.png)
 
 ### Penyebab:
 
@@ -239,7 +239,7 @@ Tatalaksana Infark Miokard:
 
 RBBB terjadi ketika aktivasi ventrikel kanan tertunda karena depolarisasi terpaksa menyeberang septum untuk mencapai ventrikel kiri.
 
-![Screenshot 2025-01-14 at 21.41.16.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.41.16.png)
+![Screenshot 2025-01-14 at 21.41.16.png](/images/Screenshot_2025-01-14_at_21.41.16.png)
 
 ### Penyebab:
 
@@ -263,7 +263,7 @@ RBBB terjadi ketika aktivasi ventrikel kanan tertunda karena depolarisasi terpak
 
 ### RBBB Inkomplit:
 
-![Screenshot 2025-01-14 at 21.41.45.png](ECG%20EKG%20Block/Screenshot_2025-01-14_at_21.41.45.png)
+![Screenshot 2025-01-14 at 21.41.45.png](/images/Screenshot_2025-01-14_at_21.41.45.png)
 
 RBBB dianggap inkomplit bila terdapat pola RSR' di V1-V3 dengan QRS < 120 ms.
 

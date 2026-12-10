@@ -1,6 +1,6 @@
 # Betis
 
-![image.png](Betis/49268c4f-8220-4ff4-b440-f67229669b52.png)
+![image.png](/images/49268c4f-8220-4ff4-b440-f67229669b52.png)
 
 Betis terdiri dari beberapa otot, dengan otot-otot utama berada di lapisan superfisial (atas). Otot-otot ini memberikan bentuk dan kekuatan pada betis.
 

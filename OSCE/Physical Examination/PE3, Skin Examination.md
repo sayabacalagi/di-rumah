@@ -72,7 +72,7 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - **Generalisata**: Menyebar ke sebagian besar tubuh, masih ada bagian sehat, contohnya cacar air (varicella).
 - **Universalis**: Tersebar pada seluruh atau hampir seluruh tubuh (>90%), contohnya eritroderma.
 
-![Screenshot 2024-11-12 at 17.00.11.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.00.11.png)
+![Screenshot 2024-11-12 at 17.00.11.png](/images/Screenshot_2024-11-12_at_17.00.11.png)
 
 ### B. Distribusi Berdasarkan Karakteristik Khusus
 
@@ -113,9 +113,9 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - Teratur
 - Tidak teratur
 
-![Screenshot 2024-11-12 at 17.28.57.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.28.57.png)
+![Screenshot 2024-11-12 at 17.28.57.png](/images/Screenshot_2024-11-12_at_17.28.57.png)
 
-![Screenshot 2024-11-12 at 17.23.37.png](PE3,%20Skin%20Examination/f9bb5b05-43d7-434c-bfac-f483669d2373.png)
+![Screenshot 2024-11-12 at 17.23.37.png](/images/f9bb5b05-43d7-434c-bfac-f483669d2373.png)
 
 ### D. Susunan / Konfigurasi Lesi Kulit
 
@@ -128,7 +128,7 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - **Zosteriform:** Vesikel atau bula berkelompok sesuai dermatom
 - **Serpiginosa:** Lesi menjalar ke satu arah, diikuti penyembuhan di bagian yang ditinggalkan
 
-![Screenshot 2024-11-12 at 17.32.59.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.32.59.png)
+![Screenshot 2024-11-12 at 17.32.59.png](/images/Screenshot_2024-11-12_at_17.32.59.png)
 
 ### E. Karakteristik Lesi Kulit Lainnya
 
@@ -137,14 +137,14 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - **Tegas:** Batas lesi jelas terlihat
 - **Tidak tegas:** Batas lesi sulit dibedakan dengan kulit normal
 
-![Screenshot 2024-11-12 at 17.33.35.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.33.35.png)
+![Screenshot 2024-11-12 at 17.33.35.png](/images/Screenshot_2024-11-12_at_17.33.35.png)
 
 ### Permukaan
 
 - **Timbul / tidak timbul**: Menunjukkan apakah lesi menonjol dari permukaan kulit atau rata dengan kulit
 - **Rata / tidak rata**: Menggambarkan tekstur permukaan lesi apakah halus atau kasar
 
-![Screenshot 2024-11-12 at 17.33.58.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.33.58.png)
+![Screenshot 2024-11-12 at 17.33.58.png](/images/Screenshot_2024-11-12_at_17.33.58.png)
 
 **Sifat Lesi:**
 
@@ -195,7 +195,7 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - **Ukuran:** Bervariasi
 - **Contoh:** Kista epidermoid
 
-![Screenshot 2024-11-12 at 17.44.31.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.44.31.png)
+![Screenshot 2024-11-12 at 17.44.31.png](/images/Screenshot_2024-11-12_at_17.44.31.png)
 
 ### **G. Efloresensi - UKK Sekunder & Khusus**
 
@@ -241,7 +241,7 @@ Apakah diperberat oleh paparan sinar matahari, panas, dingin, trauma, bahan kimi
 - Pelebaran pembuluh darah kapiler
 - Menetap
 
-![Screenshot 2024-11-12 at 17.53.02.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.53.02.png)
+![Screenshot 2024-11-12 at 17.53.02.png](/images/Screenshot_2024-11-12_at_17.53.02.png)
 
 ## **3. Riwayat Penyakit Dahulu**
 

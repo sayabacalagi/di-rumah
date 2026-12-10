@@ -1,40 +1,28 @@
-# LFTs
+# Tes Fungsi Hati (*Liver Function Tests* / LFTs)
 
-## Markers of Liver Function (hepatocellular)
+## Penanda Fungsi Hepatoseluler
 
-### Chronic Synthetic Function
+### Fungsi Sintesis Kronis
 
-- **Total protein**
-- **Albumin**
-    - low = osi
-        - loss in urine = nephrosis or nephrotic
-        - cant build = cirrhosis
-        - cant absorb = gastrosis or malnutrition
-- **INR**
-- Difference between Tprotein and Albumin is protein gap
-    - if gap is >4, consider immunoglobulins:
-        - HIV, hep C, MM, sepsis or autoimmune
+- **Protein Total (*Total Protein*)**
+- **Albumin:**
+  - *Albumin rendah:* Pertimbangkan kehilangan protein (nefrosis/sindrom nefrotik), penurunan sintesis akibat gagal hati/sirosis, atau gangguan absorpsi/malnutrisi.
+- **INR (*International Normalized Ratio*):** Mencerminkan fungsi sintesis faktor koagulasi yang bergantung pada hati.
+- ***Protein Gap* (Selisih Protein Total − Albumin):**
+  - Bila ***protein gap* > 4 g/dL**, pertimbangkan peningkatan imunoglobulin (misalnya HIV, hepatitis C, *multiple myeloma*, sepsis, atau penyakit autoimun).
 
-### Acute Hepatocellular Injury
+### Cedera Hepatoseluler Akut
 
-- **AST**
-    - ast also from muscle so CK separates it from liver (rhabdo)
-- **ALT**
-- AST = ALT x2 means alcoholic hepatitis and cirrhosis
-- 1000s = As
-    - **A**cute viral hep A and B
-    - **A**utoimmune hepatitis
-    - **A**cetaminophen or meds
-    - **A**flatoxin
-    - **A** clot (budd-chiari)
-    - **H**ypotension = shock liver
+- **AST (*Aspartate Aminotransferase*):** Juga terdapat pada otot; bila dicurigai cedera otot/rabdomiolisis, periksa **CK (*creatine kinase*)** untuk membedakannya dari sumber hepatik.
+- **ALT (*Alanine Aminotransferase*):** Lebih spesifik terhadap hepatosit.
+- **Rasio AST : ALT ≈ 2 : 1 (AST dua kali lipat ALT):** Mengarah pada **hepatitis alkoholik** atau **sirosis**.
+- **Peningkatan Sangat Tinggi (ribuan U/L — *"1000s"*):** Pertimbangkan cedera hepatoseluler akut berat seperti hepatitis virus akut (A/B), hepatitis autoimun, toksisitas asetaminofen/obat, aflatoksin, trombosis vena hepatika akut (Budd-Chiari), atau iskemia/hipotensi (*shock liver*).
 
-## Markers of Biliary Function (cholestatic)
+## Penanda Fungsi Bilier / Kolestatik
 
-⭐ elevated in post obstructive pathologies
+> [!tip] Catatan Klinis
+> Penanda kolestatik meningkat menonjol pada kelainan **pasca-obstruksi** atau gangguan aliran empedu.
 
-- **Direct Bili**
-- **Alk Phos**
-    - GGT comes from biliary tree
-
-Total Bili will go up regardless of conjugation. If only the T bili is up and not the D bili, it’s likely indirect bili that is up and indicates hemolysis
+- **Bilirubin Direk (*Direct Bilirubin*):** Bilirubin terkonjugasi.
+- **Alkali Fosfatase (*Alkaline Phosphatase* / ALP)** dan **GGT (*Gamma-Glutamyl Transferase*):** GGT membantu memastikan bahwa peningkatan ALP berasal dari traktus bilier.
+- **Interpretasi Bilirubin Total:** Bilirubin total naik pada peningkatan fraksi terkonjugasi maupun tak terkonjugasi; bila **bilirubin total meningkat tanpa peningkatan bilirubin direk**, umumnya didominasi **bilirubin indirek** yang mengarah pada **hemolisis** (atau gangguan konjugasi seperti sindrom Gilbert).

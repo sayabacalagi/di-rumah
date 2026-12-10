@@ -108,18 +108,18 @@ D. Selalu diberikan tanpa tapering
 E. Tidak menimbulkan efek samping sistemik
 
 **Kunci Jawaban:**  
-1. B  
-2. B  
-3. B  
-4. B  
-5. B  
-6. A  
-7. A  
-8. A  
-9. A  
-10. B  
-11. A  
-12. A  
-13. A  
-14. A  
-15. B
+1. B — Prevalensi atopic dermatitis (AD) memuncak sekitar 15–20% pada anak usia dini di negara industri.
+2. B — Pruritus (gatal) adalah gejala utama (hallmark) yang paling konsisten pada atopic dermatitis.
+3. B — Pada bayi, lesi AD secara klasik muncul pada wajah, kulit kepala, dan permukaan ekstensor ekstremitas.
+4. B — Pada anak yang lebih besar dan dewasa, AD kronis khas mengenai lipatan fleksural (fossa kubiti, poplitea) disertai likenifikasi.
+5. B — Kriteria Hanifin–Rajka masih menjadi standar acuan klinis klasik untuk diagnosis atopic dermatitis.
+6. A — Mutasi loss-of-function pada gen FLG (filaggrin) merupakan faktor predisposisi genetik terkuat dan paling konsisten untuk AD pada populasi Eropa dan Asia.
+7. A — Gen filaggrin (FLG) terletak di Epidermal Differentiation Complex pada kromosom 1q21.
+8. A — Sitokin epitel TSLP dan IL-33 berperan kunci pada inisiasi AD dengan mengaktivasi sel dendritik untuk mengarahkan diferensiasi sel T helper naif ke arah Th2.
+9. A — Infeksi kulit superfisial tersering pada pasien AD disebabkan oleh bakteri Staphylococcus aureus.
+10. B — Eczema herpeticum (infeksi HSV diseminata pada kulit AD) ditandai vesikel umbilikasi, erosi punched-out, dan nyeri hebat.
+11. A — Gambaran histopatologi lesi AD akut didominasi spongiosis epidermis (edema interseluler) dengan infiltrat sel radang.
+12. A — Pada lesi AD kronis, spongiosis berkurang/minimal sedangkan epidermis mengalami hiperplasia dengan pemanjangan rete ridge dan hiperkeratosis.
+13. A — Kortikosteroid topikal merupakan landasan (cornerstone) terapi antiinflamasi pada atopic dermatitis.
+14. A — Dupilumab adalah antibodi monoklonal yang disetujui untuk AD sedang–berat dengan memblokir subunit alfa reseptor IL-4 (IL-4Ralpha) yang bersama bagi sinyal IL-4 dan IL-13.
+15. B — Kortikosteroid sistemik jarang diindikasikan pada AD kronis karena efek samping sistemik dan risiko rebound flare setelah penghentian.

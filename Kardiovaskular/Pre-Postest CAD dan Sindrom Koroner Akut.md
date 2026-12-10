@@ -111,18 +111,18 @@ D. Blok cabang berkas kanan jinak
 E. Hipokalemia ringan
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. C
-5. B
-6. A
-7. C
-8. A
-9. B
-10. A
-11. B
-12. A
-13. B
-14. C
-15. B
+1. A — CAD paling sering disebabkan oleh aterosklerosis—penumpukan plak lipid, sel radang, dan jaringan fibrosa di tunika intima arteri koroner yang menyempitkan lumen.
+2. A — Angina pektoris tipikal berupa rasa tertekan/berat retrosternal yang dipicu aktivitas fisik atau stres emosional dan membaik dengan istirahat atau nitrat.
+3. A — Tiga spektrum Sindrom Koroner Akut (SKA) adalah STEMI, NSTEMI, dan Unstable Angina.
+4. C — Merokok, hipertensi, diabetes melitus, dislipidemia (LDL tinggi), dan obesitas/inaktivitas fisik adalah faktor risiko CAD yang dapat dimodifikasi.
+5. B — EKG 12 sadapan adalah pemeriksaan pertama yang wajib dilakukan dan dibaca dalam <= 10 menit sejak pasien suspek SKA tiba di IGD.
+6. A — Troponin jantung (hs-cTnI/hs-cTnT) adalah biomarker cedera/nekrosis miokard paling sensitif dan spesifik untuk membedakan NSTEMI dari Unstable Angina.
+7. C — Elevasi segmen ST pada sadapan II, III, dan aVF menunjukkan infark dinding inferior, tersering akibat oklusi Right Coronary Artery (RCA).
+8. A — Aspirin (dosis muatan 160–325 mg dikunyah) diberikan segera pada suspek SKA tanpa kontraindikasi untuk menghambat agregasi trombosit via COX-1.
+9. B — Kombinasi aspirin dan P2Y12 inhibitor (klopidogrel, tikagrelor, atau prasugrel) membentuk Dual Antiplatelet Therapy (DAPT) pada SKA.
+10. A — Statin intensitas tinggi dini (atorvastatin 40–80 mg atau rosuvastatin 20–40 mg) menurunkan LDL secara agresif dan menstabilkan plak aterosklerotik.
+11. B — Pada STEMI anterior dengan akses PCI < 90 menit, primary PCI adalah strategi reperfusi pilihan utama disertai DAPT dan antikoagulan.
+12. A — Bila fasilitas PCI tidak tersedia dan waktu transfer > 120 menit, fibrinolitik IV diberikan dalam < 30 menit (bila tidak ada kontraindikasi) diikuti evaluasi/transfer PCI.
+13. B — Oksigen rutin tidak dianjurkan bila SpO2 >= 90%; terapi oksigen diberikan bila SpO2 < 90% atau terdapat hipoksemia/distres napas.
+14. C — Pada infark ventrikel kanan (sering menyertai STEMI inferior dengan ST elevasi V4R), nitrat, diuretik, dan morfin harus dihindari karena dapat menurunkan preload dan memperberat hipotensi.
+15. B — Syok mendadak, edema paru akut, dan murmur holosistolik keras disertai thrill beberapa hari pasca-STEMI mengarah pada komplikasi mekanis seperti ruptur septum ventrikel (VSR) yang memerlukan ekokardiografi cito dan bedah jantung darurat.

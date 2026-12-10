@@ -1,21 +1,10 @@
-# Sjögren syndrome
+# Sindrom Sjögren (*Sjögren Syndrome*)
 
-Sjögren syndrome is a systemic autoimmune disorder that primarily affects the body's moisture-producing glands. Initially described by Swedish physician Henrik Sjögren in the early 1900s, this condition often presents with chronic arthritis, dry eyes, and dry mouth. The dryness, or sicca symptoms, is due to inflammation and damage to the lacrimal (tear-producing) and salivary glands. Up to half of the affected individuals may also experience extra-glandular involvement, affecting other organs such as the joints, skin, lungs, gastrointestinal tract, nervous system, and kidneys. Sjögren syndrome can occur independently (primary Sjogren) or alongside other autoimmune disorders like rheumatoid arthritis and systemic lupus erythematosus (secondary Sjogren or Sjogren-overlap syndrome). Treatment typically involves managing dryness and suppressing the autoimmune response.
+**Sindrom Sjögren** adalah penyakit autoimun sistemik yang terutama memengaruhi kelenjar penghasil cairan tubuh (*moisture-producing glands*). Pertama kali diuraikan oleh dokter asal Swedia Henrik Sjögren pada awal abad ke-20, kondisi ini sering disertai artritis kronis serta gejala kekeringan (**gejala *sicca***) berupa mata kering (*keratoconjunctivitis sicca*) dan mulut kering (*xerostomia*) akibat inflamasi serta kerusakan kelenjar lakrimalis dan kelenjar saliva. Hingga separuh pasien dapat mengalami keterlibatan ekstra-kelenjar (*extra-glandular*) pada sendi, kulit, paru, saluran cerna, sistem saraf, dan ginjal.
 
-### Points for Classification and Explanation
+## Klasifikasi, Etiologi, dan Terapi
 
-1. **Primary Sjogren Syndrome**
-    - **Definition**: A systemic autoimmune disorder primarily presenting with sicca symptoms.
-    - **Symptoms**: Dry eyes and mouth due to inflammation and pathology of lacrimal and salivary glands.
-    - **Extra-Glandular Involvement**: Can affect joints, skin, lungs, GI tract, nervous system, and kidneys.
-2. **Secondary Sjogren Syndrome (Sjogren-overlap Syndrome)**
-    - **Definition**: Sjogren syndrome occurring in conjunction with other autoimmune disorders.
-    - **Associated Disorders**: Commonly occurs with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE).
-3. **Etiology**
-    - **Unknown Precise Cause**: Like many autoimmune disorders, the exact cause is unknown.
-    - **Genetic Predisposition**: Involves major histocompatibility (MHC) locus, particularly HLA-DQA_DQB_ haplotypes.
-    - **Environmental Triggers**: Hypothesized to result in an aberrant immune response.
-    - **Viral Involvement**: Laboratory and epidemiologic evidence implicate viruses such as Epstein-Barr virus (EBV) in disease pathogenesis.
-4. **Therapeutic Approaches**
-    - **Moisture Replacement**: Focus on replacing moisture at affected glandular sites.
-    - **Autoimmune Suppression**: Treatments aim to suppress the autoimmune response both locally and systemically.
+1. **Sindrom Sjögren Primer:** Penyakit autoimun sistemik yang muncul secara mandiri dengan gejala *sicca* menonjol (mata dan mulut kering akibat inflamasi kelenjar lakrimalis dan saliva) serta kemungkinan keterlibatan organ ekstra-kelenjar.
+2. **Sindrom Sjögren Sekunder (*Sjögren-Overlap Syndrome*):** Sindrom Sjögren yang terjadi bersamaan dengan penyakit autoimun lain, tersering *rheumatoid arthritis* (RA) dan *systemic lupus erythematosus* (SLE).
+3. **Etiologi:** Penyebab pastinya belum diketahui; diduga dipicu oleh interaksi **predisposisi genetik** (termasuk lokus *major histocompatibility complex* / MHC, khususnya haplotipe *HLA-DQA–DQB*) dan **faktor pemicu lingkungan** (termasuk dugaan keterlibatan infeksi virus seperti *Epstein-Barr virus* / EBV) yang memicu respons imun aberan.
+4. **Pendekatan Terapi:** Berfokus pada **penggantian/lubrikasi cairan** pada permukaan mukosa/kelenjar yang kering (seperti air mata buatan, perawatan mulut, dan stimulasi saliva bila sesuai) serta **pengendalian respons autoimun** lokal maupun sistemik sesuai derajat keterlibatan organ.

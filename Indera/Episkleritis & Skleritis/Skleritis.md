@@ -2,7 +2,7 @@
 
 Inflamasi pada sklera, umumnya disebabkan oleh penyakit autoimun.
 
-![Screenshot 2025-06-24 at 10.51.43.png](Skleritis/Screenshot_2025-06-24_at_10.51.43.png)
+![Screenshot 2025-06-24 at 10.51.43.png](/images/Screenshot_2025-06-24_at_10.51.43.png)
 
 ## Etiologi
 
@@ -25,11 +25,11 @@ Penyebab sekunder meliputi:
 
 ## Klasifikasi
 
-![Screenshot 2025-06-24 at 10.52.38.png](Skleritis/Screenshot_2025-06-24_at_10.52.38.png)
+![Screenshot 2025-06-24 at 10.52.38.png](/images/Screenshot_2025-06-24_at_10.52.38.png)
 
-![Screenshot 2025-06-24 at 10.53.05.png](Skleritis/Screenshot_2025-06-24_at_10.53.05.png)
+![Screenshot 2025-06-24 at 10.53.05.png](/images/Screenshot_2025-06-24_at_10.53.05.png)
 
-![Screenshot 2025-06-24 at 10.53.15.png](Skleritis/Screenshot_2025-06-24_at_10.53.15.png)
+![Screenshot 2025-06-24 at 10.53.15.png](/images/Screenshot_2025-06-24_at_10.53.15.png)
 
 | **Jenis** | **Karakteristik** |
 | --- | --- |

@@ -50,8 +50,8 @@ Dengan mengikuti panduan ini, Anda dapat menciptakan lingkungan yang nyaman dan 
 
 Posisi dan penutupan yang tepat sangat penting untuk kenyamanan pasien dan pemeriksaan yang efektif. Lihat Kotak 4-3 untuk posisi pasien yang umum dan Kotak 4-4 untuk tips penutupan.
 
-![Screenshot 2025-02-16 at 00.54.12.png](Membuat%20Pasien%20Nyaman/Screenshot_2025-02-16_at_00.54.12.png)
+![Screenshot 2025-02-16 at 00.54.12.png](/images/Screenshot_2025-02-16_at_00.54.12.png)
 
-![Screenshot 2025-02-16 at 00.54.33.png](Membuat%20Pasien%20Nyaman/Screenshot_2025-02-16_at_00.54.33.png)
+![Screenshot 2025-02-16 at 00.54.33.png](/images/Screenshot_2025-02-16_at_00.54.33.png)
 
-![Screenshot 2024-09-23 at 12.27.03.png](Membuat%20Pasien%20Nyaman/Screenshot_2024-09-23_at_12.27.03.png)
+![Screenshot 2024-09-23 at 12.27.03.png](/images/Screenshot_2024-09-23_at_12.27.03.png)

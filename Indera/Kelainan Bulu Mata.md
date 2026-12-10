@@ -17,6 +17,6 @@ Riwayat trauma | Sensasi benda asing, fotofobia, nyeri, dan lakrimasi | Epilasi 
 
 Komplikasi: keratitis |
 
-![Screenshot 2025-06-24 at 09.10.50.png](Kelainan%20Bulu%20Mata/Screenshot_2025-06-24_at_09.10.50.png)
+![Screenshot 2025-06-24 at 09.10.50.png](/images/Screenshot_2025-06-24_at_09.10.50.png)
 
 ---

@@ -1,25 +1,25 @@
 # Diuresis
 
-Diuresis is a condition characterized by the kidneys filtering too much bodily fluid, leading to increased urine production and frequency of urination. Normally, adults urinate about four to six times a day, but those with diuresis urinate more often, even if their fluid intake hasn't changed. Diuresis can be caused by various conditions and medications.
+Diuresis adalah kondisi ketika ginjal menyaring dan mengekskresikan cairan tubuh secara berlebihan sehingga meningkatkan produksi urin serta frekuensi berkemih. Secara normal, orang dewasa berkemih sekitar empat hingga enam kali sehari; pada diuresis, frekuensi berkemih meningkat meskipun asupan cairan tidak bertambah. Diuresis dapat dipicu oleh berbagai kondisi medis maupun penggunaan obat-obatan tertentu.
 
-# **Causes of Diuresis**
+## Penyebab Diuresis
 
-## **1. Diabetes**
+### 1. Diabetes Melitus
 
-- **Explanation:** Uncontrolled diabetes leads to excess glucose in the bloodstream, which accumulates in the kidneys and blocks water reabsorption, increasing urine output. It also increases thirst, causing more fluid intake.
+Diabetes yang tidak terkontrol menyebabkan kadar glukosa darah berlebih. Kelebihan glukosa yang difiltrasi ginjal menghambat reabsorpsi air di tubulus ginjal (diuresis osmotik) sehingga meningkatkan produksi urin. Kondisi ini juga memicu rasa haus berlebih (polidipsia) yang mendorong peningkatan asupan cairan.
 
-## **2. Diuretics**
+### 2. Diuretik
 
-- **Explanation:** Diuretics, or water pills, are medications that help expel excess fluid from the body. They are used to treat conditions like heart failure, chronic kidney disease, and high blood pressure by signaling the kidneys to excrete more water and sodium, reducing swelling and improving blood flow.
+Diuretik adalah golongan obat yang membantu mengeluarkan kelebihan cairan dan natrium dari tubuh melalui ginjal. Obat ini digunakan dalam tatalaksana gagal jantung, penyakit ginjal kronis, dan hipertensi untuk mengurangi edema serta memperbaiki beban sirkulasi.
 
-## **3. Hypercalcemia**
+### 3. Hiperkalsemia
 
-- **Explanation:** Hypercalcemia is a condition with too much calcium in the body, often caused by overactive thyroid glands. The kidneys increase urine output to balance calcium levels.
+Hiperkalsemia adalah kondisi tingginya kadar kalsium dalam darah, yang sering berkaitan dengan hiperaktivitas kelenjar paratiroid. Ginjal merespons dengan meningkatkan ekskresi urin untuk membantu menyeimbangkan kadar kalsium tubuh.
 
-## **4. Diet**
+### 4. Pola Makan dan Minuman
 
-- **Explanation:** Certain foods and drinks act as natural diuretics, such as parsley, dandelion, green and black tea. Caffeinated drinks and salty foods also increase urine output.
+Beberapa makanan dan minuman bersifat diuretik alami, seperti peterseli, dandelion, teh hijau, dan teh hitam. Minuman berkafein serta makanan tinggi garam juga dapat meningkatkan produksi urin.
 
-## **5. Cold Temperatures**
+### 5. Paparan Suhu Dingin
 
-- **Explanation:** Exposure to cold temperatures causes blood vessels to constrict, raising blood pressure. The kidneys then eliminate fluid to reduce blood pressure, a response known as immersion diuresis.
+Paparan suhu dingin memicu vasokonstriksi pembuluh darah perifer yang meningkatkan tekanan darah sentral. Sebagai respons kompensasi, ginjal meningkatkan pengeluaran cairan untuk menurunkan tekanan darah—mekanisme yang dikenal sebagai *cold diuresis* atau *immersion diuresis*.

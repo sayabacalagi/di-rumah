@@ -1,6 +1,6 @@
 # Urutan Pemeriksaan
 
-![Screenshot 2024-09-23 at 12.40.53.png](Urutan%20Pemeriksaan/Screenshot_2024-09-23_at_12.40.53.png)
+![Screenshot 2024-09-23 at 12.40.53.png](/images/Screenshot_2024-09-23_at_12.40.53.png)
 
 Saat Anda memulai pemeriksaan fisik, fokus pada empat teknik utama:
 

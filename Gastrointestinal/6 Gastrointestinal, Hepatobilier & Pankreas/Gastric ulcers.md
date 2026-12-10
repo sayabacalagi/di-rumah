@@ -1,119 +1,75 @@
-# Gastric ulcers
+# Tukak Lambung (*Gastric Ulcers*)
 
-- Gastric ulcers are common in the United States and result in significant healthcare costs.
-- They are breaks in the stomach lining's mucosal barrier, larger than 5 mm in diameter, and penetrate through the muscularis mucosa.
-- Gastric ulcers are both preventable and treatable, with treatment varying based on the cause.
+**Tukak lambung (*gastric ulcers*)** merupakan kelainan yang cukup sering dijumpai dan menimbulkan beban biaya layanan kesehatan yang bermakna. Lesi ini berupa kerusakan sawar mukosa lambung berdiameter **> 5 mm** yang menembus *muscularis mucosae*. Tukak lambung dapat dicegah maupun diobati, dengan pendekatan terapi yang disesuaikan dengan penyebabnya.
 
-## Etiology
+## Etiologi
 
-- Common causes:
-    - *Helicobacter pylori* infection
-    - Loss of gastric prostaglandins due to NSAIDs
-- Less common causes:
-    - Hypergastrinemia (Zollinger-Ellison syndrome)
-    - Viral infections (e.g., CMV)
-    - Chemotherapy and radiation
-    - Gastric outlet obstruction
-    - Infiltrative disorders (e.g., malignancy)
-    - Smoking
-    - Crohn's disease
+- **Penyebab tersering:**
+  - Infeksi *Helicobacter pylori*
+  - Penurunan prostaglandin mukosa lambung akibat penggunaan obat antiinflamasi nonsteroid (OAINS / NSAID)
+- **Penyebab lebih jarang:**
+  - Hipergastrinemia (misalnya sindrom Zollinger-Ellison)
+  - Infeksi virus (misalnya sitomegalovirus / CMV)
+  - Kemoterapi dan radioterapi
+  - Obstruksi saluran keluar lambung (*gastric outlet obstruction*)
+  - Kelainan infiltratif (misalnya keganasan lambung)
+  - Kebiasaan merokok
+  - Penyakit Crohn
 
-## Epidemiology
+## Epidemiologi
 
-- Lifetime prevalence: 5 to 10% (likely underestimated)
-- Increased prevalence with age and chronic NSAID use
-- Smoking doubles the risk
-- No gender difference in prevalence
-- *Helicobacter pylori* infection in 50% of the US population by age 60
-- 25% of chronic NSAID users develop gastric ulcers
+- Prevalensi seumur hidup sekitar **5%–10%** (kemungkinan *underestimated*).
+- Meningkat seiring bertambahnya usia dan penggunaan OAINS kronis.
+- Kebiasaan merokok meningkatkan risiko hingga **dua kali lipat**.
+- Tidak ada perbedaan proporsi yang mencolok antara pria dan wanita.
+- Infeksi *Helicobacter pylori* ditemukan pada sekitar 50% populasi AS pada usia 60 tahun, dan sekitar 25% pengguna OAINS kronis mengalami tukak lambung.
 
-## Pathophysiology
+## Patofisiologi
 
-- Dependent on the cause:
-    - *Helicobacter pylori*:
-        - Colonizes 45-50% of the stomach mucosa worldwide
-        - Induces inflammation, leading to gastritis
-        - Increases acid production, causing ulcers in the antrum
-    - NSAIDs:
-        - Increase cellular permeability and cause injury
-        - Decrease prostaglandin synthesis, reducing gastric protection
-        - Increase vulnerability to acid and pepsin damage
-- All causes result in loss or damage of gastric mucosal integrity
+Patofisiologi bergantung pada etiologi yang mendasari:
 
-## Histopathology
+- ***Helicobacter pylori*:** Mengolonisasi sekitar 45%–50% mukosa lambung secara global, memicu inflamasi (gastritis), dan dapat meningkatkan produksi asam sehingga memicu tukak terutama di daerah antrum.
+- **OAINS:** Meningkatkan permeabilitas seluler mukosa, menghambat sintesis prostaglandin pelindung lambung, dan membuat mukosa lebih rentan terhadap kerusakan oleh asam lambung serta pepsin.
 
-- Ulcer base with clear margins penetrating the muscularis propria into the submucosa
-- Presence of inflammatory debris on the epithelial surface
-- Fibrosis and thickened blood vessels in the submucosa
+Seluruh mekanisme tersebut berujung pada hilangnya atau rusaknya integritas sawar mukosa lambung.
 
-## History and Physical
+## Histopatologi
 
-- Symptoms:
-    - Epigastric pain worsened by eating
-    - Nausea and early satiety
-    - Sharp or burning pain without radiation
-- Physical exam:
-    - Epigastric tenderness
-- Additional symptoms:
-    - Black tarry stools, hematemesis, coffee-ground emesis, bright red blood per rectum
-- Important interview questions:
-    - NSAID use, oral anticoagulation, history of peptic ulcer disease
+- Dasar tukak dengan tepi jelas yang menembus lapisan otot hingga submukosa.
+- Tampak debris inflamasi pada permukaan epitel.
+- Fibrosis serta penebalan dinding pembuluh darah di lapisan submukosa.
 
-## Evaluation
+## Anamnesis dan Pemeriksaan Fisik
 
-- Assess hemodynamic stability due to potential upper GI bleeding and hemorrhagic shock
-- Necessary labs: BMP, CBC, PT/INR, lipase
-- Chest X-ray for other causes of epigastric pain
-- Abdominal CT scan for pancreatitis evaluation
-- Endoscopy grading using Forrest classification for ulcer bleeding risk
+- **Gejala utama:** Nyeri epigastrium yang memberat setelah makan (*postprandial pain*), mual, dan rasa cepat kenyang (*early satiety*); nyeri dapat tajam atau rasa terbakar tanpa penjalaran khas.
+- **Pemeriksaan fisik:** Nyeri tekan epigastrium.
+- **Gejala perdarahan saluran cerna atas:** Melena (tinja hitam pekat), hematemesis (muntah darah), *coffee-ground emesis*, atau hematokezia bila perdarahan sangat masif.
+- **Anamnesis penting:** Riwayat konsumsi OAINS, antikoagulan oral, dan riwayat penyakit tukak peptik sebelumnya.
 
-Forrest classification:
+## Evaluasi Diagnostik
 
-- Ia: Jet arterial bleeding, 90% rebleeding risk
-- Ib: Oozing, 50% rebleeding risk
-- IIa: Visible vessel, 25 to 30% rebleeding risk
-- IIb: Adherent clot, 10 to 20% rebleeding risk
-- IIc: Black spot in the ulcer, 7 to 10% rebleeding risk
-- III: Clean-based, 3 to 5% rebleeding risk
+- Nilai stabilitas hemodinamik segera akibat risiko perdarahan saluran cerna atas dan syok hemoragik.
+- Pemeriksaan laboratorium awal: darah lengkap (CBC), panel metabolik dasar (BMP), koagulasi (PT/INR), dan lipase.
+- Foto toraks untuk menyingkirkan penyebab nyeri epigastrium ekstra-abdomen serta CT scan abdomen bila perlu mengevaluasi pankreatitis.
+- Penilaian risiko perdarahan ulkus pada endoskopi menggunakan **Klasifikasi Forrest**:
+  - **Forrest Ia:** Perdarahan arteri menyembur (*spurting/jet*) — risiko perdarahan ulang **90%**.
+  - **Forrest Ib:** Perdarahan merembes (*oozing*) — risiko perdarahan ulang **50%**.
+  - **Forrest IIa:** Pembuluh darah tampak (*visible vessel*) — risiko perdarahan ulang **25%–30%**.
+  - **Forrest IIb:** Bekuan darah melekat (*adherent clot*) — risiko perdarahan ulang **10%–20%**.
+  - **Forrest IIc:** Bintik hitam pada dasar ulkus (*hematin spot*) — risiko perdarahan ulang **7%–10%**.
+  - **Forrest III:** Dasar ulkus bersih (*clean-based*) — risiko perdarahan ulang **3%–5%**.
 
-## Treatment / Management
+## Tatalaksana
 
-- Increase gastric pH and heal mucosa with proton pump inhibitors (e.g., pantoprazole)
-- Consider EGD, especially with alarm symptoms (weight loss, bleeding, age over 50, nausea, vomiting)
-- Perform biopsies to rule out gastritis, *Helicobacter pylori* infection, and malignancy
-- PPI therapy twice daily for 8 weeks, followed by repeat endoscopy
-- Discontinue NSAIDs immediately if implicated
-- Treat *Helicobacter pylori* with antibiotics and confirm eradication
-- Use epinephrine injection with cautery or clip placement for bleeding ulcers
-- Surgical management if endoscopic therapy is inadequate or not indicated
+- Tingkatkan pH intragastrik dan bantu penyembuhan mukosa menggunakan *proton pump inhibitor* (PPI), misalnya pantoprazol.
+- Pertimbangkan esofagogastroduodenoskopi (EGD), terutama bila terdapat *alarm symptoms* (penurunan berat badan, perdarahan, usia > 50 tahun, mual, atau muntah persisten), disertai biopsi untuk menyingkirkan gastritis, infeksi *H. pylori*, dan keganasan.
+- Terapi PPI dua kali sehari selama 8 minggu dapat diikuti evaluasi endoskopi ulang sesuai indikasi.
+- Hentikan penggunaan OAINS segera bila menjadi penyebab.
+- Berikan eradikasi *Helicobacter pylori* berbasis antibiotik dan pastikan keberhasilan eradikasinya.
+- Pada ulkus berdarah, gunakan terapi endoskopik (injeksi epinefrin dikombinasi kauterisasi termal atau pemasangan *hemoclip*); intervensi bedah dilakukan bila terapi endoskopik gagal atau tidak memungkinkan.
 
-## Differential Diagnosis
+## Diagnosis Banding, Komplikasi, dan Edukasi
 
-- Other causes of dyspepsia:
-    - Gastritis
-    - Chronic pancreatitis
-    - Acute pancreatitis
-    - Gastric cancer
-    - Biliary disease
-
-## Prognosis
-
-- Patients generally do well with medical treatment and by avoiding exacerbating medications
-
-## Complications
-
-- Common complications:
-    - GI bleeding
-    - Perforation
-    - Penetration
-    - Gastric outlet obstruction
-
-## Consultations
-
-- Referral to a gastroenterologist for diagnosis and treatment
-
-## Deterrence and Patient Education
-
-- Understand the cause of the ulcer and continue treatment
-- Avoid NSAIDs if possible
-- Treat *Helicobacter pylori* with antibiotics and confirm eradication
+- **Diagnosis banding dispepsia/nyeri epigastrium:** Gastritis, pankreatitis akut atau kronis, kanker lambung, dan penyakit bilier.
+- **Komplikasi utama:** Perdarahan saluran cerna, perforasi, penetrasi ke organ sekitar, dan obstruksi saluran keluar lambung.
+- **Prognosis dan edukasi:** Umumnya baik dengan terapi medikamentosa serta penghindaran pemicu (terutama OAINS dan rokok), kepatuhan terapi, eradikasi *H. pylori*, serta rujukan ke dokter spesialis gastroenterologi bila diperlukan.

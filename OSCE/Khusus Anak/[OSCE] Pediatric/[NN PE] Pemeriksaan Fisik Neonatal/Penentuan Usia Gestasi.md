@@ -42,6 +42,6 @@ Catat pengukuran fisik (berat, panjang, lingkar kepala) dan klasifikasikan:
 - SMK (Sesuai masa kehamilan): 10 – 90 persentil
 - KMK (Kecil masa kehamilan): di bawah 10 persentil
 
-![Screenshot 2024-09-12 at 10.08.36.png](Penentuan%20Usia%20Gestasi/Screenshot_2024-09-12_at_10.08.36.png)
+![Screenshot 2024-09-12 at 10.08.36.png](/images/Screenshot_2024-09-12_at_10.08.36.png)
 
-![Screenshot 2024-09-12 at 10.08.51.png](Penentuan%20Usia%20Gestasi/Screenshot_2024-09-12_at_10.08.51.png)
+![Screenshot 2024-09-12 at 10.08.51.png](/images/Screenshot_2024-09-12_at_10.08.51.png)

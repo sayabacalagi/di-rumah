@@ -33,7 +33,7 @@ Catatan: Meskipun volume darahnya rendah, kapiler memainkan peran penting dalam 
 
 Tabel di bawah ini menunjukkan perkiraan total luas penampang untuk berbagai jenis pembuluh pada manusia rata-rata:
 
-![Screenshot 2024-10-28 at 10.58.09.png](%5BGH14%201%5D%20Karakteristik%20Fisik%20Sirkulasi/Screenshot_2024-10-28_at_10.58.09.png)
+![Screenshot 2024-10-28 at 10.58.09.png](/images/Screenshot_2024-10-28_at_10.58.09.png)
 
 | Pembuluh | Luas Penampang (cm2) |
 | --- | --- |

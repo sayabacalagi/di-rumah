@@ -111,18 +111,18 @@ D. Apendisitis retrosekal
 E. Divertikulum Meckel
 
 **Kunci Jawaban:**
-1. B
-2. B
-3. C
-4. C
-5. B
-6. B
-7. B
-8. B
-9. B
-10. B
-11. B
-12. A
-13. B
-14. B
-15. B
+1. B — Urutan pemeriksaan fisik abdomen adalah Inspeksi -> Auskultasi -> Perkusi -> Palpasi.
+2. B — Auskultasi dilakukan sebelum perkusi dan palpasi karena manipulasi mekanis dapat mengubah peristalsis/bising usus.
+3. C — Bunyi perkusi normal yang dominan pada abdomen adalah timpani akibat gas dalam saluran cerna.
+4. C — Frekuensi bising usus normal umumnya sekitar 5–30 (hingga ~34) kali per menit.
+5. B — Palpasi dimulai dari area yang paling jauh dari lokasi nyeri dengan palpasi ringan, lalu memeriksa area nyeri paling akhir.
+6. B — Nyeri tekan titik McBurney (1/3 lateral garis SIAS kanan ke umbilikus) klasik berkaitan dengan apendisitis akut.
+7. B — Tanda Murphy positif (terhentinya inspirasi karena nyeri saat penekanan dalam di bawah arkus kosta kanan) khas pada kolesistitis akut.
+8. B — Shifting dullness pada perkusi abdomen membantu mendeteksi cairan bebas intraperitoneal (asites).
+9. B — Palpasi limpa dimulai dari kuadran kanan bawah/umbilikus menyilang ke arkus kosta kiri atas (garis Schuffner) saat pasien inspirasi dalam.
+10. B — Nyeri ketok sudut kostovertebral (CVA) menilai iritasi/distensi ginjal (seperti pielonefritis akut atau batu saluran kemih atas).
+11. B — Tanda Rovsing positif terjadi bila penekanan di kuadran kiri bawah menimbulkan nyeri di kuadran kanan bawah, mendukung apendisitis akut.
+12. A — Bising usus meningkat bernada tinggi seperti logam (metallic sound / borborygmi) pada nyeri kolik dan obstipasi khas pada ileus obstruktif.
+13. B — Nyeri hebat mendadak, defans muskular (board-like rigidity), nyeri lepas, dan hilangnya pekak hati khas untuk peritonitis umum akibat perforasi organ berongga.
+14. B — Tanda Cullen (ekimosis periumbilikal) dan tanda Grey-Turner (ekimosis flank) menandakan perdarahan retroperitoneal/intraabdominal berat (seperti pankreatitis akut nekrotikans).
+15. B — Hukum Courvoisier: pembesaran kandung empedu yang teraba dan tidak nyeri pada ikterus progresif tanpa nyeri mengarah pada obstruksi bilier distal maligna (seperti karsinoma kaput pankreas).

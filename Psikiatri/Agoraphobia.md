@@ -1,24 +1,18 @@
-# Agoraphobia
+# Agorafobia (*Agoraphobia*)
 
-- **Agoraphobia**:
-    - Anxiety in public or crowded places where escape is difficult or help may not be available.
-    - Fear of panic attacks or panic-like symptoms in these situations.
-    - Individuals avoid such situations or locations.
-- ****Diagnostic and Statistical Manual of Mental Disorders (DSM)**-IV**:
-    - Agoraphobia was a qualifier of panic disorder.
-    - Panic disorder includes recurrent or unexpected panic attacks with physical symptoms.
-- ****Diagnostic and Statistical Manual of Mental Disorders (DSM)**-5**:
-    - Agoraphobia is a distinct diagnosis.
-    - Defined as marked fear or anxiety about exposure to public spaces in at least two of five different situations.
-    - Criteria include fear of public places and active avoidance of such situations.
-    - Fear or anxiety should not be due to a realistic threat, sociocultural context, or substance use/withdrawal.
-    - Symptoms must be present for greater than six months for diagnosis.
-- **Etiology**:
-    - Typically identified in young adults, mean age of diagnosis is mid to late twenties.
-    - No consensus on childhood experiences or personality characteristics leading to agoraphobia.
-    - Common etiological factors: parental overprotectiveness, childhood fears/night terrors, early grief/bereavement, unhappy/traumatic childhoods, genetic predisposition.
-    - Comorbid personality types: dependent, obsessive-compulsive, highly neurotic.
-    - **Diagnostic and Statistical Manual of Mental Disorders (DSM)**-5 risk factors categories:
-        - Temperamental: Neuroticism, sensitivity to anxiety, anxiety disorders.
-        - Environmental: negative/traumatic childhood events, reduced warmth or overprotectiveness in childhood.
-        - Genetic and physiological predisposition.
+## Gambaran Umum dan Kriteria DSM
+
+- **Agorafobia:** Kecemasan atau ketakutan di tempat umum atau keramaian ketika jalan keluar terasa sulit atau bantuan mungkin tidak tersedia, disertai kekhawatiran munculnya serangan panik atau gejala menyerupai panik sehingga individu cenderung menghindari situasi atau lokasi tersebut.
+- ***Diagnostic and Statistical Manual of Mental Disorders* (DSM-IV):** Dahulu diposisikan sebagai *qualifier* / penyerta dari gangguan panik (*panic disorder*) yang ditandai serangan panik berulang atau tak terduga dengan gejala somatik.
+- ***Diagnostic and Statistical Manual of Mental Disorders* (DSM-5):** Ditetapkan sebagai **diagnosis tersendiri**, didefinisikan sebagai rasa takut atau cemas yang menonjol terhadap paparan situasi ruang publik pada **sedikitnya dua dari lima situasi khas** disertai penghindaran aktif. Ketakutan atau kecemasan tersebut tidak disebabkan oleh ancaman realistis, konteks sosiokultural normal, maupun penggunaan/putus zat, dan gejala umumnya berlangsung **lebih dari 6 bulan** untuk diagnosis.
+
+## Etiologi dan Faktor Risiko
+
+- Umumnya teridentifikasi pada dewasa muda, dengan usia rata-rata diagnosis pada pertengahan hingga akhir usia 20-an.
+- Belum ada konsensus tunggal mengenai pengalaman masa kecil atau ciri kepribadian tunggal yang pasti memicu agorafobia.
+- Faktor etiologis yang sering dilaporkan meliputi pola asuh terlalu protektif (*overprotective*), ketakutan masa kecil/*night terrors*, kehilangan/duka awal kehidupan, riwayat masa kecil traumatik/kurang harmonis, serta predisposisi genetik.
+- Komorbiditas kepribadian yang dapat menyertai antara lain tipe dependen, obsesif-kompulsif, atau neurotik tinggi.
+- **Kategori faktor risiko menurut DSM-5:**
+  - *Temperamental:* Neurotisisme (*neuroticism*), sensitivitas terhadap kecemasan, dan riwayat gangguan kecemasan.
+  - *Lingkungan:* Peristiwa negatif/traumatik masa kecil, kehangatan emosional yang kurang atau sikap terlalu protektif orang tua.
+  - *Genetik dan fisiologis:* Predisposisi genetik dan kerentanan fisiologis.

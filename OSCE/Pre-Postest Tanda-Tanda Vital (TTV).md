@@ -111,18 +111,18 @@ D. MAP = 54 mmHg; sudah mencapai target
 E. MAP = 84 mmHg; terlalu tinggi
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. C
-4. C
-5. A
-6. C
-7. B
-8. B
-9. D
-10. C
-11. B
-12. B
-13. C
-14. A
-15. C
+1. A — Empat tanda vital utama adalah tekanan darah, frekuensi nadi, frekuensi napas, dan suhu tubuh (sering dilengkapi SpO2 dan skala nyeri).
+2. B — Frekuensi nadi istirahat normal pada orang dewasa adalah 60–100 kali/menit.
+3. C — Frekuensi napas (RR) istirahat normal pada orang dewasa adalah 12–20 kali/menit.
+4. C — Arteri radialis di sisi lateral pergelangan tangan adalah lokasi standar pemeriksaan denyut nadi rutin pada dewasa sadar.
+5. A — Manset yang terlalu kecil/sempit (atau lengan di bawah level jantung) dapat menyebabkan pembacaan tekanan darah tinggi palsu (falsely elevated).
+6. C — Bunyi Korotkoff fase I (ketukan pertama yang terdengar saat manset dikempiskan) menandakan tekanan darah sistolik.
+7. B — Menghitung napas secara tersamar (mis. tetap memegang pergelangan tangan setelah menghitung nadi) mencegah pasien secara tidak sadar mengubah pola/frekuensi napasnya.
+8. B — Denyut nadi dewasa > 100x/menit disebut takikardia dan frekuensi napas > 20x/menit disebut takipnea.
+9. D — Nilai normal SpO2 pada dewasa sehat di udara ruangan (permukaan laut) umumnya 95–100%.
+10. C — Suhu inti tubuh di bawah 35,0 derajat Celsius didefinisikan sebagai hipotermia.
+11. B — Penurunan TD sistolik >= 20 mmHg atau diastolik >= 10 mmHg dalam 3 menit berdiri disertai gejala/peningkatan nadi menandakan hipotensi ortostatik.
+12. B — Auscultatory gap adalah hilangnya bunyi Korotkoff sementara antara fase I dan fase II/III yang dapat meremehkan tekanan sistolik jika tidak dipalpasi terlebih dahulu.
+13. C — Pulse oximeter standar tidak membedakan karboksihemoglobin (COHb) dari oksihemoglobin (O2Hb) sehingga dapat memberi nilai SpO2 normal palsu pada keracunan karbon monoksida.
+14. A — Pulsus paradoxus (penurunan TD sistolik > 10 mmHg saat inspirasi) klasik ditemukan pada tamponade jantung (serta asma berat atau perikarditis konstriktif).
+15. C — MAP ≈ DBP + 1/3(SBP - DBP) = 54 + 1/3(84 - 54) = 54 + 10 = 64 mmHg, yang masih berada di bawah target minimal perfusi organ >= 65 mmHg.

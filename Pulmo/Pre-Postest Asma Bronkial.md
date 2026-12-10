@@ -111,18 +111,18 @@ D. Menurunkan afinitas hemoglobin terhadap oksigen
 E. Memblokir sintesis antibodi IgE dalam 10 menit
 
 **Kunci Jawaban:**
-1. A
-2. B
-3. B
-4. B
-5. B
-6. A
-7. A
-8. A
-9. B
-10. A
-11. A
-12. B
-13. B
-14. B
-15. B
+1. A — Asma bronkial ditandai inflamasi kronis saluran napas yang menyebabkan bronkokonstriksi/obstruksi aliran udara yang reversibel (spontan atau dengan terapi).
+2. B — Mengi (wheezing), terutama pada fase ekspirasi, adalah bunyi napas tambahan klasik akibat penyempitan saluran napas pada eksaserbasi asma.
+3. B — Gejala asma sering memburuk pada malam hari atau dini hari (variasi sirkadian, penurunan kortisol/epinefrin endogen, pendinginan saluran napas, pajanan alergen).
+4. B — Sel mast tersensitisasi IgE dan eosinofil berperan sentral dalam pelepasan mediator inflamasi/bronkokonstriktor pada asma alergi.
+5. B — Spirometri dengan uji bronkodilator adalah baku emas untuk membuktikan obstruksi aliran udara yang reversibel.
+6. A — Pada asma, spirometri menunjukkan pola obstruktif (rasio FEV1/FVC menurun) dengan perbaikan bermakna setelah bronkodilator.
+7. A — Salbutamol adalah SABA (short-acting beta-2 agonist) yang merelaksasi otot polos bronkus untuk meredakan gejala akut secara cepat.
+8. A — Kortikosteroid inhalasi (ICS) adalah pengontrol utama yang menekan inflamasi kronis pada mukosa saluran napas.
+9. B — Berkumur air bersih dan membuangnya setelah memakai ICS membantu mencegah kandidiasis oral serta iritasi lokal orofaring.
+10. A — Tungau debu rumah, asap rokok, udara dingin, alergen hewan, dan infeksi virus pernapasan adalah pemicu umum eksaserbasi asma.
+11. A — Eksaserbasi asma di IGD ditangani awal dengan bronkodilator SABA (nebulisasi/inhalasi), oksigen titrasi (target SpO2 ~93–95%), dan kortikosteroid sistemik.
+12. B — Monoterapi SABA tanpa ICS tidak direkomendasikan karena tidak mengobati inflamasi dasar dan meningkatkan risiko eksaserbasi berat serta mortalitas asma.
+13. B — Riwayat eksim (dermatitis atopik), alergi hewan/lingkungan, dan asma mencerminkan spektrum penyakit atopi berbasis IgE.
+14. B — Mengi yang menghilang (silent chest) disertai kelelahan/mengantuk dan kenaikan PaCO2 (48 mmHg) menandakan hipoventilasi/ancaman gagal napas—segera siapkan dukungan jalan napas/intubasi dan terapi eksaserbasi berat intensif.
+15. B — Magnesium sulfat 2 g IV menghambat influks kalsium ke sel otot polos bronkus sehingga membantu bronkodilatasi pada asma berat refrakter.

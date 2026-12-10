@@ -1,49 +1,29 @@
-# Leukodystrophy
+# Leukodistrofi (*Leukodystrophy*)
 
-Leukodystrophies are a group of rare genetic disorders affecting the white matter of the brain and spinal cord. The term "leukodystrophy" is derived from the Greek words "leuko" (white) and "dystrophy" (imperfect growth or development). These disorders are characterized by the progressive degeneration of the myelin sheath, which insulates and protects nerve fibers in the central nervous system.
+**Leukodistrofi** adalah kelompok kelainan genetik langka yang memengaruhi **substansia alba (*white matter*)** otak dan medula spinalis. Istilah ini berasal dari bahasa Yunani *leuko* (putih) dan *dystrophy* (pertumbuhan atau perkembangan yang tidak sempurna), ditandai oleh degenerasi progresif **selubung mielin** yang berfungsi melindungi dan mempercepat hantaran impuls saraf di sistem saraf pusat.
 
-According to recent research from the National Center for Biotechnology Information (NCBI), leukodystrophies are caused by mutations in genes responsible for the production, maintenance, or turnover of myelin. The disruption of myelin integrity leads to impaired signal transmission between neurons, resulting in a wide range of neurological symptoms.
+Leukodistrofi disebabkan oleh mutasi gen yang mengatur produksi, pemeliharaan, atau metabolisme komponen mielin sehingga menghambat transmisi sinyal antarneuron dan menimbulkan beragam defisit neurologis progresif.
 
-### Types and Classification
+## Jenis dan Klasifikasi Utama
 
-The NCBI reports that there are currently over 30 identified types of leukodystrophies, with new forms being discovered through advanced genetic testing. Some of the more common types include:
+Lebih dari **30 jenis leukodistrofi** telah teridentifikasi melalui pengujian genetik modern; beberapa entitas yang paling dikenal meliputi:
 
-- **Metachromatic Leukodystrophy (MLD):** Caused by mutations in the ARSA gene, leading to accumulation of sulfatides in the nervous system.
-- **X-linked Adrenoleukodystrophy (X-ALD):** Results from mutations in the ABCD1 gene, affecting peroxisomal fatty acid metabolism.
-- **Krabbe Disease:** Caused by deficiency of the GALC enzyme, leading to accumulation of psychosine in the nervous system.
-- **Alexander Disease:** Results from mutations in the GFAP gene, causing abnormal protein aggregates in astrocytes.
-- **Pelizaeus-Merzbacher Disease (PMD):** Caused by mutations in the PLP1 gene, affecting oligodendrocyte function and myelin formation.
+- **Leukodistrofi Metakromatik (*Metachromatic Leukodystrophy* / MLD):** Disebabkan mutasi gen `ARSA` (defisiensi arilsulfatase A), memicu akumulasi sulfatida pada sistem saraf.
+- **Adrenoleukodistrofi Terpaut-X (*X-Linked Adrenoleukodystrophy* / X-ALD):** Akibat mutasi gen `ABCD1` yang mengganggu metabolisme asam lemak rantai sangat panjang (*VLCFA*) di peroksisom.
+- **Penyakit Krabbe (*Krabbe Disease*):** Disebabkan defisiensi enzim galaktoserebrosidase (`GALC`), memicu penumpukan psikosin yang toksik pada sistem saraf.
+- **Penyakit Alexander (*Alexander Disease*):** Akibat mutasi gen `GFAP` yang menyebabkan agregasi protein abnormal (*Rosenthal fibers*) pada astrosit.
+- **Penyakit Pelizaeus-Merzbacher (*Pelizaeus-Merzbacher Disease* / PMD):** Disebabkan mutasi gen `PLP1` yang mengganggu fungsi oligodendrosit dan pembentukan mielin.
 
-### Clinical Presentation and Diagnosis
+## Presentasi Klinis dan Diagnosis
 
-The NCBI emphasizes that the clinical presentation of leukodystrophies can vary widely depending on the specific type and age of onset. Common symptoms include:
+- **Gejala Umum:** Disfungsi motorik progresif, kemunduran kognitif, gangguan penglihatan dan pendengaran, kejang, serta perubahan perilaku.
+- **Pendekatan Diagnostik:** Kombinasi penilaian klinis menyeluruh, pencitraan **MRI otak** (memperlihatkan pola kelainan substansia alba khas), uji biokimia/enzim, dan **pengujian genetik**. Diagnosis dini sangat penting untuk membuka peluang intervensi terapi serta konseling genetik keluarga.
 
-- Progressive motor dysfunction
-- Cognitive decline
-- Visual and hearing impairments
-- Seizures
-- Behavioral changes
+## Tatalaksana dan Arah Riset
 
-Diagnosis typically involves a combination of clinical assessment, neuroimaging (MRI), and genetic testing. The NCBI highlights the importance of early diagnosis for potential therapeutic interventions and genetic counseling.
+Meskipun sebagian besar leukodistrofi belum memiliki terapi kuratif definitif, pendekatan terapi yang berkembang meliputi:
 
-### Treatment and Management
-
-While there is no cure for most leukodystrophies, the NCBI reports on several emerging therapeutic approaches:
-
-- Enzyme replacement therapy (ERT) for some forms of MLD and Krabbe disease
-- Hematopoietic stem cell transplantation (HSCT) for select cases of X-ALD and MLD
-- Gene therapy trials for various leukodystrophies
-- Supportive care to manage symptoms and improve quality of life
-
-The NCBI emphasizes the importance of a multidisciplinary approach to management, involving neurologists, geneticists, rehabilitation specialists, and other healthcare professionals.
-
-### Research and Future Directions
-
-According to the NCBI, ongoing research in leukodystrophies focuses on:
-
-- Identifying new genetic causes and improving diagnostic techniques
-- Developing novel therapeutic approaches, including gene editing and cell-based therapies
-- Understanding the molecular mechanisms of disease progression
-- Improving newborn screening methods for early detection
-
-This comprehensive update from the NCBI provides a more current and detailed understanding of leukodystrophies, their classification, clinical features, diagnostic approaches, and emerging therapeutic strategies.
+- *Enzyme replacement therapy* (ERT) pada subtipe tertentu
+- Transplantasi sel punca hematopoietik (*hematopoietic stem cell transplantation* / HSCT) pada kasus terpilih X-ALD dan MLD stadium dini
+- Uji klinis **terapi gen** dan penyuntingan gen (*gene editing*)
+- Perawatan suportif multidisiplin (neurolog, ahli genetika klinis, rehabilitasi medik, dan tim pendukung lainnya) untuk mengendalikan gejala dan mempertahankan kualitas hidup, seiring pengembangan metode skrining bayi baru lahir (*newborn screening*).

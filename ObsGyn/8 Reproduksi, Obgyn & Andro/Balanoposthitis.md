@@ -1,45 +1,23 @@
-# Balanoposthitis
+# Balanopostitis (*Balanoposthitis*)
 
-Balanoposthitis is an inflammatory condition affecting the foreskin (Posthitis/prepuce) and glans (Balanitis/head) of the penis. It is often caused by yeast infections but can also result from bacterial, viral, and fungal infections. The condition is characterized by inflammation and pain, which can make urination, orgasms, or ejaculation uncomfortable. While balanoposthitis usually isn't serious and may resolve on its own or with treatment, it can be a recurring issue, especially in individuals with underlying conditions like diabetes.
+**Balanopostitis** adalah kondisi peradangan yang melibatkan **preputium/kulup (*posthitis*)** sekaligus **glans penis (*balanitis*)**. Kondisi ini paling sering disebabkan oleh infeksi jamur/ragi, namun juga dapat dipicu infeksi bakteri, virus, maupun jamur lainnya. Gejala utamanya berupa inflamasi dan nyeri yang dapat membuat buang air kecil, orgasme, atau ejakulasi terasa tidak nyaman; umumnya tidak berat dan membaik dengan terapi, namun dapat berulang terutama pada pasien dengan diabetes melitus.
 
-### Classification and Explanation:
+## Klasifikasi dan Poin Klinis
 
-**1. Causes**
-
-- **Yeast Infections:** The most common cause of balanoposthitis.
-- **Bacterial Infections:** Less common, but possible.
-- **Viral Infections:** A rare cause.
-- **Fungal Infections:** Can also contribute to the condition.
-
-**2. Risk Factors**
-
-- **Uncircumcised Males:** More prone due to the moist, warm environment under the foreskin.
-- **Poor Hygiene:** Increases the risk.
-- **Diabetes:** High blood sugar levels can promote infections.
-- **Obesity:** May contribute to poor hygiene and infections.
-- **STDs or STIs:** Can complicate or cause balanoposthitis.
-- **Allergies:** Latex or certain chemicals can trigger the condition.
-- **Phimosis:** Inability to retract the foreskin can lead to balanoposthitis.
-
-**3. Affected Populations**
-
-- **Uncircumcised Individuals:** Most commonly affected.
-- **Children:** Especially between ages 2 and 5.
-- **Adults with Diabetes:** Approximately 35% of diabetic adults may experience balanoposthitis.
-
-**4. Symptoms**
-
-- **Inflammation:** Redness and swelling of the foreskin and glans.
-- **Pain:** Discomfort during urination, orgasms, or ejaculation.
-
-**5. Seriousness**
-
-- **Not Usually Serious:** Often resolves on its own or with treatment.
-- **Recurring Episodes:** May indicate underlying diabetes.
-- **Potential Complications:** Increased risk of penile cancer with frequent episodes.
-
-**6. Prevalence**
-
-- **Common Condition:** Affects 12% to 20% of uncircumcised males and people assigned male at birth.
-
-By understanding the causes, risk factors, affected populations, symptoms, seriousness, and prevalence of balanoposthitis, individuals can better manage and treat this condition.
+1. **Penyebab:**
+   - **Infeksi Jamur / Ragi (*Yeast Infections*):** Penyebab tersering balanopostitis.
+   - **Infeksi Bakteri & Jamur Lain:** Lebih jarang dibanding infeksi ragi, namun dapat terjadi.
+   - **Infeksi Virus:** Penyebab yang relatif jarang.
+2. **Faktor Risiko:**
+   - **Laki-Laki Tidak Disirkumsisi:** Lebih rentan akibat lingkungan lembap dan hangat di bawah preputium.
+   - **Higiene Kurang Optimal:** Meningkatkan risiko pertumbuhan mikroba dan iritasi.
+   - **Diabetes Melitus:** Kadar glukosa darah tinggi mempermudah infeksi dan kekambuhan.
+   - **Obesitas:** Dapat berkaitan dengan kesulitan menjaga kebersihan lipatan/kulit dan peningkatan risiko infeksi.
+   - **IMS (*Sexually Transmitted Infections*):** Dapat memicu atau memperberat balanopostitis.
+   - **Alergi:** Lateks atau zat kimia iritan/alergen lokal.
+   - **Fimosis:** Ketidakmampuan menarik preputium ke belakang (*retract*) mempermudah terjadinya balanopostitis.
+3. **Populasi Terdampak & Prevalensi:**
+   - Sering mengenai individu yang tidak disirkumsisi (diperkirakan **12%–20%** pada kelompok yang tidak disirkumsisi), anak-anak (terutama usia **2–5 tahun**), serta dewasa dengan diabetes (sekitar **35%** pasien diabetes dewasa dapat mengalaminya).
+4. **Gejala, Keparahan, dan Komplikasi:**
+   - Menimbulkan kemerahan, bengkak, dan nyeri saat berkemih, orgasme, atau ejakulasi.
+   - Umumnya membaik dengan perawatan yang sesuai, namun episode berulang perlu mendorong evaluasi diabetes yang mendasari serta kewaspadaan terhadap risiko keganasan penis pada peradangan kronis berulang.

@@ -1,81 +1,29 @@
-# Food Allergy
+# Alergi Makanan (*Food Allergy*)
 
-## Food Allergy
+## Gambaran Umum
 
-- **Definition**: Immune reaction to food proteins, can be IgE or non-IgE-mediated.
-- **Impact**: Significant global health issue affecting millions.
-- **Symptoms**: Affect skin, gastrointestinal, and respiratory tracts.
-- **Prevalence**: Increased in Western countries over the past 30 years.
-- **Common Allergens**: Milk, eggs, peanuts, shellfish, wheat, and nuts.
-- **True Allergies**: Only immune-mediated reactions.
+- **Definisi:** Reaksi imun terhadap protein makanan tertentu, yang dapat diperantarai mekanisme **IgE** maupun **non-IgE** (hanya reaksi yang diperantarai sistem imun yang tergolong alergi makanan sejati).
+- **Dampak & Prevalensi:** Merupakan masalah kesehatan global yang memengaruhi jutaan orang, dengan peningkatan prevalensi yang dilaporkan di negara-negara Barat dalam beberapa dekade terakhir.
+- **Sistem Organ yang Terdampak:** Kulit, saluran cerna (*gastrointestinal*), dan saluran napas.
+- **Alergen Umum (*Big 8*):** Kacang tanah (*peanuts*), kacang pohon (*tree nuts*), ikan (*fish*), kerang/makanan laut (*shellfish*), kedelai (*soy*), susu (*milk*), telur (*egg*), dan gandum (*wheat*).
 
-### Big 8 Allergens
+## Etiologi, Epidemiologi, dan Patofisiologi
 
-- Peanuts
-- Tree nuts
-- Fish
-- Shellfish
-- Soy
-- Milk
-- Egg
-- Wheat
+- **Etiologi & Faktor Risiko:** Dapat diperantarai IgE maupun non-IgE; alergen makanan umumnya berupa glikoprotein larut air yang relatif tahan terhadap pencernaan/denaturasi. Faktor risiko meliputi asma, riwayat anafilaksis sebelumnya, dan keterlambatan pemberian epinefrin saat reaksi berat.
+- **Epidemiologi & Perjalanan Alamiah:** Alergi susu dan telur pada anak sering kali membaik/menghilang seiring bertambahnya usia (*outgrown*), sedangkan alergi kacang tanah, kacang pohon, dan makanan laut lebih sering menetap hingga dewasa.
+- **Patofisiologi:** Pada reaksi diperantarai IgE, antibodi IgE spesifik berikatan dengan reseptor pada sel mast dan basofil sehingga memicu pelepasan mediator vasoaktif/inflamasi (kontraksi otot polos, vasodilatasi, peningkatan permeabilitas vaskular) yang dapat memengaruhi berbagai sistem organ. Sebagian anak dengan dermatitis atopi sedang-berat memiliki alergi makanan penyerta yang membaik bila alergen pemicu dihindari (berbeda dari penyakit celiac yang merupakan enteropati autoimun akibat gluten).
 
-## Etiology
+### Intoleransi, Reaksi Silang, dan Pertimbangan Gizi
 
-- **Mechanisms**: IgE-mediated or non-IgE-mediated.
-- **Characteristics**: Allergens are water-soluble glycoproteins resistant to breakdown.
-- **Risk Factors**: Asthma, prior anaphylaxis, delayed epinephrine use.
+- **Intoleransi & Reaksi Terkait:** Intoleransi laktosa (variasi enzim laktase menurut populasi; alternatif sumber kalsium/gizi meliputi yogurt toleran, susu kedelai terfortifikasi, atau sayuran hijau), *oral allergy syndrome* / sindrom alergi oral (reaksi silang serbuk sari seperti *birch*, *grass*, atau *ragweed* dengan buah/sayur mentah tertentu), sensitivitas terhadap zat tambahan makanan, maupun keluhan saluran cerna fungsional/IBS (seperti FODMAP) tidak sama dengan alergi makanan sejati.
+- **Pertimbangan Nutrisi:** Hindari diet eliminasi berlebihan tanpa indikasi medis agar tidak terjadi defisiensi gizi (perhatikan asupan kalsium dan vitamin D sesuai usia serta sumber pengganti yang aman).
 
-## Epidemiology
+## Manifestasi Klinis, Evaluasi, Tata Laksana, dan Pencegahan
 
-- **Children**: 6% experience allergies by age three; milk, egg, and peanut are common.
-- **Adults**: 4% have food allergies; 8% in children, increasing.
-- **Persistence**: Milk and egg allergies often outgrown; peanut, nut, seafood often persist.
-
-## Pathophysiology
-
-- **Process**: IgE antibodies form in response to allergens, binding to basophils and mast cells.
-- **Symptoms**: Include muscle contraction, vasodilation, affecting multiple systems.
-- **Chronic Conditions**: 40% have chronic atopic dermatitis; improves with allergen removal.
-- **Celiac Disease**: Related to gluten, improves with dietary changes.
-
-### Intolerances and Reactions
-
-- **Dyes, Colors, Preservatives**: No tests available.
-- **Oral Allergy Syndrome**: Raw fruit, IgA-mediated, affects older children.
-- **Pollen Cross-Reactions**: Birch, grass, ragweed pollen.
-- **Lactose Intolerance**: Varies by ethnicity; alternatives include yogurt, soy milk, leafy greens.
-
-### Nutrient Considerations
-
-- **Calcium**: 1000 mg needed over age 4; alternatives include yogurt, soy milk, nuts.
-- **Vitamin D**: 600 IU for 4+ years, 800 for 71+; sources include eggs, liver, fish oil.
-
-## Irritable Bowel Syndrome (IBS)
-
-- **FODMAPs**: Cause GI irritation; fermentable sugars remain in the gut.
-
-## Wrong Answers
-
-- Flavonoids are found in purple fruits and vegetables and have antiviral and antiinflammatory properties
-- Spinach is a good source of nutrition for lactose intolerant people avoiding dairy
-
-# Clinical Manifestations
-
-Food hypersensitivity disorders vary by target organ and immune mechanism.
-
-- **Gastrointestinal**: Initial allergies in infants often cause irritability, vomiting, diarrhea, and poor weight gain. Specific syndromes include food protein-induced enterocolitis, proctocolitis, and enteropathy.
-- **Skin**: Conditions like atopic dermatitis, acute urticaria, and angioedema are common, with rapid onset after allergen ingestion.
-- **Respiratory**: Respiratory symptoms are uncommon in isolation but can occur with food allergies, particularly wheezing.
-
-# Evaluation
-
-Diagnosis starts with a detailed medical history and physical examination. In some cases, allergy testing, such as skin prick tests or serum IgE tests, is necessary. A provocative oral challenge is the gold standard for diagnosing food allergies.
-
-# Treatment / Management
-
-The primary treatment is eliminating the allergen, as no cure exists. Education on reading food labels and avoiding risky behaviors is essential. Patients at risk for anaphylaxis should have epinephrine accessible and be educated on its use.
-
-# Prevention
-
-Introducing allergenic foods like eggs, peanuts, and fish after four to six months of age is recommended during breastfeeding, as delaying introduction is unnecessary.
+- **Manifestasi Klinis:**
+  - *Saluran cerna:* Rewel, muntah, diare, atau gagal tumbuh pada bayi; sindrom spesifik non-IgE/campuran meliputi *food protein-induced enterocolitis* (FPIES), *proctocolitis*, atau *enteropathy*.
+  - *Kulit:* Dermatitis atopi, urtikaria akut, dan angioedema dengan awitan cepat setelah paparan.
+  - *Saluran napas:* Lebih jarang berdiri sendiri tanpa gejala organ lain, namun dapat muncul (termasuk *wheezing* atau obstruksi napas pada reaksi sistemik/anafilaksis).
+- **Evaluasi:** Diawali anamnesis rinci dan pemeriksaan fisik, didukung *skin prick test* atau IgE spesifik serum sesuai indikasi; ***oral food challenge* terawasi** merupakan baku emas untuk memastikan alergi atau toleransi.
+- **Tata Laksana:** Menghindari alergen secara ketat (termasuk edukasi membaca label komposisi pangan), menyiapkan rencana aksi darurat serta **epinefrin** bagi pasien berisiko anafilaksis, dan melatih cara penggunaannya.
+- **Pencegahan:** Pengenalan makanan alergenik yang aman (seperti telur, kacang tanah yang dihaluskan/sesuai usia, atau ikan) sekitar usia **4–6 bulan** pada bayi yang sesuai perkembangan/ASI—menunda paparan secara rutin tidak direkomendasikan sebagai pencegahan.

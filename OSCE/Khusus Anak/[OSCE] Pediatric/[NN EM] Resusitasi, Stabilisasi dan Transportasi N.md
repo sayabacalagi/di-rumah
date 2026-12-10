@@ -19,7 +19,7 @@ Tantangan dalam penanganan bayi baru lahir:
 
 Alur resusitasi pada bayi baru lahir adalah panduan sistematis yang digunakan tim resusitasi. Berdasarkan rekomendasi Ikatan Dokter Anak Indonesia (IDAI), alur ini memiliki beberapa komponen penting:
 
-![Screenshot 2024-10-03 at 18.20.01.png](%5BNN%20EM%5D%20Resusitasi,%20Stabilisasi%20dan%20Transportasi%20N/Screenshot_2024-10-03_at_18.20.01.png)
+![Screenshot 2024-10-03 at 18.20.01.png](/images/Screenshot_2024-10-03_at_18.20.01.png)
 
 Pada tindakan resusitasi bayi baru lahir, langkah-langkah harus dilakukan secara berurutan, tuntas, dan optimal mengacu pada alur resusitasi berikut:
 

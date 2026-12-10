@@ -1,25 +1,27 @@
-# ADHD
+# ADHD (*Attention-Deficit/Hyperactivity Disorder*)
 
-**Attention Deficit-Hyperactivity Disorder (ADHD)** is classified into three subtypes according to the **Diagnostic and Statistical Manual of Mental Disorders (DSM)**: predominantly inattentive, predominantly hyperactive, and combined type. These classifications help in understanding and addressing the specific symptoms and challenges faced by individuals with ADHD.
+***Attention-deficit/hyperactivity disorder* (ADHD)** diklasifikasikan menjadi tiga presentasi/subtipe utama menurut *Diagnostic and Statistical Manual of Mental Disorders* (DSM): tipe dominan inatentif (*predominantly inattentive*), tipe dominan hiperaktif-impulsif (*predominantly hyperactive/impulsive*), dan tipe kombinasi (*combined type*). Klasifikasi ini membantu memahami gejala spesifik serta menentukan strategi intervensi yang sesuai.
 
-### Classification of ADHD:
+## Klasifikasi ADHD
 
-1. **Predominantly Inattentive Type:**
-    - Lack of attention
-    - Lack of concentration
-    - Disorganization
-    - Difficulty completing tasks
-    - Being forgetful
-    - Losing things
-2. **Predominantly Hyperactive Type:**
-    - High levels of hyperactivity
-    - Impulsivity
-    - Difficulty staying still
-    - Fidgeting
-    - Talking excessively
-3. **Combined Type:**
-    - Exhibits symptoms of both inattentiveness and hyperactivity/impulsivity
-    - Most common subtype
-    - Requires careful management to address both sets of symptoms
+1. **Tipe Dominan Inatentif (*Predominantly Inattentive*):**
+   - Kesulitan mempertahankan perhatian
+   - Sulit berkonsentrasi
+   - Disorganisasi
+   - Kesulitan menyelesaikan tugas
+   - Sering lupa (*forgetful*)
+   - Sering kehilangan barang
 
-These classifications are essential for diagnosing and tailoring treatment plans to manage ADHD symptoms effectively.
+2. **Tipe Dominan Hiperaktif-Impulsif (*Predominantly Hyperactive/Impulsive*):**
+   - Tingkat hiperaktivitas tinggi
+   - Impulsivitas
+   - Sulit duduk diam / bertahan di tempat
+   - Gelisah bergerak (*fidgeting*)
+   - Berbicara berlebihan
+
+3. **Tipe Kombinasi (*Combined Type*):**
+   - Menampilkan gejala inatentif maupun hiperaktivitas/impulsivitas secara bersamaan
+   - Merupakan presentasi yang paling sering dijumpai
+   - Memerlukan penanganan terpadu untuk mengatasi kedua kelompok gejala tersebut
+
+Klasifikasi ini penting dalam menegakkan diagnosis dan menyusun rencana tata laksana yang tepat sasaran.

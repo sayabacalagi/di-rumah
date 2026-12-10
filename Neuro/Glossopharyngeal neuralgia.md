@@ -1,17 +1,16 @@
-# Glossopharyngeal neuralgia
+# Neuralgia Glosofaringeus (*Glossopharyngeal Neuralgia* / GN)
 
-**Glossopharyngeal neuralgia (GN)** is classified under the International Classification of Headache Disorders (ICHD-3) and the International Classification of Diseases (ICD-10-CM-G52.1). It is characterized by brief episodic unilateral pain that is sharp and stabbing in nature, occurring in the distribution of the glossopharyngeal nerve, which includes areas such as the angle of the jaw, ear, tonsillar fossa, and the base of the tongue. The pain can also affect the pharyngeal and auricular branches of the tenth cranial nerve (CN X). The condition often follows a relapsing and remitting pattern and is commonly triggered by activities like coughing, talking, and swallowing.
+***Glossopharyngeal neuralgia* (GN)** diklasifikasikan dalam *International Classification of Headache Disorders* (ICHD-3) dan ICD-10-CM (G52.1). Kondisi ini ditandai oleh **nyeri episodik singkat unilateral yang tajam dan menusuk (*sharp, stabbing*)** pada area persarafan nervus glosofaringeus (CN IX), meliputi sudut rahang, telinga, fosa tonsilaris, dan pangkal lidah, serta dapat melibatkan cabang faringeus dan aurikularis nervus vagus (CN X). Pola perjalanan umumnya berulang dengan periode remisi (*relapsing-remitting*) dan sering dipicu aktivitas seperti batuk, berbicara, mengunyah, atau menelan.
 
-### Causes of Glossopharyngeal Neuralgia:
+## Etiologi Neuralgia Glosofaringeus
 
-1. **Essential or Idiopathic GN:**
-    - The cause is unknown.
-2. **Secondary Causes of GN:**
-    - **Vascular compression:** Mainly at the nerve root; the most common cause.
-    - **Demyelinating diseases:** Such as multiple sclerosis.
-    - **Inflammatory and autoimmune diseases:** Such as Sjogren disease.
-    - **Intraoral and peritonsillar infections.**
-    - **Intracranial space-occupying lesions:** Especially medullary tumors or tumors originating from the CP angle.
-    - **Posterior fossa and cervical malformations.**
-    - **Eagle syndrome or stylalgia:** If the styloid process is over 25mm or the stylohyoid ligament is calcified, they can compress the glossopharyngeal nerve.
-    - **Oropharyngeal cancers:** Includes carcinoma of the tongue and benign tumors like schwannomas.
+1. **GN Esensial atau Idiopatik:** Penyebab spesifik tidak teridentifikasi.
+2. **Penyebab Sekunder GN:**
+   - **Kompresi Vaskular:** Terutama pada pangkal saraf (*root entry zone*); merupakan penyebab sekunder tersering.
+   - **Penyakit Demielinisasi:** Misalnya *multiple sclerosis*.
+   - **Penyakit Inflamatorik dan Autoimun:** Misalnya sindrom Sjögren.
+   - **Infeksi Intraoral dan Peritonsilar.**
+   - **Lesi Desak Ruang Intrakranial (*Space-Occupying Lesions*):** Terutama tumor medula oblongata atau tumor di sudut serebelopontin (*cerebellopontine angle*).
+   - **Malformasi Fosa Posterior dan Servikal.**
+   - **Sindrom Eagle atau Stilalgia:** Penekanan nervus glosofaringeus akibat pemanjangan prosesus stiloideus (> 25 mm) atau kalsifikasi ligamen stilohioideus.
+   - **Keganasan / Tumor Orofaringeal:** Meliputi karsinoma lidah maupun tumor jinak seperti *schwannoma*.

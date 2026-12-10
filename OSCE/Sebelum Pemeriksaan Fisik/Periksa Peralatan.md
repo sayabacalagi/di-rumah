@@ -53,4 +53,4 @@
 | Ultrasound genggam | Untuk pencitraan selama pemeriksaan |
 | Komputer | Untuk mengakses rekam medis elektronik |
 
-![Screenshot 2025-02-16 at 00.49.58.png](Periksa%20Peralatan/Screenshot_2025-02-16_at_00.49.58.png)
+![Screenshot 2025-02-16 at 00.49.58.png](/images/Screenshot_2025-02-16_at_00.49.58.png)

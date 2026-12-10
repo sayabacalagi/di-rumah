@@ -1,47 +1,30 @@
-# Urolithiasis
+# Urolitiasis (*Urolithiasis*)
 
-**Urolithiasis** refers to the condition where stones formed in the kidney (Renal calculi/Nephrolithiasis) move into the rest of the urinary collecting system, which includes the ureters, bladder, and urethra. This can result in significant pain and potential complications such as urinary obstruction, renal failure, and infection. While many cases can be managed with non-invasive treatments like pain relief and anti-nausea medications, severe cases may necessitate surgical intervention.
+***Urolithiasis*** merujuk pada kondisi batu yang terbentuk di ginjal (*renal calculi* / nefrolitiasis) dan bergerak ke bagian sistem saluran kemih lainnya—meliputi ureter, kandung kemih (*vesica urinaria*), dan uretra. Kondisi ini dapat menimbulkan nyeri hebat serta komplikasi seperti obstruksi saluran kemih, gangguan fungsi ginjal, dan infeksi. Banyak kasus batu kecil dapat ditangani secara konservatif/non-invasif (analgesik, antiemetik, dan terapi ekspulsif medis bila sesuai), sedangkan obstruksi berat atau batu tertentu dapat memerlukan intervensi urologis/bedah.
 
-Urolithiasis refers to stones in any part of the urinary tract (kidneys, ureter, bladder and urethra).
+## Klasifikasi Batu Saluran Kemih
 
-### Classification and Explanation of Urolithiasis
+1. **Batu Kalsium Oksalat atau Kalsium Fosfat (~80%):**
+   - **Komposisi:** Kalsium oksalat atau kalsium fosfat.
+   - **Faktor Risiko:** Asupan cairan kurang, diet tinggi protein hewani dan oksalat, asupan garam tinggi, atau gangguan metabolik kalsium/oksalat.
+   - **Pencegahan:** Hidrasi cukup, pola makan seimbang, dan asupan sitrat yang memadai.
+2. **Batu Asam Urat (~9%):**
+   - **Komposisi:** Asam urat (*uric acid*).
+   - **Faktor Risiko:** pH urin rendah (urin asam), volume urin rendah, diet tinggi purin/protein hewani, serta gangguan metabolik seperti diabetes melitus atau obesitas.
+   - **Pencegahan:** Hidrasi adekuat, pengaturan pola makan, pengelolaan gangguan metabolik, dan alkalinisasi urin bila diindikasikan.
+3. **Batu Struvit (~10%):**
+   - **Komposisi:** Magnesium amonium fosfat.
+   - **Faktor Risiko:** pH urin meningkat akibat infeksi saluran kemih oleh bakteri penghasil urease (seperti *Proteus* atau *Klebsiella*); dapat tumbuh perlahan menjadi batu cetak tanduk rusa (*staghorn calculi*).
+   - **Pencegahan:** Penanganan infeksi yang mendasari dan pemeliharaan kesehatan saluran kemih.
+4. **Batu Sistin (~1%):**
+   - **Komposisi:** Sistin (*cystine*).
+   - **Faktor Risiko:** Mutasi genetik pada gen `SLC3A1` dan `SLC7A9` (sistinuria kongenital); sering muncul pada masa kanak-kanak atau remaja dan dapat membentuk batu *staghorn*.
+   - **Pencegahan:** Konseling genetik dan tata laksana sistinuria jangka panjang.
+5. **Batu Akibat Obat (~2%):**
+   - **Contoh Obat:** *Protease inhibitors* (seperti atazanavir, indinavir), sulfadiazin, atau seftriakson.
+   - **Tantangan & Penanganan:** Sering kurang tampak jelas pada CT scan standar atau kurang responsif terhadap litotripsi; obstruksi derajat tinggi dapat memerlukan pemasangan *stent* ureter atau dekompresi.
 
-1. **Calcium Oxalate or Phosphate Stones (80%)**
-    - **Composition:** Calcium oxalate or calcium phosphate
-    - **Risk Factors:** Poor fluid intake, high protein and oxalate diet, high salt intake, low calcium intake
-    - **Prevention:** Adequate hydration, balanced diet, citrate consumption
-2. **Uric Acid Stones (9%)**
-    - **Composition:** Uric acid
-    - **Risk Factors:** Low urinary pH, low urine volume, high animal protein diet, metabolic disorders (e.g., diabetes, obesity)
-    - **Prevention:** Maintaining a balanced diet, managing metabolic disorders, ensuring adequate hydration
-3. **Struvite Stones (10%)**
-    - **Composition:** Magnesium ammonium phosphate
-    - **Risk Factors:** Elevated urine pH due to infections by urease-producing bacteria (e.g., *Proteus*, *Klebsiella*)
-    - **Formation:** Slowly develop into large staghorn calculi
-    - **Prevention:** Treating underlying infections, maintaining urinary health
-4. **Cystine Stones (1%)**
-    - **Composition:** Cystine
-    - **Risk Factors:** Genetic mutations in SLC3A1 and SLC7A9, congenital disorders
-    - **Presentation:** Typically in childhood or adolescence, can form staghorn calculi
-    - **Prevention:** Genetic counseling, lifelong management of cystinuria
-5. **Drug-Induced Stones (2%)**
-    - **Common Drugs:** Protease inhibitors (e.g., atazanavir, indinavir), sulfadiazine, ceftriaxone
-    - **Challenges:** Poor visualization on CT scans, often resistant to lithotripsy
-    - **Management:** Ureteral stenting for high-grade obstructions
+## Faktor Risiko Umum, Pencegahan, dan Tatalaksana
 
-### Common Risk Factors
-
-- **Diet:** Poor hydration, high intake of animal protein, oxalates, and salt
-- **Medical History:** Chronic kidney disease, hypertension, diabetes, hyperlipidemia, obesity
-- **Family History:** Genetic predisposition to stone formation
-- **Medications:** Certain drugs that promote stone formation
-- **Surgical Procedures:** Roux-en-Y gastric bypass and sleeve gastrectomy increase the risk due to changes in urinary chemistry
-
-### Prevention and Management
-
-- **Hydration:** Aim for 2.5 L of urine output per day
-- **Diet:** Balanced intake of fluids, controlled consumption of high-oxalate and high-sodium foods
-- **Medical Management:** Regular monitoring for patients with a history of stones, medications to manage underlying conditions
-- **Lifestyle Adjustments:** Weight management and dietary modifications for patients with metabolic syndrome
-
-Understanding these classifications and their underlying causes is crucial for effective prevention and treatment of urolithiasis.
+- **Faktor Risiko:** Asupan cairan kurang, diet tinggi protein hewani/oksalat/natrium, riwayat penyakit ginjal kronis, hipertensi, diabetes melitus, hiperlipidemia, obesitas, riwayat keluarga, obat litogenik tertentu, serta riwayat operasi bariatrik (seperti *Roux-en-Y gastric bypass* atau *sleeve gastrectomy*) yang mengubah kimia urin.
+- **Pencegahan & Pengelolaan:** Targetkan hidrasi yang cukup untuk mencapai produksi urin sekitar **2,5 L/hari** (bila tidak ada kontraindikasi cairan), batasi kelebihan natrium dan makanan tinggi oksalat/purin, kendalikan sindrom metabolik/komorbiditas, serta lakukan pemantauan medis rutin pada pasien dengan riwayat batu berulang.

@@ -2,7 +2,7 @@
 
 ### Anatomi Ruang Jantung pada Foto Posteroanterior (PA)
 
-![image.png](%5BCXR%5D%20Jantung%20&%20Pericardium/image.png)
+![image.png](/images/image.png)
 
 | Ruang Jantung | Lokasi | Tanda Pembesaran |
 | --- | --- | --- |

@@ -71,4 +71,4 @@ Perhatikan tanda-tanda:
 
 Periksa perubahan warna kulit, bekas luka, plak, atau tahi lalat. Perhatikan kepucatan, sianosis, jaundice, ruam, memar, atau bercak pada ekstremitas.
 
-![image.png](PE1-3,%20Penampilan%20Umum/image.png)
+![image.png](/images/image.png)

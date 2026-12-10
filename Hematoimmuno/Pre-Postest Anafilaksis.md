@@ -111,18 +111,18 @@ D. Karena pembuluh darah koroner langsung tertutup katup aorta saat duduk
 E. Karena vasodilatasi masif dan ekstravasasi cairan menyebabkan penurunan drastis aliran balik vena sehingga **ventrikel jantung menjadi kosong** (*empty ventricle*) dan curah jantung kolaps seketika
 
 **Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. D
-5. E
-6. A
-7. B
-8. C
-9. D
-10. E
-11. A
-12. B
-13. C
-14. D
-15. E
+1. B — Anafilaksis klasik umumnya merupakan reaksi hipersensitivitas tipe I (segera) yang dimediasi ikatan silang alergen pada antibodi IgE di permukaan sel mast dan basofil.
+2. A — Degranulasi cepat sel mast dan basofil melepaskan mediator preformed (histamin, triptase) serta mediator baru (prostaglandin D2, leukotrien) yang memicu vasodilatasi dan bronkokonstriksi.
+3. C — Manifestasi kulit dan mukosa (urtikaria, pruritus, flushing, angioedema) paling sering muncul pada > 80–90% episode anafilaksis.
+4. D — Suara serak, stridor inspirasi, rasa tercekik, dan pembengkakan lidah/uvula menandakan edema jalan napas atas yang mengancam obstruksi total.
+5. E — Tiga pencetus tersering anafilaksis adalah makanan (kacang, kerang/udang, susu, telur), obat-obatan (antibiotik beta-laktam, NSAID, media kontras), dan sengatan serangga (Hymenoptera).
+6. A — Epinefrin (adrenalin) adalah terapi lini pertama yang mutlak dan paling menyelamatkan nyawa pada anafilaksis serta harus diberikan segera saat diagnosis dicurigai.
+7. B — Penyuntikan epinefrin intramuskular (IM) pada otot paha anterolateral (vastus lateralis) menghasilkan absorpsi plasma paling cepat dan aman dibanding subkutan atau lengan atas.
+8. C — Aktivasi reseptor alfa-1 adrenergik oleh epinefrin memicu vasokonstriksi perifer untuk meningkatkan tekanan darah, memperbaiki perfusi koroner/otak, dan mengurangi edema mukosa jalan napas.
+9. D — Pasien syok anafilaktik (bila tidak sesak berat/muntah) sebaiknya berbaring telentang dengan tungkai ditinggikan untuk mendukung aliran balik vena ke jantung.
+10. E — Antihistamin (H1/H2) dan kortikosteroid hanya bersifat sebagai terapi tambahan sekunder dan tidak boleh menggantikan maupun menunda pemberian epinefrin.
+11. A — Dosis epinefrin 1:1.000 (1 mg/mL) IM dewasa adalah 0,3–0,5 mg (0,3–0,5 mL) di paha anterolateral, dapat diulang tiap 5–15 menit bila respons belum mencukupi.
+12. B — Observasi minimal 4–6 jam (atau lebih lama pada kasus berat) diperlukan untuk mendeteksi reaksi bifasik yang dapat muncul beberapa jam setelah pemulihan awal.
+13. C — Kadar triptase serum (paling informatif diambil 1–3 jam setelah awitan gejala) membantu mengonfirmasi degranulasi sel mast pada kasus anafilaksis.
+14. D — Pada syok anafilaktik refrakter yang mendapat beta-bloker, glukagon IV (1–5 mg perlahan diikuti infus) meningkatkan cAMP miokard secara independen dari reseptor beta-adrenergik.
+15. E — Mendudukkan atau menaikkan posisi tegak mendadak pada syok anafilaktik dapat menurunkan venous return akibat vasodilatasi/kebocoran kapiler sehingga memicu empty ventricle dan henti jantung.

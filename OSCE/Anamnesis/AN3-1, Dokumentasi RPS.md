@@ -34,7 +34,7 @@ Frekuensi: setiap 6 jam, harian, hilang-timbul |
 | 6. Faktor Modifikasi | Membaik dengan parasetamol, tidak ada perbaikan dengan ibuprofen |
 | 7. Manifestasi Terkait | Sering dan mendesak BAK, sakit kepala dengan penglihatan kabur |
 
-![Screenshot 2025-02-15 at 19.36.46.png](AN3-1,%20Dokumentasi%20RPS/Screenshot_2025-02-15_at_19.36.46.png)
+![Screenshot 2025-02-15 at 19.36.46.png](/images/Screenshot_2025-02-15_at_19.36.46.png)
 
 ## Menjaga Kejelasan Kronologi
 

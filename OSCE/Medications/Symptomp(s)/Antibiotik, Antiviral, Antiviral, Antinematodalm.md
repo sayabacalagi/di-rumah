@@ -1,6 +1,6 @@
 # Antibiotik, Antiviral, Antiviral, Antinematodalm
 
-![image.png](Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/image.png)
+![image.png](/images/image.png)
 
 # **🚛 Direct Oral Anticoagulant (DOAC)** / Novel Oral Anticoagulant (NOAC)
 

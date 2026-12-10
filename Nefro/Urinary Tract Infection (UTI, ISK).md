@@ -6,7 +6,7 @@ topic_last_updated: "2026-12-09"
 quiz: "Pre-Postest Urinary Tract Infection (UTI, ISK)"
 ---
 
-# Urinary Tract Infection (UTI, ISK)
+# Infeksi Saluran Kemih (ISK / UTI)
 
 ## Tujuan Pembelajaran
 
@@ -15,934 +15,783 @@ Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
 2. Menginterpretasikan pemeriksaan dipstik urin, sedimen mikroskopis (*WBC casts*), dan indikasi kultur urin.
 3. Memilih antibiotik empiris lini pertama yang rasional termasuk tata laksana khusus pada **ibu hamil** dan **bakteriuria asimtomatik**.
 
-| Aspect | Uncomplicated UTI | Complicated UTI |
+## Perbandingan ISK Tanpa Komplikasi vs. ISK Komplikata
+
+| Aspek | ISK Tanpa Komplikasi (*Uncomplicated UTI*) | ISK Komplikata (*Complicated UTI*) |
 | --- | --- | --- |
-| Definition | Simple bacterial infection of the bladder without underlying complications | UTIs with increased risk of treatment failure due to complicating factors |
-| Key Features | ·Normal urinary tract anatomy
-·Absence of significant comorbidities
-·Typically affects lower urinary tract (cystitis) | ·Extended treatment duration necessary
-·Often requires broader-spectrum antibiotics
-·May necessitate additional diagnostic tests |
-| Patient Examples | Healthy, non-pregnant women with acute cystitis | Immunocompromised individuals, males, pregnant women, patients with urinary tract abnormalities, catheterized patients, or those with systemic symptoms |
-| Bacterial Spectrum | Usually limited to common uropathogens (e.g., E. coli) | Diverse range of pathogens, including resistant strains |
-| Clinical Risk | Generally low risk of serious complications | Higher risk of treatment failure, recurrence, and potential systemic complications |
+| Definisi | Infeksi bakteri sederhana pada kandung kemih tanpa faktor penyulit mendasar | ISK dengan peningkatan risiko kegagalan terapi akibat adanya faktor penyulit |
+| Ciri Utama | Anatomi saluran kemih normal; tanpa komorbiditas bermakna; umumnya mengenai saluran kemih bawah (sistitis) | Memerlukan durasi terapi lebih panjang; sering membutuhkan antibiotik spektrum lebih luas; kerap memerlukan pemeriksaan diagnostik tambahan |
+| Contoh Pasien | Wanita sehat tidak hamil dengan sistitis akut | Pasien imunokompromais, pria, ibu hamil, kelainan anatomi saluran kemih, pengguna kateter, atau pasien dengan gejala sistemik |
+| Spektrum Bakteri | Umumnya terbatas pada uropatogen lazim (misalnya *E. coli*) | Spektrum patogen lebih beragam, termasuk galur resisten antibiotik |
+| Risiko Klinis | Umumnya berisiko rendah terhadap komplikasi berat | Risiko lebih tinggi mengalami kegagalan terapi, kekambuhan, dan komplikasi sistemik |
 
-## 2. Diagnostic Approach
+## Pendekatan Diagnostik
 
-- Key components:
-    - Clinical presentation
-    - Urinalysis results
-    - Urine culture confirmation
-- Importance of proper sample collection
+- Komponen utama diagnosis:
+  - Presentasi klinis
+  - Hasil urinalisis
+  - Konfirmasi kultur urin
+- Pentingnya teknik pengambilan sampel urin yang tepat untuk mencegah kontaminasi.
 
-## 3. Clinical Manifestations
+## Manifestasi Klinis
 
-- Typical symptoms:
-    - Increased urinary frequency
-    - Urinary urgency
-    - Lower abdominal discomfort
-    - Painful urination (dysuria)
-- Note: Asymptomatic bacteriuria or pyuria does not indicate UTI
+- Gejala tipikal:
+  - Peningkatan frekuensi berkemih (*frequency*)
+  - Dorongan berkemih mendesak (*urgency*)
+  - Rasa tidak nyaman atau nyeri pada perut bagian bawah (suprapubik)
+  - Nyeri atau rasa terbakar saat berkemih (*dysuria*)
+- **Catatan:** Bakteriuria asimtomatik atau piuria tanpa gejala klinis tidak serta-merta menandakan ISK.
 
-## 4. Gender-Specific Considerations
+## Pertimbangan Spesifik Jenis Kelamin
 
-- Females: High UTI prevalence
-- Circumcised males: UTIs less common, often considered complicated
+- **Wanita:** Prevalensi ISK tinggi karena faktor anatomi.
+- **Pria (termasuk yang disirkumsisi):** ISK jauh lebih jarang terjadi dan secara klinis umumnya dikategorikan sebagai ISK komplikata.
 
-## 5. Management Approach
+## Pendekatan Tatalaksana
 
-- Some uncomplicated UTIs may resolve without intervention
-- Treatment often sought for symptom alleviation
-- Treatment objectives:
-    - Prevent ascension to upper urinary tract
-    - Avoid complications like pyelonephritis
+- Sebagian ISK tanpa komplikasi dapat membaik tanpa intervensi, namun terapi umumnya diberikan untuk meredakan gejala dengan cepat.
+- Tujuan utama tatalaksana:
+  - Mencegah penjalaran infeksi ke saluran kemih atas (*ascending infection*).
+  - Mencegah komplikasi serius seperti pielonefritis akut dan urosepsis.
 
-## 6. Risk Factors for Complicated UTIs
+## Faktor Risiko ISK Komplikata
 
-- Failure of protective mechanisms
-- Factors contributing to:
-    - Delayed resolution of infection
-    - Increased morbidity
-    - Treatment failures
-    - Recurrent infections
-- Presence of urinary tract abnormalities (e.g., stones, catheters) may increase recurrence risk
-- Examples of a complicated **UTI** include:
-    - Infections occurring despite the presence of anatomical protective measures (UTIs in males are, by definition, considered complicated UTIs)
-    - Infections occurring due to anatomical abnormalities, for example, an obstruction, hydronephrosis, renal tract calculi, or colovesical fistula
-    - Infections occurring due to an immunocompromised state, for example, steroid use, postchemotherapy, diabetes, HIV, older individuals
-    - Atypical organisms causing **UTI**
-    - Recurrent infections despite adequate treatment (multi-drug resistant organisms)
-    - Infections occurring in pregnancy (including asymptomatic bacteriuria)
-    - Infections occurring after instrumentation, such as placing or replacement of nephrostomy tubes, ureteric stents, suprapubic tubes, or Foley catheters
-    - Infections in renal transplant and spinal cord injury patients
-    - Infections in patients with impaired renal function, dialysis, or anuria
-    - Infections following surgical prostatectomies or radiotherapy
+ISK komplikata terjadi akibat kegagalan mekanisme protektif saluran kemih yang berkontribusi terhadap keterlambatan resolusi infeksi, peningkatan morbiditas, kegagalan terapi, dan infeksi berulang. Adanya kelainan saluran kemih (misalnya batu atau kateter) turut meningkatkan risiko kekambuhan.
 
-## Causes and Risk Factors of UTIs
+Contoh kondisi yang termasuk **ISK komplikata**:
 
-UTIs primarily occur when bacteria from the digestive tract enter the urinary system. This typically happens through the urethra, with women being more susceptible due to their shorter urethral length.
+- Infeksi yang terjadi meskipun terdapat mekanisme proteksi anatomis (ISK pada pria secara definisi dianggap sebagai ISK komplikata).
+- Infeksi akibat kelainan anatomi atau fungsional, seperti obstruksi, hidronefrosis, batu saluran kemih, atau fistula kolovesikal.
+- Infeksi pada kondisi imunokompromais, misalnya penggunaan steroid, pascakemoterapi, diabetes melitus, HIV, dan usia lanjut.
+- ISK yang disebabkan oleh organisme atipikal.
+- Infeksi berulang meskipun telah mendapat terapi adekuat (kecurigaan organisme *multidrug-resistant* / MDR).
+- Infeksi pada kehamilan (termasuk bakteriuria asimtomatik).
+- Infeksi pascainstrumentasi, seperti pemasangan atau penggantian selang nefrostomi, *stent* ureter, kateter suprapubik, atau kateter Foley.
+- Infeksi pada pasien transplantasi ginjal dan cedera medula spinalis.
+- Infeksi pada pasien dengan gangguan fungsi ginjal, dialisis, atau anuria.
+- Infeksi pascaprostatektomi atau pascaradioterapi.
 
-### Common Causative Organisms
+## Penyebab dan Faktor Risiko ISK
 
-- *Escherichia coli* (primary pathogen)
-- *Klebsiella* species
-- Other pathogens: *Proteus*, *Enterobacter*, and *Enterococcus* species
+ISK terutama terjadi ketika bakteri dari saluran cerna masuk ke sistem saluran kemih melalui uretra. Wanita lebih rentan karena panjang uretra yang lebih pendek serta letaknya yang berdekatan dengan area perianal.
 
-This text lists some of the common causative organisms for urinary tract infections (UTIs) besides *Escherichia coli*, which is mentioned as the primary pathogen.
+### Organisme Penyebab Tersering
 
-### Key Risk Factors
+- *Escherichia coli* (patogen primer tersering)
+- Spesies *Klebsiella*
+- Patogen lain: *Proteus*, *Enterobacter*, dan spesies *Enterococcus*
 
-| Risk Factor | Description |
+### Faktor Risiko Utama
+
+| Faktor Risiko | Keterangan |
 | --- | --- |
-| Female anatomy | Shorter urethra allows easier bacterial access to bladder |
-| Sexual activity | Can introduce bacteria into the urinary tract |
-| Certain types of birth control | Some methods may increase risk of UTIs |
-| Menopause | Hormonal changes can affect urinary tract health |
-| Urinary tract abnormalities | Structural issues can increase infection risk |
-| Blockages in the urinary tract | Obstructions can trap bacteria and increase infection risk |
-| Weakened immune system | Reduced ability to fight off infections |
-| Urinary catheter use | Increases risk of bacterial introduction and colonization |
-| Urethral manipulation | Can introduce bacteria into the urinary tract |
-| Kidney transplantation | Involves immunosuppressive drugs and potential vesicoureteral reflux |
-| Antibiotic use | Can lead to resistant bacterial strains |
-| Diabetes mellitus | Increases susceptibility to infections |
-| Urination issues | Incomplete emptying, neurogenic bladder |
-| Anatomical factors | Abnormal urinary tract anatomy or function |
-| Structural issues | Cystocele |
-| Lifestyle factors | Dehydration, poor personal hygiene |
-| Age-related | First UTI before 15 years, menopause |
-| Genetic factors | Mother with history of multiple UTIs |
-| Sexual factors | New or multiple sexual partners, sexual intercourse |
-| Pregnancy | Increased risk during pregnancy |
-| Urological factors | Urinary tract calculi |
-| Contraceptive methods | Use of spermicides and diaphragms |
+| Anatomi wanita | Uretra lebih pendek sehingga memudahkan akses bakteri ke kandung kemih |
+| Aktivitas seksual | Mempermudah masuknya bakteri ke saluran kemih |
+| Metode kontrasepsi tertentu | Penggunaan spermisida dan diafragma dapat meningkatkan risiko ISK |
+| Menopause | Perubahan hormonal (penurunan estrogen) memengaruhi flora dan mukosa saluran kemih |
+| Kelainan saluran kemih | Kelainan struktural maupun fungsional meningkatkan kerentanan infeksi |
+| Obstruksi saluran kemih | Sumbatan (misalnya batu saluran kemih) menjebak bakteri dan menghambat pengosongan urin |
+| Sistem imun melemah | Menurunkan kemampuan tubuh melawan infeksi |
+| Penggunaan kateter urin | Meningkatkan risiko masuknya bakteri dan kolonisasi |
+| Manipulasi uretra | Prosedur medis pada uretra dapat memasukkan bakteri ke saluran kemih |
+| Transplantasi ginjal | Melibatkan obat imunosupresan dan potensi refluks vesikoureter |
+| Penggunaan antibiotik sebelumnya | Memicu seleksi galur bakteri resisten |
+| Diabetes melitus | Meningkatkan kerentanan terhadap infeksi (termasuk akibat glikosuria) |
+| Gangguan pengosongan urin | Pengosongan kandung kemih tidak tuntas, *neurogenic bladder* |
+| Kelainan struktural panggul | Sistokel (*cystocele*) |
+| Faktor gaya hidup | Dehidrasi, kebersihan diri yang kurang memadai |
+| Faktor usia | Riwayat ISK pertama sebelum usia 15 tahun; menopause |
+| Faktor genetik | Riwayat ibu dengan ISK berulang |
+| Faktor seksual | Pasangan seksual baru atau multipel, frekuensi hubungan seksual |
+| Kehamilan | Perubahan anatomis dan hormonal selama kehamilan meningkatkan risiko ISK |
 
-Most UTIs are due to the colonization of the urogenital tract with rectal and perineal flora. 
+Sebagian besar ISK berawal dari kolonisasi traktus urogenital oleh flora rektal dan perineal:
 
-| Organism | Notes |
+| Organisme | Catatan Klinis |
 | --- | --- |
-| *Escherichia coli* | Most common, primary pathogen |
-| *Klebsiella* | Second most common |
-| *Enterococcus* | Common in UTIs |
-| *Pseudomonas* | Common in UTIs |
-| *Staphylococcus*species | Common in UTIs |
-| *Candida* | Can colonize in residential care patients, diabetics, and those with indwelling catheters or immunocompromise |
+| *Escherichia coli* | Patogen primer paling sering |
+| *Klebsiella* spp. | Penyebab tersering kedua |
+| *Enterococcus* spp. | Sering ditemukan pada ISK |
+| *Pseudomonas* spp. | Sering ditemukan pada ISK (terutama nosokomial/komplikata) |
+| *Staphylococcus* spp. | Sering ditemukan pada ISK (misalnya *S. saprophyticus* pada wanita muda) |
+| *Candida* spp. | Dapat mengolonisasi pasien panti rawat, penderita diabetes, pengguna kateter menetap, dan pasien imunokompromais |
 
-Note: *E. coli* and possibly *Klebsiella* overwhelmingly cause simple UTIs. Complicated UTIs tend to be caused by a much wider range of organisms, which is significant due to increasing multidrug resistance.
+**Catatan:** *E. coli* dan sebagian *Klebsiella* mendominasi penyebab ISK tanpa komplikasi. Sebaliknya, ISK komplikata disebabkan oleh spektrum mikroorganisme yang jauh lebih luas dan semakin rentan terhadap resistensi multiobat (*multidrug resistance* / MDR).
 
-## Epidemiology of Urinary Tract Infections (UTIs)
+## Epidemiologi Infeksi Saluran Kemih
 
-### General Statistics
+### Statistik Umum
 
-| Statistic | Value |
+| Indikator | Nilai |
 | --- | --- |
-| Female to male UTI ratio | At least 4:1 |
-| Lifetime UTI risk for US women | 40% |
-| Annual UTI incidence in women | 10% |
-| Recurrence rate within a year | Nearly 50% |
-| Most common age range for UTIs in women | 16 to 35 years |
+| Rasio ISK wanita banding pria | Minimal 4:1 |
+| Risiko ISK seumur hidup pada wanita (AS) | 40% |
+| Insidensi tahunan ISK pada wanita | 10% |
+| Angka kekambuhan dalam 1 tahun | Hampir 50% |
+| Rentang usia tersering ISK pada wanita | 16–35 tahun |
 
-### Hospital Admissions and Complications
+### Rawat Inap dan Komplikasi
 
-In the United States:
+Di Amerika Serikat:
 
-- Over 626,000 annual hospital admissions for complicated UTIs
-- Comprises 1.8% of all yearly hospitalizations
-- 80% are non-catheter related
+- Lebih dari 626.000 rawat inap per tahun disebabkan oleh ISK komplikata.
+- Mencakup 1,8% dari seluruh rawat inap tahunan.
+- Sebanyak 80% di antaranya tidak berkaitan dengan kateter (*non-catheter related*).
 
-### Risk Factors
+### Faktor Risiko Epidemiologis
 
-- Female gender
-- Increasing age
-- Diabetes
-- Obesity
-- Long-term catheters
-- Frequent intercourse (not classified as an STI)
+- Jenis kelamin wanita, pertambahan usia, diabetes melitus, obesitas, penggunaan kateter jangka panjang, serta hubungan seksual yang sering (meski ISK tidak diklasifikasikan sebagai infeksi menular seksual).
 
-### Specific Population Statistics
+### Statistik pada Populasi Khusus
 
-- Simple UTIs in non-pregnant, immune-competent females: Up to 0.7 infections per person per year
-- Indwelling bladder catheters: 10% daily risk of bacteriuria, up to 25% risk of progression to UTI
-- Healthcare-associated bacteremias: 20% originate from urinary tract, with up to 10% mortality
-- Diabetic females: Up to 14% have bacteriuria
-- Older female population: Up to 80% have asymptomatic bacteriuria
-- Older males: Up to 15% have asymptomatic bacteriuria
-- Urological inpatients: 9.4% develop complicated UTI during hospital stay
-- Renal transplant patients: Up to 25% develop UTI within first year post-transplant
+- **Wanita tidak hamil dan imunokompeten:** Hingga 0,7 episode ISK sederhana per orang per tahun.
+- **Pengguna kateter kandung kemih menetap:** Risiko bakteriuria 10% per hari, dengan risiko progresi menjadi ISK hingga 25%.
+- **Bakteremia terkait layanan kesehatan:** 20% berasal dari saluran kemih dengan mortalitas mencapai 10%.
+- **Wanita penderita diabetes:** Hingga 14% mengalami bakteriuria.
+- **Populasi lansia:** Bakteriuria asimtomatik ditemukan hingga 80% pada wanita lansia dan hingga 15% pada pria lansia.
+- **Pasien rawat inap urologi:** 9,4% mengalami ISK komplikata selama perawatan.
+- **Pasien transplantasi ginjal:** Hingga 25% mengalami ISK pada tahun pertama pascatransplantasi.
 
-### Emergency Department Visits
+### Kunjungan Instalasi Gawat Darurat (IGD)
 
-UTIs are the 7th most common reason for ED visits in the US:
+ISK merupakan penyebab kunjungan IGD tersering ke-7 di Amerika Serikat:
 
-- Over 1 million annual visits
-- 22% (220,000) are complicated UTIs
-- 100,000 result in hospital admission
+- Lebih dari 1 juta kunjungan per tahun.
+- 22% (220.000 kasus) merupakan ISK komplikata.
+- 100.000 kunjungan berujung pada rawat inap.
 
-Note: An increased incidence of UTI has been observed in patients using dapagliflozin (SGLT2i), a diabetes medication that induces glycosuria.
+**Catatan:** Peningkatan insidensi ISK juga diamati pada pasien yang menggunakan dapagliflozin (golongan SGLT2i), yaitu obat diabetes yang memicu glikosuria.
 
-## Pathophysiology of Urinary Tract Infections (UTIs)
+## Patofisiologi Infeksi Saluran Kemih
 
-### Uncomplicated UTI
+### ISK Tanpa Komplikasi
 
-An uncomplicated UTI typically involves only the bladder. Enteric coliforms from the periurethral vaginal area ascend the urethra, invading the bladder mucosal wall and causing cystitis (inflammation). Sexual intercourse often facilitates bacterial entry into the bladder.
+ISK tanpa komplikasi umumnya hanya melibatkan kandung kemih. Bakteri koliform enterik dari area periuretra dan vagina naik melalui uretra, menginvasi dinding mukosa kandung kemih, dan menimbulkan inflamasi (sistitis). Aktivitas seksual sering memfasilitasi masuknya bakteri ke dalam kandung kemih.
 
-### Natural Defense Mechanisms
+### Mekanisme Pertahanan Alami Tubuh
 
-| Mechanism | Description |
+| Mekanisme | Deskripsi |
 | --- | --- |
-| Urine Antimicrobial Properties | Low pH, high urea, hyperosmolality, organic acids, proteins, nitrites |
-| Urinary Proteins | Tamm-Horsfall glycoproteins, nitrites, urea act as bacterial growth inhibitors |
-| Bladder Mucus Layer | Mechanical barrier against bacterial infiltration |
-| Urothelial Cells | Produce antimicrobial peptides and pro-inflammatory cytokines (IL-1, IL-6, IL-8) |
-| Vaginal Environment | Lactobacilli and acidic pH in premenopausal women prevent uropathogen colonization |
+| Sifat Antimikroba Urin | pH rendah (asam), kadar urea tinggi, hiperosmolalitas, asam organik, protein, dan nitrit |
+| Protein Urin | Glikoprotein Tamm-Horsfall, nitrit, dan urea menghambat pertumbuhan serta perlekatan bakteri |
+| Lapisan Mukus Kandung Kemih | Sawar mekanis terhadap infiltrasi bakteri ke epitel |
+| Sel Urotelial | Memproduksi peptida antimikroba dan sitokin pro-inflamasi (IL-1, IL-6, IL-8) |
+| Lingkungan Vagina | Flora *Lactobacillus* dan pH asam pada wanita premenopause mencegah kolonisasi uropatogen |
 
-### Bacterial Strategies
+### Strategi Virulensi Bakteri
 
-- Surface adhesins for attachment to urothelial mucosa
-- Mechanisms to survive hyperosmolality
-- Ability to break down urea into alkaline ammonia
+- Adhesin permukaan (*surface adhesins* / fimbriae) untuk melekat pada mukosa urotelial.
+- Mekanisme adaptasi untuk bertahan pada kondisi hiperosmolalitas urin.
+- Kemampuan memecah urea menjadi amonia yang bersifat basa (pada bakteri penghasil urease).
 
-### Risk Factors
+### Faktor Pendukung Infeksi
 
-- Short female urethra
-- Glycosuria in diabetics
-- Recurrent infections delaying urothelium recovery
+- Uretra wanita yang pendek.
+- Glikosuria pada pasien diabetes melitus.
+- Infeksi berulang yang memperlambat pemulihan integritas urotelium.
 
-### Biofilms in Complicated UTIs
+### Biofilm pada ISK Komplikata
 
-Biofilms are structured microorganism colonies with a protective polymeric matrix. They adhere to bodily structures, stones, or foreign bodies, and can involve various pathogens of low virulence.
+Biofilm adalah koloni mikroorganisme terstruktur yang diselubungi matriks polimer pelindung. Biofilm melekat pada jaringan tubuh, batu saluran kemih, maupun benda asing (kateter/*stent*), dan dapat melibatkan berbagai patogen bervirulensi rendah.
 
-| Aspect | Description |
+| Aspek | Deskripsi |
 | --- | --- |
-| Formation | Common on catheters and other foreign bodies |
-| Antibiotic Resistance | Most antibiotics cannot penetrate biofilms effectively |
-| Treatment Challenge | Slow bacterial growth in biofilms reduces antibiotic effectiveness |
-| Management | Removal and replacement of affected foreign body is often necessary |
+| Pembentukan | Sering terbentuk pada kateter urin dan benda asing saluran kemih lainnya |
+| Resistensi Antibiotik | Sebagian besar antibiotik tidak mampu menembus matriks biofilm secara efektif |
+| Tantangan Terapi | Pertumbuhan bakteri yang lambat di dalam biofilm menurunkan efektivitas antibiotik |
+| Penanganan | Pelepasan dan penggantian kateter atau benda asing yang terkolonisasi sering kali mutlak diperlukan |
 
-For catheter-associated UTIs, replacing catheters before obtaining urinalysis or urine culture is crucial to avoid biofilm contamination. Frequent catheter changes may benefit patients with recurrent catheter-associated UTIs.
+Pada ISK terkait kateter (*catheter-associated UTI* / CAUTI), penggantian kateter sebelum pengambilan sampel urinalisis atau kultur urin sangat penting untuk menghindari kontaminasi biofilm. Penggantian kateter secara lebih berkala dapat bermanfaat bagi pasien dengan CAUTI berulang.
 
-## History and Physical Examination for UTIs
+## Anamnesis dan Pemeriksaan Fisik ISK
 
-### Symptoms of Uncomplicated UTIs
+### Gejala ISK Tanpa Komplikasi
 
-| Common Symptoms | Uncommon Symptoms |
+| Gejala Umum | Gejala Tidak Lazim (Mengarah ke ISK Atas/Komplikata) |
 | --- | --- |
-| ·Dysuria (pain on urination)
-·Frequency
-·Hesitancy
-·Urgency
-·Suprapubic pain/discomfort
-·Bladder spasms
-·Hematuria (blood in urine) | ·Fever
-·Chills
-·Nausea
-·Vomiting
-·Back/flank pain |
+| Disuria (nyeri saat berkemih); frekuensi berkemih meningkat; hesitansi; urgensi; nyeri atau rasa tidak nyaman suprapubik; spasme kandung kemih; hematuria (darah dalam urin) | Demam; menggigil; mual; muntah; nyeri punggung atau pinggang (*flank pain*) |
 
-Note: Patients with neurological diseases may present with atypical symptoms, such as acute exacerbation of neurological symptoms.
+**Catatan:** Pasien dengan penyakit neurologis dapat menunjukkan gejala atipikal, seperti eksaserbasi akut dari gejala neurologis yang sudah ada.
 
-### Clinical Considerations
+### Pertimbangan Klinis
 
-- Symptoms can overlap, making it challenging to distinguish uncomplicated UTIs from renal or other serious infections
-- When in doubt, treat aggressively for possible upper urinary tract disease
-- Obtain information on prior antibiotic use and previous UTIs
+- Gejala klinis dapat saling tumpang tindih sehingga sulit membedakan ISK tanpa komplikasi dari infeksi ginjal atau infeksi berat lainnya.
+- Apabila ragu, berikan terapi secara agresif dengan mempertimbangkan kemungkinan infeksi saluran kemih atas.
+- Gali riwayat penggunaan antibiotik sebelumnya serta riwayat episode ISK terdahulu.
 
-### Physical Examination
+### Pemeriksaan Fisik
 
-- Typically negative in uncomplicated UTIs
-- Suprapubic tenderness may be present in 10-20% of cases
-- Pelvic exam recommended for patients with recurrent UTIs, unexplained incontinence, or suspected organ prolapse
+- Umumnya tidak ditemukan kelainan bermakna pada ISK tanpa komplikasi.
+- Nyeri tekan suprapubik dapat dijumpai pada 10–20% kasus.
+- Pemeriksaan pelvis dianjurkan pada pasien dengan ISK berulang, inkontinensia yang tidak jelas penyebabnya, atau kecurigaan prolaps organ panggul.
 
 ### Diagnosis
 
-- Combination of signs, symptoms, urinalysis results, and urine culture confirmation
-- Caution: Avoid diagnosis based solely on urinalysis or culture results in asymptomatic patients
+- Ditegakkan dari kombinasi tanda, gejala klinis, hasil urinalisis, serta konfirmasi kultur urin.
+- **Perhatian:** Hindari menegakkan diagnosis ISK hanya berdasarkan hasil urinalisis atau kultur pada pasien tanpa gejala (asimtomatik).
 
-### Urine Characteristics
+### Karakteristik Urin
 
-Odoriferous or cloudy urine may indicate UTIs, but these findings alone do not constitute a UTI requiring antibiotic treatment without other signs or symptoms.
+Urin yang berbau menyengat atau tampak keruh dapat menyertai ISK, tetapi temuan ini saja tidak cukup untuk menegakkan diagnosis ISK maupun memulai terapi antibiotik tanpa adanya tanda dan gejala klinis lain.
 
-### Factors Affecting Urinary Cloudiness and Odor
+### Faktor yang Memengaruhi Kekeruhan dan Bau Urin
 
-- Amorphous phosphates
-- Foods
-- Hormonal changes
-- Hydration status
-- Liver failure
-- Medications
+- Fosfat amorf (*amorphous phosphates*)
+- Makanan tertentu
+- Perubahan hormonal
+- Status hidrasi
+- Gagal hati
+- Obat-obatan tertentu
+- Gagal ginjal
+- Infeksi menular seksual (IMS)
+- Trimetilaminuria
+- Infeksi vagina (vaginitis)
+- Suplemen vitamin
+- Disfungsi berkemih (*voiding dysfunction*)
 
-- Renal failure
-- Sexually transmitted infections
-- Trimethylaminuria
-- Vaginal infections
-- Vitamins
-- Voiding dysfunction
-
-### Foods Causing Urinary Odor
+### Makanan yang Menyebabkan Bau Urin
 
 - Asparagus
-- Brussels sprouts
-- Fish (salmon)
-- Garlic
-- Onions
-- Spices
-- Sulfur-containing foods
+- Kubis Brussel (*Brussels sprouts*)
+- Ikan (misalnya salmon)
+- Bawang putih
+- Bawang bombay
+- Rempah-rempah
+- Makanan tinggi sulfur
 
-### Special Patient Populations
+### Populasi Pasien Khusus
 
-### Older and/or Frail Patients
+#### Pasien Lansia dan/atau Rentan (*Frail*)
 
-- May present with changes in mental status or behavior
-- Symptoms may include unexplained lethargy, disorganized speech, or altered perception
-- Most reliable indicators: change in mental status, abnormal urinalysis, and dysuria
-- Additional symptoms: nocturia, incontinence, or general malaise
+- Sering datang dengan perubahan status mental atau perilaku.
+- Gejala dapat berupa letargi yang tidak jelas sebabnya, bicara melantur, atau gangguan persepsi.
+- Indikator paling andal: perubahan status mental, hasil urinalisis abnormal, dan disuria.
+- Gejala tambahan: nokturia, inkontinensia, atau malaise umum.
 
-### Spinal Cord-injured Patients
+#### Pasien Cedera Medula Spinalis
 
-- Autonomic dysreflexia (severe hypertension and headache in T-6 and above injuries)
-- Chills
-- Cloudy, foul-smelling urine
-- Fever
-- Increased or new spasticity
-- Unexplained fatigue
+- Disrefleksia otonom (hipertensi berat dan nyeri kepala pada lesi setinggi T6 ke atas).
+- Menggigil dan demam.
+- Urin keruh dan berbau tidak sedap.
+- Peningkatan spastisitas atau munculnya spastisitas baru.
+- Kelelahan (*fatigue*) yang tidak dapat dijelaskan.
 
-### Patients with Permanent Indwelling Foley Catheters or Suprapubic Tubes
+#### Pasien dengan Kateter Foley Menetap atau Selang Suprapubik
 
-May present with vague signs and symptoms, including elevated leukocyte count and low-grade fever. Treatment is only necessary if systemic signs or symptoms are present.
+Dapat menunjukkan tanda dan gejala yang samar, termasuk peningkatan leukosit dan demam derajat rendah. Pemberian terapi antibiotik hanya diperlukan apabila terdapat tanda atau gejala sistemik.
 
-### Diagnostic Challenges
+### Tantangan Diagnostik
 
-UTIs, especially complicated ones, can cause diagnostic uncertainty and lead to inappropriate antibiotic prescriptions in hospital settings.
+ISK—terutama ISK komplikata—sering menimbulkan ketidakpastian diagnostik dan berisiko memicu peresepan antibiotik yang tidak rasional di lingkungan rumah sakit.
 
-### Criteria for Simple UTI Diagnosis
+### Kriteria Diagnosis ISK Sederhana (*Simple UTI*)
 
-- Symptoms: increased urinary frequency, urgency, hematuria, dysuria, or suprapubic pain
-- Appropriate clinical scenario suggesting urogenital tract infection
-- Empiric treatment with first-line antibiotics is appropriate
-- Urine sample for microscopy and culture before treatment (when possible)
+- Gejala klinis berupa peningkatan frekuensi berkemih, urgensi, hematuria, disuria, atau nyeri suprapubik.
+- Skenario klinis sesuai dengan infeksi traktus urogenital.
+- Terapi empiris menggunakan antibiotik lini pertama sudah tepat diberikan.
+- Pengambilan sampel urin untuk pemeriksaan mikroskopis dan kultur sebelum terapi dilakukan bila memungkinkan.
 
-### Complicated UTI Indicators
+### Indikator ISK Komplikata
 
-- Failure to resolve with first-line therapy
-- Occurrence in high-risk patient populations
-- Additional symptoms: fever, chills, flank pain, sepsis
-- Cystitis symptoms lasting >7 days
-- Known multiple antibiotic resistance
-- Permanent catheters
-- Acute mental status changes (especially in older individuals)
-- High-risk conditions: pregnancy, immunocompromised state, renal transplantation, abnormal urinary function, post-urological surgery, renal failure, pediatrics
+- Gagal membaik setelah terapi antibiotik lini pertama.
+- Terjadi pada populasi pasien berisiko tinggi.
+- Disertai gejala tambahan: demam, menggigil, nyeri pinggang (*flank pain*), atau sepsis.
+- Gejala sistitis berlangsung > 7 hari.
+- Riwayat resistensi terhadap berbagai antibiotik.
+- Penggunaan kateter menetap.
+- Perubahan status mental akut (terutama pada lansia).
+- Kondisi berisiko tinggi: kehamilan, status imunokompromais, transplantasi ginjal, gangguan fungsi saluran kemih, pascaoperasi urologi, gagal ginjal, serta pasien anak (pediatri).
 
-Complicated UTIs may present with nonspecific or atypical symptoms, mimic other conditions, or even be asymptomatic (as in pregnancy). Severe cases can lead to sepsis or septic shock.
+ISK komplikata dapat bermanifestasi dengan gejala nonspesifik atau atipikal, menyerupai penyakit lain, bahkan asimtomatik (seperti pada kehamilan). Kasus berat dapat berkembang menjadi sepsis atau syok septik.
 
-## Evaluation
+## Evaluasi Diagnostik
 
-## Urine Specimen Collection and Analysis
+### Pengambilan dan Penanganan Sampel Urin
 
-| Aspect | Details |
+| Aspek | Rincian |
 | --- | --- |
-| Specimen Collection | ·Wash hands before obtaining sample
-·Midstream voided clean catch preferred for non-obese patients
-·Urethral catheterization may be necessary for obese women
-·Men should wipe glans and obtain midstream sample
-·Suprapubic aspiration for young children and spinal cord injury patients
-·Change Foley for catheterized patients |
-| Specimen Handling | ·Send to lab immediately or refrigerate
-·Avoid room temperature storage to prevent bacterial proliferation |
+| Pengambilan Sampel | Cuci tangan sebelum mengambil sampel; sampel urin porsi tengah (*midstream clean-catch*) menjadi pilihan pada pasien non-obesitas; kateterisasi uretra mungkin diperlukan pada wanita obesitas; pria membersihkan glans penis sebelum mengambil urin porsi tengah; aspirasi suprapubik dipertimbangkan pada anak kecil dan pasien cedera medula spinalis; ganti kateter Foley terlebih dahulu pada pasien terpasang kateter |
+| Penanganan Sampel | Segera kirim ke laboratorium atau simpan di lemari pendingin; hindari penyimpanan pada suhu ruang agar tidak terjadi proliferasi bakteri |
 
-## Urinalysis
+### Urinalisis
 
-| Test | Significance |
+| Pemeriksaan | Makna Klinis |
 | --- | --- |
-| Visual Inspection | Not reliable for UTI diagnosis |
-| Dipstick pH | ·Normal: 5.5-7.5 (range 4.5-8.0)
-·pH 8.5-9.0 indicates urea-splitting organism |
-| Nitrite Test | ·Most accurate dipstick test for UTI
-·Specificity >90%
-·Sensitivity 19-48% |
-| Leukocyte Esterase | ·Indicates presence of WBCs
-·Sensitivity 62-98%
-·Specificity 55-96% |
-| Hematuria | Helps distinguish UTI from vaginitis and urethritis |
+| Inspeksi Visual | Tidak andal untuk menegakkan diagnosis ISK |
+| pH Dipstik | Normal: 5,5–7,5 (rentang 4,5–8,0); pH 8,5–9,0 mengarah pada organisme pemecah urea (penghasil urease) |
+| Uji Nitrit | Uji dipstik paling akurat untuk ISK; spesifisitas > 90%; sensitivitas 19–48% |
+| Leukosit Esterase | Menandakan keberadaan leukosit (piuria); sensitivitas 62–98%; spesifisitas 55–96% |
+| Hematuria | Membantu membedakan ISK dari vaginitis dan uretritis |
 
-## Urine Culture
+### Kultur Urin
 
-| Aspect | Details |
+| Aspek | Rincian |
 | --- | --- |
-| When to Culture | ·All men
-·Patients with diabetes mellitus
-·Immunosuppressed individuals
-·Pregnant women |
-| Diagnostic Criteria | ·Classic: >100,000 CFU/mL
-·Recent: >1,000 CFU/mL in symptomatic patients |
+| Indikasi Kultur | Seluruh pasien pria; pasien diabetes melitus; pasien imunokompromais; ibu hamil |
+| Kriteria Diagnostik | Klasik: > 100.000 CFU/mL; kriteria terkini: > 1.000 CFU/mL pada pasien bergejala |
 
-## Additional Diagnostic Considerations
+### Pertimbangan Diagnostik Tambahan
 
-| Consideration | Details |
+| Pertimbangan | Rincian |
 | --- | --- |
-| Complicated UTIs | Renal tract ultrasound recommended for anatomical abnormalities |
-| Older Patients | May present with altered mental status instead of typical symptoms |
-| Blood Cultures | Useful in severe septic presentations |
-| Imaging | ·Not helpful for initial diagnosis of genitourinary infections
-·Useful for diagnosing complications in septic or non-responsive patients |
+| ISK Komplikata | USG saluran kemih dianjurkan untuk menilai kelainan anatomi |
+| Pasien Lansia | Dapat datang dengan perubahan status mental alih-alih gejala klasik ISK |
+| Kultur Darah | Bermanfaat pada presentasi sepsis berat |
+| Pencitraan | Tidak membantu untuk diagnosis awal infeksi genitourinaria sederhana; bermanfaat mendeteksi komplikasi pada pasien septik atau tidak responsif terhadap terapi |
 
-## Treatment and Management of UTIs
+## Tatalaksana Infeksi Saluran Kemih
 
-### General Principles
+### Prinsip Umum
 
-- Asymptomatic bacteriuria usually requires no treatment, except in specific cases (pregnant women, immunosuppressed individuals, transplant recipients, pre-urologic surgery)
-- Treat significant bacteriuria before invasive urologic procedures
-- UTIs may resolve spontaneously in about 20% of women, especially with increased hydration
+- Bakteriuria asimtomatik umumnya tidak memerlukan terapi, kecuali pada kondisi khusus (ibu hamil, pasien imunokompromais, penerima transplantasi ginjal, dan sebelum tindakan bedah urologi).
+- Obati bakteriuria bermakna sebelum prosedur urologi invasif.
+- Sekitar 20% kasus ISK pada wanita dapat sembuh spontan, terutama dengan peningkatan asupan cairan.
 
-### Management of Uncomplicated UTIs
+### Tatalaksana ISK Tanpa Komplikasi
 
-Antibiotic treatment duration has varied historically, but "mini-dose therapy" (3 days) often provides excellent cure rates.
+Durasi terapi antibiotik bervariasi, namun terapi jangka pendek (3 hari) sering memberikan angka kesembuhan yang sangat baik.
 
-| First-line Agents | Usage | Notes |
+| Agen Lini Pertama | Durasi | Catatan |
 | --- | --- | --- |
-| Nitrofurantoin | 5-7 days | Preferred for uncomplicated UTIs and long-term prophylaxis |
-| Sulfamethoxazole/trimethoprim | 3 days | Not recommended if local resistance >20% or sulfa allergy |
-| Fosfomycin | Single dose | Effective against resistant bacteria |
-| First-generation cephalosporins | 3 days | Good choice, but avoid overuse |
-| Pivmecillinam (outside US) | Varies | Not for pyelonephritis or systemic infections |
+| Nitrofurantoin | 5–7 hari | Pilihan utama untuk ISK tanpa komplikasi dan profilaksis jangka panjang |
+| Sulfametoksazol / Trimetoprim (Kotrimoksazol) | 3 hari | Tidak dianjurkan bila resistensi lokal > 20% atau terdapat alergi sulfa |
+| Fosfomisin | Dosis tunggal | Efektif terhadap bakteri resisten |
+| Sefalosporin generasi pertama | 3 hari | Pilihan baik, namun hindari penggunaan berlebihan |
+| Pivmesilinam (di luar AS) | Bervariasi | Tidak digunakan untuk pielonefritis atau infeksi sistemik |
 
-**Note:** E. coli resistance to antimicrobials varies geographically. Choose an alternative if resistance rate is >50% for a particular antibiotic.
+**Catatan:** Pola resistensi *E. coli* terhadap antimikroba berbeda antarwilayah. Pilih antibiotik alternatif apabila angka resistensi lokal melebihi ambang pedoman (atau > 50% pada antibiotik tertentu).
 
-### Management of Recurrent UTIs
+### Tatalaksana ISK Berulang
 
-- Optimize personal hygiene
-- Use vitamin C as a urinary acidifier
-- Take extra precautions after sexual contact
-- Consider prophylactic antibiotics or antiseptics (e.g., nitrofurantoin)
+- Optimalkan kebersihan diri (*personal hygiene*).
+- Pertimbangkan vitamin C sebagai pengasam urin.
+- Terapkan langkah pencegahan ekstra setelah aktivitas seksual.
+- Pertimbangkan antibiotik atau antiseptik profilaksis (misalnya nitrofurantoin) pada kasus terpilih.
 
-| Alternative Treatments | Details | Efficacy |
+| Terapi Alternatif / Pendukung | Rincian | Efektivitas |
 | --- | --- | --- |
-| Methenamine | Converts to formaldehyde in acidic urine | Some benefit, conflicting data |
-| Cranberry products | Juice, pills, or extract | 30-40% UTI reduction |
-| D-mannose | Prophylactic agent | Some benefit, insufficient data for formal recommendation |
-| Estrogen vaginal cream | For postmenopausal women | Helpful for atrophic vaginitis |
-| Increased fluid intake | General recommendation | Helpful for women with low urinary volumes |
+| Metenamin | Berubah menjadi formaldehida dalam urin asam | Sebagian bermanfaat, bukti ilmiah masih beragam |
+| Produk *cranberry* | Jus, kapsul, atau ekstrak | Menurunkan kejadian ISK sekitar 30–40% |
+| D-manosa (*D-mannose*) | Agen profilaksis penghambat perlekatan bakteri | Sebagian bermanfaat, data belum cukup untuk rekomendasi formal |
+| Krim estrogen vagina | Untuk wanita pascamenopause | Efektif membantu mengatasi vaginitis atrofik |
+| Peningkatan asupan cairan | Anjuran umum | Bermanfaat pada wanita dengan volume urin rendah |
 
-### Management of Severe UTI Presentations
+### Tatalaksana Presentasi ISK Berat
 
-- Severe, life-threatening sepsis and multiorgan involvement:
-    - Prioritize resuscitation before definitive treatment
-    - Administer broad-spectrum antibiotics in the emergency department
-    - Base antibiotic choices on local resistance patterns and guidelines
-- Septic shock:
-    - Consider vasopressor support if unresponsive to fluid resuscitation
-- Nonseptic-stable patients: Can be treated as outpatients
+- **Sepsis berat mengancam nyawa dan keterlibatan multiorgan:**
+  - Prioritaskan resusitasi sebelum terapi definitif.
+  - Berikan antibiotik spektrum luas segera di IGD.
+  - Sesuaikan pilihan antibiotik dengan pola resistensi lokal dan pedoman klinis.
+- **Syok septik:** Pertimbangkan dukungan vasopresor bila tidak responsif terhadap resusitasi cairan.
+- **Pasien stabil tanpa sepsis:** Dapat ditatalaksana secara rawat jalan.
 
-### Key Management Points
+### Poin Kunci Keberhasilan Terapi
 
-- Consider urinary blockage if antibiotics fail
-- Factors for treatment success:
-    - Proper antibiotic selection and dosage adjustment
-    - Correct duration of therapy
-    - Eradication of high-risk factors (e.g., removing infected stones or indwelling catheters)
+- Curigai adanya obstruksi saluran kemih bila terapi antibiotik gagal.
+- Faktor penentu keberhasilan terapi: pemilihan antibiotik dan penyesuaian dosis yang tepat, durasi terapi sesuai indikasi, serta eradikasi faktor risiko tinggi (misalnya pengangkatan batu terinfeksi atau penggantian kateter menetap).
 
-### Prophylaxis and Alternative Treatments
+### Profilaksis dan Terapi Alternatif
 
-Prophylactic antibiotics are generally avoided due to rapid bacterial resistance development. When necessary:
+Antibiotik profilaksis umumnya dihindari karena mempercepat munculnya resistensi bakteri. Bila memang diperlukan:
 
-- Prefer nitrofurantoin (50 mg/d, usually before bed)
-- Treat patients with permanent catheters only when symptomatic
-- For catheterized patients:
-    - Change catheters more frequently for recurrent infections
-    - Consider converting long-term Foley to suprapubic tube
-    - Change Foley if infection develops to eliminate contaminated biofilm
+- Pilihan utama adalah **nitrofurantoin 50 mg/hari** (umumnya diminum sebelum tidur).
+- Pasien dengan kateter menetap hanya diobati bila bergejala.
+- Pada pasien terpasang kateter: ganti kateter lebih rutin bila terjadi infeksi berulang, pertimbangkan alih kateter Foley jangka panjang menjadi selang suprapubik, dan ganti kateter Foley saat infeksi terjadi untuk menghilangkan biofilm yang terkontaminasi.
 
-### Bladder Instillations for Recurrent UTIs
+### Instilasi Kandung Kemih (*Bladder Instillations*) untuk ISK Berulang
 
-Intermittent bladder instillations of antibiotics or antiseptics can be effective for recurrent or relapsing UTIs, especially in patients with:
+Instilasi antibiotik atau antiseptik secara intermiten ke dalam kandung kemih dapat efektif untuk ISK berulang atau relaps, terutama pada pasien dengan gagal ginjal, oliguria, piokistis, kekambuhan sangat sering, atau pasien yang menjalani kateterisasi mandiri intermiten (*clean intermittent self-catheterization*).
 
-- Renal failure
-- Oliguria
-- Pyocystis
-- Frequent recurrences
-- Those performing intermittent self-catheterization
-
-Common solutions used for instillations:
-
-| Solution | Notes |
+| Larutan Instilasi | Catatan |
 | --- | --- |
-| Gentamicin | Most common; 480 mg/1 L normal saline, 30-60 cc instilled |
-| Tobramycin | Alternative to gentamicin |
-| Hyaluronic acid | Alternative option |
-| *Lactobacillus rhamnosus* | Probiotic option |
-| Povidone-iodine | Antiseptic option |
-| Neosporin | Can be used for short-term continuous irrigation |
-| Chlorhexidine | Effective in reducing UTIs and bacteriuria |
-| Heparin | May reduce recurrent UTIs by coating bladder surface |
+| Gentamisin | Paling sering digunakan; 480 mg dalam 1 L NaCl 0,9%, diinstilasikan 30–60 mL |
+| Tobramisin | Alternatif gentamisin |
+| Asam hialuronat (*Hyaluronic acid*) | Pilihan alternatif pelindung mukosa |
+| *Lactobacillus rhamnosus* | Pilihan probiotik |
+| Povidon-iodin | Pilihan antiseptik |
+| Neosporin | Dapat digunakan untuk irigasi kontinu jangka pendek |
+| Klorheksidin | Efektif menurunkan ISK dan bakteriuria |
+| Heparin | Dapat mengurangi ISK berulang dengan melapisi permukaan mukosa kandung kemih |
 
-**Note:** Gentamicin instillations have minimal systemic absorption, making them safe for use regardless of renal function.
+**Catatan:** Instilasi gentamisin memiliki absorpsi sistemik minimal sehingga aman digunakan tanpa memandang derajat fungsi ginjal.
 
-### Empiric Antibiotic Therapy for Urosepsis
+### Terapi Antibiotik Empiris untuk Urosepsis
 
-Initial antibiotic selection depends on patient characteristics and local resistance patterns. Consult with an infectious disease specialist for the best approach. Generally, use parenteral antibiotics for severe cases until culture results are available.
+Pemilihan antibiotik awal bergantung pada karakteristik pasien dan peta resistensi lokal (konsultasikan dengan dokter spesialis penyakit infeksi bila tersedia). Umumnya diberikan antibiotik parenteral pada kasus berat hingga hasil kultur keluar.
 
-Antibiotic options based on severity and suspected pathogens:
-
-| Severity/Pathogen | Recommended Antibiotics |
+| Derajat Keparahan / Patogen Dicurigai | Rekomendasi Antibiotik |
 | --- | --- |
-| Less severe cases | Ceftriaxone or piperacillin-tazobactam |
-| Suspected MRSA | Add vancomycin, linezolid, or daptomycin |
-| Suspected*Pseudomonas* | Piperacillin-tazobactam, fluoroquinolones, cefepime, or ceftazidime |
-| Highly resistant organisms | Parenteral fosfomycin (not available in US) |
-| Severe cases | Carbapenem (e.g., imipenem) + vancomycin |
+| Kasus tidak terlalu berat | Seftriakson atau piperasilin-tazobaktam |
+| Kecurigaan MRSA | Tambahkan vankomisin, linezolid, atau daptomisin |
+| Kecurigaan *Pseudomonas* | Piperasilin-tazobaktam, fluorokuinolon, sefepim, atau seftazidim |
+| Organisme sangat resisten | Fosfomisin parenteral (tidak tersedia di AS) |
+| Kasus berat / syok septik | Karbapenem (misalnya imipenem) + vankomisin |
 
-**Note:** Avoid fluoroquinolones for empiric use if local resistance is ≥ 10%. Reserve aminoglycosides for cases where less nephrotoxic options are unavailable.
+**Catatan:** Hindari fluorokuinolon sebagai terapi empiris bila resistensi lokal ≥ 10%. Cadangkan aminoglikosida hanya bila pilihan lain yang kurang nefrotoksik tidak tersedia.
 
-### Newer Antibiotics for Multidrug-Resistant Infections
+### Antibiotik Baru untuk Infeksi *Multidrug-Resistant* (MDR)
 
-Recent developments include:
+Perkembangan antibiotik terbaru meliputi: aztreonam/avibaktam, sefepim-enmetazobaktam, sefepim-zidebaktam, sefiderokol, seftazidim/avibaktam, seftolozan/tazobaktam, eravasiklin, glisilsiklin, imipenem/relebaktam, meropenem/vaborbaktam, omadasiklin, plazomisin, dan tebipenem.
 
-- Aztreonam/avibactam
-- Cefepime-enmetazobactam
-- Cefepime-zidebactam
-- Cefiderocol
-- Ceftazidime/avibactam
-- Ceftolozane/tazobactam
-- Eravacycline
-- Glycylcyclines
-- Imipenem/relebactam
-- Meropenem/vaborbactam
-- Omadacycline
-- Plazomicin
-- Tebipenem
-
-Key features of notable new antibiotics:
-
-| Antibiotic | Features |
+| Antibiotik Baru | Karakteristik Utama |
 | --- | --- |
-| Ceftazidime/avibactam | FDA-approved in 2015 for complicated UTIs resistant to other treatments |
-| Cefiderocol | Unique mechanism using bacterial iron transport; effective against many multidrug-resistant organisms |
-| Meropenem-vaborbactam | Effective against KPC-producing organisms; FDA-approved for complicated UTIs |
-| Plazomicin | Designed for multidrug-resistant organisms; effective against most AME, ESBL, and carbapenemase-producing bacteria |
-| Tebipenem | Oral carbapenem showing promise for complicated UTIs; awaiting FDA approval |
+| Seftazidim/avibaktam | Disetujui FDA sejak 2015 untuk ISK komplikata yang resisten terhadap terapi lain |
+| Sefiderokol | Mekanisme unik memanfaatkan transpor besi bakteri; efektif melawan banyak organisme MDR |
+| Meropenem-vaborbaktam | Efektif melawan bakteri penghasil karbapenemase KPC; disetujui FDA untuk ISK komplikata |
+| Plazomisin | Dirancang untuk organisme MDR; efektif terhadap sebagian besar bakteri penghasil AME, ESBL, dan karbapenemase |
+| Tebipenem | Karbapenem oral yang menjanjikan untuk ISK komplikata |
 
-## Special Patient Risk Groups
+## Kelompok Pasien Berisiko Khusus
 
-### Catheter-Associated UTIs (CAUTIs)
+### ISK Terkait Kateter (*Catheter-Associated UTIs* / CAUTI)
 
-The Infectious Disease Society of America (IDSA) defines a CAUTI as:
+*Infectious Diseases Society of America* (IDSA) mendefinisikan CAUTI sebagai:
 
-- Indwelling catheter for ≥2 days after insertion
-- One UTI symptom (e.g., dysuria, urgency, frequency) or sign (e.g., fever, chills, suprapubic pain)
-- Urine culture with ≥1000 CFU/mL of a single bacterial species
+- Pemasangan kateter menetap selama ≥ 2 hari setelah insersi.
+- Terdapat minimal satu gejala ISK (misalnya disuria, urgensi, frekuensi) atau tanda klinis (misalnya demam, menggigil, nyeri suprapubik).
+- Kultur urin menunjukkan pertumbuhan ≥ 1.000 CFU/mL dari satu spesies bakteri.
 
-The CDC's National Health Safety Network (NHSN) definition differs slightly, requiring:
+Definisi *National Healthcare Safety Network* (NHSN) dari CDC sedikit berbeda, yaitu mensyaratkan:
 
-- Fever, suprapubic tenderness, or costovertebral angle pain
-- Colony count >100,000 with ≤2 organisms
+- Demam, nyeri tekan suprapubik, atau nyeri sudut kostovertebra (*costovertebral angle pain*).
+- Jumlah koloni > 100.000 CFU/mL dengan ≤ 2 spesies organisme.
 
-IDSA definition is preferred in clinical practice due to its more comprehensive approach.
+Dalam praktik klinis, definisi IDSA lebih diutamakan karena pendekatannya yang lebih komprehensif.
 
-### CAUTI Statistics
+### Statistik CAUTI
 
-| Statistic | Value |
+| Indikator | Nilai |
 | --- | --- |
-| Hospitalized patients with urinary catheters | 15-25% |
-| Unnecessary catheters | 21-50% |
-| Preventable CAUTIs | 17-69% |
-| Annual CAUTI events (US) | ~450,000 |
-| Annual deaths from CAUTIs (US) | ~13,000 |
-| Annual cost of CAUTIs (US) | $340-450 million |
+| Pasien rawat inap dengan kateter urin | 15–25% |
+| Pemasangan kateter yang sebenarnya tidak perlu | 21–50% |
+| CAUTI yang dapat dicegah | 17–69% |
+| Kejadian CAUTI tahunan (AS) | ~450.000 kasus |
+| Kematian tahunan akibat CAUTI (AS) | ~13.000 jiwa |
+| Biaya tahunan CAUTI (AS) | $340–450 juta |
 
-### Risk Factors for CAUTIs
+### Faktor Risiko CAUTI
 
-- Duration of catheterization (100% colonization after 30 days)
-- Female gender
-- Older age
-- Diabetes
-- Bacterial colonization of drainage bag
-- Urethral (vs. suprapubic) catheterization
-- Errors in catheter insertion or maintenance
+- Lama pemasangan kateter (kolonisasi mencapai 100% setelah 30 hari).
+- Jenis kelamin wanita.
+- Usia lanjut.
+- Diabetes melitus.
+- Kolonisasi bakteri pada kantong drainase urin.
+- Kateterisasi uretra (dibandingkan kateterisasi suprapubik).
+- Kesalahan teknik pemasangan atau perawatan kateter.
 
-### Proper Urine Specimen Collection for Catheterized Patients
+### Cara Pengambilan Sampel Urin yang Tepat pada Pasien Berkateter
 
-To avoid culturing biofilm:
+Untuk menghindari kultur dari lapisan biofilm:
 
-1. Remove catheter and collect fresh urine sample (preferred)
-2. Replace catheter before collection
-3. Use designated drainage system side port
-4. As last resort, separate catheter from drainage system
+1. Lepas kateter dan kumpulkan sampel urin segar (pilihan utama).
+2. Ganti dengan kateter baru sebelum mengambil sampel.
+3. Gunakan *side port* khusus pada sistem drainase kateter.
+4. Sebagai pilihan terakhir, lepaskan sambungan kateter dari sistem drainase secara aseptik.
 
-**Note:** Never collect from drainage bag.
+**Catatan:** Jangan pernah mengambil sampel kultur dari kantong drainase (*drainage bag*).
 
-### Common CAUTI-Causing Organisms
+### Organisme Penyebab CAUTI Tersering
 
-| Organism | Percentage |
+| Organisme | Persentase |
 | --- | --- |
-| *E. coli* | 24% |
-| *Candida*or yeast | 24% |
-| *Enterococcus* | 14% |
-| *Pseudomonas* | 10% |
-| *Klebsiella* | 10% |
+| *Escherichia coli* | 24% |
+| *Candida* atau ragi (*yeast*) | 24% |
+| *Enterococcus* spp. | 14% |
+| *Pseudomonas* spp. | 10% |
+| *Klebsiella* spp. | 10% |
 
-Many organisms show increasing resistance to antibiotics, including fluoroquinolones, cephalosporins, aminoglycosides, and carbapenems.
+Banyak di antara organisme tersebut menunjukkan peningkatan resistensi terhadap antibiotik, termasuk fluorokuinolon, sefalosporin, aminoglikosida, dan karbapenem.
 
-### CAUTI Prevention Strategies
+### Strategi Pencegahan CAUTI
 
-- Avoid unnecessary catheterization
-- Remove catheters as soon as possible
-- Use proper sterile techniques for insertion and maintenance
-- Implement educational programs for healthcare workers
-- Use alternative urinary control measures when possible
-- Employ daily checklists to justify continued catheter use
-- Implement automatic catheter removal orders
-- Adhere to guidelines for diagnosing and treating CAUTIs
-- Minimize unnecessary urine cultures
-- Investigate alternative infection sources before diagnosing CAUTI
+- Hindari pemasangan kateter yang tidak diindikasikan secara medis.
+- Lepas kateter sesegera mungkin begitu indikasi berakhir.
+- Terapkan teknik steril yang benar saat pemasangan dan perawatan kateter.
+- Selenggarakan program edukasi berkala bagi tenaga kesehatan.
+- Gunakan metode alternatif pengelolaan urin bila memungkinkan.
+- Terapkan daftar tilik (*checklist*) harian untuk menilai kelayakan lanjutan pemakaian kateter.
+- Terapkan instruksi pelepasan kateter otomatis (*automatic stop orders*).
+- Patuhi pedoman baku dalam diagnosis dan tatalaksana CAUTI.
+- Minimalkan pemeriksaan kultur urin yang tidak perlu.
+- Telusuri kemungkinan sumber infeksi lain sebelum menetapkan diagnosis CAUTI.
 
-### Special Considerations
+### Pertimbangan Khusus
 
-**Purple Bag Urine Syndrome:** A rare condition in long-term catheterized patients, usually older women with constipation. Caused by bacterial conversion of dietary tryptophan metabolites, resulting in purple-colored urine.
+- ***Purple Urine Bag Syndrome*:** Kondisi langka pada pasien pengguna kateter jangka panjang, umumnya wanita lanjut usia dengan konstipasi. Disebabkan oleh konversi metabolit triptofan makanan oleh bakteri sehingga urin dan kantong tampak berwarna ungu.
+- **Pasien Cedera Medula Spinalis:** Memiliki tantangan tersendiri akibat frekuensi kateterisasi dan tingginya bakteriuria asimtomatik, sehingga *overdiagnosis* dan *overtreatment* CAUTI sering terjadi. Kateterisasi mandiri intermiten bersih (*clean intermittent self-catheterization*) lebih diutamakan bila memungkinkan.
+- **Profilaksis pada Pasien Cedera Medula Spinalis:** Sebagian bukti mendukung penggunaan jangka panjang nitrofurantoin dan D-manosa. Kateter berlapis perak (*silver-coated*) dan hidrofilik dapat membantu menurunkan CAUTI, meskipun buktinya masih terbatas.
 
-**Spinal Cord Injury Patients:** Present unique challenges due to frequent catheterization and potential for asymptomatic bacteriuria. Overdiagnosis and overtreatment of CAUTIs are common in this population. Clean intermittent self-catheterization is preferred when possible.
+Penerapan model berbasis pedoman dalam permintaan kultur urin dan peresepan antibiotik terbukti menurunkan *overdiagnosis* dan *overtreatment* bakteriuria asimtomatik pada pasien berkateter jangka panjang hingga lebih dari 70%.
 
-**Prophylaxis in Spinal Cord Injury Patients:** Some evidence supports long-term use of nitrofurantoin and D-mannose. Silver and hydrophilic-coated catheters may help reduce CAUTIs, but evidence is limited.
+## ISK pada Kelompok Pasien Khusus
 
-A guidelines-based model for ordering urine cultures and antibiotics has significantly reduced overdiagnosis and overtreatment of asymptomatic bacteriuria in long-term catheterized patients by over 70%.
+### ISK pada Kehamilan
 
-## UTIs in Special Patient Groups
-
-### UTIs in Pregnancy
-
-| Aspect | Details |
+| Aspek | Rincian |
 | --- | --- |
-| Prevalence | 2-7% of pregnant women develop asymptomatic bacteriuria |
-| Risk Factors | Prior UTIs, diabetes, multiple prior deliveries, lower socioeconomic status |
-| Progression Risk | Up to 35% progress to symptomatic UTI or pyelonephritis without treatment |
-| Associated Risks | Low birth weight, prematurity, preeclampsia, perinatal mortality |
+| Prevalensi | 2–7% ibu hamil mengalami bakteriuria asimtomatik |
+| Faktor Risiko | Riwayat ISK sebelumnya, diabetes melitus, paritas tinggi, status sosial-ekonomi rendah |
+| Risiko Progresi | Hingga 35% berkembang menjadi ISK simtomatik atau pielonefritis bila tidak diobati |
+| Risiko Obstetri Terkait | Berat badan lahir rendah (BBLR), persalinan prematur, preeklamsia, mortalitas perinatal |
 
-**Treatment Options:**
+**Pilihan Tatalaksana:**
 
-- Asymptomatic bacteriuria and cystitis: 3-7 days of amoxicillin-clavulanate, cephalexin, cefpodoxime, or single-dose fosfomycin
-- Nitrofurantoin and sulfamethoxazole/trimethoprim: Avoid in first trimester and near term
-- Pyelonephritis: Hospitalization required
-- Standard therapy: Ceftriaxone, cefepime, ampicillin/gentamicin
-- Severe infections: Piperacillin/tazobactam, meropenem, ertapenem, or doripenem
-- Beta-lactam allergy: Aztreonam
+- **Bakteriuria asimtomatik dan sistitis:** Amoksisilin-klavulanat, sefaleksin, atau sefpodoksim selama 3–7 hari, atau fosfomisin dosis tunggal.
+- **Nitrofurantoin dan sulfametoksazol/trimetoprim:** Hindari pada trimester pertama dan menjelang persalinan (*near term*).
+- **Pielonefritis pada kehamilan:** Wajib rawat inap.
+  - Terapi standar: Seftriakson, sefepim, atau ampisilin + gentamisin.
+  - Infeksi berat: Piperasilin/tazobaktam, meropenem, ertapenem, atau doripenem.
+  - Alergi beta-laktam: Aztreonam.
 
-**Note:** Use aminoglycosides cautiously due to potential fetal ototoxicity.
+**Catatan:** Gunakan aminoglikosida secara berhati-hati karena potensi ototoksisitas pada janin.
 
-### UTIs in Renal Failure and Dialysis
+### ISK pada Gagal Ginjal dan Dialisis
 
-**Challenges in Chronic Renal Disease:**
+**Tantangan pada Penyakit Ginjal Kronis:**
 
-- Decreased urinary excretion of antibiotics
-- Reduced urinary antibacterial function
-- Uremic immunosuppression
-- Lower antibacterial levels in bladder and renal tissues
-- Inhibition of urothelial antimicrobial functions
-- Possibly reduced urinary volume
+- Penurunan ekskresi antibiotik melalui urin.
+- Penurunan fungsi antibakteri alami urin.
+- Imunosupresi akibat kondisi uremia.
+- Kadar antibiotik lebih rendah di jaringan kandung kemih dan ginjal.
+- Hambatan fungsi antimikroba urotelium serta kemungkinan volume urin yang sangat sedikit.
 
-**Diagnosing UTIs in Dialysis Patients:**
+**Diagnosis ISK pada Pasien Dialisis:**
 
-- 30-40% demonstrate pyuria without infection
-- Diagnosis requires symptoms and positive urine culture
-- *Candida* is the most common organism
+- Sebanyak 30–40% pasien dialisis menunjukkan piuria tanpa infeksi.
+- Diagnosis mensyaratkan adanya gejala klinis disertai hasil kultur urin positif.
+- *Candida* merupakan organisme yang paling sering ditemukan.
 
-**Antibiotic Use in Severe or End-Stage Renal Failure:**
+**Penggunaan Antibiotik pada Gagal Ginjal Berat atau Stadium Akhir:**
 
-- Avoid: Nitrofurantoin, tetracyclines (except doxycycline)
-- Use cautiously: Aminoglycosides (potentially nephrotoxic)
-- Use at reduced dose (usually 50%): Trimethoprim-sulfamethoxazole, trimethoprim, cephalexin, 2nd and 3rd generation cephalosporins, fluoroquinolones
-- Ertapenem: Follow renal failure- and dialysis-suggested dosing, but be aware of potential neurotoxicity
+- **Hindari:** Nitrofurantoin dan golongan tetrasiklin (kecuali doksisiklin).
+- **Gunakan sangat hati-hati:** Aminoglikosida (berpotensi nefrotoksik).
+- **Gunakan dengan penyesuaian dosis (umumnya diturunkan 50%):** Trimetoprim-sulfametoksazol, trimetoprim, sefaleksin, sefalosporin generasi ke-2 dan ke-3, serta fluorokuinolon.
+- **Ertapenem:** Ikuti dosis anjuran gagal ginjal/dialisis dan waspadai potensi neurotoksisitas.
 
-**Antibiotics Not Requiring Adjustment in Severe Renal Failure:**
+**Antibiotik yang Tidak Memerlukan Penyesuaian Dosis pada Gagal Ginjal Berat:**
 
-- Azithromycin, Ceftriaxone, Clindamycin, Doxycycline, Fosfomycin, Linezolid, Nafcillin, Rifampin, Trimethoprim
+- Azitromisin, seftriakson, klindamisin, doksisiklin, fosfomisin, linezolid, nafsilin, rifampisin, dan trimetoprim.
 
-**Treatment Recommendations:**
+**Rekomendasi Terapi:**
 
-- Severe renal failure (<30 mL/min): Prefer trimethoprim or fosfomycin
-- End-stage renal failure: Quinolones (ciprofloxacin, levofloxacin) as first-line; cefdinir and cefpodoxime as second-line
+- **Gagal ginjal berat (eGFR < 30 mL/menit):** Utamakan trimetoprim atau fosfomisin.
+- **Gagal ginjal stadium akhir (ESRD):** Kuinolon (siprofloksasin, levofloksasin) sebagai lini pertama; sefdinir dan sefpodoksim sebagai lini kedua.
 
-**Alternative Treatments:**
+**Terapi Alternatif:**
 
-- Intermittent bladder instillations of antibiotics or antiseptic solutions
-- Useful for severe/end-stage renal failure, minimal urinary volume, or when other methods fail
-- Can be used for pyocystis (pus collection in anuric patient's bladder)
+- Instilasi kandung kemih intermiten dengan larutan antibiotik atau antiseptik bermanfaat pada gagal ginjal berat/stadium akhir, volume urin minimal, kegagalan terapi sistemik, maupun piokistis (penumpukan pus di kandung kemih pasien anuria).
 
-### UTIs in Renal Transplants
+### ISK pada Pasien Transplantasi Ginjal
 
-**Challenges in Diagnosis:**
+**Tantangan Diagnosis:**
 
-- Symptoms may be subtle and non-specific (e.g., nausea, unusual fatigue)
-- Fever and graft site tenderness more indicative of UTI than acute rejection
-- Systemic signs require blood and urine cultures (9% of blood cultures positive for bacteremia)
-- Renal biopsy considered for questionable pyelonephritis or UTI with graft dysfunction
+- Gejala dapat sangat halus dan tidak spesifik (misalnya mual atau kelelahan tidak biasa).
+- Demam dan nyeri tekan di lokasi ginjal cangkokan (*graft*) lebih mengarah pada ISK dibandingkan rejeksi akut.
+- Tanda sistemik memerlukan kultur darah dan kultur urin (9% kultur darah positif bakteremia).
+- Biopsi ginjal dipertimbangkan bila dicurigai pielonefritis yang meragukan atau ISK disertai disfungsi *graft*.
 
-**Key Points:**
+**Poin Klinis Penting:**
 
-- All symptomatic UTIs in renal transplant patients are considered complicated
-- Increased morbidity and mortality due to immunosuppression
-- 1-year mortality from infectious complications now <5% (down from 50% historically)
-- 25% of transplant recipients develop UTIs in the first year
-- 7% develop recurrent UTIs, increasing risks of antibiotic resistance, transplant failure, and death
+- Seluruh ISK simtomatik pada penerima transplantasi ginjal dikategorikan sebagai ISK komplikata.
+- Morbiditas dan mortalitas meningkat akibat terapi imunosupresan, meskipun mortalitas 1 tahun akibat komplikasi infeksi kini telah turun menjadi < 5% (dari historis 50%).
+- Sebanyak 25% penerima transplantasi mengalami ISK pada tahun pertama, dan 7% mengalami ISK berulang yang meningkatkan risiko resistensi antibiotik, kegagalan cangkokan, dan kematian.
 
-**Risk Factors for UTIs Post-Transplantation:**
+**Faktor Risiko ISK Pascatransplantasi:**
 
-- Female gender
-- Advanced patient age
-- Longer time on dialysis pre-transplantation
-- History of recurrent UTIs
-- Polycystic kidney disease
-- Foley catheterization
-- Ureteral stent placement
-- Use of deceased-donor transplant
-- Urinary tract obstruction or dysfunction
+- Jenis kelamin wanita, usia lanjut, durasi dialisis prapengcangkokan yang lebih lama, riwayat ISK berulang, penyakit ginjal polikistik, kateterisasi Foley, pemasangan *stent* ureter, ginjal dari donor jenazah (*deceased-donor*), serta obstruksi atau disfungsi saluran kemih.
 
-**Screening and Prophylaxis:**
+**Skrining dan Profilaksis:**
 
-| Period | Recommendation |
+| Periode | Rekomendasi |
 | --- | --- |
-| First 90 days post-transplant | Screening controversial; if done, urinalysis and cultures at 2, 4, 8, and 12 weeks |
-| After 3 months | Screening not recommended |
-| First 6-12 months | Antibiotic prophylaxis common |
+| 90 hari pertama pascatransplantasi | Skrining masih kontroversial; bila dilakukan, urinalisis dan kultur pada minggu ke-2, 4, 8, dan 12 |
+| Setelah 3 bulan | Skrining rutin tidak direkomendasikan |
+| 6–12 bulan pertama | Profilaksis antibiotik umum diberikan |
 
-**Treatment Approaches:**
+**Pendekatan Terapi:**
 
-- Simple cystitis: 10-14 days of antibiotics
-- Complicated UTIs: 14-21 days of antibiotics (may be extended)
-- Infected cysts: 4-6 weeks of treatment
-- Common prophylactic agents: Trimethoprim-sulfamethoxazole, cephalexin, norfloxacin
-- Alternative prophylaxis: Methenamine hippurate with/without vitamin C
+- **Sistitis sederhana:** Antibiotik selama 10–14 hari.
+- **ISK komplikata:** Antibiotik selama 14–21 hari (dapat diperpanjang sesuai respons klinis).
+- **Kista ginjal terinfeksi:** Terapi selama 4–6 minggu.
+- **Agen profilaksis umum:** Trimetoprim-sulfametoksazol, sefaleksin, atau norfloksasin; alternatifnya metenamin hipurat dengan atau tanpa vitamin C.
 
-**Imaging in Renal Transplant UTIs:**
+**Pencitraan pada ISK Pascatransplantasi:**
 
-- Initial test: Ultrasonography
-- CT-PET scan: Beneficial for polycystic kidney disease patients
-- Non-contrast CT: If ultrasound is negative, especially with history of nephrolithiasis
-- Voiding cystourethrogram: To identify reflux
-- Urodynamics: To diagnose bladder dysfunction and outflow obstruction
+- **Pemeriksaan awal:** Ultrasonografi (USG).
+- **CT-PET scan:** Bermanfaat pada pasien penyakit ginjal polikistik.
+- **CT non-kontras:** Dilakukan bila hasil USG negatif, terutama dengan riwayat nefrolitiasis.
+- ***Voiding cystourethrogram* (VCUG):** Mengidentifikasi refluks vesikoureter.
+- **Urodinamik:** Mendiagnosis disfungsi kandung kemih dan obstruksi saluran keluar.
 
-**Common Pathogens:**
+**Patogen Tersering:**
 
-- *Klebsiella pneumoniae* (increased incidence in renal transplant patients)
+- *Klebsiella pneumoniae* (insidensi meningkat pada penerima transplantasi ginjal)
 - *Escherichia coli*
-- *Enterobacter cloaca*
+- *Enterobacter cloacae*
 - *Pseudomonas aeruginosa*
-- *Enterococcus*
-- *Corynebacterium urealyticum* (requires special culture media)
+- *Enterococcus* spp.
+- *Corynebacterium urealyticum* (memerlukan media kultur khusus)
 
-## Specific Urinary Tract Infections
+## Infeksi Saluran Kemih Spesifik
 
-### 1. Emphysematous Cystitis
+### 1. Sistitis Emfisematosa (*Emphysematous Cystitis*)
 
-A lower UTI characterized by gas within the bladder wall.
+Infeksi saluran kemih bawah yang ditandai oleh adanya gas di dalam dinding kandung kemih.
 
-- Causative organisms:
-    - Primary: *Escherichia coli*, *Klebsiella pneumonia*
-    - Others: *Proteus*, *Enterococcus*, *Pseudomonas*, *Clostridium*, rarely *Aspergillus* and *Candida*
-- Risk factors: Diabetes, female gender, older age, urinary obstruction
-- Presentation:
-    - Mean age: 68 years
-    - 50% have ≥2 significant comorbidities
-    - Symptoms: Sepsis (33%), abdominal pain (25%), UTI symptoms (17%), hematuria (6%), asymptomatic (8%)
-- Diagnosis: CT scan (primary), ultrasound or KUB x-ray (sometimes)
-- Treatment: Culture-specific antibiotics, bladder drainage, supportive care, risk factor management
-- Prognosis: 90% managed conservatively, 5-10% require surgery
+- **Organisme penyebab:**
+  - Utama: *Escherichia coli*, *Klebsiella pneumoniae*
+  - Lainnya: *Proteus*, *Enterococcus*, *Pseudomonas*, *Clostridium*, serta jarang *Aspergillus* dan *Candida*
+- **Faktor risiko:** Diabetes melitus, jenis kelamin wanita, usia lanjut, obstruksi saluran kemih.
+- **Presentasi klinis:** Usia rata-rata 68 tahun; 50% memiliki ≥ 2 komorbiditas bermakna; manifestasi meliputi sepsis (33%), nyeri abdomen (25%), gejala ISK (17%), hematuria (6%), dan asimtomatik (8%).
+- **Diagnosis:** CT scan (pemeriksaan utama), kadang tampak pada USG atau foto polos abdomen (BNO/KUB).
+- **Tatalaksana:** Antibiotik sesuai hasil kultur, drainase kandung kemih, perawatan suportif, dan pengendalian faktor risiko.
+- **Prognosis:** Sekitar 90% berhasil ditangani secara konservatif, sedangkan 5–10% memerlukan pembedahan.
 
-### 2. Emphysematous Pyelonephritis
+### 2. Pielonefritis Emfisematosa (*Emphysematous Pyelonephritis*)
 
-A necrotizing kidney infection with gas in the renal parenchyma or perinephric space.
+Infeksi ginjal nekrotikans yang ditandai oleh akumulasi gas di parenkim ginjal atau ruang perinefrik.
 
-- Risk factors: Diabetes (95%), female gender (6x more common), renal failure, obstruction, polycystic kidneys, immunocompromised state
-- Diagnosis: CT scan
-- Poor prognostic factors: Azotemia, thrombocytopenia, shock, hyponatremia, confusion, hypoalbuminemia
-- Treatment:
-    - Primary: Renal drainage, blood sugar control, parenteral antibiotics (3-4 weeks)
-    - Surgery: Reserved for non-functioning kidneys with multiple risk factors or non-responsive cases
+- **Faktor risiko:** Diabetes melitus (95% kasus), jenis kelamin wanita (6 kali lebih sering), gagal ginjal, obstruksi saluran kemih, ginjal polikistik, dan kondisi imunokompromais.
+- **Diagnosis:** CT scan abdomen.
+- **Faktor prognosis buruk:** Azotemia, trombositopenia, syok, hiponatremia, penurunan kesadaran (*confusion*), dan hipoalbuminemia.
+- **Tatalaksana:**
+  - Utama: Drainase ginjal, kendali ketat gula darah, dan antibiotik parenteral selama 3–4 minggu.
+  - Pembedahan: Dicadangkan untuk ginjal yang sudah tidak berfungsi dengan faktor risiko multipel atau kasus yang tidak merespons terapi.
 
-### 3. Pyonephrosis (Obstructive Pyelonephritis)
+### 3. Pionefrosis (Pielonefritis Obstruktif)
 
-An acutely infected, hydronephrotic kidney, usually with obstructing calculus.
+Infeksi akut pada ginjal yang mengalami hidronefrosis, umumnya akibat sumbatan batu saluran kemih.
 
-- Presentation: High fevers, chills, flank pain
-- Urgency: Surgical emergency (rapid progression to urosepsis, shock, death)
-- Diagnosis:
-    - Primary: Non-contrast CT scan (shows obstruction level and nature)
-    - Secondary: Ultrasonography (quick identification)
-- Risk factors: Nephrolithiasis history, poorly controlled diabetes, elevated C-reactive protein, positive urinary nitrites, larger stone size (>5 mm), peri-renal fat stranding
-- Management:
-    - Immediate: Fluids, antibiotics, urgent drainage of infected kidney
-    - Definitive: Delayed until infection control, percutaneous nephrostomy preferred for severe cases
+- **Presentasi klinis:** Demam tinggi, menggigil, dan nyeri pinggang (*flank pain*).
+- **Tingkat kegawatan:** Merupakan **kegawatdaruratan bedah urologi** karena dapat berkembang sangat cepat menjadi urosepsis, syok septik, hingga kematian.
+- **Diagnosis:** CT scan non-kontras sebagai pemeriksaan utama (menunjukkan lokasi dan penyebab obstruksi) dan USG sebagai skrining cepat.
+- **Faktor risiko:** Riwayat nefrolitiasis, diabetes tidak terkontrol, peningkatan CRP, nitrit urin positif, ukuran batu lebih besar (> 5 mm), dan *perirenal fat stranding*.
+- **Tatalaksana:**
+  - Segera: Resusitasi cairan, antibiotik spektrum luas, dan drainase darurat ginjal yang terinfeksi (*nefrostomi perkutan* lebih diutamakan pada kasus berat).
+  - Definitif: Pengangkatan batu atau koreksi obstruksi ditunda hingga infeksi terkendali penuh.
 
-### 4. Xanthogranulomatous Pyelonephritis
+### 4. Pielonefritis Xantogranulomatosa (*Xanthogranulomatous Pyelonephritis*)
 
-A chronic renal infection with obstructed, hydronephrotic kidney, necrosis, and severe inflammation.
+Infeksi ginjal kronis destruktif yang disertai obstruksi, hidronefrosis, nekrosis parenkim, dan inflamasi berat.
 
-- Risk factors: Immunocompromised state, diabetes
-- Diagnosis: CT scan (most reliable)
-- Differential diagnosis: Can mimic renal cell carcinoma (differentiate by PAS-positive staining of xanthoma cells)
-- Treatment:
-    - Initial: Antibiotics and drainage
-    - Definitive: Surgical excision (usually total nephrectomy)
-    - Approach: Open surgery recommended (laparoscopic/robotic possible but challenging)
+- **Faktor risiko:** Kondisi imunokompromais dan diabetes melitus.
+- **Diagnosis:** CT scan merupakan pemeriksaan paling andal.
+- **Diagnosis banding:** Sangat menyerupai karsinoma sel ginjal (*renal cell carcinoma*); secara histopatologi dibedakan melalui pewarnaan *Periodic Acid-Schiff* (PAS) positif pada sel xantoma (*foamy macrophages*).
+- **Tatalaksana:** Awalnya antibiotik dan drainase; terapi definitif berupa eksisi bedah (umumnya nefrektomi total) dengan pendekatan operasi terbuka yang dianjurkan karena perlengketan berat.
 
-### Emerging Diagnostic and Treatment Approaches
+### Pendekatan Diagnostik dan Terapi Terkini
 
-- New diagnostic methods:
-    - AI-powered computer programs
-    - Novel biomarker classes
-    - Cell-free DNA analysis
-- Innovative treatments:
-    - New catheter materials and coatings
-    - Bacterial growth interference agents
-    - Anti-infective vaccinations for high-risk populations
-    - Novel antibiotic classes
-- Bacteriophage therapy:
-    - Effective against highly resistant infections
-    - Prevents biofilm formation
-    - Produces polysaccharide depolymerase for deep biofilm penetration
-    - Unaffected by bacterial antibiotic resistance mechanisms
+- **Metode diagnostik baru:** Program komputer berbasis kecerdasan buatan (AI), biomarker baru, serta analisis *cell-free DNA* (cfDNA).
+- **Inovasi terapi:** Material dan pelapis kateter antibiofilm generasi baru, agen penghambat pertumbuhan bakteri, vaksin anti-infeksi untuk populasi berisiko tinggi, dan golongan antibiotik baru.
+- **Terapi bakteriofag (*bacteriophage therapy*):** Efektif terhadap infeksi sangat resisten, mencegah pembentukan biofilm, menghasilkan enzim polisakarida depolimerase untuk menembus biofilm dalam, serta tidak terpengaruh mekanisme resistensi antibiotik konvensional bakteri.
 
-## Differential Diagnosis
+## Diagnosis Banding
 
-The differential diagnosis of an uncomplicated **UTI** includes:
+**Diagnosis banding ISK tanpa komplikasi:**
 
-- Bladder stones
-- Complicated **UTI**
-- Food or dietary issues
-- Herpes simplex
-- Medication effects
-- Overactive bladder
-- Pelvic inflammatory disease
+- Batu kandung kemih (*bladder stones*)
+- ISK komplikata
+- Faktor makanan atau diet
+- Herpes simpleks
+- Efek obat-obatan
+- Kandung kemih overaktif (*overactive bladder*)
+- Penyakit radang panggul (*pelvic inflammatory disease* / PID)
 - Prostatitis
-- Pyelonephritis
-- Recurrent **UTI**
-- Relapsing **UTI**
-- Renal infarction
-- Renal stones
-- Sexually transmitted infections
-- Urethritis
+- Pielonefritis
+- ISK berulang (*recurrent UTI*) atau relaps (*relapsing UTI*)
+- Infark ginjal
+- Batu ginjal
+- Infeksi menular seksual (IMS)
+- Uretritis
 - Vaginitis
 
-The differential diagnosis of a complicated **UTI** includes:
+**Diagnosis banding ISK komplikata:**
 
-- Abscess
-- Acute pyelonephritis
-- Bladder cancer
-- Chlamydial genitourinary infection
-- Cystitis
-- Focal nephronia
-- Herpes simplex
-- Interstitial cystitis
-- Obstructive pyelonephritis
-- Pelvic inflammatory disease
+- Abses (ginjal atau perinefrik)
+- Pielonefritis akut
+- Kanker kandung kemih
+- Infeksi genitourinaria *Chlamydia*
+- Sistitis dan sistitis interstisial
+- Nefronia fokal (*focal nephronia*)
+- Herpes simpleks
+- Pielonefritis obstruktif
+- Penyakit radang panggul (PID)
 - Prostatitis
-- Sexually transmitted infections
-- Urethritis
-- Urolithiasis
+- Infeksi menular seksual (IMS)
+- Uretritis
+- Urolitiasis
 - Vaginitis
-
-[Go to:](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
 
 ## Prognosis
 
-The majority of women with a **UTI** have an excellent outcome. With antibiotic treatment, the duration of symptoms is typically 2 to 4 days. Nearly 30% of women will have a recurrence within 6 months. Morbidity is usually seen in older debilitated patients, patients with significant comorbidities, or those with renal calculi. Other factors linked to recurrence include diabetes, underlying malignancy, chemotherapy, and chronic Foley catheterization. The mortality after an uncomplicated **UTI** is close to zero.[[65][70]](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
+Sebagian besar wanita dengan ISK tanpa komplikasi memiliki prognosis sangat baik. Dengan terapi antibiotik yang tepat, gejala biasanya mereda dalam 2–4 hari, meskipun hampir 30% wanita mengalami kekambuhan dalam 6 bulan. Angka kematian pada ISK tanpa komplikasi mendekati nol, namun morbiditas meningkat pada pasien lansia yang rentan, pasien dengan komorbiditas berat, atau penderita batu saluran kemih.
 
-Factors predictive of a poor long-term outcome include:
+**Faktor prediktor luaran jangka panjang yang lebih buruk:**
 
-- Advanced age
-- Bladder stones
-- Chemotherapy
-- Chronic diarrhea
-- Diabetes (particularly if poorly controlled)
-- Incontinence
-- Immobility
-- Morbid obesity
-- Nephrolithiasis
-- Neuropathy or spinal cord injury
-- Pelvic organ prolapse
-- Poor overall health
-- Previous overactive bladder
-- Presence of malignancy
-- Prior radiation therapy
-- Renal failure
-- Sickle cell anemia
-- Urethral catheterization
+- Usia lanjut dan kondisi kesehatan umum yang buruk
+- Batu kandung kemih atau nefrolitiasis
+- Kemoterapi dan riwayat terapi radiasi
+- Diare kronis dan inkontinensia
+- Diabetes melitus (terutama bila tidak terkontrol)
+- Imobilitas, neuropati, atau cedera medula spinalis
+- Obesitas morbid dan prolaps organ panggul
+- Riwayat *overactive bladder* dan keganasan
+- Gagal ginjal, anemia sel sabit (*sickle cell anemia*), dan kateterisasi uretra
 
-While mortality rates are low, the morbidity of UTIs is significant. Besides the distressing symptoms, the total cost of management is prohibitive. Missed work and school are common. In some cases, hospital admission is required due to the severity of the symptoms.
+Meskipun mortalitas rendah, beban morbiditas ISK cukup besar—meliputi ketidaknyamanan gejala, biaya pengobatan, absensi kerja atau sekolah, hingga kebutuhan rawat inap pada kasus berat.
 
-[Go to:](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
+## Komplikasi
 
-## Complications
+- Prostatitis kronis dan abses prostat
+- Pielonefritis dan sistitis emfisematosa
+- Nefronia ginjal fokal (*focal renal nephronia*)
+- Hipertensi
+- Inkontinensia dan gejala saluran kemih bawah persisten
+- Pielonefritis akut maupun kronis
+- Abses ginjal
+- Gagal ginjal
+- Batu saluran kemih cetak ginjal (*staghorn calculi*)
 
-Complications of UTIs include:
+## Pencegahan dan Edukasi Pasien
 
-- Chronic prostatitis
-- Emphysematous pyelonephritis and cystitis
-- Focal renal nephronia
-- Hypertension
-- Incontinence
-- Persistent lower urinary tract symptoms
-- Prostatic abscess
-- Pyelonephritis
-- Renal abscess
-- Renal failure
-- Staghorn urinary calculi
+Setelah ISK terdiagnosis, pasien dianjurkan meningkatkan asupan cairan dan **menghabiskan antibiotik sesuai resep** tanpa menghentikannya di tengah jalan meskipun gejala sudah membaik. Pasien juga harus diingatkan agar tidak mengonsumsi antibiotik profilaksis tanpa resep dokter guna mencegah resistensi bakteri.
 
-[Go to:](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
+**Edukasi strategi pencegahan (khususnya bagi wanita):**
 
-## Deterrence and Patient Education
+- Berkemih segera setelah berhubungan seksual karena jumlah bakteri di kandung kemih dapat meningkat hingga sepuluh kali lipat pascahubungan seksual.
+- Membasuh atau menyeka area genital dari **depan ke belakang** setelah berkemih agar bakteri enterik dari area rektum tidak mengontaminasi introitus vagina dan periuretra.
+- Mempertahankan aliran urin yang lancar dan bervolume cukup melalui hidrasi adekuat.
+- Mengutamakan mandi dengan pancuran (*shower*) dibandingkan berendam (*bath*).
+- Menggunakan sabun cair lembut tanpa pewangi (misalnya sabun cair bayi) yang lebih higienis dibanding sabun batangan, serta membersihkan area vagina terlebih dahulu bila memakai waslap bersih.
 
-Once a **UTI** has been diagnosed, increased fluid intake should be encouraged. Patients should be informed of the importance of taking their medication as prescribed without stopping midway through the antibiotic course, even if they feel better. Patients should also be warned not to take prophylactic antibiotics unless prescribed, as future increased bacterial resistance may develop, making it more challenging to treat subsequent UTIs.
+Pada wanita dengan ISK berulang, pendekatan nonmedis seperti jus *cranberry*, D-manosa, metenamin, dan probiotik dapat membantu menurunkan frekuensi serta derajat kekambuhan pada sebagian pasien.
 
-Preventative strategies to avoid UTIs are essential in reducing incidence and recurrence, especially in females. All women, particularly those at increased risk, should be educated regarding the following strategies:
+## Mutiara Klinis dan Jebakan Praktik
 
-- Women should urinate after sexual intercourse as bacteria in the bladder can increase tenfold after sexual activity.
-- After urination, women should wipe from front to back, not from the anal area forward, which will contaminate the introitus and periurethral areas with pathogenic enteric organisms from the rectum.
-- Vigorous, high-volume urine flow is helpful in prevention.
-- Baths should be avoided in favor of showers.
-- A gentle, liquid soap without fragrance, liquid baby soap, or baby shampoo should be used in bathing. Liquid soaps are cleaner than bar soap that can collect bacteria.
-- When bathing, the soap should be applied using a freshly cleaned, soft cotton or microfiber washcloth.
-- The vaginal area should be cleaned first to avoid unnecessary contamination of the periurethral area with bacteria on the washcloth if used elsewhere first.
+- Pada mayoritas wanita dengan ISK tanpa komplikasi, evaluasi lanjutan di luar urinalisis dan kultur umumnya tidak diperlukan.
+- Bakteriuria dan piuria tanpa gejala klinis tidak menegakkan diagnosis ISK.
+- Bakteriuria asimtomatik umumnya **tidak perlu diobati**, kecuali pada ibu hamil atau sebelum/sesudah prosedur urologi invasif.
 
-Some women with recurrent UTIs may benefit from the prophylactic use of antibiotics. Several other nonmedical remedies may help women with UTIs. Anecdotal reports and some studies indicate that using cranberry juice, D-mannose, methenamine, and probiotics may help reduce the severity and frequency of UTIs in some women.
+### Jebakan Diagnostik (*Diagnostic Pitfalls*)
 
-[Go to:](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
+- ISK pada dasarnya adalah **diagnosis klinis**; jangan mengobati hasil kultur positif semata pada pasien tanpa gejala (sering disebabkan teknik pengambilan sampel yang kurang bersih).
+- Pada pasien lansia dengan delirium atau sepsis tanpa sumber jelas, ISK sering dijadikan diagnosis dugaan tanpa menyingkirkan sumber infeksi lain secara menyeluruh.
+- Perubahan radiologis terkait ISK dapat memerlukan beberapa bulan untuk pulih sehingga harus diinterpretasikan hati-hati pada infeksi berulang.
+- Selalu pertimbangkan ISK dalam diagnosis banding PID atau abdomen akut, serta lakukan skrining IMS pada pasien pria yang mengalami ISK.
+- **Sistitis interstisial** sering salah didiagnosis sebagai ISK; curigai bila gejala sistitis berulang dengan hasil kultur selalu negatif.
+- ***Sterile pyuria*** (leukosit urin persisten dengan kultur standar negatif) dapat menandakan **tuberkulosis saluran kemih** yang memerlukan kultur khusus.
+- Infeksi bakteri hanya mencakup sekitar 80% dari seluruh keluhan mirip ISK sehingga antibiotik tidak selalu efektif.
+- Pasien cedera medula spinalis dengan ISK dapat datang dengan peningkatan spastisitas atau disrefleksia otonom.
+- Karena pionefrosis obstruktif (kegawatdaruratan bedah) tidak dapat dibedakan secara klinis murni dari pielonefritis akut, pertimbangkan pencitraan saluran kemih (USG atau CT scan) pada dugaan pielonefritis—terutama bila tidak membaik dengan antibiotik yang sesuai.
 
-## Pearls and Other Issues
+### Jebakan Tatalaksana (*Management Pitfalls*)
 
-- Other than urinalysis and culture, no further evaluation is necessary for most women with an uncomplicated **UTI**.
-- A urine culture from a patient with a successfully treated infection is more advantageous than a symptomatic patient after empiric therapy and no culture to guide treatment.
-- Bacteriuria and pyuria without symptoms are not diagnostic for a **UTI**.
-- Asymptomatic bacteriuria should generally not be treated except during pregnancy or an upcoming or recent invasive urologic procedure.
-- 
+- Perubahan status mental atau jatuh tanpa sebab pada lansia rentan bukan prediktor tunggal yang andal untuk ISK; hindari pemberian antibiotik tanpa konfirmasi klinis dan pemeriksaan urin yang memadai.
+- Pada infeksi MDR yang sulit ditangani, terapi antibiotik supresif jangka panjang sebaiknya dipandu oleh tim spesialis penyakit infeksi.
+- Profilaksis antibiotik jangka panjang meningkatkan risiko resistensi; khusus profilaksis **nitrofurantoin jangka panjang**, edukasikan risiko efek samping **pneumonitis hipersensitivitas**.
+- Gejala saluran kemih sisa pascakateterisasi, pascaprostatektomi, pascaoperasi kandung kemih, atau pascaradioterapi dapat menetap berbulan-bulan dan tidak selalu berarti ISK aktif.
+- Koreksi faktor predisposisi (kendali gula darah pada diabetes, tatalaksana batu/BPH/striktur ureter, evaluasi imunosupresi), hindari obat nefrotoksik pada gangguan ginjal, dan libatkan spesialis penyakit infeksi pada kasus kompleks.
 
-**Diagnostic Pitfalls**
+## Kolaborasi Tim Kesehatan Interprofesional
 
-- UTIs are primarily a clinical diagnosis, and expert opinion should be sought before initiating treatment of an isolated positive result in an otherwise asymptomatic patient.
-- Often, clinicians treat a positive culture report rather than a patient with a genuine **UTI**. Usually, a positive culture in an asymptomatic patient can be traced to a poor sampling technique.
-- Another confusing scenario is that of a septic, delirious older individual who cannot provide a history or demonstrate adequate examination signs to help localize a septic source. These patients are often treated as having a presumed **UTI** without a clear alternative septic source.
-- **UTI**associated radiological changes can sometimes take several months to resolve and must be interpreted with care in recurrent or persistent infections.
-- **UTI** must be considered in the differential diagnosis of a patient with pelvic inflammatory disease or an acute abdomen.
-- Male patients with UTIs should also be screened for sexually transmitted infections.
-- Interstitial cystitis is frequently misdiagnosed and treated as a **UTI** and must be considered an alternative diagnosis in patients who repeatedly present with cystitis symptoms and negative cultures.
-- "Sterile pyuria," with persistent urinary WBCs but negative standard urine cultures, could indicate tuberculosis which requires special cultures.
-- Bacterial infections only tend to account for 80% of all UTIs, and antibiotics may sometimes prove ineffective.
-- Spinal cord injury patients with a **UTI** may present with increased spasticity or autonomic dysreflexia.
-- Since there is no way to clinically distinguish obstructive pyonephrosis (a surgical emergency) from acute pyelonephritis (treated medically), consider reasonable urinary tract imaging (ultrasound, CT scan) in all cases of presumed pyelonephritis, especially in those patients who fail to improve on appropriate antibiotics.
-
-**Management Pitfalls**
-
-Frail, older, or debilitated patients with nonspecific signs such as unexplained falls or changes in mental status are often suspected of having a **UTI**. While this is correct, such nonspecific changes are unreliable predictors of a **UTI**, and antibiotics may not help unless urine studies confirm the **UTI**.[[185][186]](https://www.ncbi.nlm.nih.gov/books/NBK436013/#)
-
-Multidrug-resistant infections are becoming a major source of in-hospital morbidity and mortality. Suppressive antibiotic regimens are sometimes used in poorly responding or resistant cases. A dedicated infectious disease team should optimally guide these care plans, as long-term suppressive antibiotics have unique complications.
-
-Long-term antibiotic prophylaxis must also be used with caution, as it will increase the risk of resistance and change the susceptibilities of colonized organisms. Occasionally, residual urinary symptoms may take several months to resolve or might never resolve (especially in patients with indwelling catheters, post-prostatectomy cases, post-bladder surgery, or with radiotherapy) and do not always indicate a genuine **UTI**. Long-term prophylaxis with nitrofurantoin is associated with hypersensitivity pneumonitis. Patients should be counseled accordingly.
-
-Identifying predisposing factors for the infection and correcting them, if possible, is helpful. For example, a diabetic patient would benefit from improving glycemic control. Renal tract anatomic abnormalities should be assessed to see if an intervention is appropriate (renal calculi, BPH, ureteric strictures). Immunocompromising factors should be addressed if possible (steroids, HIV). Finally, nephrotoxic medications should be avoided whenever possible in patients with any degree of renal compromise. If unavoidable, care should be taken to use the optimal dose and duration of therapy with regular, routine monitoring of renal function. Finally, do not hesitate to consult your local infectious disease specialists for assistance. Their primary mission is optimally managing complicated, challenging, and complex infections.
-
-[Go to:](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
-
-## Enhancing Healthcare Team Outcomes
-
-UTIs are best managed in an interprofessional fashion. The key to preventing recurrences is patient education. Nurses can be particularly helpful with patient education. Primary clinicians should refer patients with relapsing or recurrent UTIs who fail prophylactic measures to urology.
-
-Clinicians should work closely with a pharmacist and/or infectious disease professional to ensure the best antibiotic choices for treatment. Physicians should be familiar with bacterial resistance patterns in their communities. The pharmacist can verify the appropriate coverage, dosing, and duration. Patient and community safety benefits by ensuring optimal antibiotic selection, correct duration, and medication compliance. Nurses can chart progress, counsel the patient on compliance, answer patient questions, and report concerns or results to the clinical team.
-
-All health care team members should follow the patient's progress. If they observe any issues, including therapeutic failure or adverse events from medication, they should communicate their findings and contact the appropriate team members for corrective actions. The earlier a **UTI** is managed, the better the prognosis. Optimal interprofessional team collaboration significantly enhances patient outcomes.[[71][72]](https://www.ncbi.nlm.nih.gov/books/NBK470195/#)
+Penatalaksanaan ISK paling optimal dilakukan secara interprofesional. Dokter layanan primer berperan menegakkan diagnosis, menyesuaikan terapi dengan peta resistensi lokal, serta merujuk kasus ISK berulang/relaps yang gagal profilaksis ke dokter spesialis urologi. Apoteker membantu memverifikasi ketepatan spektrum, dosis, dan durasi antibiotik, sementara perawat berperan penting dalam pemantauan klinis, edukasi pencegahan kekambuhan, dan kepatuhan obat pasien. Deteksi dini serta komunikasi antarprofesi yang solid terbukti meningkatkan luaran klinis pasien secara bermakna.

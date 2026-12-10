@@ -1,28 +1,19 @@
-# Lead Poisoning
+# Keracunan Timbal (*Lead Poisoning*)
 
-**Lead poisoning** is a medical condition caused by elevated levels of lead in the body. Lead is a toxic metal that can affect almost every organ and system in the human body, particularly the nervous system. Lead poisoning is especially harmful to young children, as it can severely affect mental and physical development. Exposure to lead can come from various sources such as lead-based paints, contaminated water, and occupational hazards.
+**Keracunan timbal (*lead poisoning*)** adalah kondisi toksisitas akibat peningkatan kadar timbal (*Pb*) di dalam tubuh. Timbal merupakan logam berat toksik yang dapat memengaruhi hampir seluruh sistem organ—terutama **sistem saraf**—dan sangat berbahaya bagi bayi serta anak kecil karena dapat mengganggu perkembangan mental, kognitif, dan fisik. Paparan timbal dapat berasal dari cat berbasis timbal, air minum tercemar, lingkungan industri, maupun sumber rumah tangga tertentu.
 
-### Classification and Explanation of Lead Poisoning
+## Sumber Paparan dan Konteks Historis
 
-1. **Sources of Lead Exposure**
-    - **Paint**: Despite restrictions, lead-based paint remains a major source of exposure, particularly in older homes where the paint has deteriorated into dust and soil.
-    - **Water**: Lead can enter tap water through lead pipes and solder used in plumbing. Although banned in 1986 in the US, many older homes still have lead service lines.
-    - **Air**: In countries where leaded gasoline is still used, emissions contaminate the soil, which can then enter the food supply.
-    - **Occupational and Hobby-related Exposure**: Certain jobs and hobbies expose adults to lead, who can then inadvertently expose their children. High-risk activities include metal welding, battery manufacturing, shipbuilding, and certain types of construction work.
-    - **Miscellaneous Sources**: Other sources include contaminated dining ware, imported spices and cosmetics, folk remedies, and ingestion of lead foreign bodies like retained leaded bullets.
-2. **Historical Context**
-    - **Ancient Recognition**: The adverse effects of lead on human health have been recognized since ancient times, with physicians in the second century BCE understanding the link between lead exposure and neurocognitive disease.
-    - **Industrial Revolution**: Lead became a common occupational hazard during the Industrial Revolution.
-    - **Childhood Lead Poisoning**: By the end of the 19th century, childhood lead poisoning from lead-based paints was recognized. Awareness of the subtle and subclinical manifestations of lead toxicity grew throughout the 20th century.
-3. **Health Effects**
-    - **Neurotoxicity**: Lead is a potent neurotoxin, affecting cognitive function even at very low blood lead concentrations.
-    - **Systemic Effects**: Lead poisoning can impact almost every organ system, including the cardiovascular, renal, and reproductive systems.
-    - **Developmental Impact on Children**: In children, lead poisoning can result in developmental delays, reduced IQ, behavioral issues, and learning difficulties.
-4. **Environmental Persistence**
-    - **Non-biodegradable**: Lead does not break down in the environment, leading to its persistence in soil and dust long after its initial use.
-    - **Legacy Contamination**: Historical use of lead in gasoline, paint, and plumbing contributes to ongoing exposure risks, particularly in urban areas and older homes.
-5. **Preventive Measures**
-    - **Regulations**: Restrictions on lead in paint, gasoline, and plumbing materials have been implemented in many countries to reduce exposure.
-    - **Public Health Initiatives**: Efforts to eliminate lead from children's environments include public health campaigns, lead abatement programs, and routine screening for lead levels in at-risk populations.
+1. **Sumber Paparan Timbal:**
+   - *Cat:* Cat lama berbasis timbal yang terkelupas menjadi debu atau mencemari tanah di sekitar rumah tua.
+   - *Air:* Pipa timbal atau sambungan/solder yang mengandung timbal pada saluran air bersih.
+   - *Udara & Tanah:* Emisi pembakaran bahan bakar bertimbal historis maupun aktivitas industri yang mencemari tanah dan rantai pangan.
+   - *Pekerjaan & Hobi:* Pengelasan logam, manufaktur baterai, pembuatan kapal, konstruksi/renovasi bangunan tua, serta paparan *take-home* pada keluarga pekerja.
+   - *Sumber Lain:* Peralatan makan/keramik berlapis timbal yang tidak aman, rempah atau kosmetik/obat tradisional impor yang terkontaminasi, serta benda asing/proyektil timbal yang tertahan di tubuh.
+2. **Konteks Historis:** Toksisitas timbal terhadap fungsi saraf telah dikenali sejak zaman kuno, meningkat sebagai risiko kerja pada Revolusi Industri, dan semakin dipahami dampaknya pada anak—termasuk efek neurotoksik subklinis—sepanjang abad ke-19 dan ke-20.
 
-Understanding the sources, historical context, health effects, environmental persistence, and preventive measures related to lead poisoning is crucial for addressing and mitigating this public health issue.
+## Dampak Kesehatan, Persistensi Lingkungan, dan Pencegahan
+
+- **Neurotoksisitas & Dampak Sistemik:** Timbal bersifat neurotoksik bahkan pada kadar darah yang relatif rendah—memicu gangguan perkembangan, penurunan IQ, masalah perilaku, dan kesulitan belajar pada anak—serta dapat memengaruhi sistem kardiovaskular, ginjal, hematologi, dan reproduksi.
+- **Persistensi Lingkungan:** Timbal bersifat non-biodegradable sehingga bertahan lama di tanah dan debu lingkungan sebagai kontaminasi warisan (*legacy contamination*).
+- **Pencegahan:** Regulasi pembatasan timbal pada cat, bahan bakar, dan perpipaan; program pengendalian bahaya lingkungan (*lead abatement*); edukasi kesehatan masyarakat; serta skrining kadar timbal darah pada populasi berisiko tinggi.

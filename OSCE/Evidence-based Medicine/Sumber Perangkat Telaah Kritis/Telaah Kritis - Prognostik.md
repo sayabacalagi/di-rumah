@@ -58,7 +58,7 @@ Komentar:
 
 Ada beberapa cara berbeda untuk melaporkan hasil penyakit. Seringkali dilaporkan hanya sebagai rate atau rasio. Menyatakan prognosis sebagai tingkat memiliki beberapa keuntungan, namun dapat menyembunyikan perbedaan penting. Kurva kelangsungan hidup digunakan untuk memperkirakan kelangsungan hidup dari suatu kohort dari waktu ke waktu.
 
-![image.png](Telaah%20Kritis%20-%20Prognostik/image.png)
+![image.png](/images/image.png)
 
 ### 2. Seberapa tepat estimasi efek pengobatan?
 

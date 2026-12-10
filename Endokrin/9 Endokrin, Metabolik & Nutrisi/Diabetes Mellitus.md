@@ -1,32 +1,23 @@
-# Diabetes Mellitus
+# Diabetes Melitus
 
-[Untitled](Diabetes%20Mellitus/Untitled%204ba2af2e68204d89b3cdbc8357f56202.csv)
+## Perbandingan Diabetes Melitus Tipe 1 (DMT1) dan Tipe 2 (DMT2)
 
-| Feature | Type 1 Diabetes Mellitus (T1DM) | Type 2 Diabetes Mellitus (T2DM) |
+| Karakteristik | Diabetes Melitus Tipe 1 (DMT1) | Diabetes Melitus Tipe 2 (DMT2) |
 | --- | --- | --- |
-| Onset | Typically presents in children or adolescents | Typically affects middle-aged and older adults |
-|  | Rapid, often in children or adolescents | Gradual, typically in middle-aged and older adults |
-| Cause | Defective insulin secretion | Defective insulin action |
-|  | Autoimmune destruction of beta cells | Imbalance between insulin levels and sensitivity |
-| Pathogenesis | Autoimmune destruction of pancreatic beta cells | Insulin resistance and eventual pancreatic beta-cell dysfunction |
-| Insulin Production | Little to none | Initially normal or increased, decreases over time |
-|  | Absent or extremely low | Initially normal or increased, decreases over time |
-| Insulin Resistance | Not a primary feature | Commonly develops due to obesity and aging |
-| Body Weight | Often normal or underweight at diagnosis | Often overweight or obese |
-| Treatment | Insulin administration is essential | Lifestyle changes, oral medications, possibly insulin |
-| Ketosis | More common, can lead to diabetic ketoacidosis (DKA) | Less common, rarely leads to DKA |
-| Genetic Factors | Less associated with family history | Stronger genetic link, often runs in families |
-|  | Influenced by MHC and HLA polymorphisms | Strong hereditary profile, often runs in families |
-| Risk Factors | Autoimmune process | Obesity, aging, genetic predisposition |
-| Family History | Less associated with family history | At least one parent with T2DM is common |
-| Other Features | Rapid onset of symptoms | Gradual onset of symptoms |
+| Onset | Umumnya muncul pada anak atau remaja; onset cenderung cepat | Umumnya terjadi pada usia dewasa menengah dan lanjut; onset bertahap |
+| Etiologi Utama | Defisiensi sekresi insulin akibat destruksi autoimun sel beta pankreas | Resistensi insulin disertai penurunan progresif sekresi insulin sel beta pankreas |
+| Patogenesis | Destruksi autoimun sel beta pankreas (terkait polimorfisme MHC/HLA) | Resistensi insulin dan disfungsi sel beta pankreas |
+| Produksi Insulin | Sangat sedikit hingga tidak ada (*absent or extremely low*) | Awalnya normal atau meningkat, lalu menurun seiring waktu |
+| Resistensi Insulin | Bukan fitur patofisiologi utama | Umum terjadi, berkaitan dengan obesitas dan penuaan |
+| Berat Badan Saat Diagnosis | Sering normal atau kurang (*underweight*) | Sering *overweight* atau obesitas |
+| Tatalaksana | Terapi insulin mutlak diperlukan | Perubahan gaya hidup, obat antihiperglikemia oral, dan/atau insulin |
+| Ketosis / KAD | Lebih sering terjadi dan dapat berujung pada ketoasidosis diabetik (KAD) | Lebih jarang; KAD relatif jarang kecuali pada stres berat |
+| Faktor Genetik & Riwayat Keluarga | Kaitan riwayat keluarga lebih rendah dibanding DMT2 | Kaitan genetik dan riwayat keluarga (misalnya orang tua dengan DMT2) lebih kuat |
 
-[Diabetes tipe 1 (T1D, T1DM, DMT1)](Diabetes%20Mellitus/Diabetes%20tipe%201%20(T1D,%20T1DM,%20DMT1)
+## Subtopik Terkait Diabetes Melitus
 
-[Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)](Diabetes%20Mellitus/Diabetes%20Mellitus%20Tipe%202%20(T2D,%20T2DM,%20DMT2)
-
-[Tes Toleransi Glukosa Oral (TTGO)](Diabetes%20Mellitus/Tes%20Toleransi%20Glukosa%20Oral%20(TTGO)
-
-[MODY (Maturity-Onset Diabetes of the Young)](Diabetes%20Mellitus/MODY%20(Maturity-Onset%20Diabetes%20of%20the%20Young)
-
-[Diabetes gestasional (GDM)](Diabetes%20Mellitus/Diabetes%20gestasional%20(GDM)
+- Diabetes tipe 1 (T1D, T1DM, DMT1)
+- Diabetes Melitus Tipe 2 (T2D, T2DM, DMT2)
+- Tes Toleransi Glukosa Oral (TTGO)
+- MODY (*Maturity-Onset Diabetes of the Young*)
+- Diabetes gestasional (GDM)

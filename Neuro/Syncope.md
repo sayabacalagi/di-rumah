@@ -1,85 +1,42 @@
-# Syncope
+# Sinkop (*Sinkop* / Pingsan)
 
-## Distinguish **Seizure** vs. Syncope
+**Sinkop** adalah hilangnya kesadaran dan tonus postural secara mendadak serta sementara akibat penurunan aliran darah otak global, diikuti pemulihan spontan yang cepat dan lengkap.
 
-1. tongue bitting
-2. incontinence
-3. longer recovery
+## Membedakan Kejang (*Seizure*) vs. Sinkop (*Syncope*)
 
-|  | Syncope | Seizure |
+**Tanda yang lebih mengarah pada kejang:**
+1. Gigitan lidah (terutama lateral lidah)
+2. Inkontinensia urin/alvi
+3. Fase pemulihan pascakejang (*post-ictal*) yang lebih lama
+
+| Aspek | Sinkop (*Syncope*) | Kejang (*Seizure*) |
 | --- | --- | --- |
-| Shaking | <10 s, unilateral | >20 s, bilateral |
-| Aura | Vagal Symptoms | Smell, lights, sounds |
-| Post-ictal | <1 min | >5 mins |
+| Gerakan menyentak (*shaking*) | Singkat (< 10 detik), sering unilateral atau asimetris | Lebih lama (> 20 detik), umumnya bilateral/sinkron |
+| Gejala awal / aura | Gejala vagal (pusing, keringat dingin, mual, pandangan gelap) | Bau, kilatan cahaya, suara khas, atau sensasi epigastrik naik |
+| Durasi *post-ictal* | Cepat (< 1 menit) | Lebih lama (> 5 menit), disertai bingung/mengantuk |
 
-## Who gets admitted
+## Kriteria Pertimbangan Rawat Inap dan Rencana Evaluasi
 
-1. Structural heart disease
-2. arrhythmia
-3. Co-morbid risk factors
+**Pasien yang perlu dipertimbangkan rawat inap:**
+1. Penyakit jantung struktural
+2. Aritmia atau kecurigaan aritmia jantung
+3. Faktor risiko komorbid bermakna
 
-## Admission Plan
+**Rencana evaluasi awal:**
+1. Ekokardiografi (bila ada murmur atau anamnesis/pemeriksaan mengarah ke penyakit jantung struktural)
+2. Pemantauan telemetri EKG
+3. Pemantauan serial troponin jantung (*troponins*) bila ada indikasi iskemik/kardiak
+4. Penelusuran penyebab lain (tanda vital ortostatik, panel metabolik dasar / BMP, elektrolit, EKG, dan pemeriksaan lain sesuai klinis)
 
-1. Echo only if murmur or hx concerning for structural heart
-2. Telemetry
-3. Trend tropes
-4. Work up other causes (ortho VS, BMP etc)
+> [!tip] Catatan Klinis
+> **Perlakukan *presyncope* dengan kewaspadaan serupa sinkop:** *Presyncope* dapat menjadi tanda awal aritmia berbahaya (seperti *ventricular tachycardia* / V-Tach) yang berisiko memicu sinkop penuh atau henti jantung pada episode berikutnya.
 
-⚡ Presyncope = Syncope! Treat as the same. Because if it’s V-Tach, it can cause them to pass out next time.
+## Diagnosis Banding Utama Sinkop
 
-## Ddx: VV O M E N - P E
+- **Vasovagal:** Dipicu stimulasi vaskular/baroreseptor, nyeri, emosi, atau berdiri lama (sering ada prodromal; pijat sinus karotikus dapat memperberat); evaluasi dapat melibatkan *tilt table test* dan tatalaksana disesuaikan mekanisme/etiologi.
+- **Ortostatik:** Penurunan volume intravaskular, disfungsi saraf otonom (misalnya diabetes melitus, usia lanjut, penyakit Parkinson), atau obat; berkaitan dengan perubahan posisi berdiri, membaik dengan rehidrasi cairan bila hipovolemia, serta edukasi perubahan posisi perlahan, hidrasi, stoking kompresi, atau farmakoterapi terpilih sesuai indikasi.
+- **Mekanis / Kardiak Struktural:** Berkaitan dengan aktivitas fisik/*exertion* atau murmur jantung; dievaluasi dengan ekokardiografi dan tatalaksana definitif sesuai kelainan struktural.
+- **Aritmia:** Mendadak tanpa prodromal jelas, sering disertai palpitasi; evaluasi meliputi EKG/Holter/*event monitor* dan penanganan sesuai jenis aritmia (kardioversi, ablasi, kateterisasi/revaskularisasi, atau terapi antiaritmia).
+- **Neurogenik / Fungsional / Psikogenik / Elektrolit:** Evaluasi klinis-neurologis, pemeriksaan elektrolit/metabolik darah, dan penilaian psikiatrik/fungsional sesuai konteks klinis.
 
-### Vasovagal (vascular stimulation, baroreceptors, psychogenic)
-
-- prodrome and stimulus
-- carotid massage makes it worse
-
-→ Dx: tilt table test
-
-→ Tx: Betablocker
-
-### Orthostatic (volume down DDDH, ANS from DM, age, Parkinson’s)
-
-- positional
-
-→ Dx IVF improves
-
-→ Tx midodrine, fludrocortisone, compression stockings, abdominal binders, and slowness
-
-### Mechanical (cardiac)
-
-- exertion, murmur
-
-→ Dx Echo
-
-→ Tx Surgery
-
-### Arrhythmia
-
-- sudden, no prodrome
-- palpitations
-
-→ Dx Holter, Zol
-
-→ Tx Cath, CABG, Ablation, chemical or electrical cardio version
-
-### Neurogenic
-
-- sudden, no prodrome
-- FND
-
-→ Dx US
-
-### Psych
-
-- Faking it
-
-→ Dx face palm
-
-### Electrolytes
-
-→ Dx DMP
-
-→ Tx replete
-
-[Loss of consciousness (LOC)](Syncope/Loss%20of%20consciousness%20(LOC)
+Lihat juga: [Gangguan Kesadaran (*Loss of Consciousness* / LOC)](Syncope/Loss%20of%20consciousness%20(LOC).md)

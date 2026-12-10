@@ -111,18 +111,18 @@ D. Arteri komunikans anterior
 E. Arteri koroidalis anterior
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. C
-6. B
-7. B
-8. A
-9. B
-10. A
-11. A
-12. A
-13. C
-14. B
-15. C
+1. A — Glasgow Coma Scale (GCS, skor 3–15) menilai Eye opening (E: 1–4), Verbal response (V: 1–5), dan Best motor response (M: 1–6).
+2. C — Nervus III (Okulomotorius) mempersarafi sebagian besar otot ekstraokular (kecuali rektus lateral via N. VI dan oblikus superior via N. IV) serta serabut parasimpatis konstriksi pupil.
+3. B — Nervus VII (Fasialis) menginervasi otot ekspresi wajah: mengerutkan dahi, menutup mata rapat, tersenyum, dan menggembungkan pipi.
+4. D — Skor kekuatan otot MRC derajat 3/5 berarti mampu menggerakkan sendi/ekstremitas melawan gravitasi secara penuh, namun belum melawan tahanan.
+5. C — Refleks patela (KPR) menguji lengkung refleks segmen medula spinalis L2–L4.
+6. B — Tanda Babinski positif pada dewasa (dorsofleksi ibu jari kaki dengan fanning jari lain) menunjukkan lesi Upper Motor Neuron (UMN) / traktus kortikospinalis.
+7. B — Tes finger-to-nose dan heel-to-shin menilai koordinasi dan ketepatan gerak (dismetria) yang diatur serebelum.
+8. A — Uji Romberg positif (stabil saat mata terbuka, goyah/jatuh saat mata ditutup) mengarah pada gangguan propriosepsi kolumna dorsalis/neuropati sensorik atau sistem vestibular.
+9. B — Kaku kuduk (nuchal rigidity) diperiksa dengan fleksi pasif leher ke arah dada (setelah menyingkirkan trauma servikal) untuk menilai iritasi meningeal.
+10. A — Pada lesi N. XII (Hipoglosus) unilateral, lidah saat dijulurkan berdeviasi ke sisi lesi akibat dorongan otot genioglosus kontralateral yang sehat.
+11. A — Kelemahan seluruh sisi wajah (termasuk dahi dan penutupan mata) menandakan lesi N. VII perifer (LMN / Bell's palsy), sedangkan lesi sentral umumnya menyisakan dahi (forehead sparing).
+12. A — Spastisitas, hiperrefleksia, klonus, dan tanda Babinski positif tanpa atrofi/fasikulasi menonjol khas untuk lesi Upper Motor Neuron (UMN).
+13. C — E2 (buka mata dengan nyeri) + V3 (kata-kata tidak tepat/tidak nyambung) + M5 (melokalisasi nyeri) = total GCS 10.
+14. B — Sindrom Brown-Séquard (hemiseksi medula spinalis) menyebabkan kelemahan UMN dan hilangnya propriosepsi/getar ipsilateral serta hilangnya nyeri/suhu kontralateral di bawah lesi.
+15. C — Sindrom Horner (ptosis, miosis, anhidrosis ipsilateral) bersama defisit medula lateral (disfagia, suara serak, ataksia ipsilateral, nyeri/suhu wajah ipsilateral + tubuh kontralateral) khas pada sindrom Wallenberg (arteri PICA / vertebralis).

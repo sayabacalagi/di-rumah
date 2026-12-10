@@ -1,76 +1,48 @@
-# Gout
+# *Gout* (Artritis Pirai)
 
-## Gout: A Comprehensive Overview
+## Gambaran Menyeluruh *Gout*
 
-Gout is a chronic inflammatory arthritis caused by the accumulation of monosodium urate (MSU) crystals in joints and tissues. Once called the "disease of kings," it's now recognized as one of the most common rheumatic conditions in the United States.
+***Gout*** adalah artritis inflamatorik kronis yang disebabkan oleh penumpukan kristal **monosodium urat (MSU)** di dalam sendi dan jaringan. Dahulu dijuluki *"disease of kings"*, kini *gout* dikenali sebagai salah satu kondisi reumatologis yang paling umum dijumpai.
 
-## Key Aspects of Gout
+## Aspek Utama *Gout*
 
-- Pathophysiology: Characterized by hyperuricemia and MSU crystal deposition
-- Clinical Presentation: Acute flares, chronic arthropathy, and tophaceous deposits
-- Associated Complications: Uric acid kidney stones and chronic kidney disease
+- **Patofisiologi:** Ditandai oleh hiperurisemia dan deposisi kristal MSU.
+- **Presentasi Klinis:** Serangan akut berulang (*acute flares*), artropati kronis, dan deposit tofus (*tophaceous deposits*).
+- **Komplikasi Terkait:** Batu ginjal asam urat dan penyakit ginjal kronis.
 
-## Etiology and Risk Factors
+## Etiologi dan Faktor Risiko
 
-Gout development is influenced by multiple factors:
+Perkembangan *gout* dipengaruhi berbagai faktor:
 
-- Genetics (73% heritability)
-- Existing medical conditions
-- Diet and lifestyle choices
-- Evolutionary factors (absence of uricase enzyme in humans)
+- Genetik (heritabilitas sekitar 73% pada studi populasi)
+- Kondisi medis penyerta
+- Pola makan dan gaya hidup
+- Faktor evolusioner (tidak adanya enzim urikase fungsional pada manusia)
 
-## Diagnostic Approach
+## Pendekatan Diagnostik
 
-Definitive diagnosis relies on <u>**arthrocentesis**</u>, which identifies MSU crystals in synovial fluid. Hyperuricemia is the primary risk factor, with serum urate levels above 9 mg/dL tripling the risk of gout flares compared to levels below 6 mg/dL.
+Diagnosis definitif ditegakkan melalui **artrosentesis (*arthrocentesis*)** untuk menemukan kristal MSU berbentuk jarum dengan *negative birefringence* pada cairan sinovial. Hiperurisemia merupakan faktor risiko utama, dengan kadar asam urat serum > 9 mg/dL meningkatkan risiko serangan *gout* secara bermakna dibandingkan kadar < 6 mg/dL.
 
-## Management Strategies
+## Strategi Tatalaksana
 
-Treatment focuses on three main areas:
+Terapi berfokus pada tiga pilar utama:
 
-- Acute flare management
-- Recurrence prevention
-- Uric acid level reduction
+1. Penanganan serangan akut (*acute flare management*)
+2. Pencegahan kekambuhan / profilaksis saat memulai terapi penurun asam urat
+3. Penurunan kadar asam urat serum (*urate-lowering therapy* / ULT)
 
-Individualized treatment plans may include lifestyle changes, medications, and management of co-existing conditions.
+Rencana terapi bersifat individual melalui modifikasi gaya hidup, obat-obatan, dan pengelolaan komorbiditas.
 
-## Differential Diagnosis
+## Diagnosis Banding
 
-When considering acute gout flares, clinicians should also evaluate for:
+- **Pada serangan *gout* akut:** Artropati kristal lain (seperti *calcium pyrophosphate deposition* / *pseudogout*), artritis septik/infeksi, artritis inflamatorik lain (misalnya *psoriatic arthritis*), osteoartritis, serta kelainan jaringan lunak (selulitis, trauma).
+- **Pada *gout* tofus:** Nodul reumatoid, daktilitis, dan infeksi tulang/sendi.
 
-- Other crystal arthropathies (e.g., calcium pyrophosphate deposition)
-- Infectious arthritis
-- Inflammatory conditions (e.g., psoriatic arthritis)
-- Osteoarthritis
-- Soft tissue conditions (e.g., cellulitis, trauma)
+## Prognosis dan Komplikasi Jangka Panjang
 
-For tophaceous gout, consider:
+Prognosis bervariasi sesuai faktor individu—khususnya kesehatan kardiovaskular; dengan tatalaksana tepat dan modifikasi gaya hidup konsisten, sebagian besar pasien dapat mempertahankan kualitas hidup yang baik, sedangkan onset usia muda sering tampil lebih berat.
 
-- Rheumatoid nodules
-- Dactylitis
-- Bone infections
-
-## Prognosis and Long-term Outlook
-
-Prognosis varies based on individual factors, particularly cardiovascular health. With proper management, most patients can maintain a good quality of life. Early-onset cases often present more severely. Consistent lifestyle modifications are crucial to prevent recurrent flares.
-
-## Potential Complications
-
-Gout can lead to various systemic complications:
-
-**Musculoskeletal:**
-
-- Tophus formation
-- Joint deformities
-- Secondary osteoarthritis
-- Decreased bone density
-
-**Renal:**
-
-- Urate nephropathy
-- Kidney stone formation
-
-**Ocular:**
-
-- Inflammation of eye structures (conjunctivitis, uveitis, scleritis)
-
-[Untitled](Gout/Untitled%201cdedec8cf094803b4e50f6ddd0c7588.csv)
+**Potensi komplikasi:**
+- **Muskuloskeletal:** Pembentukan tofus, deformitas sendi, osteoartritis sekunder, dan penurunan kepadatan tulang.
+- **Ginjal:** Nefropati urat dan pembentukan batu ginjal.
+- **Okular:** Peradangan struktur mata (konjungtivitis, uveitis, skleritis).

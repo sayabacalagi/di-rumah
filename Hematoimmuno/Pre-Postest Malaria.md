@@ -111,18 +111,18 @@ D. **Primakuin** (berisiko memicu hemolisis berat pada janin yang status G6PD-ny
 E. Suplemen zat besi
 
 **Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. A
-6. E
-7. C
-8. B
-9. D
-10. A
-11. B
-12. C
-13. E
-14. A
-15. D
+1. A — Malaria disebabkan oleh protozoa Plasmodium spp. yang ditularkan ke manusia melalui gigitan nyamuk Anopheles betina.
+2. C — Plasmodium falciparum paling sering menyebabkan malaria berat (malaria serebral, anemia berat, AKI, hipoglikemia, asidosis) dengan mortalitas tertinggi.
+3. B — Plasmodium vivax dan Plasmodium ovale membentuk stadium dorman di hepatosit (hipnozoit) yang dapat memicu relaps beberapa bulan hingga tahun kemudian bila tidak dieradikasi dengan primakuin.
+4. D — Trias paroksisme demam malaria terjadi saat skizon eritrosit pecah: stadium menggigil/dingin -> stadium demam tinggi/panas -> stadium berkeringat banyak.
+5. A — Pemeriksaan mikroskopis sediaan apus darah tebal dan tipis dengan pewarnaan Giemsa merupakan baku emas diagnosis malaria.
+6. E — Sediaan darah tebal lebih padat eritrosit sehingga lebih sensitif mendeteksi parasit, sedangkan darah tipis mempertahankan morfologi eritrosit/parasit untuk identifikasi spesies dan hitung kepadatan parasit.
+7. C — Gametosit matang Plasmodium falciparum memiliki bentuk khas menyerupai pisang atau bulan sabit (banana/crescent-shaped).
+8. B — Hiperplasia sistem retikuloendotelial akibat pembersihan eritrosit terinfeksi dan pigmen hemozoin memicu pembesaran limpa (splenomegali).
+9. D — Lini pertama malaria tanpa komplikasi di Indonesia adalah ACT (Artemisinin-based Combination Therapy), yaitu Dihidroartemisinin-Piperakuin (DHP) selama 3 hari.
+10. A — Primakuin ditambahkan untuk membunuh hipnozoit P. vivax/ovale di hati (mencegah relaps) dan bersifat gametosidal terhadap P. falciparum (menekan transmisi).
+11. B — Malaria P. vivax tanpa komplikasi ditangani dengan DHP selama 3 hari ditambah Primakuin 0,25 mg/kgBB/hari selama 14 hari (setelah evaluasi risiko defisiensi G6PD).
+12. C — Primakuin dapat memicu hemolisis intravaskular akut berat pada individu dengan defisiensi enzim G6PD, sehingga status G6PD/tanda hemolisis wajib diwaspadai.
+13. E — Malaria berat (penurunan kesadaran, ikterus, AKI, hipoglikemia) merupakan indikasi mutlak Artesunat intravena segera (2,4 mg/kgBB jam ke-0, 12, 24, lalu tiap 24 jam) disertai koreksi hipoglikemia dan perawatan intensif.
+14. A — Sitoadherens dan sekuestrasi eritrosit terinfeksi P. falciparum pada endotel kapiler otak melalui PfEMP1 (serta resetting) menghambat mikrosirkulasi dan memicu malaria serebral.
+15. D — Primakuin dikontraindikasikan pada ibu hamil karena janin dapat mengalami defisiensi G6PD sehingga berisiko hemolisis berat in utero.

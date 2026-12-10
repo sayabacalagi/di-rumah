@@ -13,4 +13,4 @@ Prosedur pemeriksaan:
 
 Tes positif: Kombinasi penekanan kuat pada epikondilus lateral dan ekstensi melawan tahanan akan menimbulkan nyeri yang familiar bagi pasien di area epikondilus lateral.
 
-![image.png](Tennis%20elbow,%20Lateral%20Epikondilitis/image.png)
+![image.png](/images/image.png)

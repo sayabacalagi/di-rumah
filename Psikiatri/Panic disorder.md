@@ -1,29 +1,34 @@
-# Panic disorder
+# Gangguan Panik (*Panic Disorder*)
 
-**Panic disorder** and **panic attacks** are two prevalent issues in psychiatry. While **panic disorder** is a separate entity, it is characterized by recurrent, unexpected **panic attacks**. According to the DSM, **panic attacks** are “an abrupt surge of intense fear or discomfort” that peaks within minutes, accompanied by four or more specific physical symptoms. These symptoms include palpitations, sweating, trembling, sensations of shortness of breath, chest pain, nausea, dizziness, chills, paresthesias, derealization, fear of losing control, and fear of dying. **Panic attacks** can occur frequently or infrequently and often without a specific trigger. **Panic disorder** is diagnosed when these attacks are followed by at least one month of persistent concern about having more attacks and changes in behavior to avoid situations attributed to the attacks. It must be differentiated from other disorders and medical conditions.
+**Gangguan panik (*panic disorder*)** dan **serangan panik (*panic attacks*)** merupakan kondisi klinis yang sering dijumpai dalam psikiatri. Gangguan panik ditandai oleh **serangan panik yang berulang dan tidak terduga (*recurrent, unexpected panic attacks*)**. Menurut DSM, serangan panik adalah lonjakan rasa takut atau ketidaknyamanan yang intens secara tiba-tiba dan mencapai puncak dalam hitungan menit, disertai **empat atau lebih gejala somatik/kognitif spesifik**.
 
-### Classification of Panic Disorder and Panic Attacks
+Diagnosis **gangguan panik** ditegakkan apabila serangan panik berulang tersebut diikuti oleh **sedikitnya 1 bulan** kekhawatiran menetap mengenai serangan berikutnya atau perubahan perilaku maladaptif untuk menghindari situasi tertentu, bukan akibat zat/obat atau kondisi medis umum, serta dibedakan dari gangguan lain (misalnya fobia sosial atau gangguan cemas menyeluruh).
 
-- **Panic Disorder**
-    - Recurrent, unexpected **panic attacks**
-    - Persistent concern about additional attacks for over one month
-    - Behavioral changes to avoid situations attributed to attacks
-    - Not due to substance use, medications, or general medical conditions
-    - Must be differentiated from other disorders (e.g., social anxiety disorder)
-- **Panic Attacks**
-    - Abrupt surge of intense fear or discomfort
-    - Peaks within minutes
-    - Accompanied by four or more physical symptoms:
-        - Palpitations
-        - Sweating
-        - Trembling or shaking
-        - Shortness of breath
-        - Chest pain or discomfort
-        - Nausea or abdominal distress
-        - Dizziness or light-headedness
-        - Chills or heat sensations
-        - Paresthesias (numbness or tingling)
-        - Derealization or depersonalization
-        - Fear of losing control or "going crazy"
-        - Fear of dying
-    - Can occur in various contexts, including other anxiety, mood, psychotic, and substance use disorders
+## Kriteria dan Manifestasi Klinis
+
+### Gangguan Panik (*Panic Disorder*)
+
+- Serangan panik yang berulang dan tidak terduga
+- Kekhawatiran menetap akan serangan lanjutan atau dampaknya selama **≥ 1 bulan**
+- Perubahan perilaku untuk menghindari situasi yang dikaitkan dengan serangan
+- Tidak disebabkan oleh penggunaan zat, obat-obatan, atau kondisi medis umum (seperti hipertiroidisme, aritmia, atau asma)
+- Dibedakan dari gangguan psikiatrik lain
+
+### Serangan Panik (*Panic Attacks*)
+
+Lonjakan ketakutan atau ketidaknyamanan hebat yang muncul mendadak, memuncak dalam beberapa menit, dan disertai **≥ 4 gejala berikut**:
+
+- Palpitasi, jantung berdebar, atau takikardia
+- Berkeringat
+- Gemetar atau menggigil (*trembling or shaking*)
+- Sesak napas atau rasa tercekik
+- Nyeri atau rasa tidak nyaman di dada
+- Mual atau gangguan perut
+- Pusing, kepala terasa ringan (*light-headedness*), goyah, atau pingsan
+- Sensasi dingin atau panas (*chills or heat sensations*)
+- Parestesia (mati rasa atau kesemutan)
+- Derealisasi (perasaan tidak nyata terhadap lingkungan) atau depersonalisasi (merasa terlepas dari diri sendiri)
+- Takut kehilangan kendali atau "menjadi gila"
+- Takut mati
+
+Serangan panik dapat muncul dalam berbagai konteks klinis, termasuk gangguan cemas lain, gangguan *mood*, gangguan psikotik, dan gangguan penggunaan zat.

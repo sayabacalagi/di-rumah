@@ -16,13 +16,13 @@
  - Irigasi saccus lakrima (Dakriosistorinotomi) | - Antibiotik topikal
 - Pijat daerah sakus |
 
-![Screenshot 2025-06-24 at 09.11.05.png](Infeksi%20Kelenjar%20Air%20Mata/Screenshot_2025-06-24_at_09.11.05.png)
+![Screenshot 2025-06-24 at 09.11.05.png](/images/Screenshot_2025-06-24_at_09.11.05.png)
 
 ## Pemeriksaan Penunjang: Tes Anel
 
 Tes Anel digunakan untuk memeriksa fungsi pengeluaran air mata ke hidung (ekskresi sistem lakrimal)
 
-![Screenshot 2025-06-23 at 15.00.52.png](Infeksi%20Kelenjar%20Air%20Mata/Screenshot_2025-06-23_at_15.00.52.png)
+![Screenshot 2025-06-23 at 15.00.52.png](/images/Screenshot_2025-06-23_at_15.00.52.png)
 
 | **Prosedur** | **Interpretasi** |
 | --- | --- |
@@ -46,7 +46,7 @@ Tes Anel digunakan untuk memeriksa fungsi pengeluaran air mata ke hidung (ekskre
 
 Dakriostenosis merupakan kondisi menyempitnya saluran nasolakrimalis, yang mengalirkan air mata dari mata ke hidung.
 
-![Screenshot 2025-06-24 at 09.14.27.png](Infeksi%20Kelenjar%20Air%20Mata/Screenshot_2025-06-24_at_09.14.27.png)
+![Screenshot 2025-06-24 at 09.14.27.png](/images/Screenshot_2025-06-24_at_09.14.27.png)
 
 ### Klasifikasi
 
@@ -68,7 +68,7 @@ Dakriostenosis merupakan kondisi menyempitnya saluran nasolakrimalis, yang menga
 | Tanda radang (-) | Dakriostenosis |
 | Tanda radang (+) | Dakriosistitis |
 
-![Screenshot 2025-06-24 at 09.14.48.png](Infeksi%20Kelenjar%20Air%20Mata/0e7ec8b7-5ec7-4e03-9b2f-db9590b34a9e.png)
+![Screenshot 2025-06-24 at 09.14.48.png](/images/0e7ec8b7-5ec7-4e03-9b2f-db9590b34a9e.png)
 
 ### Diagnosis
 
@@ -78,7 +78,7 @@ Dakriostenosis merupakan kondisi menyempitnya saluran nasolakrimalis, yang menga
 | Tes Anel | Pemeriksaan awal untuk menilai patensi saluran lakrimal |
 | Tes Schirmer | Menilai produksi air mata |
 
-![Screenshot 2025-06-24 at 09.15.40.png](Infeksi%20Kelenjar%20Air%20Mata/Screenshot_2025-06-24_at_09.15.40.png)
+![Screenshot 2025-06-24 at 09.15.40.png](/images/Screenshot_2025-06-24_at_09.15.40.png)
 
 ### Tatalaksana
 

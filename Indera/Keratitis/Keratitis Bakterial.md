@@ -29,4 +29,4 @@
     - Salep ciprofloxacin 0,3% (3x sehari)
     - Antibiotik topikal lainnya sesuai hasil kultur
 
-![Screenshot 2025-06-24 at 11.00.21.png](Keratitis%20Bakterial/Screenshot_2025-06-24_at_11.00.21.png)
+![Screenshot 2025-06-24 at 11.00.21.png](/images/Screenshot_2025-06-24_at_11.00.21.png)

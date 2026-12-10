@@ -74,7 +74,7 @@ Klik untuk memperbesar gambar
 - Tanda 1-2-3 merupakan temuan karakteristik
 - Tidak semua kasus menunjukkan limfadenopati
 
-![Screenshot 2025-01-23 at 17.48.56.png](%5BCXR%5D%20Hilum,%20Hili/Screenshot_2025-01-23_at_17.48.56.png)
+![Screenshot 2025-01-23 at 17.48.56.png](/images/Screenshot_2025-01-23_at_17.48.56.png)
 
 Arteri pulmonalis kiri berjalan di atas bronkus utama kiri, sementara arteri pulmonalis kanan berjalan di depan bronkus utama kanan yang biasanya posisinya lebih rendah dari bronkus utama kiri.
 

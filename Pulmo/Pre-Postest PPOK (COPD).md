@@ -111,18 +111,18 @@ D. Pemberian natrium bikarbonat IV bolus berulang
 E. Sedasi dalam dengan morfin IV
 
 **Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. B
-5. A
-6. A
-7. A
-8. A
-9. A
-10. A
-11. A
-12. B
-13. A
-14. B
-15. B
+1. A — Paparan asap rokok jangka panjang (aktif maupun pasif) dan polusi udara/biomassa merupakan faktor risiko utama penyebab PPOK di seluruh dunia.
+2. A — Hambatan aliran udara pada PPOK bersifat persisten (tidak sepenuhnya reversibel) dan umumnya progresif, berbeda dengan obstruksi reversibel pada asma.
+3. A — Spektrum PPOK secara klasik mencakup bronkitis kronis dan emfisema.
+4. B — Bronkitis kronis didefinisikan secara klinis sebagai batuk produktif berdahak minimal 3 bulan per tahun dalam 2 tahun berturut-turut setelah menyingkirkan penyebab lain.
+5. A — Emfisema adalah pembesaran ruang udara distal dari bronkiolus terminalis disertai destruksi permanen dinding alveolus.
+6. A — Gejala khas PPOK pada dewasa (> 40 tahun dengan pajanan risiko) adalah sesak napas progresif saat aktivitas, batuk kronis, dan produksi sputum kronis.
+7. A — Hiperinflasi paru kronis pada PPOK dapat menimbulkan barrel chest (peningkatan diameter AP) dan pelebaran sela iga.
+8. A — Kriteria spirometri GOLD untuk PPOK adalah rasio FEV1/FVC pasca-bronkodilator < 0,70.
+9. A — Berhenti merokok total (smoking cessation) adalah intervensi paling efektif memperlambat penurunan fungsi paru dan menurunkan mortalitas pada PPOK.
+10. A — Bronkodilator kerja panjang (LABA dan/atau LAMA) merupakan terapi pemeliharaan utama PPOK stabil untuk mengurangi gejala dan mencegah eksaserbasi.
+11. A — Eksaserbasi akut PPOK ditangani dengan bronkodilator kerja pendek (SABA + SAMA), kortikosteroid sistemik jangka pendek (~5 hari), oksigenasi terkontrol, dan antibiotik bila ada peningkatan purulensi sputum / kriteria eksaserbasi berat.
+12. B — Target SpO2 pada eksaserbasi akut PPOK umumnya 88–92% (titrasi terkontrol) untuk mencukupi oksigenasi tanpa memicu hiperkapnia berlebih.
+13. A — Emfisema awitan dini (< 45 tahun) yang dominan di lobus inferior pada non-perokok disertai gangguan hati mengarah pada defisiensi Alfa-1 Antitripsin (AAT).
+14. B — Oksigen berlebihan pada PPOK dapat memperburuk hiperkapnia melalui hilangnya vasokonstriksi paru hipoksik (memperburuk V/Q mismatch), efek Haldane, dan penurunan ventilasi menit.
+15. B — Pada eksaserbasi PPOK dengan asidosis respiratorik hiperkapnik (pH 7,28, PaCO2 64 mmHg) yang masih sadar/kooperatif, Non-Invasive Positive Pressure Ventilation (NIV / BiPAP) adalah lini pertama yang menurunkan kebutuhan intubasi dan mortalitas.

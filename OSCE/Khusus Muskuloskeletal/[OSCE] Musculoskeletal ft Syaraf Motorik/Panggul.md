@@ -1,6 +1,6 @@
 # Panggul
 
-![image.png](Panggul/image.png)
+![image.png](/images/image.png)
 
 ### **Anatomi Dasar Sendi Panggul**
 

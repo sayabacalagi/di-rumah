@@ -1,20 +1,20 @@
-# Onychomycosis
+# Onikomikosis (*Onychomycosis*)
 
-### Classification of Onychomycosis
+## Klasifikasi Onikomikosis
 
-Onychomycosis is classified based on the type of fungal organism causing the infection. It includes dermatophytes, yeasts, and nondermatophytic molds. Each type can affect the nails differently, and the most common culprits are identified through clinical diagnosis and laboratory tests.
+Onikomikosis (infeksi jamur pada kuku) diklasifikasikan berdasarkan jenis organisme jamur penyebabnya, yaitu dermatofita, ragi (*yeast*), dan kapang nondermatofita (*nondermatophytic molds*). Masing-masing kelompok memengaruhi struktur kuku secara berbeda dan diidentifikasi melalui pemeriksaan klinis serta laboratorium mikologi.
 
-**Classes of Onychomycosis:**
+### Golongan Jamur Penyebab
 
-- **Dermatophytes:**
-    - *Trichophyton rubrum*
-    - *Trichophyton mentagrophytes*
-    - *Epidermophyton floccosum*
-- **Yeasts:**
-    - *Candida albicans*
-- **Nondermatophytic Molds:**
-    - *Fusarium*
-    - *Aspergillus*
-    - *Acremonium*
-    - *Scytalidium*
-    - *Scopulariopsis brevicaulis*
+- **Dermatofita:**
+  - *Trichophyton rubrum*
+  - *Trichophyton mentagrophytes*
+  - *Epidermophyton floccosum*
+- **Ragi (*Yeasts*):**
+  - *Candida albicans*
+- **Kapang Nondermatofita (*Nondermatophytic Molds*):**
+  - *Fusarium* spp.
+  - *Aspergillus* spp.
+  - *Acremonium* spp.
+  - *Scytalidium* spp.
+  - *Scopulariopsis brevicaulis*

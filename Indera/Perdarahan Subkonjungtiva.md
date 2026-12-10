@@ -2,7 +2,7 @@
 
 Ekstravasasi darah akibat robekan pembuluh darah yang terlokalisir pada subkonjungtiva.
 
-![Screenshot 2025-06-24 at 10.42.36.png](Perdarahan%20Subkonjungtiva/Screenshot_2025-06-24_at_10.42.36.png)
+![Screenshot 2025-06-24 at 10.42.36.png](/images/Screenshot_2025-06-24_at_10.42.36.png)
 
 ## Etiologi & Faktor Risiko
 

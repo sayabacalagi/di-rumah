@@ -14,6 +14,14 @@ tags:
   - airway-management
   - farmakologi-resusitasi
 ---
+
+## Tujuan Pembelajaran
+
+Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
+1. Memantau kualitas resusitasi dengan kapnografi **ETCO2** (10–20 mmHg saat RJP; < 10 mmHg > 20 menit) serta manajemen jalan napas (**OPA, NPA**, dan ventilasi 1 napas/6 detik setelah *advanced airway*).
+2. Mengakses jalur **IV/IO** secara tepat (termasuk *flush* 20 mL + elevasi) serta membedakan irama *shockable* (**VF/pVT**) dan non-*shockable*.
+3. Menerapkan farmakologi dan algoritma ACLS (**Epinefrin, Amiodaron, Adenosin, Magnesium** pada *Torsades de Pointes*, serta *pacing* pada blok AV derajat tinggi).
+
 ## Pendahuluan
 Keberhasilan *Advanced Cardiovascular Life Support* (ACLS) bertumpu pada penguasaan **Survei ACLS sistematis (A–B–C–D)**, kemampuan mengenali irama jantung normal maupun disritmia mematikan secara cepat pada rekaman elektrokardiogram (EKG), pengamanan jalan napas dan ventilasi tanpa mengganggu perfusi kompresi dada, serta pemilihan rute akses vaskular dan obat-obatan resusitasi yang tepat sesuai indikasi klinis.
 

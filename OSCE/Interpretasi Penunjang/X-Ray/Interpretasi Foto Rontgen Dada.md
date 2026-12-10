@@ -1,6 +1,6 @@
 # Interpretasi Foto Rontgen Dada
 
-![image.png](Interpretasi%20Foto%20Rontgen%20Dada/image.png)
+![image.png](/images/image.png)
 
 # **Konfirmasi Detail**
 
@@ -114,7 +114,7 @@ Karina adalah tulang rawan yang terletak di titik percabangan **trakea** menjadi
 
 Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus utama menjadi bronkus yang lebih kecil.
 
-![image.png](Interpretasi%20Foto%20Rontgen%20Dada/image.png)
+![image.png](/images/image.png)
 
 # Breathing
 
@@ -122,7 +122,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 
 **Periksa** area **paru-paru** untuk menemukan **kelainan**:
 
-![Screenshot 2025-01-15 at 18.52.45.png](Interpretasi%20Foto%20Rontgen%20Dada/Screenshot_2025-01-15_at_18.52.45.png)
+![Screenshot 2025-01-15 at 18.52.45.png](/images/Screenshot_2025-01-15_at_18.52.45.png)
 
 ### Pembagian Zona Paru
 
@@ -155,7 +155,7 @@ Hilangnya markings paru completely harus dicurigai sebagai pneumotoraks
 
 Periksa pleura untuk menemukan kelainan:
 
-![Screenshot 2025-01-15 at 18.49.43.png](Interpretasi%20Foto%20Rontgen%20Dada/5fa3cf96-8962-4405-bedc-6f10250c1d31.png)
+![Screenshot 2025-01-15 at 18.49.43.png](/images/5fa3cf96-8962-4405-bedc-6f10250c1d31.png)
 
 **Karakteristik Normal**
 
@@ -234,7 +234,7 @@ Sudut kostofrenikus terbentuk dari pertemuan antara **kubah diafragma** dan **di
 - Hilangnya sudut lancip
 (contoh: penyakit paru obstruktif kronik) |
 
-![image.png](Interpretasi%20Foto%20Rontgen%20Dada/7fe32839-52ae-45d9-bcd2-007684bdc182.png)
+![image.png](/images/7fe32839-52ae-45d9-bcd2-007684bdc182.png)
 
 Pada individu sehat, **hemidiafragma kanan** biasanya terletak **lebih tinggi dari kiri** (karena adanya hati). Lambung berada di bawah hemidiafragma kiri dan dapat diidentifikasi dari gelembung udara lambung.
 
@@ -277,7 +277,7 @@ Mediastinum adalah ruang di tengah rongga dada yang berisi berbagai struktur pen
 | Jaringan limfoid | Bagian dari sistem kekebalan tubuh |
 | Ruang potensial | Area yang dapat terisi cairan/massa pada kondisi patologis |
 
-![Screenshot 2025-01-15 at 19.14.52.png](Interpretasi%20Foto%20Rontgen%20Dada/Screenshot_2025-01-15_at_19.14.52.png)
+![Screenshot 2025-01-15 at 19.14.52.png](/images/Screenshot_2025-01-15_at_19.14.52.png)
 
 Meskipun batas mediastinum tidak selalu jelas pada foto rontgen dada, ada beberapa struktur penting yang perlu dinilai:
 
