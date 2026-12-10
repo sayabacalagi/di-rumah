@@ -1,68 +1,29 @@
-# Gestational Trophoblastic Disease & Neoplasm (GTD, GTN)
+# Penyakit dan Neoplasia Trofoblas Gestasional (*Gestational Trophoblastic Disease & Neoplasm* / GTD, GTN)
 
-### Definition
+## Definisi
 
-Gestational trophoblastic disease (GTD) is a group of rare tumors developing from trophoblastic cells, characterized by abnormal proliferation and elevated human chorionic gonadotropin (hCG) levels.
+***Gestational trophoblastic disease* (GTD)** adalah kelompok kondisi/tumor yang berasal dari sel trofoblas kehamilan, ditandai oleh proliferasi trofoblastik abnormal dan peningkatan kadar ***human chorionic gonadotropin* (β-hCG)**.
 
-### Classification
+## Klasifikasi
 
-| **Hydatidiform Mole (HM)** | **Gestational Trophoblastic Neoplasia (GTN)** |
+| *Hydatidiform Mole* (Mola Hidatidosa) | *Gestational Trophoblastic Neoplasia* (GTN) |
 | --- | --- |
-| Complete Hydatidiform Mole (CHM) | Invasive Mole |
-| Partial Hydatidiform Mole (PHM) | Choriocarcinoma |
-|  | Placental Site Trophoblastic Tumor (PSTT) |
-|  | Epithelioid Trophoblastic Tumor (ETT) |
+| *Complete hydatidiform mole* (CHM / mola hidatidosa lengkap) | *Invasive mole* (mola invasif) |
+| *Partial hydatidiform mole* (PHM / mola hidatidosa parsial) | *Choriocarcinoma* (koriokarsinoma) |
+| | *Placental site trophoblastic tumor* (PSTT) |
+| | *Epithelioid trophoblastic tumor* (ETT) |
 
-### Epidemiology
+## Epidemiologi dan Patofisiologi
 
-- Higher incidence in Asia compared to North America and Europe
-- Risk factors:
-    - Extreme maternal age (<20 or >40 years)
-    - Previous molar pregnancy
-    - Ethnicity
+- **Epidemiologi & Faktor Risiko:** Insidensi dilaporkan lebih tinggi di sebagian wilayah Asia dibandingkan Amerika Utara dan Eropa; faktor risiko meliputi usia maternal ekstrem (< 20 tahun atau > 40 tahun), riwayat kehamilan mola sebelumnya, serta variasi etnis/geografis.
+- **Patofisiologi:** GTD timbul akibat kelainan fertilisasi/perkembangan trofoblas—mola lengkap umumnya memiliki kariotipe 46,XX (atau 46,XY dari pembuahan androgenetik tanpa materi genetik maternal aktif), mola parsial umumnya triploid (69,XXY atau 69,XYY) dengan set kromosom paternal ganda dan maternal, sedangkan **GTN** dapat berkembang setelah kehamilan mola maupun setelah kehamilan non-mola (abortus, kehamilan ektopik, atau persalinan aterm/normal).
 
-### Pathophysiology
+## Manifestasi Klinis, Diagnosis, dan Tata Laksana
 
-GTD arises from abnormal fertilization events:
-
-- Complete moles: 46,XX karyotype, all paternal origin
-- Partial moles: 69,XXY karyotype, two paternal and one maternal set of chromosomes
-- GTN: Can develop from any pregnancy event (normal pregnancy, abortion, or ectopic pregnancy)
-
-### Clinical Presentation
-
-- Vaginal bleeding (most common)
-- Enlarged uterus
-- Hyperemesis gravidarum
-- Early-onset preeclampsia
-- Hyperthyroidism
-- Theca lutein cysts
-
-### Diagnosis
-
-- Clinical presentation
-- Elevated β-hCG levels
-- Imaging studies (ultrasound, MRI, CT)
-- Histopathological examination
-
-### Management
-
-Treatment varies based on GTD type and stage:
-
-- Hydatidiform moles: Surgical evacuation and follow-up
-- GTN: Chemotherapy (single-agent or multi-agent) based on risk stratification
-- PSTT and ETT: Often require hysterectomy and adjuvant chemotherapy
-
-### Prognosis and Follow-up
-
-Generally excellent prognosis with appropriate management. Long-term follow-up and contraception are crucial for monitoring recurrence and managing subsequent pregnancies.
-
-### Future Directions
-
-Research focuses on improving risk stratification, developing targeted therapies, and understanding GTD's molecular basis to enhance outcomes and reduce complications.
+- **Manifestasi Klinis:** Perdarahan pervaginam (paling sering), ukuran uterus lebih besar dari usia kehamilan, hiperemesis gravidarum, preeklamsia awitan dini, hipertiroidisme (akibat aktivitas *thyroid-stimulating* oleh kadar β-hCG sangat tinggi), serta kista teka lutein ovarium.
+- **Diagnosis:** Penilaian klinis, pemantauan serial kadar **β-hCG** kuantitatif, pencitraan (ultrasonografi pelvis/USG Doppler, CT/MRI sesuai indikasi staging), serta pemeriksaan histopatologis jaringan.
+- **Tata Laksana & Pemantauan:** Mola hidatidosa ditangani dengan evakuasi uterus dan pemantauan ketat penurunan β-hCG hingga negatif disertai kontrasepsi yang sesuai selama masa pemantauan; **GTN** diterapi berdasarkan stratifikasi risiko (kemoterapi agen tunggal pada risiko rendah atau multi-agen pada risiko tinggi, sedangkan PSTT/ETT sering memerlukan pendekatan operatif seperti histerektomi dan terapi tambahan sesuai indikasi). Prognosis umumnya sangat baik dengan tata laksana dan pemantauan jangka panjang yang konsisten untuk deteksi dini kekambuhan serta perencanaan kehamilan berikutnya.
 
 ---
 
-**Sematan:**
-
-Choriocarcinoma
+**Topik Terkait:** [Koriokarsinoma (*Choriocarcinoma*)](Choriocarcinoma.md)
