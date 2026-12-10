@@ -1,9 +1,9 @@
 # Aphasia
 
-**Aphasia** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Afasia adalah gangguan bahasa didapat akibat lesi pada jaringan kortikal dan/atau subkortikal hemisfer dominan bahasa (umumnya hemisfer kiri pada individu kidal tertentu pun masih sering kiri), memengaruhi produksi, pemahaman, penamaan, repetisi, membaca, dan/atau menulis.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Aphasia**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Afasia adalah gangguan bahasa didapat akibat lesi pada jaringan kortikal dan/atau subkortikal hemisfer dominan bahasa (umumnya hemisfer kiri pada individu kidal tertentu pun masih sering kiri), memengaruhi produksi, pemahaman, penamaan, repetisi, membaca, dan/atau menulis.
+- **Evaluasi & diagnosis klinis:** Bedakan afasia dari disartria (gangguan artikulasi motorik bicara) dan afonia/gangguan suara; nilai kelancaran bicara (fluen vs non-fluen), pemahaman auditorik, repetisi, dan penamaan untuk membantu lokalisasi lesi (seperti area Broca, Wernicke, atau konduksi) sambil mencari etiologi akut seperti stroke.
+- **Tatalaksana, pemantauan & tanda bahaya:** Segera evaluasi penyebab akut (terutama stroke iskemik/hemoragik) dan tangani sesuai indikasi, gunakan komunikasi yang jelas dan sabar (hindari menganggap gangguan bahasa sebagai gangguan kognitif global/psikiatri), serta rujuk ke terapi wicara/rehabilitasi neuropsikologis.

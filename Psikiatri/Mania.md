@@ -1,9 +1,9 @@
 # Mania
 
-**Mania** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Mania adalah episode gangguan mood yang ditandai peningkatan mood secara persisten dan abnormal, ekspansif, atau iritabel serta peningkatan energi/aktivitas yang berlangsung minimal 1 minggu (atau durasi lebih singkat bila memerlukan rawat inap atau disertai psikosis).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Mania**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Mania adalah episode gangguan mood yang ditandai peningkatan mood secara persisten dan abnormal, ekspansif, atau iritabel serta peningkatan energi/aktivitas yang berlangsung minimal 1 minggu (atau durasi lebih singkat bila memerlukan rawat inap atau disertai psikosis).
+- **Evaluasi & diagnosis klinis:** Kenali gejala penyerta (DIGFAST: distraktibilitas, impulsivitas/aktivitas berisiko, grandiositas, berkurangnya kebutuhan tidur, flight of ideas, agitasi/peningkatan aktivitas psikomotor, dan tekanan bicara/bicara cepat), singkirkan penyebab medis/zat/obat, serta nilai tilikan dan risiko bahaya terhadap diri atau orang lain.
+- **Tatalaksana, pemantauan & tanda bahaya:** Amankan lingkungan dan keselamatan pasien, mulai mood stabilizer dan/atau antipsikotik sesuai pedoman dengan pemantauan efek samping, hentikan agen yang dapat memicu/memperburuk mania bila relevan, dan libatkan keluarga serta rencana perawatan lanjutan.

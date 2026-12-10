@@ -1,9 +1,9 @@
 # Hydrocephalus
 
-**Hydrocephalus** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Hidrosefalus adalah akumulasi cairan serebrospinal (CSS) berlebihan di dalam ventrikel otak akibat gangguan produksi, sirkulasi, atau absorpsi CSS yang dapat meningkatkan tekanan intrakranial dan/atau melebarkan sistem ventrikel.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hydrocephalus**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Hidrosefalus adalah akumulasi cairan serebrospinal (CSS) berlebihan di dalam ventrikel otak akibat gangguan produksi, sirkulasi, atau absorpsi CSS yang dapat meningkatkan tekanan intrakranial dan/atau melebarkan sistem ventrikel.
+- **Evaluasi & diagnosis klinis:** Nilai manifestasi sesuai usia: pada bayi/anak dengan sutura belum menutup dapat muncul makrosefali, ubun-ubun besar menonjol, vena kulit kepala menonjol, sunset eyes, rewel, muntah, atau keterlambatan perkembangan; pada anak lebih tua/dewasa dapat muncul nyeri kepala, mual/muntah, diplopia/papiledema, gangguan gait/kognisi/kontinensia (pada NPH), serta konfirmasi dengan CT/MRI kepala.
+- **Tatalaksana, pemantauan & tanda bahaya:** Kenali tanda peningkatan tekanan intrakranial akut atau disfungsi pirau/shunt (seperti nyeri kepala hebat, muntah, letargi, demam, atau eritema/bengkak sepanjang jalur shunt) sebagai kegawatdaruratan bedah saraf, serta koordinasikan tatalaksana neurosurgical dan pemantauan tumbuh kembang/fungsi neurologis.
