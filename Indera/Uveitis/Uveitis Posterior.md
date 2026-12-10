@@ -1,26 +1,41 @@
 # Uveitis Posterior
 
-**Uveitis Posterior** merupakan topik materi kedokteran pada ranah **Uveitis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Inflamasi intraokular pada retina dan/atau koroid dengan ciri khas mata tenang dan visus yang turun perlahan.
 
----
+## Etiologi Tersering
 
-## Ringkasan Klinis & Pembelajaran
+| Usia < 3 tahun | Masquerade syndrome (retinoblastoma dan leukemia), infeksi seperti toxoplasmosis |
+| --- | --- |
+| Usia 4-15 tahun | Toxoplasmosis dan toxocariasis |
+| Usia 16-50 tahun | Tuberkulosis, sifilis, dan sarkoidosis |
+| Usia >50 tahun | Sifilis, tuberkulosis, limfoma intraokular |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Uveitis Posterior**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Uveitis Posterior**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Manifestasi Klinis
 
----
+- Mata tenang dengan visus turun perlahan
+- Penurunan visus
+- Sensasi bintik hitam melayang di depan mata
+- Scotoma (bagian yang tidak terlihat/bagian yang buta)
+- Metamorphopsia, micropsia, macropsia
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Temuan Funduskopi
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Uveitis Posterior** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+![Screenshot 2025-06-24 at 11.37.22.png](/images/notion/674b6fcf_Screenshot_2025-06-24_at_11.37.22.png)
 
----
+- Retina
+    - Vaskulitis retina
+    - Clouded vitreous (pada kasus toksoplasmosis, CMV, dan virus varicella-zoster)
+- Koroid
+    - Koroiditis fokal
+    - Koroiditis multifokal
+    - Koroiditis geografis (pada kasus tuberkulosis dan sarkoidosis)
+- Nervus Optikus
+    - Inflamasi pada papil dapat terjadi akibat infeksi sifilis, tuberkulosis, toxoplasmosis, dll.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Tatalaksana
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+- Kortikosteroid
+    - Intraokular/periokular
+        - Injeksi sub-Tenon triamsinolon asetonid 40 mg
+    - Oral
+        - Prednison oral 2-4 mg/hari

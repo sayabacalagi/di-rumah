@@ -1,26 +1,31 @@
-# Rubeola Measles Campak
+# Rubeola/Measles/Campak
 
-**Rubeola Measles Campak** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Rubeola, also known as **measles**, is a type of infectious disease caused by a virus. This virus is highly contagious and can be transmitted via person-to-person contact and airborne spread. Because of its transmission method and its ability to remain airborne for a prolonged period, individuals can become easily infected. Measles is especially prevalent in unvaccinated populations, resulting in multiple outbreaks worldwide each year. When exposed to measles, individuals not only develop clinical symptoms but are also at risk for various complications. Measles continues to be a leading cause of death in children under five years of age globally, and survivors can face neurologic, pulmonary, and gastrointestinal complications. There is no specific antiviral therapy for measles; only supportive care is available. Therefore, clinicians play a crucial role in prevention through immunization, early evaluation, and treatment to reduce the risk of spreading the disease.
+
+### Classification and Explanation
+
+- **Virus Characteristics**
+    - **Type**: Helical symmetry virus
+    - **Genomic Material**: Non-segmented negative polarity RNA
+    - **Family**: Paramyxoviridae
+    - **Genus**: Morbillivirus
+    - **Nucleotides**: Approximately 15,894
+- **Viral Proteins Encoded**
+    - **Nucleoprotein (H)**
+    - **Phosphoprotein (P)**
+    - **Matrix (M)**
+    - **Fusion Protein (F)**
+    - **Hemagglutinin (H)**
+    - **Polymerase (L)**
+- **Viral Functions and Structure**
+    - The virus has an RNA-bound RNA polymerase.
+    - The HN glycoprotein exhibits neuraminidase and hemagglutinating activities, enabling the virus to absorb and lyse host receptors.
+    - The fusion glycoprotein facilitates viral penetration into the host cell by stimulating the fusion of viral and cellular membranes.
+    - The matrix forms the lipid coat’s basis.
+    - The gene of phosphoprotein (P) encodes mRNAs for C and V proteins, which play roles in regulating the host cell's immune response.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Rubeola Measles Campak**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Rubeola Measles Campak**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Rubeola Measles Campak** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+**Subacute Sclerosing Panencephalitis**

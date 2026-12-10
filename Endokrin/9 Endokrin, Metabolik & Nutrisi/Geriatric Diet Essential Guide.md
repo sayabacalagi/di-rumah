@@ -1,26 +1,70 @@
-# Geriatric Diet Essential Guide
+# Geriatric Diet: Essential Guide
 
-**Geriatric Diet Essential Guide** merupakan topik materi kedokteran pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Importance of Geriatric Nutrition
 
----
+Proper nutrition in older adults is vital for:
 
-## Ringkasan Klinis & Pembelajaran
+- Maintaining health
+- Prolonging life
+- Improving quality of life
+- Managing age-related changes and chronic diseases
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Geriatric Diet Essential Guide**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Geriatric Diet Essential Guide**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Age-Related Changes Affecting Nutrition
 
----
+| Physiological Changes | Psychosocial Factors |
+| --- | --- |
+| • Decreased muscle mass and bone density
+• Reduced metabolic rate
+• Altered gastrointestinal function
+• Changes in taste and smell perception | • Social isolation
+• Depression
+• Financial constraints |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Nutritional Requirements for Older Adults
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Geriatric Diet Essential Guide** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Energy needs decrease with age, but nutrient requirements remain similar or increase:
 
----
+- Protein: 1.0-1.2 g/kg body weight/day (higher in illness or injury)
+- Fiber: 20-35 g/day
+- Fats: 20-35% of total calories, emphasizing unsaturated fats
+- Key micronutrients: Vitamins B12, D, B6; Calcium, Magnesium, Potassium
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Common Nutritional Issues in Older Adults
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKENI, ADA, ESC/EAS & WHO (edisi mutakhir)**.
+- Malnutrition
+- Sarcopenia (loss of muscle mass)
+- Osteoporosis
+- Dehydration
+- Anorexia of aging
+
+## Strategies for Improving Nutrition
+
+- Individualized meal planning
+- Focus on nutrient-dense foods
+- Offer frequent, smaller meals
+- Use oral nutritional supplements when necessary
+- Address eating barriers (e.g., dental issues, medication side effects)
+- Encourage social eating
+
+## Dietary Approaches for Specific Conditions
+
+| Condition | Dietary Approach |
+| --- | --- |
+| Cardiovascular disease | Mediterranean or DASH diet |
+| Diabetes | Consistent carbohydrate intake, low glycemic index foods |
+| Renal disease | Protein and electrolyte modifications as needed |
+
+## The Role of Exercise
+
+- Regular physical activity, especially resistance training, is crucial for:
+    - Maintaining muscle mass
+    - Preserving bone density
+    - Promoting overall health
+
+## Monitoring and Assessment
+
+Regular nutritional screening and assessment are essential for early detection and management of nutritional issues.
+
+## Conclusion
+
+A comprehensive, individualized approach to geriatric nutrition is key to promoting health and well-being in older adults.

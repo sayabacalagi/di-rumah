@@ -1,26 +1,48 @@
 # Gastroenteritis Akut (GEA, Diare Akut)
 
-**Gastroenteritis Akut (GEA, Diare Akut)** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Definisi
 
----
+Gastroenteritis akut adalah peradangan pada saluran pencernaan yang berlangsung kurang dari 14 hari, ditandai dengan gejala seperti diare, mual, muntah, dan nyeri perut.
 
-## Ringkasan Klinis & Pembelajaran
+pada anak diagnosis yang diberikan adalah diare akut dengan/tanpa dispepsia dengan/tanpa dehidrasi
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Gastroenteritis Akut (GEA, Diare Akut)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Gastroenteritis Akut (GEA, Diare Akut)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Jenis Diare
 
----
+| **Jenis** | **Penyebab** | **Karakteristik** | **Patogen Umum** |
+| --- | --- | --- | --- |
+| Diare non-inflamasi | Enterotoksin atau virus | Tinja cair tanpa darah/nanah | ETEC, V. cholerae, norovirus |
+| Diare inflamasi | Bakteri invasif atau sitotoksin | Tinja berdarah/berlendir, demam | Shigella, Salmonella, Campylobacter, EHEC |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Gejala Umum
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Gastroenteritis Akut (GEA, Diare Akut)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Mulas hingga nyeri kolik
+- Mual dan muntah
+- Demam
+- Tenesmus (rasa ingin BAB terus-menerus)
+- Tanda-tanda dehidrasi
 
----
+## Komplikasi
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Dehidrasi dan gangguan elektrolit:** Risiko tinggi pada lansia dan anak-anak
+- **Nekrosis tubular akut ginjal**
+- **Gagal multi organ**
+- **Haemolytic Uremic Syndrome (HUS):** Gejala muncul 12-14 hari setelah diare
+- **Sindrom Guillain-Barré:** Terutama setelah infeksi C. jejuni
+- **Artritis pasca-infeksi:** Dapat terjadi beberapa minggu setelah diare
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+## Tatalaksana Non-Medikamentosa
+
+- Rehidrasi oral
+- Lanjutkan makan seperti biasa setelah rehidrasi awal
+- Cuci tangan secara teratur
+- Istirahat yang cukup
+- Hindari obat antidiare
+- **Probiotik:** Lactobacillus rhamnosus GG, Saccharomyces boulardii
+- **Zinc:** 10-20 mg/hari, terutama untuk anak-anak
+
+## Tatalaksana Medikamentosa
+
+- **Antibiotik:** Tidak rutin direkomendasikan
+- **Antipiretik:** Untuk mengatasi demam (mis. Paracetamol)
+- **Antasida:** Hanya jika ada ketidaknyamanan lambung signifikan
+- **Suplementasi zinc:** 10-20 mg/hari

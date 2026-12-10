@@ -1,26 +1,31 @@
 # Breast cancer
 
-**Breast cancer** merupakan topik materi kedokteran pada ranah **8 Reproduksi, Obgyn & Andro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> 💡 Breast cancer is the most common cancer diagnosed in women and the second most common cause of cancer-related death among women worldwide.
+
+- The breasts are paired glands of variable size and density, lying superficial to the pectoralis major muscle, containing milk-producing cells arranged in lobules.
+- Multiple lobules are aggregated into lobes with interspersed fat, and milk is produced in acini and extruded through lactiferous ducts that exit at the nipple.
+- Breasts are anchored to the underlying muscular fascia by Cooper ligaments, which provide support.
+- Breast cancer most commonly arises in the ductal epithelium (ductal carcinoma) but can also develop in the breast lobules (lobular carcinoma).
+- Several risk factors for breast cancer have been well described.
+- In Western countries, screening programs identify most breast cancers through screening rather than symptoms.
+- In much of the developing world, a breast mass or abnormal nipple discharge is often the presenting symptom.
+- Breast cancer is diagnosed through physical examination, breast imaging, and tissue biopsy.
+- Treatment options include surgery, chemotherapy, radiation, hormonal therapy, and immunotherapy.
+- Individualized treatment decisions are guided by factors such as histology, stage, tumor markers, and genetic abnormalities.
+
+## Classification and Explanation of Breast Cancer Risk Factors:
+
+- **Age**: The age-adjusted incidence of breast cancer continues to increase with the advancing age of the female population. Older women are at higher risk.
+- **Gender**: Most breast cancers occur in women, although men can also develop the disease.
+- **Personal History**: A history of cancer in one breast increases the likelihood of a second primary cancer in the contralateral breast.
+- **Histologic Abnormalities**: Diagnosed by breast biopsy, these abnormalities include [**Lobular Carcinoma in Situ (LCIS)**](Breast%20cancer/Non-cancerous%20Breast%20Conditions/Lobular%20Carcinoma%20in%20Situ%20(LCIS)%200dc241a905e748328e42c095bbe13620.md) and proliferative changes with atypia, which are significant risk factors.
+- 
+- **Reproductive Factors**: Milestones that increase a woman’s lifetime estrogen exposure, such as early menarche (before age 12), first live childbirth after age 30 years, nulliparity, and late menopause (after age 55), are thought to increase breast cancer risk.
+- **Exogenous Hormone Use**: Therapeutic or supplemental estrogen and progesterone, commonly used for contraception in premenopausal women or hormone replacement therapy in postmenopausal women, are associated with increased risk.
+- **Other Factors**: Radiation exposure, environmental exposures, obesity, and excessive alcohol consumption are other factors associated with an increased risk of breast cancer.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Breast cancer**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Breast cancer**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Breast cancer** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+**Non-cancerous Breast Conditions**

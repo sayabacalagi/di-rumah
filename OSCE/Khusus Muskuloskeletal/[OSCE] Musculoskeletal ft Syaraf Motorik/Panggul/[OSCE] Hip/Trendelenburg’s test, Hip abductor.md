@@ -1,26 +1,44 @@
 # Trendelenburg’s test, Hip abductor
 
-**Trendelenburg’s test, Hip abductor** merupakan topik materi kedokteran pada ranah **[OSCE] Hip** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## **1. Posisikan Pasien**
 
----
+Jika pasien nyaman berdiri sendiri, berdirilah di belakang pasien. Alternatifnya, berdiri di depan pasien dengan lengan bawah mereka bertumpu pada lengan Anda untuk mendukung mereka.
 
-## Ringkasan Klinis & Pembelajaran
+## **2. Sikap Berdiri Satu Kaki**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Trendelenburg’s test, Hip abductor**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Trendelenburg’s test, Hip abductor**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Minta pasien untuk mengangkat masing-masing kaki secara bergantian dari lantai.
 
----
+- Saat pasien mengangkat kaki
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+**kanan**, abduktor pinggul **kiri** yang sedang diuji.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Trendelenburg’s test, Hip abductor** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Saat pasien mengangkat kaki
 
----
+**kiri**, abduktor pinggul **kanan** yang sedang diuji.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## **3. Observasi**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Posisikan tangan Anda pada **krista iliaka** pasien (pastikan untuk menjelaskan setiap langkah dengan jelas dan mendapatkan persetujuan sebelum melakukannya).
+
+- Amati dengan cermat apakah pinggul pada sisi yang tidak ditopang
+
+**terangkat** atau **turun**.
+
+- Jika pasien menggunakan lengan Anda untuk dukungan, Anda akan merasakan mereka menekan salah satu lengan Anda jika abduktor pinggul mereka tidak mampu menopang berat badan mereka.
+- Abduktor harus cukup kuat untuk menjaga panggul tetap sejajar selama sikap berdiri satu kaki, tetapi normal untuk melihat sedikit elevasi panggul pada sisi yang tidak ditopang (ini karena kontraksi otot abduktor - lihat Gambar 1).
+
+## **4. Tanda Positif**
+
+Tanda Trendelenburg positif (patologis) melibatkan **penurunan** panggul pada **sisi yang tidak ditopang** karena otot abduktor gagal menstabilkan pinggul ke arah femur yang menahan beban (lihat Gambar 2).
+
+## **5. Keterbatasan Tes**
+
+**Trendelenburg positif** mungkin **tersembunyi** pada tahap awal **osteonekrosis**.
+
+**Penurunan panggul dapat terjadi pada individu sehat** dengan **mekanisme abduktor pinggul normal** tetapi **fungsi yang tidak memadai**.
+
+**Positif palsu** dapat terjadi karena kurangnya pemahaman/kepatuhan, nyeri pinggul yang signifikan, dan skoliosis (tepi kosta dapat menekan krista iliaka).
+
+**Negatif palsu** dapat terjadi ketika pasien mengkompensasi dengan menggeser torso (dan pusat gravitasi) di atas pinggul yang menahan beban, jadi waspadai gerakan tubuh bagian atas.
+
+![Screenshot 2025-08-28 at 11.21.04.png](/images/notion/7c41fa77_Screenshot_2025-08-28_at_11.21.04.png)

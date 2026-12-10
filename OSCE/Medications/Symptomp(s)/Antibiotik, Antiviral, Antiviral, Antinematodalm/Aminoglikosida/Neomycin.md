@@ -1,26 +1,11 @@
 # Neomycin
 
-**Neomycin** merupakan topik materi kedokteran pada ranah **Aminoglikosida** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
++: Tp, TTs
 
----
+| **Kondisi** | **Cara Penggunaan** | **Frekuensi** |
+| --- | --- | --- |
+| Infeksi kulit | Oleskan salep, krim, atau gel secukupnya pada area yang terinfeksi | 1-3 kali sehari |
+| Infeksi mata | Teteskan obat yang mengandung neomycin 1-2 tetes pada mata yang terinfeksi | 6 kali sehari |
+| Otitis eksterna | Teteskan obat yang mengandung neomycin pada telinga yang sudah dibersihkan dan dikeringkan | 3-4 kali sehari |
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Neomycin**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Neomycin**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Neomycin** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Catatan: Untuk otitis eksterna, jika gejala tidak membaik setelah 7 hari pengobatan, disarankan untuk segera menemui dokter.

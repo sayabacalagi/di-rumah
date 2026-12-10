@@ -1,26 +1,67 @@
 # Antipsikotik
 
-**Antipsikotik** merupakan topik materi kedokteran pada ranah **Symptomp(s)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> 🐱
+>
+> **Reseptor Dopamin D₂**
+>
+> - Reseptor Dopamin D₂ adalah protein yang terletak di membran neuron
+> - Ketika berikatan dengan dopamin, reseptor ini memicu sinyal dalam sel saraf
+>
+> **Efek Obat Antagonis D₂ di Berbagai Jalur Otak:**
+>
+> **Jalur Mesolimbik:** Mengurangi gejala psikosis
+>
+> **Jalur Nigrostriatal:** Dapat menyebabkan gangguan gerakan
+>
+> **Jalur Tuberoinfundibular:** Meningkatkan kadar prolaktin
+>
+> **Chemoreceptor Trigger Zone (CTZ):** Mencegah mual
+>
+> **Fungsi Normal Reseptor D₂:**
+>
+> - Menjaga keseimbangan gerakan
+> - Mengatur motivasi
+> - Mengontrol regulasi hormon
+> - Mengendalikan refleks muntah
+>
+> **Mekanisme Obat:** <u>Obat psikiatri dan antiemetik</u> bekerja dengan sengaja memodifikasi keseimbangan ini untuk mendapatkan efek terapeutik yang diinginkan.
 
----
+# **🌃 Typical (First-Generation) Antipsychotics (FGAs)**
 
-## Ringkasan Klinis & Pembelajaran
+> These primarily work by blocking dopamine D₂ receptors in the brain.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Antipsikotik**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Antipsikotik**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## ~ **Chlorpromazine (CPZ)**
 
----
+*Primarily Hypnotic*
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## ~ **Trifluoperazine**
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Antipsikotik** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+*Primarily Hypnotic*
 
----
+## ~ **Haloperidol**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+*Primarily Hypnotic*
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+# **🌃 Atypical (Second-Generation) Antipsychotics (SGAs)**
+
+> These block dopamine D₂ receptors and also have a strong effect on serotonin receptors (5-HT₂A), which reduces the risk of movement disorders.
+
+## ~ Risperidone
+
+*Potent antagonist of **serotonin 5-HT₂A receptors** and **dopamine D₂ receptors**.*
+
+## ~ **Quetiapine Fumarate (QTP)**
+
+*Antagonist at multiple receptors: **serotonin (5-HT₂A), dopamine (D₂), histamine (H₁), and alpha-adrenergic receptors**. Its weak and transient binding to D₂ receptors explains its low risk of movement side effects.*
+
+## ~ **Aripiprazole**
+
+*Functions as a **partial agonist** at **dopamine D₂** and **serotonin 5-HT₁A receptors**, and as an **antagonist** at **serotonin 5-HT₂A receptors**. This "dopamine stabilizer" action modulates dopamine activity instead of just blocking it.*
+
+## ~ **Clozapine**
+
+*Has a very broad receptor profile. It is a weak antagonist of **D₂** but a strong antagonist of **5-HT₂A, alpha-adrenergic, muscarinic (M1), and histamine (H₁) receptors**. Its unique efficacy in treatment-resistant schizophrenia is attributed to this complex mechanism.*
+
+## ~ **Olanzapine**
+
+*Very similar to clozapine. It is an antagonist at **5-HT₂A, D₂, H₁, and muscarinic receptors**. Its strong H₁ blockade makes it very sedating.*

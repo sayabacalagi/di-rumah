@@ -1,26 +1,33 @@
 # Schizophrenia
 
-**Schizophrenia** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Schizophrenia** is a complex psychiatric disorder characterized by a range of symptoms, which are typically classified into three main categories:
 
----
+1. **Positive Symptoms:** These symptoms represent an excess or distortion of normal functions and include:
+    - Hallucinations
+    - Delusions
+    - Disorganized speech
+    - Disorganized or catatonic behavior
+2. **Negative Symptoms:** These symptoms indicate a diminution or loss of normal functions and include:
+    - Reduced motivation
+    - Reduced expressiveness
+3. **Cognitive Symptoms:** These symptoms affect cognitive processes and include:
+    - Impairments in executive function
+    - Memory deficits
+    - Slowed mental processing speed
 
-## Ringkasan Klinis & Pembelajaran
+### Key Points:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Schizophrenia**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Schizophrenia**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Schizophrenia** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+- Schizophrenia affects around 1% of the global population.
+- Positive symptoms: Hallucinations, delusions, disorganized speech, disorganized or catatonic behavior.
+- Negative symptoms: Reduced motivation, reduced expressiveness.
+- Cognitive symptoms: Impairments in executive function, memory deficits, slowed mental processing speed.
+- High unemployment rates among those with schizophrenia.
+- Life expectancy is reduced by 13 to 15 years due to factors like poor diet, weight gain, smoking, and substance use.
+- The lifetime risk of suicide for patients with schizophrenia is 5% to 10%.
+- Diagnosed through psychiatric history, mental status examination, and ruling out other causes.
+- Risk factors include genetic predispositions, birthing complications, maternal malnutrition, and environmental influences like social isolation and urbanization.
+- Genetic factors account for about 80% of the risk.
+- Both genetic and environmental factors influence the onset and progression of schizophrenia.
+- Structural and functional brain abnormalities are present in patients with schizophrenia.
+- Cannabis use is a significant risk factor, especially among heavy users and those who start at a younger age.
+- The disorder involves disruptions in neurotransmitter systems, primarily dopaminergic and glutamatergic systems.

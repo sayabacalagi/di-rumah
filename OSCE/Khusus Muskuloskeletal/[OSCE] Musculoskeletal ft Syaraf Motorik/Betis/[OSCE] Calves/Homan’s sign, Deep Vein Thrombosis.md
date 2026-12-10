@@ -1,26 +1,13 @@
 # Homan’s sign, Deep Vein Thrombosis
 
-**Homan’s sign, Deep Vein Thrombosis** merupakan topik materi kedokteran pada ranah **[OSCE] Calves** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Prosedur Pemeriksaan Homan's Sign untuk Deep Vein Thrombosis:
 
----
+1. Pasien diminta untuk aktif meluruskan lutut.
+2. Setelah lutut terekstensikan, pemeriksa mengangkat kaki yang lurus pasien sekitar 10 derajat, kemudian secara pasif dan tiba-tiba melakukan dorsofleksi pada kaki dan meremas betis dengan tangan lainnya.
+3. Nyeri dalam dan nyeri tekan pada [betis](https://exercises.physio-pedia.com/ankle/calf-strain-calf-tear) dapat mengindikasikan adanya [DVT](https://www.physio-pedia.com/Deep_Vein_Thrombosis).
 
-## Ringkasan Klinis & Pembelajaran
+Mekanisme teknik ini dijelaskan sebagai berikut: dorsofleksi pergelangan kaki secara pasif dan tiba-tiba bersama dengan fleksi lutut menyebabkan traksi mekanis pada vena tibialis posterior, yang merangsang struktur sensitif nyeri pada ekstremitas bawah.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Homan’s sign, Deep Vein Thrombosis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Homan’s sign, Deep Vein Thrombosis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+[https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s](https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s)
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Homan’s sign, Deep Vein Thrombosis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![Screenshot 2025-09-13 at 12.54.21.png](/images/notion/b5d81e14_Screenshot_2025-09-13_at_12.54.21.png)

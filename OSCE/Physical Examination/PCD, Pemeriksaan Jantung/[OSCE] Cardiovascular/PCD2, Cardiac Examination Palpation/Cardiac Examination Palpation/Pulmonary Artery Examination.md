@@ -1,26 +1,31 @@
 # Pulmonary Artery Examination
 
-**Pulmonary Artery Examination** merupakan topik materi kedokteran pada ranah **Cardiac Examination Palpation** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> Area ini berada di ruang interkostal yang menutupi arteri pulmonalis.
+>
+> ### Prosedur Pemeriksaan
+>
+> - Posisi Pasien
+>     - Minta pasien menahan nafas saat ekspirasi
+> - Pemeriksaan Fisik
+>     - Inspeksi dan palpasi pulsasi arteri pulmonalis
+>     - Perhatikan suara jantung yang ditransmisikan
+>
+> <aside>
+> Penting: Pemeriksaan lebih informatif dilakukan setelah aktivitas fisik atau saat pasien dalam keadaan eksitasi
 
----
+### Temuan Klinis dan Interpretasi
 
-## Ringkasan Klinis & Pembelajaran
+| Temuan | Interpretasi | Tindak Lanjut |
+| --- | --- | --- |
+| Pulsasi yang menonjol | Dilatasi atau peningkatan aliran di arteri pulmonalis | Perlu evaluasi lebih lanjut |
+| S2 yang teraba ("pulmonary artery tap") | Peningkatan tekanan arteri pulmonalis | Evaluasi hipertensi pulmonalis |
+</aside>
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pulmonary Artery Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pulmonary Artery Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pulmonary Artery Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDPI, GINA, GOLD & ATS/ERS / WHO TB (edisi mutakhir)**.
+> Example: A 45-year-old patient with a history of chronic obstructive pulmonary disease presents with a palpable S2 in the pulmonary artery area, suggesting possible pulmonary hypertension.
+>
+> ```mermaid
+> graph TD
+>     A[Examine Pulmonary Artery Area] --> B{Findings}
+>     B --> |Prominent Pulsation| C[Dilatation or Increased Flow]
+>     B --> |Palpable S2| D[Pulmonary Hypertension]
+> ```

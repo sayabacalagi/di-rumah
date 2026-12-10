@@ -1,26 +1,32 @@
 # Diabetes Mellitus
 
-**Diabetes Mellitus** merupakan topik materi kedokteran pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Untitled
 
----
+| Feature | Type 1 Diabetes Mellitus (T1DM) | Type 2 Diabetes Mellitus (T2DM) |
+| --- | --- | --- |
+| Onset | Typically presents in children or adolescents | Typically affects middle-aged and older adults |
+|  | Rapid, often in children or adolescents | Gradual, typically in middle-aged and older adults |
+| Cause | Defective insulin secretion | Defective insulin action |
+|  | Autoimmune destruction of beta cells | Imbalance between insulin levels and sensitivity |
+| Pathogenesis | Autoimmune destruction of pancreatic beta cells | Insulin resistance and eventual pancreatic beta-cell dysfunction |
+| Insulin Production | Little to none | Initially normal or increased, decreases over time |
+|  | Absent or extremely low | Initially normal or increased, decreases over time |
+| Insulin Resistance | Not a primary feature | Commonly develops due to obesity and aging |
+| Body Weight | Often normal or underweight at diagnosis | Often overweight or obese |
+| Treatment | Insulin administration is essential | Lifestyle changes, oral medications, possibly insulin |
+| Ketosis | More common, can lead to diabetic ketoacidosis (DKA) | Less common, rarely leads to DKA |
+| Genetic Factors | Less associated with family history | Stronger genetic link, often runs in families |
+|  | Influenced by MHC and HLA polymorphisms | Strong hereditary profile, often runs in families |
+| Risk Factors | Autoimmune process | Obesity, aging, genetic predisposition |
+| Family History | Less associated with family history | At least one parent with T2DM is common |
+| Other Features | Rapid onset of symptoms | Gradual onset of symptoms |
 
-## Ringkasan Klinis & Pembelajaran
+[Diabetes tipe 1 (T1D, T1DM, DMT1)](Diabetes%20Mellitus/Diabetes%20tipe%201%20(T1D,%20T1DM,%20DMT1)%2016a0fd6d8077804fbbe1e39361c698c1.md)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Diabetes Mellitus**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Diabetes Mellitus**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+[Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)](Diabetes%20Mellitus/Diabetes%20Mellitus%20Tipe%202%20(T2D,%20T2DM,%20DMT2)%2016a0fd6d80778018a081e24a0cb785b2.md)
 
----
+[Tes Toleransi Glukosa Oral (TTGO)](Diabetes%20Mellitus/Tes%20Toleransi%20Glukosa%20Oral%20(TTGO)%2016a0fd6d807780ffb382d4a46d1b611d.md)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+[MODY (Maturity-Onset Diabetes of the Young)](Diabetes%20Mellitus/MODY%20(Maturity-Onset%20Diabetes%20of%20the%20Young)%2016a0fd6d8077800e828fe1dbac93ba69.md)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Diabetes Mellitus** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKENI, ADA, ESC/EAS & WHO (edisi mutakhir)**.
+[Diabetes gestasional (GDM)](Diabetes%20Mellitus/Diabetes%20gestasional%20(GDM)%2016a0fd6d807780399561fb0ac93c4801.md)

@@ -1,26 +1,85 @@
 # Keratitis
 
-**Keratitis** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ## Anatomi Kornea
+>
+> ![Screenshot 2025-06-24 at 11.19.58.png](/images/notion/84a75aac_Screenshot_2025-06-24_at_11.19.58.png)
+>
+> | Lapisan | Informasi |
+> | --- | --- |
+> | Epithelium | Kerusakan pada lapisan ini menyebabkan keratitis & Kerusakan pada semua lapisan kornea menyebabkan ulkus kornea |
+> | Bowman membrane | Kerusakan pada semua lapisan kornea menyebabkan ulkus kornea |
+> | Substantia propria (stroma) | Kerusakan pada semua lapisan kornea menyebabkan ulkus kornea |
+> | Descemet membrane | Kerusakan pada semua lapisan kornea menyebabkan ulkus kornea |
+> | Endothelium | Kerusakan pada semua lapisan kornea menyebabkan ulkus kornea |
+>
+> Catatan: Keratitis terjadi saat inflamasi pada lapisan epithelium, sedangkan ulkus kornea melibatkan kerusakan pada seluruh lapisan kornea.
+
+Inflamasi pada kornea yang disertai dengan edema kornea, infiltrasi sel inflamasi, dan kongesti siliaris.
+
+## Klasifikasi dan Etiologi
+
+| Jenis | Penyebab |
+| --- | --- |
+| Keratitis Bakteri | Streptococcus, Staphylococcus, Pseudomonas, dll. |
+| Keratitis Virus | HSV, VZV, dll. |
+| Keratitis Jamur | Aspergillus, Fusarium, Candida, dll. |
+| Keratitis Protozoa | Acanthamoeba |
+| Keratitis Non-infeksi | Trikiasis, benda asing, dll. |
+
+## Faktor Risiko
+
+| Jenis Keratitis | Faktor Risiko |
+| --- | --- |
+| Keratitis Bakteri | ·Higiene buruk
+·Riwayat luka operasi yang terinfeksi
+·Kondisi immunocompromised (mis. DM, HIV)
+·Penyalahgunaan steroid |
+| Keratitis Jamur | ·Trauma (tergores daun tanaman), terutama pada petani
+·Tinggal di daerah dengan iklim tropis/hangat |
+| Keratitis Virus | ·Kondisi immunocompromised (mis. DM, HIV)
+·Penyalahgunaan steroid |
+| Keratitis Acanthamoeba | ·Penggunaan lensa kontak
+·Perawatan lensa kontak yang salah (dicuci dengan air keran)
+·Paparan organisme pada kolam renang atau air kotor |
+
+## Manifestasi Klinis
+
+Semua jenis keratitis infeksi umumnya menyebabkan:
+
+- Mata merah
+- Visus menurun
+- Blefarospasme
+- Epifora (berair)
+- Fotofobia (sensitif terhadap cahaya)
+- Hiperlakrimas
+
+| Jenis Keratitis | Manifestasi Khas |
+| --- | --- |
+| Bakteri | Sekret eksudat mukopurulen dan lengket, dapat disertai hipopion |
+| Virus | Reaksi folikular, pseudomembran, limfadenopati preaurikular, lesi kulit berbentuk vesikel |
+| Jamur | Infiltrat putih dengan tepi "berbulu" (feathery edges) |
+| Acanthamoeba | Sangat nyeri, infiltrat berbentuk cincin (ring-shaped) |
+
+## Pemeriksaan Penunjang
+
+- Slit lamp dan Fluorescein test untuk mengetahui ada masalah di epitel kornea
+- Seidel test → menilai kedalaman ulkus/perforasi
+
+### Pemeriksaan Mikroskopis
+
+| Penyebab | Metode Pemeriksaan |
+| --- | --- |
+| Bakteri | Pewarnaan Gram |
+| Jamur | KOH, Lactophenol cotton blue |
+| Acanthamoeba | Acridine white/Calcofluor white |
+| Virus | Tzanck test |
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**More:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Keratitis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Keratitis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Keratitis Bakterial
 
----
+Keratitis Viral
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Keratitis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+ Keratitis Fungal & Protozoa

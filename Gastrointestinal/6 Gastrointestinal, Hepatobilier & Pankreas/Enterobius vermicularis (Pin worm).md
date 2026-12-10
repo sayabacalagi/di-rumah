@@ -1,26 +1,11 @@
 # Enterobius vermicularis (Pin worm)
 
-**Enterobius vermicularis (Pin worm)** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+*Enterobius vermicularis*, commonly known as pinworm, ranks among the most widespread nematode infections worldwide. Initially identified as Oxyuris vermicularis, this infection exclusively affects humans as natural hosts. It primarily spreads in crowded settings, often within family units. The worms themselves are small, thread-like, and whitish, with the distinctive pin-like tail of female worms giving rise to their name.
 
----
+Pinworm infestations are most frequently observed in children. The transmission occurs through direct contact with contaminated surfaces or during sexual contact. Although most cases are asymptomatic, the infections are generally easy to treat, yet recurrences are quite common.
 
-## Ringkasan Klinis & Pembelajaran
+## Etiology
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Enterobius vermicularis (Pin worm)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Enterobius vermicularis (Pin worm)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+While children are the primary demographic for *E. vermicularis* infections, individuals of any age can be affected. Those living in tropical climates and school-aged children are particularly vulnerable. The infection is caused by the ingestion of pinworm eggs, with the fecal-oral route being the predominant mode of transmission.
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Enterobius vermicularis (Pin worm)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+Key risk factors for contracting pinworms include inadequate hygiene practices, consuming food after handling contaminated items, and cohabitating with an individual who has been identified as egg positive.

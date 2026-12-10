@@ -1,26 +1,70 @@
 # Past Obstetric History
 
-**Past Obstetric History** merupakan topik materi kedokteran pada ranah **[ANC AN1] Initial Prenatal History** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Key Questions for Patient Assessment
 
----
+- Number of prior pregnancies
+- Outcomes of previous pregnancies:
+    - Term deliveries
+    - Preterm deliveries (spontaneous or iatrogenic)
+    - Spontaneous and terminated pregnancies
+    - Live births
+- Complications in prior pregnancies:
+    - Diabetes
+    - Hypertension
+    - Preeclampsia
+    - Intrauterine growth restriction
+    - Preterm labor
+- Delivery methods:
+    - Vaginal delivery
+    - Assisted delivery (vacuum or forceps)
+    - Cesarean section
+- Labor and delivery complications:
+    - Fetal macrosomia
+    - Fetal distress
+    - Emergency interventions
+    - Shoulder dystocia
+    - Postpartum hemorrhage
 
-## Ringkasan Klinis & Pembelajaran
+## Pregnancy Outcome Nomenclature
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Past Obstetric History**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Past Obstetric History**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+A standardized nomenclature has been developed to describe a woman's reproductive history:
 
----
+| Term | Definition |
+| --- | --- |
+| Gravidity | Number of times a woman has been pregnant |
+| Parity | Number of times a woman has given birth to a viable fetus (≥24 gestational weeks) |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Parity is further broken down using the TPAL system:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Past Obstetric History** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| T | Term deliveries |
+| --- | --- |
+| P | Preterm deliveries |
+| A | Abortions (spontaneous and terminated) |
+| L | Living children |
 
----
+### Examples:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- G2P2: Two pregnancies, two deliveries after 24 weeks
+- G2P0: Two pregnancies, neither survived to 24 weeks
+- G6P3023: Six pregnancies total, with three term deliveries, zero preterm deliveries, two losses before 20 weeks, and three living children
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+### Important Note:
+
+Multiple pregnancies (e.g., twins) count as one for gravidity and parity, except for the "living children" count.
+
+### Example:
+
+First pregnancy with twins delivered at term: G1P1002
+
+```mermaid
+graph TD
+    A[Pregnancy] --> B{Viable Age?}
+    B -->|Yes| C[Parity Count]
+    B -->|No| D[No Parity Count]
+    C --> E{Delivery Type?}
+    E --> F[Term]
+    E --> G[Preterm]
+    D --> H[Abortion Count]
+    H --> I[Spontaneous]
+    H --> J[Terminated]
+```

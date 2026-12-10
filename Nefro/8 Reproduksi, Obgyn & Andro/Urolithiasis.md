@@ -1,26 +1,47 @@
 # Urolithiasis
 
-**Urolithiasis** merupakan topik materi kedokteran pada ranah **8 Reproduksi, Obgyn & Andro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Urolithiasis** refers to the condition where stones formed in the kidney (Renal calculi/Nephrolithiasis) move into the rest of the urinary collecting system, which includes the ureters, bladder, and urethra. This can result in significant pain and potential complications such as urinary obstruction, renal failure, and infection. While many cases can be managed with non-invasive treatments like pain relief and anti-nausea medications, severe cases may necessitate surgical intervention.
 
----
+> 💡 Urolithiasis refers to stones in any part of the urinary tract (kidneys, ureter, bladder and urethra).
 
-## Ringkasan Klinis & Pembelajaran
+### Classification and Explanation of Urolithiasis
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Urolithiasis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Urolithiasis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+1. **Calcium Oxalate or Phosphate Stones (80%)**
+    - **Composition:** Calcium oxalate or calcium phosphate
+    - **Risk Factors:** Poor fluid intake, high protein and oxalate diet, high salt intake, low calcium intake
+    - **Prevention:** Adequate hydration, balanced diet, citrate consumption
+2. **Uric Acid Stones (9%)**
+    - **Composition:** Uric acid
+    - **Risk Factors:** Low urinary pH, low urine volume, high animal protein diet, metabolic disorders (e.g., diabetes, obesity)
+    - **Prevention:** Maintaining a balanced diet, managing metabolic disorders, ensuring adequate hydration
+3. **Struvite Stones (10%)**
+    - **Composition:** Magnesium ammonium phosphate
+    - **Risk Factors:** Elevated urine pH due to infections by urease-producing bacteria (e.g., *Proteus*, *Klebsiella*)
+    - **Formation:** Slowly develop into large staghorn calculi
+    - **Prevention:** Treating underlying infections, maintaining urinary health
+4. **Cystine Stones (1%)**
+    - **Composition:** Cystine
+    - **Risk Factors:** Genetic mutations in SLC3A1 and SLC7A9, congenital disorders
+    - **Presentation:** Typically in childhood or adolescence, can form staghorn calculi
+    - **Prevention:** Genetic counseling, lifelong management of cystinuria
+5. **Drug-Induced Stones (2%)**
+    - **Common Drugs:** Protease inhibitors (e.g., atazanavir, indinavir), sulfadiazine, ceftriaxone
+    - **Challenges:** Poor visualization on CT scans, often resistant to lithotripsy
+    - **Management:** Ureteral stenting for high-grade obstructions
 
----
+### Common Risk Factors
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Diet:** Poor hydration, high intake of animal protein, oxalates, and salt
+- **Medical History:** Chronic kidney disease, hypertension, diabetes, hyperlipidemia, obesity
+- **Family History:** Genetic predisposition to stone formation
+- **Medications:** Certain drugs that promote stone formation
+- **Surgical Procedures:** Roux-en-Y gastric bypass and sleeve gastrectomy increase the risk due to changes in urinary chemistry
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Urolithiasis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Prevention and Management
 
----
+- **Hydration:** Aim for 2.5 L of urine output per day
+- **Diet:** Balanced intake of fluids, controlled consumption of high-oxalate and high-sodium foods
+- **Medical Management:** Regular monitoring for patients with a history of stones, medications to manage underlying conditions
+- **Lifestyle Adjustments:** Weight management and dietary modifications for patients with metabolic syndrome
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.
+Understanding these classifications and their underlying causes is crucial for effective prevention and treatment of urolithiasis.

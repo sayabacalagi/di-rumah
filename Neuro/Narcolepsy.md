@@ -1,26 +1,30 @@
 # Narcolepsy
 
-**Narcolepsy** merupakan topik materi kedokteran pada ranah **Neuro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Narcolepsy is a chronic neurological disorder characterized by excessive daytime sleepiness and abnormal rapid eye movement (REM) sleep regulation. It significantly impacts a person's ability to maintain wakefulness and can severely affect daily functioning.
 
----
+Narcolepsy is classified based on clinical features and the presence or absence of certain symptoms and deficiencies. The classifications help in understanding the different presentations of the disorder and tailoring treatment accordingly.
 
-## Ringkasan Klinis & Pembelajaran
+The classification of narcolepsy has evolved over time as our understanding of the disorder has improved. Currently, narcolepsy is primarily classified into two main types, with a third category for secondary cases. This classification system is based on the presence or absence of specific symptoms and biomarkers, particularly hypocretin deficiency and cataplexy.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Narcolepsy**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Narcolepsy**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Classification:
 
----
+- **Type 1 Narcolepsy (NT1)**
+    - Previously known as narcolepsy with cataplexy
+    - Characterized by hypocretin deficiency
+    - Symptoms include excessive daytime sleepiness (EDS) and cataplexy
+    - Often associated with sudden loss of muscle tone triggered by strong emotions
+- **Type 2 Narcolepsy (NT2)**
+    - Previously known as narcolepsy without cataplexy
+    - Normal hypocretin levels
+    - Characterized by EDS without cataplexy
+    - May include other symptoms like sleep paralysis and hypnagogic hallucinations
+- **Secondary Narcolepsy**
+    - Caused by medical conditions affecting the brain regions controlling sleep
+    - Can be due to traumatic brain injury, tumors, or neurodegenerative disorders
+    - May present with symptoms similar to NT1 or NT2
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+This classification simplifies the previous categories and aligns more closely with current clinical understanding. The main distinction is now between primary narcolepsy (Types 1 and 2) and secondary narcolepsy.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Narcolepsy** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+It's worth noting that some previously mentioned specific types, such as those associated with cerebellar ataxia or diabetes, are now generally considered under the broader category of secondary narcolepsy or as comorbid conditions.
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSSI, ICHD-3 / ILAE / AHA-ASA / AAN-EAN (edisi mutakhir)**.
+This updated information provides a clearer framework for diagnosis and treatment strategies, reflecting the most current understanding of narcolepsy types.

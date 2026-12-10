@@ -1,26 +1,48 @@
 # Tinea(s)
 
-**Tinea(s)** merupakan topik materi kedokteran pada ranah **12 Intergumen** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tinea infections are classified based on the location of the body affected and the primary source and mode of transmission of the responsible organism. Dermatophytes, the pathogenic fungi causing these infections, can be geophilic (transmitted by soil), zoophilic (transmitted by animals), or anthropophilic (transmitted by humans). The following are classifications of tinea affecting various parts of the body:
 
----
+- **Tinea capitis**: Affects the scalp.
+- **Tinea faciei**: Affects the face.
+- **Tinea manuum**: Affects the hands.
+- **Tinea versicolor**: Also known as pityriasis versicolor, affects the trunk, neck, and proximal extremities. It causes hyperpigmented or hypopigmented macules.
+- **Tinea cruris**: Also known as jock itch, affects the genital, pubic, perineal, and perianal skin.
+- **Tinea pedis**: Commonly known as athlete's foot, affects the skin of the feet.
+- **Tinea corporis**: A superficial fungal skin infection of the body, affecting the trunk, neck, arms, and legs.
 
-## Ringkasan Klinis & Pembelajaran
+### Tinea cruris (Jock Itch)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Tinea(s)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Tinea(s)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Description**: Infection involving the genital, pubic, perineal, and perianal skin.
+- **Pathophysiology**: Dermatophytes affect keratinized structures such as hair and the epidermis' stratum corneum, resulting in a characteristic rash. Intertriginous areas like the groin are hospitable environments for fungus due to sweating, maceration, and alkaline pH.
+- **Autoinfection**: Possible, especially from foot-to-groin spread.
 
----
+### Tinea corporis
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Description**: Superficial fungal infection affecting the body.
+- **Distribution**: Worldwide, involving lesions on the trunk, neck, arms, and legs.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Tinea(s)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Tinea pedis (Athlete's Foot)
 
----
+- **Description**: Fungal infection affecting the skin of the feet.
+- **Dermatophytes**: *Trichophyton rubrum*, *T. mentagrophytes*, *T. interdigitale*, and *Epidermophyton floccosum*.
+- **Transmission**: Commonly contracted through direct contact in environments like locker rooms, showers, and swimming complexes. Higher risk for individuals with diabetes and those who wear occlusive shoes.
+- **Symptoms**: Pruritic scales and erosions between the toes, areas of hyperkeratosis with underlying erythema on the medial and lateral aspects and soles of the feet, painful bullous lesions, and concurrent development of **tinea corporis**, onychomycosis, and **tinea manuum**.
+- **Complications if untreated**: Cellulitis, pyoderma, osteomyelitis, and greater risk for patients with immunocompromised conditions, diabetes, or peripheral vascular disease.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Tinea Versicolor (Pityriasis Versicolor)
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSKI & AAD / WHO (edisi mutakhir)**.
+- **Description**: A common, benign, superficial fungal skin infection.
+- **Causative Organisms**: Saprophytic, lipid-dependent yeast from the genus *Malassezia* (previously *Pityrosporum*).
+- **Clinical Features**:
+    - Hyperpigmented or hypopigmented macules.
+    - Fine overlying scales.
+- **Commonly Affected Areas**: Trunk, neck, and proximal extremities.
+- **Diagnosis**:
+    - Typically clinical.
+    - When uncertain, a Wood's lamp and microscopic examination of scales soaked in potassium hydroxide may be helpful.
+- **Treatment**:
+    - Medical treatment is effective.
+    - The condition often returns, requiring preventive medicine over an extended period.
+- **Etiology, Diagnosis, and Management**: Discussed in detail in the topic.
+
+[Untitled](Tinea(s)/Untitled%20fc8f2f92806e4588af5769287cab3292.csv)

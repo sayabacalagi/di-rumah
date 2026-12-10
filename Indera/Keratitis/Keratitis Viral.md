@@ -1,26 +1,41 @@
 # Keratitis Viral
 
-**Keratitis Viral** merupakan topik materi kedokteran pada ranah **Keratitis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| **Parameter** | **Herpes Simplex** | **Herpes Zoster** |
+| --- | --- | --- |
+| Etiologi | Herpes Simplex Virus | Varicella-Zoster Virus |
+| Distribusi lesi | Herpetic | Dermatomal |
+| Epitel | Punctate epithelial keratitis | Punctate epithelial keratitis |
+| Ulkus | Dendritik (bentuk ranting daun) | Numular keratitis, Pseudo-dendritik |
+| Tanda khas | Vesikel (+) | Hutchinson's sign (keterlibatan cabang nasociliary dari nervus trigeminus) |
 
----
+## Tatalaksana
 
-## Ringkasan Klinis & Pembelajaran
+### 1. Herpes Simplex Virus (HSV)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Keratitis Viral**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Keratitis Viral**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Topikal:
+    - Salep mata Acyclovir 3%, 5x/hari selama 7 hari
+    - Gel mata Ganciclovir 0,15%, 5x/hari sampai ulkus hilang
+- Oral: Acyclovir 5x400 mg selama 3-7 hari
 
----
+### 2. Herpes Zoster Virus (HZV/VZV)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Topikal:
+    - Salep mata Acyclovir 3%, 5x/hari selama 7-10 hari
+    - Gel mata Ganciclovir 0,15%, 5x/hari sampai ulkus hilang
+- Oral: Acyclovir 5x800 mg selama 7-10 hari
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Keratitis Viral** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### 3. Adenovirus
 
----
+- Povidone iodine 1% topikal + Dexamethasone 0,1%
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Pemeriksaan Penunjang
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+![Screenshot 2025-06-24 at 11.08.17.png](/images/notion/734422ff_Screenshot_2025-06-24_at_11.08.17.png)
+
+![Screenshot 2025-06-24 at 11.08.55.png](/images/notion/289e2fe3_Screenshot_2025-06-24_at_11.08.55.png)
+
+- Fluorescin test
+- Corneal Sensitivity test
+- Tzank smear: ditemukan sel raksasa multinuklear (multi nucleated giant cell)
+
+> Catatan: HZO (Herpes Zoster Ophthalmicus) terjadi saat virus zoster menginfeksi cabang oftalmik dari nervus trigeminus.

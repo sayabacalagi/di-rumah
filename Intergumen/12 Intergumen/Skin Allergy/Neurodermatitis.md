@@ -1,26 +1,142 @@
 # Neurodermatitis
 
-**Neurodermatitis** merupakan topik materi kedokteran pada ranah **Skin Allergy** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Pendahuluan
 
----
+Lichen simplex chronicus (LSC) adalah bentuk umum **neurodermatitis** kronis yang menyebabkan kulit kering, bersisik dan menebal. Kondisi ini terjadi akibat kebiasaan menggaruk atau menggosok area kulit tertentu.
 
-## Ringkasan Klinis & Pembelajaran
+### Karakteristik Utama LSC:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Neurodermatitis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Neurodermatitis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Penyebab:
+    - Faktor psikologis/stress
+    - Kondisi kulit lain (eksim, psoriasis)
+- Komplikasi yang mungkin terjadi:
+    - Infeksi
+    - Perubahan pertumbuhan sel kulit
+    - Transformasi ganas jaringan (jarang)
 
----
+## Penyebab
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+LSC terkait erat dengan faktor emosional yang menyebabkan siklus gatal-garuk berulang. Area yang sering terkena adalah bagian tubuh yang mudah digaruk seperti kulit kepala, leher, tangan, lengan, dan area genital.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Neurodermatitis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| Siklus LSC | Dampak |
+| --- | --- |
+| Stress Emosional | Rasa gatal dan dorongan menggaruk |
+| Menggaruk Berulang | Pembentukan plak dan perubahan warna kulit |
+| Plak | Stress tambahan dan gatal kronis |
 
----
+## Epidemiologi
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Prevalensi:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSSI, ICHD-3 / ILAE / AHA-ASA / AAN-EAN (edisi mutakhir)**.
+- Sekitar 12% dari populasi
+- Puncak usia: 30-50 tahun
+- Lebih sering pada wanita (rasio 2:1)
+
+## Patofisiologi
+
+LSC terjadi di area kulit yang mudah digaruk. Berikut adalah mekanisme terjadinya:
+
+- Siklus Gatal-Garuk:
+    - Area kulit gatal secara spontan
+    - Garukan menyebabkan lesi kulit
+    - Penyebab utama belum diketahui pasti
+- Faktor Risiko:
+    - Riwayat dermatitis atopik
+    - Gangguan kecemasan dan depresi
+    - Paparan bahan kimia tertentu (contoh: pewarna rambut PPD)
+
+## Histopatologi
+
+| Lapisan | Perubahan |
+| --- | --- |
+| Epidermis | - Hiperkeratosis
+- Parakeratosis
+- Lapisan granular menonjol
+- Penebalan rete ridge
+- Akantosis |
+| Dermis | - Fibrosis papiler
+- Peradangan perivaskular
+- Infiltrasi sel radang
+- Serat kolagen menempel pada lamina basalis |
+
+## Riwayat dan Pemeriksaan Fisik
+
+LSC dapat muncul sebagai lesi tunggal atau multipel. Meskipun dapat terjadi di mana saja, lesi hampir selalu muncul di area yang mudah dijangkau seperti:
+
+- Lokasi umum:
+    - Kepala dan kulit kepala
+    - Leher
+    - Lengan
+    - Area genital
+
+| Karakteristik Lesi | Deskripsi |
+| --- | --- |
+| Gejala Utama | Gatal (pruritus) |
+| Tampilan | Plak menebal dengan perubahan warna |
+| Warna | - Kuning hingga coklat kemerahan di bagian tengah
+- Dapat berubah menjadi pucat di tengah dengan area gelap di sekitarnya |
+| Ukuran | 3x6 cm hingga 6x10 cm |
+
+## Evaluasi
+
+Diagnosis LSC meliputi beberapa pemeriksaan:
+
+- Pemeriksaan Dasar:
+    - Pemeriksaan fisik
+    - Riwayat medis lengkap
+    - Dermoskopi
+    - Laporan gejala dari pasien
+- Pemeriksaan Tambahan:
+    - Uji tempel (patch test) - untuk menyingkirkan dermatitis kontak alergi
+    - Pemeriksaan KOH dan kultur jamur - khusus untuk lesi di area genital
+    - Biopsi kulit - untuk menyingkirkan psoriasis atau mikosis fungoides
+    - Tes darah - pemeriksaan kadar IgE untuk konfirmasi diatesis atopik
+
+## Tatalaksana
+
+Penanganan LSC dapat dibagi menjadi beberapa kategori utama:
+
+### 1. Terapi Topikal
+
+| Jenis Pengobatan | Keterangan |
+| --- | --- |
+| Kortikosteroid | - Potensi tinggi untuk plak tebal
+- Digunakan maksimal 3 minggu
+- Dikombinasi dengan oklusi |
+| Pelembab | Menjaga hidrasi kulit |
+| Antibiotik | Diberikan jika ada infeksi |
+| Antihistamin | Mencegah eksaserbasi karena alergi |
+
+### 2. Terapi Lanjutan
+
+- Untuk kasus yang tidak responsif:
+    - Campuran aspirin/diklorometana topikal
+    - Imunomodulator (takrolimus, pimekrolimus)
+    - Injeksi toksin botulinum
+    - Fototerapi (UVA/UVB)
+
+### 3. Penanganan Psikologis
+
+- Psikoterapi
+- Obat anti-kecemasan
+
+### 4. Tindakan Bedah
+
+- Untuk kasus yang persisten:
+    - Krioterapi
+    - Eksisi bedah untuk lesi kecil terlokalisir
+
+## Diagnosis Banding
+
+- Kondisi yang perlu disingkirkan:
+    - Psoriasis
+    - Dermatitis atopik
+    - Liken planus
+    - Dermatitis kontak
+    - Mikosis fungoides
+    - Infeksi jamur
+    - Karsinoma sel skuamosa
+
+## Prognosis
+
+LSC umumnya membaik dengan pengobatan yang tepat. Namun beberapa kasus dapat menjadi persisten, terutama jika terjadi pada area genital.

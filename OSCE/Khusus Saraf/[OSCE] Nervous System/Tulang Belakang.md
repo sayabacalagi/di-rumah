@@ -1,26 +1,17 @@
 # Tulang Belakang
 
-**Tulang Belakang** merupakan topik materi kedokteran pada ranah **[OSCE] Nervous System** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| Pemeriksaan | Metode | Observasi |
+| --- | --- | --- |
+| Inspeksi saat Istirahat | Observasi postur pasien | Posisi kedua bahu, Panggul (Simetris, Sejajar)Alignment Tulang Belakang (Lurus)Kondisi Kulit (Luka parut, Benjolan, dll)Deformitas (Tonjolan, Gibbus) |
+| Inspeksi saat bergerak | Observasi pasien berjalan | Cara JalanPosisi kedua bahu dan panggul (Simetris, Sejajar) |
+| Perkusi | Perkusi di sepanjang alignment tulang belakang | Nyeri Ketok (dengan tangan atau palu refleks) |
+| Palpasi | Meraba sepanjang alignment tulang belakang (1 Tangan - 2 Jari)Palpasi sebanyak 3 kali | Alignment (Kifosis, Lordosis, Scoliosis)Deformitas (Benjolan, Fraktur, Krepitasi)Nyeri Tekan |
+| Deteksi nyeri akibat tekanan vertikal | Pasien duduk, pemeriksa di belakangTekan di kepala (20') | Nyeri leher belakang, punggung atas, dan menjalar ke lengan |
+| Tes Patrick (Fig. 4) | Lakukan di 2 kaki | Apakah ada nyeri di sendi panggul? |
+| Tes Kontra-Patrick | Lakukan di 2 kaki | Apakah ada nyeri di sendi panggul? |
 
----
+![Screenshot 2024-10-19 at 15.35.04.png](/images/notion/413bd68d_266ee532-615d-4afa-bd2b-96533c27af20.png)
 
-## Ringkasan Klinis & Pembelajaran
+![image.png](/images/notion/28dd455e_7d731222-df2f-4dea-8f22-74e0cfe8327e.png)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Tulang Belakang**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Tulang Belakang**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Tulang Belakang** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![Screenshot 2024-10-19 at 15.39.29.png](/images/notion/8d3cc9f3_Screenshot_2024-10-19_at_15.39.29.png)

@@ -1,26 +1,35 @@
 # Morse Fall Scale (MFS)
 
-**Morse Fall Scale (MFS)** merupakan topik materi kedokteran pada ranah **[OSCE] Geriatric Assesment** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> “Menilai risiko jatuh pada lansia.”
 
----
+> **Nama Lansia:**
+>
+> **Umur:**
+>
+> **Tanggal:**
 
-## Ringkasan Klinis & Pembelajaran
+| NO | PENGKAJIAN | SKALA |
+| --- | --- | --- |
+| 1 | Riwayat jatuh dalam 3 bulan terakhir? | Tidak (0)
+Ya (25) |
+| 2 | Diagnosa sekunder (lebih dari satu penyakit)? | Tidak (0)
+Ya (15) |
+| 3 | Alat Bantu Jalan | Bed Rest/dibantu perawat (0)
+Kruk/Tongkat/Walker (15)
+Berpegangan benda sekitar (30) |
+| 4 | Terapi Intravena (infus)? | Tidak (0)
+Ya (20) |
+| 5 | Gaya berjalan / cara berpindah | Normal/Bed Rest/Immobile (0)
+Lemah (10)
+Gangguan/tidak normal (20) |
+| 6 | Status Mental | Normal (0)
+Keterbatasan daya ingat (15) |
+| Total Nilai |  |  |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Morse Fall Scale (MFS)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Morse Fall Scale (MFS)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Keterangan:
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Morse Fall Scale (MFS)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Tingkatan Risiko | Nilai MFS | Tindakan |
+| --- | --- | --- |
+| Tidak Berisiko | 0 - 24 | - |
+| Risiko Rendah | 25 - 50 | Pelaksanaan intervensi pencegahan jatuh standar |
+| Risiko Tinggi | ≥ 51 | Pelaksanaan intervensi pencegahan jatuh tingkat lanjut |

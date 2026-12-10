@@ -1,26 +1,257 @@
 # Instalasi Rawat Jalan
 
-**Instalasi Rawat Jalan** merupakan topik materi kedokteran pada ranah **Manajemen Rumah Sakit** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: August 20, 2024 10:44 AM
 
----
+## Instalasi Rawat Jalan di RSHS
 
-## Ringkasan Klinis & Pembelajaran
+Instalasi rawat jalan di Rumah Sakit Hasan Sadikin (RSHS) berlokasi di Gedung Anggrek. RSHS menyediakan dua jenis layanan utama:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Instalasi Rawat Jalan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Instalasi Rawat Jalan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Rawat Jalan: Untuk pasien yang tidak memerlukan perawatan inap
+- Rawat Inap: Untuk pasien yang membutuhkan perawatan lebih intensif di rumah sakit
 
----
+Pendaftaran online tersedia untuk sebagian besar layanan, namun tidak berlaku untuk klinik-klinik khusus tertentu.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Daftar Unit Pelayanan Rawat Jalan
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Instalasi Rawat Jalan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Berikut adalah unit-unit yang menyediakan pelayanan rawat jalan di RSHS:
 
----
+### 1. Poliklinik Penyakit Dalam
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Klinik Penyakit Dalam Umum
+- Klinik Lansia
+- Klinik Endokrin & Metabolisme
+    - Struma
+    - Diabetes Melitus
+- Klinik Infeksi
+- Klinik Paru dan Asma
+- Klinik DOTS
+    - TB Dewasa
+    - TB anak
+- Klinik TB MDR
+    - TB MDR
+    - Suspek TB MDR
+- Klinik Kardiovaskuler
+- Klinik Rheumatologi
+    - SLE
+    - Autoimun
+    - Artritis
+    - Osteoporosis
+- Klinik Hemato-Onkologi
+    - Hematologi dan Onkologi
+    - Pelayanan transfusi
+    - Persiapan kemoterapi
+    - Pelayanan kemoterapi
+- Klinik Gastroenteo-Hepatologi
+- Klinik Ginjal Hipertensi
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### 2. Poliklinik Bedah
+
+- Bedah Umum
+- Bedah Kardiotorasik
+- Bedah Onkologi
+- Bedah Urologi
+    - Umum (BPH & Batu Saluran Kemih)
+    - Andrologi & Kesuburan pria
+    - Urologi Tumor/Kanker
+    - Urologi Anak
+    - Urologi wanita+Inkontinensia
+    - Urologi Rekonstruksi
+- Bedah Anak
+    - Urogenital Anak
+    - Bedah Neonatal Anak
+    - Digestive Anak
+- Bedah Vaskuler
+- Bedah Plastik
+    - Umum
+    - Cranofacial
+    - Luka Bakar
+    - Microsurgery
+    - Estetik
+- Bedah Thoraks
+
+### 3. Poliklinik Kebidanan dan Kandungan
+
+- Obstetri Umum
+- Ginekologi Umum
+- Onkologi
+- Endokrinologi
+- Uroginekologi
+- Infertilitas
+- Keluarga Berencana
+- USG Kebidanan
+- USG Onkologi
+- USG Ginekologi
+- Fetomaternal Diagnostic
+
+**4. Poliklinik Anak**
+
+- Kesehatan Anak Umum
+- Hemato-Onkologi
+- Respirologi
+- Gastro-Hepatologi
+- Neuropediatri
+- Kardiologi
+- Infeksi
+- Nefrologi
+- Neonatologi
+- Nutrisi dan Penyakit Metabolik
+- Alergi imunologi
+- Endokrinologi
+- Tumbuh kembang dan Pediatri Sosial
+- Thalassemia
+
+**5. Poliklinik Bedah Saraf**
+
+- Umum
+- Trauma
+- Infeksi dan Fungsional
+- Vaskular/Pembuluh Darah
+- Tulang Belakang dan Saraf Perifer
+- Skull base (Tumor)
+- Onkologi
+- Anak/pediatric
+
+**6. Poliklinik Orthopaedi**
+
+- Umum
+- Anak
+- Tulang belakang
+- Rekonstruksi
+- Tangan
+- Tumor
+- Cedera Olahraga (Sport injury)
+- Kaki dan pergelangan kaki (Foot and Ankle)
+
+**7. Poliklinik Saraf**
+
+- Epilepsy
+- Saraf anak
+- Saraf Tepi
+- Gangguan Tidur
+- Nyeri Kepala
+- Saraf Mata
+- Fungsi luhur
+- Gangguan gerak
+- CVD
+- Infeksi saraf
+
+**8. Poliklinik THT-KL**
+
+- Alergi THT-KL
+- Rinologi
+- Maksilofasial dan Bedah Plastik Rekonstruksi
+- Endoskopi THT-KL
+- Klinik Disfagia
+- Klinik mendengkur
+- Audiologi-vestibuler
+- Otologi
+- Onkologi Bedah Kepala dan Leher
+- Umum
+
+**9. Poliklinik Kulit dan Kelamin**
+
+- Umum
+- Infeksi bakteri & parasit
+- Mikologi & infeksi virus
+- Tumor & Bedah kulit
+- Alergi & Imunologi
+- Kosmetik Medik
+- Anak
+- Non Infeksi dan Geriatri
+- Venereology
+
+**10. Poliklinik Kedokteran Jiwa**
+
+- Umum
+- Psikiatri Dewasa
+- Psikiatri Anak dan Remaja
+- Psikogeriatri
+- Psikiatri Adiksi
+- Pelayanan Psikometri
+- Konseling Perkawinan
+- Klinik PTRM
+- Klinik Institusi Penerima Wajib Lapor (IPWL)
+
+**11. Poliklinik Gigi dan Mulut**
+
+- Umum
+- Pedodonsia
+- Periodonsia
+- Orthodonsia
+- Prostodontia
+- Konservasi Gigi
+
+**12. Poliklinik Bedah Mulut**
+
+- Umum
+- Kelainan Bawaan
+- Trauma
+- Infeksi
+- Tumor
+- Kelainan Hubungan Rahang
+- Bedah Minor Dental dan Implant Gigi
+
+**13. Klinik Mata (Pelayanan di Klinik Anggrek)**
+
+**14. Klinik Anestesi**
+
+**15. Konsultasi Gizi**
+
+**16. Klinik Pegawai**
+
+**17. Klinik MCU dan TPKP (Tim Pemeriksa Kesehatan Pegawai)**
+
+**18.** **Klinik Teratai (HIV/AIDS)**
+
+**19. Klinik Asnawati (Kemoterapi Rawat Jalan)**
+
+**20. Pelayanan Rehabilitasi Medik:**
+
+- Terapi Fisik
+- Terapi Wicara
+- Terapi Okupasi
+- Sosial Medik
+- Ortotik Prostetik
+- Psikologi
+
+**21. Instalasi Pelayanan Jantung**
+
+- Treadmill
+- Echocardiography (dewasa, anak)
+- Holter
+- EKG
+- Doppler Vaskular
+- Rehabilitasi Medik Jantung
+- Bubble echocardiogram
+- Transesophageal echocardiography (TEE)
+- Dobutamine Stress Echo (DSE)
+- Duplex Sonography
+
+**22. Intalasi Hemodialisa**, dengan pelayanan meliputi:
+
+- Hemodialisa standar
+- SLED (Sustaind Low Efficiency Dialysis)
+- CAPD (Continue Ambulatory Peritoneal Dialysis )
+- HDF (Hemodiafiltration)
+- Isolated UF (Ultra Filtration)
+
+**24. Instalasi Reproduksi Berbantu (Klinik Aster)**
+
+- Washing Sperma
+- Analisa Sperma
+- Intra Uterine Insemination
+- In Vitro Fertilization
+
+**25. Pelayanan Kedokteran Nuklir**
+
+- Pelayanan Diagnostik In-Vivo
+- Pelayanan Diagnostik In-Vitro
+- Pelayanan Pemeriksaan In-Vivtro
+- Pelayanan Terapi Radiasi Internal
+- Pelayanan PET-Scan
+
+**26. Pelayanan Radioterapi**
+
+- Pelayanan Radioterapi Eksternal
+- Pelayanan Brakiterapi
+- Pelayanan Radioterapi Interstitial

@@ -1,26 +1,67 @@
 # Dokter di Layanan Primer
 
-**Dokter di Layanan Primer** merupakan topik materi kedokteran pada ranah **Manajemen Klinik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: August 31, 2024 12:27 PM
 
----
+## Peran dan Kompetensi Dokter di Layanan Primer
 
-## Ringkasan Klinis & Pembelajaran
+Dokter di layanan primer memiliki peran krusial dalam mengatasi permasalahan kesehatan masyarakat, terutama yang disebabkan oleh perilaku tidak sehat. Untuk menjalankan peran ini secara efektif, seorang dokter harus memiliki berbagai kompetensi:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Dokter di Layanan Primer**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Dokter di Layanan Primer**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Kompetensi | Deskripsi |
+| --- | --- |
+| Pengetahuan Multidisiplin | Ilmu kedokteran dan ilmu-ilmu lain yang relevan |
+| Keterampilan | Medis dan komunikasi interprofesional |
+| Kerja Sama | Kemampuan berkolaborasi antarprofesi |
 
----
+Kombinasi kompetensi ini diperlukan untuk:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Mempercepat perubahan perilaku masyarakat dari tidak sehat menjadi sehat
+- Memberikan pelayanan kesehatan yang komprehensif dan efektif
+- Mengatasi kompleksitas masalah kesehatan di tingkat komunitas
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Dokter di Layanan Primer** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Mengacu pada Teori Blum dan Model of Health, kompetensi tambahan yang diperlukan meliputi:
 
----
+- **Pelayanan berkeadilan dalam bidang kesehatan**
+    - Dokter di layanan primer harus:
+        - Mengidentifikasi masalah kesehatan
+        - Menangani masalah sesuai kompetensi
+        - Menyesuaikan dengan kemampuan masyarakat
+    - Pelayanan kesehatan:
+        - Diselenggarakan untuk semua kelompok usia, jenis kelamin, dan tahapan kehidupan
+        - Berfokus pada pasien
+        - Menggunakan pendekatan bio-psiko-sosio-kultural dan spiritual
+        - Meliputi upaya promotif, preventif, kuratif, dan rehabilitatif secara komprehensif dan berkesinambungan
+    - Keterampilan dokter:
+        - Komunikasi efektif dengan pasien
+        - Menghargai pendapat pasien
+        - Memahami perbedaan persepsi antara dokter dan pasien
+        - Mengajak pasien, keluarga, dan masyarakat untuk bertanggung jawab terhadap kesehatan lingkungan
+- **Pelayanan pencegahan menyeluruh (primer, sekunder, tersier)**
+    - Pelayanan pencegahan mencakup:
+        - Pelayanan kuratif
+        - Pelayanan rehabilitatif
+        - Pelayanan paliatif
+    - Peran dokter layanan primer dalam Jaminan Kesehatan Nasional:
+        - Menerapkan pendekatan komprehensif dalam penanganan pasien
+        - Melakukan penapisan kasus untuk rujukan ke layanan sekunder
+- **Membangun kerja sama dengan berbagai pihak di berbagai tingkat**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Dengan kompetensi-kompetensi ini, dokter di layanan primer dapat memberikan pelayanan kesehatan yang efektif, komprehensif, dan berorientasi pada kepentingan pasien, keluarga, dan masyarakat.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### **Membangun Kerja Sama dengan Berbagai Pihak di Berbagai Tingkat**
+
+Seorang dokter di layanan primer memiliki karakteristik khas sebagai pemimpin kesehatan dan anggota tim yang bekerja sama dengan berbagai tenaga kesehatan lainnya. Keberhasilan kerja sama tim ini dapat dinilai melalui beberapa indikator:
+
+- Indikator Keberhasilan Tim:
+    - Peningkatan status kesehatan pasien
+    - Kepuasan pasien terhadap pelayanan
+    - Peningkatan akses pasien terhadap pelayanan kesehatan
+
+Keberhasilan pelayanan kesehatan di layanan primer bergantung pada beberapa aspek penting:
+
+| Aspek | Deskripsi |
+| --- | --- |
+| Kerja Sama Tim | Efektivitas kolaborasi antar tenaga kesehatan |
+| Integrasi Upaya Kesehatan | Penggabungan upaya kesehatan perorangan dan masyarakat |
+| Pendekatan Berbasis Risiko | Fokus pada faktor risiko dan permasalahan kesehatan wilayah |
+
+Kemampuan kepemimpinan dan manajerial sangat penting dalam menunjang keberhasilan tim untuk mengatasi permasalahan kesehatan di suatu wilayah. Dokter layanan primer harus mampu memimpin dan mengelola tim kesehatan secara efektif untuk mencapai tujuan peningkatan kesehatan masyarakat.

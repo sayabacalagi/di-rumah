@@ -1,26 +1,46 @@
-# [ANC AN2] Subsequent Prenatal Visits
+# [ANC.AN2] Subsequent Prenatal Visits
 
-**[ANC AN2] Subsequent Prenatal Visits** merupakan topik materi kedokteran pada ranah **[OSCE] Obstetric** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: September 27, 2024 11:21 PM
 
----
+While the optimal frequency of prenatal appointments is not definitively established, a traditional schedule is typically followed:
 
-## Ringkasan Klinis & Pembelajaran
+| Gestational Age | Visit Frequency |
+| --- | --- |
+| Up to 28 weeks | Monthly |
+| 28-36 weeks | Biweekly |
+| 36 weeks until delivery | Weekly |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[ANC AN2] Subsequent Prenatal Visits**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[ANC AN2] Subsequent Prenatal Visits**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+At each visit, the following should be documented and examined:
 
----
+- Patient History Update:
+    - Fetal movement
+    - Contractions
+    - Fluid leakage
+    - Vaginal bleeding
+- Physical Examination:
+    - Vital signs (especially blood pressure and weight)
+    - Fundal height
+    - Fetal heart rate (FHR) verification
+    - Fetal position and activity determination
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Additionally, urine should be tested for infection, glucose, and protein at each visit.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[ANC AN2] Subsequent Prenatal Visits** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+For detailed examination techniques, refer to the "Techniques of Examination" section.
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+```mermaid
+graph LR
+    A[Prenatal Visit] --> B[Update Patient History]
+    A --> C[Perform Physical Examination]
+    A --> D[Conduct Urine Test]
+    B --> E[Document Fetal Movement]
+    B --> F[Note Contractions]
+    B --> G[Check for Fluid Leakage]
+    B --> H[Assess Vaginal Bleeding]
+    C --> I[Check Vital Signs]
+    C --> J[Measure Fundal Height]
+    C --> K[Verify Fetal Heart Rate]
+    C --> L[Determine Fetal Position and Activity]
+    D --> M[Test for Infection]
+    D --> N[Check Glucose Levels]
+    D --> O[Assess Protein Levels]
+```

@@ -1,26 +1,49 @@
 # Kejang Neonatal
 
-**Kejang Neonatal** merupakan topik materi kedokteran pada ranah **Tatalaksana Kegawatan pada Neonatal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Kejang adalah episode kehilangan kesadaran yang berhubungan dengan kegiatan motorik atau sistem otonom abnormal.
 
----
+## Angka Kejadian
 
-## Ringkasan Klinis & Pembelajaran
+- Neonatus cukup bulan dan kurang bulan: 0.5%
+- Bayi kurang bulan (usia kehamilan < 30 minggu): 3.9%
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Kejang Neonatal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Kejang Neonatal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Penyebab Utama
 
----
+- Hypoxic ischemic encephalopathy (HIE)/asfiksia
+- Infeksi (TORCH, meningitis, septisemia)
+- Gangguan metabolik (hipoglikemia, hipokalsemia, hipomagnesemia, hiponatremia, ensefalopati hiperbilirubin)
+- Perdarahan SSP (intraventrikular, subdural, trauma)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Jenis Kejang pada Neonatus
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Kejang Neonatal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| Jenis | Karakteristik | Keterangan |
+| --- | --- | --- |
+| Tonik | Gerakan fleksi dan ekstensi pada ekstremitas atas, leher dan tubuh | Lebih sering pada neonatus kurang bulan |
+| Klonik | Gerakan kejut pada ekstremitas yang perlahan dan berirama (1-3 x/menit) | Umumnya pada neonatus cukup bulan >2500 gram |
+| Mioklonik | Gerakan fleksi kepala dan tubuh dengan fleksi atau ekstensi ekstremitas | Berkaitan dengan kelainan difus SSP |
+| Subtle | Gerakan stereotip ekstremitas, deviasi mata, ngiler, apnea, dll. | Tidak terus menerus/tidak jelas |
 
----
+## Tatalaksana Kejang pada Neonatus
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Berikut adalah obat anti kejang, dosis, dan efek sampingnya:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+| Jenis Obat | Indikasi | Dosis Awal | Dosis Maksimum | Tingkat Terapeutik | Dosis Rumatan | Efek Samping |
+| --- | --- | --- | --- | --- | --- | --- |
+| Phenobarbital | Obat pilihan pertama | 10-20 mg/Kg | 30-40 mg/Kg intravena | 20-40 μg/ml | 5-8 mg/Kg/hari dibagi dua dosis | ·Hipotensi
+·Apneu |
+| Phenytoin | Jika kejang tidak dapat dikendalikan dengan phenobarbital | 20 mg/Kg, intravena dalam salin normal | - | - | 3-5 mg/Kg/Dosis | ·Aritmia jantung
+·Kerusakan pada serebelum |
+
+## Alur Penanganan Kejang pada Neonatus
+
+```mermaid
+graph TD
+    A[Kejang terdeteksi] --> B{Phenobarbital efektif?}
+    B -->|Ya| C[Lanjutkan Phenobarbital]
+    B -->|Tidak| D[Berikan Phenytoin]
+    C --> E[Monitor efek samping]
+    D --> E
+    E --> F{Kejang terkontrol?}
+    F -->|Ya| G[Lanjutkan pengobatan]
+    F -->|Tidak| H[Konsultasi spesialis]
+```

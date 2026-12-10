@@ -1,26 +1,53 @@
 # AN6-1, Riwayat Spiritual
 
-**AN6-1, Riwayat Spiritual** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Waktu Pengambilan Riwayat Spiritual
 
----
+- Kunjungan pasien baru
+- Pemeriksaan tahunan
+- Kunjungan tindak lanjut
 
-## Ringkasan Klinis & Pembelajaran
+Prinsip utama: Berfokus pada pasien dan mendengarkan secara aktif.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN6-1, Riwayat Spiritual**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN6-1, Riwayat Spiritual**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Mengapa Penting?
 
----
+| 1. Keinginan Pasien | Pasien sering ingin tenaga medis menanyakan tentang keyakinan mereka |
+| --- | --- |
+| 2. Empati | Menunjukkan rasa kasih dan harapan |
+| 3. Pemahaman | Meningkatkan rasa dipahami pada pasien |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Format Riwayat Spiritual
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN6-1, Riwayat Spiritual** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| 1. FICA | Paling umum digunakan |
+| --- | --- |
+| 2. HOPE | Format alternatif |
+| 3. Open Invite | Format terbuka |
 
----
+### Pertanyaan FICA
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+| Aspek | Contoh Pertanyaan |
+| --- | --- |
+| **F - Faith/Keyakinan** | • Apa keyakinan/kepercayaan Anda?
+• Apakah Anda menganggap diri Anda orang yang spiritual atau religius?
+• Hal apa yang Anda yakini yang memberi makna dalam hidup Anda?
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Jika pasien menjawab "Tidak", tanyakan: "Apa yang memberi makna dalam hidup Anda?" |
+| **I - Importance/Kepentingan** | • Seberapa penting spiritualitas dalam hidup Anda?
+• Bagaimana spiritualitas mempengaruhi cara Anda menjaga kesehatan?
+• Bagaimana keyakinan mempengaruhi perilaku Anda selama sakit?
+• Apakah spiritualitas mempengaruhi keputusan pengobatan Anda?
+• Apa peran keyakinan Anda dalam pemulihan kesehatan? |
+| **C - Community/Komunitas** | • Apakah Anda bagian dari komunitas spiritual/religius? Bagaimana dukungannya?
+• Adakah kelompok orang yang sangat Anda sayangi atau penting bagi Anda? |
+| **A - Address/Penanganan** | • Bagaimana Anda ingin saya sebagai tenaga kesehatan menangani masalah spiritual ini dalam perawatan Anda? |
+
+### Rujukan ke Rohaniawan Rumah Sakit
+
+Jika teridentifikasi adanya pergumulan spiritual, pasien dapat dirujuk ke rohaniawan rumah sakit.
+
+| Peran | Deskripsi |
+| --- | --- |
+| Anggota Tim | Bagian dari tim interdisipliner rumah sakit |
+| Keahlian | Terlatih khusus untuk memberikan perawatan spiritual kepada pasien dari berbagai agama, spiritualitas, atau tanpa afiliasi |
+| Penilaian | Melakukan asesmen spiritual secara menyeluruh |
+| Perencanaan | Menyusun rencana perawatan yang selaras dengan rencana dokter |
+| Intervensi | Memberikan intervensi untuk memenuhi kebutuhan spiritual pasien |

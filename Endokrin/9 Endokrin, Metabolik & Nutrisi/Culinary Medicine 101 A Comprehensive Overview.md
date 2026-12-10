@@ -1,26 +1,20 @@
-# Culinary Medicine 101 A Comprehensive Overview
+# Culinary Medicine 101: A Comprehensive Overview
 
-**Culinary Medicine 101 A Comprehensive Overview** merupakan topik materi kedokteran pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Culinary medicine is an evidence-based field that combines the art of cooking with medical science. It aims to help people make informed decisions about their diet to prevent and treat diseases, as well as improve overall well-being.
 
----
+## Key Aspects of Culinary Medicine
 
-## Ringkasan Klinis & Pembelajaran
+| Aspect | Description | Impact |
+| --- | --- | --- |
+| Diet-Related Illnesses | Interventions to reduce chronic diseases | Improved health outcomes for patients with chronic conditions |
+| Healthcare Providers' Role | Promoting healthy lifestyles | Better equipped to provide practical dietary advice |
+| Healthy Eating Principles | "Food as medicine" concept | Emphasis on plant-based diets and balanced nutrition |
+| Patient Communication | Practical demonstrations and relatable analogies | Improved adherence to dietary recommendations |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Culinary Medicine 101 A Comprehensive Overview**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Culinary Medicine 101 A Comprehensive Overview**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Evidence-Based Healthy Eating Principles:
 
----
+- Emphasize plant-based diets rich in fruits, vegetables, whole grains, and lean proteins
+- Reduce saturated and trans fats
+- Increase intake of omega-3 fatty acids
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Culinary Medicine 101 A Comprehensive Overview** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKENI, ADA, ESC/EAS & WHO (edisi mutakhir)**.
+For more comprehensive information on culinary medicine, refer to peer-reviewed research articles and systematic reviews available on PubMed Central at NCBI.

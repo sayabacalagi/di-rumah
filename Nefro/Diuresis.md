@@ -1,26 +1,25 @@
 # Diuresis
 
-**Diuresis** merupakan topik materi kedokteran pada ranah **Nefro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Diuresis is a condition characterized by the kidneys filtering too much bodily fluid, leading to increased urine production and frequency of urination. Normally, adults urinate about four to six times a day, but those with diuresis urinate more often, even if their fluid intake hasn't changed. Diuresis can be caused by various conditions and medications.
 
----
+# **Causes of Diuresis**
 
-## Ringkasan Klinis & Pembelajaran
+## **1. Diabetes**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Diuresis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Diuresis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Explanation:** Uncontrolled diabetes leads to excess glucose in the bloodstream, which accumulates in the kidneys and blocks water reabsorption, increasing urine output. It also increases thirst, causing more fluid intake.
 
----
+## **2. Diuretics**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Explanation:** Diuretics, or water pills, are medications that help expel excess fluid from the body. They are used to treat conditions like heart failure, chronic kidney disease, and high blood pressure by signaling the kidneys to excrete more water and sodium, reducing swelling and improving blood flow.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Diuresis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## **3. Hypercalcemia**
 
----
+- **Explanation:** Hypercalcemia is a condition with too much calcium in the body, often caused by overactive thyroid glands. The kidneys increase urine output to balance calcium levels.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## **4. Diet**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.
+- **Explanation:** Certain foods and drinks act as natural diuretics, such as parsley, dandelion, green and black tea. Caffeinated drinks and salty foods also increase urine output.
+
+## **5. Cold Temperatures**
+
+- **Explanation:** Exposure to cold temperatures causes blood vessels to constrict, raising blood pressure. The kidneys then eliminate fluid to reduce blood pressure, a response known as immersion diuresis.

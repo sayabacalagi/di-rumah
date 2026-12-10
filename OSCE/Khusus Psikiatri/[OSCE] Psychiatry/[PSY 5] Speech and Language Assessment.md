@@ -1,26 +1,48 @@
-# [PSY 5] Speech and Language Assessment
+# [PSY.5] Speech and Language Assessment
 
-**[PSY 5] Speech and Language Assessment** merupakan topik materi kedokteran pada ranah **[OSCE] Psychiatry** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Language is a complex symbolic system essential for expressing, receiving, and comprehending words. It plays a crucial role in assessing other mental functions, similar to consciousness, attention, and memory. During patient interviews, observe the following speech characteristics:
 
----
+| Characteristic | Description | Questions to Consider |
+| --- | --- | --- |
+| Quantity | Amount of speech | Is the patient talkative or unusually silent? Are comments spontaneous or limited to direct questions? |
+| Rate and Volume | Speed and loudness | Is speech fast or slow? Is it loud or soft? Note: Slow speech may indicate depression, while accelerated, louder speech may suggest mania. |
+| Articulation | Clarity and distinction of words | Are words clear and distinct? Is there a nasal quality? |
+| Fluency | Rate, flow, and melody of speech | Are there hesitations, gaps, or disturbed inflections? |
 
-## Ringkasan Klinis & Pembelajaran
+## Speech Disorders
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[PSY 5] Speech and Language Assessment**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[PSY 5] Speech and Language Assessment**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Dysarthria:** Defective articulation
+- **Aphasia:** Language disorder
+- **Dysphonia:** Impaired volume, quality, or pitch of voice
 
----
+## Abnormalities in Spontaneous Speech
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Hesitancies and gaps in flow and rhythm
+- Disturbed inflections (e.g., monotone)
+- **Circumlocutions:** Substituting phrases for words (e.g., "what you write with" for "pen")
+- **Paraphasias:** Malformed, incorrect, or invented words
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[PSY 5] Speech and Language Assessment** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Further Testing for Speech Issues
 
----
+If speech lacks meaning or fluency, conduct additional tests as outlined in Box 9-6. Consider potential deficits in vision, hearing, intelligence, and education that may affect responses.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+```mermaid
+graph TD
+    A[Patient's speech lacks meaning or fluency] --> B{Conduct further tests}
+    B --> C[Word Comprehension]
+    B --> D[Repetition]
+    B --> E[Naming]
+    B --> F[Reading Comprehension]
+    B --> G[Writing]
+    H[Check for deficits] --> I[Vision]
+    H --> J[Hearing]
+    H --> K[Intelligence]
+    H --> L[Education]
+```
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Note: A person who can write a correct sentence does not have aphasia.
+
+## Types of Aphasia
+
+- **Expressive (Broca) aphasia:** Preserved comprehension with slow, nonfluent speech
+- **Receptive (Wernicke) aphasia:** Impaired comprehension with fluent speech

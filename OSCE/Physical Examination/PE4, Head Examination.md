@@ -1,26 +1,64 @@
 # PE4, Head Examination
 
-**PE4, Head Examination** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ### **Examine Hair**
+>
+> **Visual Inspection and Palpation**
+>
+> - Quantity: Assess hair density and distribution across the scalp
+> - Quality: Evaluate texture, color, and shine
+> - Pattern: Observe hair growth patterns and any areas of thinning
+> - Scalp: Check for scaling, erythema, or lesions
+>
+> ![Screenshot 2024-10-20 at 15.25.28.png](/images/notion/3551f4db_Screenshot_2024-10-20_at_15.25.28.png)
+>
+> ![Tinea capitis: Scaly, erythematous patches with broken hairs](/images/notion/e2a4e1e4_d414cb3d-b1eb-47fe-82ae-3e4441109d9a.png)
+>
+> Tinea capitis: Scaly, erythematous patches with broken hairs
 
----
+> ### Examine Scalp & Skull
+>
+> **Method:** Visual inspection and palpation
+>
+> **Observe for:**
+>
+> - Skin integrity: Assess for lesions, rashes, or abnormal pigmentation
+> - Hair distribution: Note pattern, density, and any areas of alopecia
+> - Scalp mobility: Check for adherence to underlying structures
+> - Masses or swelling: Palpate for any abnormal growths or edema
+> - Tenderness: Gently palpate to identify areas of pain or discomfort
+> - Skull: Assess size, shape, symmetry, and any deformities
+>
+> **Potential findings:**
+>
+> - Dermatological conditions: Seborrheic dermatitis, psoriasis, lichen planus pilaris
+> - Infections: Tinea capitis, folliculitis, cellulitis
+> - Parasitic infestations: Pediculosis capitis (head lice)
+> - Neoplasms: Benign (e.g., pilar cysts, lipomas) or malignant (e.g., melanoma, squamous cell carcinoma)
+> - Traumatic injuries: Contusions, lacerations, hematomas, or skull fractures
+> - Congenital anomalies: Aplasia cutis congenita, encephalocele, craniosynostosis
+> - Vascular lesions: Hemangiomas, arteriovenous malformations
+> - Autoimmune conditions: Alopecia areata, discoid lupus erythematosus
+> - Neurological signs: Localized pain, altered sensation, or palpable defects indicating underlying conditions
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE4, Head Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE4, Head Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE4, Head Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ### Inspect Facial Skin
+>
+> **Method:** Visual inspection and palpation
+>
+> **Assess for:**
+>
+> - Color: Note any pallor, cyanosis, jaundice, or erythema
+> - Texture: Evaluate for roughness, smoothness, or irregularities
+> - Lesions: Identify any rashes, macules, papules, pustules, or nodules
+> - Symmetry: Check for facial asymmetry or drooping
+> - Edema: Look for swelling, particularly around eyes or cheeks
+> - Movements: Observe for involuntary movements or tremors
+> - Masses: Palpate for any abnormal growths or lumps
+>
+> **Potential findings:**
+>
+> - Dermatological conditions: Acne, rosacea, seborrheic dermatitis
+> - Neurological issues: Facial nerve palsy, hemifacial spasm
+> - Vascular problems: Telangiectasias, port-wine stains
+> - Endocrine disorders: Cushing's syndrome, thyroid dysfunction
+> - Systemic diseases: Lupus erythematosus, scleroderma
+> - Neoplasms: Basal cell carcinoma, melanoma, lipomas

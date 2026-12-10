@@ -1,26 +1,57 @@
 # Kriteria Inklusi dan Eksklusi dalam EBM
 
-**Kriteria Inklusi dan Eksklusi dalam EBM** merupakan topik materi kedokteran pada ranah **Evidence-based Medicine** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### 1. Pengertian Dasar
+
+| Kriteria | Definisi | Tujuan |
+| --- | --- | --- |
+| Inklusi | Syarat yang harus dipenuhi artikel untuk dimasukkan dalam penelitian | Memastikan artikel sesuai dengan pertanyaan klinis |
+| Eksklusi | Syarat yang membuat artikel tidak bisa digunakan | Menyaring artikel yang tidak relevan |
+
+### 2. Kapan Menentukan Kriteria?
+
+- Setelah membuat pertanyaan klinis
+    - Sebelum mulai mencari artikel
+    - Bisa sambil melakukan pencarian awal
+
+### 3. Mengapa Penting?
+
+- Menjamin kualitas penelitian
+- Hasil lebih akurat dan terpercaya
+- Menghindari bias dalam penelitian
+- Penelitian bisa diulang oleh peneliti lain
+
+### 4. Sifat Kriteria
+
+- Dasar pembuatan:
+    - Menggunakan format PICO
+    - Bisa disesuaikan saat diperlukan
+    - Fleksibel sesuai ketersediaan literatur
+
+### 5. Komponen yang Perlu Diperhatikan
+
+| Komponen | Contoh |
+| --- | --- |
+| Jenis Publikasi | Jurnal, konferensi, tesis |
+| Subjek Penelitian | Usia, jenis kelamin, kondisi medis |
+| Perlakuan | Jenis pengobatan, prosedur |
+| Pembanding | Placebo, terapi standar |
+| Hasil yang Diukur | Tingkat kesembuhan, efek samping |
+| Desain Penelitian | RCT, kohort, case-control |
+| Tahun Terbit | 5 tahun terakhir, 2000-2023 |
+| Bahasa | Inggris, Indonesia |
+
+> 💡 Tips: Pahami dengan baik topik dan literatur yang tersedia sebelum menentukan kriteria inklusi dan eksklusi.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Kriteria Inklusi dan Eksklusi dalam EBM**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Kriteria Inklusi dan Eksklusi dalam EBM**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Inklusi dan ekslusi - Periode Publikasi
 
----
+Inklusi dan ekslusi - Bahasa Publikasi
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Inklusi dan ekslusi - Jenis Penelitian
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Kriteria Inklusi dan Eksklusi dalam EBM** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Inklusi dan ekslusi - PICO
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Inklusi dan ekslusi - Tipe publikasi

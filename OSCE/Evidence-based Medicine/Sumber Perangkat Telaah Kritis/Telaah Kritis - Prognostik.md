@@ -1,26 +1,78 @@
 # Telaah Kritis - Prognostik
 
-**Telaah Kritis - Prognostik** merupakan topik materi kedokteran pada ranah **Sumber Perangkat Telaah Kritis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### 1. Apakah sampel representatif?
 
----
+Apa yang terbaik?
+Pasien penelitian sebaiknya terdaftar pada waktu awal yang seragam dalam penyakit, biasanya ketika penyakit pertama kali bermanifestasi. Kelompok pasien semacam itu disebut 'kohort awal' (inception cohort). Pasien juga harus mewakili populasi yang mendasarinya.
 
-## Ringkasan Klinis & Pembelajaran
+Di mana saya dapat menemukan informasinya?
+Bagian Metode harus menggambarkan tahap di mana pasien memasuki penelitian dan memberikan informasi tentang perekrutan pasien.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Telaah Kritis - Prognostik**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Telaah Kritis - Prognostik**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak jelas [ ]
 
----
+Komentar:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### 2. Apakah tindak lanjut pasien cukup lama dan lengkap?
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Telaah Kritis - Prognostik** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Apa yang terbaik?
+Periode follow-up harus cukup panjang untuk mendeteksi hasil yang diinginkan. Semua pasien harus diikuti dari awal penelitian sampai hasil yang diinginkan atau terjadi kematian.
 
----
+Di mana saya dapat menemukan informasinya?
+Bagian Results (Hasil) harus menyatakan median atau rerata periode follow-up, jumlah dan alasan pasien tidak tersedia untuk tindak lanjut.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak jelas [ ]
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Komentar:
+
+### 3. Apakah kriteria hasil bersifat obyektif atau diterapkan secara 'blind'?
+
+Apa yang terbaik?
+Tersedianya definisi yang jelas tentang semua hasil. Ini sangat ideal jika hasil yang kurang obyektif dinilai secara 'blind'.
+
+Di mana saya dapat menemukan informasinya?
+Bagian Metode harus memberikan definisi yang jelas atau kriteria eksplisit untuk setiap hasil.
+
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak Jelas [ ]
+
+Komentar:
+
+### 4. Apakah penyesuaian untuk faktor prognostik yang penting dilakukan?
+
+Apa yang terbaik?
+Penelitian harus menyesuaikan faktor prognostik yang diketahui dalam analisis sehingga hasilnya tidak terdistorsi.
+
+Di mana saya dapat menemukan informasinya?
+Bagian Hasil harus mengidentifikasi faktor prognostik dan apakah ini telah disesuaikan dalam analisis atau tidak.
+
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak Jelas [ ]
+
+Komentar:
+
+## Apa hasilnya?
+
+### 1. Seberapa besar kemungkinan hasilnya dari waktu ke waktu?
+
+Ada beberapa cara berbeda untuk melaporkan hasil penyakit. Seringkali dilaporkan hanya sebagai rate atau rasio. Menyatakan prognosis sebagai tingkat memiliki beberapa keuntungan, namun dapat menyembunyikan perbedaan penting. Kurva kelangsungan hidup digunakan untuk memperkirakan kelangsungan hidup dari suatu kohort dari waktu ke waktu.
+
+![image.png](/images/notion/05d2271f_image.png)
+
+### 2. Seberapa tepat estimasi efek pengobatan?
+
+Untuk menentukan ketepatan estimasi, kita perlu melihat interval kepercayaan 95% (CI) di sekitar estimasi tersebut. Semakin sempit CI, semakin berguna estimasinya. Ketepatan estimasi bergantung pada jumlah observasi yang mendasarinya.
+
+Beberapa poin penting:
+
+- Estimasi di awal kurva biasanya lebih tepat karena mencakup lebih banyak pasien.
+- Estimasi di akhir kurva kurang tepat karena didasarkan pada sedikit orang akibat kematian, drop out, atau masuk terlambat ke penelitian.
+- Estimasi kelangsungan hidup di akhir periode follow-up relatif tidak tepat dan dapat dipengaruhi oleh hanya beberapa orang.
+
+### 3. Dapatkah saya menerapkan bukti ini pada pasien saya?
+
+Pertanyaan yang harus dipertimbangkan sebelum menerapkan hasil studi:
+
+- Apakah pasien saya sangat berbeda dengan yang ada dalam penelitian sehingga hasilnya tidak dapat diterapkan?
+- Akankah bukti ini membuat dampak klinis yang penting pada kesimpulan saya tentang apa yang harus ditawarkan untuk pasien saya?

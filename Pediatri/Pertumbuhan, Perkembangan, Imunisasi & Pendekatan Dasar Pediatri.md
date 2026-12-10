@@ -1,26 +1,43 @@
+---
+title: "Pertumbuhan, Perkembangan, Imunisasi & Pendekatan Dasar Pediatri"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Pertumbuhan, Perkembangan, Imunisasi & Pendekatan Dasar Pediatri
 
-**Pertumbuhan, Perkembangan, Imunisasi & Pendekatan Dasar Pediatri** merupakan topik materi kedokteran pada ranah **Pediatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Pediatri menilai anak sebagai individu yang sedang **tumbuh dan berkembang**, sehingga setiap pemeriksaan klinis wajib mengintegrasikan penilaian **pertumbuhan (antropometri & kurva WHO/CDC)**, **perkembangan psikomotor/bahasa/sosial**, **status imunisasi**, serta **penilaian kegawatan anak (*Pediatric Assessment Triangle* / MTBS)**.[^1]
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Pertumbuhan, Perkembangan & Imunisasi Dasar
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pertumbuhan, Perkembangan, Imunisasi & Pendekatan Dasar Pediatri**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pertumbuhan, Perkembangan, Imunisasi & Pendekatan Dasar Pediatri**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Pertumbuhan (Antropometri) & Perkembangan Anak
+* **Pertumbuhan:** Nilai **BB/U**, **PB atau TB/U**, **BB/PB atau BB/TB**, **IMT/U**, dan **lingkar kepala (LK/U)** pada grafik pertumbuhan standar (WHO untuk anak $<5$ tahun; kurva CDC/sesuai pedoman untuk usia tertentu), serta pantau **kecepatan/arah grafik** (bukan sekadar satu titik tunggal).
+* **Empat Domain Perkembangan:** (1) **Motorik kasar** (mengangkat kepala, berguling, duduk, merangkak, berjalan, melompat), (2) **Motorik halus & adaptif** (menggenggam, memindahkan benda, menjimpit/pincer grasp, mencoret/menggambar), (3) **Bahasa & komunikasi** (*cooing*, *babbling*, kata tunggal, kalimat 2–3 kata), dan (4) **Sosial-kemandirian** (senyum sosial, kontak mata, *peek-a-boo*, bermain interaktif, makan/berpakaian).
+
+### 2. Prinsip Imunisasi Anak (IDAI & Program Nasional)
+* Imunisasi melindungi individu dan membentuk *herd immunity* melalui antibodi/memori imun spesifik.
+* **Kontraindikasi sebenarnya sangat sedikit:** Reaksi anafilaksis berat terhadap dosis sebelumnya atau komponen vaksin; pada anak dengan **imunodefisiensi berat**, vaksin hidup yang dilemahkan (*live attenuated*, seperti BCG, MMR/MR, rotavirus oral, varisela, OPV) perlu ditelaah ketat sesuai tingkat imunosupresi. **Demam ringan, pilek/ISPA ringan, diare ringan, atau gizi kurang bukan kontraindikasi imunisasi.**[^1][^2]
+
+> [!tip] Kata Seya
+> Jangan menunda imunisasi anak hanya karena **pilek ringan atau demam "sumeng" tanpa komplikasi**! Menunda vaksinasi tanpa alasan medis kuat justru membuka celah terjadinya PD3I yang jauh lebih berbahaya.
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Lapisan 2: Pendekatan Klinis Anak, *Red Flags* & Pedoman
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pertumbuhan, Perkembangan, Imunisasi & Pendekatan Dasar Pediatri** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+* **Pendekatan Pemeriksaan Anak:** Bangun *rapport* dengan anak dan orang tua; lakukan bagian yang paling nyaman/tidak menakutkan dulu (seperti observasi napas, warna kulit, aktivitas, dan auskultasi dada saat anak tenang) sebelum pemeriksaan yang memicu tangisan (seperti tenggorok/otoskopi atau palpasi abdomen nyeri) serta selalu hitung dosis obat berdasarkan **berat badan aktual (mg/kgBB)**.
+* **Tanda Bahaya (*Red Flags*) Anak:**
+  * Penampilan toksik/letargi/tidak sadar atau sulit dibangunkan, tidak mau menyusu/minum atau memuntahkan semua cairan, kejang, sianosis/hipoksemia, atau tanda dehidrasi berat.
+  * Tanda distress napas berat: takipnea sesuai usia, **retraksi dinding dada**, *grunting* (merintih), *nasal flaring* (napas cuping hidung), atau stridor saat istirahat.
+  * Keterlambatan perkembangan bermakna atau **regresi perkembangan** (hilangnya keterampilan yang sudah pernah dikuasai—ini selalu merupakan alarm neurologis/metabolik serius).
+
+> [!tip] Kata Seya
+> Pada anak, **takikardia dan retraksi/napas cuping hidung/merintih** muncul lebih awal sebelum tekanan darah jatuh—karena hipotensi pada anak adalah tanda **syok dekompensasi yang sudah lanjut**!
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+## Referensi
+[^1]: IDAI (Ikatan Dokter Anak Indonesia). *Jadwal Imunisasi Anak*, *Pemantauan Pertumbuhan & Perkembangan*, dan Kemenkes RI (*MTBS*).
+[^2]: Kliegman RM, et al. *Nelson Textbook of Pediatrics*. 22nd ed. Elsevier.

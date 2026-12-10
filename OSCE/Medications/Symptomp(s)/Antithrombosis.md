@@ -1,26 +1,134 @@
 # Antithrombosis
 
-**Antithrombosis** merupakan topik materi kedokteran pada ranah **Symptomp(s)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+# ANTIPLATELET
 
----
+> 🐱
+>
+> **Antiplatelet** mencegah pembentukan sumbatan awal dengan menghambat agregasi trombosit, ideal untuk masalah **arteri** (stroke, serangan jantung).
 
-## Ringkasan Klinis & Pembelajaran
+# 🍔 P2Y12 inhibitor
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Antithrombosis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Antithrombosis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> **Mekanisme Aktivasi Trombosit:** Saat pembuluh darah rusak, trombosit menempel pada kolagen yang terpapar melalui reseptor GPIa/IIa dan GPVI, mengubah bentuk trombosit dan melepaskan molekul sinyal. Butiran padat dalam trombosit kemudian melepaskan ADP ke sekitarnya. ADP ini berikatan dengan reseptor P2Y1 (memulai aktivasi) dan P2Y12 (kunci aktivasi berkelanjutan) pada permukaan trombosit yang sama dan di sekitarnya. Pengikatan ADP ke reseptor P2Y12 mengaktifkan <u>protein-G (Gi), memicu kaskade sinyal internal yang mengaktifkan reseptor glikoprotein IIb/IIIa. Reseptor ini kemudian mengikat fibrinogen, protein yang menjembatani antar-trombosit, membentuk agregasi stabil dan sumbatan pada lokasi cedera.</u>
 
----
+> **Thienopyridine:**
+>
+> 1. **Prodrug**: Thienopyridine awalnya diberikan sebagai prodrug yang membutuhkan pengolahan oleh hati untuk menjadi aktif.
+> 2. **Metabolisme Hati**: Hati memproses prodrug ini menjadi metabolit aktif yang mampu bekerja pada trombosit.
+> 3. **Pengikatan Reseptor**: Metabolit aktif mengikat reseptor P2Y12 ADP pada trombosit secara ireversibel (tidak dapat balik).
+> 4. **Mekanisme Ikatan**: Ikatan terjadi melalui pembentukan jembatan disulfida yang menonaktifkan reseptor.
+> 5. **Durasi Efek**: Penghambatan berlangsung selama masa hidup trombosit, yaitu sekitar 7-10 hari.
+> 6. **Pemulihan Fungsi**: Fungsi trombosit baru kembali normal hanya ketika tubuh memproduksi sel trombosit baru.
+>
+> **Analogi:** Thienopyridine dapat diibaratkan sebagai "gembok" yang harus dirakit terlebih dahulu oleh hati sebelum bisa dipasang pada reseptor P2Y12 di trombosit.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## ~ Clopidogrel
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Antithrombosis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+***Prodrug** yang dimetabolisme di hati (terutama oleh enzim CYP2C19). Metabolit aktifnya **menghambat reseptor P2Y12** pada trombosit secara ireversibel, yang mencegah aktivasi trombosit oleh ADP.*
 
----
+## ~ **Prasugrel**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+***Prodrug** yang dimetabolisme lebih efisien daripada clopidogrel menjadi metabolit aktif yang **menghambat reseptor P2Y12 secara ireversibel**. Lebih poten dan lebih cepat daripada clopidogrel.*
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> **Cyclopentyltriazolopyrimidine**
+>
+> **Cara Pemberian:** Obat ini diberikan **langsung dalam bentuk aktifnya**, tidak memerlukan aktivasi metabolik.
+>
+> **Pengikatan Langsung:** Obat ini **secara langsung dan reversibel** mengikat reseptor P2Y12 ADP pada trombosit tanpa memerlukan aktivasi metabolik.
+>
+> **Penghambatan Reversibel:** Pengikatan bersifat **non-kovalen**, yang berarti dapat terikat dan terlepas dari reseptor.
+>
+> **Efek Fungsional:** Saat terikat, obat ini secara efektif memblokir ADP dari mengaktifkan reseptor. Karena pengikatan bersifat reversibel, penghambatan trombosit bergantung pada keberadaan obat secara terus-menerus dalam aliran darah. Ketika konsentrasi obat menurun, efeknya akan hilang lebih cepat dibandingkan dengan penghambat ireversibel.
+
+## ~ **Ticagrelor**
+
+*Menghambat **reversibel** dan langsung pada reseptor P2Y12 (bukan prodrug). Kerjanya lebih cepat dan lebih poten daripada clopidogrel.*
+
+# 📛 COX Inhibitor, Non-Steroidal Anti-Inflammatory Drugs (NSAID, Pain Killer)
+
+> **NSAID More COX-1 Selective** Menghambat >COX-1 dan COX-2
+
+*More on Antipiretik, Antiinflamasi & Analgesik*
+
+## ~ Acetylsalicylic acid, ASA, Aspirin
+
+*Aspirin menghambat COX-1 trombosit secara ireversibel, memberikan efek antiplatelet untuk mencegah serangan jantung dan stroke—keunggulan yang tidak dimiliki NSAID lain dengan penghambatan reversibel. Proses ini mencegah produksi **tromboxan A2** (TXA2), sehingga menghambat aktivasi dan agregasi trombosit.*
+
+# ANTIKOAGULAN
+
+> 🐱
+>
+> **Antikoagulan** bekerja optimal pada **vena** (DVT, PE) dan **jantung** (AFib) dengan menghambat pengerasan bekuan pada aliran lambat.
+
+# 🍔 Vitamin K Antagonist (VKA)
+
+> Menghambat enzim **vitamin K epoxide reductase**, yang diperlukan untuk mengaktifkan faktor pembekuan yang bergantung pada vitamin K (Faktor II, VII, IX, X).
+
+## ~ Warfarin
+
+# 🍔 Thrombin Inhibitor
+
+> Menghambat **langsung dan reversibel** terhadap trombin (Faktor IIa), enzim akhir yang mengubah fibrinogen menjadi fibrin.
+
+## ~ **Dabigatran**
+
+# 🍔 Xa (Ten-A) Inhibitor
+
+> ### 1. Fungsi Normal Faktor Xa (Keadaan Pro-Koagulan)
+>
+> Faktor Xa adalah enzim penting yang berada pada titik pertemuan jalur **intrinsik** dan **ekstrinsik** dalam <u>kaskade pembekuan darah</u>. Fungsi utamanya mengaktifkan **Protrombin** menjadi **Trombin** dengan memotong molekul Protrombin. Satu molekul Faktor Xa dapat menghasilkan lebih dari 1.000 molekul Trombin.
+>
+> Faktor Xa bekerja dalam **Kompleks Prothrombinase** bersama **Faktor Va**, **ion kalsium**, dan **membran fosfolipid** pada permukaan trombosit yang teraktivasi. Trombin yang dihasilkan kemudian mengubah Fibrinogen menjadi Fibrin, mengaktifkan Faktor XIII untuk menstabilkan bekuan, dan mengaktifkan trombosit lebih lanjut.
+>
+> **Analogi:** Faktor Xa seperti **tombol starter** untuk mesin kuat (Trombin).
+>
+> ### 2. Faktor Xa dengan Inhibitor (Keadaan Anti-Koagulan)
+>
+> Inhibitor Faktor Xa adalah obat yang dirancang untuk menghambat enzim ini guna mencegah pembekuan berlebihan. Obat ini mengikat langsung dan reversibel ke situs aktif Faktor Xa, mencegahnya berinteraksi dengan Protrombin.
+>
+> **Analogi:** Inhibitor seperti **mengunci tombol starter**, mesin (Trombin) masih utuh tetapi tidak bisa dinyalakan karena tombolnya (Faktor Xa) terkunci.
+
+> **Penghambat Faktor Xa Direk** bekerja dengan cara menghalangi enzim kunci dalam kaskade koagulasi, sehingga mengurangi pembekuan darah.
+>
+> It acts like a key that directly jams the lock of the Factor Xa enzyme, blocking its activity. It does not require any helper protein.
+
+## ~ **Rivaroxaban (Oral)**
+
+*Used for **long-term, chronic anticoagulation** in the **outpatient setting**. A patient picks up a prescription from the pharmacy and takes a pill at home for months, years, or even indefinitely.*
+
+## ~ **Apixaban (Oral)**
+
+> **Selective Factor Xa Inhibitor** adalah pentasakarida *sintetik* yang berikatan dengan antitrombin III. Ikatan ini meningkatkan kemampuan antitrombin III untuk menonaktifkan **Faktor Xa**, sehingga menghambat pembentukan bekuan darah.
+>
+> It acts as a "helper" or catalyst. It binds tightly to the body's natural anticoagulant, Antithrombin III (ATIII). This binding *potentiates* (dramatically increases) ATIII's ability to inactivate Factor Xa. The effect is irreversible for the duration of the drug's presence.
+
+## ~ **Fondaparinux (IV)**
+
+*Used for **short-term, acute anticoagulation** primarily in the hospital/inpatient setting. It is injected by a nurse or taught to a patient for very short-term use (e.g., a few weeks post-surgery). Its long half-life and lack of an antidote make it less suitable for long-term chronic use.*
+
+# 🍔 **Indirect Inhibitors (Heparins)**
+
+> **Berikatan dan meningkatkan** aktivitas **Antitrombin III (AT)**, inhibitor alami dalam tubuh. Kompleks **Heparin-AT** kemudian menonaktifkan target utamanya yaitu **Faktor Xa** dan **Trombin (IIa)**. Tidak selektif, heparin juga menghambat faktor pembekuan lain seperti IXa, XIa, dan XIIa.
+
+## ~ **Heparin**
+
+## ~ **Enoxaparin**
+
+# **TROMBOLITIK/FIBRINOLITIK**
+
+> 🐱
+>
+> Sementara **Thrombolytics/Fibrinolytics** bertindak seperti penghancur untuk menghilangkan bekuan yang sudah terbentuk (pengobatan darurat).
+
+# 🍔 **Tissue Plasminogen Activator (tPA)**
+
+> **Mengaktivasi plasminogen** menjadi **plasmin**, sebuah enzim yang memecah **fibrin** (jaring dari bekuan darah). Obat ini "melarutkan" bekuan yang sudah ada. Mereka adalah bentuk rekombinan dari tPA manusia.
+
+## ~ **Alteplase**
+
+## ~ **Tenecteplase**
+
+# 🍔 Bacterial Plasminogen Activator
+
+> Berikatan dengan plasminogen untuk membentuk kompleks yang mengubah plasminogen lain menjadi plasmin untuk memecah fibrin. **Berasal dari bakteri streptokokus**, sehingga dapat memicu reaksi imun.
+
+## ~ **Streptokinase**

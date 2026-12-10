@@ -1,26 +1,14 @@
 # Thiopental (Pentolal)
 
-**Thiopental (Pentolal)** merupakan topik materi kedokteran pada ranah **Barbiturat** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Status epilepticus (https://app.notion.com/p/Status-epilepticus-2932bcd6d4ef45e5864278c6d1e7121c?pvs=21) 
+Category: General Anaesthetic
+Theurapeutic: Anaesthetic
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Thiopental (Pentolal)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Thiopental (Pentolal)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Thiopental (Pentolal)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| **Purpose** | **Population** | **Dosage** |
+| --- | --- | --- |
+| As an anesthetic before surgery | Adults | 100–150 mg given before surgery. Dose can be repeated after 1 minute depending on patient response. Max dose 500 mg. |
+|  | Children | 2–7 mg/kgBW given before surgery. Dose can be repeated after 1 minute from the first injection. Max dose 7 mg/kgBW. |
+| Treating status epilepticus | Adults | 75–125 mg (equivalent to 3–5 ml of 2.5% thiopental solution), given as soon as seizures appear. |
+|  | Children | 5 mg/kgBW given via slow IV injection. |
+| Reducing intracranial pressure | Adults | 1.5–3.5 mg/kgBW. |
+|  | Children ≥3 months | 5-10 mg/kgBW directly injected into blood vessels, followed by an infusion of 1–4 mg/kgBW per hour. |

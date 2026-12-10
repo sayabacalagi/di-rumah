@@ -1,26 +1,27 @@
 # Penurunan Clearance Bilirubin
 
-**Penurunan Clearance Bilirubin** merupakan topik materi kedokteran pada ranah **Kegawatan Neonatal Dengan Penampakan Kuning** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Hiperbilirubinemia indirek akibat penurunan clearance bilirubin umumnya disebabkan oleh kelainan pada enzim uridine diphosphate glucuronosyltransferase (UGT). Tiga gangguan utama yang terkait dengan kelainan enzim UGT adalah:
 
----
+| Gangguan | Penyebab | Presentasi | Tingkat Keparahan |
+| --- | --- | --- | --- |
+| Sindrom Gilbert | Mutasi gen*UGT1A1* | Jaundice ringan saat stres fisiologis | Ringan |
+| Sindrom Crigler-Najjar tipe I | Tidak ada aktivitas UGT | Hiperbilirubinemia berat dalam beberapa hari pertama kehidupan | Berat |
+| Sindrom Crigler-Najjar tipe II | Aktivitas UGT sebagian | Hiperbilirubinemia, tidak seberat tipe I | Sedang |
 
-## Ringkasan Klinis & Pembelajaran
+Catatan penting:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Penurunan Clearance Bilirubin**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Penurunan Clearance Bilirubin**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Sindrom Gilbert adalah yang paling umum
+- Presentasi sindrom Gilbert pada periode neonatal jarang dan biasanya terkait dengan defisiensi G6PD
+- Sindrom Crigler-Najjar tipe I sering menyebabkan ensefalopati bilirubin
+- Sindrom Crigler-Najjar tipe II jarang menyebabkan ensefalopati bilirubin
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Penurunan Clearance Bilirubin** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+```mermaid
+graph TD
+    A[Penurunan Clearance Bilirubin] --> B{Kelainan Enzim UGT}
+    B --> C[Sindrom Gilbert]
+    B --> D[Sindrom Crigler-Najjar tipe I]
+    B --> E[Sindrom Crigler-Najjar tipe II]
+    C --> F[Jaundice Ringan]
+    D --> G[Hiperbilirubinemia Berat]
+    E --> H[Hiperbilirubinemia Sedang]
+```

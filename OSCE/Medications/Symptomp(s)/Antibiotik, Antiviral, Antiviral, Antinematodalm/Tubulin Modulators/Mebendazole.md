@@ -1,26 +1,10 @@
 # Mebendazole
 
-**Mebendazole** merupakan topik materi kedokteran pada ranah **Tubulin Modulators** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Enterobius vermicularis (Pin worm) (https://app.notion.com/p/Enterobius-vermicularis-Pin-worm-6953c3e035424e2daacd3abec36c75db?pvs=21) Ascariasis (https://app.notion.com/p/Ascariasis-af5a6b76126342b4bdae90997c8574c2?pvs=21) Trichuriasis (https://app.notion.com/p/Trichuriasis-3eac7c4870e94d57b148ea433a5266d0?pvs=21) 
+Category: Benzimidazole
+Theurapeutic: Antihelmintic
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mebendazole**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mebendazole**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mebendazole** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Kondisi | Dosis |
+| --- | --- |
+| Infeksi cacing kremi (*enterobiasis*) | 100 mg sebagai dosis tunggal. Konsumsi dapat diulang 2–3 minggu setelah pengobatan awal. |
+| Infeksi cacing gelang (*ascariasis*), cacing cambuk (*trichuriasis*), dan cacing tambang | 100 mg, 2 kali sehari, selama 3 hari berturut-turut, atau 500 mg sebagai dosis tunggal. |

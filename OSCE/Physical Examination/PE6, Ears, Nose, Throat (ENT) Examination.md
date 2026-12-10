@@ -1,26 +1,31 @@
 # PE6, Ears, Nose, Throat (ENT) Examination
 
-**PE6, Ears, Nose, Throat (ENT) Examination** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+# Ears Examination
 
----
+**Inspect external structures:** Auricles, canals, and tympanic membranes using otoscope. Potential findings include otitis externa, perforated TM, cerumen impaction.
 
-## Ringkasan Klinis & Pembelajaran
+Check auditory acuity: Assess hearing ability using whisper test, audiometry. Look for hearing loss, conductive vs. sensorineural.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE6, Ears, Nose, Throat (ENT) Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE6, Ears, Nose, Throat (ENT) Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Perform additional tests if needed: Weber test, Rinne test, tympanometry using tuning fork, tympanometer. Assess for lateralization, air-bone gap, middle ear effusion.
 
----
+# Nose and Sinuses Examination
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+**Examine external nose:** Check shape, symmetry, skin through visual inspection, palpation. May find deviated septum, skin lesions.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE6, Ears, Nose, Throat (ENT) Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+**Inspect internal structures:** Nasal mucosa, septum, and turbinates using nasal speculum, endoscope. Look for polyps, septal perforation, rhinitis.
 
----
+Assess sinuses: Palpate and percuss frontal and maxillary sinuses using manual palpation, transillumination. Check for tenderness, opacification.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+# Throat (Mouth and Pharynx) Examination
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+**Inspect lips and oral mucosa:** Color, moisture, lesions, discoloration via visual inspection, palpation if indicated. May find ulcers, white patches, nodules, cracking.
+
+**Examine gingiva and teeth:** Gum margins, interdental papillae, tooth condition through visual inspection. Look for erythema, swelling, missing or discolored teeth.
+
+**Assess tongue and floor of mouth:** Symmetry, color, texture, lesions with visual inspection, CN XII testing. Potential findings include glossitis, asymmetrical protrusion.
+
+Evaluate soft palate and pharynx: Tonsils, uvula, anterior and posterior pillars through visual inspection, CN X testing. Look for tonsillar hypertrophy, uvula deviation, exudates.
+
+Check salivary glands: Palpate submandibular and parotid glands using bimanual palpation. May find enlargement, tenderness, stones.
+
+![image.png](PE6,%20Ears,%20Nose,%20Throat%20(ENT)%20Examination/image.png)

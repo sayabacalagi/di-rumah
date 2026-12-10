@@ -1,26 +1,27 @@
-# McMurray’s test (Valgus Varus), Meniskus
+# McMurray’s test (Valgus/Varus), Meniskus
 
-**McMurray’s test (Valgus Varus), Meniskus** merupakan topik materi kedokteran pada ranah **[OSCE] Knee** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tes McMurray digunakan untuk menilai meniskus untuk bukti adanya robekan meniskus. Tes ini tidak lagi direkomendasikan di Inggris oleh NICE karena akurasi diagnostiknya yang sangat rendah. Namun, penting untuk memiliki pemahaman tentang bagaimana dan mengapa tes ini dilakukan.
 
----
+### Tes McMurray untuk Meniskus Medial
 
-## Ringkasan Klinis & Pembelajaran
+Instruksi berikut adalah untuk memeriksa lutut kanan, gunakan tangan yang berlawanan jika menilai lutut kiri.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **McMurray’s test (Valgus Varus), Meniskus**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **McMurray’s test (Valgus Varus), Meniskus**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+1. Dengan pasien terlentang di atas dipan pemeriksaan klinis, tekuk lutut yang dinilai secara pasif sejauh mungkin. (Full Flexion)
+2. Pegang lutut kanan pasien dengan tangan kiri Anda, dengan ibu jari di atas aspek medial dan jari-jari di atas aspek lateral dari garis sendi.
+3. Pegang kaki kanan pasien pada telapaknya menggunakan tangan kanan Anda.
+4. Buat tekanan valgus pada sendi lutut dengan tangan kiri Anda dengan memberikan tekanan keluar seolah-olah mencoba mengabduksi kaki di pinggul sambil memfiksasi dan memutar kaki secara eksternal. Pada saat yang sama, perlahan-lahan luruskan sendi lutut.
 
----
+Adanya bunyi klik dan ketidaknyamanan menunjukkan kemungkinan robekan meniskus medial.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Tes McMurray untuk Meniskus Lateral
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **McMurray’s test (Valgus Varus), Meniskus** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Instruksi berikut adalah untuk memeriksa lutut kanan, gunakan tangan yang berlawanan jika menilai lutut kiri.
 
----
+1. Dengan pasien terlentang di atas dipan pemeriksaan klinis, tekuk lutut yang dinilai secara pasif sejauh mungkin. (Full Flexion)
+2. Pegang lutut kanan pasien dengan tangan kiri Anda, dengan ibu jari di atas aspek medial dan jari-jari di atas aspek lateral dari garis sendi.
+3. Pegang kaki kanan pasien pada telapaknya menggunakan tangan kanan Anda.
+4. Buat tekanan varus pada sendi lutut dengan tangan kiri Anda dengan memberikan tekanan ke dalam seolah-olah mencoba mengaduksi kaki di pinggul sambil memfiksasi dan memutar kaki secara internal. Pada saat yang sama, perlahan-lahan luruskan sendi lutut.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Adanya bunyi klik dan ketidaknyamanan menunjukkan kemungkinan robekan meniskus lateral.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.
+![Screenshot 2025-09-12 at 18.28.07.png](McMurray%E2%80%99s%20test%20(Valgus%20Varus),%20Meniskus/Screenshot_2025-09-12_at_18.28.07.png)

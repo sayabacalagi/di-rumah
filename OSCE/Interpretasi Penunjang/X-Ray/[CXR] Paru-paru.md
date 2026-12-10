@@ -1,26 +1,37 @@
 # [CXR] Paru-paru
 
-**[CXR] Paru-paru** merupakan topik materi kedokteran pada ranah **X-Ray** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a50d9a1c5033c5_Chest-basis-blauw2.jpg/5d29af3430d3149f39603ed0f1a79803.jpg)
+>
+> Kelainan paru-paru pada foto rontgen dada umumnya terlihat sebagai area dengan *densitas meningkat*, yang dapat dibagi menjadi beberapa pola:
+>
+> | Pola | Deskripsi |
+> | --- | --- |
+> | 1. Konsolidasi | Area pemadatan jaringan paru |
+> | 2. Atelektasis | Pengempisan/kolaps sebagian paru |
+> | 3. Nodul/Massa | Dapat tunggal atau multipel |
+> | 4. Interstisial | Kelainan pada jaringan penghubung paru |
+>
+> Selain itu, terdapat juga kelainan berupa area dengan *densitas menurun*, contohnya:
+>
+> - Emfisema
+> - Kista paru
+>
+> Pola-pola kelainan paru ini akan dibahas lebih detail dalam artikel mendatang: Foto Rontgen Dada - Penyakit Paru.
 
----
+> ### **Consolidation**
+>
+> ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a514f1200d5091_14-tab-consolid.png)
 
-## Ringkasan Klinis & Pembelajaran
+> ### **Atelectasis**
+>
+> ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a514f84ce92918_13-tab-atelectasis.png)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[CXR] Paru-paru**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[CXR] Paru-paru**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> ### **Nodule - Masses**
+>
+> Solitary pulmonary node - SPN is discussed [here](https://radiologyassistant.nl/en/p460f9fcd50637/solitary-pulmonary-nodule-benign-versus-malignant.html).
+>
+> ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a514f1744e0d1c_15-tab-masses.png)
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[CXR] Paru-paru** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ### **Interstitial pattern**
+>
+> ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a514f12c1b6942_12-tab-interst.png)

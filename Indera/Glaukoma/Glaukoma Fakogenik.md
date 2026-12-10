@@ -1,26 +1,26 @@
 # Glaukoma Fakogenik
 
-**Glaukoma Fakogenik** merupakan topik materi kedokteran pada ranah **Glaukoma** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Glaukoma yang terjadi akibat kelainan pada lensa, terbagi menjadi tiga jenis:
 
----
+## 1. Glaukoma Fakomorfik
 
-## Ringkasan Klinis & Pembelajaran
+- Termasuk glaukoma sudut tertutup sekunder
+- Disebabkan oleh peningkatan ukuran lensa (lensa intumesen)
+- Terjadi pada kasus katarak imatur
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Glaukoma Fakogenik**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Glaukoma Fakogenik**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## 2. Glaukoma Fakolitik
 
----
+- Termasuk glaukoma sudut terbuka sekunder
+- Disebabkan oleh sumbatan pada trabecular meshwork karena kebocoran protein lensa
+- Terjadi pada kasus katarak hipermatur/Morgagnian
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## 3. Glaukoma Fakoanafilaktik/Fakoantigenik
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Glaukoma Fakogenik** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Disebabkan oleh reaksi autoimun terhadap sisa protein lensa
+- Terjadi setelah operasi katarak
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+| **Jenis** | **Karakteristik** | **Kondisi** |
+| --- | --- | --- |
+| Glaukoma Fakomorfik | Glaukoma sudut tertutup sekunder | Katarak Imatur |
+| Glaukoma Fakolitik | Glaukoma sudut terbuka sekunder | Katarak Hipermatur/Morgagnian |
+| Glaukoma Fakoanafilaktik | Reaksi autoimun | Post-operasi katarak |

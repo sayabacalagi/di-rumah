@@ -1,26 +1,40 @@
 # Jalan Napas Tidak Efektif
 
-**Jalan Napas Tidak Efektif** merupakan topik materi kedokteran pada ranah **Emergency** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tujuan (setelah intervensi 2 jam):
 
----
+> Meningkatkan bersihan jalan napas dengan kriteria hasil:
+>
+> | Kondisi | Target |
+> | --- | --- |
+> | Batuk | Efektif meningkat |
+> | Produksi sputum | Menurun |
+> | Mengi | Menurun |
+> | Wheezing | Menurun |
 
-## Ringkasan Klinis & Pembelajaran
+### Rencana Keperawatan:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Jalan Napas Tidak Efektif**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Jalan Napas Tidak Efektif**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Jalan Napas Tidak Efektif** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+1. Monitoring
+    - Monitor pola napas:
+        - Frekuensi
+        - Kedalaman
+        - Usaha napas
+    - Monitor sputum (jumlah, warna, aroma)
+    - Monitor bunyi napas tambahan:
+        - Gurgiling
+        - Mengi
+        - Wheezing
+        - Ronkhi kering
+2. Tindakan Keperawatan
+    - Posisikan pasien semi-Fowler/Fowler
+    - Pertahankan kepatenan jalan napas:
+        - Head-tilt dan chin-lift
+        - Jaw-thrust (jika dicurigai trauma servikal)
+    - Berikan minuman hangat
+    - Lakukan penghisapan lendir (*bila perlu*, kurang dari 15 detik)
+    - Berikan oksigen jika diperlukan
+3. Tindakan Kolaboratif & Edukasi
+    - Kolaborasi dengan dokter untuk pemberian:
+        - Bronkodilator
+        - Ekspektoran
+        - Mukolitik
+    - Ajarkan teknik batuk efektif

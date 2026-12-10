@@ -1,26 +1,25 @@
 # PICO - Prognosis
 
-**PICO - Prognosis** merupakan topik materi kedokteran pada ranah **Merumuskan pertanyaan klinis dengan format PICO** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| Komponen PICO | Deskripsi | Contoh |
+| --- | --- | --- |
+| P (Pasien, Populasi, atau Masalah) | Pasien, populasi, atau masalah | Pasien dengan penyakit tertentu |
+| I (Faktor Prognostik) | Faktor yang mungkin mempengaruhi prognosis | Usia, jenis pengobatan |
+| C (Perbandingan) | Biasanya tidak berlaku dalam pertanyaan prognosis | Dapat dikosongkan |
+| O (Outcome/Hasil) | Hasil yang diminati | Kematian, kambuh |
 
----
+Catatan: Banyak pertanyaan prognosis hanya memerlukan populasi (P) dan hasil (O) saja karena lebih sering terkait dengan populasi yang lebih luas daripada perbandingan subkelompok.
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PICO - Prognosis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PICO - Prognosis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PICO - Prognosis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ## Masalah Klinis
+>
+> Di puskesmas sedang diadakan kegiatan vaksinasi Covid gratis. Seorang pasien DM tipe 2 yang berusia 66 tahun dengan riwayat pengobatan yang teratur dan gula darah terkontrol menanyakan apakah penggunaan vaksin covid bisa mengurangi risiko terjadinya Covid-19.
+>
+> ### Komponen PICO
+>
+> - P (Pasien): Pasien lansia dengan DM tipe 2
+> - I (Intervensi): Vaksin Covid
+> - C (Perbandingan): Tanpa vaksin Covid
+> - O (Outcome): Covid-19
+>
+> ### Pertanyaan Klinis
+>
+> Pada pasien berusia 65 tahun ke atas, bagaimana pengaruh penggunaan vaksin Covid dibandingkan dengan tidak menerima vaksin terhadap risiko terjadinya Covid-19?

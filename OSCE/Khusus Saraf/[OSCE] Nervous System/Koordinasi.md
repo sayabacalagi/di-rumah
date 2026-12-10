@@ -1,26 +1,34 @@
 # Koordinasi
 
-**Koordinasi** merupakan topik materi kedokteran pada ranah **[OSCE] Nervous System** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> **Inspeksi Cara Jalan**
+>
+> | Pasien berjalan lurus ke depan dan ke belakang, dengan mata terbuka dan tertutup | Panjang langkah, jarak antar kaki, abnormalitas gaya berjalan |
+> | --- | --- |
 
----
+> **Shallow Knee Bend**
+>
+> | Pasien berdiri dengan kaki selebar bahu dan tangan direntangkan ke depan. Kemudian, pasien merendahkan tubuh dengan menekuk kedua lutut, tidak melebihi jari kaki, dengan tumit tetap di lantai. | Keseimbangan dan stabilitas |
+> | --- | --- |
+>
+> ![Screenshot 2024-10-19 at 15.33.25.png](/images/notion/77b6d47f_Screenshot_2024-10-19_at_15.33.25.png)
 
-## Ringkasan Klinis & Pembelajaran
+> **Telunjuk-Hidung (Finger-to-Nose)**
+>
+> | Pasien menyentuh hidungnya dengan jari telunjuk, lalu menyentuh jari pemeriksa | Akurasi dan kelancaran gerakan |
+> | --- | --- |
+>
+> ![Screenshot 2024-10-19 at 15.33.33.png](/images/notion/51afd633_Screenshot_2024-10-19_at_15.33.33.png)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Koordinasi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Koordinasi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> **Tumit-Lutut (Heel-to-Knee)**
+>
+> | Pasien menggeser tumit ke bawah sepanjang tulang kering dari lutut ke pergelangan kaki | Akurasi dan kelancaran gerakan |
+> | --- | --- |
+>
+> ![Screenshot 2024-10-19 at 15.33.44.png](/images/notion/988e3f8d_Screenshot_2024-10-19_at_15.33.44.png)
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Koordinasi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> **Tes Diadokokinesis**
+>
+> | Gerakan Bolak-balik Cepat (RAM) supinasi dan pronasi tangan | Akurasi, kecepatan, dan kelancaran gerakan |
+> | --- | --- |
+>
+> ![Screenshot 2024-10-19 at 15.33.57.png](/images/notion/adaba815_Screenshot_2024-10-19_at_15.33.57.png)

@@ -1,26 +1,47 @@
 # Pergelangan Telapak Tangan
 
-**Pergelangan Telapak Tangan** merupakan topik materi kedokteran pada ranah **[OSCE] Musculoskeletal ft Syaraf Motorik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+![image.png](/images/notion/2c925e42_image.png)
 
----
+### Anatomi Pergelangan Telapak Tangan
 
-## Ringkasan Klinis & Pembelajaran
+1. **Carpal (Pergelangan Tangan):** Delapan tulang kecil yang tersusun dalam dua baris, berfungsi seperti bantalan bola yang memungkinkan pergelangan tangan bergerak ke berbagai arah. Tulang **scaphoid** adalah yang paling penting untuk diingat karena paling sering patah.
+2. **Metacarpal:** Lima tulang panjang yang membentuk telapak tangan Anda.
+3. **Falang (Phalanges):** Tulang-tulang yang membentuk jari-jari Anda. Ibu jari memiliki dua falang, sedangkan empat jari lainnya masing-masing memiliki tiga falang.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pergelangan Telapak Tangan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pergelangan Telapak Tangan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> 🐱
+>
+> ![image.png](/images/notion/f986e902_image_1.png)
+>
+> **Terowongan Karpal (Carpal Tunnel)**
+>
+> Ini adalah "terowongan" sempit di pergelangan tangan yang dibentuk oleh tulang-tulang carpal di bagian bawah dan sebuah ligamen tebal di bagian atas. Melalui terowongan ini lewat **saraf median** dan tendon-tendon fleksor jari. Penyempitan di area ini menyebabkan **Carpal Tunnel Syndrome**.
 
----
+> 🐱
+>
+> ![image.png](/images/notion/ef537404_image_2.png)
+>
+> **Anatomical Snuffbox**
+>
+> Cekungan di dasar ibu jari saat diacungkan) yang merupakan tanda klasik fraktur tulang scaphoid.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Saraf Pergelangan Telapak Tangan
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pergelangan Telapak Tangan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Saraf Radial:**
+    - **Masalah Umum:** Terjepit di ketiak ("Saturday night palsy") atau patah tulang humerus.
+    - **Akibat Motorik:** Menyebabkan **"wrist drop"** atau "tangan lunglai", di mana pasien tidak bisa meluruskan (ekstensi) pergelangan tangan dan jari-jarinya.
+- **Saraf Ulnaris:**
+    - **Masalah Umum:** Terjepit di siku pada "funny bone" (Cubital Tunnel Syndrome).
+    - **Akibat Motorik:** Kelemahan pada otot-otot kecil tangan, menyebabkan jari manis dan kelingking menekuk dalam posisi cakar (**"claw hand"**).
+- **Saraf Median:**
+    - **Masalah Umum:** Terjepit di pergelangan tangan (**Carpal Tunnel Syndrome**).
+    - **Akibat Motorik:** Pada kasus yang parah, dapat menyebabkan kelemahan dan atrofi otot pangkal ibu jari, sehingga pasien kesulitan menggerakkan ibu jari untuk menyentuh jari kelingking (**"ape hand"**).
 
----
+### Pemeriksaan Fisik Pergelangan Telapak Tangan
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Untuk Carpal Tunnel Syndrome:**
+    - **Tinel's Sign:** Mengetuk di atas jalur saraf median di pergelangan tangan. Rasa kesemutan atau seperti tersetrum di jari-jari adalah tes positif.
+    - **Phalen's Test:** Pasien diminta menekuk kedua pergelangan tangannya secara maksimal selama 60 detik. Munculnya rasa baal atau kesemutan adalah tes positif.
+- **Untuk De Quervain's Tenosynovitis** (peradangan tendon ibu jari):
+    - **Finkelstein's Test:** Pasien memasukkan ibu jari ke dalam kepalan tangan, lalu menggerakkan pergelangan tangan ke arah kelingking. Nyeri hebat di sisi ibu jari pergelangan tangan adalah tes positif.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[[OSCE] Hands](Pergelangan%20Telapak%20Tangan/%5BOSCE%5D%20Hands%2026e0fd6d80778003bb3bde93cf9e85b4.csv)

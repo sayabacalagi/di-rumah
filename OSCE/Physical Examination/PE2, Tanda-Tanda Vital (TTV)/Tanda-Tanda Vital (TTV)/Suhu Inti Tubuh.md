@@ -1,26 +1,129 @@
 # Suhu Inti Tubuh
 
-**Suhu Inti Tubuh** merupakan topik materi kedokteran pada ranah **Tanda-Tanda Vital (TTV)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> *Mengukur suhu inti tubuh:* Sekitar 37°C (98,6°F), berfluktuasi sekitar 1°C setiap hari.
+>
+> - Terendah: Pagi hari
+> - Tertinggi: Siang dan sore hari
+>
+> <aside>
+>
+> Catatan: Wanita memiliki rentang suhu normal yang lebih lebar dibandingkan pria.
+
+</aside>
+
+> ### Metode Pengukuran Suhu
+>
+> | Metode Pengukuran | Prosedur | Durasi | Suhu Normal |
+> | --- | --- | --- | --- |
+> | Oral | Letakkan termometer di bawah lidah | ~1 menit (elektronik) | 36.8°C ± 0.4°C (98.2°F ± 0.7°F) |
+> | Aksila (Ketiak) | Letakkan termometer di ketiak | ~1 menit (elektronik) | 36.4°C ± 0.5°C (97.6°F ± 0.9°F) |
+> | Rektal | Masukkan termometer 2-3 cm ke dalam rektum | ~1 menit (elektronik) | 37.3°C ± 0.4°C (99.1°F ± 0.7°F) |
+> | Dahi (temporal) | Geser termometer inframerah di dahi | Beberapa detik | 36.6°C ± 0.5°C (97.9°F ± 0.9°F) |
+> | Timpani | Arahkan termometer inframerah ke membran timpani | 1-2 detik | 36.8°C ± 0.5°C (98.2°F ± 0.9°F) |
+>
+> Catatan:
+>
+> - Standar emas: Suhu darah di arteri pulmonal (37.2°C ± 0.4°C / 98.9°F ± 0.7°F)
+> - Variasi suhu normal: ±0.5°C (0.9°F) tergantung waktu hari dan siklus menstruasi
+> - Faktor yang mempengaruhi: usia, aktivitas, hormon, dan kondisi medis
+> - Konversi umum: Oral ≈ Timpani < Rektal; Aksila paling rendah
+
+> ### Penyebab Demam
+>
+> - Infeksi
+> - Trauma (misalnya, operasi, cedera remuk)
+> - Keganasan
+> - Reaksi obat
+> - Gangguan imun (misalnya, penyakit jaringan ikat)
+
+> ### Kelainan Suhu
+>
+> | Kondisi | Definisi | Rentang Suhu |
+> | --- | --- | --- |
+> | Demam (Pireksia) | Peningkatan suhu tubuh | Di atas normal |
+> | Hiperpireksia | Peningkatan suhu yang ekstrem | Di atas 41,1°C (106°F) |
+> | Hipotermia | Suhu abnormal rendah | Di bawah 35°C (95°F) secara rektal |
+
+![Screenshot 2025-02-16 at 01.56.43.png](/images/notion/c6877d89_Screenshot_2025-02-16_at_01.56.43.png)
+
+### Perbandingan Pengukuran Suhu
+
+```mermaid
+graph TD
+    A[Suhu Inti Tubuh] --> B[Suhu Oral]
+    A --> C[Suhu Rektal]
+    A --> D[Suhu Aksila]
+    B -->|Lebih rendah dari| C
+    B -->|Lebih tinggi dari| D
+    E[Membran Timpani] -->|Lebih bervariasi| F[Oral/Rektal]
+    G[Oral/Arteri Temporal] -->|Berkorelasi erat dengan| H[Arteri Pulmonal]
+    G -->|Tapi lebih rendah dari| H
+```
+
+### Penyebab Hipotermia
+
+- Paparan dingin (penyebab utama)
+- Penurunan pergerakan (misalnya, kelumpuhan)
+- Gangguan vasokonstriksi (misalnya, sepsis, konsumsi alkohol berlebihan)
+- Kelaparan
+- Hipotiroidisme
+- Hipoglikemia
+
+Catatan: Orang dewasa yang lebih tua sangat rentan terhadap hipotermia dan cenderung tidak mengalami demam.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Metode Pengukuran Suhu Tubuh
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Suhu Inti Tubuh**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Suhu Inti Tubuh**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> ### 1. Suhu Oral
+>
+> | Jenis Termometer | Persiapan | Penempatan | Prosedur | Waktu Pengukuran |
+> | --- | --- | --- | --- | --- |
+> | Elektronik | Pasang penutup sekali pakai | Masukkan di bawah lidah | Pasien menutup bibir | ±10 detik |
+> | Kaca (jarang digunakan) | Goyangkan hingga ≤35°C | Masukkan di bawah lidah | Ulangi pengukuran | 3-5 menit |
+>
+> Catatan: Tunda pengukuran 10-15 menit setelah minum cairan panas/dingin atau merokok.
 
----
+> ### 3. Suhu Membran Timpani
+>
+> - Pastikan kanal telinga bebas serumen
+> - Stabilkan kepala pasien
+> - Tarik telinga:
+>     - Anak ≤1 tahun: lurus ke belakang
+>     - Anak >1 tahun & dewasa: ke atas dan belakang
+> - Arahkan probe ke membran timpani
+> - Tunggu 2-3 detik untuk hasil
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+> ### Dasar Anatomis:
+>
+> - Bercabang dari arteri karotid eksternal
+> - ±1mm dari permukaan kulit di dahi, pipi, dan belakang cuping telinga
+>
+> ```mermaid
+> graph TD
+>     A[Letakkan probe di tengah dahi] --> B[Tekan tombol pemindaian]
+>     B --> C[Gerakkan melintasi dahi]
+>     C --> D[Gerakkan ke bawah pipi]
+>     D --> E[Pindai belakang cuping telinga]
+>     E --> F[Baca hasil tertinggi]
+> ```
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Suhu Inti Tubuh** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> ### 2. Suhu Rektal
+>
+> ```mermaid
+> graph TD
+>     A[Posisikan pasien menyamping] --> B[Gunakan termometer rektal]
+>     B --> C[Berikan pelumas]
+>     C --> D[Masukkan 3-4 cm ke anus]
+>     D --> E{Jenis termometer?}
+>     E --> |Kaca| F[Tunggu 3 menit]
+>     E --> |Elektronik| G[Tunggu 10 detik]
+>     F --> H[Baca hasil]
+>     G --> H
+> ```
+>
+> Catatan: Lebih akurat saat laju pernapasan cepat.
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ### 4. Pengukuran Suhu Arteri Temporal
+>
+> Memanfaatkan kedekatan arteri temporal dengan permukaan kulit.

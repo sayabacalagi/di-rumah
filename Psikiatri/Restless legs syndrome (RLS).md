@@ -1,26 +1,32 @@
 # Restless legs syndrome (RLS)
 
-**Restless legs syndrome (RLS)** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+- **Definition**: Restless legs syndrome (RLS) is a condition characterized by a strong urge to move the legs, usually due to uncomfortable sensations.
+- **Timing**: The urge to move typically occurs in the evening or at night when sitting or lying down.
+- **Temporary Relief**: Moving the legs temporarily eases the discomfort.
+- **Age of Onset**: RLS can begin at any age and tends to worsen with age.
+- **Impact on Sleep**: The condition can disrupt sleep, affecting daily activities.
+- **Alternate Name**: RLS is also known as Willis-Ekbom disease.
+- **Management**: Simple self-care steps, lifestyle changes, and medications can help relieve symptoms.
 
----
+### Products & Services
 
-## Ringkasan Klinis & Pembelajaran
+- Reference to Mayo Clinic Family Health Book.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Restless legs syndrome (RLS)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Restless legs syndrome (RLS)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Symptoms
 
----
+- **Chief Symptom**: The primary symptom is an urge to move the legs.
+- **Uncomfortable Sensations**: These begin while resting, such as when lying down or sitting for extended periods.
+- **Relief with Movement**: Movement like stretching, jiggling the legs, pacing, or walking improves symptoms.
+- **Worsening in the Evening**: Symptoms mainly occur at night.
+- **Nighttime Leg Twitching**: Associated with periodic limb movement of sleep, causing twitching and kicking during sleep.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Description of Sensations
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Restless legs syndrome (RLS)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Location**: Sensations are felt within the leg rather than on the skin.
+- **Types of Sensations**: Common descriptions include crawling, creeping, pulling, throbbing, aching, itching, and electric.
+- **Unique Description**: People with RLS consistently describe a desire to move the legs rather than muscle cramps or numbness.
 
----
+### Symptoms Variability
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+- **Fluctuation**: Symptoms can get better and worse over time.
+- **Intermittent Disappearance**: Symptoms may disappear for periods and then return.

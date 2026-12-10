@@ -1,26 +1,35 @@
 # Spondyloarthritis (Ankylosing spondylitis)
 
-**Spondyloarthritis (Ankylosing spondylitis)** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Introduction
 
----
+Ankylosing spondylitis (AS) is a chronic, inflammatory disease that primarily affects the axial spine but can also show a variety of clinical signs and symptoms. The classification of AS can be broadly divided into skeletal involvement and extraarticular (outside the joints) manifestations. Ankylosing spondylitis is **a type of Arthritis that causes inflammation in the joints and ligaments of the spine**. It may also affect peripheral joints like the knees, ankles, and hips. Normally, the joints and ligaments in the spine help us move and bend.
 
-## Ringkasan Klinis & Pembelajaran
+### Skeletal Involvement
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Spondyloarthritis (Ankylosing spondylitis)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Spondyloarthritis (Ankylosing spondylitis)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Axial Spine**: Chronic back pain and progressive spinal stiffness.
+- **Sacroiliac (SI) Joints**: Involvement leading to impaired spinal mobility and postural abnormalities.
+- **Peripheral Joints**: Arthritis affecting joints outside the spine.
+- **Digits**: Dactylitis, also known as "sausage digits".
+- **Entheses**: Inflammation of the entheses (the sites where tendons or ligaments insert into the bone).
 
----
+### Extraarticular Manifestations
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Inflammatory Bowel Disease**: Affects up to 50% of individuals with AS.
+- **Acute Anterior Uveitis**: Seen in 25%-35% of cases.
+- **Psoriasis**: Occurs in approximately 10% of individuals with AS.
+- **Cardiovascular Disease**: Increased risk due to systemic inflammation associated with AS.
+- **Pulmonary Complications**: Diminished chest wall expansion and limited spinal mobility can lead to a restrictive pulmonary pattern.
+- **Vertebral Fragility Fractures**: Individuals with AS are at least twice as likely to experience these fractures.
+- **Atlantoaxial Subluxation**: Increased risk of spinal cord injury and, rarely, cauda equina syndrome.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Spondyloarthritis (Ankylosing spondylitis)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Etiology
 
----
+The cause of ankylosing spondylitis (AS) remains largely unknown. However, there is a notable correlation between the prevalence of AS and the presence of human leukocyte antigen (HLA)-B27 in a given population.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Points
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+- **HLA-B27 Positive Prevalence**: Approximately 5% to 6% among individuals who are HLA-B27 positive.
+- **HLA-B27 Prevalence in the U.S.**:
+    - 7.5% among non-Hispanic Whites
+    - 4.6% among Mexican-Americans
+    - 1.1% among non-Hispanic Blacks

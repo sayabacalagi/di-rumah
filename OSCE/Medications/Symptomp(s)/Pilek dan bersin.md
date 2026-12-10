@@ -1,26 +1,44 @@
 # Pilek dan bersin
 
-**Pilek dan bersin** merupakan topik materi kedokteran pada ranah **Symptomp(s)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+# 🪀 **Alpha-Adrenergic Agonist**
 
----
+> Dekongestan Alpha-Adrenergic Agonist adalah sympathomimetic amines yang menyerupai efek adrenalin. Mereka **menyempitkan pembuluh darah** pada selaput hidung bengkak akibat peradangan, mengurangi aliran darah dan **membuka hidung tersumbat**. Pseudoephedrine lebih kuat dan bekerja sistemik di seluruh tubuh, sementara Phenylephrine kurang efektif dan biasanya digunakan sebagai semprotan hidung untuk efek lokal.
 
-## Ringkasan Klinis & Pembelajaran
+## ~ **Pseudoephedrine**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pilek dan bersin**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pilek dan bersin**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## ~ **Phenylephrine**
 
----
+# 📛 Corticosteroid (Glucocorticoids, Steroids)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## ~ Budesonide
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pilek dan bersin** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+*Inhaled Corticosteroid (ICS)*
 
----
+- Cairan inhalasi: respul 2 mL dengan dosis 0,25 dan 0,5 mg/mL
+- Turbuhaler: kombinasi budesonide/formoterol fumarat sebesar 80/4,5 μg/dosis dan 160/4,5 μg/dosis
+- Semprotan hidung: kandungan 200 μg/dosis
+- Oral: kapsul *gastro-resistant* dengan kandungan 30 mg
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## ~ **Mometasone**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+## ~ **Fluticasone**
+
+# 🪀 Antagonis Reseptor Leukotrien
+
+## ~ **Montelukast**
+
+# 🪀 Antihistamine H1
+
+> Antihistamin generasi pertama bekerja dengan cara menghambat reseptor H1 secara **non-selektif**, baik di perifer maupun **sistem saraf pusat**. Obat ini dapat melewati sawar darah otak, sehingga menimbulkan **sedasi** yang kuat. Meskipun **lebih efektif** untuk meredakan pilek dan bersin, obat ini juga memiliki efek **antikolinergik** yang mengeringkan ingus dan menyebabkan kantuk, namun **tidak langsung mengatasi batuk**.
+
+## ~ Chlorpheniramine Maleat (CTM)
+
+## ~ Diphenhydramine
+
+> Antihistamin generasi kedua memiliki efek sedasi minimal karena selektif menghambat **reseptor H1 perifer**. Sulit menembus **Blood-Brain Barrier (BBB)**, obat ini dirancang untuk memblokir reseptor H1 **tanpa** efek antikolinergik. Bersifat "non-drowsy" dan efektif untuk gejala pilek akibat rhinitis alergi.
+
+## ~ Cetrizine DA = DD/4
+
+## ~ Loratadine
+
+*Menghambat reseptor H1 perifer secara selektif dengan **penetrasi yang minimal ke SSP**, sehingga sangat **non-sedating** (tidak menyebabkan kantuk).*

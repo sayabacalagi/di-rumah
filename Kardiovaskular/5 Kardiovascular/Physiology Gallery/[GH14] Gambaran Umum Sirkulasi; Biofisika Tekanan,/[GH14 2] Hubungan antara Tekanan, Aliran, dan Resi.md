@@ -1,26 +1,34 @@
-# [GH14 2] Hubungan antara Tekanan, Aliran, dan Resi
+# [GH14.2] Hubungan antara Tekanan, Aliran, dan Resistensi dalam Pembuluh Darah
 
-**[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi** merupakan topik materi kedokteran pada ranah **[GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan,** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> **Hubungan ini diatur oleh hukum Ohm:**
+>
+> $$
+> F = \frac{\Delta P}{R}
+> $$
+>
+> Di mana:
+>
+> - F = Aliran darah
+> - ΔP = Perbedaan tekanan (P1 - P2)
+> - R = Resistensi vaskular
+>
+> Aliran darah melalui pembuluh ditentukan oleh dua faktor utama:
+>
+> 1. Perbedaan tekanan (ΔP) antara ujung-ujung pembuluh
+> 2. Resistensi vaskular (R)
+
+Poin-poin penting yang perlu diingat:
+
+- Aliran darah berbanding lurus dengan perbedaan tekanan
+- Aliran darah berbanding terbalik dengan resistensi
+- Hanya perbedaan tekanan yang penting, bukan tekanan absolut
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+[[GH14.2.1] Aliran Darah](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%201%5D%20Aliran%20Darah%2012d0fd6d807780318993d1e1a5603199.md)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+[[GH14.2.2] Tekanan Darah](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%202%5D%20Tekanan%20Darah%2012d0fd6d8077807cb1d5d422e7653acb.md)
 
----
+[[GH14.2.3] Resistensi Aliran Darah](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%203%5D%20Resistensi%20Aliran%20Darah%2012d0fd6d8077807bb8c5e8c255a0bb67.md)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[[GH14.2.4] Efek Tekanan pada Resistensi Vaskular dan Aliran Darah Jaringan](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%204%5D%20Efek%20Tekanan%20pada%20Resistensi%20Vaskular%20d%2012d0fd6d8077801293c1c06aeac7f65e.md)

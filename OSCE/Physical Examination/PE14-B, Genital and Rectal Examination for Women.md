@@ -1,26 +1,29 @@
 # PE14-B, Genital and Rectal Examination for Women
 
-**PE14-B, Genital and Rectal Examination for Women** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ### A. Tahapan Pemeriksaan
+>
+> 1. Pemeriksaan Eksternal
+>     - Periksa genitalia eksternal
+>     - Pastikan pendamping hadir jika diperlukan
+> 2. Pemeriksaan Internal
+>     - Periksa vagina dan serviks
+>     - Ambil sampel Pap smear
+>     - Palpasi uterus dan adneksa secara bimanual
+> 3. Pemeriksaan Rektal (jika diindikasikan)
 
----
+> ### B. Posisi dan Teknis
+>
+> Posisi Pasien: **Terlentang dengan posisi litotomi** (hal. 119)
+>
+> | Jenis Pemeriksaan | Posisi Pemeriksa |
+> | --- | --- |
+> | Pemeriksaan spekulu | Duduk |
+> | Pemeriksaan bimanual (uterus, adneksa, rektum) | Berdiri |
+>
+> <aside>
+> Catatan Penting:
+>
+> - Lakukan pemeriksaan sesuai urutan di atas untuk efisiensi optimal
+> - Utamakan kenyamanan pasien selama prosedur
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE14-B, Genital and Rectal Examination for Women**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE14-B, Genital and Rectal Examination for Women**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE14-B, Genital and Rectal Examination for Women** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+</aside>

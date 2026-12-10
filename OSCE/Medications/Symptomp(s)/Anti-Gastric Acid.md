@@ -1,26 +1,50 @@
 # Anti-Gastric Acid
 
-**Anti-Gastric Acid** merupakan topik materi kedokteran pada ranah **Symptomp(s)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+# 🛞 Antasida
 
----
+> **Menetralkan** asam lambung yang sudah diproduksi (bukan menghambat produksinya). Mereka adalah basa yang bereaksi dengan asam klorida (HCl) di lambung.
+>
+> Kerja sangat **cepat**, tetapi efeknya **singkat**. Digunakan untuk meredakan gejala heartburn dan dispepsia secara occasional.
 
-## Ringkasan Klinis & Pembelajaran
+## ~ Aluminum hydroxide
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anti-Gastric Acid**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anti-Gastric Acid**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## ~ Magnesium hydroxide
 
----
+## ~ Calcium carbonate
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## ~ Sodium bicarbonate
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anti-Gastric Acid** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+# 🛞 **Agen Cytoprotektif**
 
----
+> Melindungi mukosa lambung dan memberikan penghalang fisik terhadap asam dan pepsin. **Tidak mengurangi produksi asam**.
+>
+> - Membentuk kompleks yang mengikat eksudat kaya protein pada permukaan ulkus
+> - Berikatan dengan albumin dan fibrinogen, mencegah lisis gumpalan darah oleh asam lambung (asam hidroklorida)
+> - Meningkatkan kadar faktor pertumbuhan fibroblas dan faktor pertumbuhan epidermal di jaringan
+> - Menyebabkan peningkatan prostaglandin pada lapisan saluran gastrointestinal
+> - Mempromosikan penyembuhan ulkus gastrointestinal
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## ~ Sukralfat
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+# 🛞 Proton Pump Inhibitor
+
+> **PPI MoA: Acid Secretion Reduction**: PPIs decrease stomach acid secretion by targeting the H+/K+ ATPase enzyme in parietal cells.
+
+## ~ Omeprazole
+
+## ~ Pantoprazole
+
+## ~ Lansoprazole
+
+# 🛞 Antihistamine H2
+
+> **Antagonis Histamin H2 (Mekanisme Kerja):**
+>
+> - Bekerja dengan cara **memblokir secara kompetitif dan reversibel reseptor H2 histamin pada sel parietal lambung**
+> - Mencegah histamin berikatan dengan reseptor tersebut
+> - Akibatnya, mengurangi sekresi asam lambung
+> - Menurunkan volume total asam dan konsentrasi ion hidrogen di dalam lambung
+>
+> *Bukan Antihistamin H1 seperti Cetrizine*
+
+## ~ Ranitidine

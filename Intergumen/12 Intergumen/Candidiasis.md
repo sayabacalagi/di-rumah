@@ -1,26 +1,64 @@
 # Candidiasis
 
-**Candidiasis** merupakan topik materi kedokteran pada ranah **12 Intergumen** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Candidiasis is classified based on the area of the body it affects and the specific characteristics of the infection. The main types of candidiasis include oral candidiasis (thrush), vaginal candidiasis (yeast infection), and other forms that affect various parts of the body. Each type can present with different symptoms and requires specific diagnostic and treatment approaches.
 
----
+### Classification of Candidiasis
 
-## Ringkasan Klinis & Pembelajaran
+### 1. Oral Candidiasis
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Candidiasis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Candidiasis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Pseudomembranous Candidiasis**:
+    - Common in chronically ill patients and infants.
+    - Presents as white, soft, slightly elevated plaques on the tongue and buccal mucosa.
+    - Plaques resemble curd and consist of fungal hyphae, desquamated epithelium, necrotic debris, keratin, leukocytes, fibrin, and bacteria.
+    - Wiping away the plaque leaves an erythematous area.
+- **Erythematous Candidiasis**:
+    - Also known as antibiotic sore mouth.
+    - Occurs after the use of broad-spectrum antibiotics or corticosteroids.
+    - Lesions present as consistently painful erythematous areas with central papillary atrophy of the tongue.
+    - Known as a kissing lesion when the palate is involved.
+- **Chronic Hyperplastic Candidiasis** (Candidal Leukoplakia):
+    - Presents with firm, white, persistent plaques on the lips, tongue, and buccal mucosa.
+    - Plaques may be homogenous or nodular and persist for years.
+    - Has premalignant potential.
 
----
+### 2. Vaginal Candidiasis (Yeast Infection)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Presents with genital itching, burning, and a white "cottage cheese-like" discharge.
+- The penis may also be affected, presenting with an itchy rash.
+- Yeast infections can spread to other parts of the body, causing fevers and other symptoms, and rarely become invasive.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Candidiasis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### 3. Candida-associated Lesions
 
----
+- **Denture Stomatitis**
+- **Angular Cheilitis**
+- **Median Rhomboid Glossitis**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### 4. Secondary Oral Candidiasis Forms
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSKI & AAD / WHO (edisi mutakhir)**.
+- **Chronic Mucocutaneous Candidiasis**
+- **Chronic Familial Candidiasis**
+- **Chronic Localized Mucocutaneous Candidiasis**
+- **Chronic Diffuse Mucocutaneous Candidiasis**
+- **Candidiasis Endocrinopathy Syndrome**
+
+### 5. Oral Candidiasis Disease Entities
+
+- **Hyperplastic or Atrophic (Denture) Candidiasis**
+- **Pseudomembranous Candidiasis (Thrush)**
+- **Linear Gingival Erythema**
+- **Median Rhomboid Glossitis**
+- **Angular Cheilitis**
+
+### 6. Manifestations of Candidiasis
+
+- **Mild Acute Superficial Infections**
+- **Fatal Disseminated Disease in Immunodeficient Individuals**
+- **Superficial Candidiasis** (most common form)
+- **Vulvovaginitis** (inflammation of the vulva and vagina)
+    - Commonly occurs in reproductive-aged women.
+    - Known as vaginal candidiasis or candidal vulvovaginitis.
+    - Responsible for about one-third of vulvovaginitis occurrences.
+    - Clinical features include vulvar and vaginal erythema, excoriations, thick white adherent discharge, and swelling.
+    - Diagnosed by clinical examination and diagnostic studies, including vaginal wet prep, pH testing, and cultures to exclude other etiologies of vaginal discharge and infection.
+
+Untitled

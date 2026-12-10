@@ -1,26 +1,67 @@
 # Telapak kaki
 
-**Telapak kaki** merupakan topik materi kedokteran pada ranah **[OSCE] Musculoskeletal ft Syaraf Motorik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+![image.png](/images/notion/1746b40d_image.png)
 
----
+### Tulang Telapak Kaki
 
-## Ringkasan Klinis & Pembelajaran
+Untuk memudahkan pemahaman, tulang-tulang telapak kaki dapat dikelompokkan menjadi tiga bagian utama, dari bagian belakang ke depan:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Telapak kaki**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Telapak kaki**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+**1. Tulang Tarsal**
 
----
+Tulang tarsal merupakan kelompok tujuh tulang yang membentuk bagian belakang kaki, termasuk pergelangan kaki dan tumit. Dua tulang tarsal yang paling penting adalah:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Talus:** Membentuk sendi pergelangan kaki
+- **Calcaneus:** Membentuk tulang tumit
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Telapak kaki** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+**2. Tulang Metatarsal**
 
----
+Tulang metatarsal adalah kelompok tulang panjang yang terletak di bagian tengah kaki.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+**3. Tulang Falang/Phalanges**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Tulang falang membentuk jari-jari kaki.
+
+> 🐱
+>
+> ![image.png](/images/notion/8f54f718_image_1.png)
+>
+> **Lengkungan Telapak Kaki**
+>
+> Kaki Anda tidak rata; ia memiliki beberapa lengkungan yang berfungsi seperti per alami untuk menahan berat badan dan menyerap guncangan saat Anda bergerak.
+>
+> Lengkungan yang paling utama dan paling kita kenal adalah **Lengkungan Medial Longitudinal** (Medial Longitudinal Arch). Ini adalah lengkungan yang Anda lihat di sisi dalam telapak kaki Anda.
+>
+> Fungsi lengkungan ini sangat penting:
+>
+> 1. **Peredam Kejut:** Ia menyerap dan mendistribusikan benturan saat Anda berjalan, berlari, atau melompat.
+> 2. **Pendorong:** Ia menjadi kaku untuk memberikan pijakan yang kokoh saat Anda mendorong tubuh ke depan dari jari-jari kaki.
+>
+> Masalah pada lengkungan ini dapat menyebabkan kondisi umum seperti **kaki rata (flat feet)** jika lengkungannya terlalu rendah, atau **kaki dengan lengkungan tinggi (high arches)** jika terlalu tinggi.
+
+> 🐱
+>
+> ![image.png](/images/notion/52b0cf65_image_2.png)
+>
+> **Plantar Fascia**
+>
+> **Plantar fascia** adalah selembar jaringan ikat yang tebal dan kuat, mirip ligamen, yang membentang di sepanjang telapak kaki. Jaringan ini terhubung dari **tulang tumit (calcaneus)** hingga ke pangkal jari-jari kaki.
+>
+> **Fungsi Plantar Fascia**
+>
+> - **Pendukung Lengkungan:** Menjaga dan mendukung lengkungan kaki.
+> - **Stabilisator:** Berperan sebagai "tali busur" yang mencegah lengkungan kaki menjadi rata saat berdiri atau berjalan.
+> - **Distribusi Beban:** Membantu menyebarkan tekanan di seluruh kaki selama beraktivitas.
+>
+> Plantar Fasciitis: Masalah Umum
+>
+> Plantar fasciitis adalah kondisi peradangan pada jaringan plantar fascia akibat tekanan berlebih. Beberapa ciri khasnya meliputi:
+>
+> - **Nyeri Tumit:** Menjadi penyebab utama sakit tumit yang sering dijumpai.
+> - **Gejala Khas:** Nyeri tajam seperti ditusuk, terutama saat melangkah pertama kali di pagi hari.
+> - **Pemicu:** Umumnya disebabkan oleh aktivitas berlebihan, penggunaan sepatu yang tidak sesuai, atau masalah struktur kaki.
+
+### Pemeriksaan Fisik Telapak Kaki
+
+- **Windlass Test:** Ini adalah tes utama untuk **plantar fasciitis**. Dokter akan secara pasif mengangkat (mendorsofleksi) ibu jari kaki pasien. Jika gerakan ini menimbulkan nyeri yang khas di tumit, tes ini dianggap positif.
+
+[[OSCE] Feet](Telapak%20kaki/%5BOSCE%5D%20Feet%2026e0fd6d8077809c928aca7038544ec0.csv)

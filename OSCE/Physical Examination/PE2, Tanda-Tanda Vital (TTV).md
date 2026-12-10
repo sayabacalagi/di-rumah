@@ -1,26 +1,38 @@
 # PE2, Tanda-Tanda Vital (TTV)
 
-**PE2, Tanda-Tanda Vital (TTV)** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> Persiapkan pasien dan lingkungan
+>
+> - Posisi: **Duduk** atau berbaring, tergantung pada kondisi pasien dan tanda vital spesifik yang akan diukur
+> - Pastikan lingkungan yang tenang dan nyaman dengan pencahayaan yang memadai
+> - Biarkan pasien beristirahat selama 3-5 menit sebelum pengukuran
+>
+> <aside>
+>
+> Catatan: Selalu pastikan kenyamanan pasien, gunakan teknik yang tepat, dan pertimbangkan faktor-faktor individual pasien saat mengukur tanda vital. Interpretasikan hasil dalam konteks gambaran klinis pasien secara keseluruhan dan nilai-nilai yang berkembang.
 
----
+</aside>
 
-## Ringkasan Klinis & Pembelajaran
+[Tanda-Tanda Vital (TTV)](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Tanda-Tanda%20Vital%20(TTV)%2019b0fd6d8077803e9b29f325cdf5e776.csv)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE2, Tanda-Tanda Vital (TTV)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE2, Tanda-Tanda Vital (TTV)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+[Pemeriksaan Tekanan Darah Dewasa](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Pemeriksaan%20Tekanan%20Darah%20Dewasa%2019b0fd6d807780b2a6b1fd544137c786.csv)
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE2, Tanda-Tanda Vital (TTV)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> Ukur tanda-tanda vital dengan urutan berikut:
+>
+> | Tanda Vital | Deskripsi | Teknik Pengukuran |
+> | --- | --- | --- |
+> | Tekanan darah (TD) | Mengukur tekanan darah terhadap dinding arteri | - Gunakan ukuran manset yang sesuai
+> - Ikuti protokol standar
+> - Ambil minimal dua kali pengukuran, dengan jarak 1-2 menit
+> - Rata-ratakan hasilnya |
+> | Denyut jantung (DJ) | Menghitung jumlah detak jantung per menit | - Raba nadi radialis selama 30 detik dan kalikan 2
+> - Hitung selama satu menit penuh jika tidak teratur
+> - Perhatikan irama dan kekuatan |
+> | Laju pernapasan (RR) | Mengukur jumlah napas per menit | - Hitung selama 60 detik penuh tanpa sepengetahuan pasien
+> - Amati kedalaman, irama, dan tanda-tanda kesulitan bernapas |
+> | Saturasi oksigen (SpO2) | Mengukur persentase hemoglobin yang tersaturasi oksigen | - Gunakan pulse oximetry pada jari yang hangat dan perfusi baik
+> - Pastikan penempatan probe yang tepat
+> - Tunggu hingga pembacaan stabil |
+> | Suhu tubuh | Menilai panas inti tubuh | - Gunakan metode yang sesuai berdasarkan faktor pasien
+> - Pertimbangkan variasi diurnal dan aktivitas terkini |
+> | Penilaian nyeri | Sering disebut sebagai "tanda vital kelima" | - Gunakan skala nyeri terstandar sesuai usia
+> - Nilai intensitas, lokasi, kualitas, dan faktor-faktor yang mempengaruhi |

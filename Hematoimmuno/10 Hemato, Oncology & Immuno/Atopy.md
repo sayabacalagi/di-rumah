@@ -1,26 +1,82 @@
 # Atopy
 
-**Atopy** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> 👉 Atopy refers to **the genetic tendency to develop allergic diseases such as allergic rhinitis, asthma and atopic dermatitis (eczema)**. Atopy is typically associated with heightened immune responses to common allergens, especially inhaled allergens and food allergens.
 
----
+- **Atopy**
+    - Predisposition to respond immunologically to diverse antigens or allergens.
+    - 
+    - Results in hypersensitivity reactions to allergens.
+    
+    | Class | Link |
+    | --- | --- |
+    | Allergic bronchial asthma | Asthma  |
+    | Allergic rhinitis | Allergic rhinitis  |
+    | Atopic dermatitis | [**Allergic Contact Dermatitis (ACD)**](Allergic%20Contact%20Dermatitis%20(ACD)%200314ea1f8e9345e6a831e4ea934c8f96.md)  |
+    | Food Allergy | Food Allergy  |
+    | Allergic conjunctivitis  | **Allergic** **conjunctivitis**  |
+    | IgE-mediated drug allergy | [**Adverse Drug Reactions (ADR)**](Adverse%20Drug%20Reactions%20(ADR)%206836e7e0de7141eabf3fdafcae2f4320.md)  |
+    | Insect bites | Insect bites  |
+    | Urticaria | [Urticaria (Hives, Bentol)](../12%20Intergumen/Skin%20Allergy/Urticaria%20(Hives,%20Bentol)%20c04796c506544056aaeb0fcccdb2699f.md)  |
+    | Angioedema | [‣](https://app.notion.com/p/fff0fd6d807780048c67f285bb366c11?pvs=21)  |
+    | Anaphylactic shock | **Anaphylaxis** **Anaphylactic Shock**  |
+    - Conditions can coexist simultaneously or at different times.
+- **Etiology**
+    - The etiology of atopy is unknown.
+    - Genetic factors regulate IgE synthesis and specificity to different epitopes.
+    - Inheritance of several genes results in the overproduction of IgE.
+    - The full inheritance pattern is believed to be multigenic.
+    - Abnormal regulation by T-helper cells and suppressor T lymphocytes may facilitate IgE production.
+    - Genes associated with atopy include those on chromosome 5q, 6p, 11q, and 12q.
+    - Involves interleukins (IL-3, IL-4, IL-5, IL-13), CD14, GM-CSF, and β2-adrenergic receptors.
+- **Epidemiology**
+    - Affects 10% to 30% of the global population in developed countries.
+    - Approximately 80% have a family history of allergies.
+    - Allergic rhinitis affects 10% to 12% of Americans.
+    - The prevalence of bronchial asthma varies worldwide, affecting 5% in Western countries.
+    - Mortality and morbidity rates are increasing despite advances in immunotherapy.
+    - Affected individuals include 8.4 million children in the U.S., with 11.1% in low-income areas.
+- **Pathophysiology**
+    - Involves mast cell activation.
+    - Antigen binding to IgE causes cross-linking of Fc epsilon RI proteins on mast cells.
+    - Activation of protein tyrosine kinases and MAPK cascade.
+    - Release of intracellular calcium and activation of protein kinase C.
+    - Synthesis of lipid mediators and cytokine gene expression.
+    - Induces an inflammatory response.
+    - Basophils and mast cell mediators include biogenic amines, enzymes, cytokines, and lipid mediators.
+    - Histamine and lipid mediators induce vascular leakage and intestinal hypermotility.
+    - Defective lymphocyte regulation may explain allergic dermatitis.
+- **Histopathology**
+    - Characteristic "wheal-and-flare" skin reaction.
+    - Involves local blood vessels dilating and becoming leaky to proteins and fluids.
+    - Histologically, bronchial asthma is characterized by excessive mucus production, increased submucosal inflammation, thickened basement membrane, and smooth muscle hypertrophy.
 
-## Ringkasan Klinis & Pembelajaran
+### Treatment for Allergic Conditions
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Atopy**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Atopy**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- First step: Avoidance of the offending agent
+- Symptomatic control:
+    - Oral or topical H1 antihistamines
+    - Oral or inhaled [‣](https://app.notion.com/p/4a84d2ef5c714362b16ba7f3c6f2d6c4?pvs=21)
+- For allergic rhinitis: Topical nasal or optical decongestants for temporary relief
+- For allergic asthma: Inhaled beta-agonists with or without inhaled corticosteroids
 
----
+### Allergen Immunotherapy
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Indicated for:
+    - Significant symptoms despite allergen avoidance
+    - Lack of relief from adjunctive therapy
+- Requires documented IgE-mediated allergy
+- Administration:
+    - Initial doses in clinical setting
+    - Slow escalation of subclinical doses
+- Routes: Subcutaneous (SCIT), sublingual/swallow (SLIT), or mucosal
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Atopy** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Desensitization
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+- Goal: Stimulate production of IgG antibodies instead of IgE on mast cells
+- Process known as isotype switching
+- Duration: Usually lasts for three years
+- Success rate: About 67% of patients
+- More beneficial for:
+    - Younger patients
+    - Those with sensitivity to a monovalent allergen
+- Important: Patients need prescription and education on proper use of epinephrine autoinjectors before starting immunotherapy

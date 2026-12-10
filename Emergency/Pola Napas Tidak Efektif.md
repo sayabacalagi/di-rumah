@@ -1,26 +1,30 @@
 # Pola Napas Tidak Efektif
 
-**Pola Napas Tidak Efektif** merupakan topik materi kedokteran pada ranah **Emergency** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Evaluasi (setelah 2 jam perawatan)
 
----
+| Kriteria Hasil | Status |
+| --- | --- |
+| Sesak Napas | Berkurang |
+| Respiratory Rate | Menurun |
+| Saturasi Oksigen | Meningkat |
 
-## Ringkasan Klinis & Pembelajaran
+### Rencana Keperawatan
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pola Napas Tidak Efektif**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pola Napas Tidak Efektif**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+A. Intervensi Mandiri:
 
----
+1. Posisikan pasien semi fowler/fowler
+2. Ajarkan teknik relaksasi napas
+3. Observasi kondisi umum dan TTV
+4. Pantau saturasi oksigen
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+B. Intervensi Kolaboratif:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pola Napas Tidak Efektif** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+1. Konsultasi dengan dokter untuk pemberian oksigen
+2. Berikan terapi oksigen sesuai instruksi
 
----
+C. Edukasi Pasien:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+1. Teknik relaksasi pernapasan
+2. Pentingnya kebutuhan oksigen
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> *Catatan: Contoh kasus di atas sebagai referensi pembelajaran*

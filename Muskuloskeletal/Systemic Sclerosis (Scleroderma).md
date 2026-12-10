@@ -1,26 +1,52 @@
 # Systemic Sclerosis (Scleroderma)
 
-**Systemic Sclerosis (Scleroderma)** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Systemic sclerosis, also known as scleroderma, is a rare connective tissue disorder with an unknown and complex pathogenesis. It is characterized by the hardening and tightening of the skin and connective tissues. Scleroderma can be divided into two primary forms: localized scleroderma and systemic sclerosis.
 
----
+### Classification of Scleroderma
 
-## Ringkasan Klinis & Pembelajaran
+### Localized Scleroderma
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Systemic Sclerosis (Scleroderma)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Systemic Sclerosis (Scleroderma)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Description**: Primarily affects the skin and subcutaneous tissue.
+- **Clinical Features**: Leads to patches of thickened skin.
+- **Histopathology**: On biopsy, it reveals dermal fibrosis similar to the changes seen in systemic sclerosis.
+- **Autoantibodies**: Antinuclear antibodies may be present in up to 50% of cases, but specific autoantibodies such as anti-centromere, anti-Scl-70, and anti-RNA polymerase III are absent.
+- **Systemic Involvement**: Not associated with Raynaud phenomenon, digital ischemic events, or internal organ involvement.
+- **Mortality**: Not associated with increased mortality.
 
----
+### Systemic Sclerosis
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Description**: Involves several systemic manifestations and internal organ involvement.
+- **Classification**: Based on skin involvement, it is classified into limited systemic sclerosis and diffuse systemic sclerosis.
+    - **Limited Systemic Sclerosis (CREST Syndrome)**
+        - **Skin Involvement**: Characterized by skin thickening distal to the elbows and knees and/or on the face, without trunk involvement.
+        - **Clinical Features**: Includes calcinosis, Raynaud phenomenon, esophageal dysmotility, sclerodactyly, and telangiectasia.
+        - **Autoantibodies**: Antinuclear antibodies may be present in more than 90% of cases, and up to 70% of cases have specific autoantibodies (anti-centromere, anti-Scl-70, and anti-RNA polymerase III).
+    - **Diffuse Systemic Sclerosis**
+        - **Skin Involvement**: Involves skin thickening that may affect areas proximal to the elbows, knees, face, and/or trunk.
+        - **Clinical Features**: Associated with more widespread skin involvement and higher risk of internal organ damage.
+        - **Autoantibodies**: Similar to limited systemic sclerosis, with a high prevalence of antinuclear and specific autoantibodies.
+- **Affected Organs**: Systemic sclerosis most commonly affects the skin, gastrointestinal tract, lungs, kidneys, skeletal muscle, and pericardium.
+- **Symptoms Overlap**: The manifestations may overlap with other rheumatological or immunological diseases.
+- **Severity**: The severity varies depending on the timing of the diagnosis.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Systemic Sclerosis (Scleroderma)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Etiology
 
----
+### Genetic Factors
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Familial Clustering**: Systemic sclerosis shows familial clustering and is associated with clusters of multiple other autoimmune diseases within families.
+- **Genetic Regions**: Genome-wide association studies have confirmed the involvement of the major histocompatibility complex genetic region.
+- **HLA Associations**: Specific human leukocyte antigens (HLA) like HLA DRB1*1104, DQA1*0501, and DQB1*0301 are associated with systemic sclerosis.
+- **Non-HLA Loci**: Other loci such as PTPN22, NLRP1, STAT4, and IRF5 are implicated in the disease's etiology.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+### Environmental Factors
+
+- **Infectious Agents**: Associated with agents like Cytomegalovirus (CMV), Epstein-Barr virus, and parvovirus B19.
+- **Exposure to Silica Dust**: Linked with systemic sclerosis.
+- **Other Agents**: Occasional exposure to organic solvents, toluene, xylene, trichloroethylene, and polyvinyl chloride.
+- **Cigarette Smoking**: Not a proven risk factor for systemic sclerosis.
+- **Scleroderma-like Disorders**: Environmental exposures can lead to syndromes like toxic oil syndrome and eosinophilia-myalgia syndrome.
+- **Drugs**: Certain drugs, like bleomycin and cocaine, are associated with scleroderma-like conditions.
+
+### Conclusion
+
+Systemic sclerosis is a complex and multifaceted disease with both genetic and environmental components contributing to its development. The classification into localized and systemic forms, along with further sub-classifications, helps in understanding the disease's impact on the body and guiding appropriate treatment strategies.

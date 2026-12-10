@@ -1,26 +1,27 @@
+---
+title: "Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal
 
-**Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal** merupakan topik materi kedokteran pada ranah **Gastrointestinal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Saluran cerna, hati, kandung empedu, dan pankreas bekerja terkoordinasi untuk **motilitas**, **sekresi** (asam, enzim, garam empedu, mukus), **digesti intraluminal & *brush border***, **absorpsi nutrien/air/elektrolit**, serta **fungsi sawar imun mukosa**.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Digesti, Absorpsi & Pola Gangguan Saluran Cerna
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+* **Digesti & Absorpsi Zat Gizi:** Karbohidrat dicerna amilase saliva/pankreas lalu disakaridase *brush border* (diabsorpsi sebagai glukosa/galaktosa lewat SGLT-1 dan fruktosa lewat GLUT-5); protein dipecah pepsin & protease pankreas menjadi peptida/asam amino; lemak diemulsifikasi garam empedu dan dihidrolisis lipase pankreas menjadi asam lemak bebas & monogliserida (dibantu pembentukan *micelle* dan kilomikron).
+* **Maldigesti vs Malabsorpsi:** Gangguan pencernaan lumen/enzim/empedu (misalnya insufisiensi pankreas eksokrin atau kolestasis) vs gangguan mukosa/permukaan absorpsi usus halus (misalnya penyakit *celiac*, *tropical sprue*, reseksi usus luas); kondisi spesifik tanpa steatorea meliputi defisiensi laktase atau defisiensi faktor intrinsik (vitamin $\text{B}_{12}$).
+* **Pendekatan Sindromik GI:** Bedakan keluhan esofagus (disfagia mekanik vs motorik, odinofagia, *heartburn*), lambung/duodenum (nyeri epigastrium, mual/muntah), usus halus/kolon (diare akut/kronik, konstipasi, nyeri kolik), dan hepatobilier (ikterus, asites, ensefalopati).
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> [!tip] Kata Seya
+> Bedakan **disfagia mekanik** (sulit menelan **makanan padat** lebih dulu, lalu cair, progresif) dari **disfagia motorik/fungsional** (sulit menelan **cairan dan padat** sejak awal, intermiten)—dan jangan lupa memisahkannya dari **odinofagia** (nyeri saat menelan)!
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Lapisan 2: *Red Flags* GI, Tatalaksana & Pedoman
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+* **Tanda Bahaya (*Red Flags* / *Alarm Features*):** **Perdarahan saluran cerna atas/bawah aktif** (hematemesis, melena, hematokezia dengan instabilitas hemodinamik), **abdomen akut / peritonitis** (nyeri hebat mendadak, defans muskular, nyeri lepas), disfagia progresif / penurunan BB drastis / anemia defisiensi besi pada usia lanjut, dehidrasi berat/syok, atau ikterus disertai demam/nyeri kuadran kanan atas (**kolangitis akut / Charcot's triad**).
+* **Tatalaksana & Pedoman:** Prioritaskan stabilisasi ABC, cairan/elektrolit, dan nutrisi; tangani etiologi sesuai **PGI-PEGI**, **ACG / AGA / AASLD**, dan **WHO** mutakhir.

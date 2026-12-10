@@ -1,26 +1,59 @@
-# [ANC EED] Determining Gestational Age and Expected
+# [ANC.EED] Determining Gestational Age and Expected Date of Delivery (EDD)
 
-**[ANC EED] Determining Gestational Age and Expected** merupakan topik materi kedokteran pada ranah **[OSCE] Obstetric** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: September 27, 2024 11:00 PM
 
----
+## Gestational Age
 
-## Ringkasan Klinis & Pembelajaran
+To establish gestational age:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[ANC EED] Determining Gestational Age and Expected**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[ANC EED] Determining Gestational Age and Expected**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Count weeks and days from the first day of Last Menstrual Period (LMP)
+- For in vitro fertilization: Use conception age (2 weeks less than menstrual age) to calculate menstrual age
 
----
+Standard pregnancy length: 40 weeks from LMP
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Expected Date of Delivery (EDD)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[ANC EED] Determining Gestational Age and Expected** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+EDD is 40 weeks from the first date of LMP
 
----
+### Naegele's Rule for EDD Calculation:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+```mermaid
+graph TD
+    A[Start with LMP date] --> B[Add 7 days]
+    B --> C[Subtract 3 months]
+    C --> D[Add 1 year]
+    D --> E[Result: EDD]
+```
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+### Example:
+
+$$
+EDD = LMP + 7 days - 3 months + 1 year
+$$
+
+> Example:
+>
+> EDD = November 26, 2020 + 7 days - 3 months + 1 year = September 2, 2021
+>
+> EDD = November 26, 2020 + 7 days + 9 months = September 2, 2021
+
+## Calculation Tools
+
+- Pregnancy wheels (variable accuracy)
+- Online calculators (more reliable, but verify accuracy)
+
+## Limitations on Pregnancy Dating
+
+Factors affecting LMP dating accuracy:
+
+- Patient recall variability
+- Hormonal contraceptives
+- Menstrual irregularities
+- Atypical ovulation
+
+Recommendations:
+
+- Check LMP dating against physical examination markers (e.g., fundal height)
+- Use ultrasound evaluation for discrepancies
+
+> Note: Ultrasound dating is widespread in clinical practice, though not currently endorsed by national guidelines.

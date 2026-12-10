@@ -1,26 +1,45 @@
 # Anaphylaxis
 
-**Anaphylaxis** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Anaphylaxis** is a severe and life-threatening allergic reaction that occurs rapidly and affects multiple body systems. It is characterized by a sudden onset and can lead to respiratory collapse if not treated promptly. Historically, anaphylactic reactions were categorized as either IgE-mediated or IgE-independent (anaphylactoid) events. However, this distinction has been unified under the single diagnosis of **anaphylaxis** because the clinical presentation and treatment are the same, regardless of the underlying cause.
+
+### Classification and Explanation
+
+- **IgE-mediated Anaphylaxis**
+    - Involves the immune system producing IgE antibodies in response to an allergen.
+    - Common triggers include certain foods, medications, and insect stings.
+    - Symptoms can include hives, swelling, difficulty breathing, and shock.
+- **IgE-independent Anaphylaxis (formerly Anaphylactoid Reactions)**
+    - Does not involve IgE antibodies.
+    - Can be triggered by factors such as exercise, temperature changes, or non-IgE mediated drugs.
+    - Symptoms are similar to IgE-mediated anaphylaxis but occur through different immunological pathways.
+- **Idiopathic Anaphylaxis**
+    - Refers to anaphylactic reactions where the triggering agent is not identified.
+    - Diagnosis is made based on the presence of anaphylactic symptoms without a known cause.
+    - Treatment and management are similar to other forms of anaphylaxis.
+- **Alpha-gal Anaphylaxis**
+    - Involves an IgE antibody response to the carbohydrate galactose-alpha-1,3-galactose (alpha-gal) found in mammalian meat.
+    - Triggered by the consumption of red meat or exposure to products containing alpha-gal.
+    - Symptoms may include gastrointestinal distress, hives, and anaphylactic shock, often delayed by several hours after exposure.
+
+### Etiology
+
+- **Medications**
+    - Certain antibiotics, pain relievers, and contrast agents used in medical imaging can trigger anaphylaxis.
+    - Immunotherapy injections aimed at treating allergies can sometimes induce a severe reaction.
+- **Foods**
+    - Common food allergens include nuts, shellfish, milk, and eggs.
+    - Cross-reactivity with other allergens can also trigger anaphylaxis.
+- **Insect Stings**
+    - Stings from bees, wasps, and ants can cause anaphylaxis in susceptible individuals.
+    - Venom from these insects triggers an IgE-mediated response.
+- **Latex Hypersensitivity**
+    - Increasing prevalence of latex allergies has made this a significant risk factor for anaphylaxis.
+    - Common in healthcare settings where latex gloves and devices are frequently used.
+
+Understanding and recognizing the triggers and classification of anaphylaxis is crucial for prompt treatment and management of this potentially fatal condition.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anaphylaxis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anaphylaxis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anaphylaxis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+**Anaphylactic Shock**

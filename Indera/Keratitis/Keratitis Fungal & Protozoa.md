@@ -1,26 +1,61 @@
 # Keratitis Fungal & Protozoa
 
-**Keratitis Fungal & Protozoa** merupakan topik materi kedokteran pada ranah **Keratitis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+# Keratitis Fungal
 
----
+## Anamnesis
 
-## Ringkasan Klinis & Pembelajaran
+- Trauma terkena tumbuhan (ranting daun)
+- Immunocompromised
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Keratitis Fungal & Protozoa**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Keratitis Fungal & Protozoa**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Etiologi dan Karakteristik
 
----
+![Screenshot 2025-06-24 at 11.14.00.png](/images/notion/7a3b0b14_Screenshot_2025-06-24_at_11.14.00.png)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| Tipe | Penyebab | Karakteristik Lesi |
+| --- | --- | --- |
+| Filamentous | Aspergilus, Fusarium | - Keabu-abuan
+- Tepi meninggi
+- Feathery-like
+- Lesi satelit |
+| Non-filamentous | Candida sp. | Infiltrat kornea |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Keratitis Fungal & Protozoa** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Penunjang
 
----
+- Pewarnaan OH 10%
+- Kultur pada Sabouraud's dextrose agar
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Tatalaksana
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+- Natamycin 5% tetes mata
+    - Dosis: 4-6x sehari
+    - Durasi: 7-10 hari
+- Tetes mata amphotericin B 1.5% 1 tetes per jam
+
+# Keratitis Acanthamoeba (Protozoa)
+
+## Faktor Risiko
+
+- Penggunaan lensa kontak
+- Berenang
+
+## Penyebab
+
+Acanthamoeba
+
+## Karakteristik Lesi
+
+![Screenshot 2025-06-24 at 11.15.28.png](/images/notion/9c579255_f2aa01da-8b9a-44e3-99ef-2f409f1bd57b.png)
+
+- Bentuk radial
+- Ring-shaped lesion sentral/parasentral
+
+## Penunjang
+
+- Calco fluor white
+
+## Tatalaksana - Amoebisida topikal
+
+- Polyhexamethylene biguanide (PHMB) 0,02%
+- Chlorhexicidine 0,02%
+    - Dosis awal: 1 kali/jam selama 2-3 hari pertama
+    - Maintenance: 1x/jam selama 3 hari berikutnya → 4x/hari

@@ -1,26 +1,42 @@
+---
+title: "IKM, Epidemiologi & Biostatistik"
+authors:
+  - "Tim di-rumah"
+topic_last_updated: "2026-12-09"
+quiz: "Pre-Postest IKM, Epidemiologi & Biostatistik"
+---
+
 # IKM, Epidemiologi & Biostatistik
 
-**IKM, Epidemiologi & Biostatistik** merupakan topik materi kedokteran pada ranah **IKM** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Ringkasan *high-yield* modul **IKM, Epidemiologi & Biostatistik** disusun untuk persiapan blok Preklinik, stase Klinik/OSCE, hingga latihan kasus lanjutan.
+
+## Konsep Dasar & Preklinik
+
+- **Perbedaan mendasar antara **Insidensi** dan **Prevalensi** suatu penyakit di populasi adalah:** Insidensi mengukur jumlah kasus BARU dalam periode waktu tertentu, sedangkan Prevalensi mengukur seluruh kasus (baru + lama) pada satu titik/periode waktu tertentu
+- **Desain penelitian observasional yang dimulai dengan mengelompokkan subjek berdasarkan **status paparan** (terpapar vs tidak terpapar), lalu diikuti ke depan (prospektif) untuk melihat munculnya penyakit adalah:** Studi kohort (*Cohort study*)
+- **Ukuran asosiasi risiko utama yang dihitung pada **studi Kasus-Kontrol (*Case-Control*)** (karena tidak dapat menghitung insidensi secara langsung) adalah:** *Odds Ratio* (OR)
+- **Dalam uji diagnostik (tabel 2×2), kemampuan suatu tes skrining untuk **mendeteksi dengan benar orang yang BENAR-BENAR SAKIT** ($\frac{TP}{TP + FN}$) disebut:** Sensitivitas (tes dengan sensitivitas sangat tinggi baik untuk menyingkirkan penyakit bila hasilnya negatif — *SnNOut*)
+- **Sebaliknya, kemampuan suatu tes konfirmasi untuk **mendeteksi dengan benar orang yang BENAR-BENAR SEHAT** ($\frac{TN}{TN + FP}$) disebut:** Spesifisitas (tes dengan spesifisitas sangat tinggi baik untuk memastikan diagnosis bila hasilnya positif — *SpPIn*)
+- **Dalam lima tingkat pencegahan penyakit menurut **Leavell dan Clark**, pemberian **imunisasi dasar lengkap** pada bayi sehat termasuk ke dalam kategori:** Pencegahan primer — *Specific Protection*
+- **Skrining kanker serviks dengan **IVA test atau Pap smear** pada wanita usia subur asimtomatik termasuk ke dalam tingkat pencegahan:** Pencegahan sekunder (*Early Diagnosis and Prompt Treatment*)
+- **Ukuran pemusatan data (*central tendency*) yang **paling tepat dan tidak mudah terpengaruh oleh nilai ekstrem (*outlier*)** pada data numerik berdistribusi **tidak normal (menceng/*skewed*)** adalah:** Median (didampingi *Interquartile Range* / IQR)
+- **Dalam pengujian hipotesis statistik, kesalahan menolak hipotesis nol ($H_0$) padahal sesungguhnya $H_0$ **benar** (menyimpulkan ada perbedaan padahal sebenarnya tidak ada — *false positive*) disebut:** Kesalahan Tipe I ($\alpha$ / *Type I error*)
+- **Jika nilai **$p < 0{,}05$** pada tingkat kemaknaan $\alpha = 5\%$ (atau interval kepercayaan 95% untuk RR/OR **tidak melewati angka 1**), interpretasi statistik yang benar adalah:** Terdapat perbedaan atau hubungan yang bermakna secara statistik (menolak $H_0$)
+
+## Aplikasi Klinis, Kegawatdaruratan & Kasus Lanjutan
+
+- **Seorang dokter puskesmas membandingkan **rerata kadar Hb (numerik, distribusi normal)** antara **2 kelompok independen** (ibu hamil yang rutin minum tablet tambah darah vs tidak rutin). Uji statistik parametrik yang paling tepat adalah:** Uji T tidak berpasangan (*Independent-samples t-test*)
+- **Apabila dokter pada soal di atas membandingkan **kadar kolesterol sebelum dan sesudah** intervensi diet pada **kelompok pasien yang sama**, namun distribusi data selisihnya **tidak normal**, uji non-parametrik yang paling tepat digunakan adalah:** Uji *Wilcoxon Signed-Rank*
+- **Dalam sebuah uji klinis acak terkontrol (RCT), angka kejadian stroke pada kelompok plasebo adalah **12%** dan pada kelompok obat baru adalah **8%**. Berapakah nilai ***Absolute Risk Reduction* (ARR)** dan ***Number Needed to Treat* (NNT)** obat tersebut:** ARR = 4%; NNT = 25 ($\text{ARR} = 0{,}12 - 0{,}08 = 0{,}04$; $\text{NNT} = 1 / 0{,}04 = 25$ pasien perlu diobati untuk mencegah 1 kejadian stroke)
+- **Suatu penelitian kasus-kontrol meneliti hubungan antara konsumsi kopi dan kanker paru, namun peneliti lupa mengontrol variabel **merokok** (padahal peminum kopi berat lebih sering merokok, dan merokok adalah penyebab langsung kanker paru). Jenis bias metodologis yang memalsukan hubungan kausal ini disebut:** *Confounding bias* (bias perancu) — dikendalikan dengan randomisasi, restriksi, *matching*, stratifikasi, atau analisis regresi multivariat
+- **Bagaimana pengaruh **peningkatan prevalensi penyakit** di suatu populasi terhadap **Sensitivitas, Spesifisitas, Nilai Prediksi Positif (PPV), dan Nilai Prediksi Negatif (NPV)** dari suatu alat uji diagnostik yang sama:** Sensitivitas dan Spesifisitas TIDAK berubah (sifat intrinsik alat), sedangkan PPV akan MENINGKAT dan NPV akan MENURUN
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Catatan Klinis Seya
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **IKM, Epidemiologi & Biostatistik**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **IKM, Epidemiologi & Biostatistik**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> [!tip] Kata Seya
+> **Strategi belajar cepat modul IKM, Epidemiologi & Biostatistik:** Kerjakan **Pretest** lebih dulu sebelum membaca daftar poin di atas untuk memetakan celah pemahamanmu, lalu ulangi **Posttest** setelah meninjau poin klinisnya!
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **IKM, Epidemiologi & Biostatistik** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> [!tip] Kata Seya
+> **Fokus skor tinggi OSCE & UKMPPD:** Perhatikan selalu *red flags*, terapi lini pertama, dan kontraindikasi mutlak pada 5 poin terakhir di bagian Aplikasi Klinis di atas.

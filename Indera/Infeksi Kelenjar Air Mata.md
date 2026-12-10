@@ -1,26 +1,91 @@
 # Infeksi Kelenjar Air Mata
 
-**Infeksi Kelenjar Air Mata** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| **Karakteristik** | **Dakrioadenitis** | **Dakriosistitis** | **Dakriostenosis** |
+| --- | --- | --- | --- |
+| Definisi | Radang pada glandula lacrimalis | Radang pada saccus lacrimalis | Penyempitan saccus lacrimalis |
+| Manifestasi Klinis | - Kelopak mata berbentuk S terbalik pada bagian temporal superior | - Bengkak dan nyeri tekan pada daerah nasal
+- Epifora | - Epifora
+- Sekret sejak lahir (congenital) |
+| Pemeriksaan Penunjang | Tes Anel (+), Regurgitasi (-) | Tes Anel (-), Regurgitasi (+) | Tes Anel (-), Regurgitasi (+) |
+| Etiologi | Virus: Mumps, EBV, Stafilokokus, GO | Bakteri: Staphylococcus aureus, Strep B hemolitikus, H. influenza | - Congenital
+- Acquired (trauma wajah) |
+| Tatalaksana | - Self limiting
+- Kompres hangat
+- Bila bakteri: antibiotik, sekret mukopurulen | - Antibiotik lokal
+- Antibiotik sistemik
+ - Irigasi saccus lakrima (Dakriosistorinotomi) | - Antibiotik topikal
+- Pijat daerah sakus |
 
----
+![Screenshot 2025-06-24 at 09.11.05.png](/images/notion/96022296_Screenshot_2025-06-24_at_09.11.05.png)
 
-## Ringkasan Klinis & Pembelajaran
+## Pemeriksaan Penunjang: Tes Anel
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Infeksi Kelenjar Air Mata**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Infeksi Kelenjar Air Mata**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Tes Anel digunakan untuk memeriksa fungsi pengeluaran air mata ke hidung (ekskresi sistem lakrimal)
 
----
+![Screenshot 2025-06-23 at 15.00.52.png](/images/notion/25061435_Screenshot_2025-06-23_at_15.00.52.png)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| **Prosedur** | **Interpretasi** |
+| --- | --- |
+| 1. Persiapan larutan NaCl 0,97% steril
+2. Posisikan pasien dengan kepala sedikit tengadah
+3. Masukkan probe kanula ke punctum lakrimal inferior sedalam 2mm
+4. Putar probe secara horizontal ke arah nasofaring/orofaring
+5. Injeksikan larutan NaCl perlahan (1-2 mL)
+6. Minta pasien untuk menunduk dan memberitahu bila merasakan cairan | ·**Tes Anel (+):**Pasien merasakan rasa asin pada tenggorokan dalam 1-2 menit (NORMAL)
+·**Tes Anel (-):**Cairan keluar melalui punctum lakrimal (regurgitasi) → menandakan obstruksi saluran
+·**Regurgitasi (+):**Cairan keluar melalui punctum yang sama atau punctum mata yang berlawanan
+·**Regurgitasi (-):**Tidak ada cairan yang keluar, namun pasien tidak merasakan cairan di tenggorokan |
+| **Perhatian:**
+·Hindari trauma pada saluran lakrimal
+·Lakukan dengan tekanan rendah
+·Kontraindikasi pada infeksi akut | **Lokasi obstruksi:**
+·Regurgitasi dari punctum yang sama: obstruksi kanalikuli
+·Regurgitasi dari punctum berlawanan: obstruksi kantung lakrimal/duktus nasolakrimal |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Infeksi Kelenjar Air Mata** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Dakriostenosis
 
----
+Dakriostenosis merupakan kondisi menyempitnya saluran nasolakrimalis, yang mengalirkan air mata dari mata ke hidung.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+![Screenshot 2025-06-24 at 09.14.27.png](/images/notion/d0e872e7_Screenshot_2025-06-24_at_09.14.27.png)
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+### Klasifikasi
+
+- Kongenital
+    - Pembentukan yang tidak sempurna
+- Didapat
+    - Trauma wajah
+    - Inflamasi sistemik
+
+### Manifestasi Klinis
+
+| Gejala | Keterangan |
+| --- | --- |
+| Epifora | Berlebihnya air mata yang mengalir |
+| Dakriosistitis rekuren | Infeksi berulang pada kantong air mata |
+
+| Tanda Radang | Kondisi |
+| --- | --- |
+| Tanda radang (-) | Dakriostenosis |
+| Tanda radang (+) | Dakriosistitis |
+
+![Screenshot 2025-06-24 at 09.14.48.png](/images/notion/5df71562_0e7ec8b7-5ec7-4e03-9b2f-db9590b34a9e.png)
+
+### Diagnosis
+
+| Pemeriksaan | Keterangan |
+| --- | --- |
+| Dakriosistografi | **Gold Standard** untuk mendiagnosis dakriostenosis |
+| Tes Anel | Pemeriksaan awal untuk menilai patensi saluran lakrimal |
+| Tes Schirmer | Menilai produksi air mata |
+
+![Screenshot 2025-06-24 at 09.15.40.png](/images/notion/6a1db079_Screenshot_2025-06-24_at_09.15.40.png)
+
+### Tatalaksana
+
+| Jenis | Penanganan |
+| --- | --- |
+| Dakriostenosis kongenital | ·Usia < 12 bulan: observasi dan masase
+·Usia > 12 bulan: probing (oleh Sp.M atau Sp.THT)
+·Jika gagal: pertimbangkan dacryocystorhinostomy |
+| Dakriostenosis didapat | ·Umumnya probing tidak efektif
+·Tatalaksana: dacryocystorhinostomy |

@@ -1,26 +1,45 @@
 # Intrasite Gel 15g
 
-**Intrasite Gel 15g** merupakan topik materi kedokteran pada ranah **Hydrogel** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### **1. Carboxymethylcellulose (CMC) Polymer 2,3%**
 
----
+| **Fungsi** | ·Pembentuk gel
+ Pelembab
+ Penstabil |
+| --- | --- |
+| **Contoh Penggunaan** | ·Tetes mata
+ Gel luka bakar
+ Tambahan obat |
 
-## Ringkasan Klinis & Pembelajaran
+### **2. Propylene Glycol 20%**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Intrasite Gel 15g**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Intrasite Gel 15g**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| **Fungsi** | ·Pelarut
+ Pelembab
+ Peningkat penyerapan |
+| --- | --- |
+| **Perhatian** | ⚠️ Risiko iritasi kulit sensitif |
 
----
+### **3. Air Murni 77,7%**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| **Fungsi Utama** | ·Pelarut sediaan
+ Media pembawa |
+| --- | --- |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Intrasite Gel 15g** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### **Manfaat Produk**
 
----
+- **1. Membantu Debridemen**
+    - CMC: Membentuk gel yang melembabkan & melunakkan jaringan mati
+    - Propylene glycol: Meningkatkan hidrasi luka
+- **2. Manfaat Tambahan**
+    - Menyerap cairan luka berlebih
+    - Membantu penetrasi obat lain
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### **Keterbatasan**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Masalah | Solusi |
+| --- | --- |
+| Tidak ada efek antibakteri | Kombinasi dengan antiseptik |
+| Risiko iritasi | Hati-hati pada kulit sensitif |
+
+### **Kesimpulan**
+
+> Ideal untuk debridemen awal pada luka berair, namun perlu ditambah antiseptik (misal: silver/PHMB) untuk hasil optimal.

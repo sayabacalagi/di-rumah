@@ -1,26 +1,97 @@
 # Efusi Pleura
 
-**Efusi Pleura** merupakan topik materi kedokteran pada ranah **Pulmo** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Efusi pleura adalah kondisi ketika terjadi penumpukan cairan berlebihan di rongga pleura. Jika terdapat pus atau nanah pada kondisi ini, maka disebut EMPYEMA.
 
----
+## Etiologi
 
-## Ringkasan Klinis & Pembelajaran
+- Penyebab dari paru:
+    - Tuberkulosis (TB)Tuberkulosis (TB)
+    - PneumoniaPneumonia
+    - KeganasanKeganasan
+- Penyebab non-paru:
+    - Gagal jantungGagal jantung
+    - Demam Berdarah Dengue (DBD)Demam Berdarah Dengue (DBD)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Efusi Pleura**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Efusi Pleura**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Manifestasi Klinis
 
----
+Pasien dengan efusi pleura dapat menunjukkan gejala-gejala berikut:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Asimptomatik (tanpa gejala)
+- Sesak napas
+- Nyeri dada pleuritik
+- Gejala lain sesuai dengan penyakit yang mendasari
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Efusi Pleura** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Pemeriksaan Fisik
 
----
+- Inspeksi: Gerakan dada asimetris
+- Palpasi: Fremitus taktil menurun
+- Perkusi: Suara redup
+- Auskultasi: Suara napas menurun, terdapat egofoni pada bagian atas efusi
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Foto Thorax
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDPI, GINA, GOLD & ATS/ERS / WHO TB (edisi mutakhir)**.
+Temuan radiologis pada efusi pleura:
+
+- Sudut kostofrenikus tumpul, jika jumlah cairan sedikit dapat dilakukan foto lateral decubitus
+- Bila jumlah cairan banyak dapat membentuk meniscus sign (tanda meniskus) yang dikenal sebagai garis Ellis-Damoiseau
+
+![Screenshot 2025-08-22 at 10.15.11.png](/images/notion/fe277c90_Screenshot_2025-08-22_at_10.15.11.png)
+
+## Klasifikasi Jenis Cairan Efusi Pleura
+
+Efusi pleura dapat diklasifikasikan menjadi dua jenis utama berdasarkan karakteristik cairannya:
+
+- Transudat
+    - Disebabkan oleh kondisi seperti gagal jantung, sirosis, dan sindrom nefrotik
+    - Terjadi karena ketidakseimbangan tekanan hidrostatik dan onkotik
+- Eksudat
+    - Disebabkan oleh kondisi seperti keganasan dan infeksi
+    - Terjadi karena peningkatan permeabilitas pembuluh darah atau gangguan drainase limfatik
+
+## Analisis Cairan Pleura melalui Torakosentesis
+
+Untuk menentukan jenis efusi pleura, dilakukan torakosentesis yang dilanjutkan dengan analisis cairan pleura. Analisis ini dilakukan dengan dua metode:
+
+### 1. Metode Kualitatif: Tes Rivalta
+
+- Hasil positif: cairan keruh dengan terbentuknya endapan (menunjukkan eksudat)
+- Hasil negatif: cairan tetap jernih (menunjukkan transudat)
+
+### 2. Metode Kuantitatif: Kriteria Light
+
+Kriteria Light digunakan untuk membedakan transudat dan eksudat dengan lebih akurat, meliputi:
+
+- Rasio protein pleura:serum
+    - Transudat: ≤0,5Transudat: ≤0,5
+    - Eksudat: >0,5Eksudat: >0,5
+- Rasio LDH pleura:serum
+    - Transudat: ≤0,6Transudat: ≤0,6
+    - Eksudat: >0,6Eksudat: >0,6
+- Kadar LDH cairan pleura
+    - Transudat: <2/3 batas atas nilai normalTransudat: <2/3 batas atas nilai normal
+    - Eksudat: >2/3 batas atas nilai normalEksudat: >2/3 batas atas nilai normal
+
+### Penyebab Utama
+
+- Transudat:
+    - Gagal jantungGagal jantung
+    - SirosisSirosis
+    - Sindrom nefrotikSindrom nefrotik
+    - Emboli paruEmboli paru
+- Eksudat:
+    - KeganasanKeganasan
+    - Pneumonia bakterialis/viralPneumonia bakterialis/viral
+    - TuberkulosisTuberkulosis
+    - Emboli paruEmboli paru
+    - PankreatitisPankreatitis
+    - Ruptur esofagusRuptur esofagus
+    - Penyakit kolagen vaskularPenyakit kolagen vaskular
+    - Kilotoraks/hemotoraksKilotoraks/hemotoraks
+
+## Tatalaksana Efusi Pleura
+
+- Torakosentesis: dilakukan untuk diagnosis dan terapi bila efusi pleura disertai gejala, tindakan dapat diulang bila diperlukan
+- Pemasangan WSD (Water Sealed Drainage): biasanya dipilih pada kasus yang berisiko mengalami reakumulasi
+- Penatalaksanaan sesuai dengan penyebab efusi pleura
+
+![Screenshot 2025-08-22 at 10.15.53.png](/images/notion/594e3265_Screenshot_2025-08-22_at_10.15.53.png)

@@ -1,26 +1,28 @@
 # Lead Poisoning
 
-**Lead Poisoning** merupakan topik materi kedokteran pada ranah **Anemia** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Lead poisoning** is a medical condition caused by elevated levels of lead in the body. Lead is a toxic metal that can affect almost every organ and system in the human body, particularly the nervous system. Lead poisoning is especially harmful to young children, as it can severely affect mental and physical development. Exposure to lead can come from various sources such as lead-based paints, contaminated water, and occupational hazards.
 
----
+### Classification and Explanation of Lead Poisoning
 
-## Ringkasan Klinis & Pembelajaran
+1. **Sources of Lead Exposure**
+    - **Paint**: Despite restrictions, lead-based paint remains a major source of exposure, particularly in older homes where the paint has deteriorated into dust and soil.
+    - **Water**: Lead can enter tap water through lead pipes and solder used in plumbing. Although banned in 1986 in the US, many older homes still have lead service lines.
+    - **Air**: In countries where leaded gasoline is still used, emissions contaminate the soil, which can then enter the food supply.
+    - **Occupational and Hobby-related Exposure**: Certain jobs and hobbies expose adults to lead, who can then inadvertently expose their children. High-risk activities include metal welding, battery manufacturing, shipbuilding, and certain types of construction work.
+    - **Miscellaneous Sources**: Other sources include contaminated dining ware, imported spices and cosmetics, folk remedies, and ingestion of lead foreign bodies like retained leaded bullets.
+2. **Historical Context**
+    - **Ancient Recognition**: The adverse effects of lead on human health have been recognized since ancient times, with physicians in the second century BCE understanding the link between lead exposure and neurocognitive disease.
+    - **Industrial Revolution**: Lead became a common occupational hazard during the Industrial Revolution.
+    - **Childhood Lead Poisoning**: By the end of the 19th century, childhood lead poisoning from lead-based paints was recognized. Awareness of the subtle and subclinical manifestations of lead toxicity grew throughout the 20th century.
+3. **Health Effects**
+    - **Neurotoxicity**: Lead is a potent neurotoxin, affecting cognitive function even at very low blood lead concentrations.
+    - **Systemic Effects**: Lead poisoning can impact almost every organ system, including the cardiovascular, renal, and reproductive systems.
+    - **Developmental Impact on Children**: In children, lead poisoning can result in developmental delays, reduced IQ, behavioral issues, and learning difficulties.
+4. **Environmental Persistence**
+    - **Non-biodegradable**: Lead does not break down in the environment, leading to its persistence in soil and dust long after its initial use.
+    - **Legacy Contamination**: Historical use of lead in gasoline, paint, and plumbing contributes to ongoing exposure risks, particularly in urban areas and older homes.
+5. **Preventive Measures**
+    - **Regulations**: Restrictions on lead in paint, gasoline, and plumbing materials have been implemented in many countries to reduce exposure.
+    - **Public Health Initiatives**: Efforts to eliminate lead from children's environments include public health campaigns, lead abatement programs, and routine screening for lead levels in at-risk populations.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Lead Poisoning**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Lead Poisoning**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Lead Poisoning** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+Understanding the sources, historical context, health effects, environmental persistence, and preventive measures related to lead poisoning is crucial for addressing and mitigating this public health issue.

@@ -1,26 +1,21 @@
 # Apprehension Test, Ligamen Glenohumeral (GHL)
 
-**Apprehension Test, Ligamen Glenohumeral (GHL)** merupakan topik materi kedokteran pada ranah **[OSCE] Shoulder** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Prosedur Uji:
 
----
+- Posisi pasien harus telentang (supine).
+- Terapis melakukan fleksi siku pasien hingga 90 derajat.
+- Terapis melakukan abduksi bahu pasien hingga 90 derajat pada bidang sagital dan 180 derajat pada bidang frontal (abduksi horizontal), dengan mempertahankan rotasi netral.
+- Pemeriksa kemudian perlahan-lahan memberikan gaya rotasi eksternal pada lengan hingga 90 derajat sambil memantau reaksi pasien dengan hati-hati[[1]](https://www.physio-pedia.com/Apprehension_Test#cite_note-1).
 
-## Ringkasan Klinis & Pembelajaran
+Interpretasi Hasil:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Apprehension Test, Ligamen Glenohumeral (GHL)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Apprehension Test, Ligamen Glenohumeral (GHL)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Hasil positif: Kekhawatiran (apprehension) pasien saat manuver dilakukan, bukan rasa sakit.
+- Rasa sakit tanpa kekhawatiran mungkin mengindikasikan patologi selain instabilitas, seperti impingement posterior pada rotator cuff.
 
----
+Variasi Uji Aprehensif:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Pasien dalam posisi telentang dan pemeriksa memberikan tekanan ke bawah pada pergelangan tangan sambil menstabilkan siku untuk mengevaluasi kelonggaran bahu anterior.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Apprehension Test, Ligamen Glenohumeral (GHL)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+![image.png](Apprehension%20Test,%20Ligamen%20Glenohumeral%20(GHL)/image.png)
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dhy7zgoEsbzQ&psig=AOvVaw3iRRZN4IvYVcVDdz641AKr&ust=1757917109072000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJCE6dnN148DFQAAAAAdAAAAABAV](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dhy7zgoEsbzQ&psig=AOvVaw3iRRZN4IvYVcVDdz641AKr&ust=1757917109072000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJCE6dnN148DFQAAAAAdAAAAABAV)

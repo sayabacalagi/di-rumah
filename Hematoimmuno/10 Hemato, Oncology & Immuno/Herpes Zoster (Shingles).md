@@ -1,26 +1,24 @@
 # Herpes Zoster (Shingles)
 
-**Herpes Zoster (Shingles)** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> 💡 **The varicella-zoster virus (VZV) causes shingles, which is also known as herpes zoster.** **Conversely, the [Herpes simplex virus (HSV)](Herpes%20simplex%20virus%20(HSV)%204afd466efe7e43f6b7af8ec3d1c9852e.md) (HSV) causes herpes**.
 
----
+**Herpes zoster**, commonly known as shingles, is a viral disease caused by the reactivation of the varicella-zoster virus. This virus remains dormant in the sensory ganglia of the cranial nerve or the dorsal root ganglia after an initial varicella infection, which is commonly known as chickenpox and typically occurs in children. Herpes zoster, on the other hand, usually affects adults or the elderly.
 
-## Ringkasan Klinis & Pembelajaran
+The disease is believed to occur due to the failure of the immune defense system to control the latent replication of the virus. The incidence of herpes zoster is strongly correlated to the immune status of an individual; those with a high level of immunity rarely develop shingles. The infection is not benign and can present in various ways. Even after herpes zoster resolves, many patients continue to suffer from moderate to severe pain known as postherpetic neuralgia.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Herpes Zoster (Shingles)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Herpes Zoster (Shingles)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Points for Classification and Explanation
 
----
+### Etiology
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Reactivation**: The virus replicates in neuronal cell bodies upon reactivation.
+- **Viral Shedding**: Virions shed from the cells and are carried down the nerve to the area of skin innervated by the affected ganglion.
+- **Skin Inflammation**: In the skin, the virus causes local inflammation and blistering.
+- **Nerve Pain**: The pain caused by zoster is due to inflammation of the affected nerves with the virus.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Herpes Zoster (Shingles)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Triggers
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+- **Emotional Stress**: High levels of emotional stress can trigger the reactivation of the virus.
+- **Medications**: The use of immunosuppressants can weaken the immune system and trigger the disease.
+- **Illness**: Both acute and chronic illnesses can act as triggers.
+- **Exposure**: Direct exposure to the varicella-zoster virus can lead to reactivation.
+- **Malignancy**: The presence of a malignancy can compromise the immune system and facilitate the onset of herpes zoster.

@@ -1,26 +1,55 @@
 # Lobular Carcinoma in Situ (LCIS)
 
-**Lobular Carcinoma in Situ (LCIS)** merupakan topik materi kedokteran pada ranah **Non-cancerous Breast Conditions** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Lobular Carcinoma In Situ (LCIS)** is a non-invasive breast condition characterized by abnormal cell growth within the breast's milk-producing glands (lobules). It's not cancer, but a marker for increased breast cancer risk. LCIS is part of a spectrum of lobular neoplasia, which includes atypical lobular hyperplasia (ALH) and LCIS.
 
----
+### LCIS vs. Invasive Lobular Carcinoma (ILC)
 
-## Ringkasan Klinis & Pembelajaran
+| LCIS | Invasive Lobular Carcinoma |
+| --- | --- |
+| Non-invasive | Invasive |
+| Risk factor | Malignant tumor |
+| No immediate treatment required | Prompt intervention needed |
+| Confined to lobules | Invades surrounding tissues |
+| Often bilateral | Usually unilateral initially |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Lobular Carcinoma in Situ (LCIS)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Lobular Carcinoma in Situ (LCIS)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Key Features of LCIS
 
----
+- Typically asymptomatic, discovered incidentally during breast biopsies
+- Cell proliferation within terminal duct lobular units (TDLUs) without basement membrane invasion
+- Often multifocal and bilateral
+- Loss of E-cadherin expression
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Types of LCIS
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Lobular Carcinoma in Situ (LCIS)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Classic LCIS:** Most common, small uniform cells with round nuclei
+- **Pleomorphic LCIS:** Less common, larger cells with pronounced nuclear atypia and occasional necrosis
+- **Florid LCIS:** Rare, extensive lobular involvement, potential central necrosis
 
----
+### Diagnosis
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Not usually detectable on mammography or physical examination
+- Diagnosed through histological examination of breast biopsy tissue
+- Immunohistochemistry used for confirmation (E-cadherin negative, p120 catenin cytoplasmic)
+- Molecular profiling may be used in some cases
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+### Risk Assessment
+
+- 8-10 fold increased risk of invasive breast cancer compared to general population
+- Bilateral risk, affecting both breasts
+- Approximately 1% annual risk of developing invasive breast cancer
+- Lifetime risk of developing invasive breast cancer: 30-40%
+
+### Management Approaches
+
+- **Active Surveillance:** Regular clinical breast exams, annual mammography, and consideration of breast MRI
+- **Chemoprevention:** Selective estrogen receptor modulators (SERMs) or aromatase inhibitors for risk reduction
+- **Risk-reducing surgery:** Bilateral prophylactic mastectomy for high-risk cases (not first-line)
+- **Lifestyle modifications:** Maintaining healthy weight, limiting alcohol intake, regular exercise
+
+### Recent Developments
+
+- Some LCIS forms (e.g., pleomorphic) may have higher progression risk to invasive cancer
+- Research ongoing to identify molecular markers for risk stratification
+- Emerging evidence suggests that some cases of LCIS may represent a non-obligate precursor to invasive cancer, not just a risk factor
+
+Management of LCIS is individualized, based on thorough risk assessment and shared decision-making. Regular follow-up and screening are crucial for early detection of potential progression to invasive disease. Genetic counseling and testing may be considered for some patients, especially those with a family history of breast or ovarian cancer.

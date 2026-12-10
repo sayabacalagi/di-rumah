@@ -1,26 +1,63 @@
 # Judgment Functions
 
-**Judgment Functions** merupakan topik materi kedokteran pada ranah **[PSY 2] Perceptions Assessment** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Definition:** Judgment is the process of comparing and evaluating alternatives when deciding on a course of action. It reflects values that may or may not be based on reality and social conventions or norms.
 
----
+## Assessing Judgment
 
-## Ringkasan Klinis & Pembelajaran
+Evaluate the patient's responses to:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Judgment Functions**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Judgment Functions**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Family situations
+- Job-related decisions
+- Use of money
+- Interpersonal conflicts
 
----
+## Example Assessment Questions
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+> "How do you plan to get help after leaving the hospital?"
+"How are you going to manage if you lose your job?"
+"If your husband starts to abuse you again, what will you do?"
+"Who will take care of your financial affairs while you are in the nursing home?"
+> 
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Judgment Functions** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Factors Influencing Judgment
 
----
+| Psychological Factors | Social Factors | Cognitive Factors |
+| --- | --- | --- |
+| Anxiety | Education | Intelligence |
+| Mood disorders | Income | Cognitive impairment |
+|  | Cultural values |  |
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Conditions Associated with Poor Judgment
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Delirium
+- Dementia
+- Intellectual disability
+- Psychotic states
+
+## Evaluating Decision-Making Process
+
+Consider the following aspects:
+
+- Are decisions based on reality or impulse?
+- Is there evidence of wish fulfillment or disordered thought content?
+- What insights and values underlie the patient's decisions and behavior?
+- How do these compare with a comparable mature adult, allowing for cultural variations?
+
+Note: Judgment reflects maturity and may be variable and unpredictable during adolescence.
+
+```mermaid
+graph TD
+    A[Assess Judgment] --> B[Patient Responses]
+    B --> C[Family Situations]
+    B --> D[Job Decisions]
+    B --> E[Money Management]
+    B --> F[Interpersonal Conflicts]
+    A --> G[Influencing Factors]
+    G --> H[Psychological]
+    G --> I[Social]
+    G --> J[Cognitive]
+    A --> K[Evaluate Decision-Making]
+    K --> L[Reality-based vs. Impulsive]
+    K --> M[Underlying Values and Insights]
+    K --> N[Comparison to Mature Adult]
+```

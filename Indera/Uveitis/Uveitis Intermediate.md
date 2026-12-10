@@ -1,26 +1,24 @@
 # Uveitis Intermediate
 
-**Uveitis Intermediate** merupakan topik materi kedokteran pada ranah **Uveitis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Uveitis intermediet adalah **jenis peradangan mata yang terutama mempengaruhi gel vitreous dan retina perifer**. Ditandai dengan peradangan vitreous, yang dapat menyebabkan gejala seperti:
 
----
+- Penglihatan kabur
+- Floaters (bintik-bintik atau garis-garis yang mengambang di penglihatan)
 
-## Ringkasan Klinis & Pembelajaran
+Tidak seperti beberapa bentuk uveitis lainnya, kondisi ini umumnya tidak menimbulkan rasa sakit dan kemerahan atau nyeri pada mata tidak khas.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Uveitis Intermediate**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Uveitis Intermediate**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Karakteristik Uveitis Intermediet
 
----
+| Lokasi Peradangan | Vitreous gel dan retina perifer |
+| --- | --- |
+| Gejala Utama | Penglihatan kabur, floaters |
+| Rasa Sakit | Umumnya tidak menyakitkan |
+| Kemerahan Mata | Jarang terjadi |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Snowballs dan Snowbanking
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Uveitis Intermediate** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+![Screenshot 2025-06-24 at 11.34.34.png](/images/notion/3df4940d_Screenshot_2025-06-24_at_11.34.34.png)
 
----
+Uveitis intermediet sering ditandai dengan fenomena snowballs dan snowbanking. "Snowballs" adalah kumpulan sel inflamasi yang terlihat mengapung di vitreous, sementara "snowbanking" adalah deposit inflamasi berwarna putih-kekuningan yang terlihat di pars plana (bagian mata di belakang iris).
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+Temuan ini sangat penting dalam diagnosis uveitis intermediet dan dapat dilihat melalui pemeriksaan mata menggunakan slitlamp biomikroskopi.

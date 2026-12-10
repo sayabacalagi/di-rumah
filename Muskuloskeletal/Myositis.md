@@ -1,26 +1,41 @@
 # Myositis
 
-**Myositis** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Myositis refers to any condition that causes inflammation or swelling in the muscles. The symptoms of this condition include swelling, pain, and weakness. There are numerous potential causes of myositis, such as infections, injuries, autoimmune diseases, electrolyte imbalances, and more. The disease can be challenging to diagnose, and sometimes the cause remains unknown.
 
----
+## Causes and Risk Factors of Myositis
 
-## Ringkasan Klinis & Pembelajaran
+There are differing opinions regarding the causes of myositis. It is considered an autoimmune condition where the body attacks its own muscles. However, in most cases, the cause is unknown. Some potential causes of myositis include:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Myositis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Myositis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Autoimmune diseases**: Conditions like rheumatoid arthritis and lupus.
+- **Viruses**: Infections such as the common cold, flu, and HIV.
+- **Drug toxicity**: Certain medications can lead to muscle inflammation.
 
----
+Risk factors that may increase the likelihood of developing myositis include:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Injury**: Physical trauma can trigger the condition.
+- **Rhabdomyolysis**: Breakdown of muscle tissue that releases a damaging protein into the blood.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Myositis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Symptoms of Myositis
 
----
+The primary symptom of myositis is muscle weakness. This weakness can be noticeable or detected through medical examinations. Muscle pain (myalgia) may or may not be present. The condition typically affects large muscle groups, including the neck, shoulders, hips, and back, and usually impacts both sides of the body. Muscle weakness from myositis can lead to falls and difficulties in rising from a chair or after a fall. Other symptoms may include:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Rash**
+- **Fatigue**
+- **Thickening of the skin on the hands**
+- **Difficulty swallowing**
+- **Difficulty breathing**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+If myositis is caused by a virus, additional symptoms may include cold-like symptoms, fever, cough, and sore throat. These symptoms may resolve a few days before the myositis symptoms appear.
+
+## Diagnosis of Myositis
+
+Diagnosing myositis can be challenging due to its rarity and the commonality of its primary symptoms with other conditions. Several methods are used to diagnose myositis, including:
+
+- **Physical examination**: Initial assessment of muscle strength and symptoms.
+- **Muscle biopsy**: Taking a small sample of muscle tissue for analysis.
+- **Electromyography (EMG)**: Measuring the electrical activity of muscles.
+- **Magnetic Resonance Imaging (MRI)**: Imaging to look for muscle inflammation.
+- **Blood tests for CPK levels**: Checking for elevated creatine phosphokinase, an enzyme that indicates muscle damage.
+- **Antinuclear antibody test**: Testing for antibodies that attack the body's own tissues.
+- **Genetic testing**: Identifying possible hereditary factors.
+- **MRI**: Detailed imaging to assess muscle condition.

@@ -1,26 +1,33 @@
 # Plans for Genetic Testing and Aneuploidy Screening
 
-**Plans for Genetic Testing and Aneuploidy Screening** merupakan topik materi kedokteran pada ranah **[ANC AN1] Initial Prenatal History** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Pregnant patients should be offered comprehensive genetic screening, including:
 
----
+- Aneuploidy screening
+    - Detects common chromosomal abnormalities
+    - Examples: trisomies 21, 18, 13, and sex-chromosome abnormalities
+- Diagnostic genetic testing
+    - Confirms presence of chromosomal aneuploidies
+- Carrier screening for autosomal-recessive disorders
+    - Tay-Sachs disease
+    - Spinal muscular atrophy (SMA)
+    - Cystic fibrosis (CF)
+    - Fragile X syndrome
+- Hemoglobin electrophoresis
+    - Tests for hemoglobinopathies
 
-## Ringkasan Klinis & Pembelajaran
+Some centers offer extended carrier screening, which should be discussed with patients when available.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Plans for Genetic Testing and Aneuploidy Screening**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Plans for Genetic Testing and Aneuploidy Screening**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+```mermaid
+graph TD
+    A[Pregnant Patient] --> B[Aneuploidy Screening]
+    A --> C[Diagnostic Genetic Testing]
+    A --> D[Carrier Screening]
+    A --> E[Hemoglobin Electrophoresis]
+    D --> F[Tay-Sachs]
+    D --> G[SMA]
+    D --> H[CF]
+    D --> I[Fragile X]
+    A --> J[Consider Extended Carrier Screening]
+```
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Plans for Genetic Testing and Aneuploidy Screening** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+11,12,13

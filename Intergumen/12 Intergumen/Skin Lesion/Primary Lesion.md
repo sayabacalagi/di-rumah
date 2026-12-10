@@ -1,26 +1,68 @@
 # Primary Lesion
 
-**Primary Lesion** merupakan topik materi kedokteran pada ranah **Skin Lesion** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: September 24, 2024 10:59 AM
 
----
+Primary skin lesions are direct manifestations of a disease process, characterized by their appearance and structure. They can be categorized into three main types:
 
-## Ringkasan Klinis & Pembelajaran
+| Type | Description | Examples |
+| --- | --- | --- |
+| Flat | No elevation | Macules, Patches |
+| Raised | Elevated above skin surface | Papules, Plaques, Nodules |
+| Fluid-filled | Contain liquid | Vesicles, Bullae, Pustules |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Primary Lesion**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Primary Lesion**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Let's explore each type of primary lesion in detail:
 
----
+### Flat Lesions
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Macule:** Flat area of color change, <1 cm in diameter
+    - Examples: freckles, flat moles, port-wine stains
+    - Also seen in: rickettsial infections, rubella, measles
+- **Patch:** Flat area of color change, >1 cm in diameter
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Primary Lesion** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+![Screenshot 2024-09-24 at 11.01.49.png](/images/notion/c48b691d_4742d898-4961-4b40-8f66-b309f256318d.png)
 
----
+![Screenshot 2024-09-24 at 11.02.02.png](/images/notion/f77258d4_31b801b7-10df-49f3-a9e5-9f5bb8352bc3.png)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Raised Lesions
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- **Papule:** Small solid elevation, <1 cm in diameter
+    - Examples: nevi, warts, lichen planus, insect bites, seborrheic keratoses, actinic keratoses, some acne lesions, skin cancers
+- **Plaque:** Large flatter elevation, often formed by coalescing papules
+    - Common in: psoriasis, granuloma annulare
+- **Nodule:** Solid elevation, >1 cm in diameter, extends into deeper skin layers
+    - Examples: cysts, lipomas, fibromas
+
+![Screenshot 2024-09-24 at 11.02.56.png](/images/notion/7b6d98c3_aacedfab-0d14-4cfd-8b77-d0d8574bb873.png)
+
+![Screenshot 2024-09-24 at 11.03.14.png](/images/notion/a2ab8aba_021732c8-6878-41c7-9a35-62bd628c3abe.png)
+
+![Screenshot 2024-09-24 at 11.04.20.png](/images/notion/6d8cc3bf_ed43f0b7-32ce-431e-920c-da823834b5f2.png)
+
+### Fluid-filled Lesions
+
+- **Pustule:** Small elevation filled with purulent fluid
+    - Common in: bacterial infections, folliculitis
+- **Vesicle:** Small elevation containing clear fluid, <1 cm in diameter
+    - Characteristic of: herpes infections, acute allergic contact dermatitis, some autoimmune blistering disorders (e.g., dermatitis herpetiformis)
+- **Bulla:** Elevation containing clear fluid, >1 cm in diameter
+    - Seen in: pemphigus vulgaris, bullous pemphigoid
+
+![Screenshot 2024-09-24 at 11.05.44.png](/images/notion/8add267a_6a36ad8d-1525-4a2e-a517-b3120a4a5e74.png)
+
+![Screenshot 2024-09-24 at 11.05.57.png](/images/notion/c2db6974_1dd702fc-5485-4716-8db0-1186832a0f65.png)
+
+![Screenshot 2024-09-24 at 11.07.42.png](/images/notion/d5aedebe_663bd9ee-ff70-4b98-aa71-adbfb3ea73d2.png)
+
+### Other Primary Lesions
+
+- **Wheal:** Raised lesion of dermal edema (hives/urticaria), typically lasting <24 hours
+    - Common causes: drug hypersensitivity, stings/bites, autoimmunity, physical stimuli (temperature, pressure, sunlight)
+- **Erosion:** Loss of epidermal or mucosal epithelium
+- **Ulcer:** Deeper loss of epidermis and at least upper dermis
+- **Petechiae:** Nonblanchable punctate foci of hemorrhage
+- **Purpura:** Nonblanchable, raised and palpable
+- **Ecchymoses:** Nonblanchable, larger areas of purpura
+
+Note: For visual representations of these lesions, refer to Figures 10-5 to 10-13 in the original text.
+
+![Screenshot 2024-09-24 at 11.06.09.png](/images/notion/9af9b977_6de9c321-4098-469f-944c-a303a9fe9011.png)

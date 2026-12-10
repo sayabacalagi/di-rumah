@@ -1,26 +1,40 @@
 # AN6-3, Riwayat Adiksi
 
-**AN6-3, Riwayat Adiksi** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Riwayat Penggunaan Tembakau
 
----
+| Pertanyaan Utama | Detail yang Perlu Dicatat |
+| --- | --- |
+| "Apakah Anda merokok?" | Status: Perokok aktif/mantan/tidak pernah |
+| "Apa yang Anda hisap?" | Jenis: Rokok/cerutu/tembakau kunyah |
+| "Berapa banyak per hari?" | Jumlah batang/bungkus per hari |
+| "Sudah berapa lama?" | Durasi dalam tahun |
 
-## Ringkasan Klinis & Pembelajaran
+Penggunaan rokok biasanya dilaporkan dalam pack-years (bungkus-tahun), dihitung sebagai berikut:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN6-3, Riwayat Adiksi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN6-3, Riwayat Adiksi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> Contoh: 1½ bungkus sehari selama 12 tahun = 18 pack-years
 
----
+Catatan: Untuk mantan perokok, catat sudah berapa lama berhenti.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Riwayat Penggunaan Narkoba
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN6-3, Riwayat Adiksi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Pertanyaan skrining awal yang direkomendasikan oleh National Institute on Drug Abuse:
 
----
+> *"Berapa kali dalam setahun terakhir Anda menggunakan obat terlarang atau menggunakan obat resep untuk tujuan non-medis?"*
+> 
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Jika positif, tanyakan:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> *"Sepanjang hidup Anda, pernahkah menggunakan salah satu dari berikut ini?"*
+> 
+
+| Ganja & Stimulan | Obat-obatan | Zat Lainnya |
+| --- | --- | --- |
+| • Ganja/Marijuana
+• Kokain
+• Metamfetamin | • Obat tidur/penenang
+• Opioid resep
+• Stimulan resep | • Halusinogen (LSD, ekstasi)
+• Opioid jalanan
+• Zat lainnya |
+
+Untuk jawaban "ya", diperlukan pertanyaan lanjutan yang lebih mendetail.

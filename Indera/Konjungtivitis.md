@@ -1,26 +1,58 @@
 # Konjungtivitis
 
-**Konjungtivitis** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Peradangan pada konjungtiva yang dapat terjadi pada konjungtiva palpebra, fornix, ataupun bulbi.
+
+![Screenshot 2025-06-24 at 10.33.55.png](/images/notion/965cd55c_Screenshot_2025-06-24_at_10.33.55.png)
+
+## Tanda-Tanda Konjungtivitis
+
+- Pelebaran pembuluh darah konjungtiva
+- Hiperemi dan edema konjungtiva
+- Discharge (sekret)
+- Injeksi konjungtiva (+)
+
+## Jenis Discharge
+
+![Screenshot 2025-06-24 at 10.34.19.png](/images/notion/a24313d0_Screenshot_2025-06-24_at_10.34.19.png)
+
+| Serosa | Infeksi virus dan iritasi, alergi akut |
+| --- | --- |
+| Mukoid | Alergi (kronik) |
+| Mukopurulen | Infeksi bakteri dan klamidia |
+| Hiperpurulen | Infeksi gonococcal |
+
+Contoh: Mukopurulen, Serous
+
+## Reaksi Konjungtiva
+
+![Screenshot 2025-06-24 at 10.35.24.png](/images/notion/4f2efa15_Screenshot_2025-06-24_at_10.35.24.png)
+
+- Folikel (bintil putih): virus/trachoma
+- Papil (bintil merah): alergi dan bakteri
+- Giant papil: konjungtivitis giant papillary
+
+> **Mnemonic: BAPil**
+>
+> | **Singkatan** | **Arti** |
+> | --- | --- |
+> | B | Bakteri |
+> | A | Alergi |
+> | Pil | Papil |
+
+## Pemeriksaan Penunjang
+
+![Screenshot 2025-06-24 at 10.35.52.png](/images/notion/836cbca5_Screenshot_2025-06-24_at_10.35.52.png)
+
+- Pemeriksaan tajam penglihatan → untuk menyingkirkan DD mata merah lainnya
+- Pemeriksaan slit lamp → untuk menyingkirkan DD
+- Pengambilan sekret (swab konjungtiva) → menentukan etiologi
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**More:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Konjungtivitis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Konjungtivitis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Konjungtivitis Berdasarkan Riwayat Kontak
 
----
+Konjungtivitis Berdasarkan Riwayat Alergi
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Konjungtivitis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+Konjungtivitis Neonatal

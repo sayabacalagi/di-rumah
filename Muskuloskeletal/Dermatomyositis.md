@@ -1,26 +1,17 @@
 # Dermatomyositis
 
-**Dermatomyositis** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Dermatomyositis is a rare acquired immune-mediated muscle disease characterized by muscle weakness and skin rash. It is classified as one of the idiopathic inflammatory myopathies (IIM). While all idiopathic inflammatory myopathies share the common presentation of muscle weakness, they differ clinically in terms of muscle groups involved and histopathological findings. Dermatomyositis presents with characteristic skin findings and symmetric proximal skeletal muscle weakness. Additionally, it can affect other organ systems such as the pulmonary, cardiovascular, and gastrointestinal systems. A significant proportion of patients with dermatomyositis have an underlying malignancy, which can alter the prognosis of the condition. Although a majority of cases have muscular and cutaneous manifestations, other variants of the condition exist.
 
----
+### Classification of Dermatomyositis
 
-## Ringkasan Klinis & Pembelajaran
+1. **Clinically Amyopathic Dermatomyositis (CADM)**
+    - **Hypomyopathic Dermatomyositis**: Patients with hypomyopathic dermatomyositis exhibit the characteristic cutaneous findings of dermatomyositis but do not have muscle weakness. However, there is evidence of myositis based on laboratory investigations, electromyography, or muscle biopsy.
+    - **Amyopathic Dermatomyositis**: Patients with amyopathic dermatomyositis lack both clinical and laboratory evidence of muscle involvement.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Dermatomyositis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Dermatomyositis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Explanation of Classification
 
----
+- **Clinically Amyopathic Dermatomyositis (CADM)**: This classification is for patients who present with the skin manifestations typical of dermatomyositis but do not exhibit muscle weakness.
+    - **Hypomyopathic Dermatomyositis**: In this subtype, patients do not show muscle weakness clinically. However, myositis is evident through laboratory tests, electromyography, or muscle biopsy.
+    - **Amyopathic Dermatomyositis**: This subtype is characterized by the absence of both clinical muscle weakness and laboratory evidence of muscle involvement. Patients only show the cutaneous symptoms of dermatomyositis.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Dermatomyositis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSKI & AAD / WHO (edisi mutakhir)**.
+Understanding these classifications is crucial for accurate diagnosis and management of dermatomyositis, as the presence or absence of muscle involvement can significantly impact the treatment approach and prognosis.

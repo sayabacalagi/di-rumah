@@ -1,26 +1,29 @@
 # Kejang Demam
 
-**Kejang Demam** merupakan topik materi kedokteran pada ranah **Pediatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Bangkitan kejang yang terjadi pada kenaikan suhu tubuh (**suhu rektal >38°C**) yang tidak disebabkan oleh proses intrakranial maupun gangguan elektrolit.
 
----
+### Klasifikasi
 
-## Ringkasan Klinis & Pembelajaran
+**1. Kejang Demam Sederhana (KDS)**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Kejang Demam**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Kejang Demam**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Durasi kurang dari 15 menit
+- Kejang umum tonik klonik
+- Tidak berulang dalam 24 jam
 
----
+**2. Kejang Demam Kompleks (KDK)**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Durasi lebih dari 15 menit
+- Kejang bersifat fokal atau fokal yang menjadi general
+- Berulang dalam 24 jam
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Kejang Demam** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Catatan: Jika salah satu kriteria KDK terpenuhi, maka diklasifikasikan sebagai KDK
 
----
+### Peringatan Penting
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Kejang yang berlangsung lebih dari 30 menit termasuk dalam **STATUS EPILEPTIKUS!**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+### Rentang Usia
+
+Terjadi pada anak usia **6 bulan – 60 bulan, > 60 bulan: Kejang Demam Plus**
+
+![Screenshot 2025-08-23 at 09.07.37.png](/images/notion/a7f3fdd3_Screenshot_2025-08-23_at_09.07.37.png)

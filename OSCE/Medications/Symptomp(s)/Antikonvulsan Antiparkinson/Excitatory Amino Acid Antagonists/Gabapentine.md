@@ -1,26 +1,12 @@
 # Gabapentine
 
-**Gabapentine** merupakan topik materi kedokteran pada ranah **Excitatory Amino Acid Antagonists** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Herpes simplex virus (HSV) (https://app.notion.com/p/Herpes-simplex-virus-HSV-4afd466efe7e43f6b7af8ec3d1c9852e?pvs=21) Restless legs syndrome (RLS) (https://app.notion.com/p/Restless-legs-syndrome-RLS-a8e31ba246874c55b79e492787a261ec?pvs=21) 
+Category: GABA Analogue
+Theurapeutic: Anticonvulsant
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Gabapentine**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Gabapentine**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Gabapentine** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Condition | Age Group | Dosage |
+| --- | --- | --- |
+| Seizures due to epilepsy | Adults | 300 mg once daily on the first day, 300 mg twice daily on the second day, and 300 mg three times daily on the third day. The dose can be increased by 300 mg every 2–3 days, depending on the patient's response to the medication. The usual daily dose is 900–3,000 mg per day, divided into 3 doses. |
+| Seizures due to epilepsy | Children aged ≥6 years | Initial dose of 10–15 mg/kg body weight. The dose can be increased every 3 days until an effective dose is reached. The maximum dose is 50 mg/kg body weight. |
+| Nerve pain after herpes | Adults | 300 mg once daily on the first day, 300 mg every 12 hours on the second day, and 300 mg every 8 hours on the third day. Subsequent doses can be adjusted as needed up to a maximum of 600 mg every 8 hours. |
+| Restless legs syndrome | Adults | 100–300 mg per day, taken 2 hours before bedtime. The dose can be increased every 2 weeks until symptoms are reduced. |

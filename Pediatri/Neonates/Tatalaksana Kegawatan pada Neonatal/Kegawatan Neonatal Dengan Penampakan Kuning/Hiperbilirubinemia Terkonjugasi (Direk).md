@@ -1,26 +1,42 @@
 # Hiperbilirubinemia Terkonjugasi (Direk)
 
-**Hiperbilirubinemia Terkonjugasi (Direk)** merupakan topik materi kedokteran pada ranah **Kegawatan Neonatal Dengan Penampakan Kuning** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+- Disebut juga kolestasis neonatal
+- Selalu bersifat patologis dan memerlukan evaluasi segera
+- Penyebab utama:
+    - Infeksi (misalnya TORCH, sepsis, infeksi saluran kemih)
+    - Obstruksi aliran empedu (misalnya atresia bilier, kista koledokus)
+    - Kelainan metabolik (misalnya galaktosemia, tirosinemia)
+    - Kelainan genetik (misalnya sindrom Alagille, defisiensi alpha-1 antitrypsin, fibrosis kistik)
+    - Penyebab lain (misalnya kolestasis terkait nutrisi parenteral, penyakit hati aloimun gestasional)
+- Gejala:
+    - Ikterus berkepanjangan
+    - Urin gelap
+    - Feses pucat
+    - Hepatomegali
+    - Gagal tumbuh
+- Evaluasi:
+    - Ultrasonografi
+    - Biopsi hati
+    - Tes genetik
+    - Pemeriksaan laboratorium (termasuk tes fungsi hati, GGT, serologi infeksi)
+    - Skrining metabolik
+- Manajemen: tergantung penyebab, dapat melibatkan pembedahan (misalnya operasi Kasai untuk atresia bilier) atau terapi medis spesifik
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Hiperbilirubinemia Terkonjugasi (Direk)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Hiperbilirubinemia Terkonjugasi (Direk)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Hiperbilirubinemia Terkonjugasi (Direk)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+```mermaid
+graph TD
+    A[Ikterus Neonatal] --> B{Jenis Hiperbilirubinemia}
+    B --> C[Tidak Terkonjugasi]
+    B --> D[Terkonjugasi]
+    C --> E[Fisiologis]
+    C --> F[Patologis]
+    D --> G[Selalu Patologis]
+    E --> H[Ikterus Fisiologis]
+    F --> I[Peningkatan Produksi Bilirubin]
+    F --> J[Penurunan Clearance Bilirubin]
+    F --> K[Penyebab Lain]
+    G --> L[Infeksi]
+    G --> M[Obstruksi Aliran Empedu]
+    G --> N[Kelainan Genetik]
+    G --> O[Kelainan Metabolik]
+    G --> P[Penyebab Lain]
+```

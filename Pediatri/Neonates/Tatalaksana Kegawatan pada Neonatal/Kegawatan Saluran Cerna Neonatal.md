@@ -1,26 +1,102 @@
 # Kegawatan Saluran Cerna Neonatal
 
-**Kegawatan Saluran Cerna Neonatal** merupakan topik materi kedokteran pada ranah **Tatalaksana Kegawatan pada Neonatal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+```mermaid
+graph LR
+    A[Kegawatan Saluran Cerna] --> B{Jenis Kasus}
+    B -->|Bedah| C[Sumbatan]
+    B -->|Non-Bedah| D[Perdarahan]
+    C --> E[Diagnosis]
+    C --> F[Tatalaksana]
+    D --> G[Jenis Perdarahan]
+    D --> H[Tatalaksana]
+    E --> I[Riwayat Keluarga]
+    E --> J[Gejala Klinis]
+    E --> K[Rontgen Abdomen]
+    F --> L[Posisi Anti-trendelenburg]
+    F --> M[Pipa Orogastrik]
+    F --> N[Puasa & Akses IV]
+    F --> O[Jaga Kestabilan]
+    G --> P[Hematemesis]
+    G --> Q[Hematosezia]
+    G --> R[Melena]
+    H --> S[Pipa Orogastrik]
+    H --> T[Puasa & Akses IV]
+    H --> U[Jaga Kestabilan]
+```
 
----
+### Klasifikasi Kegawatan Saluran Cerna
 
-## Ringkasan Klinis & Pembelajaran
+| Kasus Bedah | Kasus Non-Bedah |
+| --- | --- |
+| Ditandai oleh muntah bilier (hijau) atau feses akibat sumbatan | Ditandai oleh muntah darah (merah) |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Kegawatan Saluran Cerna Neonatal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Kegawatan Saluran Cerna Neonatal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Kegawatan Saluran Cerna pada Bayi Baru Lahir
 
----
+### 1. Kasus Bedah
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Sumbatan merupakan kasus paling sering dijumpai, dapat berupa:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Kegawatan Saluran Cerna Neonatal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Total (atresia)
+- Parsial (penyempitan, stenosis)
 
----
+Penyebab utama:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+| Penyebab | Penjelasan |
+| --- | --- |
+| Kelainan rotasi dan fiksasi | Terjadi pada minggu ke-3 sampai ke-5 kehamilan |
+| Penyakit Hirschsprung | Tidak terbentuknya persarafan pada saluran cerna |
+| Sumbatan mekonium | Penyumbatan oleh mekonium yang kental |
+| Abses atau perlengketan | Akibat peritonitis |
+| Bands peritoneal | Pita-pita jaringan abnormal di rongga perut |
+| Volvulus | Puntiran usus |
+| Hernia | Inguinal atau diafragma |
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+Diagnosis:
+
+- Riwayat keluarga (penyakit Hirschsprung, atresia jejunum)
+- Gejala klinis: polihidramnion, muntah bilier, kembung, terlambat keluarnya mekonium (>48 jam)
+- Pemeriksaan rontgen polos abdomen (jika tersedia)
+
+Tata laksana rujukan:
+
+```mermaid
+graph TD
+A[Posisikan bayi anti-trendelenburg]
+B[Pasang pipa orogastrik, lakukan isapan periodik]
+C[Puasakan dan pasang akses intravena]
+D[Jaga kestabilan jalan napas, oksigenisasi, sirkulasi, dan suhu tubuh]
+A --> B --> C --> D
+```
+
+### 2. Kasus Non-Bedah
+
+Ditandai oleh perdarahan:
+
+- Hematemesis (muntah darah)
+- Hematosezia (berak berdarah merah segar)
+- Melena (berak berdarah merah tua/coklat)
+
+Penyebab:
+
+- Kelainan faktor pembekuan (defisiensi vitamin K1)
+- Kerusakan primer pada dinding pembuluh darah
+
+Gejala klinis lainnya:
+
+| Gejala | Karakteristik |
+| --- | --- |
+| Keadaan umum awal | Tidak tampak sakit berat |
+| Tanda vital | Normal |
+| Tanda infeksi | Tidak ada |
+| Akut abdomen | Tidak ada |
+| Foto polos abdomen | Normal |
+
+Tatalaksana:
+
+```mermaid
+graph TD
+A[Pasang pipa orogastrik, lakukan hisapan periodik]
+B[Puasakan dan pasang akses intravena]
+C[Jaga kestabilan jalan napas, oksigenisasi, sirkulasi, dan suhu tubuh]
+A --> B --> C
+```

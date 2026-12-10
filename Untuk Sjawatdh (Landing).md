@@ -1,19 +1,26 @@
+# Untuk Sjawatdh (Landing)
+
+**Untuk Sjawatdh (Landing)** merupakan halaman pengantar/ringkasan navigasi untuk ranah **Repositori Utama** dalam repositori pembelajaran kedokteran **di-rumah**, yang disusun dengan pendekatan **2 Lapisan Sitasi** (**Lapisan 1**: ilmu dasar & keterampilan klinis; **Lapisan 2**: diagnosis, *red flags*, tatalaksana & *guideline* mutakhir).
+
 ---
-title: "Untuk Sejawat — MedBroty"
-type: home-landing
+
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Peta konsep utama anatomi, fisiologi, patofisiologi, dan prinsip dasar pada ranah **Repositori Utama** sebagai fondasi sebelum mendalami kasus klinis.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Panduan menyusun alur anamnesis, pemeriksaan fisik/penunjang, diagnosis banding, serta mengenali **tanda bahaya (*red flags*)** pada topik-topik di **Repositori Utama**.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Ringkasan arah penatalaksanaan awal/lanjutan, pencegahan, edukasi, dan rujukan pedoman klinis mutakhir untuk topik pada **Repositori Utama**.
+
 ---
 
-## Kata Pengantar
-Semoga kalian diberikan apa yang dibutuhkan untuk menjadi seorang dokter, dari badan dan mental. Semoga kalian senantiasa diberikan kemauan untuk terus berusaha dan tidak bergerak karena uang, uang adalah hasil. Hasil usaha kita membuat suatu yang baik. Kalau udah tujuannya uang, maka orang akan **TIDAK PEDULI** bagaimana proses mencapai duit itu.
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
 
-## Ucapan Terima Kasih
-Semua orang yang telah membersamaiku di tempat mana pun dan kapan pun, serta kalian semua yang memilih untuk terus belajar terkait ilmu ini. Website ini dibuat hanya untuk apa yang telah dipelajari oleh kita semua, **bukan untuk menggantikan buku paket**. Website ini tidak dipungut biaya.
+- **Struktur Belajar:** Mulailah dari konsep dasar, mekanisme penyakit, dan keterampilan pemeriksaan fisis/penunjang yang relevan pada **Repositori Utama**.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan observasi klinis, lokalisasi/patofisiologi, dan penalaran berbasis bukti pada setiap subtopik.
 
-## Sumpah Dokter — Sumpah Hipokrates
-- Aku bersumpah demi Apollo sang tabib, Asclepius, Hygieia, Panacea, serta seluruh dewa dan dewi, dengan menjadikan mereka saksiku, bahwa aku akan menepati sumpah dan perjanjian ini sesuai dengan kemampuan dan pertimbanganku.
-- Aku akan memperlakukan guruku yang telah mengajarkan ilmu ini setara dengan kedua orang tuaku, menjalani hidup dalam kebersamaan dengannya, dan apabila ia membutuhkan bantuan materi, aku akan memberikan sebagian dari milikku kepadanya; memandang keturunannya setara dengan saudara kandungku sendiri, serta mengajarkan ilmu ini kepada mereka apabila mereka ingin mempelajarinya, tanpa memungut bayaran maupun ikatan perjanjian. Aku akan mewariskan ilmu ini melalui tuntunan, kuliah, dan segala bentuk pengajaran lainnya, tidak hanya kepada anak-anakku sendiri, tetapi juga kepada anak-anak guruku, serta kepada para murid yang terikat oleh perjanjian dan sumpah sesuai hukum para tabib, dan tidak kepada orang lain.
-- Aku akan menerapkan tata laksana pengobatan demi kebaikan dan manfaat pasien sesuai dengan kemampuan dan pertimbanganku terbaik, dan tidak pernah untuk mencelakai atau untuk tujuan yang keliru.
-- Aku tidak akan memberikan obat yang mematikan kepada siapa pun meskipun diminta, dan tidak akan menyarankan rencana semacam itu. Demikian pula, aku tidak akan memberikan alat atau obat kepada seorang perempuan untuk menggugurkan kandungan. Aku akan menjaga hidup dan keilmuanku dalam kemurnian dan kesucian. Aku tidak akan melakukan pembedahan batu saluran kemih, melainkan menyerahkannya kepada mereka yang memang ahli dalam bidang tersebut.
-- Ke rumah mana pun aku melangkah masuk, aku akan masuk demi kesembuhan dan kebaikan orang sakit, menjauhkan diri dari segala perbuatan salah dan kerusakan yang disengaja, terutama penyalahgunaan atau pelecehan terhadap laki-laki maupun perempuan, baik yang merdeka maupun hamba sahaya.
-- Apa pun yang kulihat atau kudengar mengenai kehidupan manusia, baik saat menjalankan praktik merawat orang sakit maupun di luar praktik, yang tidak patut disebarluaskan, akan kusimpan rapat dalam diam dan kujaga sebagai rahasia suci.
-- Apabila aku menepati sumpah ini dan tidak melanggarnya, semoga aku dianugerahi kenikmatan hidup dan keluhuran ilmu dengan nama baik sepanjang masa; namun apabila aku melanggar dan mengkhianati sumpah ini, biarlah hal yang sebaliknya menimpaku.
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Pengambilan Keputusan Klinis:** Integrasikan temuan anamnesis, pemeriksaan fisis, dan penunjang secara sistematis sambil mewaspadai kondisi darurat.
+- **Tanda Bahaya (*Red Flags*):** Segera kenali tanda perburukan akut atau ancaman jiwa yang memerlukan stabilisasi awal dan rujukan tepat waktu.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada PNPK, pedoman perhimpunan profesi terkait, dan konsensus klinis mutakhir sesuai ranah **Repositori Utama**.

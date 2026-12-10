@@ -1,26 +1,53 @@
 # Non-Hodgkin Lymphoma (NHL)
 
-**Non-Hodgkin Lymphoma (NHL)** merupakan topik materi kedokteran pada ranah **Lymphomas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Non-Hodgkin lymphoma (NHL)** is a cancer that originates in the lymphoid tissues, which include the lymph nodes, spleen, and other organs of the immune system. It arises from various types of lymphocytes, such as B cell precursors, mature B cells, T cell precursors, and mature T cells. NHL encompasses a diverse group of blood cancers that vary significantly in their epidemiology, causes, cellular characteristics, clinical presentation, and response to treatment. The disease can be broadly categorized into indolent (slow-growing) and aggressive (fast-growing) types, each with different prognoses.
 
----
+> 💡 **Lymphoma is also known as lymphosarcoma or non-Hodgkin's lymphoma**.
 
-## Ringkasan Klinis & Pembelajaran
+### Classification and Explanation:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Non-Hodgkin Lymphoma (NHL)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Non-Hodgkin Lymphoma (NHL)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+1. **Types of NHL**
+    - **Indolent Lymphomas**:
+        - **Follicular lymphoma**
+        - **Chronic lymphocytic leukemia/small lymphocytic lymphoma**
+        - **Splenic marginal zone lymphoma**
+    - **Aggressive Lymphomas**:
+        - **Diffuse large B cell lymphoma**
+        - **Burkitt lymphoma**
+        - **Precursor B and T cell lymphoblastic leukemia/lymphoma**
+        - **Adult T cell leukemia/lymphoma**
+        - **Peripheral T cell lymphomas**
+2. **Most Common Mature B Cell Neoplasms**:
+    - **Follicular lymphoma**
+    - **Burkitt lymphoma**
+    - **Diffuse large B cell lymphoma**
+    - **Mantle cell lymphoma**
+    - **Marginal zone lymphoma**
+    - **Primary CNS lymphoma**
+3. **Most Common Mature T Cell Lymphomas**:
+    - **Adult T cell lymphoma**
+    - **Mycosis fungoides**
+4. **Symptoms and Presentation**:
+    - **Indolent Lymphomas**: Waxing and waning lymphadenopathy over many years.
+    - **Aggressive Lymphomas**: Specific B symptoms such as weight loss, night sweats, and fever. Can lead to death within weeks if untreated.
+    - **Peripheral Lymphadenopathy**: Up to two-thirds of patients have this at presentation.
+    - **Extranodal Disease**: Occurs in about half of the patients during the disease course. Primary extranodal lymphoma at diagnosis is found in 10-35% of cases.
+    - **Primary Gastrointestinal Tract Lymphoma**: Symptoms include nausea, vomiting, weight loss, and gastrointestinal bleeding.
+    - **Primary Central Nervous System Lymphoma**: Symptoms include headaches, spinal cord compression, and seizures.
+5. **Etiology**:
+    - **Infections**:
+        - **Epstein-Barr Virus**: Associated with Burkitt lymphoma.
+        - **Human T-cell Leukemia Virus Type 1 (HTLV-1)**: Causes adult T-cell lymphoma.
+        - **Hepatitis C Virus (HCV)**: Linked to splenic marginal zone lymphoma and diffuse large B cell lymphoma.
+        - **Human Herpesvirus 8**: Associated with primary effusion lymphoma.
+        - **Helicobacter Pylori**: Increases the risk of gastric MALT lymphomas.
+    - **Drugs**: Phenytoin, digoxin, and TNF antagonists are linked to NHL.
+    - **Environmental Factors**: Exposure to organic chemicals, pesticides, herbicides, wood preservatives, dust, hair dye, solvents, chemotherapy, and radiation.
+    - **Immunodeficiency States**:
+        - **Congenital**: Wiskott-Aldrich syndrome, severe combined immunodeficiency disease (SCID).
+        - **Induced**: Immunosuppressant medications and AIDS.
+    - **Autoimmune Disorders**:
+        - **Sjögren syndrome, rheumatoid arthritis, Hashimoto thyroiditis**: Associated with increased risk of NHL.
+        - **Celiac Disease**: Linked to a higher risk of non-Hodgkin lymphoma.
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Non-Hodgkin Lymphoma (NHL)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+By understanding these classifications and their associated factors, medical professionals can better diagnose, treat, and manage patients with non-Hodgkin lymphoma.

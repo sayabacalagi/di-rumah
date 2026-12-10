@@ -1,26 +1,56 @@
-# [PSY 2] Perceptions Assessment
+# [PSY.2] Perceptions Assessment
 
-**[PSY 2] Perceptions Assessment** merupakan topik materi kedokteran pada ranah **[OSCE] Psychiatry** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Understanding Perceptions
+
+Perceptions are our sensory awareness of objects and their relationships in our environment. They can be categorized into two main types:
+
+| Type | Description | Examples |
+| --- | --- | --- |
+| External Stimuli | Objects and events in our surroundings | Sights, sounds, smells, tastes, textures |
+| Internal Stimuli | Mental experiences not directly tied to external events | Dreams, hallucinations, thoughts |
+
+## Investigating False Perceptions
+
+When exploring potential false perceptions, consider asking questions such as:
+
+- "When you heard the voice speaking to you, what did it say? How did it make you feel?"
+- "After you've been drinking a lot, do you ever see things that aren't really there?"
+- "Sometimes after major surgery like yours, people hear peculiar or frightening things. Has anything like this happened to you?"
+
+## Types of Abnormal Perceptions
+
+| Type | Description | Associated Conditions |
+| --- | --- | --- |
+| Hallucinations | Perception-like experiences that seem real but lack actual external stimulation. Can be auditory, visual, olfactory, gustatory, tactile, or somatic. The person may or may not recognize them as false. | Delirium, dementia (less common), posttraumatic stress disorder, schizophrenia, substance use |
+| Illusions | Misinterpretations of real external stimuli, such as mistaking rustling leaves for voices. | Grief reactions, delirium, acute and posttraumatic stress disorders, schizophrenia |
+
+## Perception Process Flowchart
+
+```mermaid
+flowchart TD
+    A[Stimulus] --> B[Sensory Reception]
+    B --> C[Neural Processing]
+    C --> D{Interpretation}
+    D -->|Normal| E[Accurate Perception]
+    D -->|Abnormal| F[False Perception]
+    F --> G[Hallucination]
+    F --> H[Illusion]
+```
+
+Understanding these concepts helps in identifying and addressing abnormal perceptions in various clinical contexts.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[PSY 2] Perceptions Assessment**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[PSY 2] Perceptions Assessment**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Cognitive Functions
 
----
+Judgment Functions
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Insight Functions
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[PSY 2] Perceptions Assessment** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Orientation Functions
 
----
+Attention Functions
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Memory Functions

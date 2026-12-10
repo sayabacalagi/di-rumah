@@ -1,26 +1,11 @@
 # Rheumatoid arthritis
 
-**Rheumatoid arthritis** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
-
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Rheumatoid arthritis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Rheumatoid arthritis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Rheumatoid arthritis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+- **Systemic Autoimmune Disease:** Rheumatoid arthritis (RA) is a systemic autoimmune disease characterized by inflammatory arthritis and extra-articular involvement. This means that the immune system mistakenly attacks the body's tissues, causing inflammation primarily in the joints but also potentially affecting other organs.
+- **Chronic Disorder:** RA is a chronic inflammatory disorder resulting from a complex interplay between genetic predisposition and environmental factors, including lifestyle choices like tobacco use. This interaction primarily targets synovial joints, which are the most common type of joints in the body, allowing for movement.
+- **Initial Symptoms:** The disease typically starts in small peripheral joints, such as those in the hands and feet. It is usually symmetric, meaning it affects the same joints on both sides of the body. If left untreated, RA can progress to involve proximal joints, including the shoulders, elbows, hips, and knees.
+- **Joint Damage:** Persistent joint inflammation over time leads to significant joint damage, including the destruction of the joint, loss of cartilage, and bone erosions. This damage can result in severe pain, loss of function, and deformities.
+- **Early vs. Established RA:** RA is categorized based on the duration of symptoms. When symptoms have been present for fewer than six months, it is defined as early RA. When symptoms persist for more than six months, it is classified as established RA. Early detection and treatment are crucial to prevent the disease from becoming established and causing irreversible damage.
+- **Progressive Disease:** If untreated or inadequately managed, RA is a progressive disease characterized by ongoing inflammation and deterioration of joint structures. This progression leads to significant morbidity and increased mortality due to complications and associated conditions.
+- **Diagnosis Challenges:** Diagnosing RA can be challenging, especially in its early stages, as there is no single pathognomonic laboratory test for the disease. Diagnosis relies on a comprehensive clinical assessment, including medical history, physical examination, and various laboratory and imaging tests, to identify characteristic signs and symptoms and rule out other conditions.
+- **Treatment Approach:** Effective management of RA requires a combination of pharmacological and non-pharmacological therapies. Pharmacological treatments include disease-modifying anti-rheumatic drugs (DMARDs), which help slow disease progression, and biologics, which target specific components of the immune system. Non-pharmacological therapies encompass physical therapy, exercise, counseling, and patient education to improve overall health and quality of life.
+- **Comprehensive Care:** A holistic treatment approach is essential for managing RA effectively. This includes regular monitoring by healthcare professionals, adherence to prescribed medications, lifestyle modifications, and support for mental and emotional well-being. Patients benefit from a multidisciplinary team approach involving rheumatologists, physical therapists, occupational therapists, psychologists, and other specialists.

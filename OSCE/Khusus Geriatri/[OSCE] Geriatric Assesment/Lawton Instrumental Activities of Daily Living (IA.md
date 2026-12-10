@@ -1,26 +1,38 @@
-# Lawton Instrumental Activities of Daily Living (IA
+# Lawton Instrumental Activities of Daily Living (IADLs)
 
-**Lawton Instrumental Activities of Daily Living (IA** merupakan topik materi kedokteran pada ranah **[OSCE] Geriatric Assesment** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> “Menilai kemampuan lansia dalam melakukan aktivitas yang lebih kompleks.”
 
----
+| FUNGSI | NILAI | KETERANGAN |
+| --- | --- | --- |
+| Menggunakan telepon | 012 | - Tidak mampu (termasuk yang tidak memiliki telepon)
+- Sebagian dibantu (mampu menjawab telepon, tapi tidak dapat mengoperasikannya)
+- Mampu mengoperasikan telepon |
+| Berbelanja | 012 | - Tidak mampu
+- Mampu belanja sendiri untuk keperluan terbatas (3 buah/kurang, selebihnya perlu bantuan orang lain)
+- Mandiri |
+| Menyiapkan makanan | 012 | - Tidak mampu
+- Mampu menyiapkan makanan bila telah disediakan bahan-bahannya atau menghangatkan makanan yang telah dimasak
+- Mandiri |
+| Mengurus rumah | 012 | - Tidak mampu
+- Mampu mengerjakan tugas harian yang ringan, dengan hasil yang kurang rapi atau tidak bersih
+- Mandiri |
+| Mencuci pakaian | 012 | - Tidak mampu
+- Mampu mencuci/menyetrika jenis pakaian yang ringan, lainnya perlu bantuan orang lain
+- Mandiri (termasuk yang menggunakan mesin cuci) |
+| Mengadakan transportasi | 012 | - Tidak mampu bepergian dengan sarana transportasi apapun
+- Bepergian dengan transportasi umum/taksi atau mobil pribadi, bila dibantu/ditemani orang lain
+- Mandiri |
+| Tanggung jawab pengobatan | 012 | - Butuh pertolongan orang lain untuk mengkonsumsi obat-obatan
+- Mampu, bila obat sudah dipersiapkan sebelumnya
+- Mandiri |
+| Mengatur keuangan | 012 | - Tidak mampu
+- Mampu atur belanja harian, tapi butuh pertolongan dalam urusan bank/pembelian dalam jumlah besar
+- Mampu mengatur masalah keuangan (anggaran rumah tangga, membayar sewa, kwitansi, urusan bank) atau memantau penghasilan |
 
-## Ringkasan Klinis & Pembelajaran
+TOTAL NILAI
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Lawton Instrumental Activities of Daily Living (IA**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Lawton Instrumental Activities of Daily Living (IA**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Catatan: Tidak berlaku apabila tidak pernah melakukan aktivitas di atas
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Lawton Instrumental Activities of Daily Living (IA** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+9-16    Mandiri/tidak perlu bantuan
+1-8     Perlu bantuan
+0       Tidak dapat melakukan apa-apa

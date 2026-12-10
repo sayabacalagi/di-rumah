@@ -1,26 +1,21 @@
 # Midazolam
 
-**Midazolam** merupakan topik materi kedokteran pada ranah **Benzodiazepines** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Status epilepticus (https://app.notion.com/p/Status-epilepticus-2932bcd6d4ef45e5864278c6d1e7121c?pvs=21) 
+Category: Benzodiazepine
+Theurapeutic: Anaesthetic, Sedatif
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Midazolam**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Midazolam**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Midazolam** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Purpose | Group | Dosage |
+| --- | --- | --- |
+| As a sedative before minor surgery or dental procedures | Adults and children >12 years | Initial dose 2–2.5 mg, given 5–10 minutes before surgery. Can be gradually increased until optimal anesthesia effect. |
+|  | Children 6 months–5 years | Initial dose 0.05–0.1 mg/kg, given 5–10 minutes before surgery. May increase to 0.6 mg/kg with a maximum of 6 mg per day. |
+|  | Children 6–12 years | Initial dose 0.025–0.05 mg/kg, given 5–10 minutes before surgery. May increase to 0.4 mg/kg with a maximum of 10 mg per day. |
+|  | Elderly | Initial dose 0.5–1 mg, given 5–10 minutes before surgery. Can be gradually increased to a maximum of 3.5 mg. |
+| As a sedative for patients in intensive care | Adults | Initial dose 0.03–0.3 mg/kg, injected slowly over 20–30 seconds. Maintenance dose 0.03–0.2 mg/kg per hour. |
+|  | Children >6 months | Initial dose 0.05–0.2 mg/kg, injected slowly over at least 2–3 minutes. Maintenance dose 0.06–0.12 mg/kg per hour. |
+|  | Infants <32 weeks to 6 months | 0.06 mg/kg per hour, administered via continuous infusion. |
+| As an induction agent for anesthesia | Adults | Patients on sedatives: 0.15–0.2 mg/kg via slow IV injection. Patients not on sedatives: 0.3–0.35 mg/kg via slow IV injection. |
+|  | Elderly >60 years | Patients on sedatives: 0.05–0.15 mg/kg. Patients not on sedatives: 0.15–0.3 mg/kg. |
+| As premedication to calm patients before surgery | Adults | 0.07–0.1 mg/kg (around 5 mg) IM, given 20–60 minutes before surgery. Alternative dose: 1–2 mg IV, given 5–30 minutes before surgery. |
+|  | Children 1–15 years | 0.08–0.2 mg/kg IM, given 15–30 minutes before surgery. |
+|  | Elderly | 0.025–0.05 mg/kg IM, given 20–60 minutes before surgery. Alternative dose: 0.5 mg IV, given 5–30 minutes before surgery. |
+| As anticonvulsant for status epilepticus | Adults | 10 mg IM. |

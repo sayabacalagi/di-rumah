@@ -1,26 +1,95 @@
-# Edema (Penumpukan Cairan Interstisial & Klinis)
+# Edema
 
-**Edema** adalah penumpukan cairan berlebih secara abnormal di ruang interstisial jaringan (dapat bersifat lokal maupun generalisata/anasarka) akibat gangguan keseimbangan gaya hemodinamik kapiler, permeabilitas vaskular, atau drainase limfatik.
+Edema adalah pembengkakan dalam jaringan yang umumnya disebabkan oleh peningkatan volume cairan interstisial. Mari kita bahas lebih lanjut:
 
----
+## Proses Normal Keseimbangan Cairan
 
-## Ringkasan Klinis & Pembelajaran
+1. Jantung memompa darah kaya oksigen dan nutrisi melalui arteri ke kapiler.
+2. Cairan keluar dari kapiler ke ruang interstisial karena tekanan hidrostatik kapiler (Pc) yang lebih tinggi dari tekanan hidrostatik interstisial (Pi).
+3. Protein plasma, terutama albumin, menciptakan tekanan onkotik (πc) yang menarik cairan kembali ke kapiler.
+4. Keseimbangan Starling menentukan pergerakan cairan neto: 
+    
+    <aside>
+    
+    $$
+    Jv = Kf[(Pc - Pi) - σ(πc - πi)]
+    $$
+    
+    Jv: filtrasi cairan neto
+    
+    Kf: koefisien filtrasi kapiler
+    
+    σ: koefisien refleksi untuk protein
+    
+    πi: tekanan onkotik interstisial
+    
+    Pc: tekanan hidrostatik kapiler
+    
+    Pi: tekanan hidrostatik interstisial
+    
+    πc: tekanan onkotik kapiler
+    
+    <aside>
+    
+    Persamaan Starling ini menggambarkan keseimbangan gaya yang mengatur pergerakan cairan antara kapiler dan ruang interstisial.
+    
+    </aside>
+    
+    </aside>
+    
+5. Sistem limfatik mengambil kelebihan cairan dan protein dari ruang interstisial, mengembalikannya ke sirkulasi.
+6. Ginjal berperan penting dalam mengatur volume cairan tubuh melalui ekskresi dan reabsorpsi.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pertukaran cairan lintas dinding kapiler mengikuti prinsip keseimbangan tekanan hidrostatik dan tekanan onkotik koloid serta klirens limfatik. Edema terjadi apabila tekanan hidrostatik kapiler meningkat (misalnya gagal jantung atau obstruksi vena), tekanan onkotik plasma menurun (hipoalbuminemia akibat sindrom nefrotik, gagal hati/sirosis, atau malnutrisi berat), permeabilitas kapiler meningkat (inflamasi/sepsis/reaksi alergi), atau obstruksi saluran limfe.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Bedakan edema lokal/asimetris (curiga trombosis vena dalam / DVT, selulitis, obstruksi limfatik/vena lokal) dari edema bilateral/generalisata (gagal jantung, penyakit ginjal, penyakit hati/sirosis), dan periksa *pitting* vs *non-pitting* serta distribusi gravitasional (tungkai pada pasien rawat jalan, sakrum pada pasien tirah baring). *Red flags* meliputi edema paru akut/sesak napas berat, tanda DVT/emboli paru, selulitis/infeksi berat menyebar, atau oliguria/syok.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Tatalaksana diarahkan pada penyebab dasar (misalnya diuretik dan terapi gagal jantung pada kongesti kardiak, pembatasan natrium sesuai indikasi, atau antikoagulasi/evaluasi vaskular pada DVT), sambil menghindari penurunan cairan/diuresis terlalu agresif yang dapat memicu hipovolemia intravaskular atau gangguan fungsi ginjal.
+## Penyebab Edema
 
----
+| Faktor | Mekanisme | Contoh |
+| --- | --- | --- |
+| Peningkatan tekanan hidrostatik | Jantung kanan tidak bisa menerima cairan | Gagal jantung kanan, trombosis vena dalam (DVT), kompresi vena |
+|  | Jantung kiri terlalu banyak memompa | Hipertensi |
+| Penurunan tekanan onkotik | Kurang sintesis protein albumin | Kerusakan hati, penyakit hepatik, malnutrisi, malabsorpsi |
+|  | Albumin keluar yang seharusnya tidak | Kerusakan ginjal |
+| Kerusakan integritas kapiler | Protein keluar ke ruang interstisial, tidak menarik cairan ke intravaskular | Operasi vaskular, cedera vaskular |
+|  | Sel pecah mengeluarkan histamin dan prostaglandin, menyebabkan dilatasi pembuluh darah dan memperbesar celah kapiler, memungkinkan protein keluar | Peradangan sel |
+| Gangguan sistem limfatik | Cairan dari interstisial yang seharusnya mengalir ke vena tidak mengalir dan menumpuk | Kerusakan, penyumbatan, pengangkatan bedah, tumor, limfedema |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+<aside>
 
-- **Tekanan Hidrostatik, Onkotik & Limfatik:** Sistem limfatik berperan penting mengembalikan protein dan kelebihan cairan interstisial ke sirkulasi sistemik; bila kapasitas limfatik terlampaui, edema klinis muncul.
-- **Keterampilan Klinis & Pemeriksaan:** Inspeksi lokasi/simetri/kulit sekitar edema, uji *pitting edema* (kedalaman & waktu kembali), penilaian JVP dan auskultasi paru pada edema sistemik, serta pemeriksaan lingkar/nyeri/suhu tungkai bila curiga DVT.
+Gagal jantung kanan menyebabkan edema perifer—darah mengalir mundur ke vena cava.
 
----
+Gagal jantung kiri mengakibatkan edema paru—darah mengalir mundur ke paru-paru.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+</aside>
 
-- **Pola Klinis Utama:** Edema perifer simetris dengan JVP tinggi & ronki sering mengarah ke gagal jantung; edema perifer/periorbital dengan proteinuria/hipoalbuminemia mengarah ke gangguan ginjal; asites & edema dengan tanda penyakit hati kronik mengarah ke sirosis.
-- **Tanda Bahaya (*Red Flags*):** sesak napas mendadak/ortopnea/hipoksemia (edema paru atau emboli paru), bengkak/nyeri satu tungkai mendadak (DVT), demam/eritema cepat meluas, atau penurunan urin/kesadaran.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada pedoman tatalaksana kondisi dasar terkait (**PERKI**, **AHA/ACC**, **ESC**, serta konsensus nefrologi/hepatologi/vaskular terkini).
+<aside>
+
+Sebagai respons terhadap penurunan volume cairan intravaskular, tubuh mengaktifkan beberapa mekanisme kompensasi:
+
+1. Sistem Renin-Angiotensin-Aldosteron (RAAS):
+    - Ginjal melepaskan renin
+    - Renin mengubah angiotensinogen menjadi angiotensin I
+    - Angiotensin-converting enzyme (ACE) mengubah angiotensin I menjadi angiotensin II
+    - Angiotensin II menyebabkan vasokonstriksi dan merangsang pelepasan aldosteron
+    - Aldosteron meningkatkan reabsorpsi natrium dan air di ginjal
+2. Pelepasan Hormon Antidiuretik (ADH):
+    - Hipotalamus melepaskan ADH sebagai respons terhadap osmolalitas plasma yang meningkat
+    - ADH meningkatkan reabsorpsi air di tubulus ginjal
+3. Aktivasi Sistem Saraf Simpatis:
+    - Menyebabkan vasokonstriksi
+    - Meningkatkan denyut jantung dan kontraktilitas
+    - Merangsang pelepasan renin
+
+Hasil akhirnya adalah peningkatan retensi air dan natrium oleh ginjal, yang bertujuan untuk memulihkan volume cairan intravaskular. Namun, mekanisme kompensasi ini dapat menjadi maladaptif dalam kondisi patologis seperti gagal jantung kronis. Peningkatan volume cairan yang berkepanjangan dapat memperburuk edema, meningkatkan beban jantung, dan memicu siklus yang merugikan. Oleh karena itu, intervensi terapeutik seperti diuretik sering diperlukan untuk mengelola edema dan mencegah komplikasi lebih lanjut.
+
+</aside>
+
+## Contoh Kasus
+
+Seorang pasien dengan gagal jantung kanan mungkin mengalami edema di kaki karena darah menumpuk di vena, meningkatkan tekanan hidrostatik dan mendorong lebih banyak cairan ke jaringan.
+
+<aside>
+
+**Ingat:** Edema terjadi ketika keseimbangan antara cairan yang keluar dan masuk terganggu, menyebabkan akumulasi cairan di jaringan.
+
+</aside>
+
+![Screenshot 2024-10-29 at 17.11.32.png](Edema/Screenshot_2024-10-29_at_17.11.32.png)

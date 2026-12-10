@@ -1,26 +1,45 @@
 # Farmakokinetika Obat
 
-**Farmakokinetika Obat** merupakan topik materi kedokteran pada ranah **Materi Farmakologi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+AI summary: - Obat adalah bahan yang digunakan untuk mempengaruhi sistem fisiologi atau keadaan patologi pada manusia, termasuk diagnosis, pencegahan, dan penyembuhan.
+- Proses farmakokinetik (ADME) mencakup absorpsi, distribusi, metabolisme, dan eliminasi, yang menentukan kecepatan dan durasi obat di organ sasaran.
+- Rute pemberian obat (intravena, subkutan, intramuskular, oral) mempengaruhi karakteristik absorpsi dan efektivitas obat.
 
----
+## Definisi Obat
 
-## Ringkasan Klinis & Pembelajaran
+Menurut Undang-undang nomor 36 tahun 2009 tentang kesehatan, obat adalah bahan atau produk yang digunakan untuk mempengaruhi atau menyelidiki sistem fisiologi atau keadaan patologi dalam rangka diagnosis, pencegahan, penyembuhan, pemulihan, peningkatan kesehatan, dan kontrasepsi pada manusia.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Farmakokinetika Obat**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Farmakokinetika Obat**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Cara Kerja Obat
 
----
+Obat bekerja secara spesifik dan selektif pada organ tubuh, jaringan, dan sel. Umumnya, obat mempengaruhi metabolisme sel-sel penderita atau metabolisme sel-sel mikroorganisme/parasit penyebab penyakit (Fatwa Imelda, 2022).
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Rute Pemberian Obat
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Farmakokinetika Obat** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| Rute | Karakteristik Absorpsi |
+| --- | --- |
+| Intravena | Tidak terjadi absorpsi, efek obat segera |
+| Subkutan | Absorpsi cepat |
+| Intramuskular | Absorpsi cepat |
+| Oral | Absorpsi bervariasi, tergantung beberapa faktor |
 
----
+## Proses Farmakokinetik (ADME)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Proses farmakokinetik, dikenal sebagai ADME, menggambarkan perjalanan obat dalam tubuh. ADME menentukan kecepatan dan durasi obat di organ sasaran (Katzung et al., 2013; Elly Wahyudin, 2020).
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Proses | Definisi | Faktor Pengaruh | Lokasi Utama | Mekanisme |
+| --- | --- | --- | --- | --- |
+| **Absorpsi** | Penyerapan obat dari tempat pemberian ke sirkulasi sistemik | · Bentuk dan formulasi sediaan
+· Ukuran dan bentuk partikel obat
+· Kondisi fisiologis | Saluran cerna, kulit, paru-paru (tergantung rute pemberian) | Difusi pasif, transport aktif, endositosis |
+| **Distribusi** | Penyebaran obat ke seluruh tubuh | · Kelarutan dalam lipid
+· Ikatan dengan protein plasma/jaringan | Aliran darah, cairan ekstrasel, jaringan | Aliran darah, difusi, transport aktif |
+| **Metabolisme** | Biotransformasi obat secara enzimatik | · Aktivitas enzim
+· Genetik individu
+· Interaksi obat | · Hati (utama)
+· Kulit, jaringan, paru-paru, saluran cerna, ginjal | Reaksi fase I (oksidasi, reduksi, hidrolisis)
+Reaksi fase II (konjugasi) |
+| **Eliminasi** | Pengeluaran obat atau hasil metabolisme dari tubuh | · Fungsi ginjal dan hati
+· Karakteristik fisikokimia obat | · Ginjal (urine)
+· Empedu dan air liur (tinja)
+· Keringat, kulit, air susu ibu | Filtrasi glomerulus, sekresi tubular, reabsorpsi tubular |
+
+Setelah obat diserap menembus dinding usus, obat disalurkan oleh darah porta ke hati sebelum masuk ke sirkulasi sistemik. Hati umumnya bertanggung jawab dalam metabolisme obat sebelum mencapai sirkulasi sistemik (Katzung et al., 2013).

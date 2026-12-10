@@ -1,26 +1,42 @@
 # Mycosis fungoides (MF)
 
-**Mycosis fungoides (MF)** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Mycosis fungoides (MF)** is the most common type of Cutaneous T-Cell Lymphomas (CTCL), accounting for approximately 50-70% of all CTCL cases. It primarily affects the skin but can spread to lymph nodes, blood, and visceral organs in advanced stages.
 
----
+## Origin and Characteristics
 
-## Ringkasan Klinis & Pembelajaran
+MF originates from mature, skin-homing CD4+ memory T cells with the following immunophenotype:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mycosis fungoides (MF)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mycosis fungoides (MF)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Markers | Expression |
+| --- | --- |
+| CD3, CD4, CD45RO | Positive |
+| CD8 | Typically Negative |
+| CLA (cutaneous lymphocyte antigen) | Positive |
+| CCR4 (CC chemokine receptor 4) | Positive |
 
----
+## Pathogenesis and Risk Factors
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### 1. Genetic Alterations
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mycosis fungoides (MF)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Chromosomal abnormalities: Gains in chromosomes 7 and 17, losses in chromosome 10
+- Gene mutations: STAT3, STAT5B, TNFR2, CTCL-associated fusion kinases
+- Epigenetic changes: Aberrant DNA methylation and histone modifications
 
----
+### 2. Immune Dysregulation
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Th2-dominant cytokine profile (increased IL-4, IL-5, IL-13)
+- Impaired cell-mediated immunity and decreased Th1 responses
+- Reduced natural killer (NK) cell activity
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+### 3. Microenvironmental Factors
+
+- Chronic antigen stimulation (possibly from infectious agents or environmental allergens)
+- Altered skin microbiome (potential role of Staphylococcus aureus)
+
+### 4. Environmental and Occupational Exposures
+
+- Increased risk associated with aromatic and halogenated hydrocarbons, pesticides, and textile industry
+- Potential link to ultraviolet (UV) radiation exposure
+
+Note: While previously suggested, a direct causal link between human T-lymphotropic virus type 1 (HTLV-1) and MF has not been consistently demonstrated in most populations.
+
+Understanding these complex interactions between genetic predisposition, immune dysfunction, and environmental factors is crucial for developing targeted therapies and improving outcomes in MF patients.

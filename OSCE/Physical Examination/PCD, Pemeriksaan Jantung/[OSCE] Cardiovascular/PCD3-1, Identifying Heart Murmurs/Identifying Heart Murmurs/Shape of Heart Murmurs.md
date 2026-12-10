@@ -1,26 +1,41 @@
 # Shape of Heart Murmurs
 
-**Shape of Heart Murmurs** merupakan topik materi kedokteran pada ranah **Identifying Heart Murmurs** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Bentuk atau konfigurasi murmur ditentukan oleh intensitasnya dari waktu ke waktu.
 
----
+| Bentuk Murmur | Deskripsi | Contoh |
+| --- | --- | --- |
+| Crescendo | Semakin keras | Murmur presistolik pada stenosis mitral dengan irama sinus normal |
+| Decrescendo | Semakin lemah | Murmur diastolik awal pada regurgitasi aorta |
+| Crescendo–decrescendo | Awalnya meningkat, lalu menurun | Murmur sistolik tengah pada stenosis aorta dan murmur aliran normal |
+| Plateau | Intensitas tetap sama | Murmur pansistolik pada regurgitasi mitral |
 
-## Ringkasan Klinis & Pembelajaran
+## Lokasi Intensitas Maksimal dan Persebarannya
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Shape of Heart Murmurs**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Shape of Heart Murmurs**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Lokasi intensitas maksimal ditentukan oleh tempat asal murmur. Cara menemukannya:
 
----
+- Eksplorasi area di mana murmur terdengar
+    - Catat lokasi terbaik berdasarkan:
+        - Ruang interkostal
+        - Kedekatan dengan sternum
+        - Jarak dari garis midklavikular, midsternal, atau aksila
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Contoh Lokasi dan Persebaran:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Shape of Heart Murmurs** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Ruang interkostal kedua kanan
+    - Biasanya berasal dari atau dekat katup aorta
 
----
+Faktor yang mempengaruhi persebaran murmur:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Lokasi asal murmur
+- Intensitas murmur
+- Arah aliran darah
+- Konduksi tulang di rongga dada
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### Contoh Persebaran Spesifik:
+
+- Stenosis Aorta
+    - Menyebar ke leher, terutama sisi kanan
+    - Mengikuti arah aliran arteri
+- Regurgitasi Mitral
+    - Menyebar ke aksila
+    - Ditransmisikan melalui konduksi tulang

@@ -1,26 +1,47 @@
 # Betis
 
-**Betis** merupakan topik materi kedokteran pada ranah **[OSCE] Musculoskeletal ft Syaraf Motorik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+![image.png](/images/notion/aa42d5de_49268c4f-8220-4ff4-b440-f67229669b52.png)
 
----
+Betis terdiri dari beberapa otot, dengan otot-otot utama berada di lapisan superfisial (atas). Otot-otot ini memberikan bentuk dan kekuatan pada betis.
 
-## Ringkasan Klinis & Pembelajaran
+- **Gastrocnemius:** Otot besar berkepala dua yang membentuk tonjolan betis yang terlihat. Bertanggung jawab untuk gerakan kuat dan cepat seperti melompat dan berlari sprint.
+- **Soleus:** Otot yang lebih rata dan lebar yang terletak tepat di bawah gastrocnemius. Ini lebih merupakan otot "daya tahan", sangat penting untuk berdiri dan berjalan.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Betis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Betis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Bersama-sama, gastrocnemius dan soleus dikenal sebagai **triceps surae**. Mereka bergabung di bagian bawah untuk membentuk **tendon Achilles**.
 
----
+### Tendon Achilles
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Tendon Achilles adalah tendon bersama untuk dua otot utama di betis **Gastrocnemius** & **Soleus.**
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Betis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Kedua otot ini bergabung untuk membentuk tendon, yang kemudian berjalan ke bawah bagian belakang kaki dan melekat pada permukaan posterior (belakang) **kalkaneus** (tulang tumit).
 
----
+Fungsi utama tendon Achilles adalah **plantarfleksi** kaki di sendi pergelangan kaki. Ini adalah gerakan mengarahkan kaki dan jari kaki ke bawah, yang penting untuk:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Mendorong saat berjalan dan berlari
+- Melompat
+- Berdiri dengan jinjit
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### Saraf Betis
+
+- **Saraf:** **Saraf Peroneus Komunis (Common Peroneal Nerve)**
+    - **Masalah Umum:** Saraf ini sangat rentan karena letaknya dangkal di sisi luar lutut (di sekitar kepala tulang fibula).
+    - **Akibat Motorik:** Menyebabkan **"foot drop"**, di mana pasien tidak bisa mengangkat kakinya ke atas (dorsofleksi). Akibatnya, saat berjalan, ujung kakinya akan terseret atau "menampar" lantai.
+- **Saraf Tibialis:**
+    - **Masalah Umum:** Cedera di belakang lutut atau terjepit di pergelangan kaki (Tarsal Tunnel Syndrome).
+    - **Akibat Motorik:** Kelemahan untuk menekuk kaki ke bawah (**plantar fleksi**). Pasien akan kesulitan atau tidak bisa berjinjit.
+
+### Pemeriksaan Fisik Betis
+
+### **Tes Thompson (Simmonds)**
+
+- Ketika betis ditekan, kaki seharusnya melakukan plantarfleksi (mengarah ke bawah). Tidak adanya gerakan ini menandakan hasil positif untuk **ruptur tendon Achilles**.
+
+### **Tanda Homan**
+
+- Ini adalah tes historis dimana menekuk kaki ke atas secara paksa (dorsifleksi) menyebabkan nyeri betis, yang diduga menunjukkan DVT.
+
+> 🐱
+>
+> **Catatan: Tanda ini dianggap tidak reliabel dan tidak lagi digunakan dalam praktik modern** karena sensitivitas dan spesifisitasnya yang rendah.
+
+[[OSCE] Calves](Betis/%5BOSCE%5D%20Calves%2026d0fd6d807780328166e4d5cd05ccdf.csv)

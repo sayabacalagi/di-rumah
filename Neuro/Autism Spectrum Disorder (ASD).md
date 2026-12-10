@@ -1,26 +1,34 @@
 # Autism Spectrum Disorder (ASD)
 
-**Autism Spectrum Disorder (ASD)** merupakan topik materi kedokteran pada ranah **Neuro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Autism spectrum disorder (ASD) encompasses a broad range of neurodevelopmental disabilities that manifest in various ways, primarily through repetitive behaviors, interests, activities, and difficulties in social interactions. Among the various subtypes of ASD is Childhood Disintegrative Disorder (CDD), a rare and severe form characterized by a significant regression of previously acquired skills.
 
----
+### Classification of ASD and CDD
 
-## Ringkasan Klinis & Pembelajaran
+**Autism Spectrum Disorder (ASD):**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Autism Spectrum Disorder (ASD)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Autism Spectrum Disorder (ASD)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Definition:** ASD represents a wide spectrum of neurodevelopmental conditions that affect behavioral, communicative, and social functioning.
+- **Characteristics:**
+    - Repetitive patterns of behavior, interests, and activities
+    - Significant challenges in social interactions and communication
+    - Symptoms are typically noticeable from early childhood and persist throughout life, affecting daily functioning
+- **Associated Conditions:**
+    - Higher rates of co-occurring conditions such as language problems, intellectual disabilities, and epilepsy compared to the general population
+- **Impact:** Children with ASD often struggle with changes in their environment due to limited adaptive capabilities, leading to distress.
 
----
+****Childhood Disintegrative Disorder** (CDD):**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Autism Spectrum Disorder (ASD)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSSI, ICHD-3 / ILAE / AHA-ASA / AAN-EAN (edisi mutakhir)**.
+- **Definition:** A rare subtype of ASD, also known as disintegrative psychosis and Heller syndrome.
+- **Integration in [**Diagnostic and Statistical Manual of Mental Disorders (DSM)**](https://app.notion.com/p/Diagnostic-and-Statistical-Manual-of-Mental-Disorders-DSM-529ef12717ab49cab0b46b0b2531ce2a?pvs=21)-5:** In the *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition* (DSM-5), CDD is included within the broader category of autism spectrum disorder.
+- **Characteristics:**
+    - Marked by a significant regression of previously acquired skills in areas such as social interaction, language, and motor functioning
+    - Regression typically occurs after a period of normal development, usually after the age of three
+    - The onset is variable and insidious, without a clearly demarcated starting point
+- **Symptoms:**
+    - Children may initially achieve normal developmental milestones before experiencing a rapid loss of skills
+    - Some children may be aware of their regression and may initially question what is happening to them
+    - Hallucinations may occur, but the most distinct feature is the complete loss of previously attained skills
+- **Associated Diseases:**
+    - **Subacute Sclerosing Panencephalitis**: A chronic brain infection caused by a form of the **Rubeola/Measles/Campak** virus, leading to inflammation and nerve cell death.
+    - [**Tuberous Sclerosis Complex (TSC)**](Tuberous%20Sclerosis%20Complex%20(TSC)%2045e073f534bd490d81be55cdf8ed9255.md) (TSC): A genetic disorder that causes benign tumors to form in the brain and other organs such as the eyes, kidneys, heart, skin, and lungs.
+    - **Leukodystrophy**: A condition involving the maldevelopment of the myelin sheath, resulting in the disintegration of white matter in the brain.
+    - Lipid storage diseases/Lipidoses: Conditions characterized by the toxic accumulation of excessive fats (lipids) in the brain and nervous system.

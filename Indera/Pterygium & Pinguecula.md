@@ -1,26 +1,91 @@
 # Pterygium & Pinguecula
 
-**Pterygium & Pinguecula** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| **Aspek** | **Pterygium** | **Pinguecula** |
+| --- | --- | --- |
+| Definisi | Jaringan fibrovaskular berbentuk segitiga ("surfer's eye") yang tumbuh dari limbus konjungtiva ke kornea | Plak kekuningan menonjol pada konjungtiva yang terdiri dari protein, lemak, atau kalsium |
+| Bentuk | Massa segitiga yang menjulur ke kornea | Benjolan/patch kekuningan tanpa pertumbuhan ke kornea |
+| Efek pada Penglihatan | Dapat mengganggu penglihatan | Penglihatan normal |
+| Lokasi | Dapat tumbuh hingga ke kornea | Umumnya di konjungtiva medial atau lateral |
+| Etiologi | Pertumbuhan jaringan fibrovaskular | Degenerasi kolagen konjungtiva |
+| Faktor Risiko | Paparan sinar UV, panas, angin, debu | Idiopatik, paparan sinar UV |
+| Gejala | Mata berair, kemerahan | Biasanya tanpa gejala |
+| Penanganan | Konservatif atau pembedahan (ekstirpasi) | Konservatif, jarang perlu eksisi |
 
----
+## Etiologi dan Faktor Risiko (Keduanya)
 
-## Ringkasan Klinis & Pembelajaran
+- Paparan kronik sinar UV (terutama UVB)
+- Iritasi aktinik kronis
+- Trauma berulang
+- Paparan kondisi kering/berangin
+- Iklim kering dan panas
+- Gaya hidup outdoor
+- Riwayat pada keluarga
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pterygium & Pinguecula**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pterygium & Pinguecula**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Pterygium
 
----
+![Screenshot 2025-06-24 at 09.26.01.png](/images/notion/017d613b_Screenshot_2025-06-24_at_09.26.01.png)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Etiologi Spesifik Pterygium
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pterygium & Pinguecula** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Pterygium idiopatik
+- Pseudopterygium: adhesi konjungtiva pada kornea akibat inflamasi atau trauma pada kornea/limbus
 
----
+### Manifestasi Klinis
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+| Karakteristik | Deskripsi |
+| --- | --- |
+| Morfologi | Pertumbuhan jaringan fibrovaskular |
+| Warna | Putih atau merah muda |
+| Bentuk | Segitiga pada fisura palpebral dengan apex mengarah ke kornea/limbus |
+| Gejala | Umumnya asimtomatis, dapat menyebabkan iritasi atau bercak kosmetik |
+| Tanda khas | Stocker's line: Garis deposit besi berwarna kuning kecoklatan |
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+### Klasifikasi dan Penatalaksanaan Pterygium
+
+![Screenshot 2025-06-24 at 09.29.17.png](/images/notion/4add3c7e_Screenshot_2025-06-24_at_09.29.17.png)
+
+| Grade | Karakteristik | Tatalaksana |
+| --- | --- | --- |
+| Grade 1 | Sebelum limbus | ·Konservatif
+·Artificial tears
+·Hindari matahari (gunakan kacamata) |
+| Grade 2 | Melewati limbus <2mm (tepat di limbus) | ·Konservatif
+·Artificial tears
+·Hindari matahari (gunakan kacamata) |
+| Grade 3 | Melewati limbus >2mm (tidak melewati pupil) | Ekstirpasi (visus terganggu) |
+| Grade 4 | Melewati pupil → Gangguan visus karena perubahan kurvatura kornea | Ekstirpasi (visus terganggu) |
+
+### Pemeriksaan Penunjang
+
+![Screenshot 2025-06-24 at 09.31.37.png](/images/notion/8a93a66b_Screenshot_2025-06-24_at_09.31.37.png)
+
+- Tes sonde/Bowman's probe test:
+    - Memasukkan sonde antara pterygium dan kornea
+    - Pterigium: sonde tidak bisa lewat di bawah jaringan → tes sonde (-)
+    - Pseudopterigium: sonde bisa lewat di bawah jaringan → tes sonde (+)
+
+| Aspek | Pterygium | Pseudopterygium |
+| --- | --- | --- |
+| Etiologi | Degeneratif | Inflamasi |
+| Paparan | Kronik | Dimanapun |
+| Lokasi | Nasal → Temporal | Dimanapun |
+| Tes Sonde/Probe test | Tidak bisa lewat | Bisa lewat |
+
+## Pinguecula
+
+![Screenshot 2025-06-24 at 09.26.11.png](/images/notion/829af3e3_Screenshot_2025-06-24_at_09.26.11.png)
+
+### Etiologi Spesifik
+
+- Radiasi kronik sinar UV
+- Degenerasi kolagen konjungtiva
+
+### Manifestasi Klinis
+
+- Plak kekuningan dengan visus normal
+- Gejala iritasi lokal: kemerahan, lakrimasi, sensasi benda asing
+
+### Tatalaksana
+
+- Konservatif
+- Eksisi (pengangkatan biasanya tidak diperlukan tetapi dapat dilakukan)

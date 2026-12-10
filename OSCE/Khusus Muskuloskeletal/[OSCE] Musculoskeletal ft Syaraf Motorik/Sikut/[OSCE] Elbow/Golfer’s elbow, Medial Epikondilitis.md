@@ -1,26 +1,16 @@
 # Golfer’s elbow, Medial Epikondilitis
 
-**Golfer’s elbow, Medial Epikondilitis** merupakan topik materi kedokteran pada ranah **[OSCE] Elbow** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Epikondilitis medial melibatkan peradangan pada **tendon fleksor** di titik insersinya akibat cedera beban berlebih (misalnya trauma ringan yang tidak disadari saat mengayunkan klub golf). Untuk cepat memeriksa epikondilitis medial, Anda dapat meminta pasien melakukan fleksi pergelangan tangan aktif melawan tahanan.
 
----
+## Fleksi Pergelangan Tangan Aktif Melawan Tahanan
 
-## Ringkasan Klinis & Pembelajaran
+Langkah-langkah pemeriksaan:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Golfer’s elbow, Medial Epikondilitis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Golfer’s elbow, Medial Epikondilitis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Minta pasien duduk dan menekuk siku hingga 90º.
+- Stabilkan siku pasien dengan menopang lengan bawah sambil menekan epikondilus medial dengan jari Anda.
+- Pegang pergelangan tangan pasien dengan tangan Anda yang lain.
+- Minta pasien mengepalkan tangan dan menekuk pergelangan tangan sementara Anda memberikan tahanan.
 
----
+Tes positif: Kombinasi dari tekanan kuat pada epikondilus medial dan fleksi melawan tahanan akan menimbulkan rasa nyeri yang familiar bagi pasien di area epikondilus medial.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Golfer’s elbow, Medial Epikondilitis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![image.png](/images/notion/7b66a51a_image.png)

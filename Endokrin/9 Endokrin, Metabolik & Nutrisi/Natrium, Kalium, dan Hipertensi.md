@@ -1,26 +1,40 @@
 # Natrium, Kalium, dan Hipertensi
 
-**Natrium, Kalium, dan Hipertensi** merupakan topik materi kedokteran pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+[**Hypertension (HTN, A**rterial hypertension)](../5%20Kardiovascular/Hypertension%20(HTN,%20Arterial%20hypertension)%20cde4662a9e164dd8adcf37c961ed9c6f.md) mempengaruhi sekitar 1,28 miliar orang dewasa berusia 30-79 tahun di seluruh dunia (data 2019). Ini merupakan faktor risiko utama untuk penyakit kardiovaskular, berdampak pada berbagai sistem organ.
 
----
+### Patofisiologi Hipertensi
 
-## Ringkasan Klinis & Pembelajaran
+Patogenesis yang kompleks melibatkan:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Natrium, Kalium, dan Hipertensi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Natrium, Kalium, dan Hipertensi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Faktor | Deskripsi | Dampak pada Hipertensi |
+| --- | --- | --- |
+| Penanganan natrium ginjal | Regulasi terganggu | Peningkatan retensi natrium dan air |
+| Sistem saraf simpatik | Hiperaktivitas | Vasokonstriksi dan peningkatan curah jantung |
+| Sistem Renin-Angiotensin-Aldosteron (RAAS) | Disregulasi | Mempromosikan retensi natrium dan vasokonstriksi |
+| Fungsi endotel | Disfungsi | Peningkatan resistensi perifer |
+| Faktor genetik | Melibatkan banyak gen | Peningkatan kerentanan |
+| Inflamasi dan stres oksidatif | Proses kronis | Kerusakan dan remodeling vaskular |
 
----
+### Natrium, Kalium, dan Tekanan Darah
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| Faktor | Dampak pada Tekanan Darah | Asupan yang Direkomendasikan |
+| --- | --- | --- |
+| Natrium | Pengurangan <2 g/hari dapat menurunkan TDS sebesar 3,47 mmHg dan TDD sebesar 1,81 mmHg | <2000 mg/hari (WHO) |
+| Kalium | Peningkatan menjadi 3,5-5,0 g/hari dapat menurunkan TDS sebesar 3,39 mmHg dan TDD sebesar 1,42 mmHg | 3,5-5,0 g/hari |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Natrium, Kalium, dan Hipertensi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Pendekatan Diet untuk Menghentikan Hipertensi (DASH)
 
----
+Diet DASH tetap penting dalam manajemen hipertensi:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Dapat menurunkan TDS sebesar 5,2 mmHg dan TDD sebesar 2,6 mmHg dibandingkan dengan diet kontrol
+- Kombinasi dengan pembatasan natrium (<1500 mg/hari) menghasilkan penurunan tekanan darah yang lebih besar
+- Menunjukkan manfaat dalam mengurangi faktor risiko kardiovaskular di luar tekanan darah
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKI, Perhipertensi / InaSH, AHA/ACC/HFSA & ESC (edisi mutakhir)**.
+### Pertimbangan Klinis
+
+- Untuk individu dengan hipertensi, targetkan asupan natrium 1500 mg/hari
+- Kurangi natrium dan tingkatkan asupan kalium secara bertahap untuk kepatuhan yang lebih baik
+- Terapkan modifikasi gaya hidup bersama dengan pengobatan farmakologis
+- Berikan tindak lanjut rutin dan saran diet yang dipersonalisasi
+
+Memahami temuan terbaru tentang keseimbangan natrium-kalium, pendekatan diet, dan strategi individual ini sangat penting untuk manajemen hipertensi yang efektif dalam praktik klinis.

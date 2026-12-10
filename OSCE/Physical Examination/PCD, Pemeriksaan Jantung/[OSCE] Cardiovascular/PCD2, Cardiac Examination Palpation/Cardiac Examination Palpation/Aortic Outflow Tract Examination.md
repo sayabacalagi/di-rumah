@@ -1,26 +1,31 @@
 # Aortic Outflow Tract Examination
 
-**Aortic Outflow Tract Examination** merupakan topik materi kedokteran pada ranah **Cardiac Examination Palpation** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> Ruang antar tulang rusuk ini berada di atas saluran keluar aorta (aortic outflow tract).
+>
+> ## Pemeriksaan Fisik
+>
+> | Area Pemeriksaan | Yang Perlu Dicari | Interpretasi |
+> | --- | --- | --- |
+> | Inspeksi & Palpasi | Denyutan (pulsasi) | Dapat menandakan dilatasi atau aneurisma aorta |
+> | Palpasi | Bunyi jantung yang teraba | Perlu dicatat dalam temuan |
+>
+> ## Poin Penting
+>
+> - Selalu periksa dengan sistematis:
+>     - Lakukan inspeksi area untuk mencari denyutan abnormal
+>     - Palpasi untuk merasakan bunyi jantung yang mungkin teraba
+>     - Catat semua temuan abnormal untuk evaluasi lebih lanjut
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Aortic Outflow Tract Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Aortic Outflow Tract Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Aortic Outflow Tract Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> Diagnostic flowchart:
+>
+> ```mermaid
+> graph TD
+> A["Examine Aortic Outflow Tract Area"] --> B{"Pulsation present?"}
+> B -- Yes --> C["Suspect dilated or aneurysmal aorta"]
+> B -- No --> D["Continue examination"]
+> A --> E{"Palpable heart sounds?"}
+> E -- Yes --> F["Note in findings"]
+> E -- No --> D
+> ```
+>
+> Example: A 65-year-old patient presents with a visible pulsation in the aortic outflow tract area, suggesting further investigation for possible aortic dilation.

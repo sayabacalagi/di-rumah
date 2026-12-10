@@ -1,26 +1,26 @@
 # Thalassemia
 
-**Thalassemia** merupakan topik materi kedokteran pada ranah **Anemia** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Thalassemias are genetic disorders characterized by decreased synthesis of alpha or beta chains of hemoglobin (Hb), the oxygen-carrying component of red blood cells. Hemoglobin consists of two proteins, alpha and beta. Insufficient production of either protein leads to malformed red blood cells that cannot carry adequate oxygen, resulting in anemia from early childhood throughout life. Thalassemia is inherited, meaning at least one parent must be a carrier, and is caused by genetic mutations or deletions of key gene fragments.
 
----
+### Classification and Explanation
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Thalassemia**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Thalassemia**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Thalassemia** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+- **Alpha Thalassemia**
+    - **Cause**: Alpha-globin gene deletion
+    - **Severity**: Depends on the number of deleted alleles (4 total)
+        - **Four allele deletion**: Most severe, no alpha globins produced, results in hydrops fetalis (incompatible with life)
+        - **One allele deletion**: Mildest form, clinically silent
+- **Beta Thalassemia**
+    - **Cause**: Point mutations in the beta-globin gene
+    - **Categories**: Based on zygosity of beta-gene mutation
+        - **Beta-thalassemia minor**: Heterozygous mutation (beta-plus thalassemia), mild and usually asymptomatic
+        - **Beta-thalassemia major**: Homozygous mutation (beta-zero thalassemia), total absence of beta chains, severe symptoms including jaundice, growth retardation, hepatosplenomegaly, endocrine abnormalities, severe anemia, requires lifelong blood transfusions
+        - **Beta-thalassemia intermedia**: Intermediate condition with mild to moderate symptoms
+- **One Mutated Gene**: Mild signs and symptoms, known as thalassemia minor
+- **Two Mutated Genes**: Moderate to severe symptoms, known as thalassemia major or Cooley anemia. Manifestation begins after 6 months of life when fetal hemoglobin (Hb-gamma) is replaced by adult Hb.
+- **Pathophysiology in Beta-thalassemia**: Excess unpaired alpha-globin chains aggregate, damaging red cell membranes and causing intravascular hemolysis. This leads to ineffective erythropoiesis and extramedullary expansion of hematopoiesis.
+- **Coinheritance of Alpha Thalassemia**: Beta-thalassemia patients with co-inherited alpha thalassemia have a milder clinical course due to a less severe alpha-beta chain imbalance.
+- **Coexistence with Sickle Cell Trait**: Presence of sickle cell trait with beta-thalassemia results in sickle cell disease manifestations. The major Hb is HbS, constituting more than 60% of Hb depending on the disease nature (beta-zero or beta-plus).
+- **Hemoglobin E Variant**: Common in Southeast Asia, correlates with beta-thalassemia phenotype. People in this region often have HbE in addition to thalassemia.
+- **Clinical Terminologies**:
+    - **Transfusion requiring thalassemias**: Need frequent blood transfusions
+    - **Non-transfusion requiring thalassemias**: Do not need frequent blood transfusions

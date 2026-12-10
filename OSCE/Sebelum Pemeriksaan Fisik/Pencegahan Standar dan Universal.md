@@ -1,26 +1,72 @@
 # Pencegahan Standar dan Universal
 
-**Pencegahan Standar dan Universal** merupakan topik materi kedokteran pada ranah **Sebelum Pemeriksaan Fisik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ## Tindakan Pencegahan Standar
+>
+> Tindakan pencegahan standar berlaku untuk semua pasien di setiap fasilitas kesehatan dan didasarkan pada prinsip bahwa semua zat tubuh (kecuali keringat) mungkin mengandung agen infeksius.
+>
+> | **Tindakan Pencegahan** | **Deskripsi** |
+> | --- | --- |
+> | Kebersihan tangan | Cuci tangan atau gunakan hand sanitizer berbasis alkohol (Lihat Kotak 4-5 untuk detail) |
+> | Alat Pelindung Diri (APD) | Gunakan sarung tangan, gaun, masker, dan pelindung mata sesuai kebutuhan |
+> | Praktik injeksi yang aman | Ikuti prosedur yang tepat untuk pemberian injeksi |
+> | Penanganan peralatan | Tangani dan bersihkan peralatan dan permukaan yang terkontaminasi dengan aman |
+> | Kebersihan pernapasan | Praktikkan etika batuk yang benar |
+> | Isolasi pasien | Ikuti kriteria isolasi yang sesuai bila diperlukan |
+> | Pembersihan lingkungan | Bersihkan peralatan, mainan, permukaan, dan cucian dengan benar |
+>
+> Catatan: Jas putih, baju scrub, dan stetoskop harus sering dibersihkan karena dapat menjadi tempat berkembang bakteri.
 
----
+> ## Tindakan Pencegahan Universal
+>
+> Tindakan pencegahan universal dirancang untuk mencegah paparan patogen yang ditularkan melalui darah, termasuk HIV dan virus Hepatitis B (HBV).
+>
+> - Poin penting:
+>     - Anggap semua darah dan cairan tubuh tertentu berpotensi menular
+>     - Gunakan penghalang pelindung (sarung tangan, gaun, masker, kacamata)
+>     - Ikuti praktik injeksi yang aman dan cegah cedera dari instrumen tajam
+>     - Imunisasi petugas kesehatan dengan vaksin HBV jika terpapar darah
+>     - Laporkan segera setiap cedera dari jarum suntik atau instrumen tajam
+>
+> **Tindakan Pencegahan Berbasis Transmisi di Fasilitas Perawatan Pasien, mengacu pada Kotak 4-6.**
+>
+> | **Jenis Tindakan Pencegahan** | **Deskripsi** | **Alat Pelindung Diri (APD) yang Diperlukan** | **Contoh Kondisi** |
+> | --- | --- | --- | --- |
+> | Tindakan Pencegahan Kontak | Untuk penyakit yang ditularkan melalui kontak langsung atau tidak langsung dengan pasien atau lingkungannya | Sarung tangan, gaun | MRSA, C. difficile, norovirus, kudis |
+> | Tindakan Pencegahan Droplet | Untuk patogen yang ditularkan melalui droplet pernapasan besar (>5 μm) yang berjarak pendek (≤3-6 kaki) | Masker bedah, sarung tangan, gaun | Influenza, pertusis, gondong, rubella |
+> | Tindakan Pencegahan Airborne | Untuk patogen yang tetap menular dalam jarak jauh ketika tersuspensi di udara | Respirator N95 atau lebih tinggi, sarung tangan, gaun | Tuberkulosis, campak, cacar air, SARS-CoV-2 (untuk prosedur yang menghasilkan aerosol) |
+> | Tindakan Pencegahan yang Ditingkatkan | Untuk patogen yang sangat menular atau ganas | Respirator pemurni udara bertenaga (PAPR), gaun kedap air, sarung tangan ganda, penutup sepatu | Penyakit virus Ebola, demam berdarah virus lainnya |
+>
+> **Catatan:** Pelindung mata (kacamata goggle atau pelindung wajah) harus digunakan ketika ada risiko percikan atau semprotan ke wajah, terlepas dari jenis tindakan pencegahan. Kebersihan tangan sangat penting sebelum dan sesudah semua kontak dengan pasien dan penggunaan APD.
+>
+> <aside>
+>
+> **Lingkungan Protektif (PE):** Digunakan untuk pasien immunocompromised (mis., penerima transplantasi sel punca hematopoietik) untuk meminimalkan risiko infeksi. Memerlukan filtrasi HEPA, tekanan udara ruangan positif, dan protokol ketat untuk staf dan pengunjung.
 
-## Ringkasan Klinis & Pembelajaran
+</aside>
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pencegahan Standar dan Universal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pencegahan Standar dan Universal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pencegahan Standar dan Universal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ## Pedoman Kebersihan Tangan
+>
+> | **Metode** | **Kapan Digunakan** | **Mengapa** |
+> | --- | --- | --- |
+> | Hand rub berbasis alkohol (ABHR) | - Sebelum/sesudah kontak dengan pasien
+> - Sebelum prosedur aseptik
+> - Setelah terpapar cairan tubuh
+> - Setelah menyentuh lingkungan pasien | Cepat, efektif, praktis |
+> | Sabun dan air | - Tangan yang terlihat kotor
+> - Setelah menggunakan toilet
+> - Sebelum makan
+> - Setelah merawat pasien dengan diare menular | Menghilangkan kotoran dan patogen tertentu (mis., C. difficile) |
+> | Antisepsis tangan bedah | Sebelum prosedur bedah | Mengurangi bakteri, mencegah infeksi |
+>
+> ### Poin Penting
+>
+> - Utamakan ABHR untuk kebersihan tangan rutin
+> - Bersihkan tangan pada titik perawatan kritis
+> - Gunakan teknik yang tepat:
+>     - Tutupi semua permukaan tangan
+>     - Gosok ABHR hingga kering
+>     - Cuci dengan sabun selama 20+ detik
+> - Jaga kesehatan kulit dengan losion
+> - Edukasi staf untuk meningkatkan kepatuhan
+>
+> **Catatan:** Ikuti protokol khusus fasilitas Anda. Durasi dan teknik yang tepat sangat penting untuk kebersihan tangan yang efektif.

@@ -1,26 +1,25 @@
 # TKD Sphygmomanometer
 
-**TKD Sphygmomanometer** merupakan topik materi kedokteran pada ranah **Pemeriksaan Tekanan Darah Dewasa** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| **Jenis** | **Kelebihan** | **Kekurangan** | **Akurasi** | **Catatan** |
+| --- | --- | --- | --- | --- |
+| Air raksa | · Akurat
+· Tahan lama | · Berisi merkuri beracun
+· Mudah pecah
+· Risiko lingkungan | Dulu gold standard, kini tidak direkomendasikan | Penggunaan dibatasi atau dilarang di banyak negara |
+| Aneroid | · Portabel
+· Ringan
+· Ramah lingkungan | · Memerlukan kalibrasi rutin
+· Rentan terhadap guncangan | Akurat jika dikalibrasi dengan benar | Perlu dikalibrasi setiap 6-12 bulan |
+| Digital (Oscilometri) | · Mudah digunakan
+· Otomatis
+· Menyimpan data | · Baterai-dependent
+· Kurang akurat pada aritmia | Akurat jika divalidasi | Validasi klinis penting sebelum penggunaan |
+| Ambulatori | · Pengukuran 24 jam
+· Mendeteksi hipertensi terselubung
+· Menilai variabilitas TD | · Mahal
+· Dapat mengganggu aktivitas | Sangat akurat untuk diagnosis | Gold standard untuk diagnosis hipertensi |
+| Hybrid (Aneroid + Digital) | · Kombinasi keunggulan aneroid dan digital
+· Backup jika salah satu gagal | · Lebih mahal
+· Lebih kompleks | Tinggi jika digunakan dengan benar | Semakin populer di setting klinis |
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **TKD Sphygmomanometer**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **TKD Sphygmomanometer**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **TKD Sphygmomanometer** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Catatan: Pada tahun 2024, sphygmomanometer air raksa bukan lagi gold standard karena risiko lingkungan dan kesehatan. Ambulatory Blood Pressure Monitoring (ABPM) dan alat ukur digital yang tervalidasi secara klinis kini lebih direkomendasikan untuk diagnosis dan manajemen hipertensi.

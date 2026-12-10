@@ -1,26 +1,15 @@
 # Topiramate
 
-**Topiramate** merupakan topik materi kedokteran pada ranah **Hypoglycemic Agents** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Migraine (https://app.notion.com/p/Migraine-d0fa0540e0744535b81a6e252f76f468?pvs=21) Lennox-Gastaut syndrome (https://app.notion.com/p/Lennox-Gastaut-syndrome-336f6de0e16f4caa9d8880e7c94324bf?pvs=21) 
+Category: Sulphamate
+Theurapeutic: Anticonvulsant
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Topiramate**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Topiramate**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Topiramate** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| **Condition** | **Patient Group** | **Initial Dose** | **Dose Adjustment** | **Maintenance Dose** | **Maximum Dose** |
+| --- | --- | --- | --- | --- | --- |
+| **Epilepsy (Monotherapy)** | Adults | 25 mg at night for 1 week | Increase by 25–50 mg every 1–2 weeks | 100–200 mg per day | 500 mg per day |
+|  | Children (≥6 years) | 0.5–1 mg/kg body weight (BW) at night for 1 week | Increase by 0.5–1 mg/kg BW every 1–2 weeks | Target: 100 mg (2 mg/kg BW) per day, divided into 2 doses |  |
+| **Epilepsy (Adjunctive Therapy)** | Adults | 25–50 mg at night for 1 week | Increase by 25 or 50 mg every 1–2 weeks | 200–400 mg per day, can be given as a single dose or divided |  |
+|  | Children (≥2 years) | 25 mg (1–3 mg/kg BW) at night for 1 week | Increase by 1–3 mg/kg BW every 1–2 weeks | 5–9 mg/kg BW per day | 30 mg/kg BW per day |
+| **Migraine Prevention** | Adults | 25 mg at night for 1 week | Increase by 25 mg every 1 week | 100 mg per day | 200 mg per day |
+| **Seizures (Lennox-Gastaut Syndrome)** | Adults | 25–50 mg at night for 1 week | Increase by 25 or 50 mg every 1–2 weeks | 200–400 mg per day, can be given as a single dose or divided |  |
+|  | Children (≥2 years) | 25 mg (1–3 mg/kg BW) at night for 1 week | Increase by 1–3 mg/kg BW every 1–2 weeks | 5–9 mg/kg BW per day | 30 mg/kg BW per day |

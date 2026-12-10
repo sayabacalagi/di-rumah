@@ -1,26 +1,39 @@
 # Vitamin B12
 
-**Vitamin B12** merupakan topik materi kedokteran pada ranah **Mecobalamin (Vitamin B12)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Cobalamin, also known as vitamin B12, consists of four compounds with different biological functions, although these molecules are chemically similar. Cobalamin is a tetrapyrrolic corrin ring with a central cobalt moiety. Cyanocobalamin and hydroxocobalamin are synthetic forms of cobalamin, whereas adenosylcobalamin (AdoCbl) and methylcobalamin have biological activity to act as cofactors in enzymatic reactions that play a role in the synthesis of DNA, myelin, and fatty acids, which are vital for cell division and growth. The bioavailability of cyanocobalamin and hydroxocobalamin differs, has distinct pharmacologic properties, and can be used according to approved standards in a particular country.
 
----
+**Classification of Vitamin B12 Deficiency and Explanations**
 
-## Ringkasan Klinis & Pembelajaran
+### FDA Approved Indications
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Vitamin B12**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Vitamin B12**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- **Pernicious anemia**: This occurs due to a deficiency of intrinsic factor of Castle, caused by autoantibody formation against the stomach's parietal cells, leading to decreased absorption of vitamin B12 through the ileum.
+- **Malabsorption**: Impairment of vitamin B12 absorption due to various gastrointestinal issues.
+- **Atrophic gastritis**: Reduced levels of intrinsic factor lead to decreased absorption of vitamin B12.
+- **Chronic acid-reducing medication use**: Chronic reduction of acid secretion decreases the release of bound vitamin B12 from food proteins, making it difficult for the R factor to bind, ultimately reducing vitamin B12 absorption.
+- **Long-term metformin use**: May correlate with reduced intestinal mobility or bacterial overgrowth in the intestine, which competes with vitamin B12 and decreases its absorption.
+- **Total or partial gastrectomy**: Surgical removal of part or all of the stomach reduces the level of intrinsic factor needed for vitamin B12 absorption.
+- **Small bowel bacterial overgrowth**: Bacteria in the small intestine overuse vitamin B12, leading to deficiency.
+- **Diphyllobothrium latum infection**: This parasite competes with vitamin B12 for absorption through the intestine.
+- **Pancreatic insufficiency**: A condition where the pancreas does not produce enough enzymes, affecting vitamin B12 absorption.
+- **Helicobacter pylori infection**: This bacterial infection can impair the stomach's ability to produce intrinsic factor, reducing vitamin B12 absorption.
+- **Dietary deficiency of vitamin B12**: Inadequate intake of vitamin B12-rich foods.
 
----
+### Non-FDA Approved Indications
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Cyanide poisoning**: Hydroxocobalamin can be used as a treatment.
+- **Smoke inhalation**: Treatment involving hydroxocobalamin.
+- **Surgery-associated vasoplegia**: Treatment involving hydroxocobalamin.
+- **Folic acid deficiency**: Although not directly linked to vitamin B12 deficiency, folic acid deficiency can mask or exacerbate symptoms.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Vitamin B12** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Mechanism of Action
 
----
+The oral formulation of cobalamin can be absorbed through the intestine even without the intrinsic factor of Castle. Approximately 1.2% of vitamin B12 is absorbed passively without intrinsic factor assistance. If a patient receives high doses of the oral formulation, this passive absorption is sufficient to replenish vitamin B12 deficiency. With adequate intrinsic factor, oral cobalamin is absorbed with its help. Parenteral administration of cobalamin bypasses the intestinal barrier, quickly absorbing by diffusion into the systemic circulation.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+In the systemic circulation, cobalamin binds with a transporter protein called transcobalamin II (TCII) and enters tissues with the receptor of transcobalamin II. 
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> 👉 Cobalamin has numerous cellular effects, significantly impacting new blood cell generation and neurological function.
+
+At the cellular level, cobalamin acts as a cofactor in two enzymatic reactions involving methionine synthase and methylmalonyl-CoA mutase.
+
+- **Methionine synthase**: Converts homocysteine to methionine with the help of cobalamin, where methyl-THF converts to THF as a byproduct, aiding DNA synthesis. Methionine, an amino acid, converts into S-adenosylmethionine, participating in numerous cellular methylation processes. This methylation is necessary for synthesizing molecules such as phospholipids, neurotransmitters, and gene expression regulation. Insufficient cobalamin causes megaloblastic anemia by inhibiting DNA synthesis due to the folate trap.
+- **Methylmalonyl-CoA mutase**: Cobalamin (vitamin B12) in the form of adenosylcobalamin acts as a cofactor for this enzyme, converting methylmalonyl-CoA to succinyl-CoA, aiding in metabolizing odd-chain fatty acids and branched-chain amino acids.

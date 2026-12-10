@@ -1,26 +1,40 @@
 # Anaphylactic Shock
 
-**Anaphylactic Shock** merupakan topik materi kedokteran pada ranah **Anaphylaxis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+# Anaphylactic Shock
 
----
+> 👉 **Anaphylactic shock is a severe rapidly progressing anaphylactic reaction (anaphylaxis) resulting in a life-threatening drop in blood pressure**.
 
-## Ringkasan Klinis & Pembelajaran
+- **Definition**: A severe allergic reaction leading to a drop in blood pressure and narrowed airways, making breathing difficult. Immediate treatment is crucial as it is life-threatening.
+- **Cause**: Triggered by the immune system's overreaction to allergens, releasing chemicals that flood the body.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anaphylactic Shock**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anaphylactic Shock**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+# Emergency Response
 
----
+- **Immediate Action**: Call 911 if experiencing symptoms like swollen lips, choking, difficulty breathing, confusion, or unconsciousness.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+# Symptoms of Anaphylactic Shock
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anaphylactic Shock** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Initial Symptoms**: Skin reactions, sudden warmth, throat tightness, nausea, diarrhea, weak pulse, runny nose, and wheezing.
+- **Progressed Symptoms**: Breathing difficulty, dizziness, confusion, sudden weakness, and loss of consciousness.
 
----
+# Causes and Risk Factors
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Common Triggers**: Medications like penicillin, insect stings, certain foods (e.g., tree nuts, shellfish), immunotherapy agents, and latex.
+- **Risk Factors**: Previous anaphylactic reactions, allergies or asthma, and family history.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKI, Perhipertensi / InaSH, AHA/ACC/HFSA & ESC (edisi mutakhir)**.
+# Complications
+
+- **Potential Issues**: Airway blockage, heart failure, brain damage, kidney failure, and worsening of preexisting conditions like COPD and multiple sclerosis.
+
+# Immediate Actions in Anaphylactic Shock
+
+- **Emergency Steps**: Use an EpiPen at symptom onset, avoid oral medication if breathing is difficult, and seek medical attention even after using an EpiPen.
+- **If from Insect Sting**: Remove the stinger with a card; do not squeeze the stinger.
+
+# Treatment
+
+- **Initial Treatment**: Immediate injection of epinephrine to reduce the reaction's severity.
+- **Hospital Treatment**: Intravenous epinephrine, glucocorticoids, antihistamines, beta-agonists, and supplemental oxygen.
+
+# Outlook
+
+- **Prognosis**: Recovery depends on prompt medical intervention. Long-term management includes prescribed antihistamines, carrying an EpiPen, and avoiding known allergens.

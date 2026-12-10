@@ -1,26 +1,47 @@
 # Uveitis Anterior (Iridosiklitis)
 
-**Uveitis Anterior (Iridosiklitis)** merupakan topik materi kedokteran pada ranah **Uveitis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Manifestasi Klinis
 
----
+- Nyeri di sekitar mata, terutama ketika mata fokus melihat pada suatu benda
+- Penglihatan kabur
+- Mata merah
+- Fotofobia (sensitif terhadap cahaya)
+- Penyempitan lapangan pandang
 
-## Ringkasan Klinis & Pembelajaran
+### Tanda Klinis
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Uveitis Anterior (Iridosiklitis)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Uveitis Anterior (Iridosiklitis)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+![Screenshot 2025-06-24 at 11.30.31.png](Uveitis%20Anterior%20(Iridosiklitis)/Screenshot_2025-06-24_at_11.30.31.png)
 
----
+![Screenshot 2025-06-24 at 11.36.42.png](Uveitis%20Anterior%20(Iridosiklitis)/Screenshot_2025-06-24_at_11.36.42.png)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| Lokasi | Manifestasi |
+| --- | --- |
+| Palpebra | Edema |
+| Sklera | Injeksi silier |
+| Kornea | Edema kornea
+Opasitas kornea posterior
+Keratic precipitate (KP) - menempel pada endotel kornea |
+| COA (Camera Oculi Anterior) | Hipopion
+Perubahan kedalaman dan sudut anterior chamber → sinekia
+Flare & cell (Tyndal phenomenon) - sel inflamasi melayang di COA |
+| Iris | Iris nodules (Koeppe's nodules, Busacca's nodules)
+Sinekia posterior
+Neovaskularisasi iris (rubeosis iridis) |
+| Pupil | Pupil miosis, ireguler
+Hilangnya refleks pupil |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Uveitis Anterior (Iridosiklitis)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Tatalaksana
 
----
+- Kortikosteroid topikal → terapi utama pada uveitis
+- Uveitis anterior: Prednisolone asetat 1% 1-2 tetes setiap 1-2 jam
+- Sikloplegik/midriatikum → untuk mencegah sinekia (contoh: atropin 1-2 tetes mata)
+- Imunosupresan lainnya (mis. methotreksat, siklofosfamid, TNF-alpha inhibitor, dll) → bila gejala berat atau kronis
+- Pengobatan spesifik sesuai etiologi (antibiotik untuk infeksi, dll)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Komplikasi
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+![Screenshot 2025-06-24 at 11.33.48.png](Uveitis%20Anterior%20(Iridosiklitis)/Screenshot_2025-06-24_at_11.33.48.png)
+
+- Sinekia anterior/posterior → perlengketan iris
+- Katarak dan glaukoma → komplikasi terapi steroid
+- Gangguan akomodasi → komplikasi terapi sikloplegik (menyebabkan midriasis)

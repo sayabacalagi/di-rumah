@@ -1,26 +1,27 @@
 # Telaah Resep Obat
 
-**Telaah Resep Obat** merupakan topik materi kedokteran pada ranah **Materi Farmakologi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+AI summary: - Persyaratan telaah resep mencakup administratif, farmasetik, dan klinis.
+- Tantangan dalam peresepan termasuk banyaknya jenis obat, risiko LASA, dan pentingnya kejelasan dalam penulisan resep.
+- Risiko medication error dapat merugikan pasien; solusi adalah komunikasi yang baik antara pembuat dan pembaca resep.
 
----
+![Screenshot 2024-08-24 at 18.23.50.png](/images/notion/d4b882a4_Screenshot_2024-08-24_at_18.23.50.png)
 
-## Ringkasan Klinis & Pembelajaran
+## Persyaratan Telaah Resep
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Telaah Resep Obat**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Telaah Resep Obat**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Persyaratan administratif
+- Persyaratan farmasetik
+- Persyaratan klinis
 
----
+## Tantangan dalam Peresepan
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Obat sangat banyak jenisnya
+- LASA (Look-Alike Sound-Alike) - zat aktif dan efeknya sangat berbeda
+- Pentingnya menulis resep dengan benar, lengkap, dan terbaca jelas
+- Tulisan dokter di resep sering sulit terbaca
+- Isu penggunaan merek dagang (Trade-mark)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Telaah Resep Obat** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Risiko dan Solusi
 
----
+SANGAT BERPOTENSI TERJADI MEDICATION ERROR → MERUGIKAN PASIEN
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Solusi: Komunikasi yang baik antara pembuat resep dan pembaca resep sangat penting

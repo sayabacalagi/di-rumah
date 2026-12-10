@@ -1,26 +1,23 @@
 # Inflammatory Bowel Disease
 
-**Inflammatory Bowel Disease** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Inflammatory bowel disease (IBD) is characterized by repetitive episodes of inflammation of the gastrointestinal tract caused by an abnormal immune response to gut microflora. IBD encompasses two types of idiopathic intestinal diseases that are differentiated by their location and depth of involvement in the bowel wall. Ulcerative colitis (UC) involves diffuse inflammation of the colonic mucosa, often affecting the rectum but potentially extending throughout the colon. Crohn disease (CD) results in transmural ulceration of any portion of the gastrointestinal tract, most often affecting the terminal ileum and colon. Both diseases are classified by extent (mild, moderate, or severe) and location. CD is additionally classified by phenotype: inflammatory, stricturing, or penetrating.
 
----
+### Classification and Explanation
 
-## Ringkasan Klinis & Pembelajaran
+- **Ulcerative Colitis (UC)**
+    - **Location**: Involves diffuse inflammation of the colonic mucosa. Most often affects the rectum (proctitis) but can extend into the sigmoid (proctosigmoiditis), beyond the sigmoid (distal ulcerative colitis), or include the entire colon up to the cecum (pancolitis).
+    - **Extent**: Classified as mild, moderate, or severe based on the severity of the inflammation.
+    - **Extraintestinal Manifestations**: UC has various extraintestinal manifestations similar to Crohn disease.
+    - **Genetic Predisposition**: There is a genetic predisposition, although the role of genes is not as strong as in Crohn disease.
+    - **Risk**: Increases the risk of colorectal cancer.
+    - **Tobacco**: Smoking appears to protect against UC.
+- ****Crohn's disease** (CD)**
+    - **Location**: Results in transmural ulceration of any part of the gastrointestinal tract, most often affecting the terminal ileum and colon.
+    - **Extent**: Classified as mild, moderate, or severe based on the severity of the disease.
+    - **Phenotype**: Classified by phenotype into inflammatory, stricturing, or penetrating.
+    - **Extraintestinal Manifestations**: CD has various extraintestinal manifestations similar to UC.
+    - **Genetic Predisposition**: Strong genetic predisposition associated with the CARD15 gene, although it does not predict which part of the GI tract will be affected.
+    - **Risk**: Increases the risk of colorectal cancer.
+    - **Tobacco**: Has a strong link with tobacco use.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Inflammatory Bowel Disease**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Inflammatory Bowel Disease**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Inflammatory Bowel Disease** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+Both disorders are incurable and carry significant morbidity. In at least 10% of patients, the features are so similar that it is not possible to initially differentiate between the two disorders.

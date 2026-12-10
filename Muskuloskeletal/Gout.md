@@ -1,26 +1,76 @@
 # Gout
 
-**Gout** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Gout: A Comprehensive Overview
 
----
+Gout is a chronic inflammatory arthritis caused by the accumulation of monosodium urate (MSU) crystals in joints and tissues. Once called the "disease of kings," it's now recognized as one of the most common rheumatic conditions in the United States.
 
-## Ringkasan Klinis & Pembelajaran
+## Key Aspects of Gout
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Gout**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Gout**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Pathophysiology: Characterized by hyperuricemia and MSU crystal deposition
+- Clinical Presentation: Acute flares, chronic arthropathy, and tophaceous deposits
+- Associated Complications: Uric acid kidney stones and chronic kidney disease
 
----
+## Etiology and Risk Factors
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Gout development is influenced by multiple factors:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Gout** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Genetics (73% heritability)
+- Existing medical conditions
+- Diet and lifestyle choices
+- Evolutionary factors (absence of uricase enzyme in humans)
 
----
+## Diagnostic Approach
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Definitive diagnosis relies on <u>**arthrocentesis**</u>, which identifies MSU crystals in synovial fluid. Hyperuricemia is the primary risk factor, with serum urate levels above 9 mg/dL tripling the risk of gout flares compared to levels below 6 mg/dL.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+## Management Strategies
+
+Treatment focuses on three main areas:
+
+- Acute flare management
+- Recurrence prevention
+- Uric acid level reduction
+
+Individualized treatment plans may include lifestyle changes, medications, and management of co-existing conditions.
+
+## Differential Diagnosis
+
+When considering acute gout flares, clinicians should also evaluate for:
+
+- Other crystal arthropathies (e.g., calcium pyrophosphate deposition)
+- Infectious arthritis
+- Inflammatory conditions (e.g., psoriatic arthritis)
+- Osteoarthritis
+- Soft tissue conditions (e.g., cellulitis, trauma)
+
+For tophaceous gout, consider:
+
+- Rheumatoid nodules
+- Dactylitis
+- Bone infections
+
+## Prognosis and Long-term Outlook
+
+Prognosis varies based on individual factors, particularly cardiovascular health. With proper management, most patients can maintain a good quality of life. Early-onset cases often present more severely. Consistent lifestyle modifications are crucial to prevent recurrent flares.
+
+## Potential Complications
+
+Gout can lead to various systemic complications:
+
+**Musculoskeletal:**
+
+- Tophus formation
+- Joint deformities
+- Secondary osteoarthritis
+- Decreased bone density
+
+**Renal:**
+
+- Urate nephropathy
+- Kidney stone formation
+
+**Ocular:**
+
+- Inflammation of eye structures (conjunctivitis, uveitis, scleritis)
+
+Untitled

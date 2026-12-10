@@ -1,26 +1,83 @@
 # Mata
 
-**Mata** merupakan topik materi kedokteran pada ranah **Materi THT-KL & Mata** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Struktur Mata: Anterior dan Posterior
 
----
+![Screenshot 2025-06-23 at 12.59.08.png](/images/notion/a2afe24d_ce4fab03-c6fd-41e3-a005-04bfb6a75f4e.png)
 
-## Ringkasan Klinis & Pembelajaran
+### Bagian Anterior
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mata**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mata**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Palpebra (kelopak mata)
+- Konjungtiva
+- Kornea
+- Pupil
+- Iris
+- Bilik mata anterior
+- Bilik mata posterior
+- Lensa
+- Ligamen suspensi
+- Kanal Schlemm
+- Limbus
+- Otot siliaris
+- Badan siliaris
+- Prosesus siliaris
 
----
+### Bagian Posterior
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Ora serrata
+- Retina
+- Vitreous chamber
+- Makula
+- Fovea centralis
+- Diskus optik (bintik buta)
+- Saraf optik (Saraf kranial II)
+- Pembuluh darah retina sentral
+- Kanal hialoid
+- Koroid
+- Sklera (bagian posterior)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mata** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> ### Komplikasi Lensa Kontak
+>
+> - **Keratitis Acanthamoeba:** Infeksi parasit pada kornea, sering terjadi pada pengguna lensa kontak
+> - **Keratitis Pseudomonas:** Infeksi bakteri yang dapat berkembang cepat dan merusak kornea
+> - **Giant Papillary Conjunctivitis (GPC):** Reaksi alergi pada konjungtiva akibat protein yang menumpuk pada lensa kontak
 
----
+## Iris dan Otot Siliaris
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+![Screenshot 2025-06-23 at 13.03.30.png](/images/notion/9d4f5742_Screenshot_2025-06-23_at_13.03.30.png)
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+**Fungsi Pupil: Miosis (Pupil Mengecil)**
+
+Mekanisme: Kontraksi iris sphincter muscle
+
+Efek: Mengurangi cahaya yang masuk
+
+Stimulasi: Parasimpatik
+
+**Fungsi Pupil: Midriasis (Pupil Melebar)**
+
+Mekanisme: Kontraksi iris dilator muscle
+
+Efek: Memperbanyak cahaya yang masuk
+
+Stimulasi: Simpatik
+
+![Screenshot 2025-06-23 at 13.03.47.png](/images/notion/a4cd95a3_Screenshot_2025-06-23_at_13.03.47.png)
+
+**Jenis Penglihatan Jarak Jauh:**
+
+- Otot Siliaris: Rileks
+- Kondisi Lensa: Mendatar/Pipih
+- Kondisi Serat Zonular: Tegang
+- Akomodasi: Titik jauh
+
+**Jenis Penglihatan Jarak Dekat:**
+
+- Otot Siliaris: Berkontraksi
+- Kondisi Lensa: Melengkung/Cembung
+- Kondisi Serat Zonular: Rileks
+- Akomodasi: Titik dekat
+
+> ### Cara Membedakan Injeksi Konjungtiva dan Injeksi Silier
+>
+> - **Injeksi Konjungtiva:** Pembuluh darah akan bergeser saat diusap dengan cotton bud
+> - **Injeksi Silier:** Pembuluh darah tetap diam saat diusap dengan cotton bud

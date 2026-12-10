@@ -1,26 +1,27 @@
 # Thomas’s test, Illiopsoas Muscle
 
-**Thomas’s test, Illiopsoas Muscle** merupakan topik materi kedokteran pada ranah **[OSCE] Hip** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Tes Thomas** digunakan untuk menilai adanya **deformitas fleksi tetap** (yaitu ketidakmampuan pasien untuk meluruskan kaki sepenuhnya).
 
----
+### **Prosedur**
 
-## Ringkasan Klinis & Pembelajaran
+**1.** Posisikan pasien berbaring rata di tempat tidur, letakkan tangan di bawah tulang belakang lumbar pasien dengan telapak tangan menghadap ke atas (ini membantu mencegah pasien menutupi deformitas fleksi tetap dengan meningkatkan lordosis lumbar).
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Thomas’s test, Illiopsoas Muscle**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Thomas’s test, Illiopsoas Muscle**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+**2. Tekuk pinggul kaki yang tidak terkena secara pasif** sejauh mungkin dan amati kaki kontralateral.
 
----
+**3.** Ulangi penilaian pada pinggul kontralateral.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### **Interpretasi**
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Thomas’s test, Illiopsoas Muscle** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Tes dinyatakan **positif** (abnormal) jika **paha yang terkena terangkat dari tempat tidur**, menunjukkan **hilangnya ekstensi sendi pinggul**. Ini menandakan adanya **deformitas fleksi tetap** pada pinggul yang terkena.
 
----
+### **Peringatan**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Tes ini **tidak boleh dilakukan** pada pasien yang telah menjalani **penggantian pinggul (hip replacement)** karena dapat menyebabkan **dislokasi**.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![image.png](/images/notion/8b253227_image.png)
+
+![image.png](/images/notion/bb61c1c3_image_1.png)
+
+![Screenshot 2025-09-12 at 18.52.56.png](/images/notion/5c3924e1_Screenshot_2025-09-12_at_18.52.56.png)
+
+[https://www.youtube.com/watch?v=NMDd-4NspHs](https://www.youtube.com/watch?v=NMDd-4NspHs)

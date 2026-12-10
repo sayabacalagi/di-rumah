@@ -1,26 +1,35 @@
 # PCD3-1, Identifying Heart Murmurs
 
-**PCD3-1, Identifying Heart Murmurs** merupakan topik materi kedokteran pada ranah **[OSCE] Cardiovascular** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ## Langkah-Langkah Penting
+>
+> - Bandingkan temuan dengan dokter berpengalaman
+>     - Pelajari tips identifikasi (lihat tabel di bawah)
+>     - Pelajari karakteristik murmur
+>     - Analisis tabel referensi
+>     - Latihan dengan rekaman suara jantung
 
----
+> ## Karakteristik Murmur yang Perlu Dinilai
+>
+> | Waktu (Timing) | Kapan murmur terdengar dalam siklus jantung |
+> | --- | --- |
+> | Bentuk (Shape) | Pola intensitas murmur |
+> | Lokasi | Dimana murmur paling jelas terdengar |
+> | Radiasi | Arah penyebaran suara murmur |
+> | Intensitas | Seberapa keras murmur terdengar |
+> | Pitch | Tinggi rendahnya nada murmur |
+> | Kualitas | Karakteristik bunyi murmur |
 
-## Ringkasan Klinis & Pembelajaran
+> ## Panduan Identifikasi Murmur Jantung
+>
+> | **Aspek** | **Petunjuk Identifikasi** |
+> | --- | --- |
+> | Waktu | Tentukan apakah murmur terjadi pada sistol atau diastol dan durasinya |
+> | Lokasi | Identifikasi dimana murmur paling keras pada prekordium dan apakah menyebar |
+> | Posisi Pasien | Gunakan manuver seperti membungkuk ke depan, posisi lateral kiri, atau duduk untuk mempertegas murmur |
+> | Bentuk | Tentukan apakah murmur bersifat crescendo, decrescendo, atau holosistolik |
+> | Intensitas | Nilai dari 1-6 (sistolik) atau 1-4 (diastolik) |
+> | Pitch dan Kualitas | Nilai pitch (tinggi, sedang, rendah) dan kualitas (berhembus, kasar, bergemuruh, musikal) |
+> | Fitur Terkait | Perhatikan kualitas S1 dan S2, keberadaan suara tambahan (S3, S4, OS), atau murmur tambahan |
+> | Lingkungan | Pastikan auskultasi dilakukan di ruangan yang tenang |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PCD3-1, Identifying Heart Murmurs**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PCD3-1, Identifying Heart Murmurs**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PCD3-1, Identifying Heart Murmurs** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Identifying Heart Murmurs

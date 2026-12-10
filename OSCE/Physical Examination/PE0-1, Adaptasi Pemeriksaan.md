@@ -1,26 +1,67 @@
 # PE0-1, Adaptasi Pemeriksaan
 
-**PE0-1, Adaptasi Pemeriksaan** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Jenis Pasien yang Memerlukan Adaptasi Pemeriksaan
 
----
+- Terbaring di tempat tidur
+- Terikat kursi roda
+- Pasca prosedur
+- Obesitas
+- Dalam keadaan nyeri
+- Dengan tindakan pencegahan khusus
 
-## Ringkasan Klinis & Pembelajaran
+Untuk pendekatan khusus dalam memeriksa anak-anak, wanita hamil, dan lansia, lihat Bab 25, 26, dan 27.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE0-1, Adaptasi Pemeriksaan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE0-1, Adaptasi Pemeriksaan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Teknik Pemeriksaan untuk Kondisi Pasien Tertentu
 
----
+> ### 1. Pasien yang Terbaring di Tempat Tidur
+>
+> Pertimbangan penting:
+>
+> - Periksa bagian anterior kepala, leher, dan dada dengan pasien berbaring terlentang
+> - Jika aman, gulingkan pasien untuk pemeriksaan posterior
+> - Periksa luka tekan, terutama di area sakral
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+> ### 2. Pasien Pengguna Kursi Roda
+>
+> Pendekatan pemeriksaan:
+>
+> - Lakukan pemeriksaan kepala, leher, kardiovaskular, dan paru dengan pasien di kursi roda
+> - Pindahkan pasien ke meja pemeriksaan untuk pemeriksaan perut
+> - Lakukan pemeriksaan kulit secara mendetail untuk luka tekan
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE0-1, Adaptasi Pemeriksaan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> ### 3. Pasien Pasca Prosedur
+>
+> Langkah-langkah penting:
+>
+> - Konfirmasi pembatasan gerakan dengan dokter pengawas
+> - Fokus pada area operasi, pembalutan, dan penyembuhan luka
+> - Periksa tanda-tanda infeksi atau pendarahan
+> - Evaluasi drain, selang, dan pipa
 
----
+> ### 4. Pasien dengan Obesitas
+>
+> Area fokus utama:
+>
+> - Perhatikan distribusi lemak (abdominal vs. pelvis)
+> - Periksa kulit di antara lipatan tubuh
+> - Periksa ekstremitas bawah untuk kerusakan kulit, pembengkakan, atau perubahan vaskular
+> - Lakukan pemeriksaan payudara, kardiovaskular, dan paru secara menyeluruh
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+> ### 5. Pasien dengan Nyeri
+>
+> Pendekatan pemeriksaan:
+>
+> - Mulai dengan observasi (perhatikan tanda-tanda distres)
+> - Periksa tanda vital
+> - Pertimbangkan pengendalian nyeri sebelum pemeriksaan
+> - Untuk pasien non-verbal, perhatikan tanda vital, ekspresi wajah, dan tanda-tanda gelisah
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ### 6. Pasien dengan Tindakan Pencegahan Khusus
+>
+> Pertimbangan penting:
+>
+> - Gunakan alat pelindung diri (APD) yang sesuai
+> - Waspadai keterbatasan pemeriksaan karena penggunaan APD
+> - Dokumentasikan bagian pemeriksaan yang tidak dilakukan
+>
+> Untuk informasi lebih lanjut tentang Tindakan Pencegahan Berbasis Transmisi, lihat halaman 122.

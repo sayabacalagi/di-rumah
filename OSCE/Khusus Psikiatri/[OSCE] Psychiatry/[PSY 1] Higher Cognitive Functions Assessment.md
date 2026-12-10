@@ -1,26 +1,89 @@
-# [PSY 1] Higher Cognitive Functions Assessment
+# [PSY.1] Higher Cognitive Functions Assessment
 
-**[PSY 1] Higher Cognitive Functions Assessment** merupakan topik materi kedokteran pada ranah **[OSCE] Psychiatry** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Higher cognitive functions are assessed through:
 
----
+- Vocabulary
+- Fund of information
+- Abstract thinking
+- Calculations
+- Construction of 2D or 3D objects
 
-## Ringkasan Klinis & Pembelajaran
+## Information and Vocabulary
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[PSY 1] Higher Cognitive Functions Assessment**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[PSY 1] Higher Cognitive Functions Assessment**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Assess during the interview, considering cultural and educational background:
 
----
+- Ask about work, hobbies, reading, TV programs, current events
+- Start simple, progress to more difficult questions
+- Note grasp of information, idea complexity, vocabulary choice
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Key points:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[PSY 1] Higher Cognitive Functions Assessment** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Relatively unaffected by mental disorders except in severe cases
+- Helps distinguish lifelong intellectual impairment from mild/moderate dementia
 
----
+Direct questions to ask:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Name of current president, vice president, or governor
+- Names of last 4-5 presidents
+- Names of 5 large cities in the country
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+## Calculating Ability
+
+Test arithmetical calculations:
+
+- Start with simple addition and multiplication
+- Progress to two-digit numbers or longer written examples
+- Consider practical questions (e.g., making change)
+
+Note: Poor performance may suggest dementia or aphasia, but consider patient's knowledge and education level.
+
+## Abstract Thinking
+
+Test in two ways:
+
+### 1. Proverbs
+
+Ask the patient to explain proverbs such as:
+
+- A stitch in time saves nine
+- Don't count your chickens before they're hatched
+- The proof of the pudding is in the eating
+- A rolling stone gathers no moss
+- The squeaky wheel gets the grease
+
+Evaluate responses for:
+
+- Relevance
+- Degree of concreteness or abstractness
+
+### 2. Similarities
+
+Ask how the following are alike:
+
+| An orange and an apple | A church and a theater |
+| --- | --- |
+| A cat and a mouse | A piano and a violin |
+| A child and a dwarf | Wood and coal |
+
+Evaluate responses for accuracy, relevance, and abstractness.
+
+## Constructional Ability
+
+Tasks:
+
+- Copy figures of increasing complexity onto blank paper
+- Draw a clock face with numbers and hands
+
+Poor performance may indicate:
+
+- Dementia
+- Parietal lobe damage
+- Intellectual disability
+
+![Screenshot 2024-09-24 at 10.56.34.png](/images/notion/7edbf7ee_Screenshot_2024-09-24_at_10.56.34.png)
+
+![Screenshot 2024-09-24 at 10.56.52.png](/images/notion/e23cf349_Screenshot_2024-09-24_at_10.56.52.png)
+
+![Screenshot 2024-09-24 at 10.57.08.png](/images/notion/58ace993_Screenshot_2024-09-24_at_10.57.08.png)
+
+![Screenshot 2024-09-24 at 10.57.31.png](/images/notion/5998ee0a_Screenshot_2024-09-24_at_10.57.31.png)

@@ -1,26 +1,48 @@
-# [NN EM] Resusitasi, Stabilisasi dan Transportasi N
+# [NN.EM] Resusitasi, Stabilisasi dan Transportasi Neonatal
 
-**[NN EM] Resusitasi, Stabilisasi dan Transportasi N** merupakan topik materi kedokteran pada ranah **[OSCE] Pediatric** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Pada saat kelahiran, seluruh bayi baru lahir perlu didampingi oleh tim yang memiliki kemampuan dalam melakukan resusitasi. Berikut adalah statistik penting:
 
----
+| Bayi yang perlu bantuan untuk memulai bernapas (ventilasi) | 10% |
+| --- | --- |
+| Bayi yang memerlukan tindakan resusitasi lebih lanjut (dari 10% yang perlu bantuan) | 1% |
 
-## Ringkasan Klinis & Pembelajaran
+Tindakan resusitasi lebih lanjut meliputi:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[NN EM] Resusitasi, Stabilisasi dan Transportasi N**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[NN EM] Resusitasi, Stabilisasi dan Transportasi N**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Intubasi
+- Pemberian cairan
+- Pemberian obat-obatan
 
----
+Tantangan dalam penanganan bayi baru lahir:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Tidak semua kasus dapat ditangani di tingkat layanan dasar (puskesmas) atau rujukan (rumah sakit)
+- Kemampuan tenaga kesehatan dalam stabilisasi dan transportasi sangat penting\
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[NN EM] Resusitasi, Stabilisasi dan Transportasi N** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Alur resusitasi pada bayi baru lahir adalah panduan sistematis yang digunakan tim resusitasi. Berdasarkan rekomendasi Ikatan Dokter Anak Indonesia (IDAI), alur ini memiliki beberapa komponen penting:
 
----
+![Screenshot 2024-10-03 at 18.20.01.png](/images/notion/97b0f4d7_Screenshot_2024-10-03_at_18.20.01.png)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Pada tindakan resusitasi bayi baru lahir, langkah-langkah harus dilakukan secara berurutan, tuntas, dan optimal mengacu pada alur resusitasi berikut:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+Penjelasan detail setiap langkah:
+
+| Langkah | Deskripsi |
+| --- | --- |
+| Persiapan | Konseling antenatal, persiapan alat, dan pembagian tugas dalam tim |
+| Penilaian Awal | Evaluasi kondisi bayi segera setelah lahir |
+| Langkah Awal dan Airway | Membebaskan jalan napas |
+| Breathing | Memberikan pernapasan |
+| Circulation | Memastikan sirkulasi yang adekuat |
+| Drug and Fluid | Pemberian obat-obatan dan cairan jika diperlukan |
+| Konseling Keluarga | Pemberian konseling, informasi, atau edukasi kepada keluarga |
+
+**Persiapan Resusitasi Pada Bayi Baru Lahir**
+
+**Penilaian Awal Bayi Baru Lahir**
+
+**Langkah Awal dan Airway**
+
+**Breathing**
+
+**Circulation**
+
+***Drug and Fluid***

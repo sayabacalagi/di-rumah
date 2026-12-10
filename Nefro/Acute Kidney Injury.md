@@ -1,26 +1,66 @@
 # Acute Kidney Injury
 
-**Acute Kidney Injury** merupakan topik materi kedokteran pada ranah **Nefro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Acute kidney injury (AKI)**, previously known as acute renal failure (ARF), represents a sudden and often reversible decline in kidney function, as measured by glomerular filtration rate (GFR). Initially, blood urea nitrogen (BUN) or creatinine (Cr) levels may remain within normal ranges, with a decrease in urine output being the only early sign of AKI. This condition can lead to the accumulation of water, sodium, and other metabolic products, as well as other electrolyte disturbances. AKI is common, particularly among hospitalized patients, affecting up to 7% of hospital admissions and 30% of ICU admissions. Various criteria, such as RIFLE, AKIN (Acute Kidney Injury Network), and KDIGO (Kidney Disease: Improving Global Outcomes), are used to identify AKI, with KDIGO being the most recent and widely used tool.
 
----
+### Classification of AKI:
 
-## Ringkasan Klinis & Pembelajaran
+### KDIGO Criteria:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Acute Kidney Injury**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Acute Kidney Injury**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+1. **Increase in serum creatinine by 0.3 mg/dL or more (26.5 μmol/L or more) within 48 hours**
+2. **Increase in serum creatinine to 1.5 times or more than the baseline of the prior 7 days**
+3. **Urine volume less than 0.5 mL/kg/h for at least 6 hours**
 
----
+### RIFLE Criteria:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+1. **Risk:**
+    - Creatinine increase of 1.5 times baseline
+    - GFR decrease of 25%
+    - Urine output less than 0.5 mL/kg/h for 6 hours
+2. **Injury:**
+    - Creatinine increase of 2 times baseline
+    - GFR decrease of 50%
+    - Urine output less than 0.5 mL/kg/h for 12 hours
+3. **Failure:**
+    - Creatinine increase of 3 times baseline
+    - GFR decrease of 75%
+    - Creatinine greater than or equal to 4.0
+    - Urine output less than 0.5 mL/kg/h for 12 hours
+4. **Loss:**
+    - Loss of kidney function for over 4 weeks
+5. **End-Stage Renal Disease (ESRD):**
+    - Loss of kidney function for over 3 months
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Acute Kidney Injury** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### AKIN Criteria:
 
----
+- Based on the RIFLE criteria and also called the "modified RIFLE" criteria.
+- All three criteria (RIFLE, AKIN, KDIGO) have similar predictive abilities for in-hospital mortality, although RIFLE and KDIGO are more sensitive than AKIN.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+AKI can be classified into three main categories based on pathophysiological mechanisms:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.
+### Etiology of AKI:
+
+### 1. Pre-renal AKI:
+
+- **Causes Reduced Blood Flow to the Kidney:**
+    - **Hypovolemia** (e.g., **Hemorrhage**, severe burns, Diarrhea, vomiting)
+    - **Hypotension from Decreased Cardiac Output** (e.g., Cardiogenic Shock, massive pulmonary embolism)
+    - **Hypotension from Systemic Vasodilation** (e.g., [‣](https://app.notion.com/p/e02f5c744d344c1595033fc8fca5eaa6?pvs=21), **Anaphylaxis**)
+    - **Renal Vasoconstriction** (e.g., NSAIDs, iodinated contrast, [Amphotericin B](https://app.notion.com/p/Amphotericin-B-ad3bd0f3eaec4889b2977fc14d23c504?pvs=21))
+    - **Glomerular Efferent Arteriolar Vasodilation** (e.g., ACE inhibitors, angiotensin receptor blockers)
+
+### 2. Intrinsic Renal AKI:
+
+- **Conditions Affecting the Glomerulus or Tubule:**
+    - **Acute Tubular Necrosis (ATN):** Prolonged prerenal injury, drugs (aminoglycosides, vancomycin), iodinated contrast, rhabdomyolysis
+    - **Acute Interstitial Nephritis (AIN):** Drugs (beta-lactam antibiotics, NSAIDs), infection, autoimmune conditions (SLE)
+    - **Glomerulonephritis:** Anti-glomerular basement membrane disease, immune complex-mediated diseases (SLE, post-infectious glomerulonephritis)
+    - **Intratubular Obstruction:** Monoclonal gammopathy, tumor lysis syndrome, hemolytic anemia
+
+### 3. Post-renal AKI:
+
+- **Obstructive Causes Leading to Urinary Backflow:**
+    - ****Urolithiasis**:** Stones in renal calyces, renal pelvis, bladder, or urethra
+    - **Mechanical Ureteral Outlet Obstruction:** Tumors, blood clots, neurogenic bladder
+    - **Urethral Obstruction:** Prostate enlargement in older men, retroperitoneal fibrosis, pregnancy, fecal impaction
+
+Understanding these classifications and their etiologies is crucial for the diagnosis and management of AKI, allowing for targeted interventions to restore and preserve kidney function.

@@ -1,26 +1,97 @@
-# [GH14 1] Karakteristik Fisik Sirkulasi
+# [GH14.1] Karakteristik Fisik Sirkulasi
 
-**[GH14 1] Karakteristik Fisik Sirkulasi** merupakan topik materi kedokteran pada ranah **[GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan,** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Sistem sirkulasi dibagi menjadi dua bagian utama:
 
----
+- Sirkulasi sistemik (sirkulasi besar/perifer)
+    - Menyuplai darah ke semua jaringan tubuh kecuali paru-paru
+- Sirkulasi pulmoner
+    - Menyuplai darah ke paru-paru
 
-## Ringkasan Klinis & Pembelajaran
+## Bagian-bagian Fungsional Sirkulasi
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[GH14 1] Karakteristik Fisik Sirkulasi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[GH14 1] Karakteristik Fisik Sirkulasi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Bagian | Fungsi | Karakteristik |
+| --- | --- | --- |
+| Arteri | Mengangkut darah dengan tekanan tinggi | Dinding kuat, kecepatan aliran darah tinggi |
+| Arteriol | Mengontrol pelepasan darah ke kapiler | Dinding berotot kuat, dapat menutup sepenuhnya atau melebar beberapa kali lipat |
+| Kapiler | Pertukaran zat antara darah dan jaringan | Dinding tipis, banyak pori-pori yang permeabel terhadap molekul kecil |
+| Venula | Mengumpulkan darah dari kapiler | Secara bertahap bergabung menjadi vena yang lebih besar |
+| Vena | Mengangkut darah kembali ke jantung, berfungsi sebagai reservoir darah | Dinding tipis namun berotot, dapat berkontraksi atau mengembang |
 
----
+> ## Distribusi Volume Darah
+>
+> - Sirkulasi sistemik: 84%
+>     - Vena: 64%
+>     - Arteri: 13%
+>     - Arteriol dan kapiler: 7%
+> - Jantung dan paru-paru: 16%
+>     - Jantung: 7%
+>     - Pembuluh darah pulmoner: 9%
+>
+> <aside>
+>
+> Catatan: Meskipun volume darahnya rendah, kapiler memainkan peran penting dalam difusi zat antara darah dan jaringan (dijelaskan secara rinci di Bab 16).
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+</aside>
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[GH14 1] Karakteristik Fisik Sirkulasi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Luas Penampang Pembuluh Darah
 
----
+Tabel di bawah ini menunjukkan perkiraan total luas penampang untuk berbagai jenis pembuluh pada manusia rata-rata:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+![Screenshot 2024-10-28 at 10.58.09.png](/images/notion/f98f2436_Screenshot_2024-10-28_at_10.58.09.png)
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Pembuluh | Luas Penampang (cm2) |
+| --- | --- |
+| Aorta | 2,5 |
+| Arteri kecil | 20 |
+| Arteriol | 40 |
+| Kapiler | 2500 |
+| Venula | 250 |
+| Vena kecil | 80 |
+| Vena cava | 8 |
+
+## Perbandingan Karakteristik Pembuluh Darah
+
+| Karakteristik | Vena | Arteri |
+| --- | --- | --- |
+| Luas penampang | Lebih besar | Lebih kecil |
+| Kapasitas penyimpanan darah | Lebih tinggi | Lebih rendah |
+
+Luas penampang vena yang lebih besar (sekitar 4 kali lipat dari arteri yang sesuai) menjelaskan kapasitas penyimpanan darahnya yang lebih besar.
+
+## Kecepatan Aliran Darah
+
+Kecepatan aliran darah (v) berbanding terbalik dengan luas penampang pembuluh darah (A), yang diberikan oleh persamaan:
+
+$$
+v = \frac{F}{A}
+$$
+
+Di mana F adalah volume aliran darah.
+
+### Perbandingan Kecepatan:
+
+- Aorta: ~33 cm/detik
+    - Kapiler: ~0,3 mm/detik (1/1000 dari kecepatan aorta)
+
+Meskipun kecepatannya lambat, darah hanya berada di kapiler selama 1-3 detik karena panjangnya yang pendek (0,3-1 mm). Durasi singkat ini sangat penting untuk difusi nutrisi dan elektrolit.
+
+## Tekanan di Berbagai Bagian Sirkulasi
+
+> ### Sirkulasi Sistemik:
+>
+> - Aorta (rata-rata): ~100 mm Hg
+>     - Sistolik: 120 mm Hg
+>     - Diastolik: 80 mm Hg
+> - Kapiler sistemik: 10-35 mm Hg
+>     - Tekanan "fungsional" rata-rata: ~17 mm Hg
+> - Vena cava (terminasi): ~0 mm Hg
+
+> ### Sirkulasi Pulmoner:
+>
+> - Arteri pulmoner:
+>     - Sistolik: ~25 mm Hg
+>     - Diastolik: ~8 mm Hg
+>     - Rata-rata: 16 mm Hg
+> - Kapiler pulmoner (rata-rata): 7 mm Hg
+
+Tekanan yang lebih rendah dalam sistem pulmoner sudah cukup untuk mengekspos darah ke oksigen dan gas lainnya di alveoli paru-paru, sambil mempertahankan aliran darah total yang sama dengan sirkulasi sistemik.

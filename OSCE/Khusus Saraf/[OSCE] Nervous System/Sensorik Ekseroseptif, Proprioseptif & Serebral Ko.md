@@ -1,26 +1,70 @@
-# Sensorik Ekseroseptif, Proprioseptif & Serebral Ko
+# Sensorik Ekseroseptif, Proprioseptif & Serebral/Kortikal
 
-**Sensorik Ekseroseptif, Proprioseptif & Serebral Ko** merupakan topik materi kedokteran pada ranah **[OSCE] Nervous System** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Ekseroseptif Sensorik
+
+> **Sensasi Nyeri**
+>
+> | Alat | Prosedur |
+> | --- | --- |
+> | Tusuk Gigi | ·Kenalkan benda pada pasien
+> ·Minta pasien memejamkan mata
+> ·Gores pada kedua sisi (kiri, kanan, atau keduanya)
+> ·Lakukan di lengan atas-bawah, tungkai atas-bawah |
+
+> **Sensasi Raba Halus**
+>
+> | Alat | Prosedur |
+> | --- | --- |
+> | Kapas Halus | ·Kenalkan benda pada pasien
+> ·Minta pasien memejamkan mata
+> ·Gores pada kedua sisi (kiri, kanan, atau keduanya)
+> ·Lakukan di lengan atas-bawah, tungkai atas-bawah |
+
+> **Sensasi Suhu**
+>
+> | Alat | Prosedur |
+> | --- | --- |
+> | Tabung panas dan dingin | ·Kenalkan benda pada pasien
+> ·Tempelkan tabung panas dan dingin
+> ·Lakukan prosedur sama seperti di atas |
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+### Proprioseptif Sensorik
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Sensorik Ekseroseptif, Proprioseptif & Serebral Ko**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Sensorik Ekseroseptif, Proprioseptif & Serebral Ko**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> **Sensasi Gerak dan Posisi**
+>
+> | Alat | Prosedur |
+> | --- | --- |
+> | Jari tangan dan kaki | ·Gerakkan jari kaki (1-5) dan tangan (1-5)
+> ·Kenalkan arahnya (atas dan bawah)
+> ·Minta pasien tutup mata
+> ·Pegang jari kaki, tanyakan nomor jari dan arah gerakan |
+
+> **Sensasi Tekan**
+>
+> | Alat | Prosedur |
+> | --- | --- |
+> | Jari pemeriksa | ·Sentuh di otot, kenalkan dulu
+> ·Minta pasien tutup mata
+> ·Tekan dan minta pasien menyebutkan area (paha, betis dalam, betis luar, punggung kaki) |
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Sensori Serebral / Kortikal
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Sensorik Ekseroseptif, Proprioseptif & Serebral Ko** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> **Sensasi Diskriminasi 2 titik**
+>
+> | Gunakan 2 tusuk gigi | · Kenalkan prosedur pada pasien
+> · Mulai dari jarak jauh, kemudian dekatkan secara bertahap
+> · Tanyakan pada pasien apakah terasa 2 titik atau 1 titik |
+> | --- | --- |
 
----
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> **Stereognosis**
+>
+> | Benda umum | · Letakkan benda di tangan pasien
+> · Minta pasien menutup mata
+> · Minta pasien menebak benda yang dipegang |
+> | --- | --- |

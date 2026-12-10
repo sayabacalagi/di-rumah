@@ -1,26 +1,113 @@
-# Systems of Care (Sistem Perawatan Henti Jantung & Kegawatdaruratan)
-
-**Systems of Care** menggambarkan rantai koordinasi terstruktur—mulai dari pencegahan, pengenalan dini & aktivasi respons darurat, RJP/AED dini, resusitasi lanjut (ACLS), hingga perawatan pasca-henti jantung dan pemulihan—untuk meningkatkan keselamatan pasien henti jantung di luar maupun di dalam rumah sakit (**OHCA** dan **IHCA**).
+---
+title: "Systems of Care, Post-Cardiac Arrest Care, ACS, Stroke & Team Dynamics (ACLS Handbook)"
+authors:
+  - "Lazuardi Akbar, dr."
+section_editors:
+  - "Save a Life Initiative — ACLS Provider Handbook (Chapter 6, ILCOR 2020 Guidelines)"
+literature_review_current_through: "2026-12"
+topic_last_updated: "2026-12-02"
+tags:
+  - kegawatdaruratan
+  - kardiologi
+  - neurologi
+  - acls
+  - systems-of-care
+  - post-cardiac-arrest
+  - acs
+  - stroke
+---
+## Pendahuluan
+*Systems of Care* dalam panduan *International Liaison Committee on Resuscitation* (ILCOR) mengatur pengorganisasian tenaga profesional, fasilitas pra-rumah sakit (EMS), dan layanan rumah sakit secara terintegrasi untuk mencapai luaran klinis terbaik pada kegawatdaruratan yang mengancam nyawa—mencakup **henti jantung dan perawatan pasca-henti jantung (*Post-Cardiac Arrest Care*)**, **sindrom koroner akut (*Acute Coronary Syndrome* / ACS)**, **stroke iskemik akut**, serta **dinamika tim resusitasi dan *Rapid Response Team* (RRT)**.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Ringkasan & Rekomendasi Klinis
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Kelangsungan hidup pasien henti jantung bergantung pada kesinambungan antar-mata rantai: pengenalan cepat dan kompresi dada dini menjaga perfusi minimal, defibrilasi dini menghentikan ritme syokabel, serta dukungan lanjutan dan perawatan pasca-ROSC mencegah cedera sekunder organ dan re-arrest.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Bedakan alur **OHCA** (*Out-of-Hospital Cardiac Arrest*—penekanan pada penolong awam, akses AED publik, dan layanan gawat darurat pra-rumah sakit) dan **IHCA** (*In-Hospital Cardiac Arrest*—pengawasan dini pasien berisiko, sistem *early warning*/kode biru, dan respons tim resusitasi rumah sakit). *Red flags* adalah perburukan klinis mendadak/pra-henti jantung, henti jantung, atau ketidakstabilan hemodinamik/neurologis pasca-ROSC.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Perkuat mutu tim resusitasi melalui latihan berkala, audit waktu respons/mutu RJP, komunikasi tertutup (*closed-loop communication*), rujukan tepat waktu ke fasilitas dengan kemampuan PCI/perawatan intensif bila diindikasikan, serta rehabilitasi dan dukungan pemulihan neurologis/psikososial penyintas.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Ketergantungan Antar-Tautan (*Chain of Survival*):** Kelemahan pada satu tahap (misalnya keterlambatan kompresi atau jeda defibrilasi) dapat mengurangi manfaat intervensi pada tahap berikutnya.
-- **Keterampilan Klinis & Pemeriksaan:** Koordinasi peran dalam tim resusitasi, pembacaan *early warning sign* pada pasien rawat inap, serta serah terima pasien (*handover*) terstruktur saat transisi perawatan.
+> [!abstract] Ringkasan Poin Klinis & Protokol Systems of Care Utama
+> * **Perawatan Pasca-Henti Jantung (*ROSC*):** Pada pasien koma pasca-ROSC, lakukan **Targeted Temperature Management (TTM)** dengan mendinginkan suhu tubuh pada rentang **$32^\circ\text{C}–36^\circ\text{C}$ ($89{,}6^\circ\text{F}–93{,}2^\circ\text{F}$) selama minimal 24 jam**, titrasi oksigen untuk menjaga **$\text{SpO}_2 > 94\%$** (hindari hiperoksia), atur ventilasi **10–12 napas/menit** (target **$\text{ETCO}_2$ 35–40 mmHg**), serta prioritaskan transfer langsung ke pusat yang mampu melakukan **Percutaneous Coronary Intervention (PCI)**.
+> * **Target Waktu Stroke Iskemik Akut (*8 D's of Stroke Care*):** Kenali gejala dini menggunakan akronim **FAST** (*Face, Arms, Speech, Time*). Pasien suspek stroke harus menjalani **pemindaian CT kepala dalam waktu $\le 10$ menit** sejak tiba di UGD dan mendapatkan terapi fibrinolitik (**door-to-needle time $<60$ menit**; jendela terapi fibrinolitik dalam **3 jam** sejak awitan gejala).
+> * **Rapid Response Team (RRT) / Medical Emergency Team (MET):** Sekitar **4 dari 5 (80%)** pasien henti jantung di dalam rumah sakit menunjukkan perburukan tanda vital sebelumnya. Aktivasi dini RRT/MET sebelum terjadi henti jantung menurunkan angka henti jantung in-hospital, admisi ICU, dan mortalitas.
+> * **Komunikasi Tertutup (*Closed-Loop Communication*):** Pemimpin tim (*Team Leader*) memberikan instruksi spesifik kepada anggota tim, anggota merespons dengan kontak mata dan suara mengulang perintah, serta melapor kembali setelah tugas selesai dilaksanakan.
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Perawatan Pasca-Henti Jantung (Post-ROSC)
 
-- **Evaluasi Mutu Berkelanjutan:** Pemantauan indikator proses dan luaran (waktu mulai RJP, waktu ke syok pertama, tingkat ROSC, dan luaran neurologis) membantu perbaikan sistem secara berkelanjutan.
-- **Tanda Bahaya (*Red Flags*):** tanda perburukan akut pra-henti jantung, henti jantung, atau instabilitas multi-organ pasca-ROSC.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada kerangka **AHA Guidelines for CPR and ECC** (*Resuscitation Systems of Care*) serta konsensus **ILCOR** dan **PERKI**.
+Perawatan pasca-henti jantung merupakan mata rantai kelima pada *Adult Chain of Survival* dan sangat menentukan kesintasan serta luaran neurologis pasien setelah kembalinya sirkulasi spontan (*Return of Spontaneous Circulation* / ROSC):
+
+| Komponen Perawatan Pasca-ROSC | Target Klinis & Intervensi Utama |
+| :--- | :--- |
+| **Targeted Temperature Management (TTM)** | • Direkomendasikan pada semua pasien **koma** pasca-ROSC<br>• Pertahankan suhu target **$32^\circ\text{C}–36^\circ\text{C}$ ($89{,}6^\circ\text{F}–93{,}2^\circ\text{F}$)** selama **minimal 24 jam** |
+| **Optimasi Ventilasi & Oksigenasi** | • Titrasi $\text{FiO}_2$ segera setelah ROSC untuk menjaga **$\text{SpO}_2 > 94\%$** (hindari penggunaan $\text{O}_2$ 100% berkepanjangan untuk mencegah toksisitas oksigen)<br>• Berikan ventilasi **10–12 kali/menit** dengan target **$\text{ETCO}_2$ 35–40 mmHg** (hindari hiperventilasi yang menurunkan *venous return* dan curah jantung) |
+| **Optimasi Hemodinamik & Metabolik** | • Berikan cairan IV dan titrasi obat vasoaktif untuk menjaga stabilitas tekanan darah<br>• Lakukan **kontrol glikemik ketat** |
+| **Reperfusi Koroner (PCI)** | • **Percutaneous Coronary Intervention (PCI)** lebih diutamakan dibandingkan fibrinolitik<br>• Pasien harus dibawa langsung oleh EMS ke rumah sakit fasilitas PCI (atau segera dirujuk bila awalnya tiba di RS non-PCI) |
+| **Evaluasi Neurologis & Pemulihan** | • Konsultasi neurologi dan neuroprognostikasi multimodal sebelum keputusan penghentian terapi (*withdrawal of care*) untuk mencegah positif palsu kematian batang otak<br>• Lakukan penilaian rehabilitasi fisik, kognitif, dan psikososial (mata rantai ke-6: *Recovery*) serta *debriefing* bagi tim penolong |
+
+---
+
+## Sistem Layanan ACS & Stroke Akut
+
+### 1. Acute Coronary Syndrome (ACS)
+* **Rantai Kelangsungan Hidup ACS:** Pengenalan gejala & aktivasi EMS $\rightarrow$ manajemen pra-rumah sakit (perekaman EKG 12-sadapan di lokasi/ambulans dan pemberitahuan dini ke RS tujuan) $\rightarrow$ perawatan berbasis bukti di UGD $\rightarrow$ reperfusi cepat dengan **PCI** atau **fibrinolitik** $\rightarrow$ perawatan pasca-infark berkualitas.
+* **Tiga Tujuan Utama Tata Laksana ACS:**
+  1. Mengurangi nekrosis miokard untuk mempertahankan fungsi pompa jantung.
+  2. Mencegah *Major Adverse Cardiac Events* (**MACE**: kematian dan infark miokard non-fatal).
+  3. Menangani komplikasi akut ACS yang mengancam nyawa (VF, pVT, bradiaritmia, syok kardiogenik, dan edema paru).
+
+### 2. Acute Ischemic Stroke (*FAST* & *8 D's of Stroke Care*)
+* **Penapisan Pra-Rumah Sakit (*Cincinnati Pre-Hospital Stroke Scale* — FAST):**
+  * **F — Face:** Wajah mencong atau terkulai pada satu sisi saat tersenyum.
+  * **A — Arms:** Kelemahan (*arm drift*) atau paralisis pada satu sisi lengan.
+  * **S — Speech:** Bicara pelo (*slurred*) atau tidak dapat dipahami.
+  * **T — Time:** Catat waktu terakhir pasien terlihat normal (*last known well*) dan segera hubungi layanan darurat (jendela terapi fibrinolitik dalam **3 jam** sejak awitan gejala).
+
+| Tahapan *8 D's of Stroke Care* | Fokus Tindakan & Target Waktu Kritis |
+| :--- | :--- |
+| **1. Detection** | Pengenalan cepat gejala stroke oleh masyarakat/keluarga |
+| **2. Dispatch** | Aktivasi dan pengiriman unit EMS secara dini |
+| **3. Delivery** | Identifikasi, stabilisasi, dan transportasi cepat oleh EMS ke *Stroke Center* |
+| **4. Door** | Kepatuhan target waktu UGD: **pemindaian CT kepala $\le 10$ menit** dan **door-to-needle time $<60$ menit** |
+| **5. Data** | Triase cepat, pemeriksaan laboratorium, dan pembacaan CT kepala di UGD |
+| **6. Decision** | Penentuan kelayakan terapi oleh tim ahli stroke |
+| **7. Drug** | Pemberian terapi fibrinolitik IV atau strategi intervensi intra-arterial |
+| **8. Disposition** | Admisi cepat pasien ke *Stroke Unit* atau *Intensive Care Unit* (ICU) |
+
+---
+
+## Dinamika Tim & Rapid Response Team (RRT)
+
+### 1. Kriteria Aktivasi *Rapid Response Team* (RRT / MET)
+Hanya ~20% pasien henti jantung di dalam rumah sakit (*in-hospital cardiac arrest*) yang bertahan hidup, padahal 80% di antaranya menunjukkan tanda perburukan klinis sebelumnya. Siapa pun (perawat, dokter, maupun keluarga pasien) dapat mengaktifkan RRT/MET apabila ditemukan tanda bahaya berikut:
+* Ancaman jalan napas (*threatened airway*) atau sesak napas berat (*labored breathing*)
+* Penurunan atau perubahan status mental (*altered mental status*)
+* **Bradikardia ($<40\text{ kali/menit}$)** atau **takikardia ($>120\text{ kali/menit}$)**
+* **Hipotensi** atau hipertensi simtomatik
+* **Kejang (*seizure*)**
+* Penurunan produksi urin secara mendadak dan bermakna (*sudden and large decrease in urine output*)
+
+### 2. Struktur & Dinamika Tim Resusitasi
+* **Peran *Team Leader*:** Mengorganisasi kelompok, memantau performa tim, menguasai seluruh keterampilan ACLS, memberikan tugas secara jelas, dan memimpin *debriefing* pascaresusitasi.
+* **Peran *Team Member*:** Memahami peran diri sendiri dan anggota lain, terampil menjalankan tugas sesuai kompetensi (tidak mencoba teknik baru yang belum dikuasai saat resusitasi), serta mengikuti urutan algoritma ACLS.
+* **8 Elemen Dinamika Tim yang Baik:** (1) Peran dan tanggung jawab yang jelas, (2) Mengetahui keterbatasan diri, (3) Intervensi konstruktif, (4) Berbagi pengetahuan (*knowledge sharing*), (5) Merangkum dan mengevaluasi ulang (*summarizing & reevaluating*), (6) **Komunikasi tertutup (*closed-loop communication*)**, (7) Pesan yang jelas, dan (8) Saling menghormati (*mutual respect*).
+
+> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> **Alur *Closed-Loop Communication* (4 Langkah Anti-Miskomunikasi):**
+> 1. *Team Leader* memberikan tugas spesifik dengan memanggil nama/peran anggota tim.
+> 2. Anggota tim merespons dengan **kontak mata dan suara** mengonfirmasi perintah.
+> 3. *Team Leader* mendengarkan konfirmasi sebelum memberi perintah berikutnya.
+> 4. Anggota tim melaporkan secara verbal segera setelah tugas selesai beserta hasilnya (misalnya *"Epinefrin 1 mg IV sudah masuk dan dibilas 20 mL NaCl"*).
+
+---
+
+## Uji Pemahaman Mandiri (Soal & Pembahasan)
+
+| No. | Pertanyaan Kunci | Jawaban & Rasional Klinis |
+| :---: | :--- | :--- |
+| **1** | Durasi maksimal yang diperbolehkan untuk mengecek nadi saat resusitasi? | **B. 10 detik.** Jika dalam 10 detik nadi tidak teraba atau ragu, segera mulai kompresi dada. |
+| **2** | Pasangan kecepatan dan kedalaman kompresi dada RJP dewasa yang tepat? | **D. 100–120 kali/menit dengan kedalaman 5–6 cm (2–2,4 inci)**. |
+| **3** | Peran penolong kedua dalam skenario henti jantung? | **D. Semua benar** (memanggil bantuan/EMS, mengambil AED, dan memberikan ventilasi bantuan). |
+
+---
+
+## Referensi
+[^1]: Save a Life Initiative. *ACLS – Advanced Cardiac Life Support Provider Handbook* (Based on ILCOR 2020 Guidelines for CPR and ECC). Disa Publishing; 2023:chap 6.

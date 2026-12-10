@@ -1,26 +1,29 @@
 # Panic disorder
 
-**Panic disorder** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Panic disorder** and **panic attacks** are two prevalent issues in psychiatry. While **panic disorder** is a separate entity, it is characterized by recurrent, unexpected **panic attacks**. According to the DSM, **panic attacks** are “an abrupt surge of intense fear or discomfort” that peaks within minutes, accompanied by four or more specific physical symptoms. These symptoms include palpitations, sweating, trembling, sensations of shortness of breath, chest pain, nausea, dizziness, chills, paresthesias, derealization, fear of losing control, and fear of dying. **Panic attacks** can occur frequently or infrequently and often without a specific trigger. **Panic disorder** is diagnosed when these attacks are followed by at least one month of persistent concern about having more attacks and changes in behavior to avoid situations attributed to the attacks. It must be differentiated from other disorders and medical conditions.
 
----
+### Classification of Panic Disorder and Panic Attacks
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Panic disorder**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Panic disorder**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Panic disorder** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+- **Panic Disorder**
+    - Recurrent, unexpected **panic attacks**
+    - Persistent concern about additional attacks for over one month
+    - Behavioral changes to avoid situations attributed to attacks
+    - Not due to substance use, medications, or general medical conditions
+    - Must be differentiated from other disorders (e.g., social anxiety disorder)
+- **Panic Attacks**
+    - Abrupt surge of intense fear or discomfort
+    - Peaks within minutes
+    - Accompanied by four or more physical symptoms:
+        - Palpitations
+        - Sweating
+        - Trembling or shaking
+        - Shortness of breath
+        - Chest pain or discomfort
+        - Nausea or abdominal distress
+        - Dizziness or light-headedness
+        - Chills or heat sensations
+        - Paresthesias (numbness or tingling)
+        - Derealization or depersonalization
+        - Fear of losing control or "going crazy"
+        - Fear of dying
+    - Can occur in various contexts, including other anxiety, mood, psychotic, and substance use disorders

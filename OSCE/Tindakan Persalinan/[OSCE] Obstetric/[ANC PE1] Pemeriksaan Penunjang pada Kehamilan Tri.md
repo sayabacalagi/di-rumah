@@ -1,26 +1,83 @@
-# [ANC PE1] Pemeriksaan Penunjang pada Kehamilan Tri
+# [ANC.PE1] Pemeriksaan Penunjang pada Kehamilan Trimester 1
 
-**[ANC PE1] Pemeriksaan Penunjang pada Kehamilan Tri** merupakan topik materi kedokteran pada ranah **[OSCE] Obstetric** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: September 28, 2024 1:00 PM
 
----
+Pemeriksaan penunjang pada trimester pertama kehamilan sangat penting untuk menilai kesehatan ibu dan janin, serta mendeteksi risiko komplikasi. Berikut adalah pemeriksaan yang direkomendasikan berdasarkan panduan terbaru dari NCBI:
 
-## Ringkasan Klinis & Pembelajaran
+## 1. Pemeriksaan Darah
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[ANC PE1] Pemeriksaan Penunjang pada Kehamilan Tri**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[ANC PE1] Pemeriksaan Penunjang pada Kehamilan Tri**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Golongan darah dan faktor Rhesus
+- Skrining antibodi ireguler
+- Hemoglobin (Hb) untuk deteksi anemia
+- Skrining infeksi: HIV, sifilis, hepatitis B, dan rubella
+- Tes toleransi glukosa (jika ada faktor risiko diabetes gestasional)
+- Thyroid-stimulating hormone (TSH)
+- Vitamin D serum (25-hydroxyvitamin D)
 
----
+## 2. Pemeriksaan Urin
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Protein urin untuk deteksi preeklamsia
+- Skrining bakteriuria asimtomatik
+- Tes kehamilan (hCG)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[ANC PE1] Pemeriksaan Penunjang pada Kehamilan Tri** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## 3. Ultrasonografi (USG)
 
----
+- Konfirmasi kehamilan dan usia gestasi
+- Deteksi kehamilan ektopik atau mola hidatidosa
+- Pemeriksaan anatomi janin
+- Pengukuran nuchal translucency (NT) untuk skrining aneuploid
+- Penilaian risiko preeklamsia (Doppler arteri uterina)
+- Evaluasi perkembangan plasenta dan volume cairan ketuban
+- Skrining malformasi struktural janin
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+> Berdasarkan panduan terbaru NCBI:
+>
+> - USG transvaginal direkomendasikan pada usia kehamilan 6-10 minggu untuk konfirmasi kehamilan intrauterin dan viabilitas
+> - USG trimester pertama (11-13+6 minggu) untuk pengukuran Crown-Rump Length (CRL), NT, dan skrining anomali struktural awal
+> - USG morfologi detail pada 18-22 minggu untuk evaluasi komprehensif anatomi janin
+>
+> Catatan: Frekuensi dan jenis pemeriksaan USG dapat disesuaikan berdasarkan faktor risiko individual dan penilaian klinis.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+## 4. Skrining Kromosom Non-Invasif
+
+- Cell-free DNA (cfDNA) testing
+- Non-Invasive Prenatal Testing (NIPT)
+- First trimester combined test (PAPP-A, free β-hCG, dan NT)
+
+## Pentingnya Pemeriksaan Trimester Pertama
+
+Pemeriksaan trimester pertama sangat penting untuk:
+
+- Deteksi dini komplikasi kehamilan
+- Memastikan perkembangan janin optimal
+- Memberikan informasi penting bagi orangtua untuk keputusan selanjutnya
+
+### Skrining Kromosom Non-Invasif
+
+Metode seperti cfDNA testing dan NIPT memiliki sensitivitas dan spesifisitas tinggi untuk mendeteksi risiko aneuploid, terutama trisomi 21, 18, dan 13.
+
+### Alur Tindak Lanjut Hasil Skrining
+
+```mermaid
+graph TD
+A[Hasil Skrining] --> B{Risiko Tinggi?}
+B -->|Ya| C[Konseling Genetik]
+B -->|Tidak| D[Lanjutkan Pemeriksaan Rutin]
+C --> E[Pertimbangkan Tes Diagnostik Lanjutan]
+E --> F[CVS atau Amniosentesis]
+```
+
+### Poin Penting
+
+- Skrining trimester pertama hanya menunjukkan risiko, bukan diagnosis pasti
+- Hasil positif memerlukan konfirmasi dengan tes diagnostik invasif
+- Diskusi dengan dokter atau konselor genetik sangat disarankan
+
+### Pembaruan Terbaru dari NCBI
+
+| Pembaruan NCBI | Keterangan | Alasan |
+| --- | --- | --- |
+| Skrining Vitamin D | Sangat direkomendasikan | Defisiensi vitamin D umum terjadi dan dapat meningkatkan risiko komplikasi kehamilan |
+| Penilaian Risiko Preeklamsia | Kombinasi Doppler arteri uterina, tekanan darah, dan biomarker | Meningkatkan akurasi prediksi dan memungkinkan intervensi dini |
+| Pendekatan Skrining | Personalisasi dan stratifikasi risiko | Mengoptimalkan sumber daya dan meningkatkan efektivitas skrining |
+| Skrining cfDNA | Ditawarkan kepada semua ibu hamil | Sensitivitas tinggi untuk deteksi aneuploid dengan tingkat positif palsu rendah |

@@ -1,26 +1,65 @@
 # Langkah-langkah Systematic Searching
 
-**Langkah-langkah Systematic Searching** merupakan topik materi kedokteran pada ranah **Evidence-based Medicine** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### 1. Definisi Systematic Searching
+
+Systematic search adalah pencarian yang menyeluruh, objektif, dan dapat direproduksi dari berbagai sumber untuk mengidentifikasi sebanyak mungkin studi yang relevan (dalam batas sumber daya). Karakteristiknya:
+
+- Sensitivitas tinggi (seringkali dengan presisi yang sangat rendah)
+- Terdokumentasi dengan baik
+
+### 2. Tipe-tipe Database
+
+Database yang dapat digunakan dalam systematic searching:
+
+| **Database Umum** | **Database Spesifik Subjek** |
+| --- | --- |
+| Cochrane CENTRAL | AIDSLINE |
+| PubMed/MEDLINE | CANCERLIT |
+| Embase | PsycINFO |
+| Scopus | ERIC |
+| Web of Science | Global Health |
+
+### 3. Praktik Evidence-Based Medicine (EBM)
+
+Dalam EBM, pencarian artikel penelitian harus dilakukan secara komprehensif dan sistematis:
+
+- Minimal menggunakan dua database elektronik yang berbeda (contoh: PubMed, Cochrane, Web of Science, Ovid, Scopus)
+- Dapat menambahkan pencarian di database elektronik spesifik sesuai topik
+
+### 4. Menggunakan PubMed untuk Systematic Searching
+
+1. Akses PubMed: [https://pubmed.ncbi.nlm.nih.gov/](https://pubmed.ncbi.nlm.nih.gov/)
+2. Klik tombol "ADVANCED" untuk mengakses fitur pencarian lanjutan
+3. Gunakan fitur-fitur yang tersedia:
+    - Kolom A (terms): Pilih kategori pencarian (judul, abstrak, penulis, tahun publikasi, dll.)
+    - Kolom B (search box): Masukkan kata kunci pencarian, gunakan truncation/wildcards bila perlu
+- Pencarian manual di jurnal-jurnal spesifik sesuai pertanyaan klinis juga disarankan
+
+![dada.png](/images/notion/bbf60672_dada.png)
+
+### 5. Teknik Pencarian Lanjutan
+
+| Teknik | Definisi | Contoh | Simbol Umum |
+| --- | --- | --- | --- |
+| Truncation | Teknik untuk memperluas pencarian dengan berbagai akhiran dan ejaan kata | child* = child, childs, children, childrens, childhood | *, !, ?, # |
+| Wildcard | Mengganti satu huruf dalam kata untuk variasi ejaan | wom!n = woman, women; colo?r = color, colour | !, ? |
+
+### 6. Boolean Operators
+
+Kolom C, Boolean operators (AND, OR, NOT) are used to refine systematic searches:
+
+- AND: Combines different concepts
+    - Example: (TB meningitis concept set) AND (Rifampin concept set) AND (Mortality concept set)
+- OR: Combines similar terms within a concept
+    - Example: "Tuberculosis, meningeal" [MeSH] OR "Tuberculous meningitis" OR "tuberculosis meningitis"
+- NOT: Excludes specific terms (use cautiously)
+
+### 7. Query Box
+
+Kolom D, kotak query, menampilkan sintaks pencarian, yang dapat disimpan dan digunakan kembali untuk pencarian sistematis di masa mendatang. Hasil pencarian akan tertera di kolom tersebut. Berikut contoh penampakan hasil pencarian yang muncul di query box.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Langkah-langkah Systematic Searching**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Langkah-langkah Systematic Searching**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Langkah-langkah Systematic Searching** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[MeSH (Medical Subject Headings)](Langkah-langkah%20Systematic%20Searching/MeSH%20(Medical%20Subject%20Headings)%20fff0fd6d8077806aaf5ffcb91a1e739c.md)

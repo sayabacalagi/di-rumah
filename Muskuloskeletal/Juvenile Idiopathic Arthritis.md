@@ -1,26 +1,15 @@
 # Juvenile Idiopathic Arthritis
 
-**Juvenile Idiopathic Arthritis** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Juvenile Idiopathic Arthritis (JIA) is classified based on the consensus of the International League of Associations for Rheumatology (ILAR) into seven distinct categories. Each subtype has unique characteristics, genetic predispositions, pathophysiology, laboratory findings, disease course, and prognosis.
 
----
+### JIA Categories
 
-## Ringkasan Klinis & Pembelajaran
+- **Oligoarthritis**: Involves four or fewer joints during the first six months of disease.
+- **Rheumatoid Factor (RF) Positive Polyarthritis**: Involves five or more joints during the first six months and has a positive RF test.
+- **RF Negative Polyarthritis**: Involves five or more joints during the first six months but has a negative RF test.
+- **Systemic Arthritis**: Involves both joint inflammation and systemic symptoms such as fever and rash.
+- **Psoriatic Arthritis**: Associated with psoriasis in the patient or a family history of psoriasis.
+- **Enthesitis-Related Arthritis (ERA)**: Involves inflammation of the entheses (sites where tendons or ligaments insert into the bone) and is often associated with HLA-B27.
+- **Undifferentiated Arthritis**: Arthritis that does not fit into any of the above categories or fits into more than one category.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Juvenile Idiopathic Arthritis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Juvenile Idiopathic Arthritis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Juvenile Idiopathic Arthritis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+These classifications help in understanding the disease better and tailoring treatment accordingly.

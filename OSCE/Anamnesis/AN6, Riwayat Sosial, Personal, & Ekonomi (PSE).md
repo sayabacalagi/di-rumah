@@ -1,26 +1,132 @@
 # AN6, Riwayat Sosial, Personal, & Ekonomi (PSE)
 
-**AN6, Riwayat Sosial, Personal, & Ekonomi (PSE)** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Aspek Personal
 
----
+| **A. Identitas & Karakteristik** | • Kepribadian dan minat
+• Orientasi seksual dan identifikasi gender
+• Gaya koping dan kekuatan
+• Tempat lahir dan peta lingkungan |
+| --- | --- |
+| **B. Pekerjaan & Kehidupan** | • Lingkungan rumah
+• Hubungan penting (termasuk keamanan)
+• Pekerjaan dan pendidikan
+• Pengalaman hidup penting |
+| **C. Aspek Sosial & Ekonomi** | • Aktivitas waktu luang
+• Sistem dukungan sosial
+• Situasi keuangan
+• Seksualitas dan spiritualitas |
 
-## Ringkasan Klinis & Pembelajaran
+## Aktivitas Kehidupan Sehari-hari (AKS)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN6, Riwayat Sosial, Personal, & Ekonomi (PSE)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN6, Riwayat Sosial, Personal, & Ekonomi (PSE)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Penilaian fungsi dasar, terutama penting untuk lansia atau pasien dengan disabilitas:
 
----
+| **AKS Dasar** | **AKS Instrumental** |
+| --- | --- |
+| 1. Berjalan | 1. Menggunakan telepon |
+| 2. Makan | 2. Berbelanja |
+| 3. Berpakaian | 3. Menyiapkan makanan |
+| 4. Ke toilet | 4. Membersihkan rumah |
+| 5. Mandi | 5. Mencuci pakaian |
+| 6. Berpindah | 6. Menggunakan transportasi |
+|  | 7. Minum obat |
+|  | 8. Mengelola uang |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Komponen Penilaian Tambahan
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN6, Riwayat Sosial, Personal, & Ekonomi (PSE)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> ### A. Riwayat Penggunaan Zat
+>
+> | Jenis Zat | Aspek yang Dinilai |
+> | --- | --- |
+> | Tembakau | • Frekuensi penggunaan
+> • Jenis produk
+> • Riwayat upaya berhenti |
+> | Alkohol | • Jumlah konsumsi
+> • Pola minum
+> • Dampak pada kehidupan |
+> | Obat-obatan | • Jenis obat
+> • Cara penggunaan
+> • Riwayat ketergantungan |
 
----
+> ### B. Pola Gaya Hidup
+>
+> Aktivitas Promosi Kesehatan
+>
+> | **Jenis Aktivitas** | **Detail Penilaian** |
+> | --- | --- |
+> | Olahraga | • Jenis aktivitas fisik (contoh: jogging, berenang)
+> • Durasi dan frekuensi (berapa kali seminggu)
+> • Intensitas latihan (ringan/sedang/berat) |
+> | Nutrisi | • Pola makan (jadwal, porsi)
+> • Keseimbangan gizi (karbohidrat, protein, lemak)
+> • Preferensi makanan (pantangan/kesukaan) |
+> | Suplemen | • Jenis suplemen (vitamin, mineral)
+> • Dosis penggunaan (jumlah dan waktu)
+> • Alasan konsumsi (tujuan penggunaan) |
+>
+> Faktor Risiko Kesehatan
+>
+> | Konsumsi Kafein | • Sumber kafein (kopi, teh, minuman energi)
+> • Jumlah konsumsi harian (cangkir/hari) |
+> | --- | --- |
+>
+> Tindakan Keselamatan
+>
+> | Aspek Keselamatan | Penerapan |
+> | --- | --- |
+> | Berkendara | • Penggunaan sabuk pengaman
+> • Pemakaian helm |
+> | Lingkungan | • Penggunaan tabir surya
+> • Pemasangan detektor asap |
+> | Keamanan | • Penyimpanan senjata api
+> • Protokol keselamatan rumah |
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## **Ringkasan Riwayat Sosial**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Domain | Contoh Pertanyaan |
+| --- | --- |
+| Orientasi Seksual dan Identitas Gender | • Bagaimana Anda menggambarkan orientasi seksual Anda?
+• Bagaimana Anda menggambarkan identitas gender Anda?
+• Apa jenis kelamin yang tercantum pada akta kelahiran asli Anda? |
+| Peta Geografis Personal | • Di mana Anda lahir?
+• Sudah berapa lama Anda tinggal di Amerika Serikat? Di [lokasi saat ini]?
+• Di mana Anda tinggal saat ini? |
+| Hubungan Penting | • Apakah Anda memiliki pasangan hidup, suami/istri, atau pasangan?
+• Apakah Anda memiliki anak?
+• Apakah ada saat-saat dalam hubungan Anda di mana Anda merasa takut atau tidak aman? |
+| Sistem Dukungan Lokal | • Siapa yang tinggal bersama Anda di rumah?
+• Apakah ada teman atau keluarga yang tinggal di dekat sini?
+• Dengan siapa Anda menghabiskan waktu sehari-hari? |
+| Riwayat Kerja/Pekerjaan | • Apakah Anda sedang bekerja saat ini?
+• Pekerjaan apa saja yang pernah Anda lakukan sebelumnya?
+• Ceritakan tentang pekerjaan Anda saat ini. Bagaimana jam kerja Anda?
+• Apakah Anda merasa aman dengan pekerjaan Anda?
+• Apakah ada hal di tempat kerja yang mempengaruhi kesehatan atau gejala Anda? |
+| Pendidikan | • Apa tingkat pendidikan tertinggi yang telah Anda selesaikan?
+• Di mana Anda bersekolah? |
+| Gaya Hidup dan Aktivitas Kehidupan Sehari-hari | • Bisakah Anda menceritakan kegiatan sehari-hari Anda?
+• Bagaimana cara Anda berpindah di dalam dan di luar rumah?
+• Apakah Anda membutuhkan bantuan untuk berpakaian atau mandi? |
+| Nutrisi | • Ceritakan tentang kebiasaan makan Anda.
+• Apakah Anda mengonsumsi buah dan sayuran segar?
+• Apa yang Anda makan pada hari biasa?
+• Apakah Anda memasak di rumah atau makan di luar? |
+| Olahraga | • Apakah Anda memiliki kesempatan untuk berolahraga?
+• Seberapa sering Anda berolahraga?
+• Jenis olahraga apa yang Anda sukai? |
+| Penggunaan Alkohol | • Ceritakan tentang penggunaan alkohol Anda.
+• Apakah Anda pernah memiliki masalah dengan minuman keras?
+• Kapan terakhir kali Anda minum alkohol? |
+| Penggunaan Tembakau dan Obat Terlarang | • Apakah Anda merokok? Apa dan berapa banyak?
+• Apakah Anda pernah menggunakan obat-obatan terlarang atau obat resep untuk tujuan non-medis? |
+| Tindakan Keselamatan | • Apakah Anda pernah mengalami cedera serius? Bagaimana?
+• Apakah Anda selalu menggunakan sabuk pengaman?
+• Apakah Anda atau seseorang yang tinggal bersama Anda memiliki senjata api? Bagaimana penyimpanannya?
+• Bagaimana Anda melindungi diri dari sinar matahari? |
+| Spiritualitas | • Apa kepercayaan atau keyakinan Anda?
+• Apakah Anda menganggap diri Anda spiritual atau religius?
+• Apakah Anda aktif dalam komunitas keagamaan Anda?
+• Apakah ada keyakinan Anda yang bertentangan dengan perawatan medis? |
+| Riwayat Seksual | • Apakah Anda memiliki kekhawatiran tertentu tentang kesehatan atau praktik seksual Anda?
+• Kapan kontak fisik intim terakhir Anda?
+• Bagaimana Anda berhubungan seks?
+• Apa gender dari pasangan seksual Anda? |

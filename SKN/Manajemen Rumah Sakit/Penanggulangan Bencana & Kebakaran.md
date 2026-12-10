@@ -1,26 +1,96 @@
 # Penanggulangan Bencana & Kebakaran
 
-**Penanggulangan Bencana & Kebakaran** merupakan topik materi kedokteran pada ranah **Manajemen Rumah Sakit** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: August 21, 2024 8:45 AM
 
----
+## Penanggulangan dan Pencegahan Bencana serta Kebakaran di Rumah Sakit
 
-## Ringkasan Klinis & Pembelajaran
+Keamanan dan keselamatan pasien merupakan prioritas utama rumah sakit. Oleh karena itu, penanggulangan dan pencegahan bencana serta kebakaran menjadi aspek krusial dalam manajemen rumah sakit. Berikut adalah ringkasan komprehensif mengenai hal tersebut:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Penanggulangan Bencana & Kebakaran**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Penanggulangan Bencana & Kebakaran**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Strategi Pencegahan Kebakaran
 
----
+Pencegahan kebakaran melibatkan serangkaian tindakan proaktif untuk meminimalisir risiko:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- a. Manajemen Risiko Infrastruktur
+    - Evaluasi risiko kebakaran dalam setiap proyek pembangunan
+    - Penggunaan material tahan api dan desain bangunan yang aman
+- b. Sistem Evakuasi
+    - Perencanaan jalur evakuasi yang efisien
+    - Penandaan jelas untuk rute keluar darurat
+- c. Sistem Deteksi dan Peringatan
+    - Instalasi smoke detector dan heat detector
+    - Penggunaan sistem alarm kebakaran terintegrasi
+    - Patroli keamanan rutin
+- d. Perangkat Pemadam Kebakaran
+    - Penyediaan APAR di lokasi strategis
+    - Pemasangan sistem sprinkler otomatis
+    - Pelatihan staf dalam penggunaan alat pemadam
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Penanggulangan Bencana & Kebakaran** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### 2. Identifikasi dan Pengendalian Sumber Panas
 
----
+Mengenali dan mengelola sumber panas potensial adalah kunci pencegahan kebakaran:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- a. Api Terbuka dan Merokok
+    - Regulasi ketat penggunaan api terbuka
+    - Penetapan area merokok khusus
+- b. Keamanan Listrik
+    - Inspeksi rutin instalasi listrik
+    - Penggunaan peralatan listrik berstandar tinggi
+- c. Aktivitas Berisiko Tinggi
+    - Prosedur keamanan khusus untuk pengelasan
+    - Pengawasan ketat selama aktivitas berisiko
+- d. Pencegahan Arson
+    - Peningkatan sistem keamanan
+    - Implementasi CCTV
+- e. Manajemen Bahan Kimia
+    - Penyimpanan bahan kimia sesuai standar
+    - Protokol penanganan bahan reaktif
+- f. Mitigasi Risiko Alam
+    - Instalasi penangkal petir
+    - Persiapan menghadapi bencana alam
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### 3. Sarana Proteksi Kebakaran
+
+Terdapat tiga jenis sarana proteksi kebakaran:
+
+- a. Sarana Proteksi Aktif
+    - APAR, alarm kebakaran, hydran, detektor, sprinkler air
+- b. Sarana Proteksi Pasif
+    - Tangga dan pintu darurat, ramp, lampu darurat, rambu petunjuk arah
+- c. Sarana Pencegahan
+
+### 4. Sistem Kode Warna untuk Tim Tanggap Darurat
+
+- Merah: Regu pemadam
+- Biru: Evakuasi jiwa
+- Putih: Evakuasi dokumen
+- Kuning: Evakuasi alat
+
+### 5. Kode Komunikasi Darurat Rumah Sakit
+
+- Red Code: Kebakaran
+- Green Code: Gempa
+- Black Code: Ancaman bom
+- Purple Code: Informasi evakuasi
+- Pink Code: Penculikan bayi
+- Grey Code: Gangguan keamanan
+- Blue Code: Henti jantung
+- Orange Code: Bahaya material
+- Brown Code: Keracunan makanan
+- White Code: Kejadian eksternal yang massal
+
+### 6. Prosedur Penanganan Api
+
+Berikut adalah langkah-langkah yang harus diikuti saat terjadi kebakaran:
+
+1. Hentikan semua aktivitas dan jaga ketenangan
+2. Umumkan "Code Red" sebanyak tiga kali melalui telepon 3210
+3. Ambil APAR (Alat Pemadam Api Ringan) terdekat
+4. Padamkan api menggunakan teknik PASS:
+    - Pull the pin (Tarik pin pengaman)
+    - Aim (Arahkan nozzle ke dasar api)
+    - Squeeze (Tekan tuas pemadam)
+    - Sweep (Sapukan dari sisi ke sisi)
+5. Aktifkan tim Code Red
+6. Tunggu kedatangan tim pemadam kebakaran profesional
+
+Dengan menerapkan prosedur ini secara efektif, rumah sakit dapat meningkatkan respons terhadap kebakaran, meminimalkan risiko, dan melindungi keselamatan pasien serta staf.

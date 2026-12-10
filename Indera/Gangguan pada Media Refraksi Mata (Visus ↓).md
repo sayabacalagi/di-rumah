@@ -1,26 +1,40 @@
 # Gangguan pada Media Refraksi Mata (Visus ↓)
 
-**Gangguan pada Media Refraksi Mata (Visus ↓)** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Jalur cahaya yang melewati media refraksi mata:
 
----
+| **Urutan** | **Media Refraksi** | **Fungsi Utama** |
+| --- | --- | --- |
+| 1 | Kornea | Membiaskan cahaya yang masuk |
+| 2 | Aqueous Humour | Menjaga tekanan intraokular |
+| 3 | Iris | Mengatur jumlah cahaya |
+| 4 | Lensa | Fokus dan akomodasi |
+| 5 | Vitreus Humour | Mempertahankan bentuk bola mata |
+| 6 | Retina | Mengubah cahaya menjadi sinyal saraf |
 
-## Ringkasan Klinis & Pembelajaran
+Gangguan pada media refraksi dapat menyebabkan:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Gangguan pada Media Refraksi Mata (Visus ↓)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Gangguan pada Media Refraksi Mata (Visus ↓)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Gangguan penglihatan (kabur, berbayang)
+- Sensitivitas terhadap cahaya
+- Kesulitan melihat pada malam hari
+- Perubahan persepsi warna
 
----
+### Media Refraksi Mata
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Media refraksi adalah struktur mata yang membiaskan cahaya, memungkinkan cahaya fokus pada retina.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Gangguan pada Media Refraksi Mata (Visus ↓)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| Struktur | Fungsi |
+| --- | --- |
+| Kornea | Pembiasan cahaya utama |
+| Aqueous humor | Menjaga tekanan dan nutrisi |
+| Lensa kristal | Akomodasi dan fokus |
+| Vitreous humor | Mempertahankan bentuk mata |
 
----
+![Screenshot 2025-06-23 at 13.54.18.png](Gangguan%20pada%20Media%20Refraksi%20Mata%20(Visus%20%E2%86%93)/Screenshot_2025-06-23_at_13.54.18.png)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Jalur Cahaya:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+- Cahaya masuk melalui kornea
+- Melewati aqueous humor
+- Melewati lensa kristal
+- Melewati vitreous humor
+- Akhirnya diterima oleh retina (struktur persepsi cahaya)

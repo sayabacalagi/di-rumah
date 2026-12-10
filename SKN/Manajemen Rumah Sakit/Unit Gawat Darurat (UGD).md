@@ -1,26 +1,135 @@
 # Unit Gawat Darurat (UGD)
 
-**Unit Gawat Darurat (UGD)** merupakan topik materi kedokteran pada ranah **Manajemen Rumah Sakit** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: August 20, 2024 9:45 AM
 
----
+> 👉 UGD dan IGD adalah dua hal yang berbeda.
 
-## Ringkasan Klinis & Pembelajaran
+## 1. Patient Care Process
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Unit Gawat Darurat (UGD)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Unit Gawat Darurat (UGD)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+The Emergency Unit utilizes an efficient three-step process:
 
----
+- Initial Assessment
+    - Rapid evaluation upon arrival
+    - Identification of critical conditions
+- Triage
+    - Patient categorization by urgency
+    - Red (Critical), Yellow (Urgent), Green (Non-urgent) classification
+- Targeted Treatment
+    - Allocation to appropriate care areas
+    - Personalized care plans
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## 2. Specialized Facilities
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Unit Gawat Darurat (UGD)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+The Emergency Unit is equipped with dedicated areas for various emergencies:
 
----
+- Resuscitation Room: For life-threatening situations
+- Medical Room: For general and neurological emergencies
+- Pediatric Room: For child-specific care
+- Obstetrics/Gynecology Room: For women's health emergencies
+- Isolation Room: For potentially contagious patients
+- Emergency Operating Room: For immediate surgical needs
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## 3. Comprehensive Services
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+The Emergency Unit provides specialized care in:
+
+- Orthopedics: Bone and joint emergencies
+- Thoracic Surgery: Chest and lung emergencies
+- Plastic Surgery: Severe burns and complex wounds
+- Otolaryngology: Ear, nose, and throat emergencies
+
+## 4. Resource Management
+
+The Emergency Unit employs advanced management strategies:
+
+- Comprehensive Patient Evaluation
+    - Assessment of severity, overall condition, age, and infection risks
+    - Determination of appropriate care pathways
+- Infection Prevention Protocols
+    - Mask assessments and airborne risk evaluations
+    - Separate routes for potentially infectious cases
+- Flexible Layout
+    - Adaptable configuration for various health scenarios
+    - Optimization of patient flow and resource allocation
+
+## 5. Core Responsibilities
+
+The Emergency Unit is committed to:
+
+- Providing prompt, accurate, and accessible emergency care
+- Continuous improvement of emergency care quality
+- Participating in emergency medicine research
+- Managing disaster preparedness and response
+- Collaborating on emergency patient care training
+
+## Emergency Department Activities:
+
+### A. Emergency Medical Services:
+
+Includes resuscitation, surgical, medical, obstetric-gynecological, and pediatric services, covering:
+
+- Monitoring medical services in Treatment and Observation Rooms
+- Supervising patient/customer complaints
+- Conducting service and mortality audits
+- Managing problematic cases
+- Overseeing emergency patient transport to OR or ICU
+- Providing 24-hour outpatient services for non-emergency cases
+
+### B. General Administration and Human Resources Management:
+
+- Activity planning
+- Medical record supervision
+- Secretarial operations
+- Accreditation
+- Data recording, reporting, and processing
+- Human resource management
+- Security oversight and coordination with security personnel
+
+### C. Nursing Management:
+
+- Nursing care management
+- Guidance, monitoring, supervision, and evaluation of nursing care
+- Monitoring and supervising nursing ethics
+- Overseeing support services (staff coordination)
+
+### D. Support Services and Training Management:
+
+- Managing medical and non-medical equipment
+- Supervising cleanliness (coordinating with Cleaning Services)
+- Overseeing Pharmacy Depot
+- Managing emergency education and training
+
+### E. Special Services/Disaster Preparedness:
+
+- Integrated disaster emergency response services
+- Poison treatment center for West Java Province
+- VVIP standby services
+- Communication and information services
+- Ambulance services
+- Standby services with vulnerability and resource potential mapping (geomedic mapping)
+- Preparation of rapid response teams for disaster situations
+
+### Health Information Systems
+
+- Ketidaklengkapan pencatatan atau dokumentasi pada e-medrec
+- Dokumentasi hasil pemeriksaan prolanis yang belum optimal. Metode pencatatan hasil pemeriksaan prolanis yang belum efektif
+
+### Access to Essential Medicines
+
+- Terbatasnya alat emergensi dan obat-obatan yang tersedia untuk manajemen dalam setting emergensi
+
+### Financing
+
+### Leadership and Governance
+
+189 — 146 htn
+
+88 — 45 dm
+
+43 dm htn
+
+146 + 45 + 43
+
+190 44 — 200 34 — 234
+
+Program ini saat ini memiliki 234 anggota, terdiri dari 146 anggota dengan diagnosis hipertensi, 45 anggota dengan diagnosis diabetes, dan 43 anggota dengan diagnosis hipertensi dan diabetes.

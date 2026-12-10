@@ -1,26 +1,29 @@
 # Antikonvulsan
 
-**Antikonvulsan** merupakan topik materi kedokteran pada ranah **Antikonvulsan Antiparkinson** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| **Jenis Obat** | **Cara Kerja** | **Contoh Obat** | **Bentuk Obat** | **Merek Dagang** |
+| --- | --- | --- | --- | --- |
+| Barbiturat | Meningkatkan aktivitas GABA | Phenobarbital | Tablet, suntik | Phenobarbital Sodium, Phenobarbital, Sibital |
+| Benzodiazepine | Meningkatkan aktivitas GABA | Diazepam | Tablet, kaplet, sirop, suntik, enema | Analsik, Diazepam, Metaneuron, Neurodial, Nozepav, Opineuron, Proneuron, Stesolid, Valdimex, Valisanbe, Valium |
+| Benzodiazepine | Meningkatkan aktivitas GABA | Clonazepam | Tablet | Clonazepam, Riklona 2 |
+| Benzodiazepine | Meningkatkan aktivitas GABA | Lorazepam | Tablet | Ativan, Lorazepam, Loxipaz, Merlopam, Renaquil |
+| Benzodiazepine | Meningkatkan aktivitas GABA | Clobazam | Tablet | Anxibloc, Asabium, Clobazam, Clofritis, Frisium, Proclozam |
+| Dibenzazepine | Meningkatkan aktivitas GABA dan menghambat aliran impuls listrik | Carbamazepine | Tablet | Bamgetol, Carbamazepine, Tegretol CR, Tegretol |
+| Dibenzazepine | Meningkatkan aktivitas GABA dan menghambat aliran impuls listrik | Oxcarbazepine | Tablet, kaplet, suspensi | Barzepin, Prolepsi, Trileptal |
+| Dibenzazepine | Meningkatkan aktivitas GABA dan menghambat aliran impuls listrik | Rufinamide | Tablet | Inovelon |
+| Hydantoin | Menghambat rangsangan berulang pada sel saraf | Phenytoin | Kapsul, suntik | Decatona, Dextoin, Dilantin, Ikaphen, Kutoin, Phenytoin Sodium, Sanbetoin |
+| Penghambat karbonik anhidrase | Menghambat enzim karbonik anhidrase | Acetazolamide | Tablet | Cendo Glaucon, Glauseta |
+| Penghambat karbonik anhidrase | Menghambat enzim karbonik anhidrase | Topiramate | Tablet, kapsul | Epilep, Migratop, Topamax |
+| Penghambat karbonik anhidrase | Menghambat enzim karbonik anhidrase | Zonisamide | Tablet | Zonegran |
+| Turunan asam lemak | Menghambat enzim penghancur GABA dan menurunkan aktivitas listrik otak | Asam valproate | Sirop | Berval, Epilepsan, Ikalep, Phalsy, Sodium Valproate, Valepsi, Valeptik, Valkene, Valproic Acid |
+| Turunan asam lemak | Menghambat enzim penghancur GABA dan menurunkan aktivitas listrik otak | Divalproex | Tablet, kaplet | Depakote, Divalpi EC, Divalproex Sodium, Epilepsan, Falpro, Forlepsi ER, Ikalep, Velpraz |
+| Analog asam gamma-aminobutirat | Meningkatkan respons sel saraf terhadap GABA dan produksi GABA | Gabapentin | Kapsul | Alpentin, Epiven, Gabapentin, Gabesci, Ganin, Neurontin, Neurosantin, Simtin, Sipentin, Tineruron |
+| Analog asam gamma-aminobutirat | Meningkatkan respons sel saraf terhadap GABA dan produksi GABA | Pregabalin | Kapsul | Gabatrop, Gamalix, Lyrigad, Nulyn, Opibalin, Pregabalin, Pregamep, Prelin, Progalin, Provelyn |
+| Pyrrolidine | Memperlambat aliran listrik antar saraf | Levetiracetam | Tablet, kaplet | Antilep, Epilev XR, Kepra, Lepsy, Lethira, Levetiracetam, Levexa |
+| Triazine | Menghambat pelepasan neurotransmitter yang meningkatkan aktivitas otak | Lamotrigine | Tablet | Lamictal, Lamiros |
+| Antagonis reseptor AMPA | Menghambat aktivitas glutamat | Perampanel | Tablet | Fycompa |
+| Obat antikonvulsan lain | - | Magnesium sulfat | Suntik | Otsu MgSO4 |
 
----
+**Lihat lebih lanjut mengenai:**
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Antikonvulsan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Antikonvulsan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Antikonvulsan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSSI, ICHD-3 / ILAE / AHA-ASA / AAN-EAN (edisi mutakhir)**.
+- [**Epilepsy & Seizure**](https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21)
+- [**Status epilepticus**](https://app.notion.com/p/Status-epilepticus-2932bcd6d4ef45e5864278c6d1e7121c?pvs=21)

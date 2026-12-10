@@ -1,26 +1,44 @@
 # Varicella-Zoster Virus (Chickenpox)
 
-**Varicella-Zoster Virus (Chickenpox)** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Chickenpox, also known as varicella, is a contagious disease caused by the varicella-zoster virus (VZV). The virus is responsible for both chickenpox (typically a primary infection in those who have not been previously exposed or vaccinated) and herpes zoster or shingles (which occurs following the reactivation of the virus in individuals who have had chickenpox before).
 
----
+### Classification
 
-## Ringkasan Klinis & Pembelajaran
+1. **Virus**: Varicella-zoster virus (VZV)
+2. **Primary Infection**: Chickenpox (Varicella)
+3. **Reactivation**: Herpes zoster (Shingles)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Varicella-Zoster Virus (Chickenpox)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Varicella-Zoster Virus (Chickenpox)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Chickenpox (Varicella)
 
----
+- **Cause**: Varicella-zoster virus (VZV)
+- **Symptoms**:
+    - Skin rash with small, itchy blisters that scab over
+    - Starts on the chest, back, and face, then spreads
+    - Accompanied by fever, fatigue, pharyngitis, and headaches
+- **Duration**: Usually lasts 5 to 7 days
+- **Complications**:
+    - Pneumonia
+    - Brain inflammation
+    - Bacterial skin infections
+- **Severity**: More severe in adults than in children
+- **Incubation Period**: 10 to 21 days, with an average of about 2 weeks
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Transmission
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Varicella-Zoster Virus (Chickenpox)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Mode**: Airborne disease spread by coughing, sneezing, and contact with skin lesions
+- **Contagious Period**: 1 to 2 days before the rash appears until all lesions are crusted over
+- **Shingles Transmission**: Patients with shingles can spread chickenpox through blister contact to non-immune individuals
 
----
+### Diagnosis
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Symptom-Based**: Presenting symptoms
+- **Confirmation**: Polymerase chain reaction (PCR) testing of blister fluid or scabs
+- **Immunity Testing**: Antibody tests to determine immunity
+- **Reinfections**: Possible, but usually asymptomatic and milder
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+### Prevention
+
+- **Vaccine**: Introduced in 1995, significantly decreased the number of cases and complications
+    - Prevents 70% to 90% of infections and 95% of severe disease
+- **Immunization**: Routine immunization of children recommended
+    - Immunization within 3 days of exposure may still improve outcomes in children

@@ -1,26 +1,50 @@
 # Anemia defisensi besi
 
-**Anemia defisensi besi** merupakan topik materi kedokteran pada ranah **Anemia** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Seorang wanita berusia 17 tahun datang ke praktek dokter umum dengan keluhan mudah lelah dan sering mengantuk di kelas meskipun telah istirahat cukup. Pasien mengatakan tidak pernah mengalami keluhan seperti ini sebelumnya. Di keluarga juga tidak ada yang mengalami keluhan serupa. Dari pemeriksaan fisik didapatkan tensi 100/70 mmHg, nadi 97x/menit, suhu 36,5°C, RR 18x/menit, konjungtiva anemis (+), atrofi papil lidah (+), ikterus (-), splenomegali (-). Setelah dilakukan pemeriksaan darah lengkap didapatkan hasil Hb 6,8 g/dl, MCV 67 fl, MCHC 26%. Diagnosis kasus tersebut adalah…
 
----
+### Dx
 
-## Ringkasan Klinis & Pembelajaran
+Anemia — Anemia Defisiensi Besi
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anemia defisensi besi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anemia defisensi besi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+**Etiologi:**
 
----
+1. **Intake rendah:** Makanan rendah zat besi
+2. **Gangguan absorbsi:** Gastrektomi, kolitis kronik
+3. **Kebutuhan meningkat:** Masa pertumbuhan, ibu hamil
+4. **Kehilangan besi:** Perdarahan kronis (hemoroid, tukak peptik, infeksi cacing tambang, dan lain sebagainya)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+**Gejala Klinis:**
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anemia defisensi besi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Umum:** Lemah, lesu, cepat lelah, mata berkunang-kunang, konjungtiva anemis
+- **Khas defisiensi besi:** Koilonychia (spoon nail), atrofi papil lidah, stomatitis angularis (cheilosis), disfagia, atrofi mukosa gaster, pica
 
----
+**Pemeriksaan Penunjang**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Darah lengkap:** hemoglobin, MCV, MCH, MCHC dan hematokrit menurun.
+- **Hapusan darah tepi:** hipokromik mikrositer, anisositosis, poikilositosis, ring cell, pencil cell atau cigar cell.
+- **Pemeriksaan khusus:** Serum Iron dan ferittin menurun, TIBC meningkat.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+### Rx
+
+1. **Terapi besi oral:** Efektif, murah, aman. Preparat pilihan utama yang tersedia adalah ferrous sulphat karena efektif dan paling murah.
+2. **Terapi besi parenteral:** Lebih efektif, tetapi risiko lebih besar dan mahal.
+3. **Transfusi PRC:** Hanya jika terdapat indikasi (penyakit jantung, anemia berat).
+
+### Other choice
+
+- **Thalasemia beta mayor:**
+    - Atrofi papil lidah (-)
+    - Ikterus (+)
+    - Splenomegali (+)
+- **Anemia bulan sabit:**
+    - Atrofi papil lidah (-)
+    - Ikterus (+)
+    - Splenomegali (+)
+    - Terlihat eritrosit dengan bentuk sel sabit pada pemeriksaan mikroskopis
+- **Thalasemia alfa mayor:**
+    - Atrofi papil lidah (-)
+    - Ikterus (+)
+    - Splenomegali (+)
+- **Anemia defisiensi vit B.12:**
+    - Atrofi papil lidah (-)
+    - MCV dan MCH meningkat

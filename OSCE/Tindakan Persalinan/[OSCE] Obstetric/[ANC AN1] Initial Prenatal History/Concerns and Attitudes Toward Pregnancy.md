@@ -1,26 +1,51 @@
 # Concerns and Attitudes Toward Pregnancy
 
-**Concerns and Attitudes Toward Pregnancy** merupakan topik materi kedokteran pada ranah **[ANC AN1] Initial Prenatal History** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+When discussing pregnancy with a patient, consider the following key areas:
 
----
+- Emotional state
+    - Excited
+    - Concerned
+    - Scared
+- Pregnancy status
+    - Planned and desired
+    - Unplanned
+- Future plans (if unplanned)
+    - Complete to term
+    - Terminate
+    - Consider adoption
+- Support network
+    - Partner
+    - Father of the baby
+    - Family
 
-## Ringkasan Klinis & Pembelajaran
+Approach to patient interaction:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Concerns and Attitudes Toward Pregnancy**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Concerns and Attitudes Toward Pregnancy**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Use open-ended questions
+- Be flexible and nonjudgmental
+- Respect diverse family structures
+    - Extended family support
+    - Single parenthood
+    - Sperm donation (with or without partner of either gender)
 
----
+Handle unexpected admissions with support:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Pregnancy resulting from coerced sexual act
+- Wish to end the pregnancy
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Concerns and Attitudes Toward Pregnancy** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+```mermaid
+graph TD
+    A[Patient Interaction] --> B{Emotional State}
+    B --> |Excited| C[Positive Reinforcement]
+    B --> |Concerned/Scared| D[Provide Support]
+    A --> E{Pregnancy Status}
+    E --> |Planned| F[Discuss Expectations]
+    E --> |Unplanned| G[Explore Options]
+    G --> H[Complete to Term]
+    G --> I[Terminate]
+    G --> J[Consider Adoption]
+    A --> K[Assess Support Network]
+    A --> L[Respect Diverse Family Structures]
+    A --> M[Handle Unexpected Admissions]
+```
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+Example: "How are you feeling about this pregnancy? Can you tell me more about your thoughts and concerns?"

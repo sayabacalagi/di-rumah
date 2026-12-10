@@ -1,26 +1,38 @@
 # PCD0, Cardiac Examination
 
-**PCD0, Cardiac Examination** merupakan topik materi kedokteran pada ranah **[OSCE] Cardiovascular** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ### Posisi Pasien dalam Pemeriksaan Jantung
+>
+> Urutan pemeriksaan jantung yang optimal:
+>
+> 1. Pemeriksa berdiri di sisi kanan pasien
+> 2. Posisikan pasien terlentang (supine) dengan bagian atas tubuh dan kepala terangkat 30°
+> 3. Untuk pemeriksaan PMI, S3, S4: Posisi left lateral decubitus
+> 4. Untuk regurgitasi aorta: Pasien duduk, condong ke depan, menghembuskan nafas
 
----
+![Screenshot 2024-09-25 at 17.23.58.png](/images/notion/73dcfe62_Screenshot_2024-09-25_at_17.23.58.png)
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PCD0, Cardiac Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PCD0, Cardiac Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PCD0, Cardiac Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ### Lokasi dan Waktu Temuan Jantung
+>
+> Aspek penting yang perlu diidentifikasi:
+>
+> | **Aspek** | **Detail** |
+> | --- | --- |
+> | Lokasi Anatomis | Ruang interkostal dan jarak dari garis midklavikula |
+> | Waktu dalam Siklus Jantung | Hubungkan dengan S1, S2, dan denyut karotis |
+>
+> Tips untuk menentukan waktu:
+>
+> - Teknik "Inching": Mulai dari dasar, bergerak turun di sepanjang tepi sternum kiri
+> - Gunakan palpasi karotis selama auskultasi
+> - Ingat: Denyut karotis terjadi pada sistol setelah S1
+>
+> Panduan Posisi Pasien dan Temuan:
+>
+> | **Posisi Pasien** | **Pemeriksaan** | **Temuan Abnormal yang Diperjelas** |
+> | --- | --- | --- |
+> | Terlentang, kepala terangkat 30° | Inspeksi dan palpasi prekordium | - |
+> | Left lateral decubitus | Nilai impuls apikal, dengarkan dengan bell | S3, opening snap, stenosis mitral |
+> | Terlentang, kepala terangkat 30° | Auskultasi dengan diafragma dan bell | - |
+> | Duduk, condong ke depan, setelah ekshalasi | Dengarkan sepanjang tepi sternum kiri dan apeks | Regurgitasi aorta |
+>
+> Catatan: S1 menurun pada blok jantung derajat pertama; S2 menurun pada stenosis aorta.

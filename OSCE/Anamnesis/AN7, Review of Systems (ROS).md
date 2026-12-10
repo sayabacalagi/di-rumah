@@ -1,26 +1,55 @@
 # AN7, Review of Systems (ROS)
 
-**AN7, Review of Systems (ROS)** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Review of Systems adalah metode komprehensif untuk menemukan masalah atau gejala yang terlewatkan, terutama pada area yang tidak terkait dengan keluhan utama. Teknik "pemindaian" ini melibatkan pertanyaan kepada pasien tentang gangguan di berbagai sistem organ.
 
----
+### Poin-poin Penting:
 
-## Ringkasan Klinis & Pembelajaran
+| Apa | Pertanyaan ya/tidak di akhir wawancara |
+| --- | --- |
+| Kapan digunakan | Saat penalaran klinis mengalami kebuntuan |
+| Manfaat | Menemukan fakta pendukung untuk kemungkinan diagnosis baru |
+| Penyesuaian | Berdasarkan usia, keluhan, dan status kesehatan pasien |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN7, Review of Systems (ROS)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN7, Review of Systems (ROS)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Cara Melakukan ROS:
 
----
+1. Persiapkan pasien dengan pengantar:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+> *"Bagian berikutnya mungkin terasa seperti banyak pertanyaan, tapi ini penting untuk memastikan tidak ada yang terlewat. Saya hanya ingin Anda menjawab ya atau tidak untuk setiap pertanyaan."*
+> 
+1. Ikuti pendekatan "kepala ke kaki":
+- Mulai dengan pertanyaan umum untuk setiap sistem
+- Lanjut ke pertanyaan lebih spesifik untuk area yang menjadi perhatian
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN7, Review of Systems (ROS)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Contoh Pertanyaan Pembuka:
 
----
+> *"Bagaimana dengan telinga dan pendengaran Anda?"
+"Bagaimana dengan paru-paru dan pernapasan Anda?"
+"Ada masalah dengan jantung?"
+"Bagaimana dengan pencernaan?"
+"Bagaimana dengan buang air besar?"*
+> 
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+| **Sistem** | **Pertanyaan Kunci** | **Gejala** | **Catatan Tambahan** |
+| --- | --- | --- | --- |
+| Umum | Ada perubahan berat badan belakangan ini? | Lemas, kelelahan, demam | Perhatikan rentang waktu perubahan |
+| Kulit | Ada masalah kulit yang baru? | Ruam, benjolan, luka, gatal | Amati perubahan warna, perubahan rambut/kuku, tahi lalat |
+| HEENT | Ada masalah dengan kepala, mata, telinga, hidung, atau tenggorokan? | *Kepala:*Sakit kepala, cedera, pusing*Mata:*Masalah penglihatan, nyeri, berair*Telinga:*Masalah pendengaran, tinitus, vertigo*Hidung/Sinus:*Flu, tersumbat, alergi*Tenggorokan:*Masalah gigi, sakit tenggorokan | Catat perubahan terbaru atau masalah yang terus-menerus |
+| Leher | Ada ketidaknyamanan atau kelainan pada leher? | Kelenjar bengkak, gondok, benjolan, nyeri, kaku | Nilai rentang gerak |
+| Payudara | Ada perubahan pada payudara? | Benjolan, nyeri, keluar cairan dari puting | Tanyakan tentang pemeriksaan mandiri |
+| Pernapasan | Ada kesulitan bernapas? | Batuk, dahak, sesak napas, mengi, nyeri dada | Catat frekuensi dan durasi gejala |
+| Kardiovaskular | Mengalami masalah terkait jantung? | Nyeri dada, jantung berdebar, kesulitan bernapas, edema | Tanyakan riwayat hipertensi |
+| Pencernaan | Ada masalah pencernaan? | Masalah menelan, mulas, perubahan BAB, nyeri perut | Perhatikan tanda-tanda kuning |
+| Vaskular Perifer | Ada masalah sirkulasi? | Nyeri/kram kaki, varises, bekuan darah, bengkak | Amati perubahan warna |
+| Urinari | Ada perubahan dalam buang air kecil? | Nyeri, darah dalam urin, infeksi, inkontinensia | Catat frekuensi dan urgensi |
+| Genital | Ada masalah kesehatan genital atau seksual? | *Pria:*Hernia, masalah penis, masalah testis*Wanita:*Masalah menstruasi, gejala menopause, masalah vagina | Diskusikan IMS dan fungsi seksual dengan sensitif |
+| Muskuloskeletal | Mengalami masalah sendi atau otot? | Nyeri sendi/otot, kekakuan, artritis, nyeri punggung | Perhatikan gejala sistemik |
+| Psikiatri | Bagaimana kesehatan mental Anda? | Perubahan suasana hati, kecemasan, depresi, masalah ingatan | Nilai pikiran bunuh diri |
+| Neurologis | Ada gejala neurologis? | Perubahan kognitif, sakit kepala, pusing, lemas, mati rasa | Tanyakan tentang kejang |
+| Hematologi | Mudah memar atau berdarah? | Gejala anemia, memar, perdarahan | Pertimbangkan riwayat keluarga |
+| Endokrin | Ada tanda-tanda ketidakseimbangan hormon? | Intoleransi suhu, berkeringat, haus, lapar | Catat perubahan pola berkemih |
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### Hal Penting untuk Diperhatikan:
+
+- Teknik harus fleksibel
+- Sesuaikan pertanyaan berdasarkan penilaian klinis
+- Pindahkan gejala utama terkait keluhan utama (pertinent positives) ke Riwayat Penyakit Sekarang dalam penulisan

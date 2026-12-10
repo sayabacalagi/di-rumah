@@ -1,26 +1,46 @@
-# Cara Mempergunakan dan Membuat PRISMA dalam Lapora
+# Cara Mempergunakan dan Membuat PRISMA dalam Laporan EBCR
 
-**Cara Mempergunakan dan Membuat PRISMA dalam Lapora** merupakan topik materi kedokteran pada ranah **Evidence-based Medicine** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Tujuan Penggunaan PRISMA
 
----
+- Mengidentifikasi alasan eksklusi artikel dalam proses review
+- Melaporkan jumlah artikel di setiap tahap seleksi
 
-## Ringkasan Klinis & Pembelajaran
+### Pengertian PRISMA
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Cara Mempergunakan dan Membuat PRISMA dalam Lapora**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Cara Mempergunakan dan Membuat PRISMA dalam Lapora**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+PRISMA (Preferred Reporting Items for Systemic Review and Meta-Analyses) adalah alat berbasis bukti berbentuk diagram untuk menyusun dan melaporkan review sistematis, mencakup evaluasi atau intervensi terkait etiologi, prevalensi, diagnosis, dan prognosis.
 
----
+### Pentingnya Diagram PRISMA dalam EBCR
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Diagram PRISMA mencatat seluruh proses penelusuran sistematis, termasuk:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Cara Mempergunakan dan Membuat PRISMA dalam Lapora** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Informasi sumber data
+- Proses skrining
+- Proses inklusi/eksklusi beserta alasannya
+- Jumlah artikel pada setiap tahap
 
----
+### Keuntungan Pembuatan Diagram PRISMA
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Mengarahkan proses penelusuran sistematis
+- Mendokumentasi seluruh proses, termasuk duplikasi data/artikel
+- Memudahkan penelusuran langkah-langkah yang telah dikerjakan
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### Struktur Pengisian PRISMA
+
+| Bagian | Deskripsi |
+| --- | --- |
+| A. Identification | • Sumber data penelusuran (databases)
+• Jumlah artikel per database
+• Total duplikasi setelah proses de-duplikasi |
+| B. Screening | • Tahap 1: Membaca judul/abstrak
+• Tahap 2: Mencari artikel utuh
+• Tahap 3: Telaah artikel utuh (kriteria inklusi/eksklusi) |
+| C. Included | • Jumlah akhir artikel yang memenuhi kriteria inklusi
+• Ekstraksi dan analisis data sesuai pertanyaan klinis/PICO |
+
+### Catatan Penting
+
+- Catat jumlah artikel pada setiap tahap dengan teliti
+- Berikan alasan/justifikasi untuk artikel yang dikeluarkan pada tahap telaah
+- Bedakan antara membaca judul/abstrak (kesesuaian dengan PICO) dan telaah artikel utuh (kriteria inklusi/eksklusi)
+
+![image.png](/images/notion/9217aedf_image.png)

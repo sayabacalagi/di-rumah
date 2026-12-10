@@ -1,26 +1,27 @@
 # Crohn's disease
 
-**Crohn's disease** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Crohn's disease** is classified as a type of inflammatory bowel disease (IBD), similar to ulcerative colitis. It is an immunologically mediated inflammatory condition that can affect any part of the gastrointestinal tract, involving the entire thickness of the bowel wall.
 
----
+### Classification Points:
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Crohn's disease**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Crohn's disease**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Crohn's disease** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+- **Affected Areas:**
+    - Can involve any part of the gastrointestinal tract
+    - Typically presents with ileal, ileocolonic, or colonic involvement
+    - Upper gastrointestinal tract, ileal, or ileocolonic involvement has a higher risk of stricturing and fistulizing
+- **Disease Presentation:**
+    - 19% of patients present with stricturing or fistulizing disease within 90 days of diagnosis
+    - Half of patients experience complications like fistulae, phlegmons, strictures, and abscesses within 20 years of diagnosis
+- **Disease Migration:**
+    - Occurs in only 6% to 14% of patients
+- **Extraintestinal Manifestations:**
+    - Can affect eyes, skin, liver, and joints
+- **Symptoms:**
+    - Diarrhea
+    - Abdominal pain
+    - Nausea or vomiting
+    - Weight loss
+    - Fever
+    - Fatigue
+- **Progression:**
+    - Chronic and often progressive
+    - Early diagnosis and management are crucial for optimizing quality of life and outcomes

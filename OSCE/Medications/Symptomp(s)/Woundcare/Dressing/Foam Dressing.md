@@ -1,26 +1,32 @@
 # Foam Dressing
 
-**Foam Dressing** merupakan topik materi kedokteran pada ranah **Dressing** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
++: Menyerap
 
----
+**Foam Dressing (Pembalut Busa Modern)**
 
-## Ringkasan Klinis & Pembelajaran
+Foam dressing adalah pembalut luka modern berbahan busa poliuretan yang dirancang untuk menyerap cairan luka (eksudat) dan menjaga kelembaban luka. Umumnya digunakan untuk luka kronis berair seperti luka diabetes, luka bakar, atau luka dengan eksudat sedang-berat.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Foam Dressing**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Foam Dressing**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Fungsi Utama
 
----
+- **Menyerap eksudat:** Daya serap tinggi untuk mengontrol kelembaban luka
+- **Menjaga kelembaban:** Mendukung pembentukan jaringan baru (epitelisasi)
+- **Mencegah infeksi:** Menjaga kebersihan dengan menyerap cairan luka
+- **Melindungi luka:** Mencegah trauma dan gesekan eksternal
+- **Membantu debridemen:** Melunakkan dan membantu pelepasan jaringan mati
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Jenis-jenis Foam Dressing
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Foam Dressing** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| **Jenis** | **Karakteristik** |
+| --- | --- |
+| Foam + Silikon | Lembut, mudah dilepas tanpa rasa sakit |
+| Teknologi Exulock | Daya serap tinggi untuk eksudat sedang-banyak |
+| Hydrocolloid Foam | Kombinasi foam dan hydrocolloid untuk kelembaban optimal |
+| Non-adhesive | Tanpa perekat, cocok untuk kulit sensitif |
 
----
+### Kelebihan
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Mudah digunakan dan nyaman
+- Daya serap eksudat tinggi
+- Menjaga kelembaban optimal
+- Melindungi dari trauma
+- Mendukung penyembuhan alami

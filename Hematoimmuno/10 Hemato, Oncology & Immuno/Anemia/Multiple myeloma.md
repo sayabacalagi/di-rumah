@@ -1,26 +1,13 @@
 # Multiple myeloma
 
-**Multiple myeloma** merupakan topik materi kedokteran pada ranah **Anemia** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Multiple myeloma (MM)** is a clonal plasma cell proliferative disorder characterized by the abnormal increase of monoclonal immunoglobulins. This means that the body produces an excessive amount of a single type of antibody, which can lead to various health issues. If left unchecked, the overproduction of these plasma cells can cause specific end-organ damage. Common clinical manifestations of MM include hypercalcemia (high calcium levels in the blood), renal dysfunction, anemia, and bone pain with lytic lesions. It is important to consider MM in the differential diagnosis when these symptoms are present, as timely intervention can significantly improve outcomes.
 
----
+### Etiology
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Multiple myeloma**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Multiple myeloma**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Multiple myeloma** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+- **Unknown Exact Cause**: The precise cause of multiple myeloma is not known.
+- **Genetic Alterations**: Frequent alterations and translocations in promoter genes, especially on chromosome 14, are commonly found in MM and likely play a role in its development.
+- **Oncogenes**: Other oncogenes such as NRAS, KRAS, and BRAF may also contribute to plasma cell proliferation.
+- **Contributing Factors**:
+    - Obesity
+    - Alcohol consumption
+    - Environmental causes like insecticides, organic solvents, agent orange, and radiation exposure

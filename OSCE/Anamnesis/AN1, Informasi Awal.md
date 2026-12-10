@@ -1,26 +1,44 @@
 # AN1, Informasi Awal
 
-**AN1, Informasi Awal** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### 1. Tanggal dan Waktu
 
----
+Selalu catat tanggal dan waktu evaluasi, terutama penting dalam situasi gawat darurat atau di rumah sakit.
 
-## Ringkasan Klinis & Pembelajaran
+### 2. Data Identitas
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN1, Informasi Awal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN1, Informasi Awal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Informasi Data Pribadi:
 
----
+- Usia dan tanggal lahir
+- Identitas gender dan jenis kelamin saat lahirRas dan etnis
+- Status pernikahan
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Informasi Data Tambahan:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN1, Informasi Awal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Pekerjaan
+- Bahasa utama dan kebutuhan penerjemah
+- Status asuransi
 
----
+Untuk menjaga privasi dan kerahasiaan, gunakan nomor rekam medis sebagai pengenal pasien. Jika diperlukan mencantumkan nama, gunakan inisial atau nama samaran.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### 3. Sumber dan Keandalan Informasi
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Kategori Sumber Informasi:
+
+- Pasien
+- Anggota keluarga/teman
+- Konsultan
+- Catatan klinis
+
+Waktu Penilaian: Penilaian keandalan biasanya dilakukan setelah wawancara selesai
+
+> ### Contoh Dokumentasi KeandalanContoh Dokumentasi Keandalan
+>
+> - Contoh Tidak Dapat Diandalkan:Contoh Tidak Dapat Diandalkan:
+>     - Pasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkanPasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkanPasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkan
+> - Contoh Dapat Diandalkan:Contoh Dapat Diandalkan:
+>     - Pasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkan
+>
+> <aside>
+> Penting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medisPenting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medis
+
+</aside>

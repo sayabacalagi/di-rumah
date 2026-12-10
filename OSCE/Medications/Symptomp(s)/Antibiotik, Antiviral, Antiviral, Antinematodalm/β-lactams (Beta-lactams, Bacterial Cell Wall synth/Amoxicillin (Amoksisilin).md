@@ -1,26 +1,16 @@
 # Amoxicillin (Amoksisilin)
 
-**Amoxicillin (Amoksisilin)** merupakan topik materi kedokteran pada ranah **β-lactams (Beta-lactams, Bacterial Cell Wall synth** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
++: kebanyakan resisten
+STB: DD 500mg DA 50mg/kgBB
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Amoxicillin (Amoksisilin)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Amoxicillin (Amoksisilin)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Amoxicillin (Amoksisilin)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Condition | Dose for Adults | Dose for Children |
+| --- | --- | --- |
+| Sinusitis, otitis media, abscess, UTI, kidney, or skin infections | 250–500 mg every 8 hours or 500–1,000 mg every 12 hours (severe: 750–1,000 mg every 8 hours) | >3 months, weight <40 kg: 20–90 mg/kg/day |
+| Pharyngitis or tonsillitis due to Streptococcus infection | 500 mg every 8 hours or 750–1,000 mg every 12 hours (severe: 750–1,000 mg every 8 hours for 10 days) | Weight <40 kg: 40–90 mg/kg/day |
+| Dental abscess | 3,000 mg twice with 8-hour interval | N/A |
+| Peptic ulcer due to H. pylori | 750–1,000 mg twice daily for 7–14 days with other medications | N/A |
+| Typhoid and paratyphoid fever | 500–2,000 mg every 8 hours | Weight <40 kg: 100 mg/kg/day divided into 3 doses |
+| Uncomplicated urinary tract infection | 3,000 mg, repeat after 10–12 hours | N/A |
+| Pneumonia | 500–1,000 mg every 8 hours | >3 months, weight <40 kg: 20–90 mg/kg/day |
+| Gonorrhea sensitive to amoxicillin | 3,000 mg as a single dose with probenecid | N/A |
+| Injection (for severe infections) | Administered by medical personnel | Administered by medical personnel |

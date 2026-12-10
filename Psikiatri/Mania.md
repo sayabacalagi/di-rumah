@@ -1,26 +1,46 @@
 # Mania
 
-**Mania** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Classification of Mania:**
 
----
+Mania is classified based on its duration, impact on functioning, and associated features. It is distinct from hypomania, which has a shorter duration and lesser impact on functioning. Mania is a defining feature of bipolar I disorder and can present with various symptoms, including increased talkativeness, rapid speech, and psychomotor agitation.
 
-## Ringkasan Klinis & Pembelajaran
+**Points for All Classes of Mania:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mania**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mania**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mania** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+- **Duration:**
+    - Mania: At least 1 week
+    - Hypomania: At least 4 days
+- **Impact on Functioning:**
+    - Mania: Significant impairment in social or occupational functioning; may require hospitalization
+    - Hypomania: Does not cause major deficits in functioning
+- **Symptoms:**
+    - Increased talkativeness
+    - Rapid speech
+    - Decreased need for sleep
+    - Racing thoughts
+    - Distractibility
+    - Increase in goal-directed activity
+    - Psychomotor agitation
+    - Elevated or expansive mood
+    - Mood lability
+    - Impulsivity
+    - Irritability
+    - Grandiosity
+- **Psychotic Features:**
+    - Common in mania: Delusions, hallucinations
+    - Rare in hypomania
+- **Insight:**
+    - Mania: Poor insight; behavior noticed mainly by others
+    - Hypomania: Better insight compared to mania
+- **Causes:**
+    - Mania: Natural state in bipolar I disorder
+    - Distinguish from substance use, medical conditions, or other causes
+- **Rapid Cycling:**
+    - Defined as having at least 4 or more mood episodes (manic, hypomanic, or depressive) in a 12-month period
+    - Episodes must meet full diagnostic and duration criteria
+    - Episodes separated by at least 2 months of remission or switch to opposite polarity episodes
+- **Consequences:**
+    - Mania: High potential for harmful consequences (e.g., excessive spending, unprepared business ventures, promiscuity, property damage, self-harm)
+    - Hypomania: Lower risk of severe consequences
+- **Diagnosis:**
+    - A single manic phase is sufficient for a diagnosis of bipolar I disorder
+    - Most cases of bipolar I also involve hypomanic and depressive episodes

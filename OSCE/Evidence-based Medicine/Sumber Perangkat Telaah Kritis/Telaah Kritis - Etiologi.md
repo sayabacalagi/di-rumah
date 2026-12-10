@@ -1,26 +1,174 @@
 # Telaah Kritis - Etiologi
 
-**Telaah Kritis - Etiologi** merupakan topik materi kedokteran pada ranah **Sumber Perangkat Telaah Kritis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## CASP Checklist: 11 pertanyaan untuk memahami studi kasus-kontrol
 
----
+Formulir telaah kritis ini dirancang oleh Critical Appraisal Skills Programme (CASP), bagian dari Oxford Centre for Triple Value Healthcare Ltd ([www.casp-uk.net](http://www.casp-uk.net/)). Formulir ini digunakan sebagai alat pendidikan dalam pengaturan lokakarya, tanpa sistem penilaian yang disarankan.
 
-## Ringkasan Klinis & Pembelajaran
+### Cara menggunakan alat penilaian ini:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Telaah Kritis - Etiologi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Telaah Kritis - Etiologi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Ada tiga masalah utama yang perlu dipertimbangkan saat menilai studi kasus-kontrol:
 
----
+- Apakah hasil studi valid? (Bagian A)
+- Apa hasil penelitian? (Bagian B)
+- Apakah hasil penelitian akan membantu secara lokal? (Bagian C)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+11 pertanyaan berikut dirancang untuk membantu Anda berpikir tentang masalah ini secara sistematis. Tiga pertanyaan pertama adalah pertanyaan penyaringan dan dapat dijawab dengan cepat. Jika jawaban untuk keduanya adalah "ya", lanjutkan dengan pertanyaan yang tersisa.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Telaah Kritis - Etiologi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Untuk sebagian besar pertanyaan, Anda diminta untuk mencatat "ya", "tidak" atau "tidak dapat mengatakan". Petunjuk diberikan setelah setiap pertanyaan untuk mengingatkan Anda mengapa pertanyaan itu penting. Catat alasan jawaban Anda di ruang yang disediakan.
 
----
+### Bagian A: Apakah hasil studi valid?
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### 1. Apakah penelitian ini membahas masalah yang terfokus dengan jelas?
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+PETUNJUK: Suatu masalah dapat menjadi 'fokus' dalam hal:
+• Populasi yang diteliti
+• Apakah penelitian mencoba mendeteksi efek menguntungkan atau berbahaya
+• Faktor risiko yang dipelajari
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 2. Apakah penulis menggunakan metode yang tepat untuk menjawab pertanyaan mereka?
+
+PETUNJUK: Pertimbangkan:
+• Apakah studi kasus-kontrol merupakan cara yang tepat untuk menjawab pertanyaan dalam keadaan tersebut
+• Apakah itu menjawab pertanyaan penelitian
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 3. Apakah kasus dipilih dengan cara yang dapat diterima?
+
+PETUNJUK: Kami mencari bias seleksi yang dapat mengkompromikan validitas temuan:
+• Apakah kasus didefinisikan dengan tepat
+• Apakah kasus tersebut mewakili populasi yang ditentukan (secara geografis dan/atau temporal)
+• Apakah ada sistem yang andal dan mapan untuk memilih semua kasus
+• Apakah mereka insiden atau prevalen
+• Apakah ada sesuatu yang istimewa tentang kasus-kasus tersebut
+• Apakah kerangka waktu penelitian relevan dengan penyakit/paparan
+• Apakah ada jumlah kasus yang cukup yang dipilih
+• Apakah ada perhitungan daya
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 4. Apakah kontrol dipilih dengan cara yang dapat diterima?
+
+PETUNJUK: Kami mencari bias seleksi yang dapat mengkompromikan generalisasi temuan:
+• Apakah kontrol mewakili populasi yang ditentukan (secara geografis dan/atau temporal)
+• Apakah ada sesuatu yang istimewa tentang kontrol
+• Apakah tingkat non-respons tinggi, dapatkah non-responden berbeda dalam hal apa pun
+• Apakah mereka cocok, berbasis populasi atau dipilih secara acak
+• Apakah ada cukup banyak kontrol yang dipilih
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 5. Apakah paparan diukur secara akurat untuk meminimalkan bias?
+
+PETUNJUK: Kami mencari bias pengukuran, pengingatan, atau klasifikasi:
+• Apakah eksposur didefinisikan dengan jelas dan diukur secara akurat
+• Apakah penulis menggunakan pengukuran subjektif atau objektif
+• Apakah ukuran benar-benar mencerminkan apa yang seharusnya mereka ukur (sudahkah mereka divalidasi)
+• Apakah metode pengukuran serupa pada kasus dan kontrol
+• Apakah penelitian ini menggabungkan penyetelan di mana memungkinkan
+• Apakah hubungan temporal benar (apakah eksposur yang menarik mendahului hasil)
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 6a. Selain dari intervensi eksperimental, apakah kelompok diperlakukan sama?
+
+PETUNJUK: Sebutkan yang menurut Anda mungkin penting, yang mungkin terlewatkan oleh penulis:
+• Genetik
+• Lingkungan
+• Sosial ekonomi
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 6b. Apakah penulis telah memperhitungkan faktor-faktor pengganggu potensial dalam desain dan/atau dalam analisis mereka?
+
+PETUNJUK: Cari:
+• Pembatasan dalam desain, dan teknik misalnya pemodelan, analisis stratifikasi, regresi, atau sensitivitas untuk mengoreksi, mengontrol, atau menyesuaikan faktor pengganggu
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### Bagian B: Apa hasil penelitian?
+
+### 7. Seberapa besar efek pengobatan?
+
+PETUNJUK: Pertimbangkan:
+• Apa hasil dasarnya
+• Apakah analisis sesuai dengan desain
+• Seberapa kuat hubungan antara eksposur dan hasil (lihat rasio odds)
+• Apakah hasil disesuaikan untuk faktor pengganggu, dan apakah faktor pengganggu masih dapat menjelaskan hubungan tersebut
+• Apakah penyesuaian telah membuat perbedaan besar pada OR
+
+### 8. Seberapa tepat perkiraan efek pengobatan?
+
+PETUNJUK: Pertimbangkan:
+• Ukuran nilai p
+• Ukuran interval kepercayaan
+• Apakah penulis telah mempertimbangkan semua variabel penting
+• Bagaimana efek subjek yang menolak untuk berpartisipasi dievaluasi
+
+### 9. Apakah Anda percaya dengan hasil penelitian ini?
+
+PETUNJUK: Pertimbangkan:
+• Efek besar sulit diabaikan!
+• Apakah itu bisa disebabkan oleh kesempatan, bias, atau faktor pengganggu
+• Apakah desain dan metode penelitian ini cukup cacat untuk membuat hasil tidak dapat diandalkan
+• Pertimbangkan kriteria Bradford Hill (misalnya urutan waktu, gradien respons-dosis, kekuatan, plausibilitas biologis)
+
+- Ya
+- Tidak
+
+Komentar:
+
+### Bagian C: Akankah hasil penelitian membantu secara lokal?
+
+### 10. Dapatkah hasil penelitian diterapkan pada populasi lokal?
+
+PETUNJUK: Pertimbangkan apakah:
+• Subjek yang dicakup dalam penelitian dapat sangat berbeda dari populasi Anda sehingga menimbulkan kekhawatiran
+• Pengaturan lokal Anda kemungkinan besar akan sangat berbeda dari pengaturan penelitian
+• Dapatkah Anda mengukur manfaat dan kerugian lokal secara kuantitatif?
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:
+
+### 11. Apakah hasil penelitian ini sesuai dengan bukti lain yang tersedia?
+
+PETUNJUK: Pertimbangkan semua bukti yang tersedia dari RCT, Tinjauan Sistematis, Studi Kohort, dan Studi Kasus-Kontrol juga, untuk konsistensi
+
+- Ya
+- Tidak
+- Tidak Dapat Mengatakan
+
+Komentar:

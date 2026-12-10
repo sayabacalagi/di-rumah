@@ -1,26 +1,15 @@
 # Mecobalamin (Vitamin B12)
 
-**Mecobalamin (Vitamin B12)** merupakan topik materi kedokteran pada ranah **Vitamin** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+AI summary: - Mecobalamin capsules are recommended at a dosage of 500 mcg, three times a day for adults, with adjustments possible based on the patient's age and severity of symptoms.
+- The dosage and duration for Mecobalamin injections will be tailored to the specific condition being treated, as well as the patient's age and symptom severity.
+- Injections can be administered intravenously (IV) or intramuscularly (IM).
+Backlinks: Vitamin B12 (Mecobalamin%20(Vitamin%20B12)/Vitamin%20B12%2096c4262b0170465d8986c4450d809b1d.md) 
+Category: Vitamin
+Theurapeutic: Supplement
 
----
+| Sediaan | Dosis | Catatan |
+| --- | --- | --- |
+| Mecobalamin kapsul | 500 mcg, 3 kali sehari untuk dewasa. Dosis dapat disesuaikan dengan usia pasien dan tingkat keparahan gejala. |  |
+| Mecobalamin suntik | Dosis dan lama pengobatan akan disesuaikan dengan kondisi yang ditangani, serta usia dan keparahan gejala pasien. | Disuntikkan melalui pembuluh darah (intravena/IV) atau melalui otot (intramuskular/IM). |
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mecobalamin (Vitamin B12)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mecobalamin (Vitamin B12)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mecobalamin (Vitamin B12)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[Vitamin B12](Mecobalamin%20(Vitamin%20B12)/Vitamin%20B12%2096c4262b0170465d8986c4450d809b1d.md)

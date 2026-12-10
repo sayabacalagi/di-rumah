@@ -1,26 +1,40 @@
 # LFTs
 
-**LFTs** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Markers of Liver Function (hepatocellular)
 
----
+### Chronic Synthetic Function
 
-## Ringkasan Klinis & Pembelajaran
+- **Total protein**
+- **Albumin**
+    - low = osi
+        - loss in urine = nephrosis or nephrotic
+        - cant build = cirrhosis
+        - cant absorb = gastrosis or malnutrition
+- **INR**
+- Difference between Tprotein and Albumin is protein gap
+    - if gap is >4, consider immunoglobulins:
+        - HIV, hep C, MM, sepsis or autoimmune
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **LFTs**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **LFTs**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Acute Hepatocellular Injury
 
----
+- **AST**
+    - ast also from muscle so CK separates it from liver (rhabdo)
+- **ALT**
+- AST = ALT x2 means alcoholic hepatitis and cirrhosis
+- 1000s = As
+    - **A**cute viral hep A and B
+    - **A**utoimmune hepatitis
+    - **A**cetaminophen or meds
+    - **A**flatoxin
+    - **A** clot (budd-chiari)
+    - **H**ypotension = shock liver
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Markers of Biliary Function (cholestatic)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **LFTs** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+⭐ elevated in post obstructive pathologies
 
----
+- **Direct Bili**
+- **Alk Phos**
+    - GGT comes from biliary tree
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+Total Bili will go up regardless of conjugation. If only the T bili is up and not the D bili, it’s likely indirect bili that is up and indicates hemolysis

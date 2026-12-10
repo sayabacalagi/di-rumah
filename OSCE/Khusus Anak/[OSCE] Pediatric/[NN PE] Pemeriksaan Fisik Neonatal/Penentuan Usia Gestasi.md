@@ -1,26 +1,47 @@
 # Penentuan Usia Gestasi
 
-**Penentuan Usia Gestasi** merupakan topik materi kedokteran pada ranah **[NN PE] Pemeriksaan Fisik Neonatal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Semua bayi di Unit Pelayanan Neonatus harus mendapatkan penilaian usia kehamilan lengkap, idealnya dalam satu jam setelah kelahiran dan tidak lebih dari 12 jam setelahnya.
 
----
+### Tujuan Penilaian Usia Kehamilan:
 
-## Ringkasan Klinis & Pembelajaran
+- Membandingkan bayi dengan standar pertumbuhan neonatus (akurat ± 2 minggu)
+- Memverifikasi perkiraan obstetri dan mengidentifikasi bayi kurang bulan, lebih bulan, besar atau kecil untuk usia kehamilan
+- Memprediksi kemampuan adaptasi bayi (contoh: bayi <34 minggu sulit menetek)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Penentuan Usia Gestasi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Penentuan Usia Gestasi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Teknik Menilai Usia Kehamilan:
 
----
+| Metode | Deskripsi |
+| --- | --- |
+| 1. Hari Pertama Haid Terakhir (HPHT) | (H + 7), (B-3), (T+1)
+H = Hari, B = Bulan, T = Tahun haid terakhir |
+| 2. USG | Pengukuran diameter biparietal janin |
+| 3. Skor New Ballard | Evaluasi perkembangan fisik, neurologis, dan neuromuskular |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Penilaian Skor New Ballard
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Penentuan Usia Gestasi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Dilakukan secara sistematis saat bayi stabil dan tenang. Maturitas fisik paling akurat segera setelah lahir. Jika ada komplikasi persalinan atau efek obat, ulangi penilaian neurologis setelah 24 jam.
 
----
+### Langkah-langkah Penilaian Usia Kehamilan:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Catat informasi dasar (nama, usia saat diperiksa, waktu pemeriksaan, usia kehamilan menurut tanggal dan USG)
+- Nilai maturitas fisik dan neuromuskular bayi
+- Lakukan pengukuran spesifik (postur, square window, arm recoil, sudut popliteal, scarf sign, heel-to-ear maneuver)
+- Jumlahkan skor dan bandingkan dengan Grafik Penilaian Maturitas
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+### Klasifikasi Usia Kehamilan:
+
+- **Kurang Bulan:** < 37 minggu
+- **Cukup Bulan:** 37-42 minggu
+- **Lebih Bulan:** > 42 minggu
+
+### Klasifikasi Neonatus berdasarkan Maturitas dan Pertumbuhan Intrauterin:
+
+Catat pengukuran fisik (berat, panjang, lingkar kepala) dan klasifikasikan:
+
+- BMK (Besar masa kehamilan): di atas 90 persentil
+- SMK (Sesuai masa kehamilan): 10 – 90 persentil
+- KMK (Kecil masa kehamilan): di bawah 10 persentil
+
+![Screenshot 2024-09-12 at 10.08.36.png](/images/notion/91f6eabc_Screenshot_2024-09-12_at_10.08.36.png)
+
+![Screenshot 2024-09-12 at 10.08.51.png](/images/notion/22e35e79_Screenshot_2024-09-12_at_10.08.51.png)

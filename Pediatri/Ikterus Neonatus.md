@@ -1,26 +1,33 @@
 # Ikterus Neonatus
 
-**Ikterus Neonatus** merupakan topik materi kedokteran pada ranah **Pediatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tujuan (48 jam):
 
----
+Setelah dilakukan intervensi keperawatan selama 48 jam, diharapkan Integritas Kulit dan Jaringan meningkat.
 
-## Ringkasan Klinis & Pembelajaran
+### Kriteria Hasil:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Ikterus Neonatus**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Ikterus Neonatus**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Peningkatan hidrasi kulit
+- Penurunan tingkat ikterus
 
----
+### Rencana Keperawatan:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| 1 | Pemantauan ikterus pada sklera dan kulit bayi |
+| --- | --- |
+| 2 | Identifikasi kebutuhan cairan berdasarkan:
+- Usia gestasi
+- Berat badan |
+| 3 | Persiapan alat:
+- Lampu fototerapi
+- Inkubator/kotak bayi |
+| 4 | Kolaborasi pemeriksaan bilirubin:
+- Bilirubin direk
+- Bilirubin indirek |
+| 5 | Edukasi ibu untuk menyusui sesering mungkin |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Ikterus Neonatus** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Contoh asli:
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+1. Monitor ikterik pada sklera dan kulit bayi
+2. Identifikasi kebutuhan cairan sesuai dengan usia gestasi dan berat badan
+3. Siapkan lampu fototerapi dan inkubator atau kotak bayi
+4. Kolaborasi pemeriksaan darah vena bilirubin direk dan indirek
+5. Anjurkan ibu menyusui sesering mungkin

@@ -1,26 +1,38 @@
 # Pregnancy Family History Assessment
 
-**Pregnancy Family History Assessment** merupakan topik materi kedokteran pada ranah **[ANC AN1] Initial Prenatal History** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Gather essential genetic and family history information:
 
----
+- Patient and partner/father:
+    - Ethnic backgrounds
+    - Family history of genetic diseases
+- Key genetic diseases to inquire about:
+    - Sickle cell anemia
+    - Cystic fibrosis
+    - Muscular dystrophy
+    - Others relevant to ethnic background
+- Family history of congenital problems in babies
 
-## Ringkasan Klinis & Pembelajaran
+Use this flowchart to guide your assessment:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pregnancy Family History Assessment**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pregnancy Family History Assessment**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+```mermaid
+graph TD
+    A["Start Family History Assessment"] --> B{"Ethnic Backgrounds?"}
+    B --> C["Patient"]
+    B --> D["Partner/Father"]
+    C --> E{"Genetic Diseases?"}
+    D --> E
+    E --> F["Sickle Cell Anemia"]
+    E --> G["Cystic Fibrosis"]
+    E --> H["Muscular Dystrophy"]
+    E --> I["Others"]
+    F --> J{"Congenital Problems in Family?"}
+    G --> J
+    H --> J
+    I --> J
+    J --> K["Yes - Document Details"]
+    J --> L["No - Note Absence"]
+    K --> M["End Assessment"]
+    L --> M
+```
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pregnancy Family History Assessment** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+Example: A patient of African descent with a family history of sickle cell anemia would require further genetic counseling and potential testing.

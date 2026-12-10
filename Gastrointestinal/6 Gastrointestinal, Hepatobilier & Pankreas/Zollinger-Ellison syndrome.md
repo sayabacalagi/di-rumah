@@ -1,26 +1,71 @@
 # Zollinger-Ellison syndrome
 
-**Zollinger-Ellison syndrome** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Etiology
 
----
+- Zollinger-Ellison syndrome is caused by an ectopic neuroendocrine gastrin-secreting tumor.
+- The tumor stimulates the acid-secreting cells of the stomach.
+- Gastrin results in gastrointestinal mucosal ulceration.
 
-## Ringkasan Klinis & Pembelajaran
+## Epidemiology
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Zollinger-Ellison syndrome**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Zollinger-Ellison syndrome**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Difficulty in early diagnosis due to increased use of PPIs.
+- Only 0.1% to 1% of patients with peptic ulcer disease (PUD) have ZES.
+- Estimated 25% to 30% of patients with ZES have MEN1.
+- Gastrinomas are found in every 0.1 to 3 persons per million.
+- More females than males develop ZES.
+- All age groups have reported cases of ZES.
 
----
+## Pathophysiology
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Excess gastrin secretion from gastrinoma causes symptoms like abdominal pain, diarrhea, and heartburn.
+- Excess gastrin leads to increased fundic mucosal thickness, increased parietal cell mass, prominent gastric folds, and proliferation of gastric enterochromaffin-like (ECL) cells.
+- Normally, gastric acid secretion is controlled by negative feedback mechanisms by somatostatin.
+- Due to unopposed gastrin release by the neuroendocrine tumor, gastrinoma results in severe PUD.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Zollinger-Ellison syndrome** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## History and Physical
 
----
+- Most common symptoms include abdominal pain, diarrhea, and heartburn.
+- Persistent symptoms due to unopposed gastrin secretion from a gastrinoma.
+- Malabsorption leads to hypersecretion of acid, weight loss, and chronic diarrhea.
+- Negative *Helicobacter pylori* testing despite PPI use.
+- Patients may have a family history of endocrinopathy or refractory PUD at an early age.
+- Examples of endocrinopathy include hypercalcemia and kidney stones from parathyroid hyperplasia and/or neoplasm.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Evaluation
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+- Patients must stop using PPIs for at least one week and/or cease using H2-receptor antagonists for 48 hours before laboratory tests.
+- Initial test involves measuring fasting serum gastrin levels.
+- Basal acid output test with 98% sensitivity.
+- Secretin stimulation test measuring fasting serum gastrin level after intravenous secretin administration.
+- Screening for MEN1 by ordering serum calcium, parathyroid hormone level, prolactin, and pancreatic polypeptide.
+- Noninvasive imaging like CT and MRI to assess primary tumor or metastases.
+- Somatostatin receptor scintigraphy (SRS) is more sensitive than conventional imaging studies.
+- Invasive modalities like endoscopic ultrasound and esophagogastroduodenoscopy (EGD) to evaluate abnormalities.
+
+## Treatment / Management
+
+- Before H2-receptor antagonists and PPIs, total gastrectomy was the treatment option.
+- PPIs like oral omeprazole and intravenous pantoprazole must be adjusted to normalize basal acid output levels.
+- H2-receptor antagonists are an option for patients intolerant to PPIs.
+- Subtotal parathyroidectomy precedes resection of primary tumor in patients with hypercalcemia.
+- Surgical exploration is an option in patients with sporadic gastrinomas.
+- Advanced disease management includes chemotherapy and other nonsurgical options.
+
+## Differential Diagnosis
+
+- Hypergastrinemia can be due to vagotomy, PUD secondary to *Helicobacter pylori* infection, NSAIDs use, gastric outlet obstruction, renal insufficiency, short bowel syndrome, and autoimmune gastritis (Type A).
+- Distinguishing abdominal pain from PUD and ZES; ZES causes more diarrhea and esophageal disease.
+- Patients with chronic kidney disease have elevated serum gastrin.
+- Gastric outlet obstruction causes antral distention, activating parietal cells via acetylcholine.
+
+## Prognosis
+
+- Prognosis depends on the cancer stage of gastrinoma.
+- 60% to 90% of gastrinomas are malignant with metastasis.
+- Liver metastases directly affect overall survival rates.
+- Duodenal gastrinomas have higher lymph node metastases incidence but no decrease in survival without liver metastases.
+
+## Complications
+
+- Complications include bleeding and perforation of GI tracts.
+- Significant complications include death from surgery to remove gastrinoma or other cancers from MEN1.

@@ -1,26 +1,27 @@
 # PICO - Diagnosis
 
-**PICO - Diagnosis** merupakan topik materi kedokteran pada ranah **Merumuskan pertanyaan klinis dengan format PICO** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| PICO Element | Description |
+| --- | --- |
+| P (Population) | Populasi yang diminati atau penyakit target |
+| I (Intervention) | Uji diagnostik atau prosedur |
+| C (Comparison) | Uji diagnostik alternatif atau uji standar emas saat ini untuk masalah tersebut |
+| O (Outcome) | Ukuran utilitas tes seperti sensitivitas dan spesifisitas alat diagnostik |
 
----
+Catatan: Ukuran hasil (O) biasanya tidak perlu dimasukkan dalam pencarian database.
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PICO - Diagnosis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PICO - Diagnosis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PICO - Diagnosis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ### Masalah Klinis
+>
+> Seorang anak laki-laki berusia 10 tahun merupakan kontak serumah dari seorang pasien TB paru dewasa yang baru saja didiagnosa. Sesuai rekomendasi program TB nasional, semua kontak serumah dari pasien TB harus dilakukan skrining untuk infeksi TB laten dan TB aktif. Anak tersebut tidak mempunyai gejala TB, sehingga disarankan untuk melakukan pemeriksaan infeksi TB laten. Pemeriksaan ini dilakukan untuk mengetahui apakah anak tersebut harus diberikan terapi pencegahan TB atau tidak. 
+>
+> Saat ini tidak ada standar emas untuk pemeriksaan infeksi TB laten. Namun, dalam pelayanan rutin, tes yang sering digunakan adalah tes tuberkulin (tes mantoux). Selain itu, terdapat alternatif lain yang dapat digunakan, yaitu tes interferon gamma release assay (IGRA). Dalam situasi ini, muncul pertanyaan klinis berikut: Apakah penggunaan tes IGRA lebih akurat dibandingkan dengan tes tuberkulin dalam mendiagnosis infeksi TB laten pada anak-anak?
+>
+> ### Pertanyaan Klinis
+>
+> Apakah penggunaan tes IGRA lebih akurat dibandingkan dengan tes tuberkulin dalam mendiagnosis infeksi TB laten pada anak-anak?
+>
+> ### Analisis PICO
+>
+> - P: Anak-anak dengan infeksi TB laten
+> - I: Tes IGRA
+> - C: Tes Tuberkulin
+> - O: Diagnosis akurasi (sensitivitas, spesifisitas, dll)

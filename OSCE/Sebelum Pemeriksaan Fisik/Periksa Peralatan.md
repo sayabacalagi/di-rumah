@@ -1,26 +1,56 @@
 # Periksa Peralatan
 
-**Periksa Peralatan** merupakan topik materi kedokteran pada ranah **Sebelum Pemeriksaan Fisik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Peralatan Utama untuk Pemeriksaan Fisik
 
----
+| **Peralatan** | **Rincian** | **Digunakan Untuk** |
+| --- | --- | --- |
+| Stetoskop (A) | - Diafragma untuk suara frekuensi tinggi
+- Bel untuk suara frekuensi rendah
+- Panjang selang 18-27 inci (45-69 cm)
+- Ujung telinga harus terpasang nyaman | Mendengarkan suara jantung, paru-paru, dan usus |
+| Sfigmomanometer (B) | - Manual atau digital
+- Ukuran manset sesuai dengan lingkar lengan pasien
+- Akurasi dalam ±3 mmHg | Mengukur tekanan darah |
+| Oftalmoskop (C) | - Berbagai ukuran apertur
+- Filter berganda (bebas merah, biru kobalt)
+- Intensitas cahaya yang dapat disesuaikan | Memeriksa bagian dalam mata |
+| Kartu uji ketajaman visual (D) | - Kartu Snellen atau LogMAR
+- Pencahayaan yang tepat
+- Dilihat dari jarak 20 kaki (6 meter) | Menguji ketajaman penglihatan |
+| Otoskop (E) | - Kemampuan pneumatik untuk mobilitas membran timpani
+- Berbagai ukuran spekulum
+- Sumber cahaya halogen atau LED | Memeriksa saluran telinga dan gendang telinga |
+| Garpu tala (F) | - 128 Hz untuk pengujian getaran
+- 256 Hz dan 512 Hz untuk tes pendengaran
+- Terbuat dari paduan aluminium untuk ketahanan | Menguji pendengaran dan sensasi getaran |
+| Termometer (G) | - Digital atau inframerah
+- Akurasi ±0,2°F (±0,1°C)
+- Pilihan oral, rektal, atau timpani | Mengukur suhu tubuh |
+| Palu refleks (H) | - Tipe tomahawk (Queen Square) atau segitiga (Taylor)
+- Gagang cukup panjang untuk teknik yang tepat
+- Ujung karet untuk kenyamanan pasien | Menguji refleks tendon dalam |
+| Spekulum vagina (I) | - Berbagai ukuran (kecil, sedang, besar)
+- Plastik sekali pakai atau logam yang dapat disterilkan
+- Tipe Graves atau Pederson | Memeriksa vagina dan serviks |
+| Dermoskop (J) | - Pembesaran 10x
+- Pilihan cahaya terpolarisasi dan non-terpolarisasi
+- Kemampuan pengambilan gambar digital | Memeriksa lesi dan struktur kulit |
 
-## Ringkasan Klinis & Pembelajaran
+## Peralatan dan Perlengkapan Tambahan:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Periksa Peralatan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Periksa Peralatan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Peralatan | Tujuan |
+| --- | --- |
+| Peralatan pengambilan sampel | Untuk studi sitologi dan bakteriologi |
+| Kapas lidi, peniti, benda sekali pakai | Untuk pengujian sensasi |
+| Penekan lidah | Untuk pemeriksaan mulut |
+| Penggaris atau pita ukur fleksibel | Untuk pengukuran (sebaiknya dalam sentimeter) |
+| Masker wajah dan gaun sekali pakai | Untuk perlindungan diri |
+| Sarung tangan dan pelumas | Untuk pemeriksaan mulut, vagina, dan rektal |
+| Sumber cahaya | Untuk visibilitas yang lebih baik selama pemeriksaan |
+| Alat pengukur waktu dengan jarum detik | Untuk menghitung waktu berbagai tes |
+| Hand sanitizer | Untuk kebersihan tangan |
+| Kertas dan pulpen/pensil | Untuk mencatat |
+| Ultrasound genggam | Untuk pencitraan selama pemeriksaan |
+| Komputer | Untuk mengakses rekam medis elektronik |
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Periksa Peralatan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![Screenshot 2025-02-16 at 00.49.58.png](/images/notion/e7229848_Screenshot_2025-02-16_at_00.49.58.png)

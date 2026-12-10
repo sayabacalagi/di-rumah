@@ -1,26 +1,40 @@
 # Vitamin B9
 
-**Vitamin B9** merupakan topik materi kedokteran pada ranah **Folate Folic Acid (Vitamin B9)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> 💡 **The synthetic form of folate is folic acid**.
 
----
+A folic acid deficiency can result in macrocytic megaloblastic anemia. This condition is characterized by the production of abnormally large red blood cells that are fewer in number and cannot carry oxygen efficiently. This deficiency usually arises from chronic alcoholism, malabsorption disorders, hemolytic anemia, or increased requirements during pregnancy. Symptoms of macrocytic megaloblastic anemia include fatigue, weakness, pale skin, shortness of breath, and irritability.
 
-## Ringkasan Klinis & Pembelajaran
+## Points for Classification and Explanation
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Vitamin B9**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Vitamin B9**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Causes
 
----
+- **Chronic Alcoholism:** Reduces the absorption of folate and increases its excretion.
+- **Malabsorption Disorders:** Conditions like celiac disease can prevent the absorption of folate in the small intestine.
+- **Hemolytic Anemia:** Increased destruction of red blood cells leads to greater demand for folate.
+- **Increased Requirements:** Pregnancy increases the need for folate to support fetal development.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Symptoms
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Vitamin B9** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- **Fatigue:** Due to inadequate oxygen transport.
+- **Weakness:** Caused by insufficient oxygen in tissues.
+- **Pale Skin:** Resulting from reduced red blood cells.
+- **Shortness of Breath:** Due to the body's attempt to get more oxygen.
+- **Irritability:** Caused by reduced oxygen supply to the brain.
 
----
+### Diagnosis
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- **Blood Tests:** Checking for low levels of red blood cells and enlarged red blood cells.
+- **Folate Levels:** Measuring the amount of folate in the blood.
+- **Bone Marrow Examination:** To look for megaloblasts, which are large, immature red blood cells.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### Treatment
+
+- **Folic Acid Supplements:** To replenish folate levels.
+- **Dietary Changes:** Increasing intake of folate-rich foods like leafy greens, liver, and eggs.
+- **Addressing Underlying Causes:** Treating alcoholism, malabsorption disorders, or other contributing conditions.
+
+### Prevention
+
+- **Adequate Folate Intake:** Consuming the recommended daily amount of folate.
+- **Prenatal Vitamins:** For women planning to conceive to prevent neural tube defects.
+- **Regular Monitoring:** For individuals at risk, such as those with chronic conditions or on medications that affect folate absorption.

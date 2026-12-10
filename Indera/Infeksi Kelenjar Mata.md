@@ -1,26 +1,98 @@
 # Infeksi Kelenjar Mata
 
-**Infeksi Kelenjar Mata** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+![Screenshot 2025-06-23 at 14.00.22.png](/images/notion/1dad98e3_Screenshot_2025-06-23_at_14.00.22.png)
 
----
+| **Nama Kelenjar** | **Karakteristik** | **Produk Sekresi** |
+| --- | --- | --- |
+| Glandula Meibom | Disebut juga sebagai glandula tarsal, merupakan modifikasi glandula sebasea | Minyak (oil) |
+| Glandula Zeis | Merupakan modifikasi glandula sebasea | Minyak (oil) |
+| Glandula Moll | Merupakan modifikasi glandula sudorifera | Air (sweat) |
 
-## Ringkasan Klinis & Pembelajaran
+Kelenjar mata lainnya:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Infeksi Kelenjar Mata**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Infeksi Kelenjar Mata**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Gland of Wolfring
+- Gland of Krause
 
----
+> **Mnemonic: I**teM EMeZ
+>
+> | **Singkatan** | **Arti** |
+> | --- | --- |
+> | IteM | Internal: Meibom |
+> | EMeZ | Eksternal: Moll dan Zeis |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+![Screenshot 2025-06-24 at 09.09.40.png](/images/notion/987aa5ac_Screenshot_2025-06-24_at_09.09.40.png)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Infeksi Kelenjar Mata** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### 1. Hordeolum Interna (4)
 
----
+**Definisi:** Peradangan supuratif akut pada kelenjar Meibom dengan tanda inflamasi (+)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+**Karakteristik Klinis:**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+| Lokasi | Kelenjar Meibom |
+| --- | --- |
+| Tanda-tanda | Edema dan kemerahan pada margo palpebra
+Nyeri (Stadium Infiltratif)
+Bintik kekuningan (Stadium Supurasi) |
+| Arah penonjolan | Ke arah dalam |
+
+### 2. Hordeolum Eksterna (4)
+
+**Definisi:** Peradangan supuratif akut pada kelenjar Zeis atau Moll
+
+**Karakteristik Klinis:**
+
+| Lokasi | Kelenjar Zeis atau Moll |
+| --- | --- |
+| Tanda-tanda | Edema dan kemerahan pada margo palpebra
+Nyeri (Stadium Infiltratif)
+Bintik kekuningan (Stadium Supurasi) |
+| Arah penonjolan | Ke arah luar |
+| Gejala tambahan | Pseudoptosis |
+
+> ### Penanganan Hordeolum
+>
+> - Fase Infiltratif
+>     - Kompres hangat
+>     - Antibiotik topikal:
+>         - Eritromisin 0,7% salep 4x sehari
+>         - Kloramfenikol 1% salep 3x sehari
+>         - Kloramfenikol 0,25% tetes mata
+>     - Antibiotik sistemik:
+>         - Eritromisin 2x500 mg
+>         - Dikloksasilin 125-250 mg 4x sehari
+> - Fase Supuratif
+>     - Insisi & drainase pus:
+>         - Hordeolum interna: Insisi secara vertikal
+>         - Hordeolum eksterna: Insisi secara horizontal
+>     - Kompres hangat 2-4 kali sehari selama 15 menit
+
+### 3. Chalazion (3A)
+
+**Definisi:** Peradangan granulomatosa kronik non-infektif pada kelenjar Meibom yang tersumbat
+
+| Karakteristik Klinis | Deskripsi |
+| --- | --- |
+| Penampakan | Benjolan pada palpebra tanpa inflamasi (-) |
+| Gejala | Tanpa nyeri (-) dan hiperemis (-) |
+| Konsistensi | Tidak berfluktuasi |
+| Perkembangan | Berkembang dalam beberapa minggu |
+| Hubungan dengan hordeolum | Bisa merupakan sisa hordeolum, tetapi infeksi sudah hilang |
+
+*Catatan: Chalazion bersifat steril dan biasanya berkembang dalam waktu sekitar 1 bulan*
+
+> ### Penanganan Chalazion
+>
+> - **Terapi Lini Pertama:**
+>     - Kompres hangat pada benjolan (untuk menurunkan ukuran)
+> - **Terapi Lini Kedua:**
+>     - Steroid intralesi: Injeksi triamcinolone acetonide 40 mg/ml (0,1-0,2 ml)
+>     - Terapi sistemik: Doksisiklin 2x100mg
+> - **Terapi Lini Ketiga:**
+>     - Tindakan bedah: Ekokleasi chalazion
+
+> **Mnemonic: I**teM EMeZ
+>
+> | **Singkatan** | **Arti** |
+> | --- | --- |
+> | HOrdeolum | Hot |
+> | Chalazion | Cold |

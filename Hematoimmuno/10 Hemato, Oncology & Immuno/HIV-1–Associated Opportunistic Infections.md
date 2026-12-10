@@ -1,26 +1,48 @@
+---
+title: "HIV-1–Associated Opportunistic Infections"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # HIV-1–Associated Opportunistic Infections
 
-**HIV-1–Associated Opportunistic Infections** merupakan topik materi kedokteran pada ranah **10 Hemato, Oncology & Immuno** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Infeksi oportunistik (IO)** pada infeksi HIV-1 terjadi akibat deplesi progresif **limfosit T $\text{CD4}^+$** dan disfungsi imunitas seluler, sehingga patogen yang biasanya tidak berbahaya atau laten pada pejamu imunokompeten mengalami reaktivasi maupun infeksi invasif berat.[^1]
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Imunopatogenesis & Stratifikasi Risiko Berdasarkan Hitung $\text{CD4}^+$
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **HIV-1–Associated Opportunistic Infections**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **HIV-1–Associated Opportunistic Infections**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Kerusakan sel T $\text{CD4}^+$ melalui infeksi langsung HIV-1 dan aktivasi imun kronis menurunkan kadar $\text{CD4}^+$ secara bertahap. Nilai $\text{CD4}^+$ menjadi kompas klinis terkuat untuk memperkirakan etiologi IO:
+
+| Ambang Hitung $\text{CD4}^+$ | Infeksi Oportunistik Khas | Manifestasi Klinis Utama |
+| :--- | :--- | :--- |
+| **Berapa pun (termasuk $>200$)** | **Tuberkulosis (TB)**, Herpes Zoster, Kandidiasis oral, Pneumonia bakterial | Batuk kronis/demam/BB turun, TB ekstraparu meningkat saat CD4 turun; plak putih oral mudah dikerok (*thrush*) |
+| **$< 200\text{ sel}/\mu\text{L}$** | ***Pneumocystis jirovecii* Pneumonia (PJP)**, Kandidiasis esofagus | Sesak napas subakut, batuk kering, **hipoksemia saat aktivitas**, LDH meningkat, infiltrat interstisial bilateral (*bat-wing*); odinofagia pada esofagitis Candida |
+| **$< 100\text{ sel}/\mu\text{L}$** | **Toksoplasmosis serebral**, **Meningitis Kriptokokus**, Histoplasmosis/Talaromikosis | Defisit neurologis fokal/kejang + lesi multipel *ring-enhancing* (Toksoplasma); nyeri kepala hebat subakut + **tekanan intrakranial sangat tinggi** (Kriptokokus) |
+| **$< 50\text{ sel}/\mu\text{L}$** | **Retinitis CMV**, ***Mycobacterium avium* Complex (MAC)** diseminata | Pandangan kabur/*floaters* tanpa nyeri + perdarahan/eksudat retina (*pizza-pie*); demam tinggi, diare, hepatosplenomegali, peningkatan ALP |
+
+> [!tip] Kata Seya
+> Hafalkan tangga **CD4 = 200 – 100 – 50**: **<200 = PJP** (kotrimoksazol), **<100 = Toksoplasma & Kriptokokus** (otak!), **<50 = CMV & MAC** (mata & diseminata). Sedangkan **TB bisa muncul di angka CD4 berapa saja**—jadi pasien HIV dengan batuk/demam di Indonesia wajib selalu diskrining TB!
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Lapisan 2: Diagnosis, Profilaksis, Waktu Mulai ARV & *Red Flags*
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **HIV-1–Associated Opportunistic Infections** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+* **Terapi Utama IO Terpenting:**
+  * **PJP:** **Kotrimoksazol (TMP-SMX)** dosis tinggi 21 hari; tambahkan **kortikosteroid (prednison)** bila hipoksemia berat ($\text{PaO}_2 < 70\text{ mmHg}$ atau $\text{A-a gradient} \ge 35\text{ mmHg}$).
+  * **Toksoplasmosis Serebral:** Pirimetamin + sulfadiazin + asam folinat (atau alternatif TMP-SMX sesuai ketersediaan pedoman nasional); evaluasi respons klinis/pencitraan dalam 10–14 hari (bila gagal, pikirkan limfoma SSP primer).
+  * **Meningitis Kriptokokus:** Induksi berbasis **amfoterisin B** + flusitosin (atau flukonazol dosis tinggi bila flusitosin tidak tersedia) + **pungsi lumbal terapeutik berulang** bila tekanan pembuka CSS tinggi ($\ge 25\text{ cmH}_2\text{O}$).
+* **Profilaksis Primer & Sekunder:**
+  * **PJP ($\text{CD4} < 200$ atau stadium klinis 3/4 WHO):** Kotrimoksazol 1×960 mg/hari.
+  * **Toksoplasmosis ($\text{CD4} < 100$ & IgG Toksoplasma positif):** Kotrimoksazol (sekaligus memproteksi PJP).
+* **Waktu Inisiasi ART & Risiko IRIS:** Secara umum mulai ART secepatnya (dalam 2 minggu setelah terapi IO dimulai), **KECUALI** pada **meningitis kriptokokus** dan **meningitis TB**—tunda ART **4–6 minggu** (kriptokokus) atau **4–8 minggu** (meningitis TB) untuk mencegah **IRIS (*Immune Reconstitution Inflammatory Syndrome*)** intrakranial yang fatal.[^1][^2]
+* **Tanda Bahaya (*Red Flags*):** Hipoksemia berat/gagal napas (PJP), penurunan kesadaran/papiledema/tanda herniasi (meningitis kriptokokus/TB/toksoplasmosis), gangguan penglihatan mendadak (retinitis CMV), atau perburukan paradoks berat pasca-inisiasi ART (IRIS berat).
+
+> [!tip] Kata Seya
+> Jebakan klasik soal PPDS & UKMPPD: kapan **menunda ARV** pada pasien HIV baru? Jawabannya pada **Meningitis Kriptokokus** dan **Meningitis TB**! Memulai ARV terlalu dini saat infeksi SSP masih aktif memicu badai inflamasi (IRIS) di ruang tengkorak yang kaku dan meningkatkan mortalitas.
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PBHPD / PAPDI, IDSA, WHO & NCCN/GINA (edisi mutakhir)**.
+## Referensi
+[^1]: Kemenkes RI. *Pedoman Nasional Pelayanan Kedokteran (PNPK) Tata Laksana HIV*.
+[^2]: NIH / CDC / IDSA. *Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV* (updated).

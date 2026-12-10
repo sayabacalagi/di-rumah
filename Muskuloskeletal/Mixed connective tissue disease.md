@@ -1,26 +1,31 @@
 # Mixed connective tissue disease
 
-**Mixed connective tissue disease** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Mixed connective tissue disease (MCTD) is a rare systemic autoimmune disorder characterized by overlapping features of at least two connective tissue diseases (CTD). These include systemic lupus erythematosus (SLE), systemic sclerosis (SSc), polymyositis (PM), dermatomyositis (DM), and rheumatoid arthritis (RA). A distinctive antibody known as anti-U1-ribonucleoprotein (RNP), previously referred to as an antibody to extractable nuclear antigen (ENA), is also present in individuals with MCTD. While most experts consider MCTD an independent entity, some believe it may represent an early stage of a definitive connective tissue disease or an overlap syndrome. MCTD lacks unique clinical features, and there is significant variation in clinical manifestations among patients.
 
----
+### Classification Criteria
 
-## Ringkasan Klinis & Pembelajaran
+1. **Alarcon-Segovia Diagnostic Criteria**
+    - **Positive Anti-U1-RNP Antibody**: A high titer of positive anti-U1-RNP (over 1 per 1600).
+    - **Clinical Manifestations**: Three or more of the following:
+        - Raynaud phenomenon
+        - Hand edema
+        - Synovitis
+        - Histologically proven myositis
+        - Acrosclerosis
+2. **2019 Revised Diagnostic Criteria by a Consensus Panel in Japan**
+    - **Raynaud Phenomenon**
+    - **Immunologic Manifestation**: Presence of anti–U1-RNP antibody.
+    - **Organ Involvement**:
+        - Pulmonary arterial hypertension
+        - Aseptic meningitis
+        - Trigeminal neuropathy
+    - **Overlapping Manifestations**: Features similar to SLE, systemic sclerosis, polymyositis, and dermatomyositis.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mixed connective tissue disease**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mixed connective tissue disease**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Explanation of Classification Criteria
 
----
+- **Alarcon-Segovia Diagnostic Criteria**: This set of criteria requires a high titer of the anti-U1-RNP antibody and at least three specific clinical manifestations. This helps in identifying patients who exhibit significant overlap with other connective tissue diseases.
+- **2019 Revised Diagnostic Criteria by a Consensus Panel in Japan**: This updated set categorizes the features of MCTD into four main areas, emphasizing Raynaud phenomenon, specific immunologic markers, organ involvement, and overlapping features of other connective tissue diseases. This comprehensive approach helps in better diagnosing and managing MCTD by highlighting various systemic involvements.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Etiology
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mixed connective tissue disease** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+The exact cause of MCTD remains unclear, and no specific risk factors have been identified. It is believed that immune activation due to environmental factors in genetically predisposed individuals plays a role. Certain viruses and chemicals have been found to correlate with the disease, suggesting that these factors may trigger the autoimmune response in susceptible individuals.

@@ -1,26 +1,15 @@
 # FADDIR test, Sendi Panggul Depan
 
-**FADDIR test, Sendi Panggul Depan** merupakan topik materi kedokteran pada ranah **[OSCE] Hip** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tes FADIR terutama dilakukan untuk mengevaluasi beberapa kondisi, termasuk:
 
----
+- **Femoroacetabular impingement (FAI):** Kondisi di mana kepala tulang paha tidak dapat bergerak melewati tepi soket pada sendi pinggul. FAI terjadi akibat kontak karakteristik antara kepala femur dan acetabulum yang menimbulkan nyeri, kesulitan, dan mobilitas berkurang.
+- **Jenis-jenis FAI:**
+    - Cam impingement: Melibatkan kepala femur yang kurang bulat/sferis
+    - Pincer impingement: Tepi acetabulum menutupi bagian besar dari kepala femur
+- Tes FADIR sangat berguna dalam mendiagnosis gejala FAI karena memposisikan pasien dalam posisi yang meniru gerakan yang menimbulkan nyeri.
 
-## Ringkasan Klinis & Pembelajaran
+![image.png](/images/notion/56a6d179_image.png)
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **FADDIR test, Sendi Panggul Depan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **FADDIR test, Sendi Panggul Depan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+![image.png](/images/notion/27683d97_d3dd2c63-7066-4e03-845d-6a122a8e387a.png)
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **FADDIR test, Sendi Panggul Depan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[https://www.youtube.com/watch?app=desktop&v=xyJUIhsL4lg](https://www.youtube.com/watch?app=desktop&v=xyJUIhsL4lg)

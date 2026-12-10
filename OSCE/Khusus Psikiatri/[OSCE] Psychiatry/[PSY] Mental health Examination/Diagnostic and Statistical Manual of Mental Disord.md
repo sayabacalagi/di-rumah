@@ -1,26 +1,38 @@
-# Diagnostic and Statistical Manual of Mental Disord
+# Diagnostic and Statistical Manual of Mental Disorders (DSM)
 
-**Diagnostic and Statistical Manual of Mental Disord** merupakan topik materi kedokteran pada ranah **[PSY] Mental health Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+*The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)* features the most current text updates based on scientific literature with contributions from more than 200 subject matter experts. The revised version includes a new diagnosis (prolonged grief disorder), clarifying modifications to the criteria sets for more than 70 disorders, addition of *International Classification of Diseases, Tenth Revision, Clinical Modification (ICD-10-CM)* symptom codes for suicidal behavior and nonsuicidal self-injury, and updates to descriptive text for most disorders based on extensive review of the literature. In addition, *DSM-5-TR* includes a comprehensive review of the impact of racism and discrimination on the diagnosis and manifestations of mental disorders. The manual will help clinicians and researchers define and classify mental disorders, which can improve diagnoses, treatment, and research.
 
----
+### Classification Points:
 
-## Ringkasan Klinis & Pembelajaran
+1. **Mood Disorders**
+    - **Major Depressive Disorder**: Characterized by persistent feelings of sadness and loss of interest in activities.
+    - **Bipolar Disorder**: Involves episodes of mood swings ranging from depressive lows to manic highs.
+2. **Anxiety Disorders**
+    - **Generalized Anxiety Disorder (GAD)**: Excessive, uncontrollable worry about everyday things.
+    - **Panic Disorder**: Recurrent, unexpected panic attacks and concern about having more attacks.
+    - **Social Anxiety Disorder**: Intense fear of social situations.
+3. **Psychotic Disorders**
+    - **Schizophrenia**: A disorder involving delusions, hallucinations, and disorganized thoughts.
+    - **Schizoaffective Disorder**: Features of both schizophrenia and a mood disorder.
+4. **Personality Disorders**
+    - **Borderline Personality Disorder (BPD)**: Instability in relationships, self-image, and emotions.
+    - **Antisocial Personality Disorder**: Disregard for and violation of the rights of others.
+5. **Eating Disorders**
+    - **Anorexia Nervosa**: An intense fear of gaining weight and a distorted body image.
+    - **Bulimia Nervosa**: Recurrent binge eating followed by compensatory behaviors like vomiting.
+6. **Neurodevelopmental Disorders**
+    - **Autism Spectrum Disorder (ASD)**: Characterized by difficulties in social interaction and communication.
+    - **Attention-Deficit/Hyperactivity Disorder (ADHD)**: Persistent pattern of inattention and/or hyperactivity-impulsivity.
+7. **Substance-Related and Addictive Disorders**
+    - **Alcohol Use Disorder**: Problematic pattern of alcohol use leading to significant impairment.
+    - **Opioid Use Disorder**: Pattern of opioid use leading to significant impairment or distress.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Diagnostic and Statistical Manual of Mental Disord**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Diagnostic and Statistical Manual of Mental Disord**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Explanation:
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Diagnostic and Statistical Manual of Mental Disord** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- **Mood Disorders**: These include conditions where the primary symptom is a disturbance in mood. Managing these disorders often involves a combination of medication and psychotherapy.
+- **Anxiety Disorders**: Characterized by excessive fear or anxiety. Treatments usually include therapy, medication, or a combination of both.
+- **Psychotic Disorders**: Involve distorted thinking and awareness. Treatment often includes antipsychotic medications and psychotherapy.
+- **Personality Disorders**: These are enduring patterns of behavior, cognition, and inner experience. Treatment can be challenging and often involves long-term psychotherapy.
+- **Eating Disorders**: Serious conditions related to persistent eating behaviors that negatively impact health. Treatment often involves a combination of therapy, nutritional education, and medical monitoring.
+- **Neurodevelopmental Disorders**: These are typically diagnosed in childhood and involve developmental deficits. Treatment can include behavioral therapy and educational interventions.
+- **Substance-Related and Addictive Disorders**: Disorders related to the excessive use of substances or engagement in behaviors that activate the brain's reward system. Treatment often includes behavioral therapies, medications, and support groups.

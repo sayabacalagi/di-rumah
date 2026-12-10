@@ -1,26 +1,57 @@
 # Membuat Pasien Nyaman
 
-**Membuat Pasien Nyaman** merupakan topik materi kedokteran pada ranah **Sebelum Pemeriksaan Fisik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| Tahap | Tindakan |
+| --- | --- |
+| Prinsip Utama | · Menghormati martabat dan otonomi pasien
+· Menjaga kerahasiaan dan privasi
+· Memastikan kenyamanan fisik dan emosional
+· Berkomunikasi secara efektif dan empatik
+· Mendapatkan persetujuan tindakan medis |
+| Sebelum Pemeriksaan | · Memperkenalkan diri dan memverifikasi identitas pasien
+· Menjelaskan tujuan dan prosedur pemeriksaan
+· Mendapatkan persetujuan tindakan medis
+· Memastikan lingkungan yang privat, bersih, dan hangat
+· Menawarkan pendamping bila diperlukan
+· Mencuci tangan dan menggunakan alat pelindung diri |
+| Selama Pemeriksaan | · Terus berkomunikasi dan menjelaskan setiap langkah
+· Memantau kenyamanan pasien dan merespons isyarat non-verbal
+· Menggunakan teknik penutupan yang tepat
+· Menjaga sikap profesional
+· Menyesuaikan posisi untuk kenyamanan pasien dan efektivitas pemeriksaan
+· Menghormati preferensi budaya dan agama
+· Memberi kesempatan pasien untuk bertanya |
+| Setelah Pemeriksaan | · Berterima kasih atas kerja sama pasien
+· Membantu pasien berpakaian jika diperlukan
+· Merangkum temuan dan mendiskusikan langkah selanjutnya
+· Memberikan kesempatan untuk bertanya
+· Memastikan keselamatan pasien sebelum meninggalkan ruangan
+· Mendokumentasikan pemeriksaan secara menyeluruh |
 
----
+Sebagai tenaga medis, akses Anda ke tubuh pasien adalah sebuah hak istimewa yang datang dengan tanggung jawab besar. Mengutamakan kenyamanan dan privasi pasien sangat penting untuk membangun kepercayaan dan memberikan perawatan yang berkualitas.
 
-## Ringkasan Klinis & Pembelajaran
+> ## Panduan Komunikasi
+>
+> | Bersikap sopan | Gunakan instruksi yang jelas |
+> | --- | --- |
+> | Jelaskan setiap langkah | Beri peringatan tentang kemungkinan ketidaknyamanan |
+> | Tawarkan informasi tentang temuan | Tanggapi keingintahuan pasien |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Membuat Pasien Nyaman**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Membuat Pasien Nyaman**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> ## Mengakhiri Pemeriksaan
+>
+> - Sampaikan kesan umum
+>     - Jelaskan langkah selanjutnya
+>     - Pastikan kenyamanan pasien
+>     - Turunkan tempat tidur dan naikkan pagar tempat tidur (untuk pasien rawat inap)
+>     - Cuci tangan dan bersihkan peralatan
+>
+> Dengan mengikuti panduan ini, Anda dapat menciptakan lingkungan yang nyaman dan penuh rasa hormat bagi pasien selama pemeriksaan, memupuk kepercayaan dan meningkatkan kualitas perawatan secara keseluruhan.
 
----
+## Posisi dan Penutupan
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Posisi dan penutupan yang tepat sangat penting untuk kenyamanan pasien dan pemeriksaan yang efektif. Lihat Kotak 4-3 untuk posisi pasien yang umum dan Kotak 4-4 untuk tips penutupan.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Membuat Pasien Nyaman** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+![Screenshot 2025-02-16 at 00.54.12.png](/images/notion/8f937e17_Screenshot_2025-02-16_at_00.54.12.png)
 
----
+![Screenshot 2025-02-16 at 00.54.33.png](/images/notion/bc743790_Screenshot_2025-02-16_at_00.54.33.png)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![Screenshot 2024-09-23 at 12.27.03.png](/images/notion/34d5580c_Screenshot_2024-09-23_at_12.27.03.png)

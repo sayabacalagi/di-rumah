@@ -1,26 +1,80 @@
 # Tes Toleransi Glukosa Oral (TTGO)
 
-**Tes Toleransi Glukosa Oral (TTGO)** merupakan topik materi kedokteran pada ranah **Diabetes Mellitus** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ## Pendahuluan
+>
+> TTGO adalah pemeriksaan untuk menilai respons tubuh terhadap glukosa. Prosedur ini melibatkan puasa 8 jam dan pengukuran glukosa darah sebelum dan 2 jam setelah minum larutan glukosa 75 gram.
 
----
+> ## Peralatan yang Dibutuhkan
+>
+> | Alat | Keterangan |
+> | --- | --- |
+> | Spuit | Untuk pengambilan darah |
+> | Kontainer | Tutup merah dan abu-abu |
+> | Larutan glukosa | 75 gram |
 
-## Ringkasan Klinis & Pembelajaran
+> ## Hal Penting
+>
+> - Pasien boleh duduk/berbaring saat pengambilan darah
+> - Harus istirahat selama prosedur
+> - Dilarang merokok
+>
+> Khusus Ibu Hamil:
+>
+> - Glukosa 75 gram dalam 300 ml air
+> - Diminum dalam 5-10 menit
+> - Jika muntah:
+>     - < 30 menit: ulangi tes besok
+>     - > 30 menit: lanjutkan tes
+>
+> Catatan: Untuk diabetes gestasional, ada pengukuran tambahan pada 1 jam pertama.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Tes Toleransi Glukosa Oral (TTGO)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Tes Toleransi Glukosa Oral (TTGO)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> ## Keterbatasan TTGO
+>
+> - Keterbatasan Waktu:
+>     - Hanya menilai toleransi glukosa pada satu waktu
+>     - Memberikan gambaran glukosa darah selama 24 jam saja
+> - Alternatif Pemeriksaan:
+>     - Untuk pemantauan jangka panjang (2-3 bulan): Gunakan pemeriksaan HbA1C
+>
+> | Aspek | Kemampuan TTGO |
+> | --- | --- |
+> | Diagnosis DM Tipe 1 vs Tipe 2 | Tidak dapat membedakan |
+> | Durasi Pemantauan | 24 jam |
+> | Alternatif Pemantauan Jangka Panjang | HbA1C (2-3 bulan) |
 
----
+> ## Tahapan Persiapan
+>
+> - Sebelum Hari H (3 hari sebelumnya):
+>     - Tetap makan dengan karbohidrat cukup
+>     - Lakukan aktivitas fisik seperti biasa
+> - Pada Hari H:
+>     - Puasa minimal 8 jam (dari malam)
+>     - Boleh minum air putih tanpa gula
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+> ## Prosedur Pemeriksaan
+>
+> 1. Pengambilan sampel darah puasa (GDP)
+> 2. Pemberian larutan glukosa:
+>     - Dewasa: 75 gram dalam 250 mL air
+>     - Anak: 1,75 gram/kgBB
+>     - Diminum dalam 5 menit
+> 3. Puasa kembali selama 2 jam
+> 4. Pengambilan sampel darah kedua (2 jam PP)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Tes Toleransi Glukosa Oral (TTGO)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKENI, ADA, ESC/EAS & WHO (edisi mutakhir)**.
+> ## Interpretasi Hasil
+>
+> **Interpretasi Hasil Pemeriksaan untuk Diabetes Mellitus Tipe 1 dan Diabetes Melitus Tipe 2**
+>
+> |  | **Normal** | **Terganggu** | **Abnormal** |
+> | --- | --- | --- | --- |
+> | Glukosa puasa | 60-100 mg/dL | 100-125 mg/dL | >126 mg/dL |
+> | Glukosa 1 jam | <200 mg/dL |  |  |
+> | Glukosa 2 jam | <140 mg/dL | 140-200 mg/dL | 200 mg/dL |
+>
+> **Interpretasi Hasil Pemeriksaan Diabetes Gestasional**
+>
+> |  | **Normal** | **Abnormal** |
+> | --- | --- | --- |
+> | Glukosa puasa | <90 mg/dL | >95 mg/dL |
+> | Glukosa 1 jam | 130-140 mg/dL | >140 mg/dL |
+> | Glukosa 2 jam | <120 mg/dL | >120 mg/dL |

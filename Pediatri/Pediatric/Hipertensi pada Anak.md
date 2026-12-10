@@ -1,26 +1,24 @@
 # Hipertensi pada Anak
 
-**Hipertensi pada Anak** merupakan topik materi kedokteran pada ranah **Pediatric** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: October 28, 2024 1:51 PM
 
----
+Berdasarkan pedoman terbaru dari American Academy of Pediatrics (AAP) 2017 dan European Society of Hypertension (ESH) 2022:
 
-## Ringkasan Klinis & Pembelajaran
+| Klasifikasi | Anak Usia 1-13 Tahun | Anak dan Remaja ≥ 13 tahun |
+| --- | --- | --- |
+| Normal | TD < persentil ke-90 | < 120/<80 mmHg |
+| Tekanan Darah Tinggi | TD ≥ persentil ke-90 sampai < persentil ke-95 atau 120/80 mmHg sampai < persentil ke-95 (mana yang lebih rendah) | 120-129/<80 mmHg |
+| Hipertensi Tingkat 1 | TD ≥ persentil ke-95 sampai < persentil ke-95 + 12 mmHg, atau 130/80 sampai 139/89 mmHg (mana yang lebih rendah) | 130-139/80-89 mmHg |
+| Hipertensi Tingkat 2 | TD ≥ persentil ke-95 + 12 mmHg, atau ≥ 140/90 mmHg (mana yang lebih rendah) | ≥ 140/90 mmHg |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Hipertensi pada Anak**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Hipertensi pada Anak**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+![image.png](/images/notion/a370873a_image.png)
 
----
+Catatan penting:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Untuk anak usia 1-13 tahun, persentil tekanan darah dihitung berdasarkan usia, jenis kelamin, dan tinggi badan.
+- Diagnosis hipertensi memerlukan pengukuran TD yang meningkat pada minimal 3 kunjungan terpisah.
+- Hipertensi white coat (tekanan darah tinggi di klinik tetapi normal di rumah) dan hipertensi terselubung (tekanan darah normal di klinik tetapi tinggi di rumah) juga perlu dipertimbangkan.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Hipertensi pada Anak** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Pedoman ESH 2022 juga menekankan pentingnya pengukuran tekanan darah di luar klinik (misalnya, pemantauan tekanan darah ambulatori 24 jam atau pengukuran tekanan darah di rumah) untuk konfirmasi diagnosis dan evaluasi lebih lanjut.
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKI, Perhipertensi / InaSH, AHA/ACC/HFSA & ESC (edisi mutakhir)**.
+Sumber: National Center for Biotechnology Information (NCBI), American Academy of Pediatrics (AAP) 2017, European Society of Hypertension (ESH) 2022.

@@ -1,26 +1,45 @@
 # Urutan Pemeriksaan
 
-**Urutan Pemeriksaan** merupakan topik materi kedokteran pada ranah **Sebelum Pemeriksaan Fisik** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ![Screenshot 2024-09-23 at 12.40.53.png](/images/notion/1c15e44d_Screenshot_2024-09-23_at_12.40.53.png)
+>
+> Saat Anda memulai pemeriksaan fisik, fokus pada empat teknik utama:
+>
+> | **Teknik** | **Deskripsi** |
+> | --- | --- |
+> | Inspeksi | Pemeriksaan visual terhadap tubuh, postur, dan gerakan pasien. Termasuk pengamatan warna, tekstur, simetri, dan kelainan yang terlihat. |
+> | Palpasi | Perabaan sistematis pada tubuh untuk menilai suhu, tekstur, kelembaban, massa, dan nyeri tekan. Termasuk teknik palpasi ringan dan dalam. |
+> | Perkusi | Mengetuk permukaan tubuh untuk menghasilkan suara yang membantu menilai ukuran, batas, dan kepadatan organ atau struktur di bawahnya. Termasuk metode perkusi langsung dan tidak langsung. |
+> | Auskultasi | Mendengarkan suara internal tubuh menggunakan stetoskop. Termasuk penilaian suara jantung, paru-paru, usus, dan pembuluh darah.
+>
+> Harus dilakukan sebelum perkusi dan palpasi pada pemeriksaan perut untuk menghindari perubahan suara usus. |
+>
+> Keempat teknik ini merupakan dasar pemeriksaan fisik. Teknik khusus tambahan dapat mencakup:
+>
+> - Penilaian rentang gerak
+> - Pemeriksaan neurologis (misalnya, refleks, sensasi)
+> - Manuver khusus (misalnya, tanda Murphy untuk penyakit kandung empedu)
+>
+> Urutan dan kombinasi teknik-teknik ini dapat bervariasi tergantung pada kondisi pasien dan fokus pemeriksaan.
 
----
+> ## Urutan Pemeriksaan
+>
+> Kembangkan pendekatan sistematis untuk memastikan pemeriksaan yang menyeluruh dan akurat:
+>
+> - Maksimalkan kenyamanan pasien
+>     - Minimalkan perubahan posisi
+>     - Tingkatkan efisiensi klinis
+>
+> Alur pemeriksaan yang direkomendasikan:
+>
+> <aside>
+>
+> **Poin-poin penting yang perlu diingat:**
+>
+> - Umumnya bergerak dari <u>kepala ke kaki</u>
+>     - Sesuaikan posisi berdasarkan kebutuhan pemeriksaan (misalnya, duduk untuk kepala dan leher, terlentang untuk perut)
+>     - Pendekatan sisi kanan adalah standar, tetapi sesuaikan bila perlu
+>     - Dengan latihan, kembangkan urutan efisien Anda sendiri
 
-## Ringkasan Klinis & Pembelajaran
+Ingat, tujuannya adalah menciptakan pengalaman yang nyaman bagi pasien sambil melakukan pemeriksaan yang menyeluruh. Teknik Anda akan membaik seiring waktu dan latihan.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Urutan Pemeriksaan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Urutan Pemeriksaan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Urutan Pemeriksaan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+</aside>

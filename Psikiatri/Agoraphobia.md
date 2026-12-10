@@ -1,26 +1,24 @@
 # Agoraphobia
 
-**Agoraphobia** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
-
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Agoraphobia**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Agoraphobia**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Agoraphobia** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+- **Agoraphobia**:
+    - Anxiety in public or crowded places where escape is difficult or help may not be available.
+    - Fear of panic attacks or panic-like symptoms in these situations.
+    - Individuals avoid such situations or locations.
+- **[**Diagnostic and Statistical Manual of Mental Disorders (DSM)**](https://app.notion.com/p/Diagnostic-and-Statistical-Manual-of-Mental-Disorders-DSM-529ef12717ab49cab0b46b0b2531ce2a?pvs=21)-IV**:
+    - Agoraphobia was a qualifier of panic disorder.
+    - Panic disorder includes recurrent or unexpected panic attacks with physical symptoms.
+- **[**Diagnostic and Statistical Manual of Mental Disorders (DSM)**](https://app.notion.com/p/Diagnostic-and-Statistical-Manual-of-Mental-Disorders-DSM-529ef12717ab49cab0b46b0b2531ce2a?pvs=21)-5**:
+    - Agoraphobia is a distinct diagnosis.
+    - Defined as marked fear or anxiety about exposure to public spaces in at least two of five different situations.
+    - Criteria include fear of public places and active avoidance of such situations.
+    - Fear or anxiety should not be due to a realistic threat, sociocultural context, or substance use/withdrawal.
+    - Symptoms must be present for greater than six months for diagnosis.
+- **Etiology**:
+    - Typically identified in young adults, mean age of diagnosis is mid to late twenties.
+    - No consensus on childhood experiences or personality characteristics leading to agoraphobia.
+    - Common etiological factors: parental overprotectiveness, childhood fears/night terrors, early grief/bereavement, unhappy/traumatic childhoods, genetic predisposition.
+    - Comorbid personality types: dependent, obsessive-compulsive, highly neurotic.
+    - [**Diagnostic and Statistical Manual of Mental Disorders (DSM)**](https://app.notion.com/p/Diagnostic-and-Statistical-Manual-of-Mental-Disorders-DSM-529ef12717ab49cab0b46b0b2531ce2a?pvs=21)-5 risk factors categories:
+        - Temperamental: Neuroticism, sensitivity to anxiety, anxiety disorders.
+        - Environmental: negative/traumatic childhood events, reduced warmth or overprotectiveness in childhood.
+        - Genetic and physiological predisposition.

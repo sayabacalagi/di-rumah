@@ -1,26 +1,141 @@
 # PE10, Posterior Thorax and Lungs Examination
 
-**PE10, Posterior Thorax and Lungs Examination** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Key Points for Examination
+
+| Aspect | Details |
+| --- | --- |
+| Patient Position | Sitting if possible, or rolled to sides |
+| Arm Position | Folded to swing scapulae laterally |
+| Lung Examination | Both lungs in each position |
+| Abnormal Sounds | More likely on dependent side |
+| Special Observation | Watch for rare sinus tracts (infection indicator) |
+
+### Examination Techniques Overview
+
+| Technique | Purpose |
+| --- | --- |
+| Inspection | Observe chest shape and movement |
+| Palpation | Feel for abnormalities and assess expansion |
+| Chest expansion assessment | Evaluate lung function and symmetry |
+| Tactile fremitus | Assess sound transmission through lungs |
+| Percussion | Evaluate underlying tissue density |
+| Auscultation | Listen for breath sounds and abnormalities |
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+### Inspection
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE10, Posterior Thorax and Lungs Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE10, Posterior Thorax and Lungs Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Standing in a midline position behind the patient, visualize the underlying lung lobes and compare the right and left lung fields, carefully noting any asymmetries. Observe the following:
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE10, Posterior Thorax and Lungs Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Shape of the chest (e.g., **barrel chest** in COPD)
+- Asymmetries in chest expansion (may indicate large pleural effusions)
+- Abnormal muscle retraction during inspiration, especially in lower intercostal spaces (seen in severe asthma, COPD, or upper airway obstruction)
+- Impaired respiratory movement or unilateral *lag* (may suggest pleural disease from asbestosis or silicosis, or phrenic nerve damage/trauma)
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Palpation and Chest Expansion
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+The palpation and chest expansion assessment are crucial steps in evaluating lung function and identifying potential respiratory issues.
+
+### Palpation Focus Areas
+
+- Areas of tenderness or bruising
+- Respiratory expansion
+- Fremitus
+- Skin abnormalities (masses, sinus tracts)
+
+### Causes of Unilateral Decrease or Delay in Chest Expansion
+
+| Condition | Description |
+| --- | --- |
+| Chronic fibrosis | Affecting underlying lung or pleura |
+| Pleural effusion | Fluid accumulation in pleural space |
+| Lobar pneumonia | Infection in a specific lobe of the lung |
+| Pleural pain | Associated with splinting |
+| Unilateral bronchial obstruction | Blockage in one bronchus |
+| Hemidiaphragm paralysis | Paralysis of one side of the diaphragm |
+
+### Chest Expansion Test Procedure
+
+![Screenshot 2024-09-24 at 21.34.52.png](/images/notion/7ec8a90b_Screenshot_2024-09-24_at_21.34.52.png)
+
+> *Example:* This movement is sometimes called *lung excursion*.
+
+```mermaid
+flowchart TD
+    A[Position thumbs at 10th rib level] --> B[Grasp lateral rib cage with fingers]
+    B --> C[Raise loose skin fold between thumbs over spine]
+    C --> D[Ask patient to inhale deeply]
+    D --> E[Observe thumb distance and feel rib cage movement]
+```
+
+### Tactile Fremitus
+
+Tactile fremitus refers to palpable vibrations transmitted through the bronchopulmonary tree to the chest wall during speech. It is normally symmetric and more prominent in the interscapular area.
+
+![Screenshot 2024-09-24 at 21.26.37.png](/images/notion/7969a200_Screenshot_2024-09-24_at_21.26.37.png)
+
+### Technique for Detecting Fremitus
+
+- Use the ball of the hand or ulnar surface
+- Ask patient to repeat "ninety-nine" or "one-one-one"
+- Compare symmetric areas of the lungs
+- Identify areas of increased, decreased, or absent fremitus
+
+### Causes of Decreased or Absent Tactile Fremitus
+
+| Condition | Cause |
+| --- | --- |
+| Higher pitched or soft voice | Altered sound transmission |
+| Thick chest wall | Reduced vibration transmission |
+| Obstructed bronchus | Blocked air flow |
+| COPD | Air trapping and hyperinflation |
+| Pleural effusion | Fluid accumulation |
+| Fibrosis | Lung tissue scarring |
+| Pneumothorax | Air in pleural space |
+| Infiltrating tumor | Mass effect on lung tissue |
+
+### Clinical Significance of Asymmetric Fremitus
+
+| Observation | Possible Indication |
+| --- | --- |
+| Decreased fremitus | Unilateral pleural effusion, pneumothorax, or neoplasm |
+| Increased fremitus | Unilateral pneumonia |
+
+---
+
+![Screenshot 2024-09-24 at 21.28.43.png](/images/notion/e97ec14d_Screenshot_2024-09-24_at_21.28.43.png)
+
+### Percussion
+
+Percussion is crucial for assessing underlying tissues. Key points:
+
+- Use the pleximeter finger (left middle finger) and plexor finger (right middle finger)
+- Strike with a quick, sharp, relaxed wrist motion
+- Identify five percussion notes: flat, dull, resonant, hyperresonant, and tympanitic
+- Percuss in a ladder-like pattern, comparing symmetric areas
+- Assess diaphragmatic excursion
+
+---
+
+![Screenshot 2024-09-24 at 21.28.43.png](/images/notion/e97ec14d_Screenshot_2024-09-24_at_21.28.43.png)
+
+### Auscultation
+
+Auscultation is the most important technique for assessing air flow. It involves:
+
+- Listening to breathing sounds
+- Identifying adventitious (added) sounds
+- Assessing transmitted voice sounds
+
+> Key points:
+>
+> - Use the diaphragm of the stethoscope
+> - Follow a ladder pattern, comparing symmetric areas
+> - Note intensity, pitch, and duration of breath sounds
+> - Identify normal and abnormal breath sounds
+> - Listen for crackles, wheezes, and rhonchi
+> - Assess transmitted voice sounds (egophony, bronchophony, pectoriloquy) if abnormalities are suspected
+>
+> Remember to maintain the original examples and figures as referenced in the text.

@@ -1,26 +1,44 @@
 # Ascariasis
 
-**Ascariasis** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Overview
 
----
+- Around one billion people worldwide are infected with *Ascaris lumbricoides*.
+- The disease causes over 60,000 deaths annually.
+- It mainly affects tropical and subtropical regions.
+- Commonly reported in Sub-Saharan Africa, Latin America, China, and East Asia.
+- Classified as a neglected tropical disease.
+- Results in an estimated loss of 1.2 to 1.5 disability-adjusted life years.
 
-## Ringkasan Klinis & Pembelajaran
+## Etiology
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Ascariasis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Ascariasis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- *Ascaris lumbricoides* is a large soil-transmitted nematode.
+- Causes the disease Ascariasis.
+- Female worms can grow up to 20-30 cm; males up to 15-20 cm.
+- Worms are pink, yellow, or white and exhibit sexual dimorphism.
+- Females are thicker with a straight rear end.
+- Males are slender with a curved rear end and two retractile copulating spicules.
+- Average lifespan of the adult parasite is one year.
+- Parasites are expelled through the digestive system after death.
+- Adult worms do not reproduce within the human host.
 
----
+## Epidemiology
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Ascariasis is a common human parasitic infection worldwide.
+- Evidence of the disease dates back to ancient Egyptian civilization.
+- Described by historical figures such as Hippocrates and Aristotle.
+- Prevalent in regions with poor sanitation and hygiene.
+- Found in areas using human feces as fertilizer.
+- Increased infection risk in nonendemic areas due to migration and travel.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Ascariasis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Pathophysiology
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.
+- Infection occurs through ingestion of eggs in contaminated soil.
+- Eggs hatch in the duodenum, releasing larvae.
+- Larvae enter the bloodstream and travel to the liver and lungs.
+- In the lungs, larvae damage the alveolar membrane and mature.
+- Larvae are coughed up, swallowed, and return to the gastrointestinal tract.
+- Larvae mature into adult worms in the small intestine in about 20 days.
+- Adult worms mate, and females produce up to 200,000 eggs per day.
+- Eggs are excreted in feces.
+- Under suitable conditions, eggs mature to an infective form in 2-8 weeks.
+- Eggs remain viable for up to 17 months, ready to restart the infection cycle.

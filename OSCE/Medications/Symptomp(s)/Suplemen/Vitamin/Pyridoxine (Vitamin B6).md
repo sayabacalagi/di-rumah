@@ -1,26 +1,19 @@
 # Pyridoxine (Vitamin B6)
 
-**Pyridoxine (Vitamin B6)** merupakan topik materi kedokteran pada ranah **Vitamin** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+AI summary: - Pyridoxine, also known as Vitamin B6, is found in foods like legumes, vegetables, chicken, beef, eggs, bananas, wheat, and avocados.
+- Recommended dosages include 50–150 mg per day for vitamin B6 deficiency and 200–600 mg per day for treating specific conditions like sideroblastic anemia.
+- For preventing or managing nerve pain, the dosage is 25–50 mg three times a day, with a maximum of 200 mg per day.
+Backlinks: Anemia (https://app.notion.com/p/Anemia-963d57046cbd4876b1639e887f86e039?pvs=21) Vitamin B6 (Pyridoxine%20(Vitamin%20B6)/Vitamin%20B6%20cc27e6e5310e46e8aa1321533a3f511b.md) Isoniazid (INH) (../../Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Antitubercular%20Agents/Isoniazid%20(INH)%209c8a9fdfaaca4b2fa195d6dd8bb2fa2a.md) 
+Category: Vitamin
+Theurapeutic: Supplement
 
----
+> 💡 Pyridoxine merupakan nama lain dari [Vitamin B6](Pyridoxine%20(Vitamin%20B6)/Vitamin%20B6%20cc27e6e5310e46e8aa1321533a3f511b.md). Vitamin ini banyak terkandung di dalam kacang-kacangan, sayuran, daging ayam atau sapi, telur, pisang, gandum, atau alpukat.
 
-## Ringkasan Klinis & Pembelajaran
+| **Tujuan** | **Dosis** |
+| --- | --- |
+| Mengatasi defisiensi vitamin B6 | 50–150 mg per hari |
+| Mengobati anemia sideroblastik, homocystinuria, hyperoxaluria primer | 200–600 mg per hari dibagi ke dalam beberapa kali jadwal konsumsi |
+| Mencegah atau mengatasi nyeri saraf atau neuropati akibat [Isoniazid (INH)](../../Antibiotik,%20Antiviral,%20Antiviral,%20Antinematodalm/Antitubercular%20Agents/Isoniazid%20(INH)%209c8a9fdfaaca4b2fa195d6dd8bb2fa2a.md)  | 25–50 mg, 3 kali sehari. Maksimal 200 mg per hari. |
+| Mengatasi mual atau muntah-muntah saat hamil | 10–25 mg, 3 kali sehari. |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pyridoxine (Vitamin B6)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pyridoxine (Vitamin B6)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pyridoxine (Vitamin B6)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[Vitamin B6](Pyridoxine%20(Vitamin%20B6)/Vitamin%20B6%20cc27e6e5310e46e8aa1321533a3f511b.md)

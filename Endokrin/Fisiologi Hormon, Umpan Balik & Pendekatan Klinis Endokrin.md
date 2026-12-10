@@ -1,26 +1,28 @@
+---
+title: "Fisiologi Hormon, Umpan Balik & Pendekatan Klinis Endokrin"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Fisiologi Hormon, Umpan Balik & Pendekatan Klinis Endokrin
 
-**Fisiologi Hormon, Umpan Balik & Pendekatan Klinis Endokrin** merupakan topik materi kedokteran pada ranah **Endokrin** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Sistem endokrin mengatur metabolisme, pertumbuhan, reproduksi, keseimbangan cairan–elektrolit, dan respons stres melalui **sekresi hormon**, **interaksi reseptor target**, dan **mekanisme umpan balik (*negative/positive feedback*)** di sepanjang aksis hipotalamus–hipofisis–kelenjar perifer.
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Fisiologi Hormon, Umpan Balik & Uji Endokrin Dasar
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Fisiologi Hormon, Umpan Balik & Pendekatan Klinis Endokrin**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Fisiologi Hormon, Umpan Balik & Pendekatan Klinis Endokrin**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+* **Mekanisme Umpan Balik:** Pada aksis klasik (misalnya hipotalamus [TRH/CRH/GnRH] -> hipofisis anterior [TSH/ACTH/LH-FSH] -> kelenjar perifer [T4/kortisol/steroid gonad]), peningkatan hormon perifer umumnya menekan sekresi TRH/CRH/GnRH dan TSH/ACTH/LH-FSH (*negative feedback*).
+* **Primer vs Sekunder/Tersier:** Kelainan pada kelenjar perifer (**primer**) menunjukkan hormon perifer rendah dengan hormon trofik hipofisis meningkat (kompensasi/hilangnya rem), sedangkan kelainan hipofisis/hipotalamus (**sekunder/tersier**) menunjukkan keduanya rendah atau tidak meningkat sesuai harapan.
+* **Prinsip Uji Dinamis:** Curiga **kelebihan hormon** (hiperfungsi) -> gunakan **uji supresi**; curiga **kekurangan hormon** (hipofungsi/cadangan rendah) -> gunakan **uji stimulasi**.
 
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Fisiologi Hormon, Umpan Balik & Pendekatan Klinis Endokrin** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> [!tip] Kata Seya
+> Selalu cocokkan **pasangan hormon di aksis yang sama** sebelum membaca hasil lain: **TSH tinggi + fT4 rendah = hipotiroid primer**; **TSH rendah + fT4 rendah = sentral (hipofisis/hipotalamus)**; dan ingat **kortisol** punya ritme sirkadian yang memuncak pagi hari!
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## Lapisan 2: Pendekatan Klinis, *Red Flags* & Pedoman
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKENI, ADA, ESC/EAS & WHO (edisi mutakhir)**.
+* **Evaluasi Klinis & Penunjang:** Nilai gejala metabolik, tiroid, reproduksi, pertumbuhan, atau cairan–elektrolit secara sistematis, perhatikan faktor perancu (ritme sirkadian, obat-obatan, kehamilan, penyakit akut/non-tiroidal), lalu pastikan biokimiawi sebelum pencitraan.
+* **Tanda Bahaya (*Red Flags*):** **Krisis tiroid / badai tiroid** (hiperpireksia, takikardia/AF berat, agitasi/delirium/koma), **krisis adrenal** (hipotensi refrakter/syok, muntah hebat, nyeri abdomen, hiponatremia/hiperkalemia), **hipoglikemia berat/neuroglikopenia**, atau **KAD/HHS** (dehidrasi berat, pernapasan Kussmaul, asidosis, hiperosmolaritas, penurunan kesadaran).
+* **Rujukan Pedoman:** Mengacu pada konsensus **PERKENI**, **ADA**, dan **Endocrine Society** mutakhir.

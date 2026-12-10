@@ -1,26 +1,47 @@
 # [PSY] Mental health Examination
 
-**[PSY] Mental health Examination** merupakan topik materi kedokteran pada ranah **[OSCE] Psychiatry** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Mental health assessment is complex, involving multiple factors and requiring careful evaluation. The mental status examination is a crucial tool in this process.
+
+## Key Components of Mental Status Examination
+
+| Component | Aspects to Assess |
+| --- | --- |
+| Appearance and Behavior | Level of consciousness, posture, dress, grooming, facial expression, affect, manner |
+| Speech and Language | Quantity, rate, volume, articulation, fluency |
+| Mood | Sadness, joy, anger, anxiety, indifference |
+| Thoughts and Perceptions | Logic, coherence, illusions, hallucinations |
+| Insight and Judgment | Awareness, appropriateness |
+| Cognition | Orientation, attention, memory, higher cognitive functions |
+
+When conducting a mental status examination, consider the following flowchart:
+
+```mermaid
+graph TD
+    A[Start Examination] --> B{Is patient conscious?}
+    B -->|Yes| C[Assess Appearance and Behavior]
+    B -->|No| D[Evaluate for Acute Causes]
+    C --> E[Assess Speech and Language]
+    E --> F[Assess Mood]
+    F --> G[Assess Thoughts and Perceptions]
+    G --> H[Assess Insight and Judgment]
+    H --> I[Assess Cognition]
+    I --> J[Record Findings]
+```
+
+Remember to be flexible in your approach while remaining thorough. The sequence of assessment may vary based on the patient's condition.
+
+## Recording Your Findings
+
+When documenting your observations, provide a concise yet comprehensive summary. Here are two examples:
+
+> *"Mental Status:* The patient is alert, well-groomed, and cheerful. Speech is fluent and words are clear. Thought processes are coherent, insight is good. The patient is oriented to person, place, and time. Serial 7s accurate; recent and remote memory intact. Calculations intact."
+> 
+
+> *"Mental Status:* The patient appears sad and fatigued; clothes are wrinkled. Speech is slow and words are mumbled. Thought processes are coherent, but insight into current life reverses is limited. The patient is oriented to person, place, and time. Digit span, serial 7s, and calculations accurate, but responses delayed. Clock drawing is good."
+> 
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[PSY] Mental health Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[PSY] Mental health Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[PSY] Mental health Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+**Diagnostic and Statistical Manual of Mental Disorders (DSM)**

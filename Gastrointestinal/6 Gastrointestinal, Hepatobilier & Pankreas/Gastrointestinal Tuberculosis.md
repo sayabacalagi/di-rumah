@@ -1,26 +1,56 @@
-# Gastrointestinal Tuberculosis
+# Gastrointestinal Tuberculosis
 
-**Gastrointestinal Tuberculosis** merupakan topik materi kedokteran pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Gastrointestinal tuberculosis (GI TB) is a form of [**Tuberculosis (TB, TBC)**](../4%20Respirasi/Tuberculosis%20(TB,%20TBC)%20583ec0847434464c9b5680c3ae9690ba.md) that affects the gastrointestinal tract. It accounts for 1% to 3% of all TB cases worldwide. The disease can occur in the context of [‣](https://app.notion.com/p/6e512b0e031f4d0dbeefc6a7885a21fe?pvs=21) or as a primary infection without pulmonary involvement. Diagnosis is often challenging due to its non-specific presentation, but it generally responds well to standard antituberculous drugs. Surgery may be required in cases with complications like strictures or obstructions that do not respond to medical therapy. High clinical suspicion and early initiation of treatment are crucial for reducing morbidity and mortality.
 
----
+## Points for Classification and Explanation
 
-## Ringkasan Klinis & Pembelajaran
+### **Etiology**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Gastrointestinal Tuberculosis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Gastrointestinal Tuberculosis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+1. **Sputum Ingestion**: Ingestion of sputum from a patient with [‣](https://app.notion.com/p/6e512b0e031f4d0dbeefc6a7885a21fe?pvs=21).
+2. **Hematogenous Spread**: Spread through the bloodstream from a distant focus.
+3. **Lymphatic Spread**: Spread through infected lymph nodes.
+4. **Direct Extension**: Direct spread from a contiguous infected site.
+5. **Ingestion of Infected Milk**: Consumption of milk products infected with *Mycobacterium bovis*.
 
----
+### **Epidemiology**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Incidence**: GI TB accounts for 1% to 3% of all TB cases and 11% to 16% of extra-pulmonary TB cases.
+- **Concomitant Pulmonary TB**: 6% to 38% of patients with intra-abdominal TB may also have pulmonary TB.
+- **Demographics**: Some studies show a female preponderance, while others show equal sex distribution. The age distribution is unclear, with some studies indicating higher incidence in middle-aged patients and others in younger patients.
+- **Socioeconomic Factors**: More common in populations with lower socioeconomic status and those with HIV/AIDS.
+- **Geographic Variations**: Higher incidence in developing countries, but also seen in developed countries among immigrants and patients treated with anti-TNF-alpha agents.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Gastrointestinal Tuberculosis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### **Pathophysiology**
 
----
+- **Esophageal TB**: Rare, usually involves the middle third of the esophagus.
+- **Gastric and Gastroduodenal TB**: Previously thought to be rare due to protective factors, but cases have been reported.
+- **Small and Large Intestine TB**: Can present in ulcerative, hypertrophic, ulcero-hypertrophic, and fibrous stricturing forms.
+- **Rectal and Anal TB**: May present with multiple fistulae, non-healing lesions, or masses.
+- **Solid Organ TB**: Involves organs like the gall bladder and liver, usually in immunocompromised patients.
+- **Peritoneal TB**: Occurs with other forms of abdominal TB, presenting in ascitic, loculated, plastic, purulent, or nodular forms.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### **Histopathology**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDPI, GINA, GOLD & ATS/ERS / WHO TB (edisi mutakhir)**.
+- **Vascular Thrombosis**: Ischemia caused by vascular thrombosis may lead to tissue breakdown, especially in ulcerative types with perforation.
+
+### **Clinical Presentation**
+
+- **Common Symptoms**: Abdominal pain, anorexia, fever, changes in bowel habits, nausea, vomiting, and melena.
+- **Physical Signs**: Weight loss, pallor, anemia, rectal bleeding, abdominal distension, hepatomegaly, splenomegaly, lymphadenopathy, and abdominal mass.
+
+### **Diagnosis**
+
+- **General Laboratory Tests**: Lower hemoglobin, lower serum albumin, high CRP levels.
+- **Mycobacterium-specific Tests**: Acid-fast bacilli cultures, Quantiferon testing, interferon-gamma release assay, ADA levels, PCR testing.
+- **Imaging**: CT scan, ultrasound, colonoscopy.
+- **Therapeutic Trials**: Empirical antituberculosis therapy in high suspicion cases.
+
+### **Treatment and Management**
+
+- **Medical Therapy**: Standard four-drug regimen (isoniazid, rifampicin, pyrazinamide, ethambutol) for six months.
+- **Response to Therapy**: Rapid response, usually within two weeks. Healing is seen by mucosal healing, but strictures and hypertrophic lesions may persist.
+- **Complications**: Obstruction may worsen during therapy due to healing and scar formation.
+
+### **Conclusion**
+
+Gastrointestinal tuberculosis is a complex disease requiring a high index of suspicion for diagnosis and an interprofessional approach for effective management. Early diagnosis and treatment are pivotal for reducing complications and improving outcomes.

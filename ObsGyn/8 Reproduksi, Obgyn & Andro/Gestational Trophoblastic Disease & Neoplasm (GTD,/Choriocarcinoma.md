@@ -1,26 +1,45 @@
 # Choriocarcinoma
 
-**Choriocarcinoma** merupakan topik materi kedokteran pada ranah **Gestational Trophoblastic Disease & Neoplasm (GTD,** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**G**estational Trophoblastic Disease & Neoplasm (GTD, GTN) has a long history, first described by Hippocrates in 400 BC. Choriocarcinoma, a rare and aggressive subtype of gestational trophoblastic neoplasia (GTN), is characterized by abnormal trophoblastic growth, absence of chorionic villi, and invasive properties.
 
----
+## Types of Choriocarcinoma
 
-## Ringkasan Klinis & Pembelajaran
+| **Feature** | **Gestational** | **Non-Gestational** |
+| --- | --- | --- |
+| Origin | Any gestational event | Germ cells |
+| Genetics | Contains paternal DNA | Only maternal DNA (females) or XY karyotype (males) |
+| Incidence | 1 in 40,000 pregnancies | Extremely rare (<1% of related tumors) |
+| Risk Factors | Advanced maternal age, previous molar pregnancy, long-term oral contraceptive use | Not well-established |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Choriocarcinoma**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Choriocarcinoma**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Pathophysiology
 
----
+- Abnormal trophoblastic proliferation
+- Absence of chorionic villi
+- Hemorrhage and necrosis
+- Myometrial and vascular invasion
+- High hCG production (tumor marker)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Clinical Presentation
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Choriocarcinoma** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Abnormal vaginal bleeding
+- Enlarged uterus
+- Pelvic pain or pressure
+- Metastatic symptoms (e.g., hemoptysis, neurological symptoms)
+- Rare hyperthyroidism
 
----
+## Diagnosis
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Clinical history and presentation
+- Elevated serum β-hCG levels
+- Imaging studies (ultrasound, MRI, CT scan)
+- Histopathological examination
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **POGI, ACOG & WHO (edisi mutakhir)**.
+## Treatment and Prognosis
+
+Treatment is based on FIGO risk score:
+
+- Low-risk: Single-agent chemotherapy (methotrexate or actinomycin D)
+- High-risk: Multi-agent chemotherapy (EMA-CO regimen)
+- Resistant cases: Surgery or radiation therapy
+
+Prognosis for gestational choriocarcinoma is excellent (>90% cure rate), while non-gestational types have poorer outcomes. Regular follow-up with serum hCG monitoring is crucial for recurrence detection and remission confirmation.

@@ -1,26 +1,55 @@
 # Attention Functions
 
-**Attention Functions** merupakan topik materi kedokteran pada ranah **[PSY 2] Perceptions Assessment** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Attention** is the capacity to concentrate on a specific stimulus or activity over time. An inattentive person may struggle with distractions, giving a history, or responding to questions.
 
----
+## Common Tests of Attention
 
-## Ringkasan Klinis & Pembelajaran
+### 1. Digit Span
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Attention Functions**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Attention Functions**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Purpose: To test the patient's ability to concentrate.
 
----
+- Procedure:
+    - Recite a series of digits, starting with two at a time
+    - Speak each number clearly at about one per second
+    - Ask the patient to repeat the numbers back
+    - Increase the series length if correct
+    - Try once more with another series if a mistake is made
+    - Stop after a second failure in a single series
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Tips for choosing digits:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Attention Functions** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Use familiar numerical sequences (street numbers, zip codes, etc.)
+- Avoid consecutive numbers, easily recognized dates, and sequences familiar to the patient
 
----
+Normal performance: At least five digits forward and four backward
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+> Causes of poor performance: delirium, dementia, intellectual disability, and performance anxiety
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### 2. Serial 7s
+
+Instruction: "Starting from 100, subtract 7, and keep subtracting 7..."
+
+Normal performance: Complete in 1½ minutes with fewer than four errors
+
+Alternative: If patient struggles, try 3s or counting backward
+
+> Factors affecting performance: delirium, late-stage dementia, intellectual disability, anxiety, depression, educational level
+
+### 3. Spelling Backward
+
+Can substitute for Serial 7s
+
+Example: Spell "W-O-R-L-D" backward
+
+```mermaid
+graph TD
+    A[Start: Choose Test] --> B{Patient's Ability}
+    B -->|Good| C[Digit Span]
+    B -->|Moderate| D[Serial 7s]
+    B -->|Struggling| E[Spelling Backward]
+    C --> F[Forward: 5+ digits]
+    C --> G[Backward: 4+ digits]
+    D --> H[Complete in 1.5 min]
+    D --> I[Less than 4 errors]
+    E --> J[5-letter word]
+```

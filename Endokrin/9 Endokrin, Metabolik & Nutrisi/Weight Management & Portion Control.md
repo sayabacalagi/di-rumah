@@ -1,26 +1,105 @@
 # Weight Management & Portion Control
 
-**Weight Management & Portion Control** merupakan topik materi kedokteran pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### 1. Safety and Sanitation
 
----
+- Knife safety:
+    - Keep knives sharp to prevent accidents
+    - Use chef knife with curved, rocking motion
+    - Pair with small paring knife for versatility
+- Avoid cross-contamination:
+    - Clean surfaces after contact with raw meat
+    - Keep foods separate
+    - Use a thermometer for safe cooking
+- Kitchen best practices:
+    - Mise en place: Prepare everything before starting
+    - Clean as you go
+    - Label and date opened products
 
-## Ringkasan Klinis & Pembelajaran
+### 2. Metabolic Health
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Weight Management & Portion Control**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Weight Management & Portion Control**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Metabolic syndrome risks | High BMI, body shape, dyslipidemia, hypertension, CVD, T2DM |
+| --- | --- |
+| Waist-to-hip ratio | Men: > 0.85, Women: > 0.9 |
 
----
+### 3. Weight Loss Basics
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- 3500 kcal deficit = 1 lb fat loss
+- 500 kcal daily deficit = 1 lb per week
+- BMR decreases with weight loss, requiring adjustment
+- Gradual weight loss is more effective long-term
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Weight Management & Portion Control** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### 4. Calorie Content
 
----
+| Protein & Carbs | 4 calories/gram |
+| --- | --- |
+| Fats | 9 calories/gram |
+| Alcohol | 7 calories/gram |
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### 5. Appetite Regulation
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKENI, ADA, ESC/EAS & WHO (edisi mutakhir)**.
+- Appetite increasers: Ghrelin, PYY, low GLP-1, NE
+- Appetite decreasers: Leptin, melanocyte stimulating hormone
+
+### 6. Obesity Complications
+
+Obesity → Sleep apnea → Hormonal imbalance → Poor sleep → Weight gain cycle
+
+### 7. Surgical Interventions
+
+- Types:
+    - Restrictive: Band Gastroplasty
+    - Malabsorptive: Roux-en-Y gastric bypass
+    - Biliopancreatic diversion
+- Complications: Short bowel syndrome, dumping syndrome, dyspepsia, GERD, mineral deficiencies, weight gain
+
+### 8. Post-Surgery Diet Changes
+
+- Consume beverages before or after meals, not during
+- Increase chews per bite to slow eating
+- Eat until 80% full
+
+### 9. Portion Control
+
+- Serving size ≠ portion size
+- Smaller, frequent meals aid weight loss
+- Choose nutrient-dense, low-calorie foods
+
+### 10. Meal Planning
+
+- 6 steps:
+    1. Plan for 21 meals per week + snacks
+    2. Prepare for busy days in advance
+    3. Cross-utilize ingredients
+    4. Include favorite meals
+    5. Batch cook
+    6. Use a shopping list
+
+### 11. Quick Meal Ideas
+
+- Breakfast (under 10 minutes):
+    - Scrambled eggs with leftover veggies
+    - Cereal with milk
+    - Yogurt with fruits
+    - Peanut butter on toast with fruit
+    - Peanut butter banana smoothie
+
+### 12. Healthy Pantry Essentials
+
+- Lean proteins: Canned tuna, beans, lentils, peanut butter
+- Whole grains: Brown rice, whole wheat flour, cornmeal, quinoa, whole grain pasta
+- Nuts and nut butters
+- Canned tomato products (low or no salt)
+- Vinegars, olive oil, vegetable oil
+- Frozen fruits and vegetables
+- Fresh or dried herbs and spices
+- Citrus fruits
+
+### 13. Sample 1500 Calorie Plan
+
+| Breakfast | 300 calories |
+| --- | --- |
+| Lunch | 450 calories |
+| Dinner | 550 calories |
+| Snacks | 150 calories |
+
+Note: This guide provides a general overview. For personalized advice, consult a healthcare professional or registered dietitian.

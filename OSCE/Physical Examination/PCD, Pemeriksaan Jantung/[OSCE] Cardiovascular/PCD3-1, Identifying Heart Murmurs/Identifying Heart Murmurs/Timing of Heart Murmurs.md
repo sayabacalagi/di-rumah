@@ -1,26 +1,57 @@
 # Timing of Heart Murmurs
 
-**Timing of Heart Murmurs** merupakan topik materi kedokteran pada ranah **Identifying Heart Murmurs** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+The first step in identifying a heart murmur is determining its timing:
 
----
+- Systolic murmurs: Occur between S1 and S2
+- Diastolic murmurs: Occur between S2 and S1
+- Continuous murmurs: Span both systole and diastole
 
-## Ringkasan Klinis & Pembelajaran
+Tip: Palpate the carotid pulse while listening. Murmurs coinciding with the carotid upstroke are systolic.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Timing of Heart Murmurs**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Timing of Heart Murmurs**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+## Types of Systolic Murmurs
 
----
+| **Type** | **Description** | **Clinical Significance** |
+| --- | --- | --- |
+| Midsystolic | Begins after S1, ends before S2 | Often functional or flow across semilunar valves |
+| Pansystolic | Starts with S1, stops at S2 | Regurgitant flow across AV valves |
+| Late Systolic | Starts in mid/late systole, up to S2 | Mitral valve prolapse or regurgitation |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Types of Diastolic Murmurs
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Timing of Heart Murmurs** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| **Type** | **Timing** | **Clinical Significance** |
+| --- | --- | --- |
+| Early Diastolic | After S2, fades before S1 | Regurgitant flow across semilunar valves |
+| Middiastolic | Shortly after S2 | Turbulent flow across AV valves |
+| Late Diastolic | Late in diastole, up to S1 | Often severe mitral stenosis |
 
----
+## Continuous Murmurs
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Span both systole and diastole. Examples include:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Congenital patent ductus arteriosus
+- AV fistulas (common in dialysis patients)
+
+## Key Points
+
+- Diastolic murmurs usually indicate valvular heart disease
+- Systolic murmurs may be valvular or physiologic
+- Patient positioning can accentuate certain murmurs (e.g., leaning forward for aortic regurgitation)
+- Pregnancy-related murmurs require prompt evaluation
+
+**Note:** For more detailed information, refer to Tables 16-12 and 16-13 in the original text.
+
+```mermaid
+graph TD
+    A[Heart Murmur] --> B{Timing?}
+    B -->|Between S1 and S2| C[Systolic Murmur]
+    B -->|Between S2 and S1| D[Diastolic Murmur]
+    B -->|Spans both| E[Continuous Murmur]
+    C --> F{Type?}
+    F -->|Begins after S1, ends before S2| G[Midsystolic]
+    F -->|Starts with S1, stops at S2| H[Pansystolic]
+    F -->|Starts in mid/late systole| I[Late Systolic]
+    D --> J{Type?}
+    J -->|After S2, fades before S1| K[Early Diastolic]
+    J -->|Shortly after S2| L[Middiastolic]
+    J -->|Late in diastole, up to S1| M[Late Diastolic]
+```

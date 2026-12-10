@@ -1,26 +1,21 @@
-# Ankle Anterior Drawer Test, Anterior Talofibular L
+# Ankle Anterior Drawer Test, Anterior Talofibular Ligament (ATFL)
 
-**Ankle Anterior Drawer Test, Anterior Talofibular L** merupakan topik materi kedokteran pada ranah **[OSCE] Ankle** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Prosedur pelaksanaan:
 
----
+- Posisi pasien telentang dengan sendi pergelangan kaki dalam fleksi 20°.
+- Tumit pasien berada di atas telapak tangan pemeriksa yang diletakkan di atas meja, sehingga kalkaneus distabilkan.
+- Pemeriksa menstabilkan tibia dan fibula sambil menarik kalkaneus ke arah anterior.
+- Pemeriksa mengamati jumlah translasi anterior pada bagian lateral pergelangan kaki dan perubahan pada end feel.
 
-## Ringkasan Klinis & Pembelajaran
+Interpretasi hasil:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Ankle Anterior Drawer Test, Anterior Talofibular L**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Ankle Anterior Drawer Test, Anterior Talofibular L**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Translasi anterior lebih dari 1 cm dibandingkan dengan pergelangan kaki kontralateral yang sehat dan pelemahan end feel (dari keras ligamentosa menjadi elastis lemah) sangat indikatif adanya ruptur parsial atau ruptur lengkap pada ligamen talofibular anterior.
+- Penilaian menggunakan skala 4 poin:
+    - 0: tidak ada laksitas
+    - 1: laksitas ringan
+    - 2: laksitas sedang
+    - 3: laksitas berat
 
----
+![Screenshot 2025-09-13 at 10.59.39.png](/images/notion/2723b67c_Screenshot_2025-09-13_at_10.59.39.png)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Ankle Anterior Drawer Test, Anterior Talofibular L** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[https://www.youtube.com/watch?v=Z4rvAT3a7OY](https://www.youtube.com/watch?v=Z4rvAT3a7OY)

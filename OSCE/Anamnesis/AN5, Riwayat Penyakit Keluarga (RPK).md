@@ -1,26 +1,53 @@
 # AN5, Riwayat Penyakit Keluarga (RPK)
 
-**AN5, Riwayat Penyakit Keluarga (RPK)** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Data Dasar Keluarga
 
----
+- Informasi yang Diperlukan:
+    - Status kesehatan saat ini
+    - Usia sekarang
+    - Untuk anggota keluarga yang sudah meninggal:
+        - Usia waktu meninggal dunia
+        - Penyebab meninggal
 
-## Ringkasan Klinis & Pembelajaran
+### Anggota Keluarga yang Perlu Dicatat
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN5, Riwayat Penyakit Keluarga (RPK)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN5, Riwayat Penyakit Keluarga (RPK)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Kategori | Siapa Saja | Contoh |
+| --- | --- | --- |
+| Generasi di Atas | • Orang tua
+• Kakek & nenek | Ayah, Ibu, Nenek dari ayah |
+| Generasi Sejajar | • Saudara kandung | Kakak, Adik |
+| Generasi di Bawah | • Anak
+• Cucu | Anak pertama, Cucu dari anak kedua |
 
----
+### Penyakit yang Perlu Ditanyakan
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| Kategori | Penyakit |
+| --- | --- |
+| A. Sistem Kardiovaskular | • Hipertensi (tekanan darah tinggi)
+• Penyakit jantung koroner
+• Kolesterol tinggi
+• Stroke |
+| B. Penyakit Metabolik | • Diabetes (kencing manis)
+• Gangguan tiroid |
+| C. Sistem Pernapasan | • Asma
+• Penyakit paru
+• TBC (Tuberkulosis) |
+| D. Sistem Saraf | • Sakit kepala kronis
+• Kejang
+• Gangguan jiwa |
+| E. Lain-lain | • Penyakit ginjal
+• Artritis (radang sendi)
+• Alergi
+• Ketergantungan zat/obat-obatan |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN5, Riwayat Penyakit Keluarga (RPK)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Riwayat Kanker dalam Keluarga
 
----
+> Perhatikan khususnya:
+> • Kanker payudara
+> • Kanker ovarium
+> • Kanker usus besar
+> • Kanker prostat
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Catatan Dokumentasi
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Meskipun bagan silsilah keluarga sangat membantu untuk menggambarkan penyakit turunan, penggunaan dalam Rekam Medis Elektronik (RME) mungkin mengalami kendala teknis.

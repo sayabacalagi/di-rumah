@@ -1,26 +1,23 @@
 # Bipolar
 
-**Bipolar** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Classification of Bipolar and Related Disorders
 
----
+Bipolar and related disorders fall under a spectrum that includes several specific conditions. The primary classification includes Bipolar I disorder (BD-I), Bipolar II disorder (BD-II), and other related disorders. The International Classification of Diseases (ICD) has been updated to align with the Diagnostic and Statistical Manual of Mental Disorders (DSM-5), ensuring consistency in the identification and treatment of these disorders.
 
-## Ringkasan Klinis & Pembelajaran
+### Points for Each Class:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Bipolar**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Bipolar**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Bipolar** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+1. **Bipolar I Disorder (BD-I)**
+    - Characterized by at least one episode of mania
+    - Episodes of depression are common but not necessary for diagnosis
+2. **Bipolar II Disorder (BD-II)**
+    - Characterized by episodes of hypomania and depression
+    - Full manic episodes do not occur
+3. **Cyclothymic Disorder**
+    - Chronic fluctuating mood disturbance
+    - Periods of hypomanic symptoms and periods of depressive symptoms
+4. **Other Specified Bipolar and Related Disorders**
+    - Bipolar symptoms that do not match the specific criteria for BD-I, BD-II, or Cyclothymic Disorder
+    - Includes conditions with shorter duration or different symptom intensity
+5. **Bipolar or Related Disorders, Unspecified**
+    - Symptoms of bipolar disorder present
+    - Insufficient information to make a specific diagnosis

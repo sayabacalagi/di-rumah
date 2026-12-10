@@ -1,26 +1,41 @@
+---
+title: "Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera
 
-**Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Sistem indera khusus—terutama **mata (penglihatan)** dan **telinga–hidung–tenggorok (pendengaran, keseimbangan, penciuman, pengecapan, fonasi & menelan)**—menuntut ketelitian anatomi, pemeriksaan fisis terstruktur, dan deteksi dini kondisi yang mengancam fungsi penglihatan, pendengaran, atau jalan napas.[^1]
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Anatomi Fungsional & Pemeriksaan Dasar
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Mata (Oftalmologi Dasar)
+* **Media Refraksi & Segmen Anterior:** Kornea (jernih, avaskular, inervasi padat CN V1) -> *aqueous humor* (di bilik mata depan / COA, mengalir keluar lewat *trabecular meshwork* & kanalis Schlemm) -> lensa -> korpus vitreus -> **retina** (fotoreseptor batang untuk skotopik/gelap dan kerucut untuk fotopik/warna & ketajaman) -> nervus optikus (CN II).
+* **Pemeriksaan Inti:** Tajam penglihatan (*visus* Snellen/E-chart, uji *pinhole* untuk membedakan kelainan refraksi vs patologi media/retina), pemeriksaan *penlight* (konjungtiva, kornea, kedalaman COA, ukuran & refleks cahaya pupil langsung/tidak langsung), gerakan ekstraokular (CN III, IV, VI), TIO palpasi/tonometri, dan funduskopi.
+
+### 2. Telinga, Hidung & Tenggorok (THT-KL Dasar)
+* **Telinga:** Telinga luar (daun telinga, liang telinga luar) -> membran timpani -> telinga tengah (maleus, inkus, stapes; ventilasi lewat tuba Eustachius ke nasofaring) -> telinga dalam (koklea untuk pendengaran & kanalis semisirkularis/vestibulum untuk keseimbangan; CN VIII). Uji garpu tala (**Rinne, Weber, Schwabach**) membantu membedakan *conductive hearing loss* (CHL) vs *sensorineural hearing loss* (SNHL).
+* **Hidung & Faring-Laring:** Kavum nasi, meatus & muara sinus paranasal, nasofaring, orofaring/tonsil, dan laring/pita suara.
+
+> [!tip] Kata Seya
+> Interpretasi cepat garpu tala (**Rinne & Weber**) pada gangguan dengar unilateral: **CHL** = Rinne **negatif** (*bone conduction > air conduction*) pada telinga sakit, Weber **lateralisasi ke telinga yang sakit**; **SNHL** = Rinne **positif** (AC > BC), Weber **lateralisasi ke telinga yang sehat**!
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Lapisan 2: Penalaran Klinis, *Red Flags* & Pedoman
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+* **Mata:** Pisahkan **mata merah visus normal** (konjungtivitis, episkleritis, perdarahan subkonjungtiva) dari **mata merah visus turun/nyeri hebat** (keratitis/ulkus kornea, uveitis anterior, glaukoma akut sudut tertutup, endoftalmitis), serta **mata tenang visus turun** (kelainan refraksi, katarak, ablasi retina, oklusi arteri/vena retina, neuropati optik).
+* **THT-KL:** Bedakan nyeri/sekret telinga akut (OMA, otitis eksterna) vs kronik (OMSK), gangguan pendengaran, vertigo perifer vs sentral, epistaksis, rinosinusitis, dan sumbatan jalan napas atas.
+* **Tanda Bahaya (*Red Flags*):** Penurunan visus mendadak atau nyeri mata berat + kornea keruh/pupil abnormal, trauma kimia/tembus mata, otorea kronik dengan tanda mastoiditis/paresis fasialis/meningitis, epistaksis masif tak terkontrol, atau stridor/sesak/drooling akibat obstruksi jalan napas atas.
+
+> [!tip] Kata Seya
+> Pada setiap pasien gangguan mata, cek **visus** dan **pinhole** sebelum tetes apa pun. Bila visus membaik dengan *pinhole*, kelainan refraksi berperan besar; bila tidak membaik atau disertai nyeri/tanda inflamasi berat, waspadai patologi okular yang lebih dalam!
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+## Referensi
+[^1]: PERDAMI & PERHATI-KL. *Panduan Praktik Klinis Dokter di FKTP* & Kemenkes RI.
+[^2]: Riordan-Eva P, Augsburger JJ. *Vaughan & Asbury's General Ophthalmology* & Lalwani AK. *Current Diagnosis & Treatment: Otolaryngology—Head and Neck Surgery*.

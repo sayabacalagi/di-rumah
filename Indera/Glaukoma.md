@@ -1,26 +1,147 @@
 # Glaukoma
 
-**Glaukoma** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Glaukoma adalah penyakit neuropati optik progresif yang ditandai dengan:
+
+- Perubahan diskus optikus dengan rasio c/D >0,5
+- Defek lapang pandang irreversible ("tunnel vision") → seperti melihat terowongan
+- Dapat disertai peningkatan tekanan intraokular (TIO) (Normal: 10-21mmHg)
+
+> **Catatan Klinis:** Pasien glaukoma sering menabrak benda di sekitarnya karena keterbatasan lapang pandang perifer.
+
+> ## Aliran Aqueous Humor
+>
+> ![Screenshot 2025-06-24 at 11.48.37.png](/images/notion/435e7417_Screenshot_2025-06-24_at_11.48.37.png)
+>
+> | Komponen | Deskripsi | Dipengaruhi oleh |
+> | --- | --- | --- |
+> | **Trabecular outflow (90%)** | Drainase melalui trabecular meshwork → canal of Schlemm → pembuluh darah episklera | ↑ dengan agonis M₃ (mis. carbachol, pilocarpine) |
+> | **Uveoscleral outflow (10%)** | Drainase ke uvea dan sklera | ↑ dengan agonis prostaglandin (mis. latanoprost, bimatoprost) |
+>
+> **Anatomi "Angle" pada mata:**
+>
+> - Pembuluh episklera
+> - Canal of Schlemm
+> - Trabecular meshwork
+> - Sklera
+> - Iris
+> - Badan siliar
+>
+> **Aqueous humor:** Diproduksi oleh epitelium non-pigmen pada badan siliar
+>
+> Produksi ↓ oleh:
+>
+> - Beta-blocker (mis. timolol)
+> - Agonis α₂ (mis. brimonidine)
+> - Inhibitor karbonik anhidrase (mis. acetazolamide)
+>
+> **Struktur mata:**
+>
+> - Kornea
+> - Bilik mata anterior
+> - Bilik mata posterior
+> - Lensa
+> - Iris
+>     - Otot dilator (α₁)
+>     - Otot sfingter (M₃)
+>
+> **Lensa:** Digantung dari badan siliar oleh serat zonula. Serat otot pada badan siliar mempengaruhi bentuk dan posisi lensa.
+>
+> **Bilik vitreous:** Ruang dibelakang lensa yang berisi vitreous humor
+
+## Pemeriksaan Penunjang
+
+> **Mnemonic: TO FUN suka GOPEk**
+>
+> | **Singkatan** | **Arti** |
+> | --- | --- |
+> | TOnometri | Mengukur TIO |
+> | FUNduskopi | Melihat diskus optic |
+> | GOnioskopi | Melihat COA (sudut terbuka/tertutup) |
+> | PErimetri | Melihat defeklapangan pandang |
+
+### Pemeriksaan Funduskopi pada Glaukoma
+
+Pemeriksaan funduskopi adalah metode penting untuk mengevaluasi kondisi diskus optik pada glaukoma.
+
+> **Interpretasi C/D Ratio (Cup-to-Disc Ratio):**
+>
+> | **Nilai Normal** | < 0,5 |
+> | --- | --- |
+> | **Nilai Patologis** | > 0,5 (indikasi glaukoma) |
+> | **Contoh** | 8mm/10mm = 0,8 (menunjukkan glaukoma) |
+
+**Orientasi Anatomi pada Funduskopi:**
+
+- Temporal
+- Nasal
+- Inferior
+- Superior
+
+> **Mnemonic: NBCL**
+>
+> | **Singkatan** | **Arti** |
+> | --- | --- |
+> | N | Nasalisasi |
+> | B | Bayonetting |
+> | C | CD Ratio >0,5 |
+> | L | Lamina cribrosa ter-expose |
+
+## Klasifikasi Glaukoma
+
+| Klasifikasi | Glaukoma Sudut Terbuka (Kronik) | Glaukoma Sudut Tertutup (Akut) |
+| --- | --- | --- |
+| Karakteristik COA | COA normal | COA dangkal |
+| Tekanan Intraokular | TIO meningkat (+) | TIO meningkat (+++) drastis |
+| Gejala | Tunnel vision (progresif) | Nyeri kepala, Mual, Muntah |
+| Anatomi | Open angle dengan obstruksi trabecular meshwork | Closed angle (iris menutupi sudut) |
+
+### Penyebab Glaukoma
+
+| Tipe | Karakteristik |
+| --- | --- |
+| Primer | Kelainan anatomi, Bilateral |
+| Sekunder | Komplikasi, Unilateral |
+
+### Penyebab Sekunder
+
+- Fakomorfik: katarak imatur/matur, penggunaan steroid
+- Fakolitik: Katarak hipermatur
+
+> ### Terminologi Penting
+>
+> - Normotension Glaucoma (NTG)
+>     - TIO normal (<21 mmHg)
+>     - C/D ratio meningkat
+>     - Tunnel vision (+)
+>     - Penyebab: Hipoperfusi, aliran darah rendah, faktor genetik, hipersensitivitas saraf optik
+> - Ocular Hypertension
+>     - TIO meningkat (>21 mmHg)
+>     - C/D ratio normal
+>     - Tunnel vision (-)
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**More:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Glaukoma**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Glaukoma**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> ### Glaukoma Primer
+>
+> | **Parameter** | **Glaukoma Sudut Terbuka** | **Glaukoma Sudut Tertutup** |
+> | --- | --- | --- |
+> | Onset | Asimtomatis, progresif perlahan | Mendadak |
+> | Manifestasi Klinis | ·Hilangnya lapang pandang lateral secara progresif
+> ·Tunnel vision | ·Nyeri mata berat
+> ·Mata kemerahan
+> ·Nyeri kepala
+> ·Mual-muntah |
+> | Medikamentosa Utama | Timolol maleate 0,25%-0,5%; 1-2 kali/hari | Loading Acetazolamide 500mg IV/oral |
+> | Tatalaksana Definitif | Trabekulektomi | Iridektomi |
+>
+> Glaukoma Akut Sudut Tertutup
+>
+> Glaukoma Kronik Sudut Terbuka
 
----
+[Glaukoma Kongenital (Bayi)](Glaukoma/Glaukoma%20Kongenital%20(Bayi)%2021c0fd6d8077807988dccf7e73876e27.md)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+[Glaukoma Absolute (Stadium Akhir)](Glaukoma/Glaukoma%20Absolute%20(Stadium%20Akhir)%2021c0fd6d8077809aa715c08f089d2d9e.md)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Glaukoma** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+Glaukoma Fakogenik

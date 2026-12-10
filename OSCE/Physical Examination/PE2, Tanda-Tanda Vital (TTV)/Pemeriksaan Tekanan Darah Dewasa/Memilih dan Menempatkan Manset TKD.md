@@ -1,26 +1,44 @@
 # Memilih dan Menempatkan Manset TKD
 
-**Memilih dan Menempatkan Manset TKD** merupakan topik materi kedokteran pada ranah **Pemeriksaan Tekanan Darah Dewasa** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Pemilihan ukuran manset yang tepat sangat penting untuk mendapatkan hasil pengukuran tekanan darah yang akurat. Berikut adalah panduan komprehensif berdasarkan informasi terbaru dari NCBI:
 
----
+| Ukuran Manset | Lingkar Lengan Atas (LLA) | Spesifikasi | Catatan |
+| --- | --- | --- | --- |
+| Bayi | 8-13 cm | 6 × 12 cm | Untuk bayi dan anak kecil |
+| Anak | 13-20 cm | 9 × 18 cm | Untuk anak-anak |
+| Kecil Dewasa | 20-26 cm | 12 × 22 cm | Untuk dewasa dengan lengan kecil |
+| Standar Dewasa | 26-33 cm | 16 × 30 cm | Ukuran umum untuk sebagian besar orang dewasa |
+| Besar Dewasa | 33-40 cm | 16 × 36 cm | Untuk orang dewasa dengan lengan besar |
+| Sangat Besar | 40-50 cm | 16 × 42 cm | Untuk orang dewasa dengan lengan sangat besar |
+| Paha | 50-70 cm | 20 × 42 cm | Untuk pengukuran pada paha atau lengan sangat besar |
 
-## Ringkasan Klinis & Pembelajaran
+### Poin-poin Penting:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Memilih dan Menempatkan Manset TKD**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Memilih dan Menempatkan Manset TKD**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Prinsip dasar: Lebar balon manset ≈ 40% dari LLA, panjang ≈ 80-100% dari LLA
+- Manset terlalu kecil: Pembacaan tekanan darah lebih tinggi
+- Manset terlalu besar:
+    - Pada lengan kecil: Pembacaan lebih rendah
+    - Pada lengan besar: Pembacaan lebih tinggi
 
----
+### Posisi Lengan dan Manset yang Benar
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Ikuti diagram alir ini untuk penempatan yang benar:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Memilih dan Menempatkan Manset TKD** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+```mermaid
+graph TD
+A[Pilih lengan yang sesuai] --> B[Lepaskan pakaian]
+B --> C[Raba arteri brakialis]
+C --> D[Posisikan lengan setinggi jantung]
+D --> E[Pusatkan manset di atas arteri brakialis]
+E --> F[Tempatkan manset 2,5 cm di atas lipatan siku]
+F --> G[Pasang manset dengan erat]
+G --> H[Tekuk lengan sedikit pada siku]
+```
 
----
+*Penting:* Pastikan manset tidak longgar atau menggelembung keluar, karena ini dapat menyebabkan pembacaan yang tidak akurat.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### Pertimbangan Khusus
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Untuk lengan yang sangat besar: Pertimbangkan menggunakan manset paha atau memasang manset di lengan bawah
+- Untuk lengan yang sangat kecil: Pertimbangkan menggunakan manset anak-anak, probe Doppler, atau alat osilometrik
+- Hindari lengan dengan fistula untuk dialisis atau limfedema akibat diseksi/radiasi kelenjar aksila

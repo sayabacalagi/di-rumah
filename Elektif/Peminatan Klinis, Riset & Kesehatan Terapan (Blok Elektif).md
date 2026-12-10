@@ -1,26 +1,44 @@
+---
+title: "Peminatan Klinis, Riset & Kesehatan Terapan (Blok Elektif)"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Peminatan Klinis, Riset & Kesehatan Terapan (Blok Elektif)
 
-**Peminatan Klinis, Riset & Kesehatan Terapan (Blok Elektif)** merupakan topik materi kedokteran pada ranah **Elektif** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Blok Elektif** adalah ruang pendalaman terarah di luar kurikulum inti untuk mempertajam minat klinis, riset translasional, kesehatan masyarakat, atau inovasi layanan kesehatan, dengan luaran terukur berupa laporan kasus (*case report*), tinjauan literatur sistematis, proyek mutu layanan, atau protokol penelitian.[^1]
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Struktur Perencanaan & Metodologi Blok Elektif
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Peminatan Klinis, Riset & Kesehatan Terapan (Blok Elektif)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Peminatan Klinis, Riset & Kesehatan Terapan (Blok Elektif)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Empat Jalur Peminatan Umum
+| Jalur Elektif | Fokus Kegiatan Utama | Contoh Luaran Terukur |
+| :--- | :--- | :--- |
+| **Peminatan Klinis & Subspesialis** | *Clinical shadowing*, diskusi kasus kompleks, prosedur diagnostik terarah | *Case report* sesuai pedoman CARE + refleksi klinis berbasis EBM |
+| **Riset Biomedik & Klinis** | Penelusuran literatur, pengumpulan/analisis data, uji laboratorium/klinis | Protokol penelitian, draf manuskrip, atau poster ilmiah |
+| **Kesehatan Masyarakat & Kebijakan** | Survei lapangan, evaluasi program Puskesmas/RS, promosi kesehatan | Policy brief, modul edukasi komunitas, atau laporan evaluasi program |
+| **Inovasi & Digital Health** | Desain alat bantu klinis, manajemen mutu, *patient decision aid* | Prototipe alur klinis/aplikasi dan laporan uji kelayakan |
+
+### 2. Prinsip Penulisan *Case Report* (Pedoman CARE)
+Bila jalur elektif menghasilkan laporan kasus, pastikan mencakup: (1) judul spesifik menonjolkan keunikan kasus, (2) kronologi terstruktur (*timeline*), (3) temuan klinis dan penunjang objektif tanpa identitas pribadi pasien, (4) penalaran diagnosis banding dan intervensi, (5) luaran tindak lanjut, serta (6) *informed consent* tertulis dari pasien untuk publikasi.
+
+> [!tip] Kata Seya
+> Jangan pilih topik elektif yang terlalu luas seperti *"Diabetes di Indonesia"*. Kunci topik yang tajam dalam 1 kalimat dengan formula **Populasi + Masalah Spesifik + Luaran Nyata** supaya 4–6 minggu blok elektif benar-benar menghasilkan portofolio yang bisa dibawa sampai koas/PPDS!
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Lapisan 2: Etika Riset, Tata Kelola Data & *Red Flags*
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Peminatan Klinis, Riset & Kesehatan Terapan (Blok Elektif)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+* **Kepatuhan Etik (*Ethical Clearance*):** Setiap studi yang melibatkan subjek manusia, sampel biologis, atau data rekam medis wajib memperoleh persetujuan Komite Etik Penelitian Kesehatan (KEPK) dan *informed consent* yang sah.
+* **Integritas Ilmiah & Keamanan Data:** Lakukan anonimisasi penuh data pasien (hilangkan nama, nomor rekam medis, tanggal lahir eksak, dan wajah yang dapat dikenali), catat sumber sitasi secara akurat, dan hindari fabrikasi, falsifikasi, maupun plagiarisme.
+* **Tanda Bahaya (*Red Flags*) Etik & Klinis:** Mempublikasikan foto klinis atau data rekam medis tanpa izin tertulis, melakukan tindakan klinis melebihi kompetensi mahasiswa tanpa supervisi dokter penanggung jawab, atau mengklaim hasil uji statistik tanpa uji asumsi/kontrol perancu yang valid.
+
+> [!tip] Kata Seya
+> Selalu simpan *audit trail* sejak hari pertama elektif: tanggal pencarian PubMed, kata kunci persis, jumlah artikel masuk/keluar, dan catatan supervisi pembimbing. Kebiasaan ini langsung melatih standar penulisan skripsi dan jurnal internasional.
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+## Referensi
+[^1]: Konsil Kedokteran Indonesia (KKI). *Standar Pendidikan Profesi Dokter Indonesia*.
+[^2]: Gagnier JJ, et al. The CARE Guidelines: Consensus-based Clinical Case Reporting Guideline Development. *BMJ Case Rep* / *J Clin Epidemiol*.

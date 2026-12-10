@@ -1,26 +1,105 @@
 # AN6-2, Riwayat Seksual
 
-**AN6-2, Riwayat Seksual** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Mengapa Riwayat Seksual Penting?
 
----
+| Aspek | Manfaat |
+| --- | --- |
+| Keselamatan | Mengidentifikasi risiko kehamilan, IMS, dan HIV |
+| Diagnosis | Dapat terkait langsung dengan gejala pasien |
+| Pengobatan | Penting untuk diagnosis dan penanganan |
+| Komunikasi | Memungkinkan pasien mengungkapkan kekhawatiran dengan lebih bebas |
+| Identifikasi Masalah | Dapat mengungkap disfungsi seksual terkait obat-obatan atau masalah klinis |
 
-## Ringkasan Klinis & Pembelajaran
+## Cara Memulai Pembahasan
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN6-2, Riwayat Seksual**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN6-2, Riwayat Seksual**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Membahas kesehatan seksual bisa menjadi hal yang sensitif. Berikut cara menciptakan lingkungan yang nyaman:
 
----
+| Validasi | Mendengarkan dan menghargai perasaan pasien |
+| --- | --- |
+| Standardisasi | Menjelaskan bahwa pertanyaan yang sama diajukan ke semua pasien |
+| Komunikasi | Menggunakan kalimat pembuka yang tepat dan sopan |
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Waktu yang Tepat untuk Riwayat Seksual
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN6-2, Riwayat Seksual** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Ada beberapa momen kunci untuk menggali riwayat seksual pasien:
 
----
+### Pemeriksaan Rutin
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Saat konsultasi masalah genitourinari
+- Bagian dari pemeriksaan Obstetri/Ginekologi
+- Selama pemeriksaan kesehatan umum
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+### Situasi Khusus
+
+- Bagian dari riwayat sosial
+- Dalam review sistem tubuh menyeluruh
+- Untuk pasien lansia, disabilitas, atau dengan penyakit kronis
+
+## Skrip Riwayat Seksual 5P+
+
+Pusat Pengendalian dan Pencegahan Penyakit (CDC) merekomendasikan penggunaan skrip 5P, dengan kategori "Plus" tambahan:
+
+| P1 | Partners (Pasangan) |
+| --- | --- |
+| P2 | Practices (Praktik) |
+| P3 | Protection from STIs (Perlindungan dari IMS) |
+| P4 | Past history of STIs (Riwayat IMS) |
+| P5 | Prevention of pregnancy (Pencegahan kehamilan) |
+| Plus | Trauma, kekerasan, kepuasan seksual, masalah kesehatan seksual, dan dukungan untuk identitas gender dan orientasi seksual |
+
+## Praktik Terbaik dalam Bertanya
+
+| Aspek | Panduan |
+| --- | --- |
+| Bahasa | • Gunakan bahasa yang spesifik dan mudah dipahami
+• Gunakan istilah medis yang tepat untuk organ reproduksi |
+| Sensitivitas | • Gunakan bahasa netral gender
+• Hormati preferensi pasien dalam menyebut bagian tubuh mereka |
+| Detail Aktivitas | • Tanyakan penggunaan alat bantu seksual
+• Untuk aktivitas anal, tanyakan posisi: insertif atau reseptif |
+
+## Contoh Pertanyaan:
+
+- Bahasa netral: "Apakah Anda memiliki pasangan saat ini?"
+- Bahasa spesifik: "Apakah Anda melakukan hubungan seksual melalui vagina, oral, atau anal?"
+- Bahasa hormati: "Istilah apa yang Anda gunakan untuk menyebut bagian tubuh Anda?"
+
+Penting: Selalu rujuk ke pertanyaan SOGI (Sexual Orientation and Gender Identity) di bagian Riwayat Sosial untuk pendekatan yang menyeluruh.
+
+> Dengan menggunakan pendekatan yang terstruktur dan bahasa yang tepat, tenaga kesehatan dapat mengumpulkan informasi penting sambil tetap menjaga kenyamanan dan kehormatan pasien.
+
+| **Umum** | "Apakah ada hal khusus atau pertanyaan yang ingin Anda bahas terlebih dahulu mengenai kesehatan atau praktik seksual Anda?" |
+| --- | --- |
+| **Pasangan** | "Kapan terakhir kali Anda melakukan kontak fisik intim dengan seseorang?" |
+|  | "Apakah kontak tersebut termasuk hubungan seksual?" 
+
+Istilah "aktif secara seksual" bisa ambigu. 
+
+Pasien terkadang menjawab, "Tidak, saya hanya main saja." |
+|  | "Apa jenis kelamin dari pasangan seksual Anda?" 
+
+Mengajukan pertanyaan terbuka dengan istilah netral gender memvalidasi keberagaman seks dan gender serta memungkinkan pasien memberikan gambaran yang lebih akurat tentang riwayat mereka, daripada bertanya "Apakah Anda berhubungan seks dengan pria, wanita, atau keduanya?" 
+
+Pasien mungkin memiliki pasangan sesama jenis, namun tidak menganggap diri mereka gay, lesbian, atau biseksual. 
+
+Beberapa pasien gay dan lesbian pernah memiliki pasangan lawan jenis. |
+|  | "Berapa jumlah pasangan seksual yang Anda miliki dalam 6 bulan terakhir? Dalam 5 tahun terakhir? Sepanjang hidup Anda?"
+
+Pertanyaan-pertanyaan ini memudahkan pasien untuk mengakui memiliki beberapa pasangan. |
+|  | Tanyakan, "Apakah Anda memiliki pasangan baru dalam 6 bulan terakhir?" Jika pasien menanyakan mengapa informasi ini penting, jelaskan bahwa pasangan baru atau beberapa pasangan sepanjang hidup dapat meningkatkan risiko IMS. |
+| **Praktik** | "Bagaimana Anda melakukan hubungan seks?" atau "Jenis hubungan seks apa yang Anda lakukan?(misalnya, seks oral, seks vaginal, seks anal, berbagi mainan seks)" |
+|  | "Bagian tubuh mana yang Anda gunakan untuk berhubungan seks?" atau "Bagian tubuh mana yang terlibat saat Anda aktif secara seksual?" (penis, mulut, anus, vagina, tangan, mainan dan benda lainnya) |
+| **Perlindungan dari IMS** | "Apa yang Anda lakukan untuk melindungi diri dari HIV dan IMS?" |
+|  | Tanyakan tentang penggunaan kondom rutin. "Bisakah Anda ceritakan kapan Anda menggunakan kondom? Dengan pasangan yang mana?" adalah pertanyaan terbuka yang tidak mengasumsikan jawaban. 
+
+Jika tidak pernah:"Ada banyak alasan mengapa orang tidak menggunakan kondom. Bisakah Anda ceritakan mengapa Anda tidak menggunakannya saat berhubungan seks?" |
+|  | Penting untuk menanyakan kepada semua pasien, "Apakah Anda memiliki kekhawatiran tentang infeksi HIV atau AIDS?" karena infeksi dapat terjadi tanpa adanya faktor risiko. |
+| **Riwayat IMS** | "Apakah Anda pernah mengalami infeksi menular seksual (misalnya, gonore, klamidia, herpes, kutil kelamin, sifilis)?" 
+
+Jika ya: "Jenis apa yang Anda alami?" "Kapan Anda mengalaminya?" "Bagaimana pengobatannya/obat apa yang Anda minum?" |
+|  | "Apakah Anda pernah melakukan tes untuk IMS (lainnya)?"
+
+Jika ya:"Kapan dan bagaimana hasil tesnya?" |
+| **Rencana kehamilan** | Untuk semua pasien: "Apakah Anda memiliki rencana atau keinginan untuk memiliki (lebih banyak) anak?" |
+|  | Untuk pasangan lawan jenis: "Apakah Anda khawatir tentang kehamilan atau membuat pasangan Anda hamil?" "Apakah Anda melakukan sesuatu untuk mencegah diri Anda atau pasangan Anda hamil?" "Apakah Anda ingin informasi tentang kontrasepsi?" "Apakah Anda memiliki pertanyaan atau kekhawatiran tentang pencegahan kehamilan?" |
+| **Plus** | Harus mencakup penilaian trauma, kekerasan, kepuasan seksual, masalah/keluhan kesehatan seksual, dan dukungan untuk orientasi seksual dan identitas gender (SOGI). |

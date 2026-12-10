@@ -1,26 +1,48 @@
 # Intensity and Grade Heart Murmurs
 
-**Intensity and Grade Heart Murmurs** merupakan topik materi kedokteran pada ranah **Identifying Heart Murmurs** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Intensity of heart murmurs is graded on an objective scale, expressed as a fraction. The numerator describes the intensity where it's loudest, while the denominator indicates the scale used. Factors influencing intensity include:
 
----
+- Chest wall thickness
+    - Presence of intervening tissue
+    - Body composition (thin vs. muscular/obese)
+    - Lung condition (e.g., emphysema can diminish intensity)
 
-## Ringkasan Klinis & Pembelajaran
+Grading Systems:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Intensity and Grade Heart Murmurs**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Intensity and Grade Heart Murmurs**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Murmur Type | Scale | Notes |
+| --- | --- | --- |
+| Systolic | 6-point (Levine) | Grades 4-6 require palpable thrill |
+| Diastolic | 4-point | Rarely associated with palpable thrill |
 
----
+Systolic Murmur Grading (Levine system):
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+| Grade | Description |
+| --- | --- |
+| 1/6 | Softer than S1 and S2, very faint |
+| 2/6 | Equal to S1 and S2, quiet but immediately audible |
+| 3/6 | Louder than S1 and S2, moderately loud |
+| 4/6 | Louder than S1 and S2, with palpable thrill |
+| 5/6 | Louder than S1 and S2, with thrill; audible with stethoscope partly off chest |
+| 6/6 | Louder than S1 and S2, with thrill; audible with stethoscope entirely off chest |
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Intensity and Grade Heart Murmurs** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Diastolic Murmur Grading:
 
----
+| Grade | Description |
+| --- | --- |
+| 1/4 | Barely audible, very faint |
+| 2/4 | Soft but clearly audible |
+| 3/4 | Moderately loud |
+| 4/4 | Very loud, may be associated with a thrill |
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+For additional maneuvers, refer to Special Techniques, pp. 528–529.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+```mermaid
+graph TD
+    A[Heart Murmur] --> B{Systolic or Diastolic?}
+    B -->|Systolic| C[Use 6-point Levine scale]
+    B -->|Diastolic| D[Use 4-point scale]
+    C --> E{Palpable thrill?}
+    E -->|Yes| F[Grade 4-6]
+    E -->|No| G[Grade 1-3]
+    D --> H[Grade 1-4]
+```

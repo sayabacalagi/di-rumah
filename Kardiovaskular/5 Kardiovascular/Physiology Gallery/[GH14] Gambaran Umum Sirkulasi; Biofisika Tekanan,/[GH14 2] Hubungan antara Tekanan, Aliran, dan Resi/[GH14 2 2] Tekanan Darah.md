@@ -1,26 +1,51 @@
-# [GH14 2 2] Tekanan Darah
+# [GH14.2.2] Tekanan Darah
 
-**[GH14 2 2] Tekanan Darah** merupakan topik materi kedokteran pada ranah **[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tekanan darah umumnya diukur dalam milimeter merkuri (mmHg) menggunakan manometer merkuri, yang ditemukan oleh Poiseuille pada tahun 1846.
 
----
+> Definisi Tekanan Darah: Gaya yang diberikan darah terhadap setiap unit area dinding pembuluh.
 
-## Ringkasan Klinis & Pembelajaran
+### Satuan Tekanan
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **[GH14 2 2] Tekanan Darah**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **[GH14 2 2] Tekanan Darah**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Satuan | Deskripsi |
+| --- | --- |
+| mmHg | Milimeter merkuri, satuan standar untuk tekanan darah |
+| cm H2O | Sentimeter air, terkadang digunakan untuk mengukur tekanan |
 
----
+> Contoh pengukuran tekanan:
+>
+> - 50 mmHg: Gaya untuk mendorong kolom merkuri setinggi 50 mm melawan gravitasi
+> - 10 cm H2O: Tekanan untuk menaikkan kolom air setinggi 10 cm melawan gravitasi
+> - 1 mmHg = 1,36 cm H2O (karena berat jenis merkuri 13,6 kali air)
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Metode Pengukuran Tekanan Darah Presisi Tinggi
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **[GH14 2 2] Tekanan Darah** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Keterbatasan manometer merkuri:
 
----
+- Kurang responsif terhadap perubahan tekanan cepat (< 1 siklus per 2-3 detik)
+- Memerlukan alat perekam tekanan lain untuk pengukuran lebih akurat
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Transduser tekanan elektronik:
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Jenis | Prinsip Kerja |
+| --- | --- |
+| Kapasitansi | Perubahan jarak antara membran dan plat logam mengubah kapasitansi listrik |
+| Induktansi | Pergerakan besi kecil ke dalam kumparan kawat mengubah induktansi |
+| Resistansi | Peregangan kawat resistansi mengubah resistansinya |
+
+Komponen utama transduser:
+
+- Membran logam tipis yang terentang
+- Membentuk dinding ruang cairan
+- Terhubung ke pembuluh darah melalui jarum atau kateter
+- Bereaksi terhadap perubahan tekanan
+
+Sistem perekaman tekanan darah presisi tinggi:
+
+- Mengubah tekanan darah menjadi sinyal listrik
+- Sinyal dikirim ke amplifier dan alat perekam
+- Mampu merekam hingga 500 siklus per detik
+- Alat perekam umum mencatat 20-100 siklus per detik
+
+> Contoh penggunaan: Lihat Gambar 14-7C untuk ilustrasi perekaman tekanan darah menggunakan sistem presisi tinggi.
+>
+> ![Screenshot 2024-10-28 at 13.30.15.png](/images/notion/defae3ab_Screenshot_2024-10-28_at_13.30.15.png)

@@ -1,26 +1,69 @@
 # Menjaga Kesehatan Mental
 
-**Menjaga Kesehatan Mental** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## 1. Definisi dan Konsep Dasar
 
----
+- Kesehatan: Keadaan sejahtera fisik, mental, sosial, dan ekonomi
+- Kesehatan Mental: Kemampuan menjaga aktivitas mental, produktivitas, dan hubungan yang memuaskan
 
-## Ringkasan Klinis & Pembelajaran
+## 2. Karakteristik Jiwa yang Sehat
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Menjaga Kesehatan Mental**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Menjaga Kesehatan Mental**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Kepuasan diri dan perasaan bahagia
+- Melakukan kegiatan bermanfaat
+- Penerimaan diri dan kenyamanan dalam interaksi sosial
+- Kemampuan berkontribusi dan memenuhi tuntutan hidup
 
----
+## 3. Kesejahteraan Mental
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Hedonia: Afek positif lebih besar dari negatif, mengejar kebahagiaan
+- Eudaimonia: Aktualisasi diri, menjalankan peran secara efektif
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Menjaga Kesehatan Mental** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## 4. Stres dan Tandanya
 
----
+- Definisi: Reaksi fisik atau psikis terhadap perubahan lingkungan
+- Tanda Fisik: Sakit kepala, ketegangan otot, gangguan tidur, dll.
+- Tanda Psikologis: Kecemasan berlebihan, mudah tersinggung, sulit konsentrasi
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## 5. Faktor yang Mempengaruhi Kesehatan Mental
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.
+- Individu: Genetik, perkembangan otak
+- Sosial: Hubungan sosial, kondisi ekonomi
+- Struktural: Akses layanan, kondisi lingkungan
+
+## 6. Manfaat Kesehatan Mental yang Baik
+
+- Peningkatan empati dan kinerja akademik
+- Penurunan burnout, stress, dan risiko gangguan mental
+
+## 7. Tantangan Kesehatan Mental pada Pelajar
+
+- Menyeimbangkan kehidupan, tekanan waktu, tuntutan kompetensi
+- Masalah finansial, ketakutan gagal
+
+## 8. Masalah Kesehatan Mental Umum pada Pelajar
+
+- Kualitas tidur rendah, stress, kecemasan, depresi, burnout
+
+## 9. Tanda Awal Gangguan Jiwa
+
+- Perubahan emosi, kinerja, tingkah laku, dan fisik
+- Pikiran negatif, penarikan diri, impulsivitas
+
+## 10. Pendekatan Intervensi
+
+- Identifikasi faktor risiko dan stressor
+- Manajemen stress, teknik pemecahan masalah
+- Konseling dan pengobatan
+
+## 11. Strategi Mengatasi Masalah Kesehatan Mental
+
+- Praktik keagamaan, tidur yang cukup
+- Aktivitas relaksasi, pola makan sehat
+
+## 12. Sistem Dukungan
+
+- Lingkungan terdekat: keluarga, teman
+- Bantuan profesional: konselor, psikolog
+- Akademisi: dosen, guru
+- Aktivitas pendukung: bermain game, berbagi cerita dengan teman
+
+Ringkasan ini memberikan gambaran komprehensif tentang kesehatan mental, komponennya, faktor-faktor yang mempengaruhi, tantangan, dan strategi penanganan, terutama dalam konteks kehidupan pelajar.

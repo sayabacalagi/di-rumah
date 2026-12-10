@@ -1,26 +1,41 @@
+---
+title: "Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar
 
-**Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar** merupakan topik materi kedokteran pada ranah **Prinsip Biomedik Dasar** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Prinsip Biomedik Dasar** menyatukan enam disiplin pondasi kedokteran—**anatomi**, **histologi**, **fisiologi**, **biokimia**, **mikrobiologi**, dan **farmakologi**—agar setiap gejala klinis, hasil pemeriksaan penunjang, dan pilihan obat dapat ditelusuri hingga ke tingkat struktur jaringan, jalur metabolik, patogen, dan target molekuler.[^1]
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: Integrasi Enam Disiplin Biomedik Inti
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Anatomi, Histologi & Fisiologi
+* **Anatomi & Histologi:** Menghubungkan hubungan topografis/vaskular/persarafan makroskopik dengan empat jaringan dasar histologis (**epitel, ikat, otot, saraf**) dan spesialisasinya (misalnya epitel berlapis gepeng berkeratin vs mukosa kolumnar sekretorik, endotel kapiler berfenestrasi vs *tight junction*).
+* **Fisiologi & Homeostasis:** Menjelaskan regulasi fungsi organ melalui umpan balik negatif/positif, gradien ion/tekanan, dan cadangan fungsional untuk mempertahankan stabilitas lingkungan internal.
+
+### 2. Biokimia, Mikrobiologi & Farmakologi Dasar
+* **Biokimia & Enzimologi:** Mengatur katabolisme/anabolisme karbohidrat, lipid, dan asam amino, keseimbangan asam–basa, serta kofaktor vitamin/mineral; defek enzim atau akumulasi substrat/toksin menimbulkan penyakit metabolik.
+* **Mikrobiologi Medis:** Membedakan **bakteri** (Gram positif vs Gram negatif, kokus vs basil, aerob vs anaerob, intraseluler vs ekstraseluler), **virus** (DNA/RNA, amplop/non-amplop), **jamur** (ragi/kapang/dimorfik), dan **parasit** (protozoa, helmintes, ektoparasit) beserta mekanisme virulensi dan pertahanan pejamu.
+* **Farmakologi Dasar:** Mencakup **farmakokinetik** (**ADME**: *Absorption, Distribution, Metabolism, Excretion*—*bioavailability*, volume distribusi, klirens, waktu paruh) dan **farmakodinamik** (agonis/antagonis, afinitas, efikasi, indeks terapi, serta efek samping/interaksi obat).
+
+> [!tip] Kata Seya
+> Saat bingung menghafal obat di blok farmakologi, biasakan bertanya **4 hal**: (1) *Target/reseptor atau enzim apa yang diikat?* (2) *Efek fisiologis apa yang berubah?* (3) *Bagaimana tubuh membuangnya (ginjal/hati/CYP)?* (4) *Efek samping khas & kontraindikasinya apa?*
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Lapisan 2: Korelasi Klinis, *Red Flags* Keamanan Obat & Infeksi
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+* **Korelasi Klinis Terintegrasi:** Misalnya pada infeksi paru bakterial, *S. pneumoniae* berkapsul menginvasi alveolus (mikrobiologi), memicu eksudat neutrofilik di ruang alveolar (histologi/patologi), menurunkan komplians & mengganggu ventilasi-perfusi/difusi $	ext{O}_2$ (fisiologi), sehingga pasien membutuhkan antibiotik dengan penetrasi jaringan paru yang baik dan dosis yang disesuaikan fungsi ginjal/hati (farmakologi).
+* **Tanda Bahaya (*Red Flags*) Biomedik & Farmakoterapi:** Reaksi alergi berat/anafilaksis, toksisitas organ akut (hepatotoksisitas/nefrotoksisitas/neurotoksisitas), perdarahan berat akibat antikoagulan/antiplatelet, tanda sepsis/syok septik, atau gangguan elektrolit/asam–basa berat yang mengancam nyawa.
+
+> [!tip] Kata Seya
+> **Waktu paruh ($t_{1/2}$)** menentukan kapan obat mencapai *steady state* (~4–5 kali $t_{1/2}$ pada pemberian rutin) dan kapan obat hampir bersih dari tubuh (~4–5 kali $t_{1/2}$ setelah dihentikan). Jangan lupa sesuaikan dosis obat yang eliminasinya bergantung pada ginjal bila LFG pasien turun!
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+## Referensi
+[^1]: Boron WF, Boulpaep EL. *Medical Physiology*; Katzung BG. *Basic & Clinical Pharmacology*; Murray PR, et al. *Medical Microbiology*.
+[^2]: Mescher AL. *Junqueira's Basic Histology* & Moore KL, Dalley AF. *Clinically Oriented Anatomy*.

@@ -1,26 +1,72 @@
 # Endoftalmitis & Panoftalmitis
 
-**Endoftalmitis & Panoftalmitis** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| Endoftalmitis | Inflamasi lapisan dalam bola mata (aqueous humor dan/atau vitreous humor) |
+| --- | --- |
+| Panoftalmitis | Inflamasi seluruh lapisan mata hingga orbita. Umumnya terjadi sebagai komplikasi dari endoftalmitis |
 
----
+Perbedaan: Panoftalmitis ditandai dengan adanya nyeri saat pasien menggerakkan bola mata
 
-## Ringkasan Klinis & Pembelajaran
+## Etiologi
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Endoftalmitis & Panoftalmitis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Endoftalmitis & Panoftalmitis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Infeksi Langsung
 
----
+- Bakteri: S. aureus (tersering), S. epidermidis, Pseudomonas, dll.
+- Jamur: Candida albicans (tersering), Aspergillus, dll.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### 2. Prosedur Invasif (menyebabkan bakteremia)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Endoftalmitis & Panoftalmitis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Post-operasi katarak → ~90% kasus endoftalmitis
+- Hemodialisis
+- Prosedur gigi
 
----
+### 3. Non-infeksi (steril)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Respons inflamasi post-injeksi obat antivitreal (mis. triamsinolon)
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+## Manifestasi Klinis
+
+![Screenshot 2025-06-24 at 11.39.43.png](/images/notion/b4f6044f_Screenshot_2025-06-24_at_11.39.43.png)
+
+- Nyeri, iritasi, dan kemerahan pada mata
+- Kelopak mata bengkak dan hangat
+- Penurunan visus
+- Hipopion
+- Fotofobia, disertai epifora
+- Nyeri saat menggerakkan mata → khas pada panoftalmitis
+
+## Temuan Pemeriksaan
+
+![Screenshot 2025-06-24 at 11.40.10.png](/images/notion/58732726_Screenshot_2025-06-24_at_11.40.10.png)
+
+| **Struktur** | **Temuan** |
+| --- | --- |
+| Palpebra | Edema, hiperemis |
+| Konjungtiva | Chemosis, kongesti sirkumkornea |
+| Kornea | Edema, berkabut |
+| COA | Hipopion |
+| Iris & Pupil | Miosis |
+| Vitreous | Berwarna kekuningan akibat eksudasi, tampak massa keputihan di balik pupil yang terdilatasi (amaurotic cat's-eye reflex) |
+
+### Pemeriksaan Penunjang
+
+- Kultur cairan vitreus
+
+## Tatalaksana
+
+### Endoftalmitis
+
+- Antibiotik intravitreal:
+    - Pilihan pertama: Vancomycin 1 mg in 0.1 ml plus ceftazidime 2.25 mg in 0.1ml
+    - Pilihan kedua: Vancomycin 1 mg in 0.1 ml plus Amikacin 0.4 mg in 0.1 ml
+    - Pilihan ketiga: Vancomycin 1 mg in 0.1 ml plus gentamycin 0.2 mg in 0.1 ml
+- Kortikosteroid
+- Sikloplegik: Atropine 1% diberikan TDS atau QID
+- Antiglaukoma: Oral acetazolamide (250 mg TDS) dan timolol (0.5% BD)
+- Vitrektomi
+- Eviscerasi
+
+### Panoftalmitis
+
+- Antibiotik
+- Kortikosteroid
+- Enucleation

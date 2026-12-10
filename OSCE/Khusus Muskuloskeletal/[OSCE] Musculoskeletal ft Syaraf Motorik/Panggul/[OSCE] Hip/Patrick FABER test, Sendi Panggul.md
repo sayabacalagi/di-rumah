@@ -1,26 +1,33 @@
-# Patrick FABER test, Sendi Panggul
+# Patrick/FABER test, Sendi Panggul
 
-**Patrick FABER test, Sendi Panggul** merupakan topik materi kedokteran pada ranah **[OSCE] Hip** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Tes FABER dilakukan pada **sisi asimptomatik** terlebih dahulu, kemudian dilanjutkan dengan **sisi simptomatik**.
 
----
+## **Langkah-Langkah Pemeriksaan**
 
-## Ringkasan Klinis & Pembelajaran
+**1.** Posisikan diri Anda di samping sisi yang akan diperiksa dengan pasien dalam posisi terlentang dan bangku pemeriksaan sejajar dengan pinggul Anda.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Patrick FABER test, Sendi Panggul**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Patrick FABER test, Sendi Panggul**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+**2.** **Fleksikan, abduksikan** dan **rotasikan secara eksternal** pinggul pasien sehingga bagian lateral tungkai bawah bertumpu pada kaki kontralateral di atas lutut. Posisi awal ini mirip dengan duduk dengan **kaki menyilang** (pergelangan kaki di atas lutut).
 
----
+- Jika Anda mengalami resistensi saat mencoba memfleksikan lutut, Anda dapat meminta pasien untuk memfleksikan lutut mereka dengan menariknya ke arah dada. Alternatifnya, Anda dapat menggunakan teknik '**popliteal unlock**' dengan menempatkan satu tangan di bawah lipatan lutut dan menggunakan dua jari tangan lainnya untuk menarik pergelangan kaki ke arah **dorsifleksi** dan **eversi** sebelum fleksi.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+**3.** Posisikan ulang tangan Anda sehingga satu tangan berada di bawah lutut pasien dan tangan lainnya berada di atas spina iliaka anterior superior (SIAS) pada sisi kontralateral. Stabilkan SIAS selama langkah berikutnya; tujuannya adalah untuk menjaga **pelvis pasien tetap serata mungkin**.
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Patrick FABER test, Sendi Panggul** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+**4.** Instruksikan pasien untuk **merelaksasi kaki mereka** dan perlahan **lepaskan pegangan Anda** dari bawah lutut sehingga lutut turun ke bawah. Jika ini tidak menimbulkan gejala pasien, pindahkan telapak tangan Anda ke permukaan medial lutut dan berikan **tekanan ke bawah secara bertahap** sampai Anda menemui resistensi alami, berhati-hatilah untuk tidak melebihi titik nyeri.
 
----
+- Perhatikan **ekspresi wajah** pasien dan catat titik di mana nyeri dirasakan. Jarak dari kondilus femoral lateral ke bangku pemeriksaan dapat diukur dengan rentang tangan Anda atau pita pengukur jika Anda memiliki asisten.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+**5.** Kembalikan kaki pasien ke posisi awal, kemudian berjalanlah ke sisi berlawanan dari bangku pemeriksaan dan ulangi tes pada **sisi simptomatik**.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+**6.** Dokumentasikan temuan Anda dengan tepat. Misalnya, *"Nyeri tajam dirasakan di pinggul dengan kondilus femoral lateral kira-kira 1 rentang tangan (20cm) dari bangku pemeriksaan".*
+
+## **Interpretasi Temuan**
+
+**Tes FABER positif** adalah ketika **timbul nyeri** (ini mungkin melibatkan nyeri di atau sekitar pinggul, selangkangan, bokong, sendi sakroiliaka, dan tulang belakang lumbal).
+
+**Tes FABER negatif** adalah ketika nyeri tidak timbul.
+
+Karena intensitas nyeri tidak secara akurat mencerminkan tingkat kerusakan jaringan, **semua nyeri** harus dianggap sama.
+
+Pastikan untuk membandingkan sisi yang terkena dan tidak terkena dan dokumentasikan **asimetri** dalam rentang gerakan.
+
+![image.png](/images/notion/880c0c18_0b27878d-bad7-4ec3-8048-83d8f4e23539.png)

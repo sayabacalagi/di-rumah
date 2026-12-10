@@ -1,26 +1,10 @@
 # Sasaran Keselamatan Pasien (IPSG)
 
-**Sasaran Keselamatan Pasien (IPSG)** merupakan topik materi kedokteran pada ranah **Kesehatan Masyarakat** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Ada enam **sasaran keselamatan pasien** yaitu:
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Sasaran Keselamatan Pasien (IPSG)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Sasaran Keselamatan Pasien (IPSG)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Sasaran Keselamatan Pasien (IPSG)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+1. **Ketepatan identifikasi pasien**: Memastikan bahwa pasien yang diberikan perawatan adalah benar-benar pasien yang dimaksudkan, mengurangi risiko kesalahan identifikasi.
+2. **Peningkatan komunikasi yang efektif**: Memastikan bahwa komunikasi antara tenaga medis dan pasien, serta antar tenaga medis, dilakukan dengan jelas dan tepat untuk mengurangi risiko kesalahan informasi.
+3. **Peningkatan keamanan obat yang perlu diwaspadai**: Mengidentifikasi dan mengelola obat-obatan yang berisiko tinggi dengan hati-hati untuk menghindari kesalahan pengobatan dan efek samping yang berbahaya.
+4. **Kepastian tepat lokasi, tepat prosedur, tepat pasien operasi**: Memastikan bahwa operasi dilakukan pada pasien yang benar, di lokasi yang benar, dan dengan prosedur yang benar untuk mengurangi risiko kesalahan bedah.
+5. **Pengurangan risiko infeksi terkait pelayanan kesehatan**: Mengimplementasikan langkah-langkah pencegahan infeksi untuk mengurangi risiko infeksi nosokomial yang dapat terjadi selama perawatan di fasilitas kesehatan.
+6. **Pengurangan risiko pasien jatuh**: Mengidentifikasi dan mengelola faktor-faktor risiko yang dapat menyebabkan pasien jatuh, baik dalam lingkungan rawat inap maupun rawat jalan.

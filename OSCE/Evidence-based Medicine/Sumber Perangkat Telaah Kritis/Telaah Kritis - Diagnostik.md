@@ -1,26 +1,79 @@
 # Telaah Kritis - Diagnostik
 
-**Telaah Kritis - Diagnostik** merupakan topik materi kedokteran pada ranah **Sumber Perangkat Telaah Kritis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### 1. Apakah hasil uji coba-nya valid?
 
----
+### 1a. Apakah tes diagnostik ini dikerjakan pada spektrum pasien yang representatif?
 
-## Ringkasan Klinis & Pembelajaran
+Apa yang terbaik?
+Idealnya pemeriksaan dilakukan pada spektrum pasien yang luas – dari sakit ringan hingga berat, fase dini maupun akhir. Seleksi pasien sebaiknya dilakukan secara random atau admisi consecutive untuk meminimalkan bias seleksi.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Telaah Kritis - Diagnostik**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Telaah Kritis - Diagnostik**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Dimana mencari informasi?
+Bagian Metode harus menjelaskan cara pasien dienrol, metode seleksi (random/consecutive), sumber pasien, dan apakah mereka merepresentasikan populasi target tes.
 
----
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak Jelas [ ]
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Komentar:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Telaah Kritis - Diagnostik** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### 1b. Apakah standar referensi dilakukan tanpa melihat hasil tes indeks?
 
----
+Apa yang terbaik?
+Idealnya tes indeks dan standar referensi dilakukan pada seluruh pasien. Untuk standar referensi yang invasif/mahal, dapat dipertimbangkan hanya dilakukan pada hasil tes indeks positif. Alternatifnya adalah follow-up jangka panjang untuk konfirmasi hasil negatif.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Dimana mencari informasi?
+Bagian Metode harus menjelaskan apakah standar referensi diterapkan pada semua pasien atau hanya sebagian, serta adanya standar referensi alternatif (misalnya follow-up) untuk hasil tes indeks negatif.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak Jelas [ ]
+
+Komentar:
+
+### 1c. Apakah ada perbandingan independen dan buta antara tes indeks dan standar referensi diagnosis?
+
+Apa yang terbaik?
+Ada dua hal penting:
+
+1. Standar referensi harus sesuai dan mendekati 'kebenaran'. Terkadang diperlukan kombinasi tes.
+2. Standar referensi dan tes indeks harus dilakukan secara independen dan buta. Penafsir satu tes tidak boleh mengetahui hasil tes lainnya.
+
+Dimana mencari informasi?
+Bagian Metode harus mendeskripsikan standar referensi yang digunakan. Juga harus menjelaskan siapa yang melakukan kedua tes dan apakah dilakukan secara independen dan buta.
+
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak Jelas [ ]
+
+Komentar:
+
+### Apakah hasilnya?
+
+### 1. Apakah karakteristik tes ditampilkan?
+
+Ada dua jenis hasil yang biasa dilaporkan dalam studi tes diagnostik:
+
+1. Keakuratan tes: tercermin dalam sensitivitas dan spesifisitas.
+2. Kinerja tes dalam populasi yang diuji: tercermin dalam nilai prediktif (probabilitas post-test).
+
+Contoh: Dalam studi 1000 orang tua dengan dugaan demensia, prevalensi demensia 25%. 240 orang positif pada tes indeks dan standar referensi, 600 orang negatif pada kedua tes. Langkah pertama adalah membuat tabel 2x2. Kita dapat mengisi baris total (250 dengan demensia, 750 tanpa) dan dua sel lainnya dari informasi yang diberikan.
+
+![image.png](/images/notion/793ea918_image.png)
+
+| Pengukuran | Definisi | Rumus | Contoh | Interpretasi |
+| --- | --- | --- | --- | --- |
+| Sensitivity (Sn) | Proporsi orang dengan kondisi yang memiliki hasil tes positif | Sn = TP / (TP + FN) | Sn = 240/250 = 0.96 | Tes yang sangat sensitif tidak akan melewatkan banyak orang dengan kondisi tersebut |
+| Specificity (Sp) | Proporsi orang tanpa kondisi yang memiliki hasil tes negatif | Sp = TN / (TN + FP) | Sp = 600/750 = 0.80 | Tes yang sangat spesifik tidak akan salah mengidentifikasi banyak orang sebagai memiliki kondisi tersebut |
+| Positive Predictive Value (PPV) | Proporsi orang dengan tes positif yang memiliki kondisi tersebut | PPV = TP / (TP + FP) | PPV = 240/390 = 0.62 | Dari orang yang memiliki hasil tes positif, berapa persen yang benar-benar memiliki kondisi tersebut |
+| Negative Predictive Value (NPV) | Proporsi orang dengan tes negatif yang tidak memiliki kondisi tersebut | NPV = TN / (TN + FN) | NPV = 600/610 = 0.98 | Dari orang dengan tes negatif, berapa persen yang benar-benar tidak memiliki kondisi tersebut |
+
+> 👉 Catatan:
+> TP = True Positive, TN = True Negative, FP = False Positive, FN = False Negative
+
+### 2. Apakah metode untuk melakukan pengujian dijelaskan secara cukup rinci untuk memungkinkan replikasi?
+
+Apa yang terbaik? Artikel harus memiliki deskripsi tes yang cukup rinci untuk memungkinkan replikasi dan juga interpretasi hasil.
+
+Dimana mencari informasi? Bagian Metode harus menjelaskan tes secara rinci.
+
+Dalam penelitian ini:
+Ya [ ] Tidak [ ] Tidak Jelas [ ]
+
+Komentar:

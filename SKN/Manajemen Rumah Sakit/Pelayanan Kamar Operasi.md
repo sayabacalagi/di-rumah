@@ -1,26 +1,106 @@
 # Pelayanan Kamar Operasi
 
-**Pelayanan Kamar Operasi** merupakan topik materi kedokteran pada ranah **Manajemen Rumah Sakit** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: August 24, 2024 6:30 PM
+
+## LATAR BELAKANG
+
+### SDM IBS (Instalasi Bedah Sentral)
+
+- Medis/Sp: 2 orang
+- Keperawatan:
+    - Lantai 3: 62 orang (1 Pengawas)
+    - Lantai 4: 25 orang (1 Pengawas)
+- Anesthesi: 30 orang
+- Penata Anesthesi: 7 orang
+- Administrasi dll: 6 orang
+
+### Jumlah Kamar Operasi
+
+- Lantai 2: 1 OK (Khusus Bedah Jantung)
+- Lantai 3: 13 OK
+    - 9 Elektif
+    - 4 OK-24 Jam
+- Lantai 4:
+    - 7 OK (Operatie kamer)
+    - 2 Endoskopi
+    - 1 Bronchoscopy
+    - 1 ERCP (Endoscopic Retrograde Cholangiopancreatography)
+- RIK Lantai 2: Kamar Bedah Tindakan ESWL (Extracorporeal Shock Wave Lithotripsy)
+
+### JENIS PELAYANAN OPERASI
+
+1. BEDAH DIGESTIF
+2. BEDAH UROLOGI
+3. BEDAH ONKOLOGI
+4. BEDAH ORTOPEDI
+5. BEDAH PLASTIK
+6. BEDAH TORAKS
+7. BEDAH VASKULAR
+8. BEDAH THT-KL
+9. BEDAH MULUT
+10. BEDAH SARAF
+11. BEDAH ANAK
+12. BEDAH OBGIN
+13. ENDOSKOPI/ERCP
+
+![Screenshot 2024-08-24 at 18.39.02.png](/images/notion/d4b89e3e_Screenshot_2024-08-24_at_18.39.02.png)
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Kamar Operasi
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pelayanan Kamar Operasi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pelayanan Kamar Operasi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Pengertian
+
+Salah satu ruang / unit dalam suatu rumah sakit yang khusus melakukan tindakan pembedahan baik segera (emergency) maupun yang terencana (elektif) yang membutuhkan keadaan suci hama / steril (KemenKes RI, 2012).
+
+### Instalasi Bedah Sentral
+
+Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi memfasilitasi kegiatan pelayanan operasi.
+
+### Fungsi
+
+- Menyelenggarakan Pelayanan Bedah Diagnostik dan Terapi yang bersifat paripurna dan bermutu serta terjangkau oleh seluruh lapisan masyarakat.
+- Merupakan tempat pendidikan tenaga kesehatan.
+- Merupakan tempat penelitian, pengembangan ilmu kedokteran klinis dan keperawatan dalam rangka meningkatkan derajat kesehatan masyarakat.
+
+![image.png](/images/notion/67cecd25_image.png)
+
+![image.png](/images/notion/4ec5e974_image_1.png)
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Faktor yang Mempengaruhi Pelayanan Kamar Operasi (Produktivitas Bedah Sentral)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pelayanan Kamar Operasi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Instalasi CSSD (Central Sterile Supply Department) dan Sarana
+- Farmasi dan Binatu
+- Instalasi Pemeliharaan Sarana & Prasarana Rumah Sakit (IPSRS)/Fasmed Penunjang Lain
+- SDM IBS (Instalasi Bedah Sentral)
+- Ruangan:
+    - Rawat Inap
+    - Rawat Jalan
+    - IGD
+- Kelompok Staf Medis (KSM)/BIDANG:
+    - Dr Konsultan
+    - Trainee/PPDS II
+    - Residen/PPDS I
+    - Peserta PBL/PKL Institusi Lain
+
+> 👉 One Day Surgery (**ODS**) adalah pelayanan untuk memfasilitasi pasien yang akan dilakukan tindakan **operasi** tertentu dengan pengawasan kurang lebih 1-2 jam setelah **operasi** di ruang pemulihan tanpa memerlukan rawat inap di rumah sakit.
+
+![Screenshot 2024-08-24 at 18.51.34.png](/images/notion/1031205c_Screenshot_2024-08-24_at_18.51.34.png)
+
+![Screenshot 2024-08-24 at 18.58.19.png](/images/notion/7f0d8986_Screenshot_2024-08-24_at_18.58.19.png)
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## KAMAR BEDAH/OK
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Fasilitas untuk pembedahan (diagnostik/terapi)
+- Jumlah OK = 5% pasien RS
+- Unit terorganisir, kompleks dan terintegrasi
+- Bagian penting RS:
+    - Unit yang sangat 'menghasilkan'
+    - Hampir 50% pasien RS perlu pembedahan
+- Unit yang sangat mahal (syarat ruangan/peralatan)
+
+![Screenshot 2024-08-24 at 18.59.37.png](/images/notion/eff15231_Screenshot_2024-08-24_at_18.59.37.png)

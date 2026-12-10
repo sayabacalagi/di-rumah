@@ -1,26 +1,49 @@
 # PE7, Neck Examination
 
-**PE7, Neck Examination** merupakan topik materi kedokteran pada ranah **Physical Examination** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Inspection** | Observe neck from all angles | Look for asymmetry, masses, scars, skin changes | Standing or Sitting | Good lighting | Visible masses, skin lesions, surgical scars | Note any visible pulsations or swelling |
+
+![Screenshot 2024-09-24 at 17.52.57.png](/images/notion/b4d6b662_84b848e7-2038-411e-bb24-f6585a2625da.png)
+
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Cervical Lymph Nodes** | Systematically palpate all lymph node groups | Assess size, consistency, mobility, tenderness | Standing or Sitting | Gloves | Lymphadenopathy, tenderness, fixation | Check size, consistency, mobility, tenderness |
+
+![Screenshot 2025-02-16 at 02.08.42.png](/images/notion/dee241d2_Screenshot_2025-02-16_at_02.08.42.png)
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
+| --- | --- | --- | --- | --- | --- | --- |
+| Trachea | Palpate for position and mobility | Check for midline position and any deviation | Standing or Sitting | None specific | Tracheal deviation, decreased mobility | Check position and mobility |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PE7, Neck Examination**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PE7, Neck Examination**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PE7, Neck Examination** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+![Screenshot 2024-09-24 at 18.00.47.png](/images/notion/7b549b6f_Screenshot_2024-09-24_at_18.00.47.png)
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Thyroid Gland** | Inspect, palpate from front and behind, observe during swallowing | Assess size, symmetry, nodules, consistency | Sitting for posterior palpation | Glass of water, Gloves | Goiter, nodules, tenderness, asymmetry | Check size, symmetry, nodules, consistency, movement during swallowing |
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+![Screenshot 2025-02-16 at 02.10.46.png](/images/notion/1266abed_Screenshot_2025-02-16_at_02.10.46.png)
+
+![Screenshot 2024-09-24 at 18.01.43.png](/images/notion/78729d44_06648da3-5ebb-4cd1-a1bf-eec98aaefa83.png)
+
+---
+
+[*PCD5, Jugular Venous Pressure (JVP)*](PCD,%20Pemeriksaan%20Jantung/%5BOSCE%5D%20Cardiovascular/PCD5,%20Jugular%20Venous%20Pressure%20(JVP)%2010c0fd6d807780afa63dc5cac1ca362f.md) 
+
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Key Points |
+| --- | --- | --- | --- | --- | --- |
+| **Jugular Venous Assessment** | Observe jugular venous pulsations, measure jugular venous pressure | Note visible pulsations, measure pressure relative to sternal angle | Supine, head elevated to -30 degrees (adjust as needed) | Adjustable examination table | Assess pulsations and pressure, adjust patient position as necessary |
+
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
+| --- | --- | --- | --- | --- | --- | --- |
+| Carotid Arteries | Inspect for pulsations, auscultate for bruits | Note visible pulsations, listen for abnormal sounds | Sitting, head slightly extended | Stethoscope | Carotid bruits, abnormal pulsations | Listen for bruits |
+
+---
+
+| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
+| --- | --- | --- | --- | --- | --- | --- |
+| Range of Motion | Assess neck flexion, extension, rotation, and lateral bending | Observe for limitations or pain | Sitting | None specific | Reduced range of motion, pain on movement | Check flexion, extension, rotation, lateral bending |

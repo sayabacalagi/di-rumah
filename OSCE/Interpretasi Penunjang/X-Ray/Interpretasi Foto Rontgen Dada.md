@@ -1,26 +1,392 @@
 # Interpretasi Foto Rontgen Dada
 
-**Interpretasi Foto Rontgen Dada** merupakan topik materi kedokteran pada ranah **X-Ray** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+![image.png](/images/notion/cae4157b_image.png)
 
----
+# **Konfirmasi Detail**
 
-## Ringkasan Klinis & Pembelajaran
+Mulai interpretasi foto rontgen dada dengan memeriksa detail berikut:
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Interpretasi Foto Rontgen Dada**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Interpretasi Foto Rontgen Dada**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Data Pasien | Nama, tanggal lahir, nomor identitas |
+| --- | --- |
+| Waktu Pengambilan | Tanggal dan jam foto diambil |
+| Foto Sebelumnya | Berguna untuk perbandingan |
 
----
+# **Penilaian Kualitas Gambar**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+Gunakan mnemonic '**RIPE**' untuk menilai kualitas gambar:
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Interpretasi Foto Rontgen Dada** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+> ## **R**otasi (Rotation)
+>
+> - Bagian medial klavikula harus berjarak sama dari prosesus spinosus
+> - Prosesus spinosus harus sejajar vertikal
 
----
+> ## **P**royeksi (Projection)
+>
+> Perhatikan apakah foto AP atau PA. Jika tidak ada label, asumsikan PA (jika skapula tidak terproyeksi dalam dada)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+> ## **I**nspirasi (Inspiration)
+>
+> - Harus terlihat:
+>     - 5-6 tulang rusuk anterior
+>     - Apeks paru-paru
+>     - Kedua sudut kostofrenikus
+>     - Tepi lateral tulang rusuk
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ## **E**ksposur (Exposure)
+>
+> Hemidiafragma kiri dan vertebra harus terlihat di belakang jantung
+
+# **Pendekatan ABCDE**
+
+Gunakan pendekatan **ABCDE** untuk interpretasi terstruktur:
+
+# **Airway**
+
+> ## **Trakea**
+>
+> Periksa trakea untuk melihat adanya **deviasi**:
+>
+> <aside>
+> **Posisi Normal Trakea:**
+>
+> - Berada di tengah atau sedikit berdeviasi ke kanan
+>
+> ![image.png](/images/notion/6fac9267_image_1.png)
+
+Jika trakea terlihat berdeviasi signifikan:
+
+- Periksa adanya massa atau struktur yang mendorong/menarik trakea
+- Perhatikan kemungkinan massa paratrakeal atau pembesaran kelenjar getah bening
+
+### **Penyebab Deviasi Trakea**
+
+| **Deviasi Trakea Sejati** | **Contoh** |
+| --- | --- |
+| Pendorongan trakea | - Efusi pleura besar
+- Tension pneumotoraks |
+| Penarikan trakea | - Konsolidasi dengan kolaps lobus |
+
+> **Penting Diingat!**
+>
+> Deviasi trakea yang tampak bisa disebabkan oleh rotasi posisi pasien saat foto. Selalu periksa posisi klavikula untuk memastikan tidak ada rotasi.
+
+</aside>
+
+> # **Hilus**
+>
+> Hilus terdiri dari pembuluh darah paru utama dan bronkus mayor.
+>
+> <aside>
+> **Anatomi Dasar Hilus**
+>
+> - Setiap hilus mengandung kelenjar getah bening (tidak terlihat pada orang sehat)
+> - Hilus kiri biasanya lebih tinggi dari kanan (bervariasi antar individu)
+> - Ukuran kedua hilus normalnya sama - asimetri menandakan kemungkinan patologi
+
+> **Titik Hilus (Hilar Point)**
+>
+> Merupakan penanda anatomis penting yang menunjukkan pertemuan arteri pulmonalis desendens dengan vena pulmonalis superior. Hilangnya penanda ini bisa mengindikasikan lesi (misalnya tumor paru atau pembesaran kelenjar getah bening).
+
+### **Kelainan Hilus**
+
+| Jenis Kelainan | Penyebab | Contoh |
+| --- | --- | --- |
+| Pembesaran Bilateral Simetris | Sarkoidosis | Pembesaran kedua hilus sama besar |
+| Pembesaran Unilateral/Asimetris | Keganasan | Pembesaran hilus tidak sama besar |
+| Perubahan Posisi | Dorongan atau tarikan | - Massa jaringan lunak yang membesar
+- Kolaps lobus |
+</aside>
+
+> ## **Karina dan Bronkus**
+>
+> Karina adalah tulang rawan yang terletak di titik percabangan **trakea** menjadi **bronkus utama kiri** dan **kanan**.
+>
+> ![image.png](/images/notion/c8fb1778_image_2.png)
+>
+> <aside>
+> **Identifikasi pada Foto Rontgen**
+>
+> - Percabangan harus terlihat jelas pada foto yang terpapar dengan baik
+> - Karina adalah penanda penting untuk menilai posisi selang NG
+>     - Selang NG yang terpasang benar akan memotong karina
+
+| **Karakteristik** | **Bronkus Utama Kanan** | **Bronkus Utama Kiri** |
+| --- | --- | --- |
+| Ukuran | Lebih lebar | Lebih sempit |
+| Panjang | Lebih pendek | Lebih panjang |
+| Orientasi | Lebih vertikal | Lebih horizontal |
+
+> **Catatan Penting:** Karena perbedaan anatomi ini, benda asing yang terhirup lebih sering tersangkut di bronkus utama kanan.
+
+Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus utama menjadi bronkus yang lebih kecil.
+
+</aside>
+
+![image.png](/images/notion/cae4157b_image.png)
+
+# Breathing
+
+> ## **Paru-paru**
+>
+> **Periksa** area **paru-paru** untuk menemukan **kelainan**:
+>
+> ![Screenshot 2025-01-15 at 18.52.45.png](/images/notion/1e41c3c5_Screenshot_2025-01-15_at_18.52.45.png)
+>
+> ### Pembagian Zona Paru
+>
+> | Zona | Keterangan |
+> | --- | --- |
+> | Pembagian | Setiap paru dibagi menjadi 3 zona (atas, tengah, bawah) |
+> | Perbedaan dengan Lobus | Zona tidak sama dengan lobus (contoh: paru kiri memiliki 3 zona tapi hanya 2 lobus) |
+>
+> ### Panduan Pemeriksaan
+>
+> - Periksa setiap zona:
+>     - Pastikan ada markings paru di seluruh area
+>     - Bandingkan zona kanan dan kiri
+>     - Perhatikan asimetri normal akibat struktur anatomi (misalnya jantung)
+>
+> ### Tanda-tanda Patologis
+>
+> - Perubahan simetris:
+>     - Bisa sulit dikenali
+>     - Contoh: edema paru
+> - Perubahan bayangan:
+>     - Peningkatan bayangan bisa menandakan patologi
+>     - Contoh: konsolidasi atau lesi ganas
+>
+> <aside>
+> **Penting!**
+>
+> Hilangnya markings paru completely harus dicurigai sebagai pneumotoraks
+
+</aside>
+
+> ## **Pleura**
+>
+> Periksa pleura untuk menemukan kelainan:
+>
+> ![Screenshot 2025-01-15 at 18.49.43.png](/images/notion/c971b574_5fa3cf96-8962-4405-bedc-6f10250c1d31.png)
+>
+> <aside>
+> **Karakteristik Normal**
+>
+> - Pleura biasanya tidak terlihat pada orang sehat
+> - Markings paru harus mencapai tepi lapangan paru
+
+| Jenis Kelainan | Karakteristik | Contoh |
+| --- | --- | --- |
+| Penebalan Pleura | Pleura terlihat pada foto | Mesothelioma |
+| Pneumotoraks | Tidak ada markings paru di tepi | Kolaps paru |
+| Efusi Pleura | Area dengan opasitas meningkat | Hidrotoraks (cairan), Hemotoraks (darah) |
+| Hidropneumotoraks | Kombinasi udara dan cairan | Pola opasitas campuran |
+
+> **Tension Pneumotoraks (Darurat!)**
+>
+> - Kondisi mengancam nyawa dimana udara terperangkap dalam rongga pleura
+>     - Mendorong struktur mediastinum (seperti trakea)
+>     - Mengganggu fungsi jantung
+>
+> **PENTING:** Jika dicurigai tension pneumotoraks (sesak nafas dan deviasi trakea), lakukan intervensi segera tanpa menunggu hasil foto karena dapat berakibat fatal jika tidak ditangani.
+
+</aside>
+
+# **Cardiac**
+
+> ## **Ukuran Jantung**
+>
+> Cara menilai ukuran jantung normal:
+>
+> | Kriteria | Keterangan |
+> | --- | --- |
+> | Ukuran Normal | Jantung tidak boleh lebih dari 50% lebar dada (rasio kardiotorasik < 0,5) |
+> | Pengukuran Valid | Hanya berlaku untuk foto posisi PA (posterior-anterior) |
+> | Foto AP | Tidak bisa digunakan untuk menilai ukuran jantung karena memberi kesan lebih besar |
+>
+> **Kardiomegali (Pembesaran Jantung)**
+>
+> - Definisi: Jantung menempati >50% lebar dada pada foto toraks PA
+> - Penyebab umum:
+>     - Penyakit katup jantung
+>     - Kardiomiopati
+>     - Hipertensi pulmonal
+>     - Efusi perikard
+
+> ## **Penilaian Batas Jantung**
+>
+> Periksa batas jantung yang seharusnya terlihat jelas pada individu sehat:
+>
+> | Bagian | Keterangan |
+> | --- | --- |
+> | Batas Kanan | Sebagian besar dibentuk oleh atrium kanan |
+> | Batas Kiri | Sebagian besar dibentuk oleh ventrikel kiri |
+>
+> <aside>
+>
+> **Perhatian:** Batas jantung dapat menjadi sulit dibedakan dari area paru karena beberapa kondisi patologis yang meningkatkan opasitas jaringan paru:
+
+- Kondisi yang Mempengaruhi Batas Jantung:
+    - Batas kanan jantung kurang jelas: Biasanya terkait dengan konsolidasi lobus tengah kanan
+    - Batas kiri jantung kurang jelas: Biasanya terkait dengan konsolidasi lingula
+    
+    ![image.png](/images/notion/79517636_image_3.png)
+    
+</aside>
+
+# **Diaphragm**
+
+> # **Sudut Kostofrenikus**
+>
+> ![image.png](/images/notion/6bcaf92c_image_4.png)
+>
+> Sudut kostofrenikus terbentuk dari pertemuan antara **kubah diafragma** dan **dinding dada lateral**.
+>
+> | Aspek | Keterangan |
+> | --- | --- |
+> | Tampilan Normal | Terlihat jelas sebagai sudut lancip pada foto rontgen dada |
+> | Tumpul (Blunting) | Hilangnya sudut lancip yang bisa menandakan:
+> - Adanya cairan
+> - Konsolidasi di area tersebut |
+> | Penyebab Lain | Bisa terjadi akibat hiperinflasi paru yang menyebabkan:
+> - Pendataran diafragma
+> - Hilangnya sudut lancip
+> (contoh: penyakit paru obstruktif kronik) |
+
+> ![image.png](/images/notion/3a24dbeb_7fe32839-52ae-45d9-bcd2-007684bdc182.png)
+>
+> Pada individu sehat, **hemidiafragma kanan** biasanya terletak **lebih tinggi dari kiri** (karena adanya hati). Lambung berada di bawah hemidiafragma kiri dan dapat diidentifikasi dari gelembung udara lambung.
+>
+> ### Penilaian Diafragma Normal vs Abnormal
+>
+> | Kondisi | Karakteristik |
+> | --- | --- |
+> | Normal | Diafragma tidak dapat dibedakan dari hati yang berada di bawahnya pada foto toraks posisi tegak |
+> | Udara Bebas | Terlihat pemisahan antara diafragma dan hati akibat akumulasi udara (sering karena perforasi usus) |
+>
+> <aside>
+> **Peringatan!**
+>
+> - Jika menemukan udara bebas di bawah diafragma:
+>     - Segera konsultasikan ke senior
+>     - Mungkin memerlukan pemeriksaan lanjutan (CT Abdomen)
+
+> ### Pseudo-pneumoperitoneum
+>
+> Beberapa kondisi dapat memberikan gambaran palsu seperti adanya udara bebas di bawah diafragma:
+>
+> - Sindrom Chilaiditi:
+>     - Posisi abnormal usus besar antara hati dan diafragma
+>     - Dinding usus dan diafragma sulit dibedakan karena posisinya yang berdekatan
+>     - Dapat terlihat seperti udara bebas di bawah diafragma
+>
+> <aside>
+> **Catatan Penting:**
+>
+> Sebagai dokter muda, SELALU diskusikan dengan senior jika menemukan gambaran yang mencurigakan adanya udara bebas.
+
+</aside>
+
+</aside>
+
+# **Everything else**
+
+> ## **Kontur Mediastinum**
+>
+> Mediastinum adalah ruang di tengah rongga dada yang berisi berbagai struktur penting:
+>
+> | Struktur | Keterangan |
+> | --- | --- |
+> | Jantung | Organ pemompa darah utama |
+> | Pembuluh darah besar | Aorta dan arteri pulmonalis |
+> | Jaringan limfoid | Bagian dari sistem kekebalan tubuh |
+> | Ruang potensial | Area yang dapat terisi cairan/massa pada kondisi patologis |
+>
+> ![Screenshot 2025-01-15 at 19.14.52.png](/images/notion/9163ffe1_Screenshot_2025-01-15_at_19.14.52.png)
+>
+> Meskipun batas mediastinum tidak selalu jelas pada foto rontgen dada, ada beberapa struktur penting yang perlu dinilai:
+>
+> ### **Tonjolan Aorta (Aortic Knuckle)**
+>
+> - Lokasi: Tepi lateral kiri aorta saat melengkung di atas bronkus utama kiri
+>     - Perhatian: Batas yang kurang jelas bisa menandakan aneurisma
+>
+> ### **Jendela Aortopulmonal**
+>
+> - Definisi: Ruang antara lengkung aorta dan arteri pulmonalis
+>     - Perhatian: Hilangnya ruang ini bisa menandakan pembesaran kelenjar getah bening mediastinum (contoh: keganasan)
+
+> ## **Tulang**
+>
+> Periksa struktur tulang yang terlihat pada foto untuk menemukan kelainan.
+>
+> | Jenis Kelainan | Contoh |
+> | --- | --- |
+> | Fraktur | Patah tulang rusuk, klavikula, atau vertebra |
+> | Lesi Litik | Kerusakan tulang akibat tumor atau infeksi |
+> | Perubahan Degeneratif | Osteoartritis, osteoporosis |
+> - Poin Penting:
+>     - Perhatikan setiap tulang rusuk untuk mendeteksi fraktur
+>     - Cek vertebra untuk melihat alignment dan ketinggian
+>     - Periksa klavikula dan skapula bilateral
+
+> ## **Jaringan Lunak**
+>
+> Periksa jaringan lunak untuk menemukan kelainan yang jelas.
+>
+> | Aspek yang Diperiksa | Contoh Kelainan |
+> | --- | --- |
+> | Pembengkakan | Hematoma besar |
+> | Perubahan kontur | Massa jaringan lunak |
+> | Asimetri | Pembengkakan unilateral |
+>
+> Poin penting untuk diperhatikan:
+>
+> - Area dinding dada
+>     - Perhatikan pembengkakan atau massa
+>     - Bandingkan sisi kanan dan kiri
+> - Area aksila
+>     - Periksa pembesaran kelenjar getah bening
+>     - Perhatikan massa abnormal
+
+> # **Alat dan Implan Medis**
+>
+> | Jenis | Gambaran pada Foto Rontgen | Contoh |
+> | --- | --- | --- |
+> | Selang Nasogastrik (NG) | Garis radioopak dari hidung ke lambung | Selang makan, selang dekompresif |
+> | Kabel dan Selang Lain | Garis-garis radioopak | Central line, kabel EKG |
+> | Katup Jantung Buatan | Struktur berbentuk cincin di area jantung | Penggantian katup aorta |
+> | Alat Pacu Jantung | Bentuk oval/disk radioopak di bawah klavikula dengan kabel ke jantung | Permanent pacemaker |
+>
+> <aside>
+> **Poin Penting:**
+>
+> - Selang NG
+>     - Pastikan posisi ujung selang benar untuk pemberian makan
+>     - Lihat panduan penempatan NG untuk detail lebih lanjut
+> - Kabel dan Selang
+>     - Perhatikan posisi central line
+>     - Identifikasi kabel EKG yang terpasang
+> - Katup Jantung
+>     - Periksa posisi dan orientasi katup
+>     - Bandingkan dengan foto sebelumnya jika ada
+> - Alat Pacu Jantung
+>     - Periksa posisi generator di area infraklavikular
+>     - Pastikan kabel tersambung dengan baik ke jantung
+
+</aside>
+
+# **Review areas**
+
+Sebelum menyelesaikan interpretasi foto rontgen dada, pastikan untuk memeriksa '**area review**' - area di mana patologi sering terlewatkan:
+
+| Area Review | Keterangan |
+| --- | --- |
+| Apeks paru | Area paling atas paru-paru |
+| Area retrokardiak | Area di belakang jantung |
+| Area di belakang diafragma | Bagian bawah paru yang tertutup diafragma |
+| Area perifer paru | Tepi-tepi paru |
+| Area hilus | Tempat masuknya pembuluh darah ke paru |
+
+> **Penting!**
+>
+> Pemeriksaan menyeluruh pada area-area ini akan mengurangi risiko terlewatnya patologi halus (contoh: nodul kecil pada paru)

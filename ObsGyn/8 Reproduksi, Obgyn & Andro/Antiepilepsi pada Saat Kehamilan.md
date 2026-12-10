@@ -1,26 +1,29 @@
 # Antiepilepsi pada Saat Kehamilan
 
-**Antiepilepsi pada Saat Kehamilan** merupakan topik materi kedokteran pada ranah **8 Reproduksi, Obgyn & Andro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+## Penggunaan Antiepilepsi Selama Kehamilan
 
----
+### Suplementasi Asam Folat
 
-## Ringkasan Klinis & Pembelajaran
+Lanjutkan pemberian suplementasi asam folat dari masa prakonsepsi hingga kelahiran.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Antiepilepsi pada Saat Kehamilan**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Antiepilepsi pada Saat Kehamilan**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Pengelolaan Obat Antiepilepsi
 
----
+- Hindari perubahan jenis obat antiepilepsi, kecuali kontrol kejang memburuk
+- Hindari penghentian mendadak obat antiepilepsi karena risiko kejang berulang
+- Lakukan pemeriksaan kadar obat dalam darah secara teratur, terutama untuk lamotrigine
+- Untuk phenytoin atau asam valproat, periksa kadar obat total dan bebas
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+### Penyesuaian Dosis Selama Kehamilan
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Antiepilepsi pada Saat Kehamilan** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+- Tingkatkan dosis obat yang dimetabolisme dengan glukoronidasi (contoh: lamotrigine)
+- Tingkatkan dosis obat yang diekskresi melalui ginjal (contoh: [levetiracetam](https://www.alomedika.com/obat/antiepilepsi-antikonvulsi/levetiracetam))
+- Pantau kadar obat dalam darah untuk penyesuaian dosis
 
----
+### Koordinasi dengan Spesialis Kandungan
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+Konsultasi diperlukan untuk pemantauan perkembangan janin dan perencanaan kelahiran. Evaluasi dan konseling jika terdeteksi malformasi pada USG.
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDOSSI, ICHD-3 / ILAE / AHA-ASA / AAN-EAN (edisi mutakhir)**.
+### Pertimbangan Penting
+
+- Kejang selama kehamilan bisa merupakan manifestasi eklampsia atau kejang simtomatik akut lainnya
+- Lakukan persalinan di sentra dengan fasilitas perawatan intensif untuk neonatus dan ibu

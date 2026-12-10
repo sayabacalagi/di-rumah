@@ -1,26 +1,24 @@
-# Folate Folic Acid (Vitamin B9)
+# Folate/Folic Acid (Vitamin B9)
 
-**Folate Folic Acid (Vitamin B9)** merupakan topik materi kedokteran pada ranah **Vitamin** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+AI summary: - The recommended daily dose for adults is 400 mcg, with higher doses for pregnancy and anemia.
+- Pediatric dosing varies by age, starting from 30 to 45 mcg daily for infants up to 11 months.
+- No known risks of fetal harm during pregnancy or adverse effects on breastfeeding infants.
+Backlinks: Anemia (https://app.notion.com/p/Anemia-963d57046cbd4876b1639e887f86e039?pvs=21) Vitamin B9 (Folate%20Folic%20Acid%20(Vitamin%20B9)/Vitamin%20B9%20ce5356c5b5b44930a678aecce1e5b460.md) Untitled (https://app.notion.com/p/2ca1196b2f4046e6b7ed88fb3d636ec9?pvs=21) 
+Category: Vitamin
+Theurapeutic: Supplement
 
----
+| Category | Age Group | Dose | Route | Notes |
+| --- | --- | --- | --- | --- |
+| **Adult Dosing** | Adults | 400 mcg daily | Oral | Recommended daily requirement |
+|  | Adults (Pregnancy) | 400 to 800 mcg daily | Oral | To prevent neural tube defects; usually included in prenatal vitamins (1 mg folate) |
+|  | Adults (Anemia) | 1 mg to 5 mg daily (up to 15 mg) | Oral, IV, Subcutaneous | For macrocytic anemia |
+|  | Adults (Hemodialysis) | 1 mg to 5 mg daily | Oral | To avoid deficiency; IV: 5 mg or less undiluted over 1 min or with NS/D5W over 30 mins |
+|  | Adults (Methotrexate Therapy) | Variable dose | Oral | To reduce adverse events associated with [‣](https://app.notion.com/p/2ca1196b2f4046e6b7ed88fb3d636ec9?pvs=21)  |
+| **Renal and Hepatic Dosing** | Adults | Undefined |  | For impaired renal or hepatic function |
+| **Pediatric Dosing** | 1 to 11 months | 30 to 45 mcg daily | Oral, Subcutaneous, IM, IV | Start at 15 mcg/kg/dose daily until achieving hematological correction |
+|  | 1 to 10 years | 0.1 to 4 mg daily | Oral, IM, Subcutaneous, IV | Start at 15 mcg/kg/dose daily until achieving hematological correction; Max 5 mg daily |
+|  | 11+ years | Same as ages 1 to 10 | Oral, IM, Subcutaneous, IV | Maintenance dose for pregnant or breastfeeding patients is 0.8 mg daily |
+| **Pregnancy and Breastfeeding** | Pregnancy | 600 mcg daily | Oral | No known risk of fetal harm |
+|  | Breastfeeding | 500 mcg daily | Oral | No known risk of infant harm or adverse effects on milk production |
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Folate Folic Acid (Vitamin B9)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Folate Folic Acid (Vitamin B9)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Folate Folic Acid (Vitamin B9)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+[Vitamin B9](Folate%20Folic%20Acid%20(Vitamin%20B9)/Vitamin%20B9%20ce5356c5b5b44930a678aecce1e5b460.md)

@@ -1,26 +1,13 @@
-# Divalproex sodium (Valproate sodium, Valproic Acid
+# Divalproex sodium (Valproate sodium, Valproic Acid)
 
-**Divalproex sodium (Valproate sodium, Valproic Acid** merupakan topik materi kedokteran pada ranah **Alter Sodium Channel** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Bipolar (https://app.notion.com/p/Bipolar-5edec421737a44008ac419dcefa49f54?pvs=21) 
+Category: Carboxylic acid derivative
+Theurapeutic: Anticonvulsant
 
----
+> 👉 Divalproex sodium, valproate sodium, and valproic acid, are all similar medications that are used by the body as valproic acid. Therefore, the term *valproic acid* will be used to represent all of these medications in this discussion.
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Divalproex sodium (Valproate sodium, Valproic Acid**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Divalproex sodium (Valproate sodium, Valproic Acid**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Divalproex sodium (Valproate sodium, Valproic Acid** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| Age Group | Initial Dosage | Dosage Increase | Maximum Dosage | Notes |
+| --- | --- | --- | --- | --- |
+| Children (≥10 years) & Adults | 10–15 mg/kg per day | 5–10 mg/kg per week | 60 mg/kg per day | Dosage can be divided into multiple administrations. |
+| Elderly | Small initial dosage, gradually increased | Gradual increase as tolerated | Not specified | Begin with a small dose and increase slowly. |
+| Bipolar Disorder | As prescribed for mood stabilization | Not specified | Not specified | Used as an antimania (mood stabilizer) medication. |

@@ -1,26 +1,26 @@
 # Pengukuran Tekanan Darah pada Anak
 
-**Pengukuran Tekanan Darah pada Anak** merupakan topik materi kedokteran pada ranah **Pemeriksaan Tekanan Darah Dewasa** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Prinsip pengukuran tekanan darah pada anak dan dewasa sama, namun terdapat perbedaan penting dalam penggunaan manset:
 
----
+| Aspek | Spesifikasi |
+| --- | --- |
+| Panjang manset | Minimal 80% lingkar lengan atas |
+| Lebar manset | Lebih dari 40% lingkar lengan atas atau minimal 2/3 jarak antara akromion dan olekranon |
 
-## Ringkasan Klinis & Pembelajaran
+**Perhatian:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pengukuran Tekanan Darah pada Anak**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pengukuran Tekanan Darah pada Anak**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Manset terlalu sempit: Hasil pengukuran lebih tinggi dari seharusnya
+- Manset terlalu lebar: Hasil pengukuran lebih rendah dari seharusnya
 
----
+Pemilihan ukuran manset yang tepat sangat penting untuk mendapatkan hasil pengukuran yang akurat pada anak-anak.
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+**Keterangan Gambar:**
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pengukuran Tekanan Darah pada Anak** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+| Label | Deskripsi |
+| --- | --- |
+| A | Penandaan akromion |
+| B | Peletakan pita ukur yang benar untuk mengukur panjang lengan atas |
+| C | Peletakan pita ukur yang salah |
+| D | Penandaan titik tengah panjang lengan atas |
 
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+![Screenshot 2024-09-01 at 19.41.30.png](/images/notion/24ae3444_Screenshot_2024-09-01_at_19.41.30.png)

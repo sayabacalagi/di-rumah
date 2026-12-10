@@ -1,26 +1,43 @@
 # Trichiasis
 
-**Trichiasis** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Trichiasis adalah masalah kelopak mata yang umum. Bulu mata tumbuh ke arah dalam mata. Bulu mata menggosok kornea, konjungtiva, dan permukaan dalam kelopak mata. Ini menyebabkan iritasi pada mata.
 
----
+## Apa Penyebab Trichiasis?
 
-## Ringkasan Klinis & Pembelajaran
+Terkadang orang mengalami trichiasis tanpa penyebab yang diketahui. Siapa saja bisa mengalami trichiasis, tetapi lebih umum pada orang dewasa.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Trichiasis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Trichiasis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| **Penyebab Trichiasis** | **Kondisi yang Meningkatkan Risiko** |
+| --- | --- |
+| Infeksi mata | **Herpes zoster** pada mata |
+| Peradangan kelopak mata | Trauma pada mata, seperti luka bakar |
+| Kondisi autoimun | **Blefaritis kronis** |
+| Trauma | **Trakoma** (infeksi mata parah di negara berkembang) |
+|  | Gangguan langka pada kulit dan selaput lendir (Sindrom Stevens-Johnson dan pemfigoid sikatrisial) |
 
----
+## Gejala Trichiasis
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+![Close-up photograph of an eye with trichiasis, or misdirected eyelashes](https://d31g6oeq0bzej7.cloudfront.net/Assets/image/jpeg/7d67a64c-f5cc-4809-886c-2c85e2052b3f.jpg)
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Trichiasis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+Mata Anda mungkin terasa teriritasi dengan sensasi seperti ada sesuatu di dalam mata.
 
----
+Gejala lainnya meliputi:
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+- Kemerahan
+- Mata berair
+- Sensitif terhadap cahaya terang
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.
+Bulu mata yang menggosok kornea dalam jangka waktu lama dapat menyebabkan [abrasi kornea](https://www.aao.org/eye-health/diseases/what-is-corneal-abrasion) atau bahkan ulkus kornea.
+
+## Bagaimana Trichiasis Diobati?
+
+Pengobatan trichiasis melibatkan pengangkatan bulu mata, folikel, atau keduanya, atau mengarahkan ulang pertumbuhan bulu mata.
+
+> **Metode Pengobatan:**
+>
+> - Pencabutan dengan pinset (untuk beberapa bulu mata)
+> - Bedah ablasi menggunakan laser, frekuensi radio, listrik, atau pembekuan
+> - **Elektrolisis**: Menggunakan listrik untuk menghilangkan rambut secara permanen (efektif tetapi memakan waktu, bisa menyakitkan, dan sering perlu diulang)
+> - **Kriosurgeri**: Menghilangkan bulu mata dan folikel dengan cara membekukannya (efektif tetapi berpotensi menimbulkan komplikasi)
+> - Pembedahan untuk mengubah posisi atau mengangkat beberapa bulu mata (untuk kasus yang terkait dengan kelainan kelopak mata lainnya)
+
+Contoh kasus: Seorang pasien berusia 55 tahun dengan trichiasis pada mata kanan mengalami iritasi terus-menerus. Setelah menjalani elektrolisis untuk beberapa bulu mata yang tumbuh ke dalam, gejala pasien membaik secara signifikan.

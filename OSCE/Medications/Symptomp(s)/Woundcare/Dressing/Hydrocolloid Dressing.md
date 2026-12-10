@@ -1,26 +1,42 @@
 # Hydrocolloid Dressing
 
-**Hydrocolloid Dressing** merupakan topik materi kedokteran pada ranah **Dressing** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
++: Melembabkan
 
----
+Hydrocolloid dressing adalah jenis perban khusus yang digunakan untuk merawat luka dengan cairan sedang, seperti luka bakar ringan atau luka tekan. Perban ini tahan air dan menciptakan lingkungan yang lembab dan terisolasi untuk mendukung penyembuhan luka. Sifatnya biodegradable, dapat bernapas, dan bisa melekat pada kulit sehingga tidak memerlukan plester tambahan.
 
-## Ringkasan Klinis & Pembelajaran
+### Karakteristik Utama
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Hydrocolloid Dressing**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Hydrocolloid Dressing**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+| Sifat | Keterangan |
+| --- | --- |
+| Tahan Air | Ya |
+| Lingkungan Luka | Lembab dan terisolasi |
+| Biodegradable | Ya |
+| Dapat Bernapas | Ya |
+| Perekat | Bisa melekat sendiri (tergantung jenis) |
 
----
+### Penggunaan yang Tepat
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- **Luka Ringan:**
+    - Luka gores dan abrasi
+    - Luka bakar superfisial (3-5 hari pasca luka)
+    - Luka tekan (dekubitus)
+- **Luka Khusus:**
+    - Ulkus kaki diabetik
+    - Area donor graft kulit
+    - Luka pasca operasi
+    - Area sulit seperti siku dan tumit
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Hydrocolloid Dressing** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### Hal Penting yang Perlu Diperhatikan
 
----
+> **TIDAK BOLEH DIGUNAKAN untuk:**
+>
+> - Luka dengan cairan berlebih
+> - Luka terinfeksi
+> - Luka dalam
+> - Luka dengan tendon atau tulang terekspos
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+**Perhatian Khusus:**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Pantau tanda infeksi (nyeri bertambah, kemerahan, bengkak, nanah)
+- Hati-hati pada kulit sensitif karena pelepasan perban bisa menyebabkan iritasi
+- Tidak cocok untuk luka dengan cairan banyak karena bisa bocor dan merusak kulit sekitar

@@ -1,26 +1,41 @@
 # Episkleritis
 
-**Episkleritis** merupakan topik materi kedokteran pada ranah **Episkleritis & Skleritis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Inflamasi pada episklera, umumnya disebabkan oleh penyakit autoimun.
 
----
+![Screenshot 2025-06-24 at 10.49.41.png](/images/notion/7abc2add_Screenshot_2025-06-24_at_10.49.41.png)
 
-## Ringkasan Klinis & Pembelajaran
+## Etiologi
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Episkleritis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Episkleritis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+- Idiopatik (43%)
+- Sekunder (57%)
+    - Autoimun: RA, SLE, ankylosing spondylitis, dll.
+    - Infeksi: bakteri, virus, jamur, parasit
+    - Lain-lain: atopi, trauma, penggunaan obat, dll.
 
----
+## Manifestasi Klinis
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Mata merah (pinkish red)
+- Nyeri ringan sedang / tidak nyeri
+- Visus tidak terganggu
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Episkleritis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+## Klasifikasi
 
----
+![Screenshot 2025-06-24 at 10.50.01.png](/images/notion/2483b7d8_Screenshot_2025-06-24_at_10.50.01.png)
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+| Tipe | Karakteristik |
+| --- | --- |
+| Difus | Tersering (sekitar 84% kasus) |
+| Nodular | Jarang |
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.
+## Pemeriksaan Penunjang
+
+Tes phenilefrin 10% → menghilangkan kongesti pembuluh darah konjungtiva dan episklera (blanching +), terjadi vasokonstriksi pembuluh darah.
+
+## Tatalaksana
+
+- Self-limiting
+- Simtomatis:
+    - Kortikosteroid topikal
+    - Kompres dingin
+    - Artificial tears
+    - NSAID / kortikosteroid oral → pada keadaan kronis / persisten

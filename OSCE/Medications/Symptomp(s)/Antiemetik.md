@@ -1,26 +1,45 @@
 # Antiemetik
 
-**Antiemetik** merupakan topik materi kedokteran pada ranah **Symptomp(s)** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> 🐱
+>
+> **Reseptor Dopamin D₂**
+>
+> - Reseptor Dopamin D₂ adalah protein yang terletak di membran neuron
+> - Ketika berikatan dengan dopamin, reseptor ini memicu sinyal dalam sel saraf
+>
+> **Efek Obat Antagonis D₂ di Berbagai Jalur Otak:**
+>
+> **Jalur Mesolimbik:** Mengurangi gejala psikosis
+>
+> **Jalur Nigrostriatal:** Dapat menyebabkan gangguan gerakan
+>
+> **Jalur Tuberoinfundibular:** Meningkatkan kadar prolaktin
+>
+> **Chemoreceptor Trigger Zone (CTZ):** Mencegah mual
+>
+> **Fungsi Normal Reseptor D₂:**
+>
+> - Menjaga keseimbangan gerakan
+> - Mengatur motivasi
+> - Mengontrol regulasi hormon
+> - Mengendalikan refleks muntah
+>
+> **Mekanisme Obat:** <u>Obat psikiatri dan antiemetik</u> bekerja dengan sengaja memodifikasi keseimbangan ini untuk mendapatkan efek terapeutik yang diinginkan.
 
----
+# **🎀** Antagonist of **dopamine D₂ receptors**
 
-## Ringkasan Klinis & Pembelajaran
+## ~ **Metoclopramide**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Antiemetik**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Antiemetik**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+*Antagonist of **dopamine D₂ receptors** in the CTZ ( reducing nausea). It also is an agonist of **5-HT₄ receptors** in the gut, which increases acetylcholine release, speeding up gastric emptying and acting as a prokinetic.*
 
----
+## ~ **Domperidone**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+*A peripheral antagonist of **dopamine D₂ receptors**. It works similarly to metoclopramide but does not cross the blood-brain barrier easily. This makes it effective for nausea and gastroparesis while minimizing central nervous system side effects (e.g., sedation, EPS).*
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Antiemetik** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+# **🎀 5-HT₃ receptor antagonist**
 
----
+> Metoklopramid (penghambat D₂) efektif untuk berbagai jenis mual (migren, gastroparesis) namun dapat menyebabkan gangguan gerakan dan perubahan hormon. Sementara itu, Ondansetron (penghambat 5-HT₃) sangat ampuh mengatasi mual akibat kemoterapi dengan efek samping yang berbeda, terutama sakit kepala dan sembelit.
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+## ~ **Ondansetron**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+*Highly selective antagonist of **serotonin 5-HT₃ receptors**. These receptors are located in the gut (vagus nerve), the CTZ, and the vomiting center itself. Blocking them is particularly effective against nausea caused by chemotherapy, radiation, and post-operative nausea.*

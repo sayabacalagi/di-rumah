@@ -1,9 +1,128 @@
-# Pre-Postest Luka Bakar (Burns)
+---
+title: "Pre-Postest: Luka Bakar (Burns)"
+topic_last_updated: "2026-12-09"
+---
 
-**Pre-Postest Luka Bakar (Burns)** merupakan topik materi kedokteran/kesehatan pada ranah **Bedah** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Latihan 15 soal Pretest dan Posttest untuk modul **Luka Bakar (*Burns*)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
 
-## Ringkasan Klinis & Pembelajaran
+1. Gambaran klinis yang paling khas pada **luka bakar derajat II superfisial (*superficial partial-thickness*)** adalah:
+A. Hanya kemerahan kering tanpa lepuh yang sembuh dalam 3 hari
+B. Kulit hangus kering seperti kulit samak dan tidak terasa nyeri saat ditusuk
+C. **Tampak bula/lepuh, dasar luka merah muda lembap, memucat (*blanching*) saat ditekan, dan terasa sangat nyeri**
+D. Mengenai jaringan otot dan tulang hingga tampak hitam arang
+E. Tidak ada perubahan warna kulit sama sekali
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Luka Bakar (Burns)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+2. Karakteristik klinis **luka bakar derajat III (*full-thickness*)** yang membedakannya dari derajat II superfisial adalah:
+A. Selalu sangat basah dan sangat nyeri saat disentuh kapas
+B. **Tampak kering, kaku seperti kulit samak (*leathery eschar*), berwarna putih pucat/cokelat/hangus, tidak memucat bila ditekan, dan TIDAK terasa nyeri (anestesi) karena ujung saraf dermis telah rusak**
+C. Sembuh spontan sempurna tanpa jaringan parut dalam 5 hari
+D. Hanya mengenai lapisan epidermis luar saja
+E. Selalu disertai bula bening utuh yang sangat nyeri
+
+3. Menurut aturan **Wallace (*Rule of Nines*)** pada pasien **dewasa**, persentase luas permukaan tubuh (%TBSA) untuk **1 ekstremitas atas penuh** dan **1 ekstremitas bawah penuh** berturut-turut adalah:
+A. **9% dan 18%** (kepala-leher 9%, badan depan 18%, badan belakang 18%, perineum 1%)
+B. 18% dan 9%
+C. 4,5% dan 9%
+D. 15% dan 25%
+E. 1% dan 10%
+
+4. Dalam menghitung persentase luas luka bakar (%TBSA) untuk menentukan volume resusitasi cairan, derajat luka bakar manakah yang **TIDAK ikut dimasukkan** dalam perhitungan?
+A. Luka bakar derajat II superfisial
+B. Luka bakar derajat II dalam
+C. Luka bakar derajat III (*full-thickness*)
+D. **Luka bakar derajat I (superfisial / eritema murni tanpa bula, seperti *sunburn*)**
+E. Luka bakar derajat IV
+
+5. Kumpulan tanda klinis pada pasien korban kebakaran ruang tertutup yang menjadi **alarm kuat kecurigaan trauma inhalasi** adalah:
+A. Luka bakar kecil di tumit kaki kanan saja
+B. Kulit punggung terasa gatal ringan
+C. Tekanan darah 120/80 mmHg dengan suara jernih
+D. Kuku kaki berwarna kekuningan
+E. **Luka bakar di wajah, bulu hidung/alis hangus, jelaga di rongga mulut atau sputum berjelaga (*carbonaceous sputum*), suara serak, dan stridor**
+
+6. Dalam **Rumus Parkland** klasik untuk resusitasi cairan 24 jam pertama luka bakar dewasa (**4 mL × BB (kg) × %TBSA**; atau pedoman ATLS ke-10 mulai 2 mL/kg/%TBSA dan dititrasi ke produksi urin), bagaimana pembagian jadwal pemberian cairan tersebut?
+A. Seluruh 100% volume diberikan bolus dalam 2 jam pertama
+B. **50% (separuh) volume diberikan dalam 8 jam pertama, dan 50% sisanya diberikan dalam 16 jam berikutnya**
+C. 10% dalam 8 jam pertama dan 90% dalam 16 jam berikutnya
+D. Diberikan merata dalam 72 jam
+E. Seluruhnya diberikan per oral menggunakan oralit
+
+7. Kapan titik waktu awal (**jam ke-0**) untuk menghitung batas **8 jam pertama** pemberian separuh cairan resusitasi luka bakar?
+A. **Sejak waktu kejadian luka bakar berlangsung** (sehingga bila pasien baru tiba di IGD 2 jam pascakejadian, separuh cairan pertama harus selesai diberikan dalam 6 jam sisa!)
+B. Sejak pasien tiba dan didaftarkan di IGD
+C. Sejak pasien masuk ke ruang operasi
+D. Sejak pemasangan kateter urin selesai
+E. Sejak esok pagi pukul 07.00
+
+8. Parameter klinis objektif yang paling andal untuk memantau dan mentitrasi kecepatan cairan resusitasi pada pasien luka bakar dewasa adalah:
+A. Warna baju pasien
+B. Kadar kolesterol darah
+C. **Produksi urin (*urine output*) dengan target 0,5 mL/kgBB/jam pada dewasa** (dan ~1 mL/kgBB/jam pada anak < 30 kg)
+D. Suhu ruangan IGD
+E. Frekuensi bising usus
+
+9. Pertolongan pertama di lokasi kejadian yang paling tepat untuk luka bakar termal akut (misalnya tersiram air panas) adalah:
+A. Mengoleskan pasta gigi, mentega, atau kecap manis pada luka
+B. Menempelkan es batu langsung di atas kulit yang terbakar (berisiko memperdalam iskemia/nekrosis)
+C. Memecahkan semua bula secara paksa dengan jarum biasa
+D. **Menghentikan proses pembakaran, melepaskan pakaian/perhiasan yang tidak melekat erat, dan mengalirkan air bersih bersuhu ruang/sejuk selama 15–20 menit**
+E. Menutup luka dengan kapas kering lengket
+
+10. Cairan intravena lini pertama yang paling direkomendasikan untuk resusitasi awal pasien luka bakar luas adalah:
+A. Dekstrosa 5% dalam air (D5W) murni
+B. **Kristaloid seimbang, terutama Ringer Laktat (RL)**
+C. Transfusi darah merah kemasan (*PRC*) 4 kantong segera
+D. Albumin 25% tunggal sejak jam ke-0
+E. Manitol 20%
+
+11. Seorang pria dewasa dengan berat badan **70 kg** baru saja mengalami luka bakar derajat II–III seluas **30% TBSA** (kejadian baru saja berlangsung). Menggunakan **Rumus Parkland (4 mL × BB × %TBSA)**, berapakah total kebutuhan cairan 24 jam pertama dan berapa volume yang diberikan dalam 8 jam pertama?
+A. **Total 24 jam = 8.400 mL; 8 jam pertama = 4.200 mL (525 mL/jam)**
+B. Total 24 jam = 4.200 mL; 8 jam pertama = 2.100 mL
+C. Total 24 jam = 2.100 mL; 8 jam pertama = 1.050 mL
+D. Total 24 jam = 12.000 mL; 8 jam pertama = 6.000 mL
+E. Total 24 jam = 840 mL; 8 jam pertama = 420 mL
+
+12. Seorang pria 36 tahun diselamatkan dari kebakaran kamar tertutup; ia tampak sadar namun wajahnya hangus, bulu hidung terbakar, terdapat jelaga hitam di orofaring, dan **suaranya mulai serak disertai batuk berjelaga**. Tindakan paling prioritas di IGD sebelum edema jalan napas berkembang menutup saluran napas total adalah:
+A. Menunggu sampai pasien tidak sadar baru memasang alat bantu napas
+B. Memberikan salep luka bakar di wajah terlebih dahulu selama 1 jam
+C. **Intubasi endotrakeal (ETT) dini secara terencana** untuk mengamankan jalan napas definitif sebelum edema laring membuat intubasi mustahil dilakukan
+D. Memberikan obat kumur antiseptik saja
+E. Memasang pembalut ketat di leher
+
+13. Seorang pasien mengalami **luka bakar derajat III melingkar penuh (*circumferential full-thickness burn*)** di seluruh lengan bawah kanan; beberapa jam kemudian jari-jari tangan kanan tampak pucat, dingin, nyeri saat ekstensi pasif, dan sinyal Doppler arteri radialis menghilang (sindrom kompartemen akibat efek torniket *eschar* kaku). Tindakan bedah darurat di tepi tempat tidur yang segera dilakukan (tanpa perlu anestesi umum karena jaringan *eschar* tidak nyeri) adalah:
+A. Debridemen superfisial dengan salep antibiotik
+B. Pemberian diuretik furosemid IV
+C. Amputasi lengan segera di IGD
+D. Pemasangan gips sirkular
+E. **Eskarotomi (*escharotomy*)** — insisi memanjang menembus *eschar* hingga lemak subkutan di sisi medial/lateral untuk membebaskan tekanan dan memulihkan perfusi distal
+
+14. Seorang pekerja bangunan tersengat **listrik tegangan tinggi (*high-voltage electrical burn*)**; luka masuk di telapak tangan kanan dan luka keluar di kaki kiri tampak kecil, namun otot lengan sangat tegang, **urin berwarna gelap kecokelatan (mioglobinuria)**, dan kadar CK melonjak drastis. Risiko utama dan penyesuaian target resusitasi cairan menurut ATLS adalah:
+A. Tidak perlu cairan infus karena luas luka kulit < 5%
+B. **Kerusakan otot dalam luas (rabdomiolisis) yang berisiko memicu Gagal Ginjal Akut (AKI) akibat mioglobinuria dan sindrom kompartemen** — berikan resusitasi kristaloid agresif dengan target **produksi urin lebih tinggi: 1–1,5 mL/kgBB/jam (~75–100 mL/jam pada dewasa)** hingga urin kembali jernih (serta pantau EKG & sindrom kompartemen)
+C. Batasi cairan ketat < 20 mL/jam agar tidak bengkak
+D. Langsung berikan insulin bolus untuk menghentikan mioglobinuria
+E. Cukup oleskan salep perak sulfadiazin pada luka masuk saja
+
+15. Seorang pekerja laboratorium mengalami luka bakar kimia akibat tumpahan **asam fluorida (*hydrofluoric acid* / HF)** pekat pada kedua lengan. Selain irigasi air masif segera, bahaya sistemik paling mematikan yang dapat memicu aritmia ventrikel fatal (pemanjangan QT) dan antidotum spesifiknya adalah:
+A. Hiperglikemia berat — berikan insulin IV
+B. Hiperkalsemia berat — berikan furosemid IV
+C. Methemoglobinemia — berikan metilen biru
+D. **Hipokalsemia berat dan hipomagnesemia** (karena ion fluorida menembus jaringan dalam dan mengikat kuat kalsium/magnesium) — terapi dengan **gel Kalsium Glukonas** topikal dan **Kalsium Glukonas IV** (serta koreksi magnesium) bila ada tanda toksisitas sistemik/EKG
+E. Keracunan sianida — berikan hidroksokobalamin tunggal
+
+**Kunci Jawaban:**
+1. C
+2. B
+3. A
+4. D
+5. E
+6. B
+7. A
+8. C
+9. D
+10. B
+11. A
+12. C
+13. E
+14. B
+15. D

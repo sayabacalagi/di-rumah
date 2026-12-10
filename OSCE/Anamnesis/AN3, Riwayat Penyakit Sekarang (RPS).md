@@ -1,26 +1,49 @@
 # AN3, Riwayat Penyakit Sekarang (RPS)
 
-**AN3, Riwayat Penyakit Sekarang (RPS)** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+### Karakterisasi Keluhan Utama (KU, CC)
 
----
+RPS menggambarkan CC secara lengkap dengan menjelaskan atributnya. Pendekatan ini efektif untuk gejala nyeri dan dapat dimodifikasi untuk keluhan lain seperti sesak napas, batuk, atau diare.
 
-## Ringkasan Klinis & Pembelajaran
+| **Atribut** | **Penjelasan** | **Contoh Pertanyaan** |
+| --- | --- | --- |
+| Lokasi | Tempat ketidaknyamanan/masalah | "Di mana tepatnya nyeri dirasakan?" |
+| Kualitas | Karakteristik gejala | "Bagaimana Anda menggambarkan sensasinya?" |
+| Kuantitas/Keparahan | Intensitas atau besarnya | "Dari skala 0-10, seberapa parah nyerinya?" |
+| Waktu | Onset, durasi, dan pola | "Kapan gejala mulai? Berapa lama berlangsung?" |
+| Konteks | Keadaan saat onset | "Apa yang sedang Anda lakukan saat gejala mulai?" |
+| Faktor Modifikasi | Faktor yang mempengaruhi intensitas | "Apa yang membuat gejala membaik atau memburuk?" |
+| Gejala Penyerta | Gejala lain yang muncul bersamaan | "Apakah ada gejala lain yang menyertai?" |
+| Persepsi Pasien | Pemahaman pasien tentang masalah | "Menurut Anda apa yang menyebabkan gejala ini?" |
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN3, Riwayat Penyakit Sekarang (RPS)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN3, Riwayat Penyakit Sekarang (RPS)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### Singkatan untuk Mengingat Atribut RPS
 
----
+### OPQRST
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+- Onset
+- Precipitating/Palliating factors
+- Quality
+- Region/Radiation
+- Severity
+- Timing
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN3, Riwayat Penyakit Sekarang (RPS)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+### OLD CARTS
 
----
+- Onset
+- Location
+- Duration
+- Character
+- Aggravating/Alleviating factors
+- Radiation
+- Timing
+- Setting
+- Onset
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+### SOCRATES
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+- Site
+- Character
+- Radiation
+- Associations
+- Time course
+- Exacerbating and relieving factors
+- Severity

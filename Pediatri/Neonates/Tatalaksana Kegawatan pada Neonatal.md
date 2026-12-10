@@ -1,26 +1,96 @@
 # Tatalaksana Kegawatan pada Neonatal
 
-**Tatalaksana Kegawatan pada Neonatal** merupakan topik materi kedokteran pada ranah **Neonates** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Created: September 12, 2024 10:23 AM
+
+## Deskripsi Singkat
+
+Angka Kematian Bayi (AKB) dan Neonatal di Indonesia masih tinggi:
+
+| Indikator | Angka | Sumber |
+| --- | --- | --- |
+| AKB | 24 per 1000 kelahiran hidup | SDKI 2017 |
+| Angka Kematian Neonatal | 15 per 1000 kelahiran hidup | SDKI 2017 |
+
+Penyebab utama kematian neonatal:
+
+- Prematuritas
+- Asfiksia
+- Bayi Berat Lahir Rendah (BBLR)
+- Infeksi
+
+## Tujuan Pembelajaran
+
+### A. Tujuan Pembelajaran Umum
+
+Peserta mampu melakukan tata laksana kegawatan pada bayi baru lahir.
+
+### B. Tujuan Pembelajaran Khusus
+
+Setelah pelatihan, peserta mampu:
+
+- Menjelaskan kasus kegawatan tersering pada bayi baru lahir
+- Melakukan tatalaksana awal, stabilisasi dan transport pada kegawatan neonatus
+
+## Pokok Bahasan
+
+- Kasus Kegawatan Tersering pada Bayi Baru Lahir
+- Tatalaksana awal, stabilisasi dan transport pada kegawatan neonatus
+
+## Metode Pembelajaran
+
+- Tugas baca
+- Ceramah dan tanya jawab secara online
+- On The Job Training melalui simulasi/praktik/*hands on*
+
+## Media dan Alat Bantu
+
+- Modul
+- Bahan tayang
+- Laptop/Telepon Seluler dengan aplikasi Video Conference
+- Video/film
+- Panduan Pelaksanaan Pelatihan
+- Log Book dan Daftar Tilik
+
+## Uraian Materi
+
+### Pokok Bahasan 1: Kasus Kegawatan Tersering Pada Bayi Baru Lahir
+
+"THE MISFITS" (Brosseau T, et al., Pediatr Clin N Am, 2006, 53: 69-84):
+
+| Akronim | Kegawatan |
+| --- | --- |
+| T | Trauma (Accident/Non Accident) |
+| H | Heart disease/Hypovolemia/hypoxia |
+| E | Endokrin (Congenital adrenal hyperplasia, thyrotoxicosis) |
+| M | Metabolik (electrolyte imbalance) |
+| I | Inborn Errors of Metabolism (Metabolic Emergencies) |
+| S | Sepsis (Meningitis, Pneumonia, UTI) |
+| F | Formula mishaps (Under of overdilution) |
+| I | Intestinal catastrophes (Volvulus, Intususception, NEC) |
+| T | Toxins/Poisons |
+| S | Seizures |
+
+> **Prinsip tatalaksana kegawatan tersering pada neonatus:**
+>
+> 1. Mengenal tanda bahaya klinis (trauma lahir, sianosis, pucat, ikterus, kedaruratan saluran cerna, kejang)
+> 2. Melaksanakan resusitasi
+> 3. Stabilisasi
+> 4. Proses transportasi neonatus dalam keadaan gawat darurat
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+**Sematan:**
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Tatalaksana Kegawatan pada Neonatal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Tatalaksana Kegawatan pada Neonatal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Periode Transisi Sistem Pernapasan dan Sirkulasi Neonatal
 
----
+**Kegawatan Neonatal Dengan Penampakan Kuning**
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+**Kegawatan Neonatal Dengan Penampakan Pucat**
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Tatalaksana Kegawatan pada Neonatal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+**Kegawatan Neonatal Dengan Penampakan Klinis Biru**
 
----
+**Kegawatan Trauma Neonatal**
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+**Kegawatan Saluran Cerna Neonatal**
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.
+**Kejang Neonatal**

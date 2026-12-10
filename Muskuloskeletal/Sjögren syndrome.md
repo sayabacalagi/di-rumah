@@ -1,26 +1,21 @@
 # Sjögren syndrome
 
-**Sjögren syndrome** merupakan topik materi kedokteran pada ranah **Muskuloskeletal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Sjögren syndrome is a systemic autoimmune disorder that primarily affects the body's moisture-producing glands. Initially described by Swedish physician Henrik Sjögren in the early 1900s, this condition often presents with chronic arthritis, dry eyes, and dry mouth. The dryness, or sicca symptoms, is due to inflammation and damage to the lacrimal (tear-producing) and salivary glands. Up to half of the affected individuals may also experience extra-glandular involvement, affecting other organs such as the joints, skin, lungs, gastrointestinal tract, nervous system, and kidneys. Sjögren syndrome can occur independently (primary Sjogren) or alongside other autoimmune disorders like rheumatoid arthritis and systemic lupus erythematosus (secondary Sjogren or Sjogren-overlap syndrome). Treatment typically involves managing dryness and suppressing the autoimmune response.
 
----
+### Points for Classification and Explanation
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Sjögren syndrome**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Sjögren syndrome**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Sjögren syndrome** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IRA, ACR / EULAR & AAOS (edisi mutakhir)**.
+1. **Primary Sjogren Syndrome**
+    - **Definition**: A systemic autoimmune disorder primarily presenting with sicca symptoms.
+    - **Symptoms**: Dry eyes and mouth due to inflammation and pathology of lacrimal and salivary glands.
+    - **Extra-Glandular Involvement**: Can affect joints, skin, lungs, GI tract, nervous system, and kidneys.
+2. **Secondary Sjogren Syndrome (Sjogren-overlap Syndrome)**
+    - **Definition**: Sjogren syndrome occurring in conjunction with other autoimmune disorders.
+    - **Associated Disorders**: Commonly occurs with rheumatoid arthritis (RA) and systemic lupus erythematosus (SLE).
+3. **Etiology**
+    - **Unknown Precise Cause**: Like many autoimmune disorders, the exact cause is unknown.
+    - **Genetic Predisposition**: Involves major histocompatibility (MHC) locus, particularly HLA-DQA_DQB_ haplotypes.
+    - **Environmental Triggers**: Hypothesized to result in an aberrant immune response.
+    - **Viral Involvement**: Laboratory and epidemiologic evidence implicate viruses such as Epstein-Barr virus (EBV) in disease pathogenesis.
+4. **Therapeutic Approaches**
+    - **Moisture Replacement**: Focus on replacing moisture at affected glandular sites.
+    - **Autoimmune Suppression**: Treatments aim to suppress the autoimmune response both locally and systemically.

@@ -1,26 +1,42 @@
 # Mini Mental State Examination (MMSE)
 
-**Mini Mental State Examination (MMSE)** merupakan topik materi kedokteran pada ranah **[OSCE] Geriatric Assesment** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> “Mengevaluasi fungsi kognitif secara lebih menyeluruh.”
 
----
+- **1. Orientasi Waktu (5 poin)**
+    - Tahun
+    - Musim
+    - Tanggal
+    - Hari
+    - Bulan
+- **2. Orientasi Tempat (5 poin)**
+    - Provinsi
+    - Kabupaten/Kota
+    - Daerah/kecamatan
+    - Rumah sakit/lokasi
+    - Lantai
+- **3. Registrasi (3 poin)**
+    - Sebutkan tiga objek
+    - Minta pasien mengulang
+    - Ulangi sampai pasien hafal ketiga objek
+- **4. Perhatian dan Kalkulasi (5 poin)**
+    - Hitung mundur dari 100 dengan selisih 7
+    - ATAU
+    - Eja kata "DUNIA" secara terbalik
+- **5. Mengingat Kembali (3 poin)**
+    - Tanyakan tiga objek dari pertanyaan nomor 3
+- **6. Penamaan (2 poin)**
+    - Tunjukkan dan sebutkan dua objek (contoh: jam tangan, pensil)
+- **7. Pengulangan (1 poin)**
+    - Ulangi kalimat: "Tidak ada jika, dan, atau tapi."
+- **8. Perintah 3 Tahap (3 poin)**
+    - Ambil kertas dengan tangan kanan
+    - Lipat menjadi dua
+    - Letakkan di lantai
+- **9. Membaca (1 poin)**
+    - Baca dan lakukan: "Tutup mata Anda"
+- **10. Menulis (1 poin)**
+    - Tulis sebuah kalimat (harus mengandung kata benda dan kata kerja)
+- **11. Menggambar (1 poin)**
+    - Salin gambar (contoh: dua segi lima yang berpotongan)
 
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Mini Mental State Examination (MMSE)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Mini Mental State Examination (MMSE)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Mini Mental State Examination (MMSE)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+**Total Skor Maksimal: 30 poin**

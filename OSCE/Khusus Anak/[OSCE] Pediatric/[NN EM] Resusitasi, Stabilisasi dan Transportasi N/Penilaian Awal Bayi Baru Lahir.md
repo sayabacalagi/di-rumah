@@ -1,26 +1,53 @@
 # Penilaian Awal Bayi Baru Lahir
 
-**Penilaian Awal Bayi Baru Lahir** merupakan topik materi kedokteran pada ranah **[NN EM] Resusitasi, Stabilisasi dan Transportasi N** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Langkah pertama yang harus dilakukan sebelum melakukan tindakan resusitasi adalah
 
----
+melakukan penilaian awal terhadap kondisi bayi baru lahir pada saat diterima oleh tim resusitasi.
 
-## Ringkasan Klinis & Pembelajaran
+Langkah ini akan menentukan tindakan tim resusitasi untuk melakukan tindakan selanjutnya.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Penilaian Awal Bayi Baru Lahir**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Penilaian Awal Bayi Baru Lahir**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+Komponen yang dinilai adalah usaha bernapas dan tonus otot. Terdapat dua pertanyaan yang
 
----
+penting pada saat penilaian awal yaitu:
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+1) Apakah bayi baru lahir bernapas atau menangis?
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Penilaian Awal Bayi Baru Lahir** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+2) Apakah bayi baru lahir memiliki tonus otot baik?
 
----
+Apabila dua pertanyaan tersebut jawabannya adalah “Ya” maka bayi memerlukan perawatan
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+rutin seperti jaga kehangatan, mengeringkan bayi dan melanjutkan observasi pernapasan, laju
 
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+denyut jantung dan tonus otot.
+
+Jika salah satu dari dua pertanyaan dijawab “tidak” maka bayi baru lahir memerlukan tindakan
+
+lebih lanjut yaitu resusitasi.
+
+Pernapasan merupakan tanda yang pertama kali muncul dengan gangguan kardiorespirasi.
+
+Mungkin saja penilaian pernapasan sulit dilakukan karena kadang pernapasan bayi dapat
+
+berhenti sejenak setelah usaha bernapas awal dan kemudian melanjutkan pernapasan yang
+
+cukup.
+
+Bila bayi dapat mempertahankan frekuensi denyut jantung diatas 100x/menit maka kemungkinan
+
+tidak perlu dilakukan intervensi segera namun sebaliknya jika frekuensi denyut jantung dibawah
+
+100x/menit maka kemungkinan diperlukan ventilasi positif. Frekuensi denyut jantung dapat
+
+ditentukan dengan mendengarkan bunyi jantung, meraba pulsasi pada dasar tali pusat ataupun
+
+dengan menggunakan pulse oxymeter.
+
+Tonus otot dan respons terhadap stimulasi merupakan salah satu komponen yang akurat untuk
+
+menentukan kebutuhan resusitasi. Sebagian besar bayi baru lahir akan langsung menggerakkan
+
+keempat tungkainya memulai usaha bernapas dan meningkatkan denyut jantungnya diatas
+
+16100x/menit. Bila respons bayi tidak ada atau lemah maka perlu dilakukan tindakan selanjutnya
+
+yaitu langkah awal.

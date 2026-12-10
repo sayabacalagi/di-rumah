@@ -1,26 +1,52 @@
+---
+title: "Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
 # Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi
 
-**Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi** merupakan topik materi kedokteran pada ranah **Metodologi Penelitian** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+**Evidence-Based Medicine (EBM)** memadukan bukti ilmiah terbaik, keahlian klinis dokter, dan nilai/preferensi pasien untuk menjawab pertanyaan klinis secara sistematis—mulai dari merumuskan **PICO**, memilih **desain studi** dan **uji biostatistik** yang tepat, melakukan **telaah kritis (*critical appraisal*)**, hingga menyusun **skripsi/karya tulis ilmiah** yang valid.[^1]
 
 ---
 
-## Ringkasan Klinis & Pembelajaran
+## Lapisan 1: PICO, Desain Studi & Uji Biostatistik
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+### 1. Kerangka PICO & Hierarki Bukti
+Rumuskan pertanyaan klinis dengan **P** (*Population/Patient*), **I** (*Intervention/Indicator*), **C** (*Comparator*), dan **O** (*Outcome*). Hierarki bukti klinis umumnya menempatkan *Systematic Review & Meta-Analysis of RCTs* serta *Randomized Controlled Trial (RCT)* di puncak untuk pertanyaan terapi/intervensi, sementara studi *cohort*, *case-control*, dan *cross-sectional* sangat relevan untuk prognosis, etiologi/risiko, dan prevalens.
+
+### 2. Perbandingan Desain Studi Observasional & Intervensi
+| Desain Studi | Arah Waktu | Unit Awal Pemilihan Subjek | Ukuran Efek Utama | Keunggulan & Keterbatasan Khas |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cross-Sectional** | Satu titik waktu (*snapshot*) | Populasi/sampel pada satu waktu | **Prevalence Ratio / OR** | Cepat & murah untuk prevalens; sulit memastikan sekuens temporal sebab-akibat |
+| **Case-Control** | Retrospektif | Berdasarkan **status penyakit** (Kasus vs Kontrol) | **Odds Ratio (OR)** | Efisien untuk penyakit jarang/latensi panjang; rentan *recall bias* & seleksi kontrol |
+| **Cohort** | Prospektif / Retrospektif | Berdasarkan **status paparan** (Terpajan vs Tidak) | **Relative Risk (RR)**, insidens | Dapat menghitung insidens & RR; *cohort* prospektif mahal & rawan *loss to follow-up* |
+| **RCT** | Prospektif (eksperimental) | Randomisasi alokasi intervensi | **RR / ARR / RRR / NNT** | Mengontrol *confounding* terukur & tak terukur; biaya/etik lebih ketat |
+
+### 3. Pemilihan Uji Hipotesis Biostatistik Dasar
+* **Numerik 2 kelompok berpasangan** (misalnya *pretest* vs *posttest* pada orang yang sama): *Paired t-test* (distribusi normal) atau *Wilcoxon signed-rank test* (tidak normal).
+* **Numerik 2 kelompok tidak berpasangan:** *Independent t-test* (normal + varians setara) atau *Mann–Whitney U test* (tidak normal).
+* **Numerik $\ge 3$ kelompok tidak berpasangan:** *One-way ANOVA* (normal) atau *Kruskal–Wallis test* (tidak normal).
+* **Kategorik vs Kategorik:** *Chi-square* (bila sel memenuhi syarat expected count) atau *Fisher's exact test* (tabel $2	imes 2$ dengan expected count kecil).
+
+> [!tip] Kata Seya
+> Trik cepat memilih uji statistik di soal metodologi/skripsi: lihat jenis variabel **Y (dependen)** dan **X (independen)** serta apakah **berpasangan** atau **tidak berpasangan**. Kalau data numerik melenceng jauh (*skewed*) atau $n$ kecil dan tidak normal, langsung pilih padanan **non-parametrik** (*Mann–Whitney*, *Wilcoxon*, *Kruskal–Wallis*)!
 
 ---
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+## Lapisan 2: Telaah Kritis, Bias, *Confounding* & *Red Flags* Skripsi
 
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+* **Telaah Kritis (*Critical Appraisal*):** Evaluasi **(1) Validitas internal** (apakah studi bebas dari bias seleksi, bias informasi/*measurement*, dan *confounding*?), **(2) Hasil/pentingnya klinis** (berapa besar efek dan *confidence interval* 95%, apakah bermakna secara klinis bukan sekadar $p < 0{,}05$?), dan **(3) Aplikabilitas eksternal** (apakah cocok diterapkan pada pasien di tempat praktik kita?).
+* ***Confounding* vs *Effect Modification*:**
+  * *Confounder* adalah variabel ketiga yang berhubungan dengan paparan dan secara independen memengaruhi *outcome* (bukan perantara dalam jalur kausal); dapat dikontrol saat desain (randomisasi, restriksi, *matching*) atau analisis (stratifikasi/multivariat).
+  * *Effect modifier* mengubah besar efek paparan di tiap strata (dilaporkan terpisah per strata, tidak "diratakan").
+* **Tanda Bahaya (*Red Flags*) Skripsi & Riset:** Menggunakan desain *case-control* untuk menghitung *Relative Risk* langsung, menyimpulkan kausalitas kuat dari studi *cross-sectional* tunggal, mengabaikan *loss to follow-up* tinggi, atau melakukan *p-hacking* / manipulasi data.
+
+> [!tip] Kata Seya
+> Jangan terpukau pada **$p < 0{,}05$** saja! Selalu cek **ukuran efek dan 95% CI**: jika 95% CI untuk RR atau OR **melewati angka 1,0** (misalnya 0,72–1,45), hasilnya tidak signifikan secara statistik; jika 95% CI untuk perbedaan rata-rata **melewati 0**, juga tidak signifikan.
 
 ---
 
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+## Referensi
+[^1]: Guyatt G, Rennie D, Meade MO, Cook DJ. *Users' Guides to the Medical Literature: A Manual for Evidence-Based Clinical Practice*. McGraw Hill.
+[^2]: Sastroasmoro S, Ismael S. *Dasar-Dasar Metodologi Penelitian Klinis*. Edisi ke-5. Sagung Seto.

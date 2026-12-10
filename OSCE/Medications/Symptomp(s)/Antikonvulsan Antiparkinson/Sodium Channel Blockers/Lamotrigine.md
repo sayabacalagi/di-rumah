@@ -1,26 +1,17 @@
 # Lamotrigine
 
-**Lamotrigine** merupakan topik materi kedokteran pada ranah **Sodium Channel Blockers** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Bipolar (https://app.notion.com/p/Bipolar-5edec421737a44008ac419dcefa49f54?pvs=21) 
+Category: Phenyltriazine
+Theurapeutic: Anticonvulsant
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Lamotrigine**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Lamotrigine**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Lamotrigine** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+| **Condition** | **Patient Type** | **Therapy Type** | **Dosage** |
+| --- | --- | --- | --- |
+| Epilepsy | Adults | Monotherapy or adjunctive therapy without valproate | Initial: 25 mg once daily for 2 weeks, then 50 mg once daily for 2 weeks. Increase to max 50-100 mg/day every 1-2 weeks. |
+| Epilepsy | Children 2-12 years | Monotherapy or adjunctive therapy without valproate | Initial: 0.3 mg/kg/day for 2 weeks, then 0.6 mg/kg/day for 2 weeks. Increase to max 0.6 mg/kg/day every 1-2 weeks. |
+| Epilepsy | Adults | Adjunctive therapy with other antiepileptics (without valproate) | Initial: 50 mg once daily for 2 weeks, then 50 mg twice daily for 2 weeks. Increase to max 100 mg/day every 1-2 weeks. |
+| Epilepsy | Children 2-12 years | Adjunctive therapy with other antiepileptics (without valproate) | Initial: 0.6 mg/kg/day in 2 divided doses for 2 weeks, then 1.2 mg/kg/day in 2 divided doses for 2 weeks. Increase to max 1.2 mg/kg/day every 1-2 weeks. |
+| Epilepsy | Adults | Adjunctive therapy with valproate | Initial: 25 mg every other day for 2 weeks, then 25 mg once daily for 2 weeks. Increase to max 25-50 mg/day every 1-2 weeks. |
+| Epilepsy | Children 2-12 years | Adjunctive therapy with valproate | Initial: 0.15 mg/kg once daily for 2 weeks, then 0.3 mg/kg once daily for 2 weeks. Increase to max 0.3 mg/kg/day every 1-2 weeks. |
+| Bipolar Disorder | Adults | Monotherapy or adjunctive therapy without valproate or other antiepileptics | Initial: 25 mg once daily for 2 weeks, then 50 mg/day in 1-2 doses for 2 weeks, then 100 mg/day in 1-2 doses for 1 week. Increase to target dose of 200 mg/day. |
+| Bipolar Disorder | Adults | Adjunctive therapy with other antiepileptics (without valproate) | Initial: 50 mg once daily for 2 weeks, then 50 mg twice daily for 2 weeks, then 100 mg twice daily for 1 week, then 150 mg twice daily for 1 week. If needed, increase to 200 mg twice daily. |
+| Bipolar Disorder | Adults | Adjunctive therapy with valproate | Initial: 25 mg every other day for 2 weeks, then 25 mg once daily for 2 weeks, then 50 mg/day in 1-2 doses for 1 week. Increase to target dose of 100 mg/day. Maximum dose is 200 mg/day. |

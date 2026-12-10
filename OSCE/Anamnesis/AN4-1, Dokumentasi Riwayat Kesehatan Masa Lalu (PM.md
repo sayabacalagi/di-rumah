@@ -1,26 +1,79 @@
-# AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PM
+# AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PMH, RPD)
 
-**AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PM** merupakan topik materi kedokteran pada ranah **Anamnesis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> PMH biasanya didokumentasikan dalam beberapa kategori utama berikut:
+>
+> | **Kategori** | **Deskripsi** |
+> | --- | --- |
+> | Riwayat Kesehatan Masa Lalu | Mencakup penyakit masa kanak-kanak dan dewasa |
+> | Riwayat Pembedahan | Semua operasi yang pernah dilakukan |
+> | Riwayat Kebidanan dan Kandungan | Informasi kehamilan dan kesehatan wanita |
+> | Riwayat Kejiwaan | Kondisi dan pengobatan kesehatan mental |
 
----
+> ## Pemeliharaan Kesehatan
+>
+> Bagian ini mencakup informasi tentang imunisasi dan tindakan pencegahan sesuai usia:
+>
+> - Imunisasi:
+>     - Vaksin polio oral (tahun tidak pasti)
+>     - Suntikan tetanus × 2 (1982), booster 1 tahun kemudian
+>     - Vaksin flu (2000), tidak ada reaksi
+> - Tes skrining:
+>     - Pap smear terakhir: 2018, normal
+>     - Mamogram: 2019, normal
 
-## Ringkasan Klinis & Pembelajaran
+> ## Pengobatan
+>
+> Saat mendokumentasikan pengobatan:
+>
+> - Cantumkan nama, dosis, rute, dan frekuensi penggunaan
+> - Daftar semua jenis obat:
+>     - Obat resep
+>     - Obat bebas (OTC)
+>     - Vitamin dan suplemen
+>     - Pengobatan topikal (misalnya, tetes mata, salep)
+>     - Kontrasepsi oral
+>     - Obat-obatan rumahan
+>     - Obat-obatan pinjaman
+> - Minta pasien untuk membawa semua obat-obatan untuk dokumentasi yang akurat
+>
+> Pendekatan komprehensif ini memastikan riwayat medis yang menyeluruh dan akurat.
 
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PM**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PM**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+> ## **Contoh Dokumentasi PMH:**
+>
+> **Penyakit Masa Kanak-kanak:** 
+> Campak, cacar air. Tidak ada demam scarlet atau demam rematik.
+>
+> **Penyakit Masa Dewasa:** 
+> Pielonefritis, 2016, dengan demam dan nyeri pinggang kanan; diobati dengan ampisilin; mengalami ruam menyeluruh dengan gatal beberapa hari kemudian; tidak ada infeksi berulang. Kunjungan dokter gigi terakhir 2 tahun yang lalu.
+>
+> **Pembedahan:** 
+> Tonsilektomi, usia 6 tahun; apendektomi, usia 13 tahun. Jahitan untuk luka robek, 2012, setelah menginjak pecahan kaca.
+>
+> **Kebidanan/Kandungan:** 
+> G3P3 (3-0-0-3), dengan persalinan normal per vagina. Tiga anak hidup. Menstruasi pertama usia 12 tahun. Menstruasi terakhir 6 bulan yang lalu.
+>
+> **Kejiwaan:** Tidak ada.
+>
+> <aside>
+>
+> **Catatan:** Gravida (G) mengacu pada jumlah kehamilan, sedangkan Paritas (P) menunjukkan jumlah persalinan (cukup bulan, prematur, keguguran, dan anak hidup).
 
----
+</aside>
 
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PM** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ## Alergi
+>
+> Saat mendokumentasikan alergi, penting untuk:
+>
+> - Menanyakan tentang reaksi spesifik terhadap setiap obat
+> - Menanyakan tentang alergi terhadap makanan, serangga, atau faktor lingkungan
+> - Membedakan antara reaksi obat yang merugikan, reaksi alergi, dan efek samping
+>
+> Definisi:
+>
+> | **Istilah** | **Definisi** | **Contoh** |
+> | --- | --- | --- |
+> | Reaksi obat yang merugikan | Setiap respons berbahaya dan tidak diinginkan terhadap obat pada dosis normal | Mual berat dari obat pereda nyeri umum |
+> | Alergi | Reaksi obat yang merugikan yang dimediasi oleh respons imun | Ruam menyeluruh, mengi, atau gatal-gatal |
+> | Efek samping | Efek yang diharapkan dan diketahui dari suatu obat yang bukan merupakan hasil terapeutik yang diinginkan | Mengantuk dari antihistamin |
+>
+> **Catatan:** Pasien mungkin melaporkan "alergi" padahal sebenarnya itu adalah efek samping, yang dapat mempengaruhi keputusan pengobatan di masa depan.

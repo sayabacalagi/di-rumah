@@ -1,26 +1,27 @@
-# PCD1, Cardiac Examination Inspection
+# PCD1, Cardiac Examination: Inspection
 
-**PCD1, Cardiac Examination Inspection** merupakan topik materi kedokteran pada ranah **[OSCE] Cardiovascular** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
+> ## 1. Temuan Utama yang Perlu Diperhatikan
+>
+> | Apical Impulse/PMI | • Lokasi normal: ICS 5, midclavicular line
+> • Lokasi abnormal: indikasi kardiomegali/hipertrofi ventrikel |
+> | --- | --- |
+> | Pulsasi Abnormal | • Parasternal heave: tanda hipertrofi ventrikel kanan
+> • Pulsasi epigastrium: kemungkinan pembesaran ventrikel kanan
+> • Retraksi sistolik: adhesi perikardial/gagal ventrikel kanan berat |
+> | Kelainan Dinding Dada | • Pectus excavatum/carinatum
+> • Bekas operasi sebelumnya |
+> | Distensi Vena | • Distensi vena jugularis
+> • Vena kolateral yang tampak di dinding dada |
 
----
-
-## Ringkasan Klinis & Pembelajaran
-
-- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **PCD1, Cardiac Examination Inspection**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
-- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **PCD1, Cardiac Examination Inspection**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
-- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
-
----
-
-## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
-
-- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **PCD1, Cardiac Examination Inspection** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
-- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
-
----
-
-## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
-
-- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
-- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
-- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.
+> ## 2. Teknik Pemeriksaan
+>
+> - Persiapan:
+>     - Posisikan pasien dengan sudut 30-45 derajat
+>     - Pastikan ruangan memiliki pencahayaan yang baik
+> - Langkah pemeriksaan:
+>     - Amati dari berbagai sudut (depan, samping, oblique)
+>     - Gunakan pencahayaan tangensial untuk melihat gerakan halus
+>     - Minta pasien menahan napas sejenak
+>     - Catat asimetri/pulsasi abnormal untuk evaluasi palpasi selanjutnya
+>
+> Ingat: Inspeksi adalah langkah awal yang penting dalam pemeriksaan jantung dan memberikan petunjuk awal adanya kelainan kardiak.
