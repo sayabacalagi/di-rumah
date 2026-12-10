@@ -1,9 +1,9 @@
 # Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar
 
-**Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar** merupakan topik materi kedokteran/kesehatan pada ranah **Prinsip Biomedik Dasar** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Prinsip biomedik dasar menyatukan anatomi, histologi, fisiologi, biokimia, mikrobiologi, dan farmakologi sebagai landasan ilmiah untuk memahami struktur normal tubuh, mekanisme homeostasis, patogenesis penyakit, interaksi mikroba, serta kerja obat.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Prinsip biomedik dasar menyatukan anatomi, histologi, fisiologi, biokimia, mikrobiologi, dan farmakologi sebagai landasan ilmiah untuk memahami struktur normal tubuh, mekanisme homeostasis, patogenesis penyakit, interaksi mikroba, serta kerja obat.
+- **Evaluasi & penerapan klinis:** Hubungkan setiap temuan klinis atau hasil pemeriksaan penunjang dengan struktur anatomi/histologis, jalur fisiologis/biokimia, mekanisme patogen mikroba, atau prinsip farmakokinetik/farmakodinamik obat yang mendasarinya.
+- **Tatalaksana, keselamatan & tindak lanjut:** Gunakan penalaran biomedik yang terintegrasi untuk merumuskan diagnosis kerja, memilih pemeriksaan atau terapi yang rasional, dan memahami potensi efek samping maupun komplikasi.

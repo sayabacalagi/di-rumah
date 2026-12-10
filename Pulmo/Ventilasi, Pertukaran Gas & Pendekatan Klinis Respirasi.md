@@ -1,9 +1,9 @@
 # Ventilasi, Pertukaran Gas & Pendekatan Klinis Respirasi
 
-**Ventilasi, Pertukaran Gas & Pendekatan Klinis Respirasi** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Sistem respirasi menjalankan ventilasi pulmoner, difusi gas di membran alveolokapiler, dan perfusi paru untuk mempertahankan oksigenasi dan eliminasi karbon dioksida, yang dapat terganggu akibat obstruksi jalan napas, penyakit parenkim/interstisial, kelainan dinding dada/neuromuskular, atau gangguan vaskular paru.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ventilasi, Pertukaran Gas & Pendekatan Klinis Respirasi**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Sistem respirasi menjalankan ventilasi pulmoner, difusi gas di membran alveolokapiler, dan perfusi paru untuk mempertahankan oksigenasi dan eliminasi karbon dioksida, yang dapat terganggu akibat obstruksi jalan napas, penyakit parenkim/interstisial, kelainan dinding dada/neuromuskular, atau gangguan vaskular paru.
+- **Evaluasi & penerapan klinis:** Nilai keluhan sesak napas, batuk, dahak, hemoptisis, atau nyeri dada pleuritik bersama frekuensi napas, penggunaan otot bantu napas, sianosis, saturasi oksigen, pemeriksaan toraks (inspeksi, palpasi, perkusi, auskultasi), serta spirometri, foto toraks, atau analisis gas darah sesuai kebutuhan.
+- **Tatalaksana, keselamatan & tindak lanjut:** Atasi hipoksemia atau gagal napas secara tepat dengan oksigenasi/dukungan ventilasi sesuai indikasi, tangani penyebab dasar obstruksi/infeksi/kongesti, dan kenali tanda distres napas berat yang memerlukan intervensi darurat.

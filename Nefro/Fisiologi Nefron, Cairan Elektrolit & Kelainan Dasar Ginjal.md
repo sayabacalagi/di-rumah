@@ -1,9 +1,9 @@
 # Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal
 
-**Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Ginjal mempertahankan homeostasis cairan, osmolalitas, keseimbangan elektrolit (natrium, kalium, kalsium, fosfat, magnesium) dan asam-basa, tekanan darah, eritropoiesis, serta ekskresi produk sisa metabolik melalui filtrasi glomerulus, reabsorpsi tubulus, sekresi, dan regulasi hormonal.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Ginjal mempertahankan homeostasis cairan, osmolalitas, keseimbangan elektrolit (natrium, kalium, kalsium, fosfat, magnesium) dan asam-basa, tekanan darah, eritropoiesis, serta ekskresi produk sisa metabolik melalui filtrasi glomerulus, reabsorpsi tubulus, sekresi, dan regulasi hormonal.
+- **Evaluasi & penerapan klinis:** Pendekatan klinis ginjal dan cairan-elektrolit menilai status volume intravaskular, diuresis, edema, tekanan darah, gejala uremia atau gangguan elektrolit/asam-basa, serta pemeriksaan kreatinin/eGFR, ureum, elektrolit serum, analisis gas darah, dan urinalisis.
+- **Tatalaksana, keselamatan & tindak lanjut:** Sesuaikan terapi cairan, elektrolit, dan dosis obat dengan fungsi ginjal serta status volume pasien, hindari obat nefrotoksik yang tidak perlu, dan tangani segera kelainan elektrolit/asam-basa atau overload cairan yang mengancam jiwa.

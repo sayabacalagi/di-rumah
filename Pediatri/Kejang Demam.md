@@ -1,9 +1,9 @@
 # Kejang Demam
 
-**Kejang Demam** merupakan topik materi kedokteran/kesehatan pada ranah **Pediatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Kejang demam adalah bangkitan kejang pada anak yang terjadi saat demam (suhu >= 38 C) tanpa infeksi intrakranial, gangguan metabolik akut, atau riwayat kejang tanpa demam sebelumnya, umumnya pada usia 6 bulan hingga 5 tahun.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Kejang Demam**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Kejang demam adalah bangkitan kejang pada anak yang terjadi saat demam (suhu >= 38 C) tanpa infeksi intrakranial, gangguan metabolik akut, atau riwayat kejang tanpa demam sebelumnya, umumnya pada usia 6 bulan hingga 5 tahun.
+- **Evaluasi & penerapan klinis:** Evaluasi karakteristik kejang (umum vs fokal, durasi, frekuensi dalam 24 jam, pemulihan pascakejang), cari sumber demam ekstrakranium, dan singkirkan infeksi SSP (terutama meningitis/ensefalitis) bila ada tanda rangsang meningeal, kesadaran menurun menetap, atau usia sangat muda/faktor risiko.
+- **Tatalaksana, keselamatan & tindak lanjut:** Fokus pada keamanan saat kejang, penghentian kejang berkepanjangan (> 5 menit) sesuai protokol, penanganan penyebab demam, edukasi orang tua tentang pertolongan pertama dan tanda bahaya, serta penjelasan bahwa kejang demam sederhana umumnya memiliki prognosis baik.

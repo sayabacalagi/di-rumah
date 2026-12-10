@@ -1,9 +1,9 @@
 # Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular
 
-**Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular** merupakan topik materi kedokteran/kesehatan pada ranah **Kardiovaskular** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Sistem kardiovaskular mengalirkan darah beroksigen dan nutrisi ke jaringan serta mengangkut produk metabolik melalui pompa jantung dan jaringan vaskular, diatur oleh curah jantung (CO = HR x SV), tahanan vaskular sistemik (SVR), preload, afterload, kontraktilitas, dan mekanisme kompensasi neurohormonal.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Sistem kardiovaskular mengalirkan darah beroksigen dan nutrisi ke jaringan serta mengangkut produk metabolik melalui pompa jantung dan jaringan vaskular, diatur oleh curah jantung (CO = HR x SV), tahanan vaskular sistemik (SVR), preload, afterload, kontraktilitas, dan mekanisme kompensasi neurohormonal.
+- **Evaluasi & penerapan klinis:** Evaluasi keluhan kardiovaskular (nyeri dada, sesak napas, ortopnea, palpitasi, sinkop, atau edema perifer), tanda vital, JVP, pulsasi perifer, bunyi jantung dan bising, serta pemeriksaan dasar seperti EKG, foto toraks, dan laboratorium sesuai indikasi.
+- **Tatalaksana, keselamatan & tindak lanjut:** Kenali tanda gangguan hemodinamik/perfusi tidak adekuat, kendalikan faktor risiko kardiovaskular sejak dini, dan rujuk atau tangani segera bila ditemukan kegawatdaruratan jantung seperti iskemia miokard akut, gagal jantung akut, aritmia tidak stabil, atau syok.

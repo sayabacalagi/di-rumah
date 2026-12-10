@@ -1,9 +1,9 @@
 # Anatomi Tulang-Sendi-Otot, Pemeriksaan Lokalis & Kelainan MSK
 
-**Anatomi Tulang-Sendi-Otot, Pemeriksaan Lokalis & Kelainan MSK** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Sistem muskuloskeletal menopang tubuh, melindungi organ vital, dan memungkinkan pergerakan melalui tulang, sendi, kartilago, ligamen, tendon, bursa, dan otot yang dipersarafi oleh sistem saraf tepi/pusat.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi Tulang-Sendi-Otot, Pemeriksaan Lokalis & Kelainan MSK**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Sistem muskuloskeletal menopang tubuh, melindungi organ vital, dan memungkinkan pergerakan melalui tulang, sendi, kartilago, ligamen, tendon, bursa, dan otot yang dipersarafi oleh sistem saraf tepi/pusat.
+- **Evaluasi & penerapan klinis:** Lakukan pemeriksaan lokalis secara runtut (Look/inspeksi bentuk, warna, bengkak, atrofi, deformitas; Feel/palpasi nyeri tekan, hangat, krepitasi, efusi, struktur anatomis; Move/rentang gerak aktif-pasif dan kekuatan; serta tes provokasi/khusus dan status neurovaskular distal).
+- **Tatalaksana, keselamatan & tindak lanjut:** Bedakan kelainan traumatik, inflamasi/autoimun, degeneratif, infeksi, atau metabolik, perhatikan tanda bahaya seperti fraktur terbuka, sindrom kompartemen, artritis septik, atau defisit neurovaskular, serta arahkan tatalaksana dan rehabilitasi yang aman.

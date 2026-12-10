@@ -1,9 +1,9 @@
 # Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal
 
-**Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal** merupakan topik materi kedokteran/kesehatan pada ranah **Gastrointestinal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Sistem gastrointestinal memproses makanan dan cairan melalui motilitas, sekresi enzim/asam/empedu, pencernaan, dan absorpsi nutrisi serta air-elektrolit, dengan persarafan enterik, otonom, dan mikrobiota usus yang berperan penting pada fungsi dan gejala klinis.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Sistem gastrointestinal memproses makanan dan cairan melalui motilitas, sekresi enzim/asam/empedu, pencernaan, dan absorpsi nutrisi serta air-elektrolit, dengan persarafan enterik, otonom, dan mikrobiota usus yang berperan penting pada fungsi dan gejala klinis.
+- **Evaluasi & penerapan klinis:** Anamnesis GI menilai karakteristik nyeri abdomen, mual/muntah, perubahan pola defekasi/feses, perdarahan saluran cerna, ikterus, atau penurunan berat badan, disertai inspeksi/auskultasi/perkusi/palpasi abdomen yang sistematis serta identifikasi tanda bahaya (alarm symptoms) dan abdomen akut.
+- **Tatalaksana, keselamatan & tindak lanjut:** Sesuaikan pemeriksaan penunjang dan tatalaksana awal dengan lokasi serta kegawatan keluhan, jaga hidrasi dan nutrisi, serta rujuk segera bila ada tanda perdarahan aktif berat, obstruksi/perforasi, atau ikterus obstruktif/infeksi berat.

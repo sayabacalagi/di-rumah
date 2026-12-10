@@ -1,9 +1,9 @@
 # Lokalisasi Lesi, Pemeriksaan Saraf & Kelainan Neurologis
 
-**Lokalisasi Lesi, Pemeriksaan Saraf & Kelainan Neurologis** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Pendekatan neurologis berfokus pada dua pertanyaan inti: di mana letak lesi anatomis pada sistem saraf (lokalisasi) dan bagaimana perjalanan waktunya (akut, subakut, kronik, episodik, atau progresif) untuk menyempitkan etiologi vaskular, infeksi, inflamasi/autoimun, degeneratif, metabolik, toksik, atau neoplastik.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Lokalisasi Lesi, Pemeriksaan Saraf & Kelainan Neurologis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Pendekatan neurologis berfokus pada dua pertanyaan inti: di mana letak lesi anatomis pada sistem saraf (lokalisasi) dan bagaimana perjalanan waktunya (akut, subakut, kronik, episodik, atau progresif) untuk menyempitkan etiologi vaskular, infeksi, inflamasi/autoimun, degeneratif, metabolik, toksik, atau neoplastik.
+- **Evaluasi & penerapan klinis:** Padukan riwayat perjalanan gejala dengan pemeriksaan saraf terfokus (kesadaran/fungsi luhur, saraf kranialis, motorik/refleks, sensorik, koordinasi, rangsang meningeal, dan gait) untuk membedakan kelainan sentral vs perifer serta menentukan pemeriksaan penunjang (CT/MRI, EEG, pungsi lumbal, atau ENMG).
+- **Tatalaksana, keselamatan & tindak lanjut:** Kenali tanda bahaya neurologis akut (seperti defisit fokal mendadak, penurunan kesadaran, kejang berulang/status epileptikus, atau tanda herniasi/meningitis) untuk stabilisasi dan rujukan cepat, serta rencanakan rehabilitasi dan pencegahan komplikasi.

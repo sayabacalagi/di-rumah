@@ -1,9 +1,9 @@
 # Psikopatologi, Status Mental & Gangguan Jiwa Dasar
 
-**Psikopatologi, Status Mental & Gangguan Jiwa Dasar** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Psikopatologi dan psikiatri umum mempelajari tanda dan gejala gangguan mental, dinamika psikososial dan biologisnya, serta pendekatan wawancara klinis dan pemeriksaan status mental untuk menegakkan diagnosis dan merencanakan perawatan yang manusiawi.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Psikopatologi, Status Mental & Gangguan Jiwa Dasar**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Psikopatologi dan psikiatri umum mempelajari tanda dan gejala gangguan mental, dinamika psikososial dan biologisnya, serta pendekatan wawancara klinis dan pemeriksaan status mental untuk menegakkan diagnosis dan merencanakan perawatan yang manusiawi.
+- **Evaluasi & penerapan klinis:** Bedakan variasi reaksi emosional normal terhadap stresor dengan sindrom gangguan jiwa yang memenuhi kriteria diagnostik dan menimbulkan distres atau hendaya fungsi, sambil menyingkirkan penyebab medis umum, zat/obat, serta menilai risiko bunuh diri atau kekerasan.
+- **Tatalaksana, keselamatan & tindak lanjut:** Bangun hubungan terapeutik yang aman dan non-stigma, kombinasikan intervensi psikologis/psikososial dan farmakoterapi sesuai indikasi, libatkan keluarga/sistem pendukung secara tepat, dan pantau keamanan serta kepatuhan terapi.
