@@ -26,11 +26,11 @@ export const metadata: Metadata = {
   title: "Ayo belajar bersama Seya",
   icons: {
     icon: [
-      { url: "/seya-favicon.png?v=seya2", type: "image/png", sizes: "64x64" },
-      { url: "/favicon.ico?v=seya2", sizes: "any" },
+      { url: "/favin-icon.png?v=favin1", type: "image/png", sizes: "64x64" },
+      { url: "/favicon.ico?v=favin1", sizes: "any" },
     ],
-    shortcut: "/favicon.ico?v=seya2",
-    apple: "/seya-favicon.png?v=seya2",
+    shortcut: "/favicon.ico?v=favin1",
+    apple: "/favin-icon.png?v=favin1",
   },
   description:
     "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
