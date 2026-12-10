@@ -1,9 +1,9 @@
 # Gout
 
-Gout adalah penyakit artritis kristal akibat deposisi kristal monosodium urat di persendian dan jaringan lunak akibat hiperurisemia persisten yang memicu respons inflamasi akut dimediasi neutrofil dan sitokin.
+Gout adalah artritis inflamasi akibat pengendapan kristal monosodium urat di rongga sendi dan jaringan akibat hiperurisemia, yang memicu inflamasi akut nyeri hebat dan dapat berulang bila kadar urat tidak terkendali.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Gout adalah penyakit artritis kristal akibat deposisi kristal monosodium urat di persendian dan jaringan lunak akibat hiperurisemia persisten yang memicu respons inflamasi akut dimediasi neutrofil dan sitokin.
-- **Evaluasi & diagnosis klinis:** Serangan artritis gout akut khasnya muncul cepat (mencapai puncak dalam < 24 jam) berupa nyeri hebat, bengkak, kemerahan, dan hangat—sering monoartikular pada sendi metatarsofalangeal pertama (podagra), pergelangan kaki, atau lutut—dan dapat berulang atau membentuk tofi kronik.
-- **Tatalaksana, pemantauan & tanda bahaya:** Pada serangan akut, berikan antiinflamasi sedini mungkin (NSAID, kolkisin, atau kortikosteroid sesuai kontraindikasi), evaluasi kadar asam urat/fungsi ginjal/komorbid metabolik, edukasi diet dan hidrasi, serta atur urate-lowering therapy sesuai pedoman.
+- **Konsep & patofisiologi:** Gout adalah artritis inflamasi akibat pengendapan kristal monosodium urat di rongga sendi dan jaringan akibat hiperurisemia, yang memicu inflamasi akut nyeri hebat dan dapat berulang bila kadar urat tidak terkendali.
+- **Evaluasi & diagnosis klinis:** Kenali serangan akut monoartikular yang cepat memuncak (sering pada sendi MTP-1, pergelangan kaki, atau lutut) dengan tanda radang jelas, serta bedakan dari artritis septik atau pseudogout/CPPD dan kaji faktor risiko/komorbid ginjal atau metabolik.
+- **Tatalaksana, pemantauan & tanda bahaya:** Berikan antiinflamasi akut dini (NSAID, kolkisin, atau kortikosteroid sesuai kontraindikasi), edukasi pola makan/cairan, dan atur terapi penurun asam urat sesuai pedoman.

@@ -1,9 +1,9 @@
 # Efusi Pleura
 
-Efusi pleura adalah akumulasi cairan berlebih di dalam rongga pleura akibat ketidakseimbangan antara produksi dan reabsorpsi cairan pleura yang dapat bersifat transudat (misalnya gagal jantung, sirosis, sindrom nefrotik) atau eksudat (misalnya infeksi/parapneumonia, keganasan, emboli paru, penyakit autoimun).
+Efusi pleura adalah penumpukan cairan abnormal di rongga pleura yang dapat bersifat transudat atau eksudat akibat gangguan keseimbangan produksi dan reabsorpsi cairan pleura.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Efusi pleura adalah akumulasi cairan berlebih di dalam rongga pleura akibat ketidakseimbangan antara produksi dan reabsorpsi cairan pleura yang dapat bersifat transudat (misalnya gagal jantung, sirosis, sindrom nefrotik) atau eksudat (misalnya infeksi/parapneumonia, keganasan, emboli paru, penyakit autoimun).
-- **Evaluasi & diagnosis klinis:** Gejala dapat berupa sesak napas progresif, nyeri dada pleuritik, atau batuk; pemeriksaan fisik menemukan gerak dada tertinggal, fremitus taktil dan vokal menurun/menghilang, perkusi redup/pekak, dan suara napas melemah/menghilang di sisi lesi, dikonfirmasi dengan foto toraks dan/atau USG toraks.
-- **Tatalaksana, pemantauan & tanda bahaya:** Analisis cairan pleura (kriteria Light bila perlu) membantu membedakan transudat dan eksudat; tatalaksana meliputi pengobatan etiologi yang mendasari, torakosentesis terapeutik/diagnostik atau drainage dada bila sesak berat/empiema/komplikasi, serta pemantauan tanda re-ekspansi paru dan infeksi.
+- **Konsep & patofisiologi:** Efusi pleura adalah penumpukan cairan abnormal di rongga pleura yang dapat bersifat transudat atau eksudat akibat gangguan keseimbangan produksi dan reabsorpsi cairan pleura.
+- **Evaluasi & diagnosis klinis:** Periksa gerak dada, fremitus, perkusi redup/pekak, dan suara napas melemah/menghilang, konfirmasi dengan foto toraks/USG, dan bedakan transudat vs eksudat.
+- **Tatalaksana, pemantauan & tanda bahaya:** Obati penyebab dasarnya, lakukan torakosentesis/drainage dada bila ada indikasi klinis, dan pantau respons serta komplikasi.

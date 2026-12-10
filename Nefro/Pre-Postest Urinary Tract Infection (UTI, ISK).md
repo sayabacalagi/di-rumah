@@ -1,9 +1,9 @@
 # Pre-Postest Urinary Tract Infection (UTI, ISK)
 
-Infeksi Saluran Kemih (ISK) adalah kolonisasi dan invasi mikroba pada saluran kemih (paling sering Escherichia coli), yang diklasifikasikan menjadi ISK bawah (sistitis) atau ISK atas (pielonefritis) serta ISK tanpa komplikasi atau dengan komplikasi.
+Infeksi saluran kemih adalah infeksi mikroba pada saluran kemih bawah (sistitis) atau atas (pielonefritis) dengan Escherichia coli sebagai penyebab tersering.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Infeksi Saluran Kemih (ISK) adalah kolonisasi dan invasi mikroba pada saluran kemih (paling sering Escherichia coli), yang diklasifikasikan menjadi ISK bawah (sistitis) atau ISK atas (pielonefritis) serta ISK tanpa komplikasi atau dengan komplikasi.
-- **Evaluasi & diagnosis klinis:** Gejala sistitis meliputi disuria, frekuensi, urgensi, nyeri suprapubik, atau hematuria tanpa demam sistemik signifikan; pielonefritis cenderung disertai demam, menggigil, nyeri pinggang/costovertebral angle tenderness, atau mual/muntah; konfirmasi dengan urinalisis dan kultur urin sebelum antibiotik pada kasus tertentu (kehamilan, pielonefritis, laki-laki, atau ISK berulang/komplikata).
-- **Tatalaksana, pemantauan & tanda bahaya:** Pilih antibiotik empiris sesuai pola resistensi lokal, lokasi/derajat infeksi, serta kondisi pasien (misalnya kehamilan atau gangguan ginjal), anjurkan hidrasi cukup dan tidak menahan BAK, serta evaluasi cepat bila gejala tidak membaik atau muncul tanda urosepsis.
+- **Konsep & patofisiologi:** Infeksi saluran kemih adalah infeksi mikroba pada saluran kemih bawah (sistitis) atau atas (pielonefritis) dengan Escherichia coli sebagai penyebab tersering.
+- **Evaluasi & diagnosis klinis:** Bedakan gejala sistitis (disuria, frekuensi, urgensi, nyeri suprapubik) dengan pielonefritis (demam, menggigil, nyeri pinggang/CVA, mual/muntah) serta faktor risiko komplikasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Pilih antibiotik sesuai pedoman, lokasi infeksi, dan kondisi pasien, anjurkan hidrasi cukup, serta waspadai tanda urosepsis.
