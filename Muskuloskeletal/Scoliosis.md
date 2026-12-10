@@ -1,9 +1,9 @@
 # Scoliosis
 
-**Scoliosis** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Skoliosis adalah kelengkungan lateral tulang belakang (umumnya disertai komponen rotasi vertebra) dengan sudut Cobb >= 10 derajat pada radiografi anteroposterior/posteroanterior tulang belakang yang dapat bersifat idiopatik, kongenital, neuromuskular, atau degeneratif.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Scoliosis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Skoliosis adalah kelengkungan lateral tulang belakang (umumnya disertai komponen rotasi vertebra) dengan sudut Cobb >= 10 derajat pada radiografi anteroposterior/posteroanterior tulang belakang yang dapat bersifat idiopatik, kongenital, neuromuskular, atau degeneratif.
+- **Evaluasi & diagnosis klinis:** Evaluasi postur dan kesimetrisan bahu, skapula, pinggang, dan panggul, lakukan Adam's forward bend test (mencari rib hump/asimetri punggung saat membungkuk ke depan), nilai maturitas tulang/riser, dan periksa fungsi neurologis untuk menyingkirkan kelainan saraf/medula spinalis.
+- **Tatalaksana, pemantauan & tanda bahaya:** Sesuaikan tindak lanjut dengan derajat kelengkungan dan maturitas pertumbuhan tulang (observasi berkala, brace/korset pada kurva sedang yang masih bertumbuh sesuai indikasi, atau rujukan bedah ortopedi pada kurva berat/progresif), serta pantau keluhan nyeri atau gangguan pernapasan/neurologis.

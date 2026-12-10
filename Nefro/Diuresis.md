@@ -1,9 +1,9 @@
 # Diuresis
 
-**Diuresis** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Diuresis adalah peningkatan produksi urin oleh ginjal melalui modulasi reabsorpsi natrium, air, atau zat terlarut di sepanjang segmen nefron, yang dimanfaatkan secara klinis untuk mengatasi retensi cairan/edema maupun mengevaluasi perfusi ginjal.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Diuresis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Diuresis adalah peningkatan produksi urin oleh ginjal melalui modulasi reabsorpsi natrium, air, atau zat terlarut di sepanjang segmen nefron, yang dimanfaatkan secara klinis untuk mengatasi retensi cairan/edema maupun mengevaluasi perfusi ginjal.
+- **Evaluasi & diagnosis klinis:** Bedakan peningkatan urin fisiologis (misalnya asupan cairan berlebih atau fase pemulihan cedera/obstruksi) dengan diuresis terinduksi obat (diuretik loop, tiazid, hemat kalium, atau osmotik), sambil memantau keseimbangan cairan, tekanan darah, berat badan, elektrolit, dan kreatinin.
+- **Tatalaksana, pemantauan & tanda bahaya:** Gunakan diuretik sesuai indikasi dan target klinis (seperti kongesti pada gagal jantung, edema sindrom nefrotik/sirosis, atau hipertensi), hindari dehidrasi/hipovolemia atau gangguan elektrolit (hipokalemia, hiponatremia, hiperkalemia), dan sesuaikan pada gangguan ginjal.

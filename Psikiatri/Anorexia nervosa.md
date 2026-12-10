@@ -1,9 +1,9 @@
 # Anorexia nervosa
 
-**Anorexia nervosa** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Anoreksia nervosa adalah gangguan makan yang ditandai pembatasan asupan energi yang persisten sehingga menyebabkan berat badan secara signifikan rendah (di bawah normal sesuai usia, jenis kelamin, dan lintasan perkembangan), disertai rasa takut intens mengalami kenaikan berat badan atau menjadi gemuk serta distorsi citra tubuh.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anorexia nervosa**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Anoreksia nervosa adalah gangguan makan yang ditandai pembatasan asupan energi yang persisten sehingga menyebabkan berat badan secara signifikan rendah (di bawah normal sesuai usia, jenis kelamin, dan lintasan perkembangan), disertai rasa takut intens mengalami kenaikan berat badan atau menjadi gemuk serta distorsi citra tubuh.
+- **Evaluasi & diagnosis klinis:** Nilai berat badan, indeks massa tubuh/kurva pertumbuhan, pola makan/perilaku kompensasi (seperti olahraga berlebihan atau purging), citra tubuh, serta komplikasi medis akibat malnutrisi (hipotermia, bradikardia, hipotensi ortostatik, gangguan elektrolit, amenore/gangguan endokrin, atau penurunan kepadatan tulang) dan komorbiditas psikiatrik/risiko bunuh diri.
+- **Tatalaksana, pemantauan & tanda bahaya:** Terapkan perawatan multidisiplin (medis, nutrisi, dan psikoterapi seperti Family-Based Treatment atau CBT-ED), lakukan pemulihan nutrisi secara bertahap dan terpantau untuk mencegah refeeding syndrome, serta rawat inap/stabilisasi medis bila ada komplikasi fisiologis berat.

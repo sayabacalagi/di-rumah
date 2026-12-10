@@ -1,9 +1,9 @@
 # Ventilasi, Pertukaran Gas & Kelainan Dasar Respirasi
 
-**Ventilasi, Pertukaran Gas & Kelainan Dasar Respirasi** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Fungsi respirasi bergantung pada ventilasi alveolus, difusi gas melintasi membran alveolokapiler, serta kesesuaian ventilasi-perfusi (V/Q) untuk mempertahankan kadar oksigen dan karbon dioksida darah yang normal.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ventilasi, Pertukaran Gas & Kelainan Dasar Respirasi**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Fungsi respirasi bergantung pada ventilasi alveolus, difusi gas melintasi membran alveolokapiler, serta kesesuaian ventilasi-perfusi (V/Q) untuk mempertahankan kadar oksigen dan karbon dioksida darah yang normal.
+- **Evaluasi & diagnosis klinis:** Identifikasi apakah gangguan respirasi lebih dominan mengarah pada pola obstruktif, restriktif, gangguan difusi/V/Q, atau hipoventilasi melalui gejala klinis, pemeriksaan fisik toraks, oksimetri nadi, spirometri, foto toraks, dan analisis gas darah.
+- **Tatalaksana, pemantauan & tanda bahaya:** Segera atasi hipoksemia atau asidosis respiratorik/gagal napas sesuai indikasi, tangani penyebab dasar, dan rujuk atau eskalasi perawatan bila terdapat tanda kelelahan otot napas atau ancaman henti napas.

@@ -1,9 +1,9 @@
 # Glossopharyngeal neuralgia
 
-**Glossopharyngeal neuralgia** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Neuralgia glosofaringeus adalah nyeri neuropatik kranialis (CN IX) yang ditandai serangan nyeri tajam, menusuk, atau seperti tersengat listrik di area persarafan faring, tonsil, pangkal lidah, sudut rahang, atau telinga, sering dipicu menelan, mengunyah, berbicara, atau batuk.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Glossopharyngeal neuralgia**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Neuralgia glosofaringeus adalah nyeri neuropatik kranialis (CN IX) yang ditandai serangan nyeri tajam, menusuk, atau seperti tersengat listrik di area persarafan faring, tonsil, pangkal lidah, sudut rahang, atau telinga, sering dipicu menelan, mengunyah, berbicara, atau batuk.
+- **Evaluasi & diagnosis klinis:** Nilai karakter nyeri episodik singkat yang berulang, identifikasi pemicu khas (seperti menelan atau menyentuh faring/tonsil), perhatikan kemungkinan sinkop atau bradikardia akibat refleks vagal terkait, serta singkirkan lesi struktural orofaring, basis kranii, atau kompresi vaskular melalui pemeriksaan THT/neurologis dan pencitraan bila perlu.
+- **Tatalaksana, pemantauan & tanda bahaya:** Kelola dengan terapi nyeri neuropatik yang sesuai pedoman (seperti karbamazepin/okskarbazepin atau gabapentinoid sesuai profil pasien), hindari pemicu yang memicu nyeri atau sinkop, dan rujuk ke spesialis saraf/bedah saraf bila refrakter atau ditemukan kelainan struktural.

@@ -1,9 +1,9 @@
 # Trigeminal neuralgia
 
-**Trigeminal neuralgia** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Neuralgia trigeminal adalah gangguan nyeri fasial kronik/berulang pada satu atau lebih cabang nervus trigeminus (CN V1, V2, atau V3) yang ditandai nyeri tajam, mendadak, seperti sengatan listrik atau tertusuk pisau, umumnya unilateral dan berlangsung beberapa detik hingga menit.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Trigeminal neuralgia**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Neuralgia trigeminal adalah gangguan nyeri fasial kronik/berulang pada satu atau lebih cabang nervus trigeminus (CN V1, V2, atau V3) yang ditandai nyeri tajam, mendadak, seperti sengatan listrik atau tertusuk pisau, umumnya unilateral dan berlangsung beberapa detik hingga menit.
+- **Evaluasi & diagnosis klinis:** Identifikasi distribusi cabang trigeminal, zona pemicu/trigger zones (seperti menyentuh wajah, mengunyah, berbicara, mencukur, atau angin dingin), serta singkirkan nyeri gigi/rahang, sinusitis, arteritis sel raksasa, atau kompresi/lesi saraf melalui pemeriksaan neurologis dan MRI kepala bila ada indikasi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Gunakan antikonvulsan penstabil membran (seperti karbamazepin atau okskarbazepin sebagai terapi lini pertama sesuai pedoman) dengan pemantauan efek samping dan interaksi obat, serta pertimbangkan evaluasi spesialistik/tindakan intervensi bila tidak responsif atau tidak toleran.
