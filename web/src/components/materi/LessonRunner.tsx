@@ -135,6 +135,9 @@ export function LessonRunner({
   const [remainingSec, setRemainingSec] = useState<number>(durationSec);
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
+  const [preQuestionIdx, setPreQuestionIdx] = useState(0);
+  const [preNavOpen, setPreNavOpen] = useState(false);
+  const [preReviewMode, setPreReviewMode] = useState(false);
 
   const [shareNote, setShareNote] = useState("");
   const [shareIdentity, setShareIdentity] = useState<"pseudonymous" | "professional">(
@@ -400,136 +403,349 @@ export function LessonRunner({
 
       {/* TAHAP 1: PRETEST (hanya jika belum terkunci) */}
       {hasQuiz && stage === "pretest" && !preResult && (
-        <section className="space-y-8">
-          <header className="space-y-2">
-            <p className="dr-meta-row dr-tabular">
-              <span>{quiz.length} soal</span>
-              <span aria-hidden="true">·</span>
-              <span>{Math.round(durationSec / 60)} menit</span>
-              <span aria-hidden="true">·</span>
-              <span>1 kali kesempatan</span>
-            </p>
-          </header>
-
+        <section aria-label="Pretest" className="mx-auto max-w-2xl space-y-8">
           {!preStarted ? (
-            <div
-              className="space-y-5 border-t py-10 text-center"
-              style={{ borderColor: "var(--dr-divider)" }}
-            >
-              <BrotyPortrait
-                emotion="thinking"
-                size={60}
-                className="mx-auto border"
-                style={{ borderColor: "var(--dr-border)" }}
-              />
-              <p
-                className="mx-auto max-w-[46ch] text-sm leading-relaxed"
-                style={{ color: "var(--dr-muted)" }}
+            <div className="space-y-8">
+              <header className="space-y-2.5 text-center sm:text-left">
+                <p className="dr-eyebrow">Pretest · {lesson.systemName}</p>
+                <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
+                  {lesson.title}
+                </h1>
+                <p
+                  className="text-sm leading-relaxed sm:text-base"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  Petakan pemahaman awalmu sebelum membuka materi bacaan.
+                </p>
+              </header>
+
+              {/* Assessment Information Panel */}
+              <div
+                className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
               >
-                Petakan pemahaman awalmu sebelum membuka materi. Hitung mundur mulai setelah tombol
-                ditekan dan jawaban terkunci otomatis di 00:00.
-              </p>
-              <button
-                type="button"
-                onClick={() => startTimedMode("pretest")}
-                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium"
-                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                <div>
+                  <p className="dr-eyebrow">Jumlah Soal</p>
+                  <p className="dr-tabular mt-1 text-lg font-semibold sm:text-xl">
+                    {quiz.length}
+                  </p>
+                </div>
+                <div>
+                  <p className="dr-eyebrow">Durasi</p>
+                  <p className="dr-tabular mt-1 text-lg font-semibold sm:text-xl">
+                    {Math.round(durationSec / 60)} menit
+                  </p>
+                </div>
+                <div>
+                  <p className="dr-eyebrow">Kesempatan</p>
+                  <p className="mt-1 text-sm font-semibold sm:text-base">1 kali</p>
+                </div>
+              </div>
+
+              {/* Instructions */}
+              <div
+                className="space-y-2 border-y py-5 text-sm leading-relaxed"
+                style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
               >
-                Mulai pretest
-              </button>
+                <p className="font-semibold" style={{ color: "var(--dr-ink)" }}>
+                  Petunjuk pengerjaan
+                </p>
+                <p>
+                  Hitung mundur dimulai segera setelah kamu menekan tombol <strong>Mulai pretest</strong>{" "}
+                  dan jawaban terkunci otomatis saat waktu mencapai 00:00.
+                </p>
+                <p>
+                  Setelah pretest selesai, ringkasan materi terbuka otomatis sebelum masuk ke posttest.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPreQuestionIdx(0);
+                    setPreReviewMode(false);
+                    startTimedMode("pretest");
+                  }}
+                  className="dr-btn-primary w-full rounded-full px-6 py-3 text-sm font-semibold sm:w-auto"
+                  style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                >
+                  Mulai pretest
+                </button>
+                <Link
+                  href={`/materi/${lesson.systemSlug}`}
+                  className="dr-btn-secondary inline-flex w-full items-center justify-center rounded-full px-5 py-2.5 text-xs font-medium sm:w-auto sm:text-sm"
+                >
+                  Kembali ke {lesson.systemName}
+                </Link>
+              </div>
             </div>
           ) : (
-            <div className="space-y-8">
+            <div className="space-y-7">
+              {/* Zone A & B: Compact Assessment Header, Progress & Timer */}
               <div
-                className="sticky top-16 z-10 flex items-center justify-between rounded-2xl border px-4 py-3 text-sm font-semibold backdrop-blur-md transition-colors"
+                className="sticky top-16 z-10 space-y-2.5 rounded-2xl border px-4 py-3.5 backdrop-blur-md transition-colors"
                 style={{
                   borderColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-divider)",
                   backgroundColor: "var(--dr-paper)",
-                  color: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)",
                 }}
               >
-                <span>Sisa waktu pretest</span>
-                <span className="dr-tabular text-base">{formatMMSS(remainingSec)}</span>
-              </div>
+                <div className="flex items-center justify-between gap-3 text-sm">
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+                      Pretest · {lesson.title}
+                    </p>
+                    <p className="dr-tabular font-semibold" style={{ color: "var(--dr-ink)" }}>
+                      {preReviewMode
+                        ? "Tinjauan jawaban"
+                        : `Soal ${Math.min(preQuestionIdx + 1, quiz.length)} dari ${quiz.length}`}
+                    </p>
+                  </div>
 
-              <div className="space-y-8">
-                {quiz.map((q, idx) => (
-                  <fieldset
-                    key={q.num}
-                    className="space-y-3 border-b pb-7"
+                  <div className="flex items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={() => setPreNavOpen((v) => !v)}
+                      aria-expanded={preNavOpen}
+                      className="dr-tabular rounded-full border px-3 py-1 text-xs font-medium"
+                      style={{
+                        borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-surface)",
+                        color: "var(--dr-ink)",
+                      }}
+                    >
+                      {Object.keys(preAnswers).length}/{quiz.length} terjawab
+                    </button>
+                    <span
+                      className="dr-tabular text-base font-semibold"
+                      style={{ color: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)" }}
+                    >
+                      {formatMMSS(remainingSec)}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Progress bar */}
+                <div
+                  className="h-1.5 w-full overflow-hidden rounded-full"
+                  style={{ backgroundColor: "var(--dr-surface-soft)" }}
+                >
+                  <div
+                    className="h-full rounded-full transition-all duration-300"
+                    style={{
+                      width: `${Math.round(
+                        (Object.keys(preAnswers).length / Math.max(1, quiz.length)) * 100
+                      )}%`,
+                      backgroundColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)",
+                    }}
+                  />
+                </div>
+
+                {/* Zone F: Collapsible Question Navigator */}
+                {preNavOpen && (
+                  <div
+                    className="flex flex-wrap gap-1.5 border-t pt-3"
                     style={{ borderColor: "var(--dr-divider)" }}
                   >
-                    <legend
-                      className="text-base font-medium leading-relaxed"
-                      >
-                      {(() => {
-                        const { level, cleanHtml } = extractDifficultyTag(q.question);
-                        return (
-                          <span className="flex flex-col gap-2">
-                            <span className="flex items-center gap-2">
-                              <span
-                                className="font-editorial text-sm font-normal"
-                                style={{ color: "var(--dr-muted)" }}
-                              >
-                                Soal {idx + 1}
-                              </span>
-                              <DifficultyPill level={level} />
-                            </span>
-                            <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
-                          </span>
-                        );
-                      })()}
-                    </legend>
-                    <div className="space-y-2 pt-1">
-                      {Object.entries(q.options).map(([letter, optHtml]) => {
-                        const checked = preAnswers[String(q.num)] === letter;
-                        return (
-                          <label
-                            key={letter}
-                            className="flex cursor-pointer items-start gap-3.5 rounded-2xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)]"
-                            style={{
-                              borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
-                              backgroundColor: checked
+                    {quiz.map((item, i) => {
+                      const answered = Boolean(preAnswers[String(item.num)]);
+                      const isCurrent = !preReviewMode && i === preQuestionIdx;
+                      return (
+                        <button
+                          key={item.num}
+                          type="button"
+                          onClick={() => {
+                            setPreQuestionIdx(i);
+                            setPreReviewMode(false);
+                            setPreNavOpen(false);
+                          }}
+                          className="dr-tabular h-8 w-8 rounded-lg border text-xs font-semibold transition-colors"
+                          style={{
+                            borderColor: isCurrent
+                              ? "var(--dr-forest)"
+                              : answered
+                                ? "var(--dr-forest)"
+                                : "var(--dr-border)",
+                            backgroundColor: isCurrent
+                              ? "var(--dr-forest)"
+                              : answered
                                 ? "var(--dr-surface-soft)"
                                 : "var(--dr-surface)",
-                            }}
-                          >
-                            <input
-                              type="radio"
-                              name={`pre_${q.num}`}
-                              value={letter}
-                              checked={checked}
-                              onChange={() =>
-                                setPreAnswers((prev) => ({ ...prev, [String(q.num)]: letter }))
-                              }
-                              className="mt-1"
-                            />
-                            <span
-                              dangerouslySetInnerHTML={{
-                                __html: `<strong>${letter}.</strong> ${optHtml}`,
-                              }}
-                            />
-                          </label>
-                        );
-                      })}
-                    </div>
-                  </fieldset>
-                ))}
+                            color: isCurrent
+                              ? "var(--dr-on-primary)"
+                              : answered
+                                ? "var(--dr-forest)"
+                                : "var(--dr-muted)",
+                          }}
+                        >
+                          {i + 1}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
               </div>
+
+              {/* Zone C & D: Active Question OR Pre-Submission Review */}
+              {preReviewMode ? (
+                <div className="space-y-6">
+                  <div
+                    className="rounded-2xl border p-5"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                    }}
+                  >
+                    <h2 className="font-editorial text-xl">Ringkasan sebelum mengunci</h2>
+                    <p className="dr-tabular mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
+                      Terjawab {Object.keys(preAnswers).length} dari {quiz.length} soal.
+                      {quiz.filter((q) => !preAnswers[String(q.num)]).length > 0
+                        ? ` Belum terjawab: nomor ${quiz
+                            .map((q, i) => (!preAnswers[String(q.num)] ? i + 1 : null))
+                            .filter((n): n is number => n !== null)
+                            .join(", ")}.`
+                        : " Semua soal sudah dipilih."}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <button
+                      type="button"
+                      onClick={() => setPreReviewMode(false)}
+                      className="dr-btn-secondary rounded-full px-5 py-2.5 text-xs font-medium sm:text-sm"
+                    >
+                      Kembali ke soal
+                    </button>
+                    <button
+                      type="button"
+                      disabled={submitting}
+                      onClick={() => void submitQuiz("pretest", false)}
+                      className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                      style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                    >
+                      {submitting ? "Menilai…" : "Kunci pretest"}
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                (() => {
+                  const q = quiz[preQuestionIdx] ?? quiz[0];
+                  const { level, cleanHtml } = extractDifficultyTag(q.question);
+                  return (
+                    <fieldset key={q.num} className="space-y-4">
+                      <legend className="w-full text-base font-medium leading-relaxed sm:text-lg">
+                        <span className="flex flex-col gap-2.5">
+                          <span className="flex items-center gap-2">
+                            <span
+                              className="font-editorial text-sm font-normal"
+                              style={{ color: "var(--dr-muted)" }}
+                            >
+                              Soal {preQuestionIdx + 1} dari {quiz.length}
+                            </span>
+                            <DifficultyPill level={level} />
+                          </span>
+                          <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                        </span>
+                      </legend>
+
+                      <div className="space-y-2.5 pt-1">
+                        {Object.entries(q.options).map(([letter, optHtml]) => {
+                          const checked = preAnswers[String(q.num)] === letter;
+                          return (
+                            <label
+                              key={letter}
+                              className="flex cursor-pointer items-start gap-3.5 rounded-2xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
+                              style={{
+                                borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
+                                backgroundColor: checked
+                                  ? "var(--dr-surface-soft)"
+                                  : "var(--dr-surface)",
+                              }}
+                            >
+                              <input
+                                type="radio"
+                                name={`pre_${q.num}`}
+                                value={letter}
+                                checked={checked}
+                                onChange={() => {
+                                  setErrorMsg("");
+                                  setPreAnswers((prev) => ({ ...prev, [String(q.num)]: letter }));
+                                }}
+                                className="mt-1"
+                              />
+                              <span
+                                dangerouslySetInnerHTML={{
+                                  __html: `<strong>${letter}.</strong> ${optHtml}`,
+                                }}
+                              />
+                            </label>
+                          );
+                        })}
+                      </div>
+                    </fieldset>
+                  );
+                })()
+              )}
 
               {errorMsg && (
                 <p className="text-sm font-medium text-red-700 dark:text-red-300">{errorMsg}</p>
               )}
 
-              <button
-                type="button"
-                disabled={submitting}
-                onClick={() => void submitQuiz("pretest", false)}
-                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium disabled:opacity-50"
-                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-              >
-                {submitting ? "Menilai…" : "Kunci pretest"}
-              </button>
+              {/* Zone E: Question Step Navigation & Submit */}
+              {!preReviewMode && (
+                <div
+                  className="flex flex-wrap items-center justify-between gap-3 border-t pt-6"
+                  style={{ borderColor: "var(--dr-divider)" }}
+                >
+                  <div className="flex items-center gap-2.5">
+                    <button
+                      type="button"
+                      disabled={preQuestionIdx === 0}
+                      onClick={() => setPreQuestionIdx((i) => Math.max(0, i - 1))}
+                      className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium disabled:opacity-40 sm:text-sm"
+                    >
+                      Sebelumnya
+                    </button>
+                    <button
+                      type="button"
+                      disabled={preQuestionIdx >= quiz.length - 1}
+                      onClick={() =>
+                        setPreQuestionIdx((i) => Math.min(quiz.length - 1, i + 1))
+                      }
+                      className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium disabled:opacity-40 sm:text-sm"
+                    >
+                      Berikutnya
+                    </button>
+                  </div>
+
+                  <div className="flex items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() => setPreReviewMode(true)}
+                      className="rounded-full border px-4 py-2 text-xs font-medium transition-colors sm:text-sm"
+                      style={{
+                        borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-surface)",
+                        color: "var(--dr-ink)",
+                      }}
+                    >
+                      Tinjau ({Object.keys(preAnswers).length}/{quiz.length})
+                    </button>
+                    <button
+                      type="button"
+                      disabled={submitting}
+                      onClick={() => void submitQuiz("pretest", false)}
+                      className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                      style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                    >
+                      {submitting ? "Menilai…" : "Kunci pretest"}
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
           )}
         </section>
