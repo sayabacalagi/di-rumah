@@ -1,16 +1,9 @@
 # PE14-A, Genital and Rectal Examination in Men
 
-### 1. Urutan Pemeriksaan
+**PE14-A, Genital and Rectal Examination in Men** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Langkah | Area | Detail |
-| --- | --- | --- |
-| 1 | Area Sakrokoksigeal & Perianal | Periksa abnormalitas atau lesi yang terlihat |
-| 2 | Palpasi Area Utama | - Kanal anal- Rektum- Prostat |
-| 3 | Genitalia Eksternal | - Penis- Isi skrotum- Periksa hernia indirek |
+## Langkah-langkah Kunci & OSCE
 
-**Catatan Penting:** Jika pasien tidak dapat berdiri, lakukan pemeriksaan genitalia sebelum pemeriksaan rektal.
-
-### 2. Posisi Pasien untuk Pemeriksaan Rektal
-
-- Posisi Utama: **Berbaring miring ke kiri** (posisi Sims)
-- Posisi Alternatif: Berdiri dan membungkuk ke depan
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

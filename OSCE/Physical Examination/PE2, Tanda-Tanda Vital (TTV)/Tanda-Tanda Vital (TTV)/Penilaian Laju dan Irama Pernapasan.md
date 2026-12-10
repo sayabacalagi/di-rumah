@@ -1,33 +1,9 @@
 # Penilaian Laju dan Irama Pernapasan
 
-**Observasi:** Laju, irama, kedalaman, dan usaha bernapas
+**Penilaian Laju dan Irama Pernapasan** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Tanda-Tanda Vital (TTV)** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-**Parameter Normal:**
+## Langkah-langkah Kunci & OSCE
 
-- Laju pernapasan dewasa: 12-20 napas/menit
-- Pola: Tenang dan teratur
-- Desahan sesekali adalah normal
-
-**Tambahan Informasi dari NCBI:**
-
-- Laju pernapasan bervariasi berdasarkan usia: bayi baru lahir (30-60 napas/menit), anak-anak (20-30 napas/menit), dan orang dewasa (12-20 napas/menit)
-- Faktor-faktor yang mempengaruhi laju pernapasan: aktivitas fisik, emosi, suhu tubuh, dan posisi tubuh
-- Bradipnea (laju pernapasan lambat) dapat mengindikasikan depresi sistem saraf pusat atau obstruksi saluran napas
-- Takipnea (laju pernapasan cepat) dapat menunjukkan infeksi, nyeri, atau gangguan metabolik
-
-**Metode:** Hitung pernapasan selama 1 menit dengan inspeksi visual atau mendengarkan di atas trakea dengan stetoskop selama pemeriksaan kepala, leher, atau dada
-
-**Temuan Abnormal:**
-
-| Kondisi | Karakteristik |
-| --- | --- |
-| Laju abnormal | <12 atau >25 napas/menit saat istirahat |
-| PPOK | Ekspirasi yang memanjang |
-
-*Contoh: Desahan sesekali adalah normal. Periksa apakah ekspirasi memanjang.*
-
-**Penambahan Skala VBS (Visual Breath Score):**
-
-- VBS 1:3 - Pernapasan normal, tanpa kesulitan
-- VBS 1:2 - Peningkatan ringan dalam usaha bernapas
-- VBS 1:1 - Kesulitan bernapas yang signifikan, memerlukan intervensi segera
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

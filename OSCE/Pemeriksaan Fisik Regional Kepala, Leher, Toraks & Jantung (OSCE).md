@@ -1,21 +1,9 @@
----
-title: Pemeriksaan Fisik Regional Kepala, Leher, Toraks & Jantung (OSCE)
-stage: OSCE
----
+# Pemeriksaan Fisik Regional Kepala, Leher, Toraks & Jantung (OSCE)
 
-# Ringkasan Visual: Pemeriksaan Fisik Kepala, Leher, Toraks & Jantung
+**Pemeriksaan Fisik Regional Kepala, Leher, Toraks & Jantung (OSCE)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **OSCE** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Alur Pemeriksaan Regional Sistematis
-* **Langkah 1 — Kepala & Wajah:** Nilai bentuk/simetri kepala dan wajah, mata (visus, lapang pandang, pupil/gerak mata, segmen anterior/fundus bila relevan), telinga/hidung/tenggorok (ENT), serta fungsi saraf kranial terkait.
-* **Langkah 2 — Leher:** Inspeksi dan palpasi leher secara simetris—nilai trakea, kelenjar tiroid, kelenjar getah bening, pulsasi arteri karotis, serta tekanan/pulsasi vena jugularis (JVP) bila diperlukan.
-* **Langkah 3 — Toraks Anterior & Posterior (Paru):** Lakukan inspeksi, palpasi (ekspansi/fremitus), perkusi, dan auskultasi pada dinding dada anterior maupun posterior secara sistematis dan membandingkan kiri-kanan.
-* **Langkah 4 — Pemeriksaan Jantung:** Nilai iktus kordis/pulsasi prekordial, palpasi thrill/heave bila ada, serta auskultasi bunyi jantung dan bising (*murmur*) di area katup dengan diafragma dan *bell* stetoskop.
+## Langkah-langkah Kunci & OSCE
 
-## Ringkasan Fokus Pemeriksaan Regional
-| Wilayah | Fokus Pemeriksaan Utama | Hal Kunci yang Diperhatikan |
-| :--- | :--- | :--- |
-| **Kepala & ENT** | Simetri, mata, THT & saraf kranial | Visus/pupil/gerak mata, liang telinga/hidung/faring & fungsi saraf wajah/bulbar |
-| **Leher** | Tiroid, KGB, trakea & vaskular leher | Pembesaran/nyeri/konsistensi, posisi trakea, pulsasi karotis & JVP |
-| **Toraks & Jantung** | Paru (I-P-P-A) & prekordium/bunyi jantung | Gerak napas/suara napas/perkusi paru serta bunyi jantung S1/S2, irama & bising |
-
-> **Catatan Broty:** Selalu bandingkan sisi kiri dan kanan secara setara serta perhatikan kenyamanan pasien (terutama saat palpasi area nyeri atau auskultasi dada/punggung) agar teknik terlihat rapi dan klinis.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

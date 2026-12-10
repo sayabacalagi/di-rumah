@@ -1,20 +1,9 @@
----
-title: AN1 & AN2 — Informasi Awal dan Keluhan Utama
-stage: OSCE & Klinis
----
+# AN1 & AN2 — Informasi Awal dan Keluhan Utama
 
-# Ringkasan Visual: AN1 & AN2
+**AN1 & AN2 — Informasi Awal dan Keluhan Utama** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Anamnesis** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Alur Pembukaan & Identifikasi Keluhan Utama
-* **Langkah 1 — Salam & Perkenalan (AN1):** Sapa pasien dengan hormat, sebutkan nama & peran, lalu pastikan identitas pasien.
-* **Langkah 2 — Kontrak & Kenyamanan:** Jelaskan tujuan wawancara, estimasi waktu, dan jaga privasi/kenyamanan.
-* **Langkah 3 — Keluhan Utama (AN2):** Tanyakan alasan utama datang dengan pertanyaan terbuka dan catat kata kunci spesifik.
-* **Langkah 4 — Durasi & Urgensi Awal:** Tanyakan sudah berapa lama keluhan berlangsung dan cek tanda bahaya awal (*red flags*).
+## Langkah-langkah Kunci & OSCE
 
-## Perbandingan Pertanyaan Terbuka vs Tertutup
-| Jenis Pertanyaan | Kapan Dipakai | Contoh Kalimat |
-| :--- | :--- | :--- |
-| **Terbuka (*Open-ended*)** | Membuka cerita & menggali nuansa awal | *"Apa keluhan yang paling mengganggu hingga Bapak/Ibu periksa hari ini?"* |
-| **Tertutup (*Closed*)** | Klarifikasi detail spesifik atau menyingkirkan opsi | *"Apakah nyeri dadanya menjalar ke lengan kiri atau rahang?"* |
-
-> **Catatan Broty:** Jangan memotong cerita awal pasien terlalu cepat; biarkan keluhan utama terbaca jelas sebelum menggali riwayat penyakit sekarang (RPS).
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

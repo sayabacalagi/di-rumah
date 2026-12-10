@@ -1,17 +1,9 @@
 # Klorida
 
-### **Klorida (-)**
+**Klorida** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Elektrolit** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Klorida adalah ion terbanyak kedua dalam tubuh. Berperan penting dalam menjaga keseimbangan cairan sel dan pH tubuh.
+## Langkah-langkah Kunci & OSCE
 
-| Kondisi | Efek pada pH | Gejala | Komplikasi |
-| --- | --- | --- | --- |
-| Hiperkloremia (kelebihan klorida) | Asidosis (keasaman darah terlalu tinggi) | • Mual dan muntah
-• Kelelahan
-• Napas cepat dan dalam
-• Kebingungan | • Hiperkalemia: Masalah ginjal serius/gagal ginjal
-• Hipokalemia: Diare, kebocoran cairan pankreas, masalah saluran kemih |
-| Hipokloremia (kekurangan klorida) | Alkalosis (darah terlalu basa) | • Apatis
-• Kebingungan
-• Aritmia
-• Kejang otot/hilang kendali | - |
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

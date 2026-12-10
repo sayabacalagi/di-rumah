@@ -1,27 +1,9 @@
 # Format DPSICO-TD
 
-Selain format PICO atau PECO yang standar, kita bisa menggunakan format DPSICO-TD untuk membuat pertanyaan klinis yang lebih terperinci.
+**Format DPSICO-TD** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Merumuskan pertanyaan klinis dengan format PICO** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Komponen | Deskripsi | Contoh |
-| --- | --- | --- |
-| D (Disease) | Penyakit yang menjadi fokus | Diabetes Melitus Tipe 2 |
-| P (Pasien) | Populasi atau karakteristik pasien | Dewasa usia 40-60 tahun |
-| S (Setting) | Lokasi atau tempat penelitian | Puskesmas |
-| I/E (Intervensi/Exposure) | Tindakan atau paparan yang diteliti | Metformin |
-| C (Control) | Pembanding atau kontrol | Sulfonylurea |
-| O (Outcome) | Hasil yang diharapkan | Kontrol gula darah |
-| T (Time) | Waktu pengamatan | 6 bulan |
-| D (Design) | Desain penelitian | RCT |
+## Langkah-langkah Kunci & OSCE
 
-### Pentingnya Komponen Waktu (T)
-
-- Terapi: Mengukur hasil dalam periode tertentu
-    - Contoh: 5-year survival rate pada kanker
-- Etiologi: Waktu antara paparan dan kejadian
-    - Contoh: Paparan asbestos membutuhkan 10 tahun untuk berkembang menjadi kanker paru
-
-### Pentingnya Desain Penelitian (D)
-
-- Jenis penelitian menentukan desain yang sesuai:
-    - Terapi: RCT (Randomized Controlled Trial)
-    - Etiologi: Penelitian cohort atau case-control
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,41 +1,9 @@
 # AN1, Informasi Awal
 
-### 1. Tanggal dan Waktu
+**AN1, Informasi Awal** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Anamnesis** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Selalu catat tanggal dan waktu evaluasi, terutama penting dalam situasi gawat darurat atau di rumah sakit.
+## Langkah-langkah Kunci & OSCE
 
-### 2. Data Identitas
-
-Informasi Data Pribadi:
-
-- Usia dan tanggal lahir
-- Identitas gender dan jenis kelamin saat lahirRas dan etnis
-- Status pernikahan
-
-Informasi Data Tambahan:
-
-- Pekerjaan
-- Bahasa utama dan kebutuhan penerjemah
-- Status asuransi
-
-Untuk menjaga privasi dan kerahasiaan, gunakan nomor rekam medis sebagai pengenal pasien. Jika diperlukan mencantumkan nama, gunakan inisial atau nama samaran.
-
-### 3. Sumber dan Keandalan Informasi
-
-Kategori Sumber Informasi:
-
-- Pasien
-- Anggota keluarga/teman
-- Konsultan
-- Catatan klinis
-
-Waktu Penilaian: Penilaian keandalan biasanya dilakukan setelah wawancara selesai
-
-### Contoh Dokumentasi KeandalanContoh Dokumentasi Keandalan
-
-- Contoh Tidak Dapat Diandalkan:Contoh Tidak Dapat Diandalkan:
-    - Pasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkanPasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkanPasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkan
-- Contoh Dapat Diandalkan:Contoh Dapat Diandalkan:
-    - Pasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkan
-
-Penting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medisPenting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medis
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

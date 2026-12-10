@@ -1,15 +1,9 @@
-# Empty Can test/Jobe’s test, Supraspinatus (Arm Abduction)
+# Empty Can test Jobe’s test, Supraspinatus (Arm Abd
 
-### **Prosedur**
+**Empty Can test Jobe’s test, Supraspinatus (Arm Abd** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Shoulder** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- **Langkah 1:** Abduksikan lengan pasien hingga 90° kemudian arahkan lengan ke depan sekitar 30° sehingga bahu berada pada bidang skapula.
-- **Langkah 2:** Rotasikan lengan ke dalam sehingga ibu jari menunjuk ke arah lantai.
-- **Langkah 3:** Tekan lengan ke bawah sementara pasien memberikan tahanan.
+## Langkah-langkah Kunci & OSCE
 
-### **Interpretasi**
-
-Tes ini menilai adanya **kelemahan** dan/atau **impingement** pada **supraspinatus**. Kelemahan dapat menunjukkan adanya robekan pada tendon supraspinatus atau nyeri akibat impingement.
-
-![image.png](/images/image.png)
-
-[https://www.youtube.com/watch?v=5BjDQ-jcBek](https://www.youtube.com/watch?v=5BjDQ-jcBek)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

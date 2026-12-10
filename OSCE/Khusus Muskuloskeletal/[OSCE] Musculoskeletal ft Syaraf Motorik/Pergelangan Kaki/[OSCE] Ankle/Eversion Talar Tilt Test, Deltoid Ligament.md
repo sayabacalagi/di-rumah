@@ -1,18 +1,9 @@
-# *Eversion Talar Tilt Test* (Ligamen Deltoid)
+# Eversion Talar Tilt Test, Deltoid Ligament
 
-***Eversion talar tilt test*** merupakan manuver pemeriksaan fisik pergelangan kaki untuk mengevaluasi stabilitas ligamen kolateral medial (**ligamen deltoid**).
+**Eversion Talar Tilt Test, Deltoid Ligament** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Ankle** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Langkah Pemeriksaan
+## Langkah-langkah Kunci & OSCE
 
-- Posisikan pasien duduk dengan lutut fleksi sekitar **90°**.
-- Tempatkan pergelangan kaki (*ankle*) pada posisi netral.
-- Stabilkan bagian tungkai bawah (*lower leg*).
-- Pegang aspek medial kalkaneus dan lakukan gerakan eversi/rotasi eksternal terkontrol pada talus/tumit sambil menilai nyeri maupun laksitas.
-
-## Interpretasi
-
-Uji dianggap positif apabila memunculkan nyeri terlokalisasi atau laksitas abnormal pada struktur ligamen yang diuji (perhatikan pula nyeri di area tibiofibular/membran interosea bila disertai cedera sindesmosis/struktur sekitar yang perlu dievaluasi klinis lebih lanjut).
-
-![Eversion Talar Tilt Test](/images/Screenshot_2025-09-13_at_12.00.09.png)
-
-[Video Referensi Gerakan](https://youtu.be/q6HYxNV28Vg)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

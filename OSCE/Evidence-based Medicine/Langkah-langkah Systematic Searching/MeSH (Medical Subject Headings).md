@@ -1,15 +1,9 @@
-# MeSH (*Medical Subject Headings*)
+# MeSH (Medical Subject Headings)
 
-***MeSH* (*Medical Subject Headings*)** adalah tesaurus kosakata terkontrol (*controlled vocabulary*) dari *National Library of Medicine* (NLM) yang digunakan untuk mengindeks artikel pada basis data seperti PubMed/MEDLINE.
+**MeSH (Medical Subject Headings)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Langkah-langkah Systematic Searching** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| *MeSH* | *Keywords* (Kata Kunci Bahasa Alami) |
-| --- | --- |
-| Istilah kosakata terkontrol (*controlled vocabulary*) yang telah ditentukan | Kata atau frasa bahasa alami yang menggambarkan topik pencarian |
-| Digunakan untuk mendeskripsikan subjek/konten catatan dalam basis data | Baik digunakan sebagai titik awal eksplorasi topik |
-| Lebih baku/terstruktur saat pencarian | Lebih fleksibel dalam kombinasi istilah |
-| Memerlukan pemilihan istilah kosakata terkontrol yang tepat | Dapat dikombinasikan dengan berbagai variasi istilah |
-| Basis data menelusuri subjek pada kolom/indeks *subject heading* | Basis data menelusuri kata kunci pada berbagai bagian catatan/teks |
-| Menggunakan *subheading* untuk memfokuskan aspek tertentu dari topik luas | Dapat menghasilkan terlalu banyak atau terlalu sedikit hasil |
-| Hasil penelusuran umumnya sangat relevan dengan topik | Dapat memunculkan banyak hasil yang kurang relevan bila tidak disaring |
+## Langkah-langkah Kunci & OSCE
 
-[Portal Resmi MeSH — NCBI/NLM](https://www.ncbi.nlm.nih.gov/mesh/)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

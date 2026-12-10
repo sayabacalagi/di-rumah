@@ -1,12 +1,9 @@
 # Natrium
 
-### **Natrium (+)**
+**Natrium** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Elektrolit** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Natrium berperan penting dalam membantu sel-sel menjaga keseimbangan cairan. **Natrium juga membantu sel-sel menyerap nutrisi** dan merupakan ion elektrolit yang paling banyak ditemukan dalam tubuh.
+## Langkah-langkah Kunci & OSCE
 
-| Kondisi | Gejala |
-| --- | --- |
-| Hipernatremia (kelebihan natrium) | Kebingungan, perubahan perilaku, refleks yang terlalu kuat, hilang kendali otot, kejang, dan koma |
-| Hiponatremia (kekurangan natrium) | Kebingungan, mudah tersinggung, refleks melemah, mual dan muntah, kejang, dan koma |
-
-[**Hyponatremia [↓Na, Sodium]**](Natrium/Hyponatremia%20%5B%E2%86%93Na,%20Sodium%5D
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

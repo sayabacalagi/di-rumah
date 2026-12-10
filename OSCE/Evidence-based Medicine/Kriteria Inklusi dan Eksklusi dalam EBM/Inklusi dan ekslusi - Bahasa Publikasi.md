@@ -1,12 +1,9 @@
 # Inklusi dan ekslusi - Bahasa Publikasi
 
-Penelitian yang sesuai dengan pertanyaan klinis kita bisa dilakukan di banyak negara di seluruh dunia. Oleh karena itu, kita perlu menentukan kriteria bahasa publikasi:
+**Inklusi dan ekslusi - Bahasa Publikasi** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Kriteria Inklusi dan Eksklusi dalam EBM** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Opsi 1: Menginklusi artikel penelitian dalam semua bahasa
-    - Keuntungan: Cakupan literatur yang lebih luas
-    - Tantangan: Keterbatasan kemampuan memahami bahasa asing
-- Opsi 2: Hanya menginklusi artikel berbahasa Inggris
-    - Keuntungan: Lebih mudah dianalisis
-    - Risiko: Kemungkinan bias publikasi
+## Langkah-langkah Kunci & OSCE
 
-Pembatasan bahasa dalam pencarian literatur dapat memunculkan risiko bias publikasi, di mana kita mungkin akan kehilangan banyak artikel yang potensial/relevan dengan pertanyaan klinis kita.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

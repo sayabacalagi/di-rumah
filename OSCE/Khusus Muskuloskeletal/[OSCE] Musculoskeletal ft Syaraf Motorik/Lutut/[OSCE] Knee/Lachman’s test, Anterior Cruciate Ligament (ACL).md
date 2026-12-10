@@ -1,24 +1,9 @@
 # Lachman’s test, Anterior Cruciate Ligament (ACL)
 
-Tes Lachman adalah tes alternatif untuk menilai kelonggaran atau ruptur ligamen krusiat anterior (ACL). Tes ini jarang diperlukan dalam skenario OSCE, karena tes anterior drawer lebih disukai untuk penilaian ACL.
+**Lachman’s test, Anterior Cruciate Ligament (ACL)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Knee** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-### Prosedur Tes Lachman
+## Langkah-langkah Kunci & OSCE
 
-- Fleksikan lutut pasien hingga 30°.
-- Pegang tungkai bawah dengan tangan dominan Anda, dengan ibu jari pada tuberositas tibialis dan jari-jari lainnya di atas betis.
-- Dengan tangan non-dominan, pegang paha tepat di atas patela.
-- Gunakan tangan dominan untuk menarik tibia ke depan pada femur sementara tangan lainnya menstabilkan femur.
-
-### Interpretasi Hasil
-
-Pergerakan anterior yang signifikan dari tibia pada femur menunjukkan kelonggaran atau ruptur ACL.
-
-Pada lutut yang sehat, terdapat sangat sedikit gerakan ke depan karena ACL menghentikannya. Ini disebut "titik akhir yang kuat" atau **"firm endpoint".**
-
-Temuan kuncinya adalah kelonggaran yang dalam istilah klinis kita sebut sebagai "titik akhir yang lunak" atau **"soft endpoint"**. Alih-alih berhenti secara tiba-tiba dengan kuat, tibia memiliki peningkatan gerakan ke depan dan terasa lunak pada akhir rentang geraknya.
-
-/image.png)
-
-/image%201.png)
-
-[https://www.youtube.com/watch?v=gfN-p-xZx24](https://www.youtube.com/watch?v=gfN-p-xZx24)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

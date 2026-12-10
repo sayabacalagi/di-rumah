@@ -1,16 +1,9 @@
 # Fosfor Anorganik
 
-### **Fosfat (-)**
+**Fosfor Anorganik** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Elektrolit** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Fosfat adalah molekul berbasis fosfor yang berperan penting dalam transportasi senyawa kimia dan molekul di luar sel. Fosfat membantu sel-sel memetabolisme nutrisi dan merupakan bagian penting dari molekul nukleotida yang membentuk DNA.
+## Langkah-langkah Kunci & OSCE
 
-| Kondisi | Gejala |
-| --- | --- |
-| Hiperfosfatemia (kelebihan fosfat) | • Menyebabkan hipokalsemia karena tubuh menggunakan kalsium sebagai pengganti fosfor
-• Biasanya tidak menimbulkan gejala sampai kondisi parah
-• Gatal berlebihan |
-| Hipofosfatemia (kekurangan fosfat) | • Kelemahan otot (gejala awal)
-• Rhabdomyolysis (kerusakan jaringan otot)
-• Kejang
-• Fungsi jantung menurun
-• Kesulitan bernapas |
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

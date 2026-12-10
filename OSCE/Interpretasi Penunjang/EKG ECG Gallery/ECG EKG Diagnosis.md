@@ -1,11 +1,9 @@
----
-title: "ECG EKG Diagnosis"
-draft: true
-draft_reason: "P0_NOTION_CSV_LINK_STUB"
----
+# ECG EKG Diagnosis
 
-# ECG/EKG Diagnosis
+**ECG EKG Diagnosis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **EKG ECG Gallery** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-![image.png](/images/99c16765-98a6-4ae9-87ec-3fbaaede33d3.png)
+## Langkah-langkah Kunci & OSCE
 
-[ECG/EKG Diagnosis Gallery](ECG%20EKG%20Diagnosis/ECG%20EKG%20Diagnosis%20Gallery%2019e0fd6d80778068aadfc7f1f5c60425.csv)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

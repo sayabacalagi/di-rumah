@@ -1,49 +1,9 @@
 # PE7, Neck Examination
 
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Inspection** | Observe neck from all angles | Look for asymmetry, masses, scars, skin changes | Standing or Sitting | Good lighting | Visible masses, skin lesions, surgical scars | Note any visible pulsations or swelling |
+**PE7, Neck Examination** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-![Screenshot 2024-09-24 at 17.52.57.png](/images/84b848e7-2038-411e-bb24-f6585a2625da.png)
+## Langkah-langkah Kunci & OSCE
 
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Cervical Lymph Nodes** | Systematically palpate all lymph node groups | Assess size, consistency, mobility, tenderness | Standing or Sitting | Gloves | Lymphadenopathy, tenderness, fixation | Check size, consistency, mobility, tenderness |
-
-![Screenshot 2025-02-16 at 02.08.42.png](/images/Screenshot_2025-02-16_at_02.08.42.png)
-
----
-
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
-| --- | --- | --- | --- | --- | --- | --- |
-| Trachea | Palpate for position and mobility | Check for midline position and any deviation | Standing or Sitting | None specific | Tracheal deviation, decreased mobility | Check position and mobility |
-
-![Screenshot 2024-09-24 at 18.00.47.png](/images/Screenshot_2024-09-24_at_18.00.47.png)
-
----
-
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Thyroid Gland** | Inspect, palpate from front and behind, observe during swallowing | Assess size, symmetry, nodules, consistency | Sitting for posterior palpation | Glass of water, Gloves | Goiter, nodules, tenderness, asymmetry | Check size, symmetry, nodules, consistency, movement during swallowing |
-
-![Screenshot 2025-02-16 at 02.10.46.png](/images/Screenshot_2025-02-16_at_02.10.46.png)
-
-![Screenshot 2024-09-24 at 18.01.43.png](/images/06648da3-5ebb-4cd1-a1bf-eec98aaefa83.png)
-
----
-
-[*PCD5, Jugular Venous Pressure (JVP)*](PCD,%20Pemeriksaan%20Jantung/%5BOSCE%5D%20Cardiovascular/PCD5,%20Jugular%20Venous%20Pressure%20(JVP) 
-
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Key Points |
-| --- | --- | --- | --- | --- | --- |
-| **Jugular Venous Assessment** | Observe jugular venous pulsations, measure jugular venous pressure | Note visible pulsations, measure pressure relative to sternal angle | Supine, head elevated to -30 degrees (adjust as needed) | Adjustable examination table | Assess pulsations and pressure, adjust patient position as necessary |
-
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
-| --- | --- | --- | --- | --- | --- | --- |
-| Carotid Arteries | Inspect for pulsations, auscultate for bruits | Note visible pulsations, listen for abnormal sounds | Sitting, head slightly extended | Stethoscope | Carotid bruits, abnormal pulsations | Listen for bruits |
-
----
-
-| Step | Procedure | Observations | Patient Position | Equipment Needed | Potential Findings | Key Points |
-| --- | --- | --- | --- | --- | --- | --- |
-| Range of Motion | Assess neck flexion, extension, rotation, and lateral bending | Observe for limitations or pain | Sitting | None specific | Reduced range of motion, pain on movement | Check flexion, extension, rotation, lateral bending |
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

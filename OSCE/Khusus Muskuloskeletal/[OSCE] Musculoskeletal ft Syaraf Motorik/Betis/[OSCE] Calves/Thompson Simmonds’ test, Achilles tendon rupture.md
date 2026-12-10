@@ -1,16 +1,9 @@
-# Thompson/Simmonds’ test, Achilles tendon rupture
+# Thompson Simmonds’ test, Achilles tendon rupture
 
-**Tes Simmonds** digunakan untuk menilai bukti klinis **ruptur tendon Achilles**:
+**Thompson Simmonds’ test, Achilles tendon rupture** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Calves** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-**Prosedur:**
+## Langkah-langkah Kunci & OSCE
 
-- Minta pasien untuk berlutut di atas kursi dengan kaki menggantung di tepi.
-- Tekan betis pasien satu per satu.
-
-**Interpretasi:**
-
-- Pada **individu sehat**, **kaki** akan **melakukan plantarfleksi** ketika Anda **menekan betis** karena kontraksi otot gastrocnemius dan gaya tarikan yang ditransmisikan melalui tendon Achilles.
-- Tidak akan ada **gerakan kaki jika tendon Achilles ruptur** karena hilangnya kontinuitas antara otot gastrocnemius dan kaki.
-
-![image.png](/images/image.png)
-
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

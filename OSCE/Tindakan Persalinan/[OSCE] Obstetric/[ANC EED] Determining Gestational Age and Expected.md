@@ -1,59 +1,9 @@
-# [ANC.EED] Determining Gestational Age and Expected Date of Delivery (EDD)
+# [ANC EED] Determining Gestational Age and Expected
 
-Created: September 27, 2024 11:00 PM
+**[ANC EED] Determining Gestational Age and Expected** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Obstetric** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Gestational Age
+## Langkah-langkah Kunci & OSCE
 
-To establish gestational age:
-
-- Count weeks and days from the first day of Last Menstrual Period (LMP)
-- For in vitro fertilization: Use conception age (2 weeks less than menstrual age) to calculate menstrual age
-
-Standard pregnancy length: 40 weeks from LMP
-
-## Expected Date of Delivery (EDD)
-
-EDD is 40 weeks from the first date of LMP
-
-### Naegele's Rule for EDD Calculation:
-
-```mermaid
-graph TD
-    A[Start with LMP date] --> B[Add 7 days]
-    B --> C[Subtract 3 months]
-    C --> D[Add 1 year]
-    D --> E[Result: EDD]
-```
-
-### Example:
-
-$$
-EDD = LMP + 7 days - 3 months + 1 year
-$$
-
-Example:
-
-EDD = November 26, 2020 + 7 days - 3 months + 1 year = September 2, 2021
-
-EDD = November 26, 2020 + 7 days + 9 months = September 2, 2021
-
-## Calculation Tools
-
-- Pregnancy wheels (variable accuracy)
-- Online calculators (more reliable, but verify accuracy)
-
-## Limitations on Pregnancy Dating
-
-Factors affecting LMP dating accuracy:
-
-- Patient recall variability
-- Hormonal contraceptives
-- Menstrual irregularities
-- Atypical ovulation
-
-Recommendations:
-
-- Check LMP dating against physical examination markers (e.g., fundal height)
-- Use ultrasound evaluation for discrepancies
-
-Note: Ultrasound dating is widespread in clinical practice, though not currently endorsed by national guidelines.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

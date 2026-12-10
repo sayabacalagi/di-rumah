@@ -1,16 +1,9 @@
 # Golfer’s elbow, Medial Epikondilitis
 
-Epikondilitis medial melibatkan peradangan pada **tendon fleksor** di titik insersinya akibat cedera beban berlebih (misalnya trauma ringan yang tidak disadari saat mengayunkan klub golf). Untuk cepat memeriksa epikondilitis medial, Anda dapat meminta pasien melakukan fleksi pergelangan tangan aktif melawan tahanan.
+**Golfer’s elbow, Medial Epikondilitis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Elbow** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Fleksi Pergelangan Tangan Aktif Melawan Tahanan
+## Langkah-langkah Kunci & OSCE
 
-Langkah-langkah pemeriksaan:
-
-- Minta pasien duduk dan menekuk siku hingga 90º.
-- Stabilkan siku pasien dengan menopang lengan bawah sambil menekan epikondilus medial dengan jari Anda.
-- Pegang pergelangan tangan pasien dengan tangan Anda yang lain.
-- Minta pasien mengepalkan tangan dan menekuk pergelangan tangan sementara Anda memberikan tahanan.
-
-Tes positif: Kombinasi dari tekanan kuat pada epikondilus medial dan fleksi melawan tahanan akan menimbulkan rasa nyeri yang familiar bagi pasien di area epikondilus medial.
-
-![image.png](/images/image.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

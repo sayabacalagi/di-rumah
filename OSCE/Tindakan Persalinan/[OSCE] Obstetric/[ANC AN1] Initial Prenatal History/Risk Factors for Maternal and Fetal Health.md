@@ -1,57 +1,9 @@
 # Risk Factors for Maternal and Fetal Health
 
-Key areas to assess:
+**Risk Factors for Maternal and Fetal Health** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Substance Use
+## Langkah-langkah Kunci & OSCE
 
-- Tobacco
-- Alcohol
-- Illicit drugs
-- Prescription medications
-- Over-the-counter drugs
-- Herbal preparations
-
-## Environmental Factors
-
-- Toxic exposures at work
-- Toxic exposures at home
-- Other environmental hazards
-
-## Health & Lifestyle
-
-- Nutritional intake
-- Obesity risk
-- Social support network
-- Income source
-
-Additional considerations:
-
-- Unusual sources of stress (home/work)
-- History of physical abuse
-- Intimate partner violence
-
-```mermaid
-graph TD
-    A[Assess Risk Factors] --> B{Substance Use?}
-    A --> C{Environmental Hazards?}
-    A --> D{Health & Lifestyle Issues?}
-    A --> E{Stress or Violence?}
-    B --> F[Provide counseling and resources]
-    C --> G[Recommend safety measures]
-    D --> H[Offer nutritional and lifestyle guidance]
-    E --> I[Connect with support services]
-```
-
-Example assessment questions:
-
-> "Do you currently use any tobacco products, alcohol, or other substances?"
-> 
-
-> "Are you exposed to any potentially harmful chemicals at work or home?"
-> 
-
-> "How would you describe your current diet and exercise habits?"
-> 
-
-> "Do you feel safe in your current living situation?"
->
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

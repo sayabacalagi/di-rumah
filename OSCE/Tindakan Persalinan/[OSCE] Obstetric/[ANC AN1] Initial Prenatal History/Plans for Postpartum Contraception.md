@@ -1,27 +1,9 @@
 # Plans for Postpartum Contraception
 
-Early discussion of postpartum contraception is crucial for several reasons:
+**Plans for Postpartum Contraception** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Reduces risk of unintended pregnancy
-- Prevents shortened interpregnancy intervals
-- Mitigates adverse pregnancy outcomes
+## Langkah-langkah Kunci & OSCE
 
-Factors influencing contraception plans:
-
-| Patient Preferences | Clinical History | Breastfeeding Decision |
-| --- | --- | --- |
-| Personal choice | Medical conditions | Hormonal considerations |
-| Cultural factors | Previous contraception use | Timing of initiation |
-
-Decision-making process:
-
-```mermaid
-graph TD
-    A[Discuss Postpartum Contraception] --> B{Patient Preferences}
-    B --> C{Clinical History}
-    C --> D{Breastfeeding Decision}
-    D --> E[Choose Appropriate Method]
-    E --> F[Implement Contraception Plan]
-```
-
-Note: References 17,18 support the importance of postpartum contraception in reducing adverse outcomes.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

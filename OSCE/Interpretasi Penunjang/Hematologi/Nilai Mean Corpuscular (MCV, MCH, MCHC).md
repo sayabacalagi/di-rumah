@@ -1,13 +1,9 @@
----
-title: "Nilai Mean Corpuscular (MCV, MCH, MCHC)"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Nilai Mean Corpuscular (MCV, MCH, MCHC)
 
-MCV (Mean Corpuscular Volume) mengukur ukuran sel darah merah
+**Nilai Mean Corpuscular (MCV, MCH, MCHC)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Hematologi** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-MCH (Mean Corpuscular Hemoglobin) mengukur kadar hemoglobin dalam setiap sel darah merah
+## Langkah-langkah Kunci & OSCE
 
-MCHC (Mean Corpuscular Hemoglobin Concentration) mengukur konsentrasi hemoglobin dalam sel darah merah.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,25 +1,9 @@
 # TKD Sphygmomanometer
 
-| **Jenis** | **Kelebihan** | **Kekurangan** | **Akurasi** | **Catatan** |
-| --- | --- | --- | --- | --- |
-| Air raksa | · Akurat
-· Tahan lama | · Berisi merkuri beracun
-· Mudah pecah
-· Risiko lingkungan | Dulu gold standard, kini tidak direkomendasikan | Penggunaan dibatasi atau dilarang di banyak negara |
-| Aneroid | · Portabel
-· Ringan
-· Ramah lingkungan | · Memerlukan kalibrasi rutin
-· Rentan terhadap guncangan | Akurat jika dikalibrasi dengan benar | Perlu dikalibrasi setiap 6-12 bulan |
-| Digital (Oscilometri) | · Mudah digunakan
-· Otomatis
-· Menyimpan data | · Baterai-dependent
-· Kurang akurat pada aritmia | Akurat jika divalidasi | Validasi klinis penting sebelum penggunaan |
-| Ambulatori | · Pengukuran 24 jam
-· Mendeteksi hipertensi terselubung
-· Menilai variabilitas TD | · Mahal
-· Dapat mengganggu aktivitas | Sangat akurat untuk diagnosis | Gold standard untuk diagnosis hipertensi |
-| Hybrid (Aneroid + Digital) | · Kombinasi keunggulan aneroid dan digital
-· Backup jika salah satu gagal | · Lebih mahal
-· Lebih kompleks | Tinggi jika digunakan dengan benar | Semakin populer di setting klinis |
+**TKD Sphygmomanometer** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Pemeriksaan Tekanan Darah Dewasa** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Catatan: Pada tahun 2024, sphygmomanometer air raksa bukan lagi gold standard karena risiko lingkungan dan kesehatan. Ambulatory Blood Pressure Monitoring (ABPM) dan alat ukur digital yang tervalidasi secara klinis kini lebih direkomendasikan untuk diagnosis dan manajemen hipertensi.
+## Langkah-langkah Kunci & OSCE
+
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

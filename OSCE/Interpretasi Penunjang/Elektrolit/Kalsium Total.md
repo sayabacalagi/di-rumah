@@ -1,15 +1,9 @@
 # Kalsium Total
 
-### **Kalsium (+)**
+**Kalsium Total** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Elektrolit** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Kalsium adalah elemen penting dalam tubuh yang tidak hanya berperan untuk tulang dan gigi yang kuat. Kalsium juga berfungsi mengontrol otot, mengirim sinyal saraf, mengatur irama jantung dan banyak lagi.
+## Langkah-langkah Kunci & OSCE
 
-| Kondisi | Sistem Tubuh | Gejala |
-| --- | --- | --- |
-| Hiperkalsemia (kelebihan kalsium) | Otak | Sakit kepala, kelelahan, apatis, kebingungan |
-| Pencernaan | Sembelit, sakit perut, muntah |  |
-| Ginjal | Sering buang air kecil, batu ginjal, gagal ginjal |  |
-| Jantung | Aritmia yang bisa parah |  |
-| Tulang | Nyeri tulang dan sendi |  |
-| Hipokalsemia (kekurangan kalsium) | Otak | Kebingungan dan perubahan perilaku |
-| Otot | Refleks berlebihan, hilang kendali otot, kejang otot, kejang otot tenggorokan yang menyulitkan bicara/napas |  |
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

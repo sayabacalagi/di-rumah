@@ -1,31 +1,9 @@
 # Pain atau Nyeri
 
-*Nyeri* adalah salah satu gejala yang paling sering ditemui dalam praktik medis.
+**Pain atau Nyeri** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Tanda-Tanda Vital (TTV)** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-### Penyebab Umum Nyeri
+## Langkah-langkah Kunci & OSCE
 
-| Lokasi | Contoh Kondisi |
-| --- | --- |
-| Punggung Bawah | Strain otot, Hernia diskus |
-| Kepala | Migrain, Tegang |
-| Lutut | Osteoartritis, Cedera |
-| Leher | Ketegangan, Radiculopathy |
-
-Catatan: Prevalensi bervariasi berdasarkan etnis dan status sosial ekonomi.
-
-### Komponen Penting dalam Penilaian Nyeri
-
-| Aspek Penilaian | Komponen |
-| --- | --- |
-| Lokalisasi Gejala | Lokasi nyeri |
-|  | Penyebaran nyeri |
-| Tujuh Atribut Gejala | Lokasi |
-|  | Kualitas |
-|  | Kuantitas |
-|  | Waktu |
-|  | Faktor yang memperburuk |
-|  | Faktor yang meringankan |
-|  | Gejala terkait |
-| Riwayat Psikososial | Faktor stres |
-|  | Dukungan sosial |
-|  | Riwayat kejiwaan |
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

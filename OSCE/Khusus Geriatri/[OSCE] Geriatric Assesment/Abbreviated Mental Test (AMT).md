@@ -1,23 +1,9 @@
 # Abbreviated Mental Test (AMT)
 
-“Menilai fungsi kognitif pada lansia secara singkat.”
+**Abbreviated Mental Test (AMT)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Geriatric Assesment** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Pertanyaan | Benar |
-| --- | --- |
-| 1. Usia | ( ) Ya ( ) Tidak |
-| 2. Waktu - jam terdekat | ( ) Ya ( ) Tidak |
-| 3. Alamat untuk diingat: 42 West Street | ( ) Ya ( ) Tidak |
-| 4. Tahun | ( ) Ya ( ) Tidak |
-| 5. Nama rumah sakit | ( ) Ya ( ) Tidak |
-| 6. Mengenali dua orang - misalnya, dokter dan perawat | ( ) Ya ( ) Tidak |
-| 7. Tanggal lahir | ( ) Ya ( ) Tidak |
-| 8. Nama presiden Indonesia | ( ) Ya ( ) Tidak |
-| 9. Tahun berapa Indonesia merdeka | ( ) Ya ( ) Tidak |
-| 10. Hitung mundur dari 20 ke 1 | ( ) Ya ( ) Tidak |
+## Langkah-langkah Kunci & OSCE
 
-Scoring: Each correct answer is worth 1 point. A score of 6 or less suggests cognitive impairment.
-
-Example:
-
-- Patient correctly states their age: 1 point
-- Patient unable to name the current president: 0 points
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

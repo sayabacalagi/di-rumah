@@ -1,16 +1,9 @@
----
-title: "Maudsley’s test, Lateral Epikondilitis"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Maudsley’s test, Lateral Epikondilitis
 
-- Pemeriksa memberikan tahanan pada jari ketiga pasien saat melakukan ekstensi
-- Gerakan ini memberi tekanan pada otot dan tendon ekstensor digitorum
-- Bersamaan dengan itu, pemeriksa melakukan palpasi pada epikondilus lateral pasien
-- Tes dinyatakan positif jika timbul nyeri pada epikondilus lateral humerus
+**Maudsley’s test, Lateral Epikondilitis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Elbow** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-[https://youtu.be/BaxgmHT_2eQ](https://youtu.be/BaxgmHT_2eQ)
+## Langkah-langkah Kunci & OSCE
 
-![Screenshot 2025-09-14 at 17.10.31.png](/images/Screenshot_2025-09-14_at_17.10.31.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

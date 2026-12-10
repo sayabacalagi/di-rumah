@@ -1,17 +1,9 @@
-# *Gerber's Lift-Off Test* (Muskulus Subskapularis)
+# Gerber’s Lift-off test, Subscapular
 
-Uji klinis pemeriksaan fisik muskuloskeletal ini digunakan untuk menilai fungsi **muskulus subskapularis** (bagian dari *rotator cuff* bahu yang berperan dalam rotasi interna lengan).
+**Gerber’s Lift-off test, Subscapular** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Shoulder** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Langkah Pemeriksaan
+## Langkah-langkah Kunci & OSCE
 
-1. Minta pasien meletakkan **punggung tangan (*dorsum manus*)** di area punggung bawah / lumbal.
-2. Berikan tahanan ringan pada tangan pasien (mendorong lembut ke arah punggung).
-3. Minta pasien mengangkat/menggerakkan tangannya menjauh dari punggung ke arah belakang (*lift-off*).
-
-## Interpretasi
-
-Ketidakmampuan pasien mengangkat tangannya menjauh dari punggung (terutama bila disertai kelemahan rotasi interna) dapat mengarah pada kelainan/patologi **muskulus subskapularis** (misalnya tendinopati/robekan) atau lesi saraf subskapularis.
-
-![Gerber's Lift-Off Test](/images/image.png)
-
-[Video Referensi Gerakan](https://www.youtube.com/watch?v=1HmvV7rjyww)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

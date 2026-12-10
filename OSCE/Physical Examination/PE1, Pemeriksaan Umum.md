@@ -1,16 +1,9 @@
 # PE1, Pemeriksaan Umum
 
-Lakukan penilaian pasien secara menyeluruh mengikuti area-area kunci berikut:
+**PE1, Pemeriksaan Umum** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Aspek | Observasi |
-| --- | --- |
-| Kesehatan Umum | Kondisi kesehatan, bentuk tubuh, perkembangan seksual |
-| Pengukuran Fisik | Tinggi, berat badan |
-| Pergerakan | Postur, aktivitas motorik, cara berjalan |
-| Penampilan | Pakaian, kerapian, kebersihan diri |
-| Bau | Bau badan, napas |
-| Ekspresi Wajah | Sikap, afek, reaksi terhadap orang dan lingkungan |
-| Bicara | Dengarkan dan catat pola |
-| Kesadaran | Keadaan kesadaran, tingkat kesadaran |
+## Langkah-langkah Kunci & OSCE
 
-Ingat: Observasi dilakukan secara terus-menerus, dimulai dari pertemuan awal dengan pasien dan berlanjut sepanjang proses pengambilan riwayat dan pemeriksaan fisik.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

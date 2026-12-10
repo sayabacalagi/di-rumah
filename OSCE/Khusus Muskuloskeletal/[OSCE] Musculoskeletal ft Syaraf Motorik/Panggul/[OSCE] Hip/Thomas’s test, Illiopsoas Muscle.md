@@ -1,27 +1,9 @@
 # Thomas’s test, Illiopsoas Muscle
 
-**Tes Thomas** digunakan untuk menilai adanya **deformitas fleksi tetap** (yaitu ketidakmampuan pasien untuk meluruskan kaki sepenuhnya).
+**Thomas’s test, Illiopsoas Muscle** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Hip** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-### **Prosedur**
+## Langkah-langkah Kunci & OSCE
 
-**1.** Posisikan pasien berbaring rata di tempat tidur, letakkan tangan di bawah tulang belakang lumbar pasien dengan telapak tangan menghadap ke atas (ini membantu mencegah pasien menutupi deformitas fleksi tetap dengan meningkatkan lordosis lumbar).
-
-**2. Tekuk pinggul kaki yang tidak terkena secara pasif** sejauh mungkin dan amati kaki kontralateral.
-
-**3.** Ulangi penilaian pada pinggul kontralateral.
-
-### **Interpretasi**
-
-Tes dinyatakan **positif** (abnormal) jika **paha yang terkena terangkat dari tempat tidur**, menunjukkan **hilangnya ekstensi sendi pinggul**. Ini menandakan adanya **deformitas fleksi tetap** pada pinggul yang terkena.
-
-### **Peringatan**
-
-Tes ini **tidak boleh dilakukan** pada pasien yang telah menjalani **penggantian pinggul (hip replacement)** karena dapat menyebabkan **dislokasi**.
-
-![image.png](/images/image.png)
-
-
-
-![Screenshot 2025-09-12 at 18.52.56.png](/images/Screenshot_2025-09-12_at_18.52.56.png)
-
-[https://www.youtube.com/watch?v=NMDd-4NspHs](https://www.youtube.com/watch?v=NMDd-4NspHs)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

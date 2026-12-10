@@ -1,13 +1,9 @@
 # Homan’s sign, Deep Vein Thrombosis
 
-Prosedur Pemeriksaan Homan's Sign untuk Deep Vein Thrombosis:
+**Homan’s sign, Deep Vein Thrombosis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Calves** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-1. Pasien diminta untuk aktif meluruskan lutut.
-2. Setelah lutut terekstensikan, pemeriksa mengangkat kaki yang lurus pasien sekitar 10 derajat, kemudian secara pasif dan tiba-tiba melakukan dorsofleksi pada kaki dan meremas betis dengan tangan lainnya.
-3. Nyeri dalam dan nyeri tekan pada [betis](https://exercises.physio-pedia.com/ankle/calf-strain-calf-tear) dapat mengindikasikan adanya [DVT](https://www.physio-pedia.com/Deep_Vein_Thrombosis).
+## Langkah-langkah Kunci & OSCE
 
-Mekanisme teknik ini dijelaskan sebagai berikut: dorsofleksi pergelangan kaki secara pasif dan tiba-tiba bersama dengan fleksi lutut menyebabkan traksi mekanis pada vena tibialis posterior, yang merangsang struktur sensitif nyeri pada ekstremitas bawah.
-
-[https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s](https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s)
-
-![Screenshot 2025-09-13 at 12.54.21.png](/images/Screenshot_2025-09-13_at_12.54.21.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

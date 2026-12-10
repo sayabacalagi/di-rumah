@@ -1,19 +1,9 @@
-# The Painful Arc/Drop Arm Test, Supraspinatus (Arm Abduction)
+# The Painful Arc Drop Arm Test, Supraspinatus (Arm
 
-### **Tes Painful Arc**
+**The Painful Arc Drop Arm Test, Supraspinatus (Arm** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Shoulder** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Tes klinis ini menilai adanya impingement pada **supraspinatus**.
+## Langkah-langkah Kunci & OSCE
 
-### **Prosedur**
-
-- **Langkah 1:** Abduksikan lengan pasien secara pasif hingga titik maksimum abduksi.
-- **Langkah 2:** Minta pasien untuk menurunkan lengan mereka secara perlahan kembali ke posisi netral.
-
-### **Interpretasi**
-
-Impingement atau tendonitis supraspinatus biasanya menyebabkan **nyeri antara 60-120° abduksi**.
-
-Perhatian: Tes ini tidak spesifik karena banyak kondisi lain yang dapat menyebabkan nyeri pada busur gerakan ini, sehingga tidak boleh digunakan sebagai satu-satunya dasar diagnosis.
-
-![image.png](/images/image.png)
-
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

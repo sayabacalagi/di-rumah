@@ -1,33 +1,9 @@
 # PE1-1, Glasgow Coma Scale (GCS)
 
-| Level of Consciousness | GCS Score | Description | Clinical Implications |
-| --- | --- | --- | --- |
-| Alert | 15 | Fully conscious, oriented, and responsive | Normal consciousness, capable of complex cognitive tasks |
-| Lethargic (Drowsy) | 13-14 | Drowsy but arousable, may be disoriented | Mild impairment, requires monitoring and reassessment |
-| Obtunded | 9-12 | Sleepy, arousable with moderate stimuli | Moderate impairment, may need airway protection, close monitoring |
-| Stuporous | 6-8 | Arousable only with vigorous or noxious stimuli | Severe impairment, requires airway protection and intensive care |
-| Comatose | ≤5 | Unarousable, no response to stimuli | Critical condition, requires immediate life support measures |
-| Brain Death | 3 | No brainstem reflexes, apnea, isoelectric EEG | Irreversible cessation of all brain function, organ donation consideration |
+**PE1-1, Glasgow Coma Scale (GCS)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-🐈 **Komponen Glasgow Coma Scale (GCS)**
+## Langkah-langkah Kunci & OSCE
 
-| Komponen | Skor | Respons |
-| --- | --- | --- |
-| MOTORIK | 6 | Mengikuti perintah |
-| 5 | Melokalisasi nyeri |  |
-| 4 | Menarik diri dari nyeri |  |
-| 3 | Fleksi (postur dekortikasi) |  |
-| 2 | Ekstensi (postur deserebrasi) |  |
-| 1 | Tidak bergerak |  |
-| VERBAL | 5 | Bicara koheren |
-| 4 | Bicara bingung |  |
-| 3 | Kata-kata tidak koheren |  |
-| 2 | Suara tidak dapat dipahami |  |
-| 1 | Tidak ada ucapan |  |
-| 1T | Diintubasi |  |
-| MATA | 4 | Membuka spontan |
-| 3 | Membuka terhadap suara |  |
-| 2 | Membuka terhadap nyeri |  |
-| 1 | Tidak membuka |  |
-
-Catatan penting: Jika GCS < 8, pasien mungkin memerlukan jalan napas definitif karena penurunan refleks jalan napas.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,14 +1,9 @@
-# *Anterior Drawer Test* (*Anterior Cruciate Ligament* / ACL)
+# Anterior drawer test, Anterior Cruciate Ligament (
 
-***Anterior drawer test*** digunakan untuk menilai integritas ligamen krusiatum anterior (**ACL**) pada sendi lutut.
+**Anterior drawer test, Anterior Cruciate Ligament (** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Knee** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Langkah Pemeriksaan
+## Langkah-langkah Kunci & OSCE
 
-1. Posisikan pasien berbaring telentang (*supine*) di meja periksa dengan sendi lutut difleksikan sekitar **90°** dan telapak kaki menapak stabil.
-2. Lingkarkan kedua tangan pada bagian proksimal tibia dengan jari-jari diletakkan di bagian posterior/belakang sendi lutut (perhatikan agar otot *hamstring* tidak berkontraksi).
-3. Sandarkan lengan bawah pemeriksa pada tungkai bawah pasien untuk membantu menstabilkan posisi kaki.
-4. Letakkan kedua ibu jari di atas tuberositas tibia / garis sendi anterior.
-5. Minta pasien merilekskan tungkainya sebaik mungkin karena spasme/ketegangan otot *hamstring* dapat menutupi instabilitas/patologi.
-6. Tarik tibia ke arah anterior dan rasakan pergeseran anterior tibia relatif terhadap femur. Pada ligamen krusiatum yang intak/normal, pergeseran minimal atau tidak ada; translasi anterior yang berlebihan dapat mengarah pada **laksitas atau ruptur ACL**.
-
-![Anterior Drawer Test](/images/image.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

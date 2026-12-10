@@ -1,33 +1,9 @@
 # Plans for Genetic Testing and Aneuploidy Screening
 
-Pregnant patients should be offered comprehensive genetic screening, including:
+**Plans for Genetic Testing and Aneuploidy Screening** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Aneuploidy screening
-    - Detects common chromosomal abnormalities
-    - Examples: trisomies 21, 18, 13, and sex-chromosome abnormalities
-- Diagnostic genetic testing
-    - Confirms presence of chromosomal aneuploidies
-- Carrier screening for autosomal-recessive disorders
-    - Tay-Sachs disease
-    - Spinal muscular atrophy (SMA)
-    - Cystic fibrosis (CF)
-    - Fragile X syndrome
-- Hemoglobin electrophoresis
-    - Tests for hemoglobinopathies
+## Langkah-langkah Kunci & OSCE
 
-Some centers offer extended carrier screening, which should be discussed with patients when available.
-
-```mermaid
-graph TD
-    A[Pregnant Patient] --> B[Aneuploidy Screening]
-    A --> C[Diagnostic Genetic Testing]
-    A --> D[Carrier Screening]
-    A --> E[Hemoglobin Electrophoresis]
-    D --> F[Tay-Sachs]
-    D --> G[SMA]
-    D --> H[CF]
-    D --> I[Fragile X]
-    A --> J[Consider Extended Carrier Screening]
-```
-
-11,12,13
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

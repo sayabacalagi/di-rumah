@@ -1,30 +1,9 @@
 # Heaves and Thrills Examination
 
-Palpation techniques for heaves and thrills:
+**Heaves and Thrills Examination** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Cardiac Examination Palpation** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| **Condition** | **Technique** | **Description** |
-| --- | --- | --- |
-| Heaves | Use palm or fingerpads flat/obliquely against chest | Sustained impulses lifting fingers rhythmically |
-| Thrills | Press ball of hand firmly on chest | Buzzing/vibratory sensation from turbulent flow |
+## Langkah-langkah Kunci & OSCE
 
-**Note:** Presence of a thrill affects murmur grading (see p. 553 for details).
-
-### Palpation Flowchart
-
-```mermaid
-graph TD
-    A[Start Palpation] --> B{Detect Heave?}
-    B -->|Yes| C[Likely enlarged ventricle or aneurysm]
-    B -->|No| D{Detect Thrill?}
-    D -->|Yes| E[Auscultate for murmurs]
-    D -->|No| F[Palpate RV impulses]
-    F --> G[Check lower left sternal border]
-    F --> H[Check subxiphoid area]
-```
-
-**Key Points:**
-
-- Heaves indicate enlarged ventricles or aneurysms
-- Thrills suggest underlying turbulent flow
-- After detecting a murmur, re-palpate for thrills in positions that accentuate the murmur
-- RV impulses are normally found at the lower left sternal border and subxiphoid area
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,38 +1,9 @@
 # Pregnancy Family History Assessment
 
-Gather essential genetic and family history information:
+**Pregnancy Family History Assessment** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Patient and partner/father:
-    - Ethnic backgrounds
-    - Family history of genetic diseases
-- Key genetic diseases to inquire about:
-    - Sickle cell anemia
-    - Cystic fibrosis
-    - Muscular dystrophy
-    - Others relevant to ethnic background
-- Family history of congenital problems in babies
+## Langkah-langkah Kunci & OSCE
 
-Use this flowchart to guide your assessment:
-
-```mermaid
-graph TD
-    A["Start Family History Assessment"] --> B{"Ethnic Backgrounds?"}
-    B --> C["Patient"]
-    B --> D["Partner/Father"]
-    C --> E{"Genetic Diseases?"}
-    D --> E
-    E --> F["Sickle Cell Anemia"]
-    E --> G["Cystic Fibrosis"]
-    E --> H["Muscular Dystrophy"]
-    E --> I["Others"]
-    F --> J{"Congenital Problems in Family?"}
-    G --> J
-    H --> J
-    I --> J
-    J --> K["Yes - Document Details"]
-    J --> L["No - Note Absence"]
-    K --> M["End Assessment"]
-    L --> M
-```
-
-Example: A patient of African descent with a family history of sickle cell anemia would require further genetic counseling and potential testing.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

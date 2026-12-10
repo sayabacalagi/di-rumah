@@ -1,9 +1,9 @@
-# Penilaian Penampilan dan Perilaku (Appearance and Behavior Assessment)
+# [PSY 6] Appearance and Behavior Assessment
 
-Penilaian penampilan dan perilaku mengevaluasi kesan visual umum, perawatan diri, postur, kontak mata, aktivitas psikomotor, serta sikap pasien terhadap pemeriksa sejak awal pertemuan klinis.
+**[PSY 6] Appearance and Behavior Assessment** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Psychiatry** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Aspek yang Diamati
+## Langkah-langkah Kunci & OSCE
 
-- **Penampilan & perawatan diri:** Kesesuaian pakaian dengan cuaca/situasi, kebersihan diri, tata rias/rambut, serta penampilan yang tampak terawat atau terabaikan.
-- **Aktivitas psikomotor:** Normoaktif, agitasi/gelisah, retardasi psikomotor, atau gerakan abnormal/involunter (seperti tremor, tik, atau akatisia).
-- **Kontak mata & sikap:** Kontak mata wajar, menghindar, atau menatap tajam; sikap kooperatif, defensif, curiga, atau bermusuhan.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,74 +1,9 @@
 # PE1-3, Penampilan Umum
 
-### Keadaan Kesehatan yang Tampak
+**PE1-3, Penampilan Umum** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Buat penilaian umum berdasarkan pengamatan selama pertemuan. Pertimbangkan apakah pasien sedang sakit akut atau kronis, lemah, atau sehat dan kuat.
+## Langkah-langkah Kunci & OSCE
 
-### Pakaian, Perawatan Diri, dan Kebersihan Pribadi
-
-| Pakaian | Kesesuaian dengan suhu/cuaca, kebersihan, kepantasan |
-| --- | --- |
-| Sepatu | Periksa potongan, lubang, atau keausan (mungkin menunjukkan kondisi kaki) |
-| Perhiasan | Perhatikan benda tidak biasa (misalnya, gelang tembaga menunjukkan nyeri sendi) |
-| Rambut, kuku, riasan | Petunjuk kepribadian, suasana hati, gaya hidup, dan penghargaan diri |
-| Kebersihan keseluruhan | Kesesuaian dengan usia, gaya hidup, dan pekerjaan |
-
-### Ekspresi Wajah dan Penilaian Mata
-
-Amati ekspresi wajah saat istirahat, selama percakapan, dan selama pemeriksaan. Perhatikan:
-
-- Simetri atau asimetri fitur wajah
-- Ekspresi emosional (misalnya, kebahagiaan, kesedihan, kemarahan, ketakutan)
-- Tonus otot dan gerakan involunter
-
-Nilai pola kontak mata dan karakteristik pupil:
-
-- Kontak mata: Durasi, frekuensi, dan kesesuaian
-- Ukuran dan reaktivitas pupil:
-    - Perubahan pupil dalam penilaian klinis:
-        - Pupil melebar (midriasis):
-            - Kemungkinan penyebab: Obat antikolinergik, simpatomimetik, hipoksia berat, lesi batang otak
-            - Signifikansi klinis: Dapat menunjukkan toksisitas obat, kedaruratan neurologis, atau herniasi otak yang akan terjadi
-        - Pupil tidak melebar (normal atau mengecil):
-            - Kemungkinan penyebab: Penggunaan opioid, toksisitas kolinergik, lesi pons
-            - Signifikansi klinis: Dapat membantu membedakan penyebab perubahan status mental atau memandu manajemen toksikologi
-        - Anisokoria (ukuran pupil tidak sama):
-            - Kemungkinan penyebab: Sindrom Horner, kelumpuhan saraf ketiga, trauma mata lokal atau penyakit
-            - Signifikansi klinis: Dapat menunjukkan kondisi neurologis atau oftalmologis yang mendasari
-    - Faktor yang mempengaruhi penilaian pupil:
-        - Kondisi pencahayaan: Cahaya terang dapat menyebabkan miosis fisiologis
-        - Obat-obatan: Berbagai obat dapat mempengaruhi ukuran dan reaktivitas pupil
-        - Usia: Respons pupil dapat berkurang pada orang tua
-        - Kondisi mata yang sudah ada: Dapat mempengaruhi penampilan dan fungsi dasar pupil
-- Refleks cahaya pupil: Periksa kecepatan dan simetri respons
-
-Pengamatan ini dapat memberikan wawasan berharga tentang status neurologis pasien, keadaan emosional, dan kemungkinan penggunaan zat.
-
-### Bau Badan dan Napas
-
-Perhatikan bau-bauan khas yang mungkin menunjukkan kondisi medis (misalnya, bau manis pada diabetes, alkohol, aseton).
-
-### Postur, Cara Berjalan, dan Aktivitas Motorik
-
-- Postur yang disukai (misalnya, tegak pada gagal jantung kiri, posisi tripod pada PPOK)
-- Kegelisahan atau ketenangan
-- Aktivitas motorik involunter atau imobilitas
-- Penilaian cara berjalan (kelancaran, kenyamanan, keseimbangan)
-
-### Tingkat Kesadaran
-
-Nilai apakah pasien terjaga, waspada, dan responsif. Jika tidak, segera evaluasi tingkat kesadaran (lihat Bab 24, hal. 896-897).
-
-### Keadaan Ketidaknyamanan atau Distres yang Tampak
-
-Perhatikan tanda-tanda:
-
-- Distres jantung atau pernapasan (memegang dada, pucat, berkeringat, napas berat, mengi, batuk)
-- Nyeri (meringis, berkeringat, melindungi area yang sakit, meringis kesakitan, postur tidak biasa)
-- Kecemasan atau depresi (ekspresi wajah cemas, gerakan gelisah, telapak tangan dingin dan lembab, afek datar, kontak mata buruk, perlambatan psikomotor)
-
-### Warna Kulit dan Lesi yang Tampak
-
-Periksa perubahan warna kulit, bekas luka, plak, atau tahi lalat. Perhatikan kepucatan, sianosis, jaundice, ruam, memar, atau bercak pada ekstremitas.
-
-![image.png](/images/image.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

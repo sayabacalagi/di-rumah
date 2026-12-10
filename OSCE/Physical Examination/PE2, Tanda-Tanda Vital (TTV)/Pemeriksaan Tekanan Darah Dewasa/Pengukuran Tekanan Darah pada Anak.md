@@ -1,26 +1,9 @@
 # Pengukuran Tekanan Darah pada Anak
 
-Prinsip pengukuran tekanan darah pada anak dan dewasa sama, namun terdapat perbedaan penting dalam penggunaan manset:
+**Pengukuran Tekanan Darah pada Anak** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Pemeriksaan Tekanan Darah Dewasa** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Aspek | Spesifikasi |
-| --- | --- |
-| Panjang manset | Minimal 80% lingkar lengan atas |
-| Lebar manset | Lebih dari 40% lingkar lengan atas atau minimal 2/3 jarak antara akromion dan olekranon |
+## Langkah-langkah Kunci & OSCE
 
-**Perhatian:**
-
-- Manset terlalu sempit: Hasil pengukuran lebih tinggi dari seharusnya
-- Manset terlalu lebar: Hasil pengukuran lebih rendah dari seharusnya
-
-Pemilihan ukuran manset yang tepat sangat penting untuk mendapatkan hasil pengukuran yang akurat pada anak-anak.
-
-**Keterangan Gambar:**
-
-| Label | Deskripsi |
-| --- | --- |
-| A | Penandaan akromion |
-| B | Peletakan pita ukur yang benar untuk mengukur panjang lengan atas |
-| C | Peletakan pita ukur yang salah |
-| D | Penandaan titik tengah panjang lengan atas |
-
-![Screenshot 2024-09-01 at 19.41.30.png](/images/Screenshot_2024-09-01_at_19.41.30.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

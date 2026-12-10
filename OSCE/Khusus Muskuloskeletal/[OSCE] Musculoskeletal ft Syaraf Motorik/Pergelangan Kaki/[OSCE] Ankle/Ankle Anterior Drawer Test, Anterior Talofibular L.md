@@ -1,21 +1,9 @@
-# Ankle Anterior Drawer Test, Anterior Talofibular Ligament (ATFL)
+# Ankle Anterior Drawer Test, Anterior Talofibular L
 
-Prosedur pelaksanaan:
+**Ankle Anterior Drawer Test, Anterior Talofibular L** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Ankle** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Posisi pasien telentang dengan sendi pergelangan kaki dalam fleksi 20°.
-- Tumit pasien berada di atas telapak tangan pemeriksa yang diletakkan di atas meja, sehingga kalkaneus distabilkan.
-- Pemeriksa menstabilkan tibia dan fibula sambil menarik kalkaneus ke arah anterior.
-- Pemeriksa mengamati jumlah translasi anterior pada bagian lateral pergelangan kaki dan perubahan pada end feel.
+## Langkah-langkah Kunci & OSCE
 
-Interpretasi hasil:
-
-- Translasi anterior lebih dari 1 cm dibandingkan dengan pergelangan kaki kontralateral yang sehat dan pelemahan end feel (dari keras ligamentosa menjadi elastis lemah) sangat indikatif adanya ruptur parsial atau ruptur lengkap pada ligamen talofibular anterior.
-- Penilaian menggunakan skala 4 poin:
-    - 0: tidak ada laksitas
-    - 1: laksitas ringan
-    - 2: laksitas sedang
-    - 3: laksitas berat
-
-![Screenshot 2025-09-13 at 10.59.39.png](/images/Screenshot_2025-09-13_at_10.59.39.png)
-
-[https://www.youtube.com/watch?v=Z4rvAT3a7OY](https://www.youtube.com/watch?v=Z4rvAT3a7OY)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

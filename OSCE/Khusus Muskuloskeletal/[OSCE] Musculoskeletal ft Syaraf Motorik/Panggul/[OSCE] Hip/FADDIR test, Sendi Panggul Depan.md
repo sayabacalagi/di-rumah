@@ -1,15 +1,9 @@
 # FADDIR test, Sendi Panggul Depan
 
-Tes FADIR terutama dilakukan untuk mengevaluasi beberapa kondisi, termasuk:
+**FADDIR test, Sendi Panggul Depan** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Hip** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- **Femoroacetabular impingement (FAI):** Kondisi di mana kepala tulang paha tidak dapat bergerak melewati tepi soket pada sendi pinggul. FAI terjadi akibat kontak karakteristik antara kepala femur dan acetabulum yang menimbulkan nyeri, kesulitan, dan mobilitas berkurang.
-- **Jenis-jenis FAI:**
-    - Cam impingement: Melibatkan kepala femur yang kurang bulat/sferis
-    - Pincer impingement: Tepi acetabulum menutupi bagian besar dari kepala femur
-- Tes FADIR sangat berguna dalam mendiagnosis gejala FAI karena memposisikan pasien dalam posisi yang meniru gerakan yang menimbulkan nyeri.
+## Langkah-langkah Kunci & OSCE
 
-![image.png](/images/image.png)
-
-![image.png](/images/d3dd2c63-7066-4e03-845d-6a122a8e387a.png)
-
-[https://www.youtube.com/watch?app=desktop&v=xyJUIhsL4lg](https://www.youtube.com/watch?app=desktop&v=xyJUIhsL4lg)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

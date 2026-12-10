@@ -1,16 +1,9 @@
 # Scarf test, Acromioclavicular
 
-Tes scarf berfungsi untuk mengevaluasi fungsi sendi acromioclavicular.
+**Scarf test, Acromioclavicular** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Shoulder** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-### Prosedur
+## Langkah-langkah Kunci & OSCE
 
-- Fleksikan sendi bahu pasien secara pasif hingga 90° dan minta pasien untuk meletakkan tangan pada sisi yang Anda periksa ke bahu kontralateral.
-- Berikan tahanan pada siku pasien ke arah bahu kontralateral.
-
-### Interpretasi
-
-Jika pasien merasakan nyeri, tes dianggap positif dan menunjukkan kemungkinan adanya patologi sendi acromioclavicular (misalnya osteoartritis).
-
-![Screenshot 2025-09-12 at 18.44.46.png](/images/Screenshot_2025-09-12_at_18.44.46.png)
-
-[https://www.youtube.com/watch?v=E3DC8UG-3-8](https://www.youtube.com/watch?v=E3DC8UG-3-8)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

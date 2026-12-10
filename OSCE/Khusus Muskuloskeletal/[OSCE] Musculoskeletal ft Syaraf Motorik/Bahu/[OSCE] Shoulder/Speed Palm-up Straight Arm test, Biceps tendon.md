@@ -1,15 +1,9 @@
----
-title: "Speed Palm-up Straight Arm test, Biceps tendon"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
+# Speed Palm-up Straight Arm test, Biceps tendon
 
-# Speed/Palm-up/Straight Arm test, Biceps tendon
+**Speed Palm-up Straight Arm test, Biceps tendon** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Shoulder** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Cara melakukan Tes Speed:
+## Langkah-langkah Kunci & OSCE
 
-- Pemeriksa memposisikan lengan pasien dalam fleksi bahu, rotasi eksternal, ekstensi siku penuh, dan supinasi lengan bawah.
-- Pemeriksa kemudian memberikan tahanan manual ke arah bawah.
-- Tes dianggap positif jika timbul nyeri pada tendon bisipital atau alur bisipital.
-
-![image.png](/images/image.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

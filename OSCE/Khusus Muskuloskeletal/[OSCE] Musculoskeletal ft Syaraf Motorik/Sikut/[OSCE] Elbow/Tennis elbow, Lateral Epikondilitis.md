@@ -1,16 +1,9 @@
 # Tennis elbow, Lateral Epikondilitis
 
-Epikondilitis lateral melibatkan peradangan pada tendon ekstensor pada titik insersinya akibat cedera berlebihan (misalnya trauma kecil yang tidak disadari saat mengayun raket tenis). Untuk pemeriksaan cepat epikondilitis lateral, Anda dapat meminta pasien melakukan ekstensi pergelangan tangan aktif melawan tahanan.
+**Tennis elbow, Lateral Epikondilitis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Elbow** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-### Ekstensi Pergelangan Tangan Aktif Melawan Tahanan
+## Langkah-langkah Kunci & OSCE
 
-Prosedur pemeriksaan:
-
-- Minta pasien duduk dan menekuk siku hingga 90º.
-- Stabilkan siku pasien dengan menopang lengan bawah sambil menekan epikondilus lateral dengan jari Anda.
-- Pegang pergelangan tangan pasien dengan tangan Anda yang lain.
-- Minta pasien mengepalkan tangan dan mengekstensikan pergelangan tangan sementara Anda memberikan tahanan.
-
-Tes positif: Kombinasi penekanan kuat pada epikondilus lateral dan ekstensi melawan tahanan akan menimbulkan nyeri yang familiar bagi pasien di area epikondilus lateral.
-
-![image.png](/images/image.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

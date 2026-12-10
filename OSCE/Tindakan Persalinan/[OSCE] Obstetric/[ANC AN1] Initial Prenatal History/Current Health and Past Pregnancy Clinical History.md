@@ -1,36 +1,9 @@
 # Current Health and Past Pregnancy Clinical History
 
-Explore any past or present clinical conditions, focusing on those that may affect pregnancy. Key areas to consider include:
+**Current Health and Past Pregnancy Clinical History** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Surgical History
-    - Abdominal surgeries
-    - Childhood surgery for congenital heart disease
-- Medical Conditions
-    - Hypertension
-    - Diabetes
-    - Cardiac disorders
-    - Asthma
-    - Autoimmune disorders
-    - Hypercoagulability states (e.g., lupus anticoagulant, anticardiolipin antibodies)
-- Mental Health
-    - History of postpartum depression
-    - Other mental health disorders
-- Infectious Diseases
-    - Human Immunodeficiency Virus (HIV)
-    - Sexually Transmitted Infections (STIs)
-- Gynecological Health
-    - Abnormal Pap smears
+## Langkah-langkah Kunci & OSCE
 
-For a visual representation of the clinical assessment process, refer to the flowchart below:
-
-```mermaid
-graph TD
-    A[Patient Assessment] --> B{Any Medical History?}
-    B -->|Yes| C[Identify Specific Conditions]
-    B -->|No| D[Proceed to Next Step]
-    C --> E{Pregnancy-Affecting Condition?}
-    E -->|Yes| F[Develop Management Plan]
-    E -->|No| D
-    F --> G[Monitor Throughout Pregnancy]
-    D --> H[Continue Routine Care]
-```
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

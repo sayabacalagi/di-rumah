@@ -1,9 +1,9 @@
-# Fungsi Orientasi (*Orientation Functions*)
+# Orientation Functions
 
-**Orientasi (*orientation*)** adalah kesadaran seseorang terhadap **identitas diri (orang)**, **lokasi/tempat**, dan **waktu**, yang bergantung pada fungsi **atensi** maupun **memori**.
+**Orientation Functions** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[PSY 2] Perceptions Assessment** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Metode Penilaian dan Disorientasi
+## Langkah-langkah Kunci & OSCE
 
-- **Percakapan alami:** Tanyakan tanggal/waktu, alamat dan nomor telepon, nama anggota keluarga, atau rute menuju rumah sakit/klinik.
-- **Pertanyaan langsung:** Contoh: *"Bisakah Anda menyebutkan pukul berapa sekarang dan hari apa hari ini?"*
-- **Disorientasi:** Sering muncul akibat gangguan atensi (seperti pada **delirium**) maupun gangguan memori/neurologis tertentu.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,10 +1,9 @@
-# Kriteria Inklusi dan Eksklusi — Jenis Penelitian
+# Inklusi dan ekslusi - Jenis Penelitian
 
-Kriteria inklusi berdasarkan jenis desain penelitian sangat bergantung pada pertanyaan klinis (*PICO*) yang diajukan. Berikut panduan umum jenis studi yang diinklusi sesuai tipe pertanyaan klinis:
+**Inklusi dan ekslusi - Jenis Penelitian** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Kriteria Inklusi dan Eksklusi dalam EBM** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Tipe Pertanyaan Klinis | Jenis Studi Penelitian yang Diinklusi |
-| --- | --- |
-| **PICO — Prognosis** | Studi kohort (*cohort*) |
-| **PICO — Diagnosis** | Studi potong lintang (*cross-sectional*) atau kohort (untuk pemeriksaan serial) |
-| **PICO — Etiologi** | Studi kohort, kasus-kontrol (*case-control*), atau potong lintang (*cross-sectional*) |
-| **PICO — Terapi** | Uji klinis acak terkendali (*randomized controlled trial* / RCT), uji klinis, atau kohort (bila studi intervensi tidak tersedia) |
+## Langkah-langkah Kunci & OSCE
+
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

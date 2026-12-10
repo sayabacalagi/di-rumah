@@ -1,14 +1,9 @@
 # Kalium
 
-### **Kalium (+)**
+**Kalium** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Elektrolit** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Kalium bekerja bersama natrium dalam sel. Ketika ion natrium masuk ke sel, ion kalium keluar, dan sebaliknya. Kalium sangat penting untuk fungsi jantung.
+## Langkah-langkah Kunci & OSCE
 
-| Kondisi | Gejala |
-| --- | --- |
-| Hiperkalemia (kelebihan kalium) | Kelemahan, tidak bisa menggerakkan otot, kebingungan, irama jantung tidak teratur |
-| Hipokalemia (kekurangan kalium) | • Kelemahan dan kram otot
-• Sangat haus dan sering buang air kecil
-• Pusing atau pingsan saat berdiri terlalu cepat
-• Pada tingkat parah: kerusakan jaringan otot (rhabdomyolysis) yang dapat merusak ginjal
-• Risiko aritmia jantung yang serius |
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

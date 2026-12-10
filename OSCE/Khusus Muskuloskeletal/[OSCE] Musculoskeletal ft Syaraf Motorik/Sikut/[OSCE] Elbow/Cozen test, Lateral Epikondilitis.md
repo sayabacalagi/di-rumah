@@ -1,18 +1,9 @@
 # Cozen test, Lateral Epikondilitis
 
-Berikut adalah langkah-langkah untuk melakukan Cozen Test pada kasus Lateral Epikondilitis:
+**Cozen test, Lateral Epikondilitis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Elbow** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Posisi Pasien: Pasien dalam posisi duduk
-- Posisi Lengan:
-    - Lengan dalam keadaan ekstensi
-    - Lengan bawah dalam posisi pronasi
-    - Pergelangan tangan dalam deviasi radial sedikit
-- Teknik Pemeriksaan:
-    - Pemeriksa meraba insersi otot ekstensor carpi radialis brevis pada epikondilus lateral humerus
-    - Pasien diminta untuk mengepalkan tangan
-    - Pasien melakukan ekstensi pergelangan tangan melawan tahanan yang diberikan pemeriksa
-- Interpretasi Hasil: Tes dinyatakan positif apabila timbul nyeri siku lateral mendadak yang biasa dialami pasien
+## Langkah-langkah Kunci & OSCE
 
-[https://youtu.be/8K7jzDIUpLI](https://youtu.be/8K7jzDIUpLI)
-
-![Screenshot 2025-09-14 at 17.06.59.png](/images/Screenshot_2025-09-14_at_17.06.59.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

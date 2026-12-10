@@ -1,92 +1,9 @@
 # AN4, Riwayat Medis (PMH, RPD)
 
-### Penyakit Masa Kecil
+**AN4, Riwayat Medis (PMH, RPD)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Anamnesis** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Penyakit umum:
-    - Campak
-    - Rubella
-    - Gondong
-    - Batuk rejan
-    - Cacar air
-    - Demam rematik
-    - Scarlet fever
-    - Polio
-- Penyakit kronis:
-    - Asma
-    - Diabetes melitus
+## Langkah-langkah Kunci & OSCE
 
-### Penilaian Kesehatan Mental
-
-Pertanyaan yang diajukan:
-
-- Pertanyaan Umum:
-    - *"Apakah Anda pernah mengalami masalah kesehatan mental atau emosional?"*
-- Pertanyaan Spesifik:
-    - *"Apakah Anda pernah berkonsultasi dengan psikolog atau psikoterapis?"*
-    - *"Apakah Anda pernah mengonsumsi obat untuk kondisi kesehatan mental?"*
-    - *"Apakah Anda pernah dirawat karena masalah kesehatan mental?"*
-    - *"Bagaimana dengan anggota keluarga Anda?"*
-
-Skrining Depresi:
-
-- *"Dalam 2 minggu terakhir, apakah Anda merasa sedih, tertekan, atau putus asa?"*
-- *"Dalam 2 minggu terakhir, apakah Anda merasa kurang tertarik atau senang melakukan berbagai hal?"*
-
-Jika ada indikasi depresi, tanyakan risiko bunuh diri:
-
-- *"Apakah Anda pernah berpikir untuk menyakiti diri sendiri atau mengakhiri hidup?"*
-
-### Penyakit Dewasa
-
-| **Kategori** | **Hal yang Perlu Ditanyakan** |
-| --- | --- |
-| Medis | • Diabetes
-• Hipertensi
-• Serangan jantung
-• Hepatitis
-• Asma
-• HIV
-• Kejang
-• Artritis
-• TBC
-• Kanker
-(termasuk waktu kejadian dan riwayat rawat inap) |
-| Bedah | • Tanggal operasi
-• Jenis operasi/prosedur
-• Indikasi operasi |
-| Kandungan | • Riwayat kehamilan
-• Riwayat menstruasi
-• Metode kontrasepsi
-• Fungsi seksual |
-| Kejiwaan | • Depresi
-• Kecemasan
-• Ide/upaya bunuh diri
-(termasuk waktu, diagnosis, rawat inap, dan pengobatan) |
-
-### Pemeliharaan Kesehatan
-
-- Imunisasi:
-    - Tetanus
-    - Pertusis
-    - Difteri
-    - Polio
-    - Campak
-    - Rubella
-    - Gondong
-    - Influenza
-    - Varisela
-    - Hepatitis B
-    - HPV
-    - Meningokokus
-    - H. influenzae tipe B
-    - Pneumokokus
-    - Herpes zoster
-- Tes Skrining:
-    - Tes tuberkulin
-    - Pap smear
-    - Mammogram
-    - Tes darah tersembunyi pada feses
-    - Kolonoskopi
-    - Tes kolesterol
-
-Untuk setiap pemeriksaan, tanyakan hasil dan kapan terakhir kali dilakukan.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,65 +1,9 @@
 # Langkah-langkah Systematic Searching
 
-### 1. Definisi Systematic Searching
+**Langkah-langkah Systematic Searching** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Evidence-based Medicine** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Systematic search adalah pencarian yang menyeluruh, objektif, dan dapat direproduksi dari berbagai sumber untuk mengidentifikasi sebanyak mungkin studi yang relevan (dalam batas sumber daya). Karakteristiknya:
+## Langkah-langkah Kunci & OSCE
 
-- Sensitivitas tinggi (seringkali dengan presisi yang sangat rendah)
-- Terdokumentasi dengan baik
-
-### 2. Tipe-tipe Database
-
-Database yang dapat digunakan dalam systematic searching:
-
-| **Database Umum** | **Database Spesifik Subjek** |
-| --- | --- |
-| Cochrane CENTRAL | AIDSLINE |
-| PubMed/MEDLINE | CANCERLIT |
-| Embase | PsycINFO |
-| Scopus | ERIC |
-| Web of Science | Global Health |
-
-### 3. Praktik Evidence-Based Medicine (EBM)
-
-Dalam EBM, pencarian artikel penelitian harus dilakukan secara komprehensif dan sistematis:
-
-- Minimal menggunakan dua database elektronik yang berbeda (contoh: PubMed, Cochrane, Web of Science, Ovid, Scopus)
-- Dapat menambahkan pencarian di database elektronik spesifik sesuai topik
-
-### 4. Menggunakan PubMed untuk Systematic Searching
-
-1. Akses PubMed: [https://pubmed.ncbi.nlm.nih.gov/](https://pubmed.ncbi.nlm.nih.gov/)
-2. Klik tombol "ADVANCED" untuk mengakses fitur pencarian lanjutan
-3. Gunakan fitur-fitur yang tersedia:
-    - Kolom A (terms): Pilih kategori pencarian (judul, abstrak, penulis, tahun publikasi, dll.)
-    - Kolom B (search box): Masukkan kata kunci pencarian, gunakan truncation/wildcards bila perlu
-- Pencarian manual di jurnal-jurnal spesifik sesuai pertanyaan klinis juga disarankan
-
-![dada.png](/images/dada.png)
-
-### 5. Teknik Pencarian Lanjutan
-
-| Teknik | Definisi | Contoh | Simbol Umum |
-| --- | --- | --- | --- |
-| Truncation | Teknik untuk memperluas pencarian dengan berbagai akhiran dan ejaan kata | child* = child, childs, children, childrens, childhood | *, !, ?, # |
-| Wildcard | Mengganti satu huruf dalam kata untuk variasi ejaan | wom!n = woman, women; colo?r = color, colour | !, ? |
-
-### 6. Boolean Operators
-
-Kolom C, Boolean operators (AND, OR, NOT) are used to refine systematic searches:
-
-- AND: Combines different concepts
-    - Example: (TB meningitis concept set) AND (Rifampin concept set) AND (Mortality concept set)
-- OR: Combines similar terms within a concept
-    - Example: "Tuberculosis, meningeal" [MeSH] OR "Tuberculous meningitis" OR "tuberculosis meningitis"
-- NOT: Excludes specific terms (use cautiously)
-
-### 7. Query Box
-
-Kolom D, kotak query, menampilkan sintaks pencarian, yang dapat disimpan dan digunakan kembali untuk pencarian sistematis di masa mendatang. Hasil pencarian akan tertera di kolom tersebut. Berikut contoh penampakan hasil pencarian yang muncul di query box.
-
----
-
-**Sematan:**
-
-[MeSH (Medical Subject Headings)](Langkah-langkah%20Systematic%20Searching/MeSH%20(Medical%20Subject%20Headings)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

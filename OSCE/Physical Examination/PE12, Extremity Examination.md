@@ -1,56 +1,9 @@
 # PE12, Extremity Examination
 
-### Pasien Terlentang
+**PE12, Extremity Examination** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Nilai tiga sistem berikut saat pasien berbaring:
+## Langkah-langkah Kunci & OSCE
 
-### 1. Sistem Vaskular Perifer
-
-- Palpasi:
-    - Denyut nadi femoralis
-    - Denyut nadi popliteal (jika diindikasikan)
-    - Kelenjar getah bening inguinal
-- Periksa adanya:
-    - Edema ekstremitas bawah
-    - Perubahan warna
-    - Ulkus
-    - Edema pitting
-    - Varises
-
-### 2. Sistem Muskuloskeletal
-
-- Catat adanya deformitas atau pembesaran sendi
-- Jika diindikasikan:
-    - Palpasi sendi
-    - Periksa rentang gerak
-    - Lakukan manuver khusus (jika diperlukan)
-
-### 3. Sistem Saraf
-
-- Nilai:
-    - Massa otot, tonus, dan kekuatan
-    - Sensasi
-    - Refleks
-- Amati gerakan abnormal
-
-### Pasien Berdiri
-
-Lanjutkan penilaian berikut:
-
-### 1. Cara Berjalan dan Keseimbangan
-
-- Amati:
-    - Cara berjalan normal
-    - Berjalan tumit-ke-jari
-    - Berjalan dengan jari kaki
-    - Berjalan dengan tumit
-- Lakukan tes Romberg
-
-### 2. Sistem Muskuloskeletal
-
-- Periksa:
-    - Kesejajaran tulang belakang dan rentang gerak
-    - Kesejajaran kaki
-    - Telapak kaki
-
-Catatan: Setiap sistem dapat dinilai lebih lanjut saat pasien beralih dari posisi terlentang ke posisi berdiri.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

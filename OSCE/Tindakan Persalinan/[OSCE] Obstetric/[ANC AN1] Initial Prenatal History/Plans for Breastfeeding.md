@@ -1,24 +1,9 @@
 # Plans for Breastfeeding
 
-Breastfeeding offers numerous benefits for both mother and baby:
+**Plans for Breastfeeding** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-### Benefits for Baby
+## Langkah-langkah Kunci & OSCE
 
-- Protection against infectious conditions
-- Protection against noninfectious conditions
-
-### Benefits for Mother
-
-- Protective effect against breast cancer
-- Protection against other health conditions
-
-Factors influencing breastfeeding success:
-
-```mermaid
-graph TD
-    A[Education during pregnancy] --> C[Increased rate of breastfeeding]
-    B[Clinician encouragement] --> C
-    C --> D[Longer duration of breastfeeding]
-```
-
-*Example: A study showed that mothers who received prenatal breastfeeding education were 2.5 times more likely to breastfeed exclusively for the first six months.*
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

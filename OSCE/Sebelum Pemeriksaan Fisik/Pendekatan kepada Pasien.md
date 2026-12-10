@@ -1,35 +1,9 @@
 # Pendekatan kepada Pasien
 
-### Interaksi Awal
+**Pendekatan kepada Pasien** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Sebelum Pemeriksaan Fisik** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Perkenalkan diri Anda sebagai mahasiswa
-- Tampil tenang dan terorganisir, meskipun Anda merasa belum berpengalaman
-- Tidak apa-apa jika lupa bagian-bagian pemeriksaan - cukup kembali ke bagian tersebut nanti
+## Langkah-langkah Kunci & OSCE
 
-### Melakukan Pemeriksaan
-
-Sebagai pemula, Anda mungkin membutuhkan waktu lebih lama untuk pemeriksaan tertentu. Komunikasikan hal ini kepada pasien:
-
-> "Saya ingin mengambil waktu lebih untuk mendengarkan jantung dan bunyi jantung Anda, tetapi ini tidak berarti saya mendengar sesuatu yang tidak normal."
->
-
-### Memahami Kecemasan Pasien
-
-| Penyebab Kecemasan | Perasaan Pasien |
-| --- | --- |
-| Paparan fisik | Kerentanan |
-| Potensi rasa sakit | Kekhawatiran |
-| Kemungkinan temuan | Ketidaknyamanan |
-
-### Karakteristik Klinisi yang Terampil
-
-- Menyeluruh tanpa membuang waktu
-- Sistematis tetapi fleksibel
-- Lembut, namun tidak takut menyebabkan ketidaknyamanan yang diperlukan
-- Perhatian pada keseluruhan pasien, memperhatikan reaksi dan memberikan ketenangan
-
-### 5. Panduan untuk Pemula
-
-- Hindari menginterpretasikan temuan terlalu dini
-- Diskusikan kekhawatiran pasien dengan pengajar Anda
-- Pertahankan ekspresi netral saat menemukan kelainan
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

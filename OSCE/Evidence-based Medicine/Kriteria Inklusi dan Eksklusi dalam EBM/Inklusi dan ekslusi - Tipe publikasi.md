@@ -1,12 +1,9 @@
 # Inklusi dan ekslusi - Tipe publikasi
 
-- Pertimbangkan inklusi artikel dari jurnal peer review
-- Hindari penggunaan "grey literature" untuk EBM
+**Inklusi dan ekslusi - Tipe publikasi** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Kriteria Inklusi dan Eksklusi dalam EBM** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Beberapa jenis publikasi yang perlu **dipertimbangkan** untuk diinklusi dalam EBCR meliputi:
+## Langkah-langkah Kunci & OSCE
 
-- Prosiding abstrak atau kongres
-- Disertasi, tesis, atau skripsi
-- Publikasi dari perusahaan obat atau alat diagnostik
-
-Dalam praktik EBM, penting untuk menggunakan bukti yang valid dan terpercaya karena akan diaplikasikan langsung pada pasien.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

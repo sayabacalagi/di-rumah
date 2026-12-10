@@ -1,27 +1,9 @@
-# PCD1, Cardiac Examination: Inspection
+# PCD1, Cardiac Examination Inspection
 
-## 1. Temuan Utama yang Perlu Diperhatikan
+**PCD1, Cardiac Examination Inspection** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Cardiovascular** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-| Apical Impulse/PMI | • Lokasi normal: ICS 5, midclavicular line
-• Lokasi abnormal: indikasi kardiomegali/hipertrofi ventrikel |
-| --- | --- |
-| Pulsasi Abnormal | • Parasternal heave: tanda hipertrofi ventrikel kanan
-• Pulsasi epigastrium: kemungkinan pembesaran ventrikel kanan
-• Retraksi sistolik: adhesi perikardial/gagal ventrikel kanan berat |
-| Kelainan Dinding Dada | • Pectus excavatum/carinatum
-• Bekas operasi sebelumnya |
-| Distensi Vena | • Distensi vena jugularis
-• Vena kolateral yang tampak di dinding dada |
+## Langkah-langkah Kunci & OSCE
 
-## 2. Teknik Pemeriksaan
-
-- Persiapan:
-    - Posisikan pasien dengan sudut 30-45 derajat
-    - Pastikan ruangan memiliki pencahayaan yang baik
-- Langkah pemeriksaan:
-    - Amati dari berbagai sudut (depan, samping, oblique)
-    - Gunakan pencahayaan tangensial untuk melihat gerakan halus
-    - Minta pasien menahan napas sejenak
-    - Catat asimetri/pulsasi abnormal untuk evaluasi palpasi selanjutnya
-
-Ingat: Inspeksi adalah langkah awal yang penting dalam pemeriksaan jantung dan memberikan petunjuk awal adanya kelainan kardiak.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

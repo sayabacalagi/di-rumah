@@ -1,31 +1,9 @@
 # PE6, Ears, Nose, Throat (ENT) Examination
 
-# Ears Examination
+**PE6, Ears, Nose, Throat (ENT) Examination** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-**Inspect external structures:** Auricles, canals, and tympanic membranes using otoscope. Potential findings include otitis externa, perforated TM, cerumen impaction.
+## Langkah-langkah Kunci & OSCE
 
-Check auditory acuity: Assess hearing ability using whisper test, audiometry. Look for hearing loss, conductive vs. sensorineural.
-
-Perform additional tests if needed: Weber test, Rinne test, tympanometry using tuning fork, tympanometer. Assess for lateralization, air-bone gap, middle ear effusion.
-
-# Nose and Sinuses Examination
-
-**Examine external nose:** Check shape, symmetry, skin through visual inspection, palpation. May find deviated septum, skin lesions.
-
-**Inspect internal structures:** Nasal mucosa, septum, and turbinates using nasal speculum, endoscope. Look for polyps, septal perforation, rhinitis.
-
-Assess sinuses: Palpate and percuss frontal and maxillary sinuses using manual palpation, transillumination. Check for tenderness, opacification.
-
-# Throat (Mouth and Pharynx) Examination
-
-**Inspect lips and oral mucosa:** Color, moisture, lesions, discoloration via visual inspection, palpation if indicated. May find ulcers, white patches, nodules, cracking.
-
-**Examine gingiva and teeth:** Gum margins, interdental papillae, tooth condition through visual inspection. Look for erythema, swelling, missing or discolored teeth.
-
-**Assess tongue and floor of mouth:** Symmetry, color, texture, lesions with visual inspection, CN XII testing. Potential findings include glossitis, asymmetrical protrusion.
-
-Evaluate soft palate and pharynx: Tonsils, uvula, anterior and posterior pillars through visual inspection, CN X testing. Look for tonsillar hypertrophy, uvula deviation, exudates.
-
-Check salivary glands: Palpate submandibular and parotid glands using bimanual palpation. May find enlargement, tenderness, stones.
-
-%20Examination/image.png)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

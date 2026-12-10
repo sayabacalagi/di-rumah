@@ -1,53 +1,9 @@
 # AN5, Riwayat Penyakit Keluarga (RPK)
 
-### Data Dasar Keluarga
+**AN5, Riwayat Penyakit Keluarga (RPK)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Anamnesis** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Informasi yang Diperlukan:
-    - Status kesehatan saat ini
-    - Usia sekarang
-    - Untuk anggota keluarga yang sudah meninggal:
-        - Usia waktu meninggal dunia
-        - Penyebab meninggal
+## Langkah-langkah Kunci & OSCE
 
-### Anggota Keluarga yang Perlu Dicatat
-
-| Kategori | Siapa Saja | Contoh |
-| --- | --- | --- |
-| Generasi di Atas | • Orang tua
-• Kakek & nenek | Ayah, Ibu, Nenek dari ayah |
-| Generasi Sejajar | • Saudara kandung | Kakak, Adik |
-| Generasi di Bawah | • Anak
-• Cucu | Anak pertama, Cucu dari anak kedua |
-
-### Penyakit yang Perlu Ditanyakan
-
-| Kategori | Penyakit |
-| --- | --- |
-| A. Sistem Kardiovaskular | • Hipertensi (tekanan darah tinggi)
-• Penyakit jantung koroner
-• Kolesterol tinggi
-• Stroke |
-| B. Penyakit Metabolik | • Diabetes (kencing manis)
-• Gangguan tiroid |
-| C. Sistem Pernapasan | • Asma
-• Penyakit paru
-• TBC (Tuberkulosis) |
-| D. Sistem Saraf | • Sakit kepala kronis
-• Kejang
-• Gangguan jiwa |
-| E. Lain-lain | • Penyakit ginjal
-• Artritis (radang sendi)
-• Alergi
-• Ketergantungan zat/obat-obatan |
-
-### Riwayat Kanker dalam Keluarga
-
-Perhatikan khususnya:
-• Kanker payudara
-• Kanker ovarium
-• Kanker usus besar
-• Kanker prostat
-
-### Catatan Dokumentasi
-
-Meskipun bagan silsilah keluarga sangat membantu untuk menggambarkan penyakit turunan, penggunaan dalam Rekam Medis Elektronik (RME) mungkin mengalami kendala teknis.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

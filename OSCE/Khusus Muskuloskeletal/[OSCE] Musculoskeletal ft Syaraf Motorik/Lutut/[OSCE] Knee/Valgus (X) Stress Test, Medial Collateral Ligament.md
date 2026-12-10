@@ -1,24 +1,9 @@
-# Valgus (X) Stress Test,  Medial Collateral Ligament (MCL) — Lutut ke Dalam
+# Valgus (X) Stress Test, Medial Collateral Ligament
 
-Penilaian ligamen kolateral medial (MCL) melibatkan penerapan gaya valgus untuk mengevaluasi integritas MCL pada sendi lutut.
+**Valgus (X) Stress Test, Medial Collateral Ligament** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Knee** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-Instruksi di bawah ini untuk memeriksa **lutut kanan**. Gunakan tangan yang **berlawanan** jika menilai lutut kiri.
+## Langkah-langkah Kunci & OSCE
 
-### Prosedur Pemeriksaan:
-
-- **1.** Luruskan lutut pasien sepenuhnya sehingga kaki dalam posisi lurus.
-- **2.** Pegang pergelangan kaki pasien di antara siku kanan dan sisi tubuh Anda.
-- **3.** Posisikan telapak tangan kiri Anda pada aspek lateral lutut.
-- **4.** Posisikan telapak tangan kanan Anda sedikit lebih rendah pada aspek medial tungkai bawah, dengan jari-jari menjangkau ke atas untuk meraba garis sendi lutut medial.
-- **5.** Dorong ke dalam dengan tangan kiri Anda sambil mendorong ke luar dengan tangan kanan.
-- **6.** Saat melakukan manuver ini, raba garis sendi lutut medial dengan jari-jari tangan kanan Anda.
-
-### Interpretasi:
-
-Pada ligamen kolateral yang sehat, tidak boleh ada abduksi atau adduksi yang mungkin terjadi.
-
-Jika terdapat **kelonggaran MCL** atau **ruptur**, jari-jari Anda seharusnya dapat merasakan **celah yang dapat diraba** yang disebabkan oleh terbukanya aspek medial sendi akibat gaya valgus yang diterapkan.
-
-%20Stress%20Test,%20Medial%20Collateral%20Ligament/image.png)
-
-[https://www.youtube.com/watch?v=j_Ke0bmsJXE](https://www.youtube.com/watch?v=j_Ke0bmsJXE)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

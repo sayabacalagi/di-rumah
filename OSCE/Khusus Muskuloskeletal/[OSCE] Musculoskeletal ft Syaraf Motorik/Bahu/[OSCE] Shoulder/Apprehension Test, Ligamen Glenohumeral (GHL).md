@@ -1,21 +1,9 @@
 # Apprehension Test, Ligamen Glenohumeral (GHL)
 
-Prosedur Uji:
+**Apprehension Test, Ligamen Glenohumeral (GHL)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[OSCE] Shoulder** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Posisi pasien harus telentang (supine).
-- Terapis melakukan fleksi siku pasien hingga 90 derajat.
-- Terapis melakukan abduksi bahu pasien hingga 90 derajat pada bidang sagital dan 180 derajat pada bidang frontal (abduksi horizontal), dengan mempertahankan rotasi netral.
-- Pemeriksa kemudian perlahan-lahan memberikan gaya rotasi eksternal pada lengan hingga 90 derajat sambil memantau reaksi pasien dengan hati-hati[[1]](https://www.physio-pedia.com/Apprehension_Test#cite_note-1).
+## Langkah-langkah Kunci & OSCE
 
-Interpretasi Hasil:
-
-- Hasil positif: Kekhawatiran (apprehension) pasien saat manuver dilakukan, bukan rasa sakit.
-- Rasa sakit tanpa kekhawatiran mungkin mengindikasikan patologi selain instabilitas, seperti impingement posterior pada rotator cuff.
-
-Variasi Uji Aprehensif:
-
-- Pasien dalam posisi telentang dan pemeriksa memberikan tekanan ke bawah pada pergelangan tangan sambil menstabilkan siku untuk mengevaluasi kelonggaran bahu anterior.
-
-/image.png)
-
-[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dhy7zgoEsbzQ&psig=AOvVaw3iRRZN4IvYVcVDdz641AKr&ust=1757917109072000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJCE6dnN148DFQAAAAAdAAAAABAV](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dhy7zgoEsbzQ&psig=AOvVaw3iRRZN4IvYVcVDdz641AKr&ust=1757917109072000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJCE6dnN148DFQAAAAAdAAAAABAV)
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,26 +1,9 @@
 # PE14-B, Genital and Rectal Examination for Women
 
-### A. Tahapan Pemeriksaan
+**PE14-B, Genital and Rectal Examination for Women** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Physical Examination** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-1. Pemeriksaan Eksternal
-    - Periksa genitalia eksternal
-    - Pastikan pendamping hadir jika diperlukan
-2. Pemeriksaan Internal
-    - Periksa vagina dan serviks
-    - Ambil sampel Pap smear
-    - Palpasi uterus dan adneksa secara bimanual
-3. Pemeriksaan Rektal (jika diindikasikan)
+## Langkah-langkah Kunci & OSCE
 
-### B. Posisi dan Teknis
-
-Posisi Pasien: **Terlentang dengan posisi litotomi** (hal. 119)
-
-| Jenis Pemeriksaan | Posisi Pemeriksa |
-| --- | --- |
-| Pemeriksaan spekulu | Duduk |
-| Pemeriksaan bimanual (uterus, adneksa, rektum) | Berdiri |
-
-Catatan Penting:
-
-- Lakukan pemeriksaan sesuai urutan di atas untuk efisiensi optimal
-- Utamakan kenyamanan pasien selama prosedur
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

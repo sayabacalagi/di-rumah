@@ -1,21 +1,9 @@
----
-title: Interpretasi Foto Toraks (CXR), EKG & Panel Laboratorium Klinis (OSCE)
-stage: OSCE
----
+# Interpretasi Foto Toraks (CXR), EKG & Panel Laboratorium Klinis (OSCE)
 
-# Ringkasan Visual: Interpretasi Penunjang (CXR, EKG & Laboratorium)
+**Interpretasi Foto Toraks (CXR), EKG & Panel Laboratorium Klinis (OSCE)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **OSCE** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Alur Membaca & Mengintegrasikan Penunjang
-* **Langkah 1 — Konteks Klinis & Kelayakan Sampel:** Cocokkan hasil penunjang dengan riwayat, gejala, dan tanda vital pasien, serta pastikan kualitas teknis/kalibrasi, identitas, atau syarat puasa/pengambilan spesimen memadai.
-* **Langkah 2 — Foto Toraks (CXR) & EKG Sistematis:** Evaluasi foto toraks secara runtut (kualitas/posisi, jantung & perikardium, mediastinum, paru, pleura, dan hilum) serta baca EKG bertahap (standarisasi/irama/laju, interval PR/QRS/QT, aksis, gelombang P/QRS/T/U, dan perubahan segmen ST).
-* **Langkah 3 — Panel Laboratorium & Mikrobiologi:** Kelompokkan hasil lab sesuai sistem (hematologi, faal hati, faal ginjal, glukosa/pankreas, lipid, jantung, elektrolit/AGD, penunjang darah lain, atau mikrobiologi) dan perhatikan nilai rujukan serta kondisi penyerta.
-* **Langkah 4 — Sintesis & Keputusan Klinis:** Hubungkan temuan abnormal lintas modalitas menjadi diagnosis kerja/banding yang koheren serta tentukan urgensi tatalaksana atau rujukan.
+## Langkah-langkah Kunci & OSCE
 
-## Ringkasan Modalitas & Panel Penunjang Utama
-| Modalitas / Panel | Fokus Evaluasi Utama | Hal Kunci yang Diperhatikan |
-| :--- | :--- | :--- |
-| **Foto Toraks (CXR)** | Kualitas, jantung/perikardium, mediastinum, paru, pleura & hilum | Kesimetrisan/posisi, bayangan jantung/mediastinum, infiltrat/konsolidasi & sudut/ruang pleura |
-| **EKG / ECG** | Kalibrasi, irama, laju, interval, aksis, gelombang & segmen ST | Irama/laju, PR/QRS/QTc, aksis & morfologi P/QRS/T/U/ST sesuai klinis |
-| **Panel Laboratorium & Mikro** | Darah rutin/koagulasi, organ, metabolik, elektrolit/AGD & mikroba | Pola abnormalitas organ/metabolik/asam-basa, syarat puasa/TDM & hasil kultur/pewarnaan/PCR |
-
-> **Catatan Broty:** Jangan membaca hasil penunjang secara terpisah dari pasien—nilai abnormal yang tidak selaras dengan klinis bisa menandakan artefak teknis, salah sadapan/posisi, atau syarat pengambilan sampel yang perlu dicek ulang.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,31 +1,9 @@
 # Aortic Outflow Tract Examination
 
-Ruang antar tulang rusuk ini berada di atas saluran keluar aorta (aortic outflow tract).
+**Aortic Outflow Tract Examination** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Cardiac Examination Palpation** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-## Pemeriksaan Fisik
+## Langkah-langkah Kunci & OSCE
 
-| Area Pemeriksaan | Yang Perlu Dicari | Interpretasi |
-| --- | --- | --- |
-| Inspeksi & Palpasi | Denyutan (pulsasi) | Dapat menandakan dilatasi atau aneurisma aorta |
-| Palpasi | Bunyi jantung yang teraba | Perlu dicatat dalam temuan |
-
-## Poin Penting
-
-- Selalu periksa dengan sistematis:
-    - Lakukan inspeksi area untuk mencari denyutan abnormal
-    - Palpasi untuk merasakan bunyi jantung yang mungkin teraba
-    - Catat semua temuan abnormal untuk evaluasi lebih lanjut
-
-Diagnostic flowchart:
-
-```mermaid
-graph TD
-A["Examine Aortic Outflow Tract Area"] --> B{"Pulsation present?"}
-B -- Yes --> C["Suspect dilated or aneurysmal aorta"]
-B -- No --> D["Continue examination"]
-A --> E{"Palpable heart sounds?"}
-E -- Yes --> F["Note in findings"]
-E -- No --> D
-```
-
-Example: A 65-year-old patient presents with a visible pulsation in the aortic outflow tract area, suggesting further investigation for possible aortic dilation.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

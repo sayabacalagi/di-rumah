@@ -1,26 +1,9 @@
 # Concluding the Obstetric Initial Visit
 
-As you wrap up the initial prenatal visit, follow these key steps:
+**Concluding the Obstetric Initial Visit** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **[ANC AN1] Initial Prenatal History** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Reaffirm commitment to the woman's health and pregnancy concerns
-- Review findings and discuss necessary tests/screenings
-- Address any additional questions
-- Emphasize the importance of regular prenatal care
-- Schedule future visits
-- Document findings in the prenatal record
+## Langkah-langkah Kunci & OSCE
 
-Follow this flowchart for a smooth conclusion:
-
-```mermaid
-graph TD
-    A["Start: Conclude Visit"] --> B["Reaffirm Commitment"]
-    B --> C["Review Findings"]
-    C --> D["Discuss Tests/Screenings"]
-    D --> E["Address Questions"]
-    E --> F["Emphasize Regular Care"]
-    F --> G["Schedule Next Visit"]
-    G --> H["Record Findings"]
-    H --> I["End: Visit Concluded"]
-```
-
-Remember: A thorough conclusion sets the foundation for a positive prenatal care experience.
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.

@@ -1,23 +1,9 @@
 # Menyesuaikan Lingkungan
 
-### Kenyamanan dan Posisi Pasien
+**Menyesuaikan Lingkungan** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **Sebelum Pemeriksaan Fisik** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
 
-- Sesuaikan ketinggian tempat tidur untuk kenyamanan (ingat untuk menurunkannya setelah selesai)
-    - Minta pasien untuk bergerak sesuai kebutuhan untuk pemeriksaan yang lebih mudah
-    - Hindari posisi yang canggung untuk penilaian yang akurat
+## Langkah-langkah Kunci & OSCE
 
-### Komunikasi Visual
-
-Pastikan visibilitas yang jelas antara tenaga kesehatan dan pasien selama wawancara dan pemeriksaan.
-
-### Pencahayaan
-
-- Pastikan pencahayaan yang memadai untuk wawancara dan pemeriksaan
-    - Gunakan lampu atas, lampu samping tempat tidur, atau cahaya alami
-    - Gunakan senter kecil untuk pemeriksaan area tertentu secara fokus
-
-### Lingkungan yang Tenang
-
-- Minimalkan gangguan untuk pertemuan pasien yang sukses
-    - Sopan meminta pengurangan volume televisi di sekitar jika diperlukan
-    - Berterima kasih atas kerja sama pasien
+- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
+- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
+- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.
