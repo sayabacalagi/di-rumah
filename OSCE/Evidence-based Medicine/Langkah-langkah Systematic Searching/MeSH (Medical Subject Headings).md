@@ -1,17 +1,15 @@
-# MeSH (Medical Subject Headings)
+# MeSH (*Medical Subject Headings*)
 
-MeSH (Medical Subject Headings) is the National Library of Medicine controlled vocabulary thesaurus used for indexing articles for PubMed.
+***MeSH* (*Medical Subject Headings*)** adalah tesaurus kosakata terkontrol (*controlled vocabulary*) dari *National Library of Medicine* (NLM) yang digunakan untuk mengindeks artikel pada basis data seperti PubMed/MEDLINE.
 
-| MeSH | **Keywords** |
+| *MeSH* | *Keywords* (Kata Kunci Bahasa Alami) |
 | --- | --- |
-| Pre-defined "controlled vocabulary" words | Natural language words describing your topic |
-| Used to describe content of items in a database | Good to start with |
-| Less flexible to search by | More flexible to search by |
-| Need to know exact controlled vocabulary term | Can combine together in many ways |
-| Database looks for subjects only in subject heading field | Database looks for keywords anywhere in the record |
-| Uses subheadings to focus on one aspect of broader subject | May yield too many or too few results |
-| Results usually very relevant to the topic | May yield many irrelevant results |
+| Istilah kosakata terkontrol (*controlled vocabulary*) yang telah ditentukan | Kata atau frasa bahasa alami yang menggambarkan topik pencarian |
+| Digunakan untuk mendeskripsikan subjek/konten catatan dalam basis data | Baik digunakan sebagai titik awal eksplorasi topik |
+| Lebih baku/terstruktur saat pencarian | Lebih fleksibel dalam kombinasi istilah |
+| Memerlukan pemilihan istilah kosakata terkontrol yang tepat | Dapat dikombinasikan dengan berbagai variasi istilah |
+| Basis data menelusuri subjek pada kolom/indeks *subject heading* | Basis data menelusuri kata kunci pada berbagai bagian catatan/teks |
+| Menggunakan *subheading* untuk memfokuskan aspek tertentu dari topik luas | Dapat menghasilkan terlalu banyak atau terlalu sedikit hasil |
+| Hasil penelusuran umumnya sangat relevan dengan topik | Dapat memunculkan banyak hasil yang kurang relevan bila tidak disaring |
 
-[https://www.ncbi.nlm.nih.gov/mesh/](https://www.ncbi.nlm.nih.gov/mesh/)
-
-/image.png)
+[Portal Resmi MeSH — NCBI/NLM](https://www.ncbi.nlm.nih.gov/mesh/)

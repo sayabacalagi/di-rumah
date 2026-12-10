@@ -1,71 +1,61 @@
-# Mini Cog dan Clock Drawing Test
+# *Mini-Cog* dan *Clock Drawing Test*
 
-“Menilai fungsi kognitif dan memori visual-spasial.”
+> *"Menilai fungsi kognitif singkat dan memori visual-spasial."*
 
-![image.png](/images/image.png)
+![Mini-Cog dan Clock Drawing Test](/images/image.png)
 
-# Mini-Cog and Clock Drawing Test
+## Langkah 1: Registrasi Tiga Kata (*Three Word Registration*)
 
-## Step 1: Three Word Registration
+**Instruksi:** Tatap pasien secara langsung dan ucapkan dengan jelas:
 
-Instructions: Look directly at the person and say:
+> *"Mohon dengarkan dengan saksama. Saya akan menyebutkan tiga kata yang ingin saya minta Anda ulangi sekarang dan coba ingat. Kata-katanya adalah [pilih salah satu daftar kata di bawah ini]. Silakan ulangi kata-kata tersebut untuk saya sekarang."*
 
-> "Please listen carefully. I am going to say three words that I want you to repeat back to me now and try to remember. The words are [select a list of words from the versions below]. Please say them for me now."
-> 
+Jika pasien belum mampu mengulang ketiga kata setelah **3 kali percobaan**, lanjutkan ke **Langkah 2 (*Clock Drawing*)**.
 
-If the person is unable to repeat the words after three attempts, move on to Step 2 (clock drawing).
+### Daftar Kata (*Word Lists*)
 
-### Word Lists
+Gunakan daftar kata alternatif apabila pemeriksaan diulang pada kesempatan berbeda:
 
-Use an alternative word list for repeated administrations.
+- **Versi 1:** Pisang, Matahari terbit, Kursi (*Banana, Sunrise, Chair*)
+- **Versi 2:** Pemimpin, Musim, Meja (*Leader, Season, Table*)
+- **Versi 3:** Desa, Dapur, Bayi (*Village, Kitchen, Baby*)
+- **Versi 4:** Sungai, Bangsa, Jari (*River, Nation, Finger*)
+- **Versi 5:** Kapten, Taman, Gambar (*Captain, Garden, Picture*)
+- **Versi 6:** Anak perempuan, Langit/Surga, Gunung (*Daughter, Heaven, Mountain*)
 
-Version 1: Banana, Sunrise, Chair
+## Langkah 2: Menggambar Jam (*Clock Drawing*)
 
-Version 2: Leader, Season, Table
+**Instruksi:** Sampaikan kepada pasien:
 
-Version 3: Village, Kitchen, Baby
+> *"Berikutnya, saya ingin Anda menggambar sebuah jam untuk saya. Pertama, tuliskan semua angka jam pada posisi yang seharusnya."*
 
-Version 4: River, Nation, Finger
+Setelah angka-angka selesai dituliskan, lanjutkan dengan instruksi:
 
-Version 5: Captain, Garden, Picture
+> *"Sekarang, atur jarum jam menunjukkan pukul 11 lewat 10 menit (11:10)."*
 
-Version 6: Daughter, Heaven, Mountain
+Gunakan lingkaran yang sudah tercetak pada lembar penilaian. Ulangi instruksi seperlunya karena bagian ini bukan tes memori. Lanjutkan ke **Langkah 3** jika jam belum selesai digambar dalam waktu **3 menit**.
 
-## Step 2: Clock Drawing
+## Langkah 3: Mengingat Kembali Tiga Kata (*Three Word Recall*)
 
-Instructions: Say to the person:
+Minta pasien mengingat kembali tiga kata yang telah disebutkan pada Langkah 1:
 
-> "Next, I want you to draw a clock for me. First, put in all of the numbers where they go."
-> 
+> *"Apa tiga kata yang tadi saya minta Anda ingat?"*
 
-When that is completed, say:
+Catat versi daftar kata yang digunakan dan respons pasien pada lembar penilaian.
 
-> "Now, set the hands to 10 past 11."
-> 
+- **Versi Daftar Kata:** _____
+- **Jawaban Pasien:** _____
 
-Use a preprinted circle for this exercise. Repeat instructions as needed as this is not a memory test. Move to Step 3 if the clock is not complete within three minutes.
+## Penilaian (*Scoring*)
 
-## Step 3: Three Word Recall
+- **Mengingat Kata (*Word Recall*): _____ (0–3 poin)**
+  - **1 poin** untuk setiap kata yang berhasil diingat secara spontan tanpa bantuan petunjuk (*cue*).
+- **Menggambar Jam (*Clock Draw*): _____ (0 atau 2 poin)**
+  - **Jam normal = 2 poin:** Seluruh angka (`1` sampai `12`) tertulis dalam urutan yang benar dan posisi yang cukup tepat (misalnya `12`, `3`, `6`, dan `9` berada pada posisi kuadran utama), tanpa angka yang terlewat atau berulang, serta jarum jam menunjuk ke arah `11` dan `2` (pukul `11:10`). Panjang jarum jam tidak dinilai.
+  - **Tidak mampu atau menolak menggambar jam (abnormal) = 0 poin.**
+- **Skor Total: _____ (0–5 poin)**
+  - `Skor Total = Skor Word Recall + Skor Clock Draw`.
 
-Ask the person to recall the three words from Step 1. Say:
+### Interpretasi Klinis
 
-> "What were the three words I asked you to remember?"
-> 
-
-Record the word list version number and the person's answers below.
-
-Word List Version: _____ Person's Answers: _____
-
-## Scoring
-
-- Word Recall: ______ (0-3 points)
-    - 1 point for each word spontaneously recalled without cueing.
-- Clock Draw: ______ (0 or 2 points)
-    - Normal clock = 2 points. A normal clock has all numbers placed in the correct sequence and approximately correct position (e.g., 12, 3, 6 and 9 are in anchor positions) with no missing or duplicate numbers. Hands are pointing to the 11 and 2 (11:10). Hand length is not scored.
-    - Inability or refusal to draw a clock (abnormal) = 0 points.
-- Total Score: ______ (0-5 points)
-    - Total score = Word Recall score + Clock Draw score.
-
-### Interpretation
-
-A cut point of <3 on the Mini-Cog™ has been validated for dementia screening, but many individuals with clinically meaningful cognitive impairment will score higher. When greater sensitivity is desired, a cut point of <4 is recommended as it may indicate a need for further evaluation of cognitive status.
+Nilai ambang (**< 3**) pada *Mini-Cog* telah divalidasi sebagai skrining awal demensia, meskipun sebagian individu dengan gangguan kognitif bermakna dapat memperoleh skor lebih tinggi. Apabila diperlukan sensitivitas skrining yang lebih tinggi, nilai ambang **< 4** dapat menjadi pertimbangan untuk evaluasi status kognitif lanjutan.

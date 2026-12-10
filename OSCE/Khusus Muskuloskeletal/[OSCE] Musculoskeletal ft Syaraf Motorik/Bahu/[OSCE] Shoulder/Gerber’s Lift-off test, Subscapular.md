@@ -1,14 +1,17 @@
-# Gerber’s/Lift-off test, Subscapular
+# *Gerber's Lift-Off Test* (Muskulus Subskapularis)
 
-This clinical test assesses the function of the subscapularis muscle.
+Uji klinis pemeriksaan fisik muskuloskeletal ini digunakan untuk menilai fungsi **muskulus subskapularis** (bagian dari *rotator cuff* bahu yang berperan dalam rotasi interna lengan).
 
-1. Ask the patient to place the dorsum of their hand on their lower back.
-2. Apply light resistance to the hand (pressing it towards their back).
-3. Ask the patient to move their hand off their back.
+## Langkah Pemeriksaan
 
-Interpretation
-If the patient is unable to move their hand off their back this may indicate pathology of the subscapularis muscle (e.g. tendonitis/tear) or a subscapular nerve lesion.
+1. Minta pasien meletakkan **punggung tangan (*dorsum manus*)** di area punggung bawah / lumbal.
+2. Berikan tahanan ringan pada tangan pasien (mendorong lembut ke arah punggung).
+3. Minta pasien mengangkat/menggerakkan tangannya menjauh dari punggung ke arah belakang (*lift-off*).
 
-![image.png](/images/image.png)
+## Interpretasi
 
-[https://www.youtube.com/watch?v=1HmvV7rjyww](https://www.youtube.com/watch?v=1HmvV7rjyww)
+Ketidakmampuan pasien mengangkat tangannya menjauh dari punggung (terutama bila disertai kelemahan rotasi interna) dapat mengarah pada kelainan/patologi **muskulus subskapularis** (misalnya tendinopati/robekan) atau lesi saraf subskapularis.
+
+![Gerber's Lift-Off Test](/images/image.png)
+
+[Video Referensi Gerakan](https://www.youtube.com/watch?v=1HmvV7rjyww)

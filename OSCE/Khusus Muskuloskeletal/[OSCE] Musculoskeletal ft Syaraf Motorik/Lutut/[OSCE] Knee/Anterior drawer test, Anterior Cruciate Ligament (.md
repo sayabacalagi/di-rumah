@@ -1,17 +1,14 @@
-# Anterior drawer test, Anterior Cruciate Ligament (ACL)
+# *Anterior Drawer Test* (*Anterior Cruciate Ligament* / ACL)
 
-The **anterior** **drawer** **test** is used to assess the integrity of the **anterior** **cruciate** **ligament**.
+***Anterior drawer test*** digunakan untuk menilai integritas ligamen krusiatum anterior (**ACL**) pada sendi lutut.
 
-**1.** Position the patient supine on the clinical examination couch with their knee flexed to 90º.
+## Langkah Pemeriksaan
 
-**2.** Wrap your hands around the proximal tibia with your fingers around the back of the knee joint.
+1. Posisikan pasien berbaring telentang (*supine*) di meja periksa dengan sendi lutut difleksikan sekitar **90°** dan telapak kaki menapak stabil.
+2. Lingkarkan kedua tangan pada bagian proksimal tibia dengan jari-jari diletakkan di bagian posterior/belakang sendi lutut (perhatikan agar otot *hamstring* tidak berkontraksi).
+3. Sandarkan lengan bawah pemeriksa pada tungkai bawah pasien untuk membantu menstabilkan posisi kaki.
+4. Letakkan kedua ibu jari di atas tuberositas tibia / garis sendi anterior.
+5. Minta pasien merilekskan tungkainya sebaik mungkin karena spasme/ketegangan otot *hamstring* dapat menutupi instabilitas/patologi.
+6. Tarik tibia ke arah anterior dan rasakan pergeseran anterior tibia relatif terhadap femur. Pada ligamen krusiatum yang intak/normal, pergeseran minimal atau tidak ada; translasi anterior yang berlebihan dapat mengarah pada **laksitas atau ruptur ACL**.
 
-**3.** Rest your forearm down the patient’s lower leg to fix its position.
-
-**4.** Position your thumbs over the tibial tuberosity.
-
-**5.** Ask the patient to keep their legs as relaxed as tense hamstrings can mask pathology.
-
-**6.** Pull the tibia anteriorly and feel for any anterior movement of the tibia on the femur. With healthy cruciate ligaments, there should be little or no movement noted. Significant movement may suggest **anterior cruciate ligament laxity** or **rupture**.
-
-![image.png](/images/image.png)
+![Anterior Drawer Test](/images/image.png)

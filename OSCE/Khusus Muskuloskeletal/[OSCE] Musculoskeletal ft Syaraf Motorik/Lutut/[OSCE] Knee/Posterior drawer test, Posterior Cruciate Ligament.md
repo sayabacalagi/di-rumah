@@ -1,17 +1,14 @@
-# Posterior drawer test, Posterior Cruciate Ligament (PCL)
+# *Posterior Drawer Test* (*Posterior Cruciate Ligament* / PCL)
 
-The **anterior** **drawer** **test** is used to assess the integrity of the **anterior** **cruciate** **ligament**.
+***Posterior drawer test*** digunakan untuk menilai integritas ligamen krusiatum posterior (**PCL**) pada sendi lutut.
 
-**1.** Position the patient supine on the clinical examination couch with their knee flexed to 90º.
+## Langkah Pemeriksaan
 
-**2.** Wrap your hands around the proximal tibia with your fingers around the back of the knee joint.
+1. Posisikan pasien berbaring telentang (*supine*) di meja periksa dengan sendi lutut difleksikan sekitar **90°** dan telapak kaki menapak stabil.
+2. Lingkarkan kedua tangan pada bagian proksimal tibia dengan jari-jari diletakkan di bagian posterior/belakang sendi lutut.
+3. Sandarkan lengan bawah pemeriksa pada tungkai bawah pasien untuk membantu menstabilkan posisi.
+4. Letakkan kedua ibu jari di atas tuberositas tibia / garis sendi anterior.
+5. Minta pasien merilekskan tungkainya agar ketegangan otot *hamstring* tidak memengaruhi penilaian.
+6. Setelah memastikan posisi awal netral (pastikan tidak ada *posterior sag* awal yang belum dikoreksi), **dorong tibia ke arah posterior** dan rasakan pergeseran posterior tibia relatif terhadap femur. Pada ligamen yang normal, pergeseran minimal atau tidak ada; pergeseran posterior yang berlebihan dapat mengarah pada **laksitas atau ruptur PCL**.
 
-**3.** Rest your forearm down the patient’s lower leg to fix its position.
-
-**4.** Position your thumbs over the tibial tuberosity.
-
-**5.** Ask the patient to keep their legs as relaxed as tense hamstrings can mask pathology.
-
-**Repeat** steps **1-5** and then **push the tibia posteriorly**. With healthy cruciate ligaments, there should be little or no movement noted. Significant posterior movement may suggest **posterior cruciate ligament laxity** or **rupture**.
-
-![image.png](/images/image.png)
+![Posterior Drawer Test](/images/image.png)

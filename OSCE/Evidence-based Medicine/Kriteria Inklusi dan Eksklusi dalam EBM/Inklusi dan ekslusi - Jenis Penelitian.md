@@ -1,10 +1,10 @@
-# Inklusi dan ekslusi - Jenis Penelitian
+# Kriteria Inklusi dan Eksklusi — Jenis Penelitian
 
-Kriteria inklusi untuk jenis penelitian sangat tergantung dari pertanyaan klinisnya. Berikut adalah jenis penelitian yang diinklusi berdasarkan tipe pertanyaan:
+Kriteria inklusi berdasarkan jenis desain penelitian sangat bergantung pada pertanyaan klinis (*PICO*) yang diajukan. Berikut panduan umum jenis studi yang diinklusi sesuai tipe pertanyaan klinis:
 
-| **Type of Clinical Question** | **Types of Research Studies Included** |
+| Tipe Pertanyaan Klinis | Jenis Studi Penelitian yang Diinklusi |
 | --- | --- |
-| PICO - Prognosis  | Cohort |
-| PICO - Diagnosis  | Cross-sectional or cohort (for serial tests) |
-| PICO - Etiologi  | Cohort, case control, or cross-sectional |
-| PICO - Terapi  | Randomised controlled trial, clinical trial, or cohort (if no interventional studies available) |
+| **PICO — Prognosis** | Studi kohort (*cohort*) |
+| **PICO — Diagnosis** | Studi potong lintang (*cross-sectional*) atau kohort (untuk pemeriksaan serial) |
+| **PICO — Etiologi** | Studi kohort, kasus-kontrol (*case-control*), atau potong lintang (*cross-sectional*) |
+| **PICO — Terapi** | Uji klinis acak terkendali (*randomized controlled trial* / RCT), uji klinis, atau kohort (bila studi intervensi tidak tersedia) |
