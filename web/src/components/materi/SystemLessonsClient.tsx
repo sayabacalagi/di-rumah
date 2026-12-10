@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, ChevronRight, Search, X } from "lucide-react";
 
 export interface SystemLessonLite {
   slug: string;
@@ -61,28 +61,44 @@ export function SystemLessonsClient({
       groups[0].name.toLowerCase() !== systemName.toLowerCase());
 
   return (
-    <div className="space-y-6">
-      {/* Kontrol pencarian & filter kuis (tampil jika submateri > 6 atau ada kuis) */}
+    <div className="space-y-8">
+      {/* Zone C: Compact Toolbar */}
       {(lessons.length > 6 || quizLessonCount > 0) && (
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           {lessons.length > 6 ? (
-            <div className="w-full sm:max-w-sm">
+            <div className="relative w-full sm:max-w-sm">
               <label htmlFor="system-lesson-search" className="sr-only">
                 Cari submateri di {systemName}
               </label>
+              <Search
+                aria-hidden="true"
+                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2"
+                style={{ color: "var(--dr-muted)" }}
+              />
               <input
                 id="system-lesson-search"
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder={`Cari di ${systemName} (${lessons.length} submateri)…`}
-                className="w-full rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
+                placeholder={`Cari di ${systemName}…`}
+                className="w-full rounded-xl border py-2.5 pl-10 pr-9 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
                   color: "var(--dr-ink)",
                 }}
               />
+              {query && (
+                <button
+                  type="button"
+                  onClick={() => setQuery("")}
+                  aria-label="Bersihkan pencarian"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 transition-opacity hover:opacity-80"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  <X className="h-3.5 w-3.5" aria-hidden="true" />
+                </button>
+              )}
             </div>
           ) : (
             <div />
@@ -100,7 +116,7 @@ export function SystemLessonsClient({
                 role="tab"
                 aria-selected={!onlyQuiz}
                 onClick={() => setOnlyQuiz(false)}
-                className="dr-tabular rounded-full px-3.5 py-1 text-xs font-medium transition-colors"
+                className="dr-tabular rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors"
                 style={{
                   backgroundColor: !onlyQuiz ? "var(--dr-surface)" : "transparent",
                   color: !onlyQuiz ? "var(--dr-ink)" : "var(--dr-muted)",
@@ -114,7 +130,7 @@ export function SystemLessonsClient({
                 role="tab"
                 aria-selected={onlyQuiz}
                 onClick={() => setOnlyQuiz(true)}
-                className="dr-tabular rounded-full px-3.5 py-1 text-xs font-medium transition-colors"
+                className="dr-tabular rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors"
                 style={{
                   backgroundColor: onlyQuiz ? "var(--dr-surface)" : "transparent",
                   color: onlyQuiz ? "var(--dr-forest)" : "var(--dr-muted)",
@@ -128,66 +144,105 @@ export function SystemLessonsClient({
         </div>
       )}
 
+      {isSearching && (
+        <div className="flex items-center justify-between gap-2 text-xs" style={{ color: "var(--dr-muted)" }}>
+          <p className="dr-tabular">
+            Menampilkan <strong style={{ color: "var(--dr-ink)" }}>{filtered.length}</strong> dari{" "}
+            {lessons.length} submateri
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setOnlyQuiz(false);
+            }}
+            className="font-medium hover:underline"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            Reset filter
+          </button>
+        </div>
+      )}
+
+      {/* Zone D & E: Structured Subtopic Groups & Rows */}
       {groups.length === 0 ? (
-        <div className="border-t py-12 text-center" style={{ borderColor: "var(--dr-divider)" }}>
-          <p className="font-editorial text-xl">Tidak ada submateri yang cocok.</p>
-          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
+        <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>
+          <p className="font-editorial text-2xl">Tidak ada submateri yang cocok.</p>
+          <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
             Coba kata kunci lain atau matikan filter kuis.
           </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setOnlyQuiz(false);
+            }}
+            className="dr-btn-secondary mt-4 rounded-full px-5 py-2 text-xs font-medium"
+          >
+            Reset filter
+          </button>
         </div>
       ) : (
-        <div className="space-y-6">
-          {groups.map((grp, idx) => {
+        <div className="space-y-10">
+          {groups.map((grp, grpIdx) => {
             const listContent = (
-              <ul className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
-                {grp.items.map((ls) => (
-                  <li key={ls.slug}>
+              <ol
+                className="divide-y border-y"
+                style={{ borderColor: "var(--dr-divider)" }}
+              >
+                {grp.items.map((ls, itemIdx) => (
+                  <li key={ls.slug} style={{ borderColor: "var(--dr-divider)" }}>
                     <Link
                       href={`/materi/${systemSlug}/${ls.slug}`}
-                      className="group flex items-center justify-between gap-4 px-5 py-3.5 transition-colors hover:bg-[var(--dr-surface-soft)] sm:px-6"
+                      className="group -mx-3 flex min-h-[56px] items-center gap-4 rounded-xl px-3 py-3.5 transition-colors hover:bg-[var(--dr-surface-soft)]/55 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--dr-forest)]"
                     >
-                      <div className="min-w-0 space-y-0.5">
-                        <h4 className="text-sm font-medium leading-snug group-hover:underline sm:text-base">
+                      <span
+                        className="dr-tabular w-6 shrink-0 text-xs font-medium"
+                        style={{ color: "var(--dr-muted)" }}
+                      >
+                        {String(itemIdx + 1).padStart(2, "0")}
+                      </span>
+
+                      <div className="min-w-0 flex-1">
+                        <h4 className="text-sm font-medium leading-snug transition-colors group-hover:text-[var(--dr-forest)] sm:text-[15.5px]">
                           {ls.title}
                         </h4>
-                        <p className="dr-meta-row dr-tabular">
-                          {ls.questionCount > 0 ? (
-                            <span style={{ color: "var(--dr-forest)" }}>
-                              {ls.questionCount} soal pre/posttest
-                            </span>
-                          ) : (
-                            <span>Catatan materi</span>
-                          )}
+                        <p className="dr-tabular mt-0.5 text-xs sm:hidden" style={{ color: ls.questionCount > 0 ? "var(--dr-forest)" : "var(--dr-muted)" }}>
+                          {ls.questionCount > 0 ? `${ls.questionCount} soal pre/posttest` : "Bacaan"}
                         </p>
                       </div>
 
                       <span
-                        className="shrink-0 text-xs font-medium sm:text-sm"
-                        style={{ color: "var(--dr-forest)" }}
+                        className="dr-tabular hidden shrink-0 text-xs sm:inline"
+                        style={{
+                          color: ls.questionCount > 0 ? "var(--dr-forest)" : "var(--dr-muted)",
+                        }}
                       >
-                        Buka
+                        {ls.questionCount > 0 ? `${ls.questionCount} soal` : "Bacaan"}
                       </span>
+
+                      <ChevronRight
+                        aria-hidden="true"
+                        className="h-4 w-4 shrink-0 transition-transform duration-150 group-hover:translate-x-0.5"
+                        style={{ color: "var(--dr-muted)" }}
+                      />
                     </Link>
                   </li>
                 ))}
-              </ul>
+              </ol>
             );
 
             if (collapseByDefault) {
               return (
-                <details
-                  key={grp.name}
-                  open={idx < 2}
-                  className="dr-card group overflow-hidden"
-                >
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 sm:px-6">
-                    <div className="min-w-0">
-                      <h3 className="font-editorial text-lg leading-snug sm:text-xl">
+                <details key={grp.name} open={grpIdx < 2} className="group space-y-3">
+                  <summary className="flex cursor-pointer list-none items-baseline justify-between gap-4 py-2">
+                    <div className="flex items-baseline gap-3">
+                      <h3 className="font-editorial text-xl leading-snug sm:text-2xl">
                         {grp.name}
                       </h3>
-                      <p className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
-                        {grp.items.length} submateri
-                      </p>
+                      <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
+                        {grp.items.length} materi
+                      </span>
                     </div>
                     <ChevronDown
                       className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180"
@@ -195,9 +250,7 @@ export function SystemLessonsClient({
                       aria-hidden="true"
                     />
                   </summary>
-                  <div className="border-t" style={{ borderColor: "var(--dr-divider)" }}>
-                    {listContent}
-                  </div>
+                  {listContent}
                 </details>
               );
             }
@@ -214,7 +267,7 @@ export function SystemLessonsClient({
                     </span>
                   </div>
                 )}
-                <div className="dr-card overflow-hidden">{listContent}</div>
+                {listContent}
               </section>
             );
           })}

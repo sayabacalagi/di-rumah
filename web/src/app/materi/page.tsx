@@ -37,6 +37,7 @@ export const metadata: Metadata = {
 
 export default function MateriCatalogPage() {
   const systems = getAllOrganSystems();
+  const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
 
   const cards: CatalogSystemCard[] = systems.map((sys) => ({
     slug: sys.slug,
@@ -50,7 +51,20 @@ export default function MateriCatalogPage() {
   }));
 
   return (
-    <div className="dr-reveal space-y-12 sm:space-y-14">
+    <div className="dr-reveal space-y-10 pb-8 sm:space-y-12">
+      <header className="max-w-3xl space-y-3 pt-4 sm:pt-8">
+        <p className="dr-eyebrow">Perpustakaan Materi</p>
+        <h1 className="font-editorial text-4xl leading-[1.08] tracking-tight sm:text-5xl">
+          Jelajahi ilmu kedokteran.
+        </h1>
+        <p
+          className="dr-tabular text-sm leading-relaxed sm:text-base"
+          style={{ color: "var(--dr-muted)" }}
+        >
+          {systems.length} sistem organ · {totalLessons} submateri untuk Preklinik &amp; Koas.
+        </p>
+      </header>
+
       <CatalogFilterClient systems={cards} />
     </div>
   );
