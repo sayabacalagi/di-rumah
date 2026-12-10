@@ -138,6 +138,9 @@ export function LessonRunner({
   const [preQuestionIdx, setPreQuestionIdx] = useState(0);
   const [preNavOpen, setPreNavOpen] = useState(false);
   const [preReviewMode, setPreReviewMode] = useState(false);
+  const [postQuestionIdx, setPostQuestionIdx] = useState(0);
+  const [postNavOpen, setPostNavOpen] = useState(false);
+  const [postReviewMode, setPostReviewMode] = useState(false);
 
   const [shareNote, setShareNote] = useState("");
   const [shareIdentity, setShareIdentity] = useState<"pseudonymous" | "professional">(
@@ -858,210 +861,501 @@ export function LessonRunner({
 
       {/* TAHAP 3: POSTTEST (atau HASIL TERKUNCI jika sudah dikerjakan) */}
       {hasQuiz && stage === "posttest" && (
-        <section className="space-y-8">
-          <header className="flex flex-wrap items-baseline justify-between gap-3">
-            <div className="space-y-1.5">
-              <p className="dr-meta-row dr-tabular">
-                {postResult ? (
-                  <>
-                    <span className="inline-flex items-center gap-1" style={{ color: "var(--dr-forest)" }}>
-                      <Lock className="h-3.5 w-3.5" />
-                      Skor terkunci
-                    </span>
-                    <span aria-hidden="true">·</span>
-                    <span>
-                      {postResult.correct}/{postResult.total} benar
-                    </span>
-                  </>
-                ) : (
-                  <>
-                    <span>{quiz.length} soal</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{Math.round(durationSec / 60)} menit</span>
-                    <span aria-hidden="true">·</span>
-                    <span>1 kali kesempatan</span>
-                  </>
-                )}
-              </p>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setStage("material")}
-              className="text-xs font-medium hover:underline sm:text-sm"
-              style={{ color: "var(--dr-forest)" }}
-            >
-              Baca ulang materi
-            </button>
-          </header>
-
+        <section aria-label="Posttest" className="mx-auto max-w-2xl space-y-8">
           {!postStarted && !postResult ? (
-            <div
-              className="space-y-5 border-t py-10 text-center"
-              style={{ borderColor: "var(--dr-divider)" }}
-            >
-              <BrotyPortrait
-                emotion="determined"
-                size={60}
-                className="mx-auto border"
-                style={{ borderColor: "var(--dr-border)" }}
-              />
-              <p
-                className="mx-auto max-w-[46ch] text-sm leading-relaxed"
-                style={{ color: "var(--dr-muted)" }}
-              >
-                Siap mengunci skor akhir? Setelah dikunci, hasil tersimpan permanen dan kunci
-                jawaban terbuka penuh.
-              </p>
-              <button
-                type="button"
-                onClick={() => startTimedMode("posttest")}
-                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium"
-                style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-              >
-                Mulai posttest
-              </button>
-            </div>
-          ) : (
             <div className="space-y-8">
-              {!postResult && (
-                <div
-                  className="sticky top-16 z-10 flex items-center justify-between border-y py-3 text-sm font-semibold backdrop-blur"
-                  style={{
-                    borderColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-divider)",
-                    backgroundColor: "var(--dr-paper)",
-                    color: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)",
-                  }}
+              <header className="space-y-2.5 text-center sm:text-left">
+                <p className="dr-eyebrow">Posttest · {lesson.systemName}</p>
+                <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
+                  {lesson.title}
+                </h1>
+                <p
+                  className="text-sm leading-relaxed sm:text-base"
+                  style={{ color: "var(--dr-muted)" }}
                 >
-                  <span>Sisa waktu posttest</span>
-                  <span className="dr-tabular text-base">{formatMMSS(remainingSec)}</span>
+                  Ukur peningkatan pemahamanmu setelah membaca materi.
+                  {preResult ? ` Skor Pretest sebelumnya: ${preResult.score}%.` : ""}
+                </p>
+              </header>
+
+              {/* Assessment Information Panel */}
+              <div
+                className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
+              >
+                <div>
+                  <p className="dr-eyebrow">Jumlah Soal</p>
+                  <p className="dr-tabular mt-1 text-lg font-semibold sm:text-xl">
+                    {quiz.length}
+                  </p>
                 </div>
-              )}
+                <div>
+                  <p className="dr-eyebrow">Durasi</p>
+                  <p className="dr-tabular mt-1 text-lg font-semibold sm:text-xl">
+                    {Math.round(durationSec / 60)} menit
+                  </p>
+                </div>
+                <div>
+                  <p className="dr-eyebrow">Kesempatan</p>
+                  <p className="mt-1 text-sm font-semibold sm:text-base">1 kali</p>
+                </div>
+              </div>
 
-              {postResult && (
-                <div
-                  className="space-y-6 border-y py-6"
-                  style={{ borderColor: "var(--dr-divider)" }}
+              {/* Instructions */}
+              <div
+                className="space-y-2 border-y py-5 text-sm leading-relaxed"
+                style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
+              >
+                <p className="font-semibold" style={{ color: "var(--dr-ink)" }}>
+                  Petunjuk pengerjaan
+                </p>
+                <p>
+                  Hitung mundur dimulai segera setelah kamu menekan tombol{" "}
+                  <strong>Mulai posttest</strong> dan jawaban terkunci otomatis di 00:00.
+                </p>
+                <p>
+                  Setelah dikunci, skor akhir tersimpan permanen di Rapor, kunci jawaban &amp;
+                  pembahasan terbuka penuh, dan pencapaianmu otomatis dibagikan ke Feed.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPostQuestionIdx(0);
+                    setPostReviewMode(false);
+                    startTimedMode("posttest");
+                  }}
+                  className="dr-btn-primary w-full rounded-full px-6 py-3 text-sm font-semibold sm:w-auto"
+                  style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-4">
-                    <div className="flex items-center gap-4">
-                      <BrotyPortrait
-                        emotion={scoreToBrotyEmotion(postResult.score)}
-                        size={56}
-                        className="shrink-0 border"
-                        style={{ borderColor: "var(--dr-border)" }}
-                      />
-                      <div className="space-y-1">
-                        <p className="dr-tabular font-editorial text-3xl leading-none">
-                          {postResult.score}%
-                        </p>
-                        <p className="dr-meta-row dr-tabular">
-                          <span>
-                            {postResult.correct}/{postResult.total} benar
-                          </span>
-                          {preResult && (
-                            <>
-                              <span aria-hidden="true">·</span>
-                              <span>Pretest {preResult.score}%</span>
-                            </>
-                          )}
-                          {postResult.pointsEarned && postResult.pointsEarned > 0 ? (
-                            <>
-                              <span aria-hidden="true">·</span>
-                              <span style={{ color: "var(--dr-forest)", fontWeight: 600 }}>
-                                +{postResult.pointsEarned} XP
-                              </span>
-                            </>
-                          ) : null}
-                        </p>
-                      </div>
-                    </div>
-
-                    <Link
-                      href="/raport"
-                      className="text-xs font-medium hover:underline sm:text-sm"
-                      style={{ color: "var(--dr-forest)" }}
-                    >
-                      Lihat di Rapor
-                    </Link>
+                  Mulai posttest
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setStage("material");
+                    setErrorMsg("");
+                  }}
+                  className="dr-btn-secondary w-full rounded-full px-5 py-2.5 text-xs font-medium sm:w-auto sm:text-sm"
+                >
+                  Baca ulang materi
+                </button>
+              </div>
+            </div>
+          ) : !postResult ? (
+            /* MODE PENGERJAAN POSTTEST (STEP-BY-STEP FOKUS) */
+            <div className="space-y-7">
+              <div
+                className="sticky top-16 z-10 space-y-2.5 rounded-2xl border px-4 py-3.5 backdrop-blur-md transition-colors"
+                style={{
+                  borderColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-divider)",
+                  backgroundColor: "var(--dr-paper)",
+                }}
+              >
+                <div className="flex items-center justify-between gap-3 text-sm">
+                  <div className="min-w-0">
+                    <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+                      Posttest · {lesson.title}
+                    </p>
+                    <p className="dr-tabular font-semibold" style={{ color: "var(--dr-ink)" }}>
+                      {postReviewMode
+                        ? "Tinjauan jawaban"
+                        : `Soal ${Math.min(postQuestionIdx + 1, quiz.length)} dari ${quiz.length}`}
+                    </p>
                   </div>
 
-                  {/* Bagikan pencapaian (opsional, ringkas) */}
+                  <div className="flex items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={() => setPostNavOpen((v) => !v)}
+                      aria-expanded={postNavOpen}
+                      className="dr-tabular rounded-full border px-3 py-1 text-xs font-medium"
+                      style={{
+                        borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-surface)",
+                        color: "var(--dr-ink)",
+                      }}
+                    >
+                      {Object.keys(postAnswers).length}/{quiz.length} terjawab
+                    </button>
+                    <span
+                      className="dr-tabular text-base font-semibold"
+                      style={{ color: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)" }}
+                    >
+                      {formatMMSS(remainingSec)}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Progress bar */}
+                <div
+                  className="h-1.5 w-full overflow-hidden rounded-full"
+                  style={{ backgroundColor: "var(--dr-surface-soft)" }}
+                >
                   <div
-                    className="border-t pt-5"
+                    className="h-full rounded-full transition-all duration-300"
+                    style={{
+                      width: `${Math.round(
+                        (Object.keys(postAnswers).length / Math.max(1, quiz.length)) * 100
+                      )}%`,
+                      backgroundColor: remainingSec <= 60 ? "#dc2626" : "var(--dr-forest)",
+                    }}
+                  />
+                </div>
+
+                {/* Collapsible Question Navigator */}
+                {postNavOpen && (
+                  <div
+                    className="flex flex-wrap gap-1.5 border-t pt-3"
                     style={{ borderColor: "var(--dr-divider)" }}
                   >
-                    {sharedDone ? (
-                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                        <span
-                          className="inline-flex items-center gap-1.5 font-medium"
-                          style={{ color: "var(--dr-forest)" }}
+                    {quiz.map((item, i) => {
+                      const answered = Boolean(postAnswers[String(item.num)]);
+                      const isCurrent = !postReviewMode && i === postQuestionIdx;
+                      return (
+                        <button
+                          key={item.num}
+                          type="button"
+                          onClick={() => {
+                            setPostQuestionIdx(i);
+                            setPostReviewMode(false);
+                            setPostNavOpen(false);
+                          }}
+                          className="dr-tabular h-8 w-8 rounded-lg border text-xs font-semibold transition-colors"
+                          style={{
+                            borderColor: isCurrent
+                              ? "var(--dr-forest)"
+                              : answered
+                                ? "var(--dr-forest)"
+                                : "var(--dr-border)",
+                            backgroundColor: isCurrent
+                              ? "var(--dr-forest)"
+                              : answered
+                                ? "var(--dr-surface-soft)"
+                                : "var(--dr-surface)",
+                            color: isCurrent
+                              ? "var(--dr-on-primary)"
+                              : answered
+                                ? "var(--dr-forest)"
+                                : "var(--dr-muted)",
+                          }}
                         >
-                          <CheckCircle2 className="h-4 w-4" />
-                          Pencapaian dibagikan ke Feed.
-                        </span>
-                        <Link
-                          href="/feed"
-                          className="font-medium hover:underline"
-                          style={{ color: "var(--dr-forest)" }}
-                        >
-                          Buka Feed
-                        </Link>
-                      </div>
-                    ) : (
-                      <div className="space-y-3">
-                        <label htmlFor="share-achievement-note" className="sr-only">
-                          Catatan refleksi opsional untuk dibagikan ke Feed
-                        </label>
-                        <input
-                          id="share-achievement-note"
-                          type="text"
-                          value={shareNote}
-                          onChange={(e) => setShareNote(e.target.value)}
-                          placeholder="Tambahkan 1 kalimat refleksi untuk dibagikan ke Feed (opsional)…"
-                          className="w-full border-b bg-transparent pb-2 text-sm outline-none"
-                          style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
-                        />
-                        <div className="flex flex-wrap items-center justify-between gap-2">
-                          <select
-                            aria-label="Mode identitas share pencapaian"
-                            value={shareIdentity}
-                            onChange={(e) =>
-                              setShareIdentity(e.target.value as "pseudonymous" | "professional")
-                            }
-                            className="bg-transparent text-xs font-medium outline-none"
-                            style={{ color: "var(--dr-muted)" }}
-                          >
-                            <option value="pseudonymous">Sebagai @handle</option>
-                            <option value="professional">Sebagai nama profesional</option>
-                          </select>
+                          {i + 1}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
 
-                          <button
-                            type="button"
-                            disabled={sharing}
-                            onClick={() => void shareAchievementToFeed()}
-                            className="inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
-                            style={{
-                              backgroundColor: "var(--dr-forest)",
-                              color: "var(--dr-on-primary)",
-                            }}
-                          >
-                            <Share2 className="h-3.5 w-3.5" />
-                            {sharing ? "Membagikan…" : "Bagikan ke Feed"}
-                          </button>
-                        </div>
-                        {shareError && (
-                          <p className="text-xs font-medium text-red-700 dark:text-red-300">
-                            {shareError}
-                          </p>
-                        )}
+              {postReviewMode ? (
+                <div className="space-y-6">
+                  <div
+                    className="rounded-2xl border p-5"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                    }}
+                  >
+                    <h2 className="font-editorial text-xl">Ringkasan sebelum mengunci</h2>
+                    <p className="dr-tabular mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
+                      Terjawab {Object.keys(postAnswers).length} dari {quiz.length} soal.
+                      {quiz.filter((q) => !postAnswers[String(q.num)]).length > 0
+                        ? ` Belum terjawab: nomor ${quiz
+                            .map((q, i) => (!postAnswers[String(q.num)] ? i + 1 : null))
+                            .filter((n): n is number => n !== null)
+                            .join(", ")}.`
+                        : " Semua soal sudah dipilih."}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <button
+                      type="button"
+                      onClick={() => setPostReviewMode(false)}
+                      className="dr-btn-secondary rounded-full px-5 py-2.5 text-xs font-medium sm:text-sm"
+                    >
+                      Kembali ke soal
+                    </button>
+                    <button
+                      type="button"
+                      disabled={submitting}
+                      onClick={() => void submitQuiz("posttest", false)}
+                      className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                      style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                    >
+                      {submitting ? "Menilai…" : "Kunci posttest"}
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                (() => {
+                  const q = quiz[postQuestionIdx] ?? quiz[0];
+                  const { level, cleanHtml } = extractDifficultyTag(q.question);
+                  return (
+                    <fieldset key={q.num} className="space-y-4">
+                      <legend className="w-full text-base font-medium leading-relaxed sm:text-lg">
+                        <span className="flex flex-col gap-2.5">
+                          <span className="flex items-center gap-2">
+                            <span
+                              className="font-editorial text-sm font-normal"
+                              style={{ color: "var(--dr-muted)" }}
+                            >
+                              Soal {postQuestionIdx + 1} dari {quiz.length}
+                            </span>
+                            <DifficultyPill level={level} />
+                          </span>
+                          <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                        </span>
+                      </legend>
+
+                      <div className="space-y-2.5 pt-1">
+                        {Object.entries(q.options).map(([letter, optHtml]) => {
+                          const checked = postAnswers[String(q.num)] === letter;
+                          return (
+                            <label
+                              key={letter}
+                              className="flex cursor-pointer items-start gap-3.5 rounded-2xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
+                              style={{
+                                borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
+                                backgroundColor: checked
+                                  ? "var(--dr-surface-soft)"
+                                  : "var(--dr-surface)",
+                              }}
+                            >
+                              <input
+                                type="radio"
+                                name={`post_${q.num}`}
+                                value={letter}
+                                checked={checked}
+                                onChange={() => {
+                                  setErrorMsg("");
+                                  setPostAnswers((prev) => ({ ...prev, [String(q.num)]: letter }));
+                                }}
+                                className="mt-1"
+                              />
+                              <span
+                                dangerouslySetInnerHTML={{
+                                  __html: `<strong>${letter}.</strong> ${optHtml}`,
+                                }}
+                              />
+                            </label>
+                          );
+                        })}
                       </div>
-                    )}
+                    </fieldset>
+                  );
+                })()
+              )}
+
+              {errorMsg && (
+                <p className="text-sm font-medium text-red-700 dark:text-red-300">{errorMsg}</p>
+              )}
+
+              {!postReviewMode && (
+                <div
+                  className="flex flex-wrap items-center justify-between gap-3 border-t pt-6"
+                  style={{ borderColor: "var(--dr-divider)" }}
+                >
+                  <div className="flex items-center gap-2.5">
+                    <button
+                      type="button"
+                      disabled={postQuestionIdx === 0}
+                      onClick={() => setPostQuestionIdx((i) => Math.max(0, i - 1))}
+                      className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium disabled:opacity-40 sm:text-sm"
+                    >
+                      Sebelumnya
+                    </button>
+                    <button
+                      type="button"
+                      disabled={postQuestionIdx >= quiz.length - 1}
+                      onClick={() =>
+                        setPostQuestionIdx((i) => Math.min(quiz.length - 1, i + 1))
+                      }
+                      className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium disabled:opacity-40 sm:text-sm"
+                    >
+                      Berikutnya
+                    </button>
+                  </div>
+
+                  <div className="flex items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() => setPostReviewMode(true)}
+                      className="rounded-full border px-4 py-2 text-xs font-medium transition-colors sm:text-sm"
+                      style={{
+                        borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-surface)",
+                        color: "var(--dr-ink)",
+                      }}
+                    >
+                      Tinjau ({Object.keys(postAnswers).length}/{quiz.length})
+                    </button>
+                    <button
+                      type="button"
+                      disabled={submitting}
+                      onClick={() => void submitQuiz("posttest", false)}
+                      className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                      style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                    >
+                      {submitting ? "Menilai…" : "Kunci posttest"}
+                    </button>
                   </div>
                 </div>
               )}
+            </div>
+          ) : (
+            /* HASIL TERKUNCI + AUTO-UP / SHARE FEED + KUNCI JAWABAN & PEMBAHASAN */
+            <div className="space-y-8">
+              <header className="flex flex-wrap items-baseline justify-between gap-3">
+                <p className="dr-meta-row dr-tabular">
+                  <span className="inline-flex items-center gap-1" style={{ color: "var(--dr-forest)" }}>
+                    <Lock className="h-3.5 w-3.5" />
+                    Skor terkunci
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>
+                    {postResult.correct}/{postResult.total} benar
+                  </span>
+                </p>
 
-              {/* Daftar soal / pembahasan terkunci */}
+                <button
+                  type="button"
+                  onClick={() => setStage("material")}
+                  className="text-xs font-medium hover:underline sm:text-sm"
+                  style={{ color: "var(--dr-forest)" }}
+                >
+                  Baca ulang materi
+                </button>
+              </header>
+
+              <div
+                className="space-y-6 border-y py-6"
+                style={{ borderColor: "var(--dr-divider)" }}
+              >
+                <div className="flex flex-wrap items-center justify-between gap-4">
+                  <div className="flex items-center gap-4">
+                    <BrotyPortrait
+                      emotion={scoreToBrotyEmotion(postResult.score)}
+                      size={56}
+                      className="shrink-0 border"
+                      style={{ borderColor: "var(--dr-border)" }}
+                    />
+                    <div className="space-y-1">
+                      <p className="dr-tabular font-editorial text-3xl leading-none">
+                        {postResult.score}%
+                      </p>
+                      <p className="dr-meta-row dr-tabular">
+                        <span>
+                          {postResult.correct}/{postResult.total} benar
+                        </span>
+                        {preResult && (
+                          <>
+                            <span aria-hidden="true">·</span>
+                            <span>Pretest {preResult.score}%</span>
+                          </>
+                        )}
+                        {postResult.pointsEarned && postResult.pointsEarned > 0 ? (
+                          <>
+                            <span aria-hidden="true">·</span>
+                            <span style={{ color: "var(--dr-forest)", fontWeight: 600 }}>
+                              +{postResult.pointsEarned} XP
+                            </span>
+                          </>
+                        ) : null}
+                      </p>
+                    </div>
+                  </div>
+
+                  <Link
+                    href="/raport"
+                    className="text-xs font-medium hover:underline sm:text-sm"
+                    style={{ color: "var(--dr-forest)" }}
+                  >
+                    Lihat di Rapor
+                  </Link>
+                </div>
+
+                {/* Status auto-up / bagikan pencapaian ke Feed */}
+                <div
+                  className="border-t pt-5"
+                  style={{ borderColor: "var(--dr-divider)" }}
+                >
+                  {sharedDone ? (
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <span
+                        className="inline-flex items-center gap-1.5 font-medium"
+                        style={{ color: "var(--dr-forest)" }}
+                      >
+                        <CheckCircle2 className="h-4 w-4" />
+                        Pencapaian dibagikan ke Feed.
+                      </span>
+                      <Link
+                        href="/feed"
+                        className="font-medium hover:underline"
+                        style={{ color: "var(--dr-forest)" }}
+                      >
+                        Buka Feed
+                      </Link>
+                    </div>
+                  ) : (
+                    <div className="space-y-3">
+                      <label htmlFor="share-achievement-note" className="sr-only">
+                        Catatan refleksi opsional untuk dibagikan ke Feed
+                      </label>
+                      <input
+                        id="share-achievement-note"
+                        type="text"
+                        value={shareNote}
+                        onChange={(e) => setShareNote(e.target.value)}
+                        placeholder="Tambahkan 1 kalimat refleksi untuk dibagikan ke Feed (opsional)…"
+                        className="w-full border-b bg-transparent pb-2 text-sm outline-none"
+                        style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
+                      />
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <select
+                          aria-label="Mode identitas share pencapaian"
+                          value={shareIdentity}
+                          onChange={(e) =>
+                            setShareIdentity(e.target.value as "pseudonymous" | "professional")
+                          }
+                          className="bg-transparent text-xs font-medium outline-none"
+                          style={{ color: "var(--dr-muted)" }}
+                        >
+                          <option value="pseudonymous">Sebagai @handle</option>
+                          <option value="professional">Sebagai nama profesional</option>
+                        </select>
+
+                        <button
+                          type="button"
+                          disabled={sharing}
+                          onClick={() => void shareAchievementToFeed()}
+                          className="inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
+                          style={{
+                            backgroundColor: "var(--dr-forest)",
+                            color: "var(--dr-on-primary)",
+                          }}
+                        >
+                          <Share2 className="h-3.5 w-3.5" />
+                          {sharing ? "Membagikan…" : "Bagikan ke Feed"}
+                        </button>
+                      </div>
+                      {shareError && (
+                        <p className="text-xs font-medium text-red-700 dark:text-red-300">
+                          {shareError}
+                        </p>
+                      )}
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              {/* Daftar kunci jawaban & pembahasan lengkap */}
               <div className="space-y-8">
                 {quiz.map((q, idx) => {
                   const keyAns = postResult?.correctAnswers?.[q.num];
@@ -1072,40 +1366,36 @@ export function LessonRunner({
                       className="space-y-3 border-b pb-7"
                       style={{ borderColor: "var(--dr-divider)" }}
                     >
-                      <legend
-                        className="text-base font-medium leading-relaxed"
-                        >
-                      {(() => {
-                        const { level, cleanHtml } = extractDifficultyTag(q.question);
-                        return (
-                          <span className="flex flex-col gap-2">
-                            <span className="flex items-center gap-2">
-                              <span
-                                className="font-editorial text-sm font-normal"
-                                style={{ color: "var(--dr-muted)" }}
-                              >
-                                Soal {idx + 1}
+                      <legend className="text-base font-medium leading-relaxed">
+                        {(() => {
+                          const { level, cleanHtml } = extractDifficultyTag(q.question);
+                          return (
+                            <span className="flex flex-col gap-2">
+                              <span className="flex items-center gap-2">
+                                <span
+                                  className="font-editorial text-sm font-normal"
+                                  style={{ color: "var(--dr-muted)" }}
+                                >
+                                  Soal {idx + 1}
+                                </span>
+                                <DifficultyPill level={level} />
                               </span>
-                              <DifficultyPill level={level} />
+                              <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
                             </span>
-                            <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
-                          </span>
-                        );
-                      })()}
-                    </legend>
+                          );
+                        })()}
+                      </legend>
                       <div className="space-y-2 pt-1">
                         {Object.entries(q.options).map(([letter, optHtml]) => {
-                          const isRight = Boolean(postResult && keyAns === letter);
+                          const isRight = Boolean(keyAns === letter);
                           const isWrongChosen = Boolean(
-                            postResult && chosenAns === letter && keyAns !== letter
+                            chosenAns === letter && keyAns !== letter
                           );
                           const isSelected = chosenAns === letter;
                           return (
                             <label
                               key={letter}
-                              className={`flex items-start justify-between gap-3 rounded-xl border px-4 py-3 text-sm transition-colors ${
-                                postResult ? "cursor-default" : "cursor-pointer"
-                              }`}
+                              className="flex cursor-default items-start justify-between gap-3 rounded-xl border px-4 py-3 text-sm transition-colors"
                               style={{
                                 borderColor: isRight
                                   ? "#15803d"
@@ -1128,11 +1418,9 @@ export function LessonRunner({
                                   type="radio"
                                   name={`post_${q.num}`}
                                   value={letter}
-                                  disabled={Boolean(postResult)}
+                                  disabled
                                   checked={isSelected}
-                                  onChange={() =>
-                                    setPostAnswers((prev) => ({ ...prev, [String(q.num)]: letter }))
-                                  }
+                                  readOnly
                                   className="mt-1"
                                 />
                                 <span
@@ -1155,7 +1443,7 @@ export function LessonRunner({
                           );
                         })}
                       </div>
-                      {postResult && postResult.explanations?.[q.num] && (
+                      {postResult.explanations?.[q.num] && (
                         <div
                           className="mt-3 rounded-xl border-l-4 px-4 py-3 text-xs leading-relaxed"
                           style={{
@@ -1181,22 +1469,6 @@ export function LessonRunner({
                   );
                 })}
               </div>
-
-              {errorMsg && (
-                <p className="text-sm font-medium text-red-700 dark:text-red-300">{errorMsg}</p>
-              )}
-
-              {!postResult && (
-                <button
-                  type="button"
-                  disabled={submitting}
-                  onClick={() => void submitQuiz("posttest", false)}
-                  className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium disabled:opacity-50"
-                  style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-                >
-                  {submitting ? "Menilai…" : "Kunci posttest"}
-                </button>
-              )}
             </div>
           )}
         </section>
