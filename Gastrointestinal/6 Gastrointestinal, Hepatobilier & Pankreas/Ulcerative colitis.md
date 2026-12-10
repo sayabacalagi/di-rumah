@@ -1,12 +1,9 @@
-# Kolitis Ulserativa (*Ulcerative Colitis*)
+# Ulcerative colitis
 
-**Kolitis ulserativa (*ulcerative colitis*)** diklasifikasikan sebagai penyakit inflamasi kolon idiopatik (penyebab pastinya belum diketahui) dan merupakan salah satu bentuk utama *inflammatory bowel disease* (IBD). Kondisi ini terutama mengenai lapisan **mukosa dan submukosa kolon**, memicu peradangan difus, kerapuhan mukosa (*friability*), dan erosi superfisial.
+**Ulcerative colitis** merupakan topik materi kedokteran/kesehatan pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Karakteristik Utama
+## Ringkasan Klinis & Pembelajaran
 
-- Penyakit inflamasi kronis idiopatik pada kolon yang belum memiliki obat penyembuhan permanen dan berlangsung seumur hidup.
-- Menimbulkan kerapuhan dinding kolon difus, erosi superfisial, serta perdarahan (diare berdarah/hematokezia).
-- Merupakan salah satu bentuk *inflammatory bowel disease* yang paling sering dijumpai di dunia.
-- Peradangan terbatas pada lapisan **mukosa dan submukosa** kolon (berbeda dengan inflamasi transmural pada penyakit Crohn).
-- Umumnya dimulai dari **rektum** dan meluas ke arah proksimal secara **berkesinambungan (*continuous*)**.
-- Membawa beban klinis dan ekonomi yang besar (mencakup ratusan ribu kunjungan medis dan biaya miliaran dolar per tahun di AS) serta berdampak bermakna pada kesehatan fisik maupun mental pasien.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ulcerative colitis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,46 +1,9 @@
----
-title: "Perfusi Perifer Tidak Efektif"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Perfusi Perifer Tidak Efektif
 
-### Tujuan (Setelah 2 Jam Intervensi)
+**Perfusi Perifer Tidak Efektif** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Penurunan hipertensi dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-- Keadaan umum baik
-- Kesadaran composmentis
-- Tanda vital normal
-- Akral hangat
-- Tekanan nadi membaik
-- CRT membaik
-
-### Rencana Keperawatan
-
-1. Observasi
-
-| 1) | Monitor TTV dan catat perubahan terutama frekuensi dan kekuatan nadi |
-| --- | --- |
-| 2) | Identifikasi tanda: pucat, sianosis, cutis marmorata, kulit dingin/lembab |
-| 3) | Pantau hasil lab: AGD dan elektrolit |
-| 4) | Monitor abdomen: bising usus dan distensi |
-
-2. Tindakan Terapeutik
-
-- Posisikan pasien semi ekstensi untuk mengurangi dispnea
-- Anjurkan asupan cairan oral yang cukup
-
-3. Tindakan Kolaborasi
-
-- Pemeriksaan lab (Hb, Ht, AGD, Elektrolit)
-- Pemberian cairan parenteral (kristaloid/koloid) untuk perbaikan sirkulasi
-- Pemasangan kateter untuk monitor produksi urin
-
-4. Edukasi
-
-Berikan edukasi tentang:
-
-- Aktivitas sesuai kemampuan
-- Pengenalan tanda dan gejala
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Perfusi Perifer Tidak Efektif**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

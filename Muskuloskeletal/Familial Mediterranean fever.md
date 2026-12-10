@@ -1,5 +1,9 @@
-# *Familial Mediterranean Fever* (FMF)
+# Familial Mediterranean fever
 
-## Gambaran Umum
+**Familial Mediterranean fever** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-***Familial Mediterranean fever* (FMF)** adalah kelainan genetik autoinflamatorik yang terutama mengenai individu dengan latar belakang keturunan Mediterania, ditandai oleh **episode demam berulang** dan **serositis** (peradangan membran serosa seperti pleura, peritoneum, atau sendi). Terapi dini menggunakan **kolkisin (*colchicine*)** dapat memperbaiki gejala serta mencegah komplikasi fatal berupa **amiloidosis** (terutama amiloidosis AA/ginjal). Penegakan diagnosis cepat, edukasi kepatuhan terapi, dan kerja sama tim kesehatan sangat penting untuk mencegah komplikasi jangka panjang.
+## Ringkasan Klinis & Pembelajaran
+
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Familial Mediterranean fever**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

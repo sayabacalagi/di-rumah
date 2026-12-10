@@ -1,22 +1,9 @@
-# *Mycosis Fungoides* (MF)
+# Mycosis fungoides (MF)
 
-***Mycosis fungoides* (MF)** adalah subtipe tersering dari ***cutaneous T-cell lymphoma* (CTCL)**, mencakup sekitar **50%–70%** dari seluruh kasus CTCL. Penyakit ini terutama mengenai kulit, namun pada stadium lanjut dapat menyebar ke kelenjar getah bening, darah, atau organ viseral.
+**Mycosis fungoides (MF)** merupakan topik materi kedokteran/kesehatan pada ranah **10 Hemato, Oncology & Immuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Asal Sel dan Imunofenotip
+## Ringkasan Klinis & Pembelajaran
 
-MF berasal dari sel T memori **CD4+** matur yang memiliki tropisme kulit (*skin-homing*) dengan profil imunofenotip khas:
-
-| Penanda (*Marker*) | Ekspresi |
-| --- | --- |
-| **CD3, CD4, CD45RO** | Positif |
-| **CD8** | Umumnya negatif |
-| **CLA (*cutaneous lymphocyte antigen*)** | Positif |
-| **CCR4 (*CC chemokine receptor 4*)** | Positif |
-
-## Patogenesis dan Faktor Risiko
-
-1. **Perubahan Genetik & Epigenetik:** Kelainan kromosom (seperti penambahan pada kromosom 7 dan 17 atau kehilangan pada kromosom 10), mutasi gen terkait jalur sinyal/onkogenesis (seperti `STAT3`, `STAT5B`, `TNFR2`, atau fusi kinase terkait CTCL), serta perubahan epigenetik (metilasi DNA dan modifikasi histon abnormal).
-2. **Disregulasi Imun:** Profil sitokin dominan **Th2** (peningkatan `IL-4`, `IL-5`, `IL-13`), penurunan respons imunitas seluler/Th1, serta penurunan aktivitas sel *natural killer* (NK).
-3. **Mikroorganisme & Lingkungan:** Stimulasi antigen kronis, perubahan mikrobioma kulit (termasuk potensi peran kolonisasi *Staphylococcus aureus*), paparan kerja/lingkungan (hidrokarbon aromatik/terhalogenasi, pestisida, industri tekstil), serta potensi kaitan dengan paparan radiasi ultraviolet (UV).
-
-**Catatan:** Hubungan kausal langsung antara HTLV-1 dan MF tidak terbukti konsisten pada sebagian besar populasi.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Mycosis fungoides (MF)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

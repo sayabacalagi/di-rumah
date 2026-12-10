@@ -1,16 +1,9 @@
-# Mielofibrosis (*Myelofibrosis*)
+# Myelofibrosis
 
-**Mielofibrosis (*myelofibrosis*)** adalah neoplasma mieloproliferatif / keganasan sumsum tulang yang mengganggu kemampuan tubuh memproduksi sel darah normal. Kondisi ini ditandai oleh terbentuknya jaringan parut/fibrosis di sumsum tulang sehingga mengganggu hematopoiesis normal dan dapat memicu hematopoiesis ekstramedular.
+**Myelofibrosis** merupakan topik materi kedokteran/kesehatan pada ranah **Anemia** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Pada stadium awal, penderita mielofibrosis sering kali belum merasakan gejala. Seiring gangguan produksi sel darah memburuk, dapat muncul gejala anemia (seperti lemas dan pucat), pembesaran limpa, gejala sistemik, serta kecenderungan perdarahan.
+## Ringkasan Klinis & Pembelajaran
 
-## Manifestasi Klinis Berdasarkan Kelompok Gejala
-
-- **Stadium Awal:** Sering asimtomatik; progresivitas penyakit dapat berlangsung sebelum gejala klinis yang jelas muncul.
-- **Gejala Anemia:**
-  - *Lemas / kelelahan (*fatigue*):* Keluhan umum akibat berkurangnya kapasitas angkut oksigen.
-  - *Kulit pucat:* Penurunan kadar hemoglobin/eritrosit.
-  - *Sesak napas:* Terutama saat beraktivitas akibat berkurangnya kapasitas angkut oksigen darah.
-- **Gejala Pembesaran Limpa (*Splenomegaly*):** Nyeri atau rasa penuh/tidak nyaman di perut kiri atas atau dekat lengkung iga akibat pembesaran limpa.
-- **Gejala Sistemik (*Constitutional Symptoms*):** Demam tanpa sebab jelas, keringat berlebih (terutama pada malam hari), penurunan nafsu makan, dan penurunan berat badan tanpa disengaja.
-- **Gejala Perdarahan:** Mudah memar (*easy bruising*), mimisan (*epistaxis*), dan gusi mudah berdarah (misalnya saat menyikat gigi), berkaitan dengan gangguan jumlah atau fungsi trombosit.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Myelofibrosis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,23 +1,9 @@
-# Balanopostitis (*Balanoposthitis*)
+# Balanoposthitis
 
-**Balanopostitis** adalah kondisi peradangan yang melibatkan **preputium/kulup (*posthitis*)** sekaligus **glans penis (*balanitis*)**. Kondisi ini paling sering disebabkan oleh infeksi jamur/ragi, namun juga dapat dipicu infeksi bakteri, virus, maupun jamur lainnya. Gejala utamanya berupa inflamasi dan nyeri yang dapat membuat buang air kecil, orgasme, atau ejakulasi terasa tidak nyaman; umumnya tidak berat dan membaik dengan terapi, namun dapat berulang terutama pada pasien dengan diabetes melitus.
+**Balanoposthitis** merupakan topik materi kedokteran/kesehatan pada ranah **8 Reproduksi, Obgyn & Andro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Klasifikasi dan Poin Klinis
+## Ringkasan Klinis & Pembelajaran
 
-1. **Penyebab:**
-   - **Infeksi Jamur / Ragi (*Yeast Infections*):** Penyebab tersering balanopostitis.
-   - **Infeksi Bakteri & Jamur Lain:** Lebih jarang dibanding infeksi ragi, namun dapat terjadi.
-   - **Infeksi Virus:** Penyebab yang relatif jarang.
-2. **Faktor Risiko:**
-   - **Laki-Laki Tidak Disirkumsisi:** Lebih rentan akibat lingkungan lembap dan hangat di bawah preputium.
-   - **Higiene Kurang Optimal:** Meningkatkan risiko pertumbuhan mikroba dan iritasi.
-   - **Diabetes Melitus:** Kadar glukosa darah tinggi mempermudah infeksi dan kekambuhan.
-   - **Obesitas:** Dapat berkaitan dengan kesulitan menjaga kebersihan lipatan/kulit dan peningkatan risiko infeksi.
-   - **IMS (*Sexually Transmitted Infections*):** Dapat memicu atau memperberat balanopostitis.
-   - **Alergi:** Lateks atau zat kimia iritan/alergen lokal.
-   - **Fimosis:** Ketidakmampuan menarik preputium ke belakang (*retract*) mempermudah terjadinya balanopostitis.
-3. **Populasi Terdampak & Prevalensi:**
-   - Sering mengenai individu yang tidak disirkumsisi (diperkirakan **12%–20%** pada kelompok yang tidak disirkumsisi), anak-anak (terutama usia **2–5 tahun**), serta dewasa dengan diabetes (sekitar **35%** pasien diabetes dewasa dapat mengalaminya).
-4. **Gejala, Keparahan, dan Komplikasi:**
-   - Menimbulkan kemerahan, bengkak, dan nyeri saat berkemih, orgasme, atau ejakulasi.
-   - Umumnya membaik dengan perawatan yang sesuai, namun episode berulang perlu mendorong evaluasi diabetes yang mendasari serta kewaspadaan terhadap risiko keganasan penis pada peradangan kronis berulang.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Balanoposthitis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

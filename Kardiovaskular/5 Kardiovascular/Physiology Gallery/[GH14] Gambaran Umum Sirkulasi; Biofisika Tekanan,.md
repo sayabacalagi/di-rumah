@@ -1,31 +1,9 @@
-# [GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan, Aliran, dan Resistensi
+# [GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan,
 
-Fungsi utama sistem peredaran darah meliputi:
+**[GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan,** merupakan topik materi kedokteran/kesehatan pada ranah **Physiology Gallery** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- Mengangkut nutrisi ke jaringan tubuh
-- Mengeluarkan produk limbah
-- Mendistribusikan hormon ke seluruh tubuh
-- Mempertahankan lingkungan optimal dalam cairan jaringan untuk kelangsungan hidup dan fungsi sel
+## Ringkasan Klinis & Pembelajaran
 
-Poin-poin penting tentang pengaturan aliran darah:
-
-| Jenis Jaringan | Kontrol Aliran Darah | Contoh |
-| --- | --- | --- |
-| Sebagian besar jaringan | Berdasarkan kebutuhan nutrisi | Otot selama berolahraga |
-| Organ khusus | Fungsi tambahan | Ginjal (fungsi ekskresi) |
-
-Sistem kardiovaskular (jantung dan pembuluh darah) diatur untuk:
-
-- Menyediakan curah jantung yang diperlukan
-- Mempertahankan tekanan arteri yang sesuai
-- Memastikan aliran darah jaringan yang memadai
-
-Bagian ini akan mengeksplorasi mekanisme untuk mengendalikan volume dan aliran darah, serta hubungannya dengan fungsi sirkulasi lainnya.
-
----
-
-**Sematan:**
-
-[[GH14.1] Karakteristik Fisik Sirkulasi](%5BGH14%5D%20Gambaran%20Umum%20Sirkulasi;%20Biofisika%20Tekanan,/%5BGH14%201%5D%20Karakteristik%20Fisik%20Sirkulasi
-
-[[GH14.2] Hubungan antara Tekanan, Aliran, dan Resistensi dalam Pembuluh Darah](%5BGH14%5D%20Gambaran%20Umum%20Sirkulasi;%20Biofisika%20Tekanan,/%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **[GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan,**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

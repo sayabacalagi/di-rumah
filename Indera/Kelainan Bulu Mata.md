@@ -1,22 +1,9 @@
 # Kelainan Bulu Mata
 
-## Kelainan Bulu Mata
+**Kelainan Bulu Mata** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-| **Jenis** | **Definisi** | **Etiologi** | **Tanda dan Gejala** | **Terapi** |
-| --- | --- | --- | --- | --- |
-| Trichiasis | Tumbuhnya bulu mata ke arah dalam dengan posisi palpebra yang normal.
+## Ringkasan Klinis & Pembelajaran
 
-Tumbuhnya bulu mata ke arah dalam oleh karena palpebra yang entropion disebut sebagai pseudotrichiasis (trikiasis sekunder) | Trachoma
-Blefaritis ulseratif
-Hordeolum eksternum | Sensasi benda asing, fotofobia, nyeri, dan lakrimasi | Epilasi (cabut bulu mata)
-
-Komplikasi: keratitis |
-| Districhiasis | Adanya barisan bulu mata tambahan pada kelopak mata
-→dapat menekuk ke arah bola mata | Kongenital
-Riwayat trauma | Sensasi benda asing, fotofobia, nyeri, dan lakrimasi | Epilasi (cabut bulu mata)
-
-Komplikasi: keratitis |
-
-![Screenshot 2025-06-24 at 09.10.50.png](/images/Screenshot_2025-06-24_at_09.10.50.png)
-
----
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Kelainan Bulu Mata**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

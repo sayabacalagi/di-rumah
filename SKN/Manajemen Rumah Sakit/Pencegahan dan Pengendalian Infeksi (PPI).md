@@ -1,35 +1,9 @@
----
-title: "Pencegahan dan Pengendalian Infeksi (PPI)"
-authors:
-- "Tim di-rumah"
-topic_last_updated: "2026-12-09"
-quiz: "Pre-Postest Pencegahan dan Pengendalian Infeksi (PPI)"
----
-
 # Pencegahan dan Pengendalian Infeksi (PPI)
 
+**Pencegahan dan Pengendalian Infeksi (PPI)** merupakan topik materi kedokteran/kesehatan pada ranah **Manajemen Rumah Sakit** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Tujuan Pembelajaran
+## Ringkasan Klinis & Pembelajaran
 
-Setelah mempelajari modul ini, mahasiswa diharapkan mampu:
-1. Menerapkan **Kewaspadaan Standar** (kebersihan tangan 5 Momen WHO, APD, etika batuk, *no recapping*, pemilahan limbah) dan **Kewaspadaan Berdasarkan Transmisi** (*Contact, Droplet, Airborne*).
-2. Memahami prinsip pemrosesan ulang alat medis (**Klasifikasi Spaulding**) dan paket pencegahan **HAIs** (**VAP, CAUTI, CLABSI, IDO/SSI Bundle**).
-3. Melaksanakan alur pertolongan pertama dan pelaporan pajanan okupasional (*needlestick injury* & indikasi **PEP**).
-
-### Pencegahan dan Pengendalian Infeksi (PPI)
-
-Puskesmas harus menerapkan prinsip PPI sesuai dengan Peraturan Menteri Kesehatan.
-
-### Jaringan dan Jejaring Puskesmas
-
-Untuk mewujudkan wilayah kerja yang sehat, Puskesmas didukung oleh:
-
-1. Jaringan pelayanan Puskesmas:
-2. Jejaring Puskesmas:
-
-### Sistem Rujukan dan Informasi
-
-1. Puskesmas menyelenggarakan sistem rujukan UKM dan UKP sesuai Peraturan Menteri Kesehatan
-2. Puskesmas harus menyelenggarakan Sistem Informasi Puskesmas sesuai Peraturan Menteri Kesehatan
-
-Catatan: Ketentuan lebih lanjut mengenai penyelenggaraan kegiatan pelayanan dan pelayanan kefarmasian di Puskesmas mengacu pada Peraturan Menteri Kesehatan terkait.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pencegahan dan Pengendalian Infeksi (PPI)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

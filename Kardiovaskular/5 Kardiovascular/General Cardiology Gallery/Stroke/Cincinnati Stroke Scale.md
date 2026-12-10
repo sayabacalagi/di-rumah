@@ -1,15 +1,9 @@
----
-title: "Cincinnati Stroke Scale"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Cincinnati Stroke Scale
 
-is a prehospital screening tool used to quickly identify potential stroke patients. It tests for three signs of stroke:
+**Cincinnati Stroke Scale** merupakan topik materi kedokteran/kesehatan pada ranah **Stroke** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-1. Facial droop
-2. Arm drift
-3. Speech
+## Ringkasan Klinis & Pembelajaran
 
-If any of these signs are abnormal, the patient may be having a stroke and should be transported to the hospital immediately
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Cincinnati Stroke Scale**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

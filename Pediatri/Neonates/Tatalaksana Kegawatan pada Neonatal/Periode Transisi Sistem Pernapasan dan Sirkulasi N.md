@@ -1,62 +1,9 @@
-# Periode Transisi Sistem Pernapasan dan Sirkulasi Neonatal
+# Periode Transisi Sistem Pernapasan dan Sirkulasi N
 
-Transisi adalah proses perubahan fisiologis pada bayi baru lahir dari lingkungan intrauterin ke ekstrauterin. Proses ini melibatkan beberapa sistem organ utama:
+**Periode Transisi Sistem Pernapasan dan Sirkulasi N** merupakan topik materi kedokteran/kesehatan pada ranah **Tatalaksana Kegawatan pada Neonatal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-| Sistem | Waktu Perubahan | Perubahan Utama |
-| --- | --- | --- |
-| Pernapasan dan Sirkulasi | Detik | Pengembangan paru, perubahan aliran darah |
-| Metabolisme | Menit | Homeostasis glukosa dan temperatur |
-| Ginjal dan Pencernaan | Jam - Hari | Adaptasi fungsi organ |
+## Ringkasan Klinis & Pembelajaran
 
-Pemahaman tentang proses transisi ini penting bagi penolong resusitasi untuk memberikan tindakan yang tepat jika terjadi gangguan.
-
-### A. Transisi Pernapasan
-
-Proses transisi pernapasan melibatkan beberapa tahapan penting:
-
-```mermaid
-graph TD
-    A[Alveolus terisi cairan] --> B[Kontraksi uterus]
-    B --> C[Cairan terdorong keluar]
-    C --> D[Udara masuk]
-    D --> E[Tarikan napas pertama]
-    E --> F[Paru mengembang]
-    F --> G[Peningkatan oksigen alveoli]
-    G --> H[Penyerapan cairan ke sirkulasi]
-    H --> I[Bayi dapat bernapas]
-```
-
-### Faktor Perangsang Tarikan Napas Pertama
-
-- Pemutusan sirkulasi umbilikal
-- Perubahan suhu
-- Rangsangan taktil
-- Penurunan tekanan O2
-- Peningkatan CO2
-
-### B. Transisi Sirkulasi
-
-Perubahan sirkulasi dimulai saat penjepitan tali pusat, melibatkan:
-
-- Peningkatan tahanan pembuluh darah sistemik
-    - Penurunan aliran darah melalui duktus venosus
-    - Perubahan tekanan pada atrium
-    - Penutupan foramen ovale
-- Konstriksi duktus arteriosus
-    - Menjadi ligamentum arteriosum dalam 4-6 minggu
-- Perubahan sistem kardiovaskular
-    - Ventrikel kiri memompa ke sirkulasi sistemik
-    - Ventrikel kanan memompa ke sirkulasi paru
-
-### Kegagalan Transisi Pada Bayi Baru Lahir
-
-Beberapa faktor dapat menghambat proses transisi normal:
-
-| Penyulit | Efek |
-| --- | --- |
-| Kelahiran tanpa proses aktif | Gangguan pengeluaran cairan paru |
-| Pernapasan tidak adekuat | Hambatan aliran oksigen ke sirkulasi |
-| Perdarahan besar | Bradikardia, hipotensi sistemik |
-| Hipoksia intrauterin | Konstriksi pembuluh darah, hipertensi pulmonal |
-
-Pemahaman tentang proses transisi dan potensi komplikasinya sangat penting untuk penanganan yang tepat pada bayi baru lahir.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Periode Transisi Sistem Pernapasan dan Sirkulasi N**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,21 +1,9 @@
----
-title: Struktur Sel, Genetika, DNA, Metabolisme Dasar & Transpor Membran
-stage: Preklinik Tahun 1
----
+# Struktur Sel, Genetika, DNA, Metabolisme & Transpor Membran
 
-# Ringkasan Visual: Biologi Molekuler & Sel
+**Struktur Sel, Genetika, DNA, Metabolisme & Transpor Membran** merupakan topik materi kedokteran/kesehatan pada ranah **Biologi Molekuler & Sel** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Konsep Dasar Seluler & Molekuler
-* **Langkah 1 — Organel & Kompartemen Sel:** Hubungkan struktur membran dan organel (nukleus, mitokondria, RE, aparatus Golgi, lisosom) dengan pembagian tugas metabolik dan sintesis protein.
-* **Langkah 2 — Genetika & Ekspresi Gen:** Pahami struktur DNA/RNA, replikasi, transkripsi, translasi, regulasi gen, serta pola pewarisan/variasi genetik dasar.
-* **Langkah 3 — Transpor Membran & Sinyal Sel:** Bedakan difusi pasif/terfasilitasi, transpor aktif primer/sekunder, osmosis, serta mekanisme komunikasi/pensinyalan antarsel.
-* **Langkah 4 — Metabolisme Energi Dasar:** Ikuti alur utama pengolahan karbohidrat, lipid, dan asam amino untuk menghasilkan energi seluler dan zat antara biosintesis.
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Ranah Biologi Molekuler & Sel
-| Ranah | Fokus Utama | Hal Kunci yang Diperhatikan |
-| :--- | :--- | :--- |
-| **Sel & Transpor Membran** | Organel, gradien konsentrasi & pompa/kanal | Kebutuhan energi, selektivitas membran & keseimbangan osmotik |
-| **DNA, Gen & Genetika** | Aliran informasi genetik & pewarisan sifat | Replikasi/transkripsi/translasi, mutasi & korelasi fenotipe |
-| **Metabolisme Dasar** | Jalur energi katabolik/anabolik & kofaktor | Keterkaitan jalur energi & respons sel terhadap ketersediaan substrat |
-
-> **Catatan Broty:** Kuasai **alur sebab-akibat** (struktur $\rightarrow$ mekanisme $\rightarrow$ dampak bila terganggu)—ini akan terus terpakai saat masuk ke patologi, farmakologi, dan penyakit sistemik.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Struktur Sel, Genetika, DNA, Metabolisme & Transpor Membran**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

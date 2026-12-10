@@ -1,31 +1,9 @@
----
-title: "Gangguan Pertukaran Gas"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Gangguan Pertukaran Gas
 
-### Tujuan (2 jam post-intervensi)
+**Gangguan Pertukaran Gas** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Pasien menunjukkan perbaikan pertukaran gas dengan kriteria hasil berikut:
+## Ringkasan Klinis & Pembelajaran
 
-| Parameter | Target Perbaikan |
-| --- | --- |
-| Dispnea | Menurun |
-| PCO2 | Membaik ke rentang normal |
-| PO2 | Membaik ke rentang normal |
-| Sianosis | Berkurang/menghilang |
-
-### Rencana Intervensi Keperawatan
-
-- A. Pemantauan Respirasi
-    - Monitor frekuensi, irama, kedalaman dan upaya napas
-    - Pastikan kepatenan jalan napas
-- B. Manajemen Oksigenasi
-    - Persiapkan dan atur peralatan pemberian oksigen
-    - Berikan oksigen tambahan sesuai kebutuhan
-    - Kolaborasi dalam pemberian terapi oksigen
-- C. Edukasi Pasien
-    - Jelaskan tujuan dan prosedur pemantauan
-    - Informasikan hasil pemantauan kepada pasien bila diperlukan
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Gangguan Pertukaran Gas**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

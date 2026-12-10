@@ -1,58 +1,9 @@
 # Episkleritis & Skleritis
 
-## Anatomi Sklera dan Episklera
+**Episkleritis & Skleritis** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-![Screenshot 2025-06-24 at 10.46.31.png](/images/Screenshot_2025-06-24_at_10.46.31.png)
+## Ringkasan Klinis & Pembelajaran
 
-Struktur anatomi mata dari luar ke dalam:
-
-| Lapisan | Struktur Vaskular |
-| --- | --- |
-| Konjungtiva | Konjungtival pleksus |
-| Episklera | Pleksus episkleral superfisial |
-| Kapsul Tenon | Arteri siliar anterior |
-| Sklera | Pleksus vaskular dalam |
-
-Catatan: Arteri siliar anterior = tempat injeksi silier (+)
-
-## Perbandingan Episkleritis vs Skleritis
-
-| **Karakteristik** | **Episkleritis** | **Skleritis** |
-| --- | --- | --- |
-| Etiologi | Peradangan rekuren jinak dari episklera | Peradangan kronik dari sklera
-Berhubungan dengan penyakit sistemik |
-| Tanda dan Gejala | ·Mata merah
-·Nyeri ringan (-/+)
-·Sensasi benda asing
-·Gejala cenderung memudar | ·Mata merah
-·Nyeri hebat (++++) hingga kepala dan wajah
-·Fotofobia
-·Lakrimasi
-·Kemerahan menetap |
-| Pemeriksaan Penunjang | ·Tes Fenilefrin 2,5%: blanching (+)
-·Slit lamp: injeksi berwarna lebih kemerahan
-·Edema (-) | ·Tes Fenilefrin 2,5%: blanching (-)
-·Slit lamp: injeksi pembuluh yang lebih dalam
-·Edema (+) |
-| Terapi | ·Kompres dingin
-·Kortikosteroid topikal | ·NSAID
-·Kortikosteroid sistemik |
-
-**Mnemonic:**
-
-Wanita: "bete" → suka menghilang
-
-Pria: "bete" → menetap
-
-| **Singkatan** | **Arti** |
-| --- | --- |
-| PInk | ePIskleritis (Pinkish sclera) |
-| Blue | Skleritis (Blueish sclera) |
-
----
-
-**More:**
-
-Episkleritis
-
-Skleritis
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Episkleritis & Skleritis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,40 +1,9 @@
----
-title: "Penurunan Curah Jantung"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Penurunan Curah Jantung
 
-### Tujuan (2 jam post-intervensi):
+**Penurunan Curah Jantung** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Meningkatkan curah jantung dengan kriteria hasil sebagai berikut:
+## Ringkasan Klinis & Pembelajaran
 
-| Parameter | Target |
-| --- | --- |
-| Nadi Perifer | Kekuatan meningkat |
-| Tekanan Darah | Membaik ke rentang normal |
-| CRT | < 2 detik |
-| Edema | Berkurang |
-| EKG | Aritmia menurun |
-
-### Rencana Keperawatan:
-
-A. Monitoring
-
-1. Tekanan darah (termasuk ortostatik bila perlu)
-2. Input dan output cairan
-3. Saturasi oksigen
-
-B. Intervensi Mandiri
-
-1. Atur posisi: semi-Fowler/Fowler dengan kaki ke bawah
-2. Berikan oksigen (target SpO2 >94%)
-3. Pasang akses IV
-4. Anjurkan aktivitas sesuai toleransi
-
-C. Kolaborasi
-
-1. Pemberian antiaritmia (sesuai indikasi)
-2. Pemberian antiplatelet (sesuai indikasi)
-3. Pemberian inotropik (sesuai indikasi)
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Penurunan Curah Jantung**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

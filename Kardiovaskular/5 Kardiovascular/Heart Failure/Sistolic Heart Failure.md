@@ -1,45 +1,9 @@
 # Sistolic Heart Failure
 
-## Pendahuluan
+**Sistolic Heart Failure** merupakan topik materi kedokteran/kesehatan pada ranah **Heart Failure** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Gangguan Kontraktilitas = Penurunan Fraksi Ejeksi
+## Ringkasan Klinis & Pembelajaran
 
-| Klasifikasi Fraksi Ejeksi | Nilai |
-| --- | --- |
-| Tinggi | >70% |
-| Normal | 55-70% |
-| Rendah | 40-55% |
-| Gagal Jantung | <40% |
-
-Contoh perhitungan:
-Fraksi ejeksi = Stroke Volume / End-Diastolic Volume
-= 80/120 = 66% (Normal)
-
-**Komponen Penting:**
-
-- Stroke Volume: 80 ml/beat
-- End-Diastolic Volume: 120 ml
-- Volume yang tertinggal: 40 ml
-
-### Patofisiologi Gagal Jantung Sistolik
-
-Pada gagal jantung sistolik terjadi:
-
-- Kegagalan fungsi pompa di ventrikel
-- Volume yang tertinggal lebih banyak
-- Fraksi ejeksi semakin rendah
-- Tidak semua darah keluar dari ventrikel
-
-Penyebab utama: Kegagalan kemampuan pompa ventrikel yang menyebabkan peningkatan volume darah yang tertinggal dan penurunan fraksi ejeksi.
-
-## Pemeriksaan Penunjang
-
-## Anamnesis & Pemeriksaan Fisik
-
-## Emergensi Dekompensasi Akut
-
-## Differential Diagnosis
-
-## Klasifikasi
-
-## Penanganan
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Sistolic Heart Failure**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

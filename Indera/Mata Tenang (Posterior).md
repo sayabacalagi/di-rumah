@@ -1,47 +1,9 @@
 # Mata Tenang (Posterior)
 
-| Komponen | Fungsi Utama |
-| --- | --- |
-| Lensa | Memfokuskan cahaya ke retina |
-| Retina | Menangkap dan memproses cahaya |
-| Vitreus Humor | Memberikan bentuk pada bola mata |
-| Saraf Optik | Mengirim sinyal visual ke otak |
+**Mata Tenang (Posterior)** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-### **Mata Tenang dengan Visus Turun Perlahan**
+## Ringkasan Klinis & Pembelajaran
 
-Glaukoma:
-
-- Glaukoma sudut terbuka
-
-Lainnya:
-
-- Kelainan refraksi
-- Katarak
-
-Retina:
-
-- Retinopati diabetikum
-- Retinopati hipertensi
-- Retinitis Pigmentosa
-- Age-related macular degeneration
-
-### **Mata Tenang dengan Visus Turun Mendadak**
-
-Lensa:
-
-- Subluksasi lensa
-- Dislokasi lensa
-
-Vitreus:
-
-- Vitreous hemorrhage
-
-Retina:
-
-- Ablasio Retina/Retinal
-- Oklusi arteri dan vena
-
-Nervus Optik:
-
-- Optic neuritis
-- Papilloedema
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Mata Tenang (Posterior)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

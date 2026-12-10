@@ -1,44 +1,9 @@
-# Koriokarsinoma (*Choriocarcinoma*)
+# Choriocarcinoma
 
-***Gestational trophoblastic disease & neoplasm* (GTD / GTN)** memiliki catatan historis panjang sejak era Hipokrates. **Koriokarsinoma** adalah subtipe *gestational trophoblastic neoplasia* (GTN) yang jarang namun agresif, ditandai oleh proliferasi trofoblastik abnormal, **tidak adanya vili korionik**, serta sifat invasif dan vaskularisasi tinggi.
+**Choriocarcinoma** merupakan topik materi kedokteran/kesehatan pada ranah **Gestational Trophoblastic Disease & Neoplasm (GTD,** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Perbandingan Koriokarsinoma Gestasional vs. Non-Gestasional
+## Ringkasan Klinis & Pembelajaran
 
-| Aspek | Gestasional | Non-Gestasional |
-| --- | --- | --- |
-| Asal Sel | Berbagai kejadian kehamilan (*gestational event*, termasuk kehamilan mola, abortus, kehamilan ektopik, atau persalinan cukup bulan) | Sel germinal (*germ cells*) |
-| Genetika | Mengandung DNA paternal | Hanya DNA maternal (pada perempuan) atau kariotipe XY (pada laki-laki) |
-| Insidensi | Sekitar 1 per 40.000 kehamilan | Sangat jarang (< 1% tumor terkait) |
-| Faktor Risiko | Usia ibu lanjut, riwayat kehamilan mola sebelumnya, penggunaan kontrasepsi oral jangka panjang | Belum mapan secara pasti |
-
-## Patofisiologi
-
-- Proliferasi trofoblastik abnormal (sitotrofoblas dan sinsitiotrofoblas)
-- Tidak ditemukan vili korionik (*absence of chorionic villi*)
-- Perdarahan dan nekrosis jaringan yang menonjol
-- Invasi miometrium dan pembuluh darah (berpotensi metastasis hematogen, misalnya ke paru, vagina, otak, atau hepar)
-- Produksi ***human chorionic gonadotropin* (hCG)** yang tinggi sebagai penanda tumor utama
-
-## Presentasi Klinis
-
-- Perdarahan pervaginam abnormal
-- Pembesaran uterus yang tidak sesuai usia gestasi atau menetap pascakehamilan
-- Nyeri atau rasa tertekan pada pelvis
-- Gejala metastasis (misalnya hemoptisis akibat metastasis paru atau defisit neurologis akibat metastasis otak)
-- Hipertiroidisme (jarang, akibat aktivitas tirotropik/stimulasi reseptor TSH oleh kadar $eta$-hCG yang sangat tinggi)
-
-## Diagnosis
-
-- Anamnesis obstetri/ginekologi dan pemeriksaan klinis
-- Peningkatan kadar **$eta$-hCG serum**
-- Pencitraan (USG pelvis/transvaginal, MRI, atau CT scan toraks/abdomen/kepala untuk evaluasi metastasis)
-- Pemeriksaan histopatologis bila tersedia spesimen jaringan
-
-## Tatalaksana dan Prognosis
-
-Tata laksana didasarkan pada skor risiko **FIGO**:
-- **Risiko rendah:** Kemoterapi agen tunggal (seperti metotreksat atau aktinomisin D)
-- **Risiko tinggi:** Kemoterapi multi-agen (misalnya regimen EMA-CO)
-- **Kasus resisten / komplikasi:** Pembedahan atau radioterapi sesuai indikasi
-
-Prognosis koriokarsinoma gestasional sangat baik (**angka kesembuhan > 90%** bila ditangani tepat), sedangkan tipe non-gestasional memiliki luaran yang lebih kurang menguntungkan. Pemantauan berkala kadar **$eta$-hCG serum** sangat penting untuk konfirmasi remisi dan deteksi dini kekambuhan.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Choriocarcinoma**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

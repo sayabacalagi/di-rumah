@@ -1,50 +1,9 @@
----
-title: "Diare"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Diare
 
-Tujuan (setelah intervensi 2 jam):
+**Diare** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Eliminasi Fekal membaik dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-| Kriteria | Target Perbaikan |
-| --- | --- |
-| Kontrol feses | Membaik |
-| Nyeri perut | Menurun |
-| Konsistensi feses | Normal |
-| Peristaltik usus | Normal |
-
-### Rencana Keperawatan:
-
-A. Monitoring
-
-- Monitor tanda hipovolemia:
-    - Takikardia
-    - Nadi lemah
-    - Tekanan darah turun
-    - Turgor kulit menurun
-    - Mukosa mulut kering
-    - CRT melambat
-    - Berat badan menurun
-- Monitor jumlah pengeluaran diare
-
-B. Tindakan
-
-- Pemberian cairan:
-    - Oral: larutan garam gula, oralit, pedialyte, renalyte
-    - Intravena (jika perlu): ringer asetat, ringer laktat
-- Pemasangan jalur intravena
-- Kolaborasi pemberian obat antimotilitas (loperamide, difenoksilat)
-
-C. Edukasi Pasien
-
-- Anjuran makan:
-    - Porsi kecil dan sering
-    - Bertahap
-- Hindari makanan:
-    - Pembentuk gas
-    - Pedas
-    - Mengandung laktosa
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Diare**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

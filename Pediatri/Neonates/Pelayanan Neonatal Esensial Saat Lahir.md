@@ -1,27 +1,9 @@
 # Pelayanan Neonatal Esensial Saat Lahir
 
-Created: September 21, 2024 11:54 PM
+**Pelayanan Neonatal Esensial Saat Lahir** merupakan topik materi kedokteran/kesehatan pada ranah **Neonates** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Pelayanan kesehatan neonatal esensial adalah perawatan kritis yang diberikan kepada bayi baru lahir (0-28 hari) untuk mencegah kematian, kesakitan, dan kecacatan. Faktor-faktor yang mempengaruhi kesehatan neonatal meliputi:
+## Ringkasan Klinis & Pembelajaran
 
-- Kondisi kesehatan ibu
-    - Kualitas perawatan kehamilan
-    - Penanganan persalinan
-    - Perawatan neonatal
-
-Pelayanan neonatal esensial terbagi menjadi dua fase:
-
-| Fase | Periode |
-| --- | --- |
-| 1. Perawatan saat lahir | 0-6 jam |
-| 2. Perawatan setelah lahir | 6 jam - 28 hari |
-
-Tenaga kesehatan yang menangani persalinan harus memiliki pengetahuan dan keterampilan dalam perawatan bayi baru lahir, terutama pada periode kritis 0-6 jam pertama.
-
----
-
-**Sematan:**
-
-Identifikasi Bayi yang Lahir dari Ibu yang Bermasalah
-
-Perawatan Rutin Bayi Baru Lahir
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pelayanan Neonatal Esensial Saat Lahir**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,38 +1,9 @@
----
-title: "Ansietas"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Ansietas
 
-### Tujuan (setelah 2 jam intervensi)
+**Ansietas** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- Ansietas membaik dengan kriteria hasil:
-    - Pasien menunjukkan ketenangan
-    - Tanda-tanda vital stabil
-    - Mampu mengontrol kecemasan
+## Ringkasan Klinis & Pembelajaran
 
-### Rencana Keperawatan
-
-**1. Observasi**
-
-- Mengidentifikasi:
-    - Tingkat kecemasan pasien
-    - Faktor pemicu dan pengaruh
-    - Tanda verbal dan non-verbal
-    - Kemampuan keluarga dalam mengatasi
-
-**2. Terapeutik**
-
-| Lingkungan | Menciptakan suasana tenang dan meminimalkan kebisingan |
-| --- | --- |
-| Pendampingan | Menemani pasien saat diperlukan |
-| Pengalihan | Melibatkan keluarga dalam aktivitas seperti menonton TV, mendengarkan musik, atau bermain |
-| Pemahaman | Mengidentifikasi situasi pencetus kecemasan |
-
-**3. Kolaborasi**
-
-- Pemberian obat anti-kecemasan sesuai indikasi
-
-*Catatan: Semua intervensi disesuaikan dengan kondisi dan kebutuhan pasien*
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ansietas**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

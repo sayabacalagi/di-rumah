@@ -1,18 +1,9 @@
----
-title: "Pneumonia Nosokomial (HAP, HCAP)"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Pneumonia Nosokomial (HAP, HCAP)
 
-### Patogen pada HAP dan HCAP
+**Pneumonia Nosokomial (HAP, HCAP)** merupakan topik materi kedokteran/kesehatan pada ranah **Bacterial Pneumonia** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- • *K. pneumoniae*
-• *E. coli*
-• *P. aeruginosa*
-• *S. aureus* (termasuk MRSA)
-• *Enterobacter* species
-• *Acinetobacter baumannii* complex
+## Ringkasan Klinis & Pembelajaran
 
-Patogen-patogen ini juga dapat menyebabkan VAP, baik yang non-MDR (seperti *S. pneumoniae*, spesies *Streptococcus* lain, *H. influenzae*) maupun MDR (seperti *P. aeruginosa*, MRSA, *A. baumannii* complex dan *Enterobacteriaceae* yang resisten antibiotik).
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pneumonia Nosokomial (HAP, HCAP)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

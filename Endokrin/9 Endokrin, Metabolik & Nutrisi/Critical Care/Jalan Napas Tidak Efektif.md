@@ -1,46 +1,9 @@
----
-title: "Jalan Napas Tidak Efektif"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Jalan Napas Tidak Efektif
 
-Tujuan (setelah intervensi 2 jam):
+**Jalan Napas Tidak Efektif** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Meningkatkan bersihan jalan napas dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-| Kondisi | Target |
-| --- | --- |
-| Batuk | Efektif meningkat |
-| Produksi sputum | Menurun |
-| Mengi | Menurun |
-| Wheezing | Menurun |
-
-### Rencana Keperawatan:
-
-1. Monitoring
-    - Monitor pola napas:
-        - Frekuensi
-        - Kedalaman
-        - Usaha napas
-    - Monitor sputum (jumlah, warna, aroma)
-    - Monitor bunyi napas tambahan:
-        - Gurgiling
-        - Mengi
-        - Wheezing
-        - Ronkhi kering
-2. Tindakan Keperawatan
-    - Posisikan pasien semi-Fowler/Fowler
-    - Pertahankan kepatenan jalan napas:
-        - Head-tilt dan chin-lift
-        - Jaw-thrust (jika dicurigai trauma servikal)
-    - Berikan minuman hangat
-    - Lakukan penghisapan lendir (*bila perlu*, kurang dari 15 detik)
-    - Berikan oksigen jika diperlukan
-3. Tindakan Kolaboratif & Edukasi
-    - Kolaborasi dengan dokter untuk pemberian:
-        - Bronkodilator
-        - Ekspektoran
-        - Mukolitik
-    - Ajarkan teknik batuk efektif
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Jalan Napas Tidak Efektif**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,40 +1,9 @@
 # Gangguan pada Media Refraksi Mata (Visus ↓)
 
-Jalur cahaya yang melewati media refraksi mata:
+**Gangguan pada Media Refraksi Mata (Visus ↓)** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-| **Urutan** | **Media Refraksi** | **Fungsi Utama** |
-| --- | --- | --- |
-| 1 | Kornea | Membiaskan cahaya yang masuk |
-| 2 | Aqueous Humour | Menjaga tekanan intraokular |
-| 3 | Iris | Mengatur jumlah cahaya |
-| 4 | Lensa | Fokus dan akomodasi |
-| 5 | Vitreus Humour | Mempertahankan bentuk bola mata |
-| 6 | Retina | Mengubah cahaya menjadi sinyal saraf |
+## Ringkasan Klinis & Pembelajaran
 
-Gangguan pada media refraksi dapat menyebabkan:
-
-- Gangguan penglihatan (kabur, berbayang)
-- Sensitivitas terhadap cahaya
-- Kesulitan melihat pada malam hari
-- Perubahan persepsi warna
-
-### Media Refraksi Mata
-
-Media refraksi adalah struktur mata yang membiaskan cahaya, memungkinkan cahaya fokus pada retina.
-
-| Struktur | Fungsi |
-| --- | --- |
-| Kornea | Pembiasan cahaya utama |
-| Aqueous humor | Menjaga tekanan dan nutrisi |
-| Lensa kristal | Akomodasi dan fokus |
-| Vitreous humor | Mempertahankan bentuk mata |
-
-/Screenshot_2025-06-23_at_13.54.18.png)
-
-Jalur Cahaya:
-
-- Cahaya masuk melalui kornea
-- Melewati aqueous humor
-- Melewati lensa kristal
-- Melewati vitreous humor
-- Akhirnya diterima oleh retina (struktur persepsi cahaya)
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Gangguan pada Media Refraksi Mata (Visus ↓)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

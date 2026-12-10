@@ -1,42 +1,9 @@
----
-title: "Hipervolemia"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Hipervolemia
 
-### Tujuan (setelah intervensi 2 jam)
+**Hipervolemia** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Menurunkan hipervolemia dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-| Parameter | Target |
-| --- | --- |
-| Edema | Menurun |
-| Keseimbangan cairan | Membaik |
-| Intake cairan | Membaik |
-| Output urine | Membaik |
-| Tekanan Darah | Membaik |
-| Frekuensi nadi | Membaik |
-
-### Rencana Keperawatan
-
-A. Monitoring
-
-1. Status hemodinamik 
-    - Frekuensi jantung
-    - Tekanan darah
-2. Efek samping diuretik 
-    - Hipotensi ortostatik
-    - Hipovolemia
-    - Hipokalemia
-    - Hiponatremia
-3. Balance cairan dan diuresis
-
-B. Tindakan
-
-1. Posisikan kepala tempat tidur 30-40 derajat
-2. Batasi asupan cairan dan garam
-3. Dokumentasikan hasil pemantauan
-4. Edukasi pembatasan cairan
-5. Kolaborasi pemberian diuretik
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hipervolemia**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

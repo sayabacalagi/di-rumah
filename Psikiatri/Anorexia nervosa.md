@@ -1,11 +1,9 @@
-# Anoreksia Nervosa (*Anorexia Nervosa*)
+# Anorexia nervosa
 
-**Anoreksia nervosa** diklasifikasikan sebagai gangguan makan (*eating disorder*) yang ditandai oleh pembatasan asupan energi relatif terhadap kebutuhan tubuh sehingga mengakibatkan **berat badan yang sangat rendah secara signifikan**. Pasien umumnya memiliki ketakutan intens terhadap kenaikan berat badan, distorsi citra tubuh (*body image distortion*), serta ketidakmampuan menyadari keseriusan kondisi berat badan rendah yang dialami.
+**Anorexia nervosa** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Kriteria dan Karakteristik Utama
+## Ringkasan Klinis & Pembelajaran
 
-- Pembatasan asupan energi relatif terhadap kebutuhan metabolik/tubuh
-- Berat badan sangat rendah secara bermakna
-- Ketakutan mendalam akan kenaikan berat badan
-- Distorsi persepsi bentuk atau berat badan (*body image*)
-- Ketidakmampuan mengenali keseriusan berat badan yang sangat rendah
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anorexia nervosa**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

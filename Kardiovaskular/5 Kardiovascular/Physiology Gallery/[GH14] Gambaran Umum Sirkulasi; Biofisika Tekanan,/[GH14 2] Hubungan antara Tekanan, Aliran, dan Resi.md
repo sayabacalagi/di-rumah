@@ -1,34 +1,9 @@
-# [GH14.2] Hubungan antara Tekanan, Aliran, dan Resistensi dalam Pembuluh Darah
+# [GH14 2] Hubungan antara Tekanan, Aliran, dan Resi
 
-**Hubungan ini diatur oleh hukum Ohm:**
+**[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi** merupakan topik materi kedokteran/kesehatan pada ranah **[GH14] Gambaran Umum Sirkulasi; Biofisika Tekanan,** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-$$
-F = \frac{\Delta P}{R}
-$$
+## Ringkasan Klinis & Pembelajaran
 
-Di mana:
-
-- F = Aliran darah
-- ΔP = Perbedaan tekanan (P1 - P2)
-- R = Resistensi vaskular
-
-Aliran darah melalui pembuluh ditentukan oleh dua faktor utama:
-
-1. Perbedaan tekanan (ΔP) antara ujung-ujung pembuluh
-2. Resistensi vaskular (R)
-
-Poin-poin penting yang perlu diingat:
-
-- Aliran darah berbanding lurus dengan perbedaan tekanan
-- Aliran darah berbanding terbalik dengan resistensi
-- Hanya perbedaan tekanan yang penting, bukan tekanan absolut
-
----
-
-[[GH14.2.1] Aliran Darah](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%201%5D%20Aliran%20Darah
-
-[[GH14.2.2] Tekanan Darah](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%202%5D%20Tekanan%20Darah
-
-[[GH14.2.3] Resistensi Aliran Darah](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%203%5D%20Resistensi%20Aliran%20Darah
-
-[[GH14.2.4] Efek Tekanan pada Resistensi Vaskular dan Aliran Darah Jaringan](%5BGH14%202%5D%20Hubungan%20antara%20Tekanan,%20Aliran,%20dan%20Resi/%5BGH14%202%204%5D%20Efek%20Tekanan%20pada%20Resistensi%20Vaskular%20d
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

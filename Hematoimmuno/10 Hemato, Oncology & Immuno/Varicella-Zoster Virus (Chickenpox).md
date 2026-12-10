@@ -1,15 +1,9 @@
-# Virus Varisela-Zoster / Cacar Air (*Varicella-Zoster Virus* / *Chickenpox*)
+# Varicella-Zoster Virus (Chickenpox)
 
-**Cacar air (*varicella* / *chickenpox*)** adalah penyakit infeksi virus yang sangat menular akibat ***varicella-zoster virus* (VZV)**. VZV menyebabkan **varisela (cacar air)** sebagai infeksi primer (umumnya pada individu yang belum pernah terinfeksi atau belum divaksinasi) dan dapat menetap laten di ganglion saraf sensorik untuk kemudian mengalami reaktivasi sebagai **herpes zoster (*shingles*)** di kemudian hari.
+**Varicella-Zoster Virus (Chickenpox)** merupakan topik materi kedokteran/kesehatan pada ranah **10 Hemato, Oncology & Immuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Karakteristik Varisela (Cacar Air)
+## Ringkasan Klinis & Pembelajaran
 
-- **Gejala Klinis:** Ruam kulit berupa papula/vesikel kecil yang gatal dan akhirnya mengering/berkrusta (*scab over*), umumnya mulai muncul di dada, punggung, dan wajah lalu menyebar, disertai demam, lemas, faringitis, dan nyeri kepala.
-- **Masa Inkubasi & Durasi:** Masa inkubasi umumnya **10–21 hari** (rata-rata sekitar **2 minggu**), dan perjalanan ruam/gejala akut umumnya berlangsung sekitar **5–7 hari**.
-- **Keparahan & Komplikasi:** Cenderung lebih berat pada dewasa dibandingkan pada anak; komplikasi yang dapat terjadi meliputi infeksi bakteri sekunder pada kulit, pneumonia, ensefalitis/radang otak, serta komplikasi sistemik lain pada kelompok berisiko tinggi.
-
-## Penularan, Diagnosis, dan Pencegahan
-
-- **Penularan:** Menyebar melalui transmisi *airborne* / *droplet* (batuk, bersin) serta kontak langsung dengan cairan lesi/vesikel kulit; penderita menular sejak **1–2 hari sebelum ruam muncul** hingga seluruh lesi mengering/berkrusta. Kontak dengan cairan vesikel herpes zoster juga dapat menularkan varisela pada individu yang belum kebal.
-- **Diagnosis:** Penilaian klinis berdasarkan gejala dan karakteristik ruam, dengan konfirmasi laboratorium melalui **PCR** cairan vesikel/krusta atau pemeriksaan serologi/antibodi sesuai indikasi (reinfeksi dapat terjadi, namun umumnya ringan atau asimtomatik).
-- **Pencegahan:** Vaksinasi varisela menurunkan kejadian penyakit dan komplikasi berat secara signifikan (termasuk efektivitas tinggi terhadap penyakit berat), dengan imunisasi rutin pada anak serta profilaksis pascapajanan (*post-exposure prophylaxis*) sesuai jadwal dan indikasi klinis dalam rentang waktu yang dianjurkan.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Varicella-Zoster Virus (Chickenpox)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

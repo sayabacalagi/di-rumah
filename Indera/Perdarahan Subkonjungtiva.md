@@ -1,40 +1,9 @@
 # Perdarahan Subkonjungtiva
 
-Ekstravasasi darah akibat robekan pembuluh darah yang terlokalisir pada subkonjungtiva.
+**Perdarahan Subkonjungtiva** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-![Screenshot 2025-06-24 at 10.42.36.png](/images/Screenshot_2025-06-24_at_10.42.36.png)
+## Ringkasan Klinis & Pembelajaran
 
-## Etiologi & Faktor Risiko
-
-- Manuver Valsava (mis. batuk, bersin, mengejan)
-- Trauma (pada konjungtiva)
-- Konsumsi antiplatelet atau antikoagulan
-- Riwayat gangguan koagulasi (mis. hemofilia)
-- Riwayat penyakit sistemik (mis. hipertensi, diabetes melitus)
-
-## Manifestasi Klinis
-
-| Gejala | Keterangan |
-| --- | --- |
-| Asimtomatis | Umumnya tidak menimbulkan gejala |
-| Penampilan | Mata merah fokal tanpa nyeri, visus tenang |
-| Keluhan tambahan | Terkadang disertai rasa mengganjal |
-
-> Dapat digerakan dengan kapas lidi
-> 
-
-## Pemeriksaan Penunjang
-
-Bertujuan untuk mengeksklusi penyebab lain:
-
-- Pemeriksaan Tekanan Okular (TO) → eksklusi glaukoma
-- Laboratorium → eksklusi gangguan koagulasi (mis. hemofilia)
-
-## Tatalaksana
-
-- Bersifat swasirna dalam 1-2 minggu (self-limiting)
-- Artificial tears 3-4x/hari
-- Kompres dingin (pada 24 jam pertama)
-    - Mencegah perluasan perdarahan
-- Kompres hangat (setelah 24 jam pertama)
-    - Membantu meringankan gejala dan mempercepat penyembuhan
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Perdarahan Subkonjungtiva**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

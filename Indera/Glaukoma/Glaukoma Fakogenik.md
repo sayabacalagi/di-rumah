@@ -1,26 +1,9 @@
 # Glaukoma Fakogenik
 
-Glaukoma yang terjadi akibat kelainan pada lensa, terbagi menjadi tiga jenis:
+**Glaukoma Fakogenik** merupakan topik materi kedokteran/kesehatan pada ranah **Glaukoma** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## 1. Glaukoma Fakomorfik
+## Ringkasan Klinis & Pembelajaran
 
-- Termasuk glaukoma sudut tertutup sekunder
-- Disebabkan oleh peningkatan ukuran lensa (lensa intumesen)
-- Terjadi pada kasus katarak imatur
-
-## 2. Glaukoma Fakolitik
-
-- Termasuk glaukoma sudut terbuka sekunder
-- Disebabkan oleh sumbatan pada trabecular meshwork karena kebocoran protein lensa
-- Terjadi pada kasus katarak hipermatur/Morgagnian
-
-## 3. Glaukoma Fakoanafilaktik/Fakoantigenik
-
-- Disebabkan oleh reaksi autoimun terhadap sisa protein lensa
-- Terjadi setelah operasi katarak
-
-| **Jenis** | **Karakteristik** | **Kondisi** |
-| --- | --- | --- |
-| Glaukoma Fakomorfik | Glaukoma sudut tertutup sekunder | Katarak Imatur |
-| Glaukoma Fakolitik | Glaukoma sudut terbuka sekunder | Katarak Hipermatur/Morgagnian |
-| Glaukoma Fakoanafilaktik | Reaksi autoimun | Post-operasi katarak |
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Glaukoma Fakogenik**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

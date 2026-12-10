@@ -1,42 +1,9 @@
 # Hiperbilirubinemia Terkonjugasi (Direk)
 
-- Disebut juga kolestasis neonatal
-- Selalu bersifat patologis dan memerlukan evaluasi segera
-- Penyebab utama:
-    - Infeksi (misalnya TORCH, sepsis, infeksi saluran kemih)
-    - Obstruksi aliran empedu (misalnya atresia bilier, kista koledokus)
-    - Kelainan metabolik (misalnya galaktosemia, tirosinemia)
-    - Kelainan genetik (misalnya sindrom Alagille, defisiensi alpha-1 antitrypsin, fibrosis kistik)
-    - Penyebab lain (misalnya kolestasis terkait nutrisi parenteral, penyakit hati aloimun gestasional)
-- Gejala:
-    - Ikterus berkepanjangan
-    - Urin gelap
-    - Feses pucat
-    - Hepatomegali
-    - Gagal tumbuh
-- Evaluasi:
-    - Ultrasonografi
-    - Biopsi hati
-    - Tes genetik
-    - Pemeriksaan laboratorium (termasuk tes fungsi hati, GGT, serologi infeksi)
-    - Skrining metabolik
-- Manajemen: tergantung penyebab, dapat melibatkan pembedahan (misalnya operasi Kasai untuk atresia bilier) atau terapi medis spesifik
+**Hiperbilirubinemia Terkonjugasi (Direk)** merupakan topik materi kedokteran/kesehatan pada ranah **Kegawatan Neonatal Dengan Penampakan Kuning** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-```mermaid
-graph TD
-    A[Ikterus Neonatal] --> B{Jenis Hiperbilirubinemia}
-    B --> C[Tidak Terkonjugasi]
-    B --> D[Terkonjugasi]
-    C --> E[Fisiologis]
-    C --> F[Patologis]
-    D --> G[Selalu Patologis]
-    E --> H[Ikterus Fisiologis]
-    F --> I[Peningkatan Produksi Bilirubin]
-    F --> J[Penurunan Clearance Bilirubin]
-    F --> K[Penyebab Lain]
-    G --> L[Infeksi]
-    G --> M[Obstruksi Aliran Empedu]
-    G --> N[Kelainan Genetik]
-    G --> O[Kelainan Metabolik]
-    G --> P[Penyebab Lain]
-```
+## Ringkasan Klinis & Pembelajaran
+
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hiperbilirubinemia Terkonjugasi (Direk)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

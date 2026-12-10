@@ -1,22 +1,9 @@
----
-title: Anatomi, Histologi, Fisiologi & Farmakologi Dasar
-stage: Preklinik Tahun 1
----
+# Anatomi, Histologi, Fisiologi & Farmakologi Dasar
 
-# Ringkasan Visual: Prinsip Biomedik Dasar
+**Anatomi, Histologi, Fisiologi & Farmakologi Dasar** merupakan topik materi kedokteran/kesehatan pada ranah **Prinsip Biomedik Dasar** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Menghubungkan Struktur Normal ke Respons Obat
-* **Langkah 1 — Anatomi & Histologi:** Kenali letak makroskopik, hubungan antarstruktur, dan susunan jaringan/sel penyusun organ.
-* **Langkah 2 — Fisiologi & Biokimia:** Pahami fungsi normal, regulasi homeostasis, serta jalur metabolisme/energi yang menopangnya.
-* **Langkah 3 — Mikrobiologi & Parasitologi:** Identifikasi agen infeksius potensial, mekanisme virulensi, dan interaksi dengan pejamu.
-* **Langkah 4 — Farmakologi Dasar:** Hubungkan target reseptor/enzim dengan farmakokinetika (ADME), efek terapi, dan efek samping.
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Disiplin Biomedik Dasar
-| Disiplin | Fokus Utama | Peran Saat Belajar Modul Sistem |
-| :--- | :--- | :--- |
-| **Anatomi & Histologi** | Struktur makro & mikroskopik jaringan | Memetakan lokasi lesi, batas organ & perubahan sel |
-| **Fisiologi & Biokimia** | Fungsi normal, regulasi & metabolisme | Menjelaskan mekanisme gangguan fungsi & hasil lab |
-| **Mikrobiologi & Parasitologi** | Bakteri, virus, jamur & parasit | Menentukan agen penyebab infeksi & dasar uji penunjang |
-| **Farmakologi Dasar** | Farmakokinetik (ADME) & farmakodinamik | Memahami cara kerja, dosis/eliminasi & efek samping obat |
-
-> **Catatan Broty:** Jangan menghafal istilah terpisah-pisah—selalu kaitkan struktur jaringan (*anatomi/histologi*) dengan fungsinya (*fisiologi*) sebelum membaca kelainan klinis.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi, Histologi, Fisiologi & Farmakologi Dasar**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

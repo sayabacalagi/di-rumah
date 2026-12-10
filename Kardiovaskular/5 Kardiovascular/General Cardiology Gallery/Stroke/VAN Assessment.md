@@ -1,17 +1,9 @@
-# Penilaian VAN (*VAN Assessment*)
+# VAN Assessment
 
-**Penilaian *Visual, Aphasia, and Neglect* (VAN) pada Stroke**
+**VAN Assessment** merupakan topik materi kedokteran/kesehatan pada ranah **Stroke** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Penilaian VAN merupakan instrumen skrining klinis cepat untuk mengevaluasi kecurigaan oklusi pembuluh darah besar (*large vessel occlusion* / LVO) pada pasien stroke akut yang sudah memiliki kelemahan lengan, dengan berfokus pada tiga domain kortikal utama:
+## Ringkasan Klinis & Pembelajaran
 
-1. **Defisit Visual (*Visual*):**
-   - Evaluasi adanya hemianopia atau kuadrantanopia.
-   - Nilai ketajaman penglihatan serta kelainan gerak bola mata (misalnya deviasi tatapan).
-2. **Afasia (*Aphasia*):**
-   - Uji kemampuan pemahaman, pengulangan kalimat, dan penamaan benda.
-   - Bedakan tipe afasia fasih (*fluent*) dan tidak fasih (*non-fluent*).
-3. **Neglect (*Neglect*):**
-   - Amati adanya pengabaian ruang (*spatial inattention*) atau fenomena ekstingsi.
-   - Lakukan uji pembagian garis (*line bisection*) dan uji pencoretan (*cancellation test*).
-
-Deteksi dini ketiga defisit kortikal tersebut sangat memengaruhi kecepatan rujukan intervensi reperfusi dan luaran rehabilitasi pasien stroke.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **VAN Assessment**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

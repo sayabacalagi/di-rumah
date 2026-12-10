@@ -1,17 +1,9 @@
-# Gastroparesis (*Gastroparesis*)
+# Gastroparesis
 
-## Klasifikasi dan Etiologi Gastroparesis
+**Gastroparesis** merupakan topik materi kedokteran/kesehatan pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-**Gastroparesis** (perlambatan pengosongan lambung tanpa obstruksi mekanis) diklasifikasikan berdasarkan penyebab yang mendasarinya, meliputi bentuk idiopatik, diabetik, pascabedah, pascainfeksi, serta penyebab yang lebih jarang seperti kelainan neurologis, penyakit reumatologis, respons autoimun, obat-obatan tertentu, dan cedera traumatik.
+## Ringkasan Klinis & Pembelajaran
 
-### Kelompok Klasifikasi dan Penyebab
-
-- **Idiopatik:** Penyebab belum diketahui dan mencakup sekitar **50%** dari seluruh kasus.
-- **Diabetik:** Lebih sering dan lebih berat pada diabetes melitus tipe 1, namun juga terjadi pada diabetes melitus tipe 2.
-- **Pascabedah:** Akibat cedera iatrogenik nervus vagus dan perubahan anatomi lambung yang memengaruhi motilitas/pengosongan lambung.
-- **Pascainfeksi Virus:** Terutama infeksi *Norwalk virus* (norovirus), rotavirus, dan virus Epstein-Barr (EBV).
-- **Penyakit Reumatologis:** Misalnya neuropati amiloid dan sklerosis sistemik (*scleroderma*).
-- **Autoimun:** Pada kasus tertentu dapat merespons plasmaferesis untuk membersihkan autoantibodi.
-- **Kelainan Neurologis:** Gangguan persarafan yang memengaruhi motilitas saluran pencernaan.
-- **Cedera Medula Spinalis Traumatik:** Mengganggu fungsi regulasi saraf otonom/saluran cerna.
-- **Obat-Obatan:** Antara lain opioid, siklosporin, fenotiazin, agonis dopamin, oktreotid, agonis alfa-2 adrenergik, antidepresan trisiklik, *calcium channel blockers* (CCB), agonis/analog GLP-1, litium, dan progesteron.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Gastroparesis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

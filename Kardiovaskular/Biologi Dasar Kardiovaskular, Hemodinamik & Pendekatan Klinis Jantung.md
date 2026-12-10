@@ -1,21 +1,9 @@
----
-title: Biologi Dasar Kardiovaskular, Hemodinamik & Pendekatan Klinis Jantung
-stage: Preklinik Tahun 2
----
+# Biologi Dasar Kardiovaskular, Hemodinamik & Pendekatan Klinis Jantung
 
-# Ringkasan Visual: Sistem Kardiovaskuler
+**Biologi Dasar Kardiovaskular, Hemodinamik & Pendekatan Klinis Jantung** merupakan topik materi kedokteran/kesehatan pada ranah **Kardiovaskular** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Pendekatan Fisiologi & Klinis Kardiovaskular
-* **Langkah 1 — Struktur Jantung, Pembuluh Darah & Endotel:** Kenali asal perkembangan ruang/katup/konduksi/koroner, lapisan dinding pembuluh darah, serta peran endotel sehat (vasodilatasi, antitrombotik, anti-inflamasi, antiproliferatif) versus disfungsi endotel.
-* **Langkah 2 — Kontraksi, Konduksi & Curah Jantung:** Pahami kopling eksitasi–kontraksi kardiomiosit (kalsium, troponin–tropomiosin, siklus *cross-bridge*, relaksasi) serta tiga penentu volume sekuncup (*preload*, *afterload*, kontraktilitas) dan metabolisme energi miokard.
-* **Langkah 3 — Anamnesis & Pemeriksaan Kardiovaskular:** Gali keluhan terkait aktivitas/istirahat (sesak, nyeri dada, palpitasi, presinkop/sinkop, edema), faktor risiko vaskular, lalu periksa tanda vital, JVP, pulsasi, dan auskultasi jantung.
-* **Langkah 4 — Penunjang & Tatalaksana Bertahap:** Integrasikan EKG, penanda/pencitraan/laboratorium sesuai indikasi, serta terapkan pengendalian faktor risiko, stabilisasi akut, atau rujukan tepat waktu.
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Komponen & Pola Masalah Kardiovaskular
-| Ranah | Fokus Utama | Hal Kunci yang Diperhatikan |
-| :--- | :--- | :--- |
-| **Vaskular, Endotel & Konduksi** | Tonus pembuluh darah, hemostasis endotel & impuls listrik | Keseimbangan vasodilator–vasokonstriktor, trombosis/inflamasi & irama/konduksi |
-| **Pompa Miokard & Hemodinamik** | *Preload*, *afterload*, kontraktilitas, diastol & energi | Beban volume/tekanan, fungsi sistolik/diastolik & kebutuhan oksigen/substrat |
-| **Klinis & Pencegahan Vaskular** | Gejala kardinal, stratifikasi risiko & kedaruratan | Hubungan gejala dengan aktivitas, faktor risiko (TD, lipid, glukosa, merokok) & tanda bahaya |
-
-> **Catatan Broty:** Selalu evaluasi **gejala terhadap aktivitas**, **faktor risiko vaskular**, dan **tanda hemodinamik/perfusi**—perubahan kecil pada beban (*preload/afterload*) atau perfusi koroner dapat berdampak besar pada fungsi jantung.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Biologi Dasar Kardiovaskular, Hemodinamik & Pendekatan Klinis Jantung**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

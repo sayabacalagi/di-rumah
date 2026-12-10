@@ -1,21 +1,9 @@
----
-title: Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal
-stage: Preklinik Tahun 2
----
+# Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal
 
-# Ringkasan Visual: Sistem Urogenital (Ginjal & Saluran Kemih)
+**Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Filtrasi, Reabsorpsi & Evaluasi Klinis Ginjal
-* **Langkah 1 — Filtrasi Glomerulus & Autoregulasi:** Darah masuk melalui arteriol aferen ke kapiler glomerulus untuk difiltrasi, dijaga kestabilannya oleh refleks miogenik, *tubuloglomerular feedback* (makula densa), dan tonus arteriol eferen.
-* **Langkah 2 — Reabsorpsi & Sekresi Segmen Tubulus:** Tubulus proksimal menyerap sebagian besar $\text{NaCl}$, air, $\text{HCO}_3^-$, glukosa, dan asam amino; ansa Henle membangun gradien osmotik medula; tubulus distal & duktus koligens mengatur regulasi halus ion, asam-basa, dan air.
-* **Langkah 3 — Keseimbangan Cairan, Elektrolit & Asam-Basa:** Ginjal menjaga tonisitas plasma (keseimbangan air & vasopresin/akuaporin-2), volume cairan ekstraseluler (keseimbangan $\text{Na}^+$ & RAAS/peptida natriuretik), serta ekskresi sisa metabolisme.
-* **Langkah 4 — Pola Keluhan & Penunjang Ginjal:** Nilai perubahan produksi/warna urin, edema, tekanan darah, atau gangguan elektrolit, lalu arahkan ke urinalisis, fungsi ginjal (ureum/kreatinin/klirens), dan pencitraan sesuai indikasi.
+## Ringkasan Klinis & Pembelajaran
 
-## Perbandingan Regulasi Air vs Natrium di Ginjal
-| Aspek | Keseimbangan Air (Tonisitas) | Keseimbangan Natrium (Volume ECF) |
-| :--- | :--- | :--- |
-| **Parameter Utama** | Osmolalitas / tonisitas plasma ($\sim 280\text{ mOsm/L}$) & kadar $\text{Na}^+$ serum | Volume darah efektif & cairan ekstraseluler |
-| **Mekanisme & Regulator** | Osmoreseptor, rasa haus & vasopresin (ADH via akuaporin-2 di duktus koligens) | Baroreseptor, sistem saraf simpatis, RAAS & peptida natriuretik |
-| **Fokus Klinis** | Gangguan hipo/hipertonisitas & pemekatan/pengenceran urin | Edema, retensi $\text{Na}^+$, tekanan darah & perfusi ginjal |
-
-> **Catatan Broty:** Bedakan dulu **tonisitas** (keseimbangan air) dari **volume ekstraseluler** (keseimbangan natrium)—memisahkan keduanya bikin alur ADH vs RAAS jauh lebih gampang diingat.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Fisiologi Nefron, Cairan Elektrolit & Kelainan Dasar Ginjal**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,37 +1,9 @@
-# [GH14.2.4] Efek Tekanan pada Resistensi Vaskular dan Aliran Darah Jaringan
+# [GH14 2 4] Efek Tekanan pada Resistensi Vaskular d
 
-## Autoregulasi Aliran Darah
+**[GH14 2 4] Efek Tekanan pada Resistensi Vaskular d** merupakan topik materi kedokteran/kesehatan pada ranah **[GH14 2] Hubungan antara Tekanan, Aliran, dan Resi** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Autoregulasi adalah kemampuan jaringan untuk menyesuaikan resistensi vaskularnya dan mempertahankan aliran darah normal selama perubahan tekanan arteri antara sekitar 70 dan 175 mm Hg.
+## Ringkasan Klinis & Pembelajaran
 
-### Mekanisme Autoregulasi:
-
-- Peningkatan tekanan arteri:
-    - Meningkatkan gaya yang mendorong darah melalui pembuluh darah
-    - Memulai peningkatan kompensasi dalam resistensi vaskular dalam beberapa detik
-- Penurunan tekanan arteri:
-    - Resistensi vaskular segera berkurang di sebagian besar jaringan
-    - Aliran darah dipertahankan pada tingkat yang relatif konstan
-
-## Hubungan Tekanan-Aliran pada Pembuluh Darah Pasif
-
-Pada pembuluh darah terisolasi atau jaringan tanpa autoregulasi, perubahan tekanan arteri dapat memiliki efek penting pada aliran darah.
-
-### Karakteristik Pembuluh Darah Pasif:
-
-- Peningkatan tekanan arteri:
-    - Meningkatkan gaya yang mendorong darah
-    - Melebarkan pembuluh elastis, mengurangi resistensi vaskular
-- Penurunan tekanan arteri:
-    - Meningkatkan resistensi karena pembuluh elastis menyempit
-    - Di bawah "tekanan penutupan kritis", aliran berhenti karena pembuluh darah sepenuhnya kolaps
-
-### Pengaruh Stimulasi Simpatik:
-
-| Inhibisi simpatik | Melebarkan pembuluh darah, meningkatkan aliran darah hingga dua kali lipat atau lebih |
-| --- | --- |
-| Stimulasi simpatik kuat | Menyempitkan pembuluh darah, kadang-kadang mengurangi aliran darah hingga nol selama beberapa detik |
-
-Catatan: Dalam kondisi fisiologis normal, jarang ada jaringan yang menunjukkan hubungan tekanan-aliran pasif. Bahkan pada jaringan tanpa autoregulasi yang efektif, aliran darah tetap diatur sesuai kebutuhan jaringan ketika perubahan tekanan berlangsung lama.
-
-Contoh grafik dan penjelasannya tetap sama seperti pada teks asli (Gambar 14-12 dan 14-13).
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **[GH14 2 4] Efek Tekanan pada Resistensi Vaskular d**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

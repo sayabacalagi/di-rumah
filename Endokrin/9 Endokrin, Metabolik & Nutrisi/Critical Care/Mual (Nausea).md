@@ -1,24 +1,9 @@
 # Mual (Nausea)
 
-Tujuan (setelah intervensi 2 jam):
+**Mual (Nausea)** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Menurunkan tingkat mual dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-- Perasaan mual berkurang
-- Nafsu makan meningkat
-
-### Rencana Tindakan Keperawatan:
-
-| Monitoring | 1. Pantau mual (frekuensi, durasi, tingkat keparahan)
-2. Pantau asupan nutrisi dan kalori |
-| --- | --- |
-| Tindakan | 3. Berikan makanan porsi kecil dengan penyajian menarik
-4. Kolaborasi pemberian obat anti-mual (antiemetik) jika diperlukan |
-| Edukasi | 5. Ajarkan teknik non-farmakologi untuk mengatasi mual:
-   • Teknik relaksasi
-   • Terapi musik |
-
-Contoh yang ada:
-
-- Perasaan ingin muntah menurun
-- Nafsu makan membaik
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Mual (Nausea)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

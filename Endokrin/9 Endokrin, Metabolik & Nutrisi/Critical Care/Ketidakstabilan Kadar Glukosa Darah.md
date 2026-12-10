@@ -1,32 +1,9 @@
----
-title: "Ketidakstabilan Kadar Glukosa Darah"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Ketidakstabilan Kadar Glukosa Darah
 
-Tujuan (setelah 2 jam intervensi):
+**Ketidakstabilan Kadar Glukosa Darah** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- Kadar glukosa darah menurun
+## Ringkasan Klinis & Pembelajaran
 
-### Kriteria Hasil:
-
-- Glukosa Darah Sewaktu (GDS) menunjukkan penurunan
-
-### Rencana Keperawatan
-
-| **Kategori** | **Tindakan** |
-| --- | --- |
-| Observasi | 1. Monitor keadaan umum dan tanda vital
-2. Identifikasi tanda hipoglikemia dan hiperglikemia
-3. Monitor kadar gula darah sesuai indikasi
-4. Identifikasi penyebab hipoglikemia/hiperglikemia |
-| Terapeutik | 1. Berikan karbohidrat sederhana jika perlu
-2. Berikan glukosa intravena sesuai indikasi
-3. Motivasi asupan cairan oral
-4. Pertahankan akses intravena
-5. Jaga kepatenan jalan nafas
-6. Libatkan keluarga dalam pemantauan intake-output oral |
-| Kolaborasi | 1. Pemeriksaan kadar gula darah
-2. Konsultasi dengan ahli gizi untuk pengaturan diet |
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ketidakstabilan Kadar Glukosa Darah**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

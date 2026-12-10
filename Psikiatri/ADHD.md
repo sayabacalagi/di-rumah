@@ -1,27 +1,9 @@
-# ADHD (*Attention-Deficit/Hyperactivity Disorder*)
+# ADHD
 
-***Attention-deficit/hyperactivity disorder* (ADHD)** diklasifikasikan menjadi tiga presentasi/subtipe utama menurut *Diagnostic and Statistical Manual of Mental Disorders* (DSM): tipe dominan inatentif (*predominantly inattentive*), tipe dominan hiperaktif-impulsif (*predominantly hyperactive/impulsive*), dan tipe kombinasi (*combined type*). Klasifikasi ini membantu memahami gejala spesifik serta menentukan strategi intervensi yang sesuai.
+**ADHD** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Klasifikasi ADHD
+## Ringkasan Klinis & Pembelajaran
 
-1. **Tipe Dominan Inatentif (*Predominantly Inattentive*):**
-   - Kesulitan mempertahankan perhatian
-   - Sulit berkonsentrasi
-   - Disorganisasi
-   - Kesulitan menyelesaikan tugas
-   - Sering lupa (*forgetful*)
-   - Sering kehilangan barang
-
-2. **Tipe Dominan Hiperaktif-Impulsif (*Predominantly Hyperactive/Impulsive*):**
-   - Tingkat hiperaktivitas tinggi
-   - Impulsivitas
-   - Sulit duduk diam / bertahan di tempat
-   - Gelisah bergerak (*fidgeting*)
-   - Berbicara berlebihan
-
-3. **Tipe Kombinasi (*Combined Type*):**
-   - Menampilkan gejala inatentif maupun hiperaktivitas/impulsivitas secara bersamaan
-   - Merupakan presentasi yang paling sering dijumpai
-   - Memerlukan penanganan terpadu untuk mengatasi kedua kelompok gejala tersebut
-
-Klasifikasi ini penting dalam menegakkan diagnosis dan menyusun rencana tata laksana yang tepat sasaran.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **ADHD**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

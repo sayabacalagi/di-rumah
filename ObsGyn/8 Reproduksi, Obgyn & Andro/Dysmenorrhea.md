@@ -1,9 +1,9 @@
-# Dismenore (*Dysmenorrhea*)
+# Dysmenorrhea
 
-## Gambaran Umum
+**Dysmenorrhea** merupakan topik materi kedokteran/kesehatan pada ranah **8 Reproduksi, Obgyn & Andro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-**Dismenore (*dysmenorrhea*)**—yang secara harfiah berarti nyeri menstruasi—dibagi menjadi **dismenore primer** dan **dismenore sekunder**. **Dismenore primer** adalah nyeri perut bawah siklik saat menstruasi tanpa kelainan patologi pelvis yang mendasari, sedangkan **dismenore sekunder** berkaitan dengan kondisi patologis yang dapat teridentifikasi (seperti endometriosis, adenomiosis, atau mioma uteri). Kondisi ini sering dijumpai dan dapat memengaruhi aspek emosional, psikologis, maupun fungsi aktivitas harian.
+## Ringkasan Klinis & Pembelajaran
 
-## Karakteristik Dismenore Primer
-
-Dismenore primer umumnya mulai muncul dalam **2 tahun pertama setelah menars** atau ketika siklus ovulasi telah mapan, paling sering pada remaja dan dewasa muda. Nyeri siklik biasanya timbul dalam beberapa jam sejak awal haid dan mereda dalam **72 jam**, berlokasi di garis tengah pelvis/perut bawah serta dapat menjalar ke punggung bawah (lumbal) atau paha atas. Nyeri bersifat kram dan episodik dengan pola yang konsisten tiap siklus, serta dapat disertai mual, muntah, nyeri kepala, pusing, kelelahan, dan gangguan tidur.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Dysmenorrhea**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,38 +1,9 @@
 # Lipatan Epikantus
 
-### Definisi
+**Lipatan Epikantus** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Lipatan epikantus merupakan lipatan kulit yang miring atau vertikal dari kelopak mata menuju kantus medial.
+## Ringkasan Klinis & Pembelajaran
 
-### Etiologi
-
-- Lipatan epikantus disebabkan oleh perkembangan kulit yang berlebihan di batang hidung
-- Genetik (umumnya dijumpai pada ras Asia)
-- Kondisi medis tertentu:
-    - Blepharophimosis
-    - Ptosis
-    - Sindrom Down
-
-### Diagnosis
-
-| Gejala | Keterangan |
-| --- | --- |
-| Pseudoesotopia atau pseudostrabismus | Mata tampak juling padahal tidak |
-| Tes Hirschberg | Menilai jatuhnya cahaya, pada lipatan epikantus, cahaya akan jatuh tepat di tengah kornea mata kiri dan kanan (orthoporia) |
-
-![Screenshot 2025-06-23 at 14.47.46.png](/images/Screenshot_2025-06-23_at_14.47.46.png)
-
-### Klasifikasi
-
-| Tipe | Deskripsi |
-| --- | --- |
-| Tipe I (Epicanthus supersiliaris) | Lipatan berasal dari alis dan mengikuti ke bawah ke kantung lakrimal |
-| Tipe II (Epikantus palpebralis) | Melibatkan kelopak mata atas dan bawah |
-| Tipe III (Epikantus tarsalis) | Lipatan paling menonjol di sepanjang kelopak mata atas |
-| Tipe IV (Epikantus inversus) | Lipatan paling menonjol di sepanjang kelopak mata bawah |
-
-![Screenshot 2025-06-23 at 14.48.53.png](/images/Screenshot_2025-06-23_at_14.48.53.png)
-
-### Tata Laksana
-
-Kondisi ini umumnya tidak perlu ditatalaksana karena seiring dengan usia dan perkembangan hidung dan tulang wajah anak, lipatan epikantus akan menghilang dengan sendirinya.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Lipatan Epikantus**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

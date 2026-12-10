@@ -1,33 +1,9 @@
 # Hipertermia
 
-Tujuan (dalam 2 jam):
+**Hipertermia** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- Penurunan hipertermia
-- Penurunan suhu tubuh
+## Ringkasan Klinis & Pembelajaran
 
-### 1. Observasi
-
-- Monitor keadaan umum pasien
-- Periksa tanda-tanda vital secara berkala
-- Pantau input dan output cairan
-
-### 2. Tindakan Terapeutik
-
-| Pengaturan Lingkungan | Atur suhu ruangan yang nyaman |
-| --- | --- |
-| Perawatan Linen | Ganti linen setiap hari (terutama jika hiperhidrosis) |
-| Manajemen Suhu | Berikan kompres/surface cooling sesuai kebutuhan |
-| Pakaian | Gunakan pakaian tipis dan menyerap keringat |
-| Nutrisi | Tingkatkan asupan cairan dan nutrisi |
-| Dukungan Keluarga | Libatkan keluarga dalam pemberian kompres |
-
-### 3. Kolaborasi
-
-- Pemberian cairan parenteral
-- Pemberian antipiretik (paracetamol)
-
-### 4. Edukasi
-
-- Anjurkan pasien untuk tirah baring
-- Edukasi pentingnya asupan cairan
-- Ajarkan cara mengukur input-output cairan harian kepada pasien dan keluarga
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hipertermia**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

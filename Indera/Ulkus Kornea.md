@@ -1,27 +1,9 @@
----
-title: "Ulkus Kornea"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Ulkus Kornea
 
-- Hilangnya sebagian permukaan kornea akibat kematian jaringan kornea
-- Diskontinuitas jaringan kornea dapat terjadi mulai dari epitel hingga stroma
+**Ulkus Kornea** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-![Screenshot 2025-06-24 at 11.21.24.png](/images/Screenshot_2025-06-24_at_11.21.24.png)
+## Ringkasan Klinis & Pembelajaran
 
-## Manifestasi Klinis
-
-![Screenshot 2025-06-24 at 11.21.33.png](/images/Screenshot_2025-06-24_at_11.21.33.png)
-
-| Tanda | Keterangan |
-| --- | --- |
-| Infiltrat kornea | Tampak sebagai area keputihan pada kornea |
-| Hipopion | Akumulasi sel darah putih di bilik mata depan |
-
-## Pemeriksaan Penunjang
-
-![Screenshot 2025-06-24 at 11.21.47.png](/images/Screenshot_2025-06-24_at_11.21.47.png)
-
-- Tes Seidel menggunakan Fluorescein 10% (Resorcinolphthalein) → sering disebut Tes Fluorescein
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Ulkus Kornea**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

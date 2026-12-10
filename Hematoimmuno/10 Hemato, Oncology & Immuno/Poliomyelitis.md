@@ -1,11 +1,9 @@
-# Poliomielitis (*Poliomyelitis*)
+# Poliomyelitis
 
-**Poliomielitis (*poliomyelitis* / polio)** adalah penyakit infeksi virus akut yang ditularkan terutama melalui jalur **fekal-oral** dengan replikasi awal di jaringan limfoid saluran cerna/faring dan potensi penyebaran ke sistem saraf pusat. Sebelum program imunisasi global luas, polio menimbulkan morbiditas dan mortalitas berat pada anak; berkat kampanye vaksinasi global, transmisi virus polio liar telah menurun drastis dan tetap memerlukan kewaspadaan surveilans serta imunisasi hingga eradikasi tuntas tercapai.
+**Poliomyelitis** merupakan topik materi kedokteran/kesehatan pada ranah **10 Hemato, Oncology & Immuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Klinisi perlu waspada terhadap kemungkinan paralisis flaksid akut (*acute flaccid paralysis*) pada anak atau individu berisiko (termasuk di daerah dengan cakupan imunisasi rendah atau riwayat perjalanan ke wilayah endemik/wabah), serta membedakannya dari penyebab paralisis/penyakit mirip polio lainnya (seperti enterovirus non-polio tertentu). Sebagian penyintas polio paralitik di kemudian hari dapat mengalami ***post-polio syndrome* (PPS)** berupa kelemahan otot progresif baru atau kelelahan neuromuskular bertahun-tahun setelah infeksi akut.
+## Ringkasan Klinis & Pembelajaran
 
-## Etiologi dan Klasifikasi Terkait Vaksin
-
-- **Virus Polio Liar (*Wild Poliovirus*):** Disebabkan oleh *poliovirus* (genus *Enterovirus*, famili *Picornaviridae*) yang memiliki tiga serotipe (**tipe 1, 2, dan 3**); tipe 2 dan tipe 3 telah dinyatakan tereradikasi secara global, sementara surveilans ketat tetap berlanjut terhadap tipe 1 dan seluruh jenis virus polio.
-- ***Vaccine-Associated Paralytic Poliovirus* (VAPP):** Kasus paralisis langka yang berkaitan dengan virus vaksin hidup yang dilemahkan pada *oral polio vaccine* (OPV), paling sering dikaitkan dengan serotipe 3 dan lebih berisiko pada individu dengan imunodefisiensi.
-- ***Vaccine-Derived Poliovirus* (VDPV):** Strain virus vaksin OPV yang mengalami mutasi genetik/replikasi berkelanjutan pada populasi dengan imunitas kelompok (*herd immunity*) rendah sehingga memperoleh kembali neurovirulensi dan transmisibilitas menyerupai virus liar. Karena risiko ini, transisi global menuju penguatan penggunaan ***inactivated polio vaccine* (IPV)** serta penyesuaian formulasi OPV terus dijalankan sesuai jadwal imunisasi nasional dan rekomendasi WHO.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Poliomyelitis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

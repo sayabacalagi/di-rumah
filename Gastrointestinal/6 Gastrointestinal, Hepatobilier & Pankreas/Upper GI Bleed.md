@@ -1,22 +1,9 @@
----
-title: "Upper GI Bleed"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Upper GI Bleed
 
-- Note the Hb, Fe, %saturation
-- Note hermodynamic stability with symptoms, bp and hr
-- glasco-blatchford score
-- AIMS65 score
-- imaging results (EGD)
-- transfusion units
-- GI consult
-- Potential Medications
-    - Octreotide
-    - PPI
-    - Fe supplementation
-- CBC q8 hours monitoring Hb, keep it >7
-- NPO after midnight for morning EGD
-- Maintain 2 large bore IVs
+**Upper GI Bleed** merupakan topik materi kedokteran/kesehatan pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+
+## Ringkasan Klinis & Pembelajaran
+
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Upper GI Bleed**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

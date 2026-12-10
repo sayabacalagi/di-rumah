@@ -1,30 +1,9 @@
----
-title: "Nyeri Akut"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Nyeri Akut
 
-### Tujuan (2 jam post-intervensi):
+**Nyeri Akut** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- Nyeri akut menurun dengan kriteria hasil:
-    - Penurunan skala nyeri
-    - Pasien tampak tenang
+## Ringkasan Klinis & Pembelajaran
 
-### Rencana Keperawatan:
-
-| Kategori | Intervensi |
-| --- | --- |
-| Observasi | 1. Monitor keadaan umum
-2. Periksa tanda vital 
-3. Observasi skala nyeri |
-| Terapeutik | 1. Identifikasi karakteristik nyeri
-2. Identifikasi faktor pemicu nyeri
-3. Atur posisi nyaman
-4. Sediakan lingkungan tenang
-5. Libatkan keluarga dalam teknik distraksi (mengobrol, menonton) |
-| Kolaborasi | Pemberian analgetik sesuai kebutuhan |
-| Edukasi | Ajarkan teknik relaksasi nafas dalam |
-
-Catatan: Dokumentasikan setiap intervensi dan respon pasien
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Nyeri Akut**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

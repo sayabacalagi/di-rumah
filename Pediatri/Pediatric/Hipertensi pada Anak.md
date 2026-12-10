@@ -1,24 +1,9 @@
 # Hipertensi pada Anak
 
-Created: October 28, 2024 1:51 PM
+**Hipertensi pada Anak** merupakan topik materi kedokteran/kesehatan pada ranah **Pediatric** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Berdasarkan pedoman terbaru dari American Academy of Pediatrics (AAP) 2017 dan European Society of Hypertension (ESH) 2022:
+## Ringkasan Klinis & Pembelajaran
 
-| Klasifikasi | Anak Usia 1-13 Tahun | Anak dan Remaja ≥ 13 tahun |
-| --- | --- | --- |
-| Normal | TD < persentil ke-90 | < 120/<80 mmHg |
-| Tekanan Darah Tinggi | TD ≥ persentil ke-90 sampai < persentil ke-95 atau 120/80 mmHg sampai < persentil ke-95 (mana yang lebih rendah) | 120-129/<80 mmHg |
-| Hipertensi Tingkat 1 | TD ≥ persentil ke-95 sampai < persentil ke-95 + 12 mmHg, atau 130/80 sampai 139/89 mmHg (mana yang lebih rendah) | 130-139/80-89 mmHg |
-| Hipertensi Tingkat 2 | TD ≥ persentil ke-95 + 12 mmHg, atau ≥ 140/90 mmHg (mana yang lebih rendah) | ≥ 140/90 mmHg |
-
-![image.png](/images/image.png)
-
-Catatan penting:
-
-- Untuk anak usia 1-13 tahun, persentil tekanan darah dihitung berdasarkan usia, jenis kelamin, dan tinggi badan.
-- Diagnosis hipertensi memerlukan pengukuran TD yang meningkat pada minimal 3 kunjungan terpisah.
-- Hipertensi white coat (tekanan darah tinggi di klinik tetapi normal di rumah) dan hipertensi terselubung (tekanan darah normal di klinik tetapi tinggi di rumah) juga perlu dipertimbangkan.
-
-Pedoman ESH 2022 juga menekankan pentingnya pengukuran tekanan darah di luar klinik (misalnya, pemantauan tekanan darah ambulatori 24 jam atau pengukuran tekanan darah di rumah) untuk konfirmasi diagnosis dan evaluasi lebih lanjut.
-
-Sumber: National Center for Biotechnology Information (NCBI), American Academy of Pediatrics (AAP) 2017, European Society of Hypertension (ESH) 2022.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hipertensi pada Anak**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

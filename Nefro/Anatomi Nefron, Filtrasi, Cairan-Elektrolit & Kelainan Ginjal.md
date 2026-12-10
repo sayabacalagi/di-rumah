@@ -1,21 +1,9 @@
----
-title: Anatomi Nefron, Filtrasi, Keseimbangan Cairan-Elektrolit & Fungsi Ginjal
-stage: Preklinik Tahun 2
----
+# Anatomi Nefron, Filtrasi, Cairan-Elektrolit & Kelainan Ginjal
 
-# Ringkasan Visual: Sistem Urogenital (Ginjal & Saluran Kemih)
+**Anatomi Nefron, Filtrasi, Cairan-Elektrolit & Kelainan Ginjal** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Pendekatan Fisiologi & Klinis Ginjal–Saluran Kemih
-* **Langkah 1 — Struktur Ginjal & Dua Tipe Nefron:** Bedakan nefron kortikal (lengkungan Henle pendek, kapiler peritubular, dominan filtrasi) dan nefron jukstamedular (lengkungan Henle panjang, *vasa recta*, peran pada konsentrasi urin) beserta segmen tubulus dan interstisium.
-* **Langkah 2 — Filtrasi, Reabsorpsi, Sekresi & Cairan-Elektrolit:** Pahami proses pembentukan filtrat glomerulus, penanganan zat terlarut dan air di sepanjang nefron, regulasi tekanan darah/osmolalitas/asam-basa, serta fungsi endokrin ginjal.
-* **Langkah 3 — Anamnesis & Pemeriksaan Ginjal-Urologi:** Gali keluhan berkemih, perubahan volume/warna urin, edema, hipertensi, atau nyeri pinggang/flank, lalu periksa tanda vital, status volume/edema, abdomen, dan sudut kostovertebra.
-* **Langkah 4 — Penunjang & Prinsip Tatalaksana:** Evaluasi urinalisis, fungsi ginjal, elektrolit/AGD, dan pencitraan sesuai indikasi, sambil menjaga perfusi ginjal, keseimbangan cairan-elektrolit, dan penyesuaian obat.
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Ranah Utama Ginjal & Saluran Kemih
-| Ranah | Fokus Utama | Hal Kunci yang Diperhatikan |
-| :--- | :--- | :--- |
-| **Nefron, Filtrasi & Tubulus** | Glomerulus, tubulus proksimal/distal, ansa Henle & duktus koligentes | Laju filtrasi, reabsorpsi/sekresi selektif & mekanisme pengenceran/pemekatan |
-| **Cairan, Elektrolit & Asam-Basa** | Volume intravaskular, osmolalitas, elektrolit & keseimbangan asam-basa | Status hidrasi/edema, gangguan natrium/kalium/asam-basa & kompensasi |
-| **Saluran Kemih & Gangguan Ginjal** | Keluhan miksi, obstruksi/infeksi & penurunan fungsi ginjal akut/kronis | Tanda infeksi/obstruksi, laju perubahan fungsi ginjal & nefrotoksisitas obat |
-
-> **Catatan Broty:** Cek selalu **status cairan/perfusi**, **pola urin (produksi & karakteristik)**, dan **daftar obat nefrotoksik**—banyak gangguan fungsi ginjal berawal dari perubahan hemodinamik atau obat yang bisa dicegah.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi Nefron, Filtrasi, Cairan-Elektrolit & Kelainan Ginjal**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

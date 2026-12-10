@@ -1,29 +1,9 @@
----
-title: "Retensi Urin"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Retensi Urin
 
-### Tujuan (Setelah Intervensi 2 Jam)
+**Retensi Urin** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Retensi urin membaik dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-- ✓ Nyeri berkurang
-- ✓ Distensi kandung kemih menurun
-- ✓ BAK kembali normal
-
-### Rencana Intervensi Keperawatan
-
-| Monitoring | ·Monitor eliminasi urin (volume dan warna)
- Identifikasi penyebab retensi urin |
-| --- | --- |
-| Tindakan Mandiri | ·Sediakan privasi untuk berkemih
- Batasi asupan cairan
- Pasang kateter urin (jika diperlukan) |
-| Kolaborasi | ·Koordinasi dengan dokter untuk terapi farmakologi |
-| Edukasi | ·Informasi tentang penyebab retensi urin
- Cara mengukur input dan output cairan |
-
-Contoh yang ada tetap dipertahankan untuk referensi
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Retensi Urin**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

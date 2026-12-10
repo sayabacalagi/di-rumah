@@ -1,11 +1,9 @@
-# *Enterobius vermicularis* (Cacing Kremi / *Pinworm*)
+# Enterobius vermicularis (Pin worm)
 
-***Enterobius vermicularis***—umumnya dikenal sebagai **cacing kremi (*pinworm*)**—merupakan salah satu infeksi nematoda paling luas penyebarannya di dunia. Dahulu dikenal sebagai *Oxyuris vermicularis*, parasit ini secara alami hanya menginfeksi manusia dan terutama menular di lingkungan padat serta dalam satu keluarga. Cacingnya berukuran kecil, menyerupai benang keputihan, dengan ekor cacing betina yang runcing menyerupai peniti sehingga dinamai *pinworm*.
+**Enterobius vermicularis (Pin worm)** merupakan topik materi kedokteran/kesehatan pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Infestasi cacing kremi paling sering ditemukan pada anak-anak. Penularan terjadi melalui kontak langsung dengan permukaan terkontaminasi atau kontak seksual. Meskipun sebagian besar kasus asimtomatik dan relatif mudah diobati, kekambuhan cukup sering terjadi.
+## Ringkasan Klinis & Pembelajaran
 
-## Etiologi dan Faktor Risiko
-
-Meskipun anak-anak menjadi kelompok usia utama, infeksi *E. vermicularis* dapat mengenai usia berapa pun, terutama pada iklim tropis dan anak usia sekolah. Infeksi terjadi akibat **tertelannya telur cacing kremi** melalui jalur *fecal-oral*.
-
-Faktor risiko utama meliputi praktik higiene perorangan yang kurang baik, makan setelah memegang benda atau permukaan yang terkontaminasi, serta tinggal serumah dengan individu yang terinfeksi.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Enterobius vermicularis (Pin worm)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,21 +1,9 @@
----
-title: Anatomi, Fungsi & Kelainan Dasar Muskuloskeletal
-stage: Preklinik Tahun 2
----
+# Anatomi, Fungsi & Kelainan Dasar Muskuloskeletal
 
-# Ringkasan Visual: Sistem Muskuloskeletal
+**Anatomi, Fungsi & Kelainan Dasar Muskuloskeletal** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Pendekatan Dasar Muskuloskeletal
-* **Langkah 1 — Tulang, Sendi & Otot:** Kenali kerangka aksial/apendikular, jenis sendi (sinovial, kartilaginosa, fibrosa), serta unit kontraktil otot dan tendon/ligamen.
-* **Langkah 2 — Persarafan & Vaskularisasi:** Petakan suplai saraf motorik/sensorik dan aliran darah yang menyertai kompartemen atau sendi.
-* **Langkah 3 — Pola Keluhan Klinis:** Bedakan nyeri mekanik vs inflamasi (kaku pagi hari, bengkak/eritema, keterbatasan gerak, atau instabilitas).
-* **Langkah 4 — Penunjang & Tatalaksana Awal:** Hubungkan temuan klinis dengan foto polos/pencitraan lanjutan, profil lab bila relevan, serta prinsip proteksi/rehabilitasi.
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Struktur & Pola Kelainan Umum
-| Komponen | Fungsi Utama | Contoh Pola Keluhan / Kondisi |
-| :--- | :--- | :--- |
-| **Tulang** | Penopang tubuh, proteksi organ & depot mineral | Nyeri lokal pascatrauma/beban, deformitas atau gangguan densitas |
-| **Sendi, Kartilago & Ligamen** | Mobilitas, transmisi beban & stabilitas sendi | Nyeri gerak, efusi/bengkak sendi, kaku sendi atau instabilitas |
-| **Otot & Tendon** | Menghasilkan gaya/gerakan & menyalurkan tarikan | Nyeri tarikan/regangan, kelemahan fokal atau tendinopati |
-
-> **Catatan Broty:** Selalu cek apakah nyeri bersifat mekanik (membaik saat istirahat) atau inflamasi (disertai bengkak/hangat/kaku lama)—pembeda ini membantu mengarahkan pemeriksaan sejak awal.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi, Fungsi & Kelainan Dasar Muskuloskeletal**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

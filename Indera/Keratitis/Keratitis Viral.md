@@ -1,41 +1,9 @@
 # Keratitis Viral
 
-| **Parameter** | **Herpes Simplex** | **Herpes Zoster** |
-| --- | --- | --- |
-| Etiologi | Herpes Simplex Virus | Varicella-Zoster Virus |
-| Distribusi lesi | Herpetic | Dermatomal |
-| Epitel | Punctate epithelial keratitis | Punctate epithelial keratitis |
-| Ulkus | Dendritik (bentuk ranting daun) | Numular keratitis, Pseudo-dendritik |
-| Tanda khas | Vesikel (+) | Hutchinson's sign (keterlibatan cabang nasociliary dari nervus trigeminus) |
+**Keratitis Viral** merupakan topik materi kedokteran/kesehatan pada ranah **Keratitis** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Tatalaksana
+## Ringkasan Klinis & Pembelajaran
 
-### 1. Herpes Simplex Virus (HSV)
-
-- Topikal:
-    - Salep mata Acyclovir 3%, 5x/hari selama 7 hari
-    - Gel mata Ganciclovir 0,15%, 5x/hari sampai ulkus hilang
-- Oral: Acyclovir 5x400 mg selama 3-7 hari
-
-### 2. Herpes Zoster Virus (HZV/VZV)
-
-- Topikal:
-    - Salep mata Acyclovir 3%, 5x/hari selama 7-10 hari
-    - Gel mata Ganciclovir 0,15%, 5x/hari sampai ulkus hilang
-- Oral: Acyclovir 5x800 mg selama 7-10 hari
-
-### 3. Adenovirus
-
-- Povidone iodine 1% topikal + Dexamethasone 0,1%
-
-## Pemeriksaan Penunjang
-
-![Screenshot 2025-06-24 at 11.08.17.png](/images/Screenshot_2025-06-24_at_11.08.17.png)
-
-![Screenshot 2025-06-24 at 11.08.55.png](/images/Screenshot_2025-06-24_at_11.08.55.png)
-
-- Fluorescin test
-- Corneal Sensitivity test
-- Tzank smear: ditemukan sel raksasa multinuklear (multi nucleated giant cell)
-
-Catatan: HZO (Herpes Zoster Ophthalmicus) terjadi saat virus zoster menginfeksi cabang oftalmik dari nervus trigeminus.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Keratitis Viral**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

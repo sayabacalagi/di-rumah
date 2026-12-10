@@ -1,58 +1,9 @@
 # Konjungtivitis
 
-Peradangan pada konjungtiva yang dapat terjadi pada konjungtiva palpebra, fornix, ataupun bulbi.
+**Konjungtivitis** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-![Screenshot 2025-06-24 at 10.33.55.png](/images/Screenshot_2025-06-24_at_10.33.55.png)
+## Ringkasan Klinis & Pembelajaran
 
-## Tanda-Tanda Konjungtivitis
-
-- Pelebaran pembuluh darah konjungtiva
-- Hiperemi dan edema konjungtiva
-- Discharge (sekret)
-- Injeksi konjungtiva (+)
-
-## Jenis Discharge
-
-![Screenshot 2025-06-24 at 10.34.19.png](/images/Screenshot_2025-06-24_at_10.34.19.png)
-
-| Serosa | Infeksi virus dan iritasi, alergi akut |
-| --- | --- |
-| Mukoid | Alergi (kronik) |
-| Mukopurulen | Infeksi bakteri dan klamidia |
-| Hiperpurulen | Infeksi gonococcal |
-
-Contoh: Mukopurulen, Serous
-
-## Reaksi Konjungtiva
-
-![Screenshot 2025-06-24 at 10.35.24.png](/images/Screenshot_2025-06-24_at_10.35.24.png)
-
-- Folikel (bintil putih): virus/trachoma
-- Papil (bintil merah): alergi dan bakteri
-- Giant papil: konjungtivitis giant papillary
-
-**Mnemonic: BAPil**
-
-| **Singkatan** | **Arti** |
-| --- | --- |
-| B | Bakteri |
-| A | Alergi |
-| Pil | Papil |
-
-## Pemeriksaan Penunjang
-
-![Screenshot 2025-06-24 at 10.35.52.png](/images/Screenshot_2025-06-24_at_10.35.52.png)
-
-- Pemeriksaan tajam penglihatan → untuk menyingkirkan DD mata merah lainnya
-- Pemeriksaan slit lamp → untuk menyingkirkan DD
-- Pengambilan sekret (swab konjungtiva) → menentukan etiologi
-
----
-
-**More:**
-
-Konjungtivitis Berdasarkan Riwayat Kontak
-
-Konjungtivitis Berdasarkan Riwayat Alergi
-
-Konjungtivitis Neonatal
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Konjungtivitis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

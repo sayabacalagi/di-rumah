@@ -1,41 +1,9 @@
 # Episkleritis
 
-Inflamasi pada episklera, umumnya disebabkan oleh penyakit autoimun.
+**Episkleritis** merupakan topik materi kedokteran/kesehatan pada ranah **Episkleritis & Skleritis** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-![Screenshot 2025-06-24 at 10.49.41.png](/images/Screenshot_2025-06-24_at_10.49.41.png)
+## Ringkasan Klinis & Pembelajaran
 
-## Etiologi
-
-- Idiopatik (43%)
-- Sekunder (57%)
-    - Autoimun: RA, SLE, ankylosing spondylitis, dll.
-    - Infeksi: bakteri, virus, jamur, parasit
-    - Lain-lain: atopi, trauma, penggunaan obat, dll.
-
-## Manifestasi Klinis
-
-- Mata merah (pinkish red)
-- Nyeri ringan sedang / tidak nyeri
-- Visus tidak terganggu
-
-## Klasifikasi
-
-![Screenshot 2025-06-24 at 10.50.01.png](/images/Screenshot_2025-06-24_at_10.50.01.png)
-
-| Tipe | Karakteristik |
-| --- | --- |
-| Difus | Tersering (sekitar 84% kasus) |
-| Nodular | Jarang |
-
-## Pemeriksaan Penunjang
-
-Tes phenilefrin 10% → menghilangkan kongesti pembuluh darah konjungtiva dan episklera (blanching +), terjadi vasokonstriksi pembuluh darah.
-
-## Tatalaksana
-
-- Self-limiting
-- Simtomatis:
-    - Kortikosteroid topikal
-    - Kompres dingin
-    - Artificial tears
-    - NSAID / kortikosteroid oral → pada keadaan kronis / persisten
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Episkleritis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

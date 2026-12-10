@@ -1,40 +1,9 @@
 # Natrium, Kalium, dan Hipertensi
 
-[**Hypertension (HTN, A**rterial hypertension)](../5%20Kardiovascular/Hypertension%20(HTN,%20Arterial%20hypertension) mempengaruhi sekitar 1,28 miliar orang dewasa berusia 30-79 tahun di seluruh dunia (data 2019). Ini merupakan faktor risiko utama untuk penyakit kardiovaskular, berdampak pada berbagai sistem organ.
+**Natrium, Kalium, dan Hipertensi** merupakan topik materi kedokteran/kesehatan pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-### Patofisiologi Hipertensi
+## Ringkasan Klinis & Pembelajaran
 
-Patogenesis yang kompleks melibatkan:
-
-| Faktor | Deskripsi | Dampak pada Hipertensi |
-| --- | --- | --- |
-| Penanganan natrium ginjal | Regulasi terganggu | Peningkatan retensi natrium dan air |
-| Sistem saraf simpatik | Hiperaktivitas | Vasokonstriksi dan peningkatan curah jantung |
-| Sistem Renin-Angiotensin-Aldosteron (RAAS) | Disregulasi | Mempromosikan retensi natrium dan vasokonstriksi |
-| Fungsi endotel | Disfungsi | Peningkatan resistensi perifer |
-| Faktor genetik | Melibatkan banyak gen | Peningkatan kerentanan |
-| Inflamasi dan stres oksidatif | Proses kronis | Kerusakan dan remodeling vaskular |
-
-### Natrium, Kalium, dan Tekanan Darah
-
-| Faktor | Dampak pada Tekanan Darah | Asupan yang Direkomendasikan |
-| --- | --- | --- |
-| Natrium | Pengurangan <2 g/hari dapat menurunkan TDS sebesar 3,47 mmHg dan TDD sebesar 1,81 mmHg | <2000 mg/hari (WHO) |
-| Kalium | Peningkatan menjadi 3,5-5,0 g/hari dapat menurunkan TDS sebesar 3,39 mmHg dan TDD sebesar 1,42 mmHg | 3,5-5,0 g/hari |
-
-### Pendekatan Diet untuk Menghentikan Hipertensi (DASH)
-
-Diet DASH tetap penting dalam manajemen hipertensi:
-
-- Dapat menurunkan TDS sebesar 5,2 mmHg dan TDD sebesar 2,6 mmHg dibandingkan dengan diet kontrol
-- Kombinasi dengan pembatasan natrium (<1500 mg/hari) menghasilkan penurunan tekanan darah yang lebih besar
-- Menunjukkan manfaat dalam mengurangi faktor risiko kardiovaskular di luar tekanan darah
-
-### Pertimbangan Klinis
-
-- Untuk individu dengan hipertensi, targetkan asupan natrium 1500 mg/hari
-- Kurangi natrium dan tingkatkan asupan kalium secara bertahap untuk kepatuhan yang lebih baik
-- Terapkan modifikasi gaya hidup bersama dengan pengobatan farmakologis
-- Berikan tindak lanjut rutin dan saran diet yang dipersonalisasi
-
-Memahami temuan terbaru tentang keseimbangan natrium-kalium, pendekatan diet, dan strategi individual ini sangat penting untuk manajemen hipertensi yang efektif dalam praktik klinis.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Natrium, Kalium, dan Hipertensi**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

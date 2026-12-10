@@ -1,10 +1,9 @@
-# Mieloma Multipel (*Multiple Myeloma* / MM)
+# Multiple myeloma
 
-***Multiple myeloma* (MM)** adalah kelainan proliferatif sel plasma klonal yang ditandai oleh peningkatan abnormal imunoglobulin monoklonal (*paraprotein* / protein M). Produksi berlebih satu jenis antibodi monoklonal serta proliferasi sel plasma di sumsum tulang dapat menimbulkan kerusakan organ target (*end-organ damage*). Manifestasi klinis klasik MM meliputi **hiperkalsemia** (kadar kalsium darah tinggi), **disfungsi/gagal ginjal**, **anemia**, serta **nyeri tulang dengan lesi litik (*lytic bone lesions*)** (sering diringkas sebagai kriteria **CRAB**). Pertimbangan MM sejak dini pada diagnosis banding sangat penting agar intervensi terapi dapat diberikan tepat waktu.
+**Multiple myeloma** merupakan topik materi kedokteran/kesehatan pada ranah **Anemia** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Etiologi dan Faktor yang Berperan
+## Ringkasan Klinis & Pembelajaran
 
-- **Penyebab Pasti:** Belum diketahui secara pasti.
-- **Perubahan Genetik:** Translokasi dan kelainan genetik pada gen pengatur/promotor—terutama yang melibatkan **kromosom 14**—sering ditemukan dan berperan dalam patogenesis MM.
-- **Onkogen:** Aktivasi/mutasi onkogen seperti `NRAS`, `KRAS`, dan `BRAF` juga dapat berkontribusi terhadap proliferasi sel plasma ganas.
-- **Faktor Kontribusi / Risiko:** Obesitas, konsumsi alkohol, serta paparan lingkungan seperti insektisida, pelarut organik, *Agent Orange*, dan radiasi.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Multiple myeloma**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

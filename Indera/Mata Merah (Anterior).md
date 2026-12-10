@@ -1,68 +1,9 @@
 # Mata Merah (Anterior)
 
-Berikut adalah struktur anatomi yang dapat menyebabkan mata merah:
+**Mata Merah (Anterior)** merupakan topik materi kedokteran/kesehatan pada ranah **Indera** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-| Lokasi | Struktur Anatomi |
-| --- | --- |
-| Mata Luar | Palpebra (kelopak mata) |
-|  | Konjungtiva |
-|  | Sklera |
-| Mata Tengah | Kornea |
-|  | Bilik mata anterior (CoA) |
-|  | Uvea (iris, badan silier) |
+## Ringkasan Klinis & Pembelajaran
 
-### **Mata Merah dengan Visus Normal (6/6)**
-
-Kelopak Mata:
-
-- Kalazion
-- Blefaritis
-- Hordeolum
-
-Konjungtiva:
-
-- Konjungtivitis
-- Pterigium
-- Pinguekula
-- Perdarahan subkonjungtiva
-
-Sklera:
-
-- Episkleritis
-- Skleritis
-
-### **Mata Merah dengan Visus Menurun (<6/6)**
-
-Kornea:
-
-- Keratitis
-- Ulkus kornea
-
-Uvea:
-
-- Uveitis anterior
-
-Vitreus:
-
-- Endoftalmitis
-- Panoftalmitis
-
-Lainnya:
-
-- Glaukoma akut sudut tertutup
-
-## Mekanisme:
-
-### 1. Vasodilatasi Pembuluh Darah
-
-- Conjunctival artery → Conjunctival Injection (CI)
-- Conjunctival arteries near limbus → Pericorneal Injection (PCI)
-- Anterior ciliary artery → Ciliary injection
-
-/Screenshot_2025-06-23_at_13.35.42.png)
-
-### 2. Perdarahan
-
-- Subconjunctival hemorrhage (perdarahan di bawah konjungtiva)
-
-/Screenshot_2025-06-23_at_13.36.04.png)
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Mata Merah (Anterior)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,21 +1,9 @@
----
-title: Fondasi Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi
-stage: Preklinik Tahun 1
----
+# Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar
 
-# Ringkasan Visual: Prinsip Biomedik Dasar
+**Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar** merupakan topik materi kedokteran/kesehatan pada ranah **Prinsip Biomedik Dasar** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Integrasi Ilmu Biomedik Dasar
-* **Langkah 1 — Anatomi & Histologi:** Hubungkan topografi, hubungan antarstruktur, dan batas organ dengan karakteristik jaringan/epitel/matriks mikroskopisnya.
-* **Langkah 2 — Fisiologi & Homeostasis:** Pahami bagaimana organ dan sistem berinteraksi menjaga keseimbangan internal melalui umpan balik dan regulasi adaptif.
-* **Langkah 3 — Biokimia & Mikrobiologi/Parasitologi:** Hubungkan reaksi biomolekul dan jalur metabolik dengan interaksi mikroba/parasit, patogenisitas, serta pertahanan pejamu.
-* **Langkah 4 — Farmakologi Dasar:** Pelajari prinsip dasar kerja obat di tubuh (farmakokinetik: ADME dan farmakodinamik: reseptor/efek/keamanan).
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Disiplin Biomedik Dasar
-| Disiplin | Fokus Utama | Keterkaitan dengan Klinis |
-| :--- | :--- | :--- |
-| **Anatomi & Histologi** | Struktur makroskopik & mikroskopik jaringan | Lokalisasi lesi, pemeriksaan fisik & gambaran patologi |
-| **Fisiologi & Biokimia** | Fungsi normal, regulasi & reaksi/jalur biokimia | Membedakan adaptasi normal dari disfungsi/gangguan metabolik |
-| **Mikrobiologi & Farmakologi** | Agen infeksi/parasit & prinsip kerja/keamanan obat | Pemilihan diagnostik, pengendalian infeksi & rasionalitas terapi |
-
-> **Catatan Broty:** Perlakukan disiplin dasar sebagai **satu peta yang saling terhubung**—memahami "bagaimana normalnya bekerja" membuat pola kelainan klinis jauh lebih mudah diingat.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Anatomi, Histologi, Fisiologi, Biokimia, Mikrobiologi & Farmakologi Dasar**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

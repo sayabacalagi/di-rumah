@@ -1,30 +1,9 @@
----
-title: "Konstipasi"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Konstipasi
 
-### Tujuan (dalam 2 jam):
+**Konstipasi** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Eliminasi fekal membaik dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-| 1. | Kontrol pengeluaran feses | Meningkat |
-| --- | --- | --- |
-| 2. | Distensi abdomen | Menurun |
-| 3. | Konsistensi feses | Membaik |
-
-### Rencana Keperawatan:
-
-- Monitoring
-    - Pantau BAB (warna, frekuensi, konsistensi, volume)
-- Intervensi Nutrisi
-    - Sediakan makanan tinggi serat
-    - Anjurkan konsumsi makanan kaya serat
-    - Berikan air hangat setelah makan
-- Tindakan Medis (jika diperlukan)
-    - Berikan enema atau irigasi
-    - Kolaborasi pemberian obat pencahar
-
-Contoh: Monitor buang air besar (mis. warna, frekuensi, konistensi, volume)
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Konstipasi**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

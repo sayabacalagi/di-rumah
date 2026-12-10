@@ -1,28 +1,9 @@
----
-title: "Defisit Nutrisi"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Defisit Nutrisi
 
-### Tujuan (2 jam post-intervensi)
+**Defisit Nutrisi** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Status nutrisi pasien membaik dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-- ✓ Porsi makanan yang dihabiskan meningkat
-- ✓ Nyeri abdomen menurun
-- ✓ Frekuensi makan membaik
-- ✓ Nafsu makan membaik
-
-### Rencana Intervensi Keperawatan
-
-| Monitoring | ·Monitor asupan makanan
- Monitor adanya mual dan muntah |
-| --- | --- |
-| Nutrisi | ·Sediakan makanan sesuai kondisi pasien
-(Contoh: tekstur halus, diblender, via NGT/gastrostomi, TPN sesuai indikasi)
- Hidangkan makanan secara menarik |
-| Kolaborasi | ·Koordinasi pemberian obat pre-makan bila perlu (analgesik, antiemetik)
- Konsultasi ahli gizi untuk kalori dan nutrisi yang dibutuhkan |
-| Edukasi | ·Informasikan pilihan makanan bergizi yang terjangkau |
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Defisit Nutrisi**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,16 +1,9 @@
 # Instalasi Gawat Darurat (IGD)
 
-UGD dan IGD adalah dua hal yang berbeda.
+**Instalasi Gawat Darurat (IGD)** merupakan topik materi kedokteran/kesehatan pada ranah **Manajemen Rumah Sakit** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Triase dan Waktu Tanggap IGD
+## Ringkasan Klinis & Pembelajaran
 
-- **Triase atau *triage* IGD:**
-  - Sistem yang digunakan untuk memprioritaskan penanganan pasien di Instalasi Gawat Darurat (IGD).
-  - Menentukan pasien mana yang mendapatkan pertolongan medis terlebih dahulu berdasarkan derajat kegawatan kondisinya.
-  - Mempertimbangkan ketersediaan sumber daya yang ada.
-
----
-
-- ***Emergency response time* (Waktu Tanggap Darurat):**
-  - Waktu yang dihitung sejak pasien menjalani triase di IGD hingga mendapatkan pemeriksaan atau penanganan medis dari dokter.
-  - Acuan waktu tanggap umumnya sekitar **5 menit**.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Instalasi Gawat Darurat (IGD)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

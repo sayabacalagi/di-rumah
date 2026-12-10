@@ -1,7 +1,9 @@
-# Rinitis Alergi (*Allergic Rhinitis*)
+# Allergic rhinitis
 
-***Allergic rhinitis* (AR)** adalah peradangan mukosa hidung yang diperantarai respons imun alergi terhadap alergen, dengan gejala khas bersin, rinorea jernih, hidung tersumbat, dan gatal pada hidung/mata. Secara klasik, AR dibagi menjadi tipe **musiman (*seasonal* / intermiten)** dan **sepanjang tahun (*perennial* / kronis)**, serta pola campuran keduanya:
+**Allergic rhinitis** merupakan topik materi kedokteran/kesehatan pada ranah **10 Hemato, Oncology & Immuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- **Rinitis Alergi Musiman (*Seasonal* / Intermiten — sekitar 20% kasus):** Muncul pada waktu atau musim tertentu akibat alergen luar ruangan yang terbawa udara seperti serbuk sari (*pollen*).
-- **Rinitis Alergi Sepanjang Tahun (*Perennial* / Kronis — sekitar 40% kasus):** Terjadi sepanjang tahun, umumnya dipicu alergen dalam ruangan seperti tungau debu rumah (*house dust mites*), serpihan kulit/bulu hewan peliharaan (*pet dander*), atau jamur (*mold*).
-- **Pola Campuran (*Mixed Features* — sekitar 40% kasus):** Memperlihatkan gabungan karakteristik alergen musiman maupun sepanjang tahun.
+## Ringkasan Klinis & Pembelajaran
+
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Allergic rhinitis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

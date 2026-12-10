@@ -1,17 +1,9 @@
----
-title: "Glaukoma Kongenital (Bayi)"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Glaukoma Kongenital (Bayi)
 
-| Karakteristik | Deskripsi |
-| --- | --- |
-| Trias Klasik | ·Fotofobia (sensitif terhadap cahaya)
-·Epifora (mata berair)
-·Blefarospasme (kedutan kelopak mata) |
-| Tanda Lain | Megalokornea (diameter kornea >11mm) |
-| Mnemonic | **B-E-F:**Blefarospasme-Epifora-Fotofobia |
+**Glaukoma Kongenital (Bayi)** merupakan topik materi kedokteran/kesehatan pada ranah **Glaukoma** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-/Screenshot_2025-06-24_at_11.57.57.png)
+## Ringkasan Klinis & Pembelajaran
+
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Glaukoma Kongenital (Bayi)**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

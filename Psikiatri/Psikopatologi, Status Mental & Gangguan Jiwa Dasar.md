@@ -1,21 +1,9 @@
----
-title: Perilaku, Psikopatologi, Pemeriksaan Status Mental & Gangguan Jiwa
-stage: Preklinik Tahun 3
----
+# Psikopatologi, Status Mental & Gangguan Jiwa Dasar
 
-# Ringkasan Visual: Psikiatri (Kesehatan Jiwa)
+**Psikopatologi, Status Mental & Gangguan Jiwa Dasar** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Alur Pendekatan Klinis Psikiatri
-* **Langkah 1 — Keamanan, *Rapport* & Anamnesis:** Ciptakan suasana wawancara yang aman, empatik, dan bebas stigma, nilai risiko bahaya terhadap diri sendiri atau orang lain, lalu gali keluhan, perjalanan gejala, riwayat medis/zat, dan konteks psikososial.
-* **Langkah 2 — Pemeriksaan Status Mental (*MSE*):** Evaluasi secara sistematis penampilan & perilaku, sikap & pembicaraan/bahasa, *mood* & afek, proses & isi pikir, persepsi, fungsi kognitif, tilikan (*insight*), serta daya nilai (*judgment*).
-* **Langkah 3 — Singkirkan Penyebab Organik / Medis / Zat:** Pertimbangkan kondisi medis umum, gangguan neurologis, efek obat, atau penggunaan/putus zat yang dapat menyerupai atau memicu gejala psikiatri.
-* **Langkah 4 — Formulasi, Tatalaksana Komprehensif & Dukungan:** Susun formulasi biopsikososial, kombinasikan psikoterapi/edukasi dan farmakoterapi bila terindikasi, serta libatkan keluarga/sistem pendukung dan rencana keamanan.
+## Ringkasan Klinis & Pembelajaran
 
-## Ringkasan Ranah Utama Psikiatri
-| Ranah | Fokus Utama | Hal Kunci yang Diperhatikan |
-| :--- | :--- | :--- |
-| **Wawancara & Keamanan** | Relasi terapeutik, riwayat lengkap & penilaian risiko | Keselamatan diri/orang lain, riwayat zat/obat & dukungan sosial |
-| **Status Mental (*MSE*)** | Observasi objektif fungsi psikis saat pemeriksaan | *Mood*/afek, arus/isi pikir, persepsi, kognisi, tilikan & daya nilai |
-| **Gangguan Jiwa & Pemulihan** | Pola gejala, fungsi harian & kesinambungan terapi | Dampak pada aktivitas/relasi, kepatuhan & pencegahan kekambuhan |
-
-> **Catatan Broty:** Catat **apa yang teramati secara spesifik** saat wawancara dan periksa selalu kemungkinan **faktor medis, zat, atau risiko keselamatan**—empati dan ketelitian observasi berjalan beriringan.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Psikopatologi, Status Mental & Gangguan Jiwa Dasar**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

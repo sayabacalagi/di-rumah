@@ -1,46 +1,9 @@
----
-title: "Risiko Perfusi Serebral Tidak Efektif"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Risiko Perfusi Serebral Tidak Efektif
 
-### Tujuan (2 jam)
+**Risiko Perfusi Serebral Tidak Efektif** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Setelah dilakukan intervensi keperawatan selama 2 jam, diharapkan perfusi serebral meningkat dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-- Tingkat kesadaran meningkat
-- Kognitif membaik
-- Refleks saraf membaik
-
-### Rencana Keperawatan
-
-### A. Observasi & Monitoring
-
-- Monitor tanda/gejala peningkatan TIK:
-    - Tekanan darah meningkat
-    - Tekanan nadi melebar
-    - Bradikardia
-    - Pola napas ireguler
-    - Kesadaran menurun
-- Monitor intake dan output cairan
-
-### B. Tindakan Mandiri
-
-- Sediakan lingkungan yang tenang untuk meminimalkan stimulus
-- Posisikan pasien semi-Fowler (elevasi 30°)
-- Pertahankan suhu tubuh normal
-- Lakukan pencegahan kejang
-
-### C. Edukasi
-
-- Jelaskan kepada pasien/keluarga tentang:
-    - Tujuan tindakan
-    - Prosedur pemantauan
-
-### D. Kolaborasi
-
-- Konsultasi dengan dokter untuk:
-    - Pemberian sedasi dan anti konvulsan (sesuai indikasi)
-    - Pemberian diuretik osmosis (sesuai indikasi)
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Risiko Perfusi Serebral Tidak Efektif**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

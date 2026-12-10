@@ -1,24 +1,9 @@
 # Uveitis Intermediate
 
-Uveitis intermediet adalah **jenis peradangan mata yang terutama mempengaruhi gel vitreous dan retina perifer**. Ditandai dengan peradangan vitreous, yang dapat menyebabkan gejala seperti:
+**Uveitis Intermediate** merupakan topik materi kedokteran/kesehatan pada ranah **Uveitis** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-- Penglihatan kabur
-- Floaters (bintik-bintik atau garis-garis yang mengambang di penglihatan)
+## Ringkasan Klinis & Pembelajaran
 
-Tidak seperti beberapa bentuk uveitis lainnya, kondisi ini umumnya tidak menimbulkan rasa sakit dan kemerahan atau nyeri pada mata tidak khas.
-
-### Karakteristik Uveitis Intermediet
-
-| Lokasi Peradangan | Vitreous gel dan retina perifer |
-| --- | --- |
-| Gejala Utama | Penglihatan kabur, floaters |
-| Rasa Sakit | Umumnya tidak menyakitkan |
-| Kemerahan Mata | Jarang terjadi |
-
-### Snowballs dan Snowbanking
-
-![Screenshot 2025-06-24 at 11.34.34.png](/images/Screenshot_2025-06-24_at_11.34.34.png)
-
-Uveitis intermediet sering ditandai dengan fenomena snowballs dan snowbanking. "Snowballs" adalah kumpulan sel inflamasi yang terlihat mengapung di vitreous, sementara "snowbanking" adalah deposit inflamasi berwarna putih-kekuningan yang terlihat di pars plana (bagian mata di belakang iris).
-
-Temuan ini sangat penting dalam diagnosis uveitis intermediet dan dapat dilihat melalui pemeriksaan mata menggunakan slitlamp biomikroskopi.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Uveitis Intermediate**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

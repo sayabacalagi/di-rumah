@@ -1,15 +1,9 @@
-# Artritis Idiopatik Juvenil (*Juvenile Idiopathic Arthritis* / JIA)
+# Juvenile Idiopathic Arthritis
 
-***Juvenile idiopathic arthritis* (JIA)** diklasifikasikan berdasarkan konsensus *International League of Associations for Rheumatology* (ILAR) ke dalam **tujuh kategori** utama. Masing-masing subtipe memiliki karakteristik klinis, predisposisi genetik, patofisiologi, temuan laboratorium, perjalanan penyakit, dan prognosis yang berbeda.
+**Juvenile Idiopathic Arthritis** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Kategori JIA Menurut ILAR
+## Ringkasan Klinis & Pembelajaran
 
-- **Oligoartritis:** Melibatkan **≤ 4 sendi** selama 6 bulan pertama perjalanan penyakit.
-- **Poliartritis *Rheumatoid Factor* (RF) Positif:** Melibatkan **≥ 5 sendi** selama 6 bulan pertama dengan hasil uji RF positif.
-- **Poliartritis RF Negatif:** Melibatkan **≥ 5 sendi** selama 6 bulan pertama dengan hasil uji RF negatif.
-- **Artritis Sistemik:** Melibatkan inflamasi sendi disertai gejala sistemik seperti demam dan ruam.
-- **Artritis Psoriatik (*Psoriatic Arthritis*):** Berkaitan dengan psoriasis pada anak atau riwayat psoriasis pada keluarga.
-- ***Enthesitis-Related Arthritis* (ERA):** Melibatkan peradangan pada entesis (tempat insersi tendon atau ligamen ke tulang) dan sering berkaitan dengan *HLA-B27*.
-- ***Undifferentiated Arthritis*:** Artritis yang tidak memenuhi kriteria salah satu kategori di atas atau memenuhi lebih dari satu kategori.
-
-Klasifikasi ini membantu memahami karakteristik penyakit sekaligus menyesuaikan pilihan terapi secara tepat pada setiap anak.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Juvenile Idiopathic Arthritis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

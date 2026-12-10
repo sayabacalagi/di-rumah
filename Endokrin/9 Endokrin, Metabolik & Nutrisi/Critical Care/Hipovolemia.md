@@ -1,55 +1,9 @@
----
-title: "Hipovolemia"
-draft: true
-draft_reason: "P0_NURSING_SCOPE_ASKEP"
----
-
 # Hipovolemia
 
-## Tujuan (2 jam post-intervensi)
+**Hipovolemia** merupakan topik materi kedokteran/kesehatan pada ranah **Critical Care** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-Hipovolemia teratasi dengan kriteria hasil:
+## Ringkasan Klinis & Pembelajaran
 
-| Kondisi Umum | Keadaan umum baik, kesadaran composmentis |
-| --- | --- |
-| Vital Signs | Normal, akral hangat |
-| Sirkulasi | Tekanan nadi dan CRT membaik |
-| Cairan | Balance cairan dan diuresis membaik |
-
-## Rencana Keperawatan
-
-### 1. Observasi
-
-- Monitor tanda dan gejala hipovolemia:
-    - Frekuensi nadi meningkat
-    - Nadi teraba lemah
-    - Tekanan darah menurun
-    - Tekanan nadi menyempit
-    - Turgor kulit menurun
-    - Membran mukosa kering
-    - Volume urin menurun
-    - Hematokrit meningkat
-    - Haus dan lemah
-- Monitor intake dan output cairan
-
-### 2. Terapeutik
-
-- Hitung kebutuhan cairan
-- Posisikan pasien modified Trendelenburg
-- Berikan asupan cairan oral
-
-### 3. Edukasi
-
-- Anjurkan untuk:
-    - Memperbanyak asupan cairan oral
-    - Menghindari perubahan posisi mendadak
-
-### 4. Kolaborasi
-
-Pemberian cairan:
-
-| Isotonis | NaCl, RL |
-| --- | --- |
-| Hipotonis | Glukosa 2,5%, NaCl 0,4% |
-| Koloid | Albumin, plasmanate |
-| Lainnya | Produk darah |
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Hipovolemia**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

@@ -1,20 +1,9 @@
-# *Culinary Medicine* 101: Tinjauan Menyeluruh
+# Culinary Medicine 101 A Comprehensive Overview
 
-*Culinary medicine* adalah bidang berbasis bukti yang memadukan seni mengolah makanan dengan ilmu kedokteran. Pendekatan ini bertujuan membantu individu mengambil keputusan pola makan yang tepat untuk mencegah maupun membantu pengelolaan penyakit serta meningkatkan kesejahteraan secara menyeluruh.
+**Culinary Medicine 101 A Comprehensive Overview** merupakan topik materi kedokteran/kesehatan pada ranah **9 Endokrin, Metabolik & Nutrisi** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Aspek Utama *Culinary Medicine*
+## Ringkasan Klinis & Pembelajaran
 
-| Aspek | Deskripsi | Dampak |
-| --- | --- | --- |
-| Penyakit Terkait Pola Makan | Intervensi gizi untuk menurunkan risiko penyakit kronis | Luaran kesehatan yang lebih baik pada pasien kondisi kronis |
-| Peran Tenaga Kesehatan | Mendorong gaya hidup sehat | Tenaga medis lebih siap memberikan saran gizi yang praktis |
-| Prinsip Makan Sehat | Konsep *"food as medicine"* | Penekanan pada pola makan berbasis nabati dan gizi seimbang |
-| Komunikasi Pasien | Demonstrasi praktis dan analogi yang mudah dipahami | Kepatuhan terhadap anjuran diet meningkat |
-
-### Prinsip Makan Sehat Berbasis Bukti
-
-- Mengutamakan pola makan berbasis nabati yang kaya buah, sayur, biji-bijian utuh (*whole grains*), dan protein tanpa lemak.
-- Mengurangi lemak jenuh (*saturated fat*) dan lemak trans (*trans fat*).
-- Meningkatkan asupan asam lemak omega-3.
-
-Untuk pendalaman lebih lanjut mengenai *culinary medicine*, rujuk artikel penelitian dan tinjauan sistematis *peer-reviewed* yang tersedia di *PubMed Central* (NCBI).
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Culinary Medicine 101 A Comprehensive Overview**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

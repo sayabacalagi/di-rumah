@@ -1,17 +1,9 @@
-# Penyakit Crohn (*Crohn's Disease*)
+# Crohn's disease
 
-**Penyakit Crohn (*Crohn's disease*)** diklasifikasikan sebagai salah satu jenis *inflammatory bowel disease* (IBD), bersama kolitis ulserativa. Kondisi ini merupakan peradangan kronis yang diperantarai sistem imun dan dapat mengenai bagian mana pun di saluran pencernaan dengan melibatkan **seluruh ketebalan dinding usus (*transmural inflammation*)**.
+**Crohn's disease** merupakan topik materi kedokteran/kesehatan pada ranah **6 Gastrointestinal, Hepatobilier & Pankreas** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Karakteristik dan Klasifikasi Klinis
+## Ringkasan Klinis & Pembelajaran
 
-- **Lokasi Keterlibatan:**
-  - Dapat mengenai segmen mana pun dari saluran pencernaan (mulut hingga anus).
-  - Tersering melibatkan ileum terminal, ileokolika, atau kolon.
-  - Keterlibatan saluran cerna atas, ileum, atau ileokolika memiliki risiko lebih tinggi mengalami **striktur** dan **fistula**.
-- **Presentasi dan Komplikasi:**
-  - Sekitar 19% pasien sudah menunjukkan bentuk striktur atau fistula dalam 90 hari sejak diagnosis.
-  - Separuh pasien mengalami komplikasi seperti fistula, flegmon, striktur, atau abses dalam 20 tahun sejak diagnosis.
-- **Migrasi Penyakit:** Perubahan pola lokasi anatomi dijumpai pada sekitar 6%–14% pasien.
-- **Manifestasi Ekstraintestinal:** Dapat memengaruhi mata, kulit, hati, dan sendi.
-- **Gejala Klinis:** Diare, nyeri abdomen, mual atau muntah, penurunan berat badan, demam, dan kelelahan (*fatigue*).
-- **Perjalanan Penyakit:** Bersifat kronis dan sering progresif; diagnosis dini serta tatalaksana terarah sangat penting untuk mengoptimalkan kualitas hidup dan luaran klinis.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Crohn's disease**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.

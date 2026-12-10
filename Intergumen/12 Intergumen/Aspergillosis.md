@@ -1,21 +1,9 @@
 # Aspergillosis
 
-**Aspergillosis** diklasifikasikan menjadi tiga tipe utama: aspergillosis invasif, aspergillosis kronis, dan aspergillosis alergi. Klasifikasi ini didasarkan pada sifat dan derajat keparahan infeksi yang dipengaruhi oleh status imun inang.
+**Aspergillosis** merupakan topik materi kedokteran/kesehatan pada ranah **12 Intergumen** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
 
-## Klasifikasi Aspergillosis
+## Ringkasan Klinis & Pembelajaran
 
-- **Aspergillosis Invasif (*Invasive Aspergillosis*):**
-  - Terutama terjadi pada individu dengan imunokompromais berat.
-  - Bersifat mengancam nyawa (*life-threatening*).
-  - Memerlukan terapi antijamur segera untuk menurunkan morbiditas dan mortalitas.
-  - Bila tidak diobati, tingkat kematiannya sangat tinggi (mendekati fatal pada sebagian besar kasus).
-- **Aspergillosis Kronis (*Chronic Aspergillosis*):**
-  - Terjadi pada individu dengan penyakit paru kronis yang mendasari.
-  - Berkembang perlahan seiring waktu.
-  - Memerlukan pemantauan berkala dan sering kali terapi jangka panjang.
-- **Aspergillosis Alergi (*Allergic Aspergillosis*):**
-  - Terjadi pada individu dengan respons imun hipersensitif terhadap *Aspergillus*.
-  - Bermanifestasi sebagai reaksi alergi alih-alih infeksi invasif.
-  - Penanganannya berfokus pada pengendalian gejala alergi dan inflamasi.
-
-Sebagian besar orang yang menghirup konidia *Aspergillus* tidak mengalami aspergillosis berkat sistem pertahanan imun tubuh, dengan **neutrofil** memegang peran kunci dalam melawan jamur ini.
+- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Aspergillosis**.
+- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
+- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
