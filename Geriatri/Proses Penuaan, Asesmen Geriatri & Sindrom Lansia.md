@@ -1,9 +1,26 @@
 # Proses Penuaan, Asesmen Geriatri & Sindrom Lansia
 
-Proses penuaan fisiologis menurunkan cadangan homeostatik multi-sistem sehingga pasien lanjut usia (geriatri) rentan terhadap presentasi penyakit atipikal, kerentanan obat/polifarmasi, serta sindrom geriatri multifaktorial.
+**Proses Penuaan, Asesmen Geriatri & Sindrom Lansia** merupakan topik materi kedokteran pada ranah **Geriatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Proses penuaan fisiologis menurunkan cadangan homeostatik multi-sistem sehingga pasien lanjut usia (geriatri) rentan terhadap presentasi penyakit atipikal, kerentanan obat/polifarmasi, serta sindrom geriatri multifaktorial.
-- **Evaluasi & pelaksanaan klinis:** Evaluasi komprehensif (Comprehensive Geriatric Assessment / CGA) mencakup aspek medis, status fungsional (ADL & IADL), kognisi & afek (AMT/MMSE/Mini-Cog, GDS), mobilitas & risiko jatuh, nutrisi, dukungan sosial/lingkungan, serta peninjauan seluruh obat (rekonsiliasi obat dan potensi obat yang tidak tepat/PIMs).
-- **Tatalaksana, keselamatan & tindak lanjut:** Tetapkan tujuan perawatan yang realistis dan berpusat pada pasien/keluarga, pertahankan kemandirian fungsional dan keamanan lingkungan (pencegahan jatuh), sederhanakan regimen obat dengan dosis hati-hati, serta waspadai tanda bahaya seperti delirium akut, penurunan fungsional mendadak, dehidrasi, atau efek samping obat.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Proses Penuaan, Asesmen Geriatri & Sindrom Lansia**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Proses Penuaan, Asesmen Geriatri & Sindrom Lansia**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Proses Penuaan, Asesmen Geriatri & Sindrom Lansia** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.

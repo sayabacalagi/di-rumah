@@ -1,9 +1,26 @@
 # Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular
 
-Sistem kardiovaskular mengalirkan darah beroksigen dan nutrisi ke jaringan serta mengangkut produk metabolik melalui pompa jantung dan jaringan vaskular, diatur oleh curah jantung (CO = HR x SV), tahanan vaskular sistemik (SVR), preload, afterload, kontraktilitas, dan mekanisme kompensasi neurohormonal.
+**Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular** merupakan topik materi kedokteran pada ranah **Kardiovaskular** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Sistem kardiovaskular mengalirkan darah beroksigen dan nutrisi ke jaringan serta mengangkut produk metabolik melalui pompa jantung dan jaringan vaskular, diatur oleh curah jantung (CO = HR x SV), tahanan vaskular sistemik (SVR), preload, afterload, kontraktilitas, dan mekanisme kompensasi neurohormonal.
-- **Evaluasi & penerapan klinis:** Evaluasi keluhan kardiovaskular (nyeri dada, sesak napas, ortopnea, palpitasi, sinkop, atau edema perifer), tanda vital, JVP, pulsasi perifer, bunyi jantung dan bising, serta pemeriksaan dasar seperti EKG, foto toraks, dan laboratorium sesuai indikasi.
-- **Tatalaksana, keselamatan & tindak lanjut:** Kenali tanda gangguan hemodinamik/perfusi tidak adekuat, kendalikan faktor risiko kardiovaskular sejak dini, dan rujuk atau tangani segera bila ditemukan kegawatdaruratan jantung seperti iskemia miokard akut, gagal jantung akut, aritmia tidak stabil, atau syok.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Sirkulasi, Hemodinamik & Kelainan Dasar Kardiovaskular** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERKI, Perhipertensi / InaSH, AHA/ACC/HFSA & ESC (edisi mutakhir)**.

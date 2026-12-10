@@ -1,9 +1,26 @@
 # Pemasangan Infus & Venipunktur
 
-Venipunktur dan pemasangan akses vena perifer (infus IV) adalah keterampilan prosedural dasar untuk pengambilan sampel darah diagnostik serta pemberian cairan intravena, obat, atau produk darah secara aman dan aseptik.
+**Pemasangan Infus & Venipunktur** merupakan topik materi kedokteran pada ranah **OSCE** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Venipunktur dan pemasangan akses vena perifer (infus IV) adalah keterampilan prosedural dasar untuk pengambilan sampel darah diagnostik serta pemberian cairan intravena, obat, atau produk darah secara aman dan aseptik.
-- **Evaluasi & pelaksanaan klinis:** Verifikasi identitas pasien dan indikasi tindakan, pilih vena dan ukuran kateter/jarum yang sesuai, lakukan kebersihan tangan dan antisepsis kulit secara tepat, pasang torniket dengan aman, lakukan insersi dengan teknik yang benar, pastikan aliran lancar/aspirasi darah sesuai tujuan, dan fiksasi serta atur tetesan/aliran secara aman.
-- **Tatalaksana, keselamatan & tindak lanjut:** Terapkan pencegahan infeksi (asepsis, manajemen benda tajam/jarum aman tanpa recapping berisiko) dan pantau tanda komplikasi seperti nyeri hebat, bengkak/ekstravasasi/infiltrasi, hematoma, plebitis, atau infeksi lokal, serta edukasi pasien untuk melapor bila area tusukan nyeri atau bengkak.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pemasangan Infus & Venipunktur**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pemasangan Infus & Venipunktur**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pemasangan Infus & Venipunktur** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.

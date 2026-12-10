@@ -1,9 +1,26 @@
 # Psikopatologi, Status Mental & Gangguan Jiwa Dasar
 
-Psikopatologi dan psikiatri umum mempelajari tanda dan gejala gangguan mental, dinamika psikososial dan biologisnya, serta pendekatan wawancara klinis dan pemeriksaan status mental untuk menegakkan diagnosis dan merencanakan perawatan yang manusiawi.
+**Psikopatologi, Status Mental & Gangguan Jiwa Dasar** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Psikopatologi dan psikiatri umum mempelajari tanda dan gejala gangguan mental, dinamika psikososial dan biologisnya, serta pendekatan wawancara klinis dan pemeriksaan status mental untuk menegakkan diagnosis dan merencanakan perawatan yang manusiawi.
-- **Evaluasi & penerapan klinis:** Bedakan variasi reaksi emosional normal terhadap stresor dengan sindrom gangguan jiwa yang memenuhi kriteria diagnostik dan menimbulkan distres atau hendaya fungsi, sambil menyingkirkan penyebab medis umum, zat/obat, serta menilai risiko bunuh diri atau kekerasan.
-- **Tatalaksana, keselamatan & tindak lanjut:** Bangun hubungan terapeutik yang aman dan non-stigma, kombinasikan intervensi psikologis/psikososial dan farmakoterapi sesuai indikasi, libatkan keluarga/sistem pendukung secara tepat, dan pantau keamanan serta kepatuhan terapi.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Psikopatologi, Status Mental & Gangguan Jiwa Dasar**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Psikopatologi, Status Mental & Gangguan Jiwa Dasar**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Psikopatologi, Status Mental & Gangguan Jiwa Dasar** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.

@@ -1,9 +1,26 @@
 # Restless legs syndrome (RLS)
 
-Restless Legs Syndrome (RLS / Willis-Ekbom disease) adalah gangguan sensorimotor neurologis yang ditandai dorongan kuat untuk menggerakkan tungkai (sering disertai rasa tidak nyaman/parestesia di dalam tungkai) yang muncul atau memburuk saat istirahat/duduk/berbaring, membaik sebagian atau seluruhnya dengan bergerak, dan lebih menonjol pada sore/malam hari.
+**Restless legs syndrome (RLS)** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & patofisiologi:** Restless Legs Syndrome (RLS / Willis-Ekbom disease) adalah gangguan sensorimotor neurologis yang ditandai dorongan kuat untuk menggerakkan tungkai (sering disertai rasa tidak nyaman/parestesia di dalam tungkai) yang muncul atau memburuk saat istirahat/duduk/berbaring, membaik sebagian atau seluruhnya dengan bergerak, dan lebih menonjol pada sore/malam hari.
-- **Evaluasi & diagnosis klinis:** Pastikan kriteria klinis utama RLS, bedakan dari akatisia akibat obat, kram tungkai malam hari, neuropati perifer, atau insufisiensi vena, serta evaluasi faktor pemicu/sekunder seperti defisiensi besi (periksa feritin/saturasi transferin), kehamilan, gagal ginjal, atau obat antidepresan/antidopaminergik.
-- **Tatalaksana, pemantauan & tanda bahaya:** Koreksi defisiensi besi bila ditemukan, kurangi pemicu (kafein, alkohol, nikotin, kurang tidur, atau obat pemicu bila memungkinkan), terapkan higiene tidur dan peregangan/aktivitas ringan, serta pilih farmakoterapi sesuai pedoman dengan mewaspadai augmentasi pada penggunaan dopaminergik jangka panjang.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Restless legs syndrome (RLS)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Restless legs syndrome (RLS)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Restless legs syndrome (RLS)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.

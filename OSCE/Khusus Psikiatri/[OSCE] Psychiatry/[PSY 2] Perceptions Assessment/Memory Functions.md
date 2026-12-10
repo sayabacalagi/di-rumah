@@ -1,10 +1,26 @@
-# Fungsi Memori (*Memory Functions*)
+# Memory Functions
 
-**Memori (*memory*)** adalah proses meregistrasi, menyimpan, dan memanggil kembali informasi, yang dibedakan berdasarkan rentang waktunya menjadi **memori jangka pendek/baru (*recent memory*)** (menit, jam, atau beberapa hari) dan **memori jangka panjang/jauh (*remote memory*)** (bertahun-tahun).
+**Memory Functions** merupakan topik materi kedokteran pada ranah **[PSY 2] Perceptions Assessment** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Cara Menilai Fungsi Memori
+---
 
-- **Memori jangka panjang (*remote*):** Tanyakan tanggal penting (ulang tahun/hari jadi), nama sekolah, pekerjaan lama, atau peristiwa masa lalu; umumnya masih terpelihara pada demensia awal dan dapat terganggu pada stadium lanjut.
-- **Memori jangka pendek (*recent*):** Tanyakan cuaca/kejadian hari ini, jadwal kontrol terakhir, obat yang sedang diminum, atau hasil lab terbaru; sering terganggu pada delirium dan demensia, serta dipengaruhi kecemasan, depresi, atau disabilitas intelektual.
-- **Kemampuan belajar baru (*new learning*):** Berikan 3–4 kata untuk diulang pasien, lanjutkan pemeriksaan selama 3–5 menit, lalu minta pasien menyebutkan ulang kata tersebut sambil menilai ketepatan, kesadaran lupa, atau konfabulasi.
-- **Catatan klinis:** Gangguan amnestik mengganggu memori atau belajar baru dan menurunkan fungsi sosial/pekerjaan tanpa gangguan kognitif global khas delirium atau demensia.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Memory Functions**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Memory Functions**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Memory Functions** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.

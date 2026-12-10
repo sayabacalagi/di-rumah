@@ -1,9 +1,26 @@
 # Luka Bakar (Burns)
 
-Luka bakar adalah kerusakan jaringan kulit dan jaringan di bawahnya akibat paparan energi panas (termal), listrik, kimia, atau radiasi yang memicu respons inflamasi lokal dan sistemik serta pergeseran cairan intravaskular ke interstisial pada luka bakar luas.
+**Luka Bakar (Burns)** merupakan topik materi kedokteran pada ranah **Bedah** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & patofisiologi:** Luka bakar adalah kerusakan jaringan kulit dan jaringan di bawahnya akibat paparan energi panas (termal), listrik, kimia, atau radiasi yang memicu respons inflamasi lokal dan sistemik serta pergeseran cairan intravaskular ke interstisial pada luka bakar luas.
-- **Evaluasi & diagnosis klinis:** Penilaian awal mencakup survei jalan napas dan trauma inhalasi (jelaga/suara serak/stridor/luka bakar wajah), estimasi luas permukaan tubuh (% TBSA, misalnya Rule of Nines atau Lund-Browder) khusus luka bakar derajat II–III, kedalaman luka (derajat I, II superfisial/dalam, III, IV), dan berat badan pasien.
-- **Tatalaksana, pemantauan & tanda bahaya:** Resusitasi cairan kristaloid (misalnya Ringer Laktat) dihitung sesuai formula pedoman sejak waktu kejadian dan dititrasi berdasarkan diuresis (target sekitar 0,5 mL/kg/jam pada dewasa; lebih tinggi pada anak), disertai manajemen nyeri, perawatan luka aseptik, profilaksis tetanus bila perlu, serta rujukan dini ke unit luka bakar untuk kriteria berat/kompleks.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Luka Bakar (Burns)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Luka Bakar (Burns)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Luka Bakar (Burns)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.

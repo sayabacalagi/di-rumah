@@ -1,9 +1,26 @@
 # Diuresis
 
-Diuresis adalah peningkatan produksi urin oleh ginjal melalui modulasi reabsorpsi natrium, air, atau zat terlarut di sepanjang segmen nefron, yang dimanfaatkan secara klinis untuk mengatasi retensi cairan/edema maupun mengevaluasi perfusi ginjal.
+**Diuresis** merupakan topik materi kedokteran pada ranah **Nefro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & patofisiologi:** Diuresis adalah peningkatan produksi urin oleh ginjal melalui modulasi reabsorpsi natrium, air, atau zat terlarut di sepanjang segmen nefron, yang dimanfaatkan secara klinis untuk mengatasi retensi cairan/edema maupun mengevaluasi perfusi ginjal.
-- **Evaluasi & diagnosis klinis:** Bedakan peningkatan urin fisiologis (misalnya asupan cairan berlebih atau fase pemulihan cedera/obstruksi) dengan diuresis terinduksi obat (diuretik loop, tiazid, hemat kalium, atau osmotik), sambil memantau keseimbangan cairan, tekanan darah, berat badan, elektrolit, dan kreatinin.
-- **Tatalaksana, pemantauan & tanda bahaya:** Gunakan diuretik sesuai indikasi dan target klinis (seperti kongesti pada gagal jantung, edema sindrom nefrotik/sirosis, atau hipertensi), hindari dehidrasi/hipovolemia atau gangguan elektrolit (hipokalemia, hiponatremia, hiperkalemia), dan sesuaikan pada gangguan ginjal.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Diuresis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Diuresis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Diuresis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.

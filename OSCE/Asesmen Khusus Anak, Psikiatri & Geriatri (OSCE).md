@@ -1,9 +1,26 @@
 # Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)
 
-Asesmen khusus anak, psikiatri, dan geriatri menyesuaikan pendekatan anamnesis, komunikasi, dan pemeriksaan klinis dengan tahap perkembangan, kondisi psikopatologis, serta kerentanan fisiologis/fungsional pasien.
+**Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)** merupakan topik materi kedokteran pada ranah **OSCE** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Asesmen khusus anak, psikiatri, dan geriatri menyesuaikan pendekatan anamnesis, komunikasi, dan pemeriksaan klinis dengan tahap perkembangan, kondisi psikopatologis, serta kerentanan fisiologis/fungsional pasien.
-- **Evaluasi & pelaksanaan klinis:** Pada anak, libatkan orang tua/pengasuh sambil menyesuaikan komunikasi dengan usia anak serta menilai tumbuh kembang, imunisasi, dan tanda bahaya; pada psikiatri, bangun rapport, lakukan MSE sistematis dan nilai risiko bahaya/tilikan; pada geriatri, nilai status fungsional, kognisi, mobilitas, nutrisi, dan polifarmasi.
-- **Tatalaksana, keselamatan & tindak lanjut:** Pastikan keamanan fisik dan emosional pasien selama asesmen, jaga kerahasiaan dan empati, serta susun rencana tatalaksana, edukasi keluarga/pendamping, dan rujukan multidisiplin yang tepat.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **IDAI, AAP & WHO (edisi mutakhir)**.

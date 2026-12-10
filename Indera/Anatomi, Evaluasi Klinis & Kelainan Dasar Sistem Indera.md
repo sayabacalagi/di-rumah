@@ -1,9 +1,26 @@
 # Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera
 
-Sistem indera (terutama penglihatan/mata dan pendengaran-keseimbangan/telinga serta saluran napas atas terkait) menerima rangsang sensorik dan meneruskannya ke sistem saraf pusat untuk persepsi dan refleks protektif.
+**Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera** merupakan topik materi kedokteran pada ranah **Indera** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & patofisiologi:** Sistem indera (terutama penglihatan/mata dan pendengaran-keseimbangan/telinga serta saluran napas atas terkait) menerima rangsang sensorik dan meneruskannya ke sistem saraf pusat untuk persepsi dan refleks protektif.
-- **Evaluasi & diagnosis klinis:** Evaluasi ketajaman penglihatan/visus, segmen anterior-posterior mata, atau fungsi pendengaran/otoskopi serta tanda bahaya lokal maupun sistemik secara sistematis.
-- **Tatalaksana, pemantauan & tanda bahaya:** Lindungi fungsi sensorik sejak dini, hindari tetes/obat atau manipulasi yang tidak sesuai indikasi, dan rujuk tepat waktu bila ditemukan ancaman kehilangan penglihatan/pendengaran atau infeksi berat.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Anatomi, Evaluasi Klinis & Kelainan Dasar Sistem Indera** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERDAMI & PERHATI-KL (edisi mutakhir)**.

@@ -1,9 +1,26 @@
 # Bipolar
 
-Gangguan bipolar adalah gangguan mood kronik yang ditandai episode berulang mania atau hipomania yang bergantian atau berdampingan dengan episode depresi mayor, memengaruhi energi, tidur, proses pikir, dan fungsi sosial-pekerjaan.
+**Bipolar** merupakan topik materi kedokteran pada ranah **Psikiatri** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & patofisiologi:** Gangguan bipolar adalah gangguan mood kronik yang ditandai episode berulang mania atau hipomania yang bergantian atau berdampingan dengan episode depresi mayor, memengaruhi energi, tidur, proses pikir, dan fungsi sosial-pekerjaan.
-- **Evaluasi & diagnosis klinis:** Bedakan mania (mood meningkat/ekspansif atau iritabel dan energi meningkat persisten >= 1 minggu atau memerlukan rawat inap, sering disertai berkurangnya kebutuhan tidur, grandiositas, bicara cepat/tekanan bicara, flight of ideas, distraktibilitas, dan perilaku berisiko) dengan hipomania (durasi lebih singkat dan tanpa psikosis atau hendaya berat/rawat inap) serta depresi bipolar.
-- **Tatalaksana, pemantauan & tanda bahaya:** Utamakan mood stabilizer dan/atau antipsikotik atipikal yang sesuai fase dan profil pasien (serta hindari monoterapi antidepresan pada bipolar I karena risiko switch ke mania/rapid cycling), pantau kadar/efek samping obat (seperti litium atau valproat), edukasi regulasi tidur/rutinitas, dan nilai risiko bunuh diri atau perilaku impulsif.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Bipolar**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Bipolar**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Bipolar** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PDSKJI, DSM-5-TR / ICD-11 & APA/NICE (edisi mutakhir)**.

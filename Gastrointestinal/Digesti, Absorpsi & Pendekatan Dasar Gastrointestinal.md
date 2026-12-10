@@ -1,9 +1,26 @@
 # Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal
 
-Sistem gastrointestinal memproses makanan dan cairan melalui motilitas, sekresi enzim/asam/empedu, pencernaan, dan absorpsi nutrisi serta air-elektrolit, dengan persarafan enterik, otonom, dan mikrobiota usus yang berperan penting pada fungsi dan gejala klinis.
+**Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal** merupakan topik materi kedokteran pada ranah **Gastrointestinal** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Sistem gastrointestinal memproses makanan dan cairan melalui motilitas, sekresi enzim/asam/empedu, pencernaan, dan absorpsi nutrisi serta air-elektrolit, dengan persarafan enterik, otonom, dan mikrobiota usus yang berperan penting pada fungsi dan gejala klinis.
-- **Evaluasi & penerapan klinis:** Anamnesis GI menilai karakteristik nyeri abdomen, mual/muntah, perubahan pola defekasi/feses, perdarahan saluran cerna, ikterus, atau penurunan berat badan, disertai inspeksi/auskultasi/perkusi/palpasi abdomen yang sistematis serta identifikasi tanda bahaya (alarm symptoms) dan abdomen akut.
-- **Tatalaksana, keselamatan & tindak lanjut:** Sesuaikan pemeriksaan penunjang dan tatalaksana awal dengan lokasi serta kegawatan keluhan, jaga hidrasi dan nutrisi, serta rujuk segera bila ada tanda perdarahan aktif berat, obstruksi/perforasi, atau ikterus obstruktif/infeksi berat.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Digesti, Absorpsi & Pendekatan Dasar Gastrointestinal** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PGI-PEGI, ACG / AGA / AASLD & WHO (edisi mutakhir)**.

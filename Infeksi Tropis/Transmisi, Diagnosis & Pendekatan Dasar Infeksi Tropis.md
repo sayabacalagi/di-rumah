@@ -1,9 +1,26 @@
 # Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis
 
-Infeksi tropis dipengaruhi interaksi patogen (bakteri, virus, parasit, jamur), vektor/lingkungan/reservoir, serta respons imun pejamu, sehingga riwayat paparan geografis, musim/iklim, kontak hewan/air/tanah, dan riwayat imunisasi sangat menentukan.
+**Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis** merupakan topik materi kedokteran pada ranah **Infeksi Tropis** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Infeksi tropis dipengaruhi interaksi patogen (bakteri, virus, parasit, jamur), vektor/lingkungan/reservoir, serta respons imun pejamu, sehingga riwayat paparan geografis, musim/iklim, kontak hewan/air/tanah, dan riwayat imunisasi sangat menentukan.
-- **Evaluasi & pelaksanaan klinis:** Perhatikan fase penyakit dan pola demam/gejala sistemik maupun organ spesifik (seperti demam akut berdarah/tropis, malaria, tifoid, leptospirosis, atau arbovirus), pilih pemeriksaan penunjang yang tepat sesuai hari sakit (misalnya darah rutin/trombosit/hematokrit, NS1/IgM/IgG, apusan darah tebal-tipis/RDT malaria, kultur, atau serologi/PCR), dan deteksi dini tanda peringatan (warning signs) atau syok/perdarahan.
-- **Tatalaksana, keselamatan & tindak lanjut:** Mulai terapi suportif (cairan/elektrolit, antipiretik aman dengan menghindari aspirin/NSAID bila ada risiko perdarahan/demam berdarah) dan antimikroba/antiparasit spesifik sesuai diagnosis/pedoman, terapkan pencegahan penularan dan pengendalian vektor/sanitasi, serta edukasi tanda bahaya untuk kontrol segera.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.

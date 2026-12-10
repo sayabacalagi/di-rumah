@@ -1,9 +1,26 @@
 # Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi
 
-Metodologi penelitian dan Evidence-Based Medicine (EBM) mengarahkan perumusan pertanyaan klinis/riset yang terstruktur, penelusuran dan telaah kritis bukti ilmiah, pemilihan desain studi serta analisis biostatistik yang tepat, hingga penyusunan karya tulis ilmiah/skripsi yang berintegritas.
+**Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi** merupakan topik materi kedokteran pada ranah **Metodologi Penelitian** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & prinsip dasar:** Metodologi penelitian dan Evidence-Based Medicine (EBM) mengarahkan perumusan pertanyaan klinis/riset yang terstruktur, penelusuran dan telaah kritis bukti ilmiah, pemilihan desain studi serta analisis biostatistik yang tepat, hingga penyusunan karya tulis ilmiah/skripsi yang berintegritas.
-- **Evaluasi & pelaksanaan klinis:** Rumuskan pertanyaan menggunakan kerangka yang sesuai (seperti PICO/PECO untuk pertanyaan klinis), sesuaikan desain studi dan sampel dengan tujuan serta kelayakan etis, nilai validitas internal/eksternal dan risiko bias (telaah kritis), serta pilih uji statistik sesuai skala variabel dan distribusi data.
-- **Tatalaksana, keselamatan & tindak lanjut:** Susun kerangka penelitian yang logis dan dapat direplikasi, lengkapi persetujuan etik (ethical clearance) dan kejujuran akademik/sitasi, interpretasikan hasil secara proporsional (membedakan signifikansi statistik dan makna klinis), serta laporkan keterbatasan studi secara transparan.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **Pertanyaan Riset, EBM, Desain Studi, Biostatistik & Skripsi** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PNPK / pedoman perhimpunan profesi terkait & konsensus internasional (edisi mutakhir)**.

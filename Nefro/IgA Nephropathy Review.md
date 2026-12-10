@@ -1,9 +1,26 @@
 # IgA Nephropathy Review
 
-Nefropati IgA (penyakit Berger) adalah glomerulonefritis kronik tersering secara global, ditandai deposit dominan imunoglobulin A (IgA) di mesangium glomerulus yang memicu inflamasi dan fibrosis progresif pada sebagian pasien.
+**IgA Nephropathy Review** merupakan topik materi kedokteran pada ranah **Nefro** yang disusun bertahap dengan struktur **2 Lapisan Sitasi**: **Lapisan 1** untuk ilmu dasar, patofisiologi, dan keterampilan klinis sesuai kurikulum/BLG & *textbook* blok, serta **Lapisan 2** untuk pendekatan diagnosis, *red flags*, tatalaksana, dan pedoman klinis mutakhir.
 
-## Pendekatan Klinis & Tatalaksana
+---
 
-- **Konsep & patofisiologi:** Nefropati IgA (penyakit Berger) adalah glomerulonefritis kronik tersering secara global, ditandai deposit dominan imunoglobulin A (IgA) di mesangium glomerulus yang memicu inflamasi dan fibrosis progresif pada sebagian pasien.
-- **Evaluasi & diagnosis klinis:** Sering bermanifestasi sebagai hematuria makroskopik episodik yang muncul bersamaan atau segera setelah infeksi saluran napas atas/GI (synpharyngitic hematuria) atau hematuria mikroskopik persisten dengan proteinuria dan hipertensi; konfirmasi definitif melalui biopsi ginjal.
-- **Tatalaksana, pemantauan & tanda bahaya:** Kendalikan tekanan darah dan proteinuria (terutama dengan penghambat RAS seperti ACEi/ARB bila ada indikasi dan toleransi baik), modifikasi gaya hidup, pantau eGFR dan proteinuria berkala, serta evaluasi terapi imunosupresif/target khusus pada pasien berisiko progresi tinggi.
+## Ringkasan Klinis & Pembelajaran
+
+- **Lapisan 1 — Konsep & Patofisiologi/Prinsip Dasar:** Pahami mekanisme anatomi, fisiologi, biokimia/imunologi, atau prinsip patofisiologi yang mendasari **IgA Nephropathy Review**, termasuk faktor predisposisi, proses adaptasi/kompensasi, serta perubahan struktural atau fungsional yang terjadi.
+- **Lapisan 2 — Pendekatan Klinis, Diagnosis & Red Flags:** Susun anamnesis terarah, pemeriksaan fisik serta pemeriksaan penunjang yang rasional untuk menegakkan diagnosis dan membedakan diagnosis banding pada **IgA Nephropathy Review**, sambil mengenali **tanda bahaya (*red flags*)** yang menuntut stabilisasi segera atau rujukan cepat.
+- **Lapisan 2 — Tatalaksana, Pencegahan & Guideline Mutakhir:** Terapkan prinsip penatalaksanaan awal dan lanjutan, pencegahan komplikasi/kekambuhan, edukasi pasien/keluarga, serta tindak lanjut berbasis bukti sesuai pedoman klinis mutakhir.
+
+---
+
+## Lapisan 1: Ilmu Dasar & Keterampilan Klinis (BLG & Textbook Blok)
+
+- **Landasan Keilmuan:** Hubungkan struktur/fungsi normal sistem terkait pada **IgA Nephropathy Review** dengan mekanisme terjadinya kelainan, gejala, atau tanda klinis yang diamati.
+- **Keterampilan Klinis & Pemeriksaan:** Latih ketepatan anamnesis kronologi/faktor risiko, pemeriksaan fisik terfokus sesuai sistem organ, serta pemilihan pemeriksaan penunjang awal yang sesuai konteks klinis.
+
+---
+
+## Lapisan 2: Diagnosis, Red Flags, Tatalaksana & Guideline Mutakhir
+
+- **Penegakan Diagnosis & Evaluasi:** Integrasikan data klinis, pemeriksaan fisis, dan penunjang untuk mengonfirmasi diagnosis, menilai derajat keparahan, dan menyingkirkan kondisi yang menyerupai (*mimics*).
+- **Tanda Bahaya (*Red Flags*):** Waspadai perburukan cepat, gangguan jalan napas/pernapasan/sirkulasi (ABC), penurunan kesadaran, defisit neurologis fokal, nyeri hebat/akut, atau tanda kegawatan organ yang memerlukan penanganan darurat/rujukan.
+- **Rujukan Pedoman (*Guideline*):** Mengacu pada rujukan pedoman/konsensus klinis **PERNEFRI, KDIGO & AUA/EAU (edisi mutakhir)**.
