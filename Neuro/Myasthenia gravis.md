@@ -1,9 +1,9 @@
 # Myasthenia gravis
 
-**Myasthenia gravis** merupakan topik materi kedokteran/kesehatan pada ranah **Neuro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Miastenia gravis adalah gangguan transmisi neuromuskular autoimun (umumnya akibat autoantibodi terhadap reseptor asetilkolin/AChR atau MuSK di membran postsinaptik neuromuscular junction) yang menyebabkan kelemahan otot skeletal fluktuatif dan mudah lelah (fatigability).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Myasthenia gravis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Miastenia gravis adalah gangguan transmisi neuromuskular autoimun (umumnya akibat autoantibodi terhadap reseptor asetilkolin/AChR atau MuSK di membran postsinaptik neuromuscular junction) yang menyebabkan kelemahan otot skeletal fluktuatif dan mudah lelah (fatigability).
+- **Evaluasi & diagnosis klinis:** Khasnya kelemahan memburuk dengan aktivitas berulang atau menjelang sore/malam dan membaik setelah istirahat, sering mengenai otot ekstraokular (ptosis, diplopia), bulbar (disartria, disfagia, kelemahan mengunyah), atau proksimal ekstremitas/otot napas; nilai refleks fisiologis (tetap normal) dan periksa antibodi/elektrofisiologi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Gunakan inhibitor asetilkolinesterase (seperti piridostigmin) untuk perbaikan gejala simtomatik, pertimbangkan terapi imunomodulator/imunosupresif dan evaluasi timus/timoma sesuai indikasi, serta waspadai krisis miastenik (ancaman gagal napas/bulbar) yang memerlukan perawatan intensif segera.

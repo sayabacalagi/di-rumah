@@ -1,9 +1,9 @@
 # Bipolar
 
-**Bipolar** merupakan topik materi kedokteran/kesehatan pada ranah **Psikiatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Gangguan bipolar adalah gangguan mood kronik yang ditandai episode berulang mania atau hipomania yang bergantian atau berdampingan dengan episode depresi mayor, memengaruhi energi, tidur, proses pikir, dan fungsi sosial-pekerjaan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Bipolar**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Gangguan bipolar adalah gangguan mood kronik yang ditandai episode berulang mania atau hipomania yang bergantian atau berdampingan dengan episode depresi mayor, memengaruhi energi, tidur, proses pikir, dan fungsi sosial-pekerjaan.
+- **Evaluasi & diagnosis klinis:** Bedakan mania (mood meningkat/ekspansif atau iritabel dan energi meningkat persisten >= 1 minggu atau memerlukan rawat inap, sering disertai berkurangnya kebutuhan tidur, grandiositas, bicara cepat/tekanan bicara, flight of ideas, distraktibilitas, dan perilaku berisiko) dengan hipomania (durasi lebih singkat dan tanpa psikosis atau hendaya berat/rawat inap) serta depresi bipolar.
+- **Tatalaksana, pemantauan & tanda bahaya:** Utamakan mood stabilizer dan/atau antipsikotik atipikal yang sesuai fase dan profil pasien (serta hindari monoterapi antidepresan pada bipolar I karena risiko switch ke mania/rapid cycling), pantau kadar/efek samping obat (seperti litium atau valproat), edukasi regulasi tidur/rutinitas, dan nilai risiko bunuh diri atau perilaku impulsif.

@@ -1,9 +1,9 @@
 # Rheumatoid arthritis
 
-**Rheumatoid arthritis** merupakan topik materi kedokteran/kesehatan pada ranah **Muskuloskeletal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Rheumatoid arthritis (RA) adalah penyakit autoimun inflamasi kronik sistemik yang terutama menyebabkan poliartritis simetris erosif pada sendi kecil dan besar, disertai manifestasi ekstraartikular bila tidak terkendali.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Rheumatoid arthritis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Rheumatoid arthritis (RA) adalah penyakit autoimun inflamasi kronik sistemik yang terutama menyebabkan poliartritis simetris erosif pada sendi kecil dan besar, disertai manifestasi ekstraartikular bila tidak terkendali.
+- **Evaluasi & diagnosis klinis:** Curigai pada nyeri dan pembengkakan sendi inflamasi simetris (terutama MCP, PIP, pergelangan tangan, atau MTP) dengan kaku sendi pagi hari berlangsung lama (> 30–60 menit) selama beberapa minggu, dukung dengan pemeriksaan inflamasi (LED/CRP), faktor reumatoid (RF), anti-CCP, dan pencitraan sendi.
+- **Tatalaksana, pemantauan & tanda bahaya:** Mulai DMARD (terutama metotreksat bila tidak ada kontraindikasi) sedini mungkin sesuai strategi treat-to-target untuk mencapai remisi atau aktivitas penyakit rendah, gunakan kortikosteroid/NSAID jangka pendek atau jembatan secara terukur bila perlu, pantau toksisitas obat, dan dukung rehabilitasi sendi.

@@ -1,9 +1,9 @@
 # IgA Nephropathy Review
 
-**IgA Nephropathy Review** merupakan topik materi kedokteran/kesehatan pada ranah **Nefro** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Nefropati IgA (penyakit Berger) adalah glomerulonefritis kronik tersering secara global, ditandai deposit dominan imunoglobulin A (IgA) di mesangium glomerulus yang memicu inflamasi dan fibrosis progresif pada sebagian pasien.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **IgA Nephropathy Review**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Nefropati IgA (penyakit Berger) adalah glomerulonefritis kronik tersering secara global, ditandai deposit dominan imunoglobulin A (IgA) di mesangium glomerulus yang memicu inflamasi dan fibrosis progresif pada sebagian pasien.
+- **Evaluasi & diagnosis klinis:** Sering bermanifestasi sebagai hematuria makroskopik episodik yang muncul bersamaan atau segera setelah infeksi saluran napas atas/GI (synpharyngitic hematuria) atau hematuria mikroskopik persisten dengan proteinuria dan hipertensi; konfirmasi definitif melalui biopsi ginjal.
+- **Tatalaksana, pemantauan & tanda bahaya:** Kendalikan tekanan darah dan proteinuria (terutama dengan penghambat RAS seperti ACEi/ARB bila ada indikasi dan toleransi baik), modifikasi gaya hidup, pantau eGFR dan proteinuria berkala, serta evaluasi terapi imunosupresif/target khusus pada pasien berisiko progresi tinggi.

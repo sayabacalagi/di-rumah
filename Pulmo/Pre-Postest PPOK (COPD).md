@@ -1,9 +1,9 @@
 # Pre-Postest PPOK (COPD)
 
-**Pre-Postest PPOK (COPD)** merupakan topik materi kedokteran/kesehatan pada ranah **Pulmo** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+PPOK ditandai keterbatasan aliran udara persisten dan gejala pernapasan kronik akibat paparan partikel/gas berbahaya (terutama asap rokok) yang memicu inflamasi kronik jalan napas dan kerusakan parenkim paru.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest PPOK (COPD)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** PPOK ditandai keterbatasan aliran udara persisten dan gejala pernapasan kronik akibat paparan partikel/gas berbahaya (terutama asap rokok) yang memicu inflamasi kronik jalan napas dan kerusakan parenkim paru.
+- **Evaluasi & diagnosis klinis:** Konfirmasi obstruksi persisten melalui spirometri pascabronkodilator (FEV1/FVC < 0,70), nilai beban gejala dan riwayat eksaserbasi, serta cari komorbiditas kardiovaskular, metabolik, atau tanda eksaserbasi akut/gagal napas.
+- **Tatalaksana, pemantauan & tanda bahaya:** Prioritaskan penghentian merokok, berikan bronkodilator (LAMA/LABA sesuai klasifikasi), rehabilitasi paru, dan vaksinasi, serta tangani eksaserbasi akut dengan bronkodilator, kortikosteroid sistemik bila diindikasikan, oksigen terkontrol, dan antibiotik bila ada tanda infeksi bakteri.

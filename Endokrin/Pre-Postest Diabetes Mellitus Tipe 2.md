@@ -1,9 +1,9 @@
 # Pre-Postest Diabetes Mellitus Tipe 2
 
-Diabetes mellitus tipe 2 adalah gangguan metabolik heterogen yang ditandai kombinasi resistensi insulin pada jaringan target dan disfungsi progresif sekresi insulin sel beta pankreas, yang berujung pada hiperglikemia kronik dan komplikasi mikrovaskular serta makrovaskular.
+Diabetes mellitus tipe 2 ditandai kombinasi resistensi insulin perifer dan penurunan sekresi insulin sel beta pankreas yang progresif, sering berkaitan dengan obesitas/sindrom metabolik, riwayat keluarga, dan usia.
 
 ## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi:** Diabetes mellitus tipe 2 adalah gangguan metabolik heterogen yang ditandai kombinasi resistensi insulin pada jaringan target dan disfungsi progresif sekresi insulin sel beta pankreas, yang berujung pada hiperglikemia kronik dan komplikasi mikrovaskular serta makrovaskular.
-- **Evaluasi & diagnosis klinis:** Dapat terdeteksi melalui gejala hiperglikemia atau skrining faktor risiko; evaluasi kadar glukosa puasa/GD2PP/HbA1c, tekanan darah, profil lipid, fungsi ginjal (eGFR & albuminuria), mata, kaki diabetik, serta komorbid kardiovaskular/ginjal untuk menentukan target dan pilihan terapi.
-- **Tatalaksana, pemantauan & tanda bahaya:** Kombinasi edukasi terstruktur, pengaturan pola makan sehat dan aktivitas fisik teratur, serta farmakoterapi antihiperglikemia (dengan metformin sebagai lini awal bila tidak ada kontraindikasi, dan penambahan agen dengan manfaat kardiovaskular/ginjal atau insulin sesuai kebutuhan klinis) dengan pemantauan berkala.
+- **Konsep & patofisiologi:** Diabetes mellitus tipe 2 ditandai kombinasi resistensi insulin perifer dan penurunan sekresi insulin sel beta pankreas yang progresif, sering berkaitan dengan obesitas/sindrom metabolik, riwayat keluarga, dan usia.
+- **Evaluasi & diagnosis klinis:** Evaluasi kadar glukosa darah (puasa/GD2PP/HbA1c), risiko kardiovaskular-ginjal, tekanan darah, lipid, fungsi ginjal (eGFR & albuminuria), pemeriksaan mata dan kaki, serta kepatuhan gaya hidup dan obat.
+- **Tatalaksana, pemantauan & tanda bahaya:** Terapkan modifikasi gaya hidup terstruktur bersama farmakoterapi antihiperglikemia yang sesuai profil risiko (dengan metformin lini awal bila tidak ada kontraindikasi, serta tambahan agen dengan manfaat jantung/ginjal atau insulin bila target belum tercapai) dan cegah hipoglikemia maupun komplikasi mikrovaskular/makrovaskular.
