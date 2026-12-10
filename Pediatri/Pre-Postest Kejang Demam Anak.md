@@ -1,9 +1,9 @@
 # Pre-Postest Kejang Demam Anak
 
-**Pre-Postest Kejang Demam Anak** merupakan topik materi kedokteran/kesehatan pada ranah **Pediatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Kejang demam adalah bangkitan kejang pada anak yang terjadi bersamaan dengan kenaikan suhu tubuh (>= 38 C) akibat proses ekstrakranium (umumnya infeksi virus saluran napas/cerna), tanpa bukti infeksi sistem saraf pusat, gangguan metabolik akut, atau riwayat kejang tanpa demam sebelumnya, lazimnya pada usia 6 bulan hingga 5 tahun.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Kejang Demam Anak**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Kejang demam adalah bangkitan kejang pada anak yang terjadi bersamaan dengan kenaikan suhu tubuh (>= 38 C) akibat proses ekstrakranium (umumnya infeksi virus saluran napas/cerna), tanpa bukti infeksi sistem saraf pusat, gangguan metabolik akut, atau riwayat kejang tanpa demam sebelumnya, lazimnya pada usia 6 bulan hingga 5 tahun.
+- **Evaluasi & diagnosis klinis:** Bedakan kejang demam sederhana (umum/tonik-klonik, durasi < 15 menit, tidak berulang dalam 24 jam) dan kejang demam kompleks (fokal, durasi >= 15 menit, atau berulang dalam 24 jam), sambil menyingkirkan meningitis/ensefalitis terutama pada bayi < 12 bulan atau bila ada tanda rangsang meningeal/kesadaran tidak pulih.
+- **Tatalaksana, pemantauan & tanda bahaya:** Saat kejang berlangsung, amankan jalan napas/posisi miring (recovery position), longgarkan pakaian, jangan memasukkan benda ke mulut, dan hentikan kejang akut bila berlangsung > 5 menit sesuai protokol (misalnya diazepam rektal/IV/midazolam); obati penyebab demam dan edukasi orang tua mengenai penanganan kejang di rumah serta tanda bahaya.

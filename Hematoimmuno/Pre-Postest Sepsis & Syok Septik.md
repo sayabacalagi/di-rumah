@@ -1,9 +1,9 @@
 # Pre-Postest Sepsis & Syok Septik
 
-**Pre-Postest Sepsis & Syok Septik** merupakan topik materi kedokteran/kesehatan pada ranah **Hematoimmuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Sepsis adalah disfungsi organ yang mengancam jiwa akibat disregulasi respons pejamu terhadap infeksi; syok septik adalah subset sepsis dengan kelainan sirkulasi, seluler, dan metabolik berat (ditandai kebutuhan vasopresor untuk mempertahankan MAP >= 65 mmHg dan laktat serum > 2 mmol/L meskipun resusitasi cairan adekuat).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Sepsis & Syok Septik**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Sepsis adalah disfungsi organ yang mengancam jiwa akibat disregulasi respons pejamu terhadap infeksi; syok septik adalah subset sepsis dengan kelainan sirkulasi, seluler, dan metabolik berat (ditandai kebutuhan vasopresor untuk mempertahankan MAP >= 65 mmHg dan laktat serum > 2 mmol/L meskipun resusitasi cairan adekuat).
+- **Evaluasi & diagnosis klinis:** Evaluasi cepat tanda infeksi dan disfungsi organ (perubahan status mental, takipnea/hipoksia, oliguria, hipotensi, hipoperfusi kulit/mottling, peningkatan laktat, trombositopenia, atau koagulopati), ambil kultur mikrobiologi sebelum antibiotik jika tidak menunda terapi, dan nilai skor klinis pendukung.
+- **Tatalaksana, pemantauan & tanda bahaya:** Tangani sebagai kegawatdaruratan medis dengan resusitasi cairan kristaloid awal, pemberian antibiotik spektrum luas yang tepat sedini mungkin, kontrol sumber infeksi (source control), vasopresor (norepinefrin sebagai pilihan utama) bila hipotensi refrakter cairan, serta pemantauan perfusi dan fungsi organ ketat.

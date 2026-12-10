@@ -1,9 +1,9 @@
 # Pre-Postest Diabetes Mellitus Tipe 1
 
-**Pre-Postest Diabetes Mellitus Tipe 1** merupakan topik materi kedokteran/kesehatan pada ranah **Endokrin** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Diabetes mellitus tipe 1 adalah gangguan metabolik kronik akibat destruksi sel beta pankreas (umumnya dimediasi autoimun) yang menyebabkan defisiensi insulin absolut dan hiperglikemia, sehingga bergantung pada terapi insulin eksogen untuk bertahan hidup.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Diabetes Mellitus Tipe 1**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Diabetes mellitus tipe 1 adalah gangguan metabolik kronik akibat destruksi sel beta pankreas (umumnya dimediasi autoimun) yang menyebabkan defisiensi insulin absolut dan hiperglikemia, sehingga bergantung pada terapi insulin eksogen untuk bertahan hidup.
+- **Evaluasi & diagnosis klinis:** Sering muncul dengan gejala klasik poliuria, polidipsia, polifagia, penurunan berat badan, kelelahan, atau langsung dengan Ketoasidosis Diabetik (KAD) (napas bau aseton/Kussmaul, mual/muntah, nyeri perut, kesadaran menurun); konfirmasi dengan glukosa darah, HbA1c, dan penanda autoantibodi/C-peptide bila diperlukan.
+- **Tatalaksana, pemantauan & tanda bahaya:** Terapi utama adalah pemberian insulin basal-bolus (atau pompa insulin) yang disesuaikan dengan asupan karbohidrat, aktivitas fisik, dan kadar glukosa darah, disertai edukasi pemantauan glukosa mandiri, pencegahan/penanganan hipoglikemia dan KAD, serta dukungan psikososial.

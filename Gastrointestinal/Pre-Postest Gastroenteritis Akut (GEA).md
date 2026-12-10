@@ -1,9 +1,9 @@
 # Pre-Postest Gastroenteritis Akut (GEA)
 
-**Pre-Postest Gastroenteritis Akut (GEA)** merupakan topik materi kedokteran/kesehatan pada ranah **Gastrointestinal** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Gastroenteritis akut adalah peradangan mukosa saluran cerna yang umumnya disebabkan infeksi virus (seperti rotavirus/norovirus), bakteri, atau parasit, ditandai perubahan frekuensi/konsistensi feses (diare cair/berlendir/berdarah) dengan atau tanpa mual, muntah, nyeri abdomen, dan demam.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Gastroenteritis Akut (GEA)**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Gastroenteritis akut adalah peradangan mukosa saluran cerna yang umumnya disebabkan infeksi virus (seperti rotavirus/norovirus), bakteri, atau parasit, ditandai perubahan frekuensi/konsistensi feses (diare cair/berlendir/berdarah) dengan atau tanpa mual, muntah, nyeri abdomen, dan demam.
+- **Evaluasi & diagnosis klinis:** Fokus utama penilaian klinis adalah menentukan derajat dehidrasi (tanpa dehidrasi, dehidrasi ringan-sedang, atau dehidrasi berat) serta mengidentifikasi tanda bahaya seperti diare berdarah/disentri, demam tinggi, nyeri perut hebat, tanda syok/hipovolemia, atau risiko tinggi pada bayi, lansia, dan immunocompromised.
+- **Tatalaksana, pemantauan & tanda bahaya:** Pilar utama tatalaksana adalah rehidrasi oral (Oralit/ORS) pada tanpa/dehidrasi ringan-sedang atau cairan intravena pada dehidrasi berat/tidak toleran oral, melanjutkan nutrisi/ASI sedini mungkin, suplementasi zink pada anak sesuai pedoman, serta penggunaan antimikroba hanya bila ada indikasi klinis spesifik.

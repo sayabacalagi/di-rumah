@@ -1,9 +1,9 @@
 # Pre-Postest Anafilaksis
 
-**Pre-Postest Anafilaksis** merupakan topik materi kedokteran/kesehatan pada ranah **Hematoimmuno** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Anafilaksis adalah reaksi hipersensitivitas sistemik akut, berat, dan berpotensi mengancam jiwa yang terjadi mendadak akibat pelepasan mediator vasoaktif dan inflamasi (seperti histamin) dari sel mast dan basofil, paling sering dipicu makanan, obat, atau sengatan serangga.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Pre-Postest Anafilaksis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & patofisiologi:** Anafilaksis adalah reaksi hipersensitivitas sistemik akut, berat, dan berpotensi mengancam jiwa yang terjadi mendadak akibat pelepasan mediator vasoaktif dan inflamasi (seperti histamin) dari sel mast dan basofil, paling sering dipicu makanan, obat, atau sengatan serangga.
+- **Evaluasi & diagnosis klinis:** Kenali secara cepat awitan akut (menit hingga beberapa jam) yang melibatkan kulit/mukosa (urtikaria, pruritus, flushing, angioedema bibir/lidah/uvula) disertai gangguan napas (stridor, mengi, bronkospasme, hipoksia), hipotensi/syok/sinkop, atau gejala GI berat.
+- **Tatalaksana, pemantauan & tanda bahaya:** Epinefrin intramuskular (paha anterolateral) segera merupakan terapi lini pertama yang tidak boleh ditunda, dikombinasikan dengan penilaian ABC, posisi terlentang/tungkai ditinggikan bila hipotensi (kecuali distres napas berat), oksigen, resusitasi cairan IV, serta terapi tambahan (antihistamin/kortikosteroid) dan observasi pascareaksi plus rencana pencegahan/identifikasi pemicu.
