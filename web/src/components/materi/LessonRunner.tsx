@@ -170,6 +170,45 @@ export function LessonRunner({
   const [preResult, setPreResult] = useState<GradeResult | null>(initialPreResult);
   const [postResult, setPostResult] = useState<GradeResult | null>(initialPostResult);
 
+  const quizStorageKey = `dr_lesson_quiz:${lesson.systemSlug}/${lesson.slug}`;
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(quizStorageKey);
+      if (!raw) return;
+      const parsed = JSON.parse(raw) as {
+        preResult?: GradeResult | null;
+        postResult?: GradeResult | null;
+        postAnswers?: Record<string, string>;
+      };
+      if (!initialPreResult && parsed.preResult) {
+        setPreResult(parsed.preResult);
+        if (!initialPostResult && !parsed.postResult) {
+          setStage("material");
+        }
+      }
+      if (!initialPostResult && parsed.postResult) {
+        setPostResult(parsed.postResult);
+        if (parsed.postAnswers) setPostAnswers(parsed.postAnswers);
+        setStage("posttest");
+      }
+    } catch {
+      // Abaikan jika localStorage tidak tersedia
+    }
+  }, [initialPostResult, initialPreResult, quizStorageKey]);
+
+  useEffect(() => {
+    if (!preResult && !postResult) return;
+    try {
+      window.localStorage.setItem(
+        quizStorageKey,
+        JSON.stringify({ preResult, postResult, postAnswers })
+      );
+    } catch {
+      // Abaikan jika kuota penyimpanan penuh
+    }
+  }, [postAnswers, postResult, preResult, quizStorageKey]);
+
   const [remainingSec, setRemainingSec] = useState<number>(durationSec);
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
@@ -295,6 +334,49 @@ export function LessonRunner({
       : stage === "posttest" && postStarted && !postResult
         ? "posttest"
         : null;
+
+  const mustFinishPosttest = hasQuiz && Boolean(preResult) && !postResult;
+  const shouldWarnBeforeLeave =
+    hasQuiz && ((preStarted && !preResult) || mustFinishPosttest);
+
+  useEffect(() => {
+    if (!shouldWarnBeforeLeave) return;
+
+    const handleBeforeUnload = (e: BeforeUnloadEvent) => {
+      e.preventDefault();
+      e.returnValue = "";
+    };
+
+    const handleDocumentClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0) return;
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      const anchor = target?.closest("a[href]") as HTMLAnchorElement | null;
+      if (!anchor || anchor.target === "_blank") return;
+
+      const url = new URL(anchor.href, window.location.href);
+      const isSamePageHash =
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname &&
+        url.search === window.location.search;
+      if (isSamePageHash) return;
+
+      const ok = window.confirm(
+        "Pretest sudah dikunci, tetapi Posttest belum selesai. Jika keluar sekarang, nilai akhir dan poin belum masuk ke Raport & Ranking. Tetap keluar?"
+      );
+      if (!ok) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    };
+
+    window.addEventListener("beforeunload", handleBeforeUnload);
+    document.addEventListener("click", handleDocumentClick, true);
+    return () => {
+      window.removeEventListener("beforeunload", handleBeforeUnload);
+      document.removeEventListener("click", handleDocumentClick, true);
+    };
+  }, [shouldWarnBeforeLeave]);
 
   useEffect(() => {
     if (!activeMode || !deadlineRef.current) return;
@@ -463,6 +545,33 @@ export function LessonRunner({
             )}
           </button>
         </div>
+
+      {mustFinishPosttest && stage === "material" && (
+        <div
+          role="status"
+          className="flex flex-col gap-3 rounded-2xl border px-4 py-3.5 text-sm sm:flex-row sm:items-center sm:justify-between"
+          style={{
+            borderColor: "var(--dr-forest)",
+            backgroundColor: "var(--dr-surface-soft)",
+          }}
+        >
+          <p className="leading-relaxed" style={{ color: "var(--dr-ink)" }}>
+            <strong>Pretest terkunci ({preResult?.score}%).</strong> Selesaikan{" "}
+            <strong>Posttest</strong> sebelum keluar agar nilai akhir dan poin belajar tercatat di{" "}
+            <strong>Raport &amp; Ranking</strong>.
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setStage("posttest");
+              setErrorMsg("");
+            }}
+            className="dr-btn-primary shrink-0 rounded-full px-4 py-2 text-xs font-semibold"
+          >
+            Lanjut ke Posttest →
+          </button>
+        </div>
+      )}
 
       {/* TAHAP 1: PRETEST (hanya jika belum terkunci) */}
       {/* PLACEHOLDER TAHAP 1: PRETEST (format seragam saat bank soal sedang disusun) */}
