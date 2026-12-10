@@ -1,55 +1,21 @@
-# Attention Functions
+# Fungsi Atensi (*Attention Functions*)
 
-**Attention** is the capacity to concentrate on a specific stimulus or activity over time. An inattentive person may struggle with distractions, giving a history, or responding to questions.
+**Atensi (*attention*)** adalah kapasitas untuk memusatkan konsentrasi pada stimulus atau aktivitas tertentu secara berkelanjutan dari waktu ke waktu. Gangguan atensi dapat membuat pasien mudah terdistraksi, kurang runtut saat menyampaikan riwayat, atau kesulitan merespons pertanyaan secara terarah.
 
-## Common Tests of Attention
+## Tes Atensi yang Umum Digunakan
 
-### 1. Digit Span
+### 1. Rentang Angka (*Digit Span*)
+- **Tujuan:** Menilai rentang atensi jangka pendek dan kerja.
+- **Prosedur:** Sebutkan deret angka mulai dari 2 digit (~1 angka/detik), minta pasien mengulang (maju dan/atau mundur). Tambah panjang deret bila benar; beri 1 kali ulangan bila salah; hentikan setelah gagal 2 kali pada panjang yang sama.
+- **Kiat:** Hindari angka berurutan, tanggal mudah ditebak, atau nomor/kode yang sudah sangat familiar bagi pasien.
+- **Normal:** Umumnya minimal ~5 digit ke depan dan ~4 digit ke belakang (disesuaikan usia/pendidikan).
+- **Penyebab penurunan:** Delirium, demensia, disabilitas intelektual, dan kecemasan performa.
 
-Purpose: To test the patient's ability to concentrate.
+### 2. Pengurangan Serial 7 (*Serial 7s*)
+- **Instruksi:** *"Mulai dari 100, kurangi 7, lalu kurangi 7 lagi terus-menerus..."*
+- **Normal:** Umumnya selesai dalam ~1,5 menit dengan < 4 kesalahan (bergantung tingkat pendidikan/kemampuan hitung).
+- **Alternatif:** Pengurangan serial 3 atau hitung mundur bila pasien kesulitan berat.
+- **Faktor yang memengaruhi:** Delirium, demensia lanjut, disabilitas intelektual, kecemasan, depresi, dan tingkat pendidikan.
 
-- Procedure:
-    - Recite a series of digits, starting with two at a time
-    - Speak each number clearly at about one per second
-    - Ask the patient to repeat the numbers back
-    - Increase the series length if correct
-    - Try once more with another series if a mistake is made
-    - Stop after a second failure in a single series
-
-Tips for choosing digits:
-
-- Use familiar numerical sequences (street numbers, zip codes, etc.)
-- Avoid consecutive numbers, easily recognized dates, and sequences familiar to the patient
-
-Normal performance: At least five digits forward and four backward
-
-Causes of poor performance: delirium, dementia, intellectual disability, and performance anxiety
-
-### 2. Serial 7s
-
-Instruction: "Starting from 100, subtract 7, and keep subtracting 7..."
-
-Normal performance: Complete in 1½ minutes with fewer than four errors
-
-Alternative: If patient struggles, try 3s or counting backward
-
-Factors affecting performance: delirium, late-stage dementia, intellectual disability, anxiety, depression, educational level
-
-### 3. Spelling Backward
-
-Can substitute for Serial 7s
-
-Example: Spell "W-O-R-L-D" backward
-
-```mermaid
-graph TD
-    A[Start: Choose Test] --> B{Patient's Ability}
-    B -->|Good| C[Digit Span]
-    B -->|Moderate| D[Serial 7s]
-    B -->|Struggling| E[Spelling Backward]
-    C --> F[Forward: 5+ digits]
-    C --> G[Backward: 4+ digits]
-    D --> H[Complete in 1.5 min]
-    D --> I[Less than 4 errors]
-    E --> J[5-letter word]
-```
+### 3. Mengeja Mundur (*Spelling Backward*)
+- Dapat dipakai sebagai alternatif *Serial 7s* (misalnya mengeja kata 5 huruf seperti *"W-O-R-L-D"* atau kata setara dari belakang ke depan).

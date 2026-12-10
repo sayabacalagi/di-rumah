@@ -1,35 +1,10 @@
-# Insight Functions
+# Fungsi Tilikan (*Insight Functions*)
 
-**Definition:** Insight is the awareness of whether symptoms or behaviors are normal or abnormal, such as distinguishing between daydreams and hallucinations.
+**Tilikan (*insight*)** adalah kesadaran pasien mengenai apakah gejala, pengalaman, atau perilakunya bersifat normal atau abnormal—termasuk membedakan lamunan/imajinasi dengan halusinasi serta mengakui adanya gangguan medis atau psikiatrik.
 
-## Assessing Insight
+## Cara Menilai Tilikan
 
-Key questions to evaluate patient insight:
-
-- "What brings you to the hospital?"
-- "What seems to be the trouble?"
-- "What do you think is wrong?"
-
-Observe if the patient recognizes abnormalities in their:
-
-- Mood
-- Thoughts
-- Perceptions
-
-## Insight in Various Disorders
-
-| **Disorder Type** | **Insight Characteristics** |
-| --- | --- |
-| Psychotic Disorders | Often lack insight into their illness |
-| Neurologic Disorders (esp. parietal lobe) | May exhibit denial of impairment |
-
-## Example of Insight Assessment
-
-```mermaid
-graph TD
-    A[Ask patient about their condition] --> B{Patient's response}
-    B -->|Acknowledges abnormality| C[Good insight]
-    B -->|Denies any issues| D[Poor insight]
-    C --> E[Further assessment]
-    D --> F[Consider psychotic or neurologic disorders]
-```
+- **Pertanyaan kunci:** *"Apa yang membawa Anda ke rumah sakit/klinik?"*, *"Keluhan atau masalah apa yang sedang terjadi?"*, *"Menurut Anda, apa yang sebenarnya bermasalah?"*
+- **Amati kesadaran pasien terhadap kelainan pada:** *mood*, proses/isi pikiran, dan persepsi.
+- **Gangguan psikotik:** Sering menunjukkan tilikan buruk terhadap penyakitnya.
+- **Gangguan neurologis (terutama lobus parietal):** Dapat disertai penyangkalan defisit/gangguan (*anosognosia*).
