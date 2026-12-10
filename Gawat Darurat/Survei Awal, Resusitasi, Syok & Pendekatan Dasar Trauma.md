@@ -1,9 +1,9 @@
 # Survei Awal, Resusitasi, Syok & Pendekatan Dasar Trauma
 
-**Survei Awal, Resusitasi, Syok & Pendekatan Dasar Trauma** merupakan topik materi kedokteran/kesehatan pada ranah **Gawat Darurat** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Pendekatan gawat darurat dan trauma mengutamakan identifikasi dan koreksi cepat gangguan fisiologis yang mengancam nyawa sebelum diagnosis definitif ditegakkan, dimulai dari Primary Survey (ABCDE: Airway dengan proteksi servikal bila ada indikasi trauma, Breathing & ventilasi, Circulation dengan kontrol perdarahan/syok, Disability/GCS/pupil, Exposure & kontrol suhu).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Survei Awal, Resusitasi, Syok & Pendekatan Dasar Trauma**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Pendekatan gawat darurat dan trauma mengutamakan identifikasi dan koreksi cepat gangguan fisiologis yang mengancam nyawa sebelum diagnosis definitif ditegakkan, dimulai dari Primary Survey (ABCDE: Airway dengan proteksi servikal bila ada indikasi trauma, Breathing & ventilasi, Circulation dengan kontrol perdarahan/syok, Disability/GCS/pupil, Exposure & kontrol suhu).
+- **Evaluasi & pelaksanaan klinis:** Syok adalah kondisi hipoperfusi jaringan sistemik dan disfungsi seluler akibat ketidakseimbangan suplai-kebutuhan oksigen; bedakan secara klinis syok hipovolemik/hemoragik, kardiogenik, distributif (seperti syok septik atau anafilaksis), dan obstruktif (seperti tension pneumothorax, tamponade jantung, atau emboli paru masif) melalui tanda vital, perfusi perifer, JVP, bunyi jantung/paru, dan laktat/penunjang.
+- **Tatalaksana, keselamatan & tindak lanjut:** Lakukan resusitasi segera sesuai mekanisme (bebaskan jalan napas/oksigenasi/ventilasi, hentikan perdarahan aktif dengan tekanan langsung/torniket sesuai indikasi, resusitasi cairan kristaloid/produk darah terkontrol, vasopresor/epinefrin bila syok distributif/anafilaksis, atau dekompresi/tindakan spesifik pada syok obstruktif), lanjutkan Secondary Survey dan re-evaluasi berkelanjutan, serta rujuk segera bila memerlukan intervensi bedah/spesialistik.

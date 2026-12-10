@@ -1,9 +1,9 @@
 # Proses Penuaan, Asesmen Geriatri & Sindrom Lansia
 
-**Proses Penuaan, Asesmen Geriatri & Sindrom Lansia** merupakan topik materi kedokteran/kesehatan pada ranah **Geriatri** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Proses penuaan fisiologis menurunkan cadangan homeostatik multi-sistem sehingga pasien lanjut usia (geriatri) rentan terhadap presentasi penyakit atipikal, kerentanan obat/polifarmasi, serta sindrom geriatri multifaktorial.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Proses Penuaan, Asesmen Geriatri & Sindrom Lansia**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Proses penuaan fisiologis menurunkan cadangan homeostatik multi-sistem sehingga pasien lanjut usia (geriatri) rentan terhadap presentasi penyakit atipikal, kerentanan obat/polifarmasi, serta sindrom geriatri multifaktorial.
+- **Evaluasi & pelaksanaan klinis:** Evaluasi komprehensif (Comprehensive Geriatric Assessment / CGA) mencakup aspek medis, status fungsional (ADL & IADL), kognisi & afek (AMT/MMSE/Mini-Cog, GDS), mobilitas & risiko jatuh, nutrisi, dukungan sosial/lingkungan, serta peninjauan seluruh obat (rekonsiliasi obat dan potensi obat yang tidak tepat/PIMs).
+- **Tatalaksana, keselamatan & tindak lanjut:** Tetapkan tujuan perawatan yang realistis dan berpusat pada pasien/keluarga, pertahankan kemandirian fungsional dan keamanan lingkungan (pencegahan jatuh), sederhanakan regimen obat dengan dosis hati-hati, serta waspadai tanda bahaya seperti delirium akut, penurunan fungsional mendadak, dehidrasi, atau efek samping obat.

@@ -1,9 +1,9 @@
 # Aspek Medikolegal, Tanatologi, Toksikologi & Hukum Kedokteran
 
-**Aspek Medikolegal, Tanatologi, Toksikologi & Hukum Kedokteran** merupakan topik materi kedokteran/kesehatan pada ranah **Forensik** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Kedokteran forensik dan aspek medikolegal menjembatani ilmu kedokteran dengan hukum untuk membantu proses peradilan secara objektif, ilmiah, dan beretika, mencakup penilaian perlukaan/kekerasan, tanda kematian dan perkiraan saat kematian (tanatologi), keracunan/toksikologi, serta kepatuhan hukum praktik kedokteran.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Aspek Medikolegal, Tanatologi, Toksikologi & Hukum Kedokteran**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Kedokteran forensik dan aspek medikolegal menjembatani ilmu kedokteran dengan hukum untuk membantu proses peradilan secara objektif, ilmiah, dan beretika, mencakup penilaian perlukaan/kekerasan, tanda kematian dan perkiraan saat kematian (tanatologi), keracunan/toksikologi, serta kepatuhan hukum praktik kedokteran.
+- **Evaluasi & pelaksanaan klinis:** Catat temuan klinis dan perlukaan secara teliti, objektif, dan sistematis (lokasi anatomis, jenis luka, ukuran/karakteristik, tanda kekerasan tajam/tumpul/tembak/asfiksia, serta kesesuaian dengan mekanisme cedera), bedakan tanda kematian tidak pasti dan pasti, serta dokumentasikan rekam medis yang akurat dan terjaga kerahasiaannya.
+- **Tatalaksana, keselamatan & tindak lanjut:** Patuhi ketentuan perizinan praktik, informed consent, rahasia kedokteran, kewajiban pelaporan kasus tertentu sesuai regulasi, serta prosedur permintaan dan penyerahan Visum et Repertum (VeR) secara resmi kepada penyidik/otoritas berwenang tanpa mencampuradukkan opini hukum di luar kompetensi medis.

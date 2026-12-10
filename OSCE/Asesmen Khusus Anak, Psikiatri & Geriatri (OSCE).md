@@ -1,9 +1,9 @@
 # Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)
 
-**Asesmen Khusus Anak, Psikiatri & Geriatri (OSCE)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **OSCE** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
+Asesmen khusus anak, psikiatri, dan geriatri menyesuaikan pendekatan anamnesis, komunikasi, dan pemeriksaan klinis dengan tahap perkembangan, kondisi psikopatologis, serta kerentanan fisiologis/fungsional pasien.
 
-## Langkah-langkah Kunci & OSCE
+## Pendekatan Klinis & Tatalaksana
 
-- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
-- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
-- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.
+- **Konsep & prinsip dasar:** Asesmen khusus anak, psikiatri, dan geriatri menyesuaikan pendekatan anamnesis, komunikasi, dan pemeriksaan klinis dengan tahap perkembangan, kondisi psikopatologis, serta kerentanan fisiologis/fungsional pasien.
+- **Evaluasi & pelaksanaan klinis:** Pada anak, libatkan orang tua/pengasuh sambil menyesuaikan komunikasi dengan usia anak serta menilai tumbuh kembang, imunisasi, dan tanda bahaya; pada psikiatri, bangun rapport, lakukan MSE sistematis dan nilai risiko bahaya/tilikan; pada geriatri, nilai status fungsional, kognisi, mobilitas, nutrisi, dan polifarmasi.
+- **Tatalaksana, keselamatan & tindak lanjut:** Pastikan keamanan fisik dan emosional pasien selama asesmen, jaga kerahasiaan dan empati, serta susun rencana tatalaksana, edukasi keluarga/pendamping, dan rujukan multidisiplin yang tepat.

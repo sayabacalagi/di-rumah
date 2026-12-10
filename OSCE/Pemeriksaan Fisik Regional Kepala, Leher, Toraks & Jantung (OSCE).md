@@ -1,9 +1,9 @@
 # Pemeriksaan Fisik Regional Kepala, Leher, Toraks & Jantung (OSCE)
 
-**Pemeriksaan Fisik Regional Kepala, Leher, Toraks & Jantung (OSCE)** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **OSCE** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
+Pemeriksaan fisik regional kepala, leher, toraks, dan jantung mengintegrasikan inspeksi, palpasi, perkusi, dan auskultasi secara sistematis dan simetris untuk menilai struktur anatomi serta fungsi sistem pernapasan, kardiovaskular, dan regio kepala-leher.
 
-## Langkah-langkah Kunci & OSCE
+## Pendekatan Klinis & Tatalaksana
 
-- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
-- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
-- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.
+- **Konsep & prinsip dasar:** Pemeriksaan fisik regional kepala, leher, toraks, dan jantung mengintegrasikan inspeksi, palpasi, perkusi, dan auskultasi secara sistematis dan simetris untuk menilai struktur anatomi serta fungsi sistem pernapasan, kardiovaskular, dan regio kepala-leher.
+- **Evaluasi & pelaksanaan klinis:** Periksa regio kepala dan leher (termasuk KGB, tiroid, trakea, dan JVP bila relevan), lanjutkan toraks/paru (ekspansi dada, fremitus, perkusi, suara napas dan suara tambahan) serta jantung (inspeksi/palpasi iktus kordis, bunyi jantung S1–S2, bunyi tambahan, atau bising jantung) dengan pencahayaan, posisi pasien, dan etika/privasi yang baik.
+- **Tatalaksana, keselamatan & tindak lanjut:** Bedakan temuan normal, variasi fisiologis, dan tanda patologis, hindari menimbulkan nyeri berlebihan pada area sensitif, serta rangkum hasil pemeriksaan secara terstruktur untuk mendukung diagnosis kerja dan rencana lanjutan.

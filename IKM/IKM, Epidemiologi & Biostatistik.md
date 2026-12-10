@@ -1,9 +1,9 @@
 # IKM, Epidemiologi & Biostatistik
 
-**IKM, Epidemiologi & Biostatistik** merupakan topik materi kedokteran/kesehatan pada ranah **IKM** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Ilmu Kesehatan Masyarakat (IKM), epidemiologi, dan biostatistik mempelajari determinan kesehatan pada tingkat populasi, pola distribusi serta faktor risiko penyakit, dan metode kuantitatif untuk merancang, menganalisis, serta mengevaluasi intervensi kesehatan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **IKM, Epidemiologi & Biostatistik**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Ilmu Kesehatan Masyarakat (IKM), epidemiologi, dan biostatistik mempelajari determinan kesehatan pada tingkat populasi, pola distribusi serta faktor risiko penyakit, dan metode kuantitatif untuk merancang, menganalisis, serta mengevaluasi intervensi kesehatan.
+- **Evaluasi & pelaksanaan klinis:** Pahami ukuran frekuensi penyakit (insidens kumulatif, laju insidens, prevalens), ukuran asosiasi dan dampak (risiko relatif/RR, odds ratio/OR, risiko atribut/AR), potensi bias/confounding dalam desain studi (kohort, kasus-kontrol, potong lintang, uji klinis), serta uji hipotesis dan interval kepercayaan (p-value, 95% CI, sensitivitas/spesifisitas/PPV/NPV).
+- **Tatalaksana, keselamatan & tindak lanjut:** Terapkan prinsip pencegahan primer, sekunder, dan tersier serta pendekatan promosi kesehatan, surveilans, dan manajemen program kesehatan komunitas/fasilitas pelayanan primer berbasis data yang valid dan relevan dengan kebutuhan masyarakat.

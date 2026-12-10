@@ -1,9 +1,9 @@
 # Pemasangan Infus & Venipunktur
 
-**Pemasangan Infus & Venipunktur** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **OSCE** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
+Venipunktur dan pemasangan akses vena perifer (infus IV) adalah keterampilan prosedural dasar untuk pengambilan sampel darah diagnostik serta pemberian cairan intravena, obat, atau produk darah secara aman dan aseptik.
 
-## Langkah-langkah Kunci & OSCE
+## Pendekatan Klinis & Tatalaksana
 
-- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
-- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
-- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.
+- **Konsep & prinsip dasar:** Venipunktur dan pemasangan akses vena perifer (infus IV) adalah keterampilan prosedural dasar untuk pengambilan sampel darah diagnostik serta pemberian cairan intravena, obat, atau produk darah secara aman dan aseptik.
+- **Evaluasi & pelaksanaan klinis:** Verifikasi identitas pasien dan indikasi tindakan, pilih vena dan ukuran kateter/jarum yang sesuai, lakukan kebersihan tangan dan antisepsis kulit secara tepat, pasang torniket dengan aman, lakukan insersi dengan teknik yang benar, pastikan aliran lancar/aspirasi darah sesuai tujuan, dan fiksasi serta atur tetesan/aliran secara aman.
+- **Tatalaksana, keselamatan & tindak lanjut:** Terapkan pencegahan infeksi (asepsis, manajemen benda tajam/jarum aman tanpa recapping berisiko) dan pantau tanda komplikasi seperti nyeri hebat, bengkak/ekstravasasi/infiltrasi, hematoma, plebitis, atau infeksi lokal, serta edukasi pasien untuk melapor bila area tusukan nyeri atau bengkak.

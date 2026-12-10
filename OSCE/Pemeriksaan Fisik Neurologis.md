@@ -1,9 +1,9 @@
 # Pemeriksaan Fisik Neurologis
 
-**Pemeriksaan Fisik Neurologis** merupakan bagian dari materi keterampilan klinis & OSCE pada topik **OSCE** yang diterapkan secara sistematis, terstruktur, dan berbasis bukti klinis.
+Pemeriksaan fisik neurologis mengevaluasi fungsi sistem saraf pusat dan perifer secara terstruktur untuk membantu melokalisasi letak lesi (otak, batang otak, serebelum, medula spinalis, radiks, saraf perifer, neuromuskular, atau otot) serta menilai perjalanan klinisnya.
 
-## Langkah-langkah Kunci & OSCE
+## Pendekatan Klinis & Tatalaksana
 
-- **Persiapan & komunikasi:** Lakukan perkenalan, pastikan kenyamanan/privasi pasien, jelaskan tujuan pemeriksaan atau prosedur dengan bahasa yang empatik dan mudah dipahami, serta peroleh persetujuan tindakan bila diperlukan.
-- **Pelaksanaan & penilaian sistematis:** Jalankan tahapan pemeriksaan, penilaian, atau analisis sesuai urutan standar OSCE secara cermat, amati temuan normal maupun abnormal, dan catat hasil secara akurat.
-- **Interpretasi, keselamatan & tindak lanjut:** Hubungkan temuan dengan konteks klinis pasien, perhatikan indikasi/kontraindikasi/tanda bahaya, serta sampaikan rencana tatalaksana, edukasi, atau rujukan lanjutan dengan jelas.
+- **Konsep & prinsip dasar:** Pemeriksaan fisik neurologis mengevaluasi fungsi sistem saraf pusat dan perifer secara terstruktur untuk membantu melokalisasi letak lesi (otak, batang otak, serebelum, medula spinalis, radiks, saraf perifer, neuromuskular, atau otot) serta menilai perjalanan klinisnya.
+- **Evaluasi & pelaksanaan klinis:** Lakukan penilaian kesadaran/fungsi luhur, saraf kranialis (CN I–XII), sistem motorik (trofi, tonus, kekuatan otot, gerakan involunter, refleks fisiologis dan patologis), sensorik (eksteroseptif, proprioseptif, kortikal), koordinasi/serebelum, tanda rangsang meningeal, serta gaya berjalan (gait) sesuai indikasi kasus.
+- **Tatalaksana, keselamatan & tindak lanjut:** Interpretasikan pola defisit (misalnya UMN vs LMN, hemiparesis, defisit saraf kranialis, atau ataksia) secara sistematis, perhatikan keselamatan pasien saat tes motorik/keseimbangan/berjalan, dan segera eskalasi bila ditemukan tanda kegawatdaruratan neurologis.

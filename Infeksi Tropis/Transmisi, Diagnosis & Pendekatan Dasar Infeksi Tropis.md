@@ -1,9 +1,9 @@
 # Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis
 
-**Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis** merupakan topik materi kedokteran/kesehatan pada ranah **Infeksi Tropis** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Infeksi tropis dipengaruhi interaksi patogen (bakteri, virus, parasit, jamur), vektor/lingkungan/reservoir, serta respons imun pejamu, sehingga riwayat paparan geografis, musim/iklim, kontak hewan/air/tanah, dan riwayat imunisasi sangat menentukan.
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Transmisi, Diagnosis & Pendekatan Dasar Infeksi Tropis**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Infeksi tropis dipengaruhi interaksi patogen (bakteri, virus, parasit, jamur), vektor/lingkungan/reservoir, serta respons imun pejamu, sehingga riwayat paparan geografis, musim/iklim, kontak hewan/air/tanah, dan riwayat imunisasi sangat menentukan.
+- **Evaluasi & pelaksanaan klinis:** Perhatikan fase penyakit dan pola demam/gejala sistemik maupun organ spesifik (seperti demam akut berdarah/tropis, malaria, tifoid, leptospirosis, atau arbovirus), pilih pemeriksaan penunjang yang tepat sesuai hari sakit (misalnya darah rutin/trombosit/hematokrit, NS1/IgM/IgG, apusan darah tebal-tipis/RDT malaria, kultur, atau serologi/PCR), dan deteksi dini tanda peringatan (warning signs) atau syok/perdarahan.
+- **Tatalaksana, keselamatan & tindak lanjut:** Mulai terapi suportif (cairan/elektrolit, antipiretik aman dengan menghindari aspirin/NSAID bila ada risiko perdarahan/demam berdarah) dan antimikroba/antiparasit spesifik sesuai diagnosis/pedoman, terapkan pencegahan penularan dan pengendalian vektor/sanitasi, serta edukasi tanda bahaya untuk kontrol segera.

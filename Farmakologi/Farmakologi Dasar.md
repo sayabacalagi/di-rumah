@@ -1,9 +1,9 @@
 # Farmakologi Dasar
 
-**Farmakologi Dasar** merupakan topik materi kedokteran/kesehatan pada ranah **Farmakologi** yang disusun untuk membantu pemahaman konsep dasar, pendekatan klinis, serta evaluasi terstruktur.
+Farmakologi dasar mempelajari interaksi obat dengan sistem biologis melalui farmakodinamik (mekanisme kerja, reseptor/target, hubungan dosis-respons, efikasi, dan potensi) serta farmakokinetik (absorpsi, distribusi, metabolisme, dan ekskresi/ADME yang menentukan kadar obat di lokasi target).
 
-## Ringkasan Klinis & Pembelajaran
+## Pendekatan Klinis & Tatalaksana
 
-- **Konsep & patofisiologi/prinsip dasar:** Pahami mekanisme dasar, anatomi/fisiologi atau prinsip keilmuan terkait, serta faktor predisposisi yang mendasari kondisi atau topik **Farmakologi Dasar**.
-- **Pendekatan klinis & pemeriksaan:** Identifikasi manifestasi klinis utama, anamnesis dan pemeriksaan fisik/penunjang yang relevan, serta diagnosis banding atau evaluasi awal sesuai konteks kasus.
-- **Tatalaksana, pencegahan & tanda bahaya:** Susun rencana penatalaksanaan awal, edukasi pasien/keluarga, pencegahan komplikasi, serta kenali tanda bahaya (*red flags*) yang memerlukan rujukan atau tindakan segera.
+- **Konsep & prinsip dasar:** Farmakologi dasar mempelajari interaksi obat dengan sistem biologis melalui farmakodinamik (mekanisme kerja, reseptor/target, hubungan dosis-respons, efikasi, dan potensi) serta farmakokinetik (absorpsi, distribusi, metabolisme, dan ekskresi/ADME yang menentukan kadar obat di lokasi target).
+- **Evaluasi & pelaksanaan klinis:** Pertimbangkan parameter farmakokinetik seperti bioavailabilitas, volume distribusi, klirens, waktu paruh eliminasi, ikatan protein plasma, dan jalur metabolisme/ekskresi untuk memahami onset, durasi kerja, frekuensi dosis, serta akumulasi obat pada gangguan organ.
+- **Tatalaksana, keselamatan & tindak lanjut:** Gunakan prinsip farmakologi untuk memilih dosis yang efektif dan aman, mengantisipasi variasi antar-individu, interaksi obat, dan efek samping/toksisitas, serta menyesuaikan regimen pada kondisi khusus seperti gangguan ginjal/hati, kehamilan, menyusui, anak, dan lansia.
