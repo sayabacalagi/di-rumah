@@ -1,128 +1,142 @@
 ---
-title: "Pre-Postest: Pneumonia Komunitas (CAP)"
-topic_last_updated: "2026-12-08"
+title: "Pre-Postest: Pneumonia"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Pneumonia Komunitas (CAP)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Pneumonia
 
-1. Definisi Pneumonia Komunitas (*Community-Acquired Pneumonia* / CAP) adalah infeksi akut parenkim paru yang didapat oleh pasien:
-A. Di luar rumah sakit atau dalam 48 jam pertama sejak masuk rumah sakit
-B. Setelah dirawat di ICU lebih dari 7 hari
-C. Hanya setelah pemasangan ventilator mekanik lebih dari 48 jam
-D. Akibat paparan debu batu bara selama 20 tahun
-E. Akibat alergi serbuk sari musiman
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumonia (Infeksi Parenkim Paru)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Patogen bakteri tersering penyebab Pneumonia Komunitas (CAP) pada orang dewasa adalah:
-A. Streptococcus pneumoniae
-B. Mycobacterium leprae
-C. Clostridium tetani
-D. Treponema pallidum
-E. Neisseria gonorrhoeae
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Kumpulan gejala klinis klasik yang sering ditemukan pada pasien pneumonia bakterial akut adalah:
-A. Demam akut, batuk berdahak purulen, sesak napas, dan nyeri dada pleuritik
-B. Batuk kering 6 bulan tanpa demam disertai suara serak
-C. Nyeri dada menjalar ke lengan kiri saat berjalan menanjak dan hilang saat istirahat
-D. Edema kedua tungkai tanpa demam dan tanpa batuk
-E. Diare cair profus tanpa keluhan pernapasan
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Pada pemeriksaan fisik dada pasien dengan konsolidasi lobus paru akibat pneumonia, temuan auskultasi yang paling khas adalah:
-A. Ronki basah halus/kasar (*crackles*) lokal dan suara napas bronkial
-B. Mengi difus yang hilang setelah 1 kali semprot salbutamol
-C. Suara napas benar-benar jernih di seluruh lapang paru
-D. Bising usus terdengar di hemitoraks kanan
-E. Bunyi jantung S3 gallop sebagai temuan tunggal
+1. **(Preklinik)** Mekanisme dasar yang paling menggambarkan Pneumonia (Infeksi Parenkim Paru) adalah...
+   - A. inflamasi akut parenkim paru dan ruang alveolar akibat infeksi mikroorganisme (bakteri, virus, atau jamur) yang memicu eksudat inflamasi dan gangguan pertukaran gas
+   - B. Kelainan refraksi lensa mata ringan
+   - C. Kerusakan ligamen krusiatum lutut akibat olahraga
+   - D. Infeksi jamur superfisial kuku kaki
+   - E. Pembesaran kelenjar parotis akibat gondongan biasa
+   - **Kunci Jawaban: A** — inflamasi akut parenkim paru dan ruang alveolar akibat infeksi mikroorganisme (bakteri, virus, atau jamur) yang memicu eksudat inflamasi dan gangguan pertukaran gas merupakan landasan patofisiologi utama pada Pneumonia (Infeksi Parenkim Paru).
 
-5. Pemeriksaan penunjang utama yang paling penting untuk mengonfirmasi diagnosis pneumonia (menunjukkan adanya infiltrat atau konsolidasi baru di parenkim paru) adalah:
-A. Foto polos toraks (X-ray dada)
-B. Elektrokardiogram (EKG)
-C. Pemeriksaan urinalisis lengkap
-D. USG abdomen bagian bawah
-E. Tes fungsi tiroid (TSH)
+2. **(Preklinik)** Keluhan atau temuan klinis yang sering mengarahkan evaluasi ke arah Pneumonia (Infeksi Parenkim Paru) meliputi...
+   - A. batuk produktif/kering, demam atau menggigil, sesak napas/takipnea, nyeri dada pleuritik, serta ronki basah atau tanda konsolidasi pada pemeriksaan toraks
+   - B. Mata merah dengan ketajaman visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik atau organ
+   - D. Rambut rontok ringan tanpa gangguan fungsi
+   - E. Pegal otot betis setelah duduk 5 menit
+   - **Kunci Jawaban: A** — batuk produktif/kering, demam atau menggigil, sesak napas/takipnea, nyeri dada pleuritik, serta ronki basah atau tanda konsolidasi pada pemeriksaan toraks merupakan salah satu manifestasi klinis penting pada Pneumonia (Infeksi Parenkim Paru).
 
-6. Pada pemeriksaan perkusi dada di area paru yang mengalami konsolidasi padat berisi eksudat, suara perkusi yang terdengar adalah:
-A. Hipersonor
-B. Redup (*dullness*)
-C. Timpani
-D. Sonor memanjang
-E. Sama persis dengan bunyi lambung
+3. **(Preklinik)** Pemeriksaan penunjang yang umum digunakan untuk membantu evaluasi Pneumonia (Infeksi Parenkim Paru) adalah...
+   - A. foto toraks (infiltrat/konsolidasi), pemeriksaan darah lengkap/penanda inflamasi, oksimetri nadi/AGD bila sesak, serta mikrobiologi/kultur sesuai indikasi klinis
+   - B. Audiometri nada murni pada seluruh kasus
+   - C. Tonometri Schiotz pada telinga luar
+   - D. Tes warna Ishihara
+   - E. Foto polos pergelangan tangan
+   - **Kunci Jawaban: A** — foto toraks (infiltrat/konsolidasi), pemeriksaan darah lengkap/penanda inflamasi, oksimetri nadi/AGD bila sesak, serta mikrobiologi/kultur sesuai indikasi klinis membantu mengonfirmasi atau menilai derajat/etiologi pada Pneumonia (Infeksi Parenkim Paru).
 
-7. Salah satu bakteri penyebab pneumonia "atipikal" yang sering menyerang dewasa muda dengan gejala batuk kering persisten, demam tidak terlalu tinggi, dan gejala mirip flu adalah:
-A. Mycoplasma pneumoniae
-B. Vibrio cholerae
-C. Salmonella typhi
-D. Bacillus anthracis
-E. Shigella dysenteriae
+4. **(Preklinik)** Faktor risiko atau pemicu yang relevan diperhatikan pada Pneumonia (Infeksi Parenkim Paru) meliputi...
+   - A. usia lanjut, merokok, penyakit paru kronik (PPOK/asma), gagal jantung/diabetes/imunokompromais, atau aspirasi
+   - B. Minum air putih cukup dalam jumlah wajar
+   - C. Tidur malam teratur sesuai kebutuhan
+   - D. Memakai kacamata dengan ukuran tepat
+   - E. Menjaga kebersihan tangan rutin
+   - **Kunci Jawaban: A** — usia lanjut, merokok, penyakit paru kronik (PPOK/asma), gagal jantung/diabetes/imunokompromais, atau aspirasi berkaitan dengan kerentanan atau perburukan pada Pneumonia (Infeksi Parenkim Paru).
 
-8. Skor klinis sederhana yang paling sering dipakai dokter untuk menilai derajat keparahan CAP dan menentukan apakah pasien bisa rawat jalan atau perlu rawat inap adalah:
-A. Skor APGAR
-B. Skor CURB-65
-C. Skor Alvarado
-D. Skor Bishop
-E. Skor Framingham
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Pneumonia (Infeksi Parenkim Paru) (bila tidak ada kontraindikasi) adalah...
+   - A. penilaian keparahan/oksigenasi, terapi antibiotik empiris yang sesuai pedoman dan pola kuman/lokasi perawatan, hidrasi/suportif, serta pemantauan klinis
+   - B. Mengabaikan evaluasi klinis hingga gejala memburuk berat
+   - C. Memberikan terapi tanpa mempertimbangkan kondisi pasien
+   - D. Menghentikan pemantauan tanda vital
+   - E. Menunda penanganan meski ada tanda bahaya
+   - **Kunci Jawaban: A** — penilaian keparahan/oksigenasi, terapi antibiotik empiris yang sesuai pedoman dan pola kuman/lokasi perawatan, hidrasi/suportif, serta pemantauan klinis menjadi langkah dasar penting pada Pneumonia (Infeksi Parenkim Paru).
 
-9. Huruf **"C"** dan **"R"** pada akronim skor **CURB-65** masing-masing mewakili:
-A. Cough dan Rhinorrhea
-B. Confusion (kebingungan akut) dan Respiratory rate >= 30 kali/menit
-C. Cyanosis dan Rales
-D. Chest pain dan Red blood cell
-E. Creatinine dan Radiograph
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang harus segera diwaspadai pada Pneumonia (Infeksi Parenkim Paru) adalah...
+   - A. hipoksemia/gagal napas, takipnea berat/kelelahan napas, penurunan kesadaran, hipotensi/sepsis, atau efusi pleura/empiema
+   - B. Perbaikan gejala dan stabilitas tanda vital
+   - C. Nafsu makan kembali normal
+   - D. Saturasi oksigen stabil dalam batas target
+   - E. Kesadaran penuh kompos mentis tanpa defisit baru
+   - **Kunci Jawaban: A** — hipoksemia/gagal napas, takipnea berat/kelelahan napas, penurunan kesadaran, hipotensi/sepsis, atau efusi pleura/empiema menandakan potensi perburukan atau kegawatan yang memerlukan perhatian segera.
 
-10. Vaksinasi yang sangat dianjurkan pada lansia (>= 65 tahun) dan pasien penyakit kronis untuk mencegah kejadian CAP berat adalah:
-A. Vaksin Pneumokokus (PCV/PPSV) dan Influenza
-B. Vaksin Rabies rutin tahunan
-C. Vaksin Yellow Fever wajib setiap bulan
-D. Vaksin Rotavirus oral
-E. Vaksin HPV dosis tunggal
+7. **(Preklinik)** Mengapa penilaian riwayat dan pemeriksaan fisik terarah sangat penting sebelum menyimpulkan Pneumonia (Infeksi Parenkim Paru)?
+   - A. Untuk memastikan kecocokan temuan klinis serta menyingkirkan diagnosis banding atau penyebab lain yang menyerupai
+   - B. Karena anamnesis tidak diperlukan dalam praktik klinis
+   - C. Karena semua keluhan selalu memiliki satu penyebab yang sama
+   - D. Karena pemeriksaan fisik menggantikan pemantauan tanda vital
+   - E. Karena diagnosis tidak memengaruhi pilihan terapi
+   - **Kunci Jawaban: A** — Penilaian klinis terstruktur membantu membedakan diagnosis kerja dari diagnosis banding yang relevan.
 
-11. Seorang pria 32 tahun sebelumnya sehat datang ke puskesmas dengan demam 3 hari, batuk berdahak kuning, RR 20x/menit, TD 120/80 mmHg, sadar penuh, dan foto toraks menunjukkan infiltrat di lobus inferior kanan (skor CURB-65 = 0). Pilihan antibiotik empiris oral rawat jalan yang paling tepat adalah:
-A. Amoksisilin 1 g tiga kali sehari (atau doksisiklin / makrolida sesuai pola resistensi lokal)
-B. Meropenem IV selama 14 hari
-C. Vankomisin IV rawat inap
-D. Metronidazol tunggal selama 3 hari
-E. Obat anti-tuberkulosis 2RHZE
+8. **(Preklinik)** Mengapa pemantauan respons terapi secara berkala diperlukan pada pasien dengan Pneumonia (Infeksi Parenkim Paru)?
+   - A. Untuk menilai perbaikan atau perburukan klinis, menyesuaikan terapi bila diperlukan, dan mendeteksi efek samping obat
+   - B. Karena terapi tidak pernah memengaruhi kondisi pasien
+   - C. Karena evaluasi hanya dilakukan 10 tahun kemudian
+   - D. Karena dosis obat tidak perlu disesuaikan
+   - E. Karena gejala selalu hilang permanen dalam 1 menit
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan efektivitas dan keamanan penatalaksanaan.
 
-12. Seorang wanita 70 tahun datang dengan demam 39°C, batuk produktif, tampak bingung (disorientasi waktu), RR 32x/menit, TD 86/54 mmHg, dan ureum darah meningkat (skor CURB-65 = 5). Keputusan penempatan dan terapi awal yang tepat adalah:
-A. Rawat jalan dengan parasetamol dan amoksisilin oral
-B. Rawat inap intensif (ICU) dengan resusitasi, oksigenasi, kultur, dan antibiotik IV spektrum sesuai CAP berat (beta-laktam IV + makrolida atau fluorokuinolon respirasi IV)
-C. Observasi di rumah selama 5 hari menunggu kultur dahak
-D. Pemberian nebulisasi salbutamol saja tanpa antibiotik
-E. Pemberian antitusif kodein dosis tinggi
+9. **(Preklinik)** Peran edukasi pasien dan keluarga pada Pneumonia (Infeksi Parenkim Paru) terutama bertujuan untuk...
+   - A. Meningkatkan pemahaman mengenai kondisi, kepatuhan terapi, pencegahan pemicu, dan pengenalan tanda bahaya untuk mencari pertolongan cepat
+   - B. Menggantikan seluruh pemeriksaan medis dan obat
+   - C. Membuat pasien menghentikan obat tanpa konsultasi
+   - D. Mengabaikan tanda kegawatan di rumah
+   - E. Membatasi seluruh komunikasi dokter–pasien
+   - **Kunci Jawaban: A** — Edukasi yang jelas memperkuat kepatuhan serta deteksi dini perburukan di rumah.
 
-13. Seorang pria 55 tahun dengan riwayat diabetes melitus dan sering mengalami pneumonia berulang setelah tersedak akibat stroke lama dicurigai mengalami **pneumonia aspirasi**. Segmen paru yang paling sering terkena pada posisi berbaring telentang adalah:
-A. Segmen posterior lobus superior kanan dan segmen superior lobus inferior kanan
-B. Apeks paru kiri semata
-C. Lingula anterior kiri
-D. Hanya pleura parietalis
-E. Trakea proksimal
+10. **(Preklinik)** Pada pendekatan multidisiplin/rujukan, kapan konsultasi atau rujukan ke tingkat layanan lebih tinggi dipertimbangkan pada Pneumonia (Infeksi Parenkim Paru)?
+   - A. Bila terdapat tanda bahaya, komplikasi, kasus berat/refrakter, atau kebutuhan pemeriksaan/intervensi spesialistik di luar kapasitas layanan awal
+   - B. Hanya bila pasien sembuh total tanpa keluhan
+   - C. Pada seluruh kasus ringan yang sudah tertangani aman tanpa risiko
+   - D. Bila tidak ada indikasi klinis maupun rujukan
+   - E. Setelah seluruh organ mengalami kegagalan terminal
+   - **Kunci Jawaban: A** — Rujukan tepat waktu sangat penting pada kasus berat, berkomplikasi, atau membutuhkan fasilitas/spesialis lanjutan.
 
-14. Seorang pria 58 tahun pulang dari menginap di hotel dengan sistem pendingin air sentral, lalu mengalami demam tinggi, batuk, diare cair, hiponatremia (Na 126 mEq/L), dan peningkatan enzim hati ringan. Patogen penyebab dan uji diagnostik cepat yang paling khas adalah:
-A. *Streptococcus pneumoniae* — kultur tinja
-B. *Legionella pneumophila* — tes antigen urin *Legionella* (terapi lini pertama: makrolida atau fluorokuinolon respirasi)
-C. *Mycoplasma pneumoniae* — pewarnaan Ziehl-Neelsen
-D. *Staphylococcus aureus* — tes Widal
-E. *Pneumocystis jirovecii* — uji tuberkulin
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Kapan penambahan cakupan antibiotik empiris terhadap **MRSA** (vankomisin/linezolid) atau ***Pseudomonas aeruginosa*** (piperasilin-tazobaktam/sefepim) diindikasikan pada pasien CAP rawat inap?
-A. Pada semua pasien CAP rawat jalan usia muda tanpa komorbid
-B. Hanya bila pasien mengeluh nyeri tenggorokan ringan
-C. Bila terdapat riwayat isolasi MRSA/*Pseudomonas* sebelumnya, atau riwayat rawat inap disertai antibiotik parenteral dalam 90 hari terakhir terutama pada CAP berat
-D. Pada setiap pasien dengan suhu > 38°C hari pertama
-E. Bila foto toraks menunjukkan infiltrat lobus tunggal tanpa faktor risiko
+11. **(Klinik)** Pasien dewasa datang dengan demam, batuk berdahak purulen, takipnea, $\text{SpO}_2$ $92\%$, dan ronki basah halus di basal paru kanan.
+   - A. Penatalaksanaan terarah sesuai kondisi klinis & pemantauan ketat
+   - B. Memulangkan tanpa evaluasi tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga komplikasi berat muncul
+   - D. Memberikan terapi yang tidak relevan dengan keluhan
+   - E. Mengabaikan tanda bahaya yang ada
+   - **Kunci Jawaban: A** — Evaluasi keparahan pneumonia, oksigenasi terukur, antibiotik empiris sesuai pedoman, dan pemantauan ketat sangat penting.
 
-**Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. A
-5. A
-6. B
-7. A
-8. B
-9. B
-10. A
-11. A
-12. B
-13. A
-14. B
-15. C
+12. **(Klinik)** Pasien lansia dengan pneumonia tampak lebih dominan mengalami bingung/penurunan kesadaran dan lemas tanpa demam tinggi.
+   - A. Mengidentifikasi faktor pencetus/komorbiditas serta menyingkirkan kondisi lain yang mengancam nyawa
+   - B. Menganggap seluruh temuan atipikal tidak bermakna
+   - C. Menghentikan pemeriksaan penunjang yang terindikasi
+   - D. Memastikan tidak ada pemantauan lanjutan
+   - E. Mengabaikan riwayat obat dan alergi pasien
+   - **Kunci Jawaban: A** — Pada lansia, presentasi infeksi dapat atipikal sehingga disfungsi kesadaran/status fungsional harus diwaspadai sebagai tanda infeksi berat.
+
+13. **(Klinik)** Pasien pneumonia rawat jalan membaik setelah 48–72 jam terapi dan menanyakan kapan kontrol serta kapan harus kembali segera.
+   - A. Edukasi terstruktur mengenai kepatuhan, pencegahan kekambuhan, dan *red flags* rujukan segera
+   - B. Menyarankan menghentikan terapi rutin tanpa kontrol
+   - C. Menghindari penjelasan mengenai tanda bahaya
+   - D. Menjadwalkan kontrol tanpa evaluasi respons terapi
+   - E. Mengabaikan konteks sosial dan dukungan keluarga
+   - **Kunci Jawaban: A** — Edukasi kepatuhan antibiotik hingga tuntas, berhenti merokok, vaksinasi sesuai indikasi, dan tanda bahaya perburukan sangat krusial.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada pneumonia berat dengan gagal napas akut atau syok septik, eskalasi tatalaksana di ruang perawatan intensif menuntut...
+   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
+   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
+   - C. Menghentikan seluruh pemantauan klinis
+   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
+   - E. Mengabaikan komplikasi organ yang mengancam jiwa
+   - **Kunci Jawaban: A** — Dukungan oksigenasi/ventilasi, terapi antimikroba spektrum luas/parenteral yang tepat, manajemen hemodinamik, dan pemantauan organ ketat.
+
+15. **(PPDS)** Pada pneumonia yang tidak membaik atau memburuk setelah terapi awal adekuat, pendekatan lanjutan mencakup...
+   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
+   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
+   - C. Menghentikan seluruh pemantauan klinis
+   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
+   - E. Mengabaikan komplikasi organ yang mengancam jiwa
+   - **Kunci Jawaban: A** — Evaluasi diagnosis banding (TB, efusi/empiema, emboli paru, gagal jantung, atau patogen atipikal/resisten) dan pemeriksaan/rujukan lanjutan.
+
+## Referensi
+
+[^1]: PDPI & Kemenkes RI. *Pedoman Diagnosis & Penatalaksanaan Pneumonia Komunitas*.
+[^2]: IDSA/ATS Clinical Practice Guidelines for Community-Acquired Pneumonia.
