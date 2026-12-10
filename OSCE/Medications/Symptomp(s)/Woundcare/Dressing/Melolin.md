@@ -1,50 +1,9 @@
 # Melolin
 
-+: Menyerap, Mencegah luka menempel pada kasa
+**Melolin** merupakan topik/sediaan farmakoterapi pada kategori **Dressing** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-Pembalut penyerap yang tidak lengket (Letakkan sisi film mengkilap ke arah luka)
+## Poin Klinis & OSCE
 
-### **Deskripsi Produk:**
-
-Melolin adalah dressing primer steril pengganti kasa dengan film polyester yang mencegah lengket pada luka dan dapat menyerap eksudat ringan.
-
-### **Spesifikasi:**
-
-| Ukuran | 10 x 10 cm |
-| --- | --- |
-| Komposisi | Low adherent absorbent dressing |
-| Pergantian | Setiap 3-7 hari (tergantung jumlah eksudat) |
-
-### **Indikasi Penggunaan:**
-
-- Luka superfisial (permukaan)
-- Luka pasca operasi
-- Luka dengan eksudat ringan
-- Luka terjepit dan lecet
-- Luka bakar
-- Luka bekas jahitan
-
-### **Kelebihan:**
-
-- Tidak menempel pada luka
-- Pergantian balutan tidak menimbulkan nyeri
-- Dapat menyerap eksudat
-
-### **Cara Penggunaan:**
-
-Letakkan selembar dressing dengan sisi film mengkilap menempel pada luka.
-
-### **Peringatan:**
-
-- Hindari kontak dengan mata
-- Hindari kontak dengan telinga bagian dalam
-- Hindari kontak dengan otak
-- Hentikan penggunaan jika terjadi hipersensitivitas
-
-### **Efek Samping:**
-
-Reaksi kulit seperti kemerahan dan urtikaria
-
-### **Interaksi Obat:**
-
-Belum pernah dilaporkan
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

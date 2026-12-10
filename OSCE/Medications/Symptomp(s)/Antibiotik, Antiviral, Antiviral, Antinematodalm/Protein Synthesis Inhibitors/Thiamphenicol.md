@@ -5,5 +5,5 @@
 ## Poin Klinis & OSCE
 
 - **Indikasi & pertimbangan klinis:** Infeksi bakteri rentan tertentu sesuai pedoman klinis dan ketersediaan sediaan.
-- **Efek samping, kontraindikasi & pemantauan:** Gangguan gastrointestinal, potensi supresi sumsum tulang reversibel terkait dosis, serta penyesuaian dosis pada gangguan fungsi ginjal signifikan.
-- **Edukasi pasien:** Ikuti dosis dan lama terapi sesuai resep, informasikan riwayat gangguan darah/ginjal, dan konsultasikan bila muncul keluhan tidak biasa selama pengobatan.
+- **Efek samping, kontraindikasi & pemantauan:** Gangguan GI, potensi supresi sumsum tulang reversibel terkait dosis, serta penyesuaian dosis pada gangguan fungsi ginjal signifikan.
+- **Edukasi pasien:** Ikuti dosis dan lama terapi sesuai resep, informasikan riwayat gangguan darah/ginjal, dan konsultasikan bila muncul keluhan tidak biasa.

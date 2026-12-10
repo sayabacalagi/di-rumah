@@ -1,38 +1,9 @@
 # Calcium Alginate Dressing
 
-+: Menyerap
+**Calcium Alginate Dressing** merupakan topik/sediaan farmakoterapi pada kategori **Dressing** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-Perban kalsium alginat adalah perban yang terutama digunakan untuk luka dengan eksudat sedang hingga berat, berfungsi sebagai pengisi penyerap yang menjaga kelembaban luka. Perban ini sangat berguna saat transisi dari fase debridemen ke fase perbaikan luka.
+## Poin Klinis & OSCE
 
-### Kegunaan Utama
-
-| Tingkat Eksudat | Sedang hingga Berat |
-| --- | --- |
-| Fungsi Utama | Pengisi & Penyerap |
-| Kondisi Luka | Membutuhkan Lingkungan Lembab |
-
-### Jenis Luka yang Sesuai
-
-- Luka Tekan (terutama Stadium III dan IV)
-- Luka Kaki Diabetik
-- Luka Vena di Kaki
-- Luka Pasca Operasi
-- Area Donor
-- Luka Terowongan
-
-### Perhatian Khusus
-
-**Tidak Sesuai Untuk:**
-
-- Luka dengan eksudat minimal
-- Luka yang sangat kering
-- Perdarahan berat
-- Jaringan yang mudah rusak
-
-### Panduan Penggunaan
-
-- **Perban Sekunder:** Memerlukan perban tambahan untuk menjaga kelembaban
-- **Cara Melepas:** Basahi dengan larutan salin sebelum dilepas
-- **Pemantauan:** Periksa luka secara rutin untuk mencegah komplikasi
-
-*Contoh: Luka operasi dengan drainase sedang dapat menggunakan kalsium alginat sebagai dressing primer dengan tambahan perban sekunder untuk proteksi.*
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

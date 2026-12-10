@@ -1,15 +1,9 @@
 # Topiramate
 
-Backlinks: Epilepsy & Seizure ( Migraine ( Lennox-Gastaut syndrome ( 
-Category: Sulphamate
-Theurapeutic: Anticonvulsant
+**Topiramate** merupakan topik/sediaan farmakoterapi pada kategori **Hypoglycemic Agents** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Condition** | **Patient Group** | **Initial Dose** | **Dose Adjustment** | **Maintenance Dose** | **Maximum Dose** |
-| --- | --- | --- | --- | --- | --- |
-| **Epilepsy (Monotherapy)** | Adults | 25 mg at night for 1 week | Increase by 25–50 mg every 1–2 weeks | 100–200 mg per day | 500 mg per day |
-|  | Children (≥6 years) | 0.5–1 mg/kg body weight (BW) at night for 1 week | Increase by 0.5–1 mg/kg BW every 1–2 weeks | Target: 100 mg (2 mg/kg BW) per day, divided into 2 doses |  |
-| **Epilepsy (Adjunctive Therapy)** | Adults | 25–50 mg at night for 1 week | Increase by 25 or 50 mg every 1–2 weeks | 200–400 mg per day, can be given as a single dose or divided |  |
-|  | Children (≥2 years) | 25 mg (1–3 mg/kg BW) at night for 1 week | Increase by 1–3 mg/kg BW every 1–2 weeks | 5–9 mg/kg BW per day | 30 mg/kg BW per day |
-| **Migraine Prevention** | Adults | 25 mg at night for 1 week | Increase by 25 mg every 1 week | 100 mg per day | 200 mg per day |
-| **Seizures (Lennox-Gastaut Syndrome)** | Adults | 25–50 mg at night for 1 week | Increase by 25 or 50 mg every 1–2 weeks | 200–400 mg per day, can be given as a single dose or divided |  |
-|  | Children (≥2 years) | 25 mg (1–3 mg/kg BW) at night for 1 week | Increase by 1–3 mg/kg BW every 1–2 weeks | 5–9 mg/kg BW per day | 30 mg/kg BW per day |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

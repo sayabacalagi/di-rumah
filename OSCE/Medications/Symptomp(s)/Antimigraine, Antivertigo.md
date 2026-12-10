@@ -1,13 +1,9 @@
 # Antimigraine, Antivertigo
 
-# 🥡 Neuronal/Vestibular-selective CCB
+**Antimigraine, Antivertigo** merupakan topik/sediaan farmakoterapi pada kategori **Symptomp(s)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-**Diphenylpiperazine** (Bukan DHP dan non-DHP) memblokir **kanal kalsium tipe-T** di otak dan menghambat masuknya kalsium ke sel vestibular. Obat ini juga berfungsi sebagai **antihistamin H1** yang kuat. Mekanismenya mirip penghambat kanal kalsium antihipertensi namun dengan selektivitas khusus pada sistem neuronal dan vestibular.
+## Poin Klinis & OSCE
 
-## ~ **Flunarizine**
-
-# 🥡 Antihistamine H3 + Histamine Agonist H1
-
-**Betahistine** bekerja dengan dua mekanisme utama: sebagai **agonis lemah reseptor H1** yang menyebabkan vasodilatasi pada telinga dalam dan **antagonis kuat reseptor H3** (mekanisme primer). Dengan memblokir autoreseptor H3 di sistem saraf pusat dan telinga dalam, obat ini meningkatkan pelepasan histamin yang kemudian menstimulasi reseptor H1. Proses ini memperkuat efek vasodilatasi dan mengatur aktivitas neurotransmitter di nuklei vestibular. Terutama efektif untuk mengurangi frekuensi, durasi, dan keparahan serangan vertigo pada Penyakit Ménière, namun kurang efektif untuk tinitus dan gangguan pendengaran.
-
-## ~ **Betahistine Mesylate (Histigo)**
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

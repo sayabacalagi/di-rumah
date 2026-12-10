@@ -5,5 +5,5 @@
 ## Poin Klinis & OSCE
 
 - **Indikasi & pertimbangan klinis:** Regimen terapi pencegahan tuberkulosis (TPT) atau regimen TB tertentu sesuai pedoman klinis yang berlaku.
-- **Efek samping, kontraindikasi & pemantauan:** Perubahan warna cairan tubuh menjadi jingga-kemerahan, hepatotoksisitas, reaksi hipersensitivitas/flu-like, serta induksi enzim CYP yang dapat menurunkan kadar obat lain.
-- **Edukasi pasien:** Patuhi jadwal minum (termasuk regimen mingguan bila diresepkan), pahami perubahan warna urin/sekret serta potensi interaksi obat, dan laporkan tanda gangguan hati atau reaksi alergi.
+- **Efek samping, kontraindikasi & pemantauan:** Perubahan warna cairan tubuh menjadi jingga-kemerahan, hepatotoksisitas, reaksi hipersensitivitas/flu-like, dan induksi enzim CYP yang menurunkan kadar obat lain.
+- **Edukasi pasien:** Patuhi jadwal minum sesuai regimen, pahami perubahan warna urin/sekret serta interaksi obat, dan laporkan tanda gangguan hati atau reaksi alergi.

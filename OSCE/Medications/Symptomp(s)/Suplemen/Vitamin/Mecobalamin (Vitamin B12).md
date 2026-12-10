@@ -1,15 +1,9 @@
 # Mecobalamin (Vitamin B12)
 
-AI summary: - Mecobalamin capsules are recommended at a dosage of 500 mcg, three times a day for adults, with adjustments possible based on the patient's age and severity of symptoms.
-- The dosage and duration for Mecobalamin injections will be tailored to the specific condition being treated, as well as the patient's age and symptom severity.
-- Injections can be administered intravenously (IV) or intramuscularly (IM).
-Backlinks: Vitamin B12 (Mecobalamin%20(Vitamin%20B12)/Vitamin%20B12 
-Category: Vitamin
-Theurapeutic: Supplement
+**Mecobalamin (Vitamin B12)** merupakan topik/sediaan farmakoterapi pada kategori **Vitamin** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| Sediaan | Dosis | Catatan |
-| --- | --- | --- |
-| Mecobalamin kapsul | 500 mcg, 3 kali sehari untuk dewasa. Dosis dapat disesuaikan dengan usia pasien dan tingkat keparahan gejala. |  |
-| Mecobalamin suntik | Dosis dan lama pengobatan akan disesuaikan dengan kondisi yang ditangani, serta usia dan keparahan gejala pasien. | Disuntikkan melalui pembuluh darah (intravena/IV) atau melalui otot (intramuskular/IM). |
+## Poin Klinis & OSCE
 
-[Vitamin B12](Mecobalamin%20(Vitamin%20B12)/Vitamin%20B12
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

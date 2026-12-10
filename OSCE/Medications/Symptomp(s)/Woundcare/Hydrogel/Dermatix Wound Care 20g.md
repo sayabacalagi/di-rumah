@@ -1,40 +1,9 @@
 # Dermatix Wound Care 20g
 
-### Komposisi Aktif
+**Dermatix Wound Care 20g** merupakan topik/sediaan farmakoterapi pada kategori **Hydrogel** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Bahan** | **Fungsi** |
-| --- | --- |
-| L-carnosine | Antioksidan untuk terapi mata dan kulit |
-| Sodium benzoate | Pengawet dengan efek antimikroba |
-| Potassium sorbate | Pengawet dengan efek antijamur |
+## Poin Klinis & OSCE
 
-### Bahan Tambahan
-
-- **Acidic colloidal carbomer**: Pembentuk gel
-- **Water**: Pelarut
-- **Cetearyl ethylhexanoate & stearyl heptanoate**: Pelembut kulit
-
-### Manfaat
-
-- **L-Carnosine**
-    - ✓ Antioksidan & penyembuh luka melalui:
-       • Anti-inflamasi 
-       • Stimulasi fibroblast
-    - ✓ Melindungi dari glikasi (bagus untuk luka diabetes)
-- **Acidic Carbomer**
-    - ✓ pH asam mencegah pertumbuhan bakteri
-    - ✓ Gel melekat untuk membersihkan luka dengan lembut
-- **Emolien**
-    - ✓ Melembutkan kulit tanpa mengganggu penyembuhan
-- **Pengawet**
-    - ✓ Mencegah kontaminasi ringan dari jamur/bakteri
-
-### Keterbatasan
-
-- Tidak sekuat hidrogel CMC untuk membersihkan jaringan mati tebal
-- Pengawet hanya efektif untuk pencegahan, bukan pengobatan infeksi
-
-### Rekomendasi Penggunaan
-
-- Cocok untuk luka menahun dengan risiko infeksi
-- Bisa dikombinasikan dengan pembersihan mekanis/enzim jika ada jaringan mati
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

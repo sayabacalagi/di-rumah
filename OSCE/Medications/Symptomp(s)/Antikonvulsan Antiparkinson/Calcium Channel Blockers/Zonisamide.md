@@ -1,7 +1,9 @@
 # Zonisamide
 
-| **Therapy Type** | **Patient Group** | **Initial Dose** | **Dose Increase** | **Maintenance Dose** |
-| --- | --- | --- | --- | --- |
-| Monotherapy | Adults | 100 mg once daily | Increase to 200 mg after 2 weeks, then 100 mg every 2 weeks | 300-500 mg once daily |
-| Add-on Therapy | Adults | 50 mg per day (divided into 2 doses) | Increase to 100 mg after 1 week, then 100 mg every week | 300-500 mg per day |
-| Add-on Therapy | Children | 1 mg/kg once daily | Increase 1 mg/kg every week | 6-8 mg/kg once daily (20-55 kg)300-500 mg once daily (>55 kg) |
+**Zonisamide** merupakan topik/sediaan farmakoterapi pada kategori **Calcium Channel Blockers** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
+
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

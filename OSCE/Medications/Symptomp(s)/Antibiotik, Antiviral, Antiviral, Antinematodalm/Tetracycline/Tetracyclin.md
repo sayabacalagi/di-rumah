@@ -5,5 +5,5 @@
 ## Poin Klinis & OSCE
 
 - **Indikasi & pertimbangan klinis:** Infeksi bakteri rentan tertentu sesuai pedoman klinis.
-- **Efek samping, kontraindikasi & pemantauan:** Gangguan gastrointestinal, fotosensitivitas, toksisitas ginjal (waspadai sediaan kedaluwarsa), serta pewarnaan gigi/hipoplasia enamel pada anak < 8 tahun dan kehamilan.
-- **Edukasi pasien:** Konsumsi sesuai anjuran (umumnya saat perut kosong dengan air cukup dan beri jarak dari susu/antasida/zat besi/kalsium), hindari obat kedaluwarsa, dan selesaikan terapi.
+- **Efek samping, kontraindikasi & pemantauan:** Gangguan GI, fotosensitivitas, toksisitas ginjal (waspadai sediaan kedaluwarsa), serta pewarnaan gigi/hipoplasia enamel pada anak < 8 tahun dan kehamilan.
+- **Edukasi pasien:** Konsumsi sesuai anjuran dengan air cukup, beri jarak dari susu/antasida/zat besi/kalsium, hindari obat kedaluwarsa, dan selesaikan terapi.

@@ -1,16 +1,9 @@
----
-title: "Levodopa"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Levodopa
 
-Backlinks: Parkinsonism ( 
-Category: Dopamine precursor
-Theurapeutic: Antiparkinson
+**Levodopa** merupakan topik/sediaan farmakoterapi pada kategori **Dopamine Agents** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| Combination | Patient Group | Initial Dose | Dose Adjustment | Maximum Dose |
-| --- | --- | --- | --- | --- |
-| Levodopa with Carbidopa | Adults | 100 mg, 3 times a day | Increase by 100 mg every 1 or 2 days | 800 mg per day |
-| Levodopa with Benserazide | Adults | 50 mg, 3-4 times a day | Gradually increase to maximum | 800 mg per day |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

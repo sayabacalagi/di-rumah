@@ -1,15 +1,9 @@
 # Atorvastatin
 
-Studi STAtin therapy for Reducing Events in the Elderly (STAREE) saat ini sedang meneliti efek terapi statin (atorvastatin 40 mg) pada subjek sehat berusia ≥70 tahun.
+**Atorvastatin** merupakan topik/sediaan farmakoterapi pada kategori **HMG-CoA Reductase Inhibitors (Statin)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-### Rekomendasi Terapi Statin berdasarkan Usia
+## Poin Klinis & OSCE
 
-| **Kelompok Usia** | **Rekomendasi** |
-| --- | --- |
-| Usia ≤75 tahun | Dianjurkan untuk pencegahan primer sesuai tingkat risiko |
-| Usia ≥75 tahun | • WHO risk chart tidak dapat digunakan untuk stratifikasi risiko
-• Diperlukan data tambahan untuk memulai terapi statin sebagai pencegahan primer |
-
-### Perbandingan Efek Proteinuria
-
-Tidak ada perbedaan efek proteinuria antar jenis statin, meskipun satu studi melaporkan bahwa terapi rosuvastatin berhubungan dengan tingkat proteinuria yang lebih tinggi dibandingkan atorvastatin.
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

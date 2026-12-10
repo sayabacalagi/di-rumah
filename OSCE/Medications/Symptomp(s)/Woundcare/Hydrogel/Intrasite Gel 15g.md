@@ -1,45 +1,9 @@
 # Intrasite Gel 15g
 
-### **1. Carboxymethylcellulose (CMC) Polymer 2,3%**
+**Intrasite Gel 15g** merupakan topik/sediaan farmakoterapi pada kategori **Hydrogel** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Fungsi** | ·Pembentuk gel
- Pelembab
- Penstabil |
-| --- | --- |
-| **Contoh Penggunaan** | ·Tetes mata
- Gel luka bakar
- Tambahan obat |
+## Poin Klinis & OSCE
 
-### **2. Propylene Glycol 20%**
-
-| **Fungsi** | ·Pelarut
- Pelembab
- Peningkat penyerapan |
-| --- | --- |
-| **Perhatian** | ⚠️ Risiko iritasi kulit sensitif |
-
-### **3. Air Murni 77,7%**
-
-| **Fungsi Utama** | ·Pelarut sediaan
- Media pembawa |
-| --- | --- |
-
-### **Manfaat Produk**
-
-- **1. Membantu Debridemen**
-    - CMC: Membentuk gel yang melembabkan & melunakkan jaringan mati
-    - Propylene glycol: Meningkatkan hidrasi luka
-- **2. Manfaat Tambahan**
-    - Menyerap cairan luka berlebih
-    - Membantu penetrasi obat lain
-
-### **Keterbatasan**
-
-| Masalah | Solusi |
-| --- | --- |
-| Tidak ada efek antibakteri | Kombinasi dengan antiseptik |
-| Risiko iritasi | Hati-hati pada kulit sensitif |
-
-### **Kesimpulan**
-
-Ideal untuk debridemen awal pada luka berair, namun perlu ditambah antiseptik (misal: silver/PHMB) untuk hasil optimal.
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

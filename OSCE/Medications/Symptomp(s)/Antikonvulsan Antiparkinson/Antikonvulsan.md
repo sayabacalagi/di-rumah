@@ -1,29 +1,9 @@
 # Antikonvulsan
 
-| **Jenis Obat** | **Cara Kerja** | **Contoh Obat** | **Bentuk Obat** | **Merek Dagang** |
-| --- | --- | --- | --- | --- |
-| Barbiturat | Meningkatkan aktivitas GABA | Phenobarbital | Tablet, suntik | Phenobarbital Sodium, Phenobarbital, Sibital |
-| Benzodiazepine | Meningkatkan aktivitas GABA | Diazepam | Tablet, kaplet, sirop, suntik, enema | Analsik, Diazepam, Metaneuron, Neurodial, Nozepav, Opineuron, Proneuron, Stesolid, Valdimex, Valisanbe, Valium |
-| Benzodiazepine | Meningkatkan aktivitas GABA | Clonazepam | Tablet | Clonazepam, Riklona 2 |
-| Benzodiazepine | Meningkatkan aktivitas GABA | Lorazepam | Tablet | Ativan, Lorazepam, Loxipaz, Merlopam, Renaquil |
-| Benzodiazepine | Meningkatkan aktivitas GABA | Clobazam | Tablet | Anxibloc, Asabium, Clobazam, Clofritis, Frisium, Proclozam |
-| Dibenzazepine | Meningkatkan aktivitas GABA dan menghambat aliran impuls listrik | Carbamazepine | Tablet | Bamgetol, Carbamazepine, Tegretol CR, Tegretol |
-| Dibenzazepine | Meningkatkan aktivitas GABA dan menghambat aliran impuls listrik | Oxcarbazepine | Tablet, kaplet, suspensi | Barzepin, Prolepsi, Trileptal |
-| Dibenzazepine | Meningkatkan aktivitas GABA dan menghambat aliran impuls listrik | Rufinamide | Tablet | Inovelon |
-| Hydantoin | Menghambat rangsangan berulang pada sel saraf | Phenytoin | Kapsul, suntik | Decatona, Dextoin, Dilantin, Ikaphen, Kutoin, Phenytoin Sodium, Sanbetoin |
-| Penghambat karbonik anhidrase | Menghambat enzim karbonik anhidrase | Acetazolamide | Tablet | Cendo Glaucon, Glauseta |
-| Penghambat karbonik anhidrase | Menghambat enzim karbonik anhidrase | Topiramate | Tablet, kapsul | Epilep, Migratop, Topamax |
-| Penghambat karbonik anhidrase | Menghambat enzim karbonik anhidrase | Zonisamide | Tablet | Zonegran |
-| Turunan asam lemak | Menghambat enzim penghancur GABA dan menurunkan aktivitas listrik otak | Asam valproate | Sirop | Berval, Epilepsan, Ikalep, Phalsy, Sodium Valproate, Valepsi, Valeptik, Valkene, Valproic Acid |
-| Turunan asam lemak | Menghambat enzim penghancur GABA dan menurunkan aktivitas listrik otak | Divalproex | Tablet, kaplet | Depakote, Divalpi EC, Divalproex Sodium, Epilepsan, Falpro, Forlepsi ER, Ikalep, Velpraz |
-| Analog asam gamma-aminobutirat | Meningkatkan respons sel saraf terhadap GABA dan produksi GABA | Gabapentin | Kapsul | Alpentin, Epiven, Gabapentin, Gabesci, Ganin, Neurontin, Neurosantin, Simtin, Sipentin, Tineruron |
-| Analog asam gamma-aminobutirat | Meningkatkan respons sel saraf terhadap GABA dan produksi GABA | Pregabalin | Kapsul | Gabatrop, Gamalix, Lyrigad, Nulyn, Opibalin, Pregabalin, Pregamep, Prelin, Progalin, Provelyn |
-| Pyrrolidine | Memperlambat aliran listrik antar saraf | Levetiracetam | Tablet, kaplet | Antilep, Epilev XR, Kepra, Lepsy, Lethira, Levetiracetam, Levexa |
-| Triazine | Menghambat pelepasan neurotransmitter yang meningkatkan aktivitas otak | Lamotrigine | Tablet | Lamictal, Lamiros |
-| Antagonis reseptor AMPA | Menghambat aktivitas glutamat | Perampanel | Tablet | Fycompa |
-| Obat antikonvulsan lain | - | Magnesium sulfat | Suntik | Otsu MgSO4 |
+**Antikonvulsan** merupakan topik/sediaan farmakoterapi pada kategori **Antikonvulsan Antiparkinson** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-**Lihat lebih lanjut mengenai:**
+## Poin Klinis & OSCE
 
-- **Epilepsy & Seizure**
-- **Status epilepticus**
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

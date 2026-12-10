@@ -1,29 +1,9 @@
 # Lomatuell H
 
-+: Petroleum Jelly
+**Lomatuell H** merupakan topik/sediaan farmakoterapi pada kategori **Dressing** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-(Hydrophobic Paraffin Gauze Dressing)
+## Poin Klinis & OSCE
 
-**Manfaat Lomatuell untuk Penyembuhan Luka:**
-
-- Mendukung penyembuhan luka dengan lingkungan yang lembab
-- Mengandung 2 komponen utama:
-    - Petroleum jelly
-    - Hidrogel
-
-| Komponen | Fungsi |
-| --- | --- |
-| Petroleum jelly & Hidrogel | Menahan kelembaban dan membentuk gel |
-
-Keunggulan dibanding kasa biasa:
-
-- Mengurangi perlekatan - kasa tulle tradisional cenderung menempel pada luka saat sifat parafinnya hilang (Watson dan Hodgkin, 2005)
-- Menjaga kelembaban luka - merawat tepi luka dan kulit sekitarnya
-- Mengurangi nyeri - memberikan efek menenangkan pada luka
-
-Hasil Penelitian:
-
-| Efek Setelah Aplikasi | Pengurangan nyeri langsung |
-| --- | --- |
-| Tingkat Pengurangan Nyeri | 100% selama perawatan |
-| Kondisi Kulit Sekitar | 100% melaporkan perbaikan sangat baik/baik |
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

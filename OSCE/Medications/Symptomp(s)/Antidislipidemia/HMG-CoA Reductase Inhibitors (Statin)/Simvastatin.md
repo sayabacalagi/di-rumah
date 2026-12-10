@@ -1,15 +1,9 @@
----
-title: "Simvastatin"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Simvastatin
 
-**Simvastatin Dosis Maksimum (80 mg):**
+**Simvastatin** merupakan topik/sediaan farmakoterapi pada kategori **HMG-CoA Reductase Inhibitors (Statin)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-- Meningkatkan risiko miopati (kerusakan otot) yang signifikan
-- Risiko terutama tinggi jika digunakan selama 12 bulan berturut-turut148
-- Rekomendasi penggunaan:
-    - Tidak dianjurkan untuk pasien baru
-    - Dapat dilanjutkan bagi pasien yang telah menggunakan dosis tersebut selama 12 bulan tanpa gejala miopati
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

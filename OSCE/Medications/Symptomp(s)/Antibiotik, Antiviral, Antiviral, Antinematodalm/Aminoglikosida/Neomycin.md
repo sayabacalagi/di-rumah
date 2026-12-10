@@ -4,6 +4,6 @@
 
 ## Poin Klinis & OSCE
 
-- **Indikasi & pertimbangan klinis:** Indikasi topikal/lokal atau persiapan usus tertentu sesuai pedoman; absorpsi sistemik melalui saluran cerna/kulit normal sangat terbatas.
-- **Efek samping, kontraindikasi & pemantauan:** Waspadai nefrotoksisitas dan ototoksisitas bila terjadi absorpsi berlebih (misalnya luka terbuka luas/inflamasi berat atau gangguan ginjal) serta dermatitis kontak alergi.
-- **Edukasi pasien:** Gunakan hanya sesuai rute dan area/durasi yang dianjurkan, hindari pemakaian jangka panjang tanpa pengawasan, dan laporkan tanda iritasi berat atau gangguan pendengaran.
+- **Indikasi & pertimbangan klinis:** Indikasi topikal/lokal atau persiapan usus tertentu sesuai pedoman dengan absorpsi sistemik normal minimal.
+- **Efek samping, kontraindikasi & pemantauan:** Waspadai nefrotoksisitas dan ototoksisitas bila absorpsi sistemik meningkat (luka luas/inflamasi berat atau gangguan ginjal) serta dermatitis kontak alergi.
+- **Edukasi pasien:** Gunakan sesuai rute/durasi anjuran, hindari pemakaian tanpa pengawasan, dan laporkan iritasi berat atau gangguan pendengaran.

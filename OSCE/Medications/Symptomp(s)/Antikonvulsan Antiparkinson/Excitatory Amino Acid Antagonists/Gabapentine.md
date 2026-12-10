@@ -1,12 +1,9 @@
 # Gabapentine
 
-Backlinks: Epilepsy & Seizure ( Herpes simplex virus (HSV) ( Restless legs syndrome (RLS) ( 
-Category: GABA Analogue
-Theurapeutic: Anticonvulsant
+**Gabapentine** merupakan topik/sediaan farmakoterapi pada kategori **Excitatory Amino Acid Antagonists** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| Condition | Age Group | Dosage |
-| --- | --- | --- |
-| Seizures due to epilepsy | Adults | 300 mg once daily on the first day, 300 mg twice daily on the second day, and 300 mg three times daily on the third day. The dose can be increased by 300 mg every 2–3 days, depending on the patient's response to the medication. The usual daily dose is 900–3,000 mg per day, divided into 3 doses. |
-| Seizures due to epilepsy | Children aged ≥6 years | Initial dose of 10–15 mg/kg body weight. The dose can be increased every 3 days until an effective dose is reached. The maximum dose is 50 mg/kg body weight. |
-| Nerve pain after herpes | Adults | 300 mg once daily on the first day, 300 mg every 12 hours on the second day, and 300 mg every 8 hours on the third day. Subsequent doses can be adjusted as needed up to a maximum of 600 mg every 8 hours. |
-| Restless legs syndrome | Adults | 100–300 mg per day, taken 2 hours before bedtime. The dose can be increased every 2 weeks until symptoms are reduced. |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

@@ -1,17 +1,9 @@
 # Lamotrigine
 
-Backlinks: Epilepsy & Seizure ( Bipolar ( 
-Category: Phenyltriazine
-Theurapeutic: Anticonvulsant
+**Lamotrigine** merupakan topik/sediaan farmakoterapi pada kategori **Sodium Channel Blockers** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Condition** | **Patient Type** | **Therapy Type** | **Dosage** |
-| --- | --- | --- | --- |
-| Epilepsy | Adults | Monotherapy or adjunctive therapy without valproate | Initial: 25 mg once daily for 2 weeks, then 50 mg once daily for 2 weeks. Increase to max 50-100 mg/day every 1-2 weeks. |
-| Epilepsy | Children 2-12 years | Monotherapy or adjunctive therapy without valproate | Initial: 0.3 mg/kg/day for 2 weeks, then 0.6 mg/kg/day for 2 weeks. Increase to max 0.6 mg/kg/day every 1-2 weeks. |
-| Epilepsy | Adults | Adjunctive therapy with other antiepileptics (without valproate) | Initial: 50 mg once daily for 2 weeks, then 50 mg twice daily for 2 weeks. Increase to max 100 mg/day every 1-2 weeks. |
-| Epilepsy | Children 2-12 years | Adjunctive therapy with other antiepileptics (without valproate) | Initial: 0.6 mg/kg/day in 2 divided doses for 2 weeks, then 1.2 mg/kg/day in 2 divided doses for 2 weeks. Increase to max 1.2 mg/kg/day every 1-2 weeks. |
-| Epilepsy | Adults | Adjunctive therapy with valproate | Initial: 25 mg every other day for 2 weeks, then 25 mg once daily for 2 weeks. Increase to max 25-50 mg/day every 1-2 weeks. |
-| Epilepsy | Children 2-12 years | Adjunctive therapy with valproate | Initial: 0.15 mg/kg once daily for 2 weeks, then 0.3 mg/kg once daily for 2 weeks. Increase to max 0.3 mg/kg/day every 1-2 weeks. |
-| Bipolar Disorder | Adults | Monotherapy or adjunctive therapy without valproate or other antiepileptics | Initial: 25 mg once daily for 2 weeks, then 50 mg/day in 1-2 doses for 2 weeks, then 100 mg/day in 1-2 doses for 1 week. Increase to target dose of 200 mg/day. |
-| Bipolar Disorder | Adults | Adjunctive therapy with other antiepileptics (without valproate) | Initial: 50 mg once daily for 2 weeks, then 50 mg twice daily for 2 weeks, then 100 mg twice daily for 1 week, then 150 mg twice daily for 1 week. If needed, increase to 200 mg twice daily. |
-| Bipolar Disorder | Adults | Adjunctive therapy with valproate | Initial: 25 mg every other day for 2 weeks, then 25 mg once daily for 2 weeks, then 50 mg/day in 1-2 doses for 1 week. Increase to target dose of 100 mg/day. Maximum dose is 200 mg/day. |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

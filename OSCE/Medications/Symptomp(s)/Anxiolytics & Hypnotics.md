@@ -1,21 +1,9 @@
 # Anxiolytics & Hypnotics
 
-🐱
+**Anxiolytics & Hypnotics** merupakan topik/sediaan farmakoterapi pada kategori **Symptomp(s)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-They primarily work by enhancing the effect of the neurotransmitter **GABA** in the brain, which produces calming effects. The same drug can often be used for both anxiety (at a lower dose) and sleep (at a higher dose).
+## Poin Klinis & OSCE
 
-The patient remains **conscious, responsive, and able to breathe on their own**. They may have slowed reaction times and memory impairment, but they are not unconscious.
-
-# **🌃 Benzodiazepine**
-
-## ~ Diazepam
-
-## ~ Alprazolam
-
-## ~ Lorazepam
-
-# **🌃 Non-Benzodiazepine**
-
-## ~ Zolpidem
-
-*Primarily Hypnotic*
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

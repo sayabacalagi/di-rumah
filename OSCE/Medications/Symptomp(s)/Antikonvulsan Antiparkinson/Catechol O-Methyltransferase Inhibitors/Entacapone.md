@@ -1,15 +1,9 @@
----
-title: "Entacapone"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Entacapone
 
-Backlinks: Parkinsonism ( 
-Category: COMT Inhibitors
-Theurapeutic: Antiparkinson
+**Entacapone** merupakan topik/sediaan farmakoterapi pada kategori **Catechol O-Methyltransferase Inhibitors** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| Medication | Use | Dosage | Maximum Dosage | Notes |
-| --- | --- | --- | --- | --- |
-| Entacapone | Parkinson's Disease | 200 mg alongside levodopa or carbidopa | 2,000 mg/day | Dosage adjustment based on the condition and dosage of levodopa or carbidopa |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

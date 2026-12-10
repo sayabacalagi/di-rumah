@@ -1,44 +1,9 @@
 # Pilek dan bersin
 
-# 🪀 **Alpha-Adrenergic Agonist**
+**Pilek dan bersin** merupakan topik/sediaan farmakoterapi pada kategori **Symptomp(s)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-Dekongestan Alpha-Adrenergic Agonist adalah sympathomimetic amines yang menyerupai efek adrenalin. Mereka **menyempitkan pembuluh darah** pada selaput hidung bengkak akibat peradangan, mengurangi aliran darah dan **membuka hidung tersumbat**. Pseudoephedrine lebih kuat dan bekerja sistemik di seluruh tubuh, sementara Phenylephrine kurang efektif dan biasanya digunakan sebagai semprotan hidung untuk efek lokal.
+## Poin Klinis & OSCE
 
-## ~ **Pseudoephedrine**
-
-## ~ **Phenylephrine**
-
-# 📛 Corticosteroid (Glucocorticoids, Steroids)
-
-## ~ Budesonide
-
-*Inhaled Corticosteroid (ICS)*
-
-- Cairan inhalasi: respul 2 mL dengan dosis 0,25 dan 0,5 mg/mL
-- Turbuhaler: kombinasi budesonide/formoterol fumarat sebesar 80/4,5 μg/dosis dan 160/4,5 μg/dosis
-- Semprotan hidung: kandungan 200 μg/dosis
-- Oral: kapsul *gastro-resistant* dengan kandungan 30 mg
-
-## ~ **Mometasone**
-
-## ~ **Fluticasone**
-
-# 🪀 Antagonis Reseptor Leukotrien
-
-## ~ **Montelukast**
-
-# 🪀 Antihistamine H1
-
-Antihistamin generasi pertama bekerja dengan cara menghambat reseptor H1 secara **non-selektif**, baik di perifer maupun **sistem saraf pusat**. Obat ini dapat melewati sawar darah otak, sehingga menimbulkan **sedasi** yang kuat. Meskipun **lebih efektif** untuk meredakan pilek dan bersin, obat ini juga memiliki efek **antikolinergik** yang mengeringkan ingus dan menyebabkan kantuk, namun **tidak langsung mengatasi batuk**.
-
-## ~ Chlorpheniramine Maleat (CTM)
-
-## ~ Diphenhydramine
-
-Antihistamin generasi kedua memiliki efek sedasi minimal karena selektif menghambat **reseptor H1 perifer**. Sulit menembus **Blood-Brain Barrier (BBB)**, obat ini dirancang untuk memblokir reseptor H1 **tanpa** efek antikolinergik. Bersifat "non-drowsy" dan efektif untuk gejala pilek akibat rhinitis alergi.
-
-## ~ Cetrizine DA = DD/4
-
-## ~ Loratadine
-
-*Menghambat reseptor H1 perifer secara selektif dengan **penetrasi yang minimal ke SSP**, sehingga sangat **non-sedating** (tidak menyebabkan kantuk).*
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

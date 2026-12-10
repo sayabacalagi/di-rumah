@@ -1,14 +1,9 @@
 # Thiopental (Pentolal)
 
-Backlinks: Status epilepticus ( 
-Category: General Anaesthetic
-Theurapeutic: Anaesthetic
+**Thiopental (Pentolal)** merupakan topik/sediaan farmakoterapi pada kategori **Barbiturat** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Purpose** | **Population** | **Dosage** |
-| --- | --- | --- |
-| As an anesthetic before surgery | Adults | 100–150 mg given before surgery. Dose can be repeated after 1 minute depending on patient response. Max dose 500 mg. |
-|  | Children | 2–7 mg/kgBW given before surgery. Dose can be repeated after 1 minute from the first injection. Max dose 7 mg/kgBW. |
-| Treating status epilepticus | Adults | 75–125 mg (equivalent to 3–5 ml of 2.5% thiopental solution), given as soon as seizures appear. |
-|  | Children | 5 mg/kgBW given via slow IV injection. |
-| Reducing intracranial pressure | Adults | 1.5–3.5 mg/kgBW. |
-|  | Children ≥3 months | 5-10 mg/kgBW directly injected into blood vessels, followed by an infusion of 1–4 mg/kgBW per hour. |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

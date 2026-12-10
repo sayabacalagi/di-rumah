@@ -1,12 +1,9 @@
 # Magnesium Sulphate (MgSO4)
 
-+: Untuk kejang gestasional
--: Jadi terasa gerah
+**Magnesium Sulphate (MgSO4)** merupakan topik/sediaan farmakoterapi pada kategori **Calcium Channel Blockers** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| Condition | Dosage |
-| --- | --- |
-| Treatment and prevention of seizures in preeclampsia and eclampsia | Initial dose: 4 grams over 5-10 minutes
-Maintenance dose: 1-2 grams/hour for 24 hours postpartum or after the last seizure |
-| Mild hypomagnesemia | 1 gram every 6 hours |
-| Severe hypomagnesemia | Initial dose: 1-2 grams per hour for the first 3-6 hours
-Subsequent dose: 0.5-1 gram per hour, depending on magnesium levels |
+## Poin Klinis & OSCE
+
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

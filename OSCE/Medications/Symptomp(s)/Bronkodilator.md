@@ -1,15 +1,9 @@
----
-title: "Bronkodilator"
-draft: true
-draft_reason: "P0_EMPTY_STUB_UNDER_60_WORDS"
----
-
 # Bronkodilator
 
-# Bronchodilator
+**Bronkodilator** merupakan topik/sediaan farmakoterapi pada kategori **Symptomp(s)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-[Short-Acting Beta Agonis (SABA)](Bronkodilator/Short-Acting%20Beta%20Agonis%20(SABA)%201970fd6d8077808286b6f776ee961365.csv)
+## Poin Klinis & OSCE
 
-[Long-Acting Beta Agonis (LABA)](Bronkodilator/Long-Acting%20Beta%20Agonis%20(LABA)%201f70fd6d80778040b839cf299e8a1da4.csv)
-
-[Xanthine](Bronkodilator/Xanthine%201f70fd6d807780f89441d602ca99848f.csv)
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

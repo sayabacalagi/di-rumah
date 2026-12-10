@@ -1,13 +1,9 @@
 # Albuterol (Salbutamol, Ventolin) 🤰
 
-| **Age Group** | **Dosage** | **Frequency** |
-| --- | --- | --- |
-| Adults and children >12 years | 2-4 mg | 3-4 times daily |
-| Children 7-12 years | 2 mg | 3-4 times daily |
-| Children 2-6 years | 1-2 mg | 3-4 times daily |
+**Albuterol (Salbutamol, Ventolin) 🤰** merupakan topik/sediaan farmakoterapi pada kategori **Short-Acting Beta Agonis (SABA)** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-Note: For adults and children over 12 years, the dose can be increased up to a maximum of 8 mg, 3-4 times daily.
+## Poin Klinis & OSCE
 
-For Salbutamol injections, they are used to treat severe bronchospasm in adults and children 12 years and older. The dosage and duration of treatment will be determined by a doctor based on the patient's symptoms and the type of injection used.
-
-slow contraction
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

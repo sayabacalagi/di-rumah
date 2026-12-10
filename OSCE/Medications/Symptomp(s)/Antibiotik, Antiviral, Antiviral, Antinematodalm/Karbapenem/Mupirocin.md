@@ -5,5 +5,5 @@
 ## Poin Klinis & OSCE
 
 - **Indikasi & pertimbangan klinis:** Infeksi kulit superfisial primer/sekunder tertentu (seperti impetigo atau lesi kulit terinfeksi terlokalisasi) sesuai pedoman.
-- **Efek samping, kontraindikasi & pemantauan:** Iritasi lokal ringan, rasa terbakar/menyengat, gatal, atau dermatitis kontak alergi; perhatikan pembawa (polietilen glikol) pada luka luas/gangguan ginjal berat bila sediaan salep tertentu.
-- **Edukasi pasien:** Oleskan tipis pada area kulit yang sakit sesuai frekuensi anjuran, hindari mengenai mata, dan evaluasi kembali jika tidak membaik dalam beberapa hari.
+- **Efek samping, kontraindikasi & pemantauan:** Iritasi lokal ringan, rasa terbakar/menyengat, gatal, atau dermatitis kontak alergi; perhatikan penggunaan pada luka luas/gangguan ginjal berat sesuai sediaan.
+- **Edukasi pasien:** Oleskan tipis pada area kulit yang sakit sesuai frekuensi anjuran, hindari mengenai mata, dan evaluasi bila tidak membaik dalam beberapa hari.

@@ -1,26 +1,9 @@
 # Iodosorb Sachet 3g
 
-### Komposisi dan Bentuk Sediaan
+**Iodosorb Sachet 3g** merupakan topik/sediaan farmakoterapi pada kategori **Antiseptic** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Bahan Aktif** | Cadexomer iodine (Iodin 0,9% dalam matriks cadexomer/polisakarida) |
-| --- | --- |
-| **Bentuk** | Salep/Serbuk topikal (contoh:*Iodosorb*) |
+## Poin Klinis & OSCE
 
-### Mekanisme Kerja
-
-- **1. Efek Antiseptik**
-    - Pelepasan iodin terkontrol saat kontak dengan eksudat luka
-    - Membunuh bakteri, jamur, dan virus
-- **2. Pembersihan Luka**
-    - Debridemen autolitik: menyerap eksudat & jaringan mati
-    - Reduksi biofilm dengan merusak matriks EPS*
-
-*EPS: Extracellular Polymeric Substance
-
-### Cara Penggunaan
-
-| **Aplikasi** | ·Oleskan lapisan tipis (2-3 mm) ke ulkus
- Tutup dengan kasa non-adesif
- Ganti setiap 24-48 jam |
-| --- | --- |
-| **Dosis Maksimal** | 150 g/minggu (hindari penggunaan >3 bulan) |
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.

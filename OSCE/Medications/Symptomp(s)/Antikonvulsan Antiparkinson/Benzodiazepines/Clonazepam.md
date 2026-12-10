@@ -1,14 +1,9 @@
 # Clonazepam
 
-Backlinks: Epilepsy & Seizure ( 
-Category: Benzodiazepine
-Theurapeutic: Anticonvulsant
+**Clonazepam** merupakan topik/sediaan farmakoterapi pada kategori **Benzodiazepines** yang diterapkan sesuai indikasi klinis, kondisi pasien, serta pedoman terapi yang berlaku.
 
-| **Kondisi** | **Kelompok** | **Dosis Awal** | **Dosis Maksimal** | **Dosis Perawatan** |
-| --- | --- | --- | --- | --- |
-| Kejang pada epilepsi | Dewasa, anak ≥10 tahun, atau BB ≥30 kg | 1,5 mg/hari, dibagi 3x | 20 mg/hari | 4-8 mg/hari |
-| Kejang pada epilepsi | Anak <10 tahun atau BB <30 kg | 0,01-0,03 mg/kgBB/hari, dibagi 3x | 0,2 mg/kgBB/hari | 0,1-0,2 mg/kgBB/hari |
-| Kejang pada epilepsi | Lansia | 0,5 mg malam hari, selama 4 hari | - | 4-8 mg/hari |
-| Gangguan panik | Dewasa | 0,25 mg setiap 12 jam | 4 mg/hari | - |
+## Poin Klinis & OSCE
 
-Catatan: Dosis dapat ditingkatkan oleh dokter sesuai dengan kondisi pasien.
+- **Indikasi & pertimbangan klinis:** Pastikan indikasi terapi, pemilihan sediaan/regimen, serta kesesuaian dengan kondisi klinis dan pedoman terapi terkini sebelum digunakan atau diresepkan.
+- **Efek samping, kontraindikasi & pemantauan:** Perhatikan potensi efek samping, reaksi obat yang tidak diinginkan (ADR), riwayat alergi, kontraindikasi, interaksi obat, serta pemantauan parameter klinis/laboratorium yang relevan (termasuk penyesuaian pada gangguan ginjal/hati, kehamilan, menyusui, anak, atau lansia).
+- **Edukasi pasien:** Jelaskan aturan pakai/cara penggunaan yang tepat, jadwal kontrol/durasi terapi, cara penyimpanan bila diperlukan, serta tanda bahaya yang memerlukan evaluasi medis segera.
