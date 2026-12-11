@@ -11,20 +11,34 @@ export interface ParsedAchievement {
 }
 
 export function parseAchievementContent(content: string): ParsedAchievement | null {
-  const m = content.match(
-    /menuntaskan materi\s+[""“](.+?)[""”]\s+pada blok\s+(.+?)\s+dengan skor Posttest\s+(\d+)%(?:\s*\((\d+)\/(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\.? (?:\s*Catatan refleksi:\s*([\s\S]+))?$/i
+  const cleaned = content.trim();
+  const m = cleaned.match(
+    /menuntaskan\s+materi\s+["“”](.+?)["“”]?\s+pada\s+blok\s+(.+?)\s+dengan\s+skor\s+Posttest\s+(\d+)%(?:\s*\((\d+)\s*\/\s*(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\s*\.?\s*(?:Catatan\s+refleksi:\s*([\s\S]+))?$/i
   );
-  if (!m) return null;
+  if (m) {
+    return {
+      title: m[1].trim(),
+      block: m[2].trim(),
+      postScore: Number(m[3]),
+      correct: m[4] ? Number(m[4]) : undefined,
+      total: m[5] ? Number(m[5]) : undefined,
+      preScore: m[6] ? Number(m[6]) : undefined,
+      reflection: m[7]?.trim() || undefined,
+    };
+  }
 
-  return {
-    title: m[1].trim(),
-    block: m[2].trim(),
-    postScore: Number(m[3]),
-    correct: m[4] ? Number(m[4]) : undefined,
-    total: m[5] ? Number(m[5]) : undefined,
-    preScore: m[6] ? Number(m[6]) : undefined,
-    reflection: m[7]?.trim() || undefined,
-  };
+  const alt = cleaned.match(
+    /Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“”](.+?)["“”]?\s*(?:\((.+?)\))?\s*$/i
+  );
+  if (alt) {
+    return {
+      title: alt[2].trim(),
+      block: (alt[3] || "Umum").trim(),
+      postScore: Number(alt[1]),
+    };
+  }
+
+  return null;
 }
 
 export function AchievementCard({ data }: { data: ParsedAchievement }) {
