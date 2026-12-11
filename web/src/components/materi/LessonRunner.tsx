@@ -1114,151 +1114,6 @@ export function LessonRunner({
                 </Link>
               </div>
 
-              <div
-                className="space-y-4 rounded-2xl border p-5"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-surface)",
-                }}
-              >
-                <div className="space-y-1.5">
-                  <label
-                    htmlFor="posttest-reflection-input"
-                    className="block text-xs font-semibold uppercase tracking-wider"
-                    style={{ color: "var(--dr-muted)" }}
-                  >
-                    Catatan Refleksi Posttest (wajib sebelum ke Feed)
-                  </label>
-                  <textarea
-                    id="posttest-reflection-input"
-                    rows={2}
-                    maxLength={500}
-                    value={shareNote}
-                    onChange={(e) => setShareNote(e.target.value)}
-                    placeholder="Tulis poin kunci atau evaluasi singkat setelah mengerjakan posttest…"
-                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm"
-                    style={{
-                      borderColor: "var(--dr-border)",
-                      backgroundColor: "var(--dr-paper)",
-                      color: "var(--dr-ink)",
-                    }}
-                  />
-                </div>
-
-                {shareError && (
-                  <p className="text-xs font-medium text-red-700 dark:text-red-300">
-                    {shareError}
-                  </p>
-                )}
-
-                <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-                  <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                    {sharedDone
-                      ? `Skor ${postResult?.score ?? 0}% (${postResult?.correct ?? 0}/${postResult?.total ?? 0} benar) sudah diposting ke Feed.`
-                      : (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE
-                        ? `Nilai remedial (< ${DEFAULT_PASSING_SCORE}%). Pilih Retake atau Selesai untuk mengunggah ke Feed.`
-                        : `Skor ${postResult?.score ?? 0}% (${postResult?.correct ?? 0}/${postResult?.total ?? 0} benar) otomatis diunggah ke Feed saat Selesai.`}
-                  </span>
-
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    {true && (
-                      <button
-                        type="button"
-                        disabled={sharing}
-                        onClick={handleRetakePosttest}
-                        className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
-                      >
-                        Retake
-                      </button>
-                    )}
-
-                    <Link
-                      href="/feed"
-                      onClick={(e) => {
-                        if (!shareNote.trim() && document.getElementById("posttest-reflection-input")) {
-                          e.preventDefault();
-                          focusReflectionRequired();
-                        }
-                      }}
-                      className="dr-btn-secondary inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
-                    >
-                      Ke Feed
-                    </Link>
-
-                    <button
-                      type="button"
-                      disabled={sharing || sharedDone}
-                      onClick={() => void finishPosttestAndPublish()}
-                      className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
-                      style={{
-                        backgroundColor: "var(--dr-forest)",
-                        color: "var(--dr-on-primary)",
-                      }}
-                    >
-                      {sharing ? "Mengunggah…" : sharedDone ? "Selesai (Diunggah)" : "Selesai"}
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-              {remedialPopupOpen && (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE && (
-                <div
-                  role="dialog"
-                  aria-modal="true"
-                  aria-label="Nilai Remedial — Retake Posttest"
-                  className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-xs"
-                >
-                  <div
-                    className="w-full max-w-md space-y-4 rounded-2xl border p-6 shadow-xl"
-                    style={{
-                      borderColor: "var(--dr-border)",
-                      backgroundColor: "var(--dr-paper)",
-                    }}
-                  >
-                    <div className="flex items-center gap-3">
-                      <BrotyPortrait
-                        emotion={scoreToBrotyEmotion(postResult?.score ?? 0)}
-                        size={48}
-                        className="border"
-                        style={{ borderColor: "var(--dr-border)" }}
-                      />
-                      <div>
-                        <p className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-terracotta)" }}>
-                          Nilai Remedial ({postResult?.score ?? 0}%)
-                        </p>
-                        <h3 className="font-editorial text-xl" style={{ color: "var(--dr-ink)" }}>
-                          Ingin Retake Posttest?
-                        </h3>
-                      </div>
-                    </div>
-
-                    <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                      Skor kamu saat ini <strong>{postResult?.score ?? 0}%</strong> ({postResult?.correct ?? 0}/{postResult?.total ?? 0} benar), di bawah batas lulus <strong>{DEFAULT_PASSING_SCORE}%</strong>. Kamu bisa langsung <strong>Retake</strong> sekarang atau tutup pop-up untuk melihat pembahasan dan menekan <strong>Selesai</strong> ke Feed.
-                    </p>
-
-                    <div className="flex items-center justify-end gap-2.5 pt-2">
-                      <button
-                        type="button"
-                        onClick={() => setRemedialPopupOpen(false)}
-                        className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium sm:text-sm"
-                      >
-                        Lihat pembahasan
-                      </button>
-                      <button
-                        type="button"
-                        onClick={handleRetakePosttest}
-                        className="dr-btn-primary rounded-full px-5 py-2 text-xs font-semibold sm:text-sm"
-                        style={{
-                          backgroundColor: "var(--dr-forest)",
-                          color: "var(--dr-on-primary)",
-                        }}
-                      >
-                        Retake sekarang
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              )}
             </div>
           )}
         </section>
@@ -1949,6 +1804,152 @@ export function LessonRunner({
 
 
               </div>
+
+              <div
+                className="space-y-4 rounded-2xl border p-5"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
+              >
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="posttest-reflection-input"
+                    className="block text-xs font-semibold uppercase tracking-wider"
+                    style={{ color: "var(--dr-muted)" }}
+                  >
+                    Catatan Refleksi Posttest (wajib sebelum ke Feed)
+                  </label>
+                  <textarea
+                    id="posttest-reflection-input"
+                    rows={2}
+                    maxLength={500}
+                    value={shareNote}
+                    onChange={(e) => setShareNote(e.target.value)}
+                    placeholder="Tulis poin kunci atau evaluasi singkat setelah mengerjakan posttest…"
+                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-paper)",
+                      color: "var(--dr-ink)",
+                    }}
+                  />
+                </div>
+
+                {shareError && (
+                  <p className="text-xs font-medium text-red-700 dark:text-red-300">
+                    {shareError}
+                  </p>
+                )}
+
+                <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+                  <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                    {sharedDone
+                      ? `Skor ${postResult?.score ?? 0}% (${postResult?.correct ?? 0}/${postResult?.total ?? 0} benar) sudah diposting ke Feed.`
+                      : (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE
+                        ? `Nilai remedial (< ${DEFAULT_PASSING_SCORE}%). Pilih Retake atau Selesai untuk mengunggah ke Feed.`
+                        : `Skor ${postResult?.score ?? 0}% (${postResult?.correct ?? 0}/${postResult?.total ?? 0} benar) otomatis diunggah ke Feed saat Selesai.`}
+                  </span>
+
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    {true && (
+                      <button
+                        type="button"
+                        disabled={sharing}
+                        onClick={handleRetakePosttest}
+                        className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
+                      >
+                        Retake
+                      </button>
+                    )}
+
+                    <Link
+                      href="/feed"
+                      onClick={(e) => {
+                        if (!shareNote.trim() && document.getElementById("posttest-reflection-input")) {
+                          e.preventDefault();
+                          focusReflectionRequired();
+                        }
+                      }}
+                      className="dr-btn-secondary inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
+                    >
+                      Ke Feed
+                    </Link>
+
+                    <button
+                      type="button"
+                      disabled={sharing || sharedDone}
+                      onClick={() => void finishPosttestAndPublish()}
+                      className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
+                      style={{
+                        backgroundColor: "var(--dr-forest)",
+                        color: "var(--dr-on-primary)",
+                      }}
+                    >
+                      {sharing ? "Mengunggah…" : sharedDone ? "Selesai (Diunggah)" : "Selesai"}
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {remedialPopupOpen && (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE && (
+                <div
+                  role="dialog"
+                  aria-modal="true"
+                  aria-label="Nilai Remedial — Retake Posttest"
+                  className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-xs"
+                >
+                  <div
+                    className="w-full max-w-md space-y-4 rounded-2xl border p-6 shadow-xl"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-paper)",
+                    }}
+                  >
+                    <div className="flex items-center gap-3">
+                      <BrotyPortrait
+                        emotion={scoreToBrotyEmotion(postResult?.score ?? 0)}
+                        size={48}
+                        className="border"
+                        style={{ borderColor: "var(--dr-border)" }}
+                      />
+                      <div>
+                        <p className="text-xs font-bold uppercase tracking-wider" style={{ color: "var(--dr-terracotta)" }}>
+                          Nilai Remedial ({postResult?.score ?? 0}%)
+                        </p>
+                        <h3 className="font-editorial text-xl" style={{ color: "var(--dr-ink)" }}>
+                          Ingin Retake Posttest?
+                        </h3>
+                      </div>
+                    </div>
+
+                    <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+                      Skor kamu saat ini <strong>{postResult?.score ?? 0}%</strong> ({postResult?.correct ?? 0}/{postResult?.total ?? 0} benar), di bawah batas lulus <strong>{DEFAULT_PASSING_SCORE}%</strong>. Kamu bisa langsung <strong>Retake</strong> sekarang atau tutup pop-up untuk melihat pembahasan dan menekan <strong>Selesai</strong> ke Feed.
+                    </p>
+
+                    <div className="flex items-center justify-end gap-2.5 pt-2">
+                      <button
+                        type="button"
+                        onClick={() => setRemedialPopupOpen(false)}
+                        className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium sm:text-sm"
+                      >
+                        Lihat pembahasan
+                      </button>
+                      <button
+                        type="button"
+                        onClick={handleRetakePosttest}
+                        className="dr-btn-primary rounded-full px-5 py-2 text-xs font-semibold sm:text-sm"
+                        style={{
+                          backgroundColor: "var(--dr-forest)",
+                          color: "var(--dr-on-primary)",
+                        }}
+                      >
+                        Retake sekarang
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              )}
 
               {/* Daftar kunci jawaban & pembahasan lengkap */}
               <div className="space-y-8">
