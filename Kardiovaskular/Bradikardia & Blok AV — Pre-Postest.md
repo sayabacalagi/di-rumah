@@ -1,66 +1,66 @@
 ---
-title: "Pre-Postest: Bradikardia & Blok AV (Derajat I–III)"
+title: "Pre-Postest: Blok AV (Derajat 1–3 Total) & Bradikardia Simptomatik"
 authors: "Tim di-rumah"
 updated: "2026-12"
 ---
 
-# Pre-Postest: Bradikardia & Blok AV (Derajat I–III)
+# Pre-Postest: Blok AV (Derajat 1–3 Total) & Bradikardia Simptomatik
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) adalah...
-   - A. perlambatan pembentukan impuls di nodus SA atau hambatan konduksi listrik melalui nodus AV / sistem His-Purkinje (blok AV derajat I, derajat II Mobitz I/Wenckebach, derajat II Mobitz II, hingga derajat III/blok AV total dengan disosiasi AV)
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS adalah...
+   - A. perlambatan atau terputusnya konduksi impuls listrik dari atrium ke ventrikel melewati nodus AV / sistem His-Purkinje akibat fibrosis degeneratif, iskemia koroner (terutama STEMI inferior!), atau obat penyekat nodus AV
    - B. Kelainan refraksi presbiopia ringan
    - C. Cedera ligamen pergelangan tangan kronik
    - D. Infeksi jamur superfisial kuku jari
    - E. Pembesaran kelenjar ludah fisiologis
-   - **Kunci Jawaban: A** — perlambatan pembentukan impuls di nodus SA atau hambatan konduksi listrik melalui nodus AV / sistem His-Purkinje (blok AV derajat I, derajat II Mobitz I/Wenckebach, derajat II Mobitz II, hingga derajat III/blok AV total dengan disosiasi AV) merupakan landasan patofisiologi utama pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III).
+   - **Kunci Jawaban: A** — perlambatan atau terputusnya konduksi impuls listrik dari atrium ke ventrikel melewati nodus AV / sistem His-Purkinje akibat fibrosis degeneratif, iskemia koroner (terutama STEMI inferior!), atau obat penyekat nodus AV merupakan landasan patofisiologi utama pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS.
 
-2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) meliputi...
-   - A. pusing/hampir pingsan, sinkop (serangan Stokes-Adams), lemas, sesak napas, nyeri dada iskemik, hipotensi, atau penurunan kesadaran dengan nadi < 50-60x/menit
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS meliputi...
+   - A. pusing/melayang, kelelahan, presinkop/sinkop (serangan Stokes-Adams pada blok AV total!), nyeri dada, sesak, hipotensi, hingga penurunan kesadaran disertai denyut nadi lambat (< 50-60x/menit)
    - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
    - C. Kuku menebal tanpa keluhan sistemik
    - D. Nyeri pegal ringan setelah berjalan 5 menit
    - E. Rambut rontok ringan tanpa gangguan fungsi organ
-   - **Kunci Jawaban: A** — pusing/hampir pingsan, sinkop (serangan Stokes-Adams), lemas, sesak napas, nyeri dada iskemik, hipotensi, atau penurunan kesadaran dengan nadi < 50-60x/menit merupakan manifestasi klinis utama pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III).
+   - **Kunci Jawaban: A** — pusing/melayang, kelelahan, presinkop/sinkop (serangan Stokes-Adams pada blok AV total!), nyeri dada, sesak, hipotensi, hingga penurunan kesadaran disertai denyut nadi lambat (< 50-60x/menit) merupakan manifestasi klinis utama pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) adalah...
-   - A. EKG 12 sadapan segera (PR > 0,20 detik konstan pada derajat I; PR makin memanjang lalu drop pada Mobitz I; PR konstan lalu tiba-tiba drop pada Mobitz II; gelombang P dan QRS berjalan sendiri-sendiri tanpa hubungan pada derajat III), elektrolit (kalium), troponin, dan evaluasi obat
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS adalah...
+   - A. EKG 12 SADAPAN: Derajat I (PR memanjang konstan > 0,20 detik, semua P diikuti QRS); Derajat II Mobitz I/Wenckebach (PR makin lama makin memanjang lalu 1 QRS hilang/drop!); Derajat II Mobitz II (PR konstan lalu mendadak QRS hilang -> risiko tinggi jadi blok total!); Derajat III / Total AV Block (DISOSIASI AV lengkap: gelombang P dan kompleks QRS berjalan sendiri-sendiri tanpa hubungan!)
    - B. Tes buta warna Ishihara rutin
    - C. Foto polos jari kaki pada seluruh pasien
    - D. Uji tajam pendengaran garpu tala tunggal
    - E. Pemeriksaan refleks kornea saja
-   - **Kunci Jawaban: A** — EKG 12 sadapan segera (PR > 0,20 detik konstan pada derajat I; PR makin memanjang lalu drop pada Mobitz I; PR konstan lalu tiba-tiba drop pada Mobitz II; gelombang P dan QRS berjalan sendiri-sendiri tanpa hubungan pada derajat III), elektrolit (kalium), troponin, dan evaluasi obat berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III).
+   - **Kunci Jawaban: A** — EKG 12 SADAPAN: Derajat I (PR memanjang konstan > 0,20 detik, semua P diikuti QRS); Derajat II Mobitz I/Wenckebach (PR makin lama makin memanjang lalu 1 QRS hilang/drop!); Derajat II Mobitz II (PR konstan lalu mendadak QRS hilang -> risiko tinggi jadi blok total!); Derajat III / Total AV Block (DISOSIASI AV lengkap: gelombang P dan kompleks QRS berjalan sendiri-sendiri tanpa hubungan!) berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS.
 
-4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) meliputi...
-   - A. iskemia/infark miokard (terutama STEMI inferior), degenerasi sistem konduksi usia lanjut, hiperkalemia, hipotiroidisme, atau toksisitas obat (beta-blocker, CCB non-DHP, digoksin, amiodaron)
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS meliputi...
+   - A. usia lanjut (degenerasi sistem konduksi), STEMI inferior/anterior, hiperkalemia, hipotiroidisme, dan toksisitas obat (beta-blocker, diltiazem/verapamil, digoksin, amiodaron)
    - B. Minum air putih cukup sesuai kebutuhan harian
    - C. Tidur malam teratur 7–8 jam
    - D. Kebiasaan mencuci tangan dengan sabun
    - E. Memakai kacamata sesuai resep
-   - **Kunci Jawaban: A** — iskemia/infark miokard (terutama STEMI inferior), degenerasi sistem konduksi usia lanjut, hiperkalemia, hipotiroidisme, atau toksisitas obat (beta-blocker, CCB non-DHP, digoksin, amiodaron) berkaitan langsung dengan risiko timbulnya atau perburukan Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III).
+   - **Kunci Jawaban: A** — usia lanjut (degenerasi sistem konduksi), STEMI inferior/anterior, hiperkalemia, hipotiroidisme, dan toksisitas obat (beta-blocker, diltiazem/verapamil, digoksin, amiodaron) berkaitan langsung dengan risiko timbulnya atau perburukan Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) (bila tidak ada kontraindikasi) adalah...
-   - A. nilai stabilitas hemodinamik: bila bradikardia SIMPTOMATIK (hipotensi, perubahan mental, syok, nyeri dada iskemik, gagal jantung akut), berikan Atropin 1 mg IV (dapat diulang tiap 3-5 menit, maks 3 mg); bila gagal atau blok AV derajat tinggi, segera mulai transcutaneous pacing (TCP) atau infus dopamin/epinefrin menuju pacu jantung permanen
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS (bila tidak ada kontraindikasi) adalah...
+   - A. pada Bradikardia asimtomatik: observasi & evaluasi obat/elektrolit; pada BRADIKARDIA SIMPTOMATIK TIDAK STABIL (hipotensi, bingung, syok, nyeri dada iskemik, gagal jantung akut): lini pertama ATROPIN 1 mg IV bolus (ulang tiap 3-5 mnt, maks 3 mg); bila gagal/blok infranodal (Mobitz II / Blok AV Total QRS lebar!): segera PACU JANTUNG TRANSKUTAN (TCP) dan/atau infus Dopamin/Epinefrin menuju pacu jantung transvena/permanen (PPM)!
    - B. Observasi pasif tanpa penilaian tanda vital
    - C. Memberikan obat tanpa evaluasi klinis terarah
    - D. Menunda penanganan meski ada kegawatan
    - E. Menghentikan pemantauan respons terapi
-   - **Kunci Jawaban: A** — nilai stabilitas hemodinamik: bila bradikardia SIMPTOMATIK (hipotensi, perubahan mental, syok, nyeri dada iskemik, gagal jantung akut), berikan Atropin 1 mg IV (dapat diulang tiap 3-5 menit, maks 3 mg); bila gagal atau blok AV derajat tinggi, segera mulai transcutaneous pacing (TCP) atau infus dopamin/epinefrin menuju pacu jantung permanen merupakan fondasi penatalaksanaan awal pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III).
+   - **Kunci Jawaban: A** — pada Bradikardia asimtomatik: observasi & evaluasi obat/elektrolit; pada BRADIKARDIA SIMPTOMATIK TIDAK STABIL (hipotensi, bingung, syok, nyeri dada iskemik, gagal jantung akut): lini pertama ATROPIN 1 mg IV bolus (ulang tiap 3-5 mnt, maks 3 mg); bila gagal/blok infranodal (Mobitz II / Blok AV Total QRS lebar!): segera PACU JANTUNG TRANSKUTAN (TCP) dan/atau infus Dopamin/Epinefrin menuju pacu jantung transvena/permanen (PPM)! merupakan fondasi penatalaksanaan awal pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) adalah...
-   - A. Blok AV derajat II Mobitz II dan Blok AV Total (derajat III) yang berisiko tinggi henti jantung/asistol mendadak serta bradikardia dengan syok/sinkop berulang
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS adalah...
+   - A. Blok AV Derajat II Mobitz II dan Blok AV Derajat III (Total AV Block) — berisiko tinggi henti jantung/asistol mendadak sehingga membutuhkan pacu jantung (pacemaker)!
    - B. Tanda vital stabil dalam batas normal
    - C. Keluhan berkurang secara bertahap
    - D. Toleransi asupan oral membaik
    - E. Kesadaran penuh tanpa defisit baru
-   - **Kunci Jawaban: A** — Blok AV derajat II Mobitz II dan Blok AV Total (derajat III) yang berisiko tinggi henti jantung/asistol mendadak serta bradikardia dengan syok/sinkop berulang menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+   - **Kunci Jawaban: A** — Blok AV Derajat II Mobitz II dan Blok AV Derajat III (Total AV Block) — berisiko tinggi henti jantung/asistol mendadak sehingga membutuhkan pacu jantung (pacemaker)! menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III)?
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS?
    - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
    - B. Karena pemeriksaan penunjang tidak pernah diperlukan
    - C. Karena semua penyakit memiliki terapi identik
@@ -68,7 +68,7 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Bradikard
    - E. Karena gejala pasien tidak relevan dengan terapi
    - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) adalah...
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS adalah...
    - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
    - B. Memastikan pasien tidak pernah kontrol ulang
    - C. Menambah obat tanpa indikasi klinis
@@ -76,7 +76,7 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Bradikard
    - E. Mengganti diagnosis tanpa bukti objektif
    - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III) meliputi...
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS meliputi...
    - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
    - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
    - C. Menunda ke IGD meski muncul tanda kegawatan
@@ -84,7 +84,7 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Bradikard
    - E. Menghindari jadwal kontrol lanjutan
    - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Bradikardia Simptomatik & Blok Atrioventrikular (AV Block Derajat I, II, III)?
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Atrioventricular (AV) Block (Derajat I, II Mobitz I/II, III Total) & Algoritme Bradikardia ACLS?
    - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
    - B. Hanya setelah pasien sembuh sempurna
    - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
@@ -94,49 +94,49 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Bradikard
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 70 tahun datang ke IGD dengan pusing berat dan hampir pingsan, TD 78/48 mmHg, HR 34x/menit, dan EKG menunjukkan gelombang P teratur tanpa hubungan dengan kompleks QRS lebar (disosiasi AV).
+11. **(Klinik)** Pria 68 tahun datang ke IGD pusing hampir pingsan dengan TD 76/48 mmHg, akral dingin, dan HR 34x/menit; EKG menunjukkan gelombang P teratur (80x/mnt) dan kompleks QRS lebar teratur (34x/mnt) yang sama sekali tidak saling berhubungan.
    - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
    - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
    - C. Menunda evaluasi hingga terjadi kegagalan organ
    - D. Memberikan terapi yang tidak berkaitan dengan etiologi
    - E. Mengabaikan faktor pencetus dan komorbiditas pasien
-   - **Kunci Jawaban: A** — Blok AV Total (derajat III) simptomatik: pasang pad transcutaneous pacing (TCP) segera, berikan atropin/infus dopamin-epinefrin sebagai jembatan, cari pencetus (iskemia/hiperkalemia), dan konsul kardiologi untuk pacu jantung.
+   - **Kunci Jawaban: A** — Blok AV Derajat III (Total AV Block) dengan hemodinamik tidak stabil: siapkan segera Pacu Jantung Transkutan (TCP) sambil dapat mencoba Atropin/infus Epinefrin atau Dopamin, lalu rujuk kardiologi untuk pemasangan pacu jantung transvena/permanen.
 
-12. **(Klinik)** Pasien sehat usia 28 tahun atlet lari datang cek kesehatan rutin dengan HR 48x/menit, TD 118/74 mmHg, tanpa pusing maupun sesak, EKG sinus bradikardia.
+12. **(Klinik)** Pada strip EKG seorang pasien ditemukan interval PR 0,18 detik -> 0,24 detik -> 0,30 detik -> lalu ada 1 gelombang P yang tidak diikuti kompleks QRS, kemudian siklus berulang kembali.
    - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
    - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
    - C. Menunda evaluasi hingga terjadi kegagalan organ
    - D. Memberikan terapi yang tidak berkaitan dengan etiologi
    - E. Mengabaikan faktor pencetus dan komorbiditas pasien
-   - **Kunci Jawaban: A** — Bradikardia asimtomatik fisiologis pada atlet tidak memerlukan atropin maupun intervensi darurat; cukup observasi.
+   - **Kunci Jawaban: A** — Klasik untuk Blok AV Derajat II Tipe I (Mobitz I / Wenckebach): umumnya di level nodus AV dan relatif jinak bila asimtomatik; evaluasi obat penyekat AV dan pantau klinis.
 
-13. **(Klinik)** Bagaimana membedakan EKG Blok AV Derajat II Mobitz Tipe I (Wenckebach) dari Mobitz Tipe II?
+13. **(Klinik)** Mengapa pada Blok AV Derajat II Mobitz II dan Blok AV Total dengan kompleks QRS lebar (blok infranodal / di bawah berkas His), Atropin sering kali TIDAK efektif?
    - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
    - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
    - C. Menunda evaluasi hingga terjadi kegagalan organ
    - D. Memberikan terapi yang tidak berkaitan dengan etiologi
    - E. Mengabaikan faktor pencetus dan komorbiditas pasien
-   - **Kunci Jawaban: A** — Pada Mobitz I interval PR memanjang progresif sebelum satu QRS hilang (biasanya di nodus AV, lebih jinak); pada Mobitz II interval PR tetap konstan sebelum QRS tiba-tiba hilang (infranodal, berisiko tinggi menjadi blok AV total).
+   - **Kunci Jawaban: A** — Atropin bekerja menghambat tonus vagal (parasimpatis) pada nodus SA dan nodus AV, sedangkan jaringan konduksi infranodal (His-Purkinje) tidak dipersarafi nervus vagus sehingga membutuhkan pacu jantung (TCP/TVP) atau infus katekolamin.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Mengapa Atropin sering tidak efektif pada Blok AV Derajat II Mobitz II atau Blok AV Total dengan kompleks QRS lebar?
+14. **(PPDS)** Pada pasien dengan STEMI dinding INFERIOR (oklusi arteri koroner kanan / RCA), mengapa sering terjadi bradikardia atau blok AV akut?
    - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
    - B. Observasi tanpa tindakan meski terjadi perburukan cepat
    - C. Menghentikan pemantauan klinis dan laboratorium
    - D. Menurunkan intensitas terapi tanpa indikasi
    - E. Mengabaikan risiko komplikasi mengancam jiwa
-   - **Kunci Jawaban: A** — Atropin bekerja menghambat tonus vagal di nodus SA dan nodus AV, sedangkan blok pada Mobitz II atau blok AV total ber-QRS lebar umumnya terletak di bawah nodus AV (sistem His-Purkinje) sehingga langsung memerlukan pacing (TCP/TVP) atau infus kronotropik.
+   - **Kunci Jawaban: A** — Arteri koroner kanan (RCA) pada ~80-90% populasi memberikan suplai darah langsung ke nodus SA dan nodus AV (AV nodal artery), selain aktivasi refleks vagal Bezold-Jarisch.
 
-15. **(PPDS)** Pada pasien dengan bradikardia berat akibat overdosis beta-blocker yang tidak merespons atropin, antidotum spesifik yang dipertimbangkan adalah...
+15. **(PPDS)** Sebutkan indikasi utama pemasangan Permanent Pacemaker (PPM) pada gangguan konduksi AV yang tidak disebabkan faktor reversibel.
    - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
    - B. Observasi tanpa tindakan meski terjadi perburukan cepat
    - C. Menghentikan pemantauan klinis dan laboratorium
    - D. Menurunkan intensitas terapi tanpa indikasi
    - E. Mengabaikan risiko komplikasi mengancam jiwa
-   - **Kunci Jawaban: A** — Glukagon intravena (mengaktifkan adenilat siklase langsung tanpa melalui reseptor beta-adrenergik) disertai dukungan katekolamin/terapi insulin dosis tinggi (HIET).
+   - **Kunci Jawaban: A** — Blok AV Derajat III (Total) persisten, Blok AV Derajat II Mobitz II persisten (bahkan tanpa gejala sekalipun karena risiko progresi mendadak ke asistol!), dan blok AV derajat II Mobitz I yang bergejala berat.
 
 ## Referensi
 
 [^1]: AHA ACLS Guidelines: Adult Bradycardia Algorithm.
-[^2]: ESC & ACC/AHA/HRS Guidelines on Cardiac Pacing and Bradycardia.
+[^2]: ESC Guidelines on Cardiac Pacing and Cardiac Resynchronization Therapy.
