@@ -432,12 +432,15 @@ export function LessonRunner({
   }
 
   const focusReflectionRequired = useCallback(() => {
-    setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum keluar ke Feed.");
     const el = document.getElementById("posttest-reflection-input") as HTMLTextAreaElement | null;
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
-      window.setTimeout(() => el.focus(), 120);
+    if (!el) {
+      setShareError("");
+      return false;
     }
+    setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum keluar ke Feed.");
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+    window.setTimeout(() => el.focus(), 120);
+    return true;
   }, []);
 
   useEffect(() => {
@@ -458,9 +461,12 @@ export function LessonRunner({
         url.search === window.location.search;
       if (isSamePage) return;
 
-      e.preventDefault();
-      e.stopPropagation();
-      focusReflectionRequired();
+      const hasInput = Boolean(document.getElementById("posttest-reflection-input"));
+      if (hasInput) {
+        e.preventDefault();
+        e.stopPropagation();
+        focusReflectionRequired();
+      }
     };
 
     document.addEventListener("click", handleExitClick, true);
@@ -472,7 +478,7 @@ export function LessonRunner({
   async function finishPosttestAndPublish() {
     if (!postResult || sharing || sharedDone) return;
     const trimmedNote = shareNote.trim();
-    if (!trimmedNote) {
+    if (!trimmedNote && document.getElementById("posttest-reflection-input")) {
       focusReflectionRequired();
       return;
     }
@@ -1169,7 +1175,7 @@ export function LessonRunner({
                     <Link
                       href="/feed"
                       onClick={(e) => {
-                        if (!shareNote.trim()) {
+                        if (!shareNote.trim() && document.getElementById("posttest-reflection-input")) {
                           e.preventDefault();
                           focusReflectionRequired();
                         }
