@@ -20,7 +20,7 @@ function extractScoreMeta(tail: string): {
   const reflection = refMatch ? refMatch[1].trim() : undefined;
   const beforeRef = refMatch ? tail.slice(0, refMatch.index) : tail;
 
-  const fracMatch = beforeRef.match(/\((\d+)\s*\/\s*(\d+)\s*benar\)/i);
+  const fracMatch = beforeRef.match(/\(?(\d+)\s*(?:\/|dari)\s*(\d+)\s*benar\)?/i);
   const correct = fracMatch ? Number(fracMatch[1]) : undefined;
   const total = fracMatch ? Number(fracMatch[2]) : undefined;
 
