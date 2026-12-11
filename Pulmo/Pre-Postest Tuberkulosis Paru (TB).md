@@ -1,128 +1,142 @@
 ---
 title: "Pre-Postest: Tuberkulosis Paru (TB)"
-topic_last_updated: "2026-12-08"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Tuberkulosis Paru (TB)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Tuberkulosis Paru (TB)
 
-1. Bakteri penyebab utama penyakit Tuberkulosis (TB) adalah:
-A. Streptococcus pneumoniae
-B. Mycobacterium tuberculosis
-C. Haemophilus influenzae
-D. Staphylococcus aureus
-E. Klebsiella pneumoniae
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Tuberkulosis Paru (TB Sensitif & Resisten Obat)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Cara penularan utama Tuberkulosis paru dari satu orang ke orang lain adalah melalui:
-A. Droplet nuklei di udara (*airborne*) saat penderita batuk atau bersin
-B. Makanan dan minuman yang terkontaminasi
-C. Gigitan nyamuk *Aedes aegypti*
-D. Kontak kulit langsung tanpa luka
-E. Transfusi darah rutin
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Pewarnaan mikrobiologi khusus yang digunakan untuk mengidentifikasi Basil Tahan Asam (BTA) pada dahak pasien TB adalah:
-A. Pewarnaan Gram
-B. Pewarnaan Giemsa
-C. Pewarnaan Ziehl-Neelsen
-D. Pewarnaan tinta India
-E. Pewarnaan KOH 10%
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Gejala utama yang paling sering membuat pasien suspek TB paru datang memeriksakan diri adalah:
-A. Batuk berdahak selama >= 2 minggu
-B. Nyeri tenggorokan akut selama 1 hari
-C. Bersin-bersin setiap pagi saat terkena debu
-D. Nyeri ulu hati setelah makan pedas
-E. Gatal-gatal pada kulit di malam hari
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Tuberkulosis Paru (TB Sensitif & Resisten Obat) adalah...
+   - A. infeksi kronik parenkim paru oleh basil tahan asam *Mycobacterium tuberculosis* yang ditularkan melalui droplet nuklei udara dan memicu reaksi inflamasi granulomatosa perkijuan
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen siku kronik
+   - D. Infeksi jamur superfisial kuku
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — infeksi kronik parenkim paru oleh basil tahan asam *Mycobacterium tuberculosis* yang ditularkan melalui droplet nuklei udara dan memicu reaksi inflamasi granulomatosa perkijuan merupakan landasan patofisiologi utama pada Tuberkulosis Paru (TB Sensitif & Resisten Obat).
 
-5. Selain batuk lama, gejala sistemik klasik yang sering menyertai TB paru adalah:
-A. Nafsu makan meningkat drastis dan berat badan naik
-B. Demam subfebris, keringat malam tanpa aktivitas, dan penurunan berat badan
-C. Nyeri sendi lutut mendadak pada pagi hari
-D. Penglihatan kabur mendadak pada satu mata
-E. Pembengkakan kedua tungkai tanpa sesak
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Tuberkulosis Paru (TB Sensitif & Resisten Obat) meliputi...
+   - A. batuk kronik $\ge 2$ minggu (dapat disertai dahak/hemoptisis), demam subfebris, keringat malam, penurunan nafsu makan dan berat badan, serta ronki/suara napas bronkial di apeks paru
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — batuk kronik $\ge 2$ minggu (dapat disertai dahak/hemoptisis), demam subfebris, keringat malam, penurunan nafsu makan dan berat badan, serta ronki/suara napas bronkial di apeks paru merupakan manifestasi klinis utama pada Tuberkulosis Paru (TB Sensitif & Resisten Obat).
 
-6. Bagian paru yang paling sering menjadi lokasi lesi TB paru reaktivasi pada orang dewasa karena tekanan oksigennya paling tinggi adalah:
-A. Lobus inferior segmen basal
-B. Lobus medius bagian anterior
-C. Apeks paru (segmen apikal dan posterior lobus superior)
-D. Hilus paru bagian inferior
-E. Pleura diafragmatika saja
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Tuberkulosis Paru (TB Sensitif & Resisten Obat) adalah...
+   - A. Tes Cepat Molekuler (TCM/GeneXpert) sputum sebagai diagnosis utama (sekaligus deteksi resistensi rifampisin), mikroskopis BTA, foto toraks (infiltrat/kavitas apeks), serta skrining HIV & DM
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — Tes Cepat Molekuler (TCM/GeneXpert) sputum sebagai diagnosis utama (sekaligus deteksi resistensi rifampisin), mikroskopis BTA, foto toraks (infiltrat/kavitas apeks), serta skrining HIV & DM berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Tuberkulosis Paru (TB Sensitif & Resisten Obat).
 
-7. Reaksi imun tubuh yang khas membentuk nodul peradangan berisi makrofag, sel epiteloid, dan sel datia Langhans pada TB disebut:
-A. Abses purulen
-B. Granuloma kaseosa
-C. Fibrosis kistik
-D. Edema alveolar
-E. Infark hemoragik
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Tuberkulosis Paru (TB Sensitif & Resisten Obat) meliputi...
+   - A. kontak serumah dengan pasien TB aktif, infeksi HIV/imunokompromais, diabetes melitus, malnutrisi, merokok, atau hunian padat dengan ventilasi buruk
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — kontak serumah dengan pasien TB aktif, infeksi HIV/imunokompromais, diabetes melitus, malnutrisi, merokok, atau hunian padat dengan ventilasi buruk berkaitan langsung dengan risiko timbulnya atau perburukan Tuberkulosis Paru (TB Sensitif & Resisten Obat).
 
-8. Empat obat anti-tuberkulosis (OAT) lini pertama yang digunakan pada fase intensif TB sensitif obat (RHZE) adalah:
-A. Rifampisin, Isoniazid, Pirazinamid, dan Etambutol
-B. Rifampisin, Amoksisilin, Azitromisin, dan Etambutol
-C. Isoniazid, Siprofloksasin, Metronidazol, dan Streptomisin
-D. Rifampisin, Gentamisin, Pirazinamid, dan Doksisiklin
-E. Isoniazid, Seftriakson, Etambutol, dan Levofloksasin
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Tuberkulosis Paru (TB Sensitif & Resisten Obat) (bila tidak ada kontraindikasi) adalah...
+   - A. regimen Obat Anti-Tuberkulosis (OAT) lini pertama kombinasi (2RHZE / 4RH sesuai pedoman nasional) dengan pengawasan menelan obat (PMO), etika batuk/ventilasi, dan pelacakan kontak
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — regimen Obat Anti-Tuberkulosis (OAT) lini pertama kombinasi (2RHZE / 4RH sesuai pedoman nasional) dengan pengawasan menelan obat (PMO), etika batuk/ventilasi, dan pelacakan kontak merupakan fondasi penatalaksanaan awal pada Tuberkulosis Paru (TB Sensitif & Resisten Obat).
 
-9. OAT lini pertama yang secara khas membuat warna urin, keringat, dan air mata pasien berubah menjadi jingga kemerahan (tidak berbahaya) adalah:
-A. Isoniazid (H)
-B. Etambutol (E)
-C. Pirazinamid (Z)
-D. Rifampisin (R)
-E. Streptomisin (S)
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Tuberkulosis Paru (TB Sensitif & Resisten Obat) adalah...
+   - A. batuk darah masif (*massive hemoptysis*), sesak napas berat/gagal napas (TB milier/pneumotoraks/efusi masif), ikterus/hepatotoksisitas berat akibat OAT, atau kecurigaan TB-RO
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — batuk darah masif (*massive hemoptysis*), sesak napas berat/gagal napas (TB milier/pneumotoraks/efusi masif), ikterus/hepatotoksisitas berat akibat OAT, atau kecurigaan TB-RO menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-10. Vitamin yang sering diberikan bersama Isoniazid (INH) untuk mencegah efek samping kesemutan atau neuropati perifer adalah:
-A. Vitamin A
-B. Vitamin B6 (Piridoksin)
-C. Vitamin C
-D. Vitamin D
-E. Vitamin K
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Tuberkulosis Paru (TB Sensitif & Resisten Obat)?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-11. Seorang pria 34 tahun datang ke puskesmas dengan batuk berdahak 4 minggu, berat badan turun 5 kg, dan keringat malam. Pemeriksaan Tes Cepat Molekuler (TCM/GeneXpert) menunjukkan *M. tuberculosis detected, Rifampicin resistance not detected*. Regimen standar OAT yang tepat untuk pasien ini adalah:
-A. 2RHZE / 4RH (total 6 bulan)
-B. 2RH / 4RHZE (total 6 bulan)
-C. RH tunggal selama 3 bulan
-D. Amoksisilin-klavulanat selama 14 hari
-E. Etambutol tunggal selama 9 bulan
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Tuberkulosis Paru (TB Sensitif & Resisten Obat) adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-12. Seorang pasien TB paru yang sedang menjalani pengobatan bulan pertama mengeluh penglihatannya mulai buram dan sulit membedakan warna merah dan hijau. OAT yang paling mungkin menyebabkan efek samping neuritis optik ini adalah:
-A. Rifampisin
-B. Isoniazid
-C. Pirazinamid
-D. Etambutol
-E. Piridoksin
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Tuberkulosis Paru (TB Sensitif & Resisten Obat) meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-13. Seorang anak berusia 3 tahun tinggal serumah dengan ayahnya yang baru terdiagnosis TB paru BTA positif. Anak tersebut sehat, aktif, tidak batuk, dan berat badan naik baik. Setelah TB aktif disingkirkan, langkah pencegahan yang paling tepat untuk anak ini adalah:
-A. Memberikan vaksin BCG ulangan segera
-B. Memberikan Terapi Pencegahan Tuberkulosis (TPT) sesuai panduan nasional
-C. Langsung memberikan regimen 2RHZE/4RH dosis penuh
-D. Tidak perlu tindakan apa pun cukup observasi 1 tahun
-E. Memberikan antibiotik makrolida selama 5 hari
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Tuberkulosis Paru (TB Sensitif & Resisten Obat)?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
-14. Seorang pasien TB paru hari ke-20 pengobatan 2RHZE datang dengan mual berat, sklera ikterik, dan hasil laboratorium SGOT/SGPT meningkat 6 kali batas atas normal. Langkah tatalaksana awal yang paling tepat sesuai pedoman *Drug-Induced Liver Injury* (DILI) akibat OAT adalah:
-A. Melanjutkan seluruh RHZE sambil menambahkan suplemen hati
-B. Menghentikan sementara seluruh OAT hepatotoksik (R, H, Z), memantau fungsi hati hingga membaik, lalu melakukan *reintroduction* bertahap (atau jembatan regimen non-hepatotoksik bila TB berat)
-C. Hanya menghentikan Etambutol karena paling hepatotoksik
-D. Mengganti Rifampisin dengan dosis ganda Pirazinamid
-E. Menghentikan pengobatan TB secara permanen
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Seorang pasien dengan riwayat putus obat TB kembali datang dengan hasil TCM menunjukkan *M. tuberculosis detected, Rifampicin resistance detected* (TB-RR/MDR). Definisi klasik **MDR-TB** adalah resistensi *M. tuberculosis* terhadap minimal dua obat lini pertama terkuat, yaitu:
-A. Etambutol dan Streptomisin
-B. Pirazinamid dan Etambutol
-C. Isoniazid dan Rifampisin
-D. Rifampisin dan Levofloksasin
-E. Isoniazid dan Pirazinamid
+11. **(Klinik)** Pasien usia 34 tahun datang dengan batuk berdahak 4 minggu, berat badan turun 5 kg, dan keringat malam; hasil TCM sputum menunjukkan *M. tuberculosis* terdeteksi, resistensi rifampisin tidak terdeteksi.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — TB paru terkonfirmasi bakteriologis sensitif obat: segera mulai OAT lini pertama (2RHZE/4RH), skrining HIV/DM, dan edukasi kepatuhan serta etika batuk.
 
-**Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. A
-5. B
-6. C
-7. B
-8. A
-9. D
-10. B
-11. A
-12. D
-13. B
-14. B
-15. C
+12. **(Klinik)** Pasien TB minggu ke-3 pengobatan OAT mengeluh mual hebat, muntah, dan sklera tampak kuning (*ikterus*).
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Curiga *Drug-Induced Liver Injury* (DILI) akibat OAT (isoniazid, rifampisin, pirazinamid): hentikan sementara obat hepatotoksik, periksa fungsi hati (SGOT/SGPT/bilirubin), dan lakukan evaluasi/reintroduksi terpantau.
+
+13. **(Klinik)** Mengapa pasien TB paru yang mendapat rifampisin perlu diedukasi bahwa urin/air mata dapat berwarna kemerahan–oranye?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Perubahan warna cairan tubuh menjadi oranye-merah adalah efek normal rifampisin yang tidak berbahaya sehingga pasien tidak panik dan tidak menghentikan obat sendiri.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada pasien TB dengan hasil TCM menunjukkan resistensi rifampisin (TB-RR/MDR), langkah manajemen lanjutan yang wajib dilakukan adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Rujuk ke layanan TB-RO untuk pemeriksaan uji kepekaan obat lanjutan (*LPA/kultur DST*) dan inisiasi regimen TB-RO sesuai pedoman nasional terbaru (regimen oral jangka pendek/individual).
+
+15. **(PPDS)** Pada pasien koinfeksi TB-HIV yang baru terdiagnosis keduanya, bagaimana prinsip urutan inisiasi OAT dan antiretroviral (ARV)?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Mulai OAT terlebih dahulu lalu segera inisiasi ARV dalam 2 minggu (kecuali meningitis TB yang memerlukan penundaan singkat terpantau) sambil mewaspadai sindrom pulih imun (*IRIS*).
+
+## Referensi
+
+[^1]: Kemenkes RI & PDPI. *Pedoman Nasional Pelayanan Kedokteran Tata Laksana Tuberkulosis*.
+[^2]: WHO Consolidated Guidelines on Tuberculosis.
