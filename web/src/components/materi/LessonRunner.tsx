@@ -1118,7 +1118,7 @@ export function LessonRunner({
                   </span>
 
                   <div className="flex flex-wrap items-center gap-2.5">
-                    {(postResult?.score ?? 0) < DEFAULT_PASSING_SCORE && (
+                    {true && (
                       <button
                         type="button"
                         disabled={sharing}
