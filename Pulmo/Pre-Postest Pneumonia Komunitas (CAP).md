@@ -1,142 +1,142 @@
 ---
-title: "Pre-Postest: Pneumonia"
+title: "Pre-Postest: Pneumonia Komunitas (CAP)"
 authors: "Tim di-rumah"
 updated: "2026-12"
 ---
 
-# Pre-Postest: Pneumonia
+# Pre-Postest: Pneumonia Komunitas (CAP)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumonia (Infeksi Parenkim Paru)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme dasar yang paling menggambarkan Pneumonia (Infeksi Parenkim Paru) adalah...
-   - A. inflamasi akut parenkim paru dan ruang alveolar akibat infeksi mikroorganisme (bakteri, virus, atau jamur) yang memicu eksudat inflamasi dan gangguan pertukaran gas
-   - B. Kelainan refraksi lensa mata ringan
-   - C. Kerusakan ligamen krusiatum lutut akibat olahraga
-   - D. Infeksi jamur superfisial kuku kaki
-   - E. Pembesaran kelenjar parotis akibat gondongan biasa
-   - **Kunci Jawaban: A** — inflamasi akut parenkim paru dan ruang alveolar akibat infeksi mikroorganisme (bakteri, virus, atau jamur) yang memicu eksudat inflamasi dan gangguan pertukaran gas merupakan landasan patofisiologi utama pada Pneumonia (Infeksi Parenkim Paru).
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 adalah...
+   - A. infeksi akut parenkim paru yang didapat di masyarakat (tersering *Streptococcus pneumoniae*, *H. influenzae*, atau patogen atipikal seperti *Mycoplasma*) yang memicu akumulasi eksudat inflamasi di alveoli dan gangguan pertukaran gas
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — infeksi akut parenkim paru yang didapat di masyarakat (tersering *Streptococcus pneumoniae*, *H. influenzae*, atau patogen atipikal seperti *Mycoplasma*) yang memicu akumulasi eksudat inflamasi di alveoli dan gangguan pertukaran gas merupakan landasan patofisiologi utama pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65.
 
-2. **(Preklinik)** Keluhan atau temuan klinis yang sering mengarahkan evaluasi ke arah Pneumonia (Infeksi Parenkim Paru) meliputi...
-   - A. batuk produktif/kering, demam atau menggigil, sesak napas/takipnea, nyeri dada pleuritik, serta ronki basah atau tanda konsolidasi pada pemeriksaan toraks
-   - B. Mata merah dengan ketajaman visus 6/6 tanpa nyeri
-   - C. Kuku menebal tanpa keluhan sistemik atau organ
-   - D. Rambut rontok ringan tanpa gangguan fungsi
-   - E. Pegal otot betis setelah duduk 5 menit
-   - **Kunci Jawaban: A** — batuk produktif/kering, demam atau menggigil, sesak napas/takipnea, nyeri dada pleuritik, serta ronki basah atau tanda konsolidasi pada pemeriksaan toraks merupakan salah satu manifestasi klinis penting pada Pneumonia (Infeksi Parenkim Paru).
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 meliputi...
+   - A. demam, batuk berdahak purulen, sesak napas/takipnea, nyeri dada pleuritik, serta temuan konsolidasi paru (fremitus mengeras, perkusi redup, suara napas bronkial, dan ronki basah halus)
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — demam, batuk berdahak purulen, sesak napas/takipnea, nyeri dada pleuritik, serta temuan konsolidasi paru (fremitus mengeras, perkusi redup, suara napas bronkial, dan ronki basah halus) merupakan manifestasi klinis utama pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang umum digunakan untuk membantu evaluasi Pneumonia (Infeksi Parenkim Paru) adalah...
-   - A. foto toraks (infiltrat/konsolidasi), pemeriksaan darah lengkap/penanda inflamasi, oksimetri nadi/AGD bila sesak, serta mikrobiologi/kultur sesuai indikasi klinis
-   - B. Audiometri nada murni pada seluruh kasus
-   - C. Tonometri Schiotz pada telinga luar
-   - D. Tes warna Ishihara
-   - E. Foto polos pergelangan tangan
-   - **Kunci Jawaban: A** — foto toraks (infiltrat/konsolidasi), pemeriksaan darah lengkap/penanda inflamasi, oksimetri nadi/AGD bila sesak, serta mikrobiologi/kultur sesuai indikasi klinis membantu mengonfirmasi atau menilai derajat/etiologi pada Pneumonia (Infeksi Parenkim Paru).
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 adalah...
+   - A. foto toraks (infiltrat/konsolidasi baru atau *air bronchogram* — syarat diagnosis pasti), oksimetri nadi, darah lengkap/ureum/kreatinin, serta penilaian skor **CURB-65** atau **PSI** untuk menentukan rawat jalan vs rawat inap/ICU
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — foto toraks (infiltrat/konsolidasi baru atau *air bronchogram* — syarat diagnosis pasti), oksimetri nadi, darah lengkap/ureum/kreatinin, serta penilaian skor **CURB-65** atau **PSI** untuk menentukan rawat jalan vs rawat inap/ICU berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65.
 
-4. **(Preklinik)** Faktor risiko atau pemicu yang relevan diperhatikan pada Pneumonia (Infeksi Parenkim Paru) meliputi...
-   - A. usia lanjut, merokok, penyakit paru kronik (PPOK/asma), gagal jantung/diabetes/imunokompromais, atau aspirasi
-   - B. Minum air putih cukup dalam jumlah wajar
-   - C. Tidur malam teratur sesuai kebutuhan
-   - D. Memakai kacamata dengan ukuran tepat
-   - E. Menjaga kebersihan tangan rutin
-   - **Kunci Jawaban: A** — usia lanjut, merokok, penyakit paru kronik (PPOK/asma), gagal jantung/diabetes/imunokompromais, atau aspirasi berkaitan dengan kerentanan atau perburukan pada Pneumonia (Infeksi Parenkim Paru).
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 meliputi...
+   - A. usia lanjut ($\ge 65$ tahun), merokok, PPOK/asma, diabetes melitus, gagal jantung, gagal ginjal, alkoholisme, atau gangguan menelan (aspirasi)
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — usia lanjut ($\ge 65$ tahun), merokok, PPOK/asma, diabetes melitus, gagal jantung, gagal ginjal, alkoholisme, atau gangguan menelan (aspirasi) berkaitan langsung dengan risiko timbulnya atau perburukan Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Pneumonia (Infeksi Parenkim Paru) (bila tidak ada kontraindikasi) adalah...
-   - A. penilaian keparahan/oksigenasi, terapi antibiotik empiris yang sesuai pedoman dan pola kuman/lokasi perawatan, hidrasi/suportif, serta pemantauan klinis
-   - B. Mengabaikan evaluasi klinis hingga gejala memburuk berat
-   - C. Memberikan terapi tanpa mempertimbangkan kondisi pasien
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 (bila tidak ada kontraindikasi) adalah...
+   - A. antibiotik empiris dini sesuai stratifikasi rawat jalan (amoksisilin/doksisiklin/makrolida sesuai komorbid) atau rawat inap ($\beta$-laktam IV + makrolida atau fluorokuinolon respirasi), oksigenasi sesuai target, dan hidrasi
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — antibiotik empiris dini sesuai stratifikasi rawat jalan (amoksisilin/doksisiklin/makrolida sesuai komorbid) atau rawat inap ($\beta$-laktam IV + makrolida atau fluorokuinolon respirasi), oksigenasi sesuai target, dan hidrasi merupakan fondasi penatalaksanaan awal pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65.
+
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 adalah...
+   - A. skor CURB-65 $\ge 3$, syok septik membutuhkan vasopresor, gagal napas/hipoksemia berat membutuhkan ventilasi mekanik, infiltrat multilobar progresif cepat, atau efusi parapneumonik/empiema
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — skor CURB-65 $\ge 3$, syok septik membutuhkan vasopresor, gagal napas/hipoksemia berat membutuhkan ventilasi mekanik, infiltrat multilobar progresif cepat, atau efusi parapneumonik/empiema menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
+
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
    - D. Menghentikan pemantauan tanda vital
-   - E. Menunda penanganan meski ada tanda bahaya
-   - **Kunci Jawaban: A** — penilaian keparahan/oksigenasi, terapi antibiotik empiris yang sesuai pedoman dan pola kuman/lokasi perawatan, hidrasi/suportif, serta pemantauan klinis menjadi langkah dasar penting pada Pneumonia (Infeksi Parenkim Paru).
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang harus segera diwaspadai pada Pneumonia (Infeksi Parenkim Paru) adalah...
-   - A. hipoksemia/gagal napas, takipnea berat/kelelahan napas, penurunan kesadaran, hipotensi/sepsis, atau efusi pleura/empiema
-   - B. Perbaikan gejala dan stabilitas tanda vital
-   - C. Nafsu makan kembali normal
-   - D. Saturasi oksigen stabil dalam batas target
-   - E. Kesadaran penuh kompos mentis tanpa defisit baru
-   - **Kunci Jawaban: A** — hipoksemia/gagal napas, takipnea berat/kelelahan napas, penurunan kesadaran, hipotensi/sepsis, atau efusi pleura/empiema menandakan potensi perburukan atau kegawatan yang memerlukan perhatian segera.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65 meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-7. **(Preklinik)** Mengapa penilaian riwayat dan pemeriksaan fisik terarah sangat penting sebelum menyimpulkan Pneumonia (Infeksi Parenkim Paru)?
-   - A. Untuk memastikan kecocokan temuan klinis serta menyingkirkan diagnosis banding atau penyebab lain yang menyerupai
-   - B. Karena anamnesis tidak diperlukan dalam praktik klinis
-   - C. Karena semua keluhan selalu memiliki satu penyebab yang sama
-   - D. Karena pemeriksaan fisik menggantikan pemantauan tanda vital
-   - E. Karena diagnosis tidak memengaruhi pilihan terapi
-   - **Kunci Jawaban: A** — Penilaian klinis terstruktur membantu membedakan diagnosis kerja dari diagnosis banding yang relevan.
-
-8. **(Preklinik)** Mengapa pemantauan respons terapi secara berkala diperlukan pada pasien dengan Pneumonia (Infeksi Parenkim Paru)?
-   - A. Untuk menilai perbaikan atau perburukan klinis, menyesuaikan terapi bila diperlukan, dan mendeteksi efek samping obat
-   - B. Karena terapi tidak pernah memengaruhi kondisi pasien
-   - C. Karena evaluasi hanya dilakukan 10 tahun kemudian
-   - D. Karena dosis obat tidak perlu disesuaikan
-   - E. Karena gejala selalu hilang permanen dalam 1 menit
-   - **Kunci Jawaban: A** — Pemantauan berkala memastikan efektivitas dan keamanan penatalaksanaan.
-
-9. **(Preklinik)** Peran edukasi pasien dan keluarga pada Pneumonia (Infeksi Parenkim Paru) terutama bertujuan untuk...
-   - A. Meningkatkan pemahaman mengenai kondisi, kepatuhan terapi, pencegahan pemicu, dan pengenalan tanda bahaya untuk mencari pertolongan cepat
-   - B. Menggantikan seluruh pemeriksaan medis dan obat
-   - C. Membuat pasien menghentikan obat tanpa konsultasi
-   - D. Mengabaikan tanda kegawatan di rumah
-   - E. Membatasi seluruh komunikasi dokter–pasien
-   - **Kunci Jawaban: A** — Edukasi yang jelas memperkuat kepatuhan serta deteksi dini perburukan di rumah.
-
-10. **(Preklinik)** Pada pendekatan multidisiplin/rujukan, kapan konsultasi atau rujukan ke tingkat layanan lebih tinggi dipertimbangkan pada Pneumonia (Infeksi Parenkim Paru)?
-   - A. Bila terdapat tanda bahaya, komplikasi, kasus berat/refrakter, atau kebutuhan pemeriksaan/intervensi spesialistik di luar kapasitas layanan awal
-   - B. Hanya bila pasien sembuh total tanpa keluhan
-   - C. Pada seluruh kasus ringan yang sudah tertangani aman tanpa risiko
-   - D. Bila tidak ada indikasi klinis maupun rujukan
-   - E. Setelah seluruh organ mengalami kegagalan terminal
-   - **Kunci Jawaban: A** — Rujukan tepat waktu sangat penting pada kasus berat, berkomplikasi, atau membutuhkan fasilitas/spesialis lanjutan.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Pneumonia Komunitas Dewasa (CAP) & Stratifikasi CURB-65?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pasien dewasa datang dengan demam, batuk berdahak purulen, takipnea, $\text{SpO}_2$ $92\%$, dan ronki basah halus di basal paru kanan.
-   - A. Penatalaksanaan terarah sesuai kondisi klinis & pemantauan ketat
-   - B. Memulangkan tanpa evaluasi tanda vital maupun edukasi
-   - C. Menunda evaluasi hingga komplikasi berat muncul
-   - D. Memberikan terapi yang tidak relevan dengan keluhan
-   - E. Mengabaikan tanda bahaya yang ada
-   - **Kunci Jawaban: A** — Evaluasi keparahan pneumonia, oksigenasi terukur, antibiotik empiris sesuai pedoman, dan pemantauan ketat sangat penting.
+11. **(Klinik)** Pria usia 38 tahun sehat tanpa komorbid datang dengan demam 3 hari, batuk berdahak, ronki basah di basal kanan, tanda vital stabil (RR 20x/menit, TD 120/80, sadar penuh), dan infiltrat lobus kanan bawah pada foto toraks.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — CAP ringan dengan skor CURB-65 = 0: dapat ditangani rawat jalan dengan antibiotik oral lini pertama (seperti amoksisilin atau doksisiklin/makrolida sesuai pedoman) dan kontrol ulang 48–72 jam.
 
-12. **(Klinik)** Pasien lansia dengan pneumonia tampak lebih dominan mengalami bingung/penurunan kesadaran dan lemas tanpa demam tinggi.
-   - A. Mengidentifikasi faktor pencetus/komorbiditas serta menyingkirkan kondisi lain yang mengancam nyawa
-   - B. Menganggap seluruh temuan atipikal tidak bermakna
-   - C. Menghentikan pemeriksaan penunjang yang terindikasi
-   - D. Memastikan tidak ada pemantauan lanjutan
-   - E. Mengabaikan riwayat obat dan alergi pasien
-   - **Kunci Jawaban: A** — Pada lansia, presentasi infeksi dapat atipikal sehingga disfungsi kesadaran/status fungsional harus diwaspadai sebagai tanda infeksi berat.
+12. **(Klinik)** Wanita usia 72 tahun datang dengan batuk, sesak napas, tampak bingung (*confusion*), RR 32x/menit, TD $88/58\text{ mmHg}$, dan ureum meningkat.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Skor CURB-65 tinggi ($\ge 4$) menunjukkan pneumonia berat: rawat inap intensif/ICU, kultur darah & sputum, antibiotik IV kombinasi spektrum sesuai segera, resusitasi cairan, dan oksigenasi.
 
-13. **(Klinik)** Pasien pneumonia rawat jalan membaik setelah 48–72 jam terapi dan menanyakan kapan kontrol serta kapan harus kembali segera.
-   - A. Edukasi terstruktur mengenai kepatuhan, pencegahan kekambuhan, dan *red flags* rujukan segera
-   - B. Menyarankan menghentikan terapi rutin tanpa kontrol
-   - C. Menghindari penjelasan mengenai tanda bahaya
-   - D. Menjadwalkan kontrol tanpa evaluasi respons terapi
-   - E. Mengabaikan konteks sosial dan dukungan keluarga
-   - **Kunci Jawaban: A** — Edukasi kepatuhan antibiotik hingga tuntas, berhenti merokok, vaksinasi sesuai indikasi, dan tanda bahaya perburukan sangat krusial.
+13. **(Klinik)** Langkah pencegahan primer apa yang dianjurkan bagi lansia ($\ge 65$ tahun) dan pasien penyakit kronik untuk menurunkan kejadian dan keparahan CAP?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Vaksinasi **pneumokokus** dan **influenza** tahunan, berhenti merokok, serta kontrol optimal komorbiditas (DM, PPOK, gagal jantung).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pneumonia berat dengan gagal napas akut atau syok septik, eskalasi tatalaksana di ruang perawatan intensif menuntut...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Dukungan oksigenasi/ventilasi, terapi antimikroba spektrum luas/parenteral yang tepat, manajemen hemodinamik, dan pemantauan organ ketat.
+14. **(PPDS)** Pada pasien CAP berat yang dirawat di ICU, kapan cakupan empiris tambahan terhadap *MRSA* atau *Pseudomonas aeruginosa* perlu dipertimbangkan?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Bila terdapat riwayat isolasi MRSA/Pseudomonas sebelumnya, riwayat rawat inap dan paparan antibiotik IV dalam 90 hari terakhir, atau penyakit paru struktural berat (seperti bronkiektasis/PPOK berat).
 
-15. **(PPDS)** Pada pneumonia yang tidak membaik atau memburuk setelah terapi awal adekuat, pendekatan lanjutan mencakup...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Evaluasi diagnosis banding (TB, efusi/empiema, emboli paru, gagal jantung, atau patogen atipikal/resisten) dan pemeriksaan/rujukan lanjutan.
+15. **(PPDS)** Kapan antibiotik intravena pada pasien CAP rawat inap aman dialihkan ke bentuk oral (*IV-to-oral switch*)?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Bila pasien sudah stabil secara klinis (afebris, frekuensi napas dan hemodinamik membaik, leukositosis/CRP membaik), mampu makan/minum dengan baik, dan saluran cerna berfungsi normal.
 
 ## Referensi
 
-[^1]: PDPI & Kemenkes RI. *Pedoman Diagnosis & Penatalaksanaan Pneumonia Komunitas*.
-[^2]: IDSA/ATS Clinical Practice Guidelines for Community-Acquired Pneumonia.
+[^1]: PDPI. *Pedoman Diagnosis dan Penatalaksanaan Pneumonia Komunitas di Indonesia*.
+[^2]: ATS/IDSA Clinical Practice Guideline: Diagnosis and Treatment of Adults with Community-acquired Pneumonia.
