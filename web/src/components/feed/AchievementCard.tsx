@@ -10,35 +10,54 @@ export interface ParsedAchievement {
   reflection?: string;
 }
 
+function extractScoreMeta(tail: string): {
+  correct?: number;
+  total?: number;
+  preScore?: number;
+  reflection?: string;
+} {
+  const refMatch = tail.match(/Catatan\s+refleksi:\s*([\s\S]+)$/i);
+  const reflection = refMatch ? refMatch[1].trim() : undefined;
+  const beforeRef = refMatch ? tail.slice(0, refMatch.index) : tail;
+
+  const fracMatch = beforeRef.match(/\((\d+)\s*\/\s*(\d+)\s*benar\)/i);
+  const correct = fracMatch ? Number(fracMatch[1]) : undefined;
+  const total = fracMatch ? Number(fracMatch[2]) : undefined;
+
+  const preMatch = beforeRef.match(/\(Pretest\s+(\d+)%\)/i);
+  const preScore = preMatch ? Number(preMatch[1]) : undefined;
+
+  return { correct, total, preScore, reflection };
+}
+
 export function parseAchievementContent(content: string): ParsedAchievement | null {
   const cleaned = content.trim();
+
+  // Format 1: "... menuntaskan materi "..." pada blok ... dengan skor Posttest 67% (10/15 benar) (Pretest 67%). Catatan refleksi: ..."
   const m = cleaned.match(
-    /menuntaskan\s+materi\s+["“”](.+?)["“”]?\s+pada\s+blok\s+(.+?)\s+dengan\s+skor\s+Posttest\s+(\d+)%(?:\s*\((\d+)\s*\/\s*(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\s*\.?\s*(?:Catatan\s+refleksi:\s*([\s\S]+))?$/i
+    /menuntaskan\s+materi\s+["“”](.+?)["“”]?\s+pada\s+blok\s+(.+?)\s+dengan\s+skor\s+Posttest\s+(\d+)%([\s\S]*)$/i
   );
   if (m) {
+    const meta = extractScoreMeta(m[4] || "");
     return {
       title: m[1].trim(),
       block: m[2].trim(),
       postScore: Number(m[3]),
-      correct: m[4] ? Number(m[4]) : undefined,
-      total: m[5] ? Number(m[5]) : undefined,
-      preScore: m[6] ? Number(m[6]) : undefined,
-      reflection: m[7]?.trim() || undefined,
+      ...meta,
     };
   }
 
+  // Format 2: "Skor Posttest: 100% — "Judul" (Blok) (10/15 benar) (Pretest 67%). Catatan refleksi: ..."
   const alt = cleaned.match(
-    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“”]?(.+?)["“”]?(?:\s*\(([^()]+)\))?(?:\s*\((\d+)\s*\/\s*(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\s*\.?\s*(?:Catatan\s+refleksi:\s*([\s\S]+))?$/i
+    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“”]?(.+?)["“”]?(?:\s*\(([^()]+)\))?([\s\S]*)$/i
   );
   if (alt) {
+    const meta = extractScoreMeta(alt[4] || "");
     return {
       title: alt[2].replace(/^["“”]+|["“”]+$/g, "").trim(),
       block: (alt[3] || "Umum").replace(/[\")\]]+$/g, "").trim(),
       postScore: Number(alt[1]),
-      correct: alt[4] ? Number(alt[4]) : undefined,
-      total: alt[5] ? Number(alt[5]) : undefined,
-      preScore: alt[6] ? Number(alt[6]) : undefined,
-      reflection: alt[7]?.trim() || undefined,
+      ...meta,
     };
   }
 
