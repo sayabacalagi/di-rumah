@@ -47,16 +47,40 @@ export function parseAchievementContent(content: string): ParsedAchievement | nu
     };
   }
 
-  // Format 2: "Skor Posttest: 100% — "Judul" (Blok) (10/15 benar) (Pretest 67%). Catatan refleksi: ..."
-  const alt = cleaned.match(
-    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“”]?(.+?)["“”]?(?:\s*\(([^()]+)\))?([\s\S]*)$/i
+  // Format 2a (dengan tanda kutip judul, aman walau judul mengandung tanda kurung seperti "(T2D, T2DM, DMT2)"):
+  // Skor Posttest: 100% — "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)" (Endokrinologi)
+  const altQuoted = cleaned.match(
+    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“](.+?)["”](?:\s*\(([^()]+)\))?([\s\S]*)$/i
   );
-  if (alt) {
-    const meta = extractScoreMeta(alt[4] || "");
+  if (altQuoted) {
+    const tail = altQuoted[4] || "";
+    const trailingBlockMatch = tail.match(/^\s*\(([^()]+)\)([\s\S]*)$/);
+    const blockName = (
+      trailingBlockMatch?.[1] ||
+      altQuoted[3] ||
+      "Umum"
+    ).trim();
+    const restTail = trailingBlockMatch ? trailingBlockMatch[2] : tail;
+    const meta = extractScoreMeta(restTail);
+
     return {
-      title: alt[2].replace(/^["“”]+|["“”]+$/g, "").trim(),
-      block: (alt[3] || "Umum").replace(/[\")\]]+$/g, "").trim(),
-      postScore: Number(alt[1]),
+      title: altQuoted[2].trim(),
+      block: blockName,
+      postScore: Number(altQuoted[1]),
+      ...meta,
+    };
+  }
+
+  // Format 2b (tanpa tanda kutip judul):
+  const altPlain = cleaned.match(
+    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*([^(]+?)(?:\s*\(([^()]+)\))?([\s\S]*)$/i
+  );
+  if (altPlain) {
+    const meta = extractScoreMeta(altPlain[4] || "");
+    return {
+      title: altPlain[2].replace(/^["“”]+|["“”]+$/g, "").trim(),
+      block: (altPlain[3] || "Umum").trim(),
+      postScore: Number(altPlain[1]),
       ...meta,
     };
   }
