@@ -431,12 +431,49 @@ export function LessonRunner({
     else setPostStarted(true);
   }
 
+  const focusReflectionRequired = useCallback(() => {
+    setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum keluar ke Feed.");
+    const el = document.getElementById("posttest-reflection-input") as HTMLTextAreaElement | null;
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      window.setTimeout(() => el.focus(), 120);
+    }
+  }, []);
+
+  useEffect(() => {
+    /* REFLECTION_EXIT_GUARD */
+    if (!postResult || shareNote.trim().length > 0) return;
+
+    const handleExitClick = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0) return;
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      const anchor = target?.closest("a[href]") as HTMLAnchorElement | null;
+      if (!anchor || anchor.target === "_blank") return;
+
+      const url = new URL(anchor.href, window.location.href);
+      const isSamePage =
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname &&
+        url.search === window.location.search;
+      if (isSamePage) return;
+
+      e.preventDefault();
+      e.stopPropagation();
+      focusReflectionRequired();
+    };
+
+    document.addEventListener("click", handleExitClick, true);
+    return () => {
+      document.removeEventListener("click", handleExitClick, true);
+    };
+  }, [postResult, shareNote, focusReflectionRequired]);
+
   async function finishPosttestAndPublish() {
     if (!postResult || sharing || sharedDone) return;
     const trimmedNote = shareNote.trim();
     if (!trimmedNote) {
-      setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum keluar ke Feed.");
-      document.getElementById("posttest-reflection-input")?.focus();
+      focusReflectionRequired();
       return;
     }
     setSharing(true);
@@ -1134,8 +1171,7 @@ export function LessonRunner({
                       onClick={(e) => {
                         if (!shareNote.trim()) {
                           e.preventDefault();
-                          setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum ke Feed.");
-                          document.getElementById("posttest-reflection-input")?.focus();
+                          focusReflectionRequired();
                         }
                       }}
                       className="dr-btn-secondary inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
