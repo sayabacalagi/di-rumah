@@ -8,6 +8,9 @@ import {
   type SystemLessonLite,
 } from "@/components/materi/SystemLessonsClient";
 import { getOrganSystem } from "@/lib/content/obsidian";
+import { createClient } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
@@ -38,12 +41,72 @@ export default async function SystemDetailPage({
   const sys = getOrganSystem(system);
   if (!sys) notFound();
 
-  const liteLessons: SystemLessonLite[] = sys.lessons.map((ls) => ({
-    slug: ls.slug,
-    title: ls.title,
-    group: ls.group,
-    questionCount: ls.questionCount,
-  }));
+  const progressMap = new Map<
+    string,
+    {
+      posttestScore: number;
+      posttestCorrect: number | null;
+      posttestTotal: number | null;
+      attemptCount: number;
+      isRetake: boolean;
+    }
+  >();
+
+  try {
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (user) {
+      const prefixes = sys.lessons.map((ls) => `${sys.slug}/${ls.slug}`);
+      const { data: rows } = await supabase
+        .from("learning_progress")
+        .select("module_slug, posttest_score, posttest_correct, posttest_total, raw_record")
+        .eq("user_id", user.id)
+        .in("module_slug", prefixes);
+
+      for (const row of rows ?? []) {
+        if (typeof row.posttest_score !== "number") continue;
+        const slugPart = String(row.module_slug || "").replace(`${sys.slug}/`, "");
+        const raw =
+          row.raw_record && typeof row.raw_record === "object"
+            ? (row.raw_record as Record<string, unknown>)
+            : {};
+        const attemptsArr = Array.isArray(raw.posttestAttempts)
+          ? (raw.posttestAttempts as Array<Record<string, unknown>>)
+          : [];
+        const attemptCount = Math.max(1, attemptsArr.length || 1);
+        const lastAttempt = attemptsArr.length > 0 ? attemptsArr[attemptsArr.length - 1] : null;
+        const isRetake = Boolean(lastAttempt?.isRetake) || attemptCount > 1;
+
+        progressMap.set(slugPart, {
+          posttestScore: row.posttest_score,
+          posttestCorrect: typeof row.posttest_correct === "number" ? row.posttest_correct : null,
+          posttestTotal: typeof row.posttest_total === "number" ? row.posttest_total : null,
+          attemptCount,
+          isRetake,
+        });
+      }
+    }
+  } catch {
+    // Tetap tampilkan daftar submateri jika sesi belum login atau tabel tidak terjangkau
+  }
+
+  const liteLessons: SystemLessonLite[] = sys.lessons.map((ls) => {
+    const prog = progressMap.get(ls.slug);
+    return {
+      slug: ls.slug,
+      title: ls.title,
+      group: ls.group,
+      questionCount: ls.questionCount,
+      posttestScore: prog?.posttestScore ?? null,
+      posttestCorrect: prog?.posttestCorrect ?? null,
+      posttestTotal: prog?.posttestTotal ?? null,
+      attemptCount: prog?.attemptCount ?? 0,
+      isRetake: prog?.isRetake ?? false,
+    };
+  });
 
   const jsonLd = {
     "@context": "https://schema.org",

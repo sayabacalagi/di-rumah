@@ -9,6 +9,11 @@ export interface SystemLessonLite {
   title: string;
   group: string;
   questionCount: number;
+  posttestScore?: number | null;
+  posttestCorrect?: number | null;
+  posttestTotal?: number | null;
+  attemptCount?: number;
+  isRetake?: boolean;
 }
 
 export function SystemLessonsClient({
@@ -206,14 +211,42 @@ export function SystemLessonsClient({
                         </p>
                       </div>
 
-                      <span
-                        className="dr-tabular hidden shrink-0 text-xs sm:inline"
-                        style={{
-                          color: ls.questionCount > 0 ? "var(--dr-forest)" : "var(--dr-muted)",
-                        }}
-                      >
-                        {ls.questionCount > 0 ? `${ls.questionCount} soal` : "Bacaan"}
-                      </span>
+                      <div className="flex shrink-0 items-center gap-2">
+                        {typeof ls.posttestScore === "number" && (
+                          <span className="dr-tabular inline-flex items-center gap-1.5 text-xs">
+                            <span
+                              className="font-semibold"
+                              style={{
+                                color: ls.posttestScore >= 65 ? "var(--dr-forest)" : "var(--dr-terracotta)",
+                              }}
+                            >
+                              Posttest {ls.posttestScore}%
+                              {typeof ls.posttestCorrect === "number" && typeof ls.posttestTotal === "number"
+                                ? ` (${ls.posttestCorrect}/${ls.posttestTotal})`
+                                : ""}
+                            </span>
+                            <span
+                              className="rounded-full px-2 py-0.5 text-[10px] font-semibold"
+                              style={{
+                                backgroundColor: ls.isRetake
+                                  ? "rgba(199, 123, 91, 0.14)"
+                                  : "var(--dr-surface-soft)",
+                                color: ls.isRetake ? "#9a4f32" : "var(--dr-forest)",
+                              }}
+                            >
+                              {ls.isRetake ? "Retake" : "Pertama"}
+                            </span>
+                          </span>
+                        )}
+                        <span
+                          className="dr-tabular hidden text-xs sm:inline"
+                          style={{
+                            color: ls.questionCount > 0 ? "var(--dr-forest)" : "var(--dr-muted)",
+                          }}
+                        >
+                          {ls.questionCount > 0 ? `${ls.questionCount} soal` : "Bacaan"}
+                        </span>
+                      </div>
 
                       <ChevronRight
                         aria-hidden="true"

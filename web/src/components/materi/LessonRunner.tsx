@@ -1019,15 +1019,17 @@ export function LessonRunner({
                     >
                       Tinjau ({Object.keys(preAnswers).length}/{quiz.length})
                     </button>
-                    <button
-                      type="button"
-                      disabled={submitting}
-                      onClick={() => void submitQuiz("pretest", false)}
-                      className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
-                      style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-                    >
-                      {submitting ? "Menilai…" : "Kunci pretest"}
-                    </button>
+                    {preQuestionIdx >= quiz.length - 1 && (
+                      <button
+                        type="button"
+                        disabled={submitting}
+                        onClick={() => void submitQuiz("pretest", false)}
+                        className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                        style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                      >
+                        {submitting ? "Menilai…" : "Kunci pretest"}
+                      </button>
+                    )}
                   </div>
                 </div>
               )}
@@ -1833,6 +1835,16 @@ export function LessonRunner({
                   <span aria-hidden="true">·</span>
                   <span>
                     {postResult.correct}/{postResult.total} benar
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span
+                    className="rounded-full px-2 py-0.5 text-[11px] font-semibold"
+                    style={{
+                      backgroundColor: isRetakeAttempt ? "rgba(199, 123, 91, 0.14)" : "var(--dr-surface-soft)",
+                      color: isRetakeAttempt ? "#9a4f32" : "var(--dr-forest)",
+                    }}
+                  >
+                    {isRetakeAttempt ? "Retake" : "Pertama"}
                   </span>
                 </p>
 

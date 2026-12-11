@@ -98,11 +98,7 @@ export async function POST(req: Request) {
       const prevAttempts = Array.isArray(prevRaw.posttestAttempts)
         ? (prevRaw.posttestAttempts as Array<Record<string, unknown>>)
         : [];
-      const posttestFinalized = Boolean(prevRaw.posttestFinishedAt);
-      const prevScore = typeof existing?.posttest_score === "number" ? existing.posttest_score : null;
-      const canOverwritePosttest =
-        !existing?.posttest_submitted_at ||
-        (!posttestFinalized && isScoreRemedial(prevScore, DEFAULT_PASSING_SCORE));
+      const canOverwritePosttest = true;
 
       const isAlreadyDone =
         mode === "pretest"
