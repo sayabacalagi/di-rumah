@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
+import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
 import { createClient } from "@/lib/supabase/server";
 
 interface ProgressItem {
@@ -7,6 +8,7 @@ interface ProgressItem {
   pretest_score: number | null;
   posttest_score: number | null;
   completed: boolean;
+  raw_record?: Record<string, unknown> | null;
   updated_at: string;
 }
 
@@ -60,7 +62,7 @@ export default async function RaportPage() {
       .maybeSingle(),
     supabase
       .from("learning_progress")
-      .select("module_slug, pretest_score, posttest_score, completed, updated_at")
+      .select("module_slug, pretest_score, posttest_score, completed, raw_record, updated_at")
       .eq("user_id", user.id)
       .order("updated_at", { ascending: false }),
     supabase
@@ -71,15 +73,64 @@ export default async function RaportPage() {
       .limit(10),
   ]);
 
-  const progress = (progressRows ?? []) as ProgressItem[];
+  const rawProgress = (progressRows ?? []) as ProgressItem[];
+  const progress = rawProgress.filter((p) => Boolean(p.completed) || Boolean(p.raw_record?.materialCompleted));
   const ledger = (ledgerRows ?? []) as LedgerItem[];
 
-  const lessonTitleMap = new Map<string, { title: string; systemName: string }>();
+  const lessonTitleMap = new Map<string, { title: string; systemName: string; systemSlug: string }>();
   for (const sys of getAllOrganSystems()) {
     for (const ls of sys.lessons) {
-      lessonTitleMap.set(`${sys.slug}/${ls.slug}`, { title: ls.title, systemName: sys.name });
+      lessonTitleMap.set(`${sys.slug}/${ls.slug}`, {
+        title: ls.title,
+        systemName: sys.name,
+        systemSlug: sys.slug,
+      });
     }
   }
+
+  const systemSummaryMap = new Map<
+    string,
+    {
+      systemName: string;
+      systemSlug: string;
+      totalModules: number;
+      passedCount: number;
+      remedialCount: number;
+      scoreSum: number;
+      scoredCount: number;
+    }
+  >();
+
+  for (const item of progress) {
+    const meta = lessonTitleMap.get(item.module_slug);
+    const fallbackSlug = item.module_slug.split("/")[0] ?? "";
+    const systemName = meta?.systemName ?? (fallbackSlug || "Lainnya");
+    const systemSlug = meta?.systemSlug ?? fallbackSlug;
+    const cur = systemSummaryMap.get(systemName) ?? {
+      systemName,
+      systemSlug,
+      totalModules: 0,
+      passedCount: 0,
+      remedialCount: 0,
+      scoreSum: 0,
+      scoredCount: 0,
+    };
+    cur.totalModules += 1;
+    if (typeof item.posttest_score === "number") {
+      cur.scoreSum += item.posttest_score;
+      cur.scoredCount += 1;
+      if (isScoreRemedial(item.posttest_score, DEFAULT_PASSING_SCORE)) {
+        cur.remedialCount += 1;
+      } else {
+        cur.passedCount += 1;
+      }
+    }
+    systemSummaryMap.set(systemName, cur);
+  }
+
+  const systemSummaries = Array.from(systemSummaryMap.values()).sort(
+    (a, b) => b.remedialCount - a.remedialCount || b.totalModules - a.totalModules
+  );
 
   const completedPost = progress.filter((p) => typeof p.posttest_score === "number");
   const avgPost =
@@ -153,6 +204,73 @@ export default async function RaportPage() {
         </div>
       </section>
 
+      {/* Ringkasan penguasaan per sistem organ */}
+      {systemSummaries.length > 0 && (
+        <section className="space-y-5">
+          <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="font-editorial text-2xl leading-snug">Ringkasan per sistem</h2>
+            <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
+              Diurutkan dari sistem yang perlu review (remedial &lt; {DEFAULT_PASSING_SCORE}%)
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {systemSummaries.map((sys) => {
+              const avg =
+                sys.scoredCount > 0 ? Math.round(sys.scoreSum / sys.scoredCount) : null;
+              return (
+                <div
+                  key={sys.systemName}
+                  className="space-y-2.5 border-t pt-4"
+                  style={{ borderColor: "var(--dr-divider)" }}
+                >
+                  <div className="flex items-baseline justify-between gap-3">
+                    {sys.systemSlug ? (
+                      <Link
+                        href={`/materi/${sys.systemSlug}`}
+                        className="text-sm font-semibold hover:underline"
+                      >
+                        {sys.systemName}
+                      </Link>
+                    ) : (
+                      <span className="text-sm font-semibold">{sys.systemName}</span>
+                    )}
+                    <span className="dr-tabular text-xs font-semibold">
+                      {avg !== null ? `Rata-rata ${avg}%` : "—"}
+                    </span>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2 text-xs">
+                    <span style={{ color: "var(--dr-muted)" }}>
+                      {sys.totalModules} modul tuntas
+                    </span>
+                    <span aria-hidden="true" style={{ color: "var(--dr-muted)" }}>
+                      ·
+                    </span>
+                    <span style={{ color: "var(--dr-forest)" }}>
+                      {sys.passedCount} lulus
+                    </span>
+                    {sys.remedialCount > 0 && (
+                      <>
+                        <span aria-hidden="true" style={{ color: "var(--dr-muted)" }}>
+                          ·
+                        </span>
+                        <span
+                          className="font-semibold"
+                          style={{ color: "var(--dr-terracotta)" }}
+                        >
+                          {sys.remedialCount} remedial
+                        </span>
+                      </>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {/* Progres per modul (flat, 1 bar bertumpuk) */}
       {progress.length === 0 ? (
         <div className="py-10 text-center">
@@ -189,6 +307,12 @@ export default async function RaportPage() {
               const post = item.posttest_score;
               const delta =
                 typeof pre === "number" && typeof post === "number" ? post - pre : null;
+              const attempts = Array.isArray(item.raw_record?.posttestAttempts)
+                ? (item.raw_record?.posttestAttempts as Array<unknown>).length
+                : post !== null
+                  ? 1
+                  : 0;
+              const remedial = isScoreRemedial(post, DEFAULT_PASSING_SCORE);
 
               return (
                 <li
@@ -210,6 +334,20 @@ export default async function RaportPage() {
                           style={{ color: "var(--dr-muted)" }}
                         >
                           {meta.systemName}
+                        </span>
+                      )}
+                      {post !== null && (
+                        <span
+                          className="ml-2 rounded-full px-2 py-0.5 text-[11px] font-medium"
+                          style={{
+                            backgroundColor: remedial
+                              ? "color-mix(in srgb, var(--dr-terracotta) 14%, transparent)"
+                              : "color-mix(in srgb, var(--dr-forest) 14%, transparent)",
+                            color: remedial ? "var(--dr-terracotta)" : "var(--dr-forest)",
+                          }}
+                        >
+                          {remedial ? `Remedial (< ${DEFAULT_PASSING_SCORE}%)` : "Lulus"}
+                          {attempts > 1 ? ` · ${attempts}x percobaan` : ""}
                         </span>
                       )}
                     </div>

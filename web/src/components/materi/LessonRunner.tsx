@@ -1,4 +1,5 @@
 "use client";
+import { DEFAULT_PASSING_SCORE } from "@/lib/feed-and-raport";
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -125,6 +126,17 @@ function buildArticleWithToc(rawHtml: string): { html: string; toc: TocItem[] } 
   return { html: wrappedHtml, toc };
 }
 
+function shuffleWithSeed<T>(items: readonly T[], seed: number): T[] {
+  const arr = [...items];
+  let s = (seed || 1) >>> 0;
+  for (let i = arr.length - 1; i > 0; i--) {
+    s = (s * 1664525 + 1013904223) >>> 0;
+    const j = s % (i + 1);
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
 export function LessonRunner({
   lesson,
   quiz,
@@ -247,6 +259,9 @@ export function LessonRunner({
     "pseudonymous"
   );
   const [sharing, setSharing] = useState(false);
+  const [materialCompleted, setMaterialCompleted] = useState(Boolean(initialStage === "posttest"));
+  const [isRetakeAttempt, setIsRetakeAttempt] = useState(false);
+  const [retakeSeed, setRetakeSeed] = useState(0);
   const [sharedDone, setSharedDone] = useState(false);
   const [shareError, setShareError] = useState("");
 
@@ -403,48 +418,43 @@ export function LessonRunner({
     else setPostStarted(true);
   }
 
-  async function shareAchievementToFeed() {
+  async function finishPosttestAndPublish() {
     if (!postResult || sharing || sharedDone) return;
     setSharing(true);
     setShareError("");
-
-    const delta = preResult ? postResult.score - preResult.score : null;
-    const deltaText =
-      delta === null
-        ? ""
-        : delta > 0
-          ? ` (naik +${delta} poin dari Pretest ${preResult?.score}%)`
-          : delta === 0
-            ? ` (konsisten dengan Pretest ${preResult?.score}%)`
-            : ` (Pretest ${preResult?.score}%)`;
-
-    const baseLine = `Menuntaskan materi "${lesson.title}" pada blok ${lesson.systemName} dengan skor Posttest ${postResult.score}% (${postResult.correct}/${postResult.total} benar)${deltaText}.`;
-    const extra = shareNote.trim();
-    const content = extra ? `${baseLine}\n\nCatatan refleksi: ${extra}` : baseLine;
-
     try {
-      const res = await fetch("/api/posts", {
+      const res = await fetch("/api/quiz/finish", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          content,
-          identityMode: shareIdentity,
-          postType: "achievement",
-          medicalLabel: "community_discussion",
-          referenceSource: `Modul ${lesson.systemName} — ${lesson.title}`,
+          systemSlug: lesson.systemSlug,
+          lessonSlug: lesson.slug,
+          lessonTitle: lesson.title,
+          systemName: lesson.systemName,
+          materialCompleted: true,
         }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setShareError(data.error || "Masuk terlebih dahulu untuk membagikan ke Feed.");
-        return;
+        setShareError(data.error || "Gagal menyelesaikan dan memposting skor ke Feed.");
+      } else {
+        setMaterialCompleted(true);
+        setSharedDone(true);
       }
-      setSharedDone(true);
     } catch {
-      setShareError("Gagal membagikan ke Feed. Coba lagi.");
+      setShareError("Terjadi gangguan jaringan saat menyelesaikan posttest.");
     } finally {
       setSharing(false);
     }
+  }
+
+  function handleRetakePosttest() {
+    setIsRetakeAttempt(true);
+    setMaterialCompleted(true);
+    setPostAnswers({});
+    setPostResult(null);
+    setPostStarted(false);
+    setShareError("");
   }
 
   const canOpenMaterial = !hasQuiz || Boolean(preResult) || Boolean(postResult);
@@ -1545,7 +1555,7 @@ export function LessonRunner({
                       </legend>
 
                       <div className="space-y-2.5 pt-1">
-                        {Object.entries(q.options).map(([letter, optHtml]) => {
+                        {(retakeSeed > 0 ? shuffleWithSeed(Object.entries(q.options), retakeSeed * 31 + q.num) : Object.entries(q.options)).map(([letter, optHtml]) => {
                           const checked = postAnswers[String(q.num)] === letter;
                           return (
                             <label
@@ -1711,7 +1721,7 @@ export function LessonRunner({
                   </Link>
                 </div>
 
-                {/* Status auto-up / bagikan pencapaian ke Feed */}
+                {/* Panel Akhir Posttest: Selesai (Auto-Post Feed) vs Retake (Hanya di Rapor jika remedial) */}
                 <div
                   className="border-t pt-5"
                   style={{ borderColor: "var(--dr-divider)" }}
@@ -1723,7 +1733,7 @@ export function LessonRunner({
                         style={{ color: "var(--dr-forest)" }}
                       >
                         <CheckCircle2 className="h-4 w-4" />
-                        Pencapaian dibagikan ke Feed.
+                        Sesi selesai. Skor {postResult.score}% otomatis diposting ke Feed dan tercatat di Rapor.
                       </span>
                       <Link
                         href="/feed"
@@ -1735,46 +1745,62 @@ export function LessonRunner({
                     </div>
                   ) : (
                     <div className="space-y-3">
-                      <label htmlFor="share-achievement-note" className="sr-only">
-                        Catatan refleksi opsional untuk dibagikan ke Feed
-                      </label>
-                      <input
-                        id="share-achievement-note"
-                        type="text"
-                        value={shareNote}
-                        onChange={(e) => setShareNote(e.target.value)}
-                        placeholder="Tambahkan 1 kalimat refleksi untuk dibagikan ke Feed (opsional)…"
-                        className="w-full border-b bg-transparent pb-2 text-sm outline-none"
-                        style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
-                      />
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <select
-                          aria-label="Mode identitas share pencapaian"
-                          value={shareIdentity}
-                          onChange={(e) =>
-                            setShareIdentity(e.target.value as "pseudonymous" | "professional")
-                          }
-                          className="bg-transparent text-xs font-medium outline-none"
-                          style={{ color: "var(--dr-muted)" }}
-                        >
-                          <option value="pseudonymous">Sebagai @handle</option>
-                          <option value="professional">Sebagai nama profesional</option>
-                        </select>
+                      <p
+                        className="text-xs leading-relaxed"
+                        style={{ color: "var(--dr-muted)" }}
+                      >
+                        {postResult.score < DEFAULT_PASSING_SCORE ? (
+                          <>
+                            <strong style={{ color: "var(--dr-terracotta)" }}>
+                              Remedial (batas lulus {DEFAULT_PASSING_SCORE}%).
+                            </strong>{" "}
+                            Menekan <strong>Selesai</strong> akan{" "}
+                            <strong>otomatis memposting skor ({postResult.score}%) ke Feed</strong>.
+                            Jika memilih <strong>Retake</strong>, skor ini tetap tercatat di Rapor dan{" "}
+                            <strong>tidak diposting ke Feed</strong>.
+                          </>
+                        ) : (
+                          <>
+                            <strong style={{ color: "var(--dr-forest)" }}>
+                              Lulus (batas lulus {DEFAULT_PASSING_SCORE}%).
+                            </strong>{" "}
+                            Menekan <strong>Selesai</strong> akan{" "}
+                            <strong>otomatis memposting skor ({postResult.score}%) ke Feed</strong>{" "}
+                            dan menyimpannya di Rapor.
+                          </>
+                        )}
+                      </p>
+
+                      <div className="flex flex-wrap items-center justify-end gap-2">
+                        {postResult.score < DEFAULT_PASSING_SCORE && (
+                          <button
+                            type="button"
+                            disabled={sharing}
+                            onClick={handleRetakePosttest}
+                            className="inline-flex items-center gap-1.5 rounded-full border px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
+                            style={{
+                              borderColor: "var(--dr-border)",
+                              color: "var(--dr-ink)",
+                            }}
+                          >
+                            Retake Posttest
+                          </button>
+                        )}
 
                         <button
                           type="button"
                           disabled={sharing}
-                          onClick={() => void shareAchievementToFeed()}
+                          onClick={() => void finishPosttestAndPublish()}
                           className="inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-50"
                           style={{
                             backgroundColor: "var(--dr-forest)",
                             color: "var(--dr-on-primary)",
                           }}
                         >
-                          <Share2 className="h-3.5 w-3.5" />
-                          {sharing ? "Membagikan…" : "Bagikan ke Feed"}
+                          {sharing ? "Menyimpan…" : "Selesai"}
                         </button>
                       </div>
+
                       {shareError && (
                         <p className="text-xs font-medium text-red-700 dark:text-red-300">
                           {shareError}
@@ -1816,7 +1842,7 @@ export function LessonRunner({
                         })()}
                       </legend>
                       <div className="space-y-2 pt-1">
-                        {Object.entries(q.options).map(([letter, optHtml]) => {
+                        {(retakeSeed > 0 ? shuffleWithSeed(Object.entries(q.options), retakeSeed * 31 + q.num) : Object.entries(q.options)).map(([letter, optHtml]) => {
                           const isRight = Boolean(keyAns === letter);
                           const isWrongChosen = Boolean(
                             chosenAns === letter && keyAns !== letter

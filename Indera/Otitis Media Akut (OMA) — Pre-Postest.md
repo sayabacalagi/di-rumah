@@ -6,140 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Otitis Media Akut (OMA)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **anatomi tuba Eustachius & patogenesis OMA**, **5 stadium klinis OMA (oklusi, hiperemis, supurasi, perforasi, resolusi)**, **analgesik, amoksisilin & keamanan tetes telinga saat perforasi**, serta **komplikasi mastoiditis/intrakranial & *red flags***.
-
----
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Otitis Media Akut (OMA)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** *Otitis Media Akut* (OMA) merupakan peradangan akut pada mukosa...
-   - A. Kavum timpani (telinga tengah) yang berlangsung singkat ($<3$ minggu) dan sering disertai penumpukan cairan/eksudat di belakang membran timpani
-   - B. Kornea dan bilik mata depan
-   - C. Glomerulus dan tubulus ginjal
-   - D. Kandung empedu dan duktus sistikus
-   - E. Pleura parietalis paru
-   - **Kunci Jawaban: A** — OMA adalah inflamasi akut pada ruang telinga tengah (kavum timpani).
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Otitis Media Akut (OMA) adalah...
+   - A. infeksi dan inflamasi akut ruang telinga tengah yang sering didahului disfungsi tuba Eustachius akibat ISPA sehingga memicu akumulasi eksudat purulen di kavum timpani
+   - B. Kelainan refraksi miopia ringan
+   - C. Cedera meniskus lutut kronik
+   - D. Infeksi dermatofita superfisial kuku
+   - E. Pembesaran kelenjar submandibula fisiologis
+   - **Kunci Jawaban: A** — infeksi dan inflamasi akut ruang telinga tengah yang sering didahului disfungsi tuba Eustachius akibat ISPA sehingga memicu akumulasi eksudat purulen di kavum timpani merupakan dasar patofisiologi utama pada Otitis Media Akut (OMA).
 
-2. **(Preklinik)** Saluran yang menghubungkan nasofaring dengan telinga tengah dan berperan dalam ventilasi, drainase cairan, serta penyamaan tekanan udara di telinga tengah adalah...
-   - A. Tuba Eustachius
-   - B. Duktus nasolakrimalis
-   - C. Duktus koledokus
-   - D. Uretra posterior
-   - E. Trakea servikalis
-   - **Kunci Jawaban: A** — Tuba Eustachius mengatur ventilasi dan tekanan telinga tengah terhadap tekanan atmosfer di nasofaring.
+2. **(Preklinik)** Manifestasi klinis atau temuan fisik khas yang mengarahkan kecurigaan pada Otitis Media Akut (OMA) meliputi...
+   - A. otalgia (nyeri telinga) akut, demam, penurunan pendengaran sementara, serta membran timpani hiperemis dan menonjol (*bulging*) pada otoskopi (atau otorea bila perforasi)
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku rapuh tanpa keluhan sistemik
+   - D. Nyeri pegal ringan pasca-olahraga singkat
+   - E. Rambut rontok difus tanpa kelainan organ
+   - **Kunci Jawaban: A** — otalgia (nyeri telinga) akut, demam, penurunan pendengaran sementara, serta membran timpani hiperemis dan menonjol (*bulging*) pada otoskopi (atau otorea bila perforasi) merupakan gambaran klinis kunci pada Otitis Media Akut (OMA).
 
-3. **(Preklinik)** Mengapa anak usia balita/bayi lebih rentan mengalami OMA setelah infeksi saluran napas atas (ISPA)?
-   - A. Karena tuba Eustachius anak lebih pendek, lebih lebar, dan posisinya lebih horizontal dibanding dewasa sehingga edema mukosa akibat ISPA mudah memicu disfungsi tuba dan masuknya patogen
-   - B. Karena anak tidak memiliki membran timpani
-   - C. Karena nasofaring anak terpisah total dari telinga tengah
-   - D. Karena telinga tengah anak terisi udara murni tanpa mukosa
-   - E. Karena anak tidak pernah mengalami pilek/ISPA
-   - **Kunci Jawaban: A** — Anatomi tuba Eustachius pada anak mempermudah obstruksi fungsional dan penyebaran patogen dari nasofaring.
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Otitis Media Akut (OMA) adalah...
+   - A. otoskopi/otoskopi pneumatik (menilai warna, kontur *bulging*, dan mobilitas membran timpani) disertai evaluasi hidung–faring
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari tangan pada seluruh kasus
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — otoskopi/otoskopi pneumatik (menilai warna, kontur *bulging*, dan mobilitas membran timpani) disertai evaluasi hidung–faring berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Otitis Media Akut (OMA).
 
-4. **(Preklinik)** Bakteri patogen yang paling sering menjadi penyebab OMA meliputi...
-   - A. *Streptococcus pneumoniae*, *Haemophilus influenzae* (non-typeable), dan *Moraxella catarrhalis*
-   - B. *Entamoeba histolytica* dan *Taenia saginata*
-   - C. *Plasmodium falciparum* dan *Wuchereria bancrofti*
-   - D. *Mycobacterium leprae*
-   - E. *Treponema pallidum*
-   - **Kunci Jawaban: A** — *S. pneumoniae*, *H. influenzae*, dan *M. catarrhalis* merupakan patogen utama OMA.
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Otitis Media Akut (OMA) adalah...
+   - A. ISPA berulang, usia anak/balita (tuba Eustachius lebih pendek dan horizontal), paparan asap rokok, atau rinitis alergi
+   - B. Asupan cairan harian yang cukup
+   - C. Istirahat malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Penggunaan kacamata sesuai resep
+   - **Kunci Jawaban: A** — ISPA berulang, usia anak/balita (tuba Eustachius lebih pendek dan horizontal), paparan asap rokok, atau rinitis alergi meningkatkan kerentanan terjadinya atau perburukan Otitis Media Akut (OMA).
 
-5. **(Preklinik)** Pada **stadium supurasi** OMA, membran timpani pada pemeriksaan otoskopi khasnya tampak...
-   - A. Menonjol ke arah luar (*bulging*) akibat penumpukan eksudat/pus di telinga tengah, disertai nyeri telinga yang menonjol
-   - B. Utuh normal dengan refleks cahaya kerucut jelas tanpa tanda peradangan
-   - C. Berlubang besar kronik dengan tepi menebal selama 5 tahun
-   - D. Berwarna biru keunguan akibat perdarahan subkonjungtiva
-   - E. Menghilang seluruhnya sejak lahir
-   - **Kunci Jawaban: A** — Penumpukan pus di kavum timpani pada stadium supurasi menyebabkan *bulging* membran timpani dan nyeri hebat.
+5. **(Preklinik)** Prinsip penatalaksanaan awal yang tepat pada Otitis Media Akut (OMA) (bila tidak ada kontraindikasi) adalah...
+   - A. analgesik/antipiretik yang adekuat, penentuan antibiotik sesuai usia/derajat keparahan (seperti amoksisilin lini pertama sesuai pedoman), dan dekongestan/edukasi kontrol
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan terapi acak tanpa evaluasi klinis
+   - D. Menunda intervensi meski pasien tidak stabil
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — analgesik/antipiretik yang adekuat, penentuan antibiotik sesuai usia/derajat keparahan (seperti amoksisilin lini pertama sesuai pedoman), dan dekongestan/edukasi kontrol merupakan langkah penatalaksanaan awal yang sesuai pada Otitis Media Akut (OMA).
 
-6. **(Preklinik)** Perubahan klinis yang sering terjadi saat OMA memasuki **stadium perforasi** adalah...
-   - A. Membran timpani ruptur sehingga sekret/nanah keluar ke liang telinga luar dan **nyeri telinga serta demam sering berkurang/mereda** setelah tekanan telinga tengah berkurang
-   - B. Nyeri telinga meningkat menjadi 100 kali lipat tanpa keluarnya cairan apa pun
-   - C. Anak langsung mengalami kebutaan permanen
-   - D. Munculnya ruam kupu-kupu di pipi
-   - E. Pembesaran kelenjar tiroid mendadak
-   - **Kunci Jawaban: A** — Pecahnya membran timpani melepaskan tekanan eksudat di telinga tengah sehingga nyeri dan demam sering menurun.
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Otitis Media Akut (OMA) adalah...
+   - A. nyeri/bengkak belakang telinga (mastoiditis), paresis nervus fasialis, vertigo berat, nyeri kepala hebat/kaku kuduk, atau demam tinggi persisten
+   - B. Tanda vital stabil dalam rentang normal
+   - C. Penurunan keluhan nyeri secara bertahap
+   - D. Nafsu makan dan toleransi oral membaik
+   - E. Kesadaran penuh tanpa defisit neurologis baru
+   - **Kunci Jawaban: A** — nyeri/bengkak belakang telinga (mastoiditis), paresis nervus fasialis, vertigo berat, nyeri kepala hebat/kaku kuduk, atau demam tinggi persisten menandakan komplikasi serius atau kegawatan yang memerlukan penanganan segera.
 
-7. **(Preklinik)** Komponen penting pertama dalam tatalaksana simptomatik OMA yang nyeri adalah...
-   - A. Pemberian **analgesik/antipiretik** yang adekuat (seperti parasetamol atau ibuprofen sesuai dosis berat badan) untuk mengendalikan nyeri telinga dan demam
-   - B. Menunggu 10 hari tanpa meredakan nyeri sama sekali
-   - C. Meneteskan alkohol pekat ke telinga yang nyeri
-   - D. Memasukkan kapas basah kotor ke dalam liang telinga
-   - E. Memberikan antikoagulan warfarin
-   - **Kunci Jawaban: A** — Kontrol nyeri sejak awal sangat penting pada OMA karena otalgia dapat sangat mengganggu pasien/anak.
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menetapkan diagnosis Otitis Media Akut (OMA)?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah dibutuhkan
+   - C. Karena semua penyakit memiliki terapi yang sama
+   - D. Karena anamnesis dapat menggantikan resusitasi ABC
+   - E. Karena gejala pasien tidak relevan dengan diagnosis
+   - **Kunci Jawaban: A** — Pendekatan klinis terstruktur mencegah salah diagnosis terhadap kondisi lain yang mengancam nyawa.
 
-8. **(Preklinik)** Mengapa obat tetes telinga yang berpotensi **ototoksik** (seperti aminoglikosida: neomisin/gentamisin) harus dihindari bila membran timpani **mengalami perforasi**?
-   - A. Karena tetesan dapat masuk ke telinga tengah dan menembus ke telinga dalam (koklea/vestibulum) sehingga berisiko merusak pendengaran atau keseimbangan
-   - B. Karena aminoglikosida menyebabkan kulit wajah menjadi kehijauan
-   - C. Karena aminoglikosida meningkatkan kadar glukosa darah
-   - D. Karena tetes telinga tidak pernah masuk ke liang telinga
-   - E. Karena perforasi membran timpani menyembuhkan ototoksisitas
-   - **Kunci Jawaban: A** — Bila integritas membran timpani terganggu (perforasi), agen ototoksik dapat mencapai telinga dalam dan memicu kerusakan pendengaran/vestibular.
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Otitis Media Akut (OMA) adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan evaluasi tanda vital
+   - E. Mengganti diagnosis setiap jam tanpa data
+   - **Kunci Jawaban: A** — Pemantauan serial menjamin efektivitas dan keamanan tatalaksana.
 
-9. **(Preklinik)** Stadium awal OMA di mana terjadi sumbatan tuba Eustachius dengan membran timpani tampak retraksi dan refleks cahaya berubah disebut...
-   - A. Stadium oklusi tuba
-   - B. Stadium resolusi akhir
-   - C. Stadium nekrosis kaseosa
-   - D. Stadium sirosis
-   - E. Stadium kalsifikasi kornea
-   - **Kunci Jawaban: A** — Stadium oklusi tuba ditandai retraksi membran timpani akibat tekanan negatif di telinga tengah.
+9. **(Preklinik)** Fokus edukasi kepada pasien dan keluarga pada Otitis Media Akut (OMA) mencakup...
+   - A. Pemahaman perjalanan penyakit, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera kembali ke faskes
+   - B. Anjuran menghentikan obat sendiri begitu gejala berkurang sedikit
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti seluruh terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terarah meningkatkan kepatuhan dan keselamatan pasien di rumah.
 
-10. **(Preklinik)** Bila sekret telinga terus keluar/menetap selama $>2$ bulan atau berulang dengan perforasi membran timpani menetap, kondisi yang perlu diwaspadai sebagai kelanjutan kronik adalah...
-    - A. *Chronic Suppurative Otitis Media* (CSOM / OMSK)
-    - B. Katarak senilis
-    - C. Glaukoma sudut terbuka
-    - D. Appendisitis akut
-    - E. Gout arthritis akut
-    - **Kunci Jawaban: A** — Sekret telinga kronik dengan perforasi membran timpani yang menetap mengarah ke OMSK.
+10. **(Preklinik)** Kapan rujukan ke fasilitas layanan lanjutan atau spesialis diindikasikan pada Otitis Media Akut (OMA)?
+   - A. Bila ditemukan tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada semua kasus ringan yang terkendali baik di layanan primer
+   - D. Ketika tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan morbiditas dan mortalitas pada kasus berat atau berkomplikasi.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Anak usia 3 tahun datang dengan demam, rewel, sering memegang telinga kanan sejak 2 hari pasca-pilek; otoskopi menunjukkan membran timpani hiperemis dan *bulging* tanpa perforasi. Penatalaksanaan yang tepat meliputi...
-    - A. Analgesik/antipiretik sesuai berat badan, terapi antibiotik lini pertama sesuai pedoman (umumnya amoksisilin dengan dosis sesuai rekomendasi pedoman/usia), serta edukasi kontrol ulang/tanda bahaya
-    - B. Memulangkan tanpa pereda nyeri atau pemantauan
-    - C. Memberikan tetes mata steroid ke telinga
-    - D. Melakukan operasi pengangkatan daun telinga
-    - E. Memberikan laksatif oral
-    - **Kunci Jawaban: A** — Stadium supurasi dengan gejala jelas ditangani dengan analgesik adekuat, antibiotik sesuai pedoman, dan pemantauan.
+11. **(Klinik)** Anak usia 4 tahun dengan riwayat pilek 3 hari datang dengan nyeri telinga kanan, demam $38{,}6^\circ\text{C}$, dan membran timpani tampak hiperemis menonjol.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Temuan otalgia akut, demam, dan membran timpani *bulging* mengonfirmasi OMA stadium supuratif yang memerlukan analgesik dan antibiotik sesuai pedoman.
 
-12. **(Klinik)** Pada OMA stadium perforasi dengan sekret mukopurulen di liang telinga luar, tindakan perawatan lokal telinga yang tepat adalah...
-    - A. Pembersihan sekret secara lembut dan aman (*ear toilet* / penyekaan kering atau larutan yang sesuai pedoman) serta penggunaan terapi topikal/sistemik yang aman untuk membran timpani perforasi (seperti ofloksasin tetes telinga bila diindikasikan)
-    - B. Menyemprotkan cairan bertekanan tinggi secara paksa ke dalam liang telinga
-    - C. Memakai tetes telinga aminoglikosida ototoksik pada perforasi
-    - D. Menyumbat liang telinga dengan benda keras
-    - E. Mengabaikan sekret yang menumpuk berhari-hari tanpa evaluasi
-    - **Kunci Jawaban: A** — Pembersihan sekret yang lembut/aman dan pemilihan obat topikal yang tidak ototoksik sangat penting pada perforasi membran timpani.
+12. **(Klinik)** Pasien OMA datang dengan cairan mukopurulen keluar dari liang telinga setelah sebelumnya nyeri telinga sangat hebat lalu kini nyeri berkurang.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Perforasi membran timpani (stadium perforasi) memerlukan pembersihan sekret (*aural toilet* aman), terapi antibiotik/tetes telinga non-ototoksik sesuai indikasi, dan pemantauan penutupan membran.
 
-13. **(Klinik)** Bagaimana cara membedakan nyeri telinga pada **otitis eksterna akut** dari **OMA** secara klinis sederhana?
-    - A. Pada otitis eksterna akut sering terdapat nyeri tekan pada tragus atau nyeri saat menarik daun telinga (*pinna/tragus tenderness*) serta pembengkakan/eritema liang telinga luar, sedangkan pada OMA kelainan utama berada di balik membran timpani (sering disertai riwayat ISPA/efusi telinga tengah)
-    - B. Otitis eksterna tidak pernah menimbulkan nyeri di sekitar telinga
-    - C. OMA selalu disertai ruam di lutut
-    - D. Keduanya tidak dapat dibedakan dengan pemeriksaan fisik sama sekali
-    - E. Otitis eksterna hanya terjadi pada mata
-    - **Kunci Jawaban: A** — Nyeri pada tragus/daun telinga dan edema liang telinga luar mengarah ke otitis eksterna, sedangkan otoskopi membran timpani menilai telinga tengah pada OMA.
+13. **(Klinik)** Orang tua pasien anak dengan OMA menanyakan kapan harus segera kembali ke dokter setelah mulai terapi rawat jalan.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Edukasi kontrol ulang bila demam/nyeri tidak membaik dalam 48–72 jam atau muncul tanda komplikasi seperti bengkak retroaurikular sangat penting.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Anak dengan riwayat OMA beberapa hari lalu datang dengan demam tinggi, nyeri hebat, kemerahan dan bengkak fluktuatif di area retroaurikuler (belakang telinga) yang mendorong daun telinga ke depan dan bawah. Diagnosis dan tindakan yang paling tepat adalah...
-    - A. **Mastoiditis akut** -> evaluasi/rujukan darurat ke spesialis THT-KL untuk terapi antibiotik intravena spektrum luas, pencitraan/evaluasi lanjutan, dan tindakan drainase/mastoidektomi bila diindikasikan
-    - B. Menetapkan diagnosis serumen prop biasa dan memberi tetes pelunak serumen tanpa rujukan
-    - C. Memulangkan pasien dengan kontrol 6 bulan lagi
-    - D. Memberikan obat kumur gargle saja
-    - E. Menunda penanganan hingga muncul penurunan kesadaran berat
-    - **Kunci Jawaban: A** — Bengkak, nyeri, dan eritema retroaurikuler yang mendorong pinna adalah tanda klasik mastoiditis akut yang memerlukan penanganan spesialis THT-KL segera.
+14. **(PPDS)** Pada pasien OMA yang berkembang menjadi eritema, nyeri tekan, dan fluktuasi di belakang daun telinga disertai aurikula terdorong ke depan (*mastoiditis akut*), tatalaksana lanjutan menuntut...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Rawat inap, antibiotik intravena spektrum sesuai, pencitraan CT tulang temporal sesuai indikasi, dan konsultasi THT-KL segera untuk kemungkinan miringotomi/mastoidektomi.
 
-15. **(PPDS)** Pada pasien dengan infeksi telinga tengah yang disertai **parese nervus fasialis (CN VII)**, **vertigo berat/nistagmus**, **nyeri kepala hebat**, **muntah proyektil**, atau **penurunan kesadaran/kaku kuduk**, makna klinis temuan tersebut adalah...
-    - A. Kemungkinan komplikasi supuratif intratemporal atau intrakranial (seperti labirintitis, paresis fasialis, meningitis, abses otak, atau trombosis sinus venosus) yang memerlukan penanganan darurat dan rujukan spesialis segera
-    - B. Tanda pemulihan normal yang tidak perlu diperhatikan
-    - C. Kelainan refraksi ringan
-    - D. Tanda bahwa pasien pasti sembuh dalam 5 menit tanpa obat
-    - E. Hanya berkaitan dengan infeksi kulit di jari kaki
-    - **Kunci Jawaban: A** — Defisit saraf kranial, vertigo berat, atau tanda meningeal/TIK tinggi pada infeksi telinga menandakan potensi komplikasi serius yang mengancam jiwa/fungsi saraf.
-
----
+15. **(PPDS)** Pada OMA rekuren atau efusi telinga tengah persisten yang mengganggu pendengaran dan perkembangan bicara anak, strategi spesialistik mencakup...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Evaluasi audiologi/timpanometri, pengendalian faktor risiko (alergi/adenoid), dan pertimbangan pemasangan *ventilation tube* (grommet) sesuai indikasi THT-KL.
 
 ## Referensi
-[^1]: PERHATI-KL & Kemenkes RI. *Panduan Praktik Klinis Dokter di Fasilitas Pelayanan Kesehatan Tingkat Pertama: Otitis Media Akut*.
-[^2]: Lieberthal AS, et al. The Diagnosis and Management of Acute Otitis Media (AAP Clinical Practice Guideline). *Pediatrics*.
+
+[^1]: PERHATI-KL & Kemenkes RI. *Panduan Praktik Klinis Otitis Media Akut*.
+[^2]: AAP Clinical Practice Guideline: The Diagnosis and Management of Acute Otitis Media.

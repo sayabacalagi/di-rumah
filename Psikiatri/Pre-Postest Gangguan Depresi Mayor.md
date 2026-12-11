@@ -1,128 +1,142 @@
 ---
-title: "Pre-Postest: Gangguan Depresi Mayor (MDD)"
-topic_last_updated: "2026-12-09"
+title: "Pre-Postest: Gangguan Depresi Mayor"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Gangguan Depresi Mayor (*Major Depressive Disorder* / MDD)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Gangguan Depresi Mayor
 
-1. Gambaran inti yang mendefinisikan **Gangguan Depresi Mayor (MDD)** adalah:
-A. **Suasana perasaan (afek) tertekan/sedih mendalam dan/atau hilangnya minat atau kesenangan yang menetap hampir sepanjang hari selama minimal 2 minggu** disertai gangguan fungsi sehari-hari
-B. Rasa sedih normal selama 2 hari setelah kalah pertandingan olahraga
-C. Rasa gembira berlebihan tanpa butuh tidur selama 1 minggu berturut-turut
-D. Ketakutan spesifik hanya terhadap ruangan sempit atau lift
-E. Halusinasi dengar kronis selama 2 tahun tanpa perubahan suasana perasaan
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Istilah psikopatologi untuk **hilangnya kemampuan merasakan kesenangan atau ketertarikan** terhadap aktivitas dan hobi yang sebelumnya sangat dinikmati pasien adalah:
-A. Alogia
-B. Avulsi
-C. **Anhedonia**
-D. Akatisia
-E. Agorafobia
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Durasi minimal gejala yang dipersyaratkan oleh kriteria diagnostik **DSM-5** maupun **PPDGJ-III** untuk menegakkan diagnosis episode depresi mayor adalah:
-A. Minimal 3 hari
-B. **Minimal 2 minggu berturut-turut**
-C. Minimal 6 bulan
-D. Minimal 2 tahun
-E. Minimal 24 jam
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Tiga neurotransmiter **monoamina** utama di sistem saraf pusat yang penurunannya paling klasik dikaitkan dengan patofisiologi depresi dan menjadi target utama obat antidepresan adalah:
-A. Asetilkolin, histamin, dan glisin
-B. GABA, glutamat, dan substansi P
-C. Oksitosin, vasopresin, dan melatonin
-D. **Serotonin (5-HT), Norepinefrin (NE), dan Dopamin (DA)**
-E. Adenosin, nitrat oksida, dan prostaglandin
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri adalah...
+   - A. gangguan mood multifaktorial yang melibatkan disregulasi neurotransmiter monoamin (serotonin, norepinefrin, dopamin), aksis HPA/stres kronik, serta faktor genetik dan psikososial
+   - B. Kelainan refraksi miopia ringan
+   - C. Cedera meniskus lutut kronik
+   - D. Infeksi dermatofita superfisial kuku
+   - E. Pembesaran kelenjar submandibula fisiologis
+   - **Kunci Jawaban: A** — gangguan mood multifaktorial yang melibatkan disregulasi neurotransmiter monoamin (serotonin, norepinefrin, dopamin), aksis HPA/stres kronik, serta faktor genetik dan psikososial merupakan dasar patofisiologi utama pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri.
 
-5. Menurut pedoman **PPDGJ-III / ICD-10**, tiga **gejala utama** episode depresi adalah:
-A. **Afek depresif, kehilangan minat dan kegembiraan (anhedonia), serta berkurangnya energi yang menuju meningkatnya keadaan mudah lelah (anergia)**
-B. Waham kebesaran, bicara cepat, dan hiperaktivitas
-C. Nyeri dada, sesak napas, dan jantung berdebar mendadak 10 menit
-D. Halusinasi visual, disorientasi waktu, dan fluktuasi kesadaran akut
-E. Cuci tangan berulang 50 kali sehari dan pikiran obsesif
+2. **(Preklinik)** Manifestasi klinis atau temuan fisik khas yang mengarahkan kecurigaan pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri meliputi...
+   - A. mood depresif menetap dan/atau kehilangan minat/kesenangan (anhedonia) hampir setiap hari selama $\ge 2$ minggu, disertai gangguan tidur, nafsu makan, energi/lelah, konsentrasi, rasa tidak berharga/bersalah, hingga pikiran bunuh diri
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku rapuh tanpa keluhan sistemik
+   - D. Nyeri pegal ringan pasca-olahraga singkat
+   - E. Rambut rontok difus tanpa kelainan organ
+   - **Kunci Jawaban: A** — mood depresif menetap dan/atau kehilangan minat/kesenangan (anhedonia) hampir setiap hari selama $\ge 2$ minggu, disertai gangguan tidur, nafsu makan, energi/lelah, konsentrasi, rasa tidak berharga/bersalah, hingga pikiran bunuh diri merupakan gambaran klinis kunci pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri.
 
-6. Dalam mnemonik skrining gejala depresi DSM-5 **SIGECAPS**, komponen yang diwakili oleh huruf **S, I, G, E, C, A, P, S** berturut-turut adalah:
-A. Stress, Infection, Grief, Edema, Cough, Anemia, Pain, Shock
-B. Speech, Insight, Gait, Eye contact, Cognition, Affect, Perception, Sensorium
-C. Sadness, Irritability, Grandiosity, Euphoria, Confusion, Amnesia, Panic, Stupor
-D. Sodium, Insulin, Glucose, Electrolytes, Calcium, Albumin, Potassium, Serum
-E. ***Sleep* (tidur), *Interest* (minat), *Guilt* (rasa bersalah), *Energy* (energi), *Concentration* (konsentrasi), *Appetite* (nafsu makan), *Psychomotor* (psikomotor), dan *Suicidal ideation* (pikiran bunuh diri)**
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri adalah...
+   - A. wawancara psikiatri terstruktur, skrining (seperti PHQ-9), penilaian risiko bunuh diri aktif, serta evaluasi menyingkirkan penyebab medis (hipotiroidisme, anemia) atau riwayat mania (bipolar)
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari tangan pada seluruh kasus
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — wawancara psikiatri terstruktur, skrining (seperti PHQ-9), penilaian risiko bunuh diri aktif, serta evaluasi menyingkirkan penyebab medis (hipotiroidisme, anemia) atau riwayat mania (bipolar) berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri.
 
-7. Instrumen kuesioner skrining singkat 9 pertanyaan yang paling banyak digunakan di fasilitas layanan primer untuk mendeteksi dan menilai derajat keparahan depresi adalah:
-A. MMSE
-B. **PHQ-9 (*Patient Health Questionnaire-9*)**
-C. Skor CAGE
-D. Skor Epworth
-E. Skor CURB-65
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri adalah...
+   - A. riwayat depresi/keluarga, stresor psikososial berat/trauma, penyakit kronik, penyalahgunaan zat, atau kurangnya dukungan sosial
+   - B. Asupan cairan harian yang cukup
+   - C. Istirahat malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Penggunaan kacamata sesuai resep
+   - **Kunci Jawaban: A** — riwayat depresi/keluarga, stresor psikososial berat/trauma, penyakit kronik, penyalahgunaan zat, atau kurangnya dukungan sosial meningkatkan kerentanan terjadinya atau perburukan Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri.
 
-8. Golongan obat antidepresan yang menjadi **terapi farmakologis lini pertama** pada sebagian besar pasien Gangguan Depresi Mayor (karena efikasi baik, efek samping lebih dapat ditoleransi, dan jauh lebih aman bila terjadi overdosis dibanding antidepresan trisiklik) adalah:
-A. Antidepresan Trisiklik (TCA, seperti amitriptilin dosis tinggi)
-B. *Monoamine Oxidase Inhibitor* (MAOI)
-C. ***Selective Serotonin Reuptake Inhibitor* (SSRI, seperti sertralin, fluoksetin, atau escitalopram)**
-D. Benzodiazepin (diazepam/alprazolam) monoterapi
-E. Antipsikotik tipikal (haloperidol) monoterapi
+5. **(Preklinik)** Prinsip penatalaksanaan awal yang tepat pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri (bila tidak ada kontraindikasi) adalah...
+   - A. penilaian keselamatan segera, psikoedukasi suportif, psikoterapi (seperti CBT), dan farmakoterapi antidepresan lini pertama (seperti SSRI) sesuai derajat keparahan
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan terapi acak tanpa evaluasi klinis
+   - D. Menunda intervensi meski pasien tidak stabil
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — penilaian keselamatan segera, psikoedukasi suportif, psikoterapi (seperti CBT), dan farmakoterapi antidepresan lini pertama (seperti SSRI) sesuai derajat keparahan merupakan langkah penatalaksanaan awal yang sesuai pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri.
 
-9. Edukasi **wajib** yang harus disampaikan dokter saat pertama kali meresepkan obat antidepresan **SSRI** agar pasien tidak berhenti minum obat terlalu cepat adalah:
-A. Obat bekerja menyembuhkan depresi secara instan dalam 1 hari
-B. Obat boleh langsung dihentikan mendadak begitu merasa agak tenang pada hari ke-5
-C. Obat hanya diminum bila sedang merasa sedih saja
-D. **Perbaikan klinis umumnya baru mulai terasa setelah 2–4 minggu (efek penuh 4–8 minggu), dan setelah membaik obat tetap dilanjutkan minimal 6–9 bulan untuk mencegah kekambuhan**
-E. Obat harus selalu diminum bersama alkohol agar cepat bekerja
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri adalah...
+   - A. ide/rencana/percobaan bunuh diri aktif, gejala psikotik (waham/halusinasi), ketidakmampuan merawat diri/makan-minum berat, atau risiko membahayakan orang lain
+   - B. Tanda vital stabil dalam rentang normal
+   - C. Penurunan keluhan nyeri secara bertahap
+   - D. Nafsu makan dan toleransi oral membaik
+   - E. Kesadaran penuh tanpa defisit neurologis baru
+   - **Kunci Jawaban: A** — ide/rencana/percobaan bunuh diri aktif, gejala psikotik (waham/halusinasi), ketidakmampuan merawat diri/makan-minum berat, atau risiko membahayakan orang lain menandakan komplikasi serius atau kegawatan yang memerlukan penanganan segera.
 
-10. Pendekatan psikoterapi terstruktur berbasis bukti yang menjadi lini pertama untuk depresi (bekerja mengidentifikasi dan mengubah pola pikir negatif otomatis serta perilaku maladaptif) adalah:
-A. **Terapi Perilaku Kognitif (*Cognitive Behavioral Therapy* / CBT)**
-B. Hipnoterapi panggung
-C. Isolasi sosial total di kamar gelap
-D. Terapi nutrisi ketogenik tunggal
-E. Terapi kejut listrik (ECT) untuk semua depresi ringan
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menetapkan diagnosis Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah dibutuhkan
+   - C. Karena semua penyakit memiliki terapi yang sama
+   - D. Karena anamnesis dapat menggantikan resusitasi ABC
+   - E. Karena gejala pasien tidak relevan dengan diagnosis
+   - **Kunci Jawaban: A** — Pendekatan klinis terstruktur mencegah salah diagnosis terhadap kondisi lain yang mengancam nyawa.
 
-11. Seorang pria 29 tahun datang karena selama 1 bulan terakhir terus merasa murung, kehilangan minat pada pekerjaan dan hobi, sulit tidur (bangun dini hari), nafsu makan menurun, sulit berkonsentrasi, dan merasa tidak berguna. Tidak ada riwayat episode mania/hipomania maupun pikiran menyakiti diri. Penatalaksanaan awal yang paling sesuai adalah:
-A. Memberikan diazepam oral 3 kali sehari selama 3 bulan tanpa antidepresan
-B. **Memulai antidepresan lini pertama SSRI (mis. sertralin atau fluoksetin) disertai psikoterapi (CBT), psikoedukasi, dan pemantauan rutin**
-C. Mengatakan pasien hanya kurang bersyukur dan memulangkannya tanpa terapi
-D. Langsung memberikan litium karbonat dosis penuh
-E. Memberikan antipsikotik injeksi jangka panjang
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan evaluasi tanda vital
+   - E. Mengganti diagnosis setiap jam tanpa data
+   - **Kunci Jawaban: A** — Pemantauan serial menjamin efektivitas dan keamanan tatalaksana.
 
-12. Sebelum menyimpulkan bahwa keluhan lelah kronis, murung, sulit konsentrasi, berat badan naik, rambut rontok, dan tidak tahan dingin adalah murni Gangguan Depresi Mayor, kondisi medis organik penting yang wajib disingkirkan dengan pemeriksaan laboratorium darah adalah:
-A. Hiperurisemia asimtomatik
-B. Batu saluran kemih
-C. **Hipotiroidisme (periksa kadar TSH serum)** (serta menyingkirkan anemia/defisiensi vitamin B12)
-D. Infeksi dengue akut
-E. Kolesistitis kronis
+9. **(Preklinik)** Fokus edukasi kepada pasien dan keluarga pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri mencakup...
+   - A. Pemahaman perjalanan penyakit, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera kembali ke faskes
+   - B. Anjuran menghentikan obat sendiri begitu gejala berkurang sedikit
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti seluruh terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terarah meningkatkan kepatuhan dan keselamatan pasien di rumah.
 
-13. Seorang wanita 24 tahun dengan depresi berat datang ke poliklinik dan mengungkapkan secara jelas bahwa ia **sudah menulis surat perpisahan dan berencana mengakhiri hidupnya malam ini** karena merasa putus asa. Tindakan prioritas **nomor satu** yang wajib dilakukan dokter adalah:
-A. Meresepkan obat tidur untuk 1 bulan dan meminta pasien kontrol 2 minggu lagi
-B. Meminta pasien berjanji tidak melakukannya lalu membiarkannya pulang sendiri
-C. Menjadwalkan konseling online bulan depan
-D. **Menangani sebagai kegawatdaruratan psikiatri (risiko bunuh diri tinggi): pastikan keselamatan segera, jangan biarkan pasien sendirian, libatkan keluarga/sistem dukungan, dan segera lakukan rujukan/rawat inap psikiatri darurat**
-E. Mengganti SSRI dengan suplemen vitamin B saja
+10. **(Preklinik)** Kapan rujukan ke fasilitas layanan lanjutan atau spesialis diindikasikan pada Gangguan Depresi Mayor & Penilaian Risiko Bunuh Diri?
+   - A. Bila ditemukan tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada semua kasus ringan yang terkendali baik di layanan primer
+   - D. Ketika tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan morbiditas dan mortalitas pada kasus berat atau berkomplikasi.
 
-14. Sebelum meresepkan antidepresan monoterapi pada pasien yang datang dengan episode depresi berat, mengapa dokter **wajib selalu menanyakan riwayat episode mania atau hipomania** di masa lalu?
-A. Karena antidepresan tidak bisa diserap usus pada pasien bipolar
-B. **Karena apabila pasien sebenarnya menderita Gangguan Bipolar, pemberian monoterapi antidepresan tanpa *mood stabilizer* berisiko memicu *manic switch* (perubahan mendadak ke episode mania) atau *rapid cycling***
-C. Karena pasien bipolar selalu alergi terhadap semua obat oral
-D. Karena obat SSRI langsung menyebabkan gagal ginjal pada gangguan bipolar
-E. Hanya untuk melengkapi data statistik rumah sakit
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Seorang pasien yang rutin mengonsumsi **Sertralin** dosis tinggi baru saja mendapat tambahan obat nyeri **Tramadol** (atau antibiotik linezolid). Beberapa jam kemudian ia datang ke IGD dengan gelisah hebat, demam 39,5°C, keringat profus, takikardia, diare, serta pada pemeriksaan neurologis ditemukan **hiperrefleksia hebat dan klonus pergelangan kaki spontan**. Diagnosis dan penatalaksanaan utamanya adalah:
-A. Sindrom Neuroleptik Maligna (khasnya *lead-pipe rigidity* dan bradikinesia, bukan klonus)
-B. Hipertiroidisme subklinis — berikan levotiroksin
-C. Serangan panik biasa — berikan edukasi tarik napas dalam saja
-D. Depresi psikotik — naikkan dosis sertralin dua kali lipat
-E. **Sindrom Serotonin** — segera **hentikan seluruh agen serotonergik**, berikan terapi suportif (cairan IV, pendinginan), **benzodiazepin** untuk agitasi/rigiditas, dan pertimbangkan antidotum **Siproheptadin** (antagonis reseptor 5-HT2A)
+11. **(Klinik)** Mahasiswa usia 21 tahun datang dengan keluhan murung, kehilangan minat kuliah, susah tidur, dan merasa tidak berguna selama 4 minggu terakhir.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Gejala menetap $\ge 2$ minggu dengan hendaya fungsi memerlukan evaluasi gangguan depresi mayor, skrining riwayat mania, dan penilaian risiko bunuh diri.
 
-**Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. A
-6. E
-7. B
-8. C
-9. D
-10. A
-11. B
-12. C
-13. D
-14. B
-15. E
+12. **(Klinik)** Mengapa dokter wajib menanyakan secara langsung namun empatik mengenai pikiran menyakiti diri atau bunuh diri pada pasien depresi?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Menanyakan secara langsung tidak memicu ide bunuh diri, justru membuka ruang aman untuk mendeteksi risiko akut dan menentukan langkah penyelamatan segera.
+
+13. **(Klinik)** Edukasi penting apa yang perlu disampaikan saat pasien memulai terapi antidepresan golongan SSRI?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Efek terapeutik umumnya baru terasa optimal dalam 2–6 minggu, obat tidak boleh dihentikan mendadak, dan perlu kontrol rutin untuk memantau efek samping maupun perubahan mood.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Mengapa skrining riwayat episode manik atau hipomanik sangat krusial sebelum memulai monoterapi antidepresan pada pasien depresi?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pemberian monoterapi antidepresan pada gangguan bipolar berisiko memicu *manic switch* atau memperburuk instabilitas mood.
+
+15. **(PPDS)** Pada pasien depresi berat dengan ide bunuh diri aktif disertai rencana jelas atau gejala psikotik, prioritas penatalaksanaan adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pengamanan pasien segera (indikasi rawat inap psikiatri/rujukan darurat ke psikiater), pengawasan ketat, serta terapi farmakologis/spesialistik yang sesuai.
+
+## Referensi
+
+[^1]: PDSKJI & Kemenkes RI. *Pedoman Nasional Pelayanan Kedokteran Jiwa (Depresi)*.
+[^2]: APA Practice Guideline for the Treatment of Patients With Major Depressive Disorder.

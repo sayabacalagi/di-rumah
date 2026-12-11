@@ -1,128 +1,142 @@
 ---
 title: "Pre-Postest: Malaria"
-topic_last_updated: "2026-12-09"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Malaria** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Malaria
 
-1. Penyebab penyakit Malaria dan vektor nyamuk penular utamanya adalah:
-A. Protozoa *Plasmodium* spp., ditularkan melalui gigitan nyamuk *Anopheles* betina
-B. Virus *Flavivirus*, ditularkan oleh nyamuk *Aedes aegypti*
-C. Bakteri *Salmonella typhi*, ditularkan melalui makanan
-D. Cacing *Wuchereria bancrofti*, ditularkan oleh nyamuk *Culex*
-E. Jamur *Histoplasma*, ditularkan melalui udara
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Malaria Tanpa Komplikasi & Malaria Berat** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Spesies *Plasmodium* yang paling sering menyebabkan **malaria berat** (seperti malaria serebral, anemia berat, gagal ginjal akut) dan angka kematian tertinggi adalah:
-A. *Plasmodium vivax*
-B. *Plasmodium ovale*
-C. *Plasmodium falciparum*
-D. *Plasmodium malariae*
-E. *Toxoplasma gondii*
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Dua spesies *Plasmodium* yang membentuk stadium dorman di hati (**hipnozoit**) sehingga dapat memicu kekambuhan (*relapse*) beberapa bulan hingga tahun kemudian adalah:
-A. *Plasmodium falciparum* dan *Plasmodium malariae*
-B. *Plasmodium vivax* dan *Plasmodium ovale*
-C. *Plasmodium falciparum* dan *Plasmodium knowlesi*
-D. *Plasmodium malariae* saja
-E. Semua spesies *Plasmodium* tanpa kecuali
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Urutan **trias paroksisme demam malaria** yang klasik terjadi saat skizon eritrosit pecah adalah:
-A. Stadium berkeringat → stadium menggigil → stadium demam tinggi
-B. Stadium demam tinggi → stadium menggigil → stadium hipotermia
-C. Stadium ruam → stadium batuk → stadium ikterus
-D. Stadium dingin/menggigil → stadium panas/demam tinggi → stadium berkeringat
-E. Stadium kejang → stadium tidur → stadium menggigil
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Malaria Tanpa Komplikasi & Malaria Berat adalah...
+   - A. infeksi parasit protozoa *Plasmodium* (*P. falciparum*, *P. vivax*, *P. ovale*, *P. malariae*, *P. knowlesi*) yang ditularkan nyamuk *Anopheles* betina; destruksi eritrosit dan sekuestrasi mikrovaskular (terutama *P. falciparum*) memicu anemia, demam periodik, dan disfungsi organ
+   - B. Kelainan refraksi miopia ringan
+   - C. Cedera meniskus lutut kronik
+   - D. Infeksi dermatofita superfisial kuku
+   - E. Pembesaran kelenjar submandibula fisiologis
+   - **Kunci Jawaban: A** — infeksi parasit protozoa *Plasmodium* (*P. falciparum*, *P. vivax*, *P. ovale*, *P. malariae*, *P. knowlesi*) yang ditularkan nyamuk *Anopheles* betina; destruksi eritrosit dan sekuestrasi mikrovaskular (terutama *P. falciparum*) memicu anemia, demam periodik, dan disfungsi organ merupakan dasar patofisiologi utama pada Malaria Tanpa Komplikasi & Malaria Berat.
 
-5. Pemeriksaan penunjang baku emas (*gold standard*) untuk memastikan diagnosis malaria adalah:
-A. Pemeriksaan mikroskopis sediaan apus darah tebal dan tipis dengan pewarnaan Giemsa
-B. Foto polos toraks proyeksi PA
-C. Pemeriksaan urinalisis dipstik
-D. Tes Widal serologi
-E. Pemeriksaan kadar amilase darah
+2. **(Preklinik)** Manifestasi klinis atau temuan fisik khas yang mengarahkan kecurigaan pada Malaria Tanpa Komplikasi & Malaria Berat meliputi...
+   - A. demam/menggigil berkeringat (trias malaria), nyeri kepala, mialgia, mual/muntah, anemia/ikterus, splenomegali, dengan riwayat tinggal atau bepergian ke daerah endemis
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku rapuh tanpa keluhan sistemik
+   - D. Nyeri pegal ringan pasca-olahraga singkat
+   - E. Rambut rontok difus tanpa kelainan organ
+   - **Kunci Jawaban: A** — demam/menggigil berkeringat (trias malaria), nyeri kepala, mialgia, mual/muntah, anemia/ikterus, splenomegali, dengan riwayat tinggal atau bepergian ke daerah endemis merupakan gambaran klinis kunci pada Malaria Tanpa Komplikasi & Malaria Berat.
 
-6. Perbedaan fungsi utama antara sediaan darah **tebal** dan sediaan darah **tipis** pada pemeriksaan mikroskopis malaria adalah:
-A. Darah tebal hanya untuk melihat trombosit; darah tipis untuk melihat leukosit
-B. Keduanya memiliki fungsi yang sama persis sehingga cukup salah satu
-C. Darah tipis hanya digunakan pada anak di bawah 1 tahun
-D. Darah tebal digunakan untuk menilai fungsi ginjal; darah tipis untuk fungsi hati
-E. Darah **tebal** lebih sensitif untuk mendeteksi keberadaan parasit, sedangkan darah **tipis** untuk mengidentifikasi spesies *Plasmodium* dan kepadatan parasit
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Malaria Tanpa Komplikasi & Malaria Berat adalah...
+   - A. pemeriksaan mikroskopis apusan darah tebal dan tipis (standar baku emas untuk identifikasi spesies dan kepadatan parasit) atau tes diagnostik cepat (RDT malaria)
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari tangan pada seluruh kasus
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — pemeriksaan mikroskopis apusan darah tebal dan tipis (standar baku emas untuk identifikasi spesies dan kepadatan parasit) atau tes diagnostik cepat (RDT malaria) berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Malaria Tanpa Komplikasi & Malaria Berat.
 
-7. Gambaran morfologi gametosit ***Plasmodium falciparum*** yang sangat khas pada apus darah tipis adalah:
-A. Berbentuk bulat besar memenuhi seluruh eritrosit dengan titik Schüffner
-B. Berbentuk pita melintang (*band form*) di dalam eritrosit
-C. Berbentuk seperti **pisang atau bulan sabit** (*banana/crescent-shaped*)
-D. Berbentuk cincin ganda dengan ekor panjang berflagela
-E. Berbentuk batang Gram-positif berantai
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Malaria Tanpa Komplikasi & Malaria Berat adalah...
+   - A. tinggal atau riwayat bepergian ke daerah endemis malaria, tidak menggunakan kelambu/repelan, kehamilan, atau anak balita yang rentan malaria berat
+   - B. Asupan cairan harian yang cukup
+   - C. Istirahat malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Penggunaan kacamata sesuai resep
+   - **Kunci Jawaban: A** — tinggal atau riwayat bepergian ke daerah endemis malaria, tidak menggunakan kelambu/repelan, kehamilan, atau anak balita yang rentan malaria berat meningkatkan kerentanan terjadinya atau perburukan Malaria Tanpa Komplikasi & Malaria Berat.
 
-8. Tanda pemeriksaan fisik abdomen yang sangat sering ditemukan pada pasien malaria (terutama infeksi berulang di daerah endemis) akibat hiperplasia sistem retikuloendotelial adalah:
-A. Pembesaran kandung empedu (*Courvoisier sign*)
-B. Pembesaran limpa (**splenomegali**)
-C. Pembesaran ginjal bilateral asimetris
-D. Hilangnya pekak hati akibat pneumoperitoneum
-E. Nyeri tekan titik McBurney
+5. **(Preklinik)** Prinsip penatalaksanaan awal yang tepat pada Malaria Tanpa Komplikasi & Malaria Berat (bila tidak ada kontraindikasi) adalah...
+   - A. konfirmasi parasitologis cepat, terapi lini pertama berbasis artemisinin (ACT seperti DHP sesuai pedoman nasional) ditambah primakuin sesuai spesies/status G6PD/kehamilan
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan terapi acak tanpa evaluasi klinis
+   - D. Menunda intervensi meski pasien tidak stabil
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — konfirmasi parasitologis cepat, terapi lini pertama berbasis artemisinin (ACT seperti DHP sesuai pedoman nasional) ditambah primakuin sesuai spesies/status G6PD/kehamilan merupakan langkah penatalaksanaan awal yang sesuai pada Malaria Tanpa Komplikasi & Malaria Berat.
 
-9. Terapi antimalaria oral lini pertama standar di Indonesia untuk malaria tanpa komplikasi (baik *P. falciparum* maupun *P. vivax*) adalah:
-A. Klorokuin tunggal selama 3 hari
-B. Amoksisilin 500 mg tiga kali sehari
-C. Kuinin oral tunggal selama 1 hari
-D. **ACT** (*Artemisinin-based Combination Therapy*), yaitu **Dihidroartemisinin-Piperakuin (DHP)** selama 3 hari
-E. Metronidazol oral selama 7 hari
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Malaria Tanpa Komplikasi & Malaria Berat adalah...
+   - A. penurunan kesadaran/malaria serebral, kejang berulang, anemia berat, hipoglikemia, asidosis metabolik, ikterus/gagal ginjal akut, edema paru, atau syok (malaria berat)
+   - B. Tanda vital stabil dalam rentang normal
+   - C. Penurunan keluhan nyeri secara bertahap
+   - D. Nafsu makan dan toleransi oral membaik
+   - E. Kesadaran penuh tanpa defisit neurologis baru
+   - **Kunci Jawaban: A** — penurunan kesadaran/malaria serebral, kejang berulang, anemia berat, hipoglikemia, asidosis metabolik, ikterus/gagal ginjal akut, edema paru, atau syok (malaria berat) menandakan komplikasi serius atau kegawatan yang memerlukan penanganan segera.
 
-10. Obat antimalaria tambahan yang diberikan bersama DHP untuk mengeradikasi stadium **hipnozoit** di hati (pada *P. vivax/ovale*) atau sebagai **gametosidal** (pada *P. falciparum*) adalah:
-A. Primakuin
-B. Parasetamol
-C. Doksisiklin tunggal
-D. Rifampisin
-E. Albendazol
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menetapkan diagnosis Malaria Tanpa Komplikasi & Malaria Berat?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah dibutuhkan
+   - C. Karena semua penyakit memiliki terapi yang sama
+   - D. Karena anamnesis dapat menggantikan resusitasi ABC
+   - E. Karena gejala pasien tidak relevan dengan diagnosis
+   - **Kunci Jawaban: A** — Pendekatan klinis terstruktur mencegah salah diagnosis terhadap kondisi lain yang mengancam nyawa.
 
-11. Seorang pria 30 tahun baru pulang bertugas dari Papua mengalami demam menggigil setiap 48 jam, ikterik ringan, dan apus darah tipis menunjukkan eritrosit membesar dengan titik Schüffner (infeksi ***Plasmodium vivax*** tanpa komplikasi). Regimen terapi standar nasional yang tepat adalah:
-A. DHP selama 3 hari saja tanpa obat lain
-B. **DHP selama 3 hari + Primakuin 0,25 mg/kgBB/hari selama 14 hari**
-C. Primakuin dosis tunggal 1 hari saja
-D. Siprofloksasin 500 mg dua kali sehari selama 7 hari
-E. Klorokuin dosis tunggal diikuti parasetamol
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Malaria Tanpa Komplikasi & Malaria Berat adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan evaluasi tanda vital
+   - E. Mengganti diagnosis setiap jam tanpa data
+   - **Kunci Jawaban: A** — Pemantauan serial menjamin efektivitas dan keamanan tatalaksana.
 
-12. Sebelum memberikan **Primakuin** dosis 14 hari untuk eradikasi hipnozoit, kelainan genetik eritrosit yang penting diwaspadai karena dapat memicu krisis hemolisis akut berat (urin gelap kecokelatan, anemia mendadak) adalah:
-A. Hemofilia A
-B. Penyakit von Willebrand
-C. **Defisiensi enzim G6PD** (*Glucose-6-Phosphate Dehydrogenase*)
-D. Polisitemia vera
-E. Trombositopenia imun primer (ITP)
+9. **(Preklinik)** Fokus edukasi kepada pasien dan keluarga pada Malaria Tanpa Komplikasi & Malaria Berat mencakup...
+   - A. Pemahaman perjalanan penyakit, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera kembali ke faskes
+   - B. Anjuran menghentikan obat sendiri begitu gejala berkurang sedikit
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti seluruh terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terarah meningkatkan kepatuhan dan keselamatan pasien di rumah.
 
-13. Seorang pria 38 tahun dengan malaria *P. falciparum* dibawa ke IGD dalam kondisi penurunan kesadaran (GCS 9), sklera ikterik, kreatinin 3,8 mg/dL, dan gula darah sewaktu 38 mg/dL (**malaria berat**). Terapi antimalaria lini pertama yang wajib segera diberikan adalah:
-A. DHP oral melalui sonde lambung sebagai pilihan utama
-B. Primakuin oral dosis ganda
-C. Klorokuin intramuskular
-D. Parasetamol IV saja hingga pasien sadar
-E. **Artesunat intravena segera** (2,4 mg/kgBB pada jam ke-0, 12, dan 24, lalu sekali sehari hingga mampu minum oral) disertai koreksi hipoglikemia dan terapi suportif
+10. **(Preklinik)** Kapan rujukan ke fasilitas layanan lanjutan atau spesialis diindikasikan pada Malaria Tanpa Komplikasi & Malaria Berat?
+   - A. Bila ditemukan tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada semua kasus ringan yang terkendali baik di layanan primer
+   - D. Ketika tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan morbiditas dan mortalitas pada kasus berat atau berkomplikasi.
 
-14. Mekanisme patofisiologi utama yang menyebabkan iskemia mikrovaskular dan **malaria serebral** pada infeksi *Plasmodium falciparum* berat adalah:
-A. **Sitoadherens dan sekuestrasi** eritrosit terinfeksi pada endotel kapiler otak melalui protein permukaan *PfEMP1* disertai pembentukan *rosette*
-B. Invasi langsung parasit ke dalam nukleus neuron korteks
-C. Pembentukan abses bakterial multipel di ruang subdural
-D. Demielinisasi autoimun akut pada serabut saraf perifer
-E. Peningkatan drastis tekanan onkotik plasma
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Seorang ibu hamil usia kehamilan 10 minggu (trimester pertama) terdiagnosis malaria *P. vivax* tanpa komplikasi. Obat antimalaria manakah yang **dikontraindikasikan** selama kehamilan dan harus ditunda hingga selesai menyusui/persalinan sesuai panduan?
-A. Parasetamol
-B. Suplemen asam folat
-C. Cairan kristaloid isotonik
-D. **Primakuin** (berisiko memicu hemolisis berat pada janin yang status G6PD-nya tidak diketahui)
-E. Suplemen zat besi
+11. **(Klinik)** Pasien usia 29 tahun baru pulang bekerja dari Papua 10 hari lalu datang dengan demam tinggi menggigil, sakit kepala, dan lemas.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Riwayat perjalanan dari daerah endemis dengan demam akut wajib segera diperiksa apusan darah malaria/RDT tanpa menunggu pola demam klasik.
 
-**Kunci Jawaban:**
-1. A
-2. C
-3. B
-4. D
-5. A
-6. E
-7. C
-8. B
-9. D
-10. A
-11. B
-12. C
-13. E
-14. A
-15. D
+12. **(Klinik)** Mengapa primakuin diberikan selama 14 hari pada infeksi *Plasmodium vivax* atau *P. ovale* (bila tidak ada kontraindikasi seperti kehamilan atau defisiensi G6PD berat)?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Primakuin mengeradikasi stadium hipnozoit di hati sehingga mencegah kekambuhan (*relapse*) malaria *vivax/ovale*.
+
+13. **(Klinik)** Bagaimana pencegahan kekambuhan dan pemantauan respons setelah pasien malaria rawat jalan mendapat terapi ACT?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Minum obat hingga tuntas sesuai dosis berat badan, evaluasi ulang klinis/parasitologis sesuai jadwal, dan segera ke IGD bila muncul tanda bahaya seperti kuning, sesak, atau penurunan kesadaran.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada pasien **malaria berat** (misalnya malaria serebral, hiperparasitemia, atau gagal organ), terapi antimalaria lini pertama yang paling menyelamatkan nyawa adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Artesunat intravena segera sesuai protokol dosis, disertai manajemen komplikasi organ (koreksi hipoglikemia, kontrol kejang, dukungan jalan napas/cairan hati-hati), lalu dilanjutkan regimen ACT oral setelah pasien mampu minum.
+
+15. **(PPDS)** Mengapa pada malaria berat pemberian cairan intravena harus dititrasi secara sangat hati-hati dibanding syok hipovolemik biasa?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pasien malaria berat rentan mengalami peningkatan permeabilitas kapiler paru dan edema paru akut/ARDS bila diberikan resusitasi cairan berlebihan.
+
+## Referensi
+
+[^1]: Kemenkes RI. *Buku Saku Tata Laksana Kasus Malaria*.
+[^2]: WHO Guidelines for Malaria.

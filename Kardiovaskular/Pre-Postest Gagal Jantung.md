@@ -1,128 +1,142 @@
 ---
 title: "Pre-Postest: Gagal Jantung (Heart Failure)"
-topic_last_updated: "2026-12-09"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Gagal Jantung (*Heart Failure*)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Gagal Jantung (Heart Failure)
 
-1. Definisi klinis **Gagal Jantung (*Heart Failure*)** adalah sindrom klinis akibat kelainan struktural dan/atau fungsional jantung yang menyebabkan:
-A. Ketidakmampuan jantung memompa darah secara adekuat untuk memenuhi kebutuhan metabolisme jaringan atau hanya mampu melakukannya dengan peningkatan tekanan pengisian
-B. Infeksi bakteri akut pada katup trikuspid
-C. Penyumbatan total saluran napas atas oleh mukus
-D. Penurunan jumlah trombosit darah secara drastis
-E. Pembengkakan kelenjar getah bening leher
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Gagal Jantung Akut & Kronik** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Dua penyebab tersering gagal jantung kronis pada orang dewasa di seluruh dunia adalah:
-A. Asma bronkial dan rinitis alergi
-B. **Penyakit Jantung Koroner (iskemia/infark miokard) dan Hipertensi kronis**
-C. Gastritis erosif dan batu empedu
-D. Infeksi saluran kemih dan batu ginjal
-E. Osteoartritis dan gout
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Gejala khas gagal jantung kiri berupa **sesak napas yang memberat saat berbaring telentang** dan membaik bila pasien duduk atau menambah bantal disebut:
-A. **Ortopnea**
-B. Platipnea
-C. Apnea tidur
-D. Disfagia
-E. Stridor
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Istilah untuk serangan sesak napas mendadak yang **membangunkan pasien dari tidur lelap** (biasanya 1–2 jam setelah tertidur) sehingga pasien harus duduk atau berdiri mencari udara adalah:
-A. *Dyspnea on effort*
-B. ***Paroxysmal Nocturnal Dyspnea* (PND)**
-C. Takipnea transien
-D. Hiperventilasi psikogenik
-E. Pernapasan Kussmaul
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Gagal Jantung Akut & Kronik adalah...
+   - A. sindrom klinis akibat kelainan struktural dan/atau fungsional jantung yang mengganggu pengisian atau ejeksi ventrikel sehingga curah jantung tidak memadai dan/atau memicu kongesti vena pulmonalis–sistemik
+   - B. Kelainan refraksi miopia ringan
+   - C. Cedera meniskus lutut kronik
+   - D. Infeksi dermatofita superfisial kuku
+   - E. Pembesaran kelenjar submandibula fisiologis
+   - **Kunci Jawaban: A** — sindrom klinis akibat kelainan struktural dan/atau fungsional jantung yang mengganggu pengisian atau ejeksi ventrikel sehingga curah jantung tidak memadai dan/atau memicu kongesti vena pulmonalis–sistemik merupakan dasar patofisiologi utama pada Gagal Jantung Akut & Kronik.
 
-5. Kumpulan tanda klinis khas **gagal jantung kanan** (kongesti vena sistemik) meliputi:
-A. **Peningkatan tekanan vena jugularis (JVP), hepatomegali, asites, dan edema pitting kedua tungkai**
-B. Ronki basah halus di apeks paru tanpa edema tungkai
-C. Nyeri ketok sudut kostovertebral
-D. Kaku kuduk dan tanda Kernig positif
-E. Ruam kupu-kupu di kedua pipi
+2. **(Preklinik)** Manifestasi klinis atau temuan fisik khas yang mengarahkan kecurigaan pada Gagal Jantung Akut & Kronik meliputi...
+   - A. sesak napas saat aktivitas (*dyspnea on exertion*), ortopnea, *paroxysmal nocturnal dyspnea* (PND), edema tungkai bilateral, peningkatan JVP, dan ronki basah basal paru
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku rapuh tanpa keluhan sistemik
+   - D. Nyeri pegal ringan pasca-olahraga singkat
+   - E. Rambut rontok difus tanpa kelainan organ
+   - **Kunci Jawaban: A** — sesak napas saat aktivitas (*dyspnea on exertion*), ortopnea, *paroxysmal nocturnal dyspnea* (PND), edema tungkai bilateral, peningkatan JVP, dan ronki basah basal paru merupakan gambaran klinis kunci pada Gagal Jantung Akut & Kronik.
 
-6. Klasifikasi fungsional yang digunakan untuk menilai derajat keterbatasan aktivitas fisik pasien gagal jantung (Kelas I hingga IV) adalah:
-A. Klasifikasi Killip saja
-B. Klasifikasi Child-Pugh
-C. **Klasifikasi NYHA (*New York Heart Association*)**
-D. Klasifikasi KDIGO
-E. Klasifikasi Mallampati
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Gagal Jantung Akut & Kronik adalah...
+   - A. foto toraks (kardiomegali, kongesti paru), EKG, ekokardiografi (menilai fraksi ejeksi/LVEF dan struktur katup), BNP/NT-proBNP, serta fungsi ginjal & elektrolit
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari tangan pada seluruh kasus
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — foto toraks (kardiomegali, kongesti paru), EKG, ekokardiografi (menilai fraksi ejeksi/LVEF dan struktur katup), BNP/NT-proBNP, serta fungsi ginjal & elektrolit berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Gagal Jantung Akut & Kronik.
 
-7. Pemeriksaan penunjang pencitraan utama (**baku emas non-invasif**) untuk menilai fungsi pompa ventrikel kiri (*Left Ventricular Ejection Fraction* / LVEF), fungsi diastolik, dan kelainan katup pada gagal jantung adalah:
-A. Foto polos abdomen
-B. **Ekokardiografi transtorakal (TTE)**
-C. Spirometri
-D. Endoskopi saluran cerna
-E. Elektroensefalografi (EEG)
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Gagal Jantung Akut & Kronik adalah...
+   - A. hipertensi kronik, penyakit jantung koroner/riwayat infark miokard, penyakit katup jantung, kardiomiopati, fibrilasi atrium, atau diabetes melitus
+   - B. Asupan cairan harian yang cukup
+   - C. Istirahat malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Penggunaan kacamata sesuai resep
+   - **Kunci Jawaban: A** — hipertensi kronik, penyakit jantung koroner/riwayat infark miokard, penyakit katup jantung, kardiomiopati, fibrilasi atrium, atau diabetes melitus meningkatkan kerentanan terjadinya atau perburukan Gagal Jantung Akut & Kronik.
 
-8. Berdasarkan nilai Fraksi Ejeksi Ventrikel Kiri (LVEF), **Gagal Jantung dengan Fraksi Ejeksi Menurun (HFrEF)** didefinisikan bila LVEF:
-A. >= 60%
-B. 50–55%
-C. **<= 40%**
-D. >= 75%
-E. Selalu di atas 50%
+5. **(Preklinik)** Prinsip penatalaksanaan awal yang tepat pada Gagal Jantung Akut & Kronik (bila tidak ada kontraindikasi) adalah...
+   - A. penilaian status kongesti & perfusi, diuretik *loop* (seperti furosemid) untuk meredakan kongesti, oksigenasi bila hipoksemia, serta terapi berbasis pedoman (GDMT) pada gagal jantung kronik
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan terapi acak tanpa evaluasi klinis
+   - D. Menunda intervensi meski pasien tidak stabil
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — penilaian status kongesti & perfusi, diuretik *loop* (seperti furosemid) untuk meredakan kongesti, oksigenasi bila hipoksemia, serta terapi berbasis pedoman (GDMT) pada gagal jantung kronik merupakan langkah penatalaksanaan awal yang sesuai pada Gagal Jantung Akut & Kronik.
 
-9. Biomarker darah yang dilepaskan oleh miosit ventrikel akibat regangan dinding jantung (*wall stretch*) dan sangat berguna untuk membantu menegakkan atau menyingkirkan diagnosis gagal jantung akut adalah:
-A. Amilase dan lipase
-B. **BNP atau NT-proBNP**
-C. Bilirubin direk dan indirek
-D. Asam urat serum
-E. Feritin serum
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Gagal Jantung Akut & Kronik adalah...
+   - A. edema paru akut dengan desaturasi berat, hipotensi/syok kardiogenik (perfusi dingin), aritmia maligna, atau penurunan kesadaran
+   - B. Tanda vital stabil dalam rentang normal
+   - C. Penurunan keluhan nyeri secara bertahap
+   - D. Nafsu makan dan toleransi oral membaik
+   - E. Kesadaran penuh tanpa defisit neurologis baru
+   - **Kunci Jawaban: A** — edema paru akut dengan desaturasi berat, hipotensi/syok kardiogenik (perfusi dingin), aritmia maligna, atau penurunan kesadaran menandakan komplikasi serius atau kegawatan yang memerlukan penanganan segera.
 
-10. Golongan obat yang paling cepat meredakan gejala kongesti cairan (sesak napas, edema paru, dan bengkak tungkai) pada pasien gagal jantung akut maupun kronis adalah:
-A. **Diuretik loop (seperti furosemid)**
-B. Antibiotik seftriakson
-C. Obat antiinflamasi nonsteroid (NSAID)
-D. Antihistamin generasi pertama
-E. Laksatif stimulan
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menetapkan diagnosis Gagal Jantung Akut & Kronik?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah dibutuhkan
+   - C. Karena semua penyakit memiliki terapi yang sama
+   - D. Karena anamnesis dapat menggantikan resusitasi ABC
+   - E. Karena gejala pasien tidak relevan dengan diagnosis
+   - **Kunci Jawaban: A** — Pendekatan klinis terstruktur mencegah salah diagnosis terhadap kondisi lain yang mengancam nyawa.
 
-11. Seorang pria 64 tahun dengan riwayat infark miokard datang mengeluh sesak saat berjalan 20 meter, tidur butuh 3 bantal, JVP meningkat, ronki basah halus di kedua basal paru, dan edema tungkai. Foto toraks menunjukkan **kardiomegali (CTR > 50%), sefalisasi pembuluh darah paru, garis Kerley B, dan infiltrat perihiler (*bat-wing appearance*)**. Diagnosis klinis akut yang paling tepat adalah:
-A. Pneumotoraks spontan primer
-B. **Gagal jantung akut dengan edema paru kardiogenik**
-C. Tuberkulosis milier
-D. Asma intermiten ringan
-E. Emfisema bullosa murni
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Gagal Jantung Akut & Kronik adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan evaluasi tanda vital
+   - E. Mengganti diagnosis setiap jam tanpa data
+   - **Kunci Jawaban: A** — Pemantauan serial menjamin efektivitas dan keamanan tatalaksana.
 
-12. Seorang pasien HFrEF stabil (LVEF 32%, NYHA kelas II) datang untuk optimasi obat rawat jalan. Manakah **4 pilar terapi (*GDMT / Fantastic Four*)** yang terbukti menurunkan mortalitas dan angka rawat inap ulang pada HFrEF?
-A. **ARNI (atau ACEi/ARB) + Beta-bloker spesifik gagal jantung (bisoprolol/karvedilol/metoprolol suksinat) + MRA (spironolakton/eplerenon) + SGLT2 inhibitor (empagliflozin/dapagliflozin)**
-B. Digoksin + furosemid + aspirin + parasetamol
-C. Amlodipin + diltiazem + verapamil + ibuprofen
-D. Metformin + glimepirid + atorvastatin + omeprazol
-E. Kortikosteroid oral + antibiotik + teofilin + salbutamol
+9. **(Preklinik)** Fokus edukasi kepada pasien dan keluarga pada Gagal Jantung Akut & Kronik mencakup...
+   - A. Pemahaman perjalanan penyakit, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera kembali ke faskes
+   - B. Anjuran menghentikan obat sendiri begitu gejala berkurang sedikit
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti seluruh terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terarah meningkatkan kepatuhan dan keselamatan pasien di rumah.
 
-13. Mengapa obat golongan **NSAID** (seperti ibuprofen atau natrium diklofenak) dan **CCB non-dihidropiridin** (verapamil/diltiazem) harus **dihindari** pada pasien HFrEF?
-A. Karena membuat denyut jantung menjadi 180x/menit
-B. **NSAID memicu retensi natrium-air & memperburuk fungsi ginjal, sedangkan verapamil/diltiazem bersifat inotropik negatif yang dapat memperparah dekompensasi gagal jantung**
-C. Karena menyebabkan hipoglikemia berat
-D. Karena menetralkan efek oksigen
-E. Karena menyebabkan anemia hemolitik akut
+10. **(Preklinik)** Kapan rujukan ke fasilitas layanan lanjutan atau spesialis diindikasikan pada Gagal Jantung Akut & Kronik?
+   - A. Bila ditemukan tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada semua kasus ringan yang terkendali baik di layanan primer
+   - D. Ketika tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan morbiditas dan mortalitas pada kasus berat atau berkomplikasi.
 
-14. Seorang pasien datang ke IGD dengan edema paru akut kardiogenik, sesak berat, SpO2 88%, TD 168/98 mmHg, nadi 118x/menit, ekstremitas hangat (*profil hemodinamik "Warm & Wet"*). Paket tatalaksana awal yang paling tepat adalah:
-A. Bolus cairan NaCl 0,9% 2 liter cepat
-B. **Posisi duduk tegak, oksigenasi/pertimbangkan NIV (CPAP/BiPAP), diuretik loop IV (furosemid), dan vasodilator IV (nitrogliserin) karena tekanan darah tinggi**
-C. Memulai beta-bloker dosis tinggi IV segera
-D. Pemberian epinefrin IM di paha
-E. Pemberian albumin 20% cepat
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Sebaliknya, pada pasien gagal jantung akut dengan **profil hemodinamik *"Cold & Wet"*** (kongesti paru berat disertai hipoperfusi: TD 80/50 mmHg, ekstremitas dingin, oliguria, laktat naik — syok kardiogenik), penyesuaian terapi yang paling tepat adalah:
-A. Memberikan nitrogliserin dosis tinggi tanpa inotropik
-B. Memberikan beta-bloker IV dosis penuh
-C. **Dukungan inotropik/vasopresor (mis. norepinefrin dan/atau dobutamin sesuai tekanan darah), koreksi penyebab dasar (seperti revaskularisasi bila SKA), dan diuresis hati-hati setelah perfusi membaik**
-D. Memulangkan pasien dengan furosemid oral
-E. Memberikan verapamil intravena
+11. **(Klinik)** Pasien usia 64 tahun dengan riwayat hipertensi dan serangan jantung datang dengan sesak napas makin berat saat berbaring, JVP meningkat, ronki basah basal bilateral, dan edema tungkai.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Temuan kongesti paru dan sistemik mengarah pada gagal jantung dekompensata akut yang membutuhkan diuretik terukur, oksigenasi sesuai target, dan evaluasi pemicu.
 
-**Kunci Jawaban:**
-1. A
-2. B
-3. A
-4. B
-5. A
-6. C
-7. B
-8. C
-9. B
-10. A
-11. B
-12. A
-13. B
-14. B
-15. C
+12. **(Klinik)** Mengapa penelusuran faktor pencetus akut (seperti putus obat, kelebihan garam/cairan, iskemia, infeksi, atau aritmia) penting pada pasien gagal jantung yang masuk IGD?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Mengatasi pencetus akut bersama diuresis mencegah kekambuhan rawat inap dan memperbaiki stabilitas hemodinamik.
+
+13. **(Klinik)** Edukasi harian apa yang membantu pasien gagal jantung kronik mendeteksi penumpukan cairan lebih awal di rumah?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Menimbang berat badan harian secara rutin, membatasi asupan natrium/cairan sesuai anjuran, patuh minum obat, dan segera kontrol bila berat badan naik cepat atau sesak bertambah.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada gagal jantung dengan fraksi ejeksi menurun (HFrEF) yang sudah stabil, empat pilar utama terapi berbasis pedoman (*GDMT*) untuk menurunkan mortalitas meliputi...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — ARNI (atau ACEi/ARB), $\beta$-blocker spesifik gagal jantung, MRA (antagonis reseptor mineralokortikoid), dan penghambat SGLT2 yang dititrasi bertahap sesuai toleransi.
+
+15. **(PPDS)** Pada gagal jantung akut dengan edema paru berat dan tekanan darah tinggi (profil *warm-wet* hipertensif), kombinasi terapi awal yang efektif adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Dukungan oksigenasi/ventilasi non-invasif (NIV/CPAP) bila hipoksemia berat, vasodilator intravena terukur (seperti nitrogliserin), dan diuretik *loop* IV dengan pemantauan ketat.
+
+## Referensi
+
+[^1]: PERKI. *Pedoman Tatalaksana Gagal Jantung*.
+[^2]: ESC & AHA/ACC/HFSA Guidelines for the Management of Heart Failure.

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getServerQuizAnswers } from "@/lib/content/obsidian";
+import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 const submitSchema = z.object({
@@ -12,6 +13,8 @@ const submitSchema = z.object({
   answers: z.record(z.string(), z.string()),
   timedOut: z.boolean().default(false),
   durationSec: z.number().int().min(0).max(7200).default(0),
+  materialCompleted: z.boolean().default(true),
+  isRetake: z.boolean().default(false),
 });
 
 export async function POST(req: Request) {
@@ -22,7 +25,17 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Payload kuis tidak valid." }, { status: 400 });
     }
 
-    const { systemSlug, lessonSlug, lessonTitle, systemName, mode, answers, timedOut, durationSec } = parsed.data;
+    const {
+      systemSlug,
+      lessonSlug,
+      mode,
+      answers,
+      timedOut,
+      durationSec,
+      materialCompleted,
+      isRetake,
+    } = parsed.data;
+
     const questions = getServerQuizAnswers(systemSlug, lessonSlug);
     if (!questions || questions.length === 0) {
       return NextResponse.json({ ok: false, error: "Bank soal tidak ditemukan." }, { status: 404 });
@@ -54,7 +67,7 @@ export async function POST(req: Request) {
     let saved = false;
     let alreadyLocked = false;
     let pointsEarned = 0;
-    let autoPostedToFeed = false;
+    let attemptNumber = 1;
 
     let finalScore = score;
     let finalCorrect = correct;
@@ -71,7 +84,7 @@ export async function POST(req: Request) {
       const { data: existing } = await supabase
         .from("learning_progress")
         .select(
-          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, completed, raw_record"
         )
         .eq("user_id", user.id)
         .eq("module_slug", fullSlug)
@@ -82,10 +95,19 @@ export async function POST(req: Request) {
           ? (existing.raw_record as Record<string, unknown>)
           : {};
 
+      const prevAttempts = Array.isArray(prevRaw.posttestAttempts)
+        ? (prevRaw.posttestAttempts as Array<Record<string, unknown>>)
+        : [];
+      const posttestFinalized = Boolean(prevRaw.posttestFinishedAt);
+      const prevScore = typeof existing?.posttest_score === "number" ? existing.posttest_score : null;
+      const canOverwritePosttest =
+        !existing?.posttest_submitted_at ||
+        (!posttestFinalized && isScoreRemedial(prevScore, DEFAULT_PASSING_SCORE));
+
       const isAlreadyDone =
         mode === "pretest"
           ? Boolean(existing?.pretest_submitted_at)
-          : Boolean(existing?.posttest_submitted_at);
+          : !canOverwritePosttest;
 
       if (isAlreadyDone && existing) {
         alreadyLocked = true;
@@ -103,11 +125,28 @@ export async function POST(req: Request) {
           finalCorrect = existing.posttest_correct ?? correct;
           finalTotal = existing.posttest_total ?? total;
           finalTimedOut = Boolean(existing.posttest_timed_out);
+          attemptNumber = Math.max(1, prevAttempts.length);
           if (Array.isArray(prevRaw.posttestWrongNums)) {
             finalWrongNums = prevRaw.posttestWrongNums as number[];
           }
         }
       } else {
+        attemptNumber = mode === "posttest" ? prevAttempts.length + 1 : 1;
+        const nextAttempts =
+          mode === "posttest"
+            ? [
+                ...prevAttempts,
+                {
+                  attemptNumber,
+                  score,
+                  correctCount: correct,
+                  totalQuestions: total,
+                  isRetake: isRetake || prevAttempts.length > 0,
+                  submittedAt: now,
+                },
+              ]
+            : prevAttempts;
+
         const mergedRaw =
           mode === "pretest"
             ? {
@@ -120,9 +159,11 @@ export async function POST(req: Request) {
             : {
                 ...prevRaw,
                 lastMode: mode,
+                materialCompleted: Boolean(materialCompleted || prevRaw.materialCompleted),
                 posttestDurationSec: durationSec,
                 posttestWrongNums: wrongNums,
                 posttestAnswers: normalizedAnswers,
+                posttestAttempts: nextAttempts,
               };
 
         const updateRow: Record<string, unknown> =
@@ -145,7 +186,7 @@ export async function POST(req: Request) {
                 posttest_total: total,
                 posttest_timed_out: timedOut,
                 posttest_submitted_at: now,
-                completed: true,
+                completed: Boolean(materialCompleted || existing?.completed),
                 raw_record: mergedRaw,
               };
 
@@ -165,7 +206,7 @@ export async function POST(req: Request) {
                 p_reason: `Selesai Pretest (${lessonSlug})`,
               });
               pointsEarned += Number(p1 ?? 0);
-            } else {
+            } else if (materialCompleted) {
               const { data: p2 } = await admin.rpc("award_learning_points", {
                 p_user_id: user.id,
                 p_event_key: `posttest:${fullSlug}`,
@@ -183,51 +224,15 @@ export async function POST(req: Request) {
                 });
                 pointsEarned += Number(p3 ?? 0);
               }
-              // Auto-publish hasil Posttest pertama ke Feed sebagai kartu pencapaian
-              try {
-                const { data: prof } = await admin
-                  .from("profiles")
-                  .select("default_identity_mode")
-                  .eq("id", user.id)
-                  .maybeSingle();
-
-                const identityMode =
-                  prof?.default_identity_mode === "professional" ||
-                  prof?.default_identity_mode === "anonymous"
-                    ? prof.default_identity_mode
-                    : "pseudonymous";
-
-                const finalTitle = lessonTitle && lessonTitle.length > 0 ? lessonTitle : lessonSlug;
-                const finalSystem = systemName && systemName.length > 0 ? systemName : systemSlug;
-                const prePart =
-                  typeof existing?.pretest_score === "number"
-                    ? ` (Pretest ${existing.pretest_score}%)`
-                    : "";
-                const autoContent = `Menuntaskan materi "${finalTitle}" pada blok ${finalSystem} dengan skor Posttest ${score}% (${correct}/${total} benar)${prePart}.`;
-
-                const { error: postErr } = await admin.from("posts").insert({
-                  author_id: user.id,
-                  identity_mode: identityMode,
-                  is_anonymous: identityMode === "anonymous",
-                  post_type: "achievement",
-                  medical_label: "community_discussion",
-                  content: autoContent,
-                  reference_meta: { source: `Modul ${finalSystem} — ${finalTitle}`, moduleSlug: fullSlug },
-                });
-
-                if (!postErr) {
-                  autoPostedToFeed = true;
-                }
-              } catch {
-                // Jangan gagalkan submit kuis bila auto-post feed gagal
-              }
             }
           } catch {
-            // Diabaikan bila fungsi SQL 0005 belum terpasang
+            // Diabaikan bila fungsi SQL belum terpasang
           }
         }
       }
     }
+
+    const remedial = mode === "posttest" && isScoreRemedial(finalScore, DEFAULT_PASSING_SCORE);
 
     return NextResponse.json({
       ok: true,
@@ -240,9 +245,16 @@ export async function POST(req: Request) {
       saved,
       alreadyLocked,
       pointsEarned,
-      autoPostedToFeed,
+      attemptNumber,
+      passingScore: DEFAULT_PASSING_SCORE,
+      isRemedial: remedial,
+      canRetake: remedial && !alreadyLocked,
+      autoPostedToFeed: false,
       correctAnswers: mode === "posttest" ? answerKey : undefined,
-      explanations: mode === "posttest" && Object.keys(explanationMap).length > 0 ? explanationMap : undefined,
+      explanations:
+        mode === "posttest" && Object.keys(explanationMap).length > 0
+          ? explanationMap
+          : undefined,
     });
   } catch {
     return NextResponse.json({ ok: false, error: "Gagal menilai kuis di server." }, { status: 500 });
