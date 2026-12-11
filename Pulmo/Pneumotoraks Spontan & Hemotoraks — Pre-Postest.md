@@ -1,66 +1,66 @@
 ---
-title: "Pre-Postest: Pneumotoraks Spontan & Hemotoraks"
+title: "Pre-Postest: Pneumotoraks (Spontan vs Tension) & Tamponade Jantung"
 authors: "Tim di-rumah"
 updated: "2026-12"
 ---
 
-# Pre-Postest: Pneumotoraks Spontan & Hemotoraks
+# Pre-Postest: Pneumotoraks (Spontan vs Tension) & Tamponade Jantung
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik adalah...
-   - A. ruptur bleb/bula subpleura tanpa trauma pada dewasa muda tinggi kurus (pneumotoraks spontan primer) atau pada PPOK/TB/emfisema (sekunder) vs akumulasi darah di rongga pleura akibat robekan pembuluh darah interkostal, arteri mamaria interna, atau parenkim paru/pembuluh besar (hemotoraks)
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung adalah...
+   - A. akumulasi udara di rongga pleura akibat ruptur bleb/bula atau trauma/ventilasi dengan mekanisme katup satu arah bertekanan positif yang menekan paru dan vena kava memicu syok obstruktif (Tension Pneumothorax) vs penumpukan cepat cairan/darah di kantong perikardium yang menekan ruang jantung dan menghambat pengisian diastolik memicu syok obstruktif (Tamponade Jantung)
    - B. Kelainan refraksi presbiopia ringan
    - C. Cedera ligamen pergelangan tangan kronik
    - D. Infeksi jamur superfisial kuku jari
    - E. Pembesaran kelenjar ludah fisiologis
-   - **Kunci Jawaban: A** — ruptur bleb/bula subpleura tanpa trauma pada dewasa muda tinggi kurus (pneumotoraks spontan primer) atau pada PPOK/TB/emfisema (sekunder) vs akumulasi darah di rongga pleura akibat robekan pembuluh darah interkostal, arteri mamaria interna, atau parenkim paru/pembuluh besar (hemotoraks) merupakan landasan patofisiologi utama pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik.
+   - **Kunci Jawaban: A** — akumulasi udara di rongga pleura akibat ruptur bleb/bula atau trauma/ventilasi dengan mekanisme katup satu arah bertekanan positif yang menekan paru dan vena kava memicu syok obstruktif (Tension Pneumothorax) vs penumpukan cepat cairan/darah di kantong perikardium yang menekan ruang jantung dan menghambat pengisian diastolik memicu syok obstruktif (Tamponade Jantung) merupakan landasan patofisiologi utama pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung.
 
-2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik meliputi...
-   - A. nyeri dada pleuritik tajam mendadak & sesak napas, gerak dada tertinggal, fremitus/suara napas menurun, perkusi hipersonor (pneumotoraks) atau redup/pekak dengan vena leher kolaps akibat hipovolemia (hemotoraks)
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung meliputi...
+   - A. pada Pneumotoraks: nyeri dada pleuritik mendadak, sesak, fremitus & suara napas melemah, PERKUSI HIPERSONOR; pada TENSION PNEUMOTHORAX: distres napas hebat, HIPOTENSI/SYOK, JVP MENINGKAT, dan TRAKEA TERDORONG KE SISI SEHAT (kontralateral)!; pada TAMPONADE JANTUNG: TRIAS BECK (JVP meningkat + Hipotensi + Bunyi Jantung Menjauh/Muffled) + PULSUS PARADOKSUS (penurunan TDS > 10 mmHg saat inspirasi!) + TRAKEA DITENGAH!
    - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
    - C. Kuku menebal tanpa keluhan sistemik
    - D. Nyeri pegal ringan setelah berjalan 5 menit
    - E. Rambut rontok ringan tanpa gangguan fungsi organ
-   - **Kunci Jawaban: A** — nyeri dada pleuritik tajam mendadak & sesak napas, gerak dada tertinggal, fremitus/suara napas menurun, perkusi hipersonor (pneumotoraks) atau redup/pekak dengan vena leher kolaps akibat hipovolemia (hemotoraks) merupakan manifestasi klinis utama pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik.
+   - **Kunci Jawaban: A** — pada Pneumotoraks: nyeri dada pleuritik mendadak, sesak, fremitus & suara napas melemah, PERKUSI HIPERSONOR; pada TENSION PNEUMOTHORAX: distres napas hebat, HIPOTENSI/SYOK, JVP MENINGKAT, dan TRAKEA TERDORONG KE SISI SEHAT (kontralateral)!; pada TAMPONADE JANTUNG: TRIAS BECK (JVP meningkat + Hipotensi + Bunyi Jantung Menjauh/Muffled) + PULSUS PARADOKSUS (penurunan TDS > 10 mmHg saat inspirasi!) + TRAKEA DITENGAH! merupakan manifestasi klinis utama pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik adalah...
-   - A. foto toraks tegak (garis pleura viseral tanpa corakan bronkovaskular di perifer pada pneumotoraks; penumpukan cairan/darah di pleura pada hemotoraks), USG toraks (eFAST), dan darah lengkap/Hb
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung adalah...
+   - A. TENSION PNEUMOTHORAX & TAMPONADE JANTUNG ADALAH DIAGNOSIS KLINIS — JANGAN TUNDA DEKOMPRESI MENUNGGU FOTO TORAKS BILA SYOK/KARDIOPULMONER AKUT! Foto toraks/USG eFAST & EKG (electrical alternans pada tamponade!) dilakukan bila stabil atau setelah dekompresi awal
    - B. Tes buta warna Ishihara rutin
    - C. Foto polos jari kaki pada seluruh pasien
    - D. Uji tajam pendengaran garpu tala tunggal
    - E. Pemeriksaan refleks kornea saja
-   - **Kunci Jawaban: A** — foto toraks tegak (garis pleura viseral tanpa corakan bronkovaskular di perifer pada pneumotoraks; penumpukan cairan/darah di pleura pada hemotoraks), USG toraks (eFAST), dan darah lengkap/Hb berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik.
+   - **Kunci Jawaban: A** — TENSION PNEUMOTHORAX & TAMPONADE JANTUNG ADALAH DIAGNOSIS KLINIS — JANGAN TUNDA DEKOMPRESI MENUNGGU FOTO TORAKS BILA SYOK/KARDIOPULMONER AKUT! Foto toraks/USG eFAST & EKG (electrical alternans pada tamponade!) dilakukan bila stabil atau setelah dekompresi awal berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung.
 
-4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik meliputi...
-   - A. merokok, perawakan tinggi kurus, PPOK/bula paru (pneumotoraks); trauma tajam/tumpul toraks atau fraktur iga multipel (hemotoraks)
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung meliputi...
+   - A. pria muda tinggi kurus & merokok (PSP — ruptur bleb apikal); PPOK/emfisema/TB (SSP); ventilasi mekanik PEEP tinggi/trauma dada (Tension Pneumothorax); perikarditis, keganasan, uremia, pascabedah jantung/trauma (Tamponade)
    - B. Minum air putih cukup sesuai kebutuhan harian
    - C. Tidur malam teratur 7–8 jam
    - D. Kebiasaan mencuci tangan dengan sabun
    - E. Memakai kacamata sesuai resep
-   - **Kunci Jawaban: A** — merokok, perawakan tinggi kurus, PPOK/bula paru (pneumotoraks); trauma tajam/tumpul toraks atau fraktur iga multipel (hemotoraks) berkaitan langsung dengan risiko timbulnya atau perburukan Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik.
+   - **Kunci Jawaban: A** — pria muda tinggi kurus & merokok (PSP — ruptur bleb apikal); PPOK/emfisema/TB (SSP); ventilasi mekanik PEEP tinggi/trauma dada (Tension Pneumothorax); perikarditis, keganasan, uremia, pascabedah jantung/trauma (Tamponade) berkaitan langsung dengan risiko timbulnya atau perburukan Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik (bila tidak ada kontraindikasi) adalah...
-   - A. oksigenasi, aspirasi/WSD (water-sealed drainage) sesuai ukuran/gejala pada pneumotoraks; pada hemotoraks: resusitasi cairan/darah + pemasangan WSD kaliber besar segera (hindari memasang WSD di tepi bawah iga karena berkas neurovaskular interkostal berjalan tepat di sulkus kostalis bawah iga!)
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung (bila tidak ada kontraindikasi) adalah...
+   - A. pada TENSION PNEUMOTHORAX: NEEDLE DECOMPRESSION / TORAKOSTOMI JARUM SEGERA di SIC IV–V anterior/mid-aksilaris (atau SIC II midklavikula sesuai ATLS!) diikuti PEMASANGAN WSD (chest tube)!; pada TAMPONADE JANTUNG: PERIKARDIOSINTESIS DARURAT (atau jendela perikardium bedah) + cairan/oksigen; pada Pneumotoraks Spontan kecil stabil: oksigen & observasi/aspirasi/WSD
    - B. Observasi pasif tanpa penilaian tanda vital
    - C. Memberikan obat tanpa evaluasi klinis terarah
    - D. Menunda penanganan meski ada kegawatan
    - E. Menghentikan pemantauan respons terapi
-   - **Kunci Jawaban: A** — oksigenasi, aspirasi/WSD (water-sealed drainage) sesuai ukuran/gejala pada pneumotoraks; pada hemotoraks: resusitasi cairan/darah + pemasangan WSD kaliber besar segera (hindari memasang WSD di tepi bawah iga karena berkas neurovaskular interkostal berjalan tepat di sulkus kostalis bawah iga!) merupakan fondasi penatalaksanaan awal pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik.
+   - **Kunci Jawaban: A** — pada TENSION PNEUMOTHORAX: NEEDLE DECOMPRESSION / TORAKOSTOMI JARUM SEGERA di SIC IV–V anterior/mid-aksilaris (atau SIC II midklavikula sesuai ATLS!) diikuti PEMASANGAN WSD (chest tube)!; pada TAMPONADE JANTUNG: PERIKARDIOSINTESIS DARURAT (atau jendela perikardium bedah) + cairan/oksigen; pada Pneumotoraks Spontan kecil stabil: oksigen & observasi/aspirasi/WSD merupakan fondasi penatalaksanaan awal pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik adalah...
-   - A. tension pneumothorax (syok obstruktif + deviasi trakea), hemotoraks masif (>= 1.500 mL darah langsung saat pasang WSD atau perdarahan berlanjut > 200 mL/jam selama 2-4 jam -> indikasi torakotomi darurat!)
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung adalah...
+   - A. PEA / henti jantung obstruktif akibat Tension Pneumothorax atau Tamponade Jantung (kedua kondisi ini merupakan penyebab reversibel 'T' pada 5H5T henti jantung ACLS!)
    - B. Tanda vital stabil dalam batas normal
    - C. Keluhan berkurang secara bertahap
    - D. Toleransi asupan oral membaik
    - E. Kesadaran penuh tanpa defisit baru
-   - **Kunci Jawaban: A** — tension pneumothorax (syok obstruktif + deviasi trakea), hemotoraks masif (>= 1.500 mL darah langsung saat pasang WSD atau perdarahan berlanjut > 200 mL/jam selama 2-4 jam -> indikasi torakotomi darurat!) menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+   - **Kunci Jawaban: A** — PEA / henti jantung obstruktif akibat Tension Pneumothorax atau Tamponade Jantung (kedua kondisi ini merupakan penyebab reversibel 'T' pada 5H5T henti jantung ACLS!) menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik?
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung?
    - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
    - B. Karena pemeriksaan penunjang tidak pernah diperlukan
    - C. Karena semua penyakit memiliki terapi identik
@@ -68,7 +68,7 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumotor
    - E. Karena gejala pasien tidak relevan dengan terapi
    - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik adalah...
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung adalah...
    - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
    - B. Memastikan pasien tidak pernah kontrol ulang
    - C. Menambah obat tanpa indikasi klinis
@@ -76,7 +76,7 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumotor
    - E. Mengganti diagnosis tanpa bukti objektif
    - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik meliputi...
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung meliputi...
    - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
    - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
    - C. Menunda ke IGD meski muncul tanda kegawatan
@@ -84,7 +84,7 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumotor
    - E. Menghindari jadwal kontrol lanjutan
    - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Pneumotoraks Spontan (Primer/Sekunder) & Hemotoraks Traumatik?
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Pneumotoraks Spontan / Tension Pneumothorax & Efusi Perikardial / Tamponade Jantung?
    - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
    - B. Hanya setelah pasien sembuh sempurna
    - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
@@ -94,49 +94,49 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pneumotor
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 22 tahun tinggi kurus perokok mendadak nyeri dada pleuritik kanan dan sesak ringan; perkusi hemitoraks kanan hipersonor, suara napas melemah, tanda vital stabil, dan foto toraks menunjukkan pneumotoraks kanan moderat.
+11. **(Klinik)** Pria 28 tahun terpasang ventilator mekanik di ICU mendadak sesak berat, SpO2 turun 79%, TD 76/48 mmHg, JVP meningkat, perkusi hemitoraks kanan hipersonor, suara napas kanan hilang, dan trakea terdorong ke kiri.
    - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
    - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
    - C. Menunda evaluasi hingga terjadi kegagalan organ
    - D. Memberikan terapi yang tidak berkaitan dengan etiologi
    - E. Mengabaikan faktor pencetus dan komorbiditas pasien
-   - **Kunci Jawaban: A** — Pneumotoraks spontan primer: berikan oksigen, lakukan aspirasi jarum/kateter atau pemasangan WSD sesuai pedoman, dan edukasi berhenti merokok total.
+   - **Kunci Jawaban: A** — Tension Pneumothorax kanan: JANGAN tunggu foto toraks! Segera lakukan dekompresi jarum/torakostomi segera diikuti pemasangan WSD (chest tube).
 
-12. **(Klinik)** Pasien trauma tembus dada kiri dipasang WSD dan langsung keluar darah merah segar 1.600 mL dalam 15 menit, TD 84/52 mmHg, dan nadi 128x/menit.
+12. **(Klinik)** Wanita 46 tahun dengan kanker paru datang ke IGD sesak, TD 80/52 mmHg, JVP sangat tinggi, bunyi jantung terdengar sayup/jauh, tekanan darah sistolik turun 18 mmHg saat inspirasi (pulsus paradoksus), dan trakea berada di tengah.
    - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
    - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
    - C. Menunda evaluasi hingga terjadi kegagalan organ
    - D. Memberikan terapi yang tidak berkaitan dengan etiologi
    - E. Mengabaikan faktor pencetus dan komorbiditas pasien
-   - **Kunci Jawaban: A** — Hemotoraks masif: aktifkan protokol transfusi masif (MTP), resusitasi cairan/darah, dan konsultasikan bedah toraks darurat untuk torakotomi.
+   - **Kunci Jawaban: A** — Tamponade Jantung (syok obstruktif): segera lakukan PERIKARDIOSINTESIS darurat (terpandu USG/bedside) untuk mengeluarkan cairan perikardium dan memulihkan pengisian jantung.
 
-13. **(Klinik)** Di bagian mana dari sela iga (ICS) jarum/selang WSD seharusnya dimasukkan agar tidak mencederai arteri, vena, dan nervus interkostalis?
+13. **(Klinik)** Bagaimana arah trakea dan suara napas membantu membedakan secara cepat Tension Pneumothorax dari Tamponade Jantung pada pasien syok dengan JVP tinggi?
    - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
    - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
    - C. Menunda evaluasi hingga terjadi kegagalan organ
    - D. Memberikan terapi yang tidak berkaitan dengan etiologi
    - E. Mengabaikan faktor pencetus dan komorbiditas pasien
-   - **Kunci Jawaban: A** — Di tepi ATAS iga yang lebih rendah (di atas batas inferior iga atas), karena berkas neurovaskular interkostalis berjalan di alur inferior (sulkus kostalis) setiap iga.
+   - **Kunci Jawaban: A** — Pada Tension Pneumothorax trakea terdorong ke sisi SEHAT dan suara napas menghilang pada satu sisi paru; pada Tamponade Jantung trakea tetap di TENGAH dan suara napas kedua paru terdengar simetris (bunyi jantung menjauh).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Sebutkan indikasi klasik torakotomi darurat pada pasien hemotoraks traumatik yang sudah terpasang selang WSD.
+14. **(PPDS)** Apa yang dimaksud dengan 'Pulsus Paradoksus' pada pasien Tamponade Jantung dan bagaimana mekanisme fisiologis terjadinya?
    - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
    - B. Observasi tanpa tindakan meski terjadi perburukan cepat
    - C. Menghentikan pemantauan klinis dan laboratorium
    - D. Menurunkan intensitas terapi tanpa indikasi
    - E. Mengabaikan risiko komplikasi mengancam jiwa
-   - **Kunci Jawaban: A** — Pengeluaran darah awal >= 1.500 mL (atau >= 20 mL/kgBB pada anak), perdarahan lanjutan > 200 mL/jam selama 2-4 jam berturut-turut, kebutuhan transfusi berulang untuk mempertahankan hemodinamik, atau evakuasi bekuan darah (clotted hemothorax)/infeksi empiema.
+   - **Kunci Jawaban: A** — Penurunan tekanan darah sistolik > 10 mmHg selama inspirasi normal (lebih besar dari penurunan fisiologis < 10 mmHg); saat inspirasi tekanan intratoraks negatif menarik lebih banyak darah ke ventrikel kanan yang terkurung kantong perikardium kaku, sehingga septum interventrikular bergeser ke kiri menekan ventrikel kiri dan menurunkan curah jantung/TDS.
 
-15. **(PPDS)** Mengapa pneumotoraks spontan sekunder pada pasien PPOK atau emfisema umumnya lebih tidak ditoleransi dibanding pneumotoraks spontan primer pada dewasa muda sehat?
+15. **(PPDS)** Apa fenomena EKG yang kadang terlihat pada efusi perikardial masif/tamponade jantung akibat ayunan jantung di dalam cairan ('swinging heart')?
    - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
    - B. Observasi tanpa tindakan meski terjadi perburukan cepat
    - C. Menghentikan pemantauan klinis dan laboratorium
    - D. Menurunkan intensitas terapi tanpa indikasi
    - E. Mengabaikan risiko komplikasi mengancam jiwa
-   - **Kunci Jawaban: A** — Cadangan fungsi paru pasien PPOK sudah rendah sehingga kolaps paru parsial sekalipun dapat memicu hipoksemia berat, hiperkapnia, dan gagal napas akut.
+   - **Kunci Jawaban: A** — Electrical Alternans (amplitudo kompleks QRS yang bergantian tinggi-rendah pada tiap denyut jantung).
 
 ## Referensi
 
-[^1]: ACS Committee on Trauma. ATLS Student Course Manual (Thoracic Trauma).
-[^2]: BTS Pleural Disease Guideline & PDPI Pedoman Penyakit Pleura.
+[^1]: ACS Committee on Trauma. ATLS Student Course Manual (Tension Pneumothorax & Cardiac Tamponade).
+[^2]: ESC Guidelines for the Management of Pericardial Diseases.
