@@ -62,10 +62,11 @@ export function avatarTokenToEmotion(token: string): BrotyEmotion {
 }
 
 export function scoreToBrotyEmotion(score: number): BrotyEmotion {
-  if (score >= 85) return "celebrate";
-  if (score >= 70) return "happy";
-  if (score >= 50) return "encouraging";
-  return "thinking";
+  if (score >= 90) return "celebrate";
+  if (score >= 75) return "proud";
+  if (score >= 65) return "happy";
+  if (score >= 45) return "encouraging";
+  return "worried";
 }
 
 export function BrotyPortrait({

@@ -8,6 +8,7 @@ const finishSchema = z.object({
   lessonTitle: z.string().trim().max(180).optional(),
   systemName: z.string().trim().max(120).optional(),
   materialCompleted: z.boolean(),
+  reflection: z.string().trim().max(500).optional(),
 });
 
 export async function POST(req: Request) {
@@ -18,7 +19,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Payload tidak valid." }, { status: 400 });
     }
 
-    const { systemSlug, lessonSlug, lessonTitle, systemName, materialCompleted } = parsed.data;
+    const { systemSlug, lessonSlug, lessonTitle, systemName, materialCompleted, reflection } = parsed.data;
     if (!materialCompleted) {
       return NextResponse.json(
         { ok: false, error: "Selesaikan materi terlebih dahulu sebelum memposting skor." },
@@ -38,7 +39,7 @@ export async function POST(req: Request) {
     const fullSlug = `${systemSlug}/${lessonSlug}`;
     const { data: existing } = await supabase
       .from("learning_progress")
-      .select("posttest_score, completed, raw_record")
+      .select("pretest_score, posttest_score, posttest_correct, posttest_total, completed, raw_record")
       .eq("user_id", user.id)
       .eq("module_slug", fullSlug)
       .maybeSingle();
@@ -55,20 +56,19 @@ export async function POST(req: Request) {
         ? (existing.raw_record as Record<string, unknown>)
         : {};
 
-    if (prevRaw.posttestFinishedAt) {
-      return NextResponse.json({
-        ok: true,
-        alreadyFinished: true,
-        score: existing.posttest_score,
-        autoPostedToFeed: true,
-      });
-    }
-
     const now = new Date().toISOString();
+    const cleanReflection =
+      reflection && reflection.length > 0
+        ? reflection
+        : typeof prevRaw.posttestReflection === "string"
+          ? prevRaw.posttestReflection
+          : "";
+
     const mergedRaw = {
       ...prevRaw,
       materialCompleted: true,
       posttestFinishedAt: now,
+      ...(cleanReflection ? { posttestReflection: cleanReflection } : {}),
     };
 
     await supabase
@@ -97,7 +97,14 @@ export async function POST(req: Request) {
 
       const finalTitle = lessonTitle && lessonTitle.length > 0 ? lessonTitle : lessonSlug;
       const finalSystem = systemName && systemName.length > 0 ? systemName : systemSlug;
-      const autoContent = `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})`;
+      const scorePart =
+        typeof existing.posttest_correct === "number" && typeof existing.posttest_total === "number"
+          ? ` (${existing.posttest_correct}/${existing.posttest_total} benar)`
+          : "";
+      const prePart =
+        typeof existing.pretest_score === "number" ? ` (Pretest ${existing.pretest_score}%)` : "";
+      const refPart = cleanReflection ? ` Catatan refleksi: ${cleanReflection}` : "";
+      const autoContent = `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})${scorePart}${prePart}.${refPart}`;
 
       const { error: postErr } = await admin.from("posts").insert({
         author_id: user.id,
@@ -118,7 +125,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       ok: true,
-      alreadyFinished: false,
+      alreadyFinished: Boolean(prevRaw.posttestFinishedAt),
       score: existing.posttest_score,
       autoPostedToFeed,
     });

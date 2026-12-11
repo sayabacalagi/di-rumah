@@ -27,25 +27,18 @@ export function parseAchievementContent(content: string): ParsedAchievement | nu
     };
   }
 
-  const altQuoted = cleaned.match(
-    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“](.+?)["”](?:\s*\(([^()]+)\))?\s*$/i
-  );
-  if (altQuoted) {
-    return {
-      title: altQuoted[2].trim(),
-      block: (altQuoted[3] || "Umum").replace(/[\")\]]+$/g, "").trim(),
-      postScore: Number(altQuoted[1]),
-    };
-  }
-
   const alt = cleaned.match(
-    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*(.+?)(?:\s*\(([^()]+)\))?\s*$/i
+    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“”]?(.+?)["“”]?(?:\s*\(([^()]+)\))?(?:\s*\((\d+)\s*\/\s*(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\s*\.?\s*(?:Catatan\s+refleksi:\s*([\s\S]+))?$/i
   );
   if (alt) {
     return {
       title: alt[2].replace(/^["“”]+|["“”]+$/g, "").trim(),
       block: (alt[3] || "Umum").replace(/[\")\]]+$/g, "").trim(),
       postScore: Number(alt[1]),
+      correct: alt[4] ? Number(alt[4]) : undefined,
+      total: alt[5] ? Number(alt[5]) : undefined,
+      preScore: alt[6] ? Number(alt[6]) : undefined,
+      reflection: alt[7]?.trim() || undefined,
     };
   }
 
@@ -60,7 +53,7 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
   const radius = 26;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference * (1 - score / 100);
-  const accentColor = score >= 70 ? "var(--dr-forest)" : "var(--dr-terracotta)";
+  const accentColor = score >= 65 ? "var(--dr-forest)" : "var(--dr-terracotta)";
 
   return (
     <div
@@ -70,7 +63,6 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
         backgroundColor: "var(--dr-paper)",
       }}
     >
-      {/* Header pita blok */}
       <div
         className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2 text-[11px] font-bold tracking-wider uppercase"
         style={{
@@ -91,21 +83,12 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
         </span>
       </div>
 
-      {/* Isi utama: Figure skor + Judul materi + Ekspresi Seya */}
       <div className="p-4 sm:p-5">
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3.5">
-            {/* SVG Score Ring */}
             <div className="relative flex h-16 w-16 shrink-0 items-center justify-center">
               <svg className="h-16 w-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
-                <circle
-                  cx="32"
-                  cy="32"
-                  r={radius}
-                  fill="none"
-                  stroke="var(--dr-border)"
-                  strokeWidth="5"
-                />
+                <circle cx="32" cy="32" r={radius} fill="none" stroke="var(--dr-border)" strokeWidth="5" />
                 <circle
                   cx="32"
                   cy="32"
@@ -151,12 +134,10 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
           />
         </div>
 
-        {/* Judul Materi Editorial */}
         <h3 className="font-editorial mt-4 text-lg leading-snug sm:text-xl" style={{ color: "var(--dr-ink)" }}>
           {data.title}
         </h3>
 
-        {/* Perbandingan Visual Pretest vs Posttest */}
         <div
           className="mt-3.5 grid grid-cols-2 gap-3 rounded-lg border p-3 text-xs"
           style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
@@ -167,10 +148,7 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
               <span className="tabular-nums font-bold">{pre}%</span>
             </div>
             <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
-              <div
-                className="h-full rounded-full"
-                style={{ width: `${pre}%`, backgroundColor: "var(--dr-sage)" }}
-              />
+              <div className="h-full rounded-full" style={{ width: `${pre}%`, backgroundColor: "var(--dr-sage)" }} />
             </div>
           </div>
           <div>
@@ -181,15 +159,11 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
               </span>
             </div>
             <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
-              <div
-                className="h-full rounded-full"
-                style={{ width: `${score}%`, backgroundColor: accentColor }}
-              />
+              <div className="h-full rounded-full" style={{ width: `${score}%`, backgroundColor: accentColor }} />
             </div>
           </div>
         </div>
 
-        {/* Catatan Refleksi sebagai Pull-Quote */}
         {data.reflection && (
           <blockquote
             className="mt-3.5 border-l-2 pl-3.5 text-sm italic leading-relaxed"
