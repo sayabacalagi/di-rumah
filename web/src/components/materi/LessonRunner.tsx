@@ -355,13 +355,6 @@ export function LessonRunner({
         ? "posttest"
         : null;
 
-  useEffect(() => {
-    if (stage !== "posttest" || !postResult || sharedDone || sharing || autoUploadTriggered) return;
-    if (postResult.score < DEFAULT_PASSING_SCORE) return;
-    if (!shareNote.trim()) return;
-    setAutoUploadTriggered(true);
-    void finishPosttestAndPublish();
-  }, [stage, postResult, sharedDone, sharing, autoUploadTriggered, shareNote]);
 
   const mustFinishPosttest = hasQuiz && Boolean(preResult) && !postResult;
   const shouldWarnBeforeLeave =
@@ -503,6 +496,7 @@ export function LessonRunner({
       } else {
         setMaterialCompleted(true);
         setSharedDone(true);
+        window.location.assign("/feed");
       }
     } catch {
       setShareError("Terjadi gangguan jaringan saat menyelesaikan posttest.");
@@ -1863,30 +1857,23 @@ export function LessonRunner({
                       </button>
                     )}
 
-                    <Link
-                      href="/feed"
-                      onClick={(e) => {
-                        if (!shareNote.trim() && document.getElementById("posttest-reflection-input")) {
-                          e.preventDefault();
-                          focusReflectionRequired();
-                        }
-                      }}
-                      className="dr-btn-secondary inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
-                    >
-                      Ke Feed
-                    </Link>
-
                     <button
                       type="button"
-                      disabled={sharing || sharedDone}
-                      onClick={() => void finishPosttestAndPublish()}
+                      disabled={sharing}
+                      onClick={() => {
+                        if (sharedDone) {
+                          window.location.assign("/feed");
+                          return;
+                        }
+                        void finishPosttestAndPublish();
+                      }}
                       className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
                       style={{
                         backgroundColor: "var(--dr-forest)",
                         color: "var(--dr-on-primary)",
                       }}
                     >
-                      {sharing ? "Mengunggah…" : sharedDone ? "Selesai (Diunggah)" : "Selesai"}
+                      {sharing ? "Mengunggah…" : sharedDone ? "Ke Feed" : "Selesai & ke Feed"}
                     </button>
                   </div>
                 </div>
