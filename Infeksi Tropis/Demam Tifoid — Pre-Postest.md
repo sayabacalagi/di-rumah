@@ -6,140 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Demam Tifoid
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **patogenesis *Salmonella enterica* serovar Typhi**, **perjalanan klinis & pemeriksaan penunjang (kultur vs serologi)**, **terapi antibiotik & pola resistensi**, serta **komplikasi perforasi/perdarahan/ensefalopati & *red flags***.
-
----
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Demam Tifoid (Infeksi Salmonella enterica serovar Typhi)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Penyebab utama demam tifoid adalah bakteri...
-   - A. *Salmonella enterica* serovar Typhi
-   - B. *Vibrio cholerae*
-   - C. *Clostridium tetani*
-   - D. *Treponema pallidum*
-   - E. *Mycobacterium leprae*
-   - **Kunci Jawaban: A** — Demam tifoid disebabkan oleh *Salmonella enterica* serovar Typhi (dan paratifoid oleh *S. Paratyphi* A, B, atau C).
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) adalah...
+   - A. infeksi sistemik akut akibat bakteri Gram negatif *Salmonella enterica* serovar Typhi yang ditularkan fekal-oral, menginvasi mukosa usus halus (plak Peyer), menyebar melalui limfatik–darah (bakteremia), dan memicu inflamasi sistemik hingga risiko ulserasi/perforasi ileum
+   - B. Kelainan refraksi astigmatisme ringan
+   - C. Cedera ligamen pergelangan kaki kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar sublingual fisiologis
+   - **Kunci Jawaban: A** — infeksi sistemik akut akibat bakteri Gram negatif *Salmonella enterica* serovar Typhi yang ditularkan fekal-oral, menginvasi mukosa usus halus (plak Peyer), menyebar melalui limfatik–darah (bakteremia), dan memicu inflamasi sistemik hingga risiko ulserasi/perforasi ileum merupakan dasar patofisiologi utama pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi).
 
-2. **(Preklinik)** Jalur penularan utama demam tifoid adalah...
-   - A. Fekal–oral melalui makanan atau air yang terkontaminasi
-   - B. Gigitan nyamuk *Aedes aegypti*
-   - C. Transfusi trombosit saja
-   - D. Gigitan anjing rabies
-   - E. Kontak spora di luka terbuka semata
-   - **Kunci Jawaban: A** — Transmisi terjadi lewat konsumsi makanan/minuman yang tercemar tinja mengandung *S. Typhi*.
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) meliputi...
+   - A. demam persisten yang cenderung meningkat bertahap (*step-ladder*, sering lebih tinggi sore–malam) selama $\ge 7$ hari, nyeri kepala, malaise, lidah kotor (*coated tongue*) dengan tepi hiperemis, bradikardia relatif, nyeri perut, serta konstipasi atau diare
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — demam persisten yang cenderung meningkat bertahap (*step-ladder*, sering lebih tinggi sore–malam) selama $\ge 7$ hari, nyeri kepala, malaise, lidah kotor (*coated tongue*) dengan tepi hiperemis, bradikardia relatif, nyeri perut, serta konstipasi atau diare merupakan manifestasi klinis utama pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi).
 
-3. **(Preklinik)** Di saluran cerna, *S. Typhi* menembus mukosa usus halus distal terutama melalui...
-   - A. Sel M menuju plak Peyer (*Peyer's patches*)
-   - B. Duktus pankreatikus utama
-   - C. Kandung empedu tanpa melalui mukosa usus
-   - D. Sfingter ani eksternus
-   - E. Pleura parietalis
-   - **Kunci Jawaban: A** — Bakteri menginvasi sel M pada epitel di atas plak Peyer dan menyebar ke sistem retikuloendotelial.
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau evaluasi keparahan Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) adalah...
+   - A. kultur darah (baku emas, sensitivitas tertinggi pada minggu pertama), kultur feses/urin pada fase lebih lanjut, darah lengkap, serta tes serologi cepat (IgM anti-Salmonella/Tubex) dengan interpretasi sesuai konteks endemis
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — kultur darah (baku emas, sensitivitas tertinggi pada minggu pertama), kultur feses/urin pada fase lebih lanjut, darah lengkap, serta tes serologi cepat (IgM anti-Salmonella/Tubex) dengan interpretasi sesuai konteks endemis membantu menegakkan diagnosis dan stratifikasi keparahan Demam Tifoid (Infeksi Salmonella enterica serovar Typhi).
 
-4. **(Preklinik)** Pola demam yang sering digambarkan secara klasik pada demam tifoid adalah...
-   - A. Demam meningkat bertahap (*step-ladder fever*) terutama pada sore–malam hari selama lebih dari 7 hari
-   - B. Demam hilang total dalam 2 jam tanpa obat
-   - C. Hipotermia persisten di bawah $34^\circ	ext{C}$
-   - D. Demam hanya muncul saat latihan fisik ringan
-   - E. Tidak pernah disertai gejala sistemik
-   - **Kunci Jawaban: A** — Demam tifoid sering tampil dengan kenaikan suhu bertahap (*step-ladder*) dan berlangsung $>1$ minggu bila tidak diobati.
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) meliputi...
+   - A. konsumsi makanan/minuman kurang higienis, sanitasi air buruk, kebiasaan tidak mencuci tangan, atau kontak dengan karier kronik
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — konsumsi makanan/minuman kurang higienis, sanitasi air buruk, kebiasaan tidak mencuci tangan, atau kontak dengan karier kronik berkaitan langsung dengan risiko timbulnya atau perburukan Demam Tifoid (Infeksi Salmonella enterica serovar Typhi).
 
-5. **(Preklinik)** Temuan pemeriksaan fisik klasik yang dapat dijumpai pada demam tifoid meliputi...
-   - A. Lidah kotor (*coated tongue*) dengan tepi hiperemis, bradikardia relatif, dan hepatosplenomegali
-   - B. Ruam kupu-kupu malar dan artritis sendi MCP simetris
-   - C. Kornea keruh dengan pupil mid-dilatasi keras
-   - D. Krepitasi subkutan di seluruh dada
-   - E. Retraksi membran timpani dengan otorea purulen
-   - **Kunci Jawaban: A** — Lidah berselaput/kotor dengan tepi kemerahan, bradikardia relatif (tanda Faget), dan pembesaran hati/limpa sering ditemukan.
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) (bila tidak ada kontraindikasi) adalah...
+   - A. antibiotik yang sesuai pola kepekaan lokal (misalnya seftriakson IV pada kasus berat/rawat inap, atau azitromisin/florokuinolon/kloramfenikol sesuai usia, kehamilan, dan resistensi lokal), hidrasi & nutrisi lunak, serta antipiretik
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — antibiotik yang sesuai pola kepekaan lokal (misalnya seftriakson IV pada kasus berat/rawat inap, atau azitromisin/florokuinolon/kloramfenikol sesuai usia, kehamilan, dan resistensi lokal), hidrasi & nutrisi lunak, serta antipiretik merupakan fondasi penatalaksanaan awal pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi).
 
-6. **(Preklinik)** Pemeriksaan baku emas (*gold standard*) untuk memastikan diagnosis demam tifoid adalah...
-   - A. Kultur darah (atau kultur sumsum tulang yang paling sensitif, termasuk bila sudah mendapat antibiotik)
-   - B. Pemeriksaan ketajaman visus jauh
-   - C. Foto polos pergelangan kaki
-   - D. Audiometri nada murni
-   - E. Tes alergi tusuk kulit
-   - **Kunci Jawaban: A** — Kultur darah (terutama pada minggu pertama sebelum antibiotik) dan kultur sumsum tulang adalah baku emas konfirmasi etiologi.
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) adalah...
+   - A. nyeri perut mendadak hebat dengan defans muskular (perforasi usus), melena/hematokezia (perdarahan saluran cerna), delirium/penurunan kesadaran (ensefalopati tifoid), atau syok septik
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — nyeri perut mendadak hebat dengan defans muskular (perforasi usus), melena/hematokezia (perdarahan saluran cerna), delirium/penurunan kesadaran (ensefalopati tifoid), atau syok septik menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-7. **(Preklinik)** Mengapa interpretasi uji **Widal tunggal** di daerah endemis seperti Indonesia harus dilakukan secara berhati-hati?
-   - A. Karena titer antibodi dasar di populasi endemis dapat tinggi dan reaktivitas silang dapat memicu positif palsu
-   - B. Karena Widal selalu negatif pada seluruh pasien tifoid
-   - C. Karena Widal mengukur kadar gula darah puasa
-   - D. Karena Widal menggantikan seluruh pemeriksaan fisik
-   - E. Karena Widal hanya berlaku pada pasien trauma
-   - **Kunci Jawaban: A** — Titer tunggal di daerah endemis memiliki keterbatasan spesifisitas; kenaikan titer berpasangan ($\ge 4	imes$) atau uji yang lebih spesifik/kultur lebih bermakna.
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Demam Tifoid (Infeksi Salmonella enterica serovar Typhi)?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-8. **(Preklinik)** Kelainan hematologi yang sering tampak pada pemeriksaan darah lengkap demam tifoid meliputi...
-   - A. Leukopenia atau leukosit normal (kadang leukositosis ringan bila ada komplikasi/infeksi sekunder) dengan trombositopenia ringan
-   - B. Eritrosit berinti melimpah dengan trombosit $1.500.000/\mu	ext{L}$
-   - C. Hemoglobin selalu di atas $20	ext{ g/dL}$
-   - D. Jumlah leukosit selalu $>100.000/\mu	ext{L}$
-   - E. Ketiadaan trombosit secara total pada hari pertama
-   - **Kunci Jawaban: A** — Leukopenia/normositosis dengan limfositosis relatif dan trombositopenia ringan sering dijumpai.
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-9. **(Preklinik)** Komplikasi intestinal serius pada perjalanan lanjut demam tifoid (sering minggu ke-2 hingga ke-3) akibat nekrosis plak Peyer adalah...
-   - A. Perdarahan saluran cerna dan perforasi ileum
-   - B. Batu ginjal oksalat bilateral
-   - C. Katarak senilis
-   - D. Sindrom terowongan karpal
-   - E. Psoriasis gutata
-   - **Kunci Jawaban: A** — Ulserasi/nekrosis plak Peyer di ileum terminal dapat memicu perdarahan GI atau perforasi usus.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi) meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-10. **(Preklinik)** Langkah pencegahan primer utama demam tifoid di masyarakat adalah...
-    - A. Sanitasi air minum dan pembuangan limbah yang aman, higiene makanan & cuci tangan pakai sabun, serta imunisasi tifoid pada kelompok berisiko
-    - B. Mengonsumsi daging mentah tanpa pengolahan
-    - C. Menggunakan antibiotik profilaksis acak setiap hari tanpa indikasi
-    - D. Menghindari minum air putih sama sekali
-    - E. Menutup seluruh ventilasi rumah
-    - **Kunci Jawaban: A** — Sanitasi, kebersihan pangan/tangan, dan vaksinasi tifoid berperan penting dalam pencegahan.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Demam Tifoid (Infeksi Salmonella enterica serovar Typhi)?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pasien usia 22 tahun datang hari ke-9 demam naik bertahap, nyeri perut, mual, lidah kotor di tengah dengan tepi merah, dan nadi 84×/menit saat suhu $39{,}2^\circ	ext{C}$. Temuan nadi terhadap suhu tersebut menunjukkan...
-    - A. Bradikardia relatif (kenaikan denyut nadi kurang dari yang diharapkan untuk derajat demam)
-    - B. Takikardia supraventrikular tidak stabil
-    - C. Blok jantung derajat III total
-    - D. Hipotermia berat
-    - E. Normal pada semua infeksi virus
-    - **Kunci Jawaban: A** — Nadi relatif lambat saat demam tinggi merupakan ciri klasik bradikardia relatif pada demam tifoid.
+11. **(Klinik)** Pasien usia 21 tahun datang dengan demam 8 hari yang makin tinggi saat malam, lemas, mual, sulit BAB 3 hari, dan lidah tampak kotor berselaput putih di tengah dengan tepi kemerahan.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Gambaran klinis khas demam tifoid; lakukan pemeriksaan penunjang sesuai ketersediaan dan berikan terapi antibiotik empiris sesuai pola resistensi serta edukasi higienitas.
 
-12. **(Klinik)** Pasien demam tifoid tanpa komplikasi yang ditangani di layanan rawat jalan dengan kecurigaan resistensi fluorokuinolon di komunitas umumnya dapat diterapi dengan...
-    - A. Antibiotik yang sesuai pedoman dan pola kepekaan lokal (seperti azitromisin atau sefiksim sesuai indikasi), disertai cairan/nutrisi dan edukasi *red flags*
-    - B. Terapi cairan saja tanpa antibiotik sama sekali dan tanpa pemantauan
-    - C. Antikoagulan warfarin dosis penuh
-    - D. Salbutamol inhalasi rutin
-    - E. Operasi pengangkatan limpa elektif
-    - **Kunci Jawaban: A** — Pemilihan antibiotik mempertimbangkan pedoman dan pola resistensi lokal serta disertai terapi suportif dan pemantauan.
+12. **(Klinik)** Mengapa hasil uji Widal tunggal dengan titer rendah pada penduduk daerah endemis tidak boleh dijadikan satu-satunya dasar diagnosis demam tifoid?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Uji Widal memiliki spesifisitas rendah di daerah endemis karena antibodi basal populasi tinggi dan mudah bereaksi silang dengan infeksi lain; diagnosis harus mengutamakan klinis dan kultur/tes yang lebih spesifik.
 
-13. **(Klinik)** Edukasi diet yang tepat bagi pasien demam tifoid fase akut adalah...
-    - A. Makanan lunak/mudah dicerna, cukup kalori dan protein, rendah serat kasar/bumbu sangat merangsang, dan porsi kecil sering agar saluran cerna tidak terbebani
-    - B. Makanan sangat pedas, asam, dan tinggi serat kasar dalam porsi besar
-    - C. Puasa total selama 10 hari
-    - D. Minuman bersoda dan alkohol
-    - E. Membatasi seluruh protein hingga nol
-    - **Kunci Jawaban: A** — Diet lunak tinggi energi–protein dengan serat yang disesuaikan toleransi mendukung pemulihan dan mencegah malnutrisi.
+13. **(Klinik)** Edukasi kebersihan apa yang krusial untuk mencegah penularan ulang demam tifoid di lingkungan keluarga/kos?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Cuci tangan pakai sabun sebelum makan dan setelah dari toilet, konsumsi air matang dan makanan bersih tertutup, serta menuntaskan antibiotik hingga habis untuk mencegah karier.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pasien demam tifoid hari ke-16 tiba-tiba mengeluh nyeri perut hebat yang meluas cepat, perut teraba tegang/defans muskular, nyeri lepas (+), dan demam/hemodinamik memburuk. Langkah prioritas yang paling tepat adalah...
-    - A. Resusitasi ABC & cairan IV, puasa/NGT sesuai indikasi, antibiotik spektrum luas mencakup bakteri enterik & anaerob, serta rujuk/konsultasi bedah segera untuk kecurigaan perforasi ileum & peritonitis
-    - B. Memberikan laksatif oral untuk mempercepat BAB
-    - C. Memulangkan pasien dengan antasida
-    - D. Menunggu 3 hari di rumah tanpa pemeriksaan
-    - E. Memberikan tetes mata kloramfenikol
-    - **Kunci Jawaban: A** — Nyeri perut hebat dengan tanda peritonitis pada tifoid menandakan kemungkinan perforasi usus yang merupakan kegawatan bedah.
+14. **(PPDS)** Pasien demam tifoid minggu ketiga rawat inap mendadak mengeluh nyeri perut kanan bawah yang cepat menyebar, perut keras seperti papan (*board-like rigidity*), dan nadi 128x/menit. Komplikasi dan langkah utamanya adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Perforasi ileum distal akibat nekrosis plak Peyer: segera lakukan resusitasi cairan, antibiotik spektrum luas mencakup Gram negatif & anaerob, dekompresi NGT, dan konsultasi bedah darurat untuk laparotomi.
 
-15. **(PPDS)** Pada pasien demam tifoid berat dengan penurunan kesadaran/delirium berat atau syok septik, tatalaksana memerlukan...
-    - A. Perawatan rawat inap/intensif, antibiotik parenteral lini tepat (seperti seftriakson IV sesuai pedoman), dukungan hemodinamik/oksigenasi, serta kortikosteroid dosis tinggi (seperti deksametason) bila memenuhi indikasi tifoid berat/ensefalopati sesuai pedoman
-    - B. Penghentian seluruh terapi medis
-    - C. Pemberian dosis antibiotik di bawah standar
-    - D. Hanya pemeriksaan Widal ulang tanpa terapi
-    - E. Pemulangan segera setelah infus 100 mL
-    - **Kunci Jawaban: A** — Demam tifoid berat/ensefalopati tifoid membutuhkan terapi parenteral, dukungan organ, dan kortikosteroid terukur sesuai pedoman klinis.
-
----
+15. **(PPDS)** Pada demam tifoid berat yang disertai delirium, stupor, koma, atau syok, terapi tambahan apa yang terbukti menurunkan mortalitas bersama antibiotik IV dosis tinggi?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pemberian deksametason intravena dosis tinggi sesuai protokol pedoman pada tifoid berat dengan gangguan kesadaran atau syok.
 
 ## Referensi
-[^1]: PAPDI & Kemenkes RI. *Pedoman Pengendalian Demam Tifoid* & *PPK di FKTP*.
-[^2]: World Health Organization (WHO). *Background Document: The Diagnosis, Treatment and Prevention of Typhoid Fever*.
+
+[^1]: PAPDI & Kemenkes RI. *Pedoman Pengendalian Demam Tifoid*.
+[^2]: WHO Background Document: The Diagnosis, Treatment and Prevention of Typhoid Fever.

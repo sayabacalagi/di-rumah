@@ -1,128 +1,142 @@
 ---
-title: "Pre-Postest: Asma Bronkial"
-topic_last_updated: "2026-12-08"
+title: "Pre-Postest: Asma Bronkial & Eksaserbasi Akut"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Asma Bronkial** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Asma Bronkial & Eksaserbasi Akut
 
-1. Mekanisme utama yang terjadi pada saluran napas penderita Asma Bronkial adalah:
-A. Inflamasi kronis saluran napas disertai penyempitan (bronkokonstriksi) yang bersifat reversibel
-B. Kerusakan permanen dinding alveolus tanpa inflamasi
-C. Penumpukan cairan di rongga pleura akibat gagal ginjal
-D. Sumbatan pembuluh darah arteri paru oleh bekuan darah
-E. Infeksi bakteri kronis yang membentuk kavitas di apeks paru
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Asma Bronkial & Eksaserbasi Akut** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Bunyi napas tambahan yang paling khas terdengar saat auskultasi pasien asma yang sedang kambuh adalah:
-A. Stridor inspirasi keras
-B. Mengi (*wheezing*) terutama saat ekspirasi
-C. Pleural friction rub
-D. Suara napas bronkial di apeks
-E. Ronki basah halus bilateral di basal paru
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Gejala klasik asma bronkial (sesak, mengi, dada terasa berat, batuk) umumnya memburuk pada waktu:
-A. Siang hari setelah makan siang
-B. Malam hari atau menjelang pagi hari
-C. Hanya saat berbaring miring ke kanan
-D. Tepat setelah minum air dingin saja
-E. Setelah tidur siang yang cukup
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Sel imun utama yang berperan dalam pelepasan histamin dan leukotrien pada asma alergi (reaksi hipersensitivitas tipe I) adalah:
-A. Neutrofil dan basofil saja
-B. Sel mast (yang berikatan dengan IgE) dan eosinofil
-C. Eritrosit dan trombosit
-D. Sel plasma penghasil IgM
-E. Sel Natural Killer (NK)
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Asma Bronkial & Eksaserbasi Akut adalah...
+   - A. inflamasi kronik saluran napas disertai hiperresponsivitas bronkus yang memicu bronkokonstriksi reversibel, edema mukosa, dan hipersekresi mukus
+   - B. Kelainan refraksi astigmatisme ringan
+   - C. Cedera ligamen pergelangan kaki kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar sublingual fisiologis
+   - **Kunci Jawaban: A** — inflamasi kronik saluran napas disertai hiperresponsivitas bronkus yang memicu bronkokonstriksi reversibel, edema mukosa, dan hipersekresi mukus merupakan dasar patofisiologi utama pada Asma Bronkial & Eksaserbasi Akut.
 
-5. Pemeriksaan fungsi paru baku emas untuk membuktikan adanya obstruksi saluran napas yang reversibel pada asma adalah:
-A. Foto polos toraks
-B. Spirometri (dengan uji bronkodilator)
-C. Elektrokardiogram (EKG)
-D. Pemeriksaan kadar D-dimer
-E. Bronkoskopi rutin
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Asma Bronkial & Eksaserbasi Akut meliputi...
+   - A. mengi (*wheezing*) ekspiratorik, sesak napas episodik, batuk (sering memburuk malam/dini hari), dan rasa dada terikat yang bervariasi waktu dan intensitasnya
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — mengi (*wheezing*) ekspiratorik, sesak napas episodik, batuk (sering memburuk malam/dini hari), dan rasa dada terikat yang bervariasi waktu dan intensitasnya merupakan manifestasi klinis utama pada Asma Bronkial & Eksaserbasi Akut.
 
-6. Pada hasil spirometri pasien asma, pola gangguan ventilasi yang ditemukan saat gejala muncul adalah:
-A. Pola obstruktif (rasio FEV1/FVC menurun) yang membaik setelah pemberian bronkodilator
-B. Pola restriktif murni dengan rasio FEV1/FVC meningkat
-C. Rasio FEV1/FVC selalu di atas 95%
-D. Penurunan kapasitas difusi (DLCO) berat sebagai temuan tunggal
-E. Tidak ada perubahan sama sekali setelah bronkodilator
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau evaluasi keparahan Asma Bronkial & Eksaserbasi Akut adalah...
+   - A. spirometri (uji reversibilitas bronkodilator: peningkatan $\text{FEV}_1 \ge 12\%$ dan $\ge 200\text{ mL}$), *peak expiratory flow* (PEF), dan oksimetri nadi saat eksaserbasi
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — spirometri (uji reversibilitas bronkodilator: peningkatan $\text{FEV}_1 \ge 12\%$ dan $\ge 200\text{ mL}$), *peak expiratory flow* (PEF), dan oksimetri nadi saat eksaserbasi membantu menegakkan diagnosis dan stratifikasi keparahan Asma Bronkial & Eksaserbasi Akut.
 
-7. Salbutamol (albuterol) adalah obat pelega napas cepat (*reliever*) yang bekerja melalui mekanisme:
-A. Agonis reseptor beta-2 adrenergik kerja pendek (SABA) yang merelaksasi otot polos bronkus
-B. Antagonis reseptor beta-1 di jantung
-C. Antibiotik spektrum luas untuk bronkus
-D. Diuretik untuk mengurangi cairan paru
-E. Antihistamin generasi pertama
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Asma Bronkial & Eksaserbasi Akut meliputi...
+   - A. riwayat atopi/rinitis alergi/eksim, paparan alergen (tungau debu, bulu hewan), asap rokok/polusi, infeksi virus saluran napas, udara dingin, atau obat (NSAID/$\beta$-blocker non-selektif)
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — riwayat atopi/rinitis alergi/eksim, paparan alergen (tungau debu, bulu hewan), asap rokok/polusi, infeksi virus saluran napas, udara dingin, atau obat (NSAID/$\beta$-blocker non-selektif) berkaitan langsung dengan risiko timbulnya atau perburukan Asma Bronkial & Eksaserbasi Akut.
 
-8. Kortikosteroid inhalasi (ICS, seperti budesonid atau flutikason) digunakan sebagai obat pengontrol (*controller*) asma karena berfungsi untuk:
-A. Menekan inflamasi kronis pada mukosa saluran napas
-B. Membunuh virus penyebab flu secara langsung
-C. Meningkatkan produksi mukus bronkus
-D. Merangsang batuk berdahak terus-menerus
-E. Menggantikan oksigen di alveolus
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Asma Bronkial & Eksaserbasi Akut (bila tidak ada kontraindikasi) adalah...
+   - A. pada eksaserbasi akut: oksigenasi sesuai target, bronkodilator kerja cepat inhalasi (SABA ± ipratropium pada derajat berat), dan kortikosteroid sistemik dini; pada kontrol jangka panjang: terapi berbasis ICS sesuai pedoman GINA
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — pada eksaserbasi akut: oksigenasi sesuai target, bronkodilator kerja cepat inhalasi (SABA ± ipratropium pada derajat berat), dan kortikosteroid sistemik dini; pada kontrol jangka panjang: terapi berbasis ICS sesuai pedoman GINA merupakan fondasi penatalaksanaan awal pada Asma Bronkial & Eksaserbasi Akut.
 
-9. Edukasi sederhana namun wajib dilakukan pasien setiap selesai menggunakan inhaler kortikosteroid (ICS) adalah:
-A. Menahan napas selama 2 menit
-B. Berkumur air bersih lalu membuangnya untuk mencegah kandidiasis oral (jamur mulut)
-C. Langsung tidur telentang tanpa minum
-D. Menghindari makan selama 6 jam
-E. Mengonsumsi antibiotik profilaksis
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Asma Bronkial & Eksaserbasi Akut adalah...
+   - A. *silent chest* (suara napas menghilang), sianosis/$	ext{SpO}_2 < 90\%$, hanya mampu mengucapkan kata terputus, kelelahan otot napas, bradikardia/hipotensi, atau penurunan kesadaran
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — *silent chest* (suara napas menghilang), sianosis/$	ext{SpO}_2 < 90\%$, hanya mampu mengucapkan kata terputus, kelelahan otot napas, bradikardia/hipotensi, atau penurunan kesadaran menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-10. Manakah di antara faktor berikut yang merupakan pemicu (*trigger*) umum kekambuhan asma?
-A. Tungau debu rumah, asap rokok, udara dingin, dan infeksi virus saluran napas
-B. Minum air putih hangat
-C. Tidur cukup 8 jam
-D. Konsumsi sayur hijau rebus
-E. Latihan pernapasan perlahan di ruangan bersih
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Asma Bronkial & Eksaserbasi Akut?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-11. Seorang wanita 22 tahun dengan riwayat asma datang ke IGD karena sesak napas sejak 3 jam lalu. Ia masih mampu berbicara dalam frasa pendek, frekuensi napas 26x/menit, nadi 110x/menit, SpO2 93%, dan terdengar mengi ekspirasi di kedua lapang paru. Penanganan awal lini pertama di IGD adalah:
-A. Nebulisasi/inhalasi SABA (salbutamol) + oksigenasi target SpO2 93–95% + kortikosteroid sistemik
-B. Pemberian propranolol oral untuk menurunkan denyut nadi
-C. Pemberian sedatif diazepam IV agar pasien tenang
-D. Antibiotik meropenem IV tanpa bronkodilator
-E. Langsung dilakukan torakosentesis
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Asma Bronkial & Eksaserbasi Akut adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-12. Menurut pedoman GINA terbaru, mengapa penggunaan SABA tunggal (*SABA-only*) tanpa kortikosteroid inhalasi (ICS) **tidak lagi direkomendasikan** untuk pengobatan asma dewasa dan remaja?
-A. Karena SABA tidak bisa melebarkan bronkus sama sekali
-B. Karena SABA tunggal tidak mengatasi inflamasi dasar saluran napas dan meningkatkan risiko eksaserbasi berat serta kematian terkait asma
-C. Karena SABA menyebabkan kandidiasis oral berat
-D. Karena SABA harus selalu disuntikkan intravena
-E. Karena SABA hanya efektif pada anak di bawah 2 tahun
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Asma Bronkial & Eksaserbasi Akut meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-13. Seorang anak 9 tahun sering mengeluh batuk dan sesak setiap malam saat bermain dengan kucing peliharaan, serta memiliki riwayat eksim (dermatitis atopik) sejak bayi. Kondisi klinis ini mencerminkan konsep:
-A. Trias Virchow
-B. Atopic march (penyakit atopi berbasis IgE)
-C. Trias Beck
-D. Sindrom nefrotik
-E. Trias Cushing
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Asma Bronkial & Eksaserbasi Akut?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
-14. Seorang pasien asma serangan berat di IGD semula memiliki mengi keras dan takipnea 34x/menit. Tiga puluh menit kemudian pasien tampak lelah, mulai mengantuk, mengi justru menghilang (*silent chest*), dan hasil AGD menunjukkan PaCO2 naik dari 32 mmHg menjadi 48 mmHg dengan pH 7,30. Interpretasi dan langkah prioritasnya adalah:
-A. Asma sudah membaik karena mengi menghilang; pasien boleh dipulangkan
-B. Ancaman gagal napas akut (*life-threatening asthma*); segera siapkan manajemen jalan napas/intubasi, lanjutkan bronkodilator kontinu + ipratropium + steroid IV + pertimbangkan MgSO4 IV
-C. Cukup ganti oksigen ke kanul nasal 1 L/menit
-D. Berikan natrium bikarbonat oral dan observasi di ruang tunggu
-E. Hentikan seluruh bronkodilator karena kadar CO2 sudah normal
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Pada pasien asma serangan berat yang tidak merespons optimal terhadap nebulisasi SABA + ipratropium bromida dan kortikosteroid sistemik, pemberian **Magnesium Sulfat (MgSO4) 2 gram IV perlahan** bermanfaat karena mekanisme:
-A. Mengaktifkan reseptor muskarinik M3 di bronkus
-B. Menghambat influks kalsium ke dalam sel otot polos bronkus sehingga memicu bronkodilatasi tambahan
-C. Meningkatkan sekresi katekolamin dari medula adrenal
-D. Menurunkan afinitas hemoglobin terhadap oksigen
-E. Memblokir sintesis antibodi IgE dalam 10 menit
+11. **(Klinik)** Pasien usia 22 tahun dengan riwayat asma datang ke IGD sesak napas, bicara hanya sepenggal kalimat, RR 30x/menit, mengi difus bilateral, dan $\text{SpO}_2$ $91\%$.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Eksaserbasi asma sedang–berat memerlukan oksigenasi terukur, inhalasi SABA berulang (± ipratropium), dan kortikosteroid sistemik dini sambil menilai respons klinis.
 
-**Kunci Jawaban:**
-1. A
-2. B
-3. B
-4. B
-5. B
-6. A
-7. A
-8. A
-9. B
-10. A
-11. A
-12. B
-13. B
-14. B
-15. B
+12. **(Klinik)** Mengapa monoterapi SABA saja tanpa kortikosteroid inhalasi (ICS) tidak lagi dianjurkan sebagai terapi tunggal jangka panjang pada asma dewasa?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — SABA hanya meredakan bronkospasme sementara tanpa menekan inflamasi saluran napas sehingga meningkatkan risiko eksaserbasi berat.
+
+13. **(Klinik)** Apa yang wajib dievaluasi pada pasien asma yang sering kambuh meski sudah mendapat resep inhaler pengontrol?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Teknik penggunaan inhaler (dan *spacer*), kepatuhan obat, penghindaran pemicu di rumah/kerja, serta komorbiditas seperti rinitis alergi atau GERD.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada eksaserbasi asma berat yang tidak responsif terhadap inhalasi SABA–ipratropium dan kortikosteroid sistemik (*near-fatal asthma*), terapi tambahan dan eskalasi meliputi...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pemberian magnesium sulfat ($\text{MgSO}_4$) intravena sesuai protokol, pemantauan ketat AGD/retensi $\text{CO}_2$ (waspadai normokapnia/hiperkapnia sebagai tanda kelelahan), serta kesiapan perawatan ICU/intubasi.
+
+15. **(PPDS)** Mengapa hasil AGD dengan $\text{PaCO}_2$ normal atau meningkat pada pasien serangan asma berat yang takipnea merupakan tanda bahaya kritis?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pasien serangan asma berat seharusnya hiperventilasi (hipokapnia); naiknya $\text{PaCO}_2$ ke batas normal/tinggi menandakan kelelahan otot napas dan ancaman gagal napas akut.
+
+## Referensi
+
+[^1]: GINA (*Global Initiative for Asthma*). *Global Strategy for Asthma Management and Prevention*.
+[^2]: PDPI. *Pedoman Diagnosis & Penatalaksanaan Asma di Indonesia*.

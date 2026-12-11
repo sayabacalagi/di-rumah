@@ -1,128 +1,142 @@
 ---
 title: "Pre-Postest: Kejang Demam Anak"
-topic_last_updated: "2026-12-09"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Kejang Demam Anak** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Kejang Demam Anak
 
-1. Definisi **Kejang Demam** menurut konsensus IDAI adalah bangkitan kejang yang terjadi pada anak berusia **6 bulan hingga 5 tahun** yang mengalami kenaikan suhu tubuh (**> 38°C** dengan metode pengukuran suhu apa pun) yang:
-A. Disebabkan oleh infeksi langsung di otak seperti meningitis
-B. **TIDAK disebabkan oleh proses intrakranial (bukan infeksi SSP, bukan gangguan elektrolit/metabolik akut, dan tanpa riwayat kejang tanpa demam sebelumnya)**
-C. Selalu berlangsung lebih dari 1 jam
-D. Hanya terjadi pada bayi baru lahir usia < 28 hari
-E. Selalu meninggalkan kelumpuhan permanen
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Kejang Demam Sederhana & Kompleks pada Anak** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Berdasarkan klasifikasi IDAI, **Kejang Demam Sederhana (KDS)** memiliki karakteristik:
-A. **Berlangsung singkat (< 15 menit), bentuk kejang umum (tonik dan/atau klonik), dan tidak berulang dalam waktu 24 jam**
-B. Berlangsung > 30 menit dan selalu fokal satu sisi tubuh
-C. Berulang 4 kali dalam 24 jam
-D. Selalu disertai penurunan kesadaran berkepanjangan selama 2 hari
-E. Hanya terjadi pada anak usia > 10 tahun
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Sebaliknya, suatu kejang demam diklasifikasikan sebagai **Kejang Demam Kompleks (KDK)** apabila memenuhi **minimal satu** ciri berikut:
-A. **Durasi > 15 menit, ATAU kejang fokal/parsial satu sisi (atau umum didahului parsial), ATAU berulang lebih dari 1 kali dalam 24 jam**
-B. Suhu tubuh 38,5°C dengan durasi kejang 2 menit
-C. Anak menangis kencang setelah kejang berhenti
-D. Penyebab demamnya adalah ISPA virus biasa
-E. Anak berusia 2 tahun
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Penyebab demam yang paling sering memicu terjadinya kejang demam pada anak adalah:
-A. **Infeksi virus ekstrakranial ringan (seperti ISPA, roseola infantum/HHV-6, otitis media akut, atau gastroenteritis)**
-B. Tumor otak ganas
-C. Perdarahan intraventrikular
-D. Gagal ginjal kronis
-E. Sirosis hati
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Kejang Demam Sederhana & Kompleks pada Anak adalah...
+   - A. bangkitan kejang pada anak usia 6 bulan–5 tahun yang dipicu kenaikan suhu tubuh ($> 38^\circ\text{C}$) akibat proses ekstrakranial tanpa bukti infeksi sistem saraf pusat, gangguan metabolik berat, atau riwayat kejang tanpa demam sebelumnya
+   - B. Kelainan refraksi astigmatisme ringan
+   - C. Cedera ligamen pergelangan kaki kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar sublingual fisiologis
+   - **Kunci Jawaban: A** — bangkitan kejang pada anak usia 6 bulan–5 tahun yang dipicu kenaikan suhu tubuh ($> 38^\circ\text{C}$) akibat proses ekstrakranial tanpa bukti infeksi sistem saraf pusat, gangguan metabolik berat, atau riwayat kejang tanpa demam sebelumnya merupakan dasar patofisiologi utama pada Kejang Demam Sederhana & Kompleks pada Anak.
 
-5. Obat lini pertama yang diberikan orang tua di rumah (pre-hospital) apabila anak sedang mengalami kejang demam aktif yang berlangsung > 5 menit adalah:
-A. Parasetamol sirup dipaksakan lewat mulut saat kejang
-B. **Diazepam rektal** (dosis 5 mg untuk BB < 12 kg; 10 mg untuk BB >= 12 kg)
-C. Asam valproat oral saat anak tidak sadar
-D. Kopi hitam dingin disendokkan ke mulut
-E. Antibiotik amoksisilin oral
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Kejang Demam Sederhana & Kompleks pada Anak meliputi...
+   - A. kejang tonik-klonik umum (atau fokal pada kejang demam kompleks) disertai demam; kejang demam sederhana berlangsung $< 15$ menit, bersifat umum, dan tidak berulang dalam 24 jam
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — kejang tonik-klonik umum (atau fokal pada kejang demam kompleks) disertai demam; kejang demam sederhana berlangsung $< 15$ menit, bersifat umum, dan tidak berulang dalam 24 jam merupakan manifestasi klinis utama pada Kejang Demam Sederhana & Kompleks pada Anak.
 
-6. Tindakan pertolongan pertama yang **BENAR** bagi orang tua saat melihat anaknya sedang kejang demam di rumah adalah:
-A. Memasukkan sendok logam ke mulut anak agar lidah tidak tergigit
-B. **Tetap tenang, membaringkan anak di tempat aman dengan posisi miring (*recovery position*), melonggarkan pakaian terutama di leher, tidak memasukkan apa pun ke mulut, dan mencatat durasi kejang**
-C. Menahan paksa lengan dan kaki anak sekuat tenaga
-D. Menyiram anak dengan air es segera
-E. Memberikan obat penurun panas sirup saat anak masih kaku kejang
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau evaluasi keparahan Kejang Demam Sederhana & Kompleks pada Anak adalah...
+   - A. anamnesis & pemeriksaan fisik/neurologis cermat untuk mencari sumber demam dan menyingkirkan infeksi SSP; pungsi lumbal/EEG/pencitraan tidak rutin pada kejang demam sederhana yang kembali sadar penuh tanpa tanda meningeal
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — anamnesis & pemeriksaan fisik/neurologis cermat untuk mencari sumber demam dan menyingkirkan infeksi SSP; pungsi lumbal/EEG/pencitraan tidak rutin pada kejang demam sederhana yang kembali sadar penuh tanpa tanda meningeal membantu menegakkan diagnosis dan stratifikasi keparahan Kejang Demam Sederhana & Kompleks pada Anak.
 
-7. Obat antipiretik (seperti parasetamol 10–15 mg/kgBB/kali atau ibuprofen 5–10 mg/kgBB/kali) pada anak dengan kejang demam bertujuan untuk:
-A. **Menurunkan demam dan membuat anak lebih nyaman** (meskipun pemberian antipiretik rutin **tidak terbukti** mencegah berulangnya kejang demam)
-B. Menyembuhkan epilepsi permanen
-C. Menghentikan kejang yang sedang berlangsung dalam 10 detik
-D. Menggantikan diazepam intravena
-E. Membunuh semua virus penyebab demam
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Kejang Demam Sederhana & Kompleks pada Anak meliputi...
+   - A. usia 6 bulan–5 tahun (puncak 12–18 bulan), riwayat kejang demam pada orang tua/saudara kandung, serta infeksi virus/bakteri akut pemicu demam cepat
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — usia 6 bulan–5 tahun (puncak 12–18 bulan), riwayat kejang demam pada orang tua/saudara kandung, serta infeksi virus/bakteri akut pemicu demam cepat berkaitan langsung dengan risiko timbulnya atau perburukan Kejang Demam Sederhana & Kompleks pada Anak.
 
-8. Apakah anak dengan **Kejang Demam Sederhana (KDS)** pertama kali yang kembali sadar penuh, aktif, dan tanpa tanda infeksi SSP memerlukan pemeriksaan **EEG atau CT/MRI kepala rutin**?
-A. Wajib EEG dan MRI kepala pada 100% kasus
-B. **Tidak diperlukan secara rutin** (EEG tidak memprediksi berulangnya kejang demam maupun risiko epilepsi di kemudian hari)
-C. Wajib CT scan kepala setiap kali anak demam
-D. Wajib punksi lumbal pada semua anak usia 4 tahun yang sadar penuh
-E. Wajib biopsi otot
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Kejang Demam Sederhana & Kompleks pada Anak (bila tidak ada kontraindikasi) adalah...
+   - A. saat kejang aktif: posisikan miring aman, jaga jalan napas (jangan masukkan benda ke mulut), berikan diazepam rektal/IV sesuai protokol bila kejang berlangsung $\ge 5$ menit; setelah berhenti: antipiretik untuk kenyamanan anak dan atasi sumber infeksi
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — saat kejang aktif: posisikan miring aman, jaga jalan napas (jangan masukkan benda ke mulut), berikan diazepam rektal/IV sesuai protokol bila kejang berlangsung $\ge 5$ menit; setelah berhenti: antipiretik untuk kenyamanan anak dan atasi sumber infeksi merupakan fondasi penatalaksanaan awal pada Kejang Demam Sederhana & Kompleks pada Anak.
 
-9. Bagaimana prognosis jangka panjang sebagian besar anak yang mengalami **Kejang Demam Sederhana (KDS)**?
-A. Hampir pasti mengalami retardasi mental berat
-B. **Sangat baik (jinak): perkembangan intelektual/kognitif normal, tidak menyebabkan kerusakan otak, dan risiko epilepsi hanya sedikit lebih tinggi dari populasi umum (~2–5%)**
-C. 80% akan meninggal sebelum usia 10 tahun
-D. 90% pasti menjadi epilepsi refrakter
-E. Tidak boleh mendapatkan imunisasi dasar lagi
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Kejang Demam Sederhana & Kompleks pada Anak adalah...
+   - A. kejang berlangsung $\ge 15$ menit atau berulang dalam 24 jam, kejang fokal, anak tidak sadar penuh pasca-kejang, kaku kuduk/ubun-ubun membonjol, atau usia $< 6$ bulan
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — kejang berlangsung $\ge 15$ menit atau berulang dalam 24 jam, kejang fokal, anak tidak sadar penuh pasca-kejang, kaku kuduk/ubun-ubun membonjol, atau usia $< 6$ bulan menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-10. Faktor risiko utama yang meningkatkan kemungkinan **berulangnya kejang demam** pada anak di kemudian hari meliputi:
-A. **Usia saat kejang pertama < 12–15 bulan, riwayat kejang demam pada keluarga derajat pertama, suhu tubuh yang relatif rendah saat kejang, dan interval waktu singkat antara mulai demam dengan timbulnya kejang**
-B. Anak berjenis kelamin perempuan usia 4 tahun
-C. Anak mendapat ASI eksklusif
-D. Berat badan anak normal sesuai kurva WHO
-E. Anak sudah mendapat imunisasi lengkap
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Kejang Demam Sederhana & Kompleks pada Anak?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-11. Seorang anak usia 18 bulan (BB 10 kg) dibawa ke IGD dalam kondisi **masih kejang tonik-klonik umum** sejak 7 menit lalu, suhu 39,2°C. Akses infus belum terpasang. Langkah tatalaksana awal yang paling tepat sesuai algoritma kejang akut IDAI adalah:
-A. **Amankan jalan napas & beri oksigen, berikan Diazepam rektal 5 mg segera (0,5 mg/kgBB) sambil memasang akses IV; bila 5 menit masih kejang dapat diulang atau berikan Diazepam IV 0,2–0,5 mg/kgBB perlahan**
-B. Langsung berikan Fenitoin oral
-C. Tunggu 15 menit lagi apakah kejang berhenti sendiri
-D. Berikan parasetamol suppositoria saja tanpa antikonvulsan
-E. Langsung lakukan punksi lumbal saat anak masih kejang aktif
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Kejang Demam Sederhana & Kompleks pada Anak adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-12. Seorang bayi usia **8 bulan** datang dengan demam 39,4°C, kejang tonik-klonik 10 menit, dan setelah kejang tampak **letargi (tidak kembali aktif), ubun-ubun besar agak membonjol, serta belum pernah mendapat imunisasi Hib dan PCV**. Pemeriksaan penunjang yang **sangat dianjurkan** untuk menyingkirkan meningitis adalah:
-A. Foto polos abdomen
-B. **Punksi lumbal (analisis CSS)** (sangat dianjurkan pada anak < 12 bulan dengan kecurigaan meningitis atau status imunisasi Hib/PCV tidak lengkap/tidak jelas)
-C. Pemeriksaan spirometri
-D. Pemeriksaan EKG 12 sadapan
-E. Tes alergi kulit
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Kejang Demam Sederhana & Kompleks pada Anak meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-13. Seorang anak usia 2 tahun mengalami KDS pertama kali selama 3 menit setelah pilek; saat di IGD anak sudah sadar penuh, ceria, bermain, dan pemeriksaan fisik normal selain faring hiperemis. Ibu sangat cemas dan meminta obat kejang diminum setiap hari selama 2 tahun. Edukasi berbasis bukti yang paling tepat adalah:
-A. Langsung meresepkan fenobarbital harian selama 3 tahun
-B. **Menjelaskan bahwa pengobatan rumatan jangka panjang (asam valproat/fenobarbital harian) TIDAK dianjurkan pada KDS karena efek sampingnya lebih besar daripada manfaatnya; cukup edukasi penanganan kejang di rumah, antipiretik saat demam, dan diazepam rektal bila diperlukan**
-C. Melarang anak menjalani seluruh imunisasi berikutnya
-D. Menyarankan anak tidak boleh sekolah hingga usia 12 tahun
-E. Meresepkan diazepam IV untuk disuntikkan sendiri di rumah
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Kejang Demam Sederhana & Kompleks pada Anak?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
-14. Pada kondisi sangat selektif di mana **profilaksis intermiten** (saat anak sedang demam) dipertimbangkan menurut IDAI—misalnya kejang demam sangat sering (>= 4 kali/tahun), kelainan neurologis berat, atau usia < 6 bulan—obat yang dapat diberikan selama 48 jam pertama demam adalah:
-A. **Diazepam oral (0,3 mg/kgBB tiap 8 jam) atau diazepam rektal (0,5 mg/kgBB tiap 8 jam) saat suhu > 38,5°C**
-B. Fenitoin oral selama 2 hari
-C. Karbamazepin oral dosis tunggal
-D. Aspirin dosis tinggi
-E. Klorpromazin oral
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Apabila kejang pada anak usia 3 tahun **tidak berhenti** setelah pemberian benzodiazepin (diazepam rektal/IV atau midazolam) sebanyak 2 kali dosis adekuat (memasuki **status epileptikus**), obat **lini kedua intravena** yang direkomendasikan sesuai algoritma IDAI adalah:
-A. **Fenitoin IV (loading dose 20 mg/kgBB diencerkan dalam NaCl 0,9%, kecepatan maks 1 mg/kgBB/menit) ATAU Fenobarbital IV (20 mg/kgBB) / Levetirasetam IV** sambil memantau napas dan hemodinamik
-B. Parasetamol IV dosis ganda
-C. Diazepam rektal diulang hingga 6 kali
-D. Amoksisilin IV dosis tinggi
-E. Oralit melalui sonde lambung
+11. **(Klinik)** Anak usia 18 bulan mengalami kejang kelojotan seluruh tubuh selama 3 menit saat demam $39{,}2^\circ\text{C}$ karena ISPA; di IGD anak sadar penuh, aktif, tanpa kaku kuduk.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Kriteria sesuai kejang demam sederhana (umum, $< 15$ menit, tunggal); fokus pada tatalaksana sumber demam, antipiretik, dan edukasi orang tua.
 
-**Kunci Jawaban:**
-1. B
-2. A
-3. A
-4. A
-5. B
-6. B
-7. A
-8. B
-9. B
-10. A
-11. A
-12. B
-13. B
-14. A
-15. A
+12. **(Klinik)** Anak usia 2 tahun mengalami kejang pada sisi tubuh kanan selama 20 menit saat demam tinggi.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Kejang fokal dan durasi $> 15$ menit tergolong **kejang demam kompleks** yang memerlukan evaluasi neurologis lebih ketat untuk menyingkirkan infeksi SSP atau kelainan struktural.
+
+13. **(Klinik)** Edukasi paling penting bagi orang tua anak dengan riwayat kejang demam sederhana adalah...
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Menjelaskan bahwa kejang demam sederhana umumnya berprognosis baik (tidak menyebabkan kerusakan otak), cara pertolongan pertama aman saat kejang, penggunaan diazepam rektal bila diresepkan, dan kapan harus segera ke IGD.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada bayi usia $< 12$ bulan yang datang dengan kejang disertai demam, mengapa kewaspadaan terhadap meningitis dan pertimbangan pungsi lumbal jauh lebih tinggi dibanding anak lebih besar?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Pada bayi $< 12$ bulan, tanda rangsang meningeal (seperti kaku kuduk) sering tidak muncul atau samar sehingga infeksi SSP lebih mudah terlewat tanpa evaluasi cermat.
+
+15. **(PPDS)** Apakah pemberian antikonvulsan rumatan jangka panjang (seperti fenobarbital/asam valproat setiap hari) dianjurkan rutin pada anak dengan kejang demam sederhana?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Tidak dianjurkan rutin karena risiko efek samping obat melebihi manfaatnya pada kejang demam sederhana yang jinak; terapi rumatan hanya dipertimbangkan secara sangat selektif oleh spesialis saraf anak.
+
+## Referensi
+
+[^1]: IDAI. *Rekomendasi Penatalaksanaan Kejang Demam*.
+[^2]: AAP Clinical Practice Guideline: Febrile Seizures.

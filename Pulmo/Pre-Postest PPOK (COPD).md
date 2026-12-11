@@ -1,128 +1,142 @@
 ---
-title: "Pre-Postest: PPOK (COPD)"
-topic_last_updated: "2026-12-08"
+title: "Pre-Postest: PPOK (Penyakit Paru Obstruktif Kronik)"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Penyakit Paru Obstruktif Kronik (PPOK / COPD)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: PPOK (Penyakit Paru Obstruktif Kronik)
 
-1. Faktor risiko utama dan paling dominan penyebab Penyakit Paru Obstruktif Kronik (PPOK) di seluruh dunia adalah:
-A. Paparan asap rokok jangka panjang (perokok aktif maupun pasif) dan polusi biomassa
-B. Konsumsi makanan tinggi gula
-C. Kurang paparan sinar matahari pagi
-D. Infeksi cacing usus berulang
-E. Kebiasaan minum air es
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Penyakit Paru Obstruktif Kronik (PPOK)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Berbeda dengan asma yang obstruksinya bersifat reversibel, karakteristik utama hambatan aliran udara pada PPOK adalah:
-A. Persisten (tidak sepenuhnya reversibel) dan umumnya bersifat progresif
-B. Hilang total dalam 5 menit tanpa obat
-C. Hanya muncul saat pasien tertawa
-D. Selalu sembuh sendiri pada usia di atas 60 tahun
-E. Tidak pernah menimbulkan sesak napas
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Dua komponen patologis utama yang membangun spektrum PPOK adalah:
-A. Bronkitis kronis dan emfisema
-B. Pneumonia lobaris dan efusi pleura
-C. Asma alergi dan rinitis alergi
-D. Fibrosis paru idiopatik dan sarkoidosis
-E. Tuberkulosis milier dan pneumotoraks
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Definisi klinis **bronkitis kronis** adalah batuk produktif berdahak yang berlangsung setidaknya:
-A. 3 hari berturut-turut dalam 1 minggu
-B. 3 bulan per tahun selama minimal 2 tahun berturut-turut (setelah menyingkirkan penyebab lain)
-C. 2 minggu sekali setiap musim hujan
-D. 1 bulan pasca-infeksi virus influenza
-E. 6 bulan hanya pada malam hari
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Penyakit Paru Obstruktif Kronik (PPOK) adalah...
+   - A. keterbatasan aliran udara persisten dan progresif akibat abnormalitas saluran napas (bronkitis kronik) dan/atau kerusakan parenkim alveolar (emfisema) yang dipicu paparan partikel/gas berbahaya kronik
+   - B. Kelainan refraksi astigmatisme ringan
+   - C. Cedera ligamen pergelangan kaki kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar sublingual fisiologis
+   - **Kunci Jawaban: A** — keterbatasan aliran udara persisten dan progresif akibat abnormalitas saluran napas (bronkitis kronik) dan/atau kerusakan parenkim alveolar (emfisema) yang dipicu paparan partikel/gas berbahaya kronik merupakan dasar patofisiologi utama pada Penyakit Paru Obstruktif Kronik (PPOK).
 
-5. Perubahan struktur paru yang terjadi pada **emfisema** adalah:
-A. Pelebaran abnormal dan destruksi permanen dinding alveolus distal dari bronkiolus terminalis
-B. Penebalan katup mitral jantung
-C. Penyumbatan trakea oleh benda asing
-D. Pertumbuhan kista berisi cairan di pleura
-E. Kalsifikasi seluruh tulang iga
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Penyakit Paru Obstruktif Kronik (PPOK) meliputi...
+   - A. sesak napas progresif kronik (memburuk saat aktivitas), batuk kronik produktif/non-produktif, ekspirasi memanjang, mengi/ronki, *barrel chest*, atau *pursed-lip breathing*
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — sesak napas progresif kronik (memburuk saat aktivitas), batuk kronik produktif/non-produktif, ekspirasi memanjang, mengi/ronki, *barrel chest*, atau *pursed-lip breathing* merupakan manifestasi klinis utama pada Penyakit Paru Obstruktif Kronik (PPOK).
 
-6. Gejala khas yang biasanya berkembang perlahan selama bertahun-tahun pada pasien PPOK usia > 40 tahun adalah:
-A. Sesak napas progresif (memberat saat aktivitas), batuk kronis, dan produksi sputum kronis
-B. Demam tinggi mendadak 40°C selama 12 jam
-C. Batuk darah masif sejak hari pertama lahir
-D. Nyeri telinga akut bilateral
-E. Ruam kemerahan gatal di kedua pipi
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau evaluasi keparahan Penyakit Paru Obstruktif Kronik (PPOK) adalah...
+   - A. spirometri pascabronkodilator (rasio $\text{FEV}_1/\text{FVC} < 0{,}70$ mengonfirmasi obstruksi persisten), foto toraks untuk menyingkirkan diagnosis banding, serta oksimetri/AGD saat eksaserbasi
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — spirometri pascabronkodilator (rasio $\text{FEV}_1/\text{FVC} < 0{,}70$ mengonfirmasi obstruksi persisten), foto toraks untuk menyingkirkan diagnosis banding, serta oksimetri/AGD saat eksaserbasi membantu menegakkan diagnosis dan stratifikasi keparahan Penyakit Paru Obstruktif Kronik (PPOK).
 
-7. Tanda pemeriksaan fisik klasik akibat hiperinflasi paru kronis pada pasien PPOK lanjut adalah:
-A. Dada berbentuk tong (*barrel chest*) dan sela iga melebar
-B. Suara perkusi redup pekak di seluruh dada
-C. Iktus kordis sangat kuat dan menonjol
-D. Pembesaran kelenjar tiroid difus
-E. Sianosis hanya pada daun telinga kanan
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Penyakit Paru Obstruktif Kronik (PPOK) meliputi...
+   - A. riwayat merokok jangka panjang, paparan asap biomassa/polusi kerja, infeksi paru berulang, atau defisiensi $\alpha_1$-antitripsin
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — riwayat merokok jangka panjang, paparan asap biomassa/polusi kerja, infeksi paru berulang, atau defisiensi $\alpha_1$-antitripsin berkaitan langsung dengan risiko timbulnya atau perburukan Penyakit Paru Obstruktif Kronik (PPOK).
 
-8. Kriteria diagnostik spirometri baku emas untuk menegakkan diagnosis PPOK menurut pedoman GOLD adalah:
-A. Rasio FEV1/FVC pasca-bronkodilator < 0,70
-B. Rasio FEV1/FVC pasca-bronkodilator > 0,90
-C. Peningkatan FEV1 > 50% setelah salbutamol
-D. Kapasitas vital paksa (FVC) selalu normal di atas 120%
-E. Tidak perlu spirometri cukup dari riwayat batuk
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Penyakit Paru Obstruktif Kronik (PPOK) (bila tidak ada kontraindikasi) adalah...
+   - A. berhenti merokok (intervensi terpenting), bronkodilator inhalasi (LABA/LAMA sesuai grup GOLD), rehabilitasi paru & vaksinasi; saat eksaserbasi: oksigenasi terkontrol (target $\text{SpO}_2$ $88\text{–}92\%$), bronkodilator kerja cepat, kortikosteroid sistemik singkat, dan antibiotik bila ada indikasi
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — berhenti merokok (intervensi terpenting), bronkodilator inhalasi (LABA/LAMA sesuai grup GOLD), rehabilitasi paru & vaksinasi; saat eksaserbasi: oksigenasi terkontrol (target $\text{SpO}_2$ $88\text{–}92\%$), bronkodilator kerja cepat, kortikosteroid sistemik singkat, dan antibiotik bila ada indikasi merupakan fondasi penatalaksanaan awal pada Penyakit Paru Obstruktif Kronik (PPOK).
 
-9. Intervensi paling efektif dan terbukti memperlambat laju penurunan fungsi paru serta menurunkan mortalitas pada pasien PPOK adalah:
-A. Berhenti merokok secara total (*smoking cessation*)
-B. Minum obat batuk sirup setiap hari seumur hidup
-C. Mengurangi asupan air putih harian
-D. Istirahat total di tempat tidur tanpa aktivitas fisik
-E. Konsumsi antibiotik setiap minggu tanpa infeksi
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Penyakit Paru Obstruktif Kronik (PPOK) adalah...
+   - A. sesak napas berat dengan penggunaan otot bantu napas masif, penurunan kesadaran/somnolen (curiga hiperkapnia akut), asidosis respiratorik, atau gagal napas/syok
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — sesak napas berat dengan penggunaan otot bantu napas masif, penurunan kesadaran/somnolen (curiga hiperkapnia akut), asidosis respiratorik, atau gagal napas/syok menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-10. Golongan obat utama yang menjadi tulang punggung terapi pemeliharaan PPOK stabil untuk mengurangi sesak dan mencegah eksaserbasi adalah:
-A. Bronkodilator kerja panjang (LABA dan/atau LAMA)
-B. Kortikosteroid oral dosis tinggi jangka panjang
-C. Antitusif narkotik rutin
-D. Antihistamin generasi pertama
-E. Diuretik tiazid harian
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Penyakit Paru Obstruktif Kronik (PPOK)?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-11. Seorang pria 64 tahun perokok 40 bungkus-tahun dengan PPOK datang dengan sesak memberat, volume dahak meningkat, dan warna dahak berubah menjadi kuning kehijauan sejak 3 hari lalu (eksaserbasi akut PPOK). Paket terapi awal yang paling tepat diberikan adalah:
-A. Bronkodilator kerja pendek (SABA + SAMA), kortikosteroid sistemik jangka pendek (5 hari), oksigenasi terkontrol, dan antibiotik (karena memenuhi kriteria Anthonisen: sesak + volume + purulensi sputum)
-B. Hentikan semua bronkodilator dan berikan oksigen 15 L/menit masker non-rebreathing terus-menerus
-C. Hanya berikan obat kumur antiseptik
-D. Berikan propranolol IV untuk mengurangi sesak
-E. Langsung lakukan pembedahan lobektomi paru
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Penyakit Paru Obstruktif Kronik (PPOK) adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-12. Pada pasien PPOK stabil yang mengalami eksaserbasi akut, target saturasi oksigen (SpO2) yang aman dan dianjurkan selama terapi oksigen adalah:
-A. 100% setiap saat menggunakan aliran setinggi mungkin
-B. 88–92% (titrasi terkontrol untuk mencegah hiperkapnia imbas oksigen)
-C. 70–75% agar pasien terbiasa hipoksia
-D. 98–100% dengan masker reservoir 15 L/menit
-E. Tidak boleh diberi oksigen sama sekali meski SpO2 80%
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Penyakit Paru Obstruktif Kronik (PPOK) meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-13. Seorang pria 38 tahun **tidak pernah merokok** mengalami emfisema berat yang dominan di lobus inferior (panasinar) disertai riwayat gangguan fungsi hati. Kelainan genetik yang paling mungkin mendasari PPOK awitan dini ini adalah:
-A. Defisiensi Alfa-1 Antitripsin (AAT)
-B. Fibrosis kistik murni tanpa kelainan hati
-C. Sindrom Marfan
-D. Sindrom Kartagener
-E. Talasemia beta minor
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Penyakit Paru Obstruktif Kronik (PPOK)?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
-14. Mengapa pemberian oksigen aliran tinggi berlebihan (SpO2 mendekati 100%) dapat memperburuk hiperkapnia dan asidosis respiratorik pada pasien PPOK eksaserbasi akut?
-A. Oksigen murni langsung merusak alveolus dalam 5 menit
-B. Terutama akibat hilangnya vasokonstriksi paru hipoksik (memperburuk *V/Q mismatch* dan ruang rugi), efek Haldane (melepaskan CO2 dari hemoglobin), serta sedikit penurunan dorongan napas
-C. Karena oksigen menghambat kerja salbutamol secara kimiawi
-D. Karena oksigen menyebabkan bronkospasme refleks segera
-E. Karena oksigen meningkatkan produksi bikarbonat ginjal dalam 10 menit
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Seorang pasien PPOK eksaserbasi akut tetap sesak berat setelah terapi nebulisasi dan steroid; hasil AGD menunjukkan pH 7,28, PaCO2 64 mmHg, dan PaO2 62 mmHg, namun pasien masih sadar dan kooperatif. Modalitas dukungan ventilasi lini pertama yang terbukti menurunkan angka intubasi dan mortalitas pada kondisi ini adalah:
-A. Intubasi endotrakeal segera tanpa mencoba modalitas lain
-B. Ventilasi Non-Invasif (*Non-Invasive Positive Pressure Ventilation* / NIV-BiPAP)
-C. Oksigen kanul nasal 1 L/menit saja tanpa evaluasi ulang
-D. Pemberian natrium bikarbonat IV bolus berulang
-E. Sedasi dalam dengan morfin IV
+11. **(Klinik)** Pria usia 63 tahun perokok berat 35 bungkus-tahun datang dengan sesak napas makin berat 3 hari, dahak bertambah banyak dan purulen, serta $\text{SpO}_2$ $86\%$.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Eksaserbasi akut PPOK dengan peningkatan sesak, volume, dan purulensi sputum memerlukan oksigenasi terukur (target $88\text{–}92\%$), bronkodilator inhalasi, kortikosteroid sistemik singkat, dan antibiotik empiris.
 
-**Kunci Jawaban:**
-1. A
-2. A
-3. A
-4. B
-5. A
-6. A
-7. A
-8. A
-9. A
-10. A
-11. A
-12. B
-13. A
-14. B
-15. B
+12. **(Klinik)** Mengapa pemberian oksigen aliran tinggi tanpa titrasi pada eksaserbasi PPOK dapat berbahaya?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Hiperoksia berlebihan pada pasien PPOK dengan retensi $\text{CO}_2$ kronik dapat memperburuk *V/Q mismatch*, efek Haldane, dan memicu hiperkapnia berat hingga asidosis respiratorik.
+
+13. **(Klinik)** Intervensi non-farmakologis apa yang paling terbukti memperlambat penurunan fungsi paru jangka panjang pada PPOK?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Berhenti merokok total, disertai rehabilitasi paru, latihan fisik terukur, dan vaksinasi (influenza/pneumokokus) sesuai pedoman.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada eksaserbasi akut PPOK dengan asidosis respiratorik ($\text{pH} < 7{,}35$ dan $\text{PaCO}_2$ meningkat) namun pasien masih sadar dan proteksi jalan napas baik, modalitas ventilasi lini pertama adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Ventilasi non-invasif (*NIV / BiPAP*) dini karena terbukti menurunkan kebutuhan intubasi, lama rawat, dan mortalitas.
+
+15. **(PPDS)** Bagaimana pendekatan pemilihan terapi inhalasi pemeliharaan pada pasien PPOK dengan riwayat eksaserbasi berulang dan eosinofil darah tinggi?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Kombinasi bronkodilator ganda (LABA + LAMA) dan penambahan kortikosteroid inhalasi (*triple therapy* LABA + LAMA + ICS) dipertimbangkan sesuai klasifikasi GOLD untuk menurunkan frekuensi eksaserbasi.
+
+## Referensi
+
+[^1]: GOLD (*Global Initiative for Chronic Obstructive Lung Disease*). *Global Strategy for the Diagnosis, Management, and Prevention of COPD*.
+[^2]: PDPI. *Pedoman Diagnosis & Penatalaksanaan PPOK di Indonesia*.
