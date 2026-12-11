@@ -895,15 +895,17 @@ export function LessonRunner({
                     >
                       Kembali ke soal
                     </button>
-                    <button
-                      type="button"
-                      disabled={submitting}
-                      onClick={() => void submitQuiz("pretest", false)}
-                      className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
-                      style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-                    >
-                      {submitting ? "Menilai…" : "Kunci pretest"}
-                    </button>
+                    {preQuestionIdx >= quiz.length - 1 && (
+                      <button
+                        type="button"
+                        disabled={submitting}
+                        onClick={() => void submitQuiz("pretest", false)}
+                        className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                        style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                      >
+                        {submitting ? "Menilai…" : "Kunci pretest"}
+                      </button>
+                    )}
                   </div>
                 </div>
               ) : (
