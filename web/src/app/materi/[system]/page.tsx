@@ -90,7 +90,7 @@ export default async function SystemDetailPage({
       }
     }
   } catch {
-    // Tetap tampilkan daftar submateri jika sesi belum login atau tabel tidak terjangkau
+    // Tetap tampilkan daftar submateri jika sesi belum login
   }
 
   const liteLessons: SystemLessonLite[] = sys.lessons.map((ls) => {
