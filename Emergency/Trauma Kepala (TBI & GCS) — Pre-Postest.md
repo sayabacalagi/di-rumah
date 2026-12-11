@@ -1,142 +1,142 @@
 ---
-title: "Pre-Postest: Trauma Kepala (TBI & GCS)"
+title: "Pre-Postest: Trauma Kepala (EDH, SDH & Basis Kranii) & HNP / Kauda Ekuina"
 authors: "Tim di-rumah"
 updated: "2026-12"
 ---
 
-# Pre-Postest: Trauma Kepala (TBI & GCS)
+# Pre-Postest: Trauma Kepala (EDH, SDH & Basis Kranii) & HNP / Kauda Ekuina
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Trauma Kepala (TBI & GCS)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme dasar yang paling menggambarkan Trauma Kepala (TBI & GCS) adalah...
-   - A. cedera traumatik pada otak dan struktur intrakranial yang dapat menimbulkan cedera primer mekanis maupun cedera sekunder akibat hipoksia, hipotensi, edema serebri, perdarahan, atau peningkatan TIK
-   - B. Kelainan refraksi lensa mata ringan
-   - C. Kerusakan ligamen krusiatum lutut akibat olahraga
-   - D. Infeksi jamur superfisial kuku kaki
-   - E. Pembesaran kelenjar parotis akibat gondongan biasa
-   - **Kunci Jawaban: A** — cedera traumatik pada otak dan struktur intrakranial yang dapat menimbulkan cedera primer mekanis maupun cedera sekunder akibat hipoksia, hipotensi, edema serebri, perdarahan, atau peningkatan TIK merupakan landasan patofisiologi utama pada Trauma Kepala (TBI & GCS).
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina adalah...
+   - A. ruptur arteri meningea media akibat fraktur tulang temporal membentuk hematoma bikonveks cepat membesar (EDH) vs robekan bridging veins pada lansia/alkoholik membentuk hematoma bulan sabit (SDH) vs penonjolan nukleus pulposus diskus intervertebralis menekan radiks saraf (HNP/iskialgia) atau menekan berkas saraf kauda ekuina secara masif (Sindrom Kauda Ekuina)
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — ruptur arteri meningea media akibat fraktur tulang temporal membentuk hematoma bikonveks cepat membesar (EDH) vs robekan bridging veins pada lansia/alkoholik membentuk hematoma bulan sabit (SDH) vs penonjolan nukleus pulposus diskus intervertebralis menekan radiks saraf (HNP/iskialgia) atau menekan berkas saraf kauda ekuina secara masif (Sindrom Kauda Ekuina) merupakan landasan patofisiologi utama pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina.
 
-2. **(Preklinik)** Keluhan atau temuan klinis yang sering mengarahkan evaluasi ke arah Trauma Kepala (TBI & GCS) meliputi...
-   - A. riwayat trauma kepala dengan penurunan kesadaran/amnesia, nyeri kepala/muntah, defisit neurologis fokal, atau tanda fraktur basis kranii (*raccoon eyes*, *Battle's sign*, otorea/rinorea CSS)
-   - B. Mata merah dengan ketajaman visus 6/6 tanpa nyeri
-   - C. Kuku menebal tanpa keluhan sistemik atau organ
-   - D. Rambut rontok ringan tanpa gangguan fungsi
-   - E. Pegal otot betis setelah duduk 5 menit
-   - **Kunci Jawaban: A** — riwayat trauma kepala dengan penurunan kesadaran/amnesia, nyeri kepala/muntah, defisit neurologis fokal, atau tanda fraktur basis kranii (*raccoon eyes*, *Battle's sign*, otorea/rinorea CSS) merupakan salah satu manifestasi klinis penting pada Trauma Kepala (TBI & GCS).
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina meliputi...
+   - A. pada EDH: riwayat trauma kepala -> pingsan sesaat -> sadar penuh sementara (LUCID INTERVAL!) -> lalu koma cepat + pupil anisokor ipsilateral; pada Fraktur Basis Kranii: mata rakun (raccoon eyes), memar belakang telinga (Battle's sign), hemotimpanum, dan otorea/rinorea CSS (halo sign); pada HNP lumbal: nyeri pinggang menjalar ke tungkai (iskialgia/Lasegue/SLR positif); pada SINDROM KAUDA EKUINA: nyeri pinggang + BAAL AREA PELANA (SADDLE ANESTHESIA) + RETENSIO URIN/INKONTINENSIA + kelemahan tungkai bilateral!
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — pada EDH: riwayat trauma kepala -> pingsan sesaat -> sadar penuh sementara (LUCID INTERVAL!) -> lalu koma cepat + pupil anisokor ipsilateral; pada Fraktur Basis Kranii: mata rakun (raccoon eyes), memar belakang telinga (Battle's sign), hemotimpanum, dan otorea/rinorea CSS (halo sign); pada HNP lumbal: nyeri pinggang menjalar ke tungkai (iskialgia/Lasegue/SLR positif); pada SINDROM KAUDA EKUINA: nyeri pinggang + BAAL AREA PELANA (SADDLE ANESTHESIA) + RETENSIO URIN/INKONTINENSIA + kelemahan tungkai bilateral! merupakan manifestasi klinis utama pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang umum digunakan untuk membantu evaluasi Trauma Kepala (TBI & GCS) adalah...
-   - A. penilaian kesadaran dengan GCS dan pupil, stabilisasi jalan napas & servikal, CT kepala non-kontras sesuai indikasi klinis, dan pemantauan tanda vital/neurologis serial
-   - B. Audiometri nada murni pada seluruh kasus
-   - C. Tonometri Schiotz pada telinga luar
-   - D. Tes warna Ishihara
-   - E. Foto polos pergelangan tangan
-   - **Kunci Jawaban: A** — penilaian kesadaran dengan GCS dan pupil, stabilisasi jalan napas & servikal, CT kepala non-kontras sesuai indikasi klinis, dan pemantauan tanda vital/neurologis serial membantu mengonfirmasi atau menilai derajat/etiologi pada Trauma Kepala (TBI & GCS).
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina adalah...
+   - A. CT SCAN KEPALA NON-KONTRAS pada trauma kepala (EDH: hiperdens BIKONVEKS/LENTIFORM tidak melewati sutura; SDH: hiperdens/hipodens BULAN SABIT/CRESCENT melewati sutura!); MRI LUMBOSAKRAL DARURAT pada suspek Sindrom Kauda Ekuina!
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — CT SCAN KEPALA NON-KONTRAS pada trauma kepala (EDH: hiperdens BIKONVEKS/LENTIFORM tidak melewati sutura; SDH: hiperdens/hipodens BULAN SABIT/CRESCENT melewati sutura!); MRI LUMBOSAKRAL DARURAT pada suspek Sindrom Kauda Ekuina! berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina.
 
-4. **(Preklinik)** Faktor risiko atau pemicu yang relevan diperhatikan pada Trauma Kepala (TBI & GCS) meliputi...
-   - A. kecelakaan lalu lintas, jatuh dari ketinggian, kekerasan/benturan berenergi tinggi, usia lanjut, atau penggunaan antikoagulan/antiplatelet
-   - B. Minum air putih cukup dalam jumlah wajar
-   - C. Tidur malam teratur sesuai kebutuhan
-   - D. Memakai kacamata dengan ukuran tepat
-   - E. Menjaga kebersihan tangan rutin
-   - **Kunci Jawaban: A** — kecelakaan lalu lintas, jatuh dari ketinggian, kekerasan/benturan berenergi tinggi, usia lanjut, atau penggunaan antikoagulan/antiplatelet berkaitan dengan kerentanan atau perburukan pada Trauma Kepala (TBI & GCS).
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina meliputi...
+   - A. kecelakaan motor tanpa helm/jatuh (EDH/SDH); lansia dengan atrofi otak & pengguna antikoagulan (SDH kronik!); angkat beban berat posisi membungkuk/obesitas (HNP)
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — kecelakaan motor tanpa helm/jatuh (EDH/SDH); lansia dengan atrofi otak & pengguna antikoagulan (SDH kronik!); angkat beban berat posisi membungkuk/obesitas (HNP) berkaitan langsung dengan risiko timbulnya atau perburukan Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Trauma Kepala (TBI & GCS) (bila tidak ada kontraindikasi) adalah...
-   - A. proteksi jalan napas & servikal, oksigenasi dan pertahankan perfusi/tekanan darah adekuat (cegah hipoksia & hipotensi), evaluasi neurologis serial, serta pencitraan/rujukan bedah saraf sesuai indikasi
-   - B. Mengabaikan evaluasi klinis hingga gejala memburuk berat
-   - C. Memberikan terapi tanpa mempertimbangkan kondisi pasien
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina (bila tidak ada kontraindikasi) adalah...
+   - A. pada Trauma Kepala: stabilisasi ABCDE (cegah cedera otak sekunder: hindari hipoksia SpO2 < 90% & hipotensi TDS < 90!), JANGAN pasang NGT lewat hidung bila curiga Fraktur Basis Kranii (pasang OGT lewat mulut!), elevasi kepala 30 derajat, terapi hiperosmolar bila tanda herniasi, dan KRANIOTOMI EVAKUASI DARURAT bila EDH/SDH masif; pada HNP ringan: NSAID, aktivitas ringan, fisioterapi; pada SINDROM KAUDA EKUINA: KEGAWATAN BEDAH SARAF/ORTOPEDI -> DEKOMPRESI LAMINEKTOMI DARURAT (< 24-48 JAM)!
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — pada Trauma Kepala: stabilisasi ABCDE (cegah cedera otak sekunder: hindari hipoksia SpO2 < 90% & hipotensi TDS < 90!), JANGAN pasang NGT lewat hidung bila curiga Fraktur Basis Kranii (pasang OGT lewat mulut!), elevasi kepala 30 derajat, terapi hiperosmolar bila tanda herniasi, dan KRANIOTOMI EVAKUASI DARURAT bila EDH/SDH masif; pada HNP ringan: NSAID, aktivitas ringan, fisioterapi; pada SINDROM KAUDA EKUINA: KEGAWATAN BEDAH SARAF/ORTOPEDI -> DEKOMPRESI LAMINEKTOMI DARURAT (< 24-48 JAM)! merupakan fondasi penatalaksanaan awal pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina.
+
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina adalah...
+   - A. penurunan GCS >= 2 poin, pupil anisokor/herniasi, lucid interval EDH; SADDLE ANESTHESIA + RETENSIO URIN pada nyeri punggung bawah (Sindrom Kauda Ekuina — kelumpuhan & inkontinensia permanen bila operasi terlambat!)
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — penurunan GCS >= 2 poin, pupil anisokor/herniasi, lucid interval EDH; SADDLE ANESTHESIA + RETENSIO URIN pada nyeri punggung bawah (Sindrom Kauda Ekuina — kelumpuhan & inkontinensia permanen bila operasi terlambat!) menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
+
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
    - D. Menghentikan pemantauan tanda vital
-   - E. Menunda penanganan meski ada tanda bahaya
-   - **Kunci Jawaban: A** — proteksi jalan napas & servikal, oksigenasi dan pertahankan perfusi/tekanan darah adekuat (cegah hipoksia & hipotensi), evaluasi neurologis serial, serta pencitraan/rujukan bedah saraf sesuai indikasi menjadi langkah dasar penting pada Trauma Kepala (TBI & GCS).
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang harus segera diwaspadai pada Trauma Kepala (TBI & GCS) adalah...
-   - A. GCS $\le 8$ atau penurunan GCS $\ge 2$ poin, pupil anisokor/dilatasi, defisit neurologis fokal baru, kejang, muntah proyektil, atau tanda fraktur basis kranii/herniasi
-   - B. Perbaikan gejala dan stabilitas tanda vital
-   - C. Nafsu makan kembali normal
-   - D. Saturasi oksigen stabil dalam batas target
-   - E. Kesadaran penuh kompos mentis tanpa defisit baru
-   - **Kunci Jawaban: A** — GCS $\le 8$ atau penurunan GCS $\ge 2$ poin, pupil anisokor/dilatasi, defisit neurologis fokal baru, kejang, muntah proyektil, atau tanda fraktur basis kranii/herniasi menandakan potensi perburukan atau kegawatan yang memerlukan perhatian segera.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-7. **(Preklinik)** Mengapa penilaian riwayat dan pemeriksaan fisik terarah sangat penting sebelum menyimpulkan Trauma Kepala (TBI & GCS)?
-   - A. Untuk memastikan kecocokan temuan klinis serta menyingkirkan diagnosis banding atau penyebab lain yang menyerupai
-   - B. Karena anamnesis tidak diperlukan dalam praktik klinis
-   - C. Karena semua keluhan selalu memiliki satu penyebab yang sama
-   - D. Karena pemeriksaan fisik menggantikan pemantauan tanda vital
-   - E. Karena diagnosis tidak memengaruhi pilihan terapi
-   - **Kunci Jawaban: A** — Penilaian klinis terstruktur membantu membedakan diagnosis kerja dari diagnosis banding yang relevan.
-
-8. **(Preklinik)** Mengapa pemantauan respons terapi secara berkala diperlukan pada pasien dengan Trauma Kepala (TBI & GCS)?
-   - A. Untuk menilai perbaikan atau perburukan klinis, menyesuaikan terapi bila diperlukan, dan mendeteksi efek samping obat
-   - B. Karena terapi tidak pernah memengaruhi kondisi pasien
-   - C. Karena evaluasi hanya dilakukan 10 tahun kemudian
-   - D. Karena dosis obat tidak perlu disesuaikan
-   - E. Karena gejala selalu hilang permanen dalam 1 menit
-   - **Kunci Jawaban: A** — Pemantauan berkala memastikan efektivitas dan keamanan penatalaksanaan.
-
-9. **(Preklinik)** Peran edukasi pasien dan keluarga pada Trauma Kepala (TBI & GCS) terutama bertujuan untuk...
-   - A. Meningkatkan pemahaman mengenai kondisi, kepatuhan terapi, pencegahan pemicu, dan pengenalan tanda bahaya untuk mencari pertolongan cepat
-   - B. Menggantikan seluruh pemeriksaan medis dan obat
-   - C. Membuat pasien menghentikan obat tanpa konsultasi
-   - D. Mengabaikan tanda kegawatan di rumah
-   - E. Membatasi seluruh komunikasi dokter–pasien
-   - **Kunci Jawaban: A** — Edukasi yang jelas memperkuat kepatuhan serta deteksi dini perburukan di rumah.
-
-10. **(Preklinik)** Pada pendekatan multidisiplin/rujukan, kapan konsultasi atau rujukan ke tingkat layanan lebih tinggi dipertimbangkan pada Trauma Kepala (TBI & GCS)?
-   - A. Bila terdapat tanda bahaya, komplikasi, kasus berat/refrakter, atau kebutuhan pemeriksaan/intervensi spesialistik di luar kapasitas layanan awal
-   - B. Hanya bila pasien sembuh total tanpa keluhan
-   - C. Pada seluruh kasus ringan yang sudah tertangani aman tanpa risiko
-   - D. Bila tidak ada indikasi klinis maupun rujukan
-   - E. Setelah seluruh organ mengalami kegagalan terminal
-   - **Kunci Jawaban: A** — Rujukan tepat waktu sangat penting pada kasus berat, berkomplikasi, atau membutuhkan fasilitas/spesialis lanjutan.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Cedera Otak Traumatik (EDH, SDH, Fraktur Basis Kranii) & HNP / Sindrom Kauda Ekuina?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pasien jatuh dari sepeda motor dengan benturan kepala; saat di IGD GCS 13, pupil isokor reaktif, dan ada muntah berulang.
-   - A. Penatalaksanaan terarah sesuai kondisi klinis & pemantauan ketat
-   - B. Memulangkan tanpa evaluasi tanda vital maupun edukasi
-   - C. Menunda evaluasi hingga komplikasi berat muncul
-   - D. Memberikan terapi yang tidak relevan dengan keluhan
-   - E. Mengabaikan tanda bahaya yang ada
-   - **Kunci Jawaban: A** — Evaluasi neurologis serial, stabilisasi ABC/servikal, dan indikasi CT kepala non-kontras segera sangat penting pada trauma kepala.
+11. **(Klinik)** Pria 24 tahun kecelakaan motor sempat pingsan 2 menit lalu sadar dan bisa berbicara di IGD (GCS 15), namun 1 jam kemudian GCS anjlok menjadi 8 dengan pupil kanan melebar; CT kepala menunjukkan lesi hiperdens bikonveks (lensa cembung) di temporoparietal kanan.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Klasik untuk Epidural Hematoma (EDH — ruptur a. meningea media dengan lucid interval): stabilisasi ABC/intubasi, berikan terapi hiperosmolar bila ada tanda herniasi, dan lakukan kraniotomi evakuasi darurat segera.
 
-12. **(Klinik)** Pasien trauma kepala yang mengonsumsi antikoagulan datang meski awalnya tampak sadar penuh.
-   - A. Mengidentifikasi faktor pencetus/komorbiditas serta menyingkirkan kondisi lain yang mengancam nyawa
-   - B. Menganggap seluruh temuan atipikal tidak bermakna
-   - C. Menghentikan pemeriksaan penunjang yang terindikasi
-   - D. Memastikan tidak ada pemantauan lanjutan
-   - E. Mengabaikan riwayat obat dan alergi pasien
-   - **Kunci Jawaban: A** — Penggunaan antikoagulan meningkatkan risiko perdarahan intrakranial yang dapat memburuk sehingga evaluasi dan pencitraan perlu diwaspadai.
+12. **(Klinik)** Pria 45 tahun dengan riwayat saraf terjepit datang ke IGD karena sejak pagi tidak bisa BAK (kandung kemih penuh), kedua tungkai makin lemah, dan kulit di sekitar selangkangan/bokong terasa mati rasa (saddle anesthesia).
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Kegawatan Sindrom Kauda Ekuina: pasang kateter urin, lakukan MRI lumbosakral darurat, dan konsul bedah saraf/ortopedi spina untuk operasi dekompresi darurat segera.
 
-13. **(Klinik)** Keluarga pasien trauma kepala ringan yang dipulangkan perlu mendapatkan informasi pemantauan di rumah.
-   - A. Edukasi terstruktur mengenai kepatuhan, pencegahan kekambuhan, dan *red flags* rujukan segera
-   - B. Menyarankan menghentikan terapi rutin tanpa kontrol
-   - C. Menghindari penjelasan mengenai tanda bahaya
-   - D. Menjadwalkan kontrol tanpa evaluasi respons terapi
-   - E. Mengabaikan konteks sosial dan dukungan keluarga
-   - **Kunci Jawaban: A** — Edukasi tanda bahaya intrakranial (mengantuk sulit dibangunkan/bingung, muntah berulang, nyeri kepala makin hebat, kelemahan/gangguan bicara, atau kejang) wajib diberikan.
+13. **(Klinik)** Pasien trauma kepala berat tampak memar melingkar di kedua mata (raccoon eyes) dan cairan jernih bercampur darah menetes dari hidung (rinorea CSS). Mengapa pemasangan NGT lewat hidung DILARANG?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Tanda klinis kuat Fraktur Basis Kranii (fosa anterior); memasukkan selang NGT lewat hidung berisiko menembus lamina kribrosa yang patah dan masuk langsung ke dalam rongga kranium/otak (gunakan OGT lewat mulut).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien cedera kepala berat ($\text{GCS} \le 8$) atau dengan tanda herniasi/TIK tinggi, prioritas resusitasi awal meliputi...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Proteksi jalan napas definitif dengan kontrol servikal, pencegahan hipoksia dan hipotensi (dua pemicu cedera otak sekunder paling mematikan), terapi/pengendalian TIK terukur, dan rujukan/tindakan bedah saraf segera.
+14. **(PPDS)** Bagaimana membedakan secara cepat gambaran CT scan kepala non-kontras antara Epidural Hematoma (EDH) dan Subdural Hematoma (SDH)?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — EDH berbentuk BIKONVEKS (lentiform/cembung dua sisi) dan dibatasi oleh garis sutura kranium (karena dura melekat erat di sutura), sedangkan SDH berbentuk BULAN SABIT (crescent/konkaf) yang dapat meluas melewati sutura sepanjang hemisfer.
 
-15. **(PPDS)** Pada perdarahan intrakranial traumatik (seperti epidural, subdural, atau kontusio/perdarahan intraserebral), pengambilan keputusan lanjutan mempertimbangkan...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Temuan klinis/GCS, ukuran & efek massa/pergeseran garis tengah pada CT kepala, koagulopati, serta indikasi evakuasi bedah darurat atau perawatan neurointensif.
+15. **(PPDS)** Pada pasien HNP lumbal yang mengalami nyeri menjalar ke sisi lateral betis hingga punggung kaki serta kelemahan dorsofleksi ibu jari kaki (ekstensi haluksis longus), radiks saraf mana yang tertekan?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Radiks saraf L5 (sedangkan radiks S1 khas menimbulkan nyeri hingga telapak/sisi lateral kaki, kelemahan plantarfleksi, dan penurunan refleks Achilles).
 
 ## Referensi
 
-[^1]: ACS Committee on Trauma. *ATLS Student Course Manual* (Head Trauma).
-[^2]: Brain Trauma Foundation Guidelines for the Management of Severe Traumatic Brain Injury.
+[^1]: ACS Committee on Trauma. ATLS Student Course Manual (Head Trauma).
+[^2]: NICE Guideline: Low Back Pain and Sciatica & Brain Trauma Foundation Guidelines.
