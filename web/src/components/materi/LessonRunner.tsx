@@ -358,9 +358,10 @@ export function LessonRunner({
   useEffect(() => {
     if (stage !== "posttest" || !postResult || sharedDone || sharing || autoUploadTriggered) return;
     if (postResult.score < DEFAULT_PASSING_SCORE) return;
+    if (!shareNote.trim()) return;
     setAutoUploadTriggered(true);
     void finishPosttestAndPublish();
-  }, [stage, postResult, sharedDone, sharing, autoUploadTriggered]);
+  }, [stage, postResult, sharedDone, sharing, autoUploadTriggered, shareNote]);
 
   const mustFinishPosttest = hasQuiz && Boolean(preResult) && !postResult;
   const shouldWarnBeforeLeave =
@@ -432,6 +433,12 @@ export function LessonRunner({
 
   async function finishPosttestAndPublish() {
     if (!postResult || sharing || sharedDone) return;
+    const trimmedNote = shareNote.trim();
+    if (!trimmedNote) {
+      setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum keluar ke Feed.");
+      document.getElementById("posttest-reflection-input")?.focus();
+      return;
+    }
     setSharing(true);
     setShareError("");
     try {
@@ -444,7 +451,7 @@ export function LessonRunner({
           lessonTitle: lesson.title,
           systemName: lesson.systemName,
           materialCompleted: true,
-          reflection: shareNote.trim() || undefined,
+          reflection: trimmedNote,
         }),
       });
       const data = await res.json();
@@ -1075,7 +1082,7 @@ export function LessonRunner({
                     className="block text-xs font-semibold uppercase tracking-wider"
                     style={{ color: "var(--dr-muted)" }}
                   >
-                    Catatan Refleksi Posttest (opsional)
+                    Catatan Refleksi Posttest (wajib sebelum ke Feed)
                   </label>
                   <textarea
                     id="posttest-reflection-input"
@@ -1122,6 +1129,13 @@ export function LessonRunner({
 
                     <Link
                       href="/feed"
+                      onClick={(e) => {
+                        if (!shareNote.trim()) {
+                          e.preventDefault();
+                          setShareError("Tulis catatan refleksi posttest terlebih dahulu sebelum ke Feed.");
+                          document.getElementById("posttest-reflection-input")?.focus();
+                        }
+                      }}
                       className="dr-btn-secondary inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
                     >
                       Ke Feed
