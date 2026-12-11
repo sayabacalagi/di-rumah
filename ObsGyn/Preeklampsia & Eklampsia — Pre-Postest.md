@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Preeklampsia & Eklampsia
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Preeklampsia & Eklampsia** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Preeklampsia, Preeklampsia Berat & Eklampsia** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme dasar yang paling menggambarkan Preeklampsia & Eklampsia adalah...
-   - A. kelainan hipertensi spesifik kehamilan ($\ge 20$ minggu) dengan disfungsi endotel/plasentasi yang dapat disertai proteinuria atau tanda keterlibatan organ target, dan berkembang menjadi kejang (eklampsia)
-   - B. Kelainan refraksi lensa mata ringan
-   - C. Kerusakan ligamen krusiatum lutut akibat olahraga
-   - D. Infeksi jamur superfisial kuku kaki
-   - E. Pembesaran kelenjar parotis akibat gondongan biasa
-   - **Kunci Jawaban: A** — kelainan hipertensi spesifik kehamilan ($\ge 20$ minggu) dengan disfungsi endotel/plasentasi yang dapat disertai proteinuria atau tanda keterlibatan organ target, dan berkembang menjadi kejang (eklampsia) merupakan landasan patofisiologi utama pada Preeklampsia & Eklampsia.
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Preeklampsia, Preeklampsia Berat & Eklampsia adalah...
+   - A. gangguan hipertensi spesifik kehamilan (usia gestasi $\ge 20$ minggu) akibat remodeling arteri spiralis plasenta yang tidak adekuat sehingga memicu iskemia plasenta, disfungsi endotel sistemik, vasospasme, kebocoran kapiler, dan disfungsi multiorgan (otak, hati, ginjal, hematologi)
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — gangguan hipertensi spesifik kehamilan (usia gestasi $\ge 20$ minggu) akibat remodeling arteri spiralis plasenta yang tidak adekuat sehingga memicu iskemia plasenta, disfungsi endotel sistemik, vasospasme, kebocoran kapiler, dan disfungsi multiorgan (otak, hati, ginjal, hematologi) merupakan landasan patofisiologi utama pada Preeklampsia, Preeklampsia Berat & Eklampsia.
 
-2. **(Preklinik)** Keluhan atau temuan klinis yang sering mengarahkan evaluasi ke arah Preeklampsia & Eklampsia meliputi...
-   - A. tekanan darah $\ge 140/90\text{ mmHg}$ setelah usia kehamilan 20 minggu, edema/proteinuria, atau tanda pemberatan seperti nyeri kepala hebat, gangguan penglihatan, dan nyeri ulu hati/kuadran kanan atas
-   - B. Mata merah dengan ketajaman visus 6/6 tanpa nyeri
-   - C. Kuku menebal tanpa keluhan sistemik atau organ
-   - D. Rambut rontok ringan tanpa gangguan fungsi
-   - E. Pegal otot betis setelah duduk 5 menit
-   - **Kunci Jawaban: A** — tekanan darah $\ge 140/90\text{ mmHg}$ setelah usia kehamilan 20 minggu, edema/proteinuria, atau tanda pemberatan seperti nyeri kepala hebat, gangguan penglihatan, dan nyeri ulu hati/kuadran kanan atas merupakan salah satu manifestasi klinis penting pada Preeklampsia & Eklampsia.
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Preeklampsia, Preeklampsia Berat & Eklampsia meliputi...
+   - A. hipertensi baru pada kehamilan $\ge 20$ minggu ($\text{TD} \ge 140/90\text{ mmHg}$) disertai proteinuria atau tanda disfungsi organ; tanda pemberatan meliputi $\text{TD} \ge 160/110\text{ mmHg}$, nyeri kepala hebat, pandangan kabur/skotoma, nyeri epigastrium/RUQ, edema paru, hingga **kejang tonik-klonik (eklampsia)**
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — hipertensi baru pada kehamilan $\ge 20$ minggu ($\text{TD} \ge 140/90\text{ mmHg}$) disertai proteinuria atau tanda disfungsi organ; tanda pemberatan meliputi $\text{TD} \ge 160/110\text{ mmHg}$, nyeri kepala hebat, pandangan kabur/skotoma, nyeri epigastrium/RUQ, edema paru, hingga **kejang tonik-klonik (eklampsia)** merupakan manifestasi klinis utama pada Preeklampsia, Preeklampsia Berat & Eklampsia.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang umum digunakan untuk membantu evaluasi Preeklampsia & Eklampsia adalah...
-   - A. pengukuran tekanan darah terstandar, urinalisis/rasio protein-kreatinin urin, darah lengkap (trombosit), fungsi hati & ginjal, serta pemantauan kesejahteraan janin (DJJ/USG)
-   - B. Audiometri nada murni pada seluruh kasus
-   - C. Tonometri Schiotz pada telinga luar
-   - D. Tes warna Ishihara
-   - E. Foto polos pergelangan tangan
-   - **Kunci Jawaban: A** — pengukuran tekanan darah terstandar, urinalisis/rasio protein-kreatinin urin, darah lengkap (trombosit), fungsi hati & ginjal, serta pemantauan kesejahteraan janin (DJJ/USG) membantu mengonfirmasi atau menilai derajat/etiologi pada Preeklampsia & Eklampsia.
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Preeklampsia, Preeklampsia Berat & Eklampsia adalah...
+   - A. pengukuran TD serial, urinalisis/protein urin (dipstik atau rasio protein/kreatinin), darah lengkap (trombosit $< 100.000/\mu\text{L}$), fungsi hati (SGOT/SGPT naik $\ge 2\times$), kreatinin serum, serta evaluasi kesejahteraan janin (USG/CTG)
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — pengukuran TD serial, urinalisis/protein urin (dipstik atau rasio protein/kreatinin), darah lengkap (trombosit $< 100.000/\mu\text{L}$), fungsi hati (SGOT/SGPT naik $\ge 2\times$), kreatinin serum, serta evaluasi kesejahteraan janin (USG/CTG) berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Preeklampsia, Preeklampsia Berat & Eklampsia.
 
-4. **(Preklinik)** Faktor risiko atau pemicu yang relevan diperhatikan pada Preeklampsia & Eklampsia meliputi...
-   - A. riwayat preeklampsia sebelumnya, kehamilan ganda, hipertensi kronik, penyakit ginjal, diabetes, atau gangguan autoimun/obesitas
-   - B. Minum air putih cukup dalam jumlah wajar
-   - C. Tidur malam teratur sesuai kebutuhan
-   - D. Memakai kacamata dengan ukuran tepat
-   - E. Menjaga kebersihan tangan rutin
-   - **Kunci Jawaban: A** — riwayat preeklampsia sebelumnya, kehamilan ganda, hipertensi kronik, penyakit ginjal, diabetes, atau gangguan autoimun/obesitas berkaitan dengan kerentanan atau perburukan pada Preeklampsia & Eklampsia.
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Preeklampsia, Preeklampsia Berat & Eklampsia meliputi...
+   - A. riwayat preeklampsia sebelumnya, hipertensi kronik, nuliparitas, kehamilan multipel, obesitas, diabetes melitus, penyakit ginjal/autoimun (SLE/APS), atau usia ibu ekstrem
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — riwayat preeklampsia sebelumnya, hipertensi kronik, nuliparitas, kehamilan multipel, obesitas, diabetes melitus, penyakit ginjal/autoimun (SLE/APS), atau usia ibu ekstrem berkaitan langsung dengan risiko timbulnya atau perburukan Preeklampsia, Preeklampsia Berat & Eklampsia.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Preeklampsia & Eklampsia (bila tidak ada kontraindikasi) adalah...
-   - A. penilaian derajat keparahan ibu & janin, pengendalian tekanan darah sesuai protokol, profilaksis/tata laksana kejang dengan $\text{MgSO}_4$ sesuai indikasi, dan perencanaan persalinan aman
-   - B. Mengabaikan evaluasi klinis hingga gejala memburuk berat
-   - C. Memberikan terapi tanpa mempertimbangkan kondisi pasien
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Preeklampsia, Preeklampsia Berat & Eklampsia (bila tidak ada kontraindikasi) adalah...
+   - A. pada preeklampsia berat/eklampsia: stabilisasi ABC, **Magnesium Sulfat ($\text{MgSO}_4$)** sebagai obat pilihan utama untuk mencegah dan menghentikan kejang (pantau refleks patela, RR, dan diuresis; siapkan antidotum kalsium glukonas), antihipertensi aman kehamilan (nifedipin, labetalol, atau metildopa), serta perencanaan persalinan/terminasi
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — pada preeklampsia berat/eklampsia: stabilisasi ABC, **Magnesium Sulfat ($\text{MgSO}_4$)** sebagai obat pilihan utama untuk mencegah dan menghentikan kejang (pantau refleks patela, RR, dan diuresis; siapkan antidotum kalsium glukonas), antihipertensi aman kehamilan (nifedipin, labetalol, atau metildopa), serta perencanaan persalinan/terminasi merupakan fondasi penatalaksanaan awal pada Preeklampsia, Preeklampsia Berat & Eklampsia.
+
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Preeklampsia, Preeklampsia Berat & Eklampsia adalah...
+   - A. kejang eklampsia, **sindrom HELLP** (*Hemolysis, Elevated Liver enzymes, Low Platelets*), edema paru akut, solusio plasenta, stroke hemoragik maternal, atau gawat janin
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — kejang eklampsia, **sindrom HELLP** (*Hemolysis, Elevated Liver enzymes, Low Platelets*), edema paru akut, solusio plasenta, stroke hemoragik maternal, atau gawat janin menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Preeklampsia, Preeklampsia Berat & Eklampsia?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
+
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Preeklampsia, Preeklampsia Berat & Eklampsia adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
    - D. Menghentikan pemantauan tanda vital
-   - E. Menunda penanganan meski ada tanda bahaya
-   - **Kunci Jawaban: A** — penilaian derajat keparahan ibu & janin, pengendalian tekanan darah sesuai protokol, profilaksis/tata laksana kejang dengan $\text{MgSO}_4$ sesuai indikasi, dan perencanaan persalinan aman menjadi langkah dasar penting pada Preeklampsia & Eklampsia.
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang harus segera diwaspadai pada Preeklampsia & Eklampsia adalah...
-   - A. TD $\ge 160/110\text{ mmHg}$, kejang (eklampsia), nyeri kepala hebat/gangguan penglihatan, nyeri epigastrium/RUQ, edema paru/sesak, oliguria, trombositopenia/gangguan hati, atau gawat janin
-   - B. Perbaikan gejala dan stabilitas tanda vital
-   - C. Nafsu makan kembali normal
-   - D. Saturasi oksigen stabil dalam batas target
-   - E. Kesadaran penuh kompos mentis tanpa defisit baru
-   - **Kunci Jawaban: A** — TD $\ge 160/110\text{ mmHg}$, kejang (eklampsia), nyeri kepala hebat/gangguan penglihatan, nyeri epigastrium/RUQ, edema paru/sesak, oliguria, trombositopenia/gangguan hati, atau gawat janin menandakan potensi perburukan atau kegawatan yang memerlukan perhatian segera.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Preeklampsia, Preeklampsia Berat & Eklampsia meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-7. **(Preklinik)** Mengapa penilaian riwayat dan pemeriksaan fisik terarah sangat penting sebelum menyimpulkan Preeklampsia & Eklampsia?
-   - A. Untuk memastikan kecocokan temuan klinis serta menyingkirkan diagnosis banding atau penyebab lain yang menyerupai
-   - B. Karena anamnesis tidak diperlukan dalam praktik klinis
-   - C. Karena semua keluhan selalu memiliki satu penyebab yang sama
-   - D. Karena pemeriksaan fisik menggantikan pemantauan tanda vital
-   - E. Karena diagnosis tidak memengaruhi pilihan terapi
-   - **Kunci Jawaban: A** — Penilaian klinis terstruktur membantu membedakan diagnosis kerja dari diagnosis banding yang relevan.
-
-8. **(Preklinik)** Mengapa pemantauan respons terapi secara berkala diperlukan pada pasien dengan Preeklampsia & Eklampsia?
-   - A. Untuk menilai perbaikan atau perburukan klinis, menyesuaikan terapi bila diperlukan, dan mendeteksi efek samping obat
-   - B. Karena terapi tidak pernah memengaruhi kondisi pasien
-   - C. Karena evaluasi hanya dilakukan 10 tahun kemudian
-   - D. Karena dosis obat tidak perlu disesuaikan
-   - E. Karena gejala selalu hilang permanen dalam 1 menit
-   - **Kunci Jawaban: A** — Pemantauan berkala memastikan efektivitas dan keamanan penatalaksanaan.
-
-9. **(Preklinik)** Peran edukasi pasien dan keluarga pada Preeklampsia & Eklampsia terutama bertujuan untuk...
-   - A. Meningkatkan pemahaman mengenai kondisi, kepatuhan terapi, pencegahan pemicu, dan pengenalan tanda bahaya untuk mencari pertolongan cepat
-   - B. Menggantikan seluruh pemeriksaan medis dan obat
-   - C. Membuat pasien menghentikan obat tanpa konsultasi
-   - D. Mengabaikan tanda kegawatan di rumah
-   - E. Membatasi seluruh komunikasi dokter–pasien
-   - **Kunci Jawaban: A** — Edukasi yang jelas memperkuat kepatuhan serta deteksi dini perburukan di rumah.
-
-10. **(Preklinik)** Pada pendekatan multidisiplin/rujukan, kapan konsultasi atau rujukan ke tingkat layanan lebih tinggi dipertimbangkan pada Preeklampsia & Eklampsia?
-   - A. Bila terdapat tanda bahaya, komplikasi, kasus berat/refrakter, atau kebutuhan pemeriksaan/intervensi spesialistik di luar kapasitas layanan awal
-   - B. Hanya bila pasien sembuh total tanpa keluhan
-   - C. Pada seluruh kasus ringan yang sudah tertangani aman tanpa risiko
-   - D. Bila tidak ada indikasi klinis maupun rujukan
-   - E. Setelah seluruh organ mengalami kegagalan terminal
-   - **Kunci Jawaban: A** — Rujukan tepat waktu sangat penting pada kasus berat, berkomplikasi, atau membutuhkan fasilitas/spesialis lanjutan.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Preeklampsia, Preeklampsia Berat & Eklampsia?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Ibu hamil usia gestasi 34 minggu datang dengan TD $166/112\text{ mmHg}$, nyeri kepala hebat, dan pandangan kabur.
-   - A. Penatalaksanaan terarah sesuai kondisi klinis & pemantauan ketat
-   - B. Memulangkan tanpa evaluasi tanda vital maupun edukasi
-   - C. Menunda evaluasi hingga komplikasi berat muncul
-   - D. Memberikan terapi yang tidak relevan dengan keluhan
-   - E. Mengabaikan tanda bahaya yang ada
-   - **Kunci Jawaban: A** — Preeklampsia berat memerlukan stabilisasi, antihipertensi terukur, $\text{MgSO}_4$ sesuai protokol, dan rujukan/tatalaksana obstetrik segera.
+11. **(Klinik)** Ibu hamil 34 minggu datang dengan TD $170/110\text{ mmHg}$, nyeri kepala hebat, pandangan berkunang-kunang, nyeri ulu hati, dan protein urin $+3$.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Preeklampsia dengan gejala pemberatan (PEB): segera berikan loading & rumatan **$\text{MgSO}_4$**, antihipertensi kerja cepat aman kehamilan (seperti nifedipin), evaluasi lab HELLP, dan rujuk/persiapkan terminasi kehamilan.
 
-12. **(Klinik)** Pasien kehamilan 35 minggu dengan hipertensi mendadak mengalami nyeri ulu hati, mual, dan trombosit turun.
-   - A. Mengidentifikasi faktor pencetus/komorbiditas serta menyingkirkan kondisi lain yang mengancam nyawa
-   - B. Menganggap seluruh temuan atipikal tidak bermakna
-   - C. Menghentikan pemeriksaan penunjang yang terindikasi
-   - D. Memastikan tidak ada pemantauan lanjutan
-   - E. Mengabaikan riwayat obat dan alergi pasien
-   - **Kunci Jawaban: A** — Nyeri epigastrium/RUQ dan trombositopenia/gangguan hepar dapat mengarah ke preeklampsia berat/sindrom HELLP atau kelainan hepatobilier akut.
+12. **(Klinik)** Pasien PEB yang sedang mendapat infus rumatan $\text{MgSO}_4$ tiba-tiba menunjukkan frekuensi napas $10\text{x/menit}$ dan refleks patela menghilang.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Tanda **intoksikasi magnesium**: segera hentikan infus $\text{MgSO}_4$, berikan oksigen/dukungan napas, dan injeksikan antidotum **kalsium glukonas 10%** IV perlahan.
 
-13. **(Klinik)** Ibu hamil dengan preeklampsia ringan yang terpantau rawat jalan perlu memahami kapan harus segera ke IGD.
-   - A. Edukasi terstruktur mengenai kepatuhan, pencegahan kekambuhan, dan *red flags* rujukan segera
-   - B. Menyarankan menghentikan terapi rutin tanpa kontrol
-   - C. Menghindari penjelasan mengenai tanda bahaya
-   - D. Menjadwalkan kontrol tanpa evaluasi respons terapi
-   - E. Mengabaikan konteks sosial dan dukungan keluarga
-   - **Kunci Jawaban: A** — Edukasi tanda bahaya (nyeri kepala, gangguan penglihatan, nyeri ulu hati, sesak, perdarahan, atau gerakan janin berkurang) sangat penting.
+13. **(Klinik)** Apa obat pencegahan yang direkomendasikan dimulai sejak trimester awal (usia gestasi 12–16 minggu) pada ibu hamil berisiko tinggi preeklampsia?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — **Aspirin dosis rendah** (serta suplementasi kalsium pada populasi rendah asupan kalsium) sesuai pedoman POGI/WHO.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien eklampsia (kejang terkait preeklampsia), prioritas utama penanganan darurat meliputi...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Perlindungan jalan napas/oksigenasi, pemberian magnesium sulfat ($\text{MgSO}_4$) sesuai protokol (sambil memantau refleks patella, pernapasan, & diuresis), kontrol TD, dan stabilisasi persalinan.
+14. **(PPDS)** Mengapa pada pasien eklampsia, obat antikejang lini pertama adalah **$\text{MgSO}_4$** dan bukan diazepam atau fenitoin?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Uji klinis besar (Magpie/Eclampsia Trial) membuktikan $\text{MgSO}_4$ jauh lebih unggul menurunkan risiko kejang berulang dan mortalitas maternal dibanding diazepam maupun fenitoin.
 
-15. **(PPDS)** Pada preeklampsia berat dengan perburukan kondisi maternal (seperti edema paru, gangguan ginjal/hati progresif, atau eklampsia) maupun gawat janin, keputusan klinis berfokus pada...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Stabilisasi maternal segera, pemantauan ketat ibu–janin, dan terminasi kehamilan/persalinan tepat waktu sesuai pedoman obstetri.
+15. **(PPDS)** Satu-satunya terapi definitif untuk menghentikan proses patofisiologi preeklampsia berat/sindrom HELLP setelah stabilisasi ibu adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — **Terminasi kehamilan / melahirkan bayi dan plasenta** dengan cara persalinan yang paling aman dan stabil sesuai kondisi ibu dan janin.
 
 ## Referensi
 
-[^1]: POGI & Kemenkes RI. *Buku Saku Pelayanan Kesehatan Ibu & PNPK Preeklampsia*.
+[^1]: POGI. *PNPK Diagnosis dan Tata Laksana Preeklampsia*.
 [^2]: ACOG Practice Bulletin: Gestational Hypertension and Preeclampsia.

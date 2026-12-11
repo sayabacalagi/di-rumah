@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Stroke Iskemik & Hemoragik
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Stroke Iskemik & Hemoragik** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Stroke Iskemik Akut & Stroke Hemoragik** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme dasar yang paling menggambarkan Stroke Iskemik & Hemoragik adalah...
-   - A. gangguan perfusi/sirkulasi serebral akut (oklusi pembuluh darah pada stroke iskemik atau pecahnya pembuluh darah pada stroke hemoragik) yang memicu cedera parenkim otak dan defisit neurologis fokal
-   - B. Kelainan refraksi lensa mata ringan
-   - C. Kerusakan ligamen krusiatum lutut akibat olahraga
-   - D. Infeksi jamur superfisial kuku kaki
-   - E. Pembesaran kelenjar parotis akibat gondongan biasa
-   - **Kunci Jawaban: A** — gangguan perfusi/sirkulasi serebral akut (oklusi pembuluh darah pada stroke iskemik atau pecahnya pembuluh darah pada stroke hemoragik) yang memicu cedera parenkim otak dan defisit neurologis fokal merupakan landasan patofisiologi utama pada Stroke Iskemik & Hemoragik.
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Stroke Iskemik Akut & Stroke Hemoragik adalah...
+   - A. defisit neurologis fokal mendadak akibat oklusi trombotik/embolik pembuluh darah otak yang memicu iskemia/infark serebri (stroke iskemik) atau ruptur pembuluh darah serebral yang menimbulkan perdarahan intraserebral/subaraknoid dan peningkatan TIK (stroke hemoragik)
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — defisit neurologis fokal mendadak akibat oklusi trombotik/embolik pembuluh darah otak yang memicu iskemia/infark serebri (stroke iskemik) atau ruptur pembuluh darah serebral yang menimbulkan perdarahan intraserebral/subaraknoid dan peningkatan TIK (stroke hemoragik) merupakan landasan patofisiologi utama pada Stroke Iskemik Akut & Stroke Hemoragik.
 
-2. **(Preklinik)** Keluhan atau temuan klinis yang sering mengarahkan evaluasi ke arah Stroke Iskemik & Hemoragik meliputi...
-   - A. defisit neurologis fokal akut mendadak (kelemahan/kelumpuhan satu sisi wajah/lengan/tungkai, bicara pelo/afasia, gangguan penglihatan/lapang pandang, atau ataksia/nyeri kepala hebat pada perdarahan)
-   - B. Mata merah dengan ketajaman visus 6/6 tanpa nyeri
-   - C. Kuku menebal tanpa keluhan sistemik atau organ
-   - D. Rambut rontok ringan tanpa gangguan fungsi
-   - E. Pegal otot betis setelah duduk 5 menit
-   - **Kunci Jawaban: A** — defisit neurologis fokal akut mendadak (kelemahan/kelumpuhan satu sisi wajah/lengan/tungkai, bicara pelo/afasia, gangguan penglihatan/lapang pandang, atau ataksia/nyeri kepala hebat pada perdarahan) merupakan salah satu manifestasi klinis penting pada Stroke Iskemik & Hemoragik.
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Stroke Iskemik Akut & Stroke Hemoragik meliputi...
+   - A. awitan mendadak (*FAST* / SeGeRa Ke RS): wajah asimetris/perot, kelemahan atau baal sesisi tubuh (hemiparesis/hemihipestesia), bicara pelo/afasia, gangguan lapang pandang, serta nyeri kepala hebat/muntah proyektil/penurunan kesadaran (terutama pada hemoragik)
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — awitan mendadak (*FAST* / SeGeRa Ke RS): wajah asimetris/perot, kelemahan atau baal sesisi tubuh (hemiparesis/hemihipestesia), bicara pelo/afasia, gangguan lapang pandang, serta nyeri kepala hebat/muntah proyektil/penurunan kesadaran (terutama pada hemoragik) merupakan manifestasi klinis utama pada Stroke Iskemik Akut & Stroke Hemoragik.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang umum digunakan untuk membantu evaluasi Stroke Iskemik & Hemoragik adalah...
-   - A. CT kepala non-kontras darurat (untuk membedakan perdarahan vs iskemik), glukosa darah kapiler cepat, EKG, tanda vital/neurologis (GCS/NIHSS), dan laboratorium dasar
-   - B. Audiometri nada murni pada seluruh kasus
-   - C. Tonometri Schiotz pada telinga luar
-   - D. Tes warna Ishihara
-   - E. Foto polos pergelangan tangan
-   - **Kunci Jawaban: A** — CT kepala non-kontras darurat (untuk membedakan perdarahan vs iskemik), glukosa darah kapiler cepat, EKG, tanda vital/neurologis (GCS/NIHSS), dan laboratorium dasar membantu mengonfirmasi atau menilai derajat/etiologi pada Stroke Iskemik & Hemoragik.
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Stroke Iskemik Akut & Stroke Hemoragik adalah...
+   - A. **CT scan kepala non-kontras segera** (wajib untuk membedakan stroke iskemik vs hemoragik sebelum terapi antitrombotik/trombolisis), cek glukosa darah cepat (singkirkan hipoglikemia), EKG, dan laboratorium koagulasi/darah lengkap
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — **CT scan kepala non-kontras segera** (wajib untuk membedakan stroke iskemik vs hemoragik sebelum terapi antitrombotik/trombolisis), cek glukosa darah cepat (singkirkan hipoglikemia), EKG, dan laboratorium koagulasi/darah lengkap berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Stroke Iskemik Akut & Stroke Hemoragik.
 
-4. **(Preklinik)** Faktor risiko atau pemicu yang relevan diperhatikan pada Stroke Iskemik & Hemoragik meliputi...
-   - A. hipertensi, diabetes melitus, dislipidemia, fibrilasi atrium, merokok, riwayat stroke/TIA sebelumnya, atau penggunaan antikoagulan/antiplatelet
-   - B. Minum air putih cukup dalam jumlah wajar
-   - C. Tidur malam teratur sesuai kebutuhan
-   - D. Memakai kacamata dengan ukuran tepat
-   - E. Menjaga kebersihan tangan rutin
-   - **Kunci Jawaban: A** — hipertensi, diabetes melitus, dislipidemia, fibrilasi atrium, merokok, riwayat stroke/TIA sebelumnya, atau penggunaan antikoagulan/antiplatelet berkaitan dengan kerentanan atau perburukan pada Stroke Iskemik & Hemoragik.
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Stroke Iskemik Akut & Stroke Hemoragik meliputi...
+   - A. hipertensi (faktor risiko terkuat), fibrilasi atrium (kardioemboli), diabetes melitus, dislipidemia, merokok, obesitas, atau riwayat TIA/stroke sebelumnya
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — hipertensi (faktor risiko terkuat), fibrilasi atrium (kardioemboli), diabetes melitus, dislipidemia, merokok, obesitas, atau riwayat TIA/stroke sebelumnya berkaitan langsung dengan risiko timbulnya atau perburukan Stroke Iskemik Akut & Stroke Hemoragik.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Stroke Iskemik & Hemoragik (bila tidak ada kontraindikasi) adalah...
-   - A. aktivasi jalur stroke akut, stabilisasi ABC & glukosa darah, pencitraan otak cepat, penentuan kelayakan terapi akut sesuai jendela waktu, serta pencegahan komplikasi/aspirasi
-   - B. Mengabaikan evaluasi klinis hingga gejala memburuk berat
-   - C. Memberikan terapi tanpa mempertimbangkan kondisi pasien
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Stroke Iskemik Akut & Stroke Hemoragik (bila tidak ada kontraindikasi) adalah...
+   - A. stabilisasi ABC, cek glukosa darah, pastikan waktu terakhir terlihat normal (*last known well*), CT kepala segera; bila stroke iskemik dalam jendela waktu ($\le 4{,}5$ jam) tanpa kontraindikasi: aktivasi **trombolisis IV (alteplase/tenekteplase)** ± trombektomi mekanik; hindari penurunan TD agresif kecuali memenuhi kriteria pedoman
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — stabilisasi ABC, cek glukosa darah, pastikan waktu terakhir terlihat normal (*last known well*), CT kepala segera; bila stroke iskemik dalam jendela waktu ($\le 4{,}5$ jam) tanpa kontraindikasi: aktivasi **trombolisis IV (alteplase/tenekteplase)** ± trombektomi mekanik; hindari penurunan TD agresif kecuali memenuhi kriteria pedoman merupakan fondasi penatalaksanaan awal pada Stroke Iskemik Akut & Stroke Hemoragik.
+
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Stroke Iskemik Akut & Stroke Hemoragik adalah...
+   - A. penurunan kesadaran cepat/tanda herniasi (pupil anisokor, trias Cushing), gagal napas/aspirasi, transformasi hemoragik pascatrombolisis, atau nyeri kepala *thunderclap* (curiga perdarahan subaraknoid)
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — penurunan kesadaran cepat/tanda herniasi (pupil anisokor, trias Cushing), gagal napas/aspirasi, transformasi hemoragik pascatrombolisis, atau nyeri kepala *thunderclap* (curiga perdarahan subaraknoid) menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Stroke Iskemik Akut & Stroke Hemoragik?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
+
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Stroke Iskemik Akut & Stroke Hemoragik adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
    - D. Menghentikan pemantauan tanda vital
-   - E. Menunda penanganan meski ada tanda bahaya
-   - **Kunci Jawaban: A** — aktivasi jalur stroke akut, stabilisasi ABC & glukosa darah, pencitraan otak cepat, penentuan kelayakan terapi akut sesuai jendela waktu, serta pencegahan komplikasi/aspirasi menjadi langkah dasar penting pada Stroke Iskemik & Hemoragik.
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang harus segera diwaspadai pada Stroke Iskemik & Hemoragik adalah...
-   - A. penurunan GCS cepat/koma, tanda TIK tinggi/herniasi, gangguan jalan napas/aspirasi, hipertensi berat, atau defisit neurologis yang memburuk
-   - B. Perbaikan gejala dan stabilitas tanda vital
-   - C. Nafsu makan kembali normal
-   - D. Saturasi oksigen stabil dalam batas target
-   - E. Kesadaran penuh kompos mentis tanpa defisit baru
-   - **Kunci Jawaban: A** — penurunan GCS cepat/koma, tanda TIK tinggi/herniasi, gangguan jalan napas/aspirasi, hipertensi berat, atau defisit neurologis yang memburuk menandakan potensi perburukan atau kegawatan yang memerlukan perhatian segera.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Stroke Iskemik Akut & Stroke Hemoragik meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-7. **(Preklinik)** Mengapa penilaian riwayat dan pemeriksaan fisik terarah sangat penting sebelum menyimpulkan Stroke Iskemik & Hemoragik?
-   - A. Untuk memastikan kecocokan temuan klinis serta menyingkirkan diagnosis banding atau penyebab lain yang menyerupai
-   - B. Karena anamnesis tidak diperlukan dalam praktik klinis
-   - C. Karena semua keluhan selalu memiliki satu penyebab yang sama
-   - D. Karena pemeriksaan fisik menggantikan pemantauan tanda vital
-   - E. Karena diagnosis tidak memengaruhi pilihan terapi
-   - **Kunci Jawaban: A** — Penilaian klinis terstruktur membantu membedakan diagnosis kerja dari diagnosis banding yang relevan.
-
-8. **(Preklinik)** Mengapa pemantauan respons terapi secara berkala diperlukan pada pasien dengan Stroke Iskemik & Hemoragik?
-   - A. Untuk menilai perbaikan atau perburukan klinis, menyesuaikan terapi bila diperlukan, dan mendeteksi efek samping obat
-   - B. Karena terapi tidak pernah memengaruhi kondisi pasien
-   - C. Karena evaluasi hanya dilakukan 10 tahun kemudian
-   - D. Karena dosis obat tidak perlu disesuaikan
-   - E. Karena gejala selalu hilang permanen dalam 1 menit
-   - **Kunci Jawaban: A** — Pemantauan berkala memastikan efektivitas dan keamanan penatalaksanaan.
-
-9. **(Preklinik)** Peran edukasi pasien dan keluarga pada Stroke Iskemik & Hemoragik terutama bertujuan untuk...
-   - A. Meningkatkan pemahaman mengenai kondisi, kepatuhan terapi, pencegahan pemicu, dan pengenalan tanda bahaya untuk mencari pertolongan cepat
-   - B. Menggantikan seluruh pemeriksaan medis dan obat
-   - C. Membuat pasien menghentikan obat tanpa konsultasi
-   - D. Mengabaikan tanda kegawatan di rumah
-   - E. Membatasi seluruh komunikasi dokter–pasien
-   - **Kunci Jawaban: A** — Edukasi yang jelas memperkuat kepatuhan serta deteksi dini perburukan di rumah.
-
-10. **(Preklinik)** Pada pendekatan multidisiplin/rujukan, kapan konsultasi atau rujukan ke tingkat layanan lebih tinggi dipertimbangkan pada Stroke Iskemik & Hemoragik?
-   - A. Bila terdapat tanda bahaya, komplikasi, kasus berat/refrakter, atau kebutuhan pemeriksaan/intervensi spesialistik di luar kapasitas layanan awal
-   - B. Hanya bila pasien sembuh total tanpa keluhan
-   - C. Pada seluruh kasus ringan yang sudah tertangani aman tanpa risiko
-   - D. Bila tidak ada indikasi klinis maupun rujukan
-   - E. Setelah seluruh organ mengalami kegagalan terminal
-   - **Kunci Jawaban: A** — Rujukan tepat waktu sangat penting pada kasus berat, berkomplikasi, atau membutuhkan fasilitas/spesialis lanjutan.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Stroke Iskemik Akut & Stroke Hemoragik?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pasien datang ke IGD 75 menit setelah mendadak lengan kanan lemah, wajah mencong, dan bicara pelo; glukosa darah normal.
-   - A. Penatalaksanaan terarah sesuai kondisi klinis & pemantauan ketat
-   - B. Memulangkan tanpa evaluasi tanda vital maupun edukasi
-   - C. Menunda evaluasi hingga komplikasi berat muncul
-   - D. Memberikan terapi yang tidak relevan dengan keluhan
-   - E. Mengabaikan tanda bahaya yang ada
-   - **Kunci Jawaban: A** — Aktivasi alur stroke akut dan CT kepala non-kontras segera diperlukan untuk menilai jenis stroke dan terapi yang sesuai.
+11. **(Klinik)** Pria usia 61 tahun dibawa ke IGD 90 menit sejak mendadak lemah lengan-tungkai kanan dan sulit berbicara; glukosa darah $118\text{ mg/dL}$ dan CT kepala non-kontras tidak menunjukkan perdarahan.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Stroke iskemik akut dalam jendela emas $< 4{,}5$ jam: evaluasi kontraindikasi, kendalikan TD sesuai syarat trombolisis ($< 185/110\text{ mmHg}$), dan aktivasi trombolisis IV segera.
 
-12. **(Klinik)** Pasien defisit neurologis fokal mendadak datang dengan gemetar, keringat dingin, dan kadar glukosa darah kapiler $44\text{ mg/dL}$.
-   - A. Mengidentifikasi faktor pencetus/komorbiditas serta menyingkirkan kondisi lain yang mengancam nyawa
-   - B. Menganggap seluruh temuan atipikal tidak bermakna
-   - C. Menghentikan pemeriksaan penunjang yang terindikasi
-   - D. Memastikan tidak ada pemantauan lanjutan
-   - E. Mengabaikan riwayat obat dan alergi pasien
-   - **Kunci Jawaban: A** — Hipoglikemia dapat menyerupai stroke dan harus segera dikoreksi sambil tetap mengevaluasi kondisi neurologis.
+12. **(Klinik)** Mengapa aspirin atau antikoagulan **tidak boleh** langsung diberikan di IGD sebelum hasil CT scan kepala non-kontras keluar?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Gejala klinis saja tidak dapat membedakan secara pasti stroke iskemik dari stroke hemoragik; pemberian antitrombotik pada stroke hemoragik akan memperluas perdarahan dan berakibat fatal.
 
-13. **(Klinik)** Pasien stroke yang sudah stabil dan menjalani rehabilitasi perlu mendapatkan edukasi pencegahan sekunder.
-   - A. Edukasi terstruktur mengenai kepatuhan, pencegahan kekambuhan, dan *red flags* rujukan segera
-   - B. Menyarankan menghentikan terapi rutin tanpa kontrol
-   - C. Menghindari penjelasan mengenai tanda bahaya
-   - D. Menjadwalkan kontrol tanpa evaluasi respons terapi
-   - E. Mengabaikan konteks sosial dan dukungan keluarga
-   - **Kunci Jawaban: A** — Kontrol faktor risiko vaskular, kepatuhan terapi pencegahan sekunder, latihan rehabilitasi, dan pengenalan tanda stroke berulang sangat penting.
+13. **(Klinik)** Pasien stroke iskemik akut yang tidak menjalani trombolisis datang dengan TD $198/105\text{ mmHg}$. Apakah tekanan darah harus segera diturunkan ke $120/80\text{ mmHg}$?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Tidak—pada stroke iskemik akut tanpa trombolisis berlaku *permissive hypertension* (TD umumnya tidak diturunkan kecuali $\ge 220/120\text{ mmHg}$ atau ada indikasi organ lain) agar perfusi area penumbra tetap terjaga.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada stroke hemoragik atau infark luas dengan edema serebri/efek massa yang mengancam nyawa, prioritas penanganan intensif meliputi...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Proteksi jalan napas/oksigenasi, pengendalian TIK & tekanan darah terukur sesuai pedoman, koreksi koagulopati bila terkait antikoagulan, dan konsultasi bedah saraf.
+14. **(PPDS)** Pada stroke iskemik akut akibat oklusi pembuluh darah besar (*Large Vessel Occlusion* / LVO) sirkulasi anterior, intervensi reperfusi lanjutan yang sangat efektif hingga 6–24 jam (pada pasien terpilih berbasis pencitraan perfusi) adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — **Trombektomi mekanik endovaskular** (*mechanical thrombectomy*) yang dapat dilakukan setelah atau tanpa trombolisis IV sesuai kriteria kelayakan.
 
-15. **(PPDS)** Pada stroke iskemik akut yang berada dalam jendela waktu reperfusi atau memiliki oklusi pembuluh besar, pengambilan keputusan lanjutan menuntut...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Penilaian kelayakan/kontraindikasi trombolisis intravena atau trombektomi mekanik secara cepat dan terukur sesuai pedoman.
+15. **(PPDS)** Pada stroke hemoragik intraserebral (ICH) akut dengan TD sistolik $> 150\text{–}220\text{ mmHg}$, bagaimana prinsip pengendalian tekanan darah dan reversal antikoagulan?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Turunkan TDS secara halus dan terkontrol menuju target sekitar $140\text{ mmHg}$ (hindari penurunan drastis $> 60\text{ mmHg}$ atau $< 130\text{ mmHg}$), lakukan *reversal* antikoagulan segera bila pasien mengonsumsinya, dan evaluasi bedah saraf bila ada indikasi.
 
 ## Referensi
 
-[^1]: PERDOSSI. *Pedoman Praktik Klinis Neurologi: Stroke*.
-[^2]: AHA/ASA Guidelines for the Early Management of Patients With Acute Ischemic Stroke.
+[^1]: PERDOSSI. *Pedoman Nasional Pelayanan Kedokteran Tata Laksana Stroke*.
+[^2]: AHA/ASA Guidelines for the Early Management of Patients With Acute Ischemic Stroke & ICH.

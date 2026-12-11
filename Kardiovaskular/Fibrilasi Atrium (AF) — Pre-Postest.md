@@ -1,142 +1,142 @@
 ---
-title: "Pre-Postest: Fibrilasi Atrium (AF)"
+title: "Pre-Postest: Fibrilasi Atrium & Aritmia"
 authors: "Tim di-rumah"
 updated: "2026-12"
 ---
 
-# Pre-Postest: Fibrilasi Atrium (AF)
+# Pre-Postest: Fibrilasi Atrium & Aritmia
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Fibrilasi Atrium (AF)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme dasar yang paling menggambarkan Fibrilasi Atrium (AF) adalah...
-   - A. aritmia supraventrikular dengan aktivasi listrik atrium yang cepat, tidak teratur, dan tidak efektif sehingga kontraksi mekanis atrium menurun dan respons ventrikel menjadi tidak teratur ('irreguler ireguler')
-   - B. Kelainan refraksi lensa mata ringan
-   - C. Kerusakan ligamen krusiatum lutut akibat olahraga
-   - D. Infeksi jamur superfisial kuku kaki
-   - E. Pembesaran kelenjar parotis akibat gondongan biasa
-   - **Kunci Jawaban: A** — aritmia supraventrikular dengan aktivasi listrik atrium yang cepat, tidak teratur, dan tidak efektif sehingga kontraksi mekanis atrium menurun dan respons ventrikel menjadi tidak teratur ('irreguler ireguler') merupakan landasan patofisiologi utama pada Fibrilasi Atrium (AF).
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular adalah...
+   - A. aktivitas listrik atrium yang sangat cepat dan kacau tanpa kontraksi atrium terkoordinasi (AF) sehingga respons ventrikel tidak teratur, curah jantung berkurang, dan stasis darah di aurikula atrium kiri memicu trombus (risiko tinggi stroke kardioemboli)
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — aktivitas listrik atrium yang sangat cepat dan kacau tanpa kontraksi atrium terkoordinasi (AF) sehingga respons ventrikel tidak teratur, curah jantung berkurang, dan stasis darah di aurikula atrium kiri memicu trombus (risiko tinggi stroke kardioemboli) merupakan landasan patofisiologi utama pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular.
 
-2. **(Preklinik)** Keluhan atau temuan klinis yang sering mengarahkan evaluasi ke arah Fibrilasi Atrium (AF) meliputi...
-   - A. jantung berdebar/palpitasi tidak teratur, lemas/penurunan toleransi aktivitas, sesak napas, pusing, atau ditemukan secara kebetulan pada pemeriksaan nadi/EKG
-   - B. Mata merah dengan ketajaman visus 6/6 tanpa nyeri
-   - C. Kuku menebal tanpa keluhan sistemik atau organ
-   - D. Rambut rontok ringan tanpa gangguan fungsi
-   - E. Pegal otot betis setelah duduk 5 menit
-   - **Kunci Jawaban: A** — jantung berdebar/palpitasi tidak teratur, lemas/penurunan toleransi aktivitas, sesak napas, pusing, atau ditemukan secara kebetulan pada pemeriksaan nadi/EKG merupakan salah satu manifestasi klinis penting pada Fibrilasi Atrium (AF).
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular meliputi...
+   - A. berdebar (*palpitasi*), cepat lelah, sesak napas, pusing/hampir pingsan, serta nadi **ireguler total (*irregularly irregular*)** dengan defisit nadi (laju apeks > laju radialis)
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — berdebar (*palpitasi*), cepat lelah, sesak napas, pusing/hampir pingsan, serta nadi **ireguler total (*irregularly irregular*)** dengan defisit nadi (laju apeks > laju radialis) merupakan manifestasi klinis utama pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular.
 
-3. **(Preklinik)** Pemeriksaan penunjang yang umum digunakan untuk membantu evaluasi Fibrilasi Atrium (AF) adalah...
-   - A. EKG 12 sadapan (tidak tampak gelombang P diskret yang teratur, interval R–R ireguler), pemantauan irama/nadi, ekokardiografi, serta evaluasi tiroid/elektrolit/fungsi ginjal
-   - B. Audiometri nada murni pada seluruh kasus
-   - C. Tonometri Schiotz pada telinga luar
-   - D. Tes warna Ishihara
-   - E. Foto polos pergelangan tangan
-   - **Kunci Jawaban: A** — EKG 12 sadapan (tidak tampak gelombang P diskret yang teratur, interval R–R ireguler), pemantauan irama/nadi, ekokardiografi, serta evaluasi tiroid/elektrolit/fungsi ginjal membantu mengonfirmasi atau menilai derajat/etiologi pada Fibrilasi Atrium (AF).
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular adalah...
+   - A. **EKG 12 sadapan** (AF: tidak ada gelombang P yang jelas, garis dasar fibrilasi, interval R–R ireguler total), evaluasi elektrolit (kalium/magnesium), fungsi tiroid (TSH), dan ekokardiografi
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — **EKG 12 sadapan** (AF: tidak ada gelombang P yang jelas, garis dasar fibrilasi, interval R–R ireguler total), evaluasi elektrolit (kalium/magnesium), fungsi tiroid (TSH), dan ekokardiografi berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular.
 
-4. **(Preklinik)** Faktor risiko atau pemicu yang relevan diperhatikan pada Fibrilasi Atrium (AF) meliputi...
-   - A. hipertensi, penyakit jantung koroner/gagal jantung/kelainan katup, hipertiroidisme, obesitas/sleep apnea, usia lanjut, atau konsumsi alkohol/stimulan
-   - B. Minum air putih cukup dalam jumlah wajar
-   - C. Tidur malam teratur sesuai kebutuhan
-   - D. Memakai kacamata dengan ukuran tepat
-   - E. Menjaga kebersihan tangan rutin
-   - **Kunci Jawaban: A** — hipertensi, penyakit jantung koroner/gagal jantung/kelainan katup, hipertiroidisme, obesitas/sleep apnea, usia lanjut, atau konsumsi alkohol/stimulan berkaitan dengan kerentanan atau perburukan pada Fibrilasi Atrium (AF).
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular meliputi...
+   - A. hipertensi, penyakit jantung koroner/gagal jantung, penyakit katup (terutama stenosis mitral), hipertiroidisme, konsumsi alkohol berlebih (*holiday heart*), usia lanjut, atau *sleep apnea*
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — hipertensi, penyakit jantung koroner/gagal jantung, penyakit katup (terutama stenosis mitral), hipertiroidisme, konsumsi alkohol berlebih (*holiday heart*), usia lanjut, atau *sleep apnea* berkaitan langsung dengan risiko timbulnya atau perburukan Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular.
 
-5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Fibrilasi Atrium (AF) (bila tidak ada kontraindikasi) adalah...
-   - A. penilaian stabilitas hemodinamik, pengendalian laju ventrikel (*rate control*) dan/atau ritme (*rhythm control*) sesuai indikasi, serta penilaian risiko tromboemboli dan perdarahan untuk antikoagulasi
-   - B. Mengabaikan evaluasi klinis hingga gejala memburuk berat
-   - C. Memberikan terapi tanpa mempertimbangkan kondisi pasien
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular (bila tidak ada kontraindikasi) adalah...
+   - A. nilai stabilitas hemodinamik terlebih dahulu: bila **tidak stabil** (hipotensi, nyeri dada iskemik, edema paru, penurunan kesadaran) lakukan **kardioversi elektrik tersinkronisasi segera**; bila **stabil**, terapkan pilar **ABC/AF**: kendali laju (*rate control*: $\beta$-blocker/CCB non-DHP) atau kendali irama, serta **antikoagulasi** berdasarkan skor **$\text{CHA}_2\text{DS}_2\text{-VASc}$**
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — nilai stabilitas hemodinamik terlebih dahulu: bila **tidak stabil** (hipotensi, nyeri dada iskemik, edema paru, penurunan kesadaran) lakukan **kardioversi elektrik tersinkronisasi segera**; bila **stabil**, terapkan pilar **ABC/AF**: kendali laju (*rate control*: $\beta$-blocker/CCB non-DHP) atau kendali irama, serta **antikoagulasi** berdasarkan skor **$\text{CHA}_2\text{DS}_2\text{-VASc}$** merupakan fondasi penatalaksanaan awal pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular.
+
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular adalah...
+   - A. hemodinamik tidak stabil (syok/hipotensi, penurunan kesadaran, iskemia/edema paru akut), AF pre-eksitasi (sindrom WPW dengan QRS lebar ireguler), atau takikardia ventrikel (VT) tanpa nadi
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — hemodinamik tidak stabil (syok/hipotensi, penurunan kesadaran, iskemia/edema paru akut), AF pre-eksitasi (sindrom WPW dengan QRS lebar ireguler), atau takikardia ventrikel (VT) tanpa nadi menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
+
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
+
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
    - D. Menghentikan pemantauan tanda vital
-   - E. Menunda penanganan meski ada tanda bahaya
-   - **Kunci Jawaban: A** — penilaian stabilitas hemodinamik, pengendalian laju ventrikel (*rate control*) dan/atau ritme (*rhythm control*) sesuai indikasi, serta penilaian risiko tromboemboli dan perdarahan untuk antikoagulasi menjadi langkah dasar penting pada Fibrilasi Atrium (AF).
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-6. **(Preklinik)** Tanda bahaya (*red flag*) yang harus segera diwaspadai pada Fibrilasi Atrium (AF) adalah...
-   - A. hemodinamik tidak stabil (hipotensi, nyeri dada iskemik akut, edema paru/gagal jantung akut, atau penurunan kesadaran akibat aritmia cepat)
-   - B. Perbaikan gejala dan stabilitas tanda vital
-   - C. Nafsu makan kembali normal
-   - D. Saturasi oksigen stabil dalam batas target
-   - E. Kesadaran penuh kompos mentis tanpa defisit baru
-   - **Kunci Jawaban: A** — hemodinamik tidak stabil (hipotensi, nyeri dada iskemik akut, edema paru/gagal jantung akut, atau penurunan kesadaran akibat aritmia cepat) menandakan potensi perburukan atau kegawatan yang memerlukan perhatian segera.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-7. **(Preklinik)** Mengapa penilaian riwayat dan pemeriksaan fisik terarah sangat penting sebelum menyimpulkan Fibrilasi Atrium (AF)?
-   - A. Untuk memastikan kecocokan temuan klinis serta menyingkirkan diagnosis banding atau penyebab lain yang menyerupai
-   - B. Karena anamnesis tidak diperlukan dalam praktik klinis
-   - C. Karena semua keluhan selalu memiliki satu penyebab yang sama
-   - D. Karena pemeriksaan fisik menggantikan pemantauan tanda vital
-   - E. Karena diagnosis tidak memengaruhi pilihan terapi
-   - **Kunci Jawaban: A** — Penilaian klinis terstruktur membantu membedakan diagnosis kerja dari diagnosis banding yang relevan.
-
-8. **(Preklinik)** Mengapa pemantauan respons terapi secara berkala diperlukan pada pasien dengan Fibrilasi Atrium (AF)?
-   - A. Untuk menilai perbaikan atau perburukan klinis, menyesuaikan terapi bila diperlukan, dan mendeteksi efek samping obat
-   - B. Karena terapi tidak pernah memengaruhi kondisi pasien
-   - C. Karena evaluasi hanya dilakukan 10 tahun kemudian
-   - D. Karena dosis obat tidak perlu disesuaikan
-   - E. Karena gejala selalu hilang permanen dalam 1 menit
-   - **Kunci Jawaban: A** — Pemantauan berkala memastikan efektivitas dan keamanan penatalaksanaan.
-
-9. **(Preklinik)** Peran edukasi pasien dan keluarga pada Fibrilasi Atrium (AF) terutama bertujuan untuk...
-   - A. Meningkatkan pemahaman mengenai kondisi, kepatuhan terapi, pencegahan pemicu, dan pengenalan tanda bahaya untuk mencari pertolongan cepat
-   - B. Menggantikan seluruh pemeriksaan medis dan obat
-   - C. Membuat pasien menghentikan obat tanpa konsultasi
-   - D. Mengabaikan tanda kegawatan di rumah
-   - E. Membatasi seluruh komunikasi dokter–pasien
-   - **Kunci Jawaban: A** — Edukasi yang jelas memperkuat kepatuhan serta deteksi dini perburukan di rumah.
-
-10. **(Preklinik)** Pada pendekatan multidisiplin/rujukan, kapan konsultasi atau rujukan ke tingkat layanan lebih tinggi dipertimbangkan pada Fibrilasi Atrium (AF)?
-   - A. Bila terdapat tanda bahaya, komplikasi, kasus berat/refrakter, atau kebutuhan pemeriksaan/intervensi spesialistik di luar kapasitas layanan awal
-   - B. Hanya bila pasien sembuh total tanpa keluhan
-   - C. Pada seluruh kasus ringan yang sudah tertangani aman tanpa risiko
-   - D. Bila tidak ada indikasi klinis maupun rujukan
-   - E. Setelah seluruh organ mengalami kegagalan terminal
-   - **Kunci Jawaban: A** — Rujukan tepat waktu sangat penting pada kasus berat, berkomplikasi, atau membutuhkan fasilitas/spesialis lanjutan.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Fibrilasi Atrium (AF) & Takiaritmia Supraventrikular/Ventrikular?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pasien datang dengan keluhan berdebar tidak teratur dan sesak ringan; nadi teraba tidak teratur dan EKG menunjukkan irama ireguler tanpa gelombang P jelas.
-   - A. Penatalaksanaan terarah sesuai kondisi klinis & pemantauan ketat
-   - B. Memulangkan tanpa evaluasi tanda vital maupun edukasi
-   - C. Menunda evaluasi hingga komplikasi berat muncul
-   - D. Memberikan terapi yang tidak relevan dengan keluhan
-   - E. Mengabaikan tanda bahaya yang ada
-   - **Kunci Jawaban: A** — Gambaran nadi tidak teratur dan EKG tanpa gelombang P teratur dengan interval R–R ireguler mengarah pada fibrilasi atrium.
+11. **(Klinik)** Pria usia 66 tahun hipertensi datang dengan berdebar dan lemas; TD $128/80\text{ mmHg}$, HR 132x/menit ireguler, dan EKG menunjukkan AF respons ventrikel cepat tanpa tanda syok/edema paru.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — AF stabil: berikan terapi *rate control* (misalnya $\beta$-blocker atau diltiazem bila fungsi pompa baik), cari pencetus, dan hitung skor $\text{CHA}_2\text{DS}_2\text{-VASc}$ untuk indikasi antikoagulan pencegah stroke.
 
-12. **(Klinik)** Mengapa skrining fungsi tiroid (TSH) dan faktor pemicu akut penting pada pasien yang baru terdiagnosis fibrilasi atrium?
-   - A. Mengidentifikasi faktor pencetus/komorbiditas serta menyingkirkan kondisi lain yang mengancam nyawa
-   - B. Menganggap seluruh temuan atipikal tidak bermakna
-   - C. Menghentikan pemeriksaan penunjang yang terindikasi
-   - D. Memastikan tidak ada pemantauan lanjutan
-   - E. Mengabaikan riwayat obat dan alergi pasien
-   - **Kunci Jawaban: A** — Hipertiroidisme, infeksi, gangguan elektrolit, atau alkohol dapat memicu atau memperberat AF dan harus ditangani bersama kontrol aritmia.
+12. **(Klinik)** Pasien dengan takiaritmia SVT/AF cepat datang dengan TD $76/48\text{ mmHg}$, akral dingin, nyeri dada, dan mulai somnolen.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Takiaritmia dengan hemodinamik **tidak stabil**: tindakan lini pertama segera adalah **kardioversi elektrik tersinkronisasi** (*synchronized cardioversion*).
 
-13. **(Klinik)** Edukasi penting apa yang perlu diberikan kepada pasien fibrilasi atrium yang mendapat terapi antikoagulan?
-   - A. Edukasi terstruktur mengenai kepatuhan, pencegahan kekambuhan, dan *red flags* rujukan segera
-   - B. Menyarankan menghentikan terapi rutin tanpa kontrol
-   - C. Menghindari penjelasan mengenai tanda bahaya
-   - D. Menjadwalkan kontrol tanpa evaluasi respons terapi
-   - E. Mengabaikan konteks sosial dan dukungan keluarga
-   - **Kunci Jawaban: A** — Kepatuhan minum obat sesuai aturan, kewaspadaan tanda perdarahan, konsultasi sebelum prosedur/cabut gigi atau menambah obat lain, serta kontrol rutin.
+13. **(Klinik)** Mengapa pada pasien AF dengan skor $\text{CHA}_2\text{DS}_2\text{-VASc}$ tinggi, terapi antikoagulan (DOAC/warfarin) sangat penting meski keluhan berdebarnya sudah hilang?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Antikoagulasi mencegah pembentukan trombus di atrium kiri sehingga menurunkan risiko stroke kardioemboli secara bermakna.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien AF dengan hemodinamik tidak stabil (syok, hipotensi berat, iskemia akut, atau edema paru berat), langkah darurat yang diutamakan adalah...
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — Penilaian ABC dan kardioversi elektrik darurat (serta dukungan hemodinamik/oksigenasi yang sesuai) sesuai pedoman aritmia akut.
+14. **(PPDS)** Mengapa obat penghambat nodus AV (seperti adenosin, diltiazem, verapamil, digoksin, atau $\beta$-blocker) **dikontraindikasikan** pada **AF dengan pre-eksitasi (sindrom Wolff-Parkinson-White / WPW)**?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Blokade nodus AV mengarahkan seluruh impuls atrium yang sangat cepat melewati jalur aksesori tanpa hambatan sehingga memicu laju ventrikel ekstrem dan degenerasi menjadi **fibrilasi ventrikel (VF)**; pilih kardioversi elektrik atau prokainamid/ibutilid.
 
-15. **(PPDS)** Dalam mempertimbangkan terapi antikoagulan jangka panjang pada pasien AF, bagaimana klinisi menimbang manfaat dan risikonya?
-   - A. Stabilisasi ABC/hemodinamik/oksigenasi, terapi spesifik/eskalasi tepat waktu, serta pemantauan ketat di unit yang sesuai
-   - B. Menunggu tanpa intervensi meski terjadi perburukan cepat
-   - C. Menghentikan seluruh pemantauan klinis
-   - D. Memberikan dosis terapi di bawah standar tanpa evaluasi
-   - E. Mengabaikan komplikasi organ yang mengancam jiwa
-   - **Kunci Jawaban: A** — A
+15. **(PPDS)** Sebelum melakukan kardioversi elektif pada pasien AF stabil dengan durasi $> 48$ jam (atau durasi tidak diketahui) yang belum mendapat antikoagulasi adekuat, syarat keamanan wajibnya adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Berikan antikoagulasi terapeutik minimal 3 minggu sebelum kardioversi (atau lakukan *Transesophageal Echocardiography* / TEE untuk memastikan tidak ada trombus atrium kiri), lalu lanjutkan antikoagulasi minimal 4 minggu pascakardioversi.
 
 ## Referensi
 
 [^1]: PERKI. *Pedoman Tata Laksana Fibrilasi Atrium*.
-[^2]: ACC/AHA/ACCP/HRS & ESC Guidelines for the Diagnosis and Management of Atrial Fibrillation.
+[^2]: ESC & ACC/AHA Guidelines for the Diagnosis and Management of Atrial Fibrillation.

@@ -1,128 +1,142 @@
 ---
 title: "Pre-Postest: Apendisitis Akut"
-topic_last_updated: "2026-12-09"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Apendisitis Akut** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Apendisitis Akut
 
-1. Lokasi anatomis normal **apendiks vermiformis** yang menjadi dasar nyeri lokal pada apendisitis akut terletak pada:
-A. Pangkal lambung di kuadran kiri atas
-B. **Bagian posteromedial pangkal sekum di kuadran kanan bawah (RLQ)**
-C. Ujung kolon sigmoid di kuadran kiri bawah
-D. Pertengahan duodenum pars desendens
-E. Permukaan bawah lobus kanan hati
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Apendisitis Akut & Peritonitis** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Mekanisme patofisiologi utama yang paling sering memicu terjadinya **Apendisitis Akut** adalah obstruksi lumen apendiks oleh:
-A. **Hiperplasia jaringan limfoid (tersering pada anak/remaja) atau fekalit/apendikolit (tersering pada dewasa)**
-B. Batu kolesterol dari kandung empedu pada 95% kasus
-C. Infeksi jamur superfisial dari kulit perut
-D. Tekanan udara bebas dari rongga pleura
-E. Penumpukan asam urat di mukosa usus
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Pola **migrasi nyeri klasik** yang sangat khas pada perjalanan klinis Apendisitis Akut adalah:
-A. Nyeri dimulai di bahu kanan lalu berpindah ke lutut kiri
-B. Nyeri dimulai di pinggang kiri lalu berpindah ke dada kanan
-C. **Nyeri tumpul viseral awal di sekitar umbilikus/epigastrium, lalu berpindah dan menetap sebagai nyeri somatik tajam di kuadran kanan bawah (RLQ)**
-D. Nyeri hanya muncul di kuadran kiri atas setelah makan lemak
-E. Tidak pernah disertai nyeri perut sama sekali
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. **Titik McBurney** yang menjadi lokasi nyeri tekan klasik pada pemeriksaan fisik Apendisitis Akut terletak pada:
-A. Pertengahan antara prosesus xifoideus dan umbilikus
-B. Tepat di bawah arkus kosta kanan garis midklavikula
-C. Sepertiga medial garis antara SIAS kiri dan umbilikus
-D. **Sepertiga lateral garis imajiner yang menghubungkan SIAS (spina iliaka anterior superior) kanan dengan umbilikus**
-E. Tepat di atas simfisis pubis
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Apendisitis Akut & Peritonitis adalah...
+   - A. obstruksi lumen apendiks vermiformis (oleh fekalit, hiperplasia limfoid, atau benda asing) yang menyebabkan penumpukan mukus, peningkatan tekanan intraluminal, iskemia dinding, invasi bakteri, hingga gangren dan perforasi
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — obstruksi lumen apendiks vermiformis (oleh fekalit, hiperplasia limfoid, atau benda asing) yang menyebabkan penumpukan mukus, peningkatan tekanan intraluminal, iskemia dinding, invasi bakteri, hingga gangren dan perforasi merupakan landasan patofisiologi utama pada Apendisitis Akut & Peritonitis.
 
-5. Pada pemeriksaan fisik apendisitis, apabila pemeriksa menekan **kuadran kiri bawah (LLQ)** dan pasien justru merasakan nyeri di **kuadran kanan bawah (RLQ)**, tanda positif ini disebut:
-A. Tanda Murphy
-B. **Tanda Rovsing (*Rovsing's sign*)**
-C. Tanda Cullen
-D. Tanda Courvoisier
-E. Tanda Kehr
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Apendisitis Akut & Peritonitis meliputi...
+   - A. nyeri perut awalnya samar di periumbilikal lalu **berpindah menetap ke kuadran kanan bawah (titik McBurney)**, anoreksia, mual/muntah, demam ringan, serta tanda **Rovsing, Psoas, Obturator**, dan nyeri lepas (*rebound tenderness*)
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — nyeri perut awalnya samar di periumbilikal lalu **berpindah menetap ke kuadran kanan bawah (titik McBurney)**, anoreksia, mual/muntah, demam ringan, serta tanda **Rovsing, Psoas, Obturator**, dan nyeri lepas (*rebound tenderness*) merupakan manifestasi klinis utama pada Apendisitis Akut & Peritonitis.
 
-6. Pemeriksaan **Tanda Psoas (*Psoas sign*)** positif—nyeri RLQ yang muncul saat tungkai kanan diekstensikan ke belakang (atau fleksi panggul melawan tahanan)—paling khas mengarah pada letak anatomis apendiks yang:
-A. Subhepatik
-B. Di dalam kantong hernia femoralis
-C. Di kuadran kiri atas
-D. Di depan kandung kemih
-E. **Retrosekal** (menempel pada otot iliopsoas kanan)
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Apendisitis Akut & Peritonitis adalah...
+   - A. penilaian klinis (**skor Alvarado**), darah lengkap (leukositosis dengan *shift to the left*), urinalisis & tes kehamilan (pada wanita usia subur untuk singkirkan KET/ISK), serta USG abdomen (lini pertama anak/ibu hamil) atau CT abdomen kontras
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — penilaian klinis (**skor Alvarado**), darah lengkap (leukositosis dengan *shift to the left*), urinalisis & tes kehamilan (pada wanita usia subur untuk singkirkan KET/ISK), serta USG abdomen (lini pertama anak/ibu hamil) atau CT abdomen kontras berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Apendisitis Akut & Peritonitis.
 
-7. Sistem skoring klinis klasik (dengan mnemonik **MANTRELS**, total skor maksimal 10) yang digunakan untuk membantu stratifikasi probabilitas Apendisitis Akut adalah:
-A. **Skor Alvarado**
-B. Skor CURB-65
-C. Skor Child-Pugh
-D. Skor CHA2DS2-VASc
-E. Skor Apgar
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Apendisitis Akut & Peritonitis meliputi...
+   - A. usia remaja hingga dewasa muda (10–30 tahun), pola makan rendah serat (fekalit), atau hiperplasia jaringan limfoid pascainfeksi
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — usia remaja hingga dewasa muda (10–30 tahun), pola makan rendah serat (fekalit), atau hiperplasia jaringan limfoid pascainfeksi berkaitan langsung dengan risiko timbulnya atau perburukan Apendisitis Akut & Peritonitis.
 
-8. Pemeriksaan pencitraan awal pilihan utama yang paling aman pada **anak-anak dan ibu hamil** dengan kecurigaan Apendisitis Akut (karena tidak menggunakan radiasi pengion) adalah:
-A. Foto polos abdomen 3 posisi
-B. CT scan abdomen dengan kontras IV sebagai pilihan pertama
-C. **Ultrasonografi (USG) abdomen** (*graded-compression ultrasound*)
-D. Endoskopi kolonoskopi segera
-E. Barium enema
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Apendisitis Akut & Peritonitis (bila tidak ada kontraindikasi) adalah...
+   - A. puasa (*NPO*), resusitasi cairan IV, analgesik terukur (tidak menutupi diagnosis bila pemeriksaan sudah terarah), antibiotik profilaksis/terapeutik spektrum Gram negatif & anaerob, serta rujukan bedah untuk **apendektomi**
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — puasa (*NPO*), resusitasi cairan IV, analgesik terukur (tidak menutupi diagnosis bila pemeriksaan sudah terarah), antibiotik profilaksis/terapeutik spektrum Gram negatif & anaerob, serta rujukan bedah untuk **apendektomi** merupakan fondasi penatalaksanaan awal pada Apendisitis Akut & Peritonitis.
 
-9. Terapi definitif standar untuk **Apendisitis Akut tanpa komplikasi** adalah:
-A. Pemberian obat pencahar dosis tinggi selama 7 hari
-B. Observasi di rumah tanpa antibiotik
-C. Kompres hangat di perut kanan bawah saja
-D. **Apendektomi (laparoskopi atau terbuka) disertai resusitasi cairan IV dan antibiotik perioperatif**
-E. Pemasangan kateter urin saja
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Apendisitis Akut & Peritonitis adalah...
+   - A. nyeri seluruh perut dengan defans muskular difus (peritonitis generalisata akibat perforasi), demam tinggi/takikardia berat/hipotensi (sepsis), atau massa fluktuatif/abses periappendikular
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — nyeri seluruh perut dengan defans muskular difus (peritonitis generalisata akibat perforasi), demam tinggi/takikardia berat/hipotensi (sepsis), atau massa fluktuatif/abses periappendikular menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-10. Komplikasi serius yang terjadi bila obstruksi dan iskemia dinding apendiks tidak segera ditangani dalam 24–48 jam adalah:
-A. Batu ginjal bilateral
-B. **Perforasi apendiks** yang memicu peritonitis umum atau terbentuknya abses periappendikular
-C. Sirosis hati dekompensata
-D. Pneumotoraks spontan
-E. Ulkus esofagus
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Apendisitis Akut & Peritonitis?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-11. Seorang pria 23 tahun datang dengan nyeri perut yang awalnya di sekitar pusar sejak 12 jam lalu dan kini menetap di kuadran kanan bawah, disertai tidak nafsu makan (anoreksia), mual, suhu 38,1°C, nyeri tekan + nyeri lepas di titik McBurney, serta leukosit 15.200/µL dengan dominasi neutrofil (*shift to the left*). Skor Alvarado pasien tinggi (>= 7). Langkah tatalaksana yang paling tepat adalah:
-A. **Puasakan pasien (NPO), pasang infus kristaloid IV, berikan analgesik & antibiotik empiris spektrum Gram-negatif/anaerob, dan segera konsultasi bedah untuk apendektomi**
-B. Pulangkan pasien dengan antasida sirup dan kontrol 1 minggu lagi
-C. Berikan laksatif oral untuk melancarkan BAB
-D. Tunda analgesik hingga pasien selesai operasi besok pagi
-E. Berikan kortikosteroid dosis tinggi IV
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Apendisitis Akut & Peritonitis adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-12. Seorang ibu hamil G2P1A0 usia kehamilan 26 minggu datang dengan demam ringan, mual, dan nyeri perut sisi kanan yang posisinya agak lebih tinggi daripada titik McBurney biasa (karena sekum terdorong ke atas oleh uterus gravid). Apabila hasil USG abdomen awal tidak dapat memvisualisasikan apendiks (inkonklusif), pemeriksaan pencitraan lanjutan yang paling aman dan direkomendasikan adalah:
-A. CT scan abdomen kontras dosis penuh
-B. Foto polos abdomen berulang
-C. **MRI abdomen-pelvis tanpa kontras gadolinium**
-D. Kolonoskopi darurat
-E. Laparotomi tanpa evaluasi klinis
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Apendisitis Akut & Peritonitis meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-13. Pemeriksaan **Tanda Obturator (*Obturator sign*)** positif—timbulnya nyeri perut kanan bawah/hipogastrium saat panggul dan lutut kanan difleksikan 90° lalu dilakukan **rotasi internal pasif pada panggul kanan**—menunjukkan iritasi otot obturator internus akibat letak apendiks di:
-A. Subdiafragma
-B. Retrogastrik
-C. Intrathorakal
-D. Inguinalis kiri
-E. **Rongga pelvis (apendiks letak pelvika)**
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Apendisitis Akut & Peritonitis?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
-14. Seorang pria 34 tahun baru datang ke RS pada **hari ke-6** setelah awal nyeri RLQ; kondisi hemodinamik stabil, tidak ada tanda peritonitis difus, namun teraba massa di kuadran kanan bawah. CT scan abdomen menunjukkan **abses periappendikular berbatas tegas berdiameter 5 cm** (flegmon/abses). Pendekatan tatalaksana awal yang paling direkomendasikan adalah:
-A. Langsung melakukan apendektomi cito hari itu juga meski inflamasi masif
-B. **Terapi non-operatif awal: antibiotik intravena spektrum luas + drainase abses perkutan dipandu USG/CT** (karena operasi langsung saat abses besar berisiko tinggi cedera usus/reseksi ileosekal; evaluasi *interval appendectomy* / kolonoskopi kemudian sesuai usia)
-C. Memulangkan pasien dengan parasetamol oral saja
-D. Memberikan loperamid dosis tinggi
-E. Melakukan irigasi lambung
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Pada hasil pemeriksaan histopatologi pasca-apendektomi seorang pasien, secara insidental ditemukan **tumor neuroendokrin (karsinoid) apendiks** berukuran **2,5 cm** yang terletak di **pangkal (basis) apendiks** dengan invasi mesoapendiks. Tatalaksana bedah lanjutan yang direkomendasikan adalah:
-A. Tidak perlu tindakan atau pemantauan apa pun lagi
-B. Radioterapi seluruh abdomen segera
-C. Kolesistektomi laparoskopi
-D. **Hemikolektomi kanan** (karena ukuran > 2 cm dan/atau keterlibatan basis/mesoapendiks memiliki risiko metastasis kelenjar getah bening regional yang bermakna)
-E. Gastrektomi subtotal
+11. **(Klinik)** Remaja usia 19 tahun datang dengan nyeri perut yang sejak 12 jam lalu berpindah dari sekitar pusar ke perut kanan bawah, disertai mual, tidak nafsu makan, demam $38{,}0^\circ\text{C}$, nyeri tekan titik McBurney, dan leukosit $15.400/\mu\text{L}$.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Skor Alvarado tinggi sangat mengarah pada apendisitis akut: puasakan pasien, pasang infus, berikan antibiotik sesuai protokol, dan konsultasikan bedah untuk apendektomi.
 
-**Kunci Jawaban:**
-1. B
-2. A
-3. C
-4. D
-5. B
-6. E
-7. A
-8. C
-9. D
-10. B
-11. A
-12. C
-13. E
-14. B
-15. D
+12. **(Klinik)** Wanita usia 25 tahun datang dengan nyeri perut kanan bawah akut; sebelum menegakkan diagnosis apendisitis akut, pemeriksaan sederhana apa yang wajib dilakukan?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Tes kehamilan urin/serum ($\beta$-hCG) untuk menyingkirkan kehamilan ektopik terganggu (KET) serta evaluasi ginekologis (kista terpuntir/PID).
+
+13. **(Klinik)** Mengapa pada pasien suspek apendisitis akut yang direncanakan tindakan bedah tidak dianjurkan memberikan obat pencahar (laksatif) atau kompres panas di perut?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Laksatif meningkatkan peristaltik dan tekanan intraluminal yang dapat memicu perforasi apendiks.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada pasien dengan apendisitis perforasi yang sudah membentuk abses periappendikular terlokalisir dan hemodinamik stabil tanpa peritonitis difus, strategi manajemen bedah modern meliputi...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Terapi antibiotik IV spektrum luas dan drainase perkutan abses terpandu USG/CT, diikuti pertimbangan *interval appendectomy* setelah inflamasi mereda.
+
+15. **(PPDS)** Pada ibu hamil dengan kecurigaan apendisitis akut, modalitas pencitraan pilihan pertama untuk menghindari radiasi pengion adalah...
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — USG abdomen terkompresi sebagai lini pertama, dan bila tidak konklusif dilanjutkan **MRI abdomen non-kontras**.
+
+## Referensi
+
+[^1]: WSES (*World Society of Emergency Surgery*) Jerusalem Guidelines for Diagnosis and Treatment of Acute Appendicitis.
+[^2]: IKABI. *Panduan Praktik Klinis Bedah Digestif: Apendisitis Akut*.

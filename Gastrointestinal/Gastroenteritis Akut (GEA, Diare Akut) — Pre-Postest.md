@@ -1,145 +1,142 @@
 ---
-title: "Pre-Postest: Gastroenteritis Akut (GEA, Diare Akut)"
+title: "Pre-Postest: Diare Akut & Dehidrasi Anak"
 authors: "Tim di-rumah"
 updated: "2026-12"
 ---
 
-# Pre-Postest: Gastroenteritis Akut (GEA, Diare Akut)
+# Pre-Postest: Diare Akut & Dehidrasi Anak
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **patofisiologi diare akut (osmotik, sekretorik, inflamasi/invasif)**, **penilaian derajat dehidrasi**, **terapi rehidrasi & zink/antibiotik selektif**, serta **tanda bahaya (*red flags*)** gastroenteritis akut.
-
----
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Diare Akut & Penilaian Derajat Dehidrasi pada Anak** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Definisi umum diare akut yang paling tepat adalah...
-   - A. Buang air besar cair/lembek dengan frekuensi meningkat (umumnya $\ge 3$ kali dalam 24 jam) berlangsung kurang dari 14 hari
-   - B. Nyeri ulu hati terbakar yang memburuk saat berbaring terlentang
-   - C. Tidak BAB sama sekali selama lebih dari 6 bulan tanpa nyeri
-   - D. Perdarahan merah segar dari anus tanpa perubahan konsistensi feses
-   - E. Ikterus kolestatik tanpa keluhan saluran cerna
-   - **Kunci Jawaban: A** — Diare akut umumnya didefinisikan sebagai peningkatan frekuensi ($\ge 3	imes$/hari) dan/atau penurunan konsistensi feses (cair/lembek) dengan durasi $<14$ hari.
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Diare Akut & Penilaian Derajat Dehidrasi pada Anak adalah...
+   - A. peningkatan frekuensi BAB ($\ge 3\times$/hari) dengan konsistensi cair akut ($< 14$ hari), tersering akibat infeksi virus (*Rotavirus*) atau bakteri/parasit, yang menyebabkan kehilangan air dan elektrolit masif sehingga memicu dehidrasi hingga syok hipovolemik
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — peningkatan frekuensi BAB ($\ge 3\times$/hari) dengan konsistensi cair akut ($< 14$ hari), tersering akibat infeksi virus (*Rotavirus*) atau bakteri/parasit, yang menyebabkan kehilangan air dan elektrolit masif sehingga memicu dehidrasi hingga syok hipovolemik merupakan landasan patofisiologi utama pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak.
 
-2. **(Preklinik)** Diare akibat zat terlarut yang tidak terserap di lumen usus sehingga menarik air secara osmotik disebut...
-   - A. Diare osmotik
-   - B. Diare neurogenik murni
-   - C. Konstipasi spastik
-   - D. Ileus mekanik total
-   - E. Diskinesia bilier
-   - **Kunci Jawaban: A** — Diare osmotik terjadi ketika osmolalitas intraluminal meningkat akibat zat yang tidak terabsorpsi (misalnya laktosa pada defisiensi laktase atau laksatif osmotik).
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Diare Akut & Penilaian Derajat Dehidrasi pada Anak meliputi...
+   - A. klasifikasi derajat dehidrasi WHO: **tanpa dehidrasi** (sadar baik, minum biasa, turgor cepat); **dehidrasi ringan–sedang** (gelisah/rewel, mata cekung, sangat haus, cubitan kulit kembali lambat); **dehidrasi berat** (letargi/tidak sadar, mata cekung, malas/tidak bisa minum, cubitan kulit kembali sangat lambat $\ge 2$ detik)
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — klasifikasi derajat dehidrasi WHO: **tanpa dehidrasi** (sadar baik, minum biasa, turgor cepat); **dehidrasi ringan–sedang** (gelisah/rewel, mata cekung, sangat haus, cubitan kulit kembali lambat); **dehidrasi berat** (letargi/tidak sadar, mata cekung, malas/tidak bisa minum, cubitan kulit kembali sangat lambat $\ge 2$ detik) merupakan manifestasi klinis utama pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak.
 
-3. **(Preklinik)** Ciri khas diare osmotik dibandingkan diare sekretorik adalah...
-   - A. Cenderung membaik atau berhenti saat puasa / penghentian zat pemicu dan *osmotic gap* feses tinggi
-   - B. Tidak pernah membaik meskipun pasien berpuasa penuh
-   - C. Selalu disertai feses berdarah dan lendir kental purulen
-   - D. Selalu disebabkan oleh invasi bakteri ke lamina propria kolon
-   - E. Tidak memengaruhi kadar elektrolit serum sama sekali
-   - **Kunci Jawaban: A** — Diare osmotik umumnya mereda ketika asupan zat osmotik dihentikan atau saat puasa.
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Diare Akut & Penilaian Derajat Dehidrasi pada Anak adalah...
+   - A. penilaian klinis derajat dehidrasi & tanda syok (nadi, CRT, akral), evaluasi feses (darah/lendir untuk disentri), serta elektrolit/glukosa darah pada dehidrasi berat/kejang
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — penilaian klinis derajat dehidrasi & tanda syok (nadi, CRT, akral), evaluasi feses (darah/lendir untuk disentri), serta elektrolit/glukosa darah pada dehidrasi berat/kejang berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Diare Akut & Penilaian Derajat Dehidrasi pada Anak.
 
-4. **(Preklinik)** Mekanisme utama diare sekretorik pada infeksi seperti kolera atau *ETEC* adalah...
-   - A. Aktivasi sekresi ion/cairan aktif oleh enterotoksin ke lumen usus tanpa kerusakan struktural berat mukosa
-   - B. Ruptur aneurisma aorta abdominalis ke lumen usus
-   - C. Penyumbatan total duktus pankreatikus oleh batu
-   - D. Fibrosis sirotik pada parenkim hati
-   - E. Hilangnya pleksus mienterikus secara kongenital
-   - **Kunci Jawaban: A** — Enterotoksin menstimulasi jalur sinyal intraseluler (seperti cAMP/cGMP) sehingga meningkatkan sekresi $	ext{Cl}^-$ dan air ke lumen usus.
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak meliputi...
+   - A. sanitasi air buruk, tidak mencuci tangan, tidak ASI eksklusif, belum vaksinasi rotavirus, atau malnutrisi
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — sanitasi air buruk, tidak mencuci tangan, tidak ASI eksklusif, belum vaksinasi rotavirus, atau malnutrisi berkaitan langsung dengan risiko timbulnya atau perburukan Diare Akut & Penilaian Derajat Dehidrasi pada Anak.
 
-5. **(Preklinik)** Diare inflamasi/invasif sering ditandai dengan...
-   - A. Kerusakan mukosa/invasi patogen sehingga feses dapat mengandung darah, lendir, atau leukosit/eritrosit
-   - B. Feses selalu mengapung berminyak tanpa sel radang
-   - C. Tidak pernah disertai demam atau nyeri perut
-   - D. Kesembuhan instan tanpa rehidrasi
-   - E. Kadar kalium darah yang selalu meningkat drastis
-   - **Kunci Jawaban: A** — Patogen invasif/sitotoksik merusak epitel usus dan memicu respons inflamasi lokal.
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak (bila tidak ada kontraindikasi) adalah...
+   - A. **Lima Lintas Diare Kemenkes/WHO**: (1) Rehidrasi dengan **Oralit** osmolaritas rendah (Rencana A/B) atau **Ringer Laktat IV** pada dehidrasi berat (Rencana C), (2) **Suplementasi Zink** selama 10–14 hari, (3) Teruskan ASI & makan, (4) Antibiotik **hanya selektif** (disentri/kolera), (5) Edukasi tanda bahaya
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — **Lima Lintas Diare Kemenkes/WHO**: (1) Rehidrasi dengan **Oralit** osmolaritas rendah (Rencana A/B) atau **Ringer Laktat IV** pada dehidrasi berat (Rencana C), (2) **Suplementasi Zink** selama 10–14 hari, (3) Teruskan ASI & makan, (4) Antibiotik **hanya selektif** (disentri/kolera), (5) Edukasi tanda bahaya merupakan fondasi penatalaksanaan awal pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak.
 
-6. **(Preklinik)** Patogen virus tersering penyebab diare cair akut pada bayi dan anak di seluruh dunia adalah...
-   - A. *Rotavirus*
-   - B. *Treponema pallidum*
-   - C. *Plasmodium falciparum*
-   - D. *Mycobacterium leprae*
-   - E. *Schistosoma haematobium*
-   - **Kunci Jawaban: A** — *Rotavirus* merupakan penyebab utama diare akut berat/dehidrasi pada anak.
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak adalah...
+   - A. dehidrasi berat/syok hipovolemik, muntah persisten tidak masuk oral, BAB berdarah dengan demam tinggi (disentri), perut kembung hebat/ileus (waspadai hipokalemia), atau kejang/penurunan kesadaran
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — dehidrasi berat/syok hipovolemik, muntah persisten tidak masuk oral, BAB berdarah dengan demam tinggi (disentri), perut kembung hebat/ileus (waspadai hipokalemia), atau kejang/penurunan kesadaran menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-7. **(Preklinik)** Tanda klinis yang paling membantu menilai derajat dehidrasi pada pasien diare akut adalah...
-   - A. Keadaan umum/kesadaran, mata cekung, rasa haus/kemampuan minum, turgor kulit, dan tanda perfusi/hemodinamik
-   - B. Ketajaman penglihatan Snellen dan refleks patella
-   - C. Ukuran kelenjar tiroid dan bunyi jantung S2
-   - D. Panjang jari tangan dan lingkar kepala
-   - E. Tekanan intraokular dengan tonometri Schiotz
-   - **Kunci Jawaban: A** — Derajat dehidrasi dinilai melalui status kesadaran, mata, rasa haus/kemampuan minum, turgor kulit, dan tanda sirkulasi.
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Diare Akut & Penilaian Derajat Dehidrasi pada Anak?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-8. **(Preklinik)** Mengapa **oralit** (larutan rehidrasi oral / ORS) tetap efektif menyerap air meskipun pada diare sekretorik?
-   - A. Karena mekanisme **ko-transpor glukosa–natrium (SGLT-1)** di enterosit usus halus tetap utuh dan menarik air secara osmotik
-   - B. Karena glukosa menghentikan produksi mukus lambung
-   - C. Karena natrium mengubah feses menjadi padat di rektum
-   - D. Karena oralit membunuh seluruh flora normal usus
-   - E. Karena oralit bekerja melalui filtrasi glomerulus
-   - **Kunci Jawaban: A** — SGLT-1 mengangkut $	ext{Na}^+$ bersama glukosa melintasi membran apikal enterosit, diikuti absorpsi air.
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-9. **(Preklinik)** Komplikasi sistemik utama yang paling cepat mengancam nyawa pada diare akut berat adalah...
-   - A. Dehidrasi berat, syok hipovolemik, gangguan elektrolit, dan asidosis metabolik
-   - B. Katarak senilis bilateral
-   - C. Skoliosis struktural torakolumbal
-   - D. Gout kronik tofasea
-   - E. Astigmatisma miopikus
-   - **Kunci Jawaban: A** — Kehilangan cairan dan bikarbonat/elektrolit cepat dapat memicu syok hipovolemik, AKI prerenal, dan gangguan elektrolit/asam-basa.
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-10. **(Preklinik)** Peran suplementasi **zink** pada diare akut anak sesuai pedoman WHO/Kemenkes adalah...
-    - A. Membantu memperpendek durasi & menurunkan keparahan episode diare serta menekan risiko diare berulang dalam 2–3 bulan ke depan
-    - B. Menggantikan kebutuhan cairan rehidrasi pada dehidrasi berat
-    - C. Menyembuhkan infeksi cacing pita tanpa antelmintik
-    - D. Menurunkan tekanan darah pada syok septik
-    - E. Mencegah kehamilan ektopik
-    - **Kunci Jawaban: A** — Zink mendukung regenerasi epitel usus dan fungsi imun mukosa sehingga mengurangi durasi serta kekambuhan diare pada anak.
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Diare Akut & Penilaian Derajat Dehidrasi pada Anak?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Anak usia 2 tahun mengalami BAB cair 7 kali sejak kemarin, tampak rewel/gelisah, mata agak cekung, dan saat diberi minum anak **haus serta minum dengan lahap**, cubitan kulit kembali lambat. Klasifikasi status hidrasi dan rencana terapi awalnya adalah...
-    - A. **Dehidrasi ringan/sedang** -> berikan oralit terukur selama periode rehidrasi awal (Rencana Terapi B) dan pantau ketat
-    - B. **Tanpa dehidrasi** -> cukup pulangkan tanpa cairan tambahan
-    - C. **Dehidrasi berat / syok** -> hindari pemberian cairan apa pun
-    - D. **Konstipasi akut** -> beri pencahar stimulan dosis tinggi
-    - E. **Torsio testis** -> lakukan operasi eksplorasi skrotum
-    - **Kunci Jawaban: A** — Anak rewel/gelisah, mata cekung, dan haus/minum dengan lahap sesuai gambaran dehidrasi ringan–sedang (Rencana Terapi B).
+11. **(Klinik)** Balita usia 15 bulan (BB 10 kg) mengalami diare cair 8x sejak kemarin; anak tampak rewel, mata cekung, minum dengan lahap, dan cubitan kulit perut kembali lambat.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Dehidrasi ringan–sedang (**Rencana Terapi B**): berikan Oralit $75\text{ mL/kgBB}$ ($750\text{ mL}$) dalam 3–4 jam pertama sambil dipantau, ditambah zink $20\text{ mg/hari}$ selama 10 hari dan teruskan ASI.
 
-12. **(Klinik)** Pada sebagian besar kasus gastroenteritis akut cair tanpa komplikasi, apakah antibiotik empiris rutin diindikasikan?
-    - A. Tidak rutin diindikasikan karena mayoritas bersifat viral atau *self-limiting*, kecuali ada indikasi spesifik (misalnya disentri/kolera/risiko tinggi tertentu sesuai pedoman)
-    - B. Selalu wajib diberikan sejak kontak pertama meski dehidrasi tidak dikoreksi
-    - C. Selalu diberikan selama 21 hari untuk semua diare cair ringan
-    - D. Harus diganti tiap 6 jam tanpa indikasi klinis
-    - E. Lebih penting daripada cairan rehidrasi
-    - **Kunci Jawaban: A** — Rehidrasi dan nutrisi/zink adalah inti terapi; antibiotik hanya diberikan pada indikasi tertentu sesuai pedoman.
+12. **(Klinik)** Bayi usia 8 bulan datang lemas/letargi, mata sangat cekung, tidak mau minum, akral dingin, dan cubitan kulit kembali sangat lambat ($> 2$ detik).
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Dehidrasi berat (**Rencana Terapi C**): segera pasang infus dan berikan cairan kristaloid isotonik (Ringer Laktat) $100\text{ mL/kgBB}$ sesuai protokol usia ($30\text{ mL/kg}$ dalam 1 jam pertama, lalu $70\text{ mL/kg}$ dalam 5 jam berikutnya untuk usia $< 12$ bulan).
 
-13. **(Klinik)** Pasien dewasa dengan diare akut berdarah/lendir, demam tinggi, dan nyeri perut hebat memerlukan kewaspadaan terhadap...
-    - A. Diare inflamasi/disentri atau komplikasi sistemik/infeksi invasif yang memerlukan evaluasi klinis dan penunjang sesuai indikasi
-    - B. Kelainan refraksi mata ringan
-    - C. Kuku tumbuh ke dalam jempol kaki
-    - D. Otitis eksterna sirkumskripta
-    - E. Akne vulgaris komedonal
-    - **Kunci Jawaban: A** — Diare berdarah disertai demam dan nyeri perut mengarahkan evaluasi ke arah diare inflamasi/invasif serta tanda bahaya komplikasi.
+13. **(Klinik)** Mengapa obat antidiare penghambat motilitas (seperti loperamid) dikontraindikasikan pada anak dengan diare akut?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Loperamid dapat memicu ileus paralitik, sedasi/depresi napas, memperpanjang retensi patogen/toksin di usus, dan tidak mengatasi dehidrasi.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pasien datang dengan diare akut berat, letargi/penurunan kesadaran, mata sangat cekung, minum sangat malas/tidak mampu minum, turgor kembali sangat lambat ($\ge 2$ detik), dan nadi lemah cepat. Prinsip tatalaksana awal yang paling tepat adalah...
-    - A. Resusitasi cairan intravena cepat (kristaloid isotonis) sesuai protokol dehidrasi berat/syok sambil memantau tanda vital, kesadaran, dan diuresis
-    - B. Menunggu di ruang tunggu rawat jalan selama 4 jam tanpa akses IV
-    - C. Memberikan laksatif osmotik oral
-    - D. Membatasi seluruh asupan cairan selama 24 jam
-    - E. Memberikan antasida tunggal tanpa koreksi cairan
-    - **Kunci Jawaban: A** — Dehidrasi berat dengan tanda syok/letargi menuntut resusitasi cairan IV cepat serta pemantauan hemodinamik dan perfusi organ ketat.
+14. **(PPDS)** Bagaimana perbedaan protokol rehidrasi pada anak **gizi buruk berat** yang mengalami diare dengan dehidrasi dibanding anak gizi baik?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Anak gizi buruk berat sangat rentan gagal jantung/*fluid overload* dan gangguan elektrolit sehingga **hindari infus IV kecuali syok**; rehidrasi oral dilakukan perlahan menggunakan larutan khusus **ReSoMal** (rendah natrium, tinggi kalium) dengan pemantauan nadi dan napas sangat ketat.
 
-15. **(PPDS)** Pada pasien diare akut yang dicurigai kolera atau disentri berat dengan dehidrasi signifikan, mengapa pemantauan elektrolit dan keseimbangan asam–basa sangat krusial?
-    - A. Karena kehilangan cairan sekretorik/saluran cerna yang masif dapat memicu hipokalemia, disnatremia, dan asidosis metabolik berat yang memperburuk aritmia dan perfusi organ
-    - B. Karena kolera hanya memengaruhi kadar kalsium tulang
-    - C. Karena keseimbangan asam–basa tidak berhubungan dengan kehilangan bikarbonat/cairan
-    - D. Karena elektrolit serum selalu normal meski terjadi syok hipovolemik
-    - E. Karena pemantauan hanya dilakukan 1 bulan setelah sembuh
-    - **Kunci Jawaban: A** — Kehilangan cairan dan elektrolit yang cepat dapat memicu asidosis metabolik dan gangguan kalium/natrium yang mengancam jiwa.
-
----
+15. **(PPDS)** Apa manfaat fisiologis pemberian suplementasi **Zink** selama 10–14 hari ($10\text{ mg}$ untuk $< 6$ bulan, $20\text{ mg}$ untuk $\ge 6$ bulan) pada diare anak?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Zink mempercepat regenerasi epitel mukosa usus, memperbaiki absorpsi air/elektrolit, mempersingkat durasi/keparahan diare, dan menurunkan risiko diare berulang dalam 2–3 bulan berikutnya.
 
 ## Referensi
-[^1]: Kemenkes RI & IDAI. *Pedoman Pengendalian Diare / MTBS*.
-[^2]: World Health Organization (WHO). *The Treatment of Diarrhoea: A Manual for Physicians and Other Senior Health Workers*.
+
+[^1]: IDAI & Kemenkes RI. *Buku Saku Petugas Kesehatan: Lintas Diare & MTBS*.
+[^2]: WHO Pocket Book of Hospital Care for Children (Diarrhoea Management).
