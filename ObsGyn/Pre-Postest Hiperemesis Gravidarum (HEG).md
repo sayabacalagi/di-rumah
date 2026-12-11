@@ -1,128 +1,142 @@
 ---
-title: "Pre-Postest: Hiperemesis Gravidarum (HEG)"
-topic_last_updated: "2026-12-09"
+title: "Pre-Postest: Hiperemesis Gravidarum & Anemia dalam Kehamilan"
+authors: "Tim di-rumah"
+updated: "2026-12"
 ---
 
-Latihan 15 soal Pretest dan Posttest untuk modul **Hiperemesis Gravidarum (HEG)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
+# Pre-Postest: Hiperemesis Gravidarum & Anemia dalam Kehamilan
 
-1. Definisi klinis **Hiperemesis Gravidarum (HEG)** yang membedakannya dari mual-muntah kehamilan biasa (*morning sickness*) adalah mual dan muntah persisten berat pada kehamilan yang disertai:
-A. Penurunan berat badan **> 5% dari berat sebelum hamil**, dehidrasi, ketonuria, dan/atau ketidakseimbangan elektrolit
-B. Mual ringan di pagi hari tanpa muntah dan berat badan tetap naik
-C. Tekanan darah >= 160/110 mmHg pada usia kehamilan 34 minggu
-D. Perdarahan pervaginam merah segar tanpa nyeri pada trimester ketiga
-E. Nyeri perut kanan bawah disertai demam 39°C
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
-2. Hormon kehamilan yang peningkatannya paling kuat dikaitkan dengan patogenesis mual-muntah kehamilan dan Hiperemesis Gravidarum (bersama hormon GDF15) adalah:
-A. Hormon paratiroid (PTH)
-B. ***Human Chorionic Gonadotropin* (hCG)** dan estrogen
-C. Hormon pertumbuhan (GH)
-D. Kalsitonin
-E. Melatonin
+## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
-3. Periode usia kehamilan di mana gejala mual-muntah kehamilan dan HEG biasanya mulai muncul dan mencapai puncaknya adalah:
-A. Minggu ke-36 hingga ke-40
-B. Tepat setelah plasenta lahir
-C. **Trimester pertama** (awitan biasanya sebelum minggu ke-9, memuncak sekitar minggu ke-9–12, dan umumnya mereda menjelang minggu ke-16–20)
-D. Hanya pada minggu ke-28 sampai ke-32
-E. Hanya 1 hari sebelum persalinan
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-4. Dua kondisi obstetri yang menghasilkan kadar hCG jauh lebih tinggi sehingga menjadi faktor risiko kuat terjadinya Hiperemesis Gravidarum berat adalah:
-A. **Kehamilan multipel (kembar)** dan **penyakit trofoblas gestasional (mola hidatidosa)**
-B. Kehamilan serotinus (> 42 minggu) dan oligohidramnion
-C. Plasenta previa marginalis dan letak sungsang
-D. Ketuban pecah dini dan anemia ringan
-E. Mioma uteri subserosa kecil
+1. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan adalah...
+   - A. mual-muntah berat persisten pada kehamilan muda terkait lonjakan hormon beta-hCG/GDF-15 yang memicu dehidrasi, ketosis kelaparan, dan gangguan elektrolit (HEG) vs peningkatan volume plasma melebihi massa eritrosit (hemodilusi) ditambah tingginya kebutuhan besi janin-plasenta (anemia kehamilan: Hb < 11 g/dL trimester I/III atau < 10,5 g/dL trimester II)
+   - B. Kelainan refraksi presbiopia ringan
+   - C. Cedera ligamen pergelangan tangan kronik
+   - D. Infeksi jamur superfisial kuku jari
+   - E. Pembesaran kelenjar ludah fisiologis
+   - **Kunci Jawaban: A** — mual-muntah berat persisten pada kehamilan muda terkait lonjakan hormon beta-hCG/GDF-15 yang memicu dehidrasi, ketosis kelaparan, dan gangguan elektrolit (HEG) vs peningkatan volume plasma melebihi massa eritrosit (hemodilusi) ditambah tingginya kebutuhan besi janin-plasenta (anemia kehamilan: Hb < 11 g/dL trimester I/III atau < 10,5 g/dL trimester II) merupakan landasan patofisiologi utama pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan.
 
-5. Gangguan elektrolit dan asam-basa klasik yang paling sering ditemukan akibat muntah berulang berkepanjangan pada Hiperemesis Gravidarum adalah:
-A. Hiperkalemia dan asidosis respiratorik
-B. **Hipokalemia, hipokloremia, dan alkalosis metabolik** (disertai ketonuria akibat kelaparan)
-C. Hiperkalsemia dan hipofosfatemia
-D. Hipernatremia berat tanpa kehilangan kalium
-E. Asidosis tubulus renal tipe 1
+2. **(Preklinik)** Temuan klinis atau keluhan khas yang mengarahkan evaluasi ke arah Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan meliputi...
+   - A. pada HEG: muntah terus-menerus tak bisa makan-minum, penurunan BB >= 5% dari BB prahamil, dehidrasi (mata cekung, turgor turun, takikardia, oliguria), dan bau napas aseton; pada Anemia Kehamilan: pucat, cepat lelah, pusing, berdebar, hingga risiko BBLR, prematuritas, dan syok berat bila terjadi HPP
+   - B. Mata merah ringan dengan visus 6/6 tanpa nyeri
+   - C. Kuku menebal tanpa keluhan sistemik
+   - D. Nyeri pegal ringan setelah berjalan 5 menit
+   - E. Rambut rontok ringan tanpa gangguan fungsi organ
+   - **Kunci Jawaban: A** — pada HEG: muntah terus-menerus tak bisa makan-minum, penurunan BB >= 5% dari BB prahamil, dehidrasi (mata cekung, turgor turun, takikardia, oliguria), dan bau napas aseton; pada Anemia Kehamilan: pucat, cepat lelah, pusing, berdebar, hingga risiko BBLR, prematuritas, dan syok berat bila terjadi HPP merupakan manifestasi klinis utama pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan.
 
-6. Pada pemeriksaan urinalisis ibu hamil dengan Hiperemesis Gravidarum, temuan sederhana yang menandakan pemecahan lemak akibat asupan kalori sangat kurang (*starvation*) adalah:
-A. Glukosuria (+4) dengan keton negatif
-B. **Ketonuria positif** (mis. keton +2 hingga +4) disertai berat jenis urin meningkat
-C. Silinder eritrosit dismorfik masif
-D. Nitrit positif kuat dengan bakteri (+4)
-E. Bilirubin urin (+4) tanpa dehidrasi
+3. **(Preklinik)** Pemeriksaan penunjang yang tepat untuk membantu konfirmasi atau stratifikasi Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan adalah...
+   - A. pada HEG: keton urin (+2/+3/+4), elektrolit (hipokalemia), fungsi hati/tiroid (singkirkan tirotoksikosis gestasional), dan USG obstetri (singkirkan kehamilan ganda atau mola hidatidosa!); pada Anemia: darah lengkap (Hb, MCV, MCH) dan feritin serum
+   - B. Tes buta warna Ishihara rutin
+   - C. Foto polos jari kaki pada seluruh pasien
+   - D. Uji tajam pendengaran garpu tala tunggal
+   - E. Pemeriksaan refleks kornea saja
+   - **Kunci Jawaban: A** — pada HEG: keton urin (+2/+3/+4), elektrolit (hipokalemia), fungsi hati/tiroid (singkirkan tirotoksikosis gestasional), dan USG obstetri (singkirkan kehamilan ganda atau mola hidatidosa!); pada Anemia: darah lengkap (Hb, MCV, MCH) dan feritin serum berperan penting dalam menegakkan diagnosis dan menilai derajat keparahan Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan.
 
-7. Suplemen vitamin lini pertama yang aman dan direkomendasikan sebagai terapi awal untuk meredakan mual-muntah pada kehamilan adalah:
-A. **Vitamin B6 (Piridoksin)** (sering dikombinasikan dengan doksilamin)
-B. Vitamin A dosis sangat tinggi (retinoid)
-C. Vitamin K dosis tinggi rutin
-D. Vitamin E 2.000 IU per hari
-E. Asam salisilat oral
+4. **(Preklinik)** Faktor risiko atau pencetus yang paling relevan dievaluasi pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan meliputi...
+   - A. kehamilan multipel/gemeli, mola hidatidosa, primigravida, riwayat HEG sebelumnya (HEG); jarak kehamilan terlalu dekat, asupan besi/folat kurang, atau infestasi cacing (anemia kehamilan)
+   - B. Minum air putih cukup sesuai kebutuhan harian
+   - C. Tidur malam teratur 7–8 jam
+   - D. Kebiasaan mencuci tangan dengan sabun
+   - E. Memakai kacamata sesuai resep
+   - **Kunci Jawaban: A** — kehamilan multipel/gemeli, mola hidatidosa, primigravida, riwayat HEG sebelumnya (HEG); jarak kehamilan terlalu dekat, asupan besi/folat kurang, atau infestasi cacing (anemia kehamilan) berkaitan langsung dengan risiko timbulnya atau perburukan Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan.
 
-8. Edukasi pola makan nonfarmakologis yang paling dianjurkan bagi ibu hamil dengan mual-muntah atau HEG ringan adalah:
-A. Makan dalam porsi sangat besar 1 kali sehari sebelum tidur
-B. **Makan porsi kecil namun sering** (*small frequent meals*), memilih makanan kering/hambar rendah lemak, menghindari bau menyengat, dan memisahkan minum dari waktu makan padat
-C. Langsung berbaring telentang segera setelah makan
-D. Mengonsumsi makanan pedas dan berlemak tinggi setiap pagi
-E. Berpuasa total minum air selama 12 jam
+5. **(Preklinik)** Prinsip tatalaksana awal yang tepat pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan (bila tidak ada kontraindikasi) adalah...
+   - A. pada HEG rawat inap: rehidrasi cairan kristaloid IV, koreksi elektrolit (kalium), WAJIB berikan TIAMIN (Vitamin B1) IV sebelum dekstrosa (cegah Ensefalopati Wernicke!), dan antiemetik aman kehamilan (piridoksin B6 + doksilamin, metoklopramid, atau ondansetron); pada Anemia Kehamilan: Tablet Tambah Darah (TTD: besi elemental + asam folat) rutin tiap hari (besi IV/transfusi bila berat)
+   - B. Observasi pasif tanpa penilaian tanda vital
+   - C. Memberikan obat tanpa evaluasi klinis terarah
+   - D. Menunda penanganan meski ada kegawatan
+   - E. Menghentikan pemantauan respons terapi
+   - **Kunci Jawaban: A** — pada HEG rawat inap: rehidrasi cairan kristaloid IV, koreksi elektrolit (kalium), WAJIB berikan TIAMIN (Vitamin B1) IV sebelum dekstrosa (cegah Ensefalopati Wernicke!), dan antiemetik aman kehamilan (piridoksin B6 + doksilamin, metoklopramid, atau ondansetron); pada Anemia Kehamilan: Tablet Tambah Darah (TTD: besi elemental + asam folat) rutin tiap hari (besi IV/transfusi bila berat) merupakan fondasi penatalaksanaan awal pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan.
 
-9. Skor klinis terstandar yang digunakan untuk menilai derajat keparahan mual-muntah pada kehamilan (ringan, sedang, berat) berdasarkan durasi mual, frekuensi muntah, dan frekuensi *retching* adalah:
-A. Skor Apgar
-B. Skor Bishop
-C. **Skor PUQE** (*Pregnancy-Unique Quantification of Emesis*)
-D. Skor CURB-65
-E. Skor Alvarado
+6. **(Preklinik)** Tanda bahaya (*red flag*) yang menuntut eskalasi atau rujukan segera pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan adalah...
+   - A. pada HEG: kebingungan, ataksia, dan nistagmus/oftalmoplegia (Ensefalopati Wernicke — akibat defisiensi Tiamin!), hipokalemia berat/aritmia, atau ikterus; pada Anemia Kehamilan: Hb < 7 g/dL dengan tanda gagal jantung/sesak
+   - B. Tanda vital stabil dalam batas normal
+   - C. Keluhan berkurang secara bertahap
+   - D. Toleransi asupan oral membaik
+   - E. Kesadaran penuh tanpa defisit baru
+   - **Kunci Jawaban: A** — pada HEG: kebingungan, ataksia, dan nistagmus/oftalmoplegia (Ensefalopati Wernicke — akibat defisiensi Tiamin!), hipokalemia berat/aritmia, atau ikterus; pada Anemia Kehamilan: Hb < 7 g/dL dengan tanda gagal jantung/sesak menandakan komplikasi serius atau kegawatan yang memerlukan intervensi segera.
 
-10. Pemeriksaan penunjang pencitraan yang sangat berguna dilakukan pada ibu hamil dengan HEG berat (terutama bila tinggi fundus lebih besar dari usia kehamilan) untuk menyingkirkan mola hidatidosa atau kehamilan kembar adalah:
-A. Foto polos abdomen
-B. CT scan abdomen dengan kontras
-C. **Ultrasonografi (USG) obstetri**
-D. Endoskopi kolonoskopi
-E. MRI kepala rutin
+7. **(Preklinik)** Mengapa anamnesis dan pemeriksaan fisik terarah wajib dilakukan sebelum menyimpulkan Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan?
+   - A. Untuk mencocokkan gambaran klinis dan menyingkirkan diagnosis banding berbahaya yang menyerupai
+   - B. Karena pemeriksaan penunjang tidak pernah diperlukan
+   - C. Karena semua penyakit memiliki terapi identik
+   - D. Karena anamnesis menggantikan stabilisasi ABC
+   - E. Karena gejala pasien tidak relevan dengan terapi
+   - **Kunci Jawaban: A** — Evaluasi klinis sistematis mencegah keterlambatan penanganan diagnosis banding yang mengancam jiwa.
 
-11. Seorang ibu hamil G1P0A0 usia kehamilan 10 minggu datang ke IGD karena muntah > 10 kali/hari selama 4 hari, tidak mampu masuk makanan maupun minuman, berat badan turun 4 kg (7%), mata cekung, bibir kering, nadi 116x/menit, dan keton urin (+3). Langkah tatalaksana utama yang paling tepat adalah:
-A. Rawat inap untuk **rehidrasi cairan IV**, koreksi elektrolit, pemberian **antiemetik parenteral** (seperti ondansetron/metoklopramid/prometazin), dan **suplementasi Tiamin (Vitamin B1)**
-B. Memulangkan pasien hanya dengan anjuran makan biskuit di rumah
-C. Melakukan terminasi kehamilan segera pada hari pertama masuk IGD
-D. Memberikan antibiotik meropenem IV dosis penuh
-E. Memberikan obat pencahar untuk mengosongkan lambung
+8. **(Preklinik)** Tujuan utama pemantauan klinis berkala setelah terapi awal diberikan pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan adalah...
+   - A. Menilai respons perbaikan, mendeteksi perburukan dini, serta memantau efek samping terapi
+   - B. Memastikan pasien tidak pernah kontrol ulang
+   - C. Menambah obat tanpa indikasi klinis
+   - D. Menghentikan pemantauan tanda vital
+   - E. Mengganti diagnosis tanpa bukti objektif
+   - **Kunci Jawaban: A** — Pemantauan berkala memastikan terapi berjalan efektif dan aman.
 
-12. Sebelum memberikan **cairan infus yang mengandung glukosa/dekstrosa** pada pasien Hiperemesis Gravidarum yang muntah berkepanjangan (> 2–3 minggu), vitamin apa yang **wajib** diberikan lebih dulu secara intravena/intramuskular?
-A. Vitamin C
-B. **Tiamin (Vitamin B1)** untuk mencegah **Ensefalopati Wernicke**
-C. Vitamin D3
-D. Asam folat dosis tunggal
-E. Vitamin K1
+9. **(Preklinik)** Fokus utama edukasi pasien dan keluarga pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan meliputi...
+   - A. Pemahaman kondisi, kepatuhan terapi, penghindaran pemicu, dan pengenalan tanda bahaya untuk segera mencari pertolongan
+   - B. Anjuran menghentikan obat sendiri begitu gejala sedikit membaik
+   - C. Menunda ke IGD meski muncul tanda kegawatan
+   - D. Mengganti terapi medis tanpa konsultasi
+   - E. Menghindari jadwal kontrol lanjutan
+   - **Kunci Jawaban: A** — Edukasi terstruktur memperkuat kepatuhan dan deteksi dini perburukan di rumah.
 
-13. Trias klinis klasik **Ensefalopati Wernicke**—komplikasi neurologis berbahaya yang dapat terjadi pada pasien HEG berat akibat defisiensi Tiamin—adalah:
-A. Demam, kaku kuduk, dan fotofobia
-B. **Oftalmoplegia/nistagmus, ataksia (gangguan keseimbangan), dan kebingungan akut (*confusion*)**
-C. Hipertensi, bradikardia, dan napas ireguler
-D. Poliuria, polidipsia, dan polifagia
-E. Ikterus, nyeri perut kanan atas, dan demam menggigil
+10. **(Preklinik)** Kapan konsultasi spesialis atau rujukan ke layanan lanjutan diindikasikan pada Hiperemesis Gravidarum (HEG) & Anemia Defisiensi Besi dalam Kehamilan?
+   - A. Bila terdapat tanda bahaya, komplikasi organ, kasus berat/refrakter, atau kebutuhan intervensi spesialistik
+   - B. Hanya setelah pasien sembuh sempurna
+   - C. Pada seluruh kasus ringan yang sudah stabil di layanan primer
+   - D. Bila tidak ada indikasi klinis maupun diagnostik
+   - E. Setelah seluruh upaya stabilisasi awal diabaikan
+   - **Kunci Jawaban: A** — Rujukan tepat waktu menurunkan risiko komplikasi berat dan mortalitas.
 
-14. Pada pemeriksaan fungsi tiroid ibu hamil dengan HEG berat, sering ditemukan kadar **TSH tersupresi (rendah)** dan **fT4 sedikit meningkat** tanpa pembesaran tiroid, tanpa oftalmopati, dan antibodi reseptor TSH (TRAb) negatif. Kondisi sementara yang dipicu kemiripan struktur subunit alfa hCG dengan TSH ini disebut:
-A. Penyakit Graves berat yang wajib tiroidektomi segera
-B. **Hipertiroidisme Gestasional Transien** (*gestational transient thyrotoxicosis*) — umumnya bersifat *self-limiting* dan **tidak memerlukan obat antitiroid (PTU/metimazol)**, cukup tatalaksana suportif HEG
-C. Tiroiditis Hashimoto hipotiroid
-D. Badai tiroid fatal
-E. Karsinoma tiroid papiler
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-15. Seorang ibu hamil 12 minggu dengan HEG refrakter telah mendapat cairan IV, tiamin, vitamin B6-doksilamin, metoklopramid, dan ondansetron, namun muntah hebat tetap tidak terkendali. Terapi farmakologis lini akhir jangka pendek yang dapat dipertimbangkan (biasanya setelah usia kehamilan > 10 minggu untuk meminimalkan risiko celah bibir/langit-langit) adalah:
-A. **Kortikosteroid jangka pendek** (seperti metilprednisolon IV/oral yang diturunkan bertahap/tapering)
-B. Aspirin dosis tinggi setiap hari
-C. Metotreksat intramuskular
-D. Misoprostol oral
-E. Warfarin oral
+11. **(Klinik)** Ibu hamil 9 minggu datang lemas karena muntah > 10x/hari selama 5 hari tidak bisa minum air, BB turun 4 kg (8%), mukosa kering, TD 95/60 mmHg, dan keton urin +3.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Hiperemesis Gravidarum: rawat inap, rehidrasi kristaloid IV, berikan Tiamin (Vitamin B1) IV sebelum cairan mengandung dekstrosa, koreksi elektrolit, berikan antiemetik aman kehamilan, dan lakukan USG untuk menyingkirkan gemeli/mola.
 
-**Kunci Jawaban:**
-1. A
-2. B
-3. C
-4. A
-5. B
-6. B
-7. A
-8. B
-9. C
-10. C
-11. A
-12. B
-13. B
-14. B
-15. A
+12. **(Klinik)** Ibu hamil 24 minggu datang kontrol ANC dengan keluhan cepat lelah, konjungtiva pucat, Hb 9,4 g/dL, MCV 73 fL, MCH 24 pg.
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Anemia defisiensi besi dalam kehamilan: berikan suplementasi zat besi oral dosis terapeutik + asam folat, edukasi cara minum (hindari teh/kopi, konsumsi dengan vitamin C), dan evaluasi ulang Hb dalam 2-4 minggu.
+
+13. **(Klinik)** Mengapa pada ibu dengan Hiperemesis Gravidarum berat yang muntah berminggu-minggu, pemberian Tiamin (Vitamin B1) sangat krusial sebelum infus dekstrosa?
+   - A. Penilaian klinis terarah, tatalaksana awal sesuai pedoman, dan pemantauan tanda bahaya
+   - B. Memulangkan pasien tanpa pemeriksaan tanda vital maupun edukasi
+   - C. Menunda evaluasi hingga terjadi kegagalan organ
+   - D. Memberikan terapi yang tidak berkaitan dengan etiologi
+   - E. Mengabaikan faktor pencetus dan komorbiditas pasien
+   - **Kunci Jawaban: A** — Cadangan tiamin ibu cepat habis akibat muntah berkepanjangan; pemberian glukosa/dekstrosa tanpa tiamin memicu Ensefalopati Wernicke akut (oftalmoplegia, ataksia, bingung) yang dapat menetap atau fatal.
+
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Kapan terapi besi intravena (seperti ferric carboxymaltose/iron sucrose) dipertimbangkan pada ibu hamil trimester II-III dengan anemia defisiensi besi?
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Bila pasien tidak toleran terhadap besi oral, gagal merespons terapi oral secara adekuat, atau anemia sedang-berat pada usia kehamilan lanjut yang memerlukan kenaikan Hb cepat sebelum persalinan.
+
+15. **(PPDS)** Sebutkan batas kadar hemoglobin menurut WHO/Kemenkes untuk mendiagnosis anemia pada ibu hamil di tiap trimester.
+   - A. Stabilisasi ABC/hemodinamik/organ target, terapi spesifik/eskalasi tepat waktu, dan koordinasi perawatan intensif/spesialistik
+   - B. Observasi tanpa tindakan meski terjadi perburukan cepat
+   - C. Menghentikan pemantauan klinis dan laboratorium
+   - D. Menurunkan intensitas terapi tanpa indikasi
+   - E. Mengabaikan risiko komplikasi mengancam jiwa
+   - **Kunci Jawaban: A** — Trimester I dan III: Hb < 11,0 g/dL; Trimester II: Hb < 10,5 g/dL (mempertimbangkan puncak hemodilusi fisiologis kehamilan).
+
+## Referensi
+
+[^1]: ACOG Practice Bulletin: Nausea and Vomiting of Pregnancy & Anemia in Pregnancy.
+[^2]: Kemenkes RI & POGI. Buku Saku Pelayanan Kesehatan Ibu.
