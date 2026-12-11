@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Ablasio Retina & Penyakit Meniere
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Ablasio Retina (Retinal Detachment) dan Penyakit Meniere** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Ablasio Retina Regmatogenosa (RRD) dan Penyakit Meniere** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Secara anatomis, Ablasio Retina (*retinal detachment*) merupakan pemisahan antara lapisan...
-  - A. Kornea dan bilik mata depan
-  - B. Retina neurosensori dan *retinal pigment epithelium* (RPE)
-  - C. Sklera dan koroid posterior
-  - D. Kapsul lensa posterior dan badan siliar
-  - E. Membran Bruch dan lamina kribrosa
-  - **Kunci Jawaban: B** — Ablasio retina terjadi ketika lapisan neurosensori retina (fotoreseptor) terlepas dari epitel pigmen retina (RPE) di bawahnya sehingga mengganggu nutrisi dan fungsi visual.
+1. **(Preklinik)** Trias gejala visual paling klasik yang mengarahkan kecurigaan segera pada **Ablasio Retina Regmatogenosa** adalah...
+  - A. **Kilatan cahaya (*fotopsia*)**, **lonjakan mendadak bintik melayang (*floaters*)**, diikuti **hilangnya lapang pandang seperti tirai gelap yang menutup (*curtain-like shadow*)** tanpa nyeri mata
+  - B. Nyeri mata hebat dengan halo pelangi dan kornea keruh
+  - C. Kebutaan mendadak tanpa nyeri dengan *cherry-red spot*
+  - D. Penglihatan berkabut perlahan selama 3 tahun
+  - E. Diplopia vertikal saat melirik ke bawah
+  - **Kunci Jawaban: A** — Tarikan vitreus memicu fotopsia, perdarahan/pigmen memicu floaters, dan terangkatnya retina memicu bayangan tirai.
 
-2. **(Preklinik)** Mekanisme patofisiologi utama yang mendasari Penyakit Meniere di telinga dalam adalah...
-  - A. Hidrops endolimfatik (akumulasi berlebih cairan endolimfe dalam labirin membranosa)
-  - B. Kalsifikasi tulang pendengaran stapes di jendela oval
-  - C. Otolit kalsium karbonat lepas masuk ke kanalis semisirkularis posterior
-  - D. Infeksi bakteri akut pada kavum timpani disertai perforasi membran timpani
-  - E. Tumor jinak sel Schwann pada nervus vestibulokoklearis
-  - **Kunci Jawaban: A** — Kelebihan volume dan tekanan endolimfe (hidrops endolimfatik) di skala media dan labirin vestibular memicu distensi membran dan serangan episodik vertigo serta gangguan pendengaran.
+2. **(Preklinik)** Patofisiologi dasar pada telinga dalam yang menyebabkan timbulnya **Penyakit Meniere** adalah...
+  - A. Fiksasi tulang stapes pada jendela oval
+  - B. **Hidrops endolimfatik** (peningkatan volume dan tekanan cairan **endolimfe** di dalam skala media koklea dan labirin vestibular)
+  - C. Lepasnya kristal otokonia ke kanalis semisirkularis posterior
+  - D. Infeksi bakteri *Pseudomonas* pada tulang temporal
+  - E. Tumor jinak sel Schwann pada N. VIII
+  - **Kunci Jawaban: B** — Tekanan endolimfe yang naik-turun merusak organ Corti dan makula vestibular secara episodik.
 
-3. **(Preklinik)** Tipe ablasio retina yang paling sering dijumpai di praktik klinis dan disebabkan oleh robekan retina penuh sehingga cairan vitreus masuk ke ruang subretina adalah...
-  - A. Ablasio retina eksudatif (serosa)
-  - B. Ablasio retina traksional
-  - C. Ablasio retina regmatogenosa
-  - D. Ablasio retina hemoragik koroidal
-  - E. Ablasio retina kongenital primer
-  - **Kunci Jawaban: C** — Tipe regmatogenosa (*rhegma* = robekan) merupakan jenis tersering, dipicu traksi vitreus yang merobek retina dan memungkinkan cairan vitreus yang mencair masuk ke ruang subretina.
+3. **(Preklinik)** Tetrad gejala klasik yang menegakkan diagnosis klinis **Penyakit Meniere** adalah...
+  - A. Vertigo < 1 menit, tanpa tuli, tanpa tinitus
+  - B. Vertigo 5 hari terus-menerus, demam, dan otorea purulen
+  - C. **Vertigo berputar episodik (berlangsung 20 menit hingga 12 jam)**, **tuli sensorineural fluktuatif (terutama frekuensi rendah)**, **tinitus**, dan **rasa penuh/tertekan di telinga (*aural fullness*)**
+  - D. Tuli konduktif progresif dengan *Paracusis Willisii*
+  - E. Nyeri wajah seperti setrum listrik dan paralisis N. VII
+  - **Kunci Jawaban: C** — Durasi serangan 20 menit–12 jam disertai gejala koklear (tuli frekuensi rendah + tinitus + telinga penuh) membedakan Meniere dari BPPV (<1 menit) dan neuritis vestibular (berhari-hari tanpa tuli).
 
-4. **(Preklinik)** Gejala visual klasik yang paling sugestif mengarah ke Ablasio Retina akut adalah...
-  - A. Nyeri mata hebat berdenyut disertai halo pelangi dan kornea keruh
-  - B. Mata merah berair dengan sekret mukopurulen dan visus normal
-  - C. Penurunan penglihatan perlahan bertahun-tahun seperti melihat kabut
-  - D. Munculnya kilatan cahaya (*fotopsia*), bintik melayang (*floaters*) mendadak, diikuti bayangan seperti tirai gelap yang menutup lapang pandang tanpa nyeri
-  - E. Diplopia binokular horizontal yang memburuk saat sore hari
-  - **Kunci Jawaban: D** — Traksi vitreoretina merangsang fotoreseptor (fotopsia), perdarahan/debris memicu floaters, dan pelepasan retina menghasilkan defek lapang pandang seperti tirai gelap tanpa rasa nyeri.
+4. **(Preklinik)** Faktor risiko okular yang **paling kuat** memicu **Ablasio Retina Regmatogenosa** adalah...
+  - A. Hipermetropia tinggi (+6,00 D)
+  - B. Konjungtivitis alergi kronis
+  - C. Pterigium derajat II
+  - D. **Miopia tinggi (*high myopia* — bola mata memanjang & retina menipis)**, riwayat **operasi katarak (pseudofakia)**, trauma mata tumpul, dan degenerasi *lattice* retina
+  - E. Astigmatisme ringan
+  - **Kunci Jawaban: D** — Bola mata miopia tinggi meregangkan dan menipiskan retina perifer sehingga sangat mudah robek saat terjadi *Posterior Vitreous Detachment* (PVD).
 
-5. **(Preklinik)** Durasi khas satu episode vertigo berputar pada Penyakit Meniere adalah...
-  - A. Beberapa detik (< 1 menit) terutama saat menoleh di tempat tidur
-  - B. Konstan berminggu-minggu tanpa pernah membaik
-  - C. Hanya 2–3 menit saat berdiri mendadak
-  - D. Berlangsung 10–14 hari terus-menerus pasca-ISPA
-  - E. 20 menit hingga 12 jam disertai tinitus, rasa penuh di telinga, dan tuli fluktuatif
-  - **Kunci Jawaban: E** — Kriteria AAO-HNS menetapkan episode vertigo spontan pada Penyakit Meniere berlangsung 20 menit hingga 12 jam (berbeda dari BPPV yang <1 menit atau neuritis vestibular yang berhari-hari).
+5. **(Preklinik)** Temuan pemeriksaan *slit-lamp* di rongga vitreus anterior berupa **bintik-bintik pigmen kecokelatan seperti debu tembakau (***tobacco dust***)** (sel RPE yang terlepas melalui robekan retina) disebut...
+  - A. Tanda Auspitz
+  - B. Tanda Hutchinson
+  - C. Tanda Schwartze
+  - D. Tanda Koplik
+  - E. ***Shafer's sign*** (memiliki nilai prediktif positif > 90% untuk adanya robekan/ablasio retina!)
+  - **Kunci Jawaban: E** — Menemukan *Shafer's sign* (*tobacco dust*) di vitreus anterior hampir memastikan adanya *retinal tear* atau ablasio retina.
 
-6. **(Preklinik)** Faktor risiko okular yang paling kuat meningkatkan kejadian Ablasio Retina regmatogenosa meliputi...
-  - A. Hipermetropia ringan dan astigmatisme kornea
-  - B. Miopia tinggi (*high myopia*), riwayat trauma tumpul mata, operasi katarak, dan riwayat ablasio pada mata sebelahnya
-  - C. Pterigium derajat I dan mata kering kronis
-  - D. Blefaritis anterior dan kalazion berulang
-  - E. Penggunaan kacamata baca presbiopia
-  - **Kunci Jawaban: B** — Bola mata yang memanjang pada miopia tinggi menyebabkan retina perifer menipis (degenerasi *lattice*) dan vitreus lebih cepat mencair sehingga mudah terjadi robekan retina.
+6. **(Preklinik)** Pola khas **audiometri nada murni** pada fase awal **Penyakit Meniere** adalah...
+  - A. Tuli konduktif dengan *Carhart's notch* di 2.000 Hz
+  - B. **Tuli sensorineural unilateral pada frekuensi RENDAH (kurva menanjak / *upsloping*)** yang awalnya fluktuatif
+  - C. Tuli sensorineural simetris frekuensi tinggi (4.000–8.000 Hz) khas presbikusis
+  - D. Audiometri normal sempurna sepanjang hidup
+  - E. Tuli total mendadak dalam 1 detik
+  - **Kunci Jawaban: B** — Pada tahap awal Meniere, apeks koklea (frekuensi rendah) paling rentan terhadap hidrops endolimfatik; seiring waktu kurva menjadi datar (*flat*) pada semua frekuensi.
 
-7. **(Preklinik)** Pola hasil audiometri nada murni yang paling khas pada fase awal Penyakit Meniere adalah...
-  - A. Tuli sensorineural unilateral yang terutama mengenai frekuensi rendah (kurva menanjak/*upsloping*) dan bersifat fluktuatif
-  - B. Tuli konduktif bilateral dengan *Carhart notch* pada 2000 Hz
-  - C. Tuli sensorineural simetris bilateral khusus frekuensi tinggi (4000 Hz)
-  - D. Audiometri normal permanen di seluruh frekuensi sepanjang perjalanan penyakit
-  - E. Tuli konduktif unilateral akibat efusi telinga tengah
-  - **Kunci Jawaban: A** — Pada fase dini Penyakit Meniere, hidrops di apeks koklea menyebabkan tuli sensorineural frekuensi rendah (<2000 Hz) yang berfluktuasi sebelum akhirnya mendatar pada tahap lanjut.
+7. **(Preklinik)** Terapi pencegahan/rumatan **lini pertama** untuk menurunkan frekuensi serangan vertigo pada **Penyakit Meniere** adalah...
+  - A. **Modifikasi gaya hidup (diet rendah garam < 1,5–2 g/hari, batasi kafein, alkohol, dan nikotin)** ditambah **diuretik (hidroklorotiazid/triamteren atau asetazolamid)** dan/atau **betahistin**
+  - B. Manuver Epley setiap pagi
+  - C. Antibiotik seftriakson IV 14 hari
+  - D. Operasi stapedotomi
+  - E. Kortikosteroid pulse IV rutin setiap bulan
+  - **Kunci Jawaban: A** — Menurunkan retensi cairan dengan diet rendah natrium + diuretik membantu mengurangi tekanan hidrops endolimfatik.
 
-8. **(Preklinik)** Tanda klasik pada pemeriksaan segmen anterior dengan *slit-lamp* yang sangat menunjang kecurigaan robekan retina dan ablasio retina regmatogenosa adalah...
-  - A. Hipopion steril setinggi 2 mm di bilik mata depan
-  - B. Presipitat keratik *mutton-fat* di endotel kornea
-  - C. Pigmen kecokelatan di vitreus anterior (*Shafer's sign* / *tobacco dust*)
-  - D. Kekeruhan kapsul lensa posterior berbentuk bintang
-  - E. Neovaskularisasi iris (*rubeosis iridis*) 360 derajat
-  - **Kunci Jawaban: C** — *Shafer's sign* (*tobacco dust*) adalah sel pigmen RPE yang lepas masuk ke rongga vitreus melalui robekan retina penuh dan memiliki nilai prediktif sangat tinggi untuk ablasio regmatogenosa.
+8. **(Preklinik)** Mengapa **Ablasio Retina dengan status *Macula-ON*** (makula masih menempel, visus sentral masih baik) merupakan **kegawatdaruratan bedah oftalmologi yang jauh lebih mendesak (< 24 jam)** dibanding *Macula-OFF*?
+  - A. Karena *Macula-OFF* tidak bisa dioperasi lagi
+  - B. Karena *Macula-ON* tidak pernah menimbulkan tirai gelap
+  - C. Karena **selama makula masih menempel, operasi segera (< 24 jam) dapat mempertahankan tajam penglihatan sentral tetap normal/optimal sebelum makula ikut terlepas** (begitu makula lepas, pemulihan visus sentral jarang kembali 100%!)
+  - D. Karena *Macula-ON* selalu disertai glaukoma akut
+  - E. Karena *Macula-ON* cukup diobati tetes mata saja
+  - **Kunci Jawaban: C** — Menyelamatkan makula sebelum lepas (*macula-on*) adalah prioritas waktu tertinggi pada bedah retina.
 
-9. **(Preklinik)** Modifikasi gaya hidup lini pertama yang paling direkomendasikan untuk menurunkan frekuensi serangan Penyakit Meniere adalah...
-  - A. Diet tinggi natrium dan peningkatan konsumsi kafein
-  - B. Posisi tidur tengkurap dengan kepala lebih rendah
-  - C. Irigasi telinga rutin dengan cairan antiseptik setiap hari
-  - D. Diet rendah garam (natrium < 1,5–2 g/hari) serta pembatasan kafein dan alkohol
-  - E. Pemakaian penyumbat telinga kedap udara sepanjang hari
-  - **Kunci Jawaban: D** — Pembatasan natrium membantu menstabilkan homeostasis osmotik cairan telinga dalam dan mengurangi fluktuasi hidrops endolimfatik.
+9. **(Preklinik)** Bila seorang pasien datang baru pada tahap **Robekan Retina (*Retinal Tear*) TANPA ablasio luas** (hanya fotopsia + floaters baru), tindakan profilaksis poliklinik cepat untuk mencegah berlanjut menjadi Ablasio Retina adalah...
+  - A. Enukleasi bola mata
+  - B. Injeksi anti-VEGF
+  - C. Laser Peripheral Iridotomy (LPI)
+  - D. **Laser Retinopeksi (fotokoagulasi laser barikade mengelilingi robekan)** atau kriopeksi untuk 'mengelas' tepi robekan retina ke RPE!
+  - E. Tetes mata pilokarpin
+  - **Kunci Jawaban: D** — Laser barikade pada *retinal tear* dini hampir sepenuhnya mencegah progresi menuju ablasio retina.
 
-10. **(Preklinik)** Tipe ablasio retina yang paling sering terjadi sebagai komplikasi retinopati diabetika proliferatif akibat tarikan jaringan fibrovaskular tanpa robekan retina primer adalah...
-  - A. Ablasio retina regmatogenosa
-  - B. Ablasio retina iatrogenik
-  - C. Ablasio retina eksudatif murni
-  - D. Ablasio koroid serosa
-  - E. Ablasio retina traksional
-  - **Kunci Jawaban: E** — Pada retinopati diabetika proliferatif, kontraksi membran fibrovaskular neovaskular menarik retina neurosensori lepas dari RPE tanpa robekan primer (*tractional retinal detachment*).
+10. **(Preklinik)** Serangan jatuh mendadak tanpa kehilangan kesadaran (*drop attacks*) pada **Penyakit Meniere** stadium lanjut akibat stimulasi otolit sakulus/utrikulus secara tiba-tiba disebut...
+  - A. Serangan sinkop vasovagal
+  - B. Kejang atonik epilepsi
+  - C. Tanda Lhermitte
+  - D. Fenomena Uhthoff
+  - E. **Krisis Otolitik Tumarkin (*Tumarkin's otolithic crisis*)**
+  - **Kunci Jawaban: E** — Krisis Tumarkin terasa seperti didorong keras ke lantai secara mendadak tanpa hilangnya kesadaran.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 48 tahun dengan miopia -8,00 D mengeluh melihat kilatan cahaya dan puluhan bintik hitam di mata kanan sejak pagi, diikuti bayangan gelap di sisi nasal bawah; tajam penglihatan sentral masih 6/6. Funduskopi menunjukkan ablasio retina superior dengan makula masih menempel (*macula-on*). Prioritas tata laksana yang paling tepat adalah...
-  - A. Observasi rawat jalan 2 minggu dan berikan tetes mata lubrikan
-  - B. Rujukan segera ke dokter spesialis mata vitreoretina untuk tindakan bedah cito (dalam 24 jam) guna mencegah lepasnya makula
-  - C. Berikan tetes mata pilokarpin dan asetazolamid oral
-  - D. Lakukan masase bola mata segera untuk mengembalikan retina
-  - E. Berikan antibiotik topikal spektrum luas selama 7 hari
-  - **Kunci Jawaban: B** — Ablasio retina *macula-on* adalah kegawatdaruratan oftalmologi; perbaikan bedah segera sebelum fovea terlepas memberikan prognosis tajam penglihatan terbaik.
+11. **(Klinik)** Pria 48 tahun dengan miopia -7,00 D datang ke IGD karena sejak pagi melihat kilatan cahaya berulang di tepi mata kanan diikuti puluhan bintik hitam dan bayangan tirai abu-abu dari sisi bawah yang perlahan naik; visus sentral OD masih 6/7,5 (*macula-on*), funduskopi menunjukkan retina superior terangkat bergelombang keabu-abuan. Langkah paling tepat adalah...
+  - A. Pulangkan dan jadwalkan kontrol poli mata 2 minggu lagi
+  - B. **Rujuk SEGERA (cito) ke dokter spesialis mata vitreoretina untuk pembedahan dalam < 24 jam** (**Vitrektomi Pars Plana [PPV]**, *scleral buckle*, atau *pneumatic retinopexy*) guna menyelamatkan makula sebelum lepas!
+  - C. Berikan tetes mata asetazolamid dan pilokarpin
+  - D. Lakukan manuver Epley
+  - E. Berikan metilprednisolon 1.000 mg IV
+  - **Kunci Jawaban: B** — Ablasio retina *macula-on* wajib operasi cito <24 jam.
 
-12. **(Klinik)** Wanita 44 tahun mengalami 4 kali episode vertigo berputar hebat selama 2–3 jam dalam 6 bulan terakhir, disertai telinga kiri terasa penuh, berdenging, dan pendengaran menurun saat serangan. Audiometri menunjukkan tuli sensorineural frekuensi rendah telinga kiri. Tata laksana yang paling tepat adalah...
-  - A. Edukasi diet rendah garam, pemberian antiemetik/vestibular supresan saat serangan akut, serta terapi rumatan betahistin atau diuretik tiazid
-  - B. Manuver Epley berulang setiap hari sebagai terapi tunggal
-  - C. Antibiotik amoksisilin-klavulanat selama 14 hari
-  - D. Miringotomi emergensi dan pemasangan pipa ventilasi segera
-  - E. Imobilisasi servikal total selama 4 minggu
-  - **Kunci Jawaban: A** — Gambaran memenuhi kriteria *definite Meniere's disease*. Terapi akut ditujukan meredakan vertigo/mual, sedangkan pencegahan jangka panjang memakai diet rendah garam dan betahistin atau diuretik.
+12. **(Klinik)** Wanita 46 tahun datang dengan riwayat 4 kali serangan pusing berputar hebat selama 2–3 jam disertai mual muntah, telinga kiri terasa penuh, berdenging nada rendah, dan pendengaran kiri menurun saat serangan; audiometri menunjukkan tuli sensorineural frekuensi rendah kiri. Selain terapi akut (antiemetik/supresan vestibular singkat saat serangan) dan terapi rumatan diet rendah garam + diuretik/betahistin, pemeriksaan pencitraan apa yang sebaiknya dilakukan untuk menyingkirkan peniru unilateral Meniere?
+  - A. **MRI kepala/tulang temporal dengan kontras (protokol IAC)** untuk menyingkirkan **Schwannoma Vestibular (Neuroma Akustik)** atau lesi sudut serebelopontin
+  - B. Foto polos tengkorak AP/lateral
+  - C. USG Doppler karotis
+  - D. CT scan abdomen
+  - E. Elektroensefalografi (EEG)
+  - **Kunci Jawaban: A** — Setiap tuli sensorineural unilateral asimetris/tinitus unilateral wajib menyingkirkan Schwannoma Vestibular melalui MRI IAC.
 
-13. **(Klinik)** Seorang pasien Penyakit Meniere datang dengan serangan vertigo berulang yang tetap berat meski sudah patuh diet rendah garam dan diuretik. MRI otak dan kanalis akustikus internus dengan kontras direkomendasikan terutama untuk menyingkirkan...
-  - A. Katarak senilis imatur
-  - B. Otitis eksterna maligna
-  - C. Sinusitis maksilaris kronis
-  - D. Schwannoma vestibular (neuroma akustik) atau lesi retkoklearis lainnya
-  - E. Otosklerosis koklearis
-  - **Kunci Jawaban: D** — Tuli sensorineural unilateral dengan tinitus/vertigo wajib disingkirkan kemungkinan tumor sudut serebelopontin (*vestibular schwannoma*) menggunakan MRI dengan gadolinium.
+13. **(Klinik)** Pada pasien **Penyakit Meniere** berat yang serangan vertigonya tetap refrakter dan melumpuhkan aktivitas meski sudah diet rendah garam, diuretik, dan betahistin optimal, dua pilihan terapi **injeksi intratimpani** bertahap (non-destruktif dulu, baru ablatif bila pendengaran sudah buruk!) adalah...
+  - A. Injeksi antibiotik amoksisilin intratimpani
+  - B. Injeksi anti-VEGF intratimpani
+  - C. Injeksi pilokarpin intratimpani
+  - D. **Injeksi Kortikosteroid Intratimpani (Deksametason)** (pilihan pertama karena **tidak merusak pendengaran**), diikuti **Injeksi Gentamisin Intratimpani** (labirintektomi kimiawi — sangat efektif memutus vertigo namun berisiko menurunkan pendengaran!) bila tetap refrakter
+  - E. Injeksi insulin intratimpani
+  - **Kunci Jawaban: D** — Kortikosteroid intratimpani menjaga pendengaran; gentamisin intratimpani sangat efektif untuk vertigo refrakter namun bersifat vestibulotoksik/ototoksik.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien Penyakit Meniere unilateral yang refrakter terhadap terapi medis optimal tetapi masih memiliki sisa pendengaran fungsional yang baik, pilihan terapi intratimpani yang paling tepat untuk mempertahankan pendengaran adalah...
-  - A. Injeksi gentamisin intratimpani dosis ablasi tinggi sebagai pilihan pertama
-  - B. Labirintektomi bedah total segera
-  - C. Injeksi kortikosteroid intratimpani (deksametason/metilprednisolon) sebelum mempertimbangkan gentamisin intratimpani yang bersifat ototoksik
-  - D. Neurektomi saraf fasialis
-  - E. Radioterapi stereotaktik koklea
-  - **Kunci Jawaban: C** — Kortikosteroid intratimpani efektif mengontrol vertigo tanpa merusak fungsi koklea, sedangkan gentamisin intratimpani bersifat vestibulotoksik sekaligus berisiko menurunkan pendengaran (umumnya dicadangkan bila pendengaran sudah buruk atau steroid gagal).
+14. **(PPDS)** Seorang pasien pascaoperasi **Vitrektomi Pars Plana (PPV) dengan tamponade gas intraokular ($SF_6$ atau $C_3F_8$)** untuk Ablasio Retina bertanya apakah ia boleh naik **pesawat terbang** atau mendaki gunung tinggi 1 minggu pascaoperasi. Edukasi keselamatan mutlak yang wajib diberikan adalah...
+  - A. Boleh naik pesawat terbang keesokan harinya
+  - B. Hanya dilarang minum kopi
+  - C. **DILARANG KERAS naik pesawat terbang, mendaki dataran tinggi, atau menjalani anestesi umum menggunakan gas Nitrous Oxide ($N_2O$)** selama gelembung gas masih ada di dalam bola mata — karena penurunan tekanan atmosfer / difusi $N_2O$ menyebabkan **ekspansi cepat gelembung gas intraokular → lonjakan TIO ekstrem → oklusi arteri retina sentral & KEBUTAAN PERMANEN!**
+  - D. Boleh naik pesawat asalkan memakai kacamata hitam
+  - E. Gas intraokular akan menguap dalam 2 jam
+  - **Kunci Jawaban: C** — Larangan terbang dan larangan anestesi $N_2O$ selama ada gas intraokular ($SF_6$/$C_3F_8$) adalah aturan keselamatan vital oftalmologi.
 
-15. **(PPDS)** Seorang pasien menjalani vitrektomi pars plana dengan tamponade gas ekspansil ($C_3F_8$) untuk perbaikan Ablasio Retina. Instruksi keselamatan pascaoperasi yang mutlak wajib diedukasikan kepada pasien selama gas masih berada di dalam bola mata adalah...
-  - A. Menghindari konsumsi makanan mengandung vitamin A
-  - B. Menjaga mata tetap terbuka saat tidur
-  - C. Melakukan olahraga menyelam untuk mempercepat penyerapan gas
-  - D. Menggunakan kompres hangat terus-menerus pada kelopak mata
-  - E. Dilarang naik pesawat terbang, mendaki dataran tinggi, atau menjalani anestesi umum dengan nitrous oxide ($N_2O$) karena ekspansi gas dapat memicu lonjakan TIO berat dan oklusi arteri retina sentral
-  - **Kunci Jawaban: E** — Penurunan tekanan atmosfer (pesawat/dataran tinggi) atau difusi gas $N_2O$ menyebabkan gelembung gas intraokular mengembang drastis sehingga memicu glaukoma sekunder akut dan kebutaan ireversibel akibat oklusi arteri retina sentral.
+15. **(PPDS)** Perbedaan mekanisme patofisiologi antara **Ablasio Retina Regmatogenosa**, **Traksional**, dan **Eksudatif (Serosa)** beserta contoh penyakit khasnya adalah...
+  - A. Ketiganya disebabkan oleh robekan retina yang identik
+  - B. Ablasio eksudatif selalu memerlukan *scleral buckle* emergensi
+  - C. Ablasio traksional selalu sembuh dengan tetes mata steroid
+  - D. Hanya ablasio regmatogenosa yang bisa menyebabkan penurunan visus
+  - E. **Regmatogenosa**: ada **robekan retina** (miopia tinggi/trauma → bedah); **Traksional**: tarikan membran fibrovaskular **tanpa robekan** (tersering **Retinopati Diabetika Proliferatif / PDR** → vitrektomi); **Eksudatif/Serosa**: kebocoran cairan koroid/retina **tanpa robekan** (tumor koroid, uveitis VKH, hipertensi maligna/eklamsia → **terapi penyakit dasarnya**, BUKAN operasi ablasio rutin!)
+  - **Kunci Jawaban: E** — Ablasio eksudatif menunjukkan *shifting fluid* pada pemeriksaan fundus dan diterapi dengan mengatasi penyakit sistemik/inflamasi penyebabnya.
 
 ## Referensi
 
-[^1]: PERDAMI. Panduan Praktik Klinis Oftalmologi: Ablasio Retina.
-[^2]: AAO-HNS Clinical Practice Guideline: Meniere's Disease.
+[^1]: AAO Preferred Practice Pattern: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration.
+[^2]: AAO-HNS Clinical Practice Guideline: Ménière's Disease.
