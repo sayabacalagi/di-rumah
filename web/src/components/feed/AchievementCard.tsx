@@ -14,176 +14,143 @@ export function parseAchievementContent(content: string): ParsedAchievement | nu
   const m = content.match(
     /menuntaskan materi\s+[""“](.+?)[""”]\s+pada blok\s+(.+?)\s+dengan skor Posttest\s+(\d+)%(?:\s*\((\d+)\/(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\.?(?:\s*Catatan refleksi:\s*([\s\S]+))?$/i
   );
-  if (!m) return null;
+  if (m) {
+    return {
+      title: m[1].trim(),
+      block: m[2].trim(),
+      postScore: Number(m[3]),
+      correct: m[4] ? Number(m[4]) : undefined,
+      total: m[5] ? Number(m[5]) : undefined,
+      preScore: m[6] ? Number(m[6]) : undefined,
+      reflection: m[7]?.trim() || undefined,
+    };
+  }
 
-  return {
-    title: m[1].trim(),
-    block: m[2].trim(),
-    postScore: Number(m[3]),
-    correct: m[4] ? Number(m[4]) : undefined,
-    total: m[5] ? Number(m[5]) : undefined,
-    preScore: m[6] ? Number(m[6]) : undefined,
-    reflection: m[7]?.trim() || undefined,
-  };
+  const alt = content.match(
+    /Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*[""“](.+?)[""”](?:\s*\((.+?)\))?/i
+  );
+  if (alt) {
+    return {
+      title: alt[2].trim(),
+      block: (alt[3] || "Umum").trim(),
+      postScore: Number(alt[1]),
+    };
+  }
+
+  return null;
 }
 
 export function AchievementCard({ data }: { data: ParsedAchievement }) {
   const score = Math.max(0, Math.min(100, data.postScore));
-  const pre = data.preScore !== undefined ? Math.max(0, Math.min(100, data.preScore)) : null;
+  const pre =
+    data.preScore !== undefined ? Math.max(0, Math.min(100, data.preScore)) : null;
   const delta = pre !== null ? score - pre : null;
-
-  const radius = 26;
-  const circumference = 2 * Math.PI * radius;
-  const dashOffset = circumference * (1 - score / 100);
   const accentColor = score >= 70 ? "var(--dr-forest)" : "var(--dr-terracotta)";
 
   return (
-    <div
-      className="mt-3 overflow-hidden rounded-xl border"
-      style={{
-        borderColor: "var(--dr-border)",
-        backgroundColor: "var(--dr-paper)",
-      }}
-    >
-      {/* Header pita blok */}
-      <div
-        className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2 text-[11px] font-bold tracking-wider uppercase"
-        style={{
-          borderColor: "var(--dr-border)",
-          backgroundColor: "var(--dr-surface-soft)",
-          color: "var(--dr-forest)",
-        }}
-      >
-        <span>Laporan Posttest • Blok {data.block}</span>
-        {delta !== null && (
-          <span
-            className="rounded-full px-2 py-0.5 text-[10px] font-bold tracking-normal normal-case"
-            style={{
-              backgroundColor: "var(--dr-paper)",
-              color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
-            }}
+    <div className="mt-1.5 space-y-2">
+      {/* Baris ringkas skor & topik menyatu dengan alur feed */}
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0 flex-1 space-y-1">
+          <div className="flex flex-wrap items-center gap-1.5 text-xs">
+            <span
+              className="inline-flex items-center rounded-full px-2 py-0.5 font-semibold tabular-nums"
+              style={{
+                backgroundColor: "var(--dr-surface-soft)",
+                color: accentColor,
+              }}
+            >
+              Posttest {score}%
+              {data.correct !== undefined && data.total !== undefined
+                ? ` · ${data.correct}/${data.total}`
+                : ""}
+            </span>
+
+            {delta !== null && (
+              <span
+                className="text-[11px] font-medium tabular-nums"
+                style={{
+                  color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
+                }}
+              >
+                {delta > 0 ? `(+${delta}% vs Pretest)` : delta === 0 ? "(sama dg Pretest)" : `(${delta}% vs Pretest)`}
+              </span>
+            )}
+
+            <span className="truncate text-[11px]" style={{ color: "var(--dr-muted)" }}>
+              · Blok {data.block}
+            </span>
+          </div>
+
+          <p
+            className="text-[15px] font-semibold leading-snug"
+            style={{ color: "var(--dr-ink)" }}
           >
-            {delta > 0 ? `+${delta}% dari Pretest` : delta === 0 ? "Stabil dari Pretest" : `${delta}% dari Pretest`}
-          </span>
-        )}
+            {data.title}
+          </p>
+        </div>
+
+        <BrotyPortrait
+          emotion={scoreToBrotyEmotion(score)}
+          size={36}
+          className="mt-0.5 shrink-0"
+        />
       </div>
 
-      {/* Isi utama: Figure skor + Judul materi + Ekspresi Seya */}
-      <div className="p-4 sm:p-5">
-        <div className="flex items-start justify-between gap-4">
-          <div className="flex items-center gap-3.5">
-            {/* SVG Score Ring */}
-            <div className="relative flex h-16 w-16 shrink-0 items-center justify-center">
-              <svg className="h-16 w-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
-                <circle
-                  cx="32"
-                  cy="32"
-                  r={radius}
-                  fill="none"
-                  stroke="var(--dr-border)"
-                  strokeWidth="5"
-                />
-                <circle
-                  cx="32"
-                  cy="32"
-                  r={radius}
-                  fill="none"
-                  stroke={accentColor}
-                  strokeWidth="5"
-                  strokeLinecap="round"
-                  strokeDasharray={circumference}
-                  strokeDashoffset={dashOffset}
-                />
-              </svg>
-              <span
-                className="font-editorial absolute text-lg font-bold tabular-nums"
-                style={{ color: accentColor }}
-              >
+      {/* Perbandingan Pretest vs Posttest tipis tanpa kotak laporan */}
+      {pre !== null && (
+        <div className="grid grid-cols-2 gap-3 pt-0.5 text-[11px]">
+          <div>
+            <div
+              className="flex items-center justify-between"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              <span>Pretest</span>
+              <span className="tabular-nums font-semibold">{pre}%</span>
+            </div>
+            <div
+              className="mt-1 h-1 w-full overflow-hidden rounded-full"
+              style={{ backgroundColor: "var(--dr-surface-soft)" }}
+            >
+              <div
+                className="h-full rounded-full"
+                style={{ width: `${pre}%`, backgroundColor: "var(--dr-sage)" }}
+              />
+            </div>
+          </div>
+
+          <div>
+            <div
+              className="flex items-center justify-between"
+              style={{ color: "var(--dr-ink)" }}
+            >
+              <span>Posttest</span>
+              <span className="tabular-nums font-semibold" style={{ color: accentColor }}>
                 {score}%
               </span>
             </div>
-
-            <div>
-              <p className="text-[11px] font-semibold tracking-wider uppercase" style={{ color: "var(--dr-muted)" }}>
-                Skor Akhir Posttest
-              </p>
-              <div className="mt-0.5 flex flex-wrap items-baseline gap-x-2">
-                <span className="font-editorial text-3xl leading-none tabular-nums" style={{ color: "var(--dr-ink)" }}>
-                  {score}%
-                </span>
-                {data.correct !== undefined && data.total !== undefined && (
-                  <span className="text-xs font-semibold tabular-nums" style={{ color: "var(--dr-muted)" }}>
-                    ({data.correct}/{data.total} benar)
-                  </span>
-                )}
-              </div>
-            </div>
-          </div>
-
-          <BrotyPortrait
-            emotion={scoreToBrotyEmotion(score)}
-            size={56}
-            className="border"
-            style={{ borderColor: "var(--dr-border)" }}
-          />
-        </div>
-
-        {/* Judul Materi Editorial */}
-        <h3 className="font-editorial mt-4 text-lg leading-snug sm:text-xl" style={{ color: "var(--dr-ink)" }}>
-          {data.title}
-        </h3>
-
-        {/* Perbandingan Visual Pretest vs Posttest */}
-        {pre !== null && (
-          <div
-            className="mt-3.5 grid grid-cols-2 gap-3 rounded-lg border p-3 text-xs"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-          >
-            <div>
-              <div className="flex items-center justify-between font-medium" style={{ color: "var(--dr-muted)" }}>
-                <span>Pretest</span>
-                <span className="tabular-nums font-bold">{pre}%</span>
-              </div>
-              <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
-                <div
-                  className="h-full rounded-full"
-                  style={{ width: `${pre}%`, backgroundColor: "var(--dr-sage)" }}
-                />
-              </div>
-            </div>
-            <div>
-              <div className="flex items-center justify-between font-medium" style={{ color: "var(--dr-ink)" }}>
-                <span>Posttest</span>
-                <span className="tabular-nums font-bold" style={{ color: accentColor }}>
-                  {score}%
-                </span>
-              </div>
-              <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
-                <div
-                  className="h-full rounded-full"
-                  style={{ width: `${score}%`, backgroundColor: accentColor }}
-                />
-              </div>
-            </div>
-          </div>
-        )}
-
-        {/* Catatan Refleksi sebagai Pull-Quote */}
-        {data.reflection && (
-          <blockquote
-            className="mt-3.5 border-l-2 pl-3.5 text-sm italic leading-relaxed"
-            style={{ borderColor: "var(--dr-terracotta)", color: "var(--dr-muted)" }}
-          >
-            <span
-              className="mb-0.5 block text-[10px] font-bold not-italic tracking-wider uppercase"
-              style={{ color: "var(--dr-terracotta)" }}
+            <div
+              className="mt-1 h-1 w-full overflow-hidden rounded-full"
+              style={{ backgroundColor: "var(--dr-surface-soft)" }}
             >
-              Catatan Refleksi
-            </span>
-            “{data.reflection}”
-          </blockquote>
-        )}
-      </div>
+              <div
+                className="h-full rounded-full"
+                style={{ width: `${score}%`, backgroundColor: accentColor }}
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Catatan refleksi singkat */}
+      {data.reflection && (
+        <p
+          className="border-l-2 pl-2.5 text-xs italic leading-relaxed"
+          style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+        >
+          “{data.reflection}”
+        </p>
+      )}
     </div>
   );
 }
