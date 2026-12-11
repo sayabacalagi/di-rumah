@@ -69,6 +69,11 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
   const pre = data.preScore !== undefined ? Math.max(0, Math.min(100, data.preScore)) : score;
   const delta = score - pre;
 
+  const hasExactCount =
+    typeof data.correct === "number" &&
+    typeof data.total === "number" &&
+    data.total > 0;
+
   const radius = 26;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference * (1 - score / 100);
@@ -136,7 +141,7 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
                 <span className="font-editorial text-3xl leading-none tabular-nums" style={{ color: "var(--dr-ink)" }}>
                   {score}%
                 </span>
-                {data.correct !== undefined && data.total !== undefined && (
+                {hasExactCount && (
                   <span className="text-xs font-semibold tabular-nums" style={{ color: "var(--dr-muted)" }}>
                     ({data.correct}/{data.total} benar)
                   </span>
