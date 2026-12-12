@@ -366,6 +366,26 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Menjaga kesehatan mental, stres dan burnout, serta promosi kesehatan mental dan pencegahan.",
   "psikiatri konsultasi-liaison":
     "Gangguan psikiatri pada penyakit medis umum, penyakit kronik, dan pasien kanker.",
+  "demam tifoid & paratifoid":
+    "Demam tifoid tanpa komplikasi dan berkomplikasi (perforasi, perdarahan, ensefalopati), demam paratifoid, serta interpretasi Widal.",
+  "malaria":
+    "Malaria tanpa komplikasi (falciparum, vivax, ovale, malariae), malaria berat (serebral, blackwater fever), populasi khusus, dan relaps.",
+  "dengue, zika & chikungunya":
+    "Demam dengue, DHF derajat I–IV, DSS, expanded dengue syndrome, serta infeksi Zika dan Chikungunya.",
+  "infeksi bakteri tropis khusus":
+    "Leptospirosis (termasuk penyakit Weil), rickettsiosis (scrub & murine typhus), melioidosis, kolera, anthrax, brucellosis, tetanus, dan difteri.",
+  "infeksi virus tropis khusus":
+    "Japanese encephalitis, rabies pascapaparan dan klinis, hantavirus, serta virus Nipah.",
+  "infeksi parasit protozoa":
+    "Amebiasis (kolitis, abses hati), giardiasis, leishmaniasis, tripanosomiasis, dan toksoplasmosis.",
+  "infeksi parasit helmint":
+    "Soil-transmitted helminths, enterobiasis, filariasis, schistosomiasis, taeniasis-cysticercosis, echinococcosis, dan trematodiasis hati.",
+  "infeksi jamur tropis":
+    "Sporotrichosis, chromoblastomycosis, mycetoma, dan infeksi jamur tropis lainnya.",
+  "infeksi terkait vektor & zoonosis":
+    "Japanese spotted fever, plague (pes), tularemia, serta infeksi zoonosis lain.",
+  "demam berdarah & sindrom demam tropis lain":
+    "Pendekatan demam akut tanpa fokus, FUO, demam dengan ruam, splenomegali, dan demam pada pasien imunokompromis.",
 };
 
 const SKDI_PRIORITY = [
@@ -542,6 +562,16 @@ const SKDI_PRIORITY = [
   "psikiatri forensik",
   "kesehatan mental umum",
   "psikiatri konsultasi-liaison",
+  "demam tifoid & paratifoid",
+  "malaria",
+  "dengue, zika & chikungunya",
+  "infeksi bakteri tropis khusus",
+  "infeksi virus tropis khusus",
+  "infeksi parasit protozoa",
+  "infeksi parasit helmint",
+  "infeksi jamur tropis",
+  "infeksi terkait vektor & zoonosis",
+  "demam berdarah & sindrom demam tropis lain",
 ];
 
 function getSkdiRank(name: string): number {
