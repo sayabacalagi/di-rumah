@@ -188,6 +188,30 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Peritonitis (SBP, sekunder, tersier), asites transudat-eksudat, pneumoperitoneum & perforasi, serta neoplasma peritoneum.",
   "apendisitis & akut abdomen":
     "Apendisitis akut-komplikata-kronik, pendekatan akut abdomen dan kolik abdomen, serta mual-muntah berulang.",
+  "glomerulopati":
+    "Sindrom nefrotik, sindrom nefritik, glomerulopati terkait penyakit sistemik, serta HUS dan TTP.",
+  "gagal ginjal & penyakit ginjal kronis":
+    "Acute kidney injury (pre-renal, renal, post-renal), CKD stadium KDIGO, AIN, ATN, dan sindrom hepatorenal.",
+  "penyakit ginjal kistik & kongenital":
+    "Penyakit ginjal polikistik (ADPKD, ARPKD), kista ginjal simpleks, sindrom Alport, VUR, dan kelainan kongenital.",
+  "penyakit vaskular ginjal":
+    "Stenosis arteri renalis, trombosis vena renalis, infark ginjal, dan nefrosklerosis hipertensif.",
+  "gangguan elektrolit & asam-basa":
+    "Gangguan natrium, kalium, kalsium-fosfor, magnesium, keseimbangan asam-basa, dan gangguan cairan.",
+  "infeksi saluran kemih":
+    "ISK tidak komplikata, ISK komplikata (pielonefritis, abses, urosepsis), ISK berulang, dan infeksi genitalia pria.",
+  "nefrolitiasis & uropati obstruktif":
+    "Batu saluran kemih, hidronefrosis dan obstruksi saluran kemih, retensi urin, serta gangguan eliminasi urin.",
+  "penyakit prostat":
+    "Hiperplasia prostat jinak (BPH) dengan LUTS atau komplikasi serta kanker prostat.",
+  "neoplasma ginjal & urologi":
+    "Karsinoma sel ginjal, kanker kandung kemih, kanker ureter, tumor testis, tumor penis, dan tumor adrenal terkait.",
+  "trauma saluran kemih":
+    "Trauma ginjal, trauma buli, trauma uretra, serta trauma genitalia eksterna dan torsio testis.",
+  "kelainan genitalia pria":
+    "Fimosis dan parafimosis, priapismus, varikokel, hidrokel, spermatocele, dan disfungsi ereksi.",
+  "gangguan ginjal lain":
+    "Nefropati akibat obat, nefropati kontras, rhabdomiolisis dengan AKI, dan sindrom lisis tumor.",
 };
 
 const SKDI_PRIORITY = [
@@ -275,6 +299,18 @@ const SKDI_PRIORITY = [
   "infeksi & parasit gastrointestinal",
   "peritoneum & rongga abdomen",
   "apendisitis & akut abdomen",
+  "glomerulopati",
+  "gagal ginjal & penyakit ginjal kronis",
+  "penyakit ginjal kistik & kongenital",
+  "penyakit vaskular ginjal",
+  "gangguan elektrolit & asam-basa",
+  "infeksi saluran kemih",
+  "nefrolitiasis & uropati obstruktif",
+  "penyakit prostat",
+  "neoplasma ginjal & urologi",
+  "trauma saluran kemih",
+  "kelainan genitalia pria",
+  "gangguan ginjal lain",
 ];
 
 function getSkdiRank(name: string): number {
