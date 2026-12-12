@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Lupus Eritematosus Sistemik (SLE) & Talasemia
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Lupus Eritematosus Sistemik (SLE) dan Talasemia (Alfa & Beta)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Lupus Eritematosus Sistemik (SLE) dan Talasemia (Alfa & Beta Talasemia)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Dua autoantibodi serum yang memiliki **spesifisitas paling tinggi (> 95%)** untuk menegakkan diagnosis **SLE** (di mana salah satunya juga berkorelasi erat dengan aktivitas penyakit dan **Nefritis Lupus**!) adalah...
-  - A. **Anti-dsDNA** (berkorelasi dengan aktivitas & Nefritis Lupus) dan **Anti-Smith (anti-Sm)**
-  - B. ANA dan Faktor Reumatoid (sensitif tapi tidak spesifik)
-  - C. Anti-CCP dan HLA-B27
-  - D. Anti-TPO dan TRAb
-  - E. Anti-mitokondria (AMA) dan anti-tTG
-  - **Kunci Jawaban: A** — ANA adalah tes skrining paling sensitif (>95%), sedangkan anti-dsDNA dan anti-Sm paling spesifik untuk SLE.
+1. **(Preklinik)** Perbedaan peran **ANA**, **Anti-dsDNA**, dan **Anti-Smith (Anti-Sm)** dalam penegakan diagnosis dan pemantauan **Lupus Eritematosus Sistemik (SLE)** adalah...
+  - A. **ANA**: paling **SENSITIF (> 98% — syarat masuk skrining SLE!)**; **Anti-Smith (Anti-Sm)** dan **Anti-dsDNA**: paling **SPESIFIK** — dan **Anti-dsDNA** secara khusus berkorelasi kuat dengan **aktivitas *flare* penyakit & Nefritis Lupus** (bersama penurunan **C3 & C4**!)
+  - B. Anti-dsDNA paling sensitif; ANA paling spesifik
+  - C. Anti-Smith selalu turun saat *flare* dan naik saat remisi
+  - D. ANA negatif memastikan diagnosis SLE
+  - E. Anti-Histon adalah penanda spesifik SLE idiopatik (SALAH — **Anti-Histon** khas untuk ***Drug-Induced Lupus* [Hidralazin, Prokainamid, Isoniazid, Minosiklin]**!)
+  - **Kunci Jawaban: A** — ANA = skrining (sensitif); Anti-Sm & Anti-dsDNA = konfirmasi (spesifik); Anti-dsDNA↑ + C3/C4↓ = *flare* Nefritis Lupus!
 
-2. **(Preklinik)** Kelainan hemoglobin klasik pada pemeriksaan **Elektroforesis Hemoglobin / HPLC** yang menegakkan diagnosis **Beta-Talasemia Minor (Trait)** dibandingkan **Beta-Talasemia Mayor** secara berturut-turut adalah...
-  - A. HbS 90% pada keduanya
-  - B. **Beta-Talasemia Minor**: **peningkatan kadar HbA2 (> 3,5%)** (dan kadang HbF sedikit naik); **Beta-Talasemia Mayor**: **HbA tidak ada/sangat rendah** dengan **dominasi HbF sangat tinggi (sering > 70–90%)**
-  - C. HbA 100% normal pada keduanya
-  - D. Hb Barts 100% pada keduanya
-  - E. Hanya feritin yang turun di bawah 5 ng/mL
-  - **Kunci Jawaban: B** — Pada beta-talasemia, kekurangan rantai beta membuat rantai alfa berlebih berpasangan dengan rantai delta (HbA2 ↑ pada minor) atau rantai gamma (HbF ↑↑ pada mayor).
+2. **(Preklinik)** Perbedaan kunci laboratorium darah tepi (**Indeks Mentzer = MCV / RBC**), **Feritin**, dan **Elektroforesis Hemoglobin** yang membedakan **Beta-Talasemia Minor (Trait)** dari **Anemia Defisiensi Besi (ADB)** adalah...
+  - A. Talasemia minor memiliki Feritin 5 ng/mL dan RDW 22%
+  - B. **Beta-Talasemia Minor**: **Indeks Mentzer < 13** (MCV sangat rendah tapi jumlah RBC normal/tinggi!), **RDW NORMAL**, **Feritin NORMAL**, dan **Elektroforesis Hb menunjukkan HbA2 MENINGKAT (> 3,5%)**; **ADB**: **Indeks Mentzer > 13**, **RDW TINGGI**, dan **Feritin RENDAH**!
+  - C. Keduanya selalu memiliki HbA2 > 10%
+  - D. Talasemia minor wajib diberi suplemen besi dosis tinggi
+  - E. ADB selalu menunjukkan *target cells* dan *hair-on-end skull*
+  - **Kunci Jawaban: B** — Mentzer <13 + RDW normal + Feritin normal + **HbA2 > 3,5%** = Beta-Talasemia Minor!
 
-3. **(Preklinik)** Obat imunomodulator **WAJIB (anchor drug)** yang menurut pedoman **EULAR 2023** harus diberikan kepada **SEMUA pasien SLE** (kecuali ada kontraindikasi) karena terbukti menurunkan *flare*, mencegah kerusakan organ, aman di kehamilan, dan menurunkan mortalitas adalah...
-  - A. Siklofosfamid IV harian
-  - B. Prednison 60 mg/hari seumur hidup
-  - C. **Hidroksiklorokuin (HCQ)** (dosis ≤ 5 mg/kgBB/hari; wajib skrining **oftalmologi/OCT makula** berkala karena risiko **retinopati *bull's-eye*** jangka panjang!)
-  - D. Metotreksat dosis tinggi
-  - E. Aspirin 500 mg
-  - **Kunci Jawaban: C** — Hidroksiklorokuin adalah fondasi mutlak terapi SLE; efek samping khas jangka panjang (>5 tahun) adalah retinopati makula (*bull's-eye maculopathy*).
+3. **(Preklinik)** Obat **JANGKAR (WAJIB)** yang menurut pedoman **EULAR 2023** direkomendasikan diberikan kepada **SEMUA pasien SLE** (kecuali ada kontraindikasi — menurunkan *flare*, trombosis, kerusakan organ, dan **MORTALITAS**, serta **AMAN selama kehamilan!**) beserta efek samping okular yang wajib dipantau adalah...
+  - A. Prednison 60 mg/hari seumur hidup
+  - B. Metotreksat mingguan (KONTRAINDIKASI hamil!)
+  - C. **Hidroksiklorokuin (HCQ)** (dosis ≤ 5 mg/kgBB/hari; efek samping langka jangka panjang: **Retinopati Makula (*Bull's Eye Maculopathy*)** → wajib skrining oftalmologi/OCT berkala!)
+  - D. Siklofosfamid IV
+  - E. Alopurinol
+  - **Kunci Jawaban: C** — Hidroksiklorokuin (HCQ) adalah fondasi mutlak terapi SLE di seluruh dunia (dan aman diteruskan saat hamil!).
 
-4. **(Preklinik)** Penyebab **kematian tersering** pada pasien **Beta-Talasemia Mayor (*Transfusion-Dependent Thalassemia*)** yang tidak mendapat terapi **kelasi besi** adekuat adalah...
-  - A. Stroke iskemik akibat hiperviskositas
-  - B. Gagal paru akibat fibrosis kistik
-  - C. Karsinoma serviks
-  - D. **Gagal jantung / Kardiomiopati dan aritmia akibat penumpukan besi berlebih (*iron overload / hemosiderosis miokard*)** dari transfusi PRC berulang dan peningkatan absorpsi besi usus
-  - E. Perdarahan varises esofagus
-  - **Kunci Jawaban: D** — Kelebihan besi menumpuk di jantung (kardiomiopati — penyebab kematian nomor satu!), hati (sirosis), dan endokrin (diabetes, hipogonadisme, hipotiroidisme); dipantau lewat **Feritin** dan **MRI T2* jantung/hati**.
+4. **(Preklinik)** Dua pilar terapi suportif utama seumur hidup untuk anak dengan **Beta-Talasemia Mayor** (yang mencegah gagal jantung akibat kelebihan besi — penyebab kematian nomor satu Talasemia Mayor!) adalah...
+  - A. Suplemen zat besi oral dosis tinggi dan vitamin C
+  - B. Flebotomi bulanan dan aspirin
+  - C. Kortikosteroid dosis tinggi dan splenektomi dini di usia 1 tahun
+  - D. **Transfusi PRC rutin berkala** (target Hb pra-transfusi 9,5–10,5 g/dL untuk menekan eritropoiesis ekstramedular & deformitas tulang!) **DITAMBAH Terapi Kelasi Besi (*Iron Chelation*: Deferasiroks oral, Deferipron oral, atau Deferoksamin SC)** (dan satu-satunya kuratif: **Allogeneic HSCT** / terapi gen!)
+  - E. Eritropoietin tunggal
+  - **Kunci Jawaban: D** — Transfusi PRC rutin + **Kelasi Besi** (memantau Feritin & **MRI T2* jantung/hati**!) menyelamatkan pasien Talasemia Mayor dari kardiomiopati hemosiderosis!
 
-5. **(Preklinik)** Temuan pemeriksaan **ruam kulit wajah klasik** pada **SLE** (membedakannya dari Rosacea) adalah...
-  - A. Plak berskuama perak di dahi
-  - B. Vesikel dermatomal unilateral di pipi kanan
-  - C. Bula tegang di kelopak mata
-  - D. Komedo terbuka ganda di pipi
-  - E. **Ruam malar berbentuk kupu-kupu (*butterfly / malar rash*)** melintasi pangkal hidung dan kedua pipi yang secara klasik **MENYISAKAN lipatan nasolabial (*sparing the nasolabial folds*)** dan bersifat fotosensitif
-  - **Kunci Jawaban: E** — Ruam malar SLE menyisakan lipatan nasolabial, berbeda dari rosacea atau dermatitis seboroik yang mengenai lipatan nasolabial.
+5. **(Preklinik)** Tiga kelainan klinis dan radiologis tulang klasik akibat **hiperplasia sumsum tulang ekstrem (eritropoiesis ekstramedular)** pada anak **Beta-Talasemia Mayor** yang tidak mendapat transfusi adekuat adalah...
+  - A. *Bamboo spine*, *pencil-in-cup*, dan *Looser's zones*
+  - B. *Sunburst*, *Codman triangle*, dan *onion-skinning*
+  - C. *Cotton-wool skull* dan *Wormian bones*
+  - D. *Pes cavus* dan *hammer toes*
+  - E. **Wajah khas tulang maksila/zigoma menonjol (*Facies Cooley / Chipmunk Facies*)**, **foto polos tengkorak tampak serabut tulang berdiri tegak seperti rambut (*Hair-on-End / Crew-Cut Skull*)**, dan **hepatosplenomegali masif**!
+  - **Kunci Jawaban: E** — Transfusi PRC adekuat (target Hb pra-transfusi 9,5–10,5 g/dL) mencegah *Facies Cooley* dan *Hair-on-End Skull*.
 
-6. **(Preklinik)** Temuan radiologis tengkorak klasik dan morfologi hapusan darah tepi pada **Beta-Talasemia Mayor** akibat ekspansi masif hematopoiesis ekstramedular di sumsum tulang adalah...
-  - A. *Punched-out lytic lesions* dan *rouleaux*
-  - B. Gambaran ***hair-on-end* (*crew-cut* skull)** pada foto tengkorak (serta **facies Cooley / *chipmunk facies***) dan hapusan darah menunjukkan **anemia mikrositik hipokromik berat, *target cells* (sel sasaran), anisopoikilositosis, dan eritrosit berinti (*nucleated RBCs*)**
-  - C. *Bamboo spine* dan sferosit
-  - D. *Salt-and-pepper skull* dan skistosit
-  - E. *Sunburst appearance* dan *Auer rods*
-  - **Kunci Jawaban: B** — Hematopoiesis tidak efektif memicu eritropoietin sangat tinggi yang memperluas rongga medula tulang tengkorak (*hair-on-end*) dan tulang maksila (*facies Cooley*).
+6. **(Preklinik)** Ciri khas distribusi **Ruam Malar (Kupu-Kupu / *Butterfly Rash*)** pada **SLE** yang membedakannya dari Rosasea dan Dermatitis Seboroik adalah...
+  - A. Mengenai lipatan nasolabial dan penuh pustul
+  - B. **Eritema di kedua pipi dan batang hidung yang secara klasik MENYISAKAN (TIDAK mengenai) lipatan nasolabial (*spares the nasolabial folds*)** dan diperburuk sinar matahari (fotosensitivitas)!
+  - C. Selalu disertai bula tegang Nikolsky positif
+  - D. Hanya muncul di dahi dan dagu
+  - E. Selalu berskuama kuning berminyak di lipatan nasolabial
+  - **Kunci Jawaban: B** — Ruam malar SLE menyisakan lipatan nasolabial (berbeda dari Dermatitis Seboroik yang justru menyerang lipatan nasolabial!).
 
-7. **(Preklinik)** Dua penanda laboratorium yang paling berguna secara rutin untuk memantau **aktivitas *flare* akut SLE** (terutama Nefritis Lupus) adalah...
-  - A. **Kenaikan titer Anti-dsDNA** disertai **penurunan kadar Komplemen C3 dan C4 serum** (akibat konsumsi komplemen oleh kompleks imun!)
-  - B. Kenaikan kadar HbA2 dan feritin
-  - C. Penurunan kadar ANA menjadi negatif
-  - D. Kenaikan kadar kalsium dan PTH
-  - E. Penurunan kadar IgE total
-  - **Kunci Jawaban: A** — Anti-dsDNA naik + C3/C4 turun + sedimen urin aktif (eritrosit dismorfik/proteinuria) = alarm kuat *flare* Nefritis Lupus.
+7. **(Preklinik)** Klasifikasi **Alfa-Talasemia** berdasarkan jumlah delesi gen α-globin (normal memiliki 4 gen: αα/αα) — kondisi **PALING BERAT (delesi seluruh 4 gen: --/--)** yang membentuk **Hemoglobin Bart ($\gamma_4$)** dan menyebabkan kematian janin akibat ***Hydrops Fetalis*** adalah...
+  - A. ***Hb Bart's Hydrops Fetalis* (Delesi 4 gen: --/--)** (sedangkan **Delesi 3 gen [--/-α]** = **Penyakit HbH [$\beta_4$]** — anemia hemolitik sedang–berat; Delesi 2 gen = Alfa-Talasemia Trait; Delesi 1 gen = *Silent Carrier*!)
+  - B. Penyakit HbH (delesi 1 gen)
+  - C. Beta-Talasemia Minor
+  - D. Anemia Sel Sabit
+  - E. Defisiensi G6PD
+  - **Kunci Jawaban: A** — Ingat 4 tingkat Alfa-Talasemia: 1 delesi = *Silent*, 2 = *Trait*, 3 = **HbH ($eta_4$)**, 4 = **Hb Bart ($\gamma_4$, *Hydrops Fetalis*)**!
 
-8. **(Preklinik)** Bentuk paling berat dari **Alfa-Talasemia** — akibat delesi seluruh **4 gen alfa-globin (`--/--`)** — yang menyebabkan terbentuknya tetramer rantai gamma (**Hb Barts / $\gamma_4$**) dengan afinitas oksigen ekstrem sehingga memicu ***Hydrops Fetalis* fatal intrauterin** adalah...
-  - A. Alfa-talasemia silent carrier (1 delesi)
-  - B. Alfa-talasemia trait (2 delesi)
-  - C. **Hidrops Fetalis Hb Barts (*Hb Barts Hydrops Fetalis Syndrome*)** (sedangkan delesi 3 gen alfa menyebabkan **Penyakit HbH / $\beta_4$** yang masih dapat hidup dengan anemia hemolitik sedang–berat)
-  - D. Beta-talasemia minor
-  - E. Anemia sel sabit
-  - **Kunci Jawaban: C** — Delesi 1 gen = silent; 2 gen = trait; 3 gen = Penyakit HbH ($eta_4$); 4 gen = Hb Barts ($\gamma_4$) *hydrops fetalis*.
+8. **(Preklinik)** Kelas **Nefritis Lupus** yang **PALING SERING dan PALING BERAT** (biopsi ginjal: gambaran *wire-loop lesions* dan imunofluoresensi ***Full-House* IgG, IgA, IgM, C3, C1q!**) serta terapi induksi lini pertamanya adalah...
+  - A. Nefritis Lupus Kelas I (minimal); cukup observasi
+  - B. Nefritis Lupus Kelas II; cukup aspirin
+  - C. **Nefritis Lupus Kelas IV (Difus Proliferatif)** (dan Kelas III) — terapi induksi: **Kortikosteroid (Metilprednisolon pulse IV → Prednison oral) DITAMBAH Mikofenolat Mofetil (MMF) atau Siklofosfamid IV** (kini dapat ditambah **Belimumab** atau **Voklosporin** — pedoman KDIGO 2024!)
+  - D. Nefritis Lupus Kelas VI; beri steroid dosis tinggi
+  - E. Cukup diberi Hidroksiklorokuin tunggal
+  - **Kunci Jawaban: C** — Biopsi ginjal wajib pada kecurigaan Nefritis Lupus untuk menentukan Kelas I–VI; Kelas III/IV diterapi **Steroid + MMF/Siklofosfamid**!
 
-9. **(Preklinik)** Autoantibodi spesifik yang paling khas pada **Drug-Induced Lupus (DIL)** (dipicu obat klasik: **Hidralazin, Prokainamid, Isoniazid, Minosiklin, dan anti-TNF-α**) — yang biasanya **JARANG mengenai ginjal maupun SSP** dan sembuh setelah obat dihentikan — adalah...
-  - A. Anti-dsDNA positif kuat di 100% kasus
-  - B. Anti-Smith positif kuat
-  - C. Anti-PLA2R
-  - D. **Antibodi Anti-Histon** (positif pada > 95% kasus DIL, dengan anti-dsDNA umumnya negatif!)
-  - E. Anti-Jo-1
-  - **Kunci Jawaban: D** — Anti-histon (+) + anti-dsDNA (-) + riwayat hidralazin/prokainamid/INH = *Drug-Induced Lupus*.
+9. **(Preklinik)** Mengapa **Bayi dengan Beta-Talasemia Mayor** tampak **SEHAT dan TIDAK ANEMIA saat baru lahir**, lalu baru mulai tampak pucat berat pada **usia 6 bulan**?
+  - A. Karena zat besi dari ibu baru habis di usia 6 bulan
+  - B. Karena sumsum tulang bayi baru aktif di usia 6 bulan
+  - C. Karena bayi baru mulai makan bubur di usia 6 bulan
+  - D. Karena pada masa janin dan baru lahir, **Hemoglobin Fetal (HbF = $\alpha_2\gamma_2$, TIDAK membutuhkan rantai $\beta$!)** masih dominan; baru pada **usia 4–6 bulan** tubuh beralih dari HbF ke **HbA ($\alpha_2\beta_2$)** sehingga ketiadaan rantai $\beta$-globin mulai menimbulkan anemia berat!
+  - E. Karena talasemia baru menular di usia 6 bulan
+  - **Kunci Jawaban: D** — Peralihan fisiologis HbF ($lpha_2\gamma_2$) → HbA ($lpha_2eta_2$) di usia 6 bulan menjelaskan awitan gejala Beta-Talasemia Mayor (dan Anemia Sel Sabit!).
 
-10. **(Preklinik)** Tiga pilihan **obat kelator besi (*iron chelators*)** yang digunakan pada pasien **Beta-Talasemia Mayor** (dimulai umumnya setelah 10–20 kali transfusi PRC atau saat **Feritin > 1.000 ng/mL**) adalah...
-  - A. Alopurinol, febuksostat, dan kolkisin
-  - B. Trientin, D-penisilamin, dan zinc
-  - C. Warfarin, apiksaban, dan heparin
-  - D. Metotreksat, azatioprin, dan siklosporin
-  - E. **Deferasiroks** (oral 1×/hari — paling praktis!), **Deferipron** (oral 3×/hari — sangat unggul membuang besi jantung, waspadai agranulositosis!), dan **Deferoksamin** (infus subkutan/IV lambat)
-  - **Kunci Jawaban: E** — Kelasi besi adekuat telah mengubah Beta-Talasemia Mayor dari penyakit fatal masa kanak-kanak menjadi kondisi kronis dengan harapan hidup dewasa.
+10. **(Preklinik)** Penanda antibodi khusus pada ibu penderita **SLE / Sindrom Sjögren** yang dapat menyeberangi plasenta dan menyebabkan **Lupus Neonatus** berupa **Blok AV Total Kongenital (*Congenital Complete Heart Block*)** permanen pada janin adalah...
+  - A. Anti-dsDNA
+  - B. Anti-Smith
+  - C. Anti-Histon
+  - D. c-ANCA
+  - E. **Anti-Ro (SSA) dan Anti-La (SSB)** — wajib pemantauan ekokardiografi janin berkala minggu ke-16–26 dan **TETAP lanjutkan Hidroksiklorokuin** selama hamil (terbukti menurunkan risiko blok jantung janin >50%!)
+  - **Kunci Jawaban: E** — Anti-Ro/SSA (+) maternal → risiko *Congenital Heart Block* pada janin → lanjutkan **Hidroksiklorokuin** selama kehamilan!
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Wanita 25 tahun dengan SLE datang kontrol dengan bengkak kedua tungkai dan TD 148/94 mmHg; urinalisis menunjukkan proteinuria 3,2 g/hari, eritrosit dismorfik (+3), silinder eritrosit (+), anti-dsDNA meningkat tajam, dan C3/C4 sangat rendah. Biopsi ginjal memastikan **Nefritis Lupus Proliferatif Difus (Kelas IV)**. Terapi induksi lini pertama standar **EULAR/KDIGO** adalah...
-  - A. Hentikan hidroksiklorokuin dan berikan NSAID ibuprofen
-  - B. **Pertahankan Hidroksiklorokuin**, mulai **Kortikosteroid sistemik** (metilprednisolon pulse IV diikuti prednison oral tapering cepat) dikombinasi **Mikofenolat Mofetil (MMF)** atau **Siklofosfamid IV dosis rendah (protokol Euro-Lupus)** (dan pertimbangkan terapi kombinasi modern tambah **Belimumab** atau **Voklosporin**!), plus **ACEi/ARB**
-  - C. Berikan antibiotik seftriakson IV 14 hari
-  - D. Observasi tanpa imunosupresan
-  - E. Berikan deferasiroks oral
-  - **Kunci Jawaban: B** — Nefritis Lupus Kelas III/IV membutuhkan induksi imunosupresi kuat (steroid + MMF atau siklofosfamid Euro-Lupus ± belimumab/voklosporin) untuk mencegah gagal ginjal permanen.
+11. **(Klinik)** Wanita 25 tahun datang dengan ruam merah di kedua pipi dan batang hidung (menyisakan lipatan nasolabial) yang memburuk setelah ke pantai, nyeri sendi pergelangan tangan, sariawan mulut tak nyeri, dan kencing berbusa; **ANA 1:640 (+), Anti-dsDNA tinggi (+), C3 & C4 RENDAH**, urinalisis protein +3 & *RBC casts*, dan biopsi ginjal memastikan **Nefritis Lupus Kelas IV**. Tata laksana paling tepat adalah...
+  - A. Mulai Hidroksiklorokuin tunggal tanpa imunosupresan lain
+  - B. **Mulai Hidroksiklorokuin (HCQ) harian + Fotoproteksi ketat + Terapi Induksi Nefritis Lupus Kelas IV: Metilprednisolon pulse IV → Prednison oral tapering DITAMBAH Mikofenolat Mofetil (MMF)** (atau Siklofosfamid IV; pertimbangkan tambah Belimumab/Voklosporin) + ACEi/ARB!
+  - C. Mulai Metotreksat tunggal
+  - D. Mulai NSAID ibuprofen dosis tinggi (hindari pada Nefritis Lupus!)
+  - E. Observasi saja
+  - **Kunci Jawaban: B** — HCQ + Steroid + MMF (atau Siklofosfamid) adalah standar emas Nefritis Lupus Kelas IV.
 
-12. **(Klinik)** Anak laki-laki 8 tahun penderita **Beta-Talasemia Mayor** yang rutin transfusi PRC tiap 3 minggu memiliki kadar **feritin serum 3.800 ng/mL** karena sering lupa minum kelator besi; pemeriksaan **MRI T2* jantung** menunjukkan **11 ms** (< 20 ms = kelebihan besi miokard, < 10 ms = risiko tinggi gagal jantung akut!). Langkah penanganan paling tepat adalah...
-  - A. Intensifkan segera **terapi kelasi besi** (optimalkan kepatuhan **Deferipron** atau kombinasi **Deferoksamin + Deferipron** yang paling efektif membersihkan besi miokard!), evaluasi fungsi jantung/ekokardiografi, dan tetap pertahankan program transfusi aman
-  - B. Hentikan transfusi PRC selamanya meski Hb 5 g/dL
-  - C. Berikan suplemen zat besi oral tambahan
-  - D. Lakukan flebotomi 500 mL setiap minggu
-  - E. Berikan hidroksiklorokuin
-  - **Kunci Jawaban: A** — MRI T2* jantung (<20 ms) adalah baku emas deteksi dini kelebihan besi jantung sebelum LVEF jatuh; intensifikasi kelasi (terutama kombinasi DFO + Deferipron) dapat memulihkan besi miokard.
+12. **(Klinik)** Bayi 9 bulan dibawa karena makin pucat, perut membuncit (hepatosplenomegali), dan berat badan kurang; **Hb 5,6 g/dL, MCV 62 fL, banyak *Target Cells* dan eritrosit berinti** di hapusan darah, dan Elektroforesis Hb menunjukkan **HbF 94%, HbA 0%** (**Beta-Talasemia Mayor**). Rencana manajemen jangka panjang utamanya adalah...
+  - A. **Program Transfusi PRC rutin teratur** (target Hb pra-transfusi 9,5–10,5 g/dL), **Terapi Kelasi Besi (Deferasiroks / Deferipron / Deferoksamin)** dimulai setelah ~10–20× transfusi atau Feritin > 1.000 ng/mL, suplementasi Asam Folat, pemantauan **MRI T2* jantung/hati**, dan konseling genetik orang tua + evaluasi **HSCT alogenik**!
+  - B. Berikan suplemen zat besi oral dosis tinggi 3×/hari (KONTRAINDIKASI MUTLAK!)
+  - C. Lakukan flebotomi rutin
+  - D. Berikan prednison dosis tinggi
+  - E. Berikan vitamin B12 IM saja
+  - **Kunci Jawaban: A** — Transfusi PRC rutin + Kelasi Besi + pemantauan MRI T2* jantung adalah kunci kelangsungan hidup pasien Beta-Talasemia Mayor.
 
-13. **(Klinik)** Wanita hamil dengan **SLE** yang memiliki antibodi **anti-Ro (SSA) dan/atau anti-La (SSB) positif** memiliki risiko spesifik pada janinnya yang mewajibkan pemantauan **ekokardiografi janin berkala** (minggu ke-16–26) berupa...
-  - A. Tetralogi Fallot
-  - B. Transposisi Arteri Besar
-  - C. Atresia bilier
-  - D. **Lupus Neonatal** — terutama **Blok Jantung Kongenital Total (Blok AV derajat III ireversibel pada janin)** akibat perpindahan transplasenta antibodi anti-Ro/SSA (pemberian **Hidroksiklorokuin** selama kehamilan terbukti menurunkan risiko blok jantung kongenital hingga >50%!)
-  - E. Stenosis pilorus hipertrofik
-  - **Kunci Jawaban: D** — Anti-Ro/SSA menembus plasenta dan merusak nodus AV janin; **Hidroksiklorokuin wajib diteruskan selama kehamilan**.
+13. **(Klinik)** Pria 64 tahun yang 8 bulan lalu mulai minum **Hidralazin** (atau Prokainamid) untuk hipertensi datang dengan nyeri sendi, demam ringan, dan efusi pleura; **ANA positif**, **Antibodi Anti-Histon POSITIF KUAT**, namun **Anti-dsDNA negatif** dan ginjal/SSP normal (**Drug-Induced Lupus**). Langkah paling tepat adalah...
+  - A. Mulai Siklofosfamid IV 6 bulan
+  - B. Mulai Metilprednisolon pulse IV
+  - C. Lanjutkan Hidralazin dengan dosis setengah
+  - D. **HENTIKAN Hidralazin** (ganti antihipertensi lain) + analgesik/NSAID singkat — gejala *Drug-Induced Lupus* umumnya **sembuh spontan total** dalam beberapa minggu–bulan setelah obat pencetus dihentikan!
+  - E. Lakukan biopsi ginjal cito
+  - **Kunci Jawaban: D** — *Drug-Induced Lupus* (Anti-Histon +, jarang mengenai ginjal/SSP) sembuh setelah obat pencetusnya dihentikan!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **SLE aktif refrakter** yang tetap sering *flare* atau bergantung steroid meski sudah mendapat hidroksiklorokuin dan imunosupresan standar, dua **terapi biologis target** yang disetujui FDA/EULAR untuk SLE adalah...
-  - A. Adalimumab (anti-TNF-α — justru dapat memicu *drug-induced lupus*!)
-  - B. Sekukinumab (anti-IL-17)
-  - C. **Belimumab** (antibodi monoklonal **anti-BLyS/BAFF** — menekan kelangsungan hidup sel B autoreaktif; disetujui untuk SLE dan Nefritis Lupus) dan **Anifrolumab** (antibodi monoklonal **anti-reseptor Interferon Tipe I [IFNAR1]** — sangat efektif terutama pada SLE kulit/sendi berat!)
-  - D. Ekulizumab
-  - E. Dupilumab
-  - **Kunci Jawaban: C** — Belimumab (anti-BAFF) dan Anifrolumab (anti-IFNAR1) merupakan dua pilar biologis modern pada SLE.
+14. **(PPDS)** Pada pasien **Beta-Talasemia Mayor** yang menjalani terapi transfusi rutin, pemeriksaan pencitraan **non-invasif BAKU EMAS** untuk mengukur secara akurat penumpukan besi di **miokardium jantung** (jauh lebih akurat daripada feritin serum untuk memprediksi gagal jantung hemosiderosis!) adalah...
+  - A. Ekokardiografi biasa saja
+  - B. Foto polos toraks
+  - C. ***Cardiac MRI T2**** (nilai **T2* < 20 ms** menandakan kelebihan besi miokard; **T2* < 10 ms** menandakan risiko SANGAT TINGGI gagal jantung fatal → intensifikasi kelasi besi agresif dengan kombinasi **Deferoksamin + Deferipron**!)
+  - D. CT kalsium koroner
+  - E. Biopsi otot jantung rutin
+  - **Kunci Jawaban: C** — **Cardiac MRI T2*** adalah standar emas pemantauan *iron overload* jantung pada Talasemia Mayor.
 
-15. **(PPDS)** Satu-satunya terapi **definitif kuratif** saat ini bagi pasien **Beta-Talasemia Mayor** (selain terapi gen modern *betibeglogene autotemcel* / penyuntingan gen CRISPR *exagamglogene autotemcel* [*exa-cel*] yang mengaktifkan kembali sintesis HbF!) adalah...
-  - A. Splenektomi total pada usia 1 tahun
-  - B. Transfusi PRC seumur hidup
-  - C. Pemberian eritropoietin dosis tinggi
-  - D. Pemberian hidroksiklorokuin
-  - E. **Transplantasi Sel Punca Hematopoietik Alogenik (*Allogeneic HSCT*)** dari donor cocok HLA (terbaik dilakukan pada usia muda sebelum terjadi kerusakan hati/jantung berat akibat besi — Kelas Pesaro 1–2!)
-  - **Kunci Jawaban: E** — HSCT alogenik (dan terapi gen/CRISPR *exa-cel* modern yang menonaktifkan *BCL11A* untuk menaikkan HbF!) menawarkan kesembuhan bebas transfusi permanen.
+15. **(PPDS)** Dua **agen biologis target modern** yang disetujui FDA untuk **SLE aktif sedang–berat** yang gagal terkontrol optimal dengan HCQ + steroid/imunosupresan konvensional adalah...
+  - A. Adalimumab dan Etanercept (anti-TNF-α justru dapat memicu *lupus-like syndrome*!)
+  - B. Sekukinumab dan Ixekizumab
+  - C. Dupilumab dan Omalizumab
+  - D. Imatinib dan Dasatinib
+  - E. **Belimumab** (antibodi monoklonal **anti-BLyS / BAFF** — disetujui untuk SLE umum & Nefritis Lupus!) dan **Anifrolumab** (antibodi monoklonal **anti-Reseptor Interferon Tipe I [IFNAR1]** — sangat efektif terutama pada SLE kulit/sendi berat!)
+  - **Kunci Jawaban: E** — Belimumab (anti-BLyS) dan Anifrolumab (anti-IFNAR1) adalah dua biologis target resmi modern untuk SLE!
 
 ## Referensi
 
-[^1]: EULAR Recommendations for the Management of Systemic Lupus Erythematosus (2023 Update) & EULAR/ACR 2019 Criteria.
-[^2]: TIF (Thalassaemia International Federation) Guidelines for the Management of Transfusion-Dependent Thalassaemia.
+[^1]: EULAR 2023 Recommendations for the Management of Systemic Lupus Erythematosus (SLE).
+[^2]: TIF (Thalassaemia International Federation) Guidelines for the Management of Transfusion Dependent Thalassaemia.
