@@ -12,131 +12,131 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Neuralgia
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Karakteristik nyeri wajah yang paling klasik (patognomonik) pada **Neuralgia Trigeminal** tipe klasik adalah...
-  - A. Nyeri tajam paroksismal sangat hebat seperti **sengatan listrik atau ditusuk** berdurasi beberapa detik hingga < 2 menit, unilateral mengikuti cabang **N. V (tersering V2 dan/atau V3)**, dipicu sentuhan ringan (*trigger zones*: mengunyah, bicara, menyikat gigi, embusan angin)
-  - B. Nyeri tumpul berdenyut unilateral selama 12–48 jam disertai mual dan fotofobia
-  - C. Nyeri tekan konstan di pelipis pada usia 75 tahun disertai klaudikasio rahang dan LED tinggi
-  - D. Nyeri seperti terikat pita kencang di seluruh kepala bilateral tanpa pemicu
-  - E. Nyeri mata hebat disertai lakrimasi, kongesti hidung, dan sindrom Horner berlangsung 45 menit
-  - **Kunci Jawaban: A** — Neuralgia trigeminal klasik menghasilkan nyeri menusuk/tersengat listrik sangat singkat (detik–<2 menit) berulang di area V2/V3 dengan *trigger points* superfisial dan pemeriksaan sensorik wajah biasanya normal.
+1. **(Preklinik)** Karakteristik nyeri wajah yang paling klasik dan patognomonik untuk **Neuralgia Trigeminal (*Tic Douloureux*)** adalah...
+  - A. **Nyeri UNILATERAL amat tajam seperti SENGATAN LISTRIK (*electric shock-like*) berlangsung sangat singkat (beberapa detik hingga < 2 menit)** pada distribusi **cabang V2/V3 N. V**, dipicu rangsangan ringan (**menyikat gigi, mencukur, mengunyah, angin**) dengan pemeriksaan sensorik wajah normal di luar serangan!
+  - B. Nyeri tumpul berdenyut 18 jam disertai mual dan fotofobia
+  - C. Nyeri rahang pegal saat mengunyah pada usia 70 th dengan LED 100
+  - D. Nyeri wajah terus-menerus 2 minggu disertai vesikel di dahi kanan
+  - E. Nyeri di belakang mata 45 menit dengan mata berair deras
+  - **Kunci Jawaban: A** — Nyeri setrum listrik paroksismal <2 menit di pipi/rahang bawah dipicu sikat gigi/angin = Neuralgia Trigeminal.
 
-2. **(Preklinik)** Struktur anatomi otak yang menjadi predileksi paling khas (asimetris) pada **Ensefalitis Herpes Simpleks (HSE)** akibat infeksi **HSV-1** pada orang dewasa adalah...
-  - A. Korteks oksipitalis primer bilateral simetris
-  - B. **Lobus temporalis medial (hipokampus/amigdala), insula, dan korteks frontobasal/orbitofrontal** (sering disertai perdarahan petekie dan edema)
-  - C. Serebelum hemisfer lateral murni
-  - D. Medula spinalis segmen lumbosakral
-  - E. Korpus kalosum posterior terisolasi
-  - **Kunci Jawaban: B** — Predileksi kuat HSV-1 pada lobus temporalis medial dan sistem limbik menjelaskan mengapa pasien HSE khas mengalami perubahan perilaku/kepribadian akut, kebingungan, afasia, halusinasi olfaktorik, dan kejang lobus temporalis.
+2. **(Preklinik)** Lokasi anatomis otak yang menjadi **predileksi PATOGNOMONIK** infeksi **Ensefalitis Herpes Simpleks (HSE — HSV-1)** pada MRI otak (menjelaskan gejala khas perubahan perilaku, amnesia, halusinasi penciuman, dan kejang fokal!) adalah...
+  - A. Serebelum bilateral simetris
+  - B. **Lobus Temporalis Medial (hipokampus/amigdala) dan Lobus Frontalis Inferior (asimetris)** — tampak hiperintens pada T2/FLAIR & DWI disertai perdarahan mikro!
+  - C. Substansia nigra pars kompakta
+  - D. Korpus mamilaris simetris
+  - E. Kapsula interna saja
+  - **Kunci Jawaban: B** — Lesi lobus temporalis medial asimetris pada MRI + demam + perubahan perilaku/kejang = HSE!
 
-3. **(Preklinik)** Mekanisme anatomis tersering pada **Neuralgia Trigeminal klasik** (ditemukan pada ~80–90% kasus) adalah...
-  - A. Infeksi bakteri pada sinus maksilaris kronis
-  - B. Defisiensi vitamin B12 berat
-  - C. **Kompresi neurovaskular** pada *root entry zone* nervus trigeminus di pons (tersering oleh lengkungan **arteri serebelaris superior / SCA**) yang memicu demyelinisasi fokal dan transmisi efaptik abnormal
-  - D. Trombosis sinus sagitalis superior
-  - E. Peradangan autoimun pada sendi temporomandibular
-  - **Kunci Jawaban: C** — Pulsasi kronis arteri serebelaris superior pada zona transisi mielin sentral–perifer N. V merusak selubung mielin sehingga serabut sentuh ringan (Aβ) memicu letupan serabut nyeri (Aδ/C).
+3. **(Preklinik)** Obat oral **LINI PERTAMA standar emas** (efektivitas awal > 80–90%!) untuk mengobati **Neuralgia Trigeminal** adalah...
+  - A. Parasetamol dan ibuprofen (TIDAK efektif untuk nyeri neuropatik trigeminal!)
+  - B. Sumatriptan subkutan
+  - C. **Karbamazepin** atau **Okskarbazepin** (penghambat kanal natrium — waspadai hiponatremia & skrining *HLA-B*15:02* pada populasi Asia untuk Karbamazepin!)
+  - D. Prednison 60 mg/hari
+  - E. Opioid morfin
+  - **Kunci Jawaban: C** — Karbamazepin dan Okskarbazepin adalah lini pertama Kelas A Neuralgia Trigeminal (bahkan respons dramatis terhadap karbamazepin turut menunjang diagnosis!).
 
-4. **(Preklinik)** Temuan analisis **Cairan Serebrospinal (LCS)** yang paling konsisten dengan **Ensefalitis Herpes Simpleks (HSE)** adalah...
-  - A. Pleositosis neutrofilik > 2.000/µL, glukosa sangat rendah (< 20 mg/dL), dan pewarnaan Gram positif
-  - B. LCS jernih normal dengan jumlah sel 0/µL dan protein 15 mg/dL di seluruh kasus lanjut
-  - C. Disosiasi sitoalbuminologik (sel normal < 5/µL, protein > 200 mg/dL) tanpa eritrosit
-  - D. **Pleositosis limfositik** (biasanya 10–500/µL), peningkatan ringan–sedang protein, **glukosa normal**, dan sering disertai **peningkatan eritrosit / xantokromia** (mencerminkan nekrosis hemoragik lobus temporalis)
-  - E. Dominasi eosinofil > 50% dengan glukosa mendekati nol
-  - **Kunci Jawaban: D** — Kombinasi pleositosis limfositik + glukosa normal + adanya eritrosit pada pungsi lumbal non-traumatik sangat khas untuk ensefalitis nekrotikans hemoragik HSV.
+4. **(Preklinik)** Terapi antivirus **emergensi penyelamat nyawa** yang **WAJIB SEGERA dimulai di IGD** begitu mencurigai **Ensefalitis Herpes Simpleks (HSE)** (**TANPA menunggu hasil PCR HSV LCS maupun MRI!**) adalah...
+  - A. Asiklovir oral 400 mg 3×/hari (kadar SSP terlalu rendah — FATAL!)
+  - B. Valasiklovir oral 5 hari
+  - C. Seftriakson IV tunggal
+  - D. **Asiklovir INTRAVENA (10 mg/kgBB IV setiap 8 jam selama 14–21 hari)** disertai hidrasi IV adekuat (mencegah nefropati kristal asiklovir!)
+  - E. Gansiklovir topikal
+  - **Kunci Jawaban: D** — Tanpa Asiklovir IV dini, mortalitas HSE mencapai >70%; memulai Asiklovir IV segera menurunkan mortalitas menjadi <15–20%!
 
-5. **(Preklinik)** Pemeriksaan penunjang **baku emas (gold standard)** untuk mengonfirmasi diagnosis **Ensefalitis Herpes Simpleks** secara definitif adalah...
-  - A. Kultur virus HSV dari swab tenggorok
-  - B. Titer antibodi IgG HSV serum tunggal
-  - C. Foto polos tengkorak AP/lateral
-  - D. Elektromiografi (EMG) ekstremitas
-  - E. **PCR DNA HSV-1/HSV-2 dari cairan serebrospinal (LCS)** (sensitivitas > 95% dan spesifisitas > 99%)
-  - **Kunci Jawaban: E** — PCR HSV LCS telah menggantikan biopsi otak sebagai standar emas diagnosis HSE (catatan: bila diambil sangat dini < 72 jam awitan bisa negatif palsu sehingga bila kecurigaan klinis/MRI kuat, terapi tetap lanjut dan PCR diulang).
+5. **(Preklinik)** Pemeriksaan diagnostik **BAKU EMAS** untuk mengonfirmasi diagnosis **Ensefalitis Herpes Simpleks (HSE)** pada cairan serebrospinal (LCS) adalah...
+  - A. Kultur virus LCS (sensitivitas sangat rendah <5%!)
+  - B. Pewarnaan Gram LCS
+  - C. Uji tinta India (*India Ink*)
+  - D. Kadar ADA LCS
+  - E. **PCR DNA HSV-1/HSV-2 pada Cairan Serebrospinal (LCS)** (sensitivitas & spesifisitas > 95–98% — disertai profil LCS: **pleositosis limfositik, protein naik, glukosa normal, dan sering ERITROSIT meningkat** akibat nekrosis hemoragik lobus temporalis!)
+  - **Kunci Jawaban: E** — Bila PCR HSV LCS sangat dini (<72 jam awitan) negatif padahal klinis & MRI sangat khas HSE, **TETAP LANJUTKAN Asiklovir IV** dan ulang LP + PCR 3–7 hari kemudian!
 
-6. **(Preklinik)** Obat antikonvulsan **lini pertama** yang paling efektif (tingkat respons awal ~70–80%) untuk mengendalikan nyeri paroksismal **Neuralgia Trigeminal** adalah...
-  - A. Parasetamol dan ibuprofen dosis standar
-  - B. **Karbamazepin** (atau **okskarbazepin**, yang memiliki profil efek samping lebih ringan) dengan mekanisme blokade kanal natrium bergerbang voltase
-  - C. Sumatriptan subkutan
-  - D. Metilprednisolon oral dosis tinggi
-  - E. Antibiotik amoksisilin-klavulanat
-  - **Kunci Jawaban: B** — Karbamazepin dan okskarbazepin adalah lini pertama berdasarkan pedoman AAN/EAN (waspadai efek samping hiponatremia/SIADH, leukopenia, dan skrining *HLA-B*15:02* untuk SJS/TEN pada populasi Asia Tenggara).
+6. **(Preklinik)** Penyebab anatomis tersering (~80–90%) **Neuralgia Trigeminal Klasik** (yang menjadi dasar prosedur bedah kuratif **Dekompresi Mikrovaskular [MVD]**!) adalah...
+  - A. Infeksi bakteri di gigi geraham
+  - B. **Kompresi vaskular oleh lengkung arteri (tersering *Superior Cerebellar Artery* / SCA)** yang berdenyut menekan zona masuk akar (*root entry zone*) Nervus Trigeminus di batang otak sehingga memicu demyelinisasi fokal dan korsleting impuls nyeri!
+  - C. Aneurisma arteri serebri anterior
+  - D. Defisiensi vitamin B12
+  - E. Peradangan sinus maksilaris
+  - **Kunci Jawaban: B** — MVD menempatkan bantalan Teflon kecil antara arteri SCA dan akar N. V, memberikan bebas nyeri jangka panjang terbaik (~70–80%) pada Neuralgia Trigeminal refrakter obat!
 
-7. **(Preklinik)** Obat antivirus **lini pertama penyelamat nyawa** pada **Ensefalitis Herpes Simpleks (HSE)** yang menurunkan mortalitas dari > 70% menjadi < 20% adalah...
-  - A. **Asiklovir intravena** dosis **10 mg/kgBB setiap 8 jam** selama **14–21 hari** (dengan hidrasi IV adekuat untuk mencegah nefropati kristal asiklovir)
-  - B. Asiklovir oral 200 mg dua kali sehari selama 5 hari
-  - C. Oseltamivir oral 75 mg dua kali sehari
-  - D. Seftriakson IV tunggal tanpa antivirus
-  - E. Gansiklovir topikal mata saja
-  - **Kunci Jawaban: A** — Asiklovir IV dosis tinggi (10 mg/kg tiap 8 jam) menembus sawar darah–otak dengan baik dan menghambat DNA polimerase virus HSV; keterlambatan pemberian >48 jam memperburuk mortalitas dan sekuele neurologis secara drastis.
+7. **(Preklinik)** Kapan seorang pasien dengan **Neuralgia Trigeminal** sangat kuat dicurigai memiliki penyebab **SEKUNDER** (seperti **Sklerosis Multipel [MS]** atau **Tumor Sudut Serebelopontin**) sehingga **MRI otak dengan kontras** mutlak wajib dilakukan?
+  - A. **Bila awitan terjadi pada USIA MUDA (< 40 tahun), nyeri bersifat BILATERAL, atau disertai DEFISIT SENSORIK wajah objektif (baal menetap / refleks kornea hilang)**!
+  - B. Bila nyeri unilateral di pipi kanan pada usia 68 tahun
+  - C. Bila nyeri membaik dengan karbamazepin
+  - D. Bila nyeri dipicu sikat gigi
+  - E. MRI tidak pernah dilakukan pada Neuralgia Trigeminal
+  - **Kunci Jawaban: A** — Neuralgia trigeminal bilateral atau pada usia muda (<40 th) adalah *red flag* klasik **Sklerosis Multipel**!
 
-8. **(Preklinik)** Temuan **Elektroensefalografi (EEG)** klasik yang sangat sugestif (meski tidak 100% spesifik) untuk **Ensefalitis Herpes Simpleks** adalah...
-  - A. Gelombang *3-Hz spike-and-wave* generalisata simetris
-  - B. Pola *hypsarrhythmia* difus pada bayi
-  - C. ***Lateralized Periodic Discharges* (LPDs / dahulu PLEDs)** — yaitu kompleks gelombang tajam periodik berulang di regio **temporal unilateral/asimetris**
-  - D. Gelombang trifasik bilateral simetris murni
-  - E. EEG datar isoelektrik sejak jam pertama
-  - **Kunci Jawaban: C** — LPDs/PLEDs di sadapan temporal disertai perlambatan fokal merupakan petunjuk neurofisiologis klasik keterlibatan lobus temporalis pada HSE.
+8. **(Preklinik)** Temuan **EEG (Elektroensefalografi)** klasik yang sangat menunjang diagnosis **Ensefalitis Herpes Simpleks (HSE)** pada lobus temporalis adalah...
+  - A. *3-Hz spike-and-wave* generalisata
+  - B. *Hypsarrhythmia*
+  - C. ***Lateralized Periodic Discharges* (LPDs / dahulu PLEDs)** dan gelombang lambat fokal di regio **temporal unilateral/bilateral**!
+  - D. EEG datar sempurna
+  - E. Gelombang trifasik
+  - **Kunci Jawaban: C** — LPDs di regio temporal pada pasien demam + bingung/kejang sangat khas untuk HSE.
 
-9. **(Preklinik)** Pada pasien berusia **muda (< 40 tahun)** atau mengalami **Neuralgia Trigeminal BILATERAL** atau disertai **defisit sensorik wajah objektif / hilangnya refleks kornea**, dua penyebab sekunder yang **WAJIB** disingkirkan dengan **MRI otak kontras** adalah...
-  - A. Hipertensi esensial dan diabetes melitus tipe 2
-  - B. Migrain dengan aura dan sakit kepala tegang
-  - C. Sinusitis akut dan otitis media efusi
-  - D. **Sklerosis Multipel (MS)** (plak demyelinisasi batang otak/pons) dan **tumor sudut serebelopontin (*cerebellopontine angle tumor*)** seperti schwannoma vestibular atau meningioma
-  - E. Katarak senilis dan glaukoma kronis
-  - **Kunci Jawaban: D** — Neuralgia trigeminal klasik hampir selalu unilateral, muncul usia >50 tahun, dan tanpa defisit sensorik. Usia <40 tahun, bilateral, atau baal wajah objektif adalah *red flags* untuk MS atau lesi struktural CPA.
+9. **(Preklinik)** Perbedaan klinis utama antara **Meningitis** dan **Ensefalitis** di IGD adalah...
+  - A. Meningitis selalu disertai koma dalam; Ensefalitis selalu sadar jernih
+  - B. Ensefalitis tidak pernah disertai demam
+  - C. Meningitis selalu disebabkan virus HSV-1
+  - D. **Meningitis** (inflamasi selaput meningen): demam, nyeri kepala, kaku kuduk, fotofobia dengan fungsi korteks/kesadaran relatif utuh di awal; **Ensefalitis** (inflamasi langsung **parenkim otak**): menonjolkan **disfungsi otak fokal/global — perubahan perilaku/kepribadian aneh, kebingungan berat/koma, afasia, halusinasi, dan kejang fokal**!
+  - E. Keduanya tidak memerlukan pungsi lumbal
+  - **Kunci Jawaban: D** — Demam + perubahan perilaku/kepribadian akut + kejang fokal = Ensefalitis (mulai Asiklovir IV segera!).
 
-10. **(Preklinik)** Prosedur pembedahan **baku emas** yang memberikan tingkat bebas nyeri jangka panjang tertinggi (sekaligus menjaga fungsi sensorik wajah) pada pasien **Neuralgia Trigeminal klasik** yang refrakter atau intoleran terhadap karbamazepin/okskarbazepin adalah...
-  - A. Pencabutan seluruh gigi geraham rahang atas dan bawah
-  - B. Kraniektomi dekompresif hemisfer total
-  - C. Pemasangan *VP shunt*
-  - D. Hemiglosektomi ipsilateral
-  - E. **Dekompresi Mikrovaskular (*Microvascular Decompression* / MVD)** (memisahkan arteri yang menekan N. V di fosa posterior dan menyisipkan bantalan *Teflon*)
-  - **Kunci Jawaban: E** — MVD mengatasi langsung akar masalah kompresi vaskular dengan tingkat bebas nyeri jangka panjang terbaik (~70–80% pada 10 tahun) tanpa merusak serabut saraf (alternatif non-invasif pada lansia/komorbid: *Gamma Knife radiosurgery* atau rizotomi perkutan).
+10. **(Preklinik)** Efek samping ginjal yang **WAJIB dicegah** selama pemberian **Asiklovir IV dosis tinggi (10 mg/kg tiap 8 jam × 14–21 hari)** pada pasien HSE adalah...
+  - A. Glomerulonefritis kresentik
+  - B. Batu ginjal struvit
+  - C. Sindrom nefrotik lesi minimal
+  - D. RTA Tipe 4
+  - E. **Nefropati Obstruktif Kristal (*Crystal-Induced AKI*)** akibat presipitasi kristal asiklovir di tubulus ginjal — dicegah dengan **infus Asiklovir pelan (≥ 1 jam) DITAMBAH hidrasi cairan IV adekuat** (dan penyesuaian dosis bila eGFR turun)!
+  - **Kunci Jawaban: E** — Hidrasi IV yang baik + infus pelan ≥1 jam mencegah AKI kristal akibat Asiklovir IV.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 48 tahun dibawa ke IGD oleh istrinya karena sejak 2 hari lalu demam 39°C, berbicara melantur, sulit mengingat nama anaknya, mencium bau karet terbakar yang tidak ada (*olfactory hallucination*), lalu mengalami kejang fokal lengan kiri diikuti kejang umum. GCS 12, tanda vital stabil. Dokter jaga merencanakan CT kepala, MRI, dan pungsi lumbal namun antrean radiologi memerlukan 4 jam. Tindakan paling tepat saat ini adalah...
-  - A. Tunggu seluruh hasil CT, MRI, dan PCR LCS keluar dulu (24–48 jam) sebelum memulai asiklovir
-  - B. **Mulai segera Asiklovir IV 10 mg/kgBB setiap 8 jam secara empiris HARI INI JUGA** (bersama antibiotik empiris meningitis bakterial bila belum tersingkir & antikonvulsan) **tanpa menunda** demi menunggu CT/MRI maupun pungsi lumbal
-  - C. Berikan asiklovir oral 400 mg sambil menunggu MRI
-  - D. Berikan karbamazepin tunggal karena mencurigai neuralgia trigeminal
-  - E. Rujuk ke poli psikiatri karena dianggap psikosis akut fungsional
-  - **Kunci Jawaban: B** — Pada kecurigaan klinis HSE, **asiklovir IV empiris harus langsung diberikan segera di IGD**; penundaan pemberian asiklovir adalah faktor prediktor independen terkuat untuk kematian dan kecacatan permanen.
+11. **(Klinik)** Pria 45 tahun dibawa ke IGD karena sejak 2 hari mengalami demam 39°C, bicara kacau tidak nyambung, tampak gelisah mencium bau karet terbakar yang tidak ada (*olfactory hallucination*), lalu mengalami kejang fokal lengan kanan; CT kepala normal, LP menunjukkan **leukosit 90/µL (limfosit 88%), eritrosit 140/µL (tanpa trauma tap), protein 85 mg/dL, glukosa normal**. Tindakan segera paling tepat adalah...
+  - A. Tunggu hasil PCR HSV LCS 3 hari lagi baru beri obat
+  - B. **SEGERA mulai Asiklovir IV (10 mg/kgBB tiap 8 jam)** + hidrasi IV adekuat + OAE (Levetirasetam) untuk kejangnya, sambil mengirim **PCR HSV LCS** dan melakukan **MRI otak**!
+  - C. Berikan asiklovir oral 400 mg 3×/hari
+  - D. Berikan karbamazepin oral
+  - E. Berikan haloperidol saja karena disangka psikosis akut
+  - **Kunci Jawaban: B** — Demam + halusinasi olfaktorius/perubahan perilaku + kejang + LCS limfositik bereritrosit = buku teks HSE → **Asiklovir IV segera**!
 
-12. **(Klinik)** Wanita 56 tahun datang dengan keluhan nyeri seperti tersetrum listrik sangat hebat di pipi kanan dan rahang atas kanan selama 30 detik setiap kali menyikat gigi atau mencuci muka sejak 2 bulan terakhir; ia sudah mencabut 2 gigi geraham sehat karena mengira sakit gigi namun nyeri tidak berkurang. Pemeriksaan neurologis termasuk sensasi wajah dan refleks kornea normal. Tata laksana awal dan pemeriksaan penunjang yang tepat adalah...
-  - A. Mulai **karbamazepin** (titrasi perlahan dari dosis rendah; atau **okskarbazepin**; cek *HLA-B*15:02* bila tersedia dan pantau natrium/DPL) serta jadwalkan **MRI otak dengan protokol saraf kranial resolusi tinggi** untuk mengevaluasi kompresi neurovaskular dan menyingkirkan penyebab sekunder
-  - B. Rujuk dokter gigi untuk mencabut sisa gigi rahang atas kanan
-  - C. Berikan opioid morfin dosis tinggi sebagai lini pertama
-  - D. Berikan asiklovir IV selama 14 hari
-  - E. Berikan antibiotik klindamisin selama 10 hari
-  - **Kunci Jawaban: A** — Neuralgia trigeminal cabang V2/V3 sering salah dikira sakit gigi hingga menyebabkan pencabutan gigi tak perlu; karbamazepin/okskarbazepin adalah lini pertama (opioid tidak efektif untuk nyeri neuropatik trigeminal).
+12. **(Klinik)** Wanita 64 tahun datang dengan keluhan nyeri wajah kanan amat tajam seperti disetrum listrik berlangsung 15 detik di area pipi dan rahang bawah kanan setiap kali mencuci muka, mengunyah, atau terkena angin kipas sejak 3 bulan; sensibilitas wajah normal di luar serangan (**Neuralgia Trigeminal**). Terapi lini pertama paling tepat adalah...
+  - A. **Mulai Karbamazepin atau Okskarbazepin oral** (titrasi perlahan dari dosis rendah; pertimbangkan skrining *HLA-B*15:02* sebelum Karbamazepin!) dan jadwalkan **MRI otak dengan kontras** untuk menyingkirkan kompresi tumor/sekunder!
+  - B. Berikan tramadol dan ibuprofen dosis tinggi
+  - C. Berikan asiklovir IV 14 hari
+  - D. Berikan prednison 60 mg/hari
+  - E. Cabut seluruh gigi geraham kanan bawah
+  - **Kunci Jawaban: A** — Banyak pasien Neuralgia Trigeminal keliru mencabut gigi sehat sebelum terdiagnosis — Karbamazepin/Okskarbazepin adalah lini pertama!
 
-13. **(Klinik)** Pasien HSE yang telah mendapat terapi **asiklovir IV 10 mg/kgBB tiap 8 jam** selama 4 hari mengalami kenaikan kreatinin serum mendadak dari 0,8 menjadi 2,6 mg/dL, dengan urinalisis menunjukkan **kristal berbentuk jarum birefringens** di dalam sedimen urin. Mekanisme dan pencegahan/penanganan komplikasi obat ini adalah...
-  - A. Glomerulonefritis kompleks imun; hentikan asiklovir permanen pada hari ke-4
-  - B. Sindrom hepatorenal akut; berikan terlipresin
-  - C. RTA Tipe 4; berikan fludrokortison
-  - D. **Nefropati obstruktif kristal imbas asiklovir** (presipitasi kristal asiklovir di tubulus ginjal bila infus terlalu cepat atau pasien dehidrasi); cegah dan atasi dengan **infus asiklovir perlahan (minimal 1 jam)**, **hidrasi IV agresif**, dan **penyesuaian dosis asiklovir berdasarkan eGFR** (jangan menghentikan terapi antivirus secara prematur!)
-  - E. Nekrosis papiler ginjal akibat parasetamol
-  - **Kunci Jawaban: D** — Kristaluria asiklovir mudah dicegah dan umumnya reversibel dengan hidrasi IV yang baik, infus lambat ≥1 jam, serta penyesuaian interval dosis sesuai fungsi ginjal sambil tetap menuntaskan terapi HSE.
+13. **(Klinik)** Pria 66 tahun dengan Neuralgia Trigeminal kanan yang tadinya membaik dengan Karbamazepin kini mengalami nyeri setrum refrakter berat dan efek samping pusing/hiponatremia berat; MRI resolusi tinggi menunjukkan **arteri serebelaris superior menekan kuat akar N. V kanan**. Prosedur bedah **kuratif jangka panjang terbaik** untuk pasien bugar ini adalah...
+  - A. Biopsi arteri temporalis
+  - B. Kraniotomi lobektomi temporal
+  - C. Pemasangan VP shunt
+  - D. **Dekompresi Mikrovaskular (*Microvascular Decompression* / MVD)** (pilihan kuratif terbaik untuk pasien bugar; bila lansia rapuh tidak layak kraniotomi → **Rhizotomi perkutan atau *Gamma Knife Radiosurgery***!)
+  - E. Injeksi botoks tunggal
+  - **Kunci Jawaban: D** — MVD memberikan angka bebas nyeri jangka panjang tertinggi tanpa merusak sensasi wajah.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Seorang pasien muda yang baru sembuh dari **Ensefalitis Herpes Simpleks (HSE)** 4 minggu lalu (PCR HSV LCS ulang kini **negatif**) datang kembali dengan kekambuhan gejala psikiatri berat, gerak koreoatetosis/diskinesia orofasial, instabilitas otonom, dan kejang refrakter. Fenomena pasca-HSE yang kini banyak dikenali di neurologi dan tata laksananya adalah...
-  - A. Reinfeksi bakteri *Streptococcus pneumoniae* sekunder
-  - B. Efek samping tertunda dari karbamazepin
-  - C. **Ensefalitis Autoimun Pasca-HSE** — tersering **Ensefalitis Anti-Reseptor NMDA (*anti-NMDAR encephalitis*)** (dipicu pelepasan antigen neuron pascanekrosis lobus temporalis; terjadi pada ~20–27% penyintas HSE dalam 1–3 bulan); diagnosis lewat **antibodi anti-NMDAR LCS** dan diterapi **imunoterapi** (metilprednisolon pulse IV, IVIG/PLEX, dan rituksimab/siklofosfamid bila refrakter)
-  - D. Stroke iskemik batang otak berulang
-  - E. Sindrom Korsakoff akut
-  - **Kunci Jawaban: C** — Relaps neurologis-psikiatri beberapa minggu pasca-HSE dengan PCR HSV negatif adalah petunjuk klasik **ensefalitis autoimun anti-NMDAR pasca-HSE** yang sangat merespons imunoterapi (bukan sekadar memperpanjang asiklovir).
+14. **(PPDS)** Seorang pasien **Ensefalitis Herpes Simpleks (HSE)** yang sudah sembuh setelah 21 hari Asiklovir IV datang kembali 4 minggu kemudian dengan **perburukan psikiatri berat, gerakan aneh orofasial (*orofacial dyskinesia*), kejang refrakter, dan instabilitas otonom**, namun **PCR HSV LCS ulang kini NEGATIF**. Komplikasi autoimun pasca-HSE yang terkenal ini adalah...
+  - A. Relaps bakteri meningitis
+  - B. Abses otak sekunder
+  - C. **Ensefalitis Autoimun Anti-Reseptor NMDA (*Anti-NMDAR Encephalitis*)** pasca-HSE (~20–27% pasien HSE! — kerusakan jaringan otak oleh HSV mengekspos antigen reseptor NMDA memicu autoantibodi IgG anti-NMDAR; diterapi **Imunoterapi: Steroid pulse + IVIG / PLEX → Rituksimab**!)
+  - D. Penyakit Huntington
+  - E. Sindrom Korsakoff murni
+  - **Kunci Jawaban: C** — Perburukan neuropsikiatri/diskinesia beberapa minggu pasca-HSE dengan PCR HSV negatif = **Anti-NMDAR Encephalitis** (cek antibodi anti-NMDAR LCS!).
 
-15. **(PPDS)** Pada pasien **Neuralgia Trigeminal** yang datang ke IGD dalam keadaan **eksaserbasi akut berat (*acute flare / status trigeminalis*)** hingga sama sekali tidak mampu makan, minum, atau menelan obat oral akibat letupan nyeri setiap beberapa detik, dua opsi terapi **parenteral/akut di IGD** yang direkomendasikan pedoman EAN sebagai jembatan sebelum terapi oral bekerja adalah...
-  - A. Bolus morfin IV berulang sebagai terapi definitif tunggal
-  - B. Infus manitol 20% dan deksametason oral
-  - C. Asiklovir IV dosis tinggi 14 hari
-  - D. Injeksi sumatriptan subkutan tiap jam
-  - E. **Infus Fosfenitoin / Fenitoin IV** (loading 15–20 mg/kgBB perlahan dengan pemantauan EKG/TD) atau **infus Lidokain IV** (di bawah pemantauan jantung) untuk memblokade kanal natrium secara cepat dan memutus siklus nyeri akut, sambil menitrasi karbamazepin/okskarbazepin serta rehidrasi IV
-  - **Kunci Jawaban: E** — Pada *status trigeminalis* di mana pasien tidak bisa minum pil, fenitoin/fosfenitoin IV atau lidokain IV memberikan peredaan nyeri dramatis cepat sebagai jembatan menuju kontrol oral atau rujukan MVD.
+15. **(PPDS)** Bila seorang pasien **Neuralgia Trigeminal** mengalami nyeri setrum wajah hebat mendadak (*acute severe exacerbation*) di IGD hingga tidak bisa makan/minum sama sekali, terapi jembatan **intravena kerja cepat** di IGD untuk segera memutus serangan sambil menitrasi obat oral adalah...
+  - A. Morfin IV dosis masif (kurang efektif pada nyeri trigeminal)
+  - B. Asiklovir IV
+  - C. Metilprednisolon 1.000 mg IV
+  - D. Sumatriptan SC
+  - E. **Infus Fosfenitoin / Fenitoin IV** atau **Lidokain IV** (penghambat kanal natrium IV kerja cepat yang segera meredam badai nyeri trigeminal di IGD!)
+  - **Kunci Jawaban: E** — Fosfenitoin/Fenitoin IV atau Lidokain IV adalah terapi *rescue* cepat krisis nyeri Neuralgia Trigeminal akut di IGD.
 
 ## Referensi
 
-[^1]: EAN Guideline on Trigeminal Neuralgia (2019) & AAN Practice Parameter.
+[^1]: EAN / AAN Guideline on Trigeminal Neuralgia.
 [^2]: IDSA Clinical Practice Guidelines: Management of Encephalitis (Herpes Simplex Encephalitis).
