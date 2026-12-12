@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: ALS (Amyotrophic Lateral Sclerosis) & Ensefalopati Wernicke-Korsakoff
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Amyotrophic Lateral Sclerosis (ALS) dan Ensefalopati Wernicke / Sindrom Korsakoff** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Amyotrophic Lateral Sclerosis (ALS) serta Ensefalopati Wernicke & Sindrom Korsakoff** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Kombinasi tanda pemeriksaan fisik neurologis yang bersifat **PATOGNOMONIK** untuk **ALS (*Amyotrophic Lateral Sclerosis*)** adalah...
-  - A. **Kombinasi tanda UMN (hiperrefleksia, spastisitas, Babinski +) DAN tanda LMN (atrofi otot, FASIKULASI otot & lidah, kelemahan) pada segmen yang sama — dengan SENSIBILITAS, gerak bola mata, dan sfingter KANDUNG KEMIH TETAP UTUH!**
-  - B. Hanya kelemahan LMN asendens dengan arefleksia total (GBS)
-  - C. Hanya kelemahan okular ptosis memburuk sore hari (MG)
-  - D. Sensory level di T10 + retensi urin (Mielitis)
-  - E. Tremor istirahat dan rigiditas roda gigi
-  - **Kunci Jawaban: A** — UMN + LMN bersama + fasikulasi lidah + sensorik & mata utuh = ALS!
+1. **(Preklinik)** Kombinasi temuan pemeriksaan neurologis **PATOGNOMONIK** untuk **ALS (*Amyotrophic Lateral Sclerosis*)** adalah...
+  - A. **Kombinasi tanda UMN (hiperrefleksia, spastisitas, Babinski +) DAN tanda LMN (atrofi otot, kelemahan, FASIKULASI LIDAH/lengan) secara bersamaan — dengan SENSIBILITAS, otot gerak mata, dan sfingter kandung kemih 100% UTUH!**
+  - B. Hanya tanda LMN dengan arefleksia asendens akut (GBS)
+  - C. Hanya kelemahan okular sore hari (MG)
+  - D. Hanya gangguan sensorik *cape-like* (Siringomielia)
+  - E. Hanya tremor istirahat dan rigiditas (Parkinson)
+  - **Kunci Jawaban: A** — UMN + LMN (fasikulasi lidah!) + **Sensorik & Gerak Mata UTUH** = **ALS**!
 
-2. **(Preklinik)** Trias klinis klasik **Ensefalopati Wernicke** akibat defisiensi **Tiamin (Vitamin B1)** (tersering pada alkoholik kronis, hiperemesis gravidarum, atau pascabedah bariatrik!) adalah...
-  - A. Demam, kaku kuduk, dan fotofobia
-  - B. **(1) Oftalmoplegia / Nistagmus (paresis N. VI), (2) Ataksia berjalan, dan (3) Kebingungan / Ensefalopati (*Confusion*)**!
-  - C. Tremor, bradikinesia, dan rigiditas
-  - D. Sakit kepala, muntah, dan papiledema
-  - E. Ptosis, miosis, dan anhidrosis
-  - **Kunci Jawaban: B** — Ingat: **Wernicke = CAN OF BEER** (*Confusion, Ataxia, Nystagmus/Ophthalmoplegia*)!
+2. **(Preklinik)** Trias klinis klasik **Ensefalopati Wernicke** (defisiensi **Tiamin / Vitamin B1** pada alkoholik / hiperemesis / pascabariatrik!) beserta **ATURAN EMAS** pemberian obatnya di IGD adalah...
+  - A. Demam, kaku kuduk, dan fotofobia; Seftriakson
+  - B. **(1) Oftalmoplegia (paresis N. VI / nistagmus), (2) Ataksia berjalan, dan (3) Kebingungan (Ensefalopati)** → **WAJIB berikan TIAMIN (Vitamin B1) IV dosis tinggi (500 mg IV tiap 8 jam × 3 hari) SEBELUM atau BERSAMAAN dengan Infus DEKSTROSA!**
+  - C. Amnesia, konfabulasi, dan halusinasi; Donepezil
+  - D. Korea, demensia, dan depresi; Tetrabenazin
+  - E. Ptosis, miosis, dan anhidrosis; CTA leher
+  - **Kunci Jawaban: B** — Memberikan Dekstrosa tanpa Tiamin pada pasien alkoholik/malnutrisi langsung menguras sisa Tiamin dan mencetuskan **Ensefalopati Wernicke**!
 
-3. **(Preklinik)** Aturan emas terapi emergensi di IGD pada pasien alkoholik/malnutrisi yang dicurigai **Ensefalopati Wernicke** (terkait urutan pemberian **Tiamin dan Glukosa**!) adalah...
-  - A. Berikan bolus Dekstrosa D50% dulu baru Tiamin besok pagi (BERBAHAYA — glukosa menghabiskan sisa Tiamin dan memperparah nekrosis otak!)
-  - B. Berikan Tiamin oral 10 mg saja (absorpsi oral sangat buruk pada alkoholik!)
-  - C. **SEGERA berikan Tiamin (Vitamin B1) INTRAVENA dosis tinggi (500 mg IV tiap 8 jam selama 2–3 hari) SEBELUM atau BERSAMAAN dengan pemberian cairan mengandung Dekstrosa** (+ koreksi Magnesium karena Mg adalah kofaktor Tiamin!)
-  - D. Berikan Vitamin B12 IM tunggal
-  - E. Berikan Nalokson IV
-  - **Kunci Jawaban: C** — Tiamin IV dosis tinggi (500 mg TID) segera membalikkan oftalmoplegia dalam hitungan jam–hari dan mencegah Sindrom Korsakoff permanen!
+3. **(Preklinik)** Perbedaan utama antara **Ensefalopati Wernicke** dan **Sindrom Korsakoff** (keduanya akibat defisiensi Tiamin / kerusakan **Korpus Mamilaris & Talamus Dorsomedial**!) adalah...
+  - A. Keduanya 100% sembuh dalam 24 jam dengan Tiamin
+  - B. Wernicke bersifat permanen; Korsakoff reversibel
+  - C. **Ensefalopati Wernicke**: **AKUT dan REVERSIBEL** bila segera diberi Tiamin IV; **Sindrom Korsakoff**: **KRONIS dan sebagian besar IREVERSIBEL** ditandai **Amnesia Anterograd/Retrograd berat + KONFABULASI** (mengarang cerita palsu tanpa sadar untuk mengisi lubang ingatan!)!
+  - D. Korsakoff selalu disertai oftalmoplegia berat
+  - E. Wernicke hanya terjadi pada usia > 70 tahun
+  - **Kunci Jawaban: C** — Amnesia berat + **Konfabulasi** pada alkoholik = **Sindrom Korsakoff**.
 
-4. **(Preklinik)** Dua obat yang disetujui FDA untuk **memperlambat progresi / memperpanjang kesintasan** pada pasien **ALS** adalah...
-  - A. Piridostigmin dan IVIG
-  - B. Levodopa dan Pramipeksol
-  - C. Donepezil dan Memantin
-  - D. **Riluzol** (penghambat pelepasan glutamat — memperpanjang hidup ~2–3 bulan!) dan **Edaravon** (antioksidan penangkap radikal bebas) — serta **Tofersen** khusus ALS mutasi *SOD1*!
-  - E. Metilprednisolon pulse IV
-  - **Kunci Jawaban: D** — Riluzol + perawatan multidisiplin (NIV BiPAP & selang makan PEG dini) adalah pilar utama ALS.
+4. **(Preklinik)** Obat oral **LINI PERTAMA** yang terbukti memperpanjang kesintasan pada **ALS** (menghambat pelepasan eksitotoksik **Glutamat**!) serta intervensi respirasi yang **PALING kuat memperpanjang hidup & kualitas hidup ALS** adalah...
+  - A. Levodopa; dan Trakeostomi hari pertama
+  - B. Piridostigmin; dan IVIG
+  - C. Metilprednisolon; dan PLEX
+  - D. **Riluzol** (memperpanjang kesintasan ~2–3 bulan, ditambah **Edaravon**!) dan **Ventilasi Non-Invasif (NIV / BiPAP) dini** (dimulai saat FVC < 50% atau ortopnea!)!
+  - E. Donepezil; dan Oksigen saja
+  - **Kunci Jawaban: D** — Riluzol + **NIV (BiPAP)** + perawatan multidisiplin (termasuk nutrisi PEG) adalah pilar utama ALS!
 
-5. **(Preklinik)** Gejala psikiatri-memori unik yang bersifat **PATOGNOMONIK** untuk **Sindrom Korsakoff** (sekuele kronis ireversibel Ensefalopati Wernicke akibat kerusakan **Korpus Mamilaris & Talamus Dorsomedial**!) adalah...
-  - A. Halusinasi visual anak kecil
-  - B. Waham kejar akut
-  - C. Depresi berat murni
-  - D. Afasia Broca
-  - E. **Amnesia anterograd & retrograd berat disertai KONFABULASI** (pasien mengarang cerita palsu secara tidak sadar untuk mengisi celah ingatannya yang kosong!)
-  - **Kunci Jawaban: E** — Amnesia berat + **Konfabulasi** + atrofi Korpus Mamilaris = Sindrom Korsakoff.
+5. **(Preklinik)** Struktur anatomis otak yang paling klasik mengalami atrofi/perdarahan petekie dan tampak **hiperintens pada MRI** pada **Ensefalopati Wernicke–Korsakoff** adalah...
+  - A. Nukleus Kaudatus (Huntington)
+  - B. Substansia Nigra (Parkinson)
+  - C. Lobus Temporalis Medial (HSE)
+  - D. Globus Pallidus (Keracunan CO)
+  - E. **Korpus Mamilaris (*Mammillary Bodies*)**, Talamus Dorsomedial, dan substansia grisea periakuaduktal!
+  - **Kunci Jawaban: E** — Hiperintensitas **Korpus Mamilaris** di MRI = patognomonik Wernicke-Korsakoff.
 
-6. **(Preklinik)** Penyebab **KEMATIAN TERSERING** pada pasien **ALS** (rata-rata 3–5 tahun sejak awitan gejala — sehingga pemantauan FVC & inisiasi **NIV / BiPAP** dini sangat penting!) adalah...
-  - A. Infark miokard akut
-  - B. **Gagal Napas (kelemahan progresif otot diafragma & otot pernapasan / pneumonia aspirasi)**!
-  - C. Gagal ginjal kronis
-  - D. Stroke hemoragik
+6. **(Preklinik)** Pemeriksaan penunjang **BAKU EMAS** untuk mengonfirmasi keterlibatan luas denervasi LMN di beberapa regio tubuh (bulbar, servikal, torakal, lumbosakral) pada **ALS** adalah...
+  - A. Pungsi lumbal
+  - B. **Elektromiografi & Studi Konduksi Saraf (EMG / NCS)** (menunjukkan fibrilasi, *positive sharp waves*, & fasikulasi difus dengan konduksi sensorik normal!) + MRI menyingkirkan kompresi CSM!
+  - C. EEG 24 jam
+  - D. Biopsi otot terbuka
+  - E. Tes *Ice Pack*
+  - **Kunci Jawaban: B** — EMG/NCS (denervasi luas + sensorik normal) + MRI (singkirkan CSM) menegakkan ALS.
+
+7. **(Preklinik)** Penyebab **KEMATIAN NOMOR SATU** pada pasien **ALS** (umumnya 3–5 tahun setelah awitan gejala!) adalah...
+  - A. **Gagal Napas (kelemahan otot diafragma) dan Pneumonia Aspirasi**!
+  - B. Gagal ginjal kronis
+  - C. Infark miokard
+  - D. Perdarahan otak
   - E. Sirosis hati
-  - **Kunci Jawaban: B** — NIV (BiPAP) memperbaiki kualitas hidup dan memperpanjang kesintasan pasien ALS lebih besar daripada obat apa pun!
+  - **Kunci Jawaban: A** — Pemantauan FVC berkala dan inisiasi dini **NIV (BiPAP)** adalah kunci perawatan ALS.
 
-7. **(Preklinik)** Struktur anatomis otak yang paling klasik menunjukkan **hiperintensitas simetris pada MRI T2/FLAIR** pada pasien **Ensefalopati Wernicke** adalah...
-  - A. **Korpus Mamilaris (*Mammillary Bodies*), Talamus Medial, dan area *Periaqueductal Gray***!
-  - B. Lobus temporalis medial asimetris
-  - C. Globus palidus bilateral
-  - D. Substansia nigra
-  - E. Nukleus kaudatus
-  - **Kunci Jawaban: A** — MRI hiperintens simetris di Korpus Mamilaris & Talamus Medial = Ensefalopati Wernicke.
+8. **(Preklinik)** Obat terapi gen *antisense oligonucleotide* intratekal baru yang disetujui FDA (2023) secara spesifik untuk sebagian kecil (~2%) pasien **ALS Familial** yang membawa mutasi gen ***SOD1*** adalah...
+  - A. Nusinersen (ini untuk SMA!)
+  - B. Eteplirsen (ini untuk DMD!)
+  - C. **Tofersen (*Qalsody*)**!
+  - D. Lecanemab
+  - E. Omaveloxolone
+  - **Kunci Jawaban: C** — **Tofersen** menargetkan langsung mRNA *SOD1* pada ALS Familial mutasi *SOD1*.
 
-8. **(Preklinik)** Pemeriksaan penunjang elektrodiagnostik **PALING PENTING** untuk mengonfirmasi keterlibatan LMN difus pada **ALS** (dan menyingkirkan peniru ALS yang dapat diobati seperti *Multifocal Motor Neuropathy* / mielopati servikal!) adalah...
-  - A. EEG 24 jam
-  - B. Pungsi lumbal
-  - C. **EMG (*Electromyography*) & NCS** — menunjukkan denervasi aktif (**fibrilasi, *positive sharp waves*, fasikulasi**) dan reinervasi kronis di ≥ 3 regio tubuh dengan konduksi sensorik NORMAL!
-  - D. Tes *Ice Pack*
-  - E. Biopsi otot rutin
-  - **Kunci Jawaban: C** — Selalu lakukan juga MRI servikal (menyingkirkan mielopati kompresif) dan cek antibodi anti-GM1 (menyingkirkan MMN) sebelum final mendiagnosis ALS!
+9. **(Preklinik)** Mengapa **dosis Tiamin (Vitamin B1)** untuk mengobati **Ensefalopati Wernicke** harus diberikan **INTRAVENA dosis tinggi (500 mg IV tiap 8 jam × 3 hari)** dan BUKAN cukup 1 tablet oral 100 mg?
+  - A. Karena tablet oral tidak mengandung B1
+  - B. Karena Tiamin oral menyebabkan kejang
+  - C. Karena Tiamin IV menyembuhkan sirosis
+  - D. **Karena absorpsi Tiamin di saluran cerna pasien alkoholik/malnutrisi sangat terganggu (kapasitas serap oral hanya ~4–5 mg!)**, sehingga hanya Tiamin IV dosis tinggi yang cepat menembus sawar darah–otak menyelamatkan neuron!
+  - E. Karena Tiamin IV menurunkan gula darah
+  - **Kunci Jawaban: D** — Selalu berikan **Tiamin IV dosis tinggi** (500 mg TID × 3 hari) pada kecurigaan Ensefalopati Wernicke!
 
-9. **(Preklinik)** Kelompok pasien **NON-alkoholik** yang juga sangat rentan mengalami **Ensefalopati Wernicke** (sering terlewat karena dokter hanya mengaitkan Wernicke dengan alkohol!) meliputi...
-  - A. Pasien hipertensi ringan
-  - B. Atlet lari sehat
-  - C. Pasien asma
-  - D. **Ibu hamil dengan Hiperemesis Gravidarum berat, pasien pasca-Operasi Bariatrik (muntah kronis), pasien kanker/malnutrisi berat, dan penerima TPN tanpa vitamin!**
-  - E. Pasien osteoartritis
-  - **Kunci Jawaban: D** — Waspadai Ensefalopati Wernicke pada Hiperemesis Gravidarum & pascabedah bariatrik yang muntah-muntah lama!
-
-10. **(Preklinik)** Penyakit neurodegeneratif lain yang sering **tumpang tindih secara klinis dan genetik** (~15–20% pasien ALS — sama-sama terkait ekspansi gen ***C9orf72***!) adalah...
-  - A. Penyakit Parkinson
-  - B. Penyakit Huntington
-  - C. Sklerosis Multipel
-  - D. Penyakit Creutzfeldt-Jakob
-  - E. **Demensia Frontotemporal (FTD)** (*ALS-FTD Spectrum*)!
-  - **Kunci Jawaban: E** — Mutasi *C9orf72* adalah penyebab genetik tersering dari ALS familial sekaligus FTD.
+10. **(Preklinik)** Komplikasi psikiatri/kognitif yang muncul bersamaan pada ~15–20% pasien **ALS** (terkait ekspansi gen ***C9orf72*** — penyebab genetik tersering ALS Familial!) adalah...
+  - A. Penyakit Alzheimer
+  - B. Skizofrenia
+  - C. Anoreksia
+  - D. Gangguan Obsesif Kompulsif
+  - E. **Demensia Frontotemporal (FTD)** (*ALS–FTD Spectrum*)!
+  - **Kunci Jawaban: E** — Mutasi ***C9orf72*** adalah penyebab genetik tersering ALS Familial & FTD.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 56 th datang dengan kelemahan tangan kanan progresif 8 bulan (sering menjatuhkan kunci) dan bicara mulai pelo; pemeriksaan menunjukkan **atrofi & fasikulasi otot tangan kanan serta fasikulasi lidah (LMN)**, namun **refleks lutut & biseps sangat hiperaktif + Babinski (+) (UMN)**, sensibilitas & gerak bola mata normal (**ALS**). Rencana manajemen komprehensif adalah...
-  - A. Berikan Metilprednisolon pulse IV + IVIG
-  - B. **Konfirmasi EMG/NCS & MRI servikal (singkirkan kompresi/peniru!), mulai Riluzol oral (+ Edaravon)**, rujuk klinik multidisiplin ALS, dan pantau ketat **FVC (siap NIV/BiPAP) & fungsi menelan (nutrisi/PEG dini)**!
-  - C. Berikan Piridostigmin oral
-  - D. Berikan Tiamin IV 500 mg
-  - E. Lakukan operasi laminektomi servikal segera
-  - **Kunci Jawaban: B** — Riluzol + perawatan multidisiplin (NIV + nutrisi PEG) adalah standar emas ALS.
+11. **(Klinik)** Pria 58 th datang karena 8 bulan terakhir tangan kanannya makin lemah & kurus diikuti bicara agak pelo; pemeriksaan menunjukkan **atrofi otot tangan kanan, FASIKULASI jelas di lidah & bahu (LMN), NAMUN refleks lutut +4 hiperaktif & Babinski (+) bilateral (UMN)**, dengan **sensibilitas & gerak mata 100% normal** (**ALS**). Tata laksana tepat adalah...
+  - A. Mulai Metilprednisolon pulse IV + IVIG
+  - B. **Konfirmasi dengan EMG/NCS & MRI Servikal (singkirkan CSM!), mulai Riluzol (+ Edaravon), dan rujuk klinik multidisiplin ALS (pantau FVC untuk NIV/BiPAP dini & terapi wicara/nutrisi)!**
+  - C. Mulai Piridostigmin
+  - D. Mulai Levodopa
+  - E. Mulai Tiamin IV tunggal
+  - **Kunci Jawaban: B** — Riluzol + NIV (BiPAP) + perawatan multidisiplin adalah standar emas ALS.
 
-12. **(Klinik)** Wanita 26 th hamil 13 minggu dengan **Hiperemesis Gravidarum berat** (muntah terus 4 minggu, mendapat infus D5% di klinik) dibawa ke IGD karena **bingung, jalan sempoyongan (ataksia), dan penglihatan ganda (paresis N. VI bilateral + nistagmus)** (**Ensefalopati Wernicke**). Tindakan segera adalah...
-  - A. **SEGERA berikan Tiamin (Vitamin B1) 500 mg IV tiap 8 jam selama 2–3 hari** (dilanjutkan 250 mg IV/hari lalu oral) + koreksi Magnesium & hidrasi!
-  - B. Berikan bolus D40% tambahan tanpa Tiamin
+12. **(Klinik)** Pria 52 th alkoholik kronis dibawa ke IGD karena bingung, **jalan sangat sempoyongan (ataksia)**, dan **tidak bisa melirik ke samping luar (paresis N. VI bilateral + nistagmus)** (**Ensefalopati Wernicke**). Tindakan segera detik ini adalah...
+  - A. **SEGERA berikan Tiamin (Vitamin B1) 500 mg IV (tiap 8 jam selama 3 hari, lanjut 250 mg IV/hari × 5 hari) SEBELUM/BERSAMAAN memberikan cairan Dekstrosa!**
+  - B. Guyur D50% 100 mL dulu lalu beri Tiamin oral besok
   - C. Berikan Haloperidol 5 mg IV
-  - D. Lakukan terminasi kehamilan segera
-  - E. Berikan Asiklovir IV
-  - **Kunci Jawaban: A** — Tiamin 500 mg IV tiap 8 jam segera memulihkan Wernicke akibat Hiperemesis Gravidarum.
+  - D. Berikan Donepezil oral
+  - E. Lakukan Pungsi Lumbal dulu sebelum Tiamin
+  - **Kunci Jawaban: A** — Tiamin IV 500 mg segera menyelamatkan otak pada Ensefalopati Wernicke!
 
-13. **(Klinik)** Pria 58 th alkoholik kronis pasca-Ensefalopati Wernicke yang terlambat diobati kini tidak mampu mengingat hal baru (lupa nama dokter 2 menit setelah kenalan), namun saat ditanya apa yang ia lakukan pagi ini, ia dengan percaya diri **mengarang cerita panjang bahwa ia baru pulang rapat dari Istana Negara (*konfabulasi*)**. Diagnosisnya adalah...
-  - A. Penyakit Alzheimer
-  - B. Delirium Tremens
-  - C. Demensia Badan Lewy
-  - D. **Sindrom Korsakoff** (sekuele kronis ireversibel defisiensi Tiamin pada korpus mamilaris & talamus medial!)
-  - E. Skizofrenia
-  - **Kunci Jawaban: D** — Amnesia berat + konfabulasi pada alkoholik = Sindrom Korsakoff.
+13. **(Klinik)** Pria 60 th dengan riwayat alkoholisme berat yang 2 bulan lalu dirawat karena Ensefalopati Wernicke kini datang kontrol; ia tidak mampu mengingat hal yang baru dibicarakan 5 menit lalu, namun saat ditanya apa yang ia lakukan kemarin, ia dengan **percaya diri mengarang cerita panjang palsu (*konfabulasi*)** (**Sindrom Korsakoff**). Struktur otak yang rusak adalah...
+  - A. Substansia nigra
+  - B. Nukleus kaudatus
+  - C. Serebelum murni
+  - D. **Korpus Mamilaris (*Mammillary Bodies*) dan Nukleus Dorsomedial Talamus**!
+  - E. Korteks oksipital
+  - **Kunci Jawaban: D** — Amnesia + konfabulasi = Sindrom Korsakoff (kerusakan Korpus Mamilaris & Talamus dorsomedial).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Terapi genetik presisi modern (*antisense oligonucleotide* intratekal — uji **VALOR, NEJM**) yang baru disetujui FDA khusus untuk pasien **ALS Familial** dengan mutasi gen ***SOD1*** adalah...
-  - A. Nusinersen (ini untuk SMA *SMN1*!)
-  - B. Eteplirsen (ini untuk DMD!)
-  - C. **Tofersen** (menurunkan protein SOD1 mutan toksik & biomarker neurofilamen rantai ringan [NfL]!)
-  - D. Lecanemab
-  - E. Vutrisiran
-  - **Kunci Jawaban: C** — Tofersen adalah terapi target genetik pertama untuk ALS mutasi *SOD1*.
+14. **(PPDS)** Pada **ALS** yang disertai **gejala *Pseudobulbar Affect*** (episode menangis atau tertawa mendadak tak terkendali yang tidak sesuai suasana hati!), kombinasi obat oral spesifik yang disetujui FDA untuk mengatasinya adalah...
+  - A. Haloperidol + Litium
+  - B. Levodopa + Karbidopa
+  - C. **Dekstrometorfan + Kuinidin (*Nuedexta*)**!
+  - D. Riluzol + Edaravon
+  - E. Donepezil + Memantin
+  - **Kunci Jawaban: C** — Dekstrometorfan/Kuinidin (*Nuedexta*) sangat efektif meredakan *Pseudobulbar Affect* pada ALS.
 
-15. **(PPDS)** Pada pasien **ALS**, mengapa **pengukuran *Forced Vital Capacity* (FVC < 50% prediksi)** atau gejala **ortopnea** menjadi indikasi penting untuk **inisiasi dini *Non-Invasive Ventilation* (NIV / BiPAP)** di rumah?
-  - A. Untuk menyembuhkan atrofi otot tangan
-  - B. Untuk menggantikan Riluzol
-  - C. Agar pasien tidak perlu makan
-  - D. NIV kontraindikasi pada ALS
-  - E. Karena **NIV dini terbukti memperpanjang kelangsungan hidup (hingga > 6–12 bulan!) dan secara dramatis memperbaiki kualitas tidur/hidup** pada pasien ALS!
-  - **Kunci Jawaban: E** — NIV dini adalah intervensi perpanjang hidup terkuat pada ALS.
+15. **(PPDS)** Pada pasien **Ensefalopati Wernicke** yang telah diberi Tiamin IV dosis tinggi namun respons klinisnya tampak lambat, kofaktor elektrolit apakah yang **WAJIB dicek dan dikoreksi** (karena enzim piruvat dehidrogenase & transketolase membutuhkan keduanya bersama Tiamin!)?
+  - A. Kalsium
+  - B. Natrium
+  - C. Klorida
+  - D. Besi
+  - E. **Magnesium ($Mg^{2+}$)** — hipomagnesemia (sangat umum pada alkoholik!) membuat pasien resisten terhadap terapi Tiamin!
+  - **Kunci Jawaban: E** — Selalu koreksi **Magnesium** bersamaan dengan Tiamin IV pada Ensefalopati Wernicke!
 
 ## Referensi
 
-[^1]: AAN / EFNS Guidelines on Clinical Management of Amyotrophic Lateral Sclerosis (ALS).
-[^2]: EFNS Guidelines for Diagnosis, Therapy and Prevention of Wernicke Encephalopathy.
+[^1]: EFNS / AAN Clinical Practice Guidelines: Amyotrophic Lateral Sclerosis (ALS).
+[^2]: EFNS / NICE Guidelines: Diagnosis and Management of Wernicke's Encephalopathy (Vitamin B1).
