@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Retinopati Diabetika-Hipertensif & Kolesteatoma-OMSK
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Retinopati Diabetika & Hipertensif serta OMSK & Kolesteatoma** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Retinopati Diabetika & Hipertensif serta OMSK (Tipe Aman vs Bahaya / Kolesteatoma)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Temuan funduskopi **PALING DINI** pada **NPDR** vs penanda definisi **PDR** secara berturut-turut adalah...
-  - A. **Mikroaneurisma** (NPDR); dan **Neovaskularisasi (NVD/NVE)** (PDR)
-  - B. Neovaskularisasi (NPDR); mikroaneurisma (PDR)
-  - C. *Cherry-red spot* pada keduanya
-  - D. *AV nicking* pada PDR
-  - E. Ablasio retina pada NPDR ringan
-  - **Kunci Jawaban: A** — Neovaskularisasi rapuh adalah batas tegas antara NPDR dan PDR.
+1. **(Preklinik)** Temuan funduskopi yang secara tegas membedakan **Retinopati Diabetika Proliferatif (PDR)** dari Non-Proliferatif (NPDR) beserta terapi utamanya adalah...
+  - A. **Adanya NEOVASKULARISASI pada diskus optikus (NVD) atau retina lain (NVE)** → terapi: **Laser *Panretinal Photocoagulation* (PRP) dan/atau Injeksi Intravitreal Anti-VEGF**!
+  - B. Hanya mikroaneurisma dan *dot-blot hemorrhages*
+  - C. Hanya *AV nicking* dan *copper wiring*
+  - D. Hanya *drusen* makula
+  - E. Hanya *cherry-red spot*
+  - **Kunci Jawaban: A** — Neovaskularisasi adalah garis batas PDR (berisiko perdarahan vitreus & kebutaan); **Edema Makula Diabetika (DME)** diterapi **Anti-VEGF intravitreal**!
 
-2. **(Preklinik)** Perbedaan lokasi perforasi MT dan ciri otoskopi antara **OMSK Tipe Aman** dan **OMSK Tipe Bahaya (Kolesteatoma)** adalah...
-  - A. Tipe aman perforasi atik; Tipe bahaya sentral
-  - B. **Tipe Aman**: perforasi **SENTRAL**; **Tipe Bahaya (Kolesteatoma)**: perforasi **ATIK (pars flaksida)/MARGINAL**, sekret **sangat berbau busuk**, dan **massa putih mutiara** yang mengerosi tulang!
-  - C. Kolesteatoma adalah tumor ganas epitel
-  - D. Kolesteatoma sembuh dengan tetes telinga
-  - E. Keduanya disertai *Carhart's notch*
-  - **Kunci Jawaban: B** — Kolesteatoma mengerosi osikula, kanalis fasialis, dan tegmen timpani → risiko abses otak/meningitis!
+2. **(Preklinik)** Perbedaan lokasi perforasi membran timpani, bau sekret, dan terapi definitif antara **OMSK Tipe Aman (Tubotimpani)** dan **OMSK Tipe Bahaya (Kolesteatoma)** adalah...
+  - A. Tipe aman perforasi atik bau busuk; Tipe bahaya perforasi sentral
+  - B. **Tipe Aman**: perforasi **SENTRAL**, sekret mukoid tak bau → cuci telinga + **tetes Ofloksasin** → Timpanoplasti; **Tipe Bahaya (Kolesteatoma)**: perforasi **ATIK / MARGINAL**, sekret **SANGAT BERBAU BUSUK**, massa epitel putih mutiara merusak tulang → **WAJIB OPERASI MASTOIDEKTOMI!**
+  - C. Keduanya cukup diobati tetes gentamisin
+  - D. Kolesteatoma sembuh sendiri dengan amoksisilin oral
+  - E. Keduanya selalu perforasi di kuadran anteroinferior
+  - **Kunci Jawaban: B** — Perforasi atik/marginal + sekret bau busuk + massa putih mutiara = **Kolesteatoma** → **Mastoidektomi**!
 
-3. **(Preklinik)** Penyebab tersering penurunan visus pada **Retinopati Diabetika** beserta terapi **lini pertamanya** adalah...
-  - A. Katarak kongenital; pilokarpin
-  - B. Glaukoma akut; LPI
-  - C. **Edema Makula Diabetika (DME)** (cek OCT!) — terapi: **Injeksi Intravitreal Anti-VEGF**
-  - D. Ablasio eksudatif; steroid oral
-  - E. CRAO; asetazolamid
-  - **Kunci Jawaban: C** — Anti-VEGF adalah lini pertama DME; PRP laser (± Anti-VEGF) untuk PDR.
+3. **(Preklinik)** Jadwal **Skrining Funduskopi Mata pertama** menurut **ADA / AAO** untuk mendeteksi **Retinopati Diabetika** pada pasien **DMT1** dibandingkan **DMT2** secara berturut-turut adalah...
+  - A. Saat diagnosis untuk DMT1; 5 tahun untuk DMT2
+  - B. 10 tahun untuk keduanya
+  - C. **DMT1: 5 TAHUN setelah diagnosis**; **DMT2: SEGERA SAAT DIAGNOSIS ditegakkan** (karena DMT2 sering sudah berlangsung bertahun-tahun sebelum terdiagnosis!) — lalu diulang tiap 1–2 tahun!
+  - D. Hanya bila visus mulai buram
+  - E. Tidak perlu skrining bila HbA1c 7,5%
+  - **Kunci Jawaban: C** — DMT1 = tahun ke-5; DMT2 = segera saat diagnosis!
 
-4. **(Preklinik)** Temuan funduskopi **Grade 4 Keith-Wagener-Barker** pada **Retinopati Hipertensif** (tanda Hipertensi Emergensi!) adalah...
-  - A. *Copper wiring*
-  - B. *AV nicking*
-  - C. *Flame hemorrhages*
-  - D. **Edema Papil Saraf Optik (*Papilledema*)**
-  - E. Drusen makula
-  - **Kunci Jawaban: D** — Grade 4 (Papiledema) menandakan Hipertensi Maligna/Emergensi.
+4. **(Preklinik)** Temuan funduskopi yang mendefinisikan **Retinopati Hipertensif Derajat IV (Keith-Wagener-Barker)** — sekaligus merupakan tanda **Hipertensi Emergensi / Maligna** yang mewajibkan rawat ICU! — adalah...
+  - A. *AV nicking* ringan (Grade II)
+  - B. *Copper wiring* saja
+  - C. *Flame-shaped hemorrhages* saja (Grade III)
+  - D. **PAPILEDEMA (pembengkakan diskus optikus bilateral)** disertai perdarahan *flame-shaped* & *cotton-wool spots*!
+  - E. Mikroaneurisma saja
+  - **Kunci Jawaban: D** — Papiledema pada hipertensi berat = Retinopati Hipertensif Grade IV (Hipertensi Emergensi!).
 
-5. **(Preklinik)** Terapi **DEFINITIF WAJIB** pada **OMSK Tipe Bahaya dengan Kolesteatoma** adalah...
-  - A. Tetes telinga gentamisin
-  - B. Amoksisilin oral 14 hari
-  - C. Irigasi air hangat
-  - D. Observasi 5 tahun
-  - E. **Operasi Mastoidektomi (Timpano-mastoidektomi)** untuk mengangkat total matriks kolesteatoma!
-  - **Kunci Jawaban: E** — Kolesteatoma hanya dapat dieradikasi melalui pembedahan mastoidektomi.
+5. **(Preklinik)** Mengapa **Tetes Telinga Golongan Aminoglikosida (Gentamisin / Neomisin)** **DIHINDARI** pada pasien **OMSK** dengan perforasi membran timpani (sehingga **Tetes Ofloksasin / Siprofloksasin** menjadi pilihan utama!)?
+  - A. Karena Gentamisin tidak mempan *Pseudomonas*
+  - B. Karena terlalu mahal
+  - C. Karena menyebabkan polip
+  - D. Karena memperbesar perforasi
+  - E. **Karena Aminoglikosida bersifat OTOTOKSIK (merusak koklea menyebabkan Tuli Sensorineural permanen bila masuk melalui lubang perforasi MT ke telinga tengah/jendela bulat!)** — Fluorokuinolon topikal (**Ofloksasin**) 100% aman dari ototoksisitas!
+  - **Kunci Jawaban: E** — Selalu pilih **Tetes Telinga Fluorokuinolon (Ofloksasin/Siprofloksasin)** bila membran timpani perforasi!
 
-6. **(Preklinik)** Jadwal skrining funduskopi awal **Retinopati Diabetika (ADA/AAO)** pada **DMT1** vs **DMT2** adalah...
-  - A. Saat diagnosis (DMT1); 5 tahun (DMT2)
-  - B. **DMT1: 5 tahun pascadiagnosis**; **DMT2: SEGERA saat diagnosis**!
-  - C. 10 tahun untuk keduanya
-  - D. Hanya bila visus buram
-  - E. Tiap 5 tahun sekali
-  - **Kunci Jawaban: B** — DMT2 sering lama tak terdiagnosis sehingga skrining mata wajib saat diagnosis.
+6. **(Preklinik)** Terapi **LINI PERTAMA standar emas** untuk **Edema Makula Diabetika (*Diabetic Macular Edema* / DME)** yang mengancam penglihatan sentral adalah...
+  - A. Operasi katarak
+  - B. **Injeksi Intravitreal Anti-VEGF (Aflibercept / Ranibizumab / Faricimab / Bevacizumab)** + kontrol ketat HbA1c & tekanan darah!
+  - C. Tetes mata Latanoprost
+  - D. Laser LPI
+  - E. Antibiotik oral
+  - **Kunci Jawaban: B** — Anti-VEGF intravitreal adalah lini pertama DME.
 
-7. **(Preklinik)** Antibiotik tetes telinga **lini pertama paling aman** (non-ototoksik!) untuk **OMSK Tipe Aman** (target *P. aeruginosa* & *S. aureus*) adalah...
-  - A. **Fluorokuinolon topikal (Ofloksasin / Siprofloksasin)** — **HINDARI Aminoglikosida (Gentamisin/Neomisin)** pada MT perforasi!
-  - B. Tetes Gentamisin
-  - C. Tetes Neomisin
-  - D. Vankomisin IV
-  - E. Minyak kelapa
-  - **Kunci Jawaban: A** — Fluorokuinolon topikal aman terhadap koklea saat menembus perforasi MT.
+7. **(Preklinik)** Tanda klinis komplikasi **Kolesteatoma** yang telah mengikis **Kanalis Semisirkularis Lateral** (sehingga menekan tragus / meniupkan udara dengan otoskop pneumatik langsung memicu **Vertigo & Nistagmus**!) disebut...
+  - A. **Tes Fistula (*Fistula Test / Hennebert's Sign*) POSITIF**!
+  - B. *Schwartze's Sign*
+  - C. *Shafer's Sign*
+  - D. *Hutchinson's Sign*
+  - E. *Seidel's Sign*
+  - **Kunci Jawaban: A** — Tes Fistula (+) pada OMSK/Kolesteatoma menandakan erosi labirin tulang → indikasi operasi segera!
 
-8. **(Preklinik)** Uji fisik positif (menekan tragus/otoskop pneumatik memicu vertigo & nistagmus) akibat erosi kanalis semisirkularis lateral oleh **Kolesteatoma** disebut...
-  - A. Tes Dix-Hallpike
-  - B. Tes Rinne
-  - C. **Tes Fistula (*Hennebert's Sign*) POSITIF**
-  - D. Tes Weber
-  - E. Tes Schirmer
-  - **Kunci Jawaban: C** — *Fistula test* (+) menandakan fistula labirin akibat erosi kolesteatoma.
+8. **(Preklinik)** Kelainan mikroskopis retina yang merupakan tanda **PALING DINI** pada **Retinopati Diabetika Non-Proliferatif (NPDR)** (akibat hilangnya sel **Perisit** kapiler retina!) adalah...
+  - A. Neovaskularisasi diskus
+  - B. Ablasio retina traksional
+  - C. **Mikroaneurisma** (bintik merah kecil di retina)!
+  - D. Papiledema
+  - E. *Cherry-red spot*
+  - **Kunci Jawaban: C** — Hilangnya perisit kapiler → melemahnya dinding kapiler → **Mikroaneurisma** (tanda paling awal DR).
 
-9. **(Preklinik)** Mekanisme **Laser PRP (*Panretinal Photocoagulation*)** mencegah kebutaan pada **PDR** adalah...
-  - A. Menembak pusat fovea
-  - B. Melarutkan katarak
-  - C. Menurunkan TIO
-  - D. **Mengablasi retina perifer iskemik untuk menghentikan produksi VEGF** sehingga neovaskularisasi (NVD/NVE) regresi!
-  - E. Menyambung nervus optikus
-  - **Kunci Jawaban: D** — PRP menekan produksi VEGF dari retina perifer iskemik.
+9. **(Preklinik)** Komplikasi intrakranial berbahaya yang paling sering terjadi bila **OMSK Tipe Bahaya (Kolesteatoma)** dibiarkan tidak dioperasi meliputi...
+  - A. Katarak dan Glaukoma
+  - B. Rinitis alergi
+  - C. Otosklerosis
+  - D. **Meningitis, Abses Otak (Lobus Temporalis / Serebelum), Trombosis Sinus Sigmoid, Labirinitis, dan Paralisis Nervus Fasialis (N. VII)**!
+  - E. BPPV
+  - **Kunci Jawaban: D** — Kolesteatoma bersifat destruktif mengikis tulang temporal menuju otak & N. VII → wajib Mastoidektomi.
 
-10. **(Preklinik)** Dua intervensi sistemik terpenting untuk mencegah progresi **Retinopati Diabetika** adalah...
-  - A. Vitamin C dan kacamata hitam
-  - B. Air mata buatan saja
-  - C. Diet bebas garam murni
-  - D. Antibiotik profilaksis
-  - E. **Kontrol Glikemik ketat (HbA1c < 7%)** dan **Kontrol Tekanan Darah (< 130/80 mmHg)**
-  - **Kunci Jawaban: E** — Uji DCCT & UKPDS membuktikan kontrol glukosa dan TD ketat mencegah DR.
+10. **(Preklinik)** Kapan **Laser *Panretinal Photocoagulation* (PRP)** bekerja menyelamatkan mata pada **PDR**?
+  - A. Dengan membakar makula sentral
+  - B. Dengan melarutkan katarak
+  - C. Dengan menurunkan TIO
+  - D. Dengan menyumbat arteri retina sentral
+  - E. **Dengan mengablasi jaringan retina perifer yang iskemik sehingga menghentikan produksi VEGF berlebih dan membuat pembuluh neovaskularisasi (NVD/NVE) beregresi!**
+  - **Kunci Jawaban: E** — PRP menghilangkan sumber produksi VEGF dari retina perifer iskemik.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 32 th datang dengan otorea kiri **sangat berbau busuk** 3 tahun dan tuli konduktif; otoskopi tampak **perforasi atik + massa putih mutiara** (**Kolesteatoma**). Tata laksana definitif terbaik adalah...
-  - A. Tetes ofloksasin saja dan kontrol 1 tahun
-  - B. **CT scan Tulang Temporal** + rujuk THT untuk **Operasi Mastoidektomi**!
-  - C. Irigasi telinga air hangat
-  - D. Amoksisilin 5 hari
-  - E. Stapedotomi
-  - **Kunci Jawaban: B** — Kolesteatoma wajib CT tulang temporal & Mastoidektomi.
+11. **(Klinik)** Pria 56 th penderita DMT2 14 tahun (HbA1c 9,4%) menjalani skrining funduskopi dan ditemukan **pembuluh darah baru halus berkelok tumbuh di atas diskus optikus (NVD)** (**PDR**). Terapi mata segera paling tepat adalah...
+  - A. Observasi 2 tahun lagi
+  - B. **Laser *Panretinal Photocoagulation* (PRP) dan/atau Injeksi Intravitreal Anti-VEGF** + optimasi kontrol HbA1c, TD, & lipid!
+  - C. Tetes mata Timolol
+  - D. Operasi katarak
+  - E. Antibiotik oral
+  - **Kunci Jawaban: B** — NVD = Retinopati Diabetika Proliferatif (PDR) → PRP dan/atau Anti-VEGF!
 
-12. **(Klinik)** Pria 58 th DMT2 14 th datang dengan visus sentral kanan buram; funduskopi tampak **NVD**, OCT menunjukkan **edema makula** (**PDR + DME**). Terapi oftalmologi utama adalah...
-  - A. **Injeksi Intravitreal Anti-VEGF** dan/atau **Laser PRP** + optimasi HbA1c & TD!
-  - B. Observasi 1 tahun
-  - C. Latanoprost tetes
-  - D. Operasi katarak saja
-  - E. Prednison oral
-  - **Kunci Jawaban: A** — Anti-VEGF + PRP menyelamatkan visus pada PDR + DME.
+12. **(Klinik)** Pria 30 th datang dengan riwayat **telinga kanan sering keluar cairan sangat berbau busuk sejak 5 tahun** dan pendengaran menurun; otoskopi tampak **perforasi di daerah ATIK (pars flaksida) dengan massa putih seperti mutiara** (**OMSK Tipe Bahaya / Kolesteatoma**). Tata laksana definitifnya adalah...
+  - A. **Cuci telinga + tetes telinga Ofloksasin untuk infeksi akut, CT Tulang Temporal, dan WAJIB Operasi Mastoidektomi (+ Timpanoplasti)** untuk mengeradikasi total Kolesteatoma!
+  - B. Cukup tetes telinga Gentamisin selama 1 bulan
+  - C. Observasi saja
+  - D. Pasang pipa Grommet
+  - E. Lakukan Stapedotomi
+  - **Kunci Jawaban: A** — Kolesteatoma wajib **Mastoidektomi** untuk mencegah komplikasi intrakranial!
 
-13. **(Klinik)** Pria 48 th ke IGD dengan sakit kepala hebat, TD **230/136 mmHg**, dan funduskopi menunjukkan **Papiledema bilateral (Retinopati Hipertensif Grade 4)**. Tindakan segera adalah...
-  - A. Pulangkan dengan amlodipin 5 mg
-  - B. Nifedipin sublingual 10 mg
-  - C. Pilokarpin tetes
-  - D. **Rawat ICU (Hipertensi Emergensi) dan turunkan MAP maks 20–25% di jam pertama dengan Antihipertensi IV titrasi (Nikardipin/Labetalol)**!
-  - E. Laser PRP cito
-  - **Kunci Jawaban: D** — Grade 4 (Papiledema) = Hipertensi Emergensi → ICU + obat IV.
+13. **(Klinik)** Pria 52 th datang ke IGD dengan sakit kepala berat, penglihatan kabur, dan **TD 226/134 mmHg**; funduskopi menunjukkan **perdarahan *flame-shaped*, *cotton-wool spots*, dan PAPILEDEMA BILATERAL** (**Retinopati Hipertensif Grade IV / Hipertensi Maligna**). Penanganan segera adalah...
+  - A. Pulangkan dengan Amlodipin oral
+  - B. Berikan Nifedipin sublingual
+  - C. Laser PRP cito
+  - D. **Rawat ICU dan mulai Antihipertensi IV titrasi (Nikardipin / Labetalol / Clevidipin IV) untuk menurunkan MAP maksimal 20–25% pada jam pertama!**
+  - E. Injeksi Anti-VEGF
+  - **Kunci Jawaban: D** — Papiledema pada hipertensi berat = Hipertensi Emergensi → ICU + Antihipertensi IV!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada **PDR** dengan **Perdarahan Vitreus padat persisten** atau **Ablasio Retina Traksional mengancam makula**, prosedur bedah vitreoretina definitifnya adalah...
-  - A. LPI
-  - B. Fakoemulsifikasi saja
-  - C. **Vitrektomi Pars Plana (PPV) + Endolaser PRP**
-  - D. Trabekulektomi
-  - E. Enukleasi
-  - **Kunci Jawaban: C** — PPV membersihkan darah vitreus dan membebaskan traksi retina.
+14. **(PPDS)** Pada **Ibu Hamil dengan Diabetes Pregestasional (DMT1/DMT2)**, mengapa skrining funduskopi wajib dilakukan di **Trimester Pertama** dan dipantau ketat sepanjang kehamilan (bukan pada GDM biasa!)?
+  - A. Karena kehamilan menyembuhkan retinopati
+  - B. Karena GDM selalu menyebabkan kebutaan
+  - C. **Karena kehamilan memicu progresivitas CEPAT Retinopati Diabetika yang sudah ada sebelumnya** (akibat perubahan hemodinamik, hormon, & perbaikan glukosa yang terlalu cepat!) — sebaliknya **GDM tidak meningkatkan risiko DR**!
+  - D. Karena anti-VEGF wajib diberikan rutin pada ibu hamil (SALAH — Anti-VEGF dihindari saat hamil, gunakan Laser PRP!)
+  - E. Karena katarak selalu muncul di trimester I
+  - **Kunci Jawaban: C** — Kehamilan mempercepat progresi DR pada DM pregestasional (namun tidak pada GDM).
 
-15. **(PPDS)** Sekuens MRI khusus paling sensitif (> 90%) mendeteksi **Kolesteatoma residu/rekuren** pascamastoidektomi (menggantikan operasi *second-look*) adalah...
-  - A. MRI T1 polos
-  - B. Foto Schüller
-  - C. USG leher
-  - D. CT kepala biasa
-  - E. ***Non-Echo-Planar DWI MRI* (Non-EPI DWI)** — kolesteatoma tampak terang (*restricted diffusion*)!
-  - **Kunci Jawaban: E** — Non-EPI DWI membedakan keratin kolesteatoma dari jaringan parut pascaoperasi.
+15. **(PPDS)** Pada pasien **PDR dengan Perdarahan Vitreus (*Vitreous Hemorrhage*) masif persisten atau Ablasio Retina Traksional** yang mengancam makula, tindakan bedah vitreoretina definitifnya adalah...
+  - A. Fakoemulsifikasi
+  - B. Trabekulektomi
+  - C. LPI
+  - D. Enukleasi
+  - E. **Vitrektomi Pars Plana (PPV) + Endolaser PRP**!
+  - **Kunci Jawaban: E** — PPV membersihkan darah vitreus dan melepaskan traksi membran fibrovaskular pada PDR lanjut.
 
 ## Referensi
 
 [^1]: AAO Preferred Practice Pattern: Diabetic Retinopathy & Hypertensive Retinopathy.
-[^2]: AAO-HNS / WHO Clinical Guidance: Chronic Suppurative Otitis Media (CSOM) & Cholesteatoma.
+[^2]: AAO-HNS Clinical Guidance: Chronic Suppurative Otitis Media (CSOM) & Cholesteatoma.

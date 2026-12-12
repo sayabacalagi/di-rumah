@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Penyakit Arteri Perifer (PAD)-ALI & Trombosis Vena Dalam (DVT)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Penyakit Arteri Perifer (PAD), Iskemia Tungkai Akut (ALI), dan Trombosis Vena Dalam (DVT)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Penyakit Arteri Perifer (PAD), Iskemia Tungkai Akut (ALI — 6P), dan Trombosis Vena Dalam (DVT)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Pemeriksaan non-invasif **lini pertama** dan ambang diagnostik **PAD** tungkai bawah adalah...
-  - A. ***Ankle-Brachial Index* (ABI) ≤ 0,90** (bila > 1,40 pada DM/CKD → pakai **TBI ≤ 0,70**!)
-  - B. USG Kompresi Vena
-  - C. D-dimer serum
-  - D. Foto polos tungkai
-  - E. EKG 12 sadapan
-  - **Kunci Jawaban: A** — ABI ≤ 0,90 memiliki akurasi >90% untuk PAD.
+1. **(Preklinik)** Pemeriksaan **skrining LINI PERTAMA** beserta batas nilai diagnostiknya untuk **Penyakit Arteri Perifer (PAD)** (serta interpretasi bila nilainya **> 1,40** pada penderita Diabetes!) adalah...
+  - A. ***Ankle-Brachial Index* (ABI)**: **≤ 0,90 = PAD**; **> 1,40 = pembuluh darah kaku berkalsifikasi (*non-compressible*) pada DM/CKD** → lanjutkan pengukuran ***Toe-Brachial Index* (TBI ≤ 0,70 = PAD)**!
+  - B. ABI > 1,0 = PAD berat
+  - C. USG kompresi vena untuk PAD
+  - D. D-dimer untuk PAD
+  - E. Foto polos tungkai
+  - **Kunci Jawaban: A** — ABI ≤0,90 memastikan PAD; ABI >1,40 pada DM → cek **TBI**!
 
-2. **(Preklinik)** Tiga komponen **Trias Virchow** patogenesis **DVT** adalah...
-  - A. Hipotensi, JVP tinggi, suara jantung jauh
-  - B. **Stasis vena, Cedera endotel, dan Hiperkoagulabilitas**
-  - C. Nyeri, pucat, nadi hilang
-  - D. Demam, ikterus, nyeri RUQ
-  - E. Hipertensi, bradikardia, napas ireguler
-  - **Kunci Jawaban: B** — Trias Virchow mendasari seluruh faktor risiko trombosis vena.
+2. **(Preklinik)** Enam tanda klasik kegawatdaruratan **Iskemia Tungkai Akut (*Acute Limb Ischemia* / ALI)** (**6P**) beserta tindakan **DETIK PERTAMA** di IGD adalah...
+  - A. Nyeri, bengkak, merah, hangat, dan *Homans sign*
+  - B. **Pain, Pallor, Pulselessness, Poikilothermia (dingin), Paresthesia, dan Paralysis** → **SEGERA berikan bolus & infus *Unfractionated Heparin* (UFH) IV + Konsul Bedah Vaskular CITO untuk Revaskularisasi (< 6 jam!)**!
+  - C. Purpura, Petekie, dan Pruritus
+  - D. Poliuria, Polidipsia, dan Polifagia
+  - E. Ptosis, Miosis, dan Anhidrosis
+  - **Kunci Jawaban: B** — ALI (*6P*, sering emboli dari Fibrilasi Atrium!) = **UFH IV segera + Revaskularisasi Cito**!
 
-3. **(Preklinik)** Enam tanda klasik (**6P**) **Iskemia Tungkai Akut (ALI)** (jendela emas **< 6 jam!**) adalah...
-  - A. Pruritic, Purple, Polygonal, Planar, Papules, Plaques
-  - B. Poliuria, Polidipsia, Polifagia, Parestesia, Pallor, Pain
-  - C. **P**ain, **P**allor, **P**ulselessness, **P**oikilothermia, **P**aresthesia, dan **P**aralysis!
-  - D. Ptosis, Papiledema, Photophobia, Paresis, Pain, Pallor
-  - E. Proteinuria, Pyuria, Polyuria, Pallor, Pain, Pruritus
-  - **Kunci Jawaban: C** — ALI = segera **UFH IV + Revaskularisasi Cito (<6 jam)**.
+3. **(Preklinik)** Alur diagnostik standar dan **terapi LINI PERTAMA** untuk **Trombosis Vena Dalam (DVT)** tungkai pada pasien non-hamil adalah...
+  - A. Langsung beri Warfarin tanpa USG
+  - B. Lakukan Angiografi kontras pada semua betis bengkak
+  - C. **Skor Wells DVT** → bila rendah cek **D-dimer**; bila tinggi / D-dimer (+) lakukan **USG Kompresi Vena Duplex** → **Terapi Lini Pertama: Antikoagulan Oral DOAC (Apiksaban atau Rivaroksaban — langsung oral tanpa perlu jembatan LMWH!) minimal 3 BULAN**!
+  - D. Pasang IVC Filter pada semua DVT
+  - E. Berikan Aspirin 80 mg tunggal
+  - **Kunci Jawaban: C** — DOAC (Apiksaban/Rivaroksaban) adalah lini pertama DVT (bahkan pada DVT terkait Kanker, kecuali kanker GI luminal berisiko berdarah → pilih LMWH/Apiksaban!).
 
-4. **(Preklinik)** Pemeriksaan diagnostik **baku emas lini pertama** mengonfirmasi **DVT** (Wells tinggi / D-dimer +) adalah...
-  - A. Tanda Homans saja
-  - B. Foto polos tungkai
-  - C. Venografi invasif rutin
-  - D. **USG Kompresi Vena Duplex** (vena ber-trombus **gagal kolaps** saat ditekan!)
-  - E. ABI
-  - **Kunci Jawaban: D** — Non-kompresibilitas vena pada USG Duplex menegakkan DVT.
+4. **(Preklinik)** Obat vasodilator/antiplatelet oral spesifik untuk meredakan nyeri **Klaudikasio Intermiten** pada PAD (meningkatkan jarak jalan!) beserta **KONTRAINDIKASI MUTLAK**-nya adalah...
+  - A. Sildenafil; kontraindikasi asma
+  - B. Warfarin; kontraindikasi hipertensi
+  - C. Aspirin; kontraindikasi DM
+  - D. **Silostazol (*Cilostazol* — inhibitor PDE-3)** — **KONTRAINDIKASI MUTLAK pada Gagal Jantung (HFrEF/HF apa pun!)** karena meningkatkan mortalitas!
+  - E. Pentoksifilin; kontraindikasi gout
+  - **Kunci Jawaban: D** — Silostazol meningkatkan jarak jalan klaudikasio PAD, namun **KONTRAINDIKASI MUTLAK pada Gagal Jantung**!
 
-5. **(Preklinik)** Antikoagulan oral **lini pertama (ASH/CHEST)** untuk sebagian besar pasien **DVT akut** adalah...
-  - A. Aspirin 80 mg
-  - B. Klopidogrel
-  - C. Warfarin tanpa *bridging*
-  - D. Alteplase IV rutin
-  - E. **DOAC (Apiksaban / Rivaroksaban — langsung tanpa jembatan LMWH! — atau Dabigatran/Edoksaban)** minimal 3 bulan (*provoked*)!
-  - **Kunci Jawaban: E** — Apiksaban & Rivaroksaban dapat langsung dimulai oral tanpa heparin maupun cek INR.
+5. **(Preklinik)** Satu-satunya **INDIKASI KUAT** pemasangan ***Inferior Vena Cava (IVC) Filter*** pada pasien dengan **DVT / PE Akut** adalah...
+  - A. Semua pasien DVT proksimal usia > 65 tahun
+  - B. Semua pasien DVT pascaoperasi
+  - C. Pasien yang malas minum obat oral
+  - D. Sebagai pengganti DOAC pada DVT ringan
+  - E. **Adanya KONTRAINDIKASI MUTLAK terhadap Antikoagulasi (mis. perdarahan aktif berat / perdarahan otak baru / pascaoperasi bedah saraf!)** atau PE berulang meski antikoagulasi sudah optimal!
+  - **Kunci Jawaban: E** — IVC filter (pilih tipe *retrievable* agar bisa dilepas begitu antikoagulan aman!) HANYA untuk kontraindikasi antikoagulasi.
 
-6. **(Preklinik)** Lima pilar terapi medis & gaya hidup **lini pertama PAD Klaudikasio Intermiten** adalah...
-  - A. Bypass segera pada semua klaudikasio
-  - B. **Stop Merokok + *Supervised Exercise Therapy* + Statin intensitas tinggi + Antiplatelet (Aspirin/Klopidogrel) ± Silostazol** (NO Silostazol pada HFrEF!)
-  - C. Warfarin INR 3,0
-  - D. Furosemid dosis tinggi
-  - E. Doksisiklin
-  - **Kunci Jawaban: B** — *Supervised Exercise* + Stop Merokok + Statin + Antiplatelet adalah standar PAD stabil.
+6. **(Preklinik)** Intervensi **non-farmakologis PALING EFEKTIF** (Kelas IA ACC/AHA 2024!) untuk meningkatkan jarak jalan bebas nyeri pada pasien **PAD dengan Klaudikasio Intermiten** (selain **Berhenti Merokok Total!**) adalah...
+  - A. Tirah baring total
+  - B. ***Supervised Exercise Therapy* (SET — program jalan kaki terstruktur 30–45 mnt, 3×/minggu hingga muncul nyeri ringan lalu istirahat & ulangi!)**
+  - C. Stoking kompresi ketat 40 mmHg (KONTRAINDIKASI pada PAD!)
+  - D. Operasi bypass segera pada semua klaudikasio ringan
+  - E. Kompres es setiap hari
+  - **Kunci Jawaban: B** — Stop merokok + *Supervised Exercise Therapy* + Statin intensitas tinggi + Antiplatelet adalah 4 pilar utama PAD!
 
-7. **(Preklinik)** Indikasi utama pemasangan ***IVC Filter*** pada **DVT Proksimal Akut** adalah...
-  - A. **Kontraindikasi MUTLAK terhadap Antikoagulasi** (mis. perdarahan otak/GI aktif masif) — gunakan *retrievable filter*!
-  - B. Rutin di atas antikoagulan
-  - C. Pengganti antikoagulan karena lupa obat
-  - D. Mengobati varises
-  - E. Mengobati PAD
-  - **Kunci Jawaban: A** — IVC filter hanya untuk kontraindikasi absolut antikoagulasi.
+7. **(Preklinik)** Tiga komponen **Trias Virchow** yang mendasari patogenesis **Trombosis Vena Dalam (DVT)** adalah...
+  - A. **(1) Stasis aliran darah vena (imobilisasi/penerbangan jauh/pascaoperasi), (2) Cedera endotel pembuluh darah (trauma/kateter), dan (3) Hiperkoagulabilitas (kanker, hamil/Pil KB estrogen, Faktor V Leiden, APS)**!
+  - B. Hipertensi, merokok, dan dislipidemia
+  - C. Hipotermia, asidosis, dan koagulopati
+  - D. Hipotensi, JVP tinggi, dan suara jantung jauh
+  - E. Demam, ikterus, dan nyeri RUQ
+  - **Kunci Jawaban: A** — Trias Virchow menjelaskan hampir semua faktor risiko DVT/PE.
 
-8. **(Preklinik)** Trias klasik **Sindrom Leriche** (oklusi bifurkasio aorta abdominalis / iliaka komunis bilateral) adalah...
-  - A. Nyeri dada, sesak, pingsan
-  - B. Demam, ikterus, nyeri RUQ
-  - C. **Klaudikasio bokong-paha bilateral, nadi femoralis hilang bilateral, dan Impotensi (disfungsi ereksi)**!
-  - D. Bengkak betis, hangat, eritema
-  - E. Hipertensi lengan, hipotensi kaki
-  - **Kunci Jawaban: C** — Klaudikasio bokong + nadi femoralis hilang + impotensi = Sindrom Leriche.
+8. **(Preklinik)** Kombinasi **Dosis Rendah Rivaroksaban (2,5 mg 2×/hari) DITAMBAH Aspirin 81–100 mg** (uji **COMPASS & VOYAGER PAD, NEJM**) direkomendasikan **ACC/AHA 2024** pada pasien **PAD simtomatik risiko tinggi** (tanpa risiko perdarahan tinggi) karena terbukti...
+  - A. Menyembuhkan diabetes
+  - B. Menggantikan Statin
+  - C. **Menurunkan secara signifikan Kejadian Kardiovaskular Mayor (MACE) SEKALIGUS Kejadian Tungkai Mayor (MALE — Iskemia Tungkai Akut & Amputasi!)**
+  - D. Menggantikan berhenti merokok
+  - E. Mencegah DVT 100% tanpa risiko berdarah
+  - **Kunci Jawaban: C** — Regimen **COMPASS** (Rivaroksaban 2,5 mg BID + Aspirin) menurunkan MACE dan amputasi pada PAD.
 
-9. **(Preklinik)** Tindakan **SEGERA menit pertama** di IGD pada kecurigaan **ALI** adalah...
-  - A. Aspirin oral dan poli minggu depan
-  - B. Elevasi kaki 60° (memperparah iskemia!)
-  - C. Kompres es batu
-  - D. **Segera mulai bolus & infus UFH IV** + analgesik + **konsul Bedah Vaskular CITO (< 6 jam)** untuk revaskularisasi!
-  - E. Furosemid IV
-  - **Kunci Jawaban: D** — UFH IV menghentikan propagasi trombus sambil menuju revaskularisasi cito.
+9. **(Preklinik)** Perbedaan durasi antikoagulasi pada **DVT Diprovokasi (*Provoked* — mis. pascaoperasi/patah tulang sementara)** dibandingkan **DVT Tanpa Pemicu (*Unprovoked* — idiopatik)** adalah...
+  - A. Provoked: seumur hidup; Unprovoked: 2 minggu
+  - B. Keduanya cukup 14 hari
+  - C. Keduanya wajib seumur hidup
+  - D. **Provoked (faktor risiko sementara)**: **3 BULAN** lalu hentikan; **Unprovoked (tanpa pemicu jelas)**: **minimal 3 bulan diikuti pertimbangan antikoagulasi JANGKA PANJANG / tak terbatas** (bila risiko perdarahan rendah)!
+  - E. Keduanya diterapi Aspirin saja
+  - **Kunci Jawaban: D** — DVT *provoked* = 3 bulan; DVT *unprovoked* = pertimbangkan jangka panjang!
 
-10. **(Preklinik)** Komplikasi kronis tersering pasca-DVT proksimal (bengkak kronis, hemosiderin, ulkus vena akibat katup vena rusak) disebut...
-  - A. Sindrom Leriche
-  - B. Sindrom Kompartemen
-  - C. Sindrom May-Thurner
-  - D. Sindrom Heyde
-  - E. ***Post-Thrombotic Syndrome* (PTS)**
-  - **Kunci Jawaban: E** — Antikoagulasi dini optimal menurunkan risiko PTS.
+10. **(Preklinik)** Kegawatdaruratan DVT iliofemoral masif yang menyumbat total aliran vena keluar tungkai sehingga **tungkai membengkak masif, sangat nyeri, berwarna BIRU-UNGU GELAP (*cyanotic*), dan menekan arteri hingga nadi kaki hilang (ancaman gangren vena!)** disebut...
+  - A. Sindrom Leriche (oklusi aorta distal: klaudikasio bokong + impotensi + nadi femoralis hilang!)
+  - B. Penyakit Buerger
+  - C. Kista Baker ruptur
+  - D. Lipodermatosklerosis
+  - E. ***Phlegmasia Cerulea Dolens*** → **Antikoagulasi UFH IV + Elevasi + Trombolisis Kateter / Trombektomi Mekanik Cito!**
+  - **Kunci Jawaban: E** — *Phlegmasia cerulea dolens* (tungkai biru bengkak masif + iskemia) adalah kegawatdaruratan vaskular!
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 68 th AF berhenti apiksaban datang dengan **kaki kanan amat nyeri sejak 3 jam, pucat, dingin, nadi hilang, mulai baal** (**ALI Rutherford IIa/IIb**). Tindakan segera paling tepat adalah...
-  - A. Aspirin 80 mg & observasi 24 jam
-  - B. **Segera mulai UFH IV + analgesik IV + aktifkan Bedah Vaskular CITO untuk embolektomi/trombolisis kateter (< 6 jam)**!
-  - C. Elevasi kaki + kompres es
-  - D. Silostazol oral
-  - E. *Supervised exercise*
-  - **Kunci Jawaban: B** — ALI dengan gangguan sensorik/motorik wajib UFH IV + Revaskularisasi cito!
+11. **(Klinik)** Pria 68 th dengan Fibrilasi Atrium (lupa minum antikoagulan 2 minggu) datang ke IGD karena **kaki kanannya mendadak amat nyeri sejak 3 jam lalu**; kaki kanan tampak **putih pucat, dingin (*poikilothermia*), mulai terasa baal, dan nadi dorsalis pedis serta poplitea kanan HILANG** (**ALI**). Tindakan segera detik ini adalah...
+  - A. Mulai Aspirin + Silostazol dan jadwalkan poli minggu depan
+  - B. **SEGERA berikan bolus & infus *Unfractionated Heparin* (UFH) IV dan aktifkan Bedah Vaskular CITO untuk Revaskularisasi (Embolektomi Fogarty / Trombolisis Kateter) dalam ≤ 6 jam!**
+  - C. Pasang stoking kompresi ketat
+  - D. Lakukan USG kompresi vena saja
+  - E. Berikan Furosemid IV
+  - **Kunci Jawaban: B** — ALI (*6P*) = **UFH IV segera + Revaskularisasi Cito**!
 
-12. **(Klinik)** Wanita 48 th 10 hari pasca-TKR lutut kiri datang dengan **betis kiri bengkak +4 cm hangat nyeri**; USG Duplex memastikan **DVT poplitea-femoralis kiri (*Provoked*)**. Terapi paling tepat adalah...
-  - A. **Mulai DOAC (Apiksaban / Rivaroksaban) selama 3 bulan** (cukup 3 bulan karena *provoked* operasi besar!)
-  - B. Pasang IVC filter tanpa antikoagulan
-  - C. Aspirin 80 mg 3 bulan
-  - D. Alteplase IV
-  - E. Amputasi
-  - **Kunci Jawaban: A** — DVT *provoked* pascaoperasi diterapi DOAC selama 3 bulan.
+12. **(Klinik)** Wanita 56 th 10 hari pascaoperasi ganti sendi lutut (TKA) datang dengan **betis kiri bengkak, nyeri tekan, & hangat** (diameter betis kiri > 3,5 cm dari kanan); **USG Kompresi Vena Duplex mengonfirmasi DVT Vena Poplitea-Femoralis kiri**. Terapi lini pertama terbaik adalah...
+  - A. **Mulai Antikoagulan Oral DOAC (Apiksaban atau Rivaroksaban) selama 3 BULAN** (karena *provoked* pascaoperasi TKA!) + mobilisasi bertahap!
+  - B. Pasang IVC Filter segera tanpa antikoagulan
+  - C. Berikan Aspirin 80 mg saja
+  - D. Tirah baring total 14 hari
+  - E. Berikan Silostazol
+  - **Kunci Jawaban: A** — DVT pascaoperasi (*provoked*) = DOAC selama 3 bulan!
 
-13. **(Klinik)** Pria 62 th perokok dengan klaudikasio betis kanan tiap 150 m; **ABI kanan 0,68** (**PAD**). Terapi utama adalah...
-  - A. Stent segera tanpa terapi medis
-  - B. Warfarin INR 2–3
-  - C. Stoking kompresi ketat 40 mmHg (DILARANG pada ABI 0,68!)
-  - D. **Stop merokok + *Supervised Exercise Therapy* + Statin intensitas tinggi + Antiplatelet** (± Silostazol bila tanpa HF)!
-  - E. Siprofloksasin
-  - **Kunci Jawaban: D** — Terapi medis optimal + latihan jalan terawasi adalah lini pertama PAD klaudikasio.
+13. **(Klinik)** Pria 62 th perokok berat datang dengan **nyeri kram betis kanan setiap berjalan 200 meter yang langsung hilang setelah berhenti 3 menit**; **ABI kanan = 0,68** (**PAD Klaudikasio Intermiten**); tidak ada gagal jantung. Paket terapi lini pertama adalah...
+  - A. Operasi bypass femoralis besok
+  - B. Pemasangan IVC filter
+  - C. Stoking kompresi 30 mmHg
+  - D. **Berhenti Merokok Total + *Supervised Exercise Therapy* + Statin Intensitas Tinggi + Antiplatelet (Aspirin/Klopidogrel) + pertimbangkan Silostazol** (karena tanpa gagal jantung!)!
+  - E. Warfarin target INR 3,0
+  - **Kunci Jawaban: D** — Stop merokok + SET + Statin + Antiplatelet (± Silostazol) adalah standar emas PAD klaudikasio.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Kombinasi antitrombotik modern (*Dual Pathway Inhibition* — uji **COMPASS & VOYAGER-PAD**) yang menurunkan MACE dan amputasi pada **PAD risiko tinggi** dibanding Aspirin tunggal adalah...
-  - A. Warfarin + Klopidogrel
-  - B. Apiksaban 5 mg BID + DAPT
-  - C. **Rivaroksaban dosis vaskular (2,5 mg 2×/hari) + Aspirin 81–100 mg 1×/hari**!
-  - D. Silostazol + Warfarin
-  - E. Enoksaparin seumur hidup
-  - **Kunci Jawaban: C** — Rivaroksaban 2,5 mg BID + Aspirin menurunkan kejadian kardiovaskular & iskemia tungkai akut.
+14. **(PPDS)** Pada pasien **DVT Proksimal Akut** yang memiliki **Kanker Lambung/Esofagus aktif (risiko tinggi perdarahan GI)**, pilihan antikoagulan lini pertama yang paling aman menurut **NCCN / ASH** (mengingat Rivaroksaban/Edoksaban sedikit menaikkan perdarahan GI pada kanker GI luminal!) adalah...
+  - A. Warfarin tunggal
+  - B. Aspirin 325 mg
+  - C. **LMWH (Enoksaparin SC)** atau **Apiksaban** (uji CARAVAGGIO menunjukkan Apiksaban tidak meningkatkan perdarahan GI mayor dibanding Dalteparin, namun LMWH tetap paling aman pada lesi GI luminal aktif berdarah!)
+  - D. IVC Filter tanpa antikoagulan selamanya
+  - E. Silostazol
+  - **Kunci Jawaban: C** — Pada DVT terkait kanker GI luminal aktif, **LMWH** adalah pilihan teraman.
 
-15. **(PPDS)** Kompresi anatomis **Vena Iliaka Komunis KIRI oleh Arteri Iliaka Komunis KANAN** penyebab **DVT tungkai KIRI berulang** pada wanita muda disebut...
-  - A. Sindrom Leriche
-  - B. Sindrom Nutcracker
-  - C. Sindrom Paget-Schroetter
-  - D. Sindrom Trousseau
-  - E. **Sindrom May-Thurner**!
-  - **Kunci Jawaban: E** — DVT iliofemoral kiri berulang pada wanita muda → curigai Sindrom May-Thurner.
+15. **(PPDS)** Trias klinis klasik **Sindrom Leriche** akibat oklusi aterosklerotik kronis pada **Bifurkasio Aorta Abdominalis / Arteri Iliaka Komunis** adalah...
+  - A. Nyeri dada, sesak, dan sinkop
+  - B. Demam, ikterus, dan nyeri RUQ
+  - C. Hematuria, nyeri pinggang, dan massa flank
+  - D. Ptosis, miosis, dan anhidrosis
+  - E. **(1) Klaudikasio Bokong & Paha bilateral, (2) Impotensi / Disfungsi Ereksi, dan (3) Hilangnya atau melemahnya Nadi Femoralis bilateral**!
+  - **Kunci Jawaban: E** — Klaudikasio bokong + impotensi + nadi femoralis hilang = **Sindrom Leriche**!
 
 ## Referensi
 
-[^1]: ACC/AHA 2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease (PAD/ALI).
-[^2]: ASH / CHEST Guidelines for Antithrombotic Therapy for VTE Disease (DVT).
+[^1]: ACC/AHA 2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease (PAD).
+[^2]: ASH / CHEST Guidelines for Management of Deep Vein Thrombosis (DVT).

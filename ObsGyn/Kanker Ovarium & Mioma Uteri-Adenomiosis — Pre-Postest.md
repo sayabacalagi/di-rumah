@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Kanker Ovarium & Mioma Uteri-Adenomiosis
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Kanker Ovarium Epitelial dan Mioma Uteri (Leiomioma) vs Adenomiosis** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Kanker Ovarium (Epitelial & BRCA) serta Mioma Uteri (Leiomioma) & Adenomiosis** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Perbedaan pemeriksaan fisik uterus bimanual paling klasik yang membedakan **Mioma Uteri (Leiomioma)** dari **Adenomiosis** adalah...
-  - A. **Mioma Uteri**: uterus membesar **IREGULER berbenjol-benjol keras dan umumnya tidak nyeri tekan**; **Adenomiosis**: uterus membesar **SIMETRIS BULAT (*globular/boggy*), lunak, dan NYERI TEKAN** disertai nyeri haid berat (dismenorea) + perdarahan haid berat pada wanita multipara usia 40-an
-  - B. Mioma uteri selalu lunak simetris; Adenomiosis berbenjol keras
-  - C. Adenomiosis hanya terjadi pada remaja 16 tahun
-  - D. Mioma uteri selalu ganas dan bermetastasis ke paru
-  - E. Keduanya tidak pernah menyebabkan perdarahan haid berat
-  - **Kunci Jawaban: A** — Uterus *globular* nyeri = Adenomiosis; uterus berbenjol ireguler keras = Mioma Uteri.
+1. **(Preklinik)** Perbedaan temuan pemeriksaan fisik bimanual **uterus** yang paling klasik membedakan **Mioma Uteri (Leiomioma)** dari **Adenomiosis** (keduanya menyebabkan HMB & dismenorea pada wanita 35–50 th!) adalah...
+  - A. **Mioma Uteri**: uterus membesar **KERAS, BERBENJOL-BENJOL, dan ASIMETRIS/IREGULER**; **Adenomiosis**: uterus membesar **BULAT SIMETRIS (*globular*), LUNAK (*boggy*), dan NYERI TEKAN merata**!
+  - B. Adenomiosis selalu berbenjol keras seperti batu
+  - C. Mioma uteri selalu lunak simetris
+  - D. Keduanya adalah keganasan rahim
+  - E. Adenomiosis disembuhkan dengan miomektomi
+  - **Kunci Jawaban: A** — Berbenjol keras asimetris = Mioma Uteri; Bulat simetris lunak nyeri = Adenomiosis!
 
-2. **(Preklinik)** Mutasi gen herediter yang merupakan faktor risiko **PALING KUAT** untuk terjadinya **Kanker Ovarium epitelial** (serta kanker payudara) adalah...
-  - A. Mutasi gen *CFTR*
-  - B. **Mutasi gen *BRCA1* (risiko seumur hidup ~40%) dan *BRCA2* (~15–20%)** (serta Sindrom Lynch / *MMR genes*)
-  - C. Mutasi gen *ATP7B*
-  - D. Mutasi gen *PKD1*
-  - E. Mutasi gen *FBN1*
-  - **Kunci Jawaban: B** — Semua pasien baru Kanker Ovarium epitelial wajib menjalani konseling dan tes genetik *BRCA1/2* (sekaligus memandu terapi inhibitor PARP!).
+2. **(Preklinik)** Rekomendasi **USPSTF** mengenai **Skrining Rutin Kanker Ovarium** (CA-125 + USG Transvaginal) pada **wanita asimtomatik risiko rata-rata** (tanpa mutasi *BRCA*!) adalah...
+  - A. Wajib CA-125 dan USG setiap tahun mulai usia 40 tahun
+  - B. **TIDAK DIREKOMENDASIKAN (Grade D)** — uji klinis masif (PLCO & UKCTOCS) membuktikan skrining rutin pada risiko rata-rata **TIDAK menurunkan mortalitas** dan justru memicu banyak operasi positif palsu berbahaya! (Sedangkan pada pembawa mutasi ***BRCA1/2*** → **Salpingo-Ooforektomi Profilaksis [RRSO] di usia 35–45 tahun!**)
+  - C. Wajib Pap Smear untuk skrining kanker ovarium
+  - D. Wajib CT Abdomen setiap 2 tahun
+  - E. Wajib laparoskopi di usia 50 tahun
+  - **Kunci Jawaban: B** — Pencegahan terbaik pada pembawa mutasi ***BRCA1/2*** adalah **RRSO** (mengangkat tuba & ovarium) setelah selesai memiliki anak!
 
-3. **(Preklinik)** Lokasi anatomis **Mioma Uteri** (menurut klasifikasi FIGO) yang **PALING SERING** menyebabkan **perdarahan haid sangat berat (HMB/anemia)** dan **gangguan implantasi/infertilitas** adalah...
-  - A. Mioma subserosa bertangkai di permukaan luar
-  - B. Mioma intraligamenter
-  - C. **Mioma Submukosa** (menonjol ke dalam rongga kavum endometrium — dapat diangkat secara minimal invasif melalui **histeroskopi miomektomi**!)
-  - D. Mioma serviks kecil 1 cm
-  - E. Kista ovarium fungsional
-  - **Kunci Jawaban: C** — Mioma submukosa mendistorsi rongga endometrium dan permukaan vaskularnya sehingga memicu menoragia berat meski ukurannya kecil.
+3. **(Preklinik)** Tipe lokasi anatomis **Mioma Uteri** yang **PALING SERING** menyebabkan **Perdarahan Haid Berat (HMB)** dan **Infertilitas / Keguguran berulang** (meskipun ukurannya kecil!) adalah...
+  - A. Mioma Subserosa (tumbuh ke luar — lebih sering gejala tekan buli/rektum!)
+  - B. Mioma Intramural kecil
+  - C. **Mioma Submukosa** (menonjol langsung ke dalam kavum endometrium → dapat diangkat secara **Reseksi Histeroskopi**!)
+  - D. Mioma serviks
+  - E. Mioma pedunkulata luar
+  - **Kunci Jawaban: C** — Mioma Submukosa = paling sering HMB & infertilitas → Reseksi Histeroskopi!
 
-4. **(Preklinik)** Faktor reproduksi dan kontrasepsi yang secara epidemiologis justru **BERSIFAT PROTEKTIF (MENURUNKAN risiko hingga 40–50%)** terhadap **Kanker Ovarium** (karena mengurangi jumlah ovulasi sepanjang hidup — teori *incessant ovulation*) adalah...
-  - A. Nuliparitas (tidak pernah hamil)
-  - B. Menarke dini dan menopause lambat
-  - C. Endometriosis kronis
-  - D. **Penggunaan Kontrasepsi Oral Kombinasi (pil KB)**, **paritas tinggi (kehamilan)**, **menyusui**, dan **salpingektomi bilateral**
-  - E. Merokok berat
-  - **Kunci Jawaban: D** — Menekan ovulasi berulang (pil KB, kehamilan, menyusui) dan pengangkatan tuba Fallopi (salpingektomi oportunistik) secara signifikan menurunkan risiko Kanker Ovarium.
+4. **(Preklinik)** Terapi **LINI PERTAMA standar emas** untuk **Kanker Ovarium Epitelial Stadium Lanjut (III–IV)** beserta terapi rumatan target modern untuk pasien dengan mutasi ***BRCA1/2* atau HRD (+)** adalah...
+  - A. Radioterapi pelvis tunggal
+  - B. Hormon Tamoksifen tunggal
+  - C. Operasi kistektomi sederhana saja
+  - D. **Operasi *Cytoreductive / Debulking* + Kemoterapi Karboplatin + Paklitaksel** diikuti terapi rumatan **Inhibitor PARP (Olaparib atau Niraparib)**!
+  - E. Kemoterapi R-CHOP
+  - **Kunci Jawaban: D** — Olaparib/Niraparib (PARP inhibitor — uji SOLO1!) secara dramatis memperpanjang remisi Kanker Ovarium *BRCA+*!
 
-5. **(Preklinik)** Regimen **kemoterapi sistemik lini pertama standar emas** yang dikombinasikan dengan bedah sitoreduksi (*staging/debulking*) pada **Kanker Ovarium Epitelial** adalah...
-  - A. ABVD
-  - B. EMA-CO
-  - C. FOLFOX
-  - D. Metotreksat tunggal
-  - E. **Kombinasi berbasis Platinum + Taksan: Karboplatin + Paklitaksel** (6 siklus)
-  - **Kunci Jawaban: E** — Bedah sitoreduksi optimal (target residu tumor nol / R0) + Karboplatin-Paklitaksel adalah standar emas Kanker Ovarium.
+5. **(Preklinik)** Tiga faktor reproduksi yang bersifat **PROTEKTIF (menurunkan risiko ~40–50%!)** terhadap **Kanker Ovarium Epitelial** (karena mengurangi jumlah total ovulasi seumur hidup — hipotesis *incessant ovulation*!) adalah...
+  - A. Nuliparitas, menarke dini, dan menopause lambat
+  - B. Endometriosis dan merokok
+  - C. Obesitas dan PCOS
+  - D. Terapi Estrogen tunggal
+  - E. **Penggunaan Pil KB Kombinasi (≥ 5 tahun), Multiparitas (banyak kehamilan), dan Menyusui (Laktasi)** (serta ligasi/salpingektomi tuba)!
+  - **Kunci Jawaban: E** — Pil KB Kombinasi menurunkan risiko Kanker Ovarium hingga 40–50%!
 
-6. **(Preklinik)** Mengapa **skrining rutin Kanker Ovarium** dengan pemeriksaan **CA-125 dan USG transvaginal** pada **wanita populasi umum risiko rata-rata yang asimtomatik** **TIDAK direkomendasikan** oleh USPSTF/ACOG?
-  - A. Karena CA-125 tidak pernah naik pada kanker ovarium
-  - B. Karena uji klinis besar (UKCTOCS & PLCO) membuktikan **skrining rutin pada populasi umum TIDAK menurunkan kematian akibat kanker ovarium**, tetapi memicu banyak **hasil positif palsu dan operasi tak perlu beserta komplikasinya**
-  - C. Karena USG transvaginal memicu kanker ovarium
-  - D. Karena kanker ovarium hanya terjadi pada pria
-  - E. Karena CA-125 hanya ada di urin
-  - **Kunci Jawaban: B** — Pada wanita risiko rata-rata, tidak ada skrining rutin; sedangkan pada pembawa mutasi **BRCA1/2**, pencegahan efektifnya adalah **Risk-Reducing Salpingo-Oophorectomy (RRSO)** setelah selesai reproduksi (usia 35–40 th untuk BRCA1).
+6. **(Preklinik)** Terapi medis non-bedah **PALING EFEKTIF** untuk meredakan nyeri haid berat & perdarahan pada **Adenomiosis** (pada wanita yang masih ingin mempertahankan rahimnya — karena terapi kuratif satu-satunya adalah Histerektomi!) adalah...
+  - A. Miomektomi (TIDAK bisa dilakukan pada Adenomiosis karena batasnya difus!)
+  - B. **IUD Levonorgestrel (*LNG-IUD*)** (atau Pil KB Kombinasi kontinu / Dienogest / GnRH antagonis)!
+  - C. Antibiotik doksisiklin
+  - D. Asam folat
+  - E. Letrozol
+  - **Kunci Jawaban: B** — LNG-IUD adalah terapi medis pilihan utama Adenomiosis; Histerektomi adalah terapi definitif kuratifnya.
 
-7. **(Preklinik)** Satu-satunya terapi **definitif kuratif** untuk **Adenomiosis** berat pada wanita yang sudah tidak menginginkan keturunan (sedangkan pilihan medis konservatif lini pertama untuk mengontrol nyeri & perdarahan adalah **IUD Levonorgestrel [LNG-IUD]**, pil KB, atau progestin/GnRH) adalah...
-  - A. **Histerektomi** (karena jaringan adenomiosis menyusup difus ke dalam miometrium tanpa kapsul tegas sehingga tidak dapat dikupas utuh seperti miomektomi!)
-  - B. Miomektomi sederhana
-  - C. Kuretase endometrium
-  - D. Antibiotik doksisiklin
-  - E. Letrozol oral
-  - **Kunci Jawaban: A** — Berbeda dari mioma yang berkapsul semu (bisa dimiomektomi), adenomiosis menyebar difus di otot rahim sehingga terapi medis (LNG-IUD) menjadi pilihan preservasi rahim dan histerektomi adalah satu-satunya terapi definitif.
+7. **(Preklinik)** Temuan **USG Transvaginal** yang paling mencurigai **Keganasan Ovarium** pada massa adneksa wanita pascamenopause adalah...
+  - A. **Massa padat-kistik kompleks dengan septa tebal, proyeksi papiler mural, aliran Doppler vaskular kuat, bilateral, disertai ASITES!**
+  - B. Kista anekoik dinding tipis licin 3 cm
+  - C. Kista *ground-glass* 3 cm
+  - D. Ovarium *string of pearls*
+  - E. Uterus *snowstorm*
+  - **Kunci Jawaban: A** — Massa kompleks padat-kistik + papiler + asites + CA-125 tinggi pada pascamenopause = curiga kuat Kanker Ovarium!
 
-8. **(Preklinik)** Pada wanita pascamenopause yang mengalami pembesaran **massa rahim yang tumbuh CEPAT** setelah menopause (padahal mioma jinak seharusnya **mengecil** pascamenopause karena estrogen turun!), keganasan langka agresif yang **WAJIB dicurigai** adalah...
-  - A. Adenomiosis jinak
+8. **(Preklinik)** Pilihan terapi bedah **preservasi fertilitas** untuk wanita usia 32 th yang **MASIH INGIN HAMIL** dengan **Mioma Uteri besar simtomatik** adalah...
+  - A. Histerektomi Total
+  - B. Embolisasi Arteri Uterina (UAE — umumnya tidak menjadi pilihan utama bila sangat ingin hamil!)
+  - C. **Miomektomi** (histeroskopi untuk submukosa; laparoskopi/terbuka untuk intramural/subserosa)!
+  - D. Ablasi endometrium (KONTRAINDIKASI bila ingin hamil!)
+  - E. Ooforektomi bilateral
+  - **Kunci Jawaban: C** — Miomektomi adalah terapi bedah pilihan bagi wanita dengan mioma simtomatik yang masih ingin hamil.
+
+9. **(Preklinik)** Kapan **Mioma Uteri** pada wanita **PASCAMENOPAUSE** (yang normalnya harus mengecil karena estrogen turun!) justru **TUMBUH MEMBESAR CEPAT** — keganasan langka apa yang wajib dicurigai?
+  - A. Adenomiosis
   - B. Endometrioma
-  - C. **Leiomiosarkoma Uteri** (keganasan otot polos rahim; **hindari morselasi listrik tak terkendali** saat laparoskopi!)
-  - D. Koriokarsinoma
-  - E. Polip serviks
-  - **Kunci Jawaban: C** — Mioma jinak menyusut setelah menopause; pertumbuhan massa rahim baru/cepat pascamenopause adalah *red flag* Leiomiosarkoma.
+  - C. Kanker Serviks
+  - D. **Leiomiosarkoma Uteri** (keganasan otot polos uterus yang agresif → wajib **Histerektomi Total** — **JANGAN lakukan morselasi listrik**!)!
+  - E. Kista Bartholin
+  - **Kunci Jawaban: D** — Mioma yang tumbuh cepat setelah menopause = curigai **Leiomiosarkoma Uteri**!
 
-9. **(Preklinik)** Temuan **MRI pelvis** yang sangat spesifik untuk menegakkan diagnosis **Adenomiosis** secara non-invasif adalah...
-  - A. Kista ovarium berisi lemak dan gigi
-  - B. Lesi *snowstorm* di kavum uteri
-  - C. Penipisan miometrium < 1 mm dengan lakuna plasenta
-  - D. **Penebalan Zona Transisi (*Junctional Zone* / JZ) miometrium ≥ 12 mm** disertai bintik-bintik kista miometrial hiperintens pada T2
-  - E. Massa berkapsul tegas berbatas rata di luar uterus
-  - **Kunci Jawaban: D** — Penebalan *junctional zone* ≥ 12 mm pada MRI pelvis adalah kriteria diagnostik radiologis paling akurat untuk adenomiosis.
-
-10. **(Preklinik)** Komplikasi akut khas **Mioma Uteri pada ibu hamil** (akibat pertumbuhan cepat mioma melebihi suplai darahnya sehingga terjadi infark iskemik di tengah mioma — ditandai nyeri perut terlokalisir hebat, demam ringan, leukositosis) yang **diterapi KONSERVATIF (analgesik/hidrasi, BUKAN miomektomi saat hamil!)** disebut...
-  - A. Torsio tuba
-  - B. Ruptur uteri
-  - C. Solusio plasenta
-  - D. Inversio uteri
-  - E. **Degenerasi Merah (*Red / Carneous Degeneration*)**
-  - **Kunci Jawaban: E** — Miomektomi saat kehamilan berisiko perdarahan masif dan keguguran; degenerasi merah mioma saat hamil membaik sendiri dalam beberapa hari dengan analgesik suportif.
+10. **(Preklinik)** Obat oral kombinasi baru (**Antagonis GnRH Oral + *Add-Back* Estrogen-Progestin** dalam 1 pil!) yang disetujui FDA untuk mengurangi cepat perdarahan berat **Mioma Uteri** adalah...
+  - A. Metotreksat
+  - B. Letrozol
+  - C. Tamoksifen
+  - D. Kabergolin
+  - E. **Elagolix + Estradiol/Noretindron (*Oriahnn*)** atau **Relugolix + Estradiol/Noretindron (*Myfembree*)**!
+  - **Kunci Jawaban: E** — Antagonis GnRH oral dengan *add-back therapy* efektif mengecilkan gejala mioma sambil melindungi tulang.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Wanita 61 tahun pascamenopause datang karena perut makin membuncit, cepat kenyang, dan nyeri panggul samar sejak 3 bulan; USG menunjukkan **massa adneksa kanan kompleks 9 cm dengan proyeksi papiler padat, aliran Doppler meningkat, dan asites**, serta **CA-125 = 840 U/mL**. Langkah rujukan dan tata laksana yang benar adalah...
-  - A. Lakukan biopsi jarum perkutan kista ovarium di poliklinik (hindari — risiko memecahkan kista dan menyebarkan sel ganas!)
-  - B. **Rujuk segera ke dokter spesialis Onkologi Ginekologi** untuk CT toraks-abdomen-pelvis (*staging*), **bedah staging & sitoreduksi (*debulking*) optimal**, serta **kemoterapi berbasis Karboplatin + Paklitaksel** (dan tes genetik *BRCA1/2*!)
-  - C. Berikan pil KB kombinasi dan observasi 6 bulan
-  - D. Lakukan histerektomi sederhana saja tanpa melihat omentum/KGB
-  - E. Berikan metotreksat dosis tunggal
-  - **Kunci Jawaban: B** — Penanganan langsung oleh *Gynecologic Oncologist* secara bermakna meningkatkan kesintasan pasien Kanker Ovarium.
+11. **(Klinik)** Wanita 62 th pascamenopause datang dengan perut makin buncit 3 bulan, cepat kenyang saat makan, & nyeri pelvis tumpul; USG & CT menunjukkan **massa padat-kistik bilateral ovarium dengan proyeksi papiler, asites masif, & omental caking**, **CA-125 = 1.240 U/mL** (**Kanker Ovarium Stadium IIIC**). Tata laksana standar emasnya adalah...
+  - A. Observasi saja
+  - B. **Operasi *Debulking* (oleh Onkologi Ginekologi) DITAMBAH Kemoterapi Karboplatin + Paklitaksel** (atau kemo neoadjuvan dulu bila tak resektabel optimal → *interval debulking*) + **WAJIB tes genetik *BRCA1/2* & HRD** (bila positif → rumatan **Olaparib/Niraparib**!)!
+  - C. Terapi hormonal Letrozol tunggal
+  - D. Radioterapi seluruh perut
+  - E. Antibiotik 14 hari
+  - **Kunci Jawaban: B** — Debulking + Karboplatin/Paklitaksel + tes *BRCA*/HRD → PARP inhibitor adalah standar emas Kanker Ovarium!
 
-12. **(Klinik)** Wanita 44 tahun P3A0 datang dengan nyeri haid sangat hebat dan haid sangat deras hingga Hb 9,0 g/dL; pemeriksaan bimanual menunjukkan **uterus membesar bulat simetris (*globular*) sebesar kehamilan 10 minggu dan nyeri tekan**, USG/MRI menunjukkan penebalan *junctional zone* 16 mm (**Adenomiosis**). Ia ingin menghindari operasi terlebih dahulu. Terapi medis **lini pertama paling efektif** adalah...
-  - A. **Pemasangan IUD Levonorgestrel (*LNG-IUD*)** (efek progestin lokal kuat langsung menipiskan endometrium & menekan lesi adenomiosis, sangat efektif mengurangi nyeri & perdarahan!) + terapi besi oral
-  - B. Miomektomi histeroskopi
-  - C. Kemoterapi karboplatin
-  - D. Antibiotik doksisiklin 14 hari
-  - E. Estrogen tunggal dosis tinggi
-  - **Kunci Jawaban: A** — LNG-IUD adalah terapi medis konservatif lini pertama paling efektif untuk adenomiosis.
+12. **(Klinik)** Wanita 44 th P3A0 datang dengan nyeri haid sangat berat dan darah haid amat banyak 2 tahun; pemeriksaan bimanual menunjukkan **uterus membesar setara 12 minggu, berbentuk BULAT SIMETRIS, teraba LUNAK, dan nyeri tekan difus**; MRI menunjukkan penebalan *junctional zone* > 12 mm (**Adenomiosis**). Pilihan terapi medis lini pertama terbaik (dan terapi definitif bila gagal) adalah...
+  - A. **Lini pertama medis: IUD Levonorgestrel (*LNG-IUD*)** (atau Pil KB kontinu/Progestin); **Definitif kuratif bila gagal: Histerektomi**!
+  - B. Miomektomi laparoskopi
+  - C. Antibiotik Seftriakson + Doksisiklin
+  - D. Letrozol
+  - E. Operasi LEEP
+  - **Kunci Jawaban: A** — LNG-IUD (medis) dan Histerektomi (kuratif) adalah standar Adenomiosis.
 
-13. **(Klinik)** Wanita 34 tahun datang dengan haid sangat deras dan infertilitas; USG/sonohisterografi menunjukkan **mioma submukosa tunggal 3 cm menonjol 80% ke dalam kavum uteri (FIGO Tipe 0/1)**. Prosedur bedah preservasi fertilitas **pilihan utama** yang paling minimal invasif adalah...
-  - A. Histerektomi total
-  - B. Embolisasi arteri uterina (kurang disukai pada pasien yang masih ingin hamil!)
-  - C. Laparotomi eksisi luas
-  - D. **Miomektomi Histeroskopi (*Hysteroscopic Myomectomy*)** (tanpa sayatan perut, langsung mengangkat mioma submukosa dan memulihkan rongga rahim untuk kehamilan!)
-  - E. Radioterapi pelvis
-  - **Kunci Jawaban: D** — Miomektomi histeroskopi adalah standar emas untuk mioma submukosa (FIGO 0–1) pada wanita yang menginginkan kehamilan.
+13. **(Klinik)** Wanita 36 th (sudah tidak ingin punya anak lagi) dengan **Mioma Uteri Intramural 6 cm** simtomatik (HMB berat gagal LNG-IUD) ingin menghindari operasi besar Histerektomi. Prosedur radiologi intervensi minimal invasif yang menyumbat pasokan darah mioma sehingga mioma menyusut adalah...
+  - A. Operasi LEEP
+  - B. Cerclage serviks
+  - C. Kuretase hisap
+  - D. **Embolisasi Arteri Uterina (*Uterine Artery Embolization* / UAE)**!
+  - E. Salpingektomi
+  - **Kunci Jawaban: D** — UAE efektif mengecilkan mioma dan meredakan HMB tanpa operasi besar.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Kanker Ovarium Epitelial Stadium III–IV** dengan **mutasi *BRCA1/2* positif atau *Homologous Recombination Deficiency* (HRD+)** yang menunjukkan respons baik terhadap kemoterapi lini pertama Karboplatin + Paklitaksel, **terapi rumatan (*maintenance therapy*) target modern** yang secara dramatis memperpanjang *Progression-Free Survival* (uji **SOLO-1 & PAOLA-1**) adalah...
-  - A. Tamoksifen oral
-  - B. Imatinib oral
-  - C. **Inhibitor PARP (*Poly [ADP-ribose] Polymerase inhibitors* — Olaparib atau Niraparib)** (bekerja lewat mekanisme *synthetic lethality* pada sel tumor defisien perbaikan DNA *BRCA/HRD*!)
-  - D. Trastuzumab tunggal
-  - E. Hidroksiklorokuin
-  - **Kunci Jawaban: C** — Inhibitor PARP (olaparib/niraparib) merevolusi terapi rumatan Kanker Ovarium *BRCA*+/HRD+ dengan perpanjangan PFS yang belum pernah dicapai sebelumnya.
+14. **(PPDS)** Pada **Kanker Ovarium Epitelial Serosa Derajat Tinggi (*High-Grade Serous Ovarian Cancer* / HGSOC)**, penelitian patologi modern membuktikan bahwa mayoritas kasus sebenarnya **BUKAN berasal dari permukaan ovarium**, melainkan berasal dari lesi prekursor (***STIC***) di...
+  - A. Serviks uteri
+  - B. Dinding vagina
+  - C. **Ujung Fimbria Tuba Fallopi (*Serous Tubal Intraepithelial Carcinoma* / STIC)** — alasan mengapa **Salpingektomi Oportunistik** (mengangkat kedua tuba saat wanita menjalani histerektomi jinak/sterilisasi!) kini direkomendasikan ACOG untuk mencegah Kanker Ovarium!
+  - D. Endometrium
+  - E. Kelenjar Bartholin
+  - **Kunci Jawaban: C** — HGSOC berasal dari fimbria Tuba Fallopi → **Salpingektomi oportunistik** saat operasi ginekologi jinak menurunkan risiko Kanker Ovarium!
 
-15. **(PPDS)** Sindrom klinis klasik (**Sindrom Meigs**) yang perlu dibedakan dari Kanker Ovarium stadium IV (karena juga memunculkan **asites, efusi pleura, dan CA-125 meningkat**, namun ternyata **100% JINAK** dan langsung sembuh total setelah tumor diangkat!) terdiri dari trias...
-  - A. Kanker ovarium, metastasis paru, dan trombosis vena
-  - B. Endometrioma, adenomiosis, dan mioma
-  - C. Kista dermoid, hipertiroidisme (*struma ovarii*), dan asites
-  - D. PCOS, diabetes, dan hipertensi
-  - E. **Fibroma Ovarium jinak (tumor stroma padat)**, **Asites**, dan **Efusi Pleura (tersering kanan)** — semuanya menghilang spontan setelah reseksi fibroma ovarium!
-  - **Kunci Jawaban: E** — Sindrom Meigs adalah 'peniru jinak' klasik Kanker Ovarium lanjut.
+15. **(PPDS)** Tanda patologi histologis klasik pada **Tumor Sel Granulosa Ovarium** (*Sex Cord-Stromal Tumor* penghasil **Estrogen & Inhibin B** — dapat memicu pubertas prekoks pada anak atau perdarahan pascamenopause!) berupa struktur folikel kecil berisi cairan eosinofilik disebut...
+  - A. *Schiller-Duval bodies*
+  - B. *Psammoma bodies*
+  - C. *Signet-ring cells*
+  - D. *Auer rods*
+  - E. ***Call-Exner Bodies***!
+  - **Kunci Jawaban: E** — *Call-Exner bodies* + Estrogen/Inhibin B tinggi = **Tumor Sel Granulosa Ovarium**!
 
 ## Referensi
 
-[^1]: NCCN / FIGO Guidelines: Ovarian Cancer (Epithelial Ovarian Cancer).
+[^1]: NCCN 2024 Guidelines: Ovarian Cancer & USPSTF Recommendation on Ovarian Cancer Screening.
 [^2]: ACOG Practice Bulletin No. 228: Management of Symptomatic Uterine Leiomyomas & Adenomyosis.
