@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Vitiligo & Liken Planus
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Vitiligo dan Liken Planus** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Vitiligo dan Liken Planus (6P)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mekanisme patogenesis utama yang mendasari hilangnya pigmen pada **Vitiligo** adalah...
-  - A. Destruksi autoimun selektif terhadap **melanosit** epidermis (dimediasi sel T CD8+ sitotoksik dan jalur sitokin IFN-γ/CXCL9-10) yang menyebabkan depigmentasi kulit
-  - B. Akumulasi tembaga di membran Descemet kornea
-  - C. Deposit granular IgA di puncak papila dermis akibat sensitivitas gluten
-  - D. Infeksi jamur *Malassezia furfur* superfisial pada stratum korneum
-  - E. Hancurnya jembatan desmosom antar-keratinosit oleh antibodi anti-desmoglein
-  - **Kunci Jawaban: A** — Pada vitiligo terjadi hilangnya melanosit fungsional di epidermis sehingga kulit kehilangan melanin dan tampak putih susu berbatas tegas.
+1. **(Preklinik)** Enam huruf **"6P"** yang menjadi mnemonik klinis klasik untuk menegakkan diagnosis **Liken Planus** (paling sering di permukaan fleksor pergelangan tangan dan pergelangan kaki!) adalah...
+  - A. **P**ruritic (sangat gatal), **P**urple (ungu/*violaceous*), **P**olygonal, **P**lanar (puncak datar), **P**apules, dan **P**laques — disertai anyaman garis putih halus ***Wickham's Striae***!
+  - B. Pain, Pallor, Pulselessness, Poikilothermia, Paresthesia, dan Paralysis
+  - C. Poliuria, Polidipsia, Polifagia, Pruritus, Pallor, dan Pain
+  - D. Pearly, Papular, Palisading, Painless, Pigmented, dan Plaque
+  - E. Pustular, Purulent, Peeling, Painful, Palmar, dan Plantar
+  - **Kunci Jawaban: A** — 6P + *Wickham's striae* (di kulit maupun mukosa pipi dalam!) = patognomonik Liken Planus.
 
-2. **(Preklinik)** Karakteristik morfologi lesi kulit klasik pada **Liken Planus** (sering dirangkum sebagai **6P**) adalah...
-  - A. Bula tegang berisi cairan hemoragik di atas dasar eritematosa pada lansia
-  - B. **Papul datar (*planar*) bersudut banyak (*polygonal*) berwarna keunguan (*violaceous/purple*) yang gatal (*pruritic*)**, sering dengan garis putih keperakan berjala di permukaannya (**Wickham's striae**)
-  - C. Nodul subkutan nyeri tekan simetris di permukaan anterior tungkai bawah
-  - D. Plak berskuama tebal keperakan di siku dengan titik perdarahan Auspitz
-  - E. Vesikel berkelompok di atas dasar eritema mengikuti satu dermatom
-  - **Kunci Jawaban: B** — Papul poligonal keunguan (*violaceous polygonal flat-topped papules*) dengan *Wickham's striae* adalah ciri khas liken planus, paling sering di permukaan fleksor pergelangan tangan, pergelangan kaki, dan punggung bawah.
+2. **(Preklinik)** Pemeriksaan sederhana di ruang gelap yang langsung mempertegas batas **Vitiligo** (depigmentasi total putih susu/kapur akibat hilangnya melanosit — membedakannya dari Pitiriasis Alba atau Pitiriasis Versikolor yang hanya hipopigmentasi sebagian!) adalah...
+  - A. Tes Nikolsky
+  - B. **Pemeriksaan Lampu Wood (*Wood's Lamp*)** — lesi Vitiligo berpendar **putih gading terang (*chalk-white / bright ivory fluorescence*)** dengan batas amat tajam!
+  - C. Kerokan KOH 10%
+  - D. Tes Auspitz
+  - E. Uji tempel (*Patch Test*)
+  - **Kunci Jawaban: B** — Pada Vitiligo, melanosit hilang total (*depigmentation*), berbeda dari Pitiriasis Versikolor/Alba (*hypopigmentation*).
 
-3. **(Preklinik)** Temuan karakteristik pada pemeriksaan **lampu Wood** (sinar UV gelombang panjang ~365 nm) pada lesi **Vitiligo** adalah...
-  - A. Fluoresensi merah muda-oranye (*coral-pink*)
-  - B. Fluoresensi kuning keemasan di lipatan kulit
-  - C. **Fluoresensi putih terang / kebiruan-keputihan berbatas tegas** karena ketiadaan melanin epidermal yang normalnya menyerap sinar UV
-  - D. Tidak ada perbedaan kontras sama sekali dibanding kulit normal
-  - E. Fluoresensi hijau terang pada seluruh rambut di area lesi
-  - **Kunci Jawaban: C** — Di bawah lampu Wood, makula vitiligo tampak menonjol putih terang berbatas tajam (membantu membedakannya dari *pityriasis alba* atau hipopigmentasi pascainflamasi yang batasnya lebih kabur).
+3. **(Preklinik)** Infeksi virus kronis yang secara epidemiologis memiliki asosiasi kuat dengan **Liken Planus** (terutama **Liken Planus Oral erosif**!) sehingga skrining serologinya sangat dianjurkan adalah...
+  - A. Virus Hepatitis A
+  - B. Virus Rubela
+  - C. **Virus Hepatitis C (HCV)** (cek Anti-HCV!)
+  - D. Virus Influenza
+  - E. Parvovirus B19
+  - **Kunci Jawaban: C** — Selalu skrining **Hepatitis C (Anti-HCV)** pada pasien Liken Planus (terutama bila mengenai mukosa mulut atau luas)!
 
-4. **(Preklinik)** Temuan histopatologi klasik pada biopsi kulit **Liken Planus** adalah...
-  - A. Akantolisis suprabasal dengan gambaran *row of tombstones*
-  - B. Mikroabses neutrofilik pada puncak papila dermis
-  - C. Panikulitis septal tanpa vaskulitis di lapisan subkutis
-  - D. **Dermatitis antarmuka likenoid (*lichenoid interface dermatitis*)** dengan infiltrat limfosit berbentuk pita (*band-like lymphocytic infiltrate*) di dermo-epidermal junction, degenerasi vakuolar sel basal, dan badan apototik eosinofilik (**Civatte / colloid bodies**)
-  - E. Granuloma epitelioid non-kaseosa dengan sel datia Langhans
-  - **Kunci Jawaban: D** — Infiltrat limfosit berbentuk pita rapat di taut dermo-epidermal (*band-like* / *saw-tooth rete ridges*) serta *Civatte bodies* merupakan gambaran histopatologi klasik liken planus.
+4. **(Preklinik)** Penyakit endokrin autoimun yang **PALING SERING** menyertai pasien **Vitiligo** (~15–25% kasus, sehingga pemeriksaan **TSH serum** wajib dilakukan!) adalah...
+  - A. Akromegali
+  - B. Feokromositoma
+  - C. Sindrom Conn
+  - D. **Penyakit Tiroid Autoimun (tersering Tiroiditis Hashimoto / Hipotiroidisme)** (serta Alopesia Areata, DM Tipe 1, dan Anemia Pernisiosa!)
+  - E. Hiperparatiroidisme primer
+  - **Kunci Jawaban: D** — Skrining TSH adalah pemeriksaan lab dasar wajib pada setiap pasien baru Vitiligo.
 
-5. **(Preklinik)** Penyakit autoimun sistemik yang **paling sering** ditemukan menyertai pasien **Vitiligo** (sehingga pemeriksaan TSH/fungsi tiroid rutin dianjurkan) adalah...
-  - A. Kolitis ulseratif kronis
-  - B. Penyakit Crohn
-  - C. Sarkoidosis paru
-  - D. Porfiria kutanea tarda
-  - E. **Penyakit tiroid autoimun** (terutama **Tiroiditis Hashimoto**, serta Penyakit Graves — bagian dari sindrom poliglandular autoimun)
-  - **Kunci Jawaban: E** — Pasien vitiligo memiliki peningkatan risiko penyakit autoimun penyerta, terutama tiroiditis autoimun, diabetes melitus tipe 1, anemia pernisiosa, dan alopesia areata.
+5. **(Preklinik)** Obat **topikal target molekuler PERTAMA yang disetujui FDA** secara khusus untuk **repigmentasi Vitiligo Non-Segmental** (uji **TRuE-V1/V2, NEJM 2022**) yang menghambat jalur sinyal IFN-γ/JAK-STAT adalah...
+  - A. Krim Hidroquinon 4%
+  - B. Krim Imiquimod 5%
+  - C. Krim Permetrin 5%
+  - D. Salep Mupirosin 2%
+  - E. **Krim Ruxolitinib 1,5% (Inhibitor JAK1/JAK2 topikal)** (di samping terapi standar **Kortikosteroid topikal**, **Takrolimus topikal** untuk wajah/kelopak, dan **Fototerapi NB-UVB**!)
+  - **Kunci Jawaban: E** — Krim Ruxolitinib 1,5% (JAKi topikal) dan Fototerapi NB-UVB adalah andalan repigmentasi Vitiligo modern.
 
-6. **(Preklinik)** Munculnya lesi **Vitiligo** atau **Liken Planus** secara linear di sepanjang garis goresan atau trauma mekanis kulit yang sebelumnya sehat dikenal sebagai...
-  - A. Tanda Nikolsky
-  - B. **Fenomena Koebner** (*isomorphic response*)
-  - C. Fenomena Patergi
-  - D. Fenomena Raynaud
-  - E. Tanda Auspitz
-  - **Kunci Jawaban: B** — Fenomena Koebner (munculnya lesi penyakit kulit yang sama pada lokasi trauma/gesekan mekanis) ditemukan pada vitiligo, liken planus, dan psoriasis.
+6. **(Preklinik)** Temuan histopatologi klasik pada biopsi papul **Liken Planus** adalah...
+  - A. Akantolisis suprabasal dengan *row of tombstones*
+  - B. **Dermatitis antarmuka likenoid (*band-like lymphocytic infiltrate* di taut dermo-epidermal)**, *rete ridges* berbentuk **gigi gergaji (*saw-toothing*)**, dan badan keratinosit apoptosis eosinofilik (***Civatte / Colloid Bodies***)!
+  - C. Parakeratosis dengan mikroabses Munro
+  - D. Deposit granular IgA di papila dermis
+  - E. Celah subepidermal penuh eosinofil
+  - **Kunci Jawaban: B** — *Band-like infiltrate* + *saw-toothing* + *Civatte bodies* = patognomonik Liken Planus.
 
-7. **(Preklinik)** Terapi topikal **lini pertama** yang sangat efektif untuk repigmentasi **Vitiligo terlokalisir** (terutama pada area sensitif seperti **wajah, kelopak mata, dan lipatan kulit** di mana steroid topikal berisiko memicu atrofi kulit atau kenaikan TIO) adalah...
-  - A. **Inhibitor kalsineurin topikal** (**Takrolimus** salep 0,03–0,1% atau **Pimekrolimus** krim 1%) (atau kortikosteroid topikal potensi kuat untuk lesi tubuh non-wajah jangka pendek)
-  - B. Krim hidrokuinon pemutih konsentrasi tinggi 10%
-  - C. Salep asam salisilat 40% setiap hari
-  - D. Antibiotik mupirosin topikal selama 8 minggu
-  - E. Antijamur ketokonazol topikal
-  - **Kunci Jawaban: A** — Kulit wajah dan kelopak mata sangat tipis dan merespons baik terhadap takrolimus/pimekrolimus topikal tanpa risiko atrofi kulit atau glaukoma akibat steroid.
+7. **(Preklinik)** Terapi topikal **LINI PERTAMA** untuk **Vitiligo yang mengenai area WAJAH dan KELOPAK MATA** (menghindari atrofi kulit & glaukoma akibat kortikosteroid topikal kuat!) adalah...
+  - A. **Inhibitor Kalsineurin Topikal (Salep Takrolimus 0,1% atau Krim Pimekrolimus 1%)** (atau **Krim Ruxolitinib 1,5%**) + Fototerapi NB-UVB!
+  - B. Krim Klobetasol 0,05% setiap hari selama 1 tahun di kelopak mata
+  - C. Krim Hidroquinon 4% di bercak putih
+  - D. Krioterapi nitrogen cair
+  - E. Antibiotik doksisiklin
+  - **Kunci Jawaban: A** — Takrolimus topikal sangat aman dan efektif untuk Vitiligo wajah/leher tanpa menyebabkan penipisan kulit (atrofi).
 
-8. **(Preklinik)** Pola klinis mukosa yang paling sering ditemukan pada **Oral Lichen Planus** (sering pada mukosa bukal posterior bilateral) adalah...
-  - A. Bula tegang berdiameter 4 cm dengan tanda Nikolsky negatif
-  - B. Bintik Koplik kebiruan di dekat geraham
-  - C. Garis-garis putih halus saling beranyam menyerupai jaring (**pola retikular** — *Wickham's striae* mukosa), selain bentuk atrofik/eritematosa dan erosif/ulseratif
-  - D. Papul Gottron berwarna keunguan
-  - E. Plak berskuama keperakan tebal
-  - **Kunci Jawaban: C** — Liken planus oral tipe retikular umumnya asimtomatik dan tampak sebagai jaring putih keabu-abuan simetris di mukosa pipi, sedangkan tipe erosif/ulseratif terasa nyeri dan memerlukan penanganan lebih intensif.
+8. **(Preklinik)** Terapi **LINI PERTAMA** untuk **Liken Planus Kutaneus** terlokalisir (untuk meredakan gatal hebat dan meratakan papul ungu) adalah...
+  - A. Antibiotik sefaleksin 14 hari
+  - B. Antijamur terbinafin oral
+  - C. **Kortikosteroid topikal potensi KUAT / ULTRAPOTEN (mis. Klobetasol / Betametason)** (bila sangat luas/berat/erosif mulut → **Kortikosteroid sistemik oral jangka pendek / fototerapi NB-UVB / Acitretin**!)
+  - D. Permetrin 5%
+  - E. Albendazol oral
+  - **Kunci Jawaban: C** — Liken planus kutaneus umumnya membaik dalam 1–2 tahun (sering menyisakan hiperpigmentasi pascainflamasi sementara); steroid topikal kuat adalah lini pertama.
 
-9. **(Preklinik)** Modalitas **fototerapi** yang menjadi pilihan utama untuk **Vitiligo generalisata / luas** (> 10–20% luas permukaan tubuh) atau lesi yang refrakter terhadap terapi topikal adalah...
-  - A. Terapi sinar inframerah panas langsung
-  - B. Radioterapi sinar-X dosis tinggi
-  - C. Pemberian psoralen oral tanpa paparan sinar UV
-  - D. **Narrowband Ultraviolet B (NB-UVB, panjang gelombang ~311 nm)** (umumnya 2–3 kali seminggu selama beberapa bulan untuk merangsang proliferasi dan migrasi melanosit dari folikel rambut)
-  - E. Lampu Wood diagnostik selama 10 menit sehari
-  - **Kunci Jawaban: D** — NB-UVB (311 nm) adalah fototerapi pilihan utama pada vitiligo luas karena efikasi repigmentasi yang baik dan profil keamanan yang lebih baik dibandingkan PUVA.
+9. **(Preklinik)** Komplikasi keganasan jangka panjang (meski jarang ~1–2%) yang perlu dipantau berkala pada pasien **Liken Planus Oral tipe EROSIF kronis** (ulkus nyeri menahun di mukosa pipi/lidah!) adalah...
+  - A. Melanoma maligna oral
+  - B. Karsinoma sel basal
+  - C. Limfoma Burkitt
+  - D. **Karsinoma Sel Skuamosa (SCC) Rongga Mulut** — wajib pemeriksaan rongga mulut berkala dan biopsi bila ada plak/ulkus mengeras yang tidak sembuh!
+  - E. Osteosarkoma mandibula
+  - **Kunci Jawaban: D** — Liken Planus Oral erosif kronis memiliki potensi transformasi maligna kecil menjadi SCC oral.
 
-10. **(Preklinik)** Terapi farmakologis **lini pertama** yang direkomendasikan untuk mengendalikan gejala gatal dan lesi inflamasi pada **Liken Planus** kulit adalah...
-  - A. Antibiotik doksisiklin oral 14 hari
-  - B. Antivirus asiklovir oral 5 hari
-  - C. Antijamur terbinafin oral 6 minggu
-  - D. Diet bebas gluten ketat seumur hidup
-  - E. **Kortikosteroid topikal potensi tinggi/ultrapoten** (mis. klobetasol propionat atau betametason dipropionat pada lesi kulit/ekstremitas; potensi sedang/inhibitor kalsineurin pada wajah/lipatan), serta kortikosteroid sistemik jangka pendek bila liken planus luas/berat
-  - **Kunci Jawaban: E** — Kortikosteroid topikal potensi kuat merupakan lini pertama untuk liken planus kulit guna menekan inflamasi antarmuka limfositik dan meredakan pruritus.
+10. **(Preklinik)** Modalitas **fototerapi lini pertama paling efektif** untuk menginduksi repigmentasi pada **Vitiligo Non-Segmental yang LUAS (> 5–10% BSA)** adalah...
+  - A. Terapi sinar inframerah
+  - B. Lampu Wood 365 nm
+  - C. Sinar X superfisial
+  - D. Laser CO2 ablatif
+  - E. **Fototerapi *Narrowband* UVB (NB-UVB 311 nm)** 2–3×/minggu (merangsang proliferasi & migrasi melanosit dari cadangan folikel rambut sambil menekan sel T CD8+!)
+  - **Kunci Jawaban: E** — NB-UVB adalah standar emas fototerapi untuk Vitiligo luas (area berambut seperti wajah/badan lebih cepat repigmentasi dibanding ujung jari/bibir yang tanpa folikel rambut!).
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Wanita 26 tahun datang dengan bercak putih susu berbatas sangat tegas di sekitar sudut mulut, kelopak mata, dan punggung jari tangan kanan sejak 5 bulan; bercak tampak putih terang di bawah lampu Wood, dan ia mengaku sering merasa lelah serta mudah kedinginan. Langkah evaluasi dan terapi awal yang paling tepat adalah...
-  - A. Oleskan krim pemutih hidrokuinon agar warna kulit merata menjadi putih seluruhnya
-  - B. Tegakkan diagnosis **Vitiligo**; periksa **TSH (dan FT4)** untuk skrining gangguan tiroid autoimun, edukasi tabir surya spektrum luas (SPF ≥ 30) agar kulit depigmentasi tidak terbakar matahari, dan mulai **takrolimus salep topikal** (terutama untuk area wajah/kelopak mata) atau steroid topikal sesuai lokasi
-  - C. Berikan antibiotik amoksisilin oral 7 hari
-  - D. Lakukan biopsi eksisi seluruh bercak di wajah dan jari tangan
-  - E. Berikan antihistamin cetirizin tunggal tanpa terapi pigmentasi
-  - **Kunci Jawaban: B** — Vitiligo sering menyertai penyakit tiroid autoimun (skrining TSH penting), memerlukan proteksi UV pada area tanpa melanin, dan merespons baik terhadap takrolimus topikal (khususnya area wajah/kelopak mata) maupun NB-UVB bila meluas.
+11. **(Klinik)** Wanita 30 tahun datang dengan bercak putih susu berbatas sangat tegas di sekitar kedua mata dan sudut bibir sejak 4 bulan yang berpendar putih kapur terang di bawah lampu Wood (**Vitiligo Wajah**). Selain mengecek **TSH serum**, terapi topikal lini pertama paling aman untuk area wajahnya adalah...
+  - A. Oleskan salep klobetasol 0,05% di kelopak mata tiap hari selama 6 bulan
+  - B. **Salep Takrolimus 0,1% topikal** (atau **Krim Ruxolitinib 1,5%**) 2×/hari + tabir surya harian (mencegah *sunburn* di kulit tanpa melanin!) ± Fototerapi NB-UVB!
+  - C. Oleskan krim hidrokuinon 4% pada bercak putihnya
+  - D. Berikan antijamur ketokonazol shampo
+  - E. Berikan prednison 60 mg/hari
+  - **Kunci Jawaban: B** — Takrolimus topikal (atau Ruxolitinib krim) + tabir surya + cek TSH adalah manajemen emas Vitiligo wajah.
 
-12. **(Klinik)** Pria 44 tahun datang dengan papul-papul datar keunguan bersudut banyak yang sangat gatal di pergelangan tangan bagian fleksor dan pergelangan kaki sejak 2 bulan, disertai anyaman garis putih halus di mukosa pipi kiri dan kanan. Tata laksana awal yang paling tepat adalah...
-  - A. **Kortikosteroid topikal potensi kuat** (pada lesi kulit ekstremitas) dan edukasi perawatan mukosa mulut (menghindari iritan seperti makanan pedas/asam/alkohol/rokok serta **kortikosteroid topikal mukosa** bila simtomatik)
-  - B. Berikan itrakonazol oral selama 6 minggu karena disangka kandidiasis
-  - C. Berikan asiklovir oral 400 mg 5 kali sehari
-  - D. Lakukan eksisi bedah seluruh papul pergelangan tangan
-  - E. Berikan metotreksat dosis tinggi segera tanpa terapi topikal
-  - **Kunci Jawaban: A** — Gambaran klinis klasik Liken Planus kutaneus dan oral retikular; kortikosteroid topikal potensi kuat adalah lini pertama untuk mengontrol inflamasi dan gatal.
+12. **(Klinik)** Pria 44 tahun datang dengan ruam **papul-papul datar berbentuk poligonal berwarna ungu (*violaceous*) yang sangat gatal** di kedua permukaan dalam pergelangan tangan dan pergelangan kaki sejak 2 bulan, disertai **garis-garis putih menyerupai jala (*Wickham's striae*)** di mukosa pipi dalam (**Liken Planus**). Langkah evaluasi lab & terapi awal terbaik adalah...
+  - A. **Skrining Hepatitis C (Anti-HCV)** dan mulai **Kortikosteroid topikal potensi kuat (Klobetasol / Betametason)** + antihistamin untuk gatal!
+  - B. Mulai asiklovir 5×800 mg
+  - C. Mulai ketokonazol 2% topikal
+  - D. Mulai permetrin 5%
+  - E. Lakukan biopsi eksisional seluruh pergelangan tangan
+  - **Kunci Jawaban: A** — 6P + *Wickham's striae* = Liken Planus → skrining Anti-HCV + kortikosteroid topikal kuat.
 
-13. **(Klinik)** Seorang pasien wanita berusia 59 tahun dengan **Oral Lichen Planus tipe erosif/ulseratif kronis** di mukosa bukal dan lidah yang sudah berlangsung > 3 tahun mengalami nyeri hebat dan muncul **ulkus/massa berindurasi menonjol yang tidak kunjung sembuh** di satu sisi lidah. Tindakan yang **WAJIB** segera dilakukan adalah...
-  - A. Hanya menaikkan dosis obat kumur antiseptik dan observasi 6 bulan lagi
-  - B. Mengoleskan madu atau garam ke ulkus lidah
-  - C. Memberikan antibiotik klindamisin oral 5 hari
-  - D. **Biopsi jaringan segera** pada lesi yang berindurasi/ulseratif kronis untuk **menyingkirkan transformasi maligna menjadi Karsinoma Sel Skuamosa (OSCC) rongga mulut** (risiko meningkat terutama pada liken planus oral tipe erosif/atrofik kronis, terutama pada perokok/pengguna alkohol)
-  - E. Memasang gigi tiruan baru di atas ulkus tersebut
-  - **Kunci Jawaban: D** — Liken planus oral tipe erosif kronis membawa risiko transformasi menjadi karsinoma sel skuamosa rongga mulut (~1–2% dalam beberapa tahun), sehingga lesi ulseratif/indurasi persisten wajib dibiopsi.
+13. **(Klinik)** Pada pasien **Vitiligo** yang sedang mengalami **progresi SANGAT CEPAT** (muncul banyak bercak baru setiap minggu, tanda *confetti-like depigmentation* dan fenomena Koebner aktif), intervensi sistemik jangka pendek apakah yang digunakan dermatolog untuk **segera mengerem/menghentikan penyebaran aktif**?
+  - A. Antibiotik doksisiklin 3 bulan
+  - B. Krim hidrokuinon seluruh tubuh
+  - C. Krioterapi
+  - D. **Terapi *Oral Mini-Pulse* (OMP) Kortikosteroid** (mis. Deksametason 2,5–5 mg atau Betametason oral **hanya 2 hari berturut-turut per minggu** selama 3–6 bulan) — efektif menghentikan progresi aktif dengan efek samping steroid jauh lebih minimal daripada steroid harian!
+  - E. Operasi cangkok kulit segera saat masih aktif (KONTRAINDIKASI — cangkok melanosit hanya untuk Vitiligo STABIL ≥ 1 tahun!)
+  - **Kunci Jawaban: D** — *Oral Mini-Pulse* (OMP) steroid efektif menstabilkan Vitiligo yang menyebar cepat.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Vitiligo generalisata ekstensif (> 50–80% luas permukaan tubuh)** yang tidak mengalami repigmentasi setelah terapi NB-UVB dan agen topikal/sistemik bertahun-tahun dan menginginkan keseragaman warna kulit, prosedur **depigmentasi** menggunakan **monobenzil eter hidrokuinon (MBEH)** memiliki prinsip dan implikasi permanen berikut...
-  - A. MBEH hanya memutihkan kulit selama 2 minggu dan akan kembali gelap setelah mandi
-  - B. MBEH aman digunakan pada vitiligo lokal kecil 2 cm di lengan
-  - C. **MBEH menghancurkan melanosit secara PERMANEN dan IREVERSIBEL** (baik di area yang diolesi maupun di bagian tubuh lain yang jauh melalui mekanisme imun sistemik), sehingga **hanya boleh dilakukan setelah konseling mendalam mengenai sifatnya yang permanen** dan pasien wajib **fotoproteksi seumur hidup** karena seluruh kulit menjadi rentan *sunburn* dan keganasan kulit akibat UV
-  - D. MBEH adalah obat minum oral yang bekerja menghambat tirosinase sementara
-  - E. MBEH menyembuhkan penyakit tiroid Hashimoto secara langsung
-  - **Kunci Jawaban: C** — Depigmentasi dengan MBEH bersifat ireversibel permanen dan hanya dipertimbangkan pada vitiligo sangat luas/generalisata refrakter yang sangat mengganggu psikososial setelah konseling matang.
+14. **(PPDS)** Bila seorang pasien mengalami **Vitiligo Universalis** (> 80–90% luas permukaan tubuh sudah putih depigmentasi dan gagal repigmentasi dengan NB-UVB/JAKi), terapi **depigmentasi permanen** yang disetujui FDA untuk meratakan sisa sedikit kulit normal yang tersisa adalah...
+  - A. Krim Hidrokuinon 2% biasa
+  - B. Krim Ruxolitinib
+  - C. **Krim Monobenzon (*Monobenzyl Ether of Hydroquinone* / MBEH 20%)** — menghancurkan melanosit sisa secara permanen untuk menyeragamkan warna kulit (wajib fotoproteksi ketat seumur hidup!)
+  - D. Asam Azelaik 20%
+  - E. Fototerapi NB-UVB dosis tinggi
+  - **Kunci Jawaban: C** — Monobenzon (MBEH 20%) adalah agen depigmentasi permanen khusus untuk Vitiligo Universalis luas.
 
-15. **(PPDS)** Pada pasien **Liken Planus** berat/generalisata atau **Vitiligo progresif aktif** yang refrakter terhadap terapi konvensional (steroid topikal/sistemik dan NB-UVB), golongan terapi target molekuler modern yang menargetkan jalur sinyal sitokin **IFN-γ / IL-15** pada sel T sitotoksik adalah...
-  - A. Antagonis reseptor H1 generasi pertama (klorfeniramin)
-  - B. Suplemen zat besi dan asam folat
-  - C. Beta-bloker propranolol
-  - D. Antibiotik tetrasiklin topikal
-  - E. **JAK inhibitors (*Janus Kinase inhibitors*)** (seperti **ruxolitinib krim topikal** yang telah disetujui untuk vitiligo non-segmental, atau **baricitinib / tofacitinib / upadacitinib** pada kasus liken planus berat / vitiligo refrakter) yang memblokade transduksi sinyal IFN-γ/IL-15 melalui jalur JAK-STAT
-  - **Kunci Jawaban: E** — Jalur JAK-STAT (JAK1/JAK2) memediasi sinyal IFN-γ pada vitiligo dan respons inflamasi likenoid pada liken planus, menjadikan inhibitor JAK sebagai pendekatan terapi target modern yang menjanjikan.
+15. **(PPDS)** Perbedaan perjalanan alami antara **Vitiligo Segmental** (unilateral mengikuti satu segmen/dermatom, sering pada anak) dan **Vitiligo Non-Segmental** (bilateral simetris — tersering ~90%!) adalah...
+  - A. Vitiligo segmental selalu menyebar ke seluruh tubuh seumur hidup
+  - B. Vitiligo non-segmental tidak pernah berkaitan dengan penyakit tiroid
+  - C. Keduanya memiliki asosiasi autoimun yang identik
+  - D. Vitiligo segmental tidak pernah bisa dicangkok melanosit
+  - E. **Vitiligo Segmental** muncul cepat di satu sisi tubuh lalu **cepat menjadi STABIL permanen (dalam 1–2 tahun)**, jarang berasosiasi dengan penyakit autoimun sistemik, dan merupakan **kandidat TERBAIK untuk terapi bedah Cangkok Melanosit Autologus**!
+  - **Kunci Jawaban: E** — Vitiligo segmental stabil cepat dan sangat responsif terhadap cangkok melanosit autologus.
 
 ## Referensi
 
-[^1]: PERDOSKI. Panduan Praktik Klinis Dermatologi: Gangguan Pigmentasi & Papuloskuamosa.
-[^2]: Kang S, Amagai M, Bruckner AL, et al. Fitzpatrick's Dermatology. 9th ed. McGraw Hill; 2019.
+[^1]: Taïeb A, et al. International Consensus Guidelines for the Management of Vitiligo (2023).
+[^2]: EDF / EADV S1 Guideline for the Management of Lichen Planus.

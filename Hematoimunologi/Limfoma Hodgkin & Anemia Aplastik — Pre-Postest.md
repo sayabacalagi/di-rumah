@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Limfoma Hodgkin & Anemia Aplastik
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Limfoma Hodgkin (HL) dan Anemia Aplastik** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Limfoma Hodgkin (HL) dan Anemia Aplastik (AA)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Sel patognomonik histopatologis yang menjadi ciri khas diagnosis **Limfoma Hodgkin klasik** (sering digambarkan memiliki dua inti atau inti bilobus menyerupai **mata burung hantu / *owl's eyes*** dengan anak inti mencolok) adalah...
-  - A. **Sel Reed-Sternberg (RS)** (dan sel mononuklear Hodgkin)
-  - B. Sel limfoblas dengan *Auer rods*
-  - C. Makrofag berbusa PAS-positif
-  - D. Sel plasma klonal dengan *rouleaux formation*
-  - E. Mikrosferosit dengan *Civatte bodies*
-  - **Kunci Jawaban: A** — Penemuan sel Reed-Sternberg dalam latar belakang sel inflamasi reaktif (limfosit, eosinofil, histiosit, sel plasma) adalah ciri histologis kunci Limfoma Hodgkin klasik.
+1. **(Preklinik)** Sel neoplastik raksasa berinti ganda menyerupai ***Owl's Eyes* (mata burung hantu)** dengan imunofenotip spesifik **CD15+ dan CD30+** pada biopsi eksisi KGB yang bersifat **PATOGNOMONIK** untuk **Limfoma Hodgkin Klasik** adalah...
+  - A. **Sel Reed-Sternberg (*Reed-Sternberg Cells*)** (subtipe tersering pada wanita muda dengan massa mediastinum: ***Nodular Sclerosis***!)
+  - B. Sel *Hairy* (TRAP+, *BRAF*+)
+  - C. Sel blas dengan *Auer rods* (MPO+)
+  - D. Sel *Smudge* (CD5+/CD23+)
+  - E. Sel plasma klonal *clock-face*
+  - **Kunci Jawaban: A** — Biopsi **eksisi KGB utuh** (bukan sekadar FNAB!) wajib untuk menegakkan diagnosis Limfoma Hodgkin dengan menemukan Sel Reed-Sternberg.
 
-2. **(Preklinik)** Temuan karakteristik pemeriksaan **biopsi sumsum tulang** yang menegakkan diagnosis **Anemia Aplastik** dan membedakannya dari leukemia akut atau sindrom mielodisplastik adalah...
-  - A. Hiposelularitas sumsum tulang dengan > 50% sel mieloblas ganas
-  - B. **Sumsum tulang sangat hiposeluler / kosong (< 25–30% selularitas hematopoietik, didominasi sel lemak / *fatty marrow*)** dengan morfologi sel yang tersisa normal (tanpa sel blas leukemik, fibrosis retikulin berat, maupun displasia menonjol)
-  - C. Hiperplasia eritroid masif dengan megaloblastosis di sumsum tulang
-  - D. Infiltrasi masif sel limfoplasmasitik dengan mutasi *MYD88 L265P*
-  - E. Peningkatan megakariosit raksasa atipik dengan fibrosis luas
-  - **Kunci Jawaban: B** — Pansitopenia darah tepi + sumsum tulang hiposeluler (<25–30% selularitas) tanpa infiltrat ganas atau fibrosis merupakan definisi patologis inti Anemia Aplastik.
+2. **(Preklinik)** Profil darah tepi dan temuan **Biopsi Sumsum Tulang (baku emas)** yang menegakkan diagnosis **Anemia Aplastik (AA)** (membedakannya dari MDS dan Mielofibrosis!) adalah...
+  - A. Pansitopenia dengan sumsum tulang hiperseluler dan displasia (ini MDS!)
+  - B. **Pansitopenia darah tepi (anemia, neutropenia, trombositopenia) + Retikulosit sangat rendah + Biopsi Sumsum Tulang SANGAT HIPOSELULER (< 25% selularitas, didominasi jaringan lemak kosong / *empty marrow*) TANPA sel blas, TANPA displasia berat, dan TANPA fibrosis!**
+  - C. Pansitopenia dengan *dry tap* dan fibrosis retikulin (Mielofibrosis)
+  - D. Leukositosis 150.000/µL dengan basofilia
+  - E. Trombositopenia terisolasi dengan megakariosit meningkat (ITP)
+  - **Kunci Jawaban: B** — *Empty fatty marrow* (<25% selularitas) + pansitopenia tanpa organomegali = Anemia Aplastik!
 
-3. **(Preklinik)** Subtipe histologis **Limfoma Hodgkin** yang **paling sering dijumpai** (~60–70% kasus, terutama pada dewasa muda dan wanita, sering disertai massa mediastinum anterior) adalah...
-  - A. Lymphocyte-rich classical Hodgkin lymphoma
-  - B. Lymphocyte-depleted classical Hodgkin lymphoma
-  - C. **Nodular Sclerosis Classical Hodgkin Lymphoma** (ditandai pita fibrosis kolagen membagi jaringan limfoid menjadi nodul dan sel *lacunar*)
-  - D. Burkitt lymphoma
-  - E. Mantle cell lymphoma
-  - **Kunci Jawaban: C** — *Nodular sclerosis* adalah subtipe tersering Limfoma Hodgkin dan sering menunjukkan massa di mediastinum anterior pada foto toraks.
+3. **(Preklinik)** Regimen kemoterapi **lini pertama standar klasik** untuk **Limfoma Hodgkin (HL)** (serta efek samping organ vital dari komponen **Doksorubisin** dan **Bleomisin**!) adalah...
+  - A. Regimen R-CHOP (untuk DLBCL)
+  - B. Regimen 7+3 (untuk AML)
+  - C. **Regimen ABVD** (**A**driamycin/Doksorubisin [kardiotoksik → cek LVEF!], **B**leomisin [**toksisitas fibrosis paru** → cek PFT/DLCO & hindari O2 tinggi berlebih!], **V**inblastin, dan **D**akarbazin) — atau **Nivolumab-AVD / Brentuximab-AVD** pada Stadium III–IV modern!
+  - D. Regimen BEP
+  - E. Regimen FOLFOX
+  - **Kunci Jawaban: C** — Selalu evaluasi **LVEF (Doksorubisin)** dan **PFT/DLCO (Bleomisin)** sebelum memulai ABVD!
 
-4. **(Preklinik)** Tiga gejala sistemik konstitusional yang diklasifikasikan sebagai **Gejala B (*B symptoms*)** pada Limfoma Hodgkin (dan Limfoma Non-Hodgkin) adalah...
-  - A. Batuk kering, jari tabuh, dan *Velcro crackles*
-  - B. Poliuria, polidipsia, dan penurunan berat badan
-  - C. Nyeri kepala, mual muntah, dan papiledema
-  - D. **Demam berulang > 38°C yang tidak jelas penyebabnya**, **keringat malam profus (membasahi seprai)**, dan **penurunan berat badan yang tidak disengaja > 10% dalam 6 bulan terakhir**
-  - E. Ikterus, asites, dan splenomegali
-  - **Kunci Jawaban: D** — Gejala B (demam >38°C, *drenching night sweats*, penurunan BB >10% dalam 6 bulan) menandakan beban penyakit sistemik yang lebih tinggi dan memengaruhi penentuan stadium/prognosis.
+4. **(Preklinik)** Algoritma terapi **LINI PERTAMA standar emas** untuk **Anemia Aplastik Berat (SAA)** berdasarkan **usia pasien (< 40 th vs ≥ 40 th) dan ketersediaan donor saudara cocok HLA** adalah...
+  - A. Kortikosteroid prednison tunggal untuk semua pasien (TIDAK efektif pada AA!)
+  - B. Splenektomi untuk semua pasien
+  - C. Kemoterapi ABVD
+  - D. **Usia < 40 tahun dengan donor saudara kandung cocok HLA (*Matched Sibling Donor*)**: **Transplantasi Sel Punca Hematopoietik Alogenik (*Allogeneic HSCT* — KURATIF!)**; **Usia ≥ 40 tahun atau tanpa donor cocok**: **Terapi Imunosupresi Triple (*Horse ATG + Siklosporin + Eltrombopag*)**!
+  - E. Suplemen besi dan vitamin B12 saja
+  - **Kunci Jawaban: D** — Penambahan **Eltrombopag** (TPO-RA) pada Horse ATG + Siklosporin (uji RACE, NEJM 2022) secara signifikan meningkatkan angka remisi komplet pada SAA!
 
-5. **(Preklinik)** Profil penanda permukaan imunohistokimia (**CD markers**) klasik yang paling khas untuk **Sel Reed-Sternberg** pada Limfoma Hodgkin klasik adalah...
-  - A. CD20 positif kuat, CD15 negatif, CD30 negatif
-  - B. CD34 positif kuat, TdT positif, MPO positif
-  - C. CD138 positif dengan restriksi rantai ringan kappa/lambda saja
-  - D. CD4 dan CD8 positif ganda pada sel blas
-  - E. **CD15 positif** dan **CD30 positif** (sedangkan penanda sel B matur **CD20 umumnya negatif** atau hanya lemah/fokal pada sebagian kecil sel)
-  - **Kunci Jawaban: E** — Ekspresi **CD15+ dan CD30+** (dengan CD45 negatif dan CD20 umumnya negatif) membedakan sel Reed-Sternberg dari sebagian besar Limfoma Non-Hodgkin sel B yang khas CD20+.
+5. **(Preklinik)** Tiga komponen **Gejala B** pada *staging* **Ann Arbor / Lugano** Limfoma Hodgkin (dan NHL) yang memengaruhi prognosis dan intensitas terapi adalah...
+  - A. Batuk, sesak napas, dan nyeri dada
+  - B. Nyeri tulang, hiperkalsemia, dan gagal ginjal
+  - C. Ruam kulit, artritis, dan uveitis
+  - D. Sakit kepala, muntah, dan papiledema
+  - E. **(1) Demam tak terjelaskan > 38°C** (klasik pola siklik ***Pel-Ebstein fever***), **(2) Keringat malam membasahi pakaian (*drenching night sweats*)**, dan **(3) Penurunan berat badan > 10% dalam 6 bulan terakhir**!
+  - **Kunci Jawaban: E** — Selain Gejala B, keluhan unik namun sangat spesifik (~5%) pada HL adalah **nyeri pada KGB segera setelah minum alkohol**!
 
-6. **(Preklinik)** Tanda klinis anamnesis yang sangat unik dan klasik pada sebagian kecil pasien **Limfoma Hodgkin** adalah...
-  - A. **Nyeri atau rasa ngilu pada pembesaran kelenjar getah bening yang muncul beberapa menit setelah mengonsumsi alkohol** (*alcohol-induced lymph node pain*)
-  - B. Kelenjar getah bening yang mengecil total saat berjalan kaki
-  - C. Nyeri kelenjar yang hanya muncul setelah makan gluten
-  - D. Nyeri kelenjar yang disertai keluarnya nanah setiap hari
-  - E. Kelenjar getah bening yang berdenyut sinkron dengan nadi karotis
-  - **Kunci Jawaban: A** — Nyeri pada limfonodi setelah minum alkohol adalah gejala klasik namun jarang yang hampir eksklusif dikaitkan dengan Limfoma Hodgkin.
+6. **(Preklinik)** Tiga kriteria laboratorium **Camitta** yang mendefinisikan **Anemia Aplastik BERAT (*Severe Aplastic Anemia* / SAA)** (membutuhkan minimal **2 dari 3** bersama sumsum tulang hiposeluler < 25%!) adalah...
+  - A. Hb < 12 g/dL, leukosit < 5.000, trombosit < 150.000
+  - B. **(1) Neutrofil absolut (ANC) < 500/µL**, **(2) Trombosit < 20.000/µL**, dan **(3) Retikulosit absolut < 20.000–60.000/µL (< 1%)** (disebut *Very Severe AA* bila **ANC < 200/µL**!)
+  - C. Blas > 20% dan *Auer rods*
+  - D. LDH > 2.000 dan skistosit +3
+  - E. Feritin < 10 ng/mL
+  - **Kunci Jawaban: B** — ANC <500, trombosit <20.000, retikulosit <20–60k = SAA → segera HSCT (<40 th + MSD) atau Horse ATG + CsA + Eltrombopag!
 
-7. **(Preklinik)** Mekanisme patogenesis utama pada mayoritas kasus **Anemia Aplastik didapat (idiopatik)** adalah...
-  - A. Defisiensi vitamin B12 dan asam folat akibat malabsorpsi lambung
-  - B. **Destruksi autoimun sel punca dan sel progenitor hematopoietik sumsum tulang yang dimediasi oleh limfosit T sitotoksik** (bersama pelepasan sitokin inhibitorik seperti IFN-γ dan TNF-α)
-  - C. Penumpukan zat besi di dalam eritroblas sumsum tulang
-  - D. Mutasi kromosom Philadelphia t(9;22) pada sel mieloid
-  - E. Hemolisis intravaskular akibat antibodi IgM dingin
-  - **Kunci Jawaban: B** — Respons positif tinggi (~60–70%) terhadap terapi imunosupresif (ATG + siklosporin) membuktikan bahwa sebagian besar Anemia Aplastik didapat dimediasi oleh serangan imun sel T terhadap sel punca darah.
+7. **(Preklinik)** Mengapa **Biopsi Eksisi KGB utuh** (bukan sekadar FNAB jarum halus!) menjadi **standar emas diagnostik** untuk **Limfoma Hodgkin**?
+  - A. **Karena sel ganas Reed-Sternberg hanya berjumlah < 1–5% dari seluruh massa KGB** (sisanya adalah sel radang reaktif normal!), sehingga FNAB sering gagal menangkap sel Reed-Sternberg maupun arsitektur KGB (mis. pita kolagen *Nodular Sclerosis*)!
+  - B. Karena FNAB memicu penyebaran Limfoma Hodgkin ke otak
+  - C. Karena jarum FNAB tidak bisa menembus KGB leher
+  - D. Karena sel Reed-Sternberg hanya ada di darah tepi
+  - E. Karena pasien harus dioperasi pengangkatan seluruh KGB leher
+  - **Kunci Jawaban: A** — Selalu lakukan **biopsi eksisi KGB** untuk menegakkan diagnosis Limfoma Hodgkin maupun Non-Hodgkin.
 
-8. **(Preklinik)** Empat huruf singkatan regimen kemoterapi kombinasi **lini pertama** klasik yang menjadi standar emas terapi **Limfoma Hodgkin** adalah...
-  - A. **ABVD**: **A**driamycin (Doksorubisin), **B**leomycin, **V**inblastine, dan **D**acarbazine
-  - B. R-CHOP: Rituximab, Cyclophosphamide, Doxorubicin, Vincristine, Prednisone
-  - C. EMA-CO: Etoposide, Methotrexate, Actinomycin D, Cyclophosphamide, Vincristine
-  - D. FOLFOX: Folinic acid, Fluorouracil, Oxaliplatin
-  - E. BEP: Bleomycin, Etoposide, Cisplatin
-  - **Kunci Jawaban: A** — Regimen **ABVD** (sering dipandu hasil *interim PET-CT* setelah 2 siklus untuk menentukan perlu tidaknya radioterapi atau eskalasi) adalah tulang punggung terapi Limfoma Hodgkin klasik dengan angka kesembuhan >80–90% pada stadium awal.
-
-9. **(Preklinik)** Kelainan klonal sel punca hematopoietik yang sering ditemukan koeksis (~30–50% kasus) pada pasien **Anemia Aplastik** (akibat mutasi somatik gen ***PIGA*** yang menghilangkan jangkar GPI protein pelindung komplemen CD55 dan CD59 pada permukaan sel darah) adalah...
-  - A. Polisitemia Vera (*JAK2* V617F)
-  - B. Mieloma Multipel
-  - C. **Paroxysmal Nocturnal Hemoglobinuria (PNH)** (ditandai hemolisis intravaskular, hemoglobinuria/urin gelap terutama pagi hari, dan risiko trombosis vena atipikal)
-  - D. Hemofilia A
+8. **(Preklinik)** Kelainan klonal sel punca yang sangat sering **berkoeksistensi / tumpang tindih** dengan **Anemia Aplastik** (sehingga wajib diskrining dengan ***Flow Cytometry* CD55/CD59 (FLAER)** pada semua pasien baru AA!) adalah...
+  - A. Polisitemia vera
+  - B. Hemofilia A
+  - C. ***Paroxysmal Nocturnal Hemoglobinuria* (PNH)** (defek gen *PIGA* → hilangnya protein GPI-anchored CD55/CD59 → hemolisis komplemen & trombosis vena!)
+  - D. Talasemia mayor
   - E. Penyakit von Willebrand
-  - **Kunci Jawaban: C** — Klona PNH sering terdeteksi dengan *flow cytometry* darah tepi pada pasien Anemia Aplastik (dan sebaliknya hipoplasia sumsum tulang sering menyertai PNH); bila PNH hemolitik simtomatik/trombotik, dapat diterapi **ekulizumab/ravulizumab**.
+  - **Kunci Jawaban: C** — Skrining klon PNH (FLAER) dan Anemia Fanconi (uji DEB pada usia <40 th) wajib pada setiap evaluasi Anemia Aplastik baru!
 
-10. **(Preklinik)** Pemeriksaan pencitraan **baku emas** untuk penentuan stadium (*staging*) dan evaluasi respons metabolik terapi pada pasien **Limfoma Hodgkin** adalah...
-  - A. Foto polos abdomen 3 posisi
-  - B. USG Doppler karotis
-  - C. MRI sendi panggul
-  - D. Kolonoskopi virtual
-  - E. ***[18F]FDG-PET/CT* (*Fluorodeoxyglucose Positron Emission Tomography / CT*)** (menggunakan kriteria respons **Deauville 5-point scale**)
-  - **Kunci Jawaban: E** — Sel Reed-Sternberg dan sel penyerta pada Limfoma Hodgkin memiliki ambilan FDG yang sangat tinggi sehingga **PET/CT** adalah standar emas *staging* (Lugano) dan penilaian respons awal/akhir terapi.
+9. **(Preklinik)** Dua komplikasi jangka panjang penting pada **penyintas muda Limfoma Hodgkin** yang dulu menerima **Radioterapi dada/mantle** dan **Doksorubisin** (sehingga wajib surveilans jangka panjang!) adalah...
+  - A. Batu ginjal dan gout
+  - B. Skabies dan tinea
+  - C. Penyakit Parkinson dan Alzheimer
+  - D. **Kanker Payudara sekunder dini** (wanita pascaradiasi dada usia < 30 th wajib skrining **Mamografi + MRI Payudara tahunan** mulai 8 tahun pascaradiasi!), **Penyakit Arteri Koroner prematur / kardiomiopati**, dan **Hipotiroidisme pascaradiasi**!
+  - E. Otosklerosis dan BPPV
+  - **Kunci Jawaban: D** — Keberhasilan tinggi penyembuhan HL (>85–90%) membuat pencegahan dan skrining efek samping jangka panjang (*survivorship care*) sangat krusial!
+
+10. **(Preklinik)** Faktor paparan obat/lingkungan klasik yang terkenal dapat memicu **Anemia Aplastik Didapat** meliputi...
+  - A. Parasetamol, amoksisilin, dan vitamin C
+  - B. Metformin, amlodipin, dan atorvastatin
+  - C. Omeprazol, loratadin, dan salbutamol
+  - D. Aspirin dan klopidogrel
+  - E. **Kloramfenikol, Karbamazepin/Fenitoin, Sulfonamid, NSAID (fenilbutazon), pelarut kimia Benzena, radiasi pengion, dan pasca-Hepatitis virus seronegatif** (meski > 70% bersifat idiopatik autoimun!)
+  - **Kunci Jawaban: E** — Selalu telusuri riwayat obat, paparan kimia (benzena), dan hepatitis baru pada pasien Anemia Aplastik.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 24 tahun datang dengan benjolan tidak nyeri berdiameter 3 cm di regio supraklavikular kiri sejak 2 bulan, keringat malam yang membasahi seprai, demam hilang timbul 38,5°C, dan berat badan turun 12% dalam 5 bulan; foto toraks menunjukkan pelebaran mediastinum anterior, dan biopsi KGB memastikan *Nodular Sclerosis Classical Hodgkin Lymphoma* dengan sel Reed-Sternberg (CD15+, CD30+). Sebelum memulai regimen kemoterapi **ABVD**, langkah *staging* dan pencegahan toksisitas organ yang tepat adalah...
-  - A. Langsung mulai radioterapi seluruh tubuh tanpa staging PET/CT dan tanpa pemeriksaan paru/jantung
-  - B. Lakukan ***staging* dengan [18F]FDG-PET/CT** (dan biopsi sumsum tulang bila diindikasikan), periksa **fungsi jantung (ekokardiografi — karena doksorubisin berisiko kardiotoksisitas)** dan **fungsi paru (spirometri/DLCO — karena bleomisin berisiko toksisitas paru/fibrosis)**, serta mulai kemoterapi **ABVD**
-  - C. Berikan antibiotik amoksisilin-klavulanat 14 hari karena limfadenopati pasti infeksi bakteri
-  - D. Lakukan splenektomi diagnostik wajib pada setiap pasien stadium awal
-  - E. Berikan prednison oral tunggal tanpa kemoterapi
-  - **Kunci Jawaban: B** — Evaluasi fungsi jantung (doksorubisin) dan fungsi paru (bleomisin) serta *staging* FDG-PET/CT merupakan bagian standar sebelum memulai ABVD.
+11. **(Klinik)** Wanita 24 tahun datang dengan benjolan kenyal tidak nyeri di leher kiri dan supraklavikula sejak 3 bulan, disertai keringat malam hebat dan BB turun 7 kg; foto toraks menunjukkan massa mediastinum anterior, dan biopsi eksisi KGB memastikan **Limfoma Hodgkin Klasik tipe *Nodular Sclerosis* (Sel Reed-Sternberg CD15+, CD30+)** Stadium IIB. Tata laksana lini pertama terbaik adalah...
+  - A. Observasi *watchful waiting* saja
+  - B. **Cek LVEF (ekokardiografi), PFT/DLCO, tes kehamilan, dan konseling preservasi fertilitas**, lalu mulai **Kemoterapi ABVD** (dipandu ***Interim PET-CT* setelah 2 siklus** — uji RATHL: bila PET negatif, **Bleomisin dapat dihentikan [AVD]** pada siklus 3–6 untuk menghindari toksisitas paru!)
+  - C. Lakukan operasi reseksi KGB radikal tanpa kemoterapi
+  - D. Mulai kemoterapi R-CHOP
+  - E. Berikan antibiotik OAT 6 bulan
+  - **Kunci Jawaban: B** — Strategi *PET-adapted* (uji RATHL: ABVD × 2 → PET negatif → AVD) mempertahankan kesembuhan tinggi sambil menghilangkan risiko fibrosis paru Bleomisin!
 
-12. **(Klinik)** Wanita 22 tahun datang dengan lemas berat, gusi berdarah, dan demam; lab menunjukkan **pansitopenia berat**: Hb **6,2 g/dL**, neutrofil absolut (**ANC**) **320/µL**, trombosit **14.000/µL**, retikulosit sangat rendah (< 10.000/µL), dan biopsi sumsum tulang menunjukkan **hiposelularitas ~15%** tanpa sel ganas maupun fibrosis, serta **memiliki saudara kandung (*HLA-matched sibling donor*) yang cocok**. Terapi **definitif kuratif lini pertama** yang paling direkomendasikan untuk pasien muda (< 40 tahun) dengan *Severe Aplastic Anemia* (SAA) dan donor saudara kandung cocok adalah...
-  - A. **Hematopoietic Stem Cell Transplantation (HSCT / transplantasi sumsum tulang alogenik)** dari *HLA-matched sibling donor* (pilihan kuratif lini pertama terbaik pada usia < 40 tahun dengan donor cocok)
-  - B. Pemberian tablet zat besi oral dan asam folat saja
-  - C. Transfusi PRC dan trombosit rutin selamanya tanpa terapi definitif
-  - D. Pemberian kemoterapi ABVD 6 siklus
-  - E. Splenektomi segera sebagai terapi kuratif utama
-  - **Kunci Jawaban: A** — Pada pasien muda (<40 tahun) dengan SAA yang memiliki *HLA-matched sibling donor*, transplantasi sel punca hematopoietik alogenik menawarkan potensi penyembuhan tinggi dengan kesintasan jangka panjang sangat baik.
+12. **(Klinik)** Pria 28 tahun datang dengan pucat, petekie, dan sariawan berulang; Hb 7,2 g/dL, **ANC 320/µL (< 500)**, **trombosit 12.000/µL (< 20.000)**, retikulosit 0,2%, tidak ada organomegali, biopsi sumsum tulang menunjukkan **selularitas 10% penuh lemak tanpa blas/displasia**, uji Fanconi (DEB) negatif (**Severe Aplastic Anemia / SAA**); ia memiliki saudara kandung laki-laki dengan **HLA cocok penuh (10/10)**. Terapi kuratif lini pertama terbaik adalah...
+  - A. **Transplantasi Sel Punca Hematopoietik Alogenik (*Allogeneic HSCT*) dari saudara kandung cocok HLA** (pilihan kuratif nomor satu untuk usia < 40 tahun — pastikan semua transfusi darah pra-HSCT **leukoreduksi & DIIRADIASI** dan **JANGAN memakai darah donor dari keluarga** agar tidak memicu sensitisasi penolakan graft!)
+  - B. Prednison oral 60 mg/hari selama 6 bulan
+  - C. Terapi besi dan asam folat
+  - D. Splenektomi
+  - E. Kemoterapi ABVD
+  - **Kunci Jawaban: A** — Pada SAA usia <40 tahun dengan *Matched Sibling Donor*, *Allogeneic HSCT* adalah terapi kuratif lini pertama (kesintasan >80–90%)!
 
-13. **(Klinik)** Pada pasien **Anemia Aplastik** yang mengalami **neutropenia berat (ANC < 500/µL)** dan datang ke IGD dengan **demam tinggi (38,8°C)** (*febrile neutropenia*), langkah tata laksana emergensi yang **WAJIB** segera dilakukan adalah...
-  - A. Menunggu hasil kultur darah selama 48 jam sebelum memberikan antibiotik
-  - B. Memberikan kortikosteroid prednison oral dosis tinggi
-  - C. Memulangkan pasien dengan parasetamol oral bila tidak ada batuk
-  - D. Segera melakukan **pemeriksaan fisik terarah (hindari colok dubur bila neutropenia/trombositopenia berat)**, ambil kultur darah & fokus infeksi, dan **segera berikan antibiotik intravena empiris spektrum luas anti-pseudomonal** (mis. **sefepim, piperasilin-tazobaktam, atau meropenem** — ditambah vankomisin bila ada indikasi infeksi kateter/kulit/instabilitas) dalam **< 1 jam**
-  - E. Memberikan transfusi granulosit rutin pada semua pasien demam neutropenia
-  - **Kunci Jawaban: D** — *Febrile neutropenia* adalah kegawatdaruratan infeksi karena respons inflamasi lokal sering tumpul/tidak tampak akibat kurangnya neutrofil; antibiotik antipseudomonal IV segera (<1 jam) menyelamatkan nyawa.
+13. **(Klinik)** Pria 58 tahun terdiagnosis **Severe Aplastic Anemia (SAA)** (tidak layak HSCT lini pertama karena usia ≥ 40 th & tanpa donor saudara). Regimen terapi imunosupresi **lini pertama standar emas** (uji **RACE, NEJM 2022**) adalah...
+  - A. Prednison tunggal
+  - B. Rituksimab tunggal
+  - C. Imatinib oral
+  - D. **Kombinasi Triple: *Horse* ATG (*Anti-Thymocyte Globulin*) IV + Siklosporin oral + Eltrombopag oral** (plus profilaksis infeksi jamur/bakteri saat neutropenia berat!)
+  - E. Kemoterapi 7+3
+  - **Kunci Jawaban: D** — *Horse ATG + Cyclosporine + Eltrombopag* adalah standar emas imunosupresi SAA pada usia ≥40 th atau tanpa donor cocok.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Severe Aplastic Anemia (SAA)** yang **tidak memiliki *HLA-matched sibling donor*** atau berusia **> 40 tahun** (sehingga menjalani **Terapi Imunosupresif / IST**), kombinasi terapi lini pertama modern berbasis uji klinis (**RACE trial**) yang terbukti meningkatkan angka respons hematologis dan *event-free survival* secara bermakna adalah...
-  - A. Monoterapi siklosporin oral saja tanpa ATG maupun agonis reseptor trombopoietin
-  - B. Kombinasi metotreksat + hidroksiklorokuin + prednisolon
-  - C. **Triple immunosuppressive therapy**: **Anti-Thymocyte Globulin (hATG — *horse ATG*)** + **Siklosporin** + **Eltrombopag** (agonis reseptor trombopoietin oral yang merangsang proliferasi langsung sel punca hematopoietik)
-  - D. Terapi besi intravena dosis tinggi dan eritropoietin
-  - E. Kemoterapi sitarabin + daunorubisin (7+3)
-  - **Kunci Jawaban: C** — Penambahan **eltrombopag** pada standar *horse ATG + cyclosporine* (uji RACE) meningkatkan *overall & complete hematologic response* secara bermakna pada SAA yang tidak menjalani HSCT lini pertama.
+14. **(PPDS)** Pada pasien **Limfoma Hodgkin Stadium Lanjut (Stadium III–IV)**, hasil uji klinis monumental **SWOG S1826 (NEJM 2024)** menetapkan kombinasi imunoterapi lini pertama baru yang **mengungguli BV-AVD maupun ABVD** (dengan *PFS* 2 tahun >92% dan toksisitas neuropati jauh lebih rendah!), yaitu...
+  - A. R-CHOP + Rituksimab
+  - B. ABVD + Radioterapi seluruh tubuh
+  - C. **Nivolumab (anti-PD-1) DITAMBAH AVD (Nivo-AVD)** (karena sel Reed-Sternberg memiliki amplifikasi kromosom 9p24.1 yang mengekspresikan **PD-L1/PD-L2 secara ekstrem tinggi**, menjadikan HL tumor paling responsif terhadap anti-PD-1!)
+  - D. Imatinib + AVD
+  - E. Venetoklaks + Obinutuzumab
+  - **Kunci Jawaban: C** — **Nivolumab + AVD (Nivo-AVD)** (SWOG S1826) kini menjadi standar emas baru lini pertama Limfoma Hodgkin Stadium III–IV!
 
-15. **(PPDS)** Pada pasien **Limfoma Hodgkin klasik stadium lanjut (Stadium III/IV)**, bagaimana perbandingan regimen kemoterapi modern **BreCADD / BrECADD** atau **A+AVD** (*Brentuximab Vedotin + Doxorubicin, Vinblastine, Dacarbazine*) dibandingkan **ABVD klasik**, dan mengapa **Bleomisin** sering dihilangkan/dihindari pada pasien dengan risiko toksisitas paru?
-  - A. Bleomisin dihilangkan karena menyebabkan kebotakan permanen pada 100% pasien
-  - B. Brentuximab vedotin adalah obat antijamur oral untuk profilaksis pneumonia
-  - C. A+AVD hanya digunakan untuk Limfoma Hodgkin yang sudah kebal terhadap semua obat
-  - D. ABVD tidak lagi digunakan sama sekali pada stadium mana pun
-  - E. **Brentuximab vedotin** adalah *antibody-drug conjugate* anti-**CD30** (membawa toksin MMAE langsung ke sel Reed-Sternberg); pada uji **ECHELON-1**, **A+AVD** (menghilangkan **Bleomisin**) menurunkan risiko **toksisitas paru berat / pneumonitis interstisial/fibrosis paru** secara drastis serta memperbaiki *overall survival* pada Stadium III/IV (sedangkan bila memakai **ABVD**, hindari pemberian $FiO_2$ tinggi yang tidak perlu dan waspadai *bleomycin pulmonary toxicity*)
-  - **Kunci Jawaban: E** — Targeting CD30 pada sel Reed-Sternberg dengan *brentuximab vedotin* memungkinkan penghilangan bleomisin pada Stadium III/IV (A+AVD) sehingga mengurangi risiko toksisitas paru fatal akibat bleomisin.
+15. **(PPDS)** Pada **Anemia Aplastik**, mengapa **Horse ATG (ATG Kuda)** secara signifikan **LEBIH UNGGUL** daripada **Rabbit ATG (ATG Kelinci)** sebagai terapi imunosupresi lini pertama (uji **Scheinberg et al., NEJM**)?
+  - A. Karena ATG kelinci terlalu murah
+  - B. Karena ATG kuda diberikan secara oral
+  - C. Karena ATG kelinci menyebabkan hipertensi
+  - D. Keduanya memiliki efikasi yang 100% sama
+  - E. Karena uji klinis acak NIH (NEJM) membuktikan **Horse ATG memberikan angka respons hematologis (68% vs 37%) dan kesintasan 3 tahun (96% vs 76%) yang JAUH LEBIH TINGGI** dibanding Rabbit ATG sebagai lini pertama SAA!
+  - **Kunci Jawaban: E** — Pemilihan **Horse ATG** (bukan Rabbit ATG) bersama Siklosporin + Eltrombopag adalah detail penting hematologi klinik.
 
 ## Referensi
 
-[^1]: NCCN Clinical Practice Guidelines in Oncology: Hodgkin Lymphoma.
-[^2]: BSH / International Consensus Guidelines for the Diagnosis and Management of Aplastic Anaemia.
+[^1]: NCCN / ESMO Clinical Practice Guidelines: Hodgkin Lymphoma (HL).
+[^2]: BSH / EBMT Guidelines for the Diagnosis and Management of Adult Aplastic Anaemia (AA).
