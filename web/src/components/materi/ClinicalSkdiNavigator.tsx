@@ -168,6 +168,26 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "ASD, ADHD, cerebral palsy, serta sindrom neurokutaneus (TSC, NF, Sturge-Weber).",
   "neuro-oftalmologi & vestibular":
     "Neuritis optik, papilledema, vertigo sentral, vestibular migrain, dan gangguan pendengaran neurologis.",
+  "esofagus":
+    "Gangguan motilitas dan struktural esofagus, GERD, esofagitis, neoplasma esofagus, serta perdarahan varises atau Mallory-Weiss.",
+  "lambung & duodenum":
+    "Gastritis akut-kronik, gastropati NSAID, ulkus peptikum, dispepsia, gastroparesis, sindrom Zollinger-Ellison, dan perdarahan SCBA.",
+  "usus halus":
+    "Gangguan absorpsi (celiac, intoleransi laktosa, SIBO, Whipple), enteritis, obstruksi usus halus, iskemia mesenterika, dan neoplasma.",
+  "kolon & rektum":
+    "IBD (kolitis ulseratif, Crohn), IBS, divertikular, kolitis, perdarahan SCBB, volvulus-obstruksi kolon, kanker kolorektal, dan anorektal.",
+  "hati":
+    "Hepatitis virus-autoimun-toksik, sirosis kompensata-dekompensata, ALD, HCC, MASLD/MASH, gagal hati, vaskular hati, dan abses hati.",
+  "bilier":
+    "Kolelitiasis, kolesistitis akut-kronik, koledokolitiasis, kolangitis, diskinesia bilier, dan kanker kandung empedu.",
+  "pankreas":
+    "Pankreatitis akut-kronik, neoplasma pankreas, komplikasi pankreatitis, serta insufisiensi pankreas eksokrin.",
+  "infeksi & parasit gastrointestinal":
+    "Diare infektif, infeksi bakteri dan parasit usus (amebiasis, giardiasis, kecacingan), TB GI, serta infeksi virus enterik.",
+  "peritoneum & rongga abdomen":
+    "Peritonitis (SBP, sekunder, tersier), asites transudat-eksudat, pneumoperitoneum & perforasi, serta neoplasma peritoneum.",
+  "apendisitis & akut abdomen":
+    "Apendisitis akut-komplikata-kronik, pendekatan akut abdomen dan kolik abdomen, serta mual-muntah berulang.",
 };
 
 const SKDI_PRIORITY = [
@@ -245,6 +265,16 @@ const SKDI_PRIORITY = [
   "neuropati perifer",
   "gangguan perkembangan & neurokutaneus",
   "neuro-oftalmologi & vestibular",
+  "esofagus",
+  "lambung & duodenum",
+  "usus halus",
+  "kolon & rektum",
+  "hati",
+  "bilier",
+  "pankreas",
+  "infeksi & parasit gastrointestinal",
+  "peritoneum & rongga abdomen",
+  "apendisitis & akut abdomen",
 ];
 
 function getSkdiRank(name: string): number {
