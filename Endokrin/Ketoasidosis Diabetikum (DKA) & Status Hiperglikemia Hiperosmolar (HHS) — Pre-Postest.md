@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Ketoasidosis Diabetikum (DKA) & Status Hiperglikemia Hiperosmolar (HHS)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Ketoasidosis Diabetikum (DKA) dan Status Hiperglikemia Hiperosmolar (HHS)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Kegawatdaruratan Hiperglikemia: Ketoasidosis Diabetikum (DKA) dan Status Hiperglikemia Hiperosmolar (HHS)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Mengapa pasien **HHS** pada DM tipe 2 umumnya **TIDAK mengalami ketoasidosis berat** (pH > 7,30, keton minimal) meskipun kadar glukosa darahnya jauh lebih tinggi (> 600 mg/dL) dibanding DKA?
-  - A. Karena masih ada **sedikit cadangan sekresi insulin endogen** yang cukup untuk **menekan lipolisis dan ketogenesis hepatik**, namun tidak cukup untuk mengontrol hiperglikemia dan mencegah diuresis osmotik masif
-  - B. Karena pasien DM tipe 2 tidak memiliki jaringan lemak
-  - C. Karena glukosa > 600 mg/dL langsung menetralisir asam keton
-  - D. Karena ginjal pasien HHS memproduksi bikarbonat berlebih
-  - E. Karena HHS disebabkan oleh kelebihan insulin
-  - **Kunci Jawaban: A** — Ambang kadar insulin untuk menghambat lipolisis/ketogenesis jauh lebih rendah daripada ambang untuk menurunkan glukosa darah.
+1. **(Preklinik)** Perbedaan kriteria laboratorium kunci antara **Ketoasidosis Diabetikum (DKA)** dan **Status Hiperglikemia Hiperosmolar (HHS)** menurut konsensus **ADA/EASD 2024** adalah...
+  - A. **DKA**: glukosa > 200–250 mg/dL, **pH arteri < 7,30**, **$HCO_3^- < 18$ mEq/L**, **Anion Gap tinggi**, dan **Keton (β-hidroksibutirat ≥ 3 mmol/L) POSITIF KUAT**; **HHS**: **glukosa EKSTREM > 600 mg/dL**, **Osmolalitas efektif > 300–320 mOsm/kg**, namun **pH > 7,30, $HCO_3^- > 18$ mEq/L, dan keton negatif/minimal**!
+  - B. HHS selalu memiliki pH < 7,0 dan keton +4
+  - C. DKA selalu memiliki glukosa > 1.000 mg/dL tanpa keton
+  - D. Keduanya selalu memiliki Anion Gap normal
+  - E. DKA hanya terjadi pada lansia > 75 tahun
+  - **Kunci Jawaban: A** — Pada HHS, sisa sedikit insulin endogen masih cukup menekan lipolisis/ketogenesis namun tidak cukup mencegah hiperglikemia ekstrem & diuresis osmotik masif.
 
-2. **(Preklinik)** Langkah tata laksana **PERTAMA** yang paling mendesak pada menit-menit awal penanganan **DKA maupun HHS** di IGD adalah...
-  - A. Bolus natrium bikarbonat IV 200 mEq
-  - B. **Resusitasi cairan kristaloid intravena agresif** (NaCl 0,9% atau kristaloid seimbang 1–1,5 L pada jam pertama) untuk memulihkan perfusi jaringan, menurunkan hormon stres, dan menurunkan glukosa
-  - C. Langsung menyuntikkan insulin IV sebelum memeriksa kalium dan cairan
-  - D. Pemberian metformin oral
-  - E. Hemodialisis emergensi
-  - **Kunci Jawaban: B** — Ekspansi volume intravaskular adalah langkah nomor satu pada DKA (defisit ~4–6 L) maupun HHS (defisit ~8–10 L).
+2. **(Preklinik)** Aturan keamanan elektrolit yang **MUTLAK WAJIB** diperiksa **SEBELUM memulai infus Insulin IV** pada pasien **DKA / HHS** (karena insulin langsung mendorong kalium masuk ke dalam sel dan dapat memicu henti jantung hipokalemia!) adalah...
+  - A. Kadar kalsium serum
+  - B. **Kadar Kalium ($K^+$) serum**: bila **$K^+ < 3,3–3,5$ mEq/L**, **TUNDA INSULIN sementara dan berikan koreksi KCl IV terlebih dahulu** sampai $K^+ \ge 3,5$ mEq/L; bila $K^+$ 3,5–5,2 mEq/L → mulai insulin BERSAMAAN dengan KCl 20–40 mEq/L di cairan infus!
+  - C. Kadar asam urat serum
+  - D. Kadar feritin serum
+  - E. Kadar bilirubin total
+  - **Kunci Jawaban: B** — Meskipun $K^+$ awal pasien DKA sering tampak normal/tinggi (akibat asidosis), **total kalium tubuh sebenarnya SANGAT KURANG** — selalu cek $K^+$ sebelum insulin!
 
-3. **(Preklinik)** Aturan keamanan elektrolit yang **MUTLAK WAJIB** dipatuhi terkait kadar **Kalium ($K^+$) serum** sebelum memulai infus **Insulin IV** pada DKA/HHS adalah...
-  - A. Mulai insulin IV terlebih dahulu walau kalium 2,5 mEq/L
-  - B. Kalium tidak pernah turun saat pemberian insulin
-  - C. **JANGAN memulai infus insulin jika $K^+$ serum < 3,3–3,5 mEq/L**; berikan penggantian **KCl intravena terlebih dahulu** sampai $K^+ \ge 3,5$ mEq/L baru mulai insulin (karena insulin mendorong $K^+$ masuk ke dalam sel dan dapat memicu hipokalemia berat/henti jantung fatal!)
-  - D. Kalium hanya boleh diberikan bila kalium > 6,0 mEq/L
-  - E. Gunakan furosemid IV bersama insulin
-  - **Kunci Jawaban: C** — Meski kalium serum awal DKA sering tampak normal/tinggi akibat asidosis, **total kalium tubuh selalu sangat terkuras**; memberi insulin saat $K^+ < 3,3$ mEq/L sangat mematikan.
+3. **(Preklinik)** Langkah tindakan **PERTAMA yang wajib langsung dimulai di menit pertama** di IGD pada pasien **DKA maupun HHS** (bahkan sebelum hasil kalium keluar untuk insulin!) adalah...
+  - A. Bolus natrium bikarbonat 150 mEq rutin
+  - B. Bolus insulin 50 unit IV
+  - C. **Resusitasi Cairan Kristaloid IV (NaCl 0,9% atau RL 1–1,5 liter / 15–20 mL/kg pada jam pertama)** — langsung memulihkan perfusi ginjal dan menurunkan gula darah ~20–30% lewat hemodilusi & glukosuria!
+  - D. Pemberian furosemid IV
+  - E. Pemberian dekstrosa 40%
+  - **Kunci Jawaban: C** — Cairan IV adalah langkah #1; diikuti pengecekan $K^+$ (#2) lalu infus Insulin IV (#3)!
 
-4. **(Preklinik)** Pola pernapasan klasik yang dalam, cepat, dan teratur sebagai kompensasi respiratorik terhadap asidosis metabolik berat pada **DKA** disebut...
-  - A. Pernapasan Cheyne-Stokes
-  - B. Pernapasan Biot
-  - C. Stridor inspirasi
-  - D. **Pernapasan Kussmaul** (sering disertai napas berbau buah/aseton)
-  - E. Apnea obstruktif
-  - **Kunci Jawaban: D** — Pernapasan Kussmaul berusaha membuang $CO_2$ sebanyak mungkin untuk mengompensasi asidosis metabolik *high anion gap*.
+4. **(Preklinik)** Mengapa saat kadar glukosa darah pasien **DKA** turun mencapai **200–250 mg/dL**, dokter **TIDAK BOLEH langsung menghentikan infus Insulin IV**, melainkan **menambahkan Dekstrosa (D5%) ke dalam cairan infus**?
+  - A. Karena pasien butuh kalori tinggi untuk tidur
+  - B. Karena glukosa 200 mg/dL berarti DKA sudah 100% sembuh
+  - C. Karena insulin tidak boleh dihentikan selamanya
+  - D. Karena **resolusi DKA ditentukan oleh MENUTUPNYA ANION GAP & HILANGNYA KETOSIS (pH ≥ 7,30, $HCO_3^- \ge 18$, β-hidroksibutirat < 0,6), BUKAN sekadar normalnya gula darah!** — menambahkan D5% memungkinkan infus insulin tetap jalan (0,05 U/kg/jam) untuk membersihkan sisa keton tanpa memicu hipoglikemia!
+  - E. Karena D5% menurunkan kalium
+  - **Kunci Jawaban: D** — Kriteria resolusi DKA: **Glukosa < 200 + pH ≥ 7,30 + $HCO_3^- \ge 18$ + Keton/Anion Gap normal**; saat beralih ke insulin subkutan, wajib ***overlap* 1–2 jam** sebelum mematikan pompa insulin IV!
 
-5. **(Preklinik)** Golongan obat diabetes oral modern yang secara terkenal dapat memicu ***Euglycemic DKA*** (ketoasidosis metabolik *high anion gap* + ketonemia tinggi padahal **glukosa darah < 200–250 mg/dL!**) terutama saat sakit akut, puasa, atau perioperatif adalah...
+5. **(Preklinik)** Kelas obat diabetes oral modern yang terkenal dapat memicu **Euglycemic DKA (DKA dengan kadar glukosa darah NORMAL/hanya sedikit naik < 200–250 mg/dL!)** — terutama saat pasien sakit akut, puasa, atau perioperatif — adalah...
   - A. Metformin
-  - B. Sulfonilurea (glibenklamid)
-  - C. DPP-4 inhibitor (sitagliptin)
-  - D. Tiazolidinedion (pioglitazon)
-  - E. **SGLT2 inhibitor** (empagliflozin, dapagliflozin, kanagliflozin — wajib dihentikan 3–4 hari sebelum operasi elektif atau saat sakit akut!)
-  - **Kunci Jawaban: E** — SGLT2i membuang glukosa lewat urin sehingga gula darah tampak hampir normal padahal defisiensi insulin dan ketogenesis sedang berlangsung hebat.
+  - B. Sulfonilurea (Glibenklamid)
+  - C. Sitagliptin (DPP-4i)
+  - D. Pioglitazon
+  - E. **SGLT2 Inhibitor (Empagliflozin, Dapagliflozin, Canagliflozin)** — wajib **dihentikan sementara (*sick-day rules* / 3–4 hari sebelum operasi!)** dan tetap diterapi seperti DKA biasa (cairan + insulin + D5% sejak awal)!
+  - **Kunci Jawaban: E** — Selalu cek keton darah & AGD pada pengguna SGLT2i yang mual/muntah/sesak meskipun glukosa darahnya hanya 160 mg/dL!
 
-6. **(Preklinik)** Badan keton yang paling dominan (~75–80%) diproduksi pada fase akut **DKA** (dan menjadi baku emas pemantauan resolusi ketosis dibanding tes dipstik urin nitroprusid yang hanya mendeteksi asetoasetat) adalah...
-  - A. Aseton bebas
-  - B. **Beta-hidroksibutirat (β-OHB)** kapiler/serum
-  - C. Asam laktat
-  - D. Asam urat
-  - E. Asam empedu
-  - **Kunci Jawaban: B** — Selama terapi DKA, β-hidroksibutirat dikonversi kembali menjadi asetoasetat sehingga dipstik urin bisa tampak tetap positif palsu saat DKA sebenarnya sudah membaik; ukur **β-hidroksibutirat darah**.
+6. **(Preklinik)** Kapan pemberian **Natrium Bikarbonat ($NaHCO_3$) IV** baru dipertimbangkan secara terbatas pada **DKA** menurut pedoman **ADA** (karena pemberian bikarbonat rutin justru memperburuk hipokalemia, asidosis SSP paradoks, dan edema serebri!)?
+  - A. Pada semua pasien DKA dengan pH < 7,30
+  - B. **Hanya pada asidosis metabolik ekstrem mengancam jiwa dengan pH arteri < 6,9–7,0** (untuk mencegah depresi kontraktilitas miokard berat!)
+  - C. Pada semua pasien HHS
+  - D. Sebagai pengganti insulin
+  - E. Bikarbonat diberikan secara oral
+  - **Kunci Jawaban: B** — Pada pH ≥ 7,0, terapi cairan + insulin saja sudah menghentikan produksi keton dan meregenerasi bikarbonat secara alami.
 
-7. **(Preklinik)** Ketika kadar glukosa darah pasien **DKA** turun mencapai **≤ 250 mg/dL** namun **asidosis (anion gap) dan ketosis BELUM tuntas**, penyesuaian infus yang benar adalah...
-  - A. **Tambahkan cairan mengandung dekstrosa (D5% + NaCl 0,45%)** dan turunkan laju infus insulin (0,05 U/kg/jam) — **JANGAN menghentikan infus insulin** sebelum ketoasidosis (anion gap & keton) benar-benar selesai!
-  - B. Hentikan segera infus insulin karena gula darah sudah 240 mg/dL
-  - C. Berikan glukagon IM dan hentikan seluruh infus
-  - D. Naikkan dosis insulin tiga kali lipat tanpa dekstrosa
-  - E. Ganti langsung ke metformin oral
-  - **Kunci Jawaban: A** — Insulin dibutuhkan untuk menghentikan ketogenesis dan menutup *anion gap*; dekstrosa ditambahkan hanya untuk mencegah hipoglikemia sambil insulin tetap berjalan.
+7. **(Preklinik)** Komplikasi neurologis **PALING MEMATIKAN pada ANAK-ANAK** yang sedang menjalani terapi **DKA** (ditandai sakit kepala hebat mendadak, bradikardia, hipertensi [Trias Cushing], dan penurunan kesadaran dalam 4–12 jam pertama terapi!) adalah...
+  - A. **Edema Serebri Akut (*Cerebral Edema*)** — dicegah dengan resusitasi cairan terkontrol tanpa bolus cepat berlebihan, **TANPA bolus insulin IV** pada anak, dan **SEGERA diterapi Manitol IV atau NaCl 3% hipertonik + elevasi kepala 30°** bila dicurigai!
+  - B. Stroke iskemik lakunar
+  - C. Sindrom Guillain-Barré
+  - D. Ensefalopati Wernicke
+  - E. Hematoma epidural
+  - **Kunci Jawaban: A** — Waspadai **Edema Serebri** pada anak DKA: sakit kepala hebat + bradikardia + perubahan kesadaran → **Manitol / NaCl 3% cito**!
 
-8. **(Preklinik)** Kriteria **resolusi (sembuh) DKA** yang menjadi syarat aman untuk menghentikan infus insulin IV dan beralih ke insulin subkutan (wajib **tumpang tindih / *overlap* 1–2 jam** antara suntikan insulin basal SC pertama dan penghentian infus insulin IV!) adalah...
-  - A. Glukosa darah turun di bawah 250 mg/dL saja
-  - B. Pasien sudah tidak muntah selama 2 jam
-  - C. **Keton darah < 0,6 mmol/L**, **pH vena > 7,30**, **bikarbonat ($HCO_3^-$) ≥ 18 mEq/L**, dan **Anion Gap kembali normal (≤ 12 mEq/L)** (dengan glukosa < 200 mg/dL)
-  - D. Kadar kalium > 5,5 mEq/L
-  - E. Urin sudah jernih
-  - **Kunci Jawaban: C** — Menghentikan infus insulin IV sebelum menyuntikkan insulin basal subkutan (tumpang tindih 1–2 jam) akan memicu *rebound* DKA karena waktu paruh insulin IV hanya ~5 menit!
+8. **(Preklinik)** Dua faktor pencetus **PALING SERING** terjadinya **DKA dan HHS** yang wajib selalu dicari dan diobati bersamaan adalah...
+  - A. Olahraga ringan dan tidur siang
+  - B. Konsumsi air putih berlebih
+  - C. **Infeksi akut (pneumonia, ISK, sepsis — pencetus #1!)** dan **ketidakpatuhan / lupa menyuntik Insulin** (serta iskemia miokard/stroke/pankreatitis — 5I: *Infection, Infarction, Insulin omission, Intoxication, Inflammation*!)
+  - D. Alergi debu
+  - E. Defisiensi vitamin C
+  - **Kunci Jawaban: C** — Selalu cari fokus infeksi, cek EKG (singkirkan silent MI!), dan tinjau kepatuhan insulin pada setiap kasus DKA/HHS.
 
-9. **(Preklinik)** Rumus koreksi kadar **Natrium ($Na^+$) serum** pada hiperglikemia berat (DKA/HHS) untuk mengoreksi efek dilusi osmotik glukosa (pseudohiponatremia hipertonik) adalah...
-  - A. Kurangi 2 mEq/L untuk setiap kenaikan glukosa 100 mg/dL
-  - B. Tambahkan 10 mEq/L untuk setiap kenaikan glukosa 100 mg/dL
-  - C. Natrium tidak perlu dikoreksi pada hiperglikemia
-  - D. **Tambahkan 1,6 mEq/L** (atau 2,4 mEq/L bila glukosa > 400 mg/dL) pada $Na^+$ terukur **untuk setiap kenaikan glukosa 100 mg/dL di atas 100 mg/dL**
-  - E. Bagi natrium terukur dengan kadar kalium
-  - **Kunci Jawaban: D** — Koreksi natrium menentukan pilihan cairan rumatan setelah jam pertama (NaCl 0,45% bila $Na^+$ terkoreksi normal/tinggi; NaCl 0,9% bila $Na^+$ terkoreksi rendah).
+9. **(Preklinik)** Aturan transisi yang **MUTLAK WAJIB** saat memindahkan pasien **DKA yang sudah resolusi** dari **Infus Insulin IV** ke **Insulin Subkutan** (untuk mencegah DKA kambuh kembali dalam 2 jam!) adalah...
+  - A. Matikan infus insulin IV dulu, baru suntik insulin subkutan 4 jam kemudian
+  - B. Hentikan semua insulin begitu Anion Gap menutup
+  - C. Ganti langsung ke metformin tunggal pada DMT1
+  - D. **Suntikkan Insulin Basal Subkutan TERLEBIH DAHULU, lalu TETAP LANJUTKAN infus Insulin IV selama 1–2 JAM (*overlap*) baru matikan infus IV** (karena waktu paruh insulin IV hanya ~5 menit, sedangkan insulin subkutan butuh 1–2 jam untuk mulai bekerja!)
+  - E. Berikan glibenklamid oral
+  - **Kunci Jawaban: D** — *Overlap* 1–2 jam antara suntikan insulin subkutan dan penghentian insulin IV mencegah *rebound DKA*!
 
-10. **(Preklinik)** Komplikasi paling mematikan dari terapi **DKA pada anak-anak** (ditandai sakit kepala mendadak berat, bradikardia, hipertensi, perubahan kesadaran, atau henti napas 4–12 jam setelah terapi dimulai) adalah...
-  - A. Gagal hati fulminan
-  - B. Trombosis vena renalis
-  - C. Pneumotoraks spontan
-  - D. Hiperkalemia berat
-  - E. **Edema Serebri Akut** (terapi emergensi segera: **Manitol IV 0,5–1 g/kgBB** atau **NaCl 3% hipertonik**, elevasi kepala 30°, dan kurangi laju cairan!)
-  - **Kunci Jawaban: E** — Edema serebri adalah penyebab utama kematian DKA pediatrik; kenali dini tanda neurologis dan segera berikan manitol atau NaCl 3%.
+10. **(Preklinik)** Bentuk badan keton yang **PALING DOMINAN** pada DKA (dan **TIDAK terdeteksi oleh dipstik urin nitroprusid** yang hanya mendeteksi asetoasetat!) sehingga pengukuran darahnya adalah **baku emas diagnosis & pemantauan DKA modern** adalah...
+  - A. Aseton napas
+  - B. Asam laktat
+  - C. Asam urat
+  - D. Asam oksalat
+  - E. **Beta-Hidroksibutirat (*β-Hydroxybutyrate* / BHB)** darah kapiler/serum (≥ 3,0 mmol/L pada DKA)!
+  - **Kunci Jawaban: E** — Mengukur **β-hidroksibutirat darah** jauh lebih akurat daripada keton urin (keton urin bahkan bisa tampak makin positif palsu saat DKA membaik karena BHB diubah balik jadi asetoasetat!).
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Wanita 24 tahun dengan DM tipe 1 datang dengan muntah, napas Kussmaul, glukosa 420 mg/dL, pH 7,12, $HCO_3^-$ 9 mEq/L, anion gap 26, β-hidroksibutirat 5,4 mmol/L, dan **Kalium serum 2,9 mEq/L**. Urutan tindakan awal paling aman adalah...
-  - A. Langsung berikan bolus insulin IV 10 unit + infus insulin 0,1 U/kg/jam sekarang juga
-  - B. Mulai **resusitasi NaCl 0,9% IV**, **TUNDA infus insulin**, dan segera berikan **penggantian Kalium (KCl IV 20–40 mEq/jam)** hingga $K^+ \ge 3,5$ mEq/L baru mulai infus insulin regular IV
-  - C. Berikan natrium bikarbonat 150 mEq IV cepat
-  - D. Berikan furosemid IV untuk membuang asam
-  - E. Berikan empagliflozin oral
-  - **Kunci Jawaban: B** — Dengan $K^+$ 2,9 mEq/L (<3,3), memulai insulin sebelum replesi kalium berisiko tinggi memicu aritmia ventrikel fatal.
+11. **(Klinik)** Pria 22 tahun penderita DMT1 lupa menyuntik insulin 2 hari datang ke IGD dengan mual muntah, nyeri perut, napas cepat dalam (*Kussmaul*), glukosa **440 mg/dL**, pH 7,16, $HCO_3^-$ 10 mEq/L, Anion Gap 24, β-hidroksibutirat 5,8 mmol/L, dan **$K^+$ serum 3,0 mEq/L** (**DKA dengan Hipokalemia**). Urutan tindakan segera yang **AMAN dan BENAR** adalah...
+  - A. Langsung mulai infus Insulin Regular 0,1 U/kg/jam sekarang juga
+  - B. **Mulai resusitasi cairan NaCl 0,9% / RL IV DAN koreksi Kalium (KCl 20–40 mEq/jam IV) TERLEBIH DAHULU sambil MENUNDA INSULIN hingga $K^+ \ge 3,5$ mEq/L**, baru mulai infus Insulin IV!
+  - C. Berikan natrium bikarbonat 100 mEq bolus
+  - D. Berikan insulin subkutan 20 unit
+  - E. Pulangkan dengan oralit
+  - **Kunci Jawaban: B** — Kalium 3,0 mEq/L (<3,3–3,5) = **TUNDA INSULIN**, koreksi KCl + cairan IV dulu agar tidak henti jantung hipokalemia!
 
-12. **(Klinik)** Pria 74 tahun dengan DM tipe 2 dan infeksi saluran kemih dibawa ke IGD dalam kondisi somnolen berat dan mukosa sangat kering; TD 92/58 mmHg, glukosa **840 mg/dL**, $Na^+$ terukur 142 mEq/L ($Na^+$ terkoreksi ~156 mEq/L), osmolalitas serum efektif **342 mOsm/kg**, pH 7,36, $HCO_3^-$ 22 mEq/L, dan keton darah 0,5 mmol/L (**HHS**). Prioritas terapi utama adalah...
-  - A. **Resusitasi cairan IV agresif (NaCl 0,9%)** untuk mengoreksi syok/defisit volume besar (pantau ketat penurunan osmolalitas tidak terlalu cepat ≤ 3–8 mOsm/kg/jam), mulai **infus insulin dosis lebih rendah (0,05 U/kg/jam)** setelah cairan awal & cek $K^+$, obati infeksi pencetus (ISK), dan **profilaksis VTE (heparin)** karena HHS sangat protrombotik
-  - B. Berikan natrium bikarbonat IV segera
-  - C. Berikan insulin bolus sangat besar 30 unit agar glukosa turun ke 100 mg/dL dalam 1 jam
-  - D. Lakukan restriksi cairan < 1 L/hari
-  - E. Pulangkan dengan glibenklamid oral
-  - **Kunci Jawaban: A** — Pada HHS, resusitasi cairan agresif adalah kunci utama; penurunan glukosa/osmolalitas terlalu drastis berisiko edema otak, dan status hiperosmolar meningkatkan risiko trombosis (butuh profilaksis DVT).
+12. **(Klinik)** Wanita 74 tahun penderita DMT2 dibawa dari panti jompo dalam keadaan stupor/koma setelah 4 hari diare dan demam; mukosa sangat kering, TD 88/54 mmHg, **glukosa darah 920 mg/dL**, **osmolalitas efektif 342 mOsm/kg**, **pH 7,36**, **$HCO_3^-$ 22 mEq/L**, dan keton negatif (**HHS**). Pilar terapi **TERPENTING** (defisit cairan HHS sangat masif, rata-rata 8–10 liter!) adalah...
+  - A. **Resusitasi cairan IV agresif terukur (NaCl 0,9% awal → sesuaikan NaCl 0,45% sesuai $Na^+$ terkoreksi)**, cek & koreksi $K^+$, mulai **Insulin IV dosis rendah (0,05–0,1 U/kg/jam)** setelah cairan awal (tambah D5% saat glukosa ~250–300 mg/dL agar osmolalitas tidak turun terlalu cepat!), obati infeksi pencetus, dan berikan **profilaksis DVT** (risiko trombosis sangat tinggi pada HHS!)
+  - B. Berikan natrium bikarbonat IV
+  - C. Berikan bolus insulin 40 unit tanpa cairan
+  - D. Berikan restriksi cairan
+  - E. Berikan furosemid IV
+  - **Kunci Jawaban: A** — Rehidrasi masif bertahap + insulin dosis rendah + obati infeksi + profilaksis DVT adalah kunci penyelamatan nyawa HHS.
 
-13. **(Klinik)** Pria 56 tahun dengan DM tipe 2 mengonsumsi **empagliflozin** menjalani operasi hernia darurat; pascaoperasi ia mual, takipnea, pH 7,18, $HCO_3^-$ 11 mEq/L, anion gap 24, β-hidroksibutirat 4,8 mmol/L, namun **glukosa darah hanya 178 mg/dL**. Diagnosis dan tata laksananya adalah...
-  - A. Bukan DKA karena glukosa < 250 mg/dL; cukup berikan antasida
-  - B. Asidosis laktat murni; cukup oksigen
-  - C. HHS; berikan NaCl 0,9% tanpa insulin
-  - D. ***Euglycemic DKA* imbas SGLT2 inhibitor**; hentikan empagliflozin dan terapi dengan protokol DKA penuh (**cairan IV + infus insulin IV + langsung tambahkan dekstrosa D5%/D10%** sejak awal karena glukosa sudah < 250 mg/dL hingga anion gap & keton tuntas)
-  - E. Hipoglikemia reaktif; beri teh manis saja
-  - **Kunci Jawaban: D** — Pada *euglycemic DKA*, infus insulin tetap mutlak dibutuhkan untuk memadamkan ketogenesis, sehingga dekstrosa (D5%/D10%) langsung diberikan bersamaan sejak jam pertama.
+13. **(Klinik)** Pria 52 tahun penderita DMT2 (rutin minum **Empagliflozin / SGLT2i**) hari ke-2 pascaoperasi abdomen mengalami mual muntah, sesak napas, **pH 7,18, $HCO_3^-$ 11 mEq/L, Anion Gap 22, β-hidroksibutirat 4,8 mmol/L**, namun **glukosa darah hanya 176 mg/dL** (**Euglycemic DKA**). Tata laksana paling tepat adalah...
+  - A. Tunda insulin karena gula darahnya hanya 176 mg/dL
+  - B. Berikan natrium bikarbonat tunggal
+  - C. Lanjutkan Empagliflozin
+  - D. **Hentikan Empagliflozin, mulai cairan IV mengandung DEKSTROSA (D5% + NaCl) SEJAK AWAL BERSAMAAN dengan infus Insulin IV (0,05–0,1 U/kg/jam) + KCl** hingga keton & Anion Gap menutup!
+  - E. Berikan metformin
+  - **Kunci Jawaban: D** — Pada *Euglycemic DKA* imbas SGLT2i, pasien tetap membutuhkan **Insulin IV** (untuk mematikan ketogenesis!) didampingi **infus Dekstrosa D5%** sejak awal agar tidak hipoglikemia!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Bagaimana rekomendasi pedoman konsensus **ADA/EASD 2024** mengenai pemberian **Natrium Bikarbonat IV** pada pasien dewasa dengan **DKA**?
-  - A. Wajib diberikan pada seluruh pasien DKA dengan pH < 7,30
-  - B. Wajib diberikan hingga pH mencapai 7,45
-  - C. **TIDAK direkomendasikan secara rutin** (karena dapat memicu hipokalemia, asidosis paradoksal SSP, pergeseran kurva oksihemoglobin, dan memperlambat klirens keton); **hanya dipertimbangkan pada asidemia ekstrem pH < 6,9–7,0** (dengan ketidakstabilan hemodinamik/kontraktilitas jantung)
-  - D. Natrium bikarbonat adalah pengganti utama infus insulin
-  - E. Wajib diberikan pada seluruh pasien HHS
-  - **Kunci Jawaban: C** — Insulin menghentikan produksi asam keton dan memetabolisme keton menjadi bikarbonat endogen; bikarbonat eksogen hanya dicadangkan untuk pH ekstrem <6,9–7,0.
+14. **(PPDS)** Bagaimana cara menghitung **Natrium Terkoreksi (*Corrected Sodium*)** pada pasien **DKA / HHS** dengan hiperglikemia berat (mis. glukosa 600 mg/dL dan $Na^+$ terukur 130 mEq/L)?
+  - A. Kurangi 1,6 mEq/L untuk setiap kenaikan glukosa 100 mg/dL
+  - B. Natrium tidak dipengaruhi oleh glukosa
+  - C. **Tambahkan 1,6 mEq/L pada $Na^+$ terukur untuk setiap kenaikan glukosa 100 mg/dL di atas 100 mg/dL** (pada glukosa > 400 mg/dL, faktor koreksi Katz/Hillier mendekati **2,4 mEq/L** per 100 mg/dL — jadi $Na^+$ terkoreksi ~138–142 mEq/L, menentukan pilihan NaCl 0,9% vs NaCl 0,45%!)
+  - D. Kalikan $Na^+$ dengan 2
+  - E. Tambahkan 10 mEq/L untuk semua pasien
+  - **Kunci Jawaban: C** — Menghitung $Na^+$ terkoreksi memandu peralihan cairan dari NaCl 0,9% ke NaCl 0,45% pada DKA/HHS.
 
-15. **(PPDS)** Pada pasien **DKA berat** yang dirawat di ICU, kapan pemberian **suplementasi Fosfat IV** secara spesifik diindikasikan (berbeda dari kalium yang hampir selalu dibutuhkan)?
-  - A. Wajib diberikan pada semua pasien DKA secara rutin sejak jam pertama
-  - B. Diberikan pada pasien dengan kalsium 6,5 mg/dL
-  - C. Fosfat tidak pernah turun pada DKA
-  - D. Hanya diberikan secara oral setelah pulang
-  - E. Suplementasi fosfat rutin **tidak** terbukti memperbaiki luaran DKA (malah berisiko hipokalsemia); **hanya diindikasikan bila fosfat serum sangat rendah (< 1,0 mg/dL)** atau bila muncul **disfungsi jantung, anemia hemolitik, rabdomiolisis, atau kelemahan otot pernapasan/gagal lepas ventilator**
-  - **Kunci Jawaban: E** — Meskipun fosfat bergeser intrasel bersama insulin, koreksi IV hanya diberikan pada hipofosfatemia berat (<1,0 mg/dL) atau bergejala klinis.
+15. **(PPDS)** Pada pasien **DKA berat**, mengapa hasil **CT kepala non-kontras** yang normal **TIDAK BOLEH menunda pemberian Manitol / NaCl 3%** apabila seorang anak DKA secara klinis menunjukkan tanda bahaya **Edema Serebri Akut**?
+  - A. Karena CT kepala tidak bisa dilakukan pada anak
+  - B. Karena Manitol hanya bekerja bila CT menunjukkan perdarahan
+  - C. Karena edema serebri tidak pernah terjadi pada DKA
+  - D. Karena MRI wajib dilakukan dulu 2 jam
+  - E. Karena **Edema Serebri pada DKA adalah DIAGNOSIS KLINIS** (hingga 40% CT awal masih tampak normal pada edema serebri dini!) — menunda **Manitol / NaCl 3%** demi menunggu pencitraan meningkatkan mortalitas dan herniasi otak secara drastis!
+  - **Kunci Jawaban: E** — Di PICU, tanda klinis edema serebri DKA langsung diterapi Manitol / NaCl 3% tanpa menunggu CT!
 
 ## Referensi
 
-[^1]: ADA / EASD / JBDS Consensus Report: Hyperglycemic Crises in Adults With Diabetes (2024).
-[^2]: PERKENI. Pedoman Pengelolaan Krisis Hiperglikemia (KAD & SHH).
+[^1]: ADA / EASD / JBDS 2024 Consensus Report: Hyperglycemic Crises in Adults With Diabetes (DKA & HHS).
+[^2]: ISPAD Clinical Practice Consensus Guidelines: Diabetic Ketoacidosis in Children.

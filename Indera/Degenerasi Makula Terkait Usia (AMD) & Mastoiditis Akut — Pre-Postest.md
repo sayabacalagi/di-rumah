@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Degenerasi Makula Terkait Usia (AMD) & Mastoiditis Akut
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Age-Related Macular Degeneration (AMD) dan Mastoiditis Akut** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Age-Related Macular Degeneration (Dry vs Wet AMD) dan Mastoiditis Akut** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Temuan funduskopi paling dini dan khas pada **Dry AMD** (AMD non-eksudatif) adalah...
-  - A. Deposit ekstraseluler kekuningan **drusen** di bawah RPE makula
-  - B. Bercak *cherry-red spot* di fovea
-  - C. Perdarahan 4 kuadran *blood-and-thunder*
-  - D. Ekskavasi papil C/D 0,9
-  - E. Neovaskularisasi iris 360 derajat
-  - **Kunci Jawaban: A** — Drusen (timbunan lipid-protein di membran Bruch) adalah penanda utama Dry AMD.
+1. **(Preklinik)** Gejala visual klasik pada **Degenerasi Makula Terkait Usia (AMD)** — terutama saat berubah menjadi **Wet (Neovaskular) AMD** — yang dideteksi dengan uji ***Amsler Grid*** adalah...
+  - A. **Penurunan tajam penglihatan SENTRAL (skotoma sentral) dan Metamorfopsia (garis lurus tampak bengkok/bergelombang!)** dengan penglihatan perifer tetap utuh
+  - B. Penyempitan lapang pandang perifer (*tunnel vision*)
+  - C. Kilatan cahaya (*fotopsia*) dan bayangan tirai gelap
+  - D. Halo pelangi sekitar lampu dengan nyeri mata hebat
+  - E. Diplopia vertikal mendadak
+  - **Kunci Jawaban: A** — *Amsler Grid* membantu pasien Dry AMD memantau sendiri di rumah tanda dini perubahan ke Wet AMD (garis lurus mendadak bengkok!).
 
-2. **(Preklinik)** Tanda klinis fisik paling klasik yang membedakan **Mastoiditis Akut** dari Otitis Media Akut (OMA) tanpa komplikasi adalah...
-  - A. Gatal liang telinga luar saja
-  - B. Bengkak eritematosa nyeri tekan **retroaurikular**, hilangnya sulkus postaurikular, dan **daun telinga terdorong ke anterior-inferior**
-  - C. Membran timpani normal tanpa demam
-  - D. Tuli sensorineural bilateral simetris
-  - E. Vertigo < 30 detik saat menoleh
-  - **Kunci Jawaban: B** — Perluasan pus menembus korteks mastoid membentuk abses subperiosteal yang mendorong pinna ke depan-bawah.
+2. **(Preklinik)** Temuan pemeriksaan fisik retroaurikular yang bersifat **PATOGNOMONIK** untuk **Mastoiditis Akut** (komplikasi perluasan OMA!) adalah...
+  - A. Nyeri tekan tragus tanpa bengkak belakang telinga
+  - B. **Pembengkakan, kemerahan, dan nyeri tekan hebat di belakang telinga (regio mastoid) dengan hilangnya lipatan retroaurikular yang MENDORONG DAUN TELINGA KE DEPAN DAN BAWAH (*protruding / displaced pinna*)**!
+  - C. Perforasi atik dengan massa putih mutiara
+  - D. Vesikel berkelompok di liang telinga luar
+  - E. Tuli mendadak tanpa nyeri
+  - **Kunci Jawaban: B** — Daun telinga terdorong ke depan-bawah + bengkak merah belakang telinga pasca-OMA = Mastoiditis Akut.
 
-3. **(Preklinik)** Gejala visual khas awal yang menandakan perdarahan/edema makula pada **Wet AMD** dan diuji menggunakan **Amsler Grid** adalah...
-  - A. Rabun senja murni
-  - B. Kehilangan lapang pandang perifer *tunnel vision*
-  - C. **Metamorfopsia** (garis lurus tampak bengkok/bergelombang) dan skotoma sentral
-  - D. Diplopia vertikal saat melirik ke bawah
-  - E. Halo pelangi sekitar lampu dengan nyeri hebat
-  - **Kunci Jawaban: C** — Cairan subretina dari CNV mendistorsi fotoreseptor makula sehingga garis lurus Amsler grid tampak bengkok.
+3. **(Preklinik)** Temuan funduskopi paling khas pada **Dry AMD** dibandingkan terapi lini pertama pada **Wet (Neovaskular) AMD** secara berturut-turut adalah...
+  - A. *Cherry-red spot* (Dry); terapi PRP laser (Wet)
+  - B. Eksudat keras (Dry); terapi pilokarpin (Wet)
+  - C. **Dry AMD**: deposit kekuningan subretina di makula (***Drusen***) dan atrofi geografis → **suplemen antioksidan AREDS2 + stop merokok**; **Wet AMD**: neovaskularisasi koroid (CNV) → **Injeksi Intravitreal Anti-VEGF (Aflibercept / Ranibizumab / Bevacizumab / Faricimab)**!
+  - D. Neovaskularisasi diskus (Dry); terapi katarak (Wet)
+  - E. Mikroaneurisma (Dry); terapi steroid (Wet)
+  - **Kunci Jawaban: C** — Injeksi intravitreal Anti-VEGF secara dramatis menstabilkan bahkan memperbaiki visus pada Wet AMD.
 
-4. **(Preklinik)** Faktor risiko lingkungan yang **paling kuat dan dapat dimodifikasi** untuk mencegah progresi **AMD** adalah...
-  - A. Konsumsi sayuran hijau
-  - B. Penggunaan kacamata baca
-  - C. Olahraga jalan kaki
-  - D. **Merokok aktif** (meningkatkan risiko AMD 2–4 kali lipat)
-  - E. Minum air putih cukup
-  - **Kunci Jawaban: D** — Merokok memicu stres oksidatif kronis di retina/RPE dan merupakan faktor risiko terkuat yang dapat dicegah.
+4. **(Preklinik)** Faktor risiko gaya hidup yang **PALING KUAT** dan dapat dimodifikasi untuk mencegah progresi **AMD** adalah...
+  - A. Membaca buku di ruangan redup
+  - B. Konsumsi wortel
+  - C. Olahraga lari
+  - D. **Merokok aktif** (meningkatkan risiko AMD 2–4× lipat; catatan: pada formula **AREDS2**, **Beta-karoten diganti dengan Lutein & Zeaksantin** karena beta-karoten meningkatkan risiko kanker paru pada perokok!)
+  - E. Tidur miring
+  - **Kunci Jawaban: D** — Formula AREDS2 (Vitamin C, E, Zinc, Copper, Lutein, Zeaksantin — TANPA beta-karoten!) aman bagi perokok/mantan perokok.
 
-5. **(Preklinik)** Terapi farmakologis **lini pertama** yang secara drastis mempertahankan bahkan memperbaiki tajam penglihatan pada **Wet (Neovaskular) AMD** adalah...
-  - A. Tetes mata pilokarpin
-  - B. Kortikosteroid oral dosis tinggi
-  - C. Antibiotik kloramfenikol topikal
-  - D. Suplemen vitamin B12 saja
-  - E. **Injeksi intravitreal anti-VEGF** (ranibizumab, aflibercept, bevacizumab, atau faricimab)
-  - **Kunci Jawaban: E** — Anti-VEGF menekan permeabilitas dan pertumbuhan pembuluh darah baru koroid (CNV) secara langsung.
+5. **(Preklinik)** Tata laksana awal **standar emas** untuk **Mastoiditis Akut** pada anak maupun dewasa meliputi...
+  - A. Tetes telinga ofloksasin saja rawat jalan
+  - B. Amoksisilin oral 5 hari rawat jalan
+  - C. Kortikosteroid oral tunggal
+  - D. Observasi 1 minggu
+  - E. **Rawat inap, CT tulang temporal kontras** (menyingkirkan abses subperiosteal / trombosis sinus sigmoid / abses otak!), **Antibiotik IV spektrum luas (Vankomisin + Seftriakson)**, dan **Miringotomi (+ pemasangan grommet)** — lanjutkan **Mastoidektomi** bila ada abses subperiosteal, koalesensi berat, atau gagal membaik dalam 48 jam!
+  - **Kunci Jawaban: E** — Mastoiditis akut membutuhkan antibiotik IV + drainase telinga tengah (miringotomi) ± mastoidektomi.
 
-6. **(Preklinik)** Patogen bakteri tersering penyebab **Mastoiditis Akut** pada anak pasca-OMA adalah...
-  - A. *Mycoplasma pneumoniae*
-  - B. ***Streptococcus pneumoniae*** (diikuti *Streptococcus pyogenes*, *Staphylococcus aureus*, dan *P. aeruginosa* pada kasus kronis)
-  - C. *Vibrio cholerae*
-  - D. *Treponema pallidum*
-  - E. *Helicobacter pylori*
-  - **Kunci Jawaban: B** — *S. pneumoniae* tetap menjadi patogen tersering mastoiditis akut koalesen pada anak.
-
-7. **(Preklinik)** Komponen suplemen antioksidan **Formula AREDS2** (menggantikan beta-karoten yang berisiko kanker paru pada perokok) untuk memperlambat progresi Dry AMD stadium sedang ke lanjut adalah...
-  - A. **Vitamin C, Vitamin E, Zinc, Tembaga, Lutein, dan Zeaxanthin**
-  - B. Beta-karoten dosis tinggi + vitamin K
-  - C. Zat besi + asam folat
-  - D. Kalsium karbonat + vitamin B1
-  - E. Iodium + selenium murni
-  - **Kunci Jawaban: A** — AREDS2 mengganti beta-karoten dengan lutein & zeaxanthin sehingga aman bagi perokok/mantan perokok.
-
-8. **(Preklinik)** Pemeriksaan pencitraan **baku emas** untuk mendeteksi cairan intraretina/subretina dan memantau respons terapi anti-VEGF pada **Wet AMD** adalah...
+6. **(Preklinik)** Pemeriksaan pencitraan mata **baku emas** non-invasif di poliklinik untuk mendeteksi cairan intraretina/subretina dan memantau respons terapi anti-VEGF pada **Wet AMD** adalah...
   - A. Foto polos orbita
-  - B. USG mata A-scan
-  - C. **Optical Coherence Tomography (OCT) makula**
-  - D. CT scan kepala non-kontras
-  - E. Tonometri aplanasi Goldmann
-  - **Kunci Jawaban: C** — OCT memberikan irisan mikrometer lapisan makula secara cepat dan non-invasif.
+  - B. ***Optical Coherence Tomography* (OCT) Makula** (dan Angiografi Fluoresein / OCT-A untuk memetakan CNV!)
+  - C. Tonometri aplanasi
+  - D. Perimetri Humphrey
+  - E. USG mata A-scan
+  - **Kunci Jawaban: B** — OCT makula cepat, non-invasif, dan menjadi panduan utama jadwal injeksi anti-VEGF pada Wet AMD.
 
-9. **(Preklinik)** Pemeriksaan pencitraan **baku emas** pada **Mastoiditis Akut** untuk menilai destruksi septa tulang mastoid (*coalescent mastoiditis*), abses subperiosteal, dan komplikasi intrakranial adalah...
-  - A. Foto polos Schüller tunggal
-  - B. Audiometri nada murni
-  - C. USG leher
-  - D. **CT scan tulang temporal (dan kepala) dengan kontras**
-  - E. Endoskopi hidung
-  - **Kunci Jawaban: D** — CT kontras memperlihatkan opasifikasi sel udara mastoid, erosi septa tulang, serta abses epidural/trombosis sinus sigmoid.
+7. **(Preklinik)** Patogen bakteri penyebab **TERSERING** pada **Mastoiditis Akut** pasca-OMA anak adalah...
+  - A. ***Streptococcus pneumoniae*** (diikuti *Streptococcus pyogenes* dan *Staphylococcus aureus*)
+  - B. *Pseudomonas aeruginosa* murni pada semua anak sehat
+  - C. *Mycobacterium tuberculosis*
+  - D. *Treponema pallidum*
+  - E. *Mycoplasma pneumoniae*
+  - **Kunci Jawaban: A** — *S. pneumoniae* adalah penyebab nomor satu OMA dan Mastoiditis Akut.
 
-10. **(Preklinik)** Komplikasi penyebaran pus mastoid menembus ujung mastoid (*mastoid tip*) ke dalam selubung otot sternokleidomastoideus di leher disebut...
-  - A. Abses Quinsy
-  - B. Sindrom Lemierre
-  - C. Angina Ludwig
-  - D. Tanda Battle
-  - E. **Abses Bezold (*Bezold's abscess*)**
-  - **Kunci Jawaban: E** — Abses Bezold adalah abses leher dalam yang berasal dari perforasi korteks medial ujung mastoid.
+8. **(Preklinik)** Komplikasi penyebaran infeksi **Mastoiditis Akut** ke leher (abses yang menembus ujung mastoid turun ke sepanjang otot sternokleidomastoideus!) disebut...
+  - A. Sindrom Lemierre
+  - B. Angina Ludwig
+  - C. **Abses Bezold (*Bezold's Abscess*)**
+  - D. Sindrom Gradenigo (ini petrositis apeks: otorea + nyeri wajah N. V + paresis N. VI!)
+  - E. Abses Quinsy
+  - **Kunci Jawaban: C** — Abses Bezold adalah penyebaran mastoiditis ke ruang leher di bawah otot SCM.
+
+9. **(Preklinik)** Komponen antioksidan spesifik dalam suplemen **AREDS2** yang terbukti memperlambat progresi **Dry AMD derajat sedang–lanjut** menuju Wet AMD (~25% penurunan risiko!) adalah...
+  - A. Vitamin B12 dan Asam Folat saja
+  - B. Kalsium dan Vitamin D
+  - C. Zat besi dan Kalium
+  - D. **Vitamin C, Vitamin E, Zinc, Tembaga (*Copper*), Lutein, dan Zeaksantin** (tanpa Beta-karoten!)
+  - E. Aspirin dan Statin
+  - **Kunci Jawaban: D** — Suplemen AREDS2 diindikasikan pada Dry AMD sedang (*intermediate*) atau lanjut di satu mata.
+
+10. **(Preklinik)** Tanda bahaya intrakranial dari **Mastoiditis Akut** yang mewajibkan evaluasi **MRI/MRV otak** segera adalah...
+  - A. Demam 38,2°C hari pertama
+  - B. Nyeri tekan mastoid ringan
+  - C. Tuli konduktif ringan
+  - D. Otorea mukoid
+  - E. **Nyeri kepala hebat, muntah proyektil, papiledema, paresis saraf kranial (N. VI/VII), kaku kuduk, atau kejang** (menandakan **Trombosis Sinus Sigmoid/Lateral, Meningitis, atau Abses Otak**!)
+  - **Kunci Jawaban: E** — Sinus sigmoid berjalan tepat di dinding posterior mastoid sehingga sangat rentan mengalami trombosis septik pada mastoiditis.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 72 tahun perokok mengeluh huruf koran di tengah tampak buram dan kusen pintu terlihat melengkung di mata kanan sejak 2 minggu; OCT menunjukkan cairan subretina & CNV makula. Terapi utama yang paling tepat adalah...
-  - A. Observasi saja dan berikan tetes air mata buatan
-  - B. **Injeksi intravitreal anti-VEGF** segera pada mata kanan, edukasi **stop merokok**, dan suplemen **AREDS2** untuk melindungi mata kiri
-  - C. Operasi katarak cito besok pagi
-  - D. Berikan asetazolamid oral
-  - E. Berikan prednison oral 60 mg/hari
-  - **Kunci Jawaban: B** — Wet AMD memerlukan injeksi anti-VEGF dini sebelum terbentuk skar disiformis makula permanen.
+11. **(Klinik)** Pria 74 tahun perokok mengeluh penglihatan sentral mata kanannya tiba-tiba buram sejak 1 minggu dan **tiang listrik serta kusen pintu tampak melengkung bengkok (*metamorfopsia*)**; OCT makula menunjukkan cairan subretina dan neovaskularisasi koroid (**Wet AMD**). Terapi lini pertama paling tepat adalah...
+  - A. Cukup berikan suplemen AREDS2 saja
+  - B. **Segera mulai Injeksi Intravitreal Anti-VEGF (Aflibercept / Ranibizumab / Bevacizumab / Faricimab)** berkala + edukasi **berhenti merokok** + suplemen AREDS2 untuk melindungi mata kiri!
+  - C. Operasi katarak fakoemulsifikasi
+  - D. Tetes mata latanoprost
+  - E. Observasi 6 bulan
+  - **Kunci Jawaban: B** — Injeksi intravitreal Anti-VEGF segera adalah standar emas Wet AMD.
 
-12. **(Klinik)** Anak 4 tahun dengan riwayat OMA 10 hari lalu datang dengan demam 39,2°C, bengkak merah fluktuatif nyeri di belakang telinga kanan, dan daun telinga kanan terdorong ke depan-bawah; CT menunjukkan *coalescent mastoiditis* + abses subperiosteal. Tata laksana paling tepat adalah...
-  - A. Rawat inap, **antibiotik IV spektrum luas** (mis. **seftriakson + vankomisin/klindamisin**), dan **tindakan bedah drainase (mastoidektomi kortikal + miringotomi/timpanostomi)**
-  - B. Berikan amoksisilin oral rawat jalan 5 hari
-  - C. Berikan tetes telinga kortikosteroid tunggal
-  - D. Lakukan irigasi telinga air hangat
-  - E. Observasi 1 minggu tanpa antibiotik
-  - **Kunci Jawaban: A** — Adanya abses subperiosteal atau koalesensi tulang mastoid merupakan indikasi drainase bedah (mastoidektomi) di samping antibiotik IV.
+12. **(Klinik)** Anak laki-laki 4 tahun dengan riwayat OMA 10 hari lalu datang dengan demam 39,4°C, rewel kesakitan, **bengkak merah fluktuatif di belakang telinga kanan**, dan **daun telinga kanan tampak terdorong ke depan dan bawah** (**Mastoiditis Akut**); CT tulang temporal menunjukkan koalesensi sel udara mastoid + **abses subperiosteal 2 cm**. Tata laksana paling tepat adalah...
+  - A. **Rawat inap, mulai Antibiotik IV spektrum luas (Vankomisin + Seftriakson), dan rujuk THT untuk drainase bedah (Mastoidektomi kortikal + insisi abses subperiosteal + miringotomi/grommet)**!
+  - B. Berikan amoksisilin oral 10 hari rawat jalan
+  - C. Berikan tetes telinga ofloksasin saja
+  - D. Kompres hangat dan observasi 1 minggu
+  - E. Berikan prednison oral tunggal
+  - **Kunci Jawaban: A** — Mastoiditis akut dengan abses subperiosteal membutuhkan antibiotik IV + drainase bedah/mastoidektomi.
 
-13. **(Klinik)** Anak dengan Mastoiditis Akut tiba-tiba mengalami nyeri kepala hebat, diplopia (paralisis **N. VI** ipsilateral), dan nyeri retro-orbital hebat (iritasi **N. V**). Trias klasik akibat perluasan infeksi ke apeks petrosa ini disebut...
-  - A. Sindrom Meniere
-  - B. Sindrom Horner
-  - C. Sindrom Ramsay Hunt
-  - D. **Sindrom Gradenigo** (otorea/mastoiditis + nyeri wajah N. V + paralisis abdusens N. VI akibat **petrositis apikal**)
-  - E. Sindrom Wallenberg
-  - **Kunci Jawaban: D** — Sindrom Gradenigo menandakan petrositis apikal yang memerlukan CT/MRI kontras, antibiotik IV penetrasi SSP, dan drainase bedah.
+13. **(Klinik)** Wanita 72 tahun tanpa keluhan penglihatan menjalani pemeriksaan mata rutin dan ditemukan **drusen ukuran sedang multipel di kedua makula** tanpa cairan subretina di OCT (**Intermediate Dry AMD**). Rekomendasi pencegahan progresi terbaik adalah...
+  - A. Injeksi anti-VEGF bulanan pada kedua mata
+  - B. Laser PRP segera
+  - C. Operasi vitrektomi
+  - D. **Suplemen AREDS2 harian**, **berhenti merokok**, kontrol faktor risiko kardiovaskular, dan edukasi **pemantauan mandiri rutin dengan *Amsler Grid*** di rumah (segera kontrol bila garis lurus tampak bengkok!)
+  - E. Tetes mata timolol
+  - **Kunci Jawaban: D** — AREDS2 + stop merokok + *Amsler Grid* mandiri adalah standar emas *Intermediate Dry AMD*.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Wet AMD** yang mendapat injeksi intravitreal anti-VEGF 3 hari lalu lalu datang dengan mata sangat nyeri, merah hebat, visus turun drastis, dan **hipopion**, kegawatdaruratan okular yang terjadi dan tata laksananya adalah...
-  - A. Konjungtivitis alergi; beri antihistamin tetes
-  - B. Perdarahan subkonjungtiva jinak; observasi
-  - C. **Endoftalmitis akut pascainjeksi**; segera lakukan aspirasi vitreus untuk kultur dan **injeksi antibiotik intravitreal empiris (vankomisin + seftazidim)** (atau vitrektomi pars plana segera bila visus *light perception*)
-  - D. Katarak imatur; jadwalkan fakoemulsifikasi
-  - E. Dry AMD lanjut; beri AREDS2
-  - **Kunci Jawaban: C** — Endoftalmitis pascainjeksi adalah kegawatdaruratan oftalmologi yang memerlukan antibiotik intravitreal segera (vankomisin + seftazidim).
+14. **(PPDS)** Pada **Dry AMD stadium sangat lanjut** yang berkembang menjadi **Atrofi Geografis (*Geographic Atrophy* / GA)** luas di makula, dua obat injeksi intravitreal **inhibitor komplemen** terbaru yang disetujui FDA untuk memperlambat perluasan area atrofi GA adalah...
+  - A. Aflibercept dan Bevacizumab
+  - B. Pilokarpin dan Timolol
+  - C. **Pegcetacoplan (inhibitor komplemen C3)** dan **Avacincaptad pegol (inhibitor komplemen C5)** (memperlambat laju pertumbuhan lesi GA ~15–20%, meski belum memulihkan visus yang sudah hilang!)
+  - D. Deksametason implan
+  - E. Natamisin
+  - **Kunci Jawaban: C** — Inhibitor komplemen C3/C5 intravitreal adalah terapi farmakologis pertama untuk *Geographic Atrophy* (Dry AMD lanjut).
 
-15. **(PPDS)** Komplikasi intrakranial vaskular yang paling sering menyertai **Mastoiditis Akut** (ditandai demam *picket-fence*, nyeri kepala, papiledema, dan tanda *Griesinger* — edema nyeri di atas vena emisaria mastoid) adalah...
-  - A. Aneurisma arteri karotis eksterna
-  - B. Oklusi arteri retina sentral
-  - C. Perdarahan ganglia basalis
-  - D. Malformasi arteriovenosa oksipital
-  - E. **Trombosis Sinus Sigmoid / Lateral** (dikonfirmasi via MRV/CTV; diterapi antibiotik IV jangka panjang, mastoidektomi dengan dekompresi sinus, dan pertimbangan antikoagulasi)
-  - **Kunci Jawaban: E** — Sinus sigmoid berjalan tepat di dinding posterior rongga mastoid sehingga rentan mengalami tromboflebitis septik pada mastoiditis.
+15. **(PPDS)** Trias klasik **Sindrom Gradenigo** akibat perluasan infeksi mastoiditis/otitis media ke **apeks tulang petrosus (*Petrous Apicitis*)** adalah...
+  - A. Demam, kaku kuduk, dan fotofobia
+  - B. Vertigo, tinitus, dan tuli fluktuatif
+  - C. Proptosis, oftalmoplegia, dan kemosis
+  - D. Paralisis N. VII, otalgia, dan vesikel telinga
+  - E. **(1) Otorea supuratif (OMA/mastoiditis)**, **(2) Nyeri wajah/retro-orbital dalam ipsilateral (iritasi ganglion Gasserian N. V)**, dan **(3) Diplopia horizontal akibat paralisis Nervus Abdusens (N. VI) ipsilateral**!
+  - **Kunci Jawaban: E** — Otorea + nyeri wajah N. V + paresis N. VI = Sindrom Gradenigo (*Petrous Apicitis*).
 
 ## Referensi
 
 [^1]: AAO Preferred Practice Pattern: Age-Related Macular Degeneration (AMD).
-[^2]: PERHATI-KL / AAP Clinical Guidance: Acute Mastoiditis.
+[^2]: AAO-HNS / IDSA Clinical Guidance: Acute Mastoiditis in Children and Adults.

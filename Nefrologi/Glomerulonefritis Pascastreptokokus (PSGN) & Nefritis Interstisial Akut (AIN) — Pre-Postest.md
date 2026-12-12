@@ -12,131 +12,131 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Glomerulo
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Jarak waktu laten yang paling klasik antara infeksi ***Streptococcus* grup A** dan awitan **PSGN** adalah...
-  - A. **1–3 minggu** setelah faringitis (atau **3–6 minggu** setelah infeksi kulit/impetigo)
-  - B. 1–2 hari bersamaan dengan demam ISPA (khas Nefropati IgA)
-  - C. 6–12 bulan setelah infeksi
-  - D. Dalam 6 jam setelah terpapar
-  - E. Hanya terjadi pada lansia > 80 tahun
-  - **Kunci Jawaban: A** — Masa laten 1–3 minggu (faringitis) atau 3–6 minggu (impetigo) mencerminkan waktu pembentukan kompleks imun bersirkulasi.
+1. **(Preklinik)** Profil kadar **Komplemen C3 dan C4 serum** serta waktu jeda pascainfeksi yang paling klasik menegakkan diagnosis **PSGN (Glomerulonefritis Pascastreptokokus Akut)** adalah...
+  - A. **Muncul 1–3 minggu pascafaringitis (atau 3–6 minggu pasca-impetigo)** disertai **Komplemen C3 RENDAH (dan C4 umumnya NORMAL)** + **ASTO / Anti-DNase B POSITIF**!
+  - B. Muncul 1–2 hari bersamaan ISPA dengan C3 & C4 normal (ini Nefropati IgA!)
+  - C. C3 dan C4 keduanya tinggi sekali
+  - D. C3 tetap rendah permanen selama 5 tahun (bila menetap rendah > 8 minggu, curigai C3 Glomerulopathy / MPGN / Lupus!)
+  - E. Selalu disertai anti-GBM positif
+  - **Kunci Jawaban: A** — Pada PSGN, C3 turun sementara akibat aktivasi jalur komplemen alternatif dan **wajib kembali normal dalam 6–8 minggu**!
 
-2. **(Preklinik)** Penyebab tersering (> 70% kasus) dari **Nefritis Interstisial Akut (AIN)** pada praktik klinis modern adalah...
-  - A. Batu ginjal kalsium oksalat
-  - B. **Reaksi hipersensitivitas obat** — terutama **antibiotik (beta-laktam/penisilin, sulfonamid, rifampisin, fluorokuinolon), NSAID, Proton Pump Inhibitors (PPI), diuretik, alopurinol, dan *immune checkpoint inhibitors***
-  - C. Infeksi virus influenza
-  - D. Dehidrasi ringan prerenal
-  - E. Hiperparatiroidisme primer
-  - **Kunci Jawaban: B** — Obat-obatan (terutama antibiotik, NSAID, dan PPI) bertindak sebagai hapten yang memicu infiltrasi limfosit T dan eosinofil di interstisium ginjal.
+2. **(Preklinik)** Lima golongan obat klasik yang menjadi penyebab **PALING SERING (~70–80% kasus!)** terjadinya **Nefritis Interstisial Akut (AIN)** (reaksi hipersensitivitas Tipe IV di interstisium ginjal!) adalah...
+  - A. Parasetamol, insulin, levotiroksin, dan aspirin
+  - B. **Antibiotik (Beta-laktam/Penisilin/Sefalosporin, Rifampisin, Sulfonamid/TMP-SMX, Fluorokuinolon), NSAID, Proton Pump Inhibitors (PPI — Omeprazol!), Diuretik, dan Alopurinol**!
+  - C. Statin, beta-bloker, dan amlodipin
+  - D. Metformin dan sitagliptin
+  - E. Vitamin C dan zat besi
+  - **Kunci Jawaban: B** — Ingat 5P klasik pemicu AIN: **P**enicillin/antibiotik, **P**PI, **P**ainkillers (NSAID), **P**ee pills (diuretik), dan **P**henytoin/allopurinol!
 
-3. **(Preklinik)** Pola kadar **komplemen serum (C3 dan C4)** yang paling klasik pada fase akut **PSGN** adalah...
-  - A. C3 normal dan C4 sangat tinggi
-  - B. C3 dan C4 keduanya normal sempurna
-  - C. **C3 serum RENDAH** dengan **C4 serum NORMAL** (aktivasi jalur alternatif komplemen; C3 biasanya pulih normal dalam **6–8 minggu**)
-  - D. C3 sangat tinggi dengan C4 nol
-  - E. Komplemen tidak pernah berubah pada PSGN
-  - **Kunci Jawaban: C** — C3 rendah + C4 normal adalah pola klasik PSGN; bila C3 **tetap rendah > 8 minggu**, wajib evaluasi biopsi ginjal untuk menyingkirkan C3 glomerulopati / MPGN atau lupus!
+3. **(Preklinik)** Temuan mikroskop elektron dan imunofluoresensi klasik pada biopsi ginjal **PSGN** (bila dilakukan pada kasus atipikal!) adalah...
+  - A. Deposit linear IgG sepanjang GBM
+  - B. Effacement podosit murni tanpa deposit
+  - C. **Imunofluoresensi granular IgG & C3 berpola *"Starry-Sky"*** dan **Mikroskop Elektron menunjukkan deposit padat-elektron SUBEPITEL berbentuk PUNUK (***Subepithelial Humps***)**!
+  - D. Deposit mesangial IgA dominan
+  - E. Pembelahan *basket-weave*
+  - **Kunci Jawaban: C** — *Subepithelial humps* + *starry-sky* granular IgG/C3 = patognomonik PSGN.
 
-4. **(Preklinik)** Temuan mikroskopik sedimen urin yang paling sugestif untuk **Nefritis Interstisial Akut (AIN)** (membedakannya dari ATN yang khas *muddy brown casts*) adalah...
-  - A. Silinder eritrosit dismorfik masif saja
-  - B. Kristal asam urat berbentuk berlian
-  - C. Sedimen urin kosong hialin murni
-  - D. **Piuria steril** (leukosit urin banyak dengan kultur bakteri negatif), **silinder leukosit (*WBC casts*)**, dan (kadang) eosinofiluria
-  - E. Silinder lemak (*oval fat bodies*) masif
-  - **Kunci Jawaban: D** — Adanya *WBC casts* + piuria steril pada pasien dengan kenaikan kreatinin setelah paparan obat baru sangat kuat mengarah ke AIN.
+4. **(Preklinik)** Temuan sedimen urin yang paling klasik menunjang diagnosis **Nefritis Interstisial Akut (AIN)** (membedakannya dari ATN yang menunjukkan *muddy brown casts* dan PSGN yang menunjukkan *RBC casts*!) adalah...
+  - A. *Muddy brown granular casts*
+  - B. *RBC casts* (silinder eritrosit) masif
+  - C. *Fatty casts / oval fat bodies*
+  - D. **Piuria steril (banyak leukosit urin dengan kultur bakteri negatif) dan Silinder Leukosit (*WBC Casts*)** (kadang disertai eosinofilia darah, demam, dan ruam kulit!)
+  - E. Kristal heksagonal
+  - **Kunci Jawaban: D** — *WBC casts* tanpa infeksi (kultur urin negatif) + riwayat obat baru (antibiotik/PPI/NSAID) = AIN!
 
-5. **(Preklinik)** Temuan khas mikroskop elektron dan imunofluoresensi pada biopsi ginjal **PSGN** adalah...
-  - A. Deposit linear IgG sepanjang membran basalis
-  - B. Effacement podosit murni tanpa deposit imun
-  - C. Deposit mesangial IgA dominan
-  - D. Pola *pauci-immune* tanpa deposit
-  - E. **Deposit padat-elektron subepitel berbentuk punuk (*subepithelial humps*)** dan pola imunofluoresensi granular ***starry-sky / lumpy-bumpy*** (IgG dan C3)
-  - **Kunci Jawaban: E** — *Subepithelial humps* pada mikroskop elektron bersifat sangat khas untuk glomerulonefritis pascainfeksi (PSGN).
+5. **(Preklinik)** Pilar tata laksana **utama** pada sebagian besar anak dengan **PSGN** (yang memiliki prognosis sangat baik: > 95% sembuh sempurna!) adalah...
+  - A. Kortikosteroid pulse IV + Siklofosfamid pada semua anak
+  - B. Plasmaferesis harian
+  - C. Biopsi ginjal wajib pada hari pertama
+  - D. Hemodialisis rutin 1 bulan
+  - E. **Terapi Suportif**: **restriksi garam & cairan, Diuretik Loop (Furosemid)** untuk meredakan edema & hipertensi/overload (+ CCB bila hipertensi berat), dan antibiotik penisilin hanya bila masih ada infeksi GAS aktif — **imunosupresi/steroid TIDAK diperlukan** pada PSGN tipikal!
+  - **Kunci Jawaban: E** — PSGN anak bersifat *self-limiting* dengan terapi suportif diuretik + kontrol tekanan darah.
 
-6. **(Preklinik)** Pemeriksaan serologi streptokokus yang lebih sensitif untuk membuktikan infeksi **kulit (impetigo)** sebelumnya pada kasus **PSGN** (karena **ASTO** sering negatif pasca-impetigo!) adalah...
-  - A. Kadar IgE total
-  - B. **Anti-DNase B** (atau anti-hialuronidase)
-  - C. Anti-PLA2R
-  - D. c-ANCA
-  - E. Anti-tTG IgA
-  - **Kunci Jawaban: B** — Lipid kulit menginaktivasi streptolisin O sehingga titer ASTO sering rendah pada PSGN pasca-impetigo; **anti-DNase B** jauh lebih sensitif.
+6. **(Preklinik)** Langkah tata laksana **PERTAMA dan PALING PENTING** pada pasien **Nefritis Interstisial Akut (AIN) imbas obat** adalah...
+  - A. Memberikan antibiotik spektrum luas 14 hari
+  - B. **SEGERA MENGHENTIKAN OBAT PENCETUSNYA** (dan bila fungsi ginjal/kreatinin gagal membaik dalam **3–7 hari** setelah obat distop — atau AKI berat — berikan **Kortikosteroid oral [Prednison 1 mg/kgBB/hari tapering 4–6 minggu]** untuk mencegah fibrosis interstisial kronis!)
+  - C. Memberikan furosemid dosis maksimal
+  - D. Langsung transplantasi ginjal
+  - E. Melanjutkan obat pencetus dengan dosis setengah
+  - **Kunci Jawaban: B** — Menghentikan obat pencetus segera (+ steroid dini bila tidak cepat pulih) menyelamatkan nefron dari fibrosis permanen pada AIN.
 
-7. **(Preklinik)** Prinsip tata laksana **utama** pada anak dengan **PSGN** tipikal adalah...
-  - A. **Terapi suportif**: kontrol kelebihan cairan/edema dan hipertensi (**diuretik loop furosemid**, restriksi garam/cairan, antihipertensi bila perlu), serta antibiotik hanya bila masih ada infeksi streptokokus aktif (kortikosteroid/imunosupresan **TIDAK** diperlukan pada kasus tipikal)
-  - B. Plasmaferesis harian selama 14 hari pada seluruh anak
-  - C. Siklofosfamid IV + metilprednisolon pulse rutin
-  - D. Nefrektomi unilateral
-  - E. Pemberian NSAID dosis tinggi
-  - **Kunci Jawaban: A** — Lebih dari 90–95% anak dengan PSGN sembuh spontan sempurna hanya dengan manajemen suportif volume dan tekanan darah.
+7. **(Preklinik)** Mengapa **Antibiotik Penisilin** yang diberikan pada anak dengan faringitis GAS terbukti sangat efektif **mencegah Demam Reumatik Akut**, namun **TIDAK sepenuhnya mencegah timbulnya PSGN** (dan pada PSGN pasca-impetigo kulit, tes **Anti-DNase B** lebih sensitif daripada ASTO!)?
+  - A. **Karena respons kompleks imun PSGN sudah terpicu sangat dini oleh antigen streptokokus (terutama galur nefritogenik M12/M49)** sehingga antibiotik tidak selalu mencegah PSGN, namun tetap diberikan bila infeksi masih aktif untuk memutus penularan ke orang lain!
+  - B. Karena GAS kebal terhadap penisilin
+  - C. Karena PSGN disebabkan oleh virus
+  - D. Karena penisilin memicu PSGN
+  - E. Karena ASTO selalu 100% positif pada impetigo kulit (SALAH — lipid kulit menghambat respons ASTO, sehingga **Anti-DNase B** jauh lebih sensitif pada PSGN pasca-impetigo!)
+  - **Kunci Jawaban: A** — Pada PSGN pasca-impetigo kulit, cek **Anti-DNase B** (karena ASTO sering negatif!).
 
-8. **(Preklinik)** Langkah tata laksana **pertama dan terpenting** begitu mencurigai **Nefritis Interstisial Akut (AIN)** imbas obat adalah...
-  - A. Menambahkan antibiotik spektrum luas baru
-  - B. Langsung melakukan hemodialisis pada semua pasien dengan kreatinin 1,8 mg/dL
-  - C. **Menghentikan segera seluruh obat pencetus yang dicurigai** (PPI, NSAID, beta-laktam, dll.) dan memantau ketat fungsi ginjal
-  - D. Memberikan infus bikarbonat 10 liter
-  - E. Memberikan alopurinol dosis tinggi
-  - **Kunci Jawaban: C** — Penghentian dini obat pencetus adalah intervensi terpenting untuk mencegah progresi inflamasi interstisial menjadi fibrosis ginjal permanen.
+8. **(Preklinik)** Kapan seorang anak dengan kecurigaan **PSGN** memiliki indikasi untuk dilakukan **Biopsi Ginjal** (karena fitur atipikal yang mengarah ke diagnosis lain seperti C3G/MPGN/Lupus)?
+  - A. Pada hari ke-2 saat urin berwarna cola
+  - B. Bila ASTO positif tinggi
+  - C. **Bila Komplemen C3 tetap RENDAH menetap > 8–12 minggu**, hematuria makroskopis menetap > 4 minggu, proteinuria nefrotik berat persisten, atau penurunan fungsi ginjal cepat (curiga RPGN)!
+  - D. Bila tekanan darah naik ringan di minggu pertama
+  - E. Pada semua anak PSGN usia 7 tahun
+  - **Kunci Jawaban: C** — C3 yang gagal kembali normal setelah 8–12 minggu menyingkirkan PSGN murni dan mewajibkan biopsi ginjal!
 
-9. **(Preklinik)** Mengapa **tidak ditemukannya trias klasik (demam, ruam kulit, eosinofilia)** pada pasien AKI **TIDAK BOLEH** dipakai untuk menyingkirkan diagnosis **AIN**?
-  - A. Karena AIN selalu disertai demam 41°C di 100% kasus
-  - B. Karena ruam hanya muncul di telapak kaki
-  - C. Karena eosinofilia hanya terjadi pada PSGN
-  - D. Karena trias klasik lengkap hanya muncul pada **< 10–15% kasus AIN** (terutama sangat jarang pada AIN akibat **NSAID** atau **PPI** yang sering tampil tersembunyi tanpa ruam/demam)
-  - E. Karena AIN tidak pernah disebabkan oleh obat
-  - **Kunci Jawaban: D** — AIN akibat PPI dan NSAID sangat sering asimtomatik tanpa demam maupun ruam, hanya berupa kenaikan kreatinin + piuria steril/WBC casts.
+9. **(Preklinik)** Apakah **pemeriksaan Eosinofil Urin (*Urine Eosinophils*)** saat ini masih dianggap sebagai tes diagnostik yang akurat untuk menyingkirkan atau menegakkan **AIN**?
+  - A. Ya, sensitivitas dan spesifisitasnya 100%
+  - B. Ya, bila negatif 100% menyingkirkan AIN
+  - C. Ya, menggantikan biopsi ginjal
+  - D. **TIDAK** — studi modern (Muriithi et al., *JASN*) membuktikan *urine eosinophils* memiliki **sensitivitas (~30%) dan spesifisitas yang BURUK** sehingga tidak lagi dianjurkan sebagai penentu tunggal AIN (diagnosis ditegakkan dari klinis/riwayat obat + *WBC casts*, dan **Biopsi Ginjal** adalah baku emas bila meragukan!)
+  - E. Ya, selalu positif pada PSGN
+  - **Kunci Jawaban: D** — Jangan menyingkirkan AIN hanya karena tidak ada demam, ruam, atau eosinofil urin (trias klasik hanya muncul pada <10–15% kasus!).
 
-10. **(Preklinik)** Temuan pemeriksaan urin yang menjadi ciri khas **Sindrom Nefritik Akut** (seperti PSGN) yang membedakannya dari Sindrom Nefrotik murni adalah...
-  - A. Proteinuria > 10 g/hari dengan albumin 1,2 g/dL
-  - B. Glukosuria berat tanpa hiperglikemia
-  - C. Ketonuria masif dengan pH 7,0
-  - D. Bilirubinuria pekat tanpa eritrosit
-  - E. **Eritrosit dismorfik (*acanthocytes*) dan silinder eritrosit (*RBC casts*)** disertai hipertensi dan edema ringan–sedang
-  - **Kunci Jawaban: E** — Silinder eritrosit (*RBC casts*) dan eritrosit dismorfik membuktikan bahwa perdarahan berasal dari kerusakan kapiler glomerulus.
+10. **(Preklinik)** Temuan khas pada **Biopsi Ginjal** pasien **Nefritis Interstisial Akut (AIN)** adalah...
+  - A. Glomerulus penuh kresent seluler
+  - B. Penebalan difus GBM *spike-and-dome*
+  - C. Nekrosis epitel tubulus murni tanpa sel radang
+  - D. Deposit amiloid hijau apel
+  - E. **Edema interstisial berat dengan infiltrat sel radang padat (limfosit T, makrofag, dan EOSINOFIL) yang menginvasi dinding tubulus (*tubulitis*)**, sementara **GLOMERULUS tampak NORMAL**!
+  - **Kunci Jawaban: E** — Glomerulus utuh + interstisium penuh limfosit & eosinofil (*tubulitis*) = AIN.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Anak laki-laki 8 tahun dibawa karena kelopak mata bengkak saat bangun tidur dan urin berwarna merah kecokelatan seperti teh; 2 minggu lalu ia mengalami radang tenggorokan yang tidak tuntas diobati. TD 138/90 mmHg, urinalisis eritrosit +3 dismorfik & silinder eritrosit, kreatinin 1,2 mg/dL, **C3 sangat rendah (28 mg/dL)**, C4 normal, dan ASTO 640 IU/mL. Tata laksana paling tepat adalah...
-  - A. Mulai metilprednisolon pulse IV dan siklofosfamid hari ini
-  - B. Tegakkan diagnosis **PSGN**; berikan **terapi suportif** (restriksi natrium & cairan, **furosemid** untuk edema & hipertensi, antihipertensi bila perlu) dan rencanakan cek ulang **C3 dalam 6–8 minggu** untuk memastikan normalisasi
-  - C. Lakukan biopsi ginjal emergensi hari ini juga
-  - D. Berikan NSAID ibuprofen untuk nyeri kepalanya
-  - E. Mulai hemodialisis rutin 3×/minggu
-  - **Kunci Jawaban: B** — Pada PSGN anak klasik tanpa RPGN, biopsi ginjal tidak diperlukan; terapi suportif + pemantauan normalisasi C3 dalam 6–8 minggu adalah standar.
+11. **(Klinik)** Anak laki-laki 8 tahun dibawa karena sejak 2 hari **air kencingnya berwarna cokelat gelap seperti teh/cola**, kedua kelopak matanya bengkak di pagi hari, dan TD **138/88 mmHg**; 2 minggu lalu ia sempat radang tenggorok; urinalisis eritrosit +3 dismorfik & ***RBC casts*** (+), **C3 sangat rendah (28 mg/dL), C4 normal**, dan **ASTO tinggi** (**PSGN**). Tata laksana paling tepat adalah...
+  - A. Mulai Metilprednisolon pulse IV dan Siklofosfamid
+  - B. **Terapi suportif**: restriksi garam & cairan, **Furosemid** untuk edema & hipertensi (tambahkan amlodipin/nifedipin bila hipertensi tetap tinggi), dan pantau normalisasi **C3 dalam 6–8 minggu**!
+  - C. Lakukan biopsi ginjal cito besok pagi
+  - D. Mulai hemodialisis segera meski urin masih lancar
+  - E. Berikan NSAID ibuprofen
+  - **Kunci Jawaban: B** — PSGN tipikal pada anak sembuh sempurna dengan terapi suportif (diuretik loop + kontrol TD).
 
-12. **(Klinik)** Pria 58 tahun dirawat karena selulitis dan mendapat terapi **nafsilin/oksasilin IV** selama 10 hari; hari ini muncul demam 38,4°C, ruam makulopapular ringan di dada, eosinofil darah 11%, kreatinin naik dari 0,9 menjadi 3,2 mg/dL, dan urinalisis menunjukkan piuria steril serta **silinder leukosit (*WBC casts*)**. Langkah penanganan paling tepat adalah...
-  - A. **Hentikan segera nafsilin** (ganti antibiotik ke kelas non-beta-laktam yang tidak bereaksi silang bila infeksi masih perlu terapi); bila kreatinin tidak mulai membaik dalam 3–7 hari (atau bila AKI berat/dikonfirmasi biopsi), mulai **kortikosteroid oral (prednison 1 mg/kgBB/hari tapering 4–8 minggu)**
-  - B. Naikkan dosis nafsilin dua kali lipat karena demam dianggap sepsis
-  - C. Berikan ibuprofen untuk menurunkan demamnya
-  - D. Mulai terapi alopurinol 300 mg/hari
-  - E. Biarkan nafsilin selesai hingga hari ke-21
-  - **Kunci Jawaban: A** — Penghentian obat pencetus + kortikosteroid dini bila fungsi ginjal tidak segera membaik mempercepat pemulihan GFR dan menurunkan fibrosis interstisial pada AIN.
+12. **(Klinik)** Pria 54 tahun yang baru 10 hari minum **Amoksisilin-Klavulanat** (atau **Omeprazol**) datang dengan demam ringan 38,1°C, ruam merah gatal di badan, **eosinofil darah 12%**, dan kreatinin melonjak dari 0,9 menjadi **3,1 mg/dL**; urinalisis menunjukkan banyak leukosit, ***WBC casts*** (+), dan kultur urin steril (**AIN imbas obat**). Langkah pertama dan selanjutnya yang tepat adalah...
+  - A. **SEGERA hentikan obat pencetusnya** dan pantau kreatinin; bila kreatinin tidak mulai turun dalam **3–7 hari** (atau AKI makin berat), mulai **Prednison oral (1 mg/kgBB/hari tapering 4–6 minggu)**!
+  - B. Teruskan antibiotik hingga 14 hari sambil memberi furosemid
+  - C. Berikan NSAID untuk demamnya
+  - D. Mulai siklofosfamid IV
+  - E. Lakukan ESWL
+  - **Kunci Jawaban: A** — Hentikan obat pencetus segera + steroid dini bila tidak membaik adalah protokol standar AIN.
 
-13. **(Klinik)** Anak 9 tahun yang didiagnosis PSGN 10 minggu lalu datang kontrol; ternyata **kadar C3 serumnya masih tetap rendah** dan proteinuria nefrotik serta hematuria menetap. Langkah diagnostik yang **WAJIB** dilakukan sekarang adalah...
-  - A. Ulangi pemberian antibiotik penisilin 14 hari
-  - B. Tenangkan orang tua bahwa C3 baru normal setelah 5 tahun
-  - C. Berikan furosemid dosis ganda
-  - D. **Biopsi ginjal** untuk menyingkirkan penyakit glomerulus kronis lain yang meniru PSGN (seperti **C3 Glomerulopati / MPGN** atau **Nefritis Lupus**)
-  - E. Hentikan seluruh kontrol laboratorium
-  - **Kunci Jawaban: D** — Indikasi biopsi ginjal pada suspek PSGN: **C3 gagal normal setelah 6–8 minggu**, AKI progresif cepat (RPGN), atau proteinuria/hematuria berat menetap.
+13. **(Klinik)** Seorang remaja dengan **Uveitis Anterior Bilateral akut** datang bersamaan dengan **AKI, piuria steril, dan *WBC casts*** tanpa riwayat obat pemicu baru. Sindrom autoimun spesifik yang menggabungkan AIN dan Uveitis ini disebut...
+  - A. Sindrom Goodpasture
+  - B. Sindrom Alport
+  - C. Sindrom Sjögren
+  - D. **Sindrom TINU (*Tubulointerstitial Nephritis and Uveitis Syndrome*)** — respons sangat baik terhadap **Kortikosteroid sistemik dan tetes mata steroid**!
+  - E. Sindrom Bartter
+  - **Kunci Jawaban: D** — AIN + Uveitis Anterior pada remaja/wanita muda = Sindrom TINU.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Seorang pasien kanker paru metastatik yang sedang menjalani imunoterapi ***Immune Checkpoint Inhibitor* (pembrolizumab / nivolumab)** mengalami kenaikan kreatinin progresif dengan piuria steril dan terbukti **AIN imbas ICI** pada biopsi ginjal. Manajemen spesifik yang membedakannya dari AIN antibiotik biasa adalah...
-  - A. Teruskan pembrolizumab tanpa mengubah dosis dan cukup minum air
-  - B. Berikan antibiotik vankomisin 14 hari
-  - C. **Tahan/hentikan ICI**, mulai **kortikosteroid sistemik** (prednison 0,5–1 mg/kgBB/hari) dengan **tapering LEBIH LAMBAT (umumnya 6–8 minggu atau lebih)** karena waktu paruh antibodi ICI yang panjang, dan **hentikan juga seluruh obat pemicu pendamping (terutama PPI dan NSAID)** yang diketahui sangat meningkatkan risiko AIN imbas ICI
-  - D. Lakukan nefrektomi bilateral
-  - E. Berikan siklofosfamid dosis tinggi tunggal
-  - **Kunci Jawaban: C** — PPI dan NSAID memicu sensitivitas sel T yang langsung 'dilepaskan remnya' oleh ICI; menghentikan PPI/NSAID bersama steroid tapering lambat adalah kunci manajemen AIN-ICI.
+14. **(PPDS)** Bila seorang pasien **dewasa (terutama lansia dengan Diabetes Melitus atau alkoholisme)** mengalami glomerulonefritis akut pasca-infeksi ***Staphylococcus aureus* (MRSA)** dengan deposit dominan **IgA** (menyerupai Nefropati IgA namun disertai **C3 rendah** dan *subepithelial humps*!), entitas penyakit ini dikenal sebagai...
+  - A. Minimal Change Disease
+  - B. Sindrom Alport
+  - C. ***IgA-Dominant Infection-Related Glomerulonephritis* (IRGN terkait *Staphylococcus*)** — sangat penting dibedakan dari Nefropati IgA primer karena **terapi utamanya adalah ERADIKASI INFEKSI dengan antibiotik (BUKAN imunosupresi steroid yang justru memicu sepsis fatal!)**!
+  - D. Nefropati membranosa primer
+  - E. Sindrom Gitelman
+  - **Kunci Jawaban: C** — *Staph-associated IgA-dominant IRGN* wajib diobati dengan antibiotik anti-Stafilokokus, bukan imunosupresi!
 
-15. **(PPDS)** Berbeda dari PSGN klasik yang membaik spontan, pasien dewasa (terutama lansia/penderita diabetes) dapat mengalami **Glomerulonefritis Terkait Infeksi *Staphylococcus* (*Staphylococcus*-associated GN)** selama infeksi aktif (mis. endokarditis, abses, osteomielitis). Fitur imunopatologi khas yang membedakannya dari PSGN klasik dan sering mengecoh sebagai Nefropati IgA adalah...
-  - A. Selalu memiliki C3 tinggi dan deposit linear IgG
-  - B. Tidak pernah menyebabkan AKI pada lansia
-  - C. Selalu sembuh hanya dengan steroid tanpa antibiotik
-  - D. Hanya terjadi pada anak di bawah 5 tahun
-  - E. Imunofluoresensi biopsi ginjal khas menunjukkan **deposit kodominan/dominan IgA bersama C3 (*IgA-dominant infection-related GN*)** + *subepithelial humps*; tata laksana utamanya adalah **eradikasi infeksi *Staphylococcus* dengan antibiotik & drainase sumber (HINDARI imunosupresi steroid rutin selama infeksi aktif!)**
-  - **Kunci Jawaban: E** — Mengenali *IgA-dominant Staphylococcus-associated GN* sangat penting agar klinisi tidak keliru memberikan imunosupresi (mengira Nefropati IgA primer) di tengah infeksi *S. aureus* aktif.
+15. **(PPDS)** Pada **AIN imbas NSAID** (berbeda dari AIN imbas Penisilin/PPI!), dua ciri klinis yang sering berbeda dan perlu diwaspadai adalah...
+  - A. Selalu disertai demam 40°C dan ruam hebat pada 100% kasus
+  - B. Tidak pernah menyebabkan AKI
+  - C. Selalu sembuh dalam 6 jam
+  - D. Hanya terjadi pada anak-anak
+  - E. **Jarang disertai demam, ruam, maupun eosinofilia**, onset lebih lambat (minggu–bulan), dan sering **disertai PROTEINURIA BERAT kisaran NEFROTIK** (karena NSAID dapat memicu **AIN + Minimal Change Disease secara bersamaan!**)
+  - **Kunci Jawaban: E** — NSAID unik karena dapat memicu AIN + Sindrom Nefrotik (MCD) tanpa tanda alergi klasik (demam/ruam).
 
 ## Referensi
 
-[^1]: KDIGO Clinical Practice Guideline: Infection-Related Glomerulonephritis (PSGN).
-[^2]: Brenner & Rector's The Kidney: Acute Interstitial Nephritis (AIN).
+[^1]: KDIGO Clinical Practice Guideline for Glomerular Diseases (Post-Infectious / PSGN).
+[^2]: NEJM Review: Acute Interstitial Nephritis (Drug-Induced AIN).

@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Psoriasis Vulgaris & Dermatitis Atopik
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Psoriasis Vulgaris dan Dermatitis Atopik (Eksim Atopik)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Psoriasis Vulgaris (Plak) dan Dermatitis Atopik (Eksim Atopik)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Tanda klinis klasik pada **Psoriasis Vulgaris** berupa munculnya bintik-bintik perdarahan halus (*pinpoint bleeding*) ketika skuama tebal keperakan dikerok (akibat tipisnya epidermis di puncak papila dermis yang melebar) disebut...
-  - A. **Tanda Auspitz (*Auspitz sign*)**
-  - B. Tanda Nikolsky
-  - C. Tanda Darier
-  - D. Tanda Wickham
-  - E. Tanda Gottron
-  - **Kunci Jawaban: A** — Tanda Auspitz bersama fenomena tetesan lilin (*Karsvlek*) dan Koebner adalah tanda klasik psoriasis vulgaris.
+1. **(Preklinik)** Tampilan lesi kulit klasik dan lokasi predileksi utama pada **Psoriasis Vulgaris (Psoriasis Plak)** adalah...
+  - A. **Plak eritematosa berbatas SANGAT TEGAS tertutup SKUAMA TEBAL BERLAPIS BERWARNA PUTIH PERAK (*silvery-white scales*)** di permukaan **EKSTENSOR (siku, lutut, kulit kepala, punggung bawah/sakrum)**!
+  - B. Eksim basah sangat gatal di lipatan fleksura siku & lutut
+  - C. Papul poligonal ungu di pergelangan tangan fleksor
+  - D. Plak anular dengan *central healing*
+  - E. Vesikel berkelompok dermatomal
+  - **Kunci Jawaban: A** — Plak batas tegas + skuama perak tebal di siku/lutut + *Auspitz sign* + *nail pitting* = Psoriasis Vulgaris.
 
-2. **(Preklinik)** Mutasi genetik protein sawar epidermis yang merupakan faktor risiko genetik terkuat untuk terjadinya **Dermatitis Atopik** (mengganggu retensi air stratum korneum dan meningkatkan penetrasi alergen) adalah mutasi pada gen...
-  - A. Gen *COL4A5*
-  - B. **Gen Filaggrin (*FLG*)**
-  - C. Gen *ATP7B*
-  - D. Gen *CFTR*
-  - E. Gen *SCN5A*
-  - **Kunci Jawaban: B** — Defisiensi filaggrin merusak integritas sawar kulit (*skin barrier*) sehingga terjadi *transepidermal water loss* (TEWL) tinggi dan sensitisasi alergen.
+2. **(Preklinik)** Perbedaan distribusi anatomis lesi kulit **Dermatitis Atopik (Eksim)** pada **BAYI (< 2 tahun)** dibandingkan **ANAK BESAR & DEWASA** adalah...
+  - A. Bayi di lipat siku; Dewasa hanya di pipi
+  - B. **Bayi**: dominan di **WAJAH (kedua PIPI), kulit kepala, dan permukaan EKSTENSOR** (secara klasik **menyisakan area popok!**); **Anak besar & Dewasa**: dominan di **lipatan FLEKSURA (fosa kubiti / lipat siku, fosa poplitea / lipat lutut, leher, pergelangan tangan)** dengan likenifikasi!
+  - C. Keduanya hanya mengenai telapak kaki
+  - D. Dermatitis atopik tidak pernah terasa gatal
+  - E. Keduanya selalu membentuk bula tegang
+  - **Kunci Jawaban: B** — Peralihan lokasi dari pipi/ekstensor (bayi) ke lipatan fleksura siku-lutut (anak/dewasa) adalah ciri khas Dermatitis Atopik.
 
-3. **(Preklinik)** Perbedaan distribusi anatomis lesi klasik pada orang dewasa antara **Psoriasis Vulgaris** dan **Dermatitis Atopik** adalah...
-  - A. Psoriasis hanya di telapak kaki; DA hanya di kulit kepala
-  - B. Keduanya hanya mengenai area wajah
-  - C. **Psoriasis Vulgaris** khas pada permukaan **ekstensor** (siku, lutut, sakrum, skalp) berbatas sangat tegas; sedangkan **Dermatitis Atopik** anak/dewasa khas pada lipatan **fleksura** (fosa kubiti, fosa poplitea, pergelangan tangan/leher) dengan batas kurang tegas dan likenifikasi
-  - D. Psoriasis di fleksura; DA di ekstensor pada orang dewasa
-  - E. Keduanya selalu membentuk bula kendur
-  - **Kunci Jawaban: C** — Ingat perbedaan lokasi dewasa: Psoriasis = **Ekstensor** berbatas tegas; Dermatitis Atopik = **Fleksura** (pada bayi DA khas di pipi/ekstensor dan menyisakan area popok).
+3. **(Preklinik)** Dua tanda fisik kulit yang sangat klasik pada **Psoriasis Vulgaris** — munculnya **bintik-bintik perdarahan halus (*pinpoint bleeding*)** saat skuama tebal dikerok, dan munculnya **lesi psoriasis baru tepat di garis bekas trauma/garukan/luka operasi** — secara berturut-turut disebut...
+  - A. Tanda Nikolsky dan Tanda Darier
+  - B. Tanda Hutchinson dan Tanda Leser-Trélat
+  - C. ***Auspitz Sign*** dan **Fenomena Koebner (*Isomorphic Response*)**!
+  - D. Tanda Gottron dan Tanda Shawl
+  - E. Tanda Wickham dan Tanda Crowe
+  - **Kunci Jawaban: C** — Pada histopatologi Psoriasis tampak parakeratosis, akantosis reguler, dan **Mikroabses Munro** (kumpulan neutrofil di stratum korneum!).
 
-4. **(Preklinik)** Jalur sitokin imunologi utama yang menjadi target obat biologis modern pada **Psoriasis Vulgaris** dibandingkan **Dermatitis Atopik** secara berturut-turut adalah...
-  - A. Aksis IgE (Psoriasis); dan aksis IL-17 (DA)
-  - B. Aksis komplemen C5 (Psoriasis); dan aksis IFN-γ (DA)
-  - C. Keduanya dimediasi murni oleh histamin sel mast
-  - D. **Psoriasis**: aksis **IL-23 / Th17 (IL-17A/F) / TNF-α**; **Dermatitis Atopik**: aksis **Th2 (IL-4, IL-13, IL-31)**
-  - E. Keduanya disebabkan defisiensi enzim UROD
-  - **Kunci Jawaban: D** — Memahami perbedaan aksis imunologi (Th17/IL-23 pada Psoriasis vs Th2/IL-4-13 pada DA) mendasari pemilihan biologis spesifik (sekukinumab/guselkumab vs dupilumab).
+4. **(Preklinik)** Mutasi gen protein sawar kulit yang merupakan faktor risiko genetik **PALING KUAT** menyebabkan hilangnya kelembapan kulit (*xerosis*) dan kerentanan terhadap **Dermatitis Atopik** (bagian dari ***Atopic March***: Eksim → Alergi Makanan → Asma → Rinitis Alergi!) adalah...
+  - A. Gen *COL1A1*
+  - B. Gen *FBN1*
+  - C. Gen *CFTR*
+  - D. **Gen *Filaggrin* (*FLG*)** (mengikat serat keratin & membentuk *Natural Moisturizing Factor* di stratum korneum!)
+  - E. Gen *RB1*
+  - **Kunci Jawaban: D** — Defek sawar kulit (*Filaggrin*) menjelaskan mengapa **pelembap/emolien tebal setiap hari** adalah terapi dasar wajib seluruh pasien Dermatitis Atopik!
 
-5. **(Preklinik)** Temuan histopatologi klasik pada biopsi plak **Psoriasis Vulgaris** adalah...
-  - A. Akantolisis suprabasal dengan sel Tzanck
-  - B. Dermatitis antarmuka likenoid dengan *Civatte bodies*
-  - C. Panikulitis septal tanpa vaskulitis
-  - D. Deposit granular IgA di puncak papila dermis
-  - E. **Parakeratosis** (inti sel masih ada di stratum korneum), **hilangnya stratum granulosum**, pemanjangan teratur *rete ridges* (*psoriasiform hyperplasia*), dan **mikroabses Munro** (kumpulan neutrofil di stratum korneum)
-  - **Kunci Jawaban: E** — Mikroabses Munro, parakeratosis, dan penipisan lempeng suprapapilar (dasar tanda Auspitz) adalah ciri patologis klasik psoriasis.
+5. **(Preklinik)** Mengapa **Kortikosteroid SISTEMIK oral (mis. Prednison oral)** secara klasik **DIHINDARI** sebagai terapi rutin **Psoriasis Vulgaris**?
+  - A. Karena prednison tidak bekerja pada inflamasi kulit
+  - B. Karena prednison menyebabkan rambut rontok
+  - C. Karena prednison menyebabkan vitiligo
+  - D. Karena prednison selalu memicu katarak dalam 3 hari
+  - E. Karena saat dosis kortikosteroid sistemik diturunkan/dihentikan, sering memicu ***REBOUND FLARE* YANG SANGAT BERAT** berupa **Psoriasis Pustular Generalisata (von Zumbusch)** atau **Eritroderma Psoriatik** yang mengancam jiwa!
+  - **Kunci Jawaban: E** — Gunakan **kortikosteroid TOPIKAL + Kalsipotriol** (lokal), **NB-UVB / Metotreksat**, atau **Biologis** (luas) — JANGAN prednison oral rutin pada Psoriasis!
 
-6. **(Preklinik)** Pilar perawatan dasar **paling fundamental** yang wajib dilakukan **setiap hari** (bahkan saat kulit sedang remisi/tidak meradang) oleh seluruh pasien **Dermatitis Atopik** adalah...
-  - A. Mandi air sangat panas dengan sabun antiseptik kuat 3 kali sehari
-  - B. **Aplikasi pelembap (*emollient / moisturizer*) tebal berulang setiap hari** terutama segera dalam 3 menit setelah mandi hangat singkat (*soak and seal*) untuk memperbaiki sawar kulit
-  - C. Minum antibiotik oral profilaksis setiap hari
-  - D. Mengoleskan alkohol 70% pada lipatan siku
-  - E. Diet bebas seluruh protein hewani seumur hidup
-  - **Kunci Jawaban: B** — Memperbaiki sawar kulit yang kering (xerosis) dengan emolien rutin menurunkan frekuensi *flare* dan kebutuhan kortikosteroid topikal.
+6. **(Preklinik)** Subtipe **Psoriasis** akut pada anak/dewasa muda yang tampil sebagai **puluhan papul kecil merah berskuama berbentuk seperti tetesan air hujan (*teardrop / dewdrop*)** tersebar di badan dan dipicu **1–2 minggu pascafaringitis ***Streptococcus pyogenes* (GAS)*** adalah...
+  - A. Psoriasis Inversa (di lipatan kulit, halus tanpa skuama tebal!)
+  - B. **Psoriasis Gutata (*Guttate Psoriasis*)** — umumnya merespons sangat baik terhadap **Fototerapi NB-UVB** dan steroid topikal (dan sering sembuh spontan dalam beberapa bulan!)
+  - C. Psoriasis Pustular
+  - D. Eritroderma Psoriatik
+  - E. Pitiriasis Rosea
+  - **Kunci Jawaban: B** — Faringitis GAS → erupsi mendadak papul berskuama seperti tetesan hujan = **Psoriasis Gutata**!
 
-7. **(Preklinik)** Kombinasi terapi topikal **lini pertama** yang paling sinergis dan efektif untuk **Psoriasis Vulgaris** derajat ringan–sedang (< 5–10% BSA) adalah...
-  - A. **Kortikosteroid topikal** dikombinasi **analog vitamin D topikal (Kalsipotriol / Kalsipotrien)**
-  - B. Antibiotik gentamisin + antijamur mikonazol
-  - C. Antihistamin topikal tunggal
-  - D. Krim hidrokuinon 4%
-  - E. Asiklovir salep topikal
-  - **Kunci Jawaban: A** — Kombinasi tetap kalsipotriol + betametason bekerja sinergis menekan inflamasi dan hiperproliferasi keratinosit sekaligus meminimalkan efek atrofi kulit steroid.
+7. **(Preklinik)** Agen **biologis sistemik LINI PERTAMA** yang disetujui FDA untuk **Dermatitis Atopik sedang hingga berat** yang gagal terkontrol dengan steroid topikal (menghambat reseptor bersama jalur Th2 **IL-4 dan IL-13**, bahkan aman hingga anak usia 6 bulan!) adalah...
+  - A. **Dupilumab (anti-IL-4Rα)** (dan **Tralokinumab / Lebrikizumab [anti-IL-13]** serta **JAK inhibitor oral: Upadacitinib / Abrocitinib**!)
+  - B. Adalimumab (anti-TNF-α)
+  - C. Sekukinumab (anti-IL-17 — ini untuk Psoriasis!)
+  - D. Rituksimab (anti-CD20)
+  - E. Ekulizumab
+  - **Kunci Jawaban: A** — Dupilumab memblokade jalur Th2 (IL-4/IL-13) dan sangat efektif sekaligus aman (efek samping khas ringan: **konjungtivitis**!).
 
-8. **(Preklinik)** Komplikasi infeksi virus akut yang berpotensi mengancam jiwa pada pasien **Dermatitis Atopik** — ditandai munculnya **vesikel/erosi berlubang (*punched-out erosions*) multipel yang nyeri dan cepat menyebar disertai demam tinggi** — adalah...
-  - A. Moluskum kontagiosum ringan
-  - B. Tinea korporis
-  - C. **Eksema Herpetikum (*Eczema Herpeticum* / erupsi variseliformis Kaposi)** akibat diseminasi infeksi ***Herpes Simplex Virus* (HSV-1)** (wajib segera diberi **Asiklovir / Valasiklovir sistemik**!)
-  - D. Kandidiasis intertriginosa
-  - E. Impetigo bulosa
-  - **Kunci Jawaban: C** — Rusaknya sawar kulit pada DA memudahkan HSV menyebar luas; keterlambatan pemberian asiklovir sistemik berisiko keratitis herpes, viremia, dan sepsis.
+8. **(Preklinik)** Kombinasi terapi topikal **LINI PERTAMA paling efektif** untuk **Psoriasis Plak lokal ringan–sedang (< 5–10% BSA)** adalah...
+  - A. Antibiotik mupirosin + antijamur ketokonazol
+  - B. Pelembap saja tanpa antiinflamasi
+  - C. **Kortikosteroid topikal potensi kuat DITAMBAH Analog Vitamin D topikal (Kalsipotriol / Kalsipotrien)** (bersifat sinergis sekaligus meminimalkan efek atrofi kulit steroid!)
+  - D. Permetrin 5%
+  - E. Hidrokuinon 4%
+  - **Kunci Jawaban: C** — Kombinasi Betametason + Kalsipotriol adalah standar emas topikal Psoriasis Plak.
 
-9. **(Preklinik)** Dua jenis bakteri yang paling sering mengolonisasi dan memicu infeksi sekunder (krusta kekuningan seperti madu / eksudatif) pada lesi **Dermatitis Atopik** yang mengalami *flare* adalah...
-  - A. *Pseudomonas aeruginosa* dan *E. coli*
-  - B. *Mycobacterium leprae*
-  - C. *Clostridium tetani*
-  - D. ***Staphylococcus aureus*** (ditemukan pada >90% lesi DA aktif) dan *Streptococcus pyogenes*
-  - E. *Helicobacter pylori*
-  - **Kunci Jawaban: D** — Penurunan peptida antimikroba kulit pada DA mempermudah kolonisasi masif *S. aureus* yang juga melepaskan superantigen pemicu perburukan eksim.
+9. **(Preklinik)** Kegawatdaruratan dermatologi infeksi virus pada pasien **Dermatitis Atopik** (sawar kulit rusak!) — tampil sebagai **erupsi mendadak puluhan vesikel dan erosi bulat seperti dilubangi (*punched-out erosions*) yang sangat nyeri dan cepat menyebar disertai demam tinggi** akibat infeksi ***Herpes Simplex Virus* (HSV-1)** — adalah...
+  - A. Impetigo bulosa
+  - B. Moluskum kontagiosum
+  - C. Pitiriasis rosea
+  - D. **Eksema Herpetikum (*Eczema Herpeticum / Kaposi Varicelliform Eruption*)** — wajib **SEGERA berikan Asiklovir IV / Valasiklovir oral** (bila dekat mata → konsul oftalmologi segera!)
+  - E. Tinea incognito
+  - **Kunci Jawaban: D** — Vesikel monomorfik/*punched-out erosions* + demam pada pasien Eksim Atopik = **Eksema Herpetikum** → **Asiklovir segera**!
 
-10. **(Preklinik)** Bentuk varian **Psoriasis** akut yang paling sering muncul pada anak atau dewasa muda **1–3 minggu setelah faringitis *Streptococcus* grup A**, berupa ratusan papul-plak kecil berbentuk **tetesan air (*teardrop*)** tersebar di badan adalah...
-  - A. Psoriasis inversa
-  - B. Psoriasis eritrodermik
-  - C. Psoriasis pustular palmoplantar
-  - D. Psoriasis kuku terisolasi
-  - E. **Psoriasis Gutata (*Guttate Psoriasis*)** (umumnya merespons sangat baik terhadap fototerapi NB-UVB dan topikal)
-  - **Kunci Jawaban: E** — Psoriasis gutata erat dipicu oleh infeksi faringitis streptokokus (sering sembuh dalam beberapa bulan atau berkembang menjadi psoriasis plak).
+10. **(Preklinik)** Tiga kelas **agen biologis modern paling poten** (mampu mencapai kulit bersih 90–100% / PASI 90–100!) untuk **Psoriasis Plak Sedang–Berat (> 10% BSA)** yang gagal fototerapi/Metotreksat adalah...
+  - A. Anti-IgE (Omalizumab) dan Anti-IL-5
+  - B. Anti-CD20 (Rituksimab) dan Anti-C5 (Ekulizumab)
+  - C. Anti-PD-1 (Pembrolizumab)
+  - D. Anti-VEGF (Bevacizumab)
+  - E. **Inhibitor IL-17 (Sekukinumab, Iksekizumab, Bimekizumab)**, **Inhibitor IL-23 (Guselkumab, Risankizumab, Tildrakizumab)**, dan **Inhibitor TNF-α (Adalimumab, Infliksimab, Etanercept)**!
+  - **Kunci Jawaban: E** — Inhibitor IL-17 dan IL-23 memberikan tingkat pembersihan kulit tertinggi (PASI 90–100) pada Psoriasis sedang–berat.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Anak laki-laki 6 tahun penderita Dermatitis Atopik datang ke IGD dengan demam 39°C sejak 2 hari; di atas area eksim wajah dan lehernya tiba-tiba muncul puluhan vesikel berkelompok dan erosi cekung berkerak darah yang sangat nyeri (*punched-out erosions*). Langkah penanganan segera yang paling tepat adalah...
-  - A. Naikkan potensi kortikosteroid topikal ke klobetasol di seluruh wajah
-  - B. Tegakkan diagnosis **Eksema Herpetikum**; segera mulai **Asiklovir IV atau Valasiklovir oral** (serta antibiotik bila ada superinfeksi *S. aureus*), evaluasi mata (konsul oftalmologi bila dekat kelopak mata), dan tunda sementara steroid topikal di area vesikel aktif
-  - C. Berikan antihistamin sirup saja dan pulangkan
-  - D. Lakukan terapi fototerapi NB-UVB hari ini
-  - E. Berikan metotreksat oral
-  - **Kunci Jawaban: B** — Eksema herpetikum adalah kegawatdaruratan dermatologi; antivirus sistemik (asiklovir) harus langsung dimulai segera.
+11. **(Klinik)** Pria 36 tahun datang dengan plak merah tebal berbatas tegas bersisik putih perak di kedua siku, lutut, dan kulit kepala (luas ~6% BSA), *Auspitz sign* (+), *nail pitting* (+), tanpa nyeri sendi (**Psoriasis Vulgaris ringan–sedang**). Tata laksana lini pertama paling tepat adalah...
+  - A. Mulai Prednison 40 mg/hari oral selama 1 bulan
+  - B. **Kortikosteroid topikal potensi kuat DITAMBAH Analog Vitamin D topikal (Kalsipotriol)** + shampo tar/asam salisilat/steroid untuk skalp + edukasi pelembap & skrining komorbiditas (sindrom metabolik/artritis psoriatik)!
+  - C. Mulai antibiotik amoksisilin 10 hari
+  - D. Mulai ketokonazol topikal
+  - E. Mulai Dupilumab
+  - **Kunci Jawaban: B** — Psoriasis lokal (<10% BSA) diterapi topikal (Steroid + Kalsipotriol); hindari prednison oral!
 
-12. **(Klinik)** Pria 35 tahun datang dengan plak merah bersisik tebal keperakan meliputi 25% luas permukaan tubuh (PASI 18) yang tidak membaik dengan topikal dan fototerapi NB-UVB, disertai komorbiditas **obesitas dan sindrom metabolik**. Pilihan terapi sistemik modern (biologis) yang memberikan tingkat pembersihan kulit tertinggi (PASI 90–100) adalah...
-  - A. **Inhibitor IL-17** (sekukinumab, iksekizumab, bimekizumab) atau **Inhibitor IL-23** (guselkumab, risankizumab, tildrakizumab) — selain inhibitor TNF-α (adalimumab) — serta skrining **TB laten & Hepatitis B** sebelum memulai biologis dan edukasi skrining risiko kardiovaskular
-  - B. Prednison oral 60 mg/hari selama 1 tahun
-  - C. Antibiotik doksisiklin 14 hari
-  - D. Dupilumab (anti-IL-4Rα)
-  - E. Hanya emolien tanpa terapi sistemik
-  - **Kunci Jawaban: A** — Biologis anti-IL-17 dan anti-IL-23 mencapai PASI 90 pada >70–85% pasien psoriasis berat; hindari kortikosteroid sistemik karena risiko *rebound* psoriasis pustular!
+12. **(Klinik)** Anak 5 tahun dengan riwayat asma ringan datang dengan bercak merah sangat gatal, kering, dan agak menebal (likenifikasi) di kedua lipat siku dan lipat lutut sejak 2 tahun yang sering kambuh (**Dermatitis Atopik**). Pilar tata laksana harian utama adalah...
+  - A. **Pelembap/Emolien tebal bebas pewangi (salep/krim) dioleskan rutin 2–3×/hari segera setelah mandi air hangat singkat (< 5–10 mnt) dengan sabun lembut** + **Kortikosteroid topikal potensi rendah–sedang** saat *flare* (atau **Takrolimus/Pimekrolimus topikal** untuk wajah/lipatan sensitif!)
+  - B. Mandikan anak dengan air panas 30 menit + sabun antiseptik keras setiap hari
+  - C. Berikan antibiotik sefaleksin harian seumur hidup
+  - D. Berikan prednison oral setiap hari
+  - E. Oleskan salep Klobetasol ultrapoten di seluruh wajah
+  - **Kunci Jawaban: A** — Perbaikan sawar kulit (emolien tebal segera pascamandi hangat singkat) + steroid topikal tepat potensi adalah kunci kontrol Eksim Atopik.
 
-13. **(Klinik)** Wanita 24 tahun dengan **Dermatitis Atopik sedang–berat** refrakter terhadap emolien, steroid topikal, dan takrolimus topikal datang karena gatal hebat mengganggu tidur setiap malam. Agen **biologis sistemik lini pertama** yang bekerja spesifik memblokade reseptor **IL-4 dan IL-13** dengan profil keamanan sangat baik (tidak memerlukan skrining TB/lab rutin ketat seperti imunosupresan lama) adalah...
-  - A. Adalimumab (anti-TNF-α)
-  - B. Sekukinumab (anti-IL-17)
-  - C. Rituksimab (anti-CD20)
-  - D. **Dupilumab** (antibodi monoklonal anti-IL-4Rα; efek samping khas utama: **konjungtivitis** ringan–sedang)
-  - E. Metotreksat dosis tinggi
-  - **Kunci Jawaban: D** — Dupilumab memblokade sinyal IL-4 dan IL-13 secara selektif, sangat efektif meredakan gatal dan lesi DA (sekaligus bermanfaat bila pasien juga punya asma alergi/polip hidung).
+13. **(Klinik)** Anak 4 tahun dengan Dermatitis Atopik berat tiba-tiba mengalami demam 39,2°C dan **muncul puluhan lenting seragam serta luka keropeng bulat seperti bekas lubang (*punched-out erosions*) yang sangat nyeri** menyebar cepat di wajah dan leher (**Eksema Herpetikum**). Tindakan segera paling tepat adalah...
+  - A. Naikkan dosis salep kortikosteroid di wajahnya
+  - B. Berikan antihistamin cetirizin saja
+  - C. Berikan krim ketokonazol 2%
+  - D. **SEGERA mulai Antivirus Asiklovir IV (atau Valasiklovir/Asiklovir oral bila sangat ringan)** + rawat inap bila luas/demam tinggi + evaluasi mata bila lesi dekat kelopak mata (dan antibiotik hanya bila ada superinfeksi *S. aureus*)!
+  - E. Berikan permetrin 5%
+  - **Kunci Jawaban: D** — Asiklovir segera menyelamatkan anak dari viremia HSV diseminata pada Eksema Herpetikum!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Seorang pasien **Psoriasis Vulgaris** yang baru saja menghentikan mendadak terapi prednison oral datang ke IGD dengan demam 39,5°C, malaise berat, leukositosis, hipokalsemia, dan ratusan **danau pustul steril kekuningan** di atas kulit eritematosa nyeri di seluruh tubuh (**Psoriasis Pustular Generalisata / tipe von Zumbusch**). Mutasi genetik spesifik yang sering mendasari varian ini dan terapi target barunya adalah...
-  - A. Mutasi gen *FLG*; diterapi dupilumab
-  - B. Mutasi gen *BRAF*; diterapi dabrafenib
-  - C. Mutasi loss-of-function gen ***IL36RN*** (antagonis reseptor IL-36) yang memicu aktivasi tak terkendali jalur **IL-36**; terapi akut meliputi **Spesolimab** (antibodi monoklonal anti-reseptor IL-36 — disetujui khusus untuk *flare* GPP!), **siklosporin**, **infliksimab**, atau **asitretin** + perawatan suportif intensif
-  - D. Mutasi gen *PKD1*; diterapi tolvaptan
-  - E. Infeksi *S. aureus*; diterapi kloksasilin tunggal
-  - **Kunci Jawaban: C** — GPP (von Zumbusch) adalah kegawatdaruratan kulit autoinflamasi (jalur IL-36); **spesolimab** (anti-IL-36R) atau siklosporin/infliksimab cepat memadamkan *flare*.
+14. **(PPDS)** Pada pasien **Psoriasis Vulgaris** yang juga menderita hipertensi atau gangguan bipolar, dua obat sistemik klasik yang terkenal **MEMICU atau MEMPERPARAH *flare* Psoriasis** (sehingga sebaiknya dihindari/diganti bila memungkinkan!) adalah...
+  - A. Amlodipin dan Metformin
+  - B. Losartan dan Atorvastatin
+  - C. **Beta-Bloker (Propranolol/Metoprolol)** dan **Litium** (serta obat antimalaria Klorokuin/Hidroksiklorokuin dan penghentian steroid sistemik!)
+  - D. Omeprazol dan Cetirizin
+  - E. Parasetamol dan Vitamin D
+  - **Kunci Jawaban: C** — Beta-bloker, Litium, Antimalaria, dan *steroid withdrawal* adalah 4 pemicu obat klasik eksaserbasi Psoriasis!
 
-15. **(PPDS)** Pada pasien **Dermatitis Atopik berat** yang memilih terapi oral **JAK inhibitor selektif JAK1** (**upadacitinib** atau **abrocitinib**) dibandingkan **dupilumab**, keuntungan utama serta skrining keselamatan yang wajib dilakukan sebelum terapi adalah...
-  - A. JAK inhibitor bekerja dalam 6 bulan dan tidak perlu skrining apa pun
-  - B. JAK inhibitor hanya boleh digunakan pada bayi usia 3 bulan
-  - C. JAK inhibitor tidak pernah menimbulkan efek samping infeksi
-  - D. JAK inhibitor menyembuhkan mutasi gen *FLG* secara permanen
-  - E. JAK inhibitor memberikan **onset peredaan gatal dan pembersihan kulit sangat cepat (dalam hitungan hari)** dalam bentuk pil oral; namun wajib **skrining TB laten, Hepatitis B/C, DPL/LFT/profil lipid**, vaksinasi **herpes zoster rekombinan**, dan kewaspadaan risiko **infeksi serius (herpes zoster/HSV), MACE/VTE, dan keganasan** terutama pada usia >65 th / perokok
-  - **Kunci Jawaban: E** — JAK1 inhibitor oral menawarkan kecepatan dan efikasi sangat tinggi pada DA refrakter, dengan syarat seleksi pasien dan pemantauan laboratorium/risiko keselamatan yang cermat.
+15. **(PPDS)** Pada pasien **Dermatitis Atopik** yang mengalami infeksi bakteri berulang (*S. aureus* kolonisasi >90% pada kulit eksim!), terapi adjuvan rumahan sederhana berbasis bukti yang direkomendasikan **AAD** untuk menekan beban koloni *S. aureus* dan frekuensi *flare* adalah...
+  - A. Mandi alkohol 70% setiap hari
+  - B. Mandi air panas 50°C
+  - C. Antibiotik oral profilaksis seumur hidup
+  - D. Mandi cuka pekat murni
+  - E. ***Dilute Bleach Baths* (mandi berendam larutan pemutih/Natrium Hipoklorit SANGAT ENCER 0,005%** — ½ cangkir pemutih rumah tangga dalam 1 bak mandi penuh ~150 L air selama 10 menit, 2×/minggu, lalu bilas dan segera oles pelembap tebal!)
+  - **Kunci Jawaban: E** — *Dilute bleach baths* 0,005% terbukti aman dan efektif mengurangi kolonisasi *S. aureus* dan keparahan Dermatitis Atopik sedang–berat.
 
 ## Referensi
 
-[^1]: AAD / NPF Joint Guidelines of Care for the Management and Treatment of Psoriasis.
-[^2]: AAD / ETFAD Guidelines of Care for the Management of Atopic Dermatitis.
+[^1]: AAD-NPF Joint Guidelines of Care for the Management and Treatment of Psoriasis.
+[^2]: AAD 2024 Guidelines of Care for the Management of Atopic Dermatitis.
