@@ -256,6 +256,30 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Penanganan kegawatdaruratan krisis adrenal, krisis tiroid, koma miksedema, DKA, HHS, hipoglikemia berat, dan krisis feokromositoma.",
   "nutrisi klinis & gangguan terkait":
     "Defisiensi vitamin dan mineral, gangguan makan, nutrisi pada penyakit kronik, enteral-parenteral, dan refeeding syndrome.",
+  "anemia":
+    "Anemia mikrositik, normositik, makrositik, polisitemia, serta anemia pada populasi khusus.",
+  "gangguan hemostasis & perdarahan":
+    "Trombositopenia (ITP, HIT, TTP), hemofilia dan vWD, koagulopati didapat (DIC), serta trombosis dan trombofilia.",
+  "gangguan leukosit & mieloproliferatif":
+    "Leukopenia-neutropenia, reaksi leukemoid, gangguan mieloproliferatif kronik (CML, ET, mielofibrosis), dan MDS.",
+  "leukemia":
+    "Leukemia akut (ALL, AML), leukemia kronik (CLL, hairy cell), serta komplikasi sindrom lisis tumor dan leukostasis.",
+  "limfoma":
+    "Limfoma Hodgkin, limfoma non-Hodgkin indolen, agresif, dan ekstranodal, serta PTLD.",
+  "mieloma & gangguan plasma sel":
+    "Mieloma multipel, makroglobulinemia Waldenstrom, amiloidosis sistemik, MGUS, plasmasitoma, dan POEMS.",
+  "imunodefisiensi":
+    "Imunodefisiensi primer (SCID, XLA, CVID, DiGeorge, CGD), imunodefisiensi sekunder, dan infeksi oportunistik.",
+  "penyakit autoimun sistemik":
+    "Lupus eritematosus sistemik, sindrom antifosfolipid, vaskulitis sistemik, dan sarkoidosis.",
+  "reaksi alergi & anafilaksis":
+    "Reaksi hipersensitivitas tipe I–IV, anafilaksis, alergi makanan, alergi obat, alergi lingkungan, dan urtikaria-angioedema.",
+  "infeksi terkait hematologi-imunologi":
+    "HIV/AIDS, infeksi oportunistik, infeksi virus terkait (HSV, VZV, EBV, campak), sepsis, dan infeksi jamur invasif.",
+  "reaksi transfusi & komplikasi transfusi":
+    "Reaksi transfusi akut (hemolitik, febril, TRALI), reaksi transfusi lambat (TA-GVHD), dan kelebihan besi.",
+  "neoplasma padat terkait imunologi":
+    "Rujukan silang neoplasma padat utama (payudara, paru, kolorektal, serviks, melanoma, sarkoma, dan neuroendokrin).",
 };
 
 const SKDI_PRIORITY = [
@@ -377,6 +401,18 @@ const SKDI_PRIORITY = [
   "gangguan metabolik bawaan",
   "krisis endokrin & kegawatan",
   "nutrisi klinis & gangguan terkait",
+  "anemia",
+  "gangguan hemostasis & perdarahan",
+  "gangguan leukosit & mieloproliferatif",
+  "leukemia",
+  "limfoma",
+  "mieloma & gangguan plasma sel",
+  "imunodefisiensi",
+  "penyakit autoimun sistemik",
+  "reaksi alergi & anafilaksis",
+  "infeksi terkait hematologi-imunologi",
+  "reaksi transfusi & komplikasi transfusi",
+  "neoplasma padat terkait imunologi",
 ];
 
 function getSkdiRank(name: string): number {
