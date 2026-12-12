@@ -940,10 +940,14 @@ function loadAllSystemsInternal(): InternalSystem[] {
       seenSlugs.add(finalSlug);
 
       const matched = matchQuiz(rl.meta, rl.raw, rl.title, quizzes);
+      const strippedBody = rl.body.replace(/^#+\s+.*$/gm, "").trim();
+      const isStubEmpty = strippedBody.length < 40;
       const qList =
         matched && matched.questions.length > 0
           ? matched.questions
-          : buildLessonQuizFallback(rl.title, sysName, rl.body);
+          : isStubEmpty
+            ? []
+            : buildLessonQuizFallback(rl.title, sysName, rl.body);
       if (qList.length > 0) quizMap.set(finalSlug, qList);
 
       const authors = Array.isArray(rl.meta.authors)
