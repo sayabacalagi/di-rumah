@@ -6,136 +6,136 @@ updated: "2026-12"
 
 # Pre-Postest: Moluskum Kontagiosum-Veruka & Pitiriasis Rosea-Pitiriasis Versikolor
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Infeksi Virus Kulit (Moluskum Kontagiosum & Veruka) serta Pitiriasis Rosea & Pitiriasis Versikolor** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Infeksi Virus Kulit (Moluskum & Veruka) serta Pitiriasis Rosea & Pitiriasis Versikolor (Panu)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Morfologi lesi kulit yang bersifat **PATOGNOMONIK** untuk **Moluskum Kontagiosum** (infeksi *Poxvirus*!) adalah...
-  - A. **Papul berbentuk kubah mengilap seperti mutiara berwarna kulit dengan CEKUNGAN KECIL DI TENGAH (*Central Umbilication / Delle*)**!
-  - B. Papul kasar hiperkeratotik dengan titik-titik hitam
-  - C. Plak anular *central healing* dengan hifa bersepta
-  - D. Krusta kuning madu
-  - E. Lesi target 3 zona
-  - **Kunci Jawaban: A** — Papul kubah mengilap + *central umbilication* = Moluskum Kontagiosum (bila raksasa multipel di wajah dewasa → cek **HIV**!).
+1. **(Preklinik)** Morfologi lesi **PATOGNOMONIK** **Moluskum Kontagiosum (*Poxvirus*)** pada anak/dewasa adalah...
+  - A. **Papul berbentuk kubah mengilap seperti mutiara warna kulit dengan LEKUKAN KECIL DI TENGAH (***Central Umbilication***)** (histologi: ***Henderson-Paterson / Molluscum Bodies***!)!
+  - B. Papul kasar hiperkeratotik dengan bintik hitam kapiler (Veruka)
+  - C. Plak oval dengan *Herald Patch* dan pola *Christmas Tree*
+  - D. Bercak hipopigmentasi dengan *Spaghetti and Meatballs*
+  - E. Vesikel *dewdrop on a rose petal*
+  - **Kunci Jawaban: A** — Papul mutiara dengan *central umbilication* = Moluskum Kontagiosum (jinak *self-limiting* pada anak sehat!).
 
-2. **(Preklinik)** Temuan mikroskopis **KOH 10%** yang bersifat **PATOGNOMONIK** untuk **Pitiriasis Versikolor / Panu** (***Malassezia furfur***) adalah...
-  - A. Hifa panjang bersepta bercabang (*Dermatofita*)
-  - B. **Hifa pendek gemuk dan kelompok spora bulat menyerupai ***Spaghetti and Meatballs*** (*banana and grapes*)**!
-  - C. Pseudohifa dan sel ragi (*Candida*)
-  - D. Sel datia berinti banyak (*Tzanck*)
-  - E. Tungau *Sarcoptes*
-  - **Kunci Jawaban: B** — *Spaghetti and meatballs* pada KOH 10% + pendaran kuning-keemasan di lampu Wood = Pitiriasis Versikolor!
+2. **(Preklinik)** Perjalanan lesi **PATOGNOMONIK** **Pitiriasis Rosea** pada remaja/dewasa muda beserta penanganannya adalah...
+  - A. Ruam di telapak tangan & kaki + RPR positif
+  - B. **Diawali 1 plak oval besar berbatas tegas berskuama tepi dalam (***Herald Patch***), diikuti 1–2 minggu kemudian oleh erupsi papul/plak oval tersebar di punggung membentuk pola POHON NATAL (***Christmas Tree Pattern***)** → **100% JINAK *self-limiting* dalam 6–8 minggu** (cukup edukasi + pelembap/antihistamin/steroid topikal ringan bila gatal!)!
+  - C. Plak perak di siku dengan *Auspitz sign*
+  - D. Vesikel dermatomal unilateral
+  - E. Nodul nyeri di tulang kering
+  - **Kunci Jawaban: B** — *Herald patch* → *Christmas tree pattern* di punggung (menyisakan telapak tangan/kaki!) = **Pitiriasis Rosea**!
 
-3. **(Preklinik)** Dua tanda klinis klasik yang menegakkan **Pitiriasis Rosea** (dan satu **IMS peniru utamanya** yang wajib disingkirkan bila mengenai telapak tangan/kaki!) adalah...
-  - A. *Auspitz sign* dan *Koebner*; singkirkan Psoriasis
-  - B. 6P dan *Wickham's striae*; singkirkan HCV
-  - C. **Diawali 1 plak oval besar berskuama kolaret (***Herald Patch***) diikuti 1–2 minggu kemudian erupsi plak oval di punggung membentuk pola Pohon Natal (***Christmas Tree Pattern***)** — wajib singkirkan **Sifilis Sekunder (cek RPR/VDRL!)** bila atipikal atau mengenai telapak tangan/kaki!
-  - D. Bintik Koplik; singkirkan Campak
-  - E. Vesikel dermatomal; singkirkan Herpes
-  - **Kunci Jawaban: C** — *Herald patch* + *Christmas tree pattern* + menyisakan telapak tangan/kaki = Pitiriasis Rosea (sembuh sendiri dalam 6–8 minggu!).
+3. **(Preklinik)** Jamur penyebab, temuan **KOH 10% PATOGNOMONIK**, dan terapi **LINI PERTAMA** untuk **Pitiriasis Versikolor (Panu)** adalah...
+  - A. *Trichophyton*; hifa panjang bersepta; Griseofulvin
+  - B. *Candida albicans*; pseudohifa; Nistatin
+  - C. ***Malassezia furfur* (jamur lipofilik flora normal!)**; **KOH 10%: Hifa pendek dan spora bulat bergerombol (***Spaghetti and Meatballs***)** → **Antijamur Topikal: Shampo/Krim Ketokonazol 2% atau Selenium Sulfida 2,5%** (bila luas refrakter: Flukonazol/Itrakonazol oral — **Griseofulvin & Terbinafin oral TIDAK mempan Panu!**)!
+  - D. *Sporothrix*; *cigar-shaped*; Itrakonazol
+  - E. *Microsporum*; hijau di Lampu Wood
+  - **Kunci Jawaban: C** — *Spaghetti and meatballs* KOH = **Panu (*Malassezia*)** → **Ketokonazol 2% / Selenium Sulfida** (edukasi warna kulit butuh berminggu-minggu untuk rata kembali meski jamur sudah mati!).
 
-4. **(Preklinik)** Temuan klinis sederhana saat permukaan **Veruka Vulgaris / Veruka Plantaris (Kutil — HPV)** dikikis ringan (yang langsung membedakannya dari **Klavus / Mata Ikan**!) adalah...
-  - A. Bintik perdarahan *Auspitz*
-  - B. Cekungan tengah *delle*
-  - C. Pendaran merah muda lampu Wood
-  - D. **Titik-titik hitam kecil (*pinpoint black dots*) yang merupakan kapiler dermis yang mengalami trombosis** disertai terputusnya garis sidik jari kulit!
-  - E. Skuama kuning berminyak
-  - **Kunci Jawaban: D** — Titik hitam kapiler trombosis = Kutil (Veruka); nyeri tekan vertikal tanpa titik hitam = Klavus (*corn*).
-
-5. **(Preklinik)** Terapi **LINI PERTAMA** untuk **Pitiriasis Versikolor (Panu)** (dan edukasi penting mengenai warna kulitnya pascaterapi!) adalah...
-  - A. Griseofulvin oral 8 minggu (TIDAK efektif terhadap *Malassezia*!)
-  - B. Terbinafin oral (TIDAK efektif terhadap *Malassezia*!)
-  - C. Krim hidrokortison 1%
-  - D. Salep mupirosin 2%
-  - E. **Antijamur Topikal: Shampo/Krim Ketokonazol 2% atau Selenium Sulfida 2,5%** (dioleskan/dibiarkan 5–10 menit sebelum dibilas; atau **Flukonazol/Itrakonazol oral** bila amat luas) — edukasi bahwa **bercak putih/gelap butuh waktu berbulan-bulan untuk kembali warna kulit normal meski jamur sudah mati!**
-  - **Kunci Jawaban: E** — Ingat: **Griseofulvin dan Terbinafin ORAL TIDAK MEMPAN untuk Pitiriasis Versikolor (*Malassezia*)**!
-
-6. **(Preklinik)** Dua pilihan terapi **LINI PERTAMA** untuk **Veruka Vulgaris / Plantaris (Kutil)** adalah...
-  - A. Antibiotik sefaleksin oral
-  - B. **Asam Salisilat topikal (17–40%)** dan/atau **Krioterapi Nitrogen Cair**!
-  - C. Krim ketokonazol 2%
-  - D. Salep hidrokortison
+4. **(Preklinik)** Dua terapi **LINI PERTAMA** untuk **Veruka Vulgaris (Kutil Kulit — *HPV*)** yang mengganggu (ditandai papul hiperkeratotik kasar dengan **bintik hitam kapiler trombosis**!) adalah...
+  - A. Salep Mupirosin 2% dan Amoksisilin
+  - B. Krim Ketokonazol 2% dan Griseofulvin
+  - C. Krim Klobetasol 0,05%
+  - D. **Asam Salisilat Topikal (17–40%) dan/atau Krioterapi Nitrogen Cair**!
   - E. Asiklovir oral
-  - **Kunci Jawaban: B** — Asam salisilat topikal dan krioterapi adalah terapi paling efektif berbasis bukti untuk kutil.
+  - **Kunci Jawaban: D** — Asam salisilat topikal dan krioterapi adalah lini pertama Veruka Vulgaris.
 
-7. **(Preklinik)** Pendekatan manajemen utama pada **Pitiriasis Rosea** pada dewasa muda yang sehat adalah...
-  - A. **Edukasi kondisi jinak *self-limiting* (sembuh spontan sempurna dalam 6–8 minggu tanpa bekas!)** + suportif **antihistamin oral / steroid topikal ringan** bila gatal!
-  - B. Antibiotik doksisiklin 14 hari
-  - C. Antijamur ketokonazol 1 bulan
-  - D. Prednison 60 mg/hari
-  - E. Krioterapi seluruh punggung
-  - **Kunci Jawaban: A** — Pitiriasis Rosea tidak membutuhkan obat spesifik; cukup menenangkan pasien dan meredakan gatal.
+5. **(Preklinik)** Penyakit menular seksual berbahaya (**"The Great Imitator"**) yang **WAJIB disingkirkan dengan tes RPR/VDRL** apabila seorang pasien dengan ruam mirip **Pitiriasis Rosea** ternyata juga memiliki **ruam di TELAPAK TANGAN & TELAPAK KAKI**, limfadenopati, atau tanpa *Herald Patch* adalah...
+  - A. Herpes Genital
+  - B. Gonore
+  - C. Klamidia
+  - D. Chancroid
+  - E. **Sifilis Sekunder (*Treponema pallidum*)**!
+  - **Kunci Jawaban: E** — Pitiriasis Rosea **TIDAK** mengenai telapak tangan/kaki — bila telapak terkena, wajib cek **RPR/VDRL** singkirkan Sifilis Sekunder!
 
-8. **(Preklinik)** Pilihan terapi untuk **Moluskum Kontagiosum** pada anak sehat (bila orang tua ingin diobati untuk mencegah penularan autoinokulasi!) meliputi...
-  - A. Asiklovir oral 7 hari
+6. **(Preklinik)** Makna klinis apabila seorang **dewasa** datang dengan **ratusan lesi Moluskum Kontagiosum raksasa dan meluas di WAJAH** adalah...
+  - A. Infeksi jamur berat
+  - B. **Petunjuk kuat Imunosupresi Berat — WAJIB skrining HIV (sering CD4 < 100 sel/µL!)** (sembuh setelah pemulihan imun dengan **ART**!)
+  - C. Tanda alergi kosmetik
+  - D. Tanda diabetes ringan
+  - E. Normal pada semua orang dewasa
+  - **Kunci Jawaban: B** — Moluskum raksasa/difus di wajah dewasa = skrining **HIV**!
+
+7. **(Preklinik)** Edukasi penting yang wajib disampaikan setelah pasien **Pitiriasis Versikolor (Panu)** selesai menjalani pengobatan Ketokonazol 2% / Selenium Sulfida selama 2 minggu adalah...
+  - A. **Meskipun jamurnya sudah mati, warna bercak putih (hipopigmentasi) pada kulit membutuhkan waktu berminggu-minggu hingga beberapa bulan untuk kembali rata normal** (bukan berarti obat gagal!) — dan **Panu mudah kambuh di iklim tropis lembap** sehingga dapat memakai shampo Ketokonazol 1–2×/bulan sebagai pencegahan!
+  - B. Warna kulit akan rata dalam 24 jam
+  - C. Harus minum Griseofulvin selama 6 bulan
+  - D. Harus mengoleskan Klobetasol 0,05%
+  - E. Panu menular berat seperti Skabies
+  - **Kunci Jawaban: A** — Repigmentasi pascaterapi Panu butuh waktu berbulan-bulan (asam azelaik dari *Malassezia* menghambat sementara melanosit).
+
+8. **(Preklinik)** Gambaran **Lampu Wood** klasik pada **Pitiriasis Versikolor (Panu)** adalah berpendar warna...
+  - A. Putih kapur terang (Vitiligo)
+  - B. Merah koral (Eritrasma)
+  - C. **Kuning keemasan / kuning-hijau (*Yellow-Green / Copper-Orange*)**!
+  - D. Merah muda (Porfiria)
+  - E. Biru tua
+  - **Kunci Jawaban: C** — Kuning keemasan di Lampu Wood + *Spaghetti and meatballs* di KOH = Pitiriasis Versikolor.
+
+9. **(Preklinik)** Mengapa **Terbinafin Oral dan Griseofulvin Oral** **TIDAK EFEKTIF** untuk mengobati **Pitiriasis Versikolor (Panu)** (berbeda dari Tinea dermatofita!)?
+  - A. Karena *Malassezia* adalah bakteri
+  - B. Karena obat tersebut hanya untuk anak
+  - C. Karena memicu Pitiriasis Rosea
+  - D. **Karena *Malassezia furfur* adalah ragi lipofilik non-dermatofita yang tidak sensitif terhadap Griseofulvin & konsentrasi Terbinafin oral di stratum korneum tidak memadai untuk *Malassezia*** → gunakan **Azol (Ketokonazol topikal / Itrakonazol atau Flukonazol oral)**!
+  - E. Karena menyebabkan hipopigmentasi permanen
+  - **Kunci Jawaban: D** — Hanya golongan **Azol** (Ketokonazol/Itrakonazol/Flukonazol) dan **Selenium Sulfida** yang efektif untuk Panu!
+
+10. **(Preklinik)** Terapi topikal **LINI PERTAMA** untuk **Kondiloma Akuminata (Kutil Kelamin — HPV 6 & 11)** di area anogenital (karena Asam Salisilat terlalu iritatif di genitalia!) adalah...
+  - A. Asam Salisilat 40%
   - B. Griseofulvin oral
-  - C. **Observasi (*self-limiting* dalam 6–18 bulan)**, atau **Kuretase lembut, Krioterapi, atau Kantaridin topikal**!
-  - D. Salep klobetasol 0,05%
-  - E. Amoksisilin oral
-  - **Kunci Jawaban: C** — Pada anak sehat, Moluskum Kontagiosum sembuh sendiri; bila mengganggu dapat diatasi dengan kuretase/kantaridin/krioterapi.
-
-9. **(Preklinik)** Alasan mengapa **Pitiriasis Versikolor** di daerah tropis lembap seperti Indonesia sangat sering **KAMBUH** (dan cara profilaksisnya!) adalah...
-  - A. Karena tertular dari hewan peliharaan
-  - B. Karena alergi sabun mandi
-  - C. Karena bakteri tahan antibiotik
-  - D. Karena ***Malassezia furfur* adalah jamur flora normal kulit manusia** yang kembali tumbuh berlebih saat cuaca panas/berkeringat — pasien yang sering kambuh dapat memakai **Shampo Ketokonazol 2% / Selenium Sulfida 1–2×/bulan** sebagai profilaksis!
-  - E. Karena kurang Vitamin A
-  - **Kunci Jawaban: D** — Profilaksis bulanan shampo antijamur mencegah kekambuhan Panu di iklim tropis.
-
-10. **(Preklinik)** Bila seorang **dewasa muda** datang dengan lesi **Moluskum Kontagiosum** yang terlokalisir di area **pubis / perut bawah / paha dalam**, mode penularan dan langkah tambahannya adalah...
-  - A. Penularan lewat makanan
-  - B. Penularan lewat nyamuk
-  - C. Tidak perlu edukasi apa pun
-  - D. Hanya karena kurang mandi
-  - E. **Penularan melalui kontak seksual (IMS)** — obati lesi (krioterapi/kuretase), sarankan **hindari mencukur area pubis** (mencegah penyebaran autoinokulasi!), dan **skrining IMS lain (HIV, Sifilis, Klamidia, Gonore)**!
-  - **Kunci Jawaban: E** — Moluskum di area genital dewasa = skrining IMS + hindari mencukur pubis!
+  - C. Salep Mupirosin
+  - D. Krim Permetrin 5%
+  - E. **Krim Imiquimod 5%, Podofiloks (Podofilotoksin), Krioterapi Nitrogen Cair, atau Asam Trikloroasetat (TCA — aman pada ibu hamil!)**
+  - **Kunci Jawaban: E** — Imiquimod / Podofiloks / Krioterapi (atau **TCA / Krioterapi** pada ibu hamil!) adalah terapi Kondiloma Akuminata.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Anak 6 th datang dengan 12 bintil bulat kecil mengilap berwarna kulit di ketiak dan dada samping sejak 2 bulan, tidak nyeri; pemeriksaan tampak **cekungan kecil di tengah setiap bintil (*central umbilication*)** (**Moluskum Kontagiosum**). Penjelasan & opsi manajemen tepat adalah...
-  - A. Berikan Asiklovir oral 5×/hari
-  - B. **Jelaskan ini infeksi *Poxvirus* jinak yang dapat sembuh sendiri (6–18 bulan); hindari menggaruk/berbagi handuk, dan bila ingin dipercepat dapat dilakukan Kuretase lembut / Kantaridin / Krioterapi**!
-  - C. Berikan krim ketokonazol
-  - D. Berikan salep klobetasol
-  - E. Berikan amoksisilin
-  - **Kunci Jawaban: B** — Edukasi cegah autoinokulasi + observasi atau kuretase/kantaridin adalah standar Moluskum anak.
+11. **(Klinik)** Anak 5 th sehat datang dengan **8 bintil bulat mengilap sewarna kulit berdiameter 3 mm di ketiak dan dada**; saat dilihat dekat tampak **lekukan kecil di tengah setiap bintil (*central umbilication*)** (**Moluskum Kontagiosum**). Penanganan paling bijak pada anak sehat ini adalah...
+  - A. Berikan Asiklovir oral 14 hari
+  - B. **Tenangkan orang tua bahwa kondisi ini jinak & *self-limiting* (hilang sendiri dalam 6–18 bulan — observasi adalah pilihan utama!); bila mengganggu/menyebar dapat dilakukan Kuretase lembut / Krioterapi / Kantaridin** + hindari menggaruk/berbagi handuk!
+  - C. Berikan Griseofulvin 6 minggu
+  - D. Berikan Prednison oral
+  - E. Lakukan biopsi eksisi luas
+  - **Kunci Jawaban: B** — Moluskum pada anak imunokompeten = jinak *self-limiting* (observasi atau kuretase/kantaridin).
 
-12. **(Klinik)** Wanita 22 th datang karena 2 minggu lalu muncul **1 bercak merah oval agak besar di dada (3 cm) bersisik halus di tepinya (*Herald Patch*)**, lalu 3 hari terakhir muncul banyak bercak oval lebih kecil tersebar di seluruh punggung mengikuti garis lipatan kulit seperti **pohon natal**, sedikit gatal, telapak tangan & kaki bersih (**Pitiriasis Rosea**). Tata laksana paling tepat adalah...
-  - A. **Tenangkan pasien bahwa ini Pitiriasis Rosea yang jinak dan akan sembuh sendiri dalam 6–8 minggu**; berikan pelembap, antihistamin oral, atau steroid topikal ringan bila gatal (cek RPR/VDRL hanya bila ada faktor risiko/atipikal)!
-  - B. Berikan Benzatin Penisilin G IM tanpa cek RPR
-  - C. Berikan Terbinafin oral 4 minggu
-  - D. Berikan Prednison 60 mg/hari
-  - E. Lakukan biopsi eksisional
-  - **Kunci Jawaban: A** — *Herald patch* + *Christmas tree pattern* + telapak bersih = Pitiriasis Rosea → suportif!
+12. **(Klinik)** Remaja 18 th datang dengan ruam oval berskuama halus di punggung mengikuti pola **pohon Natal (*Christmas tree*)**; ia ingat **10 hari sebelumnya muncul 1 bercak oval lebih besar di dada (*Herald patch*)**; telapak tangan & kaki bersih (**Pitiriasis Rosea**). Penatalaksanaan tepat adalah...
+  - A. **Edukasi kondisi jinak *self-limiting* (sembuh total dalam 6–8 minggu tanpa bekas!), berikan antihistamin oral / pelembap / steroid topikal ringan bila gatal!**
+  - B. Berikan Benzatin Penisilin G IM segera
+  - C. Berikan Krim Ketokonazol 2%
+  - D. Berikan Valasiklovir IV
+  - E. Berikan Isotretinoin
+  - **Kunci Jawaban: A** — Pitiriasis Rosea sembuh sendiri dalam 6–8 minggu tanpa terapi khusus.
 
-13. **(Klinik)** Pria 24 th atlet sering berkeringat datang dengan bercak-bercak putih bersisik halus di punggung dan leher; **KOH 10% menunjukkan *spaghetti and meatballs*** (**Pitiriasis Versikolor**). Resep terapi lini pertama paling tepat adalah...
-  - A. Griseofulvin 500 mg oral 6 minggu
-  - B. Terbinafin 250 mg oral 4 minggu
-  - C. Salep hidrokortison 1%
-  - D. **Shampo Ketokonazol 2% (atau Selenium Sulfida 2,5%) dioleskan di area lesi selama 5–10 menit sebelum dibilas** (selama 5–7 hari) + edukasi bahwa warna kulit pulih perlahan dalam beberapa bulan!
-  - E. Salep mupirosin 2%
-  - **Kunci Jawaban: D** — Ketokonazol 2% atau Selenium Sulfida 2,5% topikal adalah lini pertama Panu.
+13. **(Klinik)** Pria 24 th atlet berkeringat banyak datang dengan **bercak-bercak putih pucat bersisik amat halus di dada atas dan punggung**; **KOH 10% menunjukkan gambaran *Spaghetti and Meatballs*** (**Pitiriasis Versikolor / Panu**). Terapi lini pertama adalah...
+  - A. Griseofulvin oral 6 minggu
+  - B. Terbinafin oral 4 minggu
+  - C. Krim Hidrokortison 1%
+  - D. **Shampo/Sabun Ketokonazol 2% atau Selenium Sulfida 2,5% (dioleskan/didiamkan 5–10 menit sebelum dibilas selama 1–2 minggu)** + edukasi warna kulit butuh waktu untuk kembali rata!
+  - E. Permetrin 5%
+  - **Kunci Jawaban: D** — Ketokonazol 2% / Selenium Sulfida topikal adalah lini pertama Panu.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada **Kutil Kelamin (*Condyloma Acuminata* — HPV 6 & 11)**, pilihan terapi topikal imunomodulator yang dapat dioleskan sendiri oleh pasien di rumah (merangsang produksi Interferon lokal melawan HPV!) adalah...
-  - A. Krim Hidrokuinon 4%
-  - B. Salep Mupirosin 2%
-  - C. **Krim Imiquimod 5%** (atau larutan **Podofiloks 0,5%** — KONTRAINDIKASI pada ibu hamil; pada ibu hamil gunakan **Krioterapi** atau **TCA [Asam Trikloroasetat]**!)
-  - D. Krim Permetrin 5%
-  - E. Salep Takrolimus
-  - **Kunci Jawaban: C** — Imiquimod 5% & Podofiloks untuk kutil kelamin di rumah; Krioterapi/TCA aman untuk ibu hamil!
+14. **(PPDS)** Pada **Ibu Hamil** yang mengalami **Pitiriasis Rosea** pada **Trimester Pertama (< 15 minggu)** (diduga terkait reaktivasi HHV-6/7), mengapa pemantauan obstetri sedikit lebih ketat dianjurkan?
+  - A. Karena menyebabkan Sifilis Kongenital
+  - B. Karena menyebabkan Katarak Kongenital
+  - C. **Karena beberapa studi observasional melaporkan peningkatan ringan risiko keguguran spontan atau persalinan prematur bila Pitiriasis Rosea terjadi sangat dini di Trimester I (< 15 mgg)** — konsultasikan dengan dokter kandungan!
+  - D. Karena wajib dilakukan SC cito
+  - E. Karena wajib diberi Asiklovir IV 21 hari
+  - **Kunci Jawaban: C** — Pitiriasis Rosea dini (<15 mgg kehamilan) patut mendapat pemantauan obstetri lebih ketat.
 
-15. **(PPDS)** Pada pasien **Pitiriasis Rosea** yang sedang **HAMIL (terutama Trimester Pertama < 15 minggu)**, mengapa kondisi yang biasanya jinak ini memerlukan **pemantauan obstetri lebih ketat**?
-  - A. Karena menyebabkan diabetes gestasional
-  - B. Karena menyebabkan preeklamsia 100%
-  - C. Karena menyebabkan plasenta previa
-  - D. Karena menular lewat ASI
-  - E. Karena reaktivasi sistemik **HHV-6/7** pada Pitiriasis Rosea di **awal kehamilan (< 15 minggu)** dikaitkan dengan **peningkatan risiko keguguran spontan dan kelahiran prematur**!
-  - **Kunci Jawaban: E** — Pitiriasis Rosea pada trimester I kehamilan perlu pemantauan obstetri (di luar kehamilan 100% jinak!).
+15. **(PPDS)** Obat topikal terbaru yang baru disetujui FDA (2023–2024) secara spesifik sebagai terapi resmi pertama untuk **Moluskum Kontagiosum** pada anak (≥ 2 th) & dewasa adalah...
+  - A. Tretinoin 0,1%
+  - B. Imiquimod 5%
+  - C. Podofiloks
+  - D. Metronidazol gel
+  - E. **Kantaridin 0,7% terstandar (*Ycanth* — aplikasi di klinik!)** dan **Gel Berdazimer 10,3% (*Zelsuvmi* — pelepas Nitrit Oksida di rumah!)**
+  - **Kunci Jawaban: E** — *Ycanth* (Kantaridin terstandar) & *Zelsuvmi* (Berdazimer) adalah 2 terapi FDA baru untuk Moluskum Kontagiosum.
 
 ## Referensi
 
-[^1]: AAD / PERDOSKI Clinical Practice Guidance: Molluscum Contagiosum, Warts, Pityriasis Rosea, & Pityriasis Versicolor.
+[^1]: AAD / BJD Clinical Guidance: Molluscum Contagiosum, Cutaneous Warts (HPV), Pityriasis Rosea, & Tinea Versicolor.
