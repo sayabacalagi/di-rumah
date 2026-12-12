@@ -336,6 +336,36 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Defek siklus urea dan gangguan metabolik bawaan lain pada anak.",
   "gangguan pediatri lain":
     "Enterokolitis nekrotikans (NEC), retinopati of prematurity (ROP), dan sindrom hemolitik uremik pada anak.",
+  "gangguan mood":
+    "Gangguan depresi mayor hingga pascasalin, gangguan bipolar I-II, siklotimik, serta episode mania dan hipomania.",
+  "gangguan ansietas":
+    "GAD, gangguan panik, agorafobia, fobia sosial-spesifik, OCD, PTSD, acute stress disorder, dan gangguan penyesuaian.",
+  "gangguan psikotik":
+    "Skizofrenia berbagai subtipe, gangguan skizofreniform, psikotik singkat, skizoafektif, delusional, dan psikosis organik.",
+  "gangguan perkembangan & perilaku anak":
+    "ADHD berbagai tipe, autism spectrum disorder, childhood disintegrative disorder, conduct disorder, ODD, dan gangguan tic.",
+  "gangguan makan":
+    "Anorexia nervosa tipe restriksi dan binge-purge, bulimia nervosa, serta binge eating disorder.",
+  "gangguan tidur":
+    "Insomnia akut dan kronik, hipersomnia, narkolepsi, restless legs syndrome, OSA, dan parasomnia.",
+  "gangguan kepribadian":
+    "Gangguan kepribadian Cluster A (paranoid, skizoid, skizotipal), Cluster B (antisosial, borderline, histrionik, narsistik), dan Cluster C.",
+  "gangguan terkait zat & adiksi":
+    "Intoksikasi, withdrawal, dan delirium tremens alkohol, serta gangguan penggunaan nikotin, opioid, kanabinoid, dan stimulan.",
+  "gangguan neurotik & terkait stres":
+    "Neuroticism, gangguan somatoform (somatisasi, konversi, nyeri), gangguan disosiatif, serta factitious dan malingering.",
+  "gangguan kognitif & demensia psikiatri":
+    "Delirium hiperaktif-hipoaktif-campuran, demensia dalam perspektif psikiatri, dan gangguan kognitif ringan.",
+  "psikiatri perinatal & pascasalin":
+    "Depresi antenatal, baby blues, depresi pascasalin, dan kegawatdaruratan psikosis pascasalin.",
+  "psikiatri geriatri":
+    "Depresi, ansietas, dan gangguan tidur pada lansia serta gangguan psikiatri dengan komorbid medis.",
+  "psikiatri forensik":
+    "Penilaian kapasitas hukum dan informed consent, visum psikiatrikum, serta rawat paksa dan pengampuan.",
+  "kesehatan mental umum":
+    "Menjaga kesehatan mental, stres dan burnout, serta promosi kesehatan mental dan pencegahan.",
+  "psikiatri konsultasi-liaison":
+    "Gangguan psikiatri pada penyakit medis umum, penyakit kronik, dan pasien kanker.",
 };
 
 const SKDI_PRIORITY = [
@@ -497,6 +527,21 @@ const SKDI_PRIORITY = [
   "neoplasma anak",
   "penyakit metabolik & genetik anak",
   "gangguan pediatri lain",
+  "gangguan mood",
+  "gangguan ansietas",
+  "gangguan psikotik",
+  "gangguan perkembangan & perilaku anak",
+  "gangguan makan",
+  "gangguan tidur",
+  "gangguan kepribadian",
+  "gangguan terkait zat & adiksi",
+  "gangguan neurotik & terkait stres",
+  "gangguan kognitif & demensia psikiatri",
+  "psikiatri perinatal & pascasalin",
+  "psikiatri geriatri",
+  "psikiatri forensik",
+  "kesehatan mental umum",
+  "psikiatri konsultasi-liaison",
 ];
 
 function getSkdiRank(name: string): number {
