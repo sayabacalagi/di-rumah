@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Infertilitas Pasangan & Infeksi TORCH dalam Kehamilan
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Evaluasi Infertilitas Pasangan dan Infeksi Kongenital TORCH dalam Kehamilan** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Evaluasi Infertilitas Pasangan dan Infeksi TORCH (Toksoplasma, Rubela, CMV, HSV, Sifilis) dalam Kehamilan** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Definisi standar waktu untuk memulai **evaluasi Infertilitas** pada pasangan yang rutin berhubungan seksual tanpa kontrasepsi berdasarkan usia istri **< 35 tahun** dibandingkan **≥ 35 tahun** secara berturut-turut adalah...
-  - A. **12 bulan (usia istri < 35 tahun)** dan **6 bulan (usia istri ≥ 35 tahun)** (evaluasi segera tanpa menunggu bila usia > 40 tahun atau ada amenorea/riwayat PID/kemoterapi!)
-  - B. 24 bulan (< 35 th) dan 12 bulan (≥ 35 th)
-  - C. 3 bulan untuk semua usia
-  - D. 5 tahun untuk semua usia
-  - E. Hanya setelah usia 45 tahun
-  - **Kunci Jawaban: A** — Penurunan tajam cadangan dan kualitas oosit setelah usia 35 tahun mendasari evaluasi lebih dini pada 6 bulan.
+1. **(Preklinik)** Definisi durasi waktu standar untuk memulai evaluasi **Infertilitas** pada wanita usia **< 35 tahun** dibandingkan usia **≥ 35 tahun** secara berturut-turut adalah...
+  - A. **≥ 12 BULAN** (usia < 35 th) dan **≥ 6 BULAN** (usia ≥ 35 th — evaluasi segera bila usia ≥ 40 th atau riwayat amenorea/endometriosis/faktor pria jelas!)
+  - B. ≥ 24 bulan untuk semua usia
+  - C. ≥ 3 bulan untuk semua usia
+  - D. ≥ 5 tahun untuk usia < 35 th
+  - E. Hanya dievaluasi setelah usia 40 th
+  - **Kunci Jawaban: A** — Penurunan cadangan ovarium mempercepat ambang evaluasi menjadi 6 bulan pada usia ≥35 tahun.
 
-2. **(Preklinik)** Perbedaan pola **kalsifikasi intrakranial** pada janin/bayi yang secara klasik membedakan **Toksoplasmosis Kongenital** dari **Infeksi CMV Kongenital** adalah...
-  - A. Keduanya tidak pernah menimbulkan kalsifikasi otak
-  - B. **Toksoplasmosis Kongenital**: **Kalsifikasi intrakranial DIFUS** (tersebar di parenkim korteks) + **Hidrosefalus** + Korioretinitis; **CMV Kongenital**: **Kalsifikasi PERIVENTRIKULAR** (mengelilingi ventrikel) + **Mikrosefali** + **Tuli Sensorineural** (penyebab tuli kongenital non-genetik TERSERING!)
-  - C. CMV selalu memiliki kalsifikasi difus dan hidrosefalus
-  - D. Toksoplasmosis selalu memiliki kalsifikasi periventrikular
-  - E. Keduanya hanya menyerang paru-paru
-  - **Kunci Jawaban: B** — Tokso = **Difus + Hidrosefalus**; CMV = **Periventrikular + Mikrosefali + Tuli**!
+2. **(Preklinik)** Perbedaan pola **kalsifikasi otak janin/bayi** yang secara klasik membedakan **Toksoplasmosis Kongenital** dari **CMV Kongenital** (infeksi kongenital **TERSERING** di dunia!) adalah...
+  - A. CMV difus; Toksoplasmosis periventrikular
+  - B. **Toksoplasmosis Kongenital**: **Kalsifikasi Intrakranial DIFUS** + **Hidrosefalus** + **Korioretinitis**; **CMV Kongenital**: **Kalsifikasi PERIVENTRIKULAR** + **Mikrosefali** + **Tuli Sensorineural** + petekie/*blueberry muffin*!
+  - C. Keduanya selalu menyebabkan katarak dan PDA
+  - D. CMV hanya menular dari kotoran kucing
+  - E. Toksoplasmosis tidak pernah mengenai retina
+  - **Kunci Jawaban: B** — Ingat: **Tokso = Difus + Hidrosefalus + Korioretinitis**; **CMV = Periventrikular + Mikrosefali + Tuli**!
 
-3. **(Preklinik)** Tiga pemeriksaan diagnostik **dasar lini pertama** dalam evaluasi pasangan **Infertilitas** (mencakup faktor pria, faktor ovulasi, dan faktor tuba/uterus) adalah...
-  - A. Laparoskopi diagnostik, biopsi testis, dan MRI pelvis wajib di hari pertama
-  - B. Hanya tes kehamilan dan Pap smear
-  - C. **(1) Analisis Semen (Spermiogram)** (faktor pria), **(2) Penilaian Ovulasi (Progesteron hari ke-21 / siklus haid) & Cadangan Ovarium (AMH / FSH hari ke-3 / AFC)**, dan **(3) Histerosalpingografi (HSG)** (menilai patensi tuba Fallopi & bentuk kavum uteri!)
-  - D. Kadar CA-125 dan CEA
-  - E. Kolonoskopi dan EGD
-  - **Kunci Jawaban: C** — Analisis semen adalah pemeriksaan non-invasif, murah, dan langsung menilai 30–40% penyebab infertilitas sehingga wajib dikerjakan sejak awal!
+3. **(Preklinik)** Tiga komponen pemeriksaan **evaluasi dasar LINI PERTAMA** pada pasangan **Infertilitas** adalah...
+  - A. Langsung IVF pada bulan pertama tanpa pemeriksaan
+  - B. Laparoskopi diagnostik wajib pada 100% wanita
+  - C. **(1) Analisis Semen Suami (faktor pria ~30–40%)**, **(2) Penilaian Ovulasi & Cadangan Ovarium (AMH / AFC / FSH hari ke-3)**, dan **(3) Histerosalpingografi (HSG) untuk menilai patensi Tuba Fallopi & kavum uteri**!
+  - D. CT scan pelvis dan CA-125
+  - E. Hanya cek tes kehamilan
+  - **Kunci Jawaban: C** — Selalu evaluasi **kedua pasangan** sejak awal (Analisis Semen suami adalah tes paling sederhana dan murah!).
 
-4. **(Preklinik)** Infeksi virus kongenital yang merupakan penyebab **PALING SERING infeksi kongenital di dunia** sekaligus penyebab **tuli sensorineural non-genetik tersering pada anak** adalah...
-  - A. Virus Rubela
-  - B. Virus Varisela-Zoster
-  - C. Parvovirus B19
-  - D. ***Cytomegalovirus* (CMV)** (bayi simptomatik diterapi **Valgansiklovir oral selama 6 bulan** untuk memperbaiki luaran pendengaran dan perkembangan saraf!)
-  - E. Virus Hepatitis A
-  - **Kunci Jawaban: D** — CMV kongenital adalah infeksi TORCH tersering; hindari kontak urin/saliva balita (cuci tangan setelah ganti popok) pada ibu hamil!
+4. **(Preklinik)** Indikasi **Seksio Sesarea (SC)** pada ibu hamil dengan riwayat **Herpes Genital (HSV)** untuk mencegah **HSV Neonatal** yang mematikan adalah...
+  - A. Semua ibu dengan riwayat HSV lama meski tanpa lesi aktif (SALAH — boleh lahir normal bila bebas lesi!)
+  - B. Semua ibu dengan IgG HSV-2 positif
+  - C. Tidak pernah dilakukan SC pada HSV
+  - D. **Adanya LESI HERPES GENITAL AKTIF (vesikel/ulkus) atau GEJALA PRODROMAL (nyeri/kesemutan vulva) pada saat persalinan dimulai** (dan berikan **profilaksis Asiklovir/Valasiklovir mulai usia gestasi 36 minggu** untuk mencegah *flare* saat inpartu!)
+  - E. Hanya bila ada lesi di bibir (*Herpes Labialis*)
+  - **Kunci Jawaban: D** — Lesi aktif/prodromal saat bersalin = **SC**; tanpa lesi aktif = boleh persalinan pervaginam (+ supresi Asiklovir mulai 36 mgg)!
 
-5. **(Preklinik)** Infeksi virus pada ibu hamil (**Parvovirus B19** — *Fifth Disease / Slapped Cheek*) yang menyerang prekursor eritroid janin menyebabkan **Anemia Janin Berat dan *Non-Immune Hydrops Fetalis***; pemeriksaan USG non-invasif **baku emas** untuk memantau anemia janin pada ibu terinfeksi Parvovirus B19 adalah...
-  - A. Foto polos abdomen ibu
-  - B. Kadar feritin serum ibu
-  - C. CTG tunggal
-  - D. Pengukuran panjang serviks
-  - E. **USG Doppler *Middle Cerebral Artery Peak Systolic Velocity* (MCA-PSV > 1,5 MoM)** — bila anemia janin berat terkonfirmasi, terapi penyelamatnya adalah **Transfusi Darah Intrauterin (IUT)** melalui vena umbilikalis!
-  - **Kunci Jawaban: E** — Pada anemia janin berat, darah encer mengalir jauh lebih cepat di arteri serebri media (MCA-PSV > 1,5 MoM); IUT menyelamatkan janin dari *hydrops* fatal!
+5. **(Preklinik)** Obat makrolida oral yang diberikan kepada **ibu hamil yang mengalami serokonversi akut Toksoplasmosis** (sebelum terbukti janin terinfeksi via amniosentesis PCR!) untuk **mencegah transmisi parasit melewati plasenta ke janin** adalah...
+  - A. Doksisiklin
+  - B. Siprofloksasin
+  - C. Metronidazol
+  - D. Flukonazol
+  - E. **Spiramisin (*Spiramycin*)** (jika PCR cairan ketuban membuktikan **janin SUDAH terinfeksi**, ganti ke **Pirimetamin + Sulfadiazin + Leukovorin** setelah trimester I!)
+  - **Kunci Jawaban: E** — Spiramisin mencegah transmisi plasenta; Pirimetamin + Sulfadiazin + Leukovorin mengobati janin yang sudah terinfeksi!
 
-6. **(Preklinik)** Penanda hormon darah **paling stabil dan praktis** (dapat diperiksa **kapan saja pada hari mana pun** dari siklus haid!) untuk menilai **Cadangan Ovarium (*Ovarian Reserve*)** wanita dalam evaluasi infertilitas adalah...
-  - A. Progesteron hari ke-2
-  - B. ***Anti-Müllerian Hormone* (AMH)** (diproduksi sel granulosa folikel preantral/antral kecil — melengkapi *Antral Follicle Count* [AFC] pada USG!)
-  - C. Prolaktin sewaktu
-  - D. Kortisol pagi
-  - E. TSH
-  - **Kunci Jawaban: B** — AMH stabil sepanjang siklus haid (berbeda dari FSH/Estradiol yang wajib diperiksa tepat hari ke-2–3 haid!).
+6. **(Preklinik)** Pemeriksaan penanda darah **PALING AKURAT** (stabil sepanjang siklus haid!) untuk menilai **Cadangan Ovarium (*Ovarian Reserve*)** pada wanita infertil adalah...
+  - A. Kadar Prolaktin
+  - B. ***Anti-Müllerian Hormone* (AMH)** (bersama hitung ***Antral Follicle Count* [AFC]** pada USG transvaginal!)
+  - C. Kadar CA-125
+  - D. Kadar β-hCG
+  - E. Kadar Testosteron
+  - **Kunci Jawaban: B** — AMH rendah menandakan cadangan folikel ovarium menurun (*Diminished Ovarian Reserve*).
 
-7. **(Preklinik)** Terapi antibiotik yang diberikan kepada **ibu hamil dengan infeksi akut Toksoplasmosis (< 18 minggu)** untuk **mencegah transmisi transplasenta ke janin** (sebelum amniosentesis PCR cairan ketuban dilakukan!) adalah...
-  - A. **Spiramisin oral** (makrolida yang terkonsentrasi tinggi di plasenta mencegah parasit menyeberang ke janin! — bila PCR amniosentesis terbukti janin **SUDAH terinfeksi**, ganti ke **Pirimetamin + Sulfadiazin + Asam Folinat [Leukovorin]**!)
-  - B. Doksisiklin 14 hari
-  - C. Siprofloksasin 14 hari
-  - D. Benzatin Penisilin G IM
-  - E. Asiklovir oral
-  - **Kunci Jawaban: A** — Spiramisin = mencegah transmisi ke janin; Pirimetamin + Sulfadiazin + Leukovorin = mengobati janin yang sudah terinfeksi!
+7. **(Preklinik)** Tanda klinis klasik **Sifilis Kongenital Dini** pada bayi baru lahir (< 2 tahun) meliputi...
+  - A. **Rinitis bersekret kental-berdarah persisten (***Snuffles***), ruam makulopapular/bulosa di TELAPAK TANGAN & KAKI, hepatosplenomegali, dan osteokondritis tulang panjang** (tanda lanjut > 2 th: ***Trias Hutchinson*** — gigi takik, keratitis interstisial, tuli N. VIII + *saber shins* + *saddle nose*!) → terapi: **Penisilin G IV**!
+  - B. Katarak dan PDA
+  - C. Kalsifikasi periventrikular
+  - D. Atresia duodenum
+  - E. Mikrognatia dan celah palatum
+  - **Kunci Jawaban: A** — *Snuffles* berdarah + ruam telapak tangan/kaki pada neonatus = Sifilis Kongenital → Penisilin G IV!
 
-8. **(Preklinik)** Temuan **Progesteron serum pada fase luteal tengah (hari ke-21** pada siklus 28 hari, atau 7 hari sebelum perkiraan haid berikutnya) yang **mengonfirmasi bahwa Ovulasi benar-benar telah terjadi** adalah...
-  - A. Progesteron < 0,5 ng/mL
-  - B. Progesteron = 0
-  - C. **Progesteron > 3 ng/mL** (optimal > 10 ng/mL — menandakan terbentuknya korpus luteum fungsional pascaovulasi!)
-  - D. LH > 100 mIU/mL
-  - E. FSH > 40 mIU/mL
-  - **Kunci Jawaban: C** — Progesteron fase luteal tengah (>3 ng/mL) adalah bukti biokimia langsung terjadinya ovulasi.
+8. **(Preklinik)** Penyebab **PALING SERING Infertilitas Faktor Tuba** (tampak sumbatan tuba / *hidrosalping* pada **HSG**) adalah...
+  - A. Mioma subserosa
+  - B. Kista folikular
+  - C. **Riwayat Penyakit Radang Panggul (PID — terutama *Chlamydia trachomatis* yang sering asimtomatik!)** dan Endometriosis / perlengketan pascaoperasi!
+  - D. PCOS
+  - E. Hiperprolaktinemia
+  - **Kunci Jawaban: C** — Pada sumbatan tuba bilateral berat, terapi pilihannya adalah **IVF (*In Vitro Fertilization*)**.
 
-9. **(Preklinik)** Dua penyebab tersering **Infertilitas Faktor Tuba** (tuba Fallopi tersumbat bilateral pada HSG — yang pilihan terapi utamanya adalah **Bayi Tabung / IVF**!) adalah...
-  - A. Kista ovarium fungsional dan mioma subserosa
-  - B. Polip serviks dan vaginitis kandida
-  - C. PCOS dan hipotiroidisme
-  - D. **Riwayat Penyakit Radang Panggul (PID — terutama *Chlamydia trachomatis*)** dan **Endometriosis pelvis berat / perlengketan pascaoperasi**!
-  - E. Anemia defisiensi besi
-  - **Kunci Jawaban: D** — Kerusakan tuba bilateral (hidrosalping) paling efektif diatasi dengan **IVF** (dan salpingektomi hidrosalping pra-IVF meningkatkan angka implantasi!).
+9. **(Preklinik)** Tiga edukasi pencegahan primer **Toksoplasmosis** yang wajib disampaikan kepada seluruh ibu hamil adalah...
+  - A. Hindari berenang di laut
+  - B. Hindari minum susu pasteurisasi
+  - C. Hindari memakai tabir surya
+  - D. **(1) Hindari membersihkan kotak kotoran kucing (*cat litter*), (2) Masak daging hingga MATANG SEMPURNA (hindari daging mentah/setengah matang!), dan (3) Cuci bersih buah/sayur & pakai sarung tangan saat berkebun kontak tanah!**
+  - E. Hindari makan ikan matang
+  - **Kunci Jawaban: D** — Kotoran kucing (*oocyst*) dan daging setengah matang (*tissue cyst*) adalah 2 jalur penularan utama *Toxoplasma gondii*.
 
-10. **(Preklinik)** Dua manifestasi khas **Sifilis Kongenital DINI (< 2 tahun)** pada neonatus yang lahir dari ibu sifilis tidak terobati meliputi...
-  - A. Katarak kongenital dan PDA
-  - B. Kalsifikasi periventrikular dan mikrosefali
-  - C. Hidrosefalus dan korioretinitis
-  - D. Polidaktili dan *webbed neck*
-  - E. **Sekret hidung berdarah/mukopurulen persisten (***snuffles***)**, **ruam makulopapular/vesikulobulosa mengelupas di TELAPAK TANGAN & TELAPAK KAKI**, hepatosplenomegali, dan osteokondritis tulang panjang (sedangkan Sifilis Kongenital Lanjut >2 th: ***Trias Hutchinson*** — gigi Hutchinson, keratitis interstisial, tuli N. VIII + *saber shins* & *saddle nose*!)
-  - **Kunci Jawaban: E** — Skrining sifilis universal pada ibu hamil + terapi Benzatin Penisilin G mencegah 100% Sifilis Kongenital.
+10. **(Preklinik)** Pemeriksaan **baku emas** untuk mengonfirmasi **Infeksi CMV Kongenital** pada bayi baru lahir (harus dilakukan dalam **≤ 21 HARI pertama kehidupan** agar pasti infeksi kongenital, bukan didapat pascanatal!) adalah...
+  - A. Serologi IgG CMV ibu saja
+  - B. Foto polos toraks
+  - C. Kultur darah bakteri
+  - D. Uji Coombs
+  - E. **PCR DNA CMV dari Urin atau Saliva bayi dalam ≤ 21 hari lahir** (bayi CMV kongenital simtomatik diterapi **Valgansiklovir oral 6 bulan** untuk memperbaiki pendengaran & neurokognitif!)
+  - **Kunci Jawaban: E** — PCR CMV urin/saliva <21 hari lahir adalah baku emas CMV kongenital → Valgansiklovir 6 bulan bila simtomatik!
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pasangan suami-istri (istri usia 36 tahun, haid teratur 28 hari; suami 37 tahun) sudah **8 bulan** rutin berhubungan tanpa kontrasepsi namun belum hamil. Sikap medis yang paling tepat adalah...
-  - A. Suruh pasangan pulang dan menunggu genap 12 bulan dulu baru diperiksa
-  - B. **Mulai evaluasi Infertilitas SEKARANG JUGA** (karena usia istri ≥ 35 tahun ambangnya 6 bulan!): lakukan **Analisis Semen suami**, **HSG** (patensi tuba), dan **evaluasi cadangan ovarium (AMH / AFC) + hormon dasar (TSH/prolaktin)**!
-  - C. Langsung jadwalkan operasi laparoskopi besok tanpa analisis semen
-  - D. Berikan klomifen sitrat empiris tanpa memeriksa sperma suami
-  - E. Nyatakan pasangan tidak bisa hamil lagi
-  - **Kunci Jawaban: B** — Pada usia ≥35 tahun, evaluasi infertilitas dimulai setelah 6 bulan dan selalu menyertakan analisis semen suami sejak awal.
+11. **(Klinik)** Pasangan menikah 8 bulan datang konsultasi karena belum hamil; **usia istri 37 tahun**, haid teratur tiap 28 hari, tidak ada nyeri haid. Apakah sudah waktunya memulai evaluasi infertilitas, dan apa 3 tes awalnya?
+  - A. Belum, tunggu genap 12 bulan dulu
+  - B. **SUDAH waktunya** (karena usia istri ≥ 35 tahun → ambang evaluasi **6 bulan**!); lakukan **(1) Analisis Semen Suami, (2) Evaluasi Cadangan Ovarium (AMH/AFC), dan (3) HSG**!
+  - C. Langsung jadwalkan laparoskopi besok
+  - D. Langsung berikan Letrozol tanpa periksa suami
+  - E. Cukup berikan asam folat 1 tahun lagi
+  - **Kunci Jawaban: B** — Usia ≥35 th = evaluasi infertilitas setelah 6 bulan mencoba!
 
-12. **(Klinik)** Ibu hamil usia 14 minggu yang memelihara kucing dan sering membersihkan kotak pasir kucing mengalami serokonversi **IgM & IgG Toksoplasma positif** dengan **aviditas IgG RENDAH** (infeksi akut baru!). Langkah tata laksana segera yang tepat adalah...
-  - A. **Segera mulai Spiramisin oral** untuk mencegah penularan ke janin, lalu jadwalkan **Amniosentesis untuk PCR DNA *T. gondii* cairan ketuban pada usia ≥ 18 minggu** (bila PCR positif → ganti ke **Pirimetamin + Sulfadiazin + Asam Folinat**; bila negatif → lanjutkan Spiramisin!)
-  - B. Lakukan terminasi kehamilan segera tanpa amniosentesis
-  - C. Berikan doksisiklin 14 hari
+12. **(Klinik)** Ibu hamil 38 minggu dengan riwayat Herpes Genital datang dalam persalinan aktif (pembukaan 4 cm); pemeriksaan vulva menemukan **3 vesikel-ulkus aktif nyeri di labia mayora kanan**. Tindakan persalinan yang **WAJIB** dilakukan adalah...
+  - A. **Seksio Sesarea (SC) SEGERA** untuk menghindari paparan jalan lahir & mencegah **HSV Neonatal** (ensefalitis/sepsis fatal)!
+  - B. Lanjutkan persalinan pervaginam dengan salep asiklovir
+  - C. Lakukan ekstraksi vakum cepat
   - D. Berikan Benzatin Penisilin G IM
-  - E. Observasi saja tanpa obat
-  - **Kunci Jawaban: A** — Aviditas IgG rendah memastikan infeksi baru (<3–4 bulan); Spiramisin segera + amniosentesis di ≥18 minggu adalah protokol standar.
+  - E. Berikan Spiramisin
+  - **Kunci Jawaban: A** — Lesi HSV genital aktif saat persalinan = indikasi mutlak Seksio Sesarea!
 
-13. **(Klinik)** Pada evaluasi pasangan infertil, hasil HSG dan ovulasi istri normal, namun **Analisis Semen suami** (diulang 2 kali) menunjukkan **Azoospermia** (jumlah sperma 0) dengan volume ejakulat rendah (< 1,5 mL), pH asam, dan fruktosa negatif. Dua kelainan utama yang harus dibedakan adalah...
-  - A. Varikokel derajat I ringan
-  - B. Infeksi saluran kemih biasa
-  - C. Prostatitis ringan
-  - D. **Azoospermia Obstruktif** (tersering **CBAVD — wajib cek mutasi gen *CFTR* Fibrosis Kistik!** atau obstruksi duktus ejakulatorius — dapat memiliki anak via **TESE/PESA + ICSI**!) vs **Azoospermia Non-Obstruktif** (cek FSH/Testosteron & kariotipe **47,XXY Klinefelter** / mikrodelesi kromosom Y!)
-  - E. Disfungsi ereksi psikogenik
-  - **Kunci Jawaban: D** — Azoospermia dengan volume rendah + pH asam + fruktosa negatif khas untuk **CBAVD / obstruksi duktus ejakulatorius** (cek *CFTR*!).
+13. **(Klinik)** Bayi baru lahir tampak kecil (*IUGR*), mikrosefali, bintik-bintik purpura (*blueberry muffin*), hepatosplenomegali, gagal tes skrining pendengaran, dan USG kepala menunjukkan **kalsifikasi PERIVENTRIKULAR** (**CMV Kongenital Simtomatik**). Tes konfirmasi dan terapi antivirusnya adalah...
+  - A. Cek RPR; Penisilin G
+  - B. Cek IgM Rubela; suportif
+  - C. Cek PCR HSV; Asiklovir
+  - D. **PCR DNA CMV Urin/Saliva (< 21 hari lahir)** → mulai **Valgansiklovir oral selama 6 bulan** (+ pemantauan audiologi berkala & DPL untuk neutropenia)!
+  - E. Berikan Spiramisin
+  - **Kunci Jawaban: D** — CMV kongenital simtomatik diterapi Valgansiklovir oral 6 bulan (uji Kimberlin, NEJM).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Mengapa **uji Aviditas IgG (*IgG Avidity Test*)** sangat berguna pada ibu hamil Trimester Pertama yang secara kebetulan ditemukan memiliki hasil **IgM dan IgG Toksoplasma atau CMV keduanya POSITIF**?
-  - A. Untuk mengukur jumlah parasit di plasenta
-  - B. Untuk menggantikan terapi Spiramisin
-  - C. Karena IgM dapat tetap positif selama > 1 tahun (*persisting IgM*); **Aviditas IgG TINGGI** membuktikan bahwa infeksi terjadi **> 3–4 bulan yang lalu (SEBELUM kehamilan dimulai!)** sehingga risiko transmisi ke janin sangat rendah (menenangkan ibu & menghindari terapi/intervensi tak perlu!), sedangkan **Aviditas IgG RENDAH** menandakan infeksi akut baru!
-  - D. Aviditas IgG tinggi berarti infeksi terjadi kemarin
-  - E. Aviditas IgG hanya dipakai untuk Sifilis
-  - **Kunci Jawaban: C** — Uji Aviditas IgG adalah alat penentu waktu infeksi (*timing*) paling akurat pada serologi TORCH IgM+/IgG+ di trimester I.
+14. **(PPDS)** Pada ibu hamil Trimester I yang hasil skriningnya menunjukkan **IgG Toksoplasma POSITIF dan IgM Toksoplasma POSITIF** (bisa infeksi akut baru ATAU IgM persisten lama!), tes lanjutan apakah yang membedakan infeksi **BARU (< 4 bulan)** vs **LAMA (> 4 bulan — aman bagi janin)**?
+  - A. Ulangi IgM besok
+  - B. Cek kultur darah Toksoplasma
+  - C. ***Toxoplasma IgG Avidity Test***: **Aviditas TINGGI (*High Avidity*)** memastikan infeksi terjadi **> 4 bulan lalu (sebelum hamil → janin aman!)**; **Aviditas RENDAH** curiga infeksi akut baru → mulai **Spiramisin**!
+  - D. Cek kadar AFP
+  - E. Cek kadar CA-125
+  - **Kunci Jawaban: C** — *IgG Avidity Test* sangat krusial mencegah kecemasan & pengobatan tak perlu akibat IgM Toksoplasma persisten!
 
-15. **(PPDS)** Komplikasi iatrogenik serius yang harus diwaspadai pada wanita (terutama penderita **PCOS** dengan AMH sangat tinggi) yang menjalani stimulasi ovarium untuk **IVF** — ditandai pembesaran masif kedua ovarium, peningkatan permeabilitas kapiler akibat VEGF, **asites, efusi pleura, hemokonsentrasi, oliguria, dan risiko trombosis DVT/PE** — disebut...
-  - A. Sindrom Meigs
-  - B. Sindrom Asherman
-  - C. Sindrom Fitz-Hugh-Curtis
-  - D. Sindrom Sheehan
-  - E. ***Ovarian Hyperstimulation Syndrome* (OHSS)** — dicegah secara modern dengan protokol antagonis GnRH + *GnRH agonist trigger* (menggantikan hCG!) dan strategi *freeze-all* embrio!
-  - **Kunci Jawaban: E** — OHSS dipicu oleh hCG; memakai *GnRH agonist trigger* dan *freeze-all* nyaris melenyapkan OHSS berat pada IVF modern.
+15. **(PPDS)** Pada pasien **Infertilitas Faktor Tuba** yang memiliki ***Hydrosalpinx*** (tuba Fallopi bengkak berisi cairan toksik embrio) dan akan menjalani program **IVF**, tindakan bedah apakah yang terbukti **MENGGANDAKAN angka keberhasilan kehamilan IVF** bila dikerjakan SEBELUM transfer embrio?
+  - A. Miomektomi subserosa
+  - B. Histerektomi
+  - C. Biopsi ovarium
+  - D. Dilatasi serviks
+  - E. **Salpingektomi Laparoskopi** (mengangkat tuba *hydrosalpinx* sebelum IVF agar cairan inflamasi tuba tidak mengalir balik meracuni embrio di rahim!)
+  - **Kunci Jawaban: E** — Salpingektomi pra-IVF pada *hydrosalpinx* secara signifikan meningkatkan angka implantasi & kelahiran hidup IVF.
 
 ## Referensi
 
-[^1]: ASRM (American Society for Reproductive Medicine) Committee Opinion: Fertility Evaluation of Infertile Women & Men.
-[^2]: ACOG Practice Bulletin: Cytomegalovirus, Parvovirus B19, Varicella Zoster, and Toxoplasmosis in Pregnancy.
+[^1]: ASRM Committee Opinion: Fertility Evaluation of Infertile Women & Men.
+[^2]: ACOG Practice Bulletin No. 151: Cytomegalovirus, Parvovirus B19, Varicella Zoster, and Toxoplasmosis in Pregnancy.
