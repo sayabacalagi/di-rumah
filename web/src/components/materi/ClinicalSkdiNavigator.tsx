@@ -112,6 +112,26 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Pendekatan klinis syok kardiogenik, septik, hipovolemik, obstruktif, dan anafilaktik.",
   "intoksikasi kardiovaskular":
     "Penanganan intoksikasi digoksin dan overdosis beta blocker.",
+  "batuk & infeksi saluran napas atas":
+    "URTI, faringitis-tonsilitis, laringitis & croup, serta kegawatdaruratan epiglotitis akut.",
+  "infeksi saluran napas bawah":
+    "Pneumonia komunitas hingga nosokomial, pneumonia atipikal, abses paru, bronkiektasis, bronkiolitis, dan infeksi jamur paru.",
+  "tuberkulosis":
+    "TB paru aktif-laten, TB ekstraparu, program DOTS, TPT, hingga TB resisten obat.",
+  "penyakit obstruktif saluran napas":
+    "Asma bronkial dan status asmatikus, PPOK stabil-eksaserbasi, OSA, serta cor pulmonale.",
+  "penyakit interstisial & fibrosis paru":
+    "Fibrosis paru idiopatik, sarkoidosis, pneumokoniosis, dan mesotelioma maligna.",
+  "penyakit pleura & mediastinum":
+    "Efusi pleura transudat-eksudat, empiema, pneumotoraks, hemotoraks, kilotoraks, dan tumor mediastinum.",
+  "neoplasma paru":
+    "Kanker paru non-sel kecil, kanker paru sel kecil, nodul paru soliter, dan tumor karsinoid.",
+  "penyakit vaskular paru":
+    "Emboli paru akut, hipertensi pulmonal, CTEPH, dan emboli lemak.",
+  "gagal napas & kegawatan respirasi":
+    "Gagal napas tipe 1 dan 2, ARDS, aspirasi benda asing jalan napas, serta keracunan CO dan sianida.",
+  "gangguan respirasi terkait tidur & lain-lain":
+    "Obesitas hipoventilasi syndrome dan edema paru kardiogenik.",
 };
 
 const SKDI_PRIORITY = [
@@ -161,6 +181,16 @@ const SKDI_PRIORITY = [
   "sinkop & keluhan terkait",
   "syok",
   "intoksikasi kardiovaskular",
+  "batuk & infeksi saluran napas atas",
+  "infeksi saluran napas bawah",
+  "tuberkulosis",
+  "penyakit obstruktif saluran napas",
+  "penyakit interstisial & fibrosis paru",
+  "penyakit pleura & mediastinum",
+  "neoplasma paru",
+  "penyakit vaskular paru",
+  "gagal napas & kegawatan respirasi",
+  "gangguan respirasi terkait tidur",
 ];
 
 function getSkdiRank(name: string): number {
