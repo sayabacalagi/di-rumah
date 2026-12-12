@@ -6,135 +6,135 @@ updated: "2026-12"
 
 # Pre-Postest: Stroke Iskemik Akut & Status Epileptikus
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Stroke Iskemik Akut (AIS) dan Status Epileptikus Konvulsif (SE)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Stroke Iskemik Akut (Trombolisis & Trombektomi) dan Status Epileptikus Konvulsif** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Pemeriksaan pencitraan **pertama dan wajib cito** di IGD pada pasien dengan defisit neurologis fokal mendadak (curiga **Stroke Akut**) sebelum memberikan trombolisis atau aspirin adalah...
-  - A. **CT scan kepala NON-KONTRAS** (tujuan utama: segera **menyingkirkan perdarahan intraserebral** yang merupakan kontraindikasi mutlak trombolisis!)
-  - B. MRI otak dengan kontras gadolinium
-  - C. Elektroensefalografi (EEG) 24 jam
-  - D. Foto polos tengkorak
-  - E. Pungsi lumbal
-  - **Kunci Jawaban: A** — CT non-kontras cepat (beberapa menit) dan sangat sensitif mendeteksi darah akut; ingat juga **cek gula darah kapiler** segera untuk menyingkirkan hipoglikemia peniru stroke.
+1. **(Preklinik)** Pemeriksaan penunjang **PERTAMA yang WAJIB dilakukan CITO (< 20–25 menit)** begitu pasien suspek **Stroke Akut** tiba di IGD (setelah cek ABC dan **Glukosa Darah Kapiler** untuk menyingkirkan hipoglikemia peniru stroke!) adalah...
+  - A. **CT scan Kepala NON-KONTRAS** (tujuan utama: **segera menyingkirkan Perdarahan Intraserebral [ICH]** agar keputusan Trombolisis IV dapat segera diambil!)
+  - B. MRI Otak dengan kontras 1 jam
+  - C. Pungsi lumbal
+  - D. Elektroensefalografi (EEG)
+  - E. USG Doppler karotis
+  - **Kunci Jawaban: A** — Cek gula darah kapiler + CT kepala non-kontras cito adalah langkah wajib menit-menit pertama *Code Stroke*!
 
-2. **(Preklinik)** Definisi operasional klinis modern **Status Epileptikus Konvulsif** (kapan terapi emergensi harus langsung dimulai tanpa menunggu 30 menit!) adalah...
-  - A. Kejang berlangsung ≥ 60 menit
-  - B. **Kejang tonik-klonik kontinu ≥ 5 menit**, ATAU **≥ 2 episode kejang berulang tanpa pemulihan kesadaran penuh di antara kejang**
-  - C. Satu kali kejang demam selama 30 detik yang langsung sadar
-  - D. Kejang absans 5 detik pada anak
-  - E. Tremor tangan saat istirahat
-  - **Kunci Jawaban: B** — Kejang yang melewati 5 menit sangat kecil kemungkinannya berhenti sendiri dan mulai memicu kerusakan neuron eksitotoksik bila melewati 30 menit.
+2. **(Preklinik)** Definisi operasional waktu **Status Epileptikus Konvulsif** (ambang dimulainya terapi emergensi segera agar tidak terjadi kerusakan neuron permanen!) serta obat **LINI PERTAMA (Tahap 1)** yang wajib diberikan adalah...
+  - A. Kejang > 30 menit; beri Fenitoin oral
+  - B. **Kejang kontinu berlangsung ≥ 5 MENIT** (atau ≥ 2 kejang berulang tanpa pemulihan kesadaran di antaranya); lini pertama: **Benzodiazepin parenteral segera (Lorazepam IV, Diazepam IV, atau Midazolam IM bila belum ada akses IV!)**
+  - C. Kejang > 60 menit; beri Karbamazepin
+  - D. Kejang 1 menit; langsung intubasi propofol
+  - E. Kejang demam 2 menit; beri Fenobarbital
+  - **Kunci Jawaban: B** — Uji RAMPART membuktikan **Midazolam IM** bekerja secepat/lebih cepat daripada Lorazepam IV pada pasien belum terpasang jalur infus!
 
-3. **(Preklinik)** Jendela waktu standar pemberian **Trombolisis Intravena (Alteplase / Tenekteplase)** pada pasien **Stroke Iskemik Akut** tanpa kontraindikasi adalah...
-  - A. Hingga 48 jam sejak awitan
-  - B. Hanya dalam 30 menit pertama
-  - C. **≤ 4,5 jam** sejak terakhir kali pasien terlihat normal (*Last Known Well* / LKW)
-  - D. Hingga 7 hari sejak awitan
-  - E. Boleh diberikan kapan saja tanpa batas waktu
-  - **Kunci Jawaban: C** — Makin dini trombolisis IV diberikan (target *door-to-needle* < 45–60 menit) dalam jendela ≤4,5 jam, makin tinggi peluang pemulihan fungsional bebas cacat.
+3. **(Preklinik)** Jendela waktu standar pemberian **Trombolisis Intravena (Alteplase / Tenekteplase)** pada **Stroke Iskemik Akut** dan ambang batas **Tekanan Darah** yang wajib dicapai SEBELUM menyuntikkan trombolisis secara berturut-turut adalah...
+  - A. ≤ 24 jam; TD < 220/120 mmHg
+  - B. ≤ 12 jam; TD < 200/110 mmHg
+  - C. **≤ 4,5 JAM sejak *Last Known Well***; dan **TD WAJIB diturunkan < 185/110 mmHg** (dengan Labetalol / Nikardipin IV) sebelum trombolisis (lalu dijaga < 180/105 selama 24 jam pascatrombolisis!)
+  - D. ≤ 1 jam saja; TD < 120/80 mmHg
+  - E. ≤ 72 jam; tidak ada batas TD
+  - **Kunci Jawaban: C** — Pada pasien **TIDAK mendapat trombolisis**, terapkan ***Permissive Hypertension*** — JANGAN turunkan TD kecuali **≥ 220/120 mmHg** (turunkan maks 15% dalam 24 jam)!
 
-4. **(Preklinik)** Obat **lini pertama** yang paling cepat dan efektif untuk menghentikan **Status Epileptikus Konvulsif** (menit ke-5 hingga ke-20) adalah...
-  - A. Fenitoin oral
-  - B. Karbamazepin oral
-  - C. Propofol dosis rendah oral
-  - D. **Benzodiazepin parenteral**: **Lorazepam IV**, **Midazolam IM** (sangat efektif bila belum ada akses IV!), atau **Diazepam IV/rektal**
-  - E. Magnesium sulfat IV tunggal pada semua kasus
-  - **Kunci Jawaban: D** — Benzodiazepin bekerja cepat pada reseptor $GABA_A$ dan menjadi lini pertama absolut (bila belum ada jalur IV, **Midazolam 10 mg IM** terbukti sama/lebih cepat dari Lorazepam IV dalam uji RAMPART!).
+4. **(Preklinik)** Berdasarkan uji klinis acak besar **ESETT (NEJM)**, tiga obat antiepilepsi intravena **LINI KEDUA (Tahap 2)** yang terbukti **SETARA efektivitasnya (~50% menghentikan kejang!)** apabila **Status Epileptikus** tetap berlanjut setelah Benzodiazepin adalah...
+  - A. Karbamazepin, Etosuksimid, dan Gabapentin
+  - B. Topiramat, Lamotrigin, dan Pregabalin
+  - C. Propofol, Ketamin, dan Tiopental (ini lini ketiga/anestesi!)
+  - D. **Levetirasetam IV (60 mg/kg, maks 4.500 mg)**, **Fosfenitoin IV (20 mg PE/kg)**, atau **Asam Valproat IV (40 mg/kg, maks 3.000 mg)**!
+  - E. Diazepam oral dan Lorazepam oral
+  - **Kunci Jawaban: D** — Uji ESETT membuktikan Levetirasetam, Fosfenitoin, dan Asam Valproat sama efektifnya sebagai lini kedua Status Epileptikus (Levetirasetam paling sedikit interaksi/efek hemodinamik!).
 
-5. **(Preklinik)** Batas tekanan darah maksimal yang **WAJIB dicapai terlebih dahulu** sebelum memberikan **Trombolisis IV** pada Stroke Iskemik Akut (dan target bila pasien **TIDAK** mendapat trombolisis) secara berturut-turut adalah...
-  - A. Wajib diturunkan ke < 110/70 mmHg pada seluruh pasien stroke
-  - B. Tidak ada batas tekanan darah untuk trombolisis
-  - C. Wajib < 140/90 mmHg pada pasien tanpa trombolisis
-  - D. Wajib > 220/120 mmHg sebelum trombolisis
-  - E. Kandidat trombolisis: **TD < 185/110 mmHg** (dijaga < 180/105 mmHg selama 24 jam pascatrombolisis); **TIDAK mendapat trombolisis**: **permissive hypertension** (jangan turunkan TD kecuali **≥ 220/120 mmHg** atau ada diseksi aorta/edema paru/eklamsia!)
-  - **Kunci Jawaban: E** — Menurunkan tekanan darah terlalu agresif pada stroke iskemik non-trombolisis justru merusak perfusi area *penumbra* iskemik.
+5. **(Preklinik)** Prosedur intervensi endovaskular **standar emas** untuk pasien **Stroke Iskemik Akut akibat Oklusi Pembuluh Besar (*Large Vessel Occlusion* / LVO — ICA distal atau segmen M1 MCA)** pada CTA (dapat dilakukan hingga **6 jam**, dan hingga **24 jam** bila ada *penumbra mismatch* pada uji **DAWN / DEFUSE 3**!) adalah...
+  - A. Kraniotomi dekompresi pada semua pasien
+  - B. Pemasangan *VP shunt*
+  - C. Endarterektomi karotis cito di jam ke-1
+  - D. Pemberian Warfarin IV
+  - E. **Trombektomi Mekanik Endovaskular (*Endovascular Mechanical Thrombectomy* / EVT)** (tetap berikan Trombolisis IV dulu bila masih < 4,5 jam & layak — *bridging therapy*!)
+  - **Kunci Jawaban: E** — Trombektomi mekanik (EVT) memiliki *Number Needed to Treat* (NNT) sangat luar biasa (~2,5–3!) untuk memulihkan kemandirian pasien stroke LVO!
 
-6. **(Preklinik)** Tiga obat antikonvulsan intravena **lini kedua** yang menurut uji klinis acak **ESETT** memiliki efektivitas **setara (~45–47%)** bila kejang Status Epileptikus masih berlanjut setelah benzodiazepin adalah...
-  - A. Karbamazepin, gabapentin, dan pregabalin
-  - B. **Levetirasetam IV, Fosfenitoin/Fenitoin IV, atau Asam Valproat IV**
-  - C. Aspirin, klopidogrel, dan warfarin
-  - D. Haloperidol, risperidon, dan litium
-  - E. Piridostigmin, riluzol, dan baclofen
-  - **Kunci Jawaban: B** — Uji ESETT membuktikan levetirasetam, fosfenitoin, dan valproat sama-sama efektif sebagai lini kedua SE (levetirasetam sering disukai karena minim interaksi obat & efek samping hemodinamik).
+6. **(Preklinik)** Aturan waktu pemberian **Aspirin** pada pasien **Stroke Iskemik Akut** yang mendapatkan **Trombolisis IV (Alteplase/Tenekteplase)** dibandingkan yang **TIDAK** mendapatkan trombolisis adalah...
+  - A. Berikan Aspirin 325 mg bersamaan dengan Alteplase IV
+  - B. **Bila mendapat Trombolisis IV**: **TUNDA Aspirin (dan semua antitrombotik) selama 24 JAM** (baru mulai setelah **CT kepala kontrol 24 jam** memastikan tidak ada transformasi perdarahan!); **Bila TIDAK mendapat trombolisis**: berikan **Aspirin 160–325 mg dalam ≤ 24–48 jam**!
+  - C. Aspirin tidak pernah dipakai pada stroke iskemik
+  - D. Ganti Aspirin dengan Warfarin pada hari pertama
+  - E. Berikan Aspirin 1 minggu kemudian pada semua pasien
+  - **Kunci Jawaban: B** — Jangan berikan Aspirin/Heparin dalam 24 jam pertama pascatrombolisis IV karena meningkatkan risiko perdarahan intrakranial fatal!
 
-7. **(Preklinik)** Jendela waktu maksimal untuk tindakan **Trombektomi Mekanik Endovaskular (*Mechanical Thrombectomy*)** pada pasien Stroke Iskemik Akut dengan **oklusi pembuluh besar sirkulasi anterior (LVO — ICA / M1 MCA)** terpilih (berdasarkan uji **DAWN & DEFUSE 3**) adalah...
-  - A. **Hingga 24 jam** sejak *Last Known Well* (0–6 jam dengan CT/CTA & ASPECTS baik; 6–24 jam bila masih ada jaringan *penumbra* salvagable pada CT/MR perfusi atau *clinical-core mismatch*)
-  - B. Maksimal hanya 1 jam
-  - C. Maksimal hanya 3 jam
-  - D. Tidak boleh dilakukan setelah 4,5 jam
-  - E. Hingga 30 hari
-  - **Kunci Jawaban: A** — Trombektomi mekanik memperluas jendela reperfusi LVO hingga 24 jam dengan *Number Needed to Treat* (NNT) sangat rendah (~2,6–3!).
+7. **(Preklinik)** Kapan **Dual Antiplatelet Therapy (DAPT: Aspirin + Klopidogrel) jangka pendek selama 21 HARI** (uji **CHANCE & POINT, NEJM**) direkomendasikan pada **Stroke Iskemik Ringan (NIHSS ≤ 3) atau TIA Risiko Tinggi ($ABCD^2 \ge 4$)** non-kardioembolik?
+  - A. **Dimulai dalam ≤ 24 jam sejak awitan selama 21 hari saja**, lalu kembali ke **monoterapi antiplatelet** seumur hidup (memperpanjang DAPT > 21–90 hari justru meningkatkan perdarahan otak tanpa manfaat tambahan!)
+  - B. Diberikan seumur hidup pada semua pasien stroke
+  - C. Diberikan bersamaan dengan Alteplase IV
+  - D. Diberikan pada pasien Fibrilasi Atrium menggantikan DOAC
+  - E. Hanya diberikan pada Stroke Hemoragik
+  - **Kunci Jawaban: A** — DAPT singkat 21 hari (Aspirin + Klopidogrel) menurunkan risiko stroke berulang dini secara bermakna pada *minor stroke* / TIA risiko tinggi!
 
-8. **(Preklinik)** Temuan tanda bahaya klinis stroke pada arteri serebri media (**MCA**) hemisfer dominan (umumnya kiri) adalah...
-  - A. Ataksia serebelar murni dan vertigo
-  - B. Kelemahan kedua tungkai bawah dominan (khas ACA)
-  - C. **Hemiparesis & hipoestesia kontralateral (wajah dan lengan lebih berat daripada tungkai)**, **deviasi tatapan mata ke arah lesi (kiri)**, hemianopsia homonim kanan, dan **Afasia (Broca/Wernicke/global)**
-  - D. Kebutaan kortikal bilateral murni (khas PCA)
-  - E. Paralisis N. VI bilateral
-  - **Kunci Jawaban: C** — Lesi MCA dominan menimbulkan kelemahan wajah-lengan kontralateral + afasia + *gaze preference* melihat ke sisi lesi hemisfer.
+8. **(Preklinik)** Tanda klinis klasik oklusi **Arteri Serebri Media (MCA)** dibandingkan **Arteri Serebri Anterior (ACA)** secara berturut-turut adalah...
+  - A. MCA: kelemahan tungkai > lengan; ACA: kelemahan wajah & lengan > tungkai + afasia
+  - B. Keduanya selalu menyebabkan kebutaan kortikal murni
+  - C. **MCA**: **kelemahan & baal WAJAH + LENGAN lebih berat dari tungkai (kontralateral)**, **afasia** (hemisfer dominan kiri) atau ***hemineglect*** (hemisfer non-dominan kanan), dan hemianopsia homonim; **ACA**: **kelemahan & baal TUNGKAI kontralateral lebih berat dari lengan**, abulia, dan inkontinensia urin!
+  - D. ACA selalu menyebabkan vertigo dan disfagia
+  - E. MCA selalu menyebabkan paraplegia bilateral
+  - **Kunci Jawaban: C** — Homunkulus korteks: permukaan lateral (MCA) = Wajah & Lengan; permukaan medial (ACA) = Tungkai!
 
-9. **(Preklinik)** Pengecualian khusus di mana **obat lini pertama Status Epileptikus** BUKAN benzodiazepin, melainkan **Magnesium Sulfat ($MgSO_4$) IV** adalah...
-  - A. Kejang akibat putus alkohol
-  - B. Kejang akibat tumor otak
-  - C. Kejang demam anak
-  - D. **Kejang Eklamsia pada ibu hamil/pascasalin**
-  - E. Kejang akibat hiponatremia
-  - **Kunci Jawaban: D** — $MgSO_4$ IV (loading 4–6 g diikuti 1–2 g/jam) adalah lini pertama mutlak pada kejang eklamsia.
+9. **(Preklinik)** Tindakan **Tahap 3 (Status Epileptikus Refrakter)** apabila kejang tetap tidak berhenti setelah Benzodiazepin (Tahap 1) DAN OAE IV lini kedua (Tahap 2) adalah...
+  - A. Mengulangi diazepam oral 5 kali
+  - B. Observasi saja di bangsal biasa
+  - C. Memberikan Aspirin IV
+  - D. **Intubasi Endotrakeal + rawat ICU + Infus Anestesi Kontinu (Midazolam, Propofol, atau Ketamin) dengan pemantauan EEG kontinu (*continuous EEG*)** untuk memantau penghentian kejang/pola *burst suppression*!
+  - E. Melakukan kraniotomi emergensi
+  - **Kunci Jawaban: D** — Status Epileptikus Refrakter membutuhkan intubasi, anestesi IV kontinu, dan *continuous EEG* di ICU.
 
-10. **(Preklinik)** Bila seorang pasien Stroke Iskemik Akut **mendapat Trombolisis IV (Alteplase/Tenekteplase)**, kapan **Aspirin / antiplatelet atau antikoagulan** baru boleh mulai diberikan?
-  - A. Langsung diberikan bersamaan di menit yang sama dengan alteplase
-  - B. Diberikan 2 jam sebelum alteplase
-  - C. Tidak boleh diberikan selamanya
-  - D. Diberikan 1 jam setelah alteplase
-  - E. **Ditunda selama minimal 24 jam** dan baru dimulai setelah **CT kepala ulang 24 jam** memastikan tidak ada transformasi perdarahan intrakranial
-  - **Kunci Jawaban: E** — Memberikan aspirin atau heparin dalam 24 jam pertama pascatrombolisis meningkatkan risiko perdarahan intraserebral fatal secara drastis.
+10. **(Preklinik)** Kapan prosedur **Endarterektomi Karotis (CEA)** atau **Stenting Karotis (CAS)** direkomendasikan untuk pencegahan stroke sekunder pasca-TIA / Stroke Iskemik minor?
+  - A. Pada stenosis arteri karotis asimtomatik 20%
+  - B. Pada oklusi total 100% arteri karotis kronis (TIDAK boleh dioperasi!)
+  - C. Pada semua pasien Fibrilasi Atrium
+  - D. Tidak pernah dilakukan setelah stroke
+  - E. **Pada Stenosis Arteri Karotis Interna SIMTOMATIK derajat berat (70–99% — dan selektif 50–69%)** — idealnya dilakukan **dalam 2 minggu** pasca-TIA/stroke minor!
+  - **Kunci Jawaban: E** — CEA pada stenosis karotis simtomatik 70–99% (uji NASCET) secara drastis menurunkan risiko stroke iskemik berulang.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 66 tahun tiba di IGD 2 jam setelah mendadak tidak bisa bicara dan lengan kanan lumpuh (NIHSS 14); gula darah 130 mg/dL, TD 172/94 mmHg, CT kepala non-kontras tidak menunjukkan perdarahan, dan CTA menunjukkan **oklusi proksimal arteri serebri media kiri (M1 MCA)**. Tata laksana reperfusi paling tepat adalah...
-  - A. Cukup berikan aspirin 160 mg dan observasi
-  - B. **Berikan Trombolisis IV (Alteplase atau Tenekteplase) segera** (karena ≤ 4,5 jam & TD < 185/110) **DAN langsung bawa ke ruang angiografi untuk Trombektomi Mekanik (*bridging therapy*)** tanpa menunggu melihat respons trombolisis IV!
-  - C. Tunda trombektomi 6 jam untuk melihat apakah alteplase berhasil
-  - D. Turunkan TD cepat ke 110/70 mmHg dulu
-  - E. Berikan warfarin oral
-  - **Kunci Jawaban: B** — Pasien LVO dalam <4,5 jam mendapat manfaat maksimal dari trombolisis IV + trombektomi mekanik segera.
+11. **(Klinik)** Pria 62 tahun tiba di IGD **2 jam setelah mendadak tidak bisa bicara (afasia) dan lengan kanan lumpuh** (NIHSS 14); glukosa kapiler 132 mg/dL, **TD 196/106 mmHg**, CT kepala non-kontras tidak ada perdarahan, dan CTA menunjukkan oklusi proksimal M1 MCA kiri (LVO). Urutan tindakan penyelamat otak segera adalah...
+  - A. Biarkan TD 196/106 mmHg karena *permissive hypertension* dan tunda trombolisis
+  - B. **Turunkan TD hati-hati ke < 185/110 mmHg (dengan Labetalol atau Nikardipin IV), SEGERA berikan Trombolisis IV (Alteplase / Tenekteplase — karena < 4,5 jam!), DAN segera bawa ke ruang angiografi untuk Trombektomi Mekanik (EVT)** (tunda Aspirin selama 24 jam pascatrombolisis!)
+  - C. Berikan Aspirin 325 mg dan Klopidogrel 300 mg segera
+  - D. Berikan Heparin IV dosis penuh
+  - E. Observasi 24 jam dulu
+  - **Kunci Jawaban: B** — Menurunkan TD <185/110 → Trombolisis IV (<4,5 jam) + Trombektomi Mekanik (LVO) adalah protokol emas Stroke Iskemik Akut!
 
-12. **(Klinik)** Pria 35 tahun dibawa ke IGD dalam keadaan kejang tonik-klonik umum terus-menerus selama 8 menit; belum terpasang jalur infus IV dan akses vena sulit ditemukan karena kejang hebat. Langkah terapi lini pertama tercepat yang paling tepat adalah...
-  - A. **Berikan Midazolam 10 mg Intramuskular (IM)** segera (sambil mengamankan jalan napas, oksigen, cek glukosa kapiler, dan memasang akses IV untuk lini kedua bila kejang belum berhenti)
-  - B. Habiskan waktu 15 menit mencari vena dulu tanpa memberi obat
-  - C. Berikan fenitoin oral melalui mulut yang sedang mengatup
-  - D. Lakukan CT scan kepala dulu saat pasien masih kejang aktif
-  - E. Berikan asam valproat rektal saja
-  - **Kunci Jawaban: A** — Uji RAMPART membuktikan **Midazolam IM** (10 mg pada dewasa >40 kg) lebih cepat menghentikan kejang dibanding menunggu pemasangan infus untuk Lorazepam IV.
+12. **(Klinik)** Pria 35 tahun dibawa ke IGD dalam keadaan **kejang tonik-klonik seluruh tubuh yang sudah berlangsung 8 menit** tanpa berhenti; belum terpasang jalur infus IV, glukosa kapiler normal 110 mg/dL (**Status Epileptikus Konvulsif**). Langkah **PERTAMA detik ini** adalah...
+  - A. **Amankan jalan napas/oksigen dan SEGERA suntikkan Midazolam 10 mg Intramuskular (IM)** (jangan membuang waktu lama mencari vena!) sambil memasang akses IV; bila kejang masih berlanjut 5 menit kemudian, berikan **OAE lini kedua IV (Levetirasetam / Fosfenitoin / Asam Valproat)**!
+  - B. Berikan Levetirasetam oral lewat mulut saat pasien kejang
+  - C. Lakukan CT scan kepala dulu sebelum memberi obat kejang
+  - D. Berikan Fenitoin IM (KONTRAINDIKASI — nekrosis otot & absorpsi buruk!)
+  - E. Tunggu 15 menit lagi
+  - **Kunci Jawaban: A** — Midazolam IM (bila belum ada IV) atau Lorazepam/Diazepam IV segera memutus Status Epileptikus di Tahap 1!
 
-13. **(Klinik)** Pasien Status Epileptikus tetap kejang meski telah mendapat 2 dosis Lorazepam IV dan dosis muatan penuh Levetirasetam IV (kini memasuki menit ke-45 — **Refractory Status Epilepticus / RSE**). Langkah tata laksana selanjutnya di ICU adalah...
-  - A. Berikan dosis ketiga lorazepam dan observasi di ruang biasa
-  - B. Hentikan semua obat antikonvulsan
-  - C. Berikan karbamazepin oral via NGT
-  - D. **Intubasi endotrakeal + mulai infus kontinu agen anestesi IV (Midazolam, Propofol, atau Ketamin IV)** dengan pemantauan **Continuous EEG (cEEG)** di ICU untuk menghentikan aktivitas kejang klinis maupun elektrografik (*burst-suppression*)
-  - E. Lakukan pungsi lumbal saja
-  - **Kunci Jawaban: D** — Status epileptikus refrakter (RSE) memerlukan anestesi umum IV kontinu + intubasi + cEEG untuk memutus kejang dan mencegah kerusakan otak permanen.
+13. **(Klinik)** Pria 70 tahun datang ke IGD **10 jam setelah mendadak lemah sisi kiri** (di luar jendela trombolisis 4,5 jam); CT kepala menunjukkan infark lakunar kecil tanpa perdarahan, CTA tidak ada LVO, dan **TD 194/104 mmHg** (tanpa nyeri dada/edema paru/diseksi). Sikap terhadap tekanan darahnya di 24 jam pertama adalah...
+  - A. Turunkan cepat TD ke 120/70 mmHg dengan Nikardipin IV
+  - B. Berikan Nifedipin sublingual segera
+  - C. Berikan Alteplase IV pada jam ke-10
+  - D. **Terapkan *Permissive Hypertension* — JANGAN menurunkan tekanan darah** (karena TD masih < 220/120 mmHg dan pasien tidak mendapat trombolisis; tekanan darah tinggi menjaga perfusi kolateral area penumbra iskemik!) serta mulai **Aspirin + Statin**!
+  - E. Lakukan trombektomi mekanik meski tanpa LVO
+  - **Kunci Jawaban: D** — *Permissive hypertension* (<220/120 mmHg pada non-trombolisis) melindungi penumbra otak dari perluasan infark.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Stroke Iskemik Akut RINGAN (NIHSS ≤ 3–5) atau TIA risiko tinggi ($ABCD^2 \ge 4$)** yang **TIDAK** menjalani trombolisis/trombektomi, strategi antiplatelet jangka pendek berbasis uji klinis **CHANCE dan POINT** yang terbukti menurunkan risiko stroke berulang dalam 90 hari pertama adalah...
-  - A. Monoterapi warfarin seumur hidup
-  - B. DAPT Aspirin + Klopidogrel selama 5 tahun penuh
-  - C. **DAPT jangka pendek (Aspirin + Klopidogrel selama 21 hari, atau Aspirin + Tikagrelor selama 30 hari)** dimulai dalam 24 jam, lalu **turun ke monoterapi antiplatelet** seumur hidup (DAPT jangka panjang >90 hari meningkatkan perdarahan mayor tanpa manfaat tambahan!)
-  - D. Tidak perlu antiplatelet sama sekali
-  - E. Heparinisasi penuh 14 hari
-  - **Kunci Jawaban: C** — DAPT singkat 21 hari pasca-stroke iskemik ringan/TIA risiko tinggi memberikan perlindungan maksimal pada periode risiko rekurensi tertinggi tanpa menaikkan risiko perdarahan jangka panjang.
+14. **(PPDS)** Pada pasien **Stroke Iskemik Luas Teritori MCA (Malignant MCA Infarction)** pada usia **≤ 60 tahun** yang mengalami **edema serebri masif dan penurunan kesadaran dalam 48 jam pertama** (ancaman herniasi unkus fatal!), prosedur bedah saraf penyelamat nyawa (uji **DECIMAL / DESTINY / HAMLET**) adalah...
+  - A. Pemasangan VP shunt
+  - B. Trombolisis ulang
+  - C. **Hemikraniektomi Dekompresif Dini (dalam ≤ 48 jam)** — mengangkat sebagian tulang tengkorak frontotemporoparietal untuk memberi ruang bagi otak yang membengkak, terbukti menurunkan mortalitas secara dramatis dari ~75% menjadi ~25%!
+  - D. Embolisasi arteri meningea media
+  - E. Pungsi lumbal 50 mL
+  - **Kunci Jawaban: C** — Hemikraniektomi dekompresif dini (<48 jam) menyelamatkan nyawa pada *Malignant MCA Infarction*.
 
-15. **(PPDS)** Pada pasien yang kejang motoriknya tampak berhenti setelah intubasi dan pelumpuh otot di ICU, namun pasien **tidak kunjung sadar kembali** setelah efek sedasi hilang, kondisi berbahaya yang **hanya dapat didiagnosis dengan Continuous EEG (cEEG)** adalah...
-  - A. Sindrom Guillain-Barré
-  - B. Ensefalopati Wernicke
-  - C. Hidrosefalus tekanan normal
-  - D. Miastenia gravis
-  - E. **Non-Convulsive Status Epilepticus (NCSE)** — aktivitas kejang elektrik otak tetap berlangsung terus-menerus tanpa gerakan kelojotan otot yang tampak di luar, yang jika tidak dideteksi cEEG dan diobati akan menyebabkan kerusakan neuron permanen
-  - **Kunci Jawaban: E** — Setiap pasien pasca-SE yang tidak mulai sadar dalam 30–60 menit wajib dipantau dengan cEEG untuk menyingkirkan NCSE.
+15. **(PPDS)** Pada **Status Epileptikus** pasien dewasa yang ternyata memiliki **riwayat alkoholisme berat / malnutrisi** atau **overdosis Isoniazid (INH)**, dua antidotum/vitamin IV spesifik yang wajib diingat karena kejangnya sering **refrakter terhadap Benzodiazepin** adalah...
+  - A. Vitamin C dan Vitamin K
+  - B. Kalsium glukonas dan Natrium bikarbonat
+  - C. Nalokson dan Flumazenil
+  - D. Atropin dan Pralidoksim
+  - E. **Tiamin (Vitamin B1) IV** (pada alkoholik sebelum glukosa) dan **Piridoksin (Vitamin B6) dosis tinggi IV (gram-per-gram sesuai dosis INH atau 5 gram IV!)** pada **overdosis Isoniazid** (karena INH menguras B6 yang dibutuhkan untuk sintesis GABA!)
+  - **Kunci Jawaban: E** — Kejang status epileptikus refrakter akibat keracunan Isoniazid hanya berhenti dengan **Piridoksin (Vitamin B6) IV dosis tinggi**!
 
 ## Referensi
 
