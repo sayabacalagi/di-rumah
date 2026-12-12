@@ -643,7 +643,8 @@ function buildLessonQuizFallback(
 function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQuizFile {
   const raw = fs.readFileSync(filePath, "utf-8");
   const { body } = parseFrontmatter(raw);
-  const lines = body.replace(/\r\n/g, "\n").split("\n");
+  const normBody = body.replace(/\r\n/g, "\n");
+  const lines = normBody.split("\n");
 
   const introLines: string[] = [];
   for (const l of lines) {
@@ -651,7 +652,46 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
     introLines.push(l);
   }
 
-  const splitParts = body.split(/\*\*Kunci Jawaban:?\*\*|Kunci Jawaban:?/i);
+  // Deteksi format inline: tiap soal diikuti baris "- **Kunci Jawaban: X** — ..."
+  const isInlineKey = /(?:^|\n)\s*[-*]?\s*\*\*Kunci Jawaban:\s*[A-Ea-e]\*\*/i.test(normBody);
+  const questions: ServerQuizQuestion[] = [];
+
+  if (isInlineKey) {
+    let curr: ServerQuizQuestion | null = null;
+    for (const rawLine of lines) {
+      const s = rawLine.trim();
+      if (!s) continue;
+      const qm = s.match(/^(\d+)\.\s+(.+)$/);
+      if (qm) {
+        if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
+        curr = {
+          num: Number(qm[1]),
+          question: formatInline(qm[2], imgMap),
+          options: {},
+          answer: "A",
+        };
+        continue;
+      }
+      if (!curr) continue;
+      const km = s.match(/^[-*]?\s*(?:\*\*)?Kunci Jawaban:\s*([A-Ea-e])(?:\*\*)?(?:\s*[—–:-]\s*(.+))?$/i);
+      if (km) {
+        curr.answer = km[1].toUpperCase();
+        if (km[2] && km[2].trim()) curr.explanation = formatInline(km[2].trim(), imgMap);
+        continue;
+      }
+      const cleanedOpt = s.replace(/^[-*]\s+/, "").replace(/^\*\*([A-Ea-e]\.\s+.+?)\*\*$/, "$1");
+      const om = cleanedOpt.match(/^([A-Ea-e])\.\s+(.+)$/);
+      if (om) {
+        const noBoldRaw = om[2].replace(/\*\*([\s\S]+?)\*\*/g, "$1").replace(/__([\s\S]+?)__/g, "$1").replace(/\*\*/g, "");
+        curr.options[om[1].toUpperCase()] = formatInline(noBoldRaw, imgMap).replace(/<\/?(?:strong|b)\b[^>]*>/gi, "");
+      }
+    }
+    if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
+    return { stem: path.basename(filePath, ".md"), intro: introLines.join(" "), questions };
+  }
+
+  // Format lama: blok "Kunci Jawaban:" di bawah
+  const splitParts = normBody.split(/\*\*Kunci Jawaban:?\*\*|Kunci Jawaban:?/i);
   const qBlock = splitParts[0] ?? "";
   const ansBlock = splitParts[1] ?? "";
 
@@ -662,23 +702,16 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
   while ((m = ansRegex.exec(ansBlock)) !== null) {
     const qn = Number(m[1]);
     answers.set(qn, m[2].toUpperCase());
-    if (m[3] && m[3].trim()) {
-      explMap.set(qn, formatInline(m[3].trim(), imgMap));
-    }
+    if (m[3] && m[3].trim()) explMap.set(qn, formatInline(m[3].trim(), imgMap));
   }
 
-  const questions: ServerQuizQuestion[] = [];
   let curr: ServerQuizQuestion | null = null;
-
-  for (const line of qBlock.replace(/\r\n/g, "\n").split("\n")) {
+  for (const line of qBlock.split("\n")) {
     const s = line.trim();
     if (!s) continue;
-
     const qm = s.match(/^(\d+)\.\s+(.+)$/);
     if (qm) {
-      if (curr && Object.keys(curr.options).length > 0) {
-        questions.push(curr);
-      }
+      if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
       const qnum = Number(qm[1]);
       curr = {
         num: qnum,
@@ -689,37 +722,21 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
       };
       continue;
     }
-
-    const cleanedOptLine = s
-      .replace(/^\*\*([A-Ea-e]\.\s+.+?)\*\*$/, "$1")
-      .replace(/^__([A-Ea-e]\.\s+.+?)__$/, "$1");
     const em = s.match(/^(?:\*\*)?(?:Pembahasan|Penjelasan|Rationale):?(?:\*\*)?\s*(.+)$/i);
     if (em && curr) {
       curr.explanation = formatInline(em[1].trim(), imgMap);
       continue;
     }
-
+    const cleanedOptLine = s.replace(/^[-*]\s+/, "").replace(/^\*\*([A-Ea-e]\.\s+.+?)\*\*$/, "$1").replace(/^__([A-Ea-e]\.\s+.+?)__$/, "$1");
     const om = cleanedOptLine.match(/^([A-Ea-e])\.\s+(.+)$/);
     if (om && curr) {
-      const noBoldRaw = om[2]
-        .replace(/\*\*([\s\S]+?)\*\*/g, "$1")
-        .replace(/__([\s\S]+?)__/g, "$1")
-        .replace(/\*\*/g, "");
-      curr.options[om[1].toUpperCase()] = formatInline(noBoldRaw, imgMap).replace(
-        /<\/?(?:strong|b)\b[^>]*>/gi,
-        ""
-      );
+      const noBoldRaw = om[2].replace(/\*\*([\s\S]+?)\*\*/g, "$1").replace(/__([\s\S]+?)__/g, "$1").replace(/\*\*/g, "");
+      curr.options[om[1].toUpperCase()] = formatInline(noBoldRaw, imgMap).replace(/<\/?(?:strong|b)\b[^>]*>/gi, "");
     }
   }
-  if (curr && Object.keys(curr.options).length > 0) {
-    questions.push(curr);
-  }
+  if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
 
-  return {
-    stem: path.basename(filePath, ".md"),
-    intro: introLines.join(" "),
-    questions,
-  };
+  return { stem: path.basename(filePath, ".md"), intro: introLines.join(" "), questions };
 }
 
 function walkMdFiles(dir: string): string[] {
@@ -836,19 +853,39 @@ const STANDARD_SYSTEM_NAMES: Record<string, string> = {
 
 let cachedSystems: InternalSystem[] | null = null;
 
+function collectSystemRoots(): { name: string; slug: string; folderPath: string }[] {
+  const roots: { name: string; slug: string; folderPath: string }[] = [];
+  const basicScience = path.join(CONTENT_ROOT, "MATERI", "Konsep", "Basic Science");
+  if (fs.existsSync(basicScience)) {
+    roots.push({ name: "Konsep — Basic Science", slug: "basic-science", folderPath: basicScience });
+  }
+  const skdiDir = path.join(CONTENT_ROOT, "MATERI", "SKDI");
+  if (fs.existsSync(skdiDir)) {
+    for (const e of fs.readdirSync(skdiDir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      if (e.isDirectory() && !e.name.startsWith(".")) {
+        roots.push({ name: e.name, slug: slugify(e.name), folderPath: path.join(skdiDir, e.name) });
+      }
+    }
+  }
+  const penDir = path.join(CONTENT_ROOT, "PENELITIAN");
+  if (fs.existsSync(penDir)) {
+    roots.push({ name: "Penelitian & EBM", slug: "penelitian", folderPath: penDir });
+  }
+  const osceDir = path.join(CONTENT_ROOT, "OSCE");
+  if (fs.existsSync(osceDir)) {
+    roots.push({ name: "OSCE & Keterampilan Klinis", slug: "osce", folderPath: osceDir });
+  }
+  return roots;
+}
+
 function loadAllSystemsInternal(): InternalSystem[] {
   if (cachedSystems) return cachedSystems;
   if (!fs.existsSync(CONTENT_ROOT)) return [];
   const imgMap = buildImageMap();
   const systems: InternalSystem[] = [];
 
-  for (const entry of fs.readdirSync(CONTENT_ROOT, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
-    if (!entry.isDirectory() || entry.name.startsWith(".") || IGNORE_DIRS.has(entry.name)) {
-      continue;
-    }
-
-    const folderPath = path.join(CONTENT_ROOT, entry.name);
-    const sysSlug = slugify(entry.name);
+  for (const rootEntry of collectSystemRoots()) {
+    const { folderPath, slug: sysSlug, name: sysName } = rootEntry;
     const mdFiles = walkMdFiles(folderPath);
     const quizzes: ParsedQuizFile[] = [];
     let landingHtml: string | null = null;
@@ -875,9 +912,7 @@ function loadAllSystemsInternal(): InternalSystem[] {
       } else {
         const raw = fs.readFileSync(f, "utf-8");
         const { meta, body } = parseFrontmatter(raw);
-        if (String(meta.draft ?? "").toLowerCase() === "true") {
-          continue;
-        }
+        if (String(meta.draft ?? "").toLowerCase() === "true") continue;
         const title = typeof meta.title === "string" && meta.title ? meta.title : stem;
         const relDir = path.relative(folderPath, path.dirname(f));
         rawLessons.push({
@@ -894,58 +929,50 @@ function loadAllSystemsInternal(): InternalSystem[] {
     }
 
     const quizMap = new Map<string, ServerQuizQuestion[]>();
-    const lessons: LessonItem[] = rawLessons.map((rl) => {
+    const seenSlugs = new Set<string>();
+    const lessons: LessonItem[] = [];
+    for (const rl of rawLessons) {
+      let finalSlug = rl.slug;
+      let suffix = 2;
+      while (seenSlugs.has(finalSlug)) {
+        finalSlug = `${rl.slug}-${suffix++}`;
+      }
+      seenSlugs.add(finalSlug);
+
       const matched = matchQuiz(rl.meta, rl.raw, rl.title, quizzes);
       const qList =
         matched && matched.questions.length > 0
           ? matched.questions
-          : buildLessonQuizFallback(rl.title, entry.name, rl.body);
-      if (qList.length > 0) {
-        quizMap.set(rl.slug, qList);
-      }
+          : buildLessonQuizFallback(rl.title, sysName, rl.body);
+      if (qList.length > 0) quizMap.set(finalSlug, qList);
+
       const authors = Array.isArray(rl.meta.authors)
         ? rl.meta.authors.join(", ")
         : String(rl.meta.authors || "Tim di-rumah");
-      return {
+      lessons.push({
         systemSlug: sysSlug,
-        systemName: entry.name,
-        slug: rl.slug,
-        fullSlug: `${sysSlug}/${rl.slug}`,
+        systemName: sysName,
+        slug: finalSlug,
+        fullSlug: `${sysSlug}/${finalSlug}`,
         stem: rl.stem,
         title: rl.title,
         group: rl.group,
         meta: {
           title: rl.title,
           authors,
-          updated: String(rl.meta.topic_last_updated || "2026-12"),
+          updated: String(rl.meta.topic_last_updated || rl.meta.updated || "2026-12"),
         },
         html: mdToHtml(rl.body, imgMap),
         questionCount: qList.length,
-      };
-    });
-
-    if (lessons.length > 0 || landingHtml) {
-      systems.push({
-        slug: sysSlug,
-        name: entry.name,
-        lessons,
-        landingHtml,
-        quizMap,
       });
     }
-  }
 
-  for (const sys of systems) {
-    const standardName = STANDARD_SYSTEM_NAMES[sys.slug];
-    if (standardName) {
-      sys.name = standardName;
-      for (const ls of sys.lessons) {
-        ls.systemName = standardName;
-      }
+    if (lessons.length > 0 || landingHtml) {
+      systems.push({ slug: sysSlug, name: sysName, lessons, landingHtml, quizMap });
     }
   }
-  systems.sort((a, b) => a.name.localeCompare(b.name, "id"));
 
+  systems.sort((a, b) => a.name.localeCompare(b.name, "id"));
   cachedSystems = systems;
   return systems;
 }
