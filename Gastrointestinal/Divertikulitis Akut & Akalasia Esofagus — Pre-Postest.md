@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Divertikulitis Akut & Akalasia Esofagus
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Divertikulitis Akut (Klasifikasi Hinchey) dan Akalasia Esofagus** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Divertikulitis Akut (Klasifikasi Hinchey) dan Akalasia Esofagus (Manometri & POEM)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Lokasi nyeri perut klasik pada **Divertikulitis Akut** (karena > 90% divertikula kolon di populasi Barat berada di **kolon Sigmoid**) serta pemeriksaan pencitraan **baku emasnya** secara berturut-turut adalah...
-  - A. **Kuadran KIRI Bawah (LLQ)**; pencitraan baku emas: **CT scan Abdomen-Pelvis dengan kontras**
-  - B. Kuadran kanan bawah (RLQ); foto polos abdomen
-  - C. Epigastrium; EGD cito
-  - D. Kuadran kanan atas (RUQ); USG kandung empedu
-  - E. Periumbilikal; kolonoskopi cito saat fase akut (KONTRAINDIKASI!)
-  - **Kunci Jawaban: A** — Nyeri LLQ + demam + leukositosis pada usia >50 tahun = Divertikulitis Akut (catatan: di populasi Asia, divertikulitis kolon kanan/sekum juga cukup sering meniru apendisitis!).
+1. **(Preklinik)** Perbedaan paling tajam antara **Disfagia akibat Akalasia Esofagus** dan **Disfagia akibat Kanker Esofagus** beserta pemeriksaan **BAKU EMAS** untuk Akalasia adalah...
+  - A. **Akalasia**: **Disfagia terhadap MAKANAN PADAT DAN CAIR SEJAK AWAL** (*Barium Swallow*: ***Bird's Beak***; **Baku Emas: *High-Resolution Esophageal Manometry* [HREM]** — gagal relaksasi LES & aperistalsis!); **Kanker Esofagus**: disfagia **PADAT DULU baru cair** + BB turun cepat (baku emas: EGD + Biopsi)!
+  - B. Akalasia hanya sulit menelan makanan padat
+  - C. Kanker esofagus didiagnosis dengan Manometri
+  - D. Akalasia selalu menunjukkan *Apple-core lesion*
+  - E. Keduanya sembuh dengan PPI
+  - **Kunci Jawaban: A** — Disfagia padat + cair sejak awal + *Bird's beak* = **Akalasia** → **Baku Emas: Manometri Esofagus** (dan EGD untuk menyingkirkan *Pseudoakalasia* kanker!)!
 
-2. **(Preklinik)** Perbedaan gejala **disfagia** yang paling klasik membedakan **Akalasia Esofagus** dari striktur mekanis / Kanker Esofagus adalah...
-  - A. Akalasia hanya sulit menelan makanan padat dulu baru cair
-  - B. **Akalasia**: **disfagia untuk makanan PADAT SEKALIGUS CAIR sejak awal** (disertai regurgitasi makanan tak tercerna dan bau mulut); **Kanker Esofagus**: **disfagia progresif dari padat dulu baru kemudian cair** dengan penurunan BB cepat!
-  - C. Akalasia selalu disertai hematemesis masif
-  - D. Akalasia membaik dengan PPI omeprazol
-  - E. Kanker esofagus selalu membaik dengan minum air banyak
-  - **Kunci Jawaban: B** — Disfagia padat + cair sejak awal menandakan gangguan motilitas (Akalasia), bukan sumbatan mekanis bertahap.
+2. **(Preklinik)** Pemeriksaan pencitraan **BAKU EMAS** saat fase akut **Divertikulitis Akut** (nyeri LLQ + demam + leukositosis) beserta prosedur endoskopi yang **DILARANG saat akut namun WAJIB 6–8 minggu setelah sembuh** adalah...
+  - A. Kolonoskopi cito di hari ke-1
+  - B. **Baku Emas Akut: CT scan Abdomen-Pelvis dengan kontras**; **DILARANG Kolonoskopi saat akut** (risiko perforasi!), namun **WAJIB Kolonoskopi 6–8 MINGGU SETELAH SEMBUH** untuk menyingkirkan **Kanker Kolorektal** yang menyamar sebagai divertikulitis!
+  - C. Barium Enema cito di hari ke-1
+  - D. USG Abdomen saja
+  - E. ERCP
+  - **Kunci Jawaban: B** — CT Abdomen (akut) → **NO Kolonoskopi saat akut** → **Kolonoskopi 6–8 minggu pascasembuh**!
 
-3. **(Preklinik)** Gambaran radiologis klasik pada **Barium Esophagogram** dan pemeriksaan **BAKU EMAS** untuk menegakkan diagnosis **Akalasia Esofagus** secara berturut-turut adalah...
-  - A. *Apple-core lesion*; dan CT toraks
-  - B. *Coffee bean sign*; dan Foto polos abdomen
-  - C. ***Bird's Beak Sign* (penyempitan meruncing seperti paruh burung di esofagus distal + dilatasi proksimal)**; dan **Baku Emas: *High-Resolution Esophageal Manometry* (HRM)** (menunjukkan gagal relaksasi LES [IRP tinggi] + aperistalsis korpus esofagus!)
-  - D. *Corkscrew esophagus* (ini *Diffuse Esophageal Spasm*!); dan Barium saja
-  - E. *Double bubble sign*; dan USG
-  - **Kunci Jawaban: C** — Selalu lakukan juga **EGD** pada pasien Akalasia untuk menyingkirkan **Pseudoakalasia** akibat keganasan di *gastroesophageal junction*!
+3. **(Preklinik)** Pembaruan penting pedoman **AGA & ACP** mengenai penggunaan **Antibiotik** pada **Divertikulitis Akut Tanpa Komplikasi (*Uncomplicated*)** pada pasien sehat imunokompeten adalah...
+  - A. Wajib Meropenem IV 14 hari pada semua divertikulitis ringan
+  - B. Wajib operasi reseksi sigmoid pada episode pertama
+  - C. **Antibiotik TIDAK lagi wajib secara rutin (gunakan secara SELEKTIF saja)** pada divertikulitis tanpa komplikasi ringan pada pasien imunokompeten stabil — cukup diet cair & analgesik! (Antibiotik [Amoksisilin-Klavulanat atau Siprofloksasin+Metronidazol] tetap diberikan bila imunokompromais, sepsis/demam tinggi, komorbid berat, atau ada abses/komplikasi!)
+  - D. Wajib diberi Loperamid
+  - E. Wajib diberi Prednison
+  - **Kunci Jawaban: C** — Uji AVOD & DIABOLO membuktikan divertikulitis ringan tanpa komplikasi pada pasien sehat sembuh sama baiknya tanpa antibiotik rutin!
 
-4. **(Preklinik)** Mengapa **Kolonoskopi DIKONTRAINDIKASIKAN saat fase AKUT Divertikulitis**, namun **WAJIB dijadwalkan 6–8 minggu SETELAH peradangan sembuh** (bila belum kolonoskopi baru-baru ini)?
-  - A. Karena kolonoskopi tidak bisa melihat kolon sigmoid
-  - B. Karena pasien sedang puasa
-  - C. Karena antibiotik merusak kamera kolonoskopi
-  - D. **Saat fase akut, insuflasi udara kolonoskopi berisiko tinggi memicu PERFORASI kolon yang sedang meradang**; setelah tenang **6–8 minggu kemudian**, kolonoskopi wajib dilakukan untuk **menyingkirkan Kanker Kolorektal** yang sering meniru gambaran divertikulitis di CT!
-  - E. Karena kolonoskopi menyembuhkan abses perikolik
-  - **Kunci Jawaban: D** — Kolonoskopi *follow-up* 6–8 minggu pasca-divertikulitis (terutama divertikulitis berkomplikasi!) adalah aturan wajib gastroenterologi.
+4. **(Preklinik)** Tiga pilihan **terapi definitif jangka panjang paling efektif** (memotong/melebarkan otot LES yang gagal relaksasi!) untuk **Akalasia Esofagus** pada pasien yang layak prosedur adalah...
+  - A. PPI Omeprazol 8 minggu saja
+  - B. Antibiotik Kuadrupel Bismut
+  - C. Operasi Fundoplikasi Nissen 360° tunggal
+  - D. **(1) *Pneumatic Balloon Dilation* (Dilatasi Balon), (2) *Laparoscopic Heller Myotomy* (+ Fundoplikasi parsial), dan (3) *Peroral Endoscopic Myotomy* (POEM)** (Injeksi Botoks LES hanya untuk lansia rapuh tak layak bedah!)!
+  - E. Operasi Whipple
+  - **Kunci Jawaban: D** — Dilatasi balon, *Heller Myotomy*, dan **POEM** adalah 3 terapi definitif standar emas Akalasia.
 
-5. **(Preklinik)** Tiga pilihan **terapi intervensi definitif utama** yang efektif memutus obstruksi sfingter esofagus bawah (LES) pada **Akalasia Esofagus** pada pasien yang layak secara medis adalah...
-  - A. PPI omeprazol seumur hidup, antasida, dan diet lunak
-  - B. Antibiotik 14 hari, steroid, dan laktulosa
-  - C. Hanya injeksi toksin botulinum untuk usia 25 tahun (hanya bertahan 6 bulan — dicadangkan bagi lansia *unfit* operasi!)
-  - D. Esofagektomi total pada semua pasien
-  - E. **(1) Dilatasi Balon Pneumatik endoskopik**, **(2) *Laparoscopic Heller Myotomy* (LHM + fundoplikasi parsial cegah GERD)**, dan **(3) POEM (*Peroral Endoscopic Myotomy*)**!
-  - **Kunci Jawaban: E** — Dilatasi pneumatik, Heller Myotomy, dan POEM memiliki tingkat keberhasilan jangka panjang >85–90%.
+5. **(Preklinik)** Komplikasi fistula klasik **Divertikulitis Sigmoid Kronis** yang tampil sebagai **keluarnya gelembung udara (***Pneumaturia***) dan feses (***Fecaluria***) saat buang air kecil** disertai ISK polimikrobial berulang adalah...
+  - A. Fistula Vesikovaginal
+  - B. Fistula Rektovaginal
+  - C. Fistula Perianal
+  - D. Fistula Aortoenterik
+  - E. **Fistula Kolovesikal (*Colovesical Fistula*)** (sambungan abnormal antara kolon sigmoid dan kandung kemih — terapi definitif: **Reseksi Sigmoid & penutupan buli**!)
+  - **Kunci Jawaban: E** — *Pneumaturia* + *Fecaluria* = **Fistula Kolovesikal** (tersering akibat Divertikulitis Sigmoid)!
 
-6. **(Preklinik)** Patofisiologi saraf dasar pada dinding esofagus yang menyebabkan terjadinya **Akalasia Esofagus primer** (serta infeksi parasit Amerika Selatan yang meniru persis Akalasia!) adalah...
-  - A. Hipertrofi saraf vagus di lambung
-  - B. **Degenerasi/hilangnya sel ganglion neuron inhibitorik (penghasil *Nitric Oxide* & VIP) pada Pleksus Mienterika (Auerbach)** di dinding esofagus distal (infeksi parasit penyebab Akalasia sekunder: **Penyakit Chagas — *Trypanosoma cruzi***!)
-  - C. Refluks asam lambung kronis
-  - D. Infeksi *Helicobacter pylori*
-  - E. Autoantibodi terhadap sel parietal
-  - **Kunci Jawaban: B** — Hilangnya neuron inhibitorik membuat LES gagal berelaksasi saat menelan.
+6. **(Preklinik)** Mengapa **Endoskopi Saluran Cerna Atas (EGD)** tetap **WAJIB** dilakukan pada pasien dengan gambaran *Bird's Beak* curiga **Akalasia** (terutama bila usia > 50–60 th, gejala cepat < 6 bulan, & BB turun drastis!)?
+  - A. Untuk mengukur tekanan LES
+  - B. **Untuk menyingkirkan *Pseudoakalasia* (*Secondary Achalasia*) akibat Kanker Taut Gastroesofageal / Lambung Proksimal yang menyumbat & meniru persis Akalasia!**
+  - C. Untuk mengobati Akalasia dengan PPI
+  - D. Untuk melakukan biopsi duodenum
+  - E. Untuk mendiagnosis *H. pylori*
+  - **Kunci Jawaban: B** — Lansia + gejala cepat + BB turun drastis + *Bird's beak* = wajib EGD singkirkan **Pseudoakalasia (Kanker GEJ)**!
 
-7. **(Preklinik)** Berdasarkan **Klasifikasi Hinchey** pada CT abdomen **Divertikulitis Akut Berkomplikasi**, manajemen standar untuk **Abses berukuran ≥ 3–4 cm (Hinchey Ib–II)** dibandingkan **Peritonitis Difus Purulen/Fekal (Hinchey III–IV)** adalah...
-  - A. **Abses ≥ 3–4 cm**: **Antibiotik IV + Drainase Perkutan terpandu CT/USG**; **Peritonitis Difus (Hinchey III–IV)**: **Operasi Bedah Emergensi (reseksi sigmoid / Prosedur Hartmann atau reseksi + anastomosis primer)**!
-  - B. Keduanya cukup rawat jalan tanpa antibiotik
-  - C. Abses 6 cm cukup diberi parasetamol
-  - D. Peritonitis fekal diterapi kolonoskopi
-  - E. Keduanya diterapi dengan POEM
-  - **Kunci Jawaban: A** — Abses kecil (<3 cm) → antibiotik IV; Abses besar (≥3–4 cm) → antibiotik + drainase perkutan; Peritonitis difus → operasi emergensi!
+7. **(Preklinik)** Perbedaan tata laksana **Divertikulitis Berkomplikasi** berdasarkan **Klasifikasi Hinchey**: **Abses Besar (> 3–4 cm — Hinchey I–II)** vs **Perforasi Bebas dengan Peritonitis Purulen/Fekal (Hinchey III–IV)** adalah...
+  - A. **Abses > 3–4 cm (Hinchey I–II)**: **Antibiotik IV spektrum luas DITAMBAH Drainase Perkutan terpandu CT**; **Perforasi Bebas / Peritonitis (Hinchey III–IV)**: **Antibiotik IV + Operasi Reseksi Sigmoid Emergensi (Prosedur Hartmann atau Reseksi + Anastomosis)**!
+  - B. Keduanya cukup diet cair rawat jalan
+  - C. Abses 5 cm wajib langsung kolostomi permanen
+  - D. Perforasi bebas cukup diberi Metronidazol oral
+  - E. Keduanya diterapi kolonoskopi
+  - **Kunci Jawaban: A** — Hinchey I–II (>3–4 cm) = Antibiotik IV + Drainase Perkutan; Hinchey III–IV (perforasi/peritonitis) = **Operasi Cito**!
 
-8. **(Preklinik)** Komplikasi fistula klasik yang paling sering terjadi pada **Divertikulitis Sigmoid kronis** (ditandai keluhan unik **keluar angin/gelembung udara saat BAK [*pneumaturia*]** atau **feses di urin [*fecaluria*]** serta ISK polimikrobial berulang!) adalah...
-  - A. Fistula trakeoesofageal
-  - B. Fistula arteriovenosa
-  - C. **Fistula Kolovesikalis** (saluran abnormal antara kolon sigmoid dan kandung kemih — lebih sering pada pria karena pada wanita ada uterus di antara kolon dan buli!)
-  - D. Fistula aortoenterik
-  - E. Fistula perianal
-  - **Kunci Jawaban: C** — *Pneumaturia* + *fecaluria* = patognomonik **Fistula Kolovesikalis** (komplikasi klasik divertikulitis sigmoid!).
+8. **(Preklinik)** Mitos diet lama pada pasien dengan riwayat **Divertikulosis / Divertikulitis** yang kini telah **DIPATAHKAN** oleh studi prospektif besar (Strate et al., *JAMA*) adalah...
+  - A. Diet tinggi serat baik untuk mencegah divertikulitis
+  - B. Olahraga mengurangi risiko divertikulitis
+  - C. **Larangan makan kacang-kacangan, biji-bijian, jagung, dan *popcorn*** — studi besar membuktikan kacang/biji **TIDAK memicu Divertikulitis** (bahkan justru sedikit protektif karena tinggi serat!)!
+  - D. Berhenti merokok mengurangi risiko
+  - E. Mengurangi daging merah bermanfaat
+  - **Kunci Jawaban: C** — Pasien divertikulosis/divertikulitis **BOLEH** makan kacang, biji, & *popcorn* (utamakan diet tinggi serat!).
 
-9. **(Preklinik)** Bagaimana perubahan panduan modern (**AGA 2021**) mengenai **penggunaan antibiotik** pada **Divertikulitis Akut TANPA KOMPLIKASI (*Uncomplicated Diverticulitis*)** pada pasien **imunokompeten yang stabil** (tanpa demam tinggi, tanpa sepsis, tanpa komorbid berat)?
-  - A. Wajib rawat ICU dengan meropenem IV 14 hari
-  - B. Wajib langsung operasi reseksi sigmoid
-  - C. Tidak boleh minum air selama 7 hari
-  - D. **Antibiotik digunakan secara SELEKTIF (TIDAK wajib rutin pada semua kasus ringan imunokompeten!)** — uji klinis (DIABOLO/AVOD) membuktikan manajemen suportif tanpa antibiotik sama amannya pada kasus ringan stabil (namun **antibiotik TETAP WAJIB** pada pasien **imunokompromais, lansia rapuh, gejala berat/CRP tinggi, hamil, atau divertikulitis berkomplikasi**!)
-  - E. Antibiotik diganti dengan kortikosteroid
-  - **Kunci Jawaban: D** — Jika antibiotik diindikasikan (rawat jalan), pilihannya **Amoksisilin-Klavulanat** atau **Siprofloksasin + Metronidazol** selama 4–7 hari.
+9. **(Preklinik)** Infeksi parasit tropis (Amerika Latin) yang secara klasik merusak pleksus Auerbach esofagus sehingga menimbulkan **Akalasia Sekunder** (beserta Kardiomiopati Dilatasi & Megakolon!) adalah...
+  - A. *Entamoeba histolytica*
+  - B. *Giardia lamblia*
+  - C. *Schistosoma mansoni*
+  - D. ***Trypanosoma cruzi* (Penyakit Chagas)**!
+  - E. *Toxoplasma gondii*
+  - **Kunci Jawaban: D** — Penyakit Chagas (*T. cruzi*) merusak pleksus mienterikus (Auerbach) → Akalasia & Megakolon.
 
-10. **(Preklinik)** Mitos diet lama yang kini **SUDAH DITINGGALKAN** (terbukti SALAH oleh studi besar!) pada pencegahan kekambuhan **Penyakit Divertikular / Divertikulitis** adalah...
-  - A. Anjuran diet tinggi serat saat sudah sembuh
-  - B. Anjuran olahraga dan berhenti merokok
-  - C. Anjuran menghindari NSAID/steroid berlebih
-  - D. Anjuran menurunkan berat badan
-  - E. **Larangan makan kacang-kacangan, biji-bijian, dan *popcorn*** (studi kohort prospektif besar membuktikan konsumsi kacang/biji/popcorn **TIDAK meningkatkan** — malah sedikit menurunkan — risiko divertikulitis!)
-  - **Kunci Jawaban: E** — Edukasi pasien bahwa kacang, biji-bijian, dan *popcorn* aman dikonsumsi; fokus pada **diet tinggi serat, olahraga, stop merokok, dan hindari NSAID**!
+10. **(Preklinik)** Efek samping pascaprosedur jangka panjang yang paling sering terjadi setelah operasi ***POEM* (*Peroral Endoscopic Myotomy*)** untuk Akalasia (karena tidak disertai fundoplikasi anti-refluks seperti pada *Heller Myotomy*!) adalah...
+  - A. Perforasi kolon
+  - B. Batu empedu
+  - C. Pankreatitis kronis
+  - D. Sindrom Dumping
+  - E. **Penyakit Refluks Gastroesofageal (GERD / Esofagitis Refluks)** → sering membutuhkan terapi **PPI** pasca-POEM!
+  - **Kunci Jawaban: E** — POEM sangat efektif untuk Akalasia (terutama Tipe III spastik!), namun memiliki insidensi GERD pascatindakan lebih tinggi dibanding *Heller Myotomy + Dor Fundoplication*.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 61 tahun datang dengan nyeri perut kuadran kiri bawah menetap 2 hari, demam 38,5°C, leukosit 14.800/µL, perut nyeri tekan lokal LLQ tanpa defans muskular; CT abdomen kontras menunjukkan penebalan dinding kolon sigmoid dengan *fat stranding* dan **abses perikolik 4,5 cm** tanpa udara bebas difus (**Divertikulitis Hinchey Ib/II**). Tata laksana paling tepat adalah...
-  - A. Langsung lakukan kolonoskopi hari ini
-  - B. Rawat inap, mulai **Antibiotik IV spektrum luas (mencakup Gram-negatif & anaerob, mis. Seftriakson + Metronidazol atau Piperasilin-Tazobaktam)**, lakukan **Drainase Abses Perkutan terpandu CT** (karena abses ≥ 3–4 cm!), dan jadwalkan **Kolonoskopi 6–8 minggu setelah sembuh**!
-  - C. Pulangkan tanpa antibiotik
-  - D. Langsung lakukan laparotomi reseksi Hartmann malam ini meski tidak ada peritonitis
-  - E. Berikan loperamid
-  - **Kunci Jawaban: B** — Abses divertikulitis ≥3–4 cm tanpa peritonitis difus → Antibiotik IV + Drainase Perkutan + Kolonoskopi 6–8 minggu kemudian.
+11. **(Klinik)** Pria 58 th sehat datang ke IGD dengan **nyeri perut kiri bawah (LLQ) 2 hari, demam 38,2°C, dan leukosit 13.500/µL**; CT abdomen kontras menunjukkan **penebalan dinding kolon sigmoid dengan *fat stranding* TANPA abses dan TANPA udara bebas** (**Divertikulitis Akut Tanpa Komplikasi**). Manajemen paling tepat adalah...
+  - A. Langsung lakukan Kolonoskopi besok pagi
+  - B. **Rawat jalan dengan diet cair bening, analgesik, dan pertimbangan antibiotik oral selektif (Amoksisilin-Klavulanat atau Siprofloksasin+Metronidazol) — lalu WAJIB jadwalkan Kolonoskopi 6–8 MINGGU SETELAH SEMBUH!**
+  - C. Jadwalkan Prosedur Hartmann cito malam ini
+  - D. Berikan Loperamid
+  - E. Lakukan Barium Enema
+  - **Kunci Jawaban: B** — CT memastikan divertikulitis tanpa komplikasi → rawat jalan + **Kolonoskopi 6–8 minggu pascasembuh**!
 
-12. **(Klinik)** Wanita 38 tahun datang dengan keluhan sulit menelan makanan padat DAN air minum sejak 1 tahun terakhir disertai regurgitasi makanan belum tercerna saat berbaring malam; EGD tidak menemukan tumor/striktur, Barium swallow menunjukkan ***Bird's Beak Sign***, dan **HRM memastikan Akalasia Tipe II** (pasien sehat layak operasi). Tiga pilihan terapi definitif yang dapat ditawarkan adalah...
-  - A. **Dilatasi Balon Pneumatik, *Laparoscopic Heller Myotomy* (LHM), atau POEM (*Peroral Endoscopic Myotomy*)**
-  - B. Hanya injeksi toksin botulinum rutin tiap 3 bulan seumur hidup
-  - C. PPI omeprazol 40 mg saja
-  - D. Antibiotik metronidazol 14 hari
-  - E. Kolektomi total
-  - **Kunci Jawaban: A** — Pada pasien sehat dengan Akalasia, Dilatasi Pneumatik, LHM, atau POEM adalah terapi definitif lini pertama.
+12. **(Klinik)** Wanita 36 th sehat datang karena 1 tahun terakhir **sulit menelan makanan padat SEKALIGUS cairan (air pun terasa nyangkut!)** dan sering regurgitasi makanan tak tercerna saat tidur; *Barium Swallow* tampak esofagus melebar menyempit lancip seperti ***paruh burung (Bird's Beak)***, EGD menyingkirkan tumor, dan **Manometri Esofagus mengonfirmasi Akalasia**. Terapi definitif terbaik adalah...
+  - A. **Dilatasi Balon Pneumatik, *Laparoscopic Heller Myotomy*, atau *POEM***!
+  - B. Omeprazol 20 mg 8 minggu saja
+  - C. Injeksi Botoks sebagai lini pertama pada wanita sehat usia 36 th (hanya untuk lansia rapuh!)
+  - D. Antibiotik 14 hari
+  - E. Operasi Fundoplikasi Nissen 360°
+  - **Kunci Jawaban: A** — Akalasia pada pasien bugar = **Dilatasi Balon / *Heller Myotomy* / POEM**!
 
-13. **(Klinik)** Pria 72 tahun perokok datang dengan disfagia padat & cair yang **berkembang SANGAT CEPAT hanya dalam 3 bulan** disertai **penurunan berat badan 14 kg**; Barium swallow tampak seperti *bird's beak*. Mengapa **EGD + Biopsi (dan CT/EUS)** wajib dilakukan sebelum menyimpulkan Akalasia primer?
-  - A. Karena Akalasia selalu berkembang dalam 1 minggu
-  - B. Karena pasien lansia tidak bisa menjalani manometri
-  - C. Karena Barium swallow selalu salah
-  - D. Untuk menyingkirkan **Pseudoakalasia (*Secondary Achalasia*) akibat Adenokarsinoma *Gastroesophageal Junction* (GEJ) / lambung proksimal** yang menginfiltrasi pleksus saraf LES (curigai kuat bila usia > 55–60 th, durasi gejala singkat < 6 bulan, dan BB turun drastis!)
-  - E. Untuk mengobati divertikulitis
-  - **Kunci Jawaban: D** — Usia >60 th + gejala cepat <6 bulan + BB turun drastis = *red flag* **Pseudoakalasia (Kanker GEJ)**!
+13. **(Klinik)** Pria 66 th dengan riwayat divertikulitis berulang datang dengan **keluhan keluar udara berdesis (*pneumaturia*) dan partikel cokelat (*fecaluria*) saat buang air kecil** disertai ISK *E. coli* & *Enterococcus* berulang (**Fistula Kolovesikal**). Pemeriksaan konfirmasi & terapi definitifnya adalah...
+  - A. Antibiotik Nitrofurantoin seumur hidup
+  - B. Kolonoskopi cito saja tanpa bedah
+  - C. Pemasangan kateter Foley 1 minggu saja
+  - D. **CT Abdomen-Pelvis (udara di dalam buli!) + Kolonoskopi (singkirkan kanker!) → Operasi Reseksi Kolon Sigmoid & Penutupan Defek Kandung Kemih**!
+  - E. ERCP
+  - **Kunci Jawaban: D** — Fistula kolovesikal diterapi bedah reseksi sigmoid + penutupan buli.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada **Klasifikasi Chicago** untuk **Akalasia Esofagus** berdasarkan *High-Resolution Manometry* (Tipe I: klasik; Tipe II: kompresi panesofageal — paling responsif!; Tipe III: spastik), prosedur intervensi manakah yang secara khusus **PALING UNGGUL** untuk **Akalasia Tipe III (Spastik)**?
-  - A. Dilatasi balon pneumatik tunggal
-  - B. Injeksi botoks
-  - C. ***Peroral Endoscopic Myotomy* (POEM)** — karena POEM memungkinkan ahli endoskopi melakukan **miotomia yang JAUH LEBIH PANJANG ke proksimal korpus esofagus** untuk memutus segmen otot spastik, yang sulit dicapai oleh dilatasi balon maupun Heller Myotomy standar!
-  - D. Pemberian nitrat sublingual saja
-  - E. Pemasangan stent logam
-  - **Kunci Jawaban: C** — POEM adalah pilihan nomor satu untuk Akalasia Tipe III (spastik); catatan pasca-POEM: risiko GERD lebih tinggi dibanding LHM+fundoplikasi sehingga perlu pantau PPI!
+14. **(PPDS)** Pada **Akalasia Esofagus Tipe III (Spastik)** menurut **Klasifikasi Chicago** pada *High-Resolution Manometry* (ditandai kontraksi spastik prematur panjang di korpus esofagus distal!), prosedur manakah yang terbukti **PALING UNGGUL** dibanding Dilatasi Balon maupun *Heller Myotomy*?
+  - A. Injeksi Botoks saja
+  - B. Dilatasi Balon saja
+  - C. ***Peroral Endoscopic Myotomy* (POEM)** (karena POEM memungkinkan ahli endoskopi membuat sayatan miotomi yang **JAUH LEBIH PANJANG** ke atas sepanjang segmen esofagus yang spastik!)!
+  - D. PPI dosis ganda
+  - E. Nifedipin sublingual
+  - **Kunci Jawaban: C** — **POEM** adalah terapi paling unggul untuk **Akalasia Tipe III (Spastik)**!
 
-15. **(PPDS)** Selain divertikulitis, komplikasi lain dari divertikulosis kolon adalah **Perdarahan Divertikular (*Diverticular Bleeding*)** (penyebab **TERSERING perdarahan saluran cerna bawah / LGIB akut masif** pada lansia!). Apa perbedaan lokasi dan sifat nyeri antara **Perdarahan Divertikular** dan **Divertikulitis Akut**?
-  - A. Perdarahan divertikular selalu sangat nyeri dengan demam 39°C
-  - B. Divertikulitis selalu menyebabkan perdarahan masif 2 liter
-  - C. Keduanya selalu terjadi di kolon kiri saja
-  - D. Perdarahan divertikular diterapi dengan antibiotik 14 hari
-  - E. **Perdarahan Divertikular** tampil sebagai **hematokezia masif TANPA NYERI (*painless*)** (akibat ruptur *vasa recta* di leher divertikulum, paling sering dari **kolon KANAN**!) dan 80% berhenti spontan (bila persisten → kolonoskopi klip / CTA + embolisasi!); sedangkan **Divertikulitis** adalah inflamasi **NYERI LLQ + demam** dan jarang berdarah masif!
-  - **Kunci Jawaban: E** — Divertikulitis = nyeri LLQ + demam (kolon kiri); Perdarahan divertikular = *painless* hematokezia masif (sering kolon kanan)!
+15. **(PPDS)** Bila seorang pasien lansia datang dengan **Perdarahan Saluran Cerna Bawah (Hematokezia) Masif TANPA NYERI**, penyebab terseringnya adalah **Perdarahan Divertikular (*Diverticular Bleeding*)** (bukan Divertikulitis!) — di sisi kolon manakah perdarahan divertikular paling sering berasal?
+  - A. Selalu di rektum bawah
+  - B. Selalu di sekum saja
+  - C. Selalu disertai demam 40°C
+  - D. Selalu membutuhkan Prosedur Hartmann
+  - E. **Kolon KANAN (meski divertikula lebih banyak di kolon kiri, divertikula di kolon kanan berdinding lebih tipis dengan leher lebar sehingga lebih mudah pecah *vasa recta*-nya!)** — mayoritas (~70–80%) berhenti spontan; bila berlanjut → **Kolonoskopi / CTA + Embolisasi**!
+  - **Kunci Jawaban: E** — Divertikulitis (nyeri/demam) = Kolon Kiri (Sigmoid); **Perdarahan Divertikular (*painless* hematokezia)** = sering dari **Kolon Kanan**!
 
 ## Referensi
 
-[^1]: AGA Clinical Practice Update (2021) & WSES Guidelines: Management of Acute Diverticulitis.
+[^1]: AGA / ACP Clinical Practice Guideline: Management of Acute Left-Sided Colonic Diverticulitis.
 [^2]: ACG Clinical Guideline: Diagnosis and Management of Achalasia.
