@@ -308,6 +308,34 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Prolaps organ panggul (sistokel, rektokel, prolaps uteri), inkontinensia urin wanita, dan fistula obstetri.",
   "andrologi":
     "Disfungsi seksual pria, infertilitas pria, hipogonadisme, infeksi reproduksi pria, dan kelainan kongenital genitalia pria.",
+  "demam pada anak":
+    "Demam tanpa fokus, demam tifoid, dengue, malaria, eksantema (campak, rubela, roseola, skarlatina), Kawasaki, pertusis, difteri, dan sepsis neonatorum.",
+  "diare & dehidrasi":
+    "Diare akut dan dehidrasi, GEA, intususepsi, malrotasi-volvulus, Hirschsprung, atresia bilier-duodenum, stenosis pilorus, dan alergi susu sapi.",
+  "sesak napas & batuk":
+    "Bronkiolitis akut, croup, epiglotitis akut, pneumonia anak, tuberkulosis anak, fibrosis kistik, atresia esofagus, dan asma anak.",
+  "kejang":
+    "Kejang demam sederhana dan kompleks, kejang neonatus, status epileptikus anak, serta kejang simptomatik.",
+  "ikterus neonatorum":
+    "Ikterus fisiologis dan patologis, hiperbilirubinemia indirek dan direk, serta pencegahan kernikterus.",
+  "gagal tumbuh & gizi buruk":
+    "Failure to thrive, kwashiorkor, marasmus, marasmus-kwashiorkor, dan defisiensi mikronutrien anak.",
+  "sianosis & penyakit jantung bawaan":
+    "TGA, VSD-ASD, PDA, Tetralogi Fallot, perbedaan penyakit jantung anak-dewasa, hipertensi anak, dan penyakit jantung rematik.",
+  "kegawatan neonatal":
+    "Asfiksia perinatal, neonatus biru-kuning-pucat, kegawatan saluran cerna dan trauma neonatal, pelayanan neonatal esensial, dan syok pediatrik.",
+  "penyakit infeksi anak lain":
+    "Poliomyelitis dan HIV pada anak beserta rujukan silang infeksi pediatri utama.",
+  "gangguan perkembangan & perilaku":
+    "Autisme anak, ADHD, sindrom Reye, gangguan belajar, dan cerebral palsy.",
+  "imunisasi & pencegahan":
+    "Imunisasi dasar lengkap IDAI, tata laksana KIPI, jadwal imunisasi nasional, dan kontraindikasi imunisasi.",
+  "neoplasma anak":
+    "Leukemia anak, osteosarkoma, tumor Wilms (nefroblastoma), dan neuroblastoma.",
+  "penyakit metabolik & genetik anak":
+    "Defek siklus urea dan gangguan metabolik bawaan lain pada anak.",
+  "gangguan pediatri lain":
+    "Enterokolitis nekrotikans (NEC), retinopati of prematurity (ROP), dan sindrom hemolitik uremik pada anak.",
 };
 
 const SKDI_PRIORITY = [
@@ -455,6 +483,20 @@ const SKDI_PRIORITY = [
   "infertilitas & kontrasepsi",
   "gangguan dasar panggul & uroginekologi",
   "andrologi",
+  "demam pada anak",
+  "diare & dehidrasi",
+  "sesak napas & batuk",
+  "kejang",
+  "ikterus neonatorum",
+  "gagal tumbuh & gizi buruk",
+  "sianosis & penyakit jantung bawaan",
+  "kegawatan neonatal",
+  "penyakit infeksi anak lain",
+  "gangguan perkembangan & perilaku",
+  "imunisasi & pencegahan",
+  "neoplasma anak",
+  "penyakit metabolik & genetik anak",
+  "gangguan pediatri lain",
 ];
 
 function getSkdiRank(name: string): number {
