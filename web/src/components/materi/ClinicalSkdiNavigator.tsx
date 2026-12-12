@@ -28,6 +28,34 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Penurunan penglihatan progresif maupun mendadak pada lensa, retina, saraf optik, glaukoma kronik, dan refraksi.",
   "kelainan struktural & khusus":
     "Kelainan posisi palpebra, aparatus lakrimal, motilitas okular, glaukoma kongenital, serta neoplasma mata.",
+  "telinga — otalgia":
+    "Nyeri telinga akut maupun kronis akibat infeksi telinga luar, telinga tengah, mastoiditis, dan barotrauma.",
+  "telinga — gangguan pendengaran":
+    "Pendekatan tuli konduktif dan sensorineural mulai dari serumen obturans hingga tuli mendadak.",
+  "telinga — vertigo":
+    "Pusing berputar perifer akibat BPPV, penyakit Meniere, labirintitis akut, dan neuritis vestibular.",
+  "telinga — tinitus":
+    "Evaluasi dan pembedaan tinitus subjektif serta tinitus objektif.",
+  "telinga — otorrhea":
+    "Keluarnya sekret dari liang telinga pada OMSK, OMA perforasi, dan otitis eksterna.",
+  "hidung — obstruksi hidung & rinore":
+    "Rhinitis alergi, rhinosinusitis akut-kronis, polip nasi, dan deviasi septum.",
+  "hidung — epistaksis":
+    "Penanganan perdarahan hidung anterior dan posterior beserta red flags kegawatdaruratan.",
+  "hidung — gangguan penciuman":
+    "Pendekatan anosmia konduktif dan sensorineural.",
+  "tenggorok — nyeri tenggorok":
+    "Tonsilitis akut, faringitis akut-kronis, dan abses peritonsil.",
+  "tenggorok — serak":
+    "Gangguan suara akibat laringitis, nodul pita suara, hingga karsinoma laring.",
+  "tenggorok — disfagia":
+    "Kesulitan menelan orofaringeal dan kegawatdaruratan benda asing tenggorok.",
+  "tenggorok — snoring & sleep apnea":
+    "Evaluasi mendengkur dan Obstructive Sleep Apnea.",
+  "kepala & leher — massa leher":
+    "Karsinoma nasofaring, limfadenopati, kista brankial, tumor kelenjar liur, dan pembesaran tiroid.",
+  "kepala & leher — trauma & benda asing tht":
+    "Tatalaksana benda asing telinga, hidung, tenggorok serta trauma hidung dan laring.",
 };
 
 const SKDI_PRIORITY = [
@@ -35,6 +63,20 @@ const SKDI_PRIORITY = [
   "mata merah — visus turun",
   "mata tenang — visus turun",
   "kelainan struktural",
+  "telinga — otalgia",
+  "telinga — gangguan pendengaran",
+  "telinga — vertigo",
+  "telinga — tinitus",
+  "telinga — otorrhea",
+  "hidung — obstruksi hidung",
+  "hidung — epistaksis",
+  "hidung — gangguan penciuman",
+  "tenggorok — nyeri tenggorok",
+  "tenggorok — serak",
+  "tenggorok — disfagia",
+  "tenggorok — snoring",
+  "kepala & leher — massa leher",
+  "kepala & leher — trauma",
 ];
 
 function getSkdiRank(name: string): number {
