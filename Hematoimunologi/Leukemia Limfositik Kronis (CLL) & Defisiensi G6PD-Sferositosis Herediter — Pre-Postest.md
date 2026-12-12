@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Leukemia Limfositik Kronis (CLL) & Defisiensi G6PD-Sferositosis Herediter
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Leukemia Limfositik Kronis (CLL) dan Anemia Hemolitik Kongenital (Defisiensi G6PD & Sferositosis Herediter)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Leukemia Limfositik Kronis (CLL) dan Anemia Hemolitik Herediter (G6PD & Sferositosis Herediter)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Temuan morfologi hapusan darah tepi yang bersifat **PATOGNOMONIK** untuk **Leukemia Limfositik Kronis (CLL)** (akibat sel limfosit B klonal yang rapuh pecah saat dibuat preparat hapusan!) adalah...
-  - A. ***Smudge cells* (*basket cells*)** disertai limfositosis matur kecil masif (imunofenotip: **CD5+, CD19+, CD20 dim, CD23+**)
-  - B. *Auer rods* pada mieloblas
-  - C. *Bite cells* dan *Heinz bodies*
-  - D. *Rouleaux formation* dengan sel plasma
-  - E. *Target cells* dan benda Howell-Jolly
-  - **Kunci Jawaban: A** — *Smudge cells* + limfositosis B klonal ≥5.000/µL (CD5+, CD19+, CD23+) pada lansia menegakkan CLL.
+1. **(Preklinik)** Temuan hapusan darah tepi dan penanda ***Flow Cytometry*** yang menegakkan diagnosis **Leukemia Limfositik Kronis (CLL)** adalah...
+  - A. ***Smudge Cells* (*Basket Cells*)** dengan limfosit matang kecil ≥ 5.000/µL dan imunofenotip **CD5+, CD19+, CD20+, dan CD23+** (membedakannya dari MCL yang CD23-!)
+  - B. *Auer rods* dan MPO+
+  - C. *Hairy cells* dan TRAP+
+  - D. Sel Reed-Sternberg CD15+/CD30+
+  - E. Skistosit dan Coombs negatif
+  - **Kunci Jawaban: A** — Limfositosis B klonal ≥5.000/µL + *Smudge cells* + CD5+/CD23+ = CLL (diagnosis cukup dari darah tepi, tanpa wajib biopsi sumsum tulang!).
 
-2. **(Preklinik)** Pola pewarisan genetik dan dua temuan morfologi hapusan darah klasik pada krisis hemolisis akut **Defisiensi G6PD** adalah...
-  - A. Autosomal dominan; *target cells* dan *Auer rods*
-  - B. **Resesif terkait kromosom X (*X-linked recessive*)**; ***Heinz bodies*** (endapan hemoglobin terdenaturasi oksidatif pada pewarnaan supravital) dan ***Bite cells* (*degmacytes*)** (bekas gigitan makrofag limpa saat membuang *Heinz bodies*!)
-  - C. Autosomal resesif; *smudge cells* dan sferosit
-  - D. Terkait kromosom Y; skistosit masif
-  - E. Didapat autoimun; uji Coombs direk positif kuat
-  - **Kunci Jawaban: B** — Stres oksidatif mengendapkan hemoglobin menjadi *Heinz bodies*, lalu limpa menggigitnya membentuk *bite cells*.
+2. **(Preklinik)** Dua temuan morfologi eritrosit klasik pada hapusan darah tepi pasien **Defisiensi G6PD** saat krisis hemolisis oksidatif adalah...
+  - A. *Target cells* dan *Howell-Jolly bodies*
+  - B. ***Heinz Bodies*** (hemoglobin terdenaturasi menempel di membran eritrosit pada pewarnaan supravital!) dan ***Bite Cells* (*Degmacytes* — eritrosit seperti tergigit makrofag limpa!)**
+  - C. Sferosit dengan MCHC 38 g/dL
+  - D. *Sickle cells*
+  - E. *Rouleaux formation*
+  - **Kunci Jawaban: B** — *Heinz bodies* + *Bite cells* pascapaparan obat oksidatif/infeksi = Defisiensi G6PD!
 
-3. **(Preklinik)** Perbedaan kunci laboratorium yang membedakan **Sferositosis Herediter (HS)** dari **Anemia Hemolitik Autoimun (AIHA Hangat)** (meski keduanya sama-sama menunjukkan **Sferosit** di hapusan darah dan hemolisis ekstravaskular!) adalah...
-  - A. Sferositosis herediter memiliki MCHC sangat rendah
-  - B. AIHA selalu memiliki riwayat keluarga autosomal dominan
-  - C. **Uji Coombs Direk (DAT)**: **NEGATIF pada Sferositosis Herediter** (defek protein sitoskeleton membran: **spektrin, ankyrin, band 3**; khas **MCHC TINGGI > 36 g/dL** dan **uji EMA binding / fragilitas osmotik abnormal**!), sedangkan **POSITIF (IgG) pada AIHA Hangat**!
-  - D. Sferositosis herediter selalu memiliki *bite cells*
-  - E. AIHA tidak pernah menunjukkan sferosit
-  - **Kunci Jawaban: C** — Sferosit + MCHC tinggi + Coombs NEGATIF = Sferositosis Herediter; Sferosit + Coombs POSITIF = AIHA Hangat!
+3. **(Preklinik)** Pendekatan manajemen **LINI PERTAMA standar emas** pada pasien **CLL Stadium Dini ASIMTOMATIK (Rai Stadium 0–II / Binet A)** tanpa sitopenia maupun gejala B adalah...
+  - A. Langsung kemoterapi R-CHOP
+  - B. Langsung transplantasi sumsum tulang
+  - C. **Observasi berkala (*Watchful Waiting*)** — terapi dini pada CLL asimtomatik **TIDAK memperpanjang harapan hidup**; terapi baru dimulai bila timbul anemia/trombositopenia (Rai III–IV), limfadenopati/splenomegali masif simtomatik, atau gejala B!
+  - D. Langsung splenektomi
+  - E. Langsung flebotomi
+  - **Kunci Jawaban: C** — *Watch and wait* adalah standar global CLL stadium dini asimtomatik.
 
-4. **(Preklinik)** Daftar obat dan pemicu klasik yang **WAJIB DIHINDARI** pada pasien **Defisiensi G6PD** karena memicu stres oksidatif dan hemolisis intravaskular akut (urin gelap hemoglobinuria!) meliputi...
-  - A. Parasetamol dosis normal, amoksisilin, dan asam folat
-  - B. Omeprazol, metformin, dan amlodipin
-  - C. Loratadin, salbutamol, dan atorvastatin
-  - D. **Antimalaria Primakuin/Tafenoquin, Dapson, Sulfonamid (TMP-SMX), Nitrofurantoin, Rasburikase, Metilen Biru**, infeksi akut, serta **kacang fava (*favism*)**!
-  - E. Vitamin D dan kalsium
-  - **Kunci Jawaban: D** — Menghindari obat oksidan + mengobati infeksi pencetus adalah manajemen utama Defisiensi G6PD.
+4. **(Preklinik)** Profil laboratorium klasik yang membedakan **Sferositosis Herediter (HS)** (defek protein membran **Spektrin/Ankirin**, autosomal dominan) dari AIHA Hangat (keduanya memiliki **Sferosit!**) adalah...
+  - A. Sferositosis herediter memiliki Uji Coombs Direk positif kuat
+  - B. AIHA Hangat memiliki MCHC sangat tinggi dan riwayat keluarga
+  - C. Keduanya memiliki *bite cells*
+  - D. **Sferositosis Herediter**: **Uji Coombs Direk (DAT) NEGATIF**, **MCHC MENINGKAT (> 36 g/dL)**, riwayat keluarga/batu empedu pigmen usia muda, dan **Tes *EMA Binding* (baku emas modern) / Fragilitas Osmotik POSITIF**!
+  - E. Sferositosis herediter selalu X-linked
+  - **Kunci Jawaban: D** — Sferosit + **MCHC >36 g/dL** + **Coombs NEGATIF** = Sferositosis Herediter!
 
-5. **(Preklinik)** Pendekatan manajemen **standar emas** untuk pasien **CLL stadium dini (Rai 0–II / Binet A) yang ASIMTOMATIK** (tanpa anemia, tanpa trombositopenia, tanpa gejala B, tanpa limfadenopati/splenomegali masif) adalah...
-  - A. Langsung kemoterapi R-CHOP 6 siklus
-  - B. Langsung transplantasi sumsum tulang alogenik
-  - C. Langsung splenektomi
-  - D. Mulai imatinib oral segera
-  - E. **Observasi berkala (*Watchful Waiting / Active Surveillance*) TANPA obat** — uji klinis membuktikan memulai terapi dini pada CLL asimtomatik **TIDAK memperpanjang harapan hidup** dan hanya menambah toksisitas!
-  - **Kunci Jawaban: E** — *Watch and wait* pada CLL stadium dini asimtomatik adalah prinsip hematologi wajib.
+5. **(Preklinik)** Lima obat pemicu oksidatif klasik yang **HARUS DIHINDARI** pada pasien **Defisiensi G6PD** (karena memicu hemolisis intravaskular akut & urin gelap hemoglobinuria!) meliputi...
+  - A. Parasetamol, amoksisilin, metformin, dan amlodipin
+  - B. Prednison, azatioprin, dan rituksimab
+  - C. Omeprazol, cetirizin, dan salbutamol
+  - D. Aspirin dosis rendah dan statin
+  - E. **Primakuin / Tafenoquin (antimalaria), Dapson, Sulfonamid (Kotrimoksazol / TMP-SMX), Nitrofurantoin, Rasburikase, dan Metilen Biru** (serta infeksi akut & kacang Fava)!
+  - **Kunci Jawaban: E** — Selalu cek status G6PD sebelum meresepkan Primakuin, Dapson, atau Rasburikase!
 
-6. **(Preklinik)** Mengapa **uji aktivitas enzim G6PD** yang diambil **TEPAT SAAT krisis hemolisis akut** dapat memberikan hasil **NORMAL PALSU (*falsely normal*)**?
-  - A. Karena enzim G6PD selalu meningkat saat demam
-  - B. Karena **eritrosit tua yang paling defisien G6PD sudah hancur lisis semua**, sementara **retikulosit muda** yang baru keluar dari sumsum tulang masih memiliki kadar enzim G6PD relatif tinggi — sehingga tes G6PD wajib **diulang 2–3 bulan setelah krisis hemolisis mereda**!
-  - C. Karena laboratorium tidak bisa mengukur G6PD saat Hb < 10 g/dL
-  - D. Karena *Heinz bodies* menghalangi mesin lab
-  - E. Karena G6PD hanya ada di leukosit
-  - **Kunci Jawaban: B** — Hasil G6PD normal di tengah krisis hemolisis akut TIDAK menyingkirkan Defisiensi G6PD; ulangi tes saat kondisi stabil (2–3 bulan kemudian)!
+6. **(Preklinik)** Dua pilihan **terapi target oral LINI PERTAMA modern** (menggantikan kemoterapi FCR lama!) untuk **CLL yang berindikasi terapi** (terutama yang membawa mutasi/delesi ***del(17p) / TP53***!) adalah...
+  - A. Kemoterapi ABVD
+  - B. **Inhibitor BTK oral generasi ke-2 (Akalabrutinib atau Zanubrutinib)** ATAU **kombinasi durasi tetap Venetoklaks (inhibitor BCL-2) + Obinutuzumab (anti-CD20)**!
+  - C. Imatinib oral
+  - D. Kladribin tunggal
+  - E. Prednison tunggal
+  - **Kunci Jawaban: B** — Akalabrutinib/Zanubrutinib (BTKi) dan Venetoklaks+Obinutuzumab telah menggantikan kemoterapi sitotoksik pada CLL!
 
-7. **(Preklinik)** Komplikasi saluran cerna klasik pada pasien dewasa muda dengan **Sferositosis Herediter** (akibat hemolisis kronis melepaskan bilirubin indirek berlebih bertahun-tahun!) serta terapi bedah definitif untuk kasus HS sedang–berat adalah...
-  - A. **Batu Empedu Pigmen Hitam (*pigmented gallstones*) di usia muda**; terapi definitif HS berat adalah **Splenektomi** (wajib **vaksinasi bakteri berkapsul — *S. pneumoniae, H. influenzae, N. meningitidis* — minimal 2 minggu SEBELUM splenektomi** + suplementasi **Asam Folat** harian!)
-  - B. Ulkus duodenum; gastrektomi
-  - C. Kanker kolon; hemikolektomi
-  - D. Pankreatitis kronis; ERCP
-  - E. Akalasia; Heller myotomy
-  - **Kunci Jawaban: A** — Splenektomi menghilangkan tempat destruksi sferosit sehingga menormalkan Hb dan memperpanjang umur eritrosit (meski sferosit tetap terlihat di darah!).
+7. **(Preklinik)** Mengapa **pengukuran kadar enzim G6PD** yang dilakukan **TEPAT SAAT sedang terjadi krisis hemolisis akut** sering menghasilkan hasil **NORMAL PALSU (*False Negative*)**?
+  - A. **Karena eritrosit tua yang paling kekurangan G6PD sudah hancur lisis semua**, sehingga yang tersisa di darah adalah **Retikulosit muda yang masih memiliki kadar enzim G6PD relatif tinggi** — ulangi tes G6PD **4–8 minggu SETELAH krisis hemolisis mereda**!
+  - B. Karena obat Primakuin menaikkan enzim G6PD
+  - C. Karena mesin lab tidak bisa membaca darah hemolisis
+  - D. Karena G6PD hanya ada di leukosit
+  - E. Karena defisiensi G6PD hanya muncul malam hari
+  - **Kunci Jawaban: A** — Jangan menyingkirkan Defisiensi G6PD hanya karena hasil tes G6PD tampak normal saat sedang hemolisis akut — ulangi 1–2 bulan kemudian!
 
-8. **(Preklinik)** Dua kelas **terapi target oral modern lini pertama** (telah menggantikan kemoterapi lama fludarabin/klorambusil!) untuk pasien **CLL yang berindikasi terapi** (anemia/trombositopenia Rai III–IV, gejala B, atau limfadenopati/splenomegali progresif) adalah...
-  - A. Imatinib dan dasatinib
-  - B. ATRA dan arsenic trioxide
-  - C. **Inhibitor BTK oral generasi kedua (Akalabrutinib atau Zanubrutinib)** (atau Ibrutinib — terus-menerus) ATAU **terapi durasi terbatas (*fixed-duration*) 1 tahun: Venetoklaks (inhibitor BCL-2) + Obinutuzumab (anti-CD20)**!
-  - D. Prednison tunggal 2 minggu
-  - E. Flebotomi rutin
-  - **Kunci Jawaban: C** — Inhibitor BTK (akalabrutinib/zanubrutinib) dan Venetoklaks+Obinutuzumab memberikan remisi sangat dalam dan lama pada CLL.
-
-9. **(Preklinik)** Komplikasi hematologi **autoimun** yang sering muncul menyertai pasien **CLL** (~10–25% kasus, yang harus dibedakan dari kegagalan sumsum tulang akibat infiltrasi CLL!) adalah...
-  - A. Hemofilia A kongenital
-  - B. Anemia aplastik murni
-  - C. Polisitemia vera
-  - D. **Anemia Hemolitik Autoimun Hangat (AIHA — DAT IgG positif)** dan **Trombositopenia Imun (ITP)** — diterapi terlebih dahulu dengan **Kortikosteroid (± Rituksimab)**, bukan langsung menganggapnya Rai stadium III/IV!
-  - E. Defisiensi G6PD
-  - **Kunci Jawaban: D** — Selalu cek DAT/Coombs & retikulosit pada pasien CLL yang mendadak anemia untuk menyingkirkan AIHA penyerta.
-
-10. **(Preklinik)** Komplikasi transformasi agresif (terjadi pada ~2–10% pasien CLL) — ditandai **pembesaran sangat cepat satu kelompok KGB, demam tinggi/gejala B mendadak, dan lonjakan tajam LDH** — di mana CLL berubah menjadi **Limfoma agresif (tersering DLBCL)** disebut...
-  - A. Krisis blas CML
+8. **(Preklinik)** Komplikasi transformasi ganas yang **SANGAT AGRESIF** pada ~5–10% pasien **CLL** — ditandai pembesaran KGB yang **mendadak sangat cepat asimetris**, demam tinggi/gejala B berat, dan lonjakan **LDH sangat tinggi** — disebut...
+  - A. Krisis Blas
   - B. Sindrom Evans
-  - C. Sindrom Felty
-  - D. Sindrom Trousseau
-  - E. **Transformasi Richter (*Richter's Transformation / Richter Syndrome*)** — memiliki prognosis buruk; wajib **PET-CT** untuk memilih KGB dengan ambilan FDG tertinggi lalu **biopsi eksisi**!
-  - **Kunci Jawaban: E** — Pembesaran KGB asimetris cepat + lonjakan LDH + gejala B pada pasien CLL = Transformasi Richter.
+  - C. **Transformasi Richter (*Richter's Transformation*)** — perubahan CLL indolen menjadi **Limfoma Sel B Besar Difus (DLBCL)** agresif (wajib biopsi eksisi KGB & terapi R-CHOP/uji klinis)!
+  - D. Sindrom Felty
+  - E. Sindrom Lisis Tumor
+  - **Kunci Jawaban: C** — KGB membesar cepat mendadak + gejala B + LDH melonjak pada CLL = **Transformasi Richter**!
+
+9. **(Preklinik)** Terapi **definitif** untuk menghentikan hemolisis berat pada pasien **Sferositosis Herediter (HS) derajat sedang–berat** (setelah usia ≥ 5–6 tahun dan **WAJIB vaksinasi bakteri berkapsul [Pneumokokus, Meningokokus, Hib] minimal 2 minggu sebelumnya**!) adalah...
+  - A. Transplantasi sumsum tulang pada semua pasien
+  - B. Terapi besi dosis tinggi
+  - C. Kortikosteroid seumur hidup
+  - D. **Splenektomi** (menghilangkan tempat utama penghancuran sferosit — suplementasi **Asam Folat** harian tetap diberikan pada semua pasien HS!)
+  - E. Flebotomi bulanan
+  - **Kunci Jawaban: D** — Splenektomi sangat efektif menyembuhkan anemia pada Sferositosis Herediter berat (tetap edukasi risiko sepsis OPSI pascasplenektomi!).
+
+10. **(Preklinik)** Komplikasi saluran empedu yang sangat sering muncul pada **usia MUDA (remaja/dewasa muda)** akibat hemolisis kronis pada **Sferositosis Herediter** (maupun SCD/Talasemia) adalah...
+  - A. Kanker kandung empedu
+  - B. Kolangitis sklerosing primer
+  - C. Atresia bilier
+  - D. Penyakit Whipple
+  - E. **Batu Empedu Pigmen Hitam (*Pigmented / Calcium Bilirubinate Gallstones*)**!
+  - **Kunci Jawaban: E** — Batu empedu pada remaja/anak selalu harus memicu evaluasi anemia hemolitik kronis (HS / SCD / Talasemia)!
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 69 tahun tanpa keluhan melakukan pemeriksaan darah rutin; Hb 13,8 g/dL, trombosit 210.000/µL, **leukosit 34.000/µL (limfosit 82%)**, hapusan darah penuh ***smudge cells***, *flow cytometry* memastikan **CLL (CD5+, CD19+, CD23+)**, tanpa pembesaran KGB/limpa maupun gejala B (Rai Stadium 0). Manajemen paling tepat adalah...
-  - A. Mulai segera kemoterapi R-CHOP
-  - B. **Observasi berkala (*watchful waiting*) tanpa obat**, edukasi tanda bahaya (gejala B, bengkak KGB cepat, infeksi berulang), serta vaksinasi inaktif (influenza, pneumokokus, RZV/Shingrix — **hindari vaksin hidup!**)!
-  - C. Mulai akalabrutinib hari ini juga
+11. **(Klinik)** Pria 70 th sehat menjalani DPL rutin MCU; leukosit **38.000/µL (limfosit 84%, absolut 31.900/µL)**, Hb 13,4 g/dL, trombosit 210.000/µL, tanpa demam/keringat malam/BB turun, KGB leher kecil 1 cm; hapusan darah tampak ***Smudge Cells*** dan *flow cytometry* **CD5+, CD19+, CD23+** (**CLL Rai Stadium I asimtomatik**). Langkah paling tepat adalah...
+  - A. Mulai Akalabrutinib segera hari ini
+  - B. **Observasi berkala (*Watchful Waiting*)** dengan kontrol klinis & DPL tiap 3–6 bulan + vaksinasi rutin (influenza, pneumokokus, Shingrix — hindari vaksin hidup!) tanpa memulai obat antileukemia dulu!
+  - C. Mulai kemoterapi R-CHOP
   - D. Lakukan splenektomi
-  - E. Berikan prednison 60 mg/hari
-  - **Kunci Jawaban: B** — CLL Rai stadium 0 asimtomatik cukup *watchful waiting*.
+  - E. Mulai Prednison 60 mg/hari
+  - **Kunci Jawaban: B** — CLL Rai Stadium 0–II asimtomatik → *Watchful Waiting*!
 
-12. **(Klinik)** Pria 28 tahun asal Papua yang baru 3 hari minum **Primakuin** untuk eradikasi malaria *P. vivax* datang ke IGD dengan pucat mendadak, lemas, ikterus, nyeri punggung, dan **urin berwarna cokelat gelap seperti teh/cola**; Hb turun dari 14 menjadi 7,8 g/dL, LDH 1.400 U/L, haptoglobin < 10, Coombs negatif, dan hapusan darah tampak ***bite cells***. Tata laksana segera paling tepat adalah...
-  - A. **Hentikan Primakuin SEGERA**, berikan hidrasi IV adekuat (melindungi ginjal dari nefropati hemoglobin!), transfusi PRC bila anemia berat simtomatik, berikan edukasi daftar obat/makanan pemicu oksidan, dan **jadwalkan uji kuantitatif enzim G6PD ulang 2–3 bulan kemudian** setelah krisis pulih!
-  - B. Lanjutkan primakuin hingga hari ke-14
-  - C. Berikan metilen biru IV (KONTRAINDIKASI — memperparah hemolisis G6PD!)
-  - D. Berikan kortikosteroid pulse IV
-  - E. Lakukan splenektomi cito
-  - **Kunci Jawaban: A** — Penghentian obat pencetus + hidrasi IV + suportif adalah terapi krisis hemolitik G6PD.
+12. **(Klinik)** Pria 24 th 3 hari setelah minum **Primakuin** untuk malaria *P. vivax* datang dengan lemas, sklera kuning, dan **urin berwarna cokelat gelap seperti teh**; Hb turun dari 14 ke 8,4 g/dL, LDH sangat tinggi, haptoglobin tak terdeteksi, Coombs negatif, dan hapusan darah menunjukkan ***Bite Cells*** (**Krisis Hemolisis Defisiensi G6PD**). Langkah segera adalah...
+  - A. **Hentikan segera Primakuin**, berikan hidrasi IV & suportif (transfusi PRC bila anemia berat simtomatik), edukasi daftar obat pemicu oksidatif, dan **jadwalkan uji enzim G6PD ulang 6–8 minggu setelah hemolisis reda**!
+  - B. Teruskan Primakuin sampai 14 hari
+  - C. Mulai Prednison 60 mg/hari
+  - D. Lakukan splenektomi cito
+  - E. Berikan Metilen Biru IV (KONTRAINDIKASI!)
+  - **Kunci Jawaban: A** — Stop obat oksidatif + hidrasi/suportif + edukasi + cek G6PD setelah fase akut reda!
 
-13. **(Klinik)** Anak 9 tahun datang dengan ikterus ringan berulang, splenomegali teraba 3 cm, dan riwayat batu empedu pada ayahnya di usia 22 tahun; Hb 9,4 g/dL, retikulosit 9%, **MCHC 37,4 g/dL (tinggi!)**, banyak **sferosit**, **DAT/Coombs NEGATIF**, dan uji *EMA binding* positif (**Sferositosis Herediter**). Terapi suportif harian dasar (sebelum/tanpa splenektomi) yang wajib diberikan adalah...
-  - A. Suplemen zat besi dosis tinggi harian (SALAH — risiko *iron overload*!)
-  - B. Kortikosteroid prednison harian
-  - C. Hidroksiurea
-  - D. **Suplementasi Asam Folat harian (1 mg/hari)** (mencegah krisis megaloblastik akibat tingginya eritropoiesis kronis!), pantau krisis aplastik (*Parvovirus B19*), dan pertimbangkan **Splenektomi** (usia > 6 tahun + vaksinasi berkapsul dulu!) bila anemia berat/butuh transfusi berulang!
-  - E. Flebotomi bulanan
-  - **Kunci Jawaban: D** — Asam folat harian adalah terapi suportif wajib pada seluruh anemia hemolitik kronis.
+13. **(Klinik)** Anak 8 th datang dengan ikterus ringan, splenomegali, dan riwayat ayah menjalani splenektomi saat remaja; Hb 9,4 g/dL, **MCHC 38 g/dL (tinggi)**, retikulosit 11%, banyak **sferosit**, **Coombs Direk NEGATIF**, dan tes ***EMA Binding* POSITIF** (**Sferositosis Herediter**). Terapi suportif harian dan opsi definitif bila hemolisis berat adalah...
+  - A. Terapi besi dosis tinggi
+  - B. Prednison harian
+  - C. Akalabrutinib
+  - D. **Suplementasi Asam Folat harian** (mencegah krisis megaloblastik) + pemantauan batu empedu, dan pertimbangkan **Splenektomi** (didahului vaksinasi Pneumokokus, Meningokokus, & Hib!) bila anemia berat/dependen transfusi!
+  - E. Flebotomi
+  - **Kunci Jawaban: D** — Asam folat harian + splenektomi (bila berat, setelah vaksinasi berkapsul) adalah standar Sferositosis Herediter.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **CLL** yang akan memulai terapi, kelainan genetik risiko tinggi manakah (dideteksi melalui **FISH & sekuensing *TP53***) yang menyebabkan **resistensi mutlak terhadap kemoterapi konvensional (FCR/BR)** sehingga **WAJIB langsung diterapi Inhibitor BTK atau Venetoklaks**?
-  - A. Delesi 13q14 terisolasi (ini justru prognosis PALING BAIK pada CLL!)
-  - B. Status *IGHV mutated* (prognosis baik!)
-  - C. **Delesi 17p (*del(17p)*) dan/atau Mutasi gen *TP53*** (menghilangkan jalur apoptosis dependen p53 sehingga kemoterapi alkilator/purin analog sama sekali tidak bekerja; hanya inhibitor BTK / Venetoklaks yang bekerja independen dari p53!)
-  - D. Trisomi 12
-  - E. Mutasi *JAK2*
-  - **Kunci Jawaban: C** — Cek FISH *del(17p)* dan mutasi *TP53* wajib sebelum terapi CLL untuk memilih agen target yang tepat.
+14. **(PPDS)** Pada pasien **CLL** yang berindikasi terapi dan terbukti membawa **delesi 17p (*del(17p)*) atau mutasi *TP53***, mengapa kemoterapi sitotoksik (FCR/BR) **TIDAK BOLEH lagi digunakan** dan apa terapi pilihannya?
+  - A. Karena del(17p) sembuh sendiri tanpa obat
+  - B. Karena pasien del(17p) alergi fludarabin
+  - C. Karena **kemoterapi sitotoksik bergantung pada jalur apoptosis p53 sehingga 100% RESISTEN pada *del(17p)/TP53*** — gunakan **Inhibitor BTK (Akalabrutinib / Zanubrutinib)** atau **Venetoklaks** yang bekerja **INDEPENDEN dari p53**!
+  - D. Karena hanya bisa diterapi Prednison
+  - E. Karena harus langsung diberi Imatinib
+  - **Kunci Jawaban: C** — Selalu cek FISH *del(17p)*, mutasi *TP53*, dan status mutasi *IGHV* sebelum memulai terapi CLL!
 
-15. **(PPDS)** Pada perbandingan **Inhibitor BTK generasi ke-2 (Akalabrutinib / Zanubrutinib)** melawan generasi ke-1 (**Ibrutinib**) pada pasien **CLL** (uji **ELEVATE-RR & ALPINE**), mengapa generasi ke-2 kini lebih disukai sebagai lini pertama?
-  - A. Karena Ibrutinib tidak bekerja pada CLL
-  - B. Karena generasi ke-2 menyembuhkan CLL dalam 1 minggu
-  - C. Karena generasi ke-2 diberikan lewat infus IV harian
-  - D. Karena generasi ke-2 menyebabkan lebih banyak Fibrilasi Atrium
-  - E. Karena **Akalabrutinib dan Zanubrutinib lebih selektif terhadap BTK** sehingga memberikan efikasi setara/lebih baik dengan **insidensi efek samping kardiovaskular (terutama Fibrilasi Atrium, hipertensi, dan aritmia ventrikel) serta perdarahan JAUH LEBIH RENDAH** dibanding Ibrutinib!
-  - **Kunci Jawaban: E** — Akalabrutinib dan Zanubrutinib memiliki profil keamanan kardiovaskular jauh lebih unggul dibanding Ibrutinib.
+15. **(PPDS)** Pada pasien **Sferositosis Herediter** yang juga mengalami episode penurunan Hb mendadak disertai **retikulosit jatuh mendekati 0%** (sama seperti pada SCD!), infeksi virus pemicunya adalah...
+  - A. *Epstein-Barr Virus* (EBV)
+  - B. *Cytomegalovirus* (CMV)
+  - C. *Hepatitis A Virus*
+  - D. *Varicella-Zoster Virus*
+  - E. ***Parvovirus B19*** (**Krisis Aplastik Transien** — diterapi suportif transfusi PRC!)
+  - **Kunci Jawaban: E** — *Parvovirus B19* menyerang proeritroblas sumsum tulang memicu Krisis Aplastik pada semua anemia hemolitik kronis (HS, SCD, Talasemia).
 
 ## Referensi
 
-[^1]: iwCLL / NCCN Clinical Practice Guidelines: Chronic Lymphocytic Leukemia / Small Lymphocytic Lymphoma (CLL/SLL).
-[^2]: BSH Guidelines: Diagnosis and Management of G6PD Deficiency & Hereditary Spherocytosis.
+[^1]: iwCLL / NCCN Clinical Practice Guidelines: Chronic Lymphocytic Leukemia (CLL).
+[^2]: BSH Guidelines: Hereditary Spherocytosis & Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency.
