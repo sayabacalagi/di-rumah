@@ -280,6 +280,34 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Reaksi transfusi akut (hemolitik, febril, TRALI), reaksi transfusi lambat (TA-GVHD), dan kelebihan besi.",
   "neoplasma padat terkait imunologi":
     "Rujukan silang neoplasma padat utama (payudara, paru, kolorektal, serviks, melanoma, sarkoma, dan neuroendokrin).",
+  "perdarahan kehamilan muda":
+    "Abortus berbagai tipe, kehamilan ektopik terganggu, penyakit trofoblas gestasional (mola, koriokarsinoma), dan perdarahan implantasi.",
+  "perdarahan kehamilan lanjut & persalinan":
+    "Plasenta previa, solusio plasenta, vasa previa, ruptur uteri, inversio uteri, PPH primer-sekunder, dan spektrum plasenta akreta.",
+  "hipertensi dalam kehamilan":
+    "Hipertensi kronik, hipertensi gestasional, preeklampsia dengan atau tanpa gejala berat, eklampsia, dan sindrom HELLP.",
+  "gangguan kehamilan lain":
+    "Hiperemesis gravidarum, anemia kehamilan, KPD, postterm, IUGR, gemeli, polihidramnion-oligohidramnion, ICP, TORCH, dan korioamnionitis.",
+  "persalinan & distosia":
+    "Persalinan normal dan preterm, distosia, malpresentasi-malposisi, prolaps tali pusat, VBAC, seksio sesarea, dan komplikasi persalinan.",
+  "nifas & laktasi":
+    "Infeksi nifas (endometritis, mastitis, abses payudara, sepsis), gangguan laktasi, dan depresi pascasalin.",
+  "gangguan menstruasi & perdarahan uterus":
+    "Amenorea, dismenore, perdarahan uterus abnormal (PALM-COEIN), PCOS, POI, serta menopause dan perimenopause.",
+  "nyeri panggul & endometriosis":
+    "Endometriosis, penyakit radang panggul (PID), kista dan abses Bartholin, serta sindrom nyeri panggul kronik.",
+  "massa panggul & neoplasma ginekologi":
+    "Mioma uteri, kista dan torsio ovarium, serta kanker ovarium, endometrium, serviks, dan vulva.",
+  "infeksi ginekologi":
+    "Vaginosis bakterial, kandidiasis, trikomoniasis, servisitis, penyakit menular seksual, dan infeksi terkait kehamilan.",
+  "payudara":
+    "Kelainan payudara jinak (fibroadenoma, kista, papilloma), lesi prakanker (LCIS, DCIS), kanker payudara, dan mastalgia.",
+  "infertilitas & kontrasepsi":
+    "Evaluasi infertilitas primer-sekunder, pilihan kontrasepsi hormonal dan non-hormonal, serta konseling WHO MEC.",
+  "gangguan dasar panggul & uroginekologi":
+    "Prolaps organ panggul (sistokel, rektokel, prolaps uteri), inkontinensia urin wanita, dan fistula obstetri.",
+  "andrologi":
+    "Disfungsi seksual pria, infertilitas pria, hipogonadisme, infeksi reproduksi pria, dan kelainan kongenital genitalia pria.",
 };
 
 const SKDI_PRIORITY = [
@@ -413,6 +441,20 @@ const SKDI_PRIORITY = [
   "infeksi terkait hematologi-imunologi",
   "reaksi transfusi & komplikasi transfusi",
   "neoplasma padat terkait imunologi",
+  "perdarahan kehamilan muda",
+  "perdarahan kehamilan lanjut & persalinan",
+  "hipertensi dalam kehamilan",
+  "gangguan kehamilan lain",
+  "persalinan & distosia",
+  "nifas & laktasi",
+  "gangguan menstruasi & perdarahan uterus",
+  "nyeri panggul & endometriosis",
+  "massa panggul & neoplasma ginekologi",
+  "infeksi ginekologi",
+  "payudara",
+  "infertilitas & kontrasepsi",
+  "gangguan dasar panggul & uroginekologi",
+  "andrologi",
 ];
 
 function getSkdiRank(name: string): number {
