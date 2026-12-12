@@ -234,6 +234,28 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Sindrom terowongan tarsal, sindrom thoracic outlet, dan sindrom piriformis.",
   "gangguan muskuloskeletal lain":
     "Deformitas kaki, nyeri panggul & bahu lain, kelainan tulang belakang lain, mialgia-miositis, dan komplikasi sistemik.",
+  "diabetes mellitus":
+    "DM tipe 1, DM tipe 2, DM gestasional, tipe khusus (MODY, LADA), serta komplikasi akut (DKA, HHS, hipoglikemia) dan kronik.",
+  "sindrom metabolik & obesitas":
+    "Sindrom metabolik, klasifikasi obesitas, dislipidemia, serta defisit nutrisi dan malnutrisi.",
+  "penyakit tiroid":
+    "Hipotiroidisme, hipertiroidisme (Graves, Plummer), tiroiditis, gondok dan nodul tiroid, hingga neoplasma tiroid.",
+  "penyakit hipofisis & hipotalamus":
+    "Adenoma hipofisis, defisiensi dan kelebihan hormon hipofisis, serta gangguan hipofisis posterior (DI, SIADH).",
+  "penyakit adrenal":
+    "Insufisiensi adrenal (Addison), sindrom Cushing, hiperaldosteronisme, feokromositoma, dan hiperplasia adrenal kongenital.",
+  "penyakit paratiroid & kalsium":
+    "Hiperparatiroidisme, hipoparatiroidisme, gangguan kalsium-fosfor-magnesium, dan penyakit tulang metabolik endokrin.",
+  "sindrom poliglandular & neoplasma endokrin multipel":
+    "Sindrom poliglandular autoimun (APS), neoplasia endokrin multipel (MEN), insulinoma, dan gastrinoma.",
+  "gangguan gonad & pubertas":
+    "Pubertas prekoks dan terlambat, hipogonadisme, ginekomastia, sindrom Klinefelter, dan sindrom Turner.",
+  "gangguan metabolik bawaan":
+    "Lipid storage diseases, gangguan metabolik asam amino dan karbohidrat, serta Wilson, hemokromatosis, dan porfiria.",
+  "krisis endokrin & kegawatan":
+    "Penanganan kegawatdaruratan krisis adrenal, krisis tiroid, koma miksedema, DKA, HHS, hipoglikemia berat, dan krisis feokromositoma.",
+  "nutrisi klinis & gangguan terkait":
+    "Defisiensi vitamin dan mineral, gangguan makan, nutrisi pada penyakit kronik, enteral-parenteral, dan refeeding syndrome.",
 };
 
 const SKDI_PRIORITY = [
@@ -344,6 +366,17 @@ const SKDI_PRIORITY = [
   "tendinopati & bursitis",
   "neuropati kompresif terkait msk",
   "gangguan muskuloskeletal lain",
+  "diabetes mellitus",
+  "sindrom metabolik & obesitas",
+  "penyakit tiroid",
+  "penyakit hipofisis & hipotalamus",
+  "penyakit adrenal",
+  "penyakit paratiroid & kalsium",
+  "sindrom poliglandular & neoplasma endokrin multipel",
+  "gangguan gonad & pubertas",
+  "gangguan metabolik bawaan",
+  "krisis endokrin & kegawatan",
+  "nutrisi klinis & gangguan terkait",
 ];
 
 function getSkdiRank(name: string): number {
