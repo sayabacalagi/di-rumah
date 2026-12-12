@@ -6,135 +6,135 @@ updated: "2026-12"
 
 # Pre-Postest: Perdarahan Subaraknoid (SAH) & Miastenia Gravis (MG)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Perdarahan Subaraknoid Aneurismal (aSAH) dan Miastenia Gravis (MG)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Perdarahan Subaraknoid Aneurisma (SAH) dan Miastenia Gravis (MG)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Presentasi klinis paling klasik yang langsung membangkitkan kecurigaan **Perdarahan Subaraknoid (SAH)** di IGD adalah...
-  - A. **Nyeri kepala amat hebat mendadak ("nyeri kepala terhebat seumur hidup" — ***Thunderclap Headache***) yang langsung mencapai puncak dalam hitungan detik** disertai mual muntah, fotofobia, kaku kuduk, atau penurunan kesadaran!
-  - B. Nyeri kepala berdenyut unilateral 12 jam yang membaik di kamar gelap
-  - C. Nyeri kepala tegang seperti diikat pita setiap sore
-  - D. Nyeri wajah seperti setrum listrik 10 detik
-  - E. Demam 2 minggu dan *magnetic gait*
-  - **Kunci Jawaban: A** — Setiap *thunderclap headache* wajib langsung menjalani **CT kepala non-kontras cito** untuk menyingkirkan SAH!
+1. **(Preklinik)** Presentasi klinis **PATOGNOMONIK** **Perdarahan Subaraknoid (SAH)** beserta alur diagnostik **2 langkah** di IGD adalah...
+  - A. **Nyeri kepala *Thunderclap* ("terhebat seumur hidup", memuncak dalam detik!) + kaku kuduk/muntah** → **(1) CT Kepala Non-Kontras CITO**; bila CT negatif namun kecurigaan klinis masih kuat (terutama > 6 jam) → **(2) Pungsi Lumbal (LP) mencari XANTOKROMIA (warna kekuningan bilirubin di LCS) & eritrosit tak berkurang dari tabung 1 ke 4!**
+  - B. Nyeri kepala pagi hari 2 bulan; MRI
+  - C. Nyeri kepala 30 menit + mata berair; Oksigen 100%
+  - D. Demam + kejang fokal; Asiklovir IV
+  - E. Sakit kepala pelipis + *jaw claudication*; Prednison
+  - **Kunci Jawaban: A** — CT kepala non-kontras → bila negatif, LP cari **Xantokromia** (baru terbentuk ~6–12 jam pascaperdarahan!).
 
-2. **(Preklinik)** Pola kelemahan otot yang bersifat **PATOGNOMONIK** untuk **Miastenia Gravis (MG)** (autoantibodi terhadap **Reseptor Asetilkolin [AChR] pascasinaptik**!) adalah...
-  - A. Kelemahan otot tungkai yang MEMBAIK setelah berjalan lama (ini LEMS!)
-  - B. **Kelemahan otot yang mudah lelah (*fatigable*) — MEMBURUK di SORE/MALAM HARI atau setelah aktivitas berulang dan MEMBAIK setelah istirahat** — paling sering mengenai otot **OKULAR (ptosis asimetris & diplopia)** dan **bulbar (disartria/disfagia)** dengan **refleks tendon dan sensibilitas 100% NORMAL!**
-  - C. Kelemahan flaksid asendens dengan arefleksia total
-  - D. Kombinasi UMN dan LMN dengan fasikulasi lidah
-  - E. Kelemahan otot dengan CK > 10.000 U/L
-  - **Kunci Jawaban: B** — *Diurnal variation* (memburuk sore hari) + ptosis/diplopia + refleks normal = Miastenia Gravis!
-
-3. **(Preklinik)** Obat antagonis kalsium oral yang **MUTLAK WAJIB diberikan kepada SEMUA pasien SAH Aneurismal** (60 mg setiap 4 jam selama **21 hari**) karena terbukti menurunkan risiko **Iskemia Serebral Tertunda (*Delayed Cerebral Ischemia* / Vasospasme)** dan memperbaiki luaran neurologis adalah...
+2. **(Preklinik)** Obat **CCB dihidropiridin oral WAJIB** yang diberikan kepada **SEMUA pasien SAH Aneurisma selama 21 hari** (terbukti secara kuat menurunkan risiko stroke iskemik & kematian akibat **Vasospasme Serebral** — puncak hari ke-4–14!) adalah...
   - A. Amlodipin 5 mg
-  - B. Verapamil 80 mg
-  - C. **Nimodipin (*Nimodipine*)** (CCB dihidropiridin lipofilik yang menembus sawar darah–otak — pantau tekanan darah agar tidak hipotensi!)
-  - D. Nifedipin sublingual
-  - E. Propranolol
-  - **Kunci Jawaban: C** — **Nimodipin 60 mg tiap 4 jam × 21 hari** adalah rekomendasi Kelas IA pedoman AHA/ASA untuk semua aSAH!
+  - B. **Nimodipin oral (60 mg setiap 4 jam selama 21 hari)**!
+  - C. Verapamil IV
+  - D. Diltiazem IV
+  - E. Nifedipin sublingual
+  - **Kunci Jawaban: B** — **Nimodipin** adalah satu-satunya obat yang terbukti memperbaiki luaran neurologis pada SAH Aneurisma!
 
-4. **(Preklinik)** Obat **simptomatik lini pertama** (penghambat enzim asetilkolinesterase yang memperpanjang kerja asetilkolin di celah sinaps) untuk meredakan kelemahan pada **Miastenia Gravis (MG)** adalah...
-  - A. Levodopa-karbidopa
-  - B. Riluzol
-  - C. Karbamazepin
-  - D. **Piridostigmin (*Pyridostigmine* / Mestinon)** (sedangkan untuk menekan autoantibodi jangka panjang digunakan **Kortikosteroid, Azatioprin, MMF**, atau biologis modern **Ekulizumab/Efgartigimod** + **Timektomi**!)
-  - E. Tetrabenazin
-  - **Kunci Jawaban: D** — Piridostigmin meredakan gejala MG dalam 30–60 menit (waspadai efek kolinergik: kram perut/diare/hipersalivasi).
+3. **(Preklinik)** Ciri khas klinis **Miastenia Gravis (MG)** (autoantibodi **Anti-AChR pascasinaptik** — membedakannya dari LEMS!) beserta uji fisik sederhana di tempat tidur adalah...
+  - A. Kelemahan proksimal yang MEMBAIK setelah dipakai berulang (ini LEMS!)
+  - B. Kelemahan flaksid asendens dengan arefleksia total (GBS)
+  - C. **Kelemahan otot okular (PTOSIS & DIPLOPIA) dan bulbar/proksimal yang MEMBURUK SORE HARI / setelah dipakai berulang (*fatigable weakness*)** dengan refleks & pupil normal → **Tes *Ice Pack* POSITIF** (kompres es 2 menit langsung mengangkat ptosis karena dingin menghambat AChE!)!
+  - D. Fasikulasi lidah dan hiperrefleksia (ALS)
+  - E. Ptosis + miosis + anhidrosis (Horner)
+  - **Kunci Jawaban: C** — Ptosis/diplopia memburuk sore hari + *Ice Pack Test* (+) + Anti-AChR (+) = Miastenia Gravis!
 
-5. **(Preklinik)** Langkah diagnostik **WAJIB** apabila pasien dengan *Thunderclap Headache* menjalani **CT kepala non-kontras > 6 jam sejak awitan dan hasilnya NORMAL**, namun kecurigaan **SAH** tetap tinggi adalah...
-  - A. Pulangkan pasien dengan parasetamol karena CT normal
-  - B. Lakukan EEG 24 jam
-  - C. Lakukan foto polos tengkorak
-  - D. Berikan alteplase IV
-  - E. **Lakukan Pungsi Lumbal (LP)** untuk mencari **Xantokromia** (cairan LCS kekuningan akibat degradasi hemoglobin menjadi bilirubin — paling spesifik bila diambil ≥ 6–12 jam awitan!) dan **hitung eritrosit tinggi yang TIDAK menurun dari tabung 1 ke tabung 4**!
-  - **Kunci Jawaban: E** — CT non-kontras negatif (>6 jam) + curiga kuat SAH → **Pungsi Lumbal cari Xantokromia**!
+4. **(Preklinik)** Pemeriksaan pencitraan toraks **WAJIB** pada semua pasien baru **Miastenia Gravis (MG)** (karena ditemukan pada ~10–15% pasien MG dan merupakan indikasi operasi pengangkatan!) adalah...
+  - A. Ekokardiografi
+  - B. V/Q Scan
+  - C. Bronkoskopi
+  - D. **CT scan Toraks** untuk menyingkirkan **Timoma / Hiperplasia Timus** (bahkan pada MG generalisata Anti-AChR+ non-timoma usia < 50–65 th, **Timektomi** terbukti memperbaiki klinis & mengurangi dosis steroid pada uji **MGTX, NEJM**!)!
+  - E. Foto polos abdomen
+  - **Kunci Jawaban: D** — Selalu lakukan CT Toraks pada setiap pasien MG baru untuk mencari Timoma!
 
-6. **(Preklinik)** Pemeriksaan *bedside* yang sangat sederhana, aman, cepat (2 menit), dan akurat (> 80% sensitif!) untuk mengonfirmasi kecurigaan **Miastenia Gravis Okular (ptosis)** di poliklinik adalah...
-  - A. Tes Edrofonium (Tensilon — sudah jarang dipakai karena risiko bradikardia!)
-  - B. ***Ice Pack Test*** — menempelkan kantung es di atas kelopak mata yang ptosis selama 2 menit → **ptosis langsung MEMBAIK (kelopak terangkat ≥ 2 mm)** karena suhu dingin menghambat enzim asetilkolinesterase secara lokal!
-  - C. Tes Dix-Hallpike
-  - D. Tes Romberg
-  - E. Tes Phalen
-  - **Kunci Jawaban: B** — *Ice pack test* aman, murah, dan efektif mengonfirmasi ptosis Miastenia Gravis di ruang praktik!
+5. **(Preklinik)** Terapi emergensi **LINI PERTAMA** di ICU pada **Krisis Miastenik** (perburukan cepat MG yang menyebabkan gagal napas — FVC < 20 mL/kgBB / disfagia berat!) adalah...
+  - A. Hanya menaikkan dosis Piridostigmin 5× lipat (DILARANG — memicu Krisis Kolinergik & sekret paru berlebih!)
+  - B. Memberikan Antibiotik Aminoglikosida (KONTRAINDIKASI MUTLAK pada MG!)
+  - C. Memberikan Magnesium Sulfat IV (KONTRAINDIKASI MUTLAK pada MG!)
+  - D. Memberikan Metilprednisolon 1.000 mg IV tunggal tanpa IVIG/PLEX (steroid dosis tinggi awal justru dapat memicu *transient worsening*!)
+  - E. **Pengamanan jalan napas (Intubasi/Ventilator bila FVC < 20 mL/kg) DITAMBAH IVIG (0,4 g/kg/hari × 5 hari) ATAU *Plasma Exchange* (PLEX)** (+ tunda sementara Piridostigmin saat terintubasi untuk mengurangi sekret napas!)
+  - **Kunci Jawaban: E** — Krisis Miastenik = Intubasi + **IVIG atau PLEX**!
 
-7. **(Preklinik)** Dua terapi imunomodulator **kerja cepat LINI PERTAMA** di ICU untuk mengatasi **Krisis Miastenik** (kelemahan otot napas/bulbar akut pada MG dengan **FVC < 20 mL/kg** yang membutuhkan intubasi!) adalah...
-  - A. **Plasma Exchange (PLEX / plasmaferesis) ATAU IVIG (*Intravenous Immunoglobulin*)** (sambil menghentikan/menahan sementara Piridostigmin saat terintubasi untuk mengurangi sekret bronkus, dan mengobati infeksi pencetus!)
-  - B. Metilprednisolon pulse IV dosis raksasa tunggal (hati-hati: steroid dosis tinggi mendadak di awal MG justru dapat memicu **perburukan kelemahan transien / *steroid dip***!)
-  - C. Antibiotik aminoglikosida (KONTRAINDIKASI — memperparah MG!)
-  - D. Magnesium sulfat IV (KONTRAINDIKASI — memperparah MG!)
-  - E. Diazepam dosis tinggi
-  - **Kunci Jawaban: A** — Pada Krisis Miastenik: **Intubasi dini + PLEX atau IVIG** adalah penyelamat nyawa!
+6. **(Preklinik)** Golongan **obat-obatan umum** yang **DIKONTRAINDIKASIKAN / HARUS DIHINDARI** pada pasien **Miastenia Gravis** karena dapat langsung mencetuskan **Krisis Miastenik fatal** meliputi...
+  - A. Parasetamol dan Amoksisilin
+  - B. **Antibiotik Aminoglikosida (Gentamisin), Fluorokuinolon (Siprofloksasin/Levofloksasin), Makrolida (Azitromisin), Magnesium Sulfat IV, Beta-Bloker, dan Penisilamin!**
+  - C. Piridostigmin dan Azatioprin
+  - D. Metformin dan Insulin
+  - E. Omeprazol dan Cetirizin
+  - **Kunci Jawaban: B** — Hafalan keselamatan MG: hindari **Aminoglikosida, Fluorokuinolon, Makrolida, $MgSO_4$ IV, & Beta-Bloker**!
 
-8. **(Preklinik)** Daftar obat yang **DIKONTRAINDIKASIKAN / HARUS DIHINDARI** pada pasien **Miastenia Gravis** karena dapat langsung mencetuskan **Krisis Miastenik** meliputi...
-  - A. Parasetamol dan amoksisilin
-  - B. Metformin dan atorvastatin
-  - C. **Antibiotik Aminoglikosida (Gentamisin), Fluorokuinolon (Siprofloksasin/Levofloksasin), Makrolida (Azitromisin/Telitromisin), Magnesium Sulfat ($MgSO_4$), Beta-bloker, dan Pelumpuh otot non-depolarisasi**!
-  - D. Omeprazol dan loratadin
-  - E. Vitamin D dan kalsium
-  - **Kunci Jawaban: C** — Selalu cek daftar obat terlarang MG sebelum meresepkan antibiotik atau obat ICU (jangan beri Fluorokuinolon, Aminoglikosida, Makrolida, atau $MgSO_4$!).
+7. **(Preklinik)** Dua prosedur intervensi definitif untuk **mengamankan Aneurisma Otak yang pecah** pada **SAH** (harus dilakukan **SEGERA dalam ≤ 24 jam** untuk mencegah *rebleeding* fatal!) adalah...
+  - A. ***Endovascular Coiling*** (pilihan #1 pada sebagian besar aneurisma — uji ISAT!) dan ***Microsurgical Clipping*** (bedah saraf)!
+  - B. Trombolisis Alteplase IV
+  - C. Pemasangan VP Shunt saja
+  - D. Endarterektomi karotis
+  - E. Kraniotomi dekompresi tanpa menyentuh aneurisma
+  - **Kunci Jawaban: A** — *Endovascular coiling* atau *surgical clipping* dini (<24 jam) mencegah perdarahan ulang (*rebleeding*) SAH!
 
-9. **(Preklinik)** Rentang waktu puncak terjadinya komplikasi mematikan **Vasospasme Serebral / *Delayed Cerebral Ischemia* (DCI)** pasca-**SAH Aneurismal** (dipantau harian dengan ***Transcranial Doppler* [TCD]**!) adalah...
+8. **(Preklinik)** Obat oral **simptomatik LINI PERTAMA** (penghambat enzim Asetilkolinesterase!) untuk meredakan cepat ptosis, diplopia, dan kelemahan pada **Miastenia Gravis** adalah...
+  - A. Atropin
+  - B. Donepezil
+  - C. **Piridostigmin (*Pyridostigmine* / Mestinon)** (efek samping muskarinik: kram perut/diare — bila overdosis memicu *Krisis Kolinergik*!)
+  - D. Riluzol
+  - E. Levodopa
+  - **Kunci Jawaban: C** — Piridostigmin adalah terapi simptomatik lini pertama MG; bila tidak cukup, tambahkan imunosupresan (Prednison/Azatioprin/MMF).
+
+9. **(Preklinik)** Jendela waktu **PUNCAK risiko terjadinya Vasospasme Serebral** (menyebabkan iskemia otak tertunda / *Delayed Cerebral Ischemia* [DCI] — dipantau dengan ***Transcranial Doppler* [TCD] harian**!) pasca-**SAH** adalah...
   - A. Jam ke-1 hingga jam ke-6
-  - B. Hari ke-1 hingga ke-2
-  - C. Bulan ke-3 hingga ke-6
-  - D. **Hari ke-4 hingga hari ke-14** (puncak hari ke-7–10 — dicegah dengan **Nimodipin oral 21 hari** dan **menjaga euvolemia**; bila DCI tetap terjadi → **Induksi Hipertensi** + angioplasti/vasodilator intra-arterial!)
-  - E. Tahun ke-2
-  - **Kunci Jawaban: D** — Setelah aneurisma diamankan (*coiling/clipping*), pemantauan ketat DCI/vasospasme hari ke-4–14 adalah fokus utama Neuro-ICU!
+  - B. Hari ke-1 hingga hari ke-2
+  - C. Bulan ke-3 pasca-SAH
+  - D. **Hari ke-4 hingga Hari ke-14 pasca-SAH** (puncak hari ke-7–10 — dicegah dengan **Nimodipin** & menjaga **Euvolemia**, serta diatasi dengan *Induced Hypertension* / angioplasti bila terjadi DCI!)
+  - E. Tidak pernah terjadi vasospasme pada SAH
+  - **Kunci Jawaban: D** — Hari ke-4–14 pasca-SAH = jendela puncak Vasospasme Serebral!
 
-10. **(Preklinik)** Peran **CT Toraks** pada setiap pasien yang baru terdiagnosis **Miastenia Gravis** (dan manfaat **Timektomi** berdasarkan uji klinis **MGTX, NEJM**!) adalah...
-  - A. Untuk mencari kanker paru sel kecil
-  - B. Untuk mencari tuberkulosis paru
-  - C. Untuk mencari emboli paru
-  - D. Tidak ada kaitan antara dada dan MG
-  - E. **Untuk menskrining Timoma (~10–15% pasien MG) atau Hiperplasia Timus** — uji **MGTX** membuktikan **Timektomi** wajib pada semua Timoma DAN **direkomendasikan pada MG generalisata Anti-AChR positif usia < 50–65 tahun (bahkan TANPA timoma!)** karena menurunkan gejala dan kebutuhan steroid jangka panjang!
-  - **Kunci Jawaban: E** — CT Toraks wajib pada setiap MG baru; Timektomi bermanfaat pada Timoma maupun MG generalisata AChR+ non-timoma.
+10. **(Preklinik)** Autoantibodi kedua yang wajib diperiksa apabila pasien **Miastenia Gravis** memiliki hasil **Anti-AChR NEGATIF** (terutama pada wanita muda dengan kelemahan **bulbar/leher/pernapasan berat** yang kurang responsif Piridostigmin & jarang ada Timoma!) adalah...
+  - A. Anti-VGCC (LEMS)
+  - B. Anti-GQ1b (Miller Fisher)
+  - C. Anti-Jo-1
+  - D. Anti-dsDNA
+  - E. **Anti-MuSK (*Muscle-Specific Kinase*)** — sangat responsif terhadap **Rituksimab**!
+  - **Kunci Jawaban: E** — MG Anti-MuSK (+) = dominan bulbar/napas, kurang respon Piridostigmin, sangat responsif **Rituksimab**!
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Wanita 48 tahun perokok hipertensi datang ke IGD mengeluh **nyeri kepala terhebat sepanjang hidupnya yang muncul mendadak dalam 2 detik** saat sedang berolahraga, disertai muntah dan kaku kuduk; CT kepala non-kontras menunjukkan **darah hiperdens mengisi sisterna basalis berbentuk bintang** (**SAH**), dan CTA menunjukkan aneurisma 7 mm di arteri komunikans anterior (ACom). Urutan tata laksana segera adalah...
-  - A. Berikan aspirin 320 mg dan heparin IV
-  - B. **Rawat Neuro-ICU, kendalikan TD (target SBP < 160 mmHg sebelum aneurisma diamankan dengan Nikardipin/Labetalol IV), segera mulai Nimodipin 60 mg oral/NGT tiap 4 jam × 21 hari, dan amankan aneurisma SEGERA (< 24–72 jam) dengan *Endovascular Coiling* (atau *Surgical Clipping*)**!
-  - C. Lakukan pungsi lumbal segera meski CT sudah jelas SAH
-  - D. Berikan trombolitik alteplase IV
-  - E. Observasi di bangsal biasa tanpa nimodipin
-  - **Kunci Jawaban: B** — Kontrol SBP <160 + Nimodipin + *Coiling/Clipping* dini (<24–72 jam) adalah protokol standar emas aSAH.
+11. **(Klinik)** Pria 48 th perokok mendadak menjerit kesakitan di kepala seperti **"dipukul palu, sakit kepala terhebat seumur hidup"** saat mengangkat barang; kaku kuduk (+), TD 188/104 mmHg; **CT Kepala Non-Kontras menunjukkan darah hiperdens mengisi sisterna basalis (*star sign*)** (**SAH**). Tiga tindakan segera di IGD/ICU adalah...
+  - A. Berikan Alteplase IV dan Aspirin 325 mg
+  - B. **(1) Turunkan SBP hati-hati ke < 160 mmHg (Nikardipin/Labetalol IV), (2) Mulai Nimodipin 60 mg oral/NGT tiap 4 jam (21 hari), dan (3) CTA/DSA Otak cito untuk mengamankan aneurisma (*Endovascular Coiling / Clipping*) dalam ≤ 24 jam!**
+  - C. Lakukan Pungsi Lumbal cito meski CT sudah jelas SAH
+  - D. Berikan Heparin IV dosis penuh
+  - E. Observasi saja 7 hari
+  - **Kunci Jawaban: B** — Kontrol SBP <160 + Nimodipin + Coiling/Clipping dini (<24 jam) adalah protokol emas SAH!
 
-12. **(Klinik)** Wanita 32 tahun datang dengan keluhan **kelopak mata kanan turun (ptosis) dan penglihatan ganda (diplopia)** setiap sore hari saat bekerja di depan komputer yang membaik setelah tidur, disertai suara mulai sengau saat berbicara lama; ***Ice Pack Test* POSITIF**, refleks tendon normal, dan **antibodi Anti-AChR positif** (**Miastenia Gravis**). Langkah evaluasi dan terapi awal paling tepat adalah...
-  - A. **Mulai Piridostigmin oral**, lakukan **CT Toraks** (skrining Timoma!), berikan **edukasi daftar obat terlarang MG**, dan rencanakan **terapi imunosupresan (steroid dosis bertahap / azatioprin) serta evaluasi Timektomi**!
-  - B. Berikan levofloksasin dan gentamisin
-  - C. Berikan magnesium sulfat IV
-  - D. Lakukan pungsi lumbal untuk pita oligoklonal
-  - E. Mulai Riluzol oral
-  - **Kunci Jawaban: A** — Piridostigmin + CT Toraks + edukasi obat terlarang + imunosupresi/timektomi adalah standar MG.
+12. **(Klinik)** Wanita 32 th datang dengan keluhan **kelopak mata kanan sering turun (ptosis) dan penglihatan ganda (diplopia) terutama di sore/malam hari**, namun pagi hari segar normal; **Tes *Ice Pack* POSITIF**, Anti-AChR (+) (**Miastenia Gravis**). Langkah diagnostik tambahan wajib & terapi awalnya adalah...
+  - A. **Lakukan CT Toraks (cari Timoma!) dan mulai Piridostigmin oral** (+ pertimbangkan Imunosupresi Prednison/Azatioprin & **Timektomi** bila MG generalisata/Timoma) + edukasi daftar obat yang harus dihindari!
+  - B. Mulai Gentamisin IV
+  - C. Mulai $MgSO_4$ IV
+  - D. Mulai Levodopa
+  - E. Lakukan Pungsi Lumbal
+  - **Kunci Jawaban: A** — CT Toraks (Timoma) + Piridostigmin adalah langkah wajib pertama MG!
 
-13. **(Klinik)** Pasien MG generalisata yang sedang terkena flu datang ke IGD karena sesak napas makin berat, tidak mampu batuk kuat, suara sangat pelan, dan **FVC turun ke 14 mL/kgBB** (**Krisis Miastenik**). Tindakan penyelamat nyawa segera adalah...
-  - A. Naikkan dosis piridostigmin 5× lipat di IGD
-  - B. Berikan magnesium sulfat 2 g IV
-  - C. Berikan azitromisin untuk flunya
-  - D. **Intubasi Endotrakeal & Ventilasi Mekanik dini di ICU**, tahan sementara piridostigmin saat terintubasi, dan **segera mulai Plasma Exchange (PLEX) atau IVIG**!
-  - E. Observasi saja di ruang tunggu
-  - **Kunci Jawaban: D** — Krisis Miastenik (FVC <20 mL/kg) = Intubasi dini + PLEX atau IVIG!
+13. **(Klinik)** Pasien MG usia 45 th pasca-infeksi pneumonia datang ke IGD dengan sesak napas berat, sulit menelan ludah, suara lirih, dan **FVC turun ke 14 mL/kgBB (< 20 mL/kg)** (**Krisis Miastenik**). Tindakan penyelamat nyawa segera adalah...
+  - A. Naikkan dosis Piridostigmin 4× lipat
+  - B. Berikan Levofloksasin IV untuk pneumonianya (KONTRAINDIKASI pada MG!)
+  - C. Observasi dengan oksigen kanul 2 L/mnt
+  - D. **Intubasi Endotrakeal & Ventilasi Mekanik dini (karena FVC < 20 mL/kg!) DITAMBAH IVIG atau Plasma Exchange (PLEX) segera** (+ antibiotik pneumonia yang aman bagi MG, mis. Seftriakson)!
+  - E. Berikan $MgSO_4$ IV
+  - **Kunci Jawaban: D** — FVC <20 mL/kg pada MG = Intubasi dini + **IVIG atau PLEX**!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Miastenia Gravis Generalisata** yang hasil antibodi **Anti-AChR-nya NEGATIF (~10–15%)** namun antibodi **Anti-MuSK (*Muscle-Specific Kinase*) POSITIF**, bagaimana perbedaan respons terapinya terhadap Piridostigmin, Timektomi, dan **Rituksimab**?
-  - A. Anti-MuSK MG selalu memiliki Timoma besar dan sembuh dengan timektomi
-  - B. Anti-MuSK MG merespons sangat baik terhadap Piridostigmin dosis tinggi
-  - C. **Anti-MuSK MG** khas dominan kelemahan **bulbar/wajah/leher berat**, **sering kurang responsif/intoleran terhadap Piridostigmin**, **TIDAK bermanfaat dengan Timektomi**, namun memberikan **respons SANGAT DRAMATIS BAIK terhadap Rituksimab (anti-CD20) dan PLEX**!
-  - D. Anti-MuSK MG tidak memerlukan pengobatan apa pun
-  - E. Anti-MuSK MG adalah sinonim dari Sindrom Lambert-Eaton
-  - **Kunci Jawaban: C** — Membedakan Anti-AChR MG vs **Anti-MuSK MG** (tidak butuh timektomi, sangat responsif **Rituksimab**!) adalah kunci neurologi neuromuskular.
-
-15. **(PPDS)** Dua kelas **terapi biologis target modern** yang baru disetujui FDA untuk **Miastenia Gravis Generalisata Anti-AChR positif refrakter** adalah...
-  - A. Adalimumab dan Sekukinumab
+14. **(PPDS)** Dua kelas **terapi biologis target modern terbaru** yang disetujui FDA untuk **Miastenia Gravis Generalisata Anti-AChR positif** refrakter adalah...
+  - A. Imatinib dan Osimertinib
   - B. Dupilumab dan Omalizumab
-  - C. Imatinib dan Osimertinib
-  - D. Nivolumab dan Pembrolizumab
-  - E. **Inhibitor Komplemen C5 (*Ekulizumab*, *Ravulizumab*, *Zilucoplan*)** (mencegah lisis membran pascasinaptik oleh komplemen!) dan **Bloker Reseptor Fc Neonatal (*FcRn Blockers*: *Efgartigimod*, *Rozanolixizumab*)** (mempercepat degradasi IgG autoantibodi secara drastis!)
-  - **Kunci Jawaban: E** — Inhibitor C5 dan *FcRn blockers* (*Efgartigimod*) telah merevolusi pengobatan MG refrakter.
+  - C. **Inhibitor Reseptor Fc Neonatal / FcRn (*Efgartigimod* & *Rozanolixizumab* — mempercepat degradasi autoantibodi IgG!)** dan **Inhibitor Komplemen C5 (*Ekulizumab*, *Ravulizumab*, & *Zilucoplan*)**!
+  - D. Lecanemab dan Donanemab
+  - E. Tofersen
+  - **Kunci Jawaban: C** — **Efgartigimod** (FcRn blocker) dan **Ravulizumab/Ekulizumab** (C5i) adalah terobosan biologis modern MG!
+
+15. **(PPDS)** Komplikasi elektrolit dan kardiak klasik yang sering terjadi pada hari-hari pertama pasca-**SAH** di ICU adalah...
+  - A. Hiperkalemia dan Blok AV Total
+  - B. Hiperkalsemia dan Tamponade
+  - C. Hipoglikemia dan Stenosis Aorta
+  - D. Hipernatremia murni
+  - E. **Hiponatremia (akibat SIADH atau *Cerebral Salt Wasting* [CSW])** dan ***Neurogenic Stunned Myocardium* (Kardiomiopati Takotsubo neurogenik — inversi T dalam raksasa *"cerebral T waves"* & troponin naik!)**!
+  - **Kunci Jawaban: E** — Waspadai Hiponatremia (bedakan SIADH vs CSW!) dan *Neurogenic Stunned Myocardium* pada SAH di ICU.
 
 ## Referensi
 
