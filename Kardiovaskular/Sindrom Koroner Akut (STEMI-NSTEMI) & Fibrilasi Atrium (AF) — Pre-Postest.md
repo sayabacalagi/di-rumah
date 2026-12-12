@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Sindrom Koroner Akut (STEMI-NSTEMI) & Fibrilasi Atrium (AF)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Sindrom Koroner Akut (STEMI & NSTEMI/UAP) dan Fibrilasi Atrium (AF)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Sindrom Koroner Akut (STEMI, NSTEMI, UA) dan Fibrilasi Atrium (AF — CHA2DS2-VASc)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Strategi reperfusi **LINI PERTAMA standar emas** beserta target waktunya untuk pasien **STEMI** (awitan < 12 jam) yang datang ke rumah sakit dengan fasilitas kateterisasi jantung adalah...
-  - A. **Primary PCI (*Percutaneous Coronary Intervention*)** dengan target waktu ***Door-to-Balloon* ≤ 90 menit** (atau ≤ 120 menit bila transfer dari RS non-PCI; bila perkiraan > 120 menit, segera berikan **Fibrinolisis IV [Tenekteplase/Alteplase]** dalam ≤ 30 menit!)
-  - B. Observasi dengan aspirin saja selama 48 jam
-  - C. Fibrinolisis IV pada semua pasien meski ruang kateterisasi siap dalam 20 menit
-  - D. Operasi CABG elektif 1 minggu lagi
-  - E. Pemberian Warfarin oral
-  - **Kunci Jawaban: A** — *Time is myocardium* — Primary PCI <90 menit adalah standar emas STEMI.
+1. **(Preklinik)** Target waktu emas **Reperfusi STEMI** untuk **Primary PCI (*Door-to-Balloon*)** dibandingkan **Terapi Fibrinolitik (*Door-to-Needle*)** (bila RS tidak memiliki Cath Lab & transfer PCI > 120 menit!) secara berturut-turut adalah...
+  - A. **Primary PCI: ≤ 90 menit** (≤ 120 menit bila transfer antar-RS); **Fibrinolitik: ≤ 30 menit**!
+  - B. PCI ≤ 6 jam; Fibrinolitik ≤ 3 jam
+  - C. PCI ≤ 24 jam; Fibrinolitik ≤ 12 jam
+  - D. Fibrinolitik juga diberikan pada NSTEMI (SALAH — Fibrinolitik KONTRAINDIKASI pada NSTEMI!)
+  - E. Keduanya tidak memiliki batas waktu
+  - **Kunci Jawaban: A** — *Time is myocardium* — Primary PCI ≤90 menit adalah standar emas reperfusi STEMI.
 
-2. **(Preklinik)** Gambaran **EKG klasik** yang menegakkan diagnosis **Fibrilasi Atrium (AF)** adalah...
-  - A. Irama teratur dengan gelombang P berbentuk gigi gergaji (*sawtooth*)
-  - B. **Irama ***Irregularly Irregular*** (jarak R–R sama sekali tidak teratur) TANPA gelombang P yang jelas** (digantikan gelombang fibrilasi *f* halus/kasar!)
-  - C. Irama teratur QRS lebar 180/menit dengan disosiasi AV
-  - D. Elevasi ST konkaf difus dengan depresi PR
-  - E. Interval PR memendek + gelombang delta
-  - **Kunci Jawaban: B** — *Irregularly irregular* tanpa gelombang P = Fibrilasi Atrium.
+2. **(Preklinik)** Tanda **EKG patognomonik Fibrilasi Atrium (AF)** beserta ambang skor **$CHA_2DS_2-VASc$** untuk indikasi kuat **Antikoagulasi Oral (DOAC)** adalah...
+  - A. Irama reguler HR 150/mnt dengan gelombang *sawtooth*
+  - B. **Irama *IRREGULARLY IRREGULAR* (jarak R–R tidak teratur sama sekali) TANPA gelombang P yang jelas**; indikasi kuat Antikoagulasi: **$CHA_2DS_2-VASc \ge 2$ pada Pria atau ≥ 3 pada Wanita** (pilihan #1: **DOAC**, kecuali MS sedang–berat / katup mekanik → Warfarin!)!
+  - C. QRS lebar reguler HR 180/mnt
+  - D. PR memanjang konstan 240 ms
+  - E. Elevasi ST kubah di V1–V2
+  - **Kunci Jawaban: B** — DOAC (Apiksaban/Rivaroksaban/Dabigatran/Edoksaban) menurunkan risiko stroke setara/lebih baik dari Warfarin dengan risiko perdarahan otak 50% lebih rendah!
 
-3. **(Preklinik)** Ambang batas **Skor $CHA_2DS_2-VASc$** pada pasien **Fibrilasi Atrium non-valvular** yang menjadi **indikasi KUAT (Kelas I)** untuk memulai **Antikoagulasi Oral Jangka Panjang** (lini pertama: **DOAC**!) adalah...
-  - A. Skor 0 pada pria dan 1 pada wanita
-  - B. Hanya bila skor ≥ 6
-  - C. **Skor ≥ 2 pada PRIA atau ≥ 3 pada WANITA** (pertimbangkan pada skor 1 pria / 2 wanita) — **DOAC (Apiksaban, Rivaroksaban, Dabigatran, Edoksaban)** adalah pilihan utama menggantikan Warfarin (kecuali pada katup mekanik & MS sedang–berat!)
-  - D. Semua pasien AF cukup diberi Aspirin 80 mg saja (SALAH — Aspirin TIDAK lagi direkomendasikan untuk pencegahan stroke AF!)
-  - E. Hanya bila pasien sudah pernah stroke
-  - **Kunci Jawaban: C** — Ingat: **Aspirin BUKAN pengganti antikoagulan** untuk mencegah stroke pada AF!
+3. **(Preklinik)** Peringatan obat **KRUSIAL** pada pasien **STEMI Inferior (Elevasi ST di II, III, aVF)** yang disertai **Infark Ventrikel Kanan (RV Infarction — Elevasi ST di V4R, hipotensi, JVP tinggi, paru bersih!)** adalah...
+  - A. Wajib berikan Nitrogliserin IV dosis maksimal
+  - B. Wajib berikan Furosemid 80 mg IV
+  - C. **HINDARI Nitrat (Nitrogliserin), Morfin, dan Diuretik** (karena RV infark sangat *preload-dependent* → nitrat langsung memicu syok kolaps berat!) — terapi hipotensinya adalah **Bolus Cairan NaCl 0,9% IV** + **Primary PCI segera!**
+  - D. Wajib berikan Verapamil IV
+  - E. Wajib berikan Digoksin IV
+  - **Kunci Jawaban: C** — STEMI Inferior + hipotensi + JVP tinggi + paru bersih = **RV Infarction** → **NO Nitrat**, beri **Bolus NaCl 0,9% IV**!
 
-4. **(Preklinik)** Peringatan keamanan farmakologi **KRUSIAL** di IGD pada pasien **STEMI Inferior (elevasi ST di II, III, aVF) yang disertai Infark Ventrikel Kanan (elevasi ST di V4R)** adalah...
-  - A. Wajib diberikan Nitrogliserin IV dosis maksimal
-  - B. Wajib diberikan Furosemid 80 mg IV
-  - C. Wajib diberikan Morfin 10 mg IV
-  - D. **HINDARI Nitrogliserin (Nitrat), Diuretik, dan Morfin** karena infark RV sangat bergantung pada ***preload*** — vasodilatasi vena langsung menjatuhkan TD menjadi syok berat! (Bila hipotensi pada RV infark → berikan **bolus cairan NaCl 0,9% hati-hati** + segera **Primary PCI RCA**!)
-  - E. Wajib diberikan fibrinolisis meski ada perdarahan otak
-  - **Kunci Jawaban: D** — Selalu rekam sadapan kanan (**V4R**) pada setiap **STEMI Inferior** sebelum memberi Nitrogliserin!
-
-5. **(Preklinik)** Aturan keamanan **Kardioversi (Elektrik atau Farmakologis)** pada pasien **Fibrilasi Atrium (AF) STABIL** yang durasinya **≥ 48 JAM (atau tidak diketahui durasinya)** untuk mencegah **Stroke Emboli pascakardioversi** adalah...
-  - A. Langsung kardioversi elektrik tanpa antikoagulan apa pun
-  - B. Cukup berikan Aspirin 80 mg sebelum kardioversi
-  - C. Tidak boleh pernah dikardioversi seumur hidup
-  - D. Berikan trombolitik alteplase sebelum kardioversi
-  - E. **Berikan Antikoagulasi terapeutik minimal 3 MINGGU SEBELUM kardioversi** (ATAU lakukan **TEE [*Transesophageal Echocardiography*] untuk memastikan tidak ada trombus di *Left Atrial Appendage* [LAA]** agar bisa kardioversi dini!), **DIIKUTI wajib Antikoagulasi minimal 4 MINGGU SETELAH kardioversi**!
-  - **Kunci Jawaban: E** — Aturan 3 minggu sebelum (atau TEE) + 4 minggu setelah kardioversi melindungi pasien AF dari stroke emboli!
-
-6. **(Preklinik)** Regimen terapi antitrombotik awal **WAJIB** pada **NSTEMI** (di samping Statin intensitas tinggi, Beta-bloker, dan Nitrat untuk nyeri dada — **TANPA Fibrinolisis!**) adalah...
-  - A. Fibrinolisis Alteplase IV segera (KONTRAINDIKASI pada NSTEMI — justru meningkatkan perdarahan & kematian!)
-  - B. **DAPT: Aspirin (loading 160–325 mg kunyah) + Inhibitor P2Y12 (Tikagrelor / Prasugrel / Klopidogrel) DITAMBAH Antikoagulan parenteral (UFH IV, Enoksaparin SC, atau Fondaparinuks SC)**!
-  - C. Aspirin tunggal saja tanpa antikoagulan
-  - D. Warfarin tunggal
-  - E. Digoksin IV
-  - **Kunci Jawaban: B** — **Fibrinolisis HANYA untuk STEMI** (tidak pernah untuk NSTEMI/UAP!).
-
-7. **(Preklinik)** Tindakan **SEGERA detik pertama** pada pasien **Fibrilasi Atrium dengan Respons Ventrikel Cepat (AF RVR, HR 170/menit)** yang datang dalam kondisi **HEMODINAMIK TIDAK STABIL** (TD 70/42 mmHg, bingung, nyeri dada iskemik berat, atau edema paru akut) adalah...
-  - A. **Kardioversi Elektrik Sinkron (*Synchronized Cardioversion*, 120–200 J bifasik) SEGERA** (tanpa menunggu antikoagulasi 3 minggu maupun TEE!)
-  - B. Berikan Diltiazem oral dan observasi 4 jam
-  - C. Berikan Digoksin oral
-  - D. Tunggu TEE besok pagi
+4. **(Preklinik)** Aturan keamanan **Antikoagulasi** sebelum melakukan **Kardioversi Elektif** pada pasien **AF stabil yang durasinya ≥ 48 JAM (atau tidak diketahui durasinya)** adalah...
+  - A. Langsung kardioversi elektrik hari ini tanpa antikoagulasi
+  - B. Cukup berikan Aspirin 80 mg 1 hari sebelumnya
+  - C. Tidak perlu antikoagulasi setelah kardioversi
+  - D. **Berikan Antikoagulasi terapeutik minimal 3 MINGGU SEBELUM kardioversi (ATAU lakukan TEE untuk memastikan bebas trombus LAA!)**, DAN **WAJIB teruskan Antikoagulasi minimal 4 MINGGU SETELAH kardioversi** (mencegah stroke akibat *atrial stunning*!)!
   - E. Berikan Adenosin 6 mg IV
-  - **Kunci Jawaban: A** — Aturan emas ACLS: **AF tidak stabil = Kardioversi Elektrik Sinkron SEGERA!**
+  - **Kunci Jawaban: D** — Aturan **3–4 minggu** (3 minggu pra-kardioversi / TEE negatif + 4 minggu pascakardioversi) mencegah emboli stroke kardioversi AF!
 
-8. **(Preklinik)** Target laju denyut jantung istirahat (*Rate Control*) yang aman dan direkomendasikan pedoman **ACC/AHA & ESC** (berdasarkan uji **RACE II, NEJM**) pada sebagian besar pasien **AF stabil asimtomatik** (dengan LVEF normal) adalah...
-  - A. HR < 50 kali/menit
-  - B. HR < 60 kali/menit
-  - C. **Lenient Rate Control: HR istirahat < 110 kali/menit** (uji RACE II membuktikan <110/menit sama baiknya dengan <80/menit dan lebih sedikit efek samping bradikardia — target <80/menit hanya bila pasien tetap bergejala atau LVEF turun!)
-  - D. HR < 150 kali/menit
-  - E. Tidak perlu kendali laju
-  - **Kunci Jawaban: C** — Target HR <110/menit (Beta-bloker atau Diltiazem/Verapamil; **JANGAN pakai Diltiazem/Verapamil pada HFrEF LVEF ≤ 40%** → pakai Beta-bloker/Digoksin!).
+5. **(Preklinik)** Empat komponen terapi awal **ACS (STEMI/NSTEMI)** yang diberikan segera di IGD (catatan: **Oksigen HANYA bila SpO2 < 90%!**) adalah...
+  - A. Warfarin, Digoksin, Furosemid, dan Atropin
+  - B. Oksigen 100% pada semua pasien SpO2 99%
+  - C. Alteplase pada semua NSTEMI
+  - D. NSAID ibuprofen 800 mg
+  - E. **Aspirin kunyah 160–325 mg + Inhibitor P2Y12 (Tikagrelor/Prasugrel/Klopidogrel) + Antikoagulan (UFH/Enoksaparin) + Statin Intensitas Tinggi (Atorvastatin 80 mg)** (+ Nitrogliserin bila nyeri & bukan RV infark/pengguna PDE-5i!)
+  - **Kunci Jawaban: E** — Uji DETO2X membuktikan oksigen rutin pada ACS dengan SpO2 ≥90% tidak bermanfaat (bahkan berpotensi vasokonstriksi koroner!).
 
-9. **(Preklinik)** Biomarker jantung **BAKU EMAS** yang paling sensitif dan spesifik untuk menegakkan diagnosis **Infark Miokard Akut (NSTEMI vs UAP)** (naik dalam 1–3 jam dengan *assay* modern!) adalah...
-  - A. Kadar CK-MB saja
-  - B. Kadar LDH dan AST
-  - C. Kadar Mioglobin
-  - D. ***High-Sensitivity Cardiac Troponin* (hs-cTnI atau hs-cTnT)** (diukur serial jam ke-0 dan ke-1/2 untuk melihat pola naik/turun akut!)
-  - E. Kadar D-dimer
-  - **Kunci Jawaban: D** — Kenaikan/penurunan dinamis *hs-Troponin* di atas persentil ke-99 membedakan NSTEMI (positif) dari Angina Tak Stabil / UAP (negatif).
+6. **(Preklinik)** Target laju denyut jantung istirahat (**Rate Control**) yang direkomendasikan pada sebagian besar pasien **AF stabil** (berdasarkan uji **RACE II, NEJM**!) adalah...
+  - A. Wajib ketat < 60 kali/menit
+  - B. **Lenient Rate Control: HR istirahat < 110 kali/menit** (menggunakan **Beta-Bloker** atau **Diltiazem/Verapamil** — ingat **HINDARI Diltiazem/Verapamil pada HFrEF!**)
+  - C. Target HR < 150 kali/menit
+  - D. Target HR < 40 kali/menit
+  - E. Hanya menggunakan Adenosin
+  - **Kunci Jawaban: B** — Uji RACE II membuktikan target HR <110/mnt sama amannya dengan <80/mnt dan lebih mudah dicapai.
 
-10. **(Preklinik)** Tujuh komponen huruf dalam **Skor $CHA_2DS_2-VASc$** (maksimal 9 poin) untuk stratifikasi risiko stroke pada AF adalah...
-  - A. Cough, Heart rate, Anemia, Diabetes, Syncope, dan Age
-  - B. Cancer, Hypertension, Asthma, DVT, dan Sex
-  - C. Cholesterol, HDL, Age, Diet, dan Smoking
-  - D. Creatinine, Hemoglobin, Albumin, dan INR
-  - E. **C**ongestive HF (1), **H**ypertension (1), **A**ge ≥ 75 (**2**), **D**iabetes (1), **S**troke/TIA (**2**), **V**ascular disease (1), **A**ge 65–74 (1), dan **S**ex category wanita (1)!
-  - **Kunci Jawaban: E** — Usia ≥75 th (2 poin) dan Riwayat Stroke/TIA (2 poin) adalah prediktor terkuat stroke pada AF.
+7. **(Preklinik)** Pasangan sadapan EKG dan arteri koroner penyebab (*culprit artery*) yang paling akurat pada **STEMI** adalah...
+  - A. **V1–V4 (Anterior) = LAD**; **II, III, aVF (Inferior) = RCA (~80%)**; **I, aVL, V5–V6 (Lateral) = LCx**!
+  - B. V1–V4 = RCA; II, III, aVF = LAD
+  - C. I, aVL = RCA
+  - D. Semua STEMI disebabkan LCx
+  - E. V1–V2 = PDA
+  - **Kunci Jawaban: A** — Pemetaan sadapan EKG langsung memprediksi arteri koroner yang tersumbat.
+
+8. **(Preklinik)** Tiga **KONTRAINDIKASI MUTLAK** pemberian **Terapi Fibrinolitik (Alteplase/Tenekteplase)** pada STEMI meliputi...
+  - A. Usia 65 tahun dan hipertensi terkontrol
+  - B. Diabetes melitus tipe 2
+  - C. **Riwayat Perdarahan Intrakranial (ICH) kapan pun, Stroke Iskemik dalam 3 bulan terakhir, Curiga Diseksi Aorta, Perdarahan aktif, atau Tumor/AVM intrakranial!**
+  - D. Riwayat asma ringan
+  - E. Riwayat operasi apendektomi 10 tahun lalu
+  - **Kunci Jawaban: C** — Selalu cek daftar kontraindikasi mutlak sebelum memberikan fibrinolitik STEMI!
+
+9. **(Preklinik)** Komponen skor **$CHA_2DS_2-VASc$** yang masing-masing bernilai **2 POIN** (bukan 1 poin!) adalah...
+  - A. Hipertensi dan Diabetes
+  - B. Gagal Jantung dan Penyakit Vaskular
+  - C. Jenis kelamin wanita dan Usia 65–74 th
+  - D. **Usia ≥ 75 tahun (2 poin)** dan **Riwayat Stroke / TIA / Tromboemboli sebelumnya (2 poin)**!
+  - E. Merokok dan Obesitas
+  - **Kunci Jawaban: D** — $A_2$ (Age ≥75) dan $S_2$ (Stroke/TIA) masing-masing bernilai 2 poin.
+
+10. **(Preklinik)** Pilihan terapi **NON-FARMAKOLOGIS** pencegahan stroke pada pasien **AF** dengan skor $CHA_2DS_2-VASc$ tinggi yang memiliki **KONTRAINDIKASI jangka panjang Antikoagulasi Oral** (mis. perdarahan otak CAA atau perdarahan GI rekuren tak terkontrol!) adalah...
+  - A. Aspirin 80 mg tunggal saja
+  - B. Pemasangan IVC filter
+  - C. Operasi CABG
+  - D. Pemasangan Pacu Jantung
+  - E. **Penutupan Apendiks Atrium Kiri Perkutan (*Left Atrial Appendage Occlusion* / Perangkat *Watchman*)** (karena > 90% trombus AF berasal dari LAA!)
+  - **Kunci Jawaban: E** — *Watchman* (LAAO) adalah alternatif antikoagulasi jangka panjang pada AF berisiko perdarahan tinggi.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 58 tahun datang ke IGD RS berfasilitas Cath Lab dengan nyeri dada substernal berat 90 menit menjalar ke lengan kiri dan keringat dingin; EKG menunjukkan **elevasi ST 4 mm di V1–V4 (STEMI Anterior)**. Tata laksana segera paling tepat adalah...
-  - A. Berikan Alteplase IV dulu lalu tunggu 24 jam
-  - B. **Berikan Aspirin kunyah 160–325 mg + Inhibitor P2Y12 (Tikagrelor/Prasugrel/Klopidogrel) + Antikoagulan (UFH IV) + Statin intensitas tinggi**, dan **aktifkan Cath Lab SEGERA untuk Primary PCI dengan target *Door-to-Balloon* ≤ 90 menit**!
-  - C. Observasi dan tunggu hasil troponin 3 jam lagi sebelum tindakan
-  - D. Berikan Diltiazem IV
-  - E. Pulangkan bila nyeri berkurang dengan nitrat
-  - **Kunci Jawaban: B** — Primary PCI <90 menit + DAPT + UFH + Statin adalah standar emas STEMI.
+11. **(Klinik)** Pria 58 th datang ke IGD RS dengan fasilitas Cath Lab 24 jam karena nyeri dada kiri berat menjalar ke rahang 1 jam lalu; EKG menunjukkan **Elevasi ST 4 mm di V1–V4 (STEMI Anterior)**, SpO2 96%, TD 134/82 mmHg. Tata laksana segera adalah...
+  - A. Berikan Fibrinolitik Alteplase IV lalu observasi
+  - B. **Berikan Aspirin kunyah 325 mg + Inhibitor P2Y12 (Tikagrelor/Prasugrel) + Heparin IV + Atorvastatin 80 mg, dan SEGERA aktivasi Cath Lab untuk Primary PCI (*Door-to-Balloon* ≤ 90 menit)!** (Tidak perlu oksigen karena SpO2 96%!)
+  - C. Tunggu hasil Troponin keluar 2 jam lagi baru ke Cath Lab
+  - D. Berikan Verapamil IV
+  - E. Pulangkan dengan Nitrat
+  - **Kunci Jawaban: B** — Primary PCI ≤90 menit + DAPT + Heparin adalah standar emas STEMI!
 
-12. **(Klinik)** Pria 69 tahun dengan hipertensi dan DM tipe 2 datang dengan berdebar ringan 1 minggu; TD 134/82 mmHg (stabil), EKG menunjukkan **AF dengan HR 132/menit**, ekokardiografi LVEF 58% tanpa kelainan katup ($CHA_2DS_2-VASc = 3$). Dua pilar terapi oral lini pertama yang tepat adalah...
-  - A. **Antikoagulasi Oral DOAC (mis. Apiksaban 5 mg 2×/hari atau Rivaroksaban 20 mg 1×/hari)** untuk pencegahan stroke DITAMBAH **Kendali Laju (Beta-bloker: Bisoprolol/Metoprolol, atau Diltiazem)** target HR < 110/menit!
-  - B. Aspirin 80 mg tunggal untuk mencegah stroke
-  - C. Langsung kardioversi elektrik hari ini tanpa TEE maupun antikoagulasi
-  - D. Berikan Warfarin + Aspirin + Klopidogrel bersamaan
-  - E. Tidak perlu obat apa pun
-  - **Kunci Jawaban: A** — $CHA_2DS_2-VASc = 3$ → wajib **DOAC** + kendali laju (Beta-bloker/Diltiazem).
+12. **(Klinik)** Pria 68 th hipertensi & DM datang kontrol rutin; EKG menunjukkan **AF dengan HR 94/menit** (stabil, durasi > 2 minggu), $CHA_2DS_2-VASc = 3$ (usia ≥65, HTN, DM), fungsi ginjal baik, tanpa MS/katup mekanik. Terapi pencegahan stroke lini pertama adalah...
+  - A. **Mulai Antikoagulan Oral DOAC (Apiksaban, Rivaroksaban, Dabigatran, atau Edoksaban)**!
+  - B. Cukup berikan Aspirin 80 mg saja (SALAH — Aspirin tidak lagi direkomendasikan untuk cegah stroke AF!)
+  - C. Tidak perlu antikoagulan
+  - D. Kardioversi elektrik hari ini tanpa TEE/antikoagulasi
+  - E. Berikan Klopidogrel tunggal
+  - **Kunci Jawaban: A** — $CHA_2DS_2-VASc = 3$ pada pria = indikasi kuat **DOAC**!
 
-13. **(Klinik)** Pasien **STEMI Inferior (elevasi ST II, III, aVF)** dengan **elevasi ST di V4R (Infark RV)** tiba-tiba TD-nya jatuh ke **78/50 mmHg** dengan paru BERSIH tanpa ronki dan JVP tinggi setelah diberi nitrogliserin sublingual oleh klinik sebelumnya. Tindakan segera di IGD adalah...
-  - A. Berikan Furosemid 80 mg IV
-  - B. Tambahkan Nitrogliserin IV
-  - C. Berikan Morfin 4 mg IV
-  - D. **Hentikan semua Nitrat, berikan bolus cairan NaCl 0,9% hati-hati (250–500 mL)** untuk memulihkan *preload* RV (pantau paru!), dan **segera bawa ke Primary PCI (reperfusi RCA)**!
-  - E. Lakukan perikardiosentesis
-  - **Kunci Jawaban: D** — Infark RV sangat *preload-dependent* → stop nitrat + bolus cairan hati-hati + Primary PCI!
+13. **(Klinik)** Pria 60 th dengan **STEMI Inferior (II, III, aVF)** datang dengan **TD 78/50 mmHg, JVP meningkat tinggi, namun auskultasi paru 100% BERSIH**, dan EKG sadapan kanan **V4R menunjukkan Elevasi ST 2 mm** (**Infark Ventrikel Kanan**). Tindakan hemodinamik segera yang **BENAR** adalah...
+  - A. Berikan Nitrogliserin sublingual + Furosemid 80 mg IV
+  - B. Berikan Morfin 10 mg IV
+  - C. Berikan Metoprolol IV
+  - D. **HINDARI Nitrat & Diuretik! Berikan Bolus Cairan NaCl 0,9% IV hati-hati untuk mengisi *preload* RV** + **Primary PCI segera!**
+  - E. Berikan Adenosin
+  - **Kunci Jawaban: D** — RV Infarction = *Preload-dependent* → Bolus NaCl 0,9% IV + NO Nitrat!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **AF** yang sudah terbukti bebas kelainan katup namun berisiko perdarahan mayor sangat tinggi (mis. riwayat ICH / Angiopati Amiloid Serebral / perdarahan GI berulang) sehingga **KONTRAINDIKASI terhadap antikoagulan jangka panjang**, prosedur intervensi non-farmakologis alternatif untuk mencegah stroke kardioemboli adalah...
-  - A. Pemasangan filter IVC
-  - B. Operasi ganti katup mitral
-  - C. ***Percutaneous Left Atrial Appendage Occlusion* (LAAO — perangkat *Watchman / Amulet*)** (karena > 90% trombus pada AF non-valvular terbentuk di *Left Atrial Appendage*!)
-  - D. Pemasangan Pacu Jantung Permanen
-  - E. Pemasangan IABP
-  - **Kunci Jawaban: C** — Penutupan LAA (*Watchman/Amulet*) adalah alternatif kelas IIa bagi pasien AF yang tidak dapat minum antikoagulan jangka panjang.
+14. **(PPDS)** Pada pasien **Fibrilasi Atrium (AF) Awitan Baru (< 1 tahun)** dengan komorbiditas kardiovaskular (uji **EAST-AFNET 4, NEJM 2020**), strategi apakah yang terbukti secara signifikan menurunkan kematian kardiovaskular & stroke dibandingkan *Rate Control* biasa?
+  - A. Hanya Digoksin dosis tinggi
+  - B. Menghentikan semua antikoagulan setelah irama sinus
+  - C. **Strategi *Early Rhythm Control* (Kendali Irama Dini menggunakan Obat Antiaritmia atau Ablasi Kateter Isolasi Vena Pulmonalis [PVI])**, sambil **TETAP melanjutkan Antikoagulasi Oral sesuai $CHA_2DS_2-VASc$!**
+  - D. Pemasangan Pacu Jantung rutin
+  - E. Operasi Maze terbuka pada semua pasien
+  - **Kunci Jawaban: C** — Uji **EAST-AFNET 4** mendorong strategi *Early Rhythm Control* (terutama **Ablasi Kateter PVI**) pada AF dini!
 
-15. **(PPDS)** Pada pasien **Fibrilasi Atrium awitan baru (< 1 tahun)** dengan komorbiditas kardiovaskular (usia >75, hipertensi, DM, HF, riwayat stroke), hasil uji klinis monumental **EAST-AFNET 4 (NEJM)** mengubah paradigma lama AFFIRM dengan membuktikan bahwa...
-  - A. Kendali laju selalu jauh lebih baik dari kendali irama di semua pasien
-  - B. Ablasi kateter dilarang pada AF paroksismal
-  - C. Antikoagulasi dapat dihentikan permanen begitu irama sinus kembali
-  - D. Digoksin adalah terapi terbaik kendali irama
-  - E. **Strategi Kendali Irama DINI (*Early Rhythm Control*: obat antiaritmia atau Ablasi Kateter Isolasi Vena Pulmonalis [PVI])** secara signifikan **menurunkan kematian kardiovaskular dan stroke** dibanding kendali laju biasa (sambil **TETAP melanjutkan antikoagulasi sesuai skor $CHA_2DS_2-VASc$**)!
-  - **Kunci Jawaban: E** — Uji EAST-AFNET 4 mendorong strategi *Early Rhythm Control* (termasuk Ablasi PVI dini pada AF simtomatik / AF + HFrEF [uji CASTLE-AF]!).
+15. **(PPDS)** Pada pasien **STEMI / NSTEMI** yang mengalami **Fibrilasi Atrium (AF)** dan baru saja dipasang **Stent Koroner (PCI)**, bagaimana durasi **Triple Therapy (DOAC + Aspirin + Klopidogrel)** modern (uji **AUGUSTUS, NEJM**) untuk meminimalkan perdarahan berat?
+  - A. Triple Therapy penuh selama 2 tahun
+  - B. Hentikan DOAC dan pakai Aspirin saja
+  - C. Warfarin + Prasugrel + Aspirin 1 tahun
+  - D. Tidak perlu antiplatelet setelah stent
+  - E. **Triple Therapy (DOAC + Aspirin + Klopidogrel) hanya SINGKAT (≤ 1 minggu – 1 bulan), lalu HENTIKAN ASPIRIN dan lanjutkan Dual Therapy (DOAC + Klopidogrel) hingga 12 bulan**, lalu DOAC tunggal seumur hidup!
+  - **Kunci Jawaban: E** — Uji **AUGUSTUS** menetapkan **DOAC + Klopidogrel** (menghentikan Aspirin dini!) untuk memangkas perdarahan mayor pada AF + PCI!
 
 ## Referensi
 
-[^1]: ESC 2023 Guidelines for the Management of Acute Coronary Syndromes (ACS).
+[^1]: ESC 2023 & ACC/AHA Guidelines for the Management of Acute Coronary Syndromes (ACS).
 [^2]: ACC/AHA 2023 & ESC 2024 Guidelines for the Diagnosis and Management of Atrial Fibrillation (AF).
