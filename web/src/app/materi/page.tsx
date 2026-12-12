@@ -12,7 +12,7 @@ const FOCUS_SUMMARY: Record<string, string> = {
     "Anatomi, histologi, fisiologi, biokimia, biologi molekuler, mikrobiologi, parasitologi, imunologi, farmakologi, dan patologi dasar.",
   "bedah-gawat-darurat":
     "Akut abdomen, trauma ATLS, luka bakar, bedah elektif, syok, toksikologi, dan kegawatdaruratan lintas sistem.",
-  dermatologi:
+  intergumen:
     "Lesi eksematosa, papuloskuamosa, vesikobulosa, infeksi kulit, pigmentasi, tumor kulit, dan reaksi obat berat.",
   endokrinologi:
     "Diabetes melitus, sindrom metabolik, tiroid, hipofisis, adrenal, paratiroid, MEN, gonad, dan nutrisi klinis.",
