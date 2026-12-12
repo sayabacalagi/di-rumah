@@ -88,6 +88,30 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Penilaian derajat, resusitasi luka bakar, serta luka robek dan kontusio.",
   "manifestasi kulit penyakit sistemik":
     "Sklerosis sistemik, lupus eritematosus sistemik, dan dermatomyositis.",
+  "nyeri dada & sindrom koroner":
+    "Sindrom koroner akut (STEMI, NSTEMI, UAP), penyakit jantung iskemik kronis, nyeri dada non-kardiak, dan diseksi aorta akut.",
+  "gagal jantung":
+    "Gagal jantung akut, gagal jantung kronik (HFrEF, HFpEF, HFmrEF), gagal jantung kiri-kanan, dan edema paru kardiogenik.",
+  "hipertensi":
+    "Hipertensi primer, hipertensi sekunder, serta kegawatdaruratan hipertensi emergensi dan urgensi.",
+  "aritmia":
+    "Takiaritmia supraventrikular dan ventrikular, bradiaritmia, blok AV, hingga sindrom aritmia khusus.",
+  "penyakit katup jantung":
+    "Stenosis dan regurgitasi katup mitral, aorta, trikuspid, serta pulmonal.",
+  "penyakit miokardium & perikardium":
+    "Kardiomiopati, miokarditis akut, perikarditis akut-konstriktif, dan tamponade jantung.",
+  "penyakit vaskular":
+    "Aneurisma aorta abdominalis, DVT, penyakit arteri perifer, emboli paru, koarktasio aorta, dan vaskulitis besar.",
+  "penyakit jantung kongenital dewasa":
+    "Tetralogi Fallot, VSD, ASD, PDA, dan transposisi arteri besar pada dewasa.",
+  "endokarditis & infeksi jantung":
+    "Endokarditis infektif dan non-infektif beserta pendekatan diagnostiknya.",
+  "sinkop & keluhan terkait":
+    "Evaluasi sinkop vasovagal, kardiogenik, situasional, dan presinkop.",
+  "syok":
+    "Pendekatan klinis syok kardiogenik, septik, hipovolemik, obstruktif, dan anafilaktik.",
+  "intoksikasi kardiovaskular":
+    "Penanganan intoksikasi digoksin dan overdosis beta blocker.",
 };
 
 const SKDI_PRIORITY = [
@@ -125,6 +149,18 @@ const SKDI_PRIORITY = [
   "ulkus & nodul",
   "luka bakar",
   "manifestasi kulit",
+  "nyeri dada & sindrom koroner",
+  "gagal jantung",
+  "hipertensi",
+  "aritmia",
+  "penyakit katup jantung",
+  "penyakit miokardium & perikardium",
+  "penyakit vaskular",
+  "penyakit jantung kongenital dewasa",
+  "endokarditis & infeksi jantung",
+  "sinkop & keluhan terkait",
+  "syok",
+  "intoksikasi kardiovaskular",
 ];
 
 function getSkdiRank(name: string): number {
