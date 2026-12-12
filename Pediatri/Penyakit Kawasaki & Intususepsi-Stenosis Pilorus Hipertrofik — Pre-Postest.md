@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Penyakit Kawasaki & Intususepsi-Stenosis Pilorus Hipertrofik
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Penyakit Kawasaki (AHA) dan Kegawatdaruratan GI Bayi (Intususepsi & IHPS)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Penyakit Kawasaki (Aneurisma Koroner) serta Intususepsi & Stenosis Pilorus Hipertrofik (IHPS)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Kriteria klinis klasik **Penyakit Kawasaki** (Demam tinggi ≥ 5 hari DITAMBAH ≥ 4 dari 5 kriteria **CRASH**) adalah...
-  - A. **C**onjungtivitis bilateral non-purulen, **R**ash polimorfik, **A**denopati servikal unilateral ≥ 1,5 cm, **S**trawberry tongue / bibir merah pecah-pecah, dan **H**ands/feet edema-eritema (diikuti deskuamasi)!
-  - B. Demam, *Koplik's spots*, batuk, pilek, konjungtivitis
-  - C. Purpura bokong, artritis, nyeri perut, nefritis
-  - D. Demam, *sandpaper rash*, eksudat tonsil, ASTO+
-  - E. Demam, ruam muncul saat demam turun
-  - **Kunci Jawaban: A** — Komplikasi paling ditakuti dari Penyakit Kawasaki adalah **Aneurisma Arteri Koroner**!
+1. **(Preklinik)** Kriteria diagnosis **Penyakit Kawasaki** (**Demam ≥ 5 hari + ≥ 4 dari 5 CRASH**) beserta **terapi lini pertama wajib** untuk mencegah **Aneurisma Arteri Koroner** adalah...
+  - A. **C**onjunctivitis bilateral non-purulen, **R**ash, **A**denopati servikal unilateral ≥ 1,5 cm, **S**trawberry tongue/bibir pecah, **H**ands/feet bengkak-merah → **IVIG 2 g/kgBB IV dosis tunggal DITAMBAH ASPIRIN** (+ Ekokardiografi!)!
+  - B. Demam 2 hari + *sandpaper rash*; Amoksisilin
+  - C. Demam + *Koplik's spots*; Vitamin A
+  - D. Purpura bokong + artritis; suportif
+  - E. Demam + ruam pasca-demam turun; suportif
+  - **Kunci Jawaban: A** — IVIG 2 g/kg dalam ≤10 hari menurunkan risiko Aneurisma Arteri Koroner dari ~25% menjadi < 4%!
 
-2. **(Preklinik)** Perbedaan paling klasik antara **Intususepsi** dan **Stenosis Pilorus Hipertrofik (IHPS)** pada bayi berdasarkan usia, muntah/tinja, dan massa abdomen adalah...
-  - A. IHPS usia 18 bln dengan tinja *currant jelly*; Intususepsi usia 4 mgg muntah proyektil
-  - B. **Intususepsi**: usia **6–36 bulan**, nyeri kolik episodik (tarik lutut ke dada), **tinja *Currant Jelly***, massa sosis RUQ, USG ***Target Sign***; **IHPS**: bayi laki-laki **usia 3–6 minggu**, **muntah PROYEKTIL NON-BILIER (warna susu)**, tetap lapar, **massa *Olive* epigastrium**, dan **Alkalosis Metabolik Hipokloremik Hipokalemik**!
-  - C. Keduanya muntah berwarna hijau bilier
-  - D. Keduanya diterapi dengan IVIG + Aspirin
-  - E. IHPS diterapi dengan enema udara
-  - **Kunci Jawaban: B** — Hafalan wajib pediatri: **3–6 minggu muntah susu + *olive mass* + alkalosis = IHPS**; **6–36 bulan *currant jelly* + *target sign* = Intususepsi**!
+2. **(Preklinik)** Perbedaan paling klasik antara **Stenosis Pilorus Hipertrofik (IHPS)** dan **Intususepsi** berdasarkan usia, sifat muntah, dan kelainan lab/USG-nya adalah...
+  - A. IHPS usia 2 tahun dengan tinja *currant jelly*
+  - B. **IHPS**: bayi **3–6 minggu**, **muntah PROYEKTIL NON-BILIER (putih susu)**, *hungry vomiter*, **Alkalosis Metabolik Hipokloremik Hipokalemik**, massa *olive*; **Intususepsi**: balita **6–36 bulan**, nyeri kolik hebat menarik lutut ke dada, **tinja *Currant Jelly***, USG ***Target Sign***!
+  - C. Intususepsi selalu menyebabkan alkalosis hipokloremik
+  - D. IHPS diterapi dengan enema udara
+  - E. Intususepsi diterapi dengan Piloromiotomi Ramstedt
+  - **Kunci Jawaban: B** — 3–6 minggu + muntah susu proyektil + Alkalosis Hipokloremik = **IHPS**; 6–36 bulan + kolik + *Currant Jelly* + *Target Sign* = **Intususepsi**!
 
-3. **(Preklinik)** Terapi **LINI PERTAMA standar emas** untuk **Penyakit Kawasaki** (harus dimulai dalam **≤ 10 HARI pertama demam** untuk menekan risiko Aneurisma Koroner dari 25% menjadi < 5%!) adalah...
-  - A. Amoksisilin 10 hari + Parasetamol
-  - B. Prednison tunggal tanpa IVIG
-  - C. **IVIG (*Intravenous Immunoglobulin* 2 g/kgBB infus tunggal) DITAMBAH Aspirin** (dosis antiinflamasi awal lalu dosis antiplatelet rendah 3–5 mg/kg/hari) + **Ekokardiografi**!
-  - D. Asiklovir IV
-  - E. Vankomisin IV
-  - **Kunci Jawaban: C** — Penyakit Kawasaki adalah salah satu dari sedikit kondisi di mana **Aspirin** tetap direkomendasikan pada anak!
+3. **(Preklinik)** Aturan urutan penatalaksanaan **MUTLAK** pada bayi dengan **Stenosis Pilorus Hipertrofik (IHPS)** sebelum masuk kamar operasi **Piloromiotomi Ramstedt** adalah...
+  - A. Langsung operasi cito dalam 30 menit saat masih dehidrasi & alkalosis berat (DILARANG — IHPS adalah emergensi MEDIS, bukan bedah cito!)
+  - B. Berikan susu formula penuh dulu sebelum dibius
+  - C. **KOREKSI DEHIDRASI & ALKALOSIS METABOLIK HIPOKLOREMIK HIPOKALEMIK TERLEBIH DAHULU dengan cairan IV (NaCl 0,9% + KCl)** hingga elektrolit & bikarbonat normal, **BARU lakukan Piloromiotomi Ramstedt!**
+  - D. Lakukan enema barium dulu
+  - E. Berikan IVIG
+  - **Kunci Jawaban: C** — IHPS bukan emergensi bedah cito — **resusitasi cairan & koreksi elektrolit DULU** mencegah apnea pascaanestesi!
 
-4. **(Preklinik)** Terapi **LINI PERTAMA non-bedah** (sekaligus diagnostik!) pada bayi dengan **Intususepsi yang STABIL dan TANPA tanda peritonitis/perforasi** adalah...
-  - A. Langsung laparotomi reseksi usus pada semua bayi
-  - B. Pemberian antibiotik siprofloksasin 5 hari
-  - C. Piloromiotomi Ramstedt
-  - D. **Reduksi Enema Udara (*Pneumatic Enema*) atau Enema Hidrostatik Salin terpandu USG/fluoroskopi** (berhasil pada > 80–90% kasus! Operasi hanya bila gagal enema atau ada perforasi/peritonitis!)
-  - E. Observasi di rumah
-  - **Kunci Jawaban: D** — Enema udara/salin aman dan kuratif pada mayoritas Intususepsi stabil.
+4. **(Preklinik)** Terapi diagnostik sekaligus terapeutik **LINI PERTAMA** pada anak dengan **Intususepsi** yang hemodinamiknya stabil dan **TANPA tanda perforasi/peritonitis** adalah...
+  - A. Langsung laparotomi reseksi usus pada 100% anak
+  - B. Observasi saja tanpa tindakan
+  - C. Antibiotik seftriakson 7 hari
+  - D. **Reduksi Enema Non-Operatif (*Pneumatic / Air Enema* atau *Hydrostatic Saline Enema*)** (berhasil > 80–90% tanpa perlu operasi! — operasi hanya bila gagal enema atau ada perforasi/peritonitis!)!
+  - E. Piloromiotomi Ramstedt
+  - **Kunci Jawaban: D** — Enema udara/salin menyembuhkan mayoritas Intususepsi tanpa operasi.
 
-5. **(Preklinik)** Aturan emas urutan tata laksana pada bayi dengan **Stenosis Pilorus Hipertrofik (IHPS)** sebelum masuk kamar operasi (**Piloromiotomi Ramstedt**) adalah...
-  - A. Langsung operasi cito di jam pertama sebelum pasang infus (SALAH — IHPS adalah **emergensi MEDIS, BUKAN emergensi bedah cito!**)
-  - B. Berikan natrium bikarbonat IV
-  - C. Berikan furosemid IV
-  - D. Berikan eritromisin oral (justru faktor risiko IHPS!)
-  - E. **RESUSITASI CAIRAN IV (NaCl 0,9% + KCl) dan KOREKSI TOTAL Alkalosis Metabolik Hipokloremik Hipokalemik TERLEBIH DAHULU**, baru setelah elektrolit & bikarbonat normal lakukan **Piloromiotomi Ramstedt**!
-  - **Kunci Jawaban: E** — Mengoperasi bayi IHPS saat masih alkalosis berat & hipokalemia berisiko tinggi memicu apnea pascaanestesi!
+5. **(Preklinik)** Komplikasi jantung paling ditakuti dari **Penyakit Kawasaki** (yang memicu Infark Miokard pada anak!) beserta jadwal **Ekokardiografi** standarnya adalah...
+  - A. Stenosis Mitral Reumatik
+  - B. Tamponade TB
+  - C. Tetralogi Fallot
+  - D. Koarktasio Aorta
+  - E. **Dilatasi / Aneurisma Arteri Koroner** → wajib **Ekokardiografi saat diagnosis, 1–2 minggu, dan 6–8 minggu** (dan tunda vaksin hidup MMR/Varisela selama **11 bulan pasca-IVIG**!)
+  - **Kunci Jawaban: E** — Ingat: **Tunda vaksin hidup (MMR/Varisela) selama 11 bulan setelah pemberian IVIG dosis tinggi** pada Kawasaki!
 
-6. **(Preklinik)** Temuan **USG Abdomen** patognomonik pada **Intususepsi** vs **IHPS** secara berturut-turut adalah...
-  - A. *Double bubble* (Intususepsi); *Triangular cord* (IHPS)
-  - B. ***Target Sign / Donut Sign*** (Intususepsi); dan **penebalan otot pilorus ≥ 3 mm + panjang kanal pilorus ≥ 15–16 mm** (IHPS)!
-  - C. *Coffee bean* untuk keduanya
-  - D. *Whirlpool sign* untuk keduanya
-  - E. *Keyhole sign* untuk keduanya
-  - **Kunci Jawaban: B** — USG adalah modalitas pencitraan lini pertama bebas radiasi untuk Intususepsi maupun IHPS.
+6. **(Preklinik)** Faktor risiko obat antibiotik yang terkenal meningkatkan risiko **Stenosis Pilorus Hipertrofik (IHPS)** bila diberikan pada **bayi baru lahir < 2–4 minggu** adalah...
+  - A. Amoksisilin
+  - B. **Eritromisin oral** (makrolida — alasan mengapa **Azitromisin** lebih dipilih bila bayi <1 bln butuh terapi/profilaksis Pertusis!)
+  - C. Gentamisin
+  - D. Sefotaksim
+  - E. Ampisilin
+  - **Kunci Jawaban: B** — Eritromisin pada neonatus <2–4 minggu meningkatkan risiko IHPS hingga 8× lipat!
 
-7. **(Preklinik)** Penggunaan **antibiotik makrolida** pada neonatus usia < 2 minggu yang secara klasik diketahui meningkatkan risiko timbulnya **IHPS** adalah...
-  - A. **Eritromisin (dan Azitromisin)**
-  - B. Amoksisilin
-  - C. Seftriakson
-  - D. Gentamisin
-  - E. Vankomisin
-  - **Kunci Jawaban: A** — Eritromisin oral pada 2 minggu pertama kehidupan meningkatkan risiko IHPS hingga 8× lipat.
+7. **(Preklinik)** Tanda klinis neurologis unik yang sering menjadi gejala menonjol pada bayi dengan **Intususepsi** (terkadang menipu dokter mengira meningitis/keracunan!) adalah...
+  - A. **Episode LETARGI / mengantuk ekstrem yang bergantian dengan episode menangis kesakitan hebat**!
+  - B. Kaku kuduk dan *Brudzinski* (+)
+  - C. Ataksia berjalan
+  - D. Ptosis bilateral
+  - E. Kejang absans
+  - **Kunci Jawaban: A** — Bayi tiba-tiba letargi berat bergantian nangis kesakitan menarik lutut = curigai **Intususepsi**!
 
-8. **(Preklinik)** Jadwal penundaan **vaksinasi hidup (MMR / MR / Varisela)** pada anak yang baru saja mendapatkan terapi **IVIG dosis tinggi (2 g/kgBB)** untuk **Penyakit Kawasaki** adalah...
-  - A. Boleh divaksin MMR besok pagi
-  - B. Tunda 2 minggu saja
-  - C. **Tunda selama 11 BULAN pasca-IVIG** (karena antibodi pasif di dalam IVIG akan menetralisir virus vaksin hidup MMR/Varisela sehingga vaksin menjadi tidak efektif!)
-  - D. Dilarang vaksin seumur hidup
-  - E. Hanya vaksin BCG yang ditunda
-  - **Kunci Jawaban: C** — Ingat: **Pasca-IVIG 2 g/kgBB (Kawasaki) → tunda vaksin MMR & Varisela selama 11 bulan**!
+8. **(Preklinik)** Tiga kelainan laboratorium klasik pendukung pada **Penyakit Kawasaki** (sangat membantu pada *Incomplete Kawasaki*!) adalah...
+  - A. Pansitopenia berat dan retikulosit 0%
+  - B. Hipokalsemia dan hiperfosfatemia
+  - C. **Trombositosis reaktif mencolok (sering > 500.000–1.000.000/µL di minggu ke-2!), LED/CRP sangat tinggi, leukositosis, dan Piuria Steril!**
+  - D. Alkalosis hipokloremik
+  - E. Komplemen C3 rendah
+  - **Kunci Jawaban: C** — Demam ≥5 hari + Trombositosis + Piuria Steril + CRP tinggi = sangat mendukung Penyakit Kawasaki!
 
-9. **(Preklinik)** Tanda klinis *pathologic lead point* pada **Intususepsi** yang terjadi secara atipikal pada **anak usia lebih TUA (> 3–5 tahun)** — dua penyebab terseringnya adalah...
-  - A. Fibrosis kistik dan asma
-  - B. Atresia duodenum dan Hirschsprung
-  - C. Sinusitis dan OMA
-  - D. **Divertikulum Meckel, Polip usus, Vaskulitis IgA (HSP), atau Limfoma Burkitt usus**!
-  - E. Stenosis pilorus
-  - **Kunci Jawaban: D** — Pada bayi 6–36 bln, >90% intususepsi idiopatik (hiperplasia plak Peyer pascavirus); pada anak >3–5 th, cari *lead point*!
+9. **(Preklinik)** Jika **Intususepsi** terjadi pada **anak usia lebih besar (> 5 tahun) atau dewasa**, apa yang harus selalu dicurigai sebagai pemicunya (*Pathologic Lead Point*)?
+  - A. Hiperplasia plak Peyer viral biasa (ini tersering pada balita 6–36 bln!)
+  - B. Stenosis pilorus
+  - C. Atresia bilier
+  - D. **Divertikulum Meckel, Polip (Peutz-Jeghers), Vaskulitis IgA (HSP), atau Limfoma Burkitt usus!**
+  - E. Penyakit Hirschsprung
+  - **Kunci Jawaban: D** — Intususepsi di luar usia balita (6–36 bln) selalu curigai *pathologic lead point* (Meckel/Polip/HSP/Limfoma)!
 
-10. **(Preklinik)** Pencitraan jantung **WAJIB** dilakukan pada seluruh anak **Penyakit Kawasaki** saat diagnosis, minggu ke-2, dan minggu ke-6–8 untuk memantau komplikasi paling mematikan adalah...
-  - A. Foto polos toraks saja
-  - B. CT angiografi koroner rutin pada bayi
-  - C. Holter 24 jam
-  - D. Kateterisasi jantung hari ke-1
-  - E. **Ekokardiografi Transtorakal (menilai ukuran Z-score Arteri Koroner / Aneurisma Koroner)**!
-  - **Kunci Jawaban: E** — Ekokardiografi serial menentukan durasi terapi antiplatelet/antikoagulan pada Penyakit Kawasaki.
+10. **(Preklinik)** Mengapa **Aspirin** diperbolehkan pada **Penyakit Kawasaki** (meski umumnya dilarang pada anak karena Sindrom Reye!)?
+  - A. Karena anak Kawasaki kebal terhadap Sindrom Reye
+  - B. Karena Aspirin membunuh virus Kawasaki
+  - C. Karena Parasetamol tidak boleh pada Kawasaki
+  - D. Karena Aspirin mengobati stenosis pilorus
+  - E. **Karena manfaat antiinflamasi (fase akut) dan antiplatelet (dosis rendah 3–5 mg/kg/hari mencegah trombosis Aneurisma Koroner!) jauh melampaui risiko** (tetap berikan vaksin Influenza & hentikan sementara Aspirin bila anak terkena Influenza/Varisela aktif!)
+  - **Kunci Jawaban: E** — IVIG + Aspirin adalah satu-satunya pengecualian utama penggunaan Aspirin pada pediatri.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Anak 3 th demam tinggi **6 hari** tidak turun dengan amoksisilin, **kedua mata merah tanpa sekret, bibir merah pecah-pecah & lidah stroberi, ruam merah di badan, telapak tangan-kaki bengkak merah**, dan 1 KGB leher 2 cm (**Penyakit Kawasaki**). Terapi segera paling tepat adalah...
-  - A. Ganti antibiotik ke seftriakson IV
-  - B. **Segera berikan IVIG 2 g/kgBB infus tunggal + Aspirin oral**, dan lakukan **Ekokardiografi** (serta tunda vaksin MMR/Varisela 11 bulan)!
-  - C. Berikan Parasetamol saja
-  - D. Berikan Asiklovir IV
-  - E. Berikan Vitamin A 200.000 IU
-  - **Kunci Jawaban: B** — IVIG 2 g/kg + Aspirin <10 hari awitan mencegah Aneurisma Arteri Koroner!
+11. **(Klinik)** Anak laki-laki 3 th dibawa dengan **demam tinggi 39,5°C sudah 6 hari**, **kedua mata merah tanpa kotoran/nanah, bibir merah pecah-pecah & lidah stroberi, telapak tangan-kaki bengkak merah, ruam di badan, dan benjolan KGB leher kanan 2 cm** (**Penyakit Kawasaki**). Terapi segera paling tepat adalah...
+  - A. Berikan Amoksisilin 10 hari saja
+  - B. **SEGERA berikan IVIG 2 g/kgBB IV dosis tunggal DITAMBAH Aspirin oral + lakukan Ekokardiografi baseline** (dan tunda vaksin hidup MMR/Varisela 11 bulan)!
+  - C. Berikan Vitamin A 200.000 IU
+  - D. Observasi saja tanpa obat
+  - E. Berikan Asiklovir IV
+  - **Kunci Jawaban: B** — IVIG 2 g/kg + Aspirin + Ekokardiografi adalah protokol emas Penyakit Kawasaki!
 
-12. **(Klinik)** Bayi laki-laki 4 minggu dibawa karena 5 hari terakhir **muntah menyemprot kuat (*proyektil*) warna putih susu** tiap selesai menyusu, namun langsung menangis **lapar minta susu lagi**; teraba **benjolan seperti buah zaitun di epigastrium**, $Cl^-$ 86 mEq/L, $K^+$ 3,0 mEq/L, $HCO_3^-$ 32 mEq/L (**IHPS**). Langkah pertama yang **BENAR** adalah...
-  - A. **Puasakan (NPO), pasang infus NaCl 0,9% + KCl untuk mengoreksi dehidrasi & alkalosis hipokloremik hipokalemik TERLEBIH DAHULU**, baru jadwalkan **Piloromiotomi Ramstedt**!
-  - B. Langsung operasi cito sebelum koreksi elektrolit
+12. **(Klinik)** Bayi laki-laki usia **4 minggu** (anak pertama) dibawa karena 5 hari terakhir **selalu muntah menyemprot jauh (proyektil) berwarna putih susu setiap habis menyusu**, namun segera setelah muntah bayi langsung **menangis lapar ingin menyusu lagi**; lab: **$Cl^-$ 86, $K^+$ 3,0, $HCO_3^-$ 33 (Alkalosis Hipokloremik Hipokalemik)**, USG pilorus menebal 5 mm (**IHPS**). Urutan tata laksana yang **BENAR** adalah...
+  - A. **Puasakan (NPO), koreksi dehidrasi & alkalosis hipokloremik hipokalemik dengan infus NaCl 0,9% + KCl IV hingga elektrolit normal, BARU lakukan Operasi Piloromiotomi Ramstedt!**
+  - B. Langsung dorong ke kamar operasi jam ini juga sebelum koreksi elektrolit
   - C. Lakukan reduksi enema udara
-  - D. Ganti ke susu formula hidrolisat
-  - E. Berikan eritromisin
-  - **Kunci Jawaban: A** — Koreksi cairan & elektrolit dulu, baru Piloromiotomi Ramstedt!
+  - D. Ganti ke susu formula kedelai
+  - E. Berikan Eritromisin oral
+  - **Kunci Jawaban: A** — Koreksi elektrolit & dehidrasi DULU → baru Piloromiotomi Ramstedt!
 
-13. **(Klinik)** Bayi 10 bulan tiba-tiba menangis melengking kesakitan tiap 15 menit sambil menarik lutut ke perut, di antaranya tampak mengantuk; baru saja BAB **lendir bercampur darah merah gelap (*currant jelly*)**, perut tanpa defans muskular, USG tampak ***Target Sign*** (**Intususepsi stabil**). Tindakan lini pertama adalah...
-  - A. Berikan siprofloksasin 3 hari
-  - B. Laparotomi cito hari ini tanpa mencoba enema
-  - C. Berikan loperamid
-  - D. **Resusitasi cairan IV + Reduksi Enema Udara (*Pneumatic Enema*) terpandu fluoroskopi/USG**!
-  - E. Berikan IVIG
-  - **Kunci Jawaban: D** — Reduksi enema udara/salin adalah lini pertama Intususepsi stabil.
+13. **(Klinik)** Bayi 10 bulan dibawa ke IGD karena sejak pagi mengalami **serangan menangis kesakitan amat hebat sambil menekuk kedua lutut ke perut setiap 20 menit**, diselingi periode tampak sangat lemas mengantuk; baru saja BAB keluar **lendir bercampur darah merah gelap seperti selai kismis (*currant jelly*)**; perut tidak ada defans, USG menunjukkan ***Target Sign*** (**Intususepsi**). Tindakan lini pertama adalah...
+  - A. Observasi saja 24 jam
+  - B. Berikan antibiotik Siprofloksasin
+  - C. Langsung laparotomi reseksi usus
+  - D. **Resusitasi cairan IV dan SEGERA lakukan Reduksi Enema Udara (*Pneumatic Enema*) atau Enema Salin terpandu fluoroskopi/USG!**
+  - E. Lakukan Piloromiotomi
+  - **Kunci Jawaban: D** — Intususepsi stabil tanpa peritonitis = **Reduksi Enema Udara/Salin**!
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Penyakit Kawasaki yang RESISTEN IVIG** (demam tetap tinggi menetap > 36 jam setelah infus IVIG pertama selesai — risiko Aneurisma Koroner sangat tinggi!), tiga pilihan terapi lini kedua menurut **AHA** adalah...
-  - A. Amoksisilin, Azitromisin, dan Parasetamol
-  - B. Hanya Aspirin dosis ganda
-  - C. **Dosis kedua IVIG (2 g/kgBB), Kortikosteroid IV (Metilprednisolon pulse / Prednisolon), atau Infliksimab (anti-TNF-α)** (dan Siklosporin/Anakinra)!
-  - D. Operasi bypass koroner segera
-  - E. Warfarin tunggal
-  - **Kunci Jawaban: C** — IVIG kedua, steroid, atau Infliksimab adalah lini kedua Kawasaki resisten IVIG.
+14. **(PPDS)** Pada pasien **Penyakit Kawasaki Refrakter IVIG** (demam menetap/kambuh ≥ 36 jam setelah selesai infus IVIG pertama — berisiko tinggi Aneurisma Koroner!), tiga pilihan terapi lini kedua menurut **AHA** adalah...
+  - A. Amoksisilin + Azitromisin
+  - B. Parasetamol dosis ganda
+  - C. **Dosis ke-2 IVIG (2 g/kgBB), Kortikosteroid IV/oral (Metilprednisolon pulse / Prednisolon), atau Infliksimab (anti-TNF-α)**!
+  - D. Siklofosfamid tunggal
+  - E. Aspirin dosis 10×
+  - **Kunci Jawaban: C** — Dosis ke-2 IVIG, Steroid, atau Infliksimab menyelamatkan koroner pada Kawasaki refrakter IVIG.
 
-15. **(PPDS)** Kapan **Penyakit Kawasaki Inkomplit (Atipikal)** harus tetap dicurigai dan diterapi IVIG+Aspirin (terutama pada **bayi usia < 6–12 bulan** yang justru berisiko TERTINGGI mengalami Aneurisma Koroner!)?
-  - A. Hanya bila semua 5 kriteria CRASH lengkap
-  - B. Tidak pernah terjadi pada bayi < 1 tahun
-  - C. Hanya bila ada *Koplik's spots*
-  - D. Hanya bila ASTO positif
-  - E. **Bila demam tak terjelaskan ≥ 5 hari dengan hanya 2–3 kriteria CRASH**, disertai **CRP ≥ 3 mg/dL / LED ≥ 40** + ≥ 3 temuan lab suportif (**anemia, trombositosis > 450k, albumin < 3,0, ALT naik, piuria steril**) atau kelainan ekokardiografi!
-  - **Kunci Jawaban: E** — Bayi <6 bulan demam ≥5 hari + CRP/LED tinggi + piuria steril/trombositosis = curigai **Kawasaki Inkomplit** → Ekokardiografi & IVIG!
+15. **(PPDS)** Bila seorang anak **Penyakit Kawasaki** mengalami **Aneurisma Arteri Koroner Raksasa (*Giant Aneurysm* ≥ 8 mm / Z-score ≥ 10)**, terapi antitrombotik jangka panjang wajibnya adalah...
+  - A. Aspirin 80 mg tunggal saja
+  - B. Tidak perlu obat apa pun
+  - C. Hanya Vitamin E
+  - D. Hanya Klopidogrel tunggal
+  - E. **Aspirin dosis rendah DITAMBAH Antikoagulasi Sistemik (Warfarin target INR 2–3, LMWH, atau DOAC)** untuk mencegah trombosis koroner & Infark Miokard fatal!
+  - **Kunci Jawaban: E** — Aneurisma koroner raksasa (≥8 mm) membutuhkan **Aspirin + Antikoagulasi**!
 
 ## Referensi
 
 [^1]: AHA Scientific Statement: Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease.
-[^2]: APSA Clinical Practice Guidance: Intussusception & Infantile Hypertrophic Pyloric Stenosis (IHPS).
+[^2]: APSA / AAP Clinical Guidance: Intussusception & Infantile Hypertrophic Pyloric Stenosis (IHPS).

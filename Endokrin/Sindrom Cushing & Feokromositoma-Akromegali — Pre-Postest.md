@@ -6,135 +6,135 @@ updated: "2026-12"
 
 # Pre-Postest: Sindrom Cushing & Feokromositoma-Akromegali
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Sindrom Cushing, Feokromositoma, dan Akromegali** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Sindrom Cushing serta Feokromositoma & Akromegali** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Aturan farmakologi **MUTLAK PRAOPERASI** pada pasien **Feokromositoma** (7–14 hari sebelum operasi adrenalektomi!) untuk mencegah krisis hipertensi fatal adalah...
-  - A. **Berikan ALFA-BLOKER (Fenoksibenzamin atau Doksazosin) TERLEBIH DAHULU, BARU tambahkan BETA-BLOKER** bila takikardia — **DILARANG memberi Beta-Bloker sebelum Alfa-Bloker** (vasokonstriksi α tak terlawan memicu krisis hipertensi & edema paru fatal!)!
-  - B. Berikan Propranolol dulu selama 2 minggu baru Fenoksibenzamin
-  - C. Langsung operasi tanpa obat antihipertensi
-  - D. Berikan Kortikosteroid dosis tinggi
-  - E. Berikan Metimazol
-  - **Kunci Jawaban: A** — Hafalan wajib endokrin: **Feokromositoma = ALFA dulu, baru BETA** (A sebelum B)!
+1. **(Preklinik)** Aturan farmakologi **MUTLAK** persiapan praoperasi pada **Feokromositoma** (jika dibalik memicu **Krisis Hipertensi & Edema Paru Fatal**!) adalah...
+  - A. **BLOKADE ALFA TERLEBIH DAHULU (Fenoksibenzamin atau Doksazosin selama 7–14 hari + diet tinggi garam/cairan), BARU tambahkan BETA-BLOKER (Propranolol) bila takikardia!**
+  - B. Berikan Beta-Bloker dulu 7 hari baru Alfa-Bloker (FATAL — vasokonstriksi α tak terlawan!)
+  - C. Langsung operasi tanpa obat apa pun
+  - D. Berikan Kortikosteroid dosis tinggi saja
+  - E. Berikan Levotiroksin
+  - **Kunci Jawaban: A** — Hafalan emas endokrin bedah: **ALPHA before BETA** pada Feokromositoma!
 
-2. **(Preklinik)** Tiga tes **skrining lini pertama** untuk menegakkan **Hiperkortisolisme Endogen (Sindrom Cushing)** (pilih minimal 2 tes setelah menyingkirkan steroid eksogen!) adalah...
-  - A. Kortisol pagi acak saja
-  - B. **(1) Uji Supresi Deksametason 1 mg semalam (ODST)**, **(2) Kortisol Saliva Tengah Malam (*Late-Night Salivary Cortisol*)**, dan **(3) Kortisol Bebas Urin 24 jam (*24-hour UFC*)**!
-  - C. Tes stimulasi Cosyntropin
-  - D. Kadar Metanefrin plasma
-  - E. Kadar IGF-1 serum
-  - **Kunci Jawaban: B** — Kortisol pagi sewaktu tidak dipakai untuk skrining Cushing karena berfluktuasi tinggi.
-
-3. **(Preklinik)** Tes **skrining lini pertama PALING SENSITIF (> 97%)** untuk **Feokromositoma** adalah...
-  - A. Kadar adrenalin darah sewaktu
-  - B. Biopsi jarum halus adrenal (KONTRAINDIKASI!)
-  - C. **Metanefrin Bebas Plasma (*Plasma Free Metanephrines*) atau Metanefrin Terfraksinasi Urin 24 jam**!
+2. **(Preklinik)** Tiga tes **Skrining LINI PERTAMA** untuk menegakkan **Hiperkortisolisme (Sindrom Cushing Endogen)** (setelah menyingkirkan steroid eksogen — penyebab #1!) adalah...
+  - A. Kadar Kortisol pagi jam 8 acak 1 kali (TIDAK akurat!)
+  - B. **(1) *Overnight 1-mg Dexamethasone Suppression Test* (ODST 1 mg)**, **(2) Kortisol Saliva Tengah Malam (*Late-Night Salivary Cortisol*)**, dan **(3) Kortisol Bebas Urin 24 Jam (*24-h Urine Free Cortisol*)** (wajib ≥ 2 tes abnormal)!
+  - C. Tes Stimulasi Cosyntropin
   - D. Kadar Renin dan Aldosteron
-  - E. ODST 1 mg
-  - **Kunci Jawaban: C** — Metanefrin plasma/urin jauh lebih sensitif daripada katekolamin/VMA lama.
+  - E. Kadar IGF-1
+  - **Kunci Jawaban: B** — Begitu hiperkortisolisme tegak, cek **ACTH**: rendah (<5) = Tumor Adrenal (CT Adrenal); normal/tinggi (>20) = Hipofisis/Ektopik (MRI Hipofisis / HDDST / BIPSS)!
 
-4. **(Preklinik)** Langkah **skrining lini pertama** dan tes **konfirmasi BAKU EMAS** untuk menegakkan diagnosis **Akromegali** (adenoma hipofisis penghasil GH!) secara berturut-turut adalah...
-  - A. Kadar GH acak sewaktu; Foto polos tangan
-  - B. Kadar Prolaktin; CT kepala
-  - C. Kadar TSH; USG tiroid
-  - D. **Skrining: Kadar IGF-1 serum tinggi**; **Konfirmasi Baku Emas: Uji Toleransi Glukosa Oral (TTGO 75 g) — kadar GH GAGAL tersupresi (< 1 ng/mL)** → dilanjutkan **MRI Hipofisis**!
-  - E. Uji deprivasi air
-  - **Kunci Jawaban: D** — IGF-1 stabil sepanjang hari (GH acak tidak akurat karena pulsatil!); pada TTGO, glukosa normalnya menekan GH, namun pada Akromegali GH tetap tinggi!
+3. **(Preklinik)** Tes **Skrining LINI PERTAMA** dan tes **Konfirmasi BAKU EMAS** untuk menegakkan **Akromegali** (adenoma hipofisis penghasil GH!) secara berturut-turut adalah...
+  - A. Kadar GH acak siang hari; CT Kepala
+  - B. Kadar Prolaktin; Tes Deprivasi Air
+  - C. **Skrining #1: Kadar IGF-1 Serum meningkat tinggi** (stabil 24 jam!); **Konfirmasi Baku Emas: Uji Supresi Glukosa Oral (OGTT 75 g — kadar GH GAGAL tersupresi < 1 ng/mL!)** → MRI Hipofisis → **Reseksi Transsfenoidal**!
+  - D. ODST 1 mg; BIPSS
+  - E. Metanefrin plasma; MIBG scan
+  - **Kunci Jawaban: C** — IGF-1 (skrining) → OGTT gagal supresi GH (konfirmasi) → MRI Hipofisis → Reseksi Transsfenoidal!
 
-5. **(Preklinik)** Penyebab **PALING SERING secara keseluruhan** dari **Sindrom Cushing** di praktik klinik sehari-hari adalah...
-  - A. Karsinoma adrenal
-  - B. Tumor karsinoid paru
-  - C. Penyakit Cushing hipofisis (tersering untuk tipe ENDOGEN!)
-  - D. SCLC paru
-  - E. **Iatrogenik (penggunaan Kortikosteroid eksogen jangka panjang — termasuk jamu/krim steroid!)**!
-  - **Kunci Jawaban: E** — Selalu tanyakan riwayat steroid eksogen/jamu pegal linu sebelum melakukan *workup* Cushing endogen!
+4. **(Preklinik)** Pemeriksaan laboratorium **skrining LINI PERTAMA paling sensitif (~97–99%)** untuk menegakkan **Feokromositoma** adalah...
+  - A. Kadar Epinefrin serum acak
+  - B. Kadar VMA urin saja
+  - C. Kadar Kortisol pagi
+  - D. **Kadar Metanefrin Bebas Plasma (*Plasma Free Metanephrines*) atau Metanefrin Fraksionasi Urin 24 jam**!
+  - E. Kadar Kalsitonin
+  - **Kunci Jawaban: D** — Metanefrin bebas plasma/urin 24 jam adalah tes skrining paling sensitif untuk Feokromositoma.
 
-6. **(Preklinik)** Setelah hiperkortisolisme endogen terkonfirmasi pada **Sindrom Cushing**, pemeriksaan darah langkah berikutnya untuk membedakan **ACTH-Independen (Adenoma/Karsinoma Adrenal)** vs **ACTH-Dependen (Penyakit Cushing Hipofisis / Ektopik)** adalah...
-  - A. Tes Cosyntropin
-  - B. **Kadar ACTH Plasma**: **ACTH RENDAH/tersupresi** = kelainan primer di **ADRENAL** (lakukan CT Adrenal!); **ACTH TINGGI/normal** = **Hipofisis (Penyakit Cushing) atau Ektopik (SCLC)** (lakukan MRI Hipofisis / HDDST / IPSS)!
-  - C. Kadar IGF-1
-  - D. Kadar Metanefrin
-  - E. Kadar Renin
-  - **Kunci Jawaban: B** — Kadar ACTH memisahkan jalur Adrenal (ACTH↓) vs Hipofisis/Ektopik (ACTH↑).
+5. **(Preklinik)** Penyebab **KEMATIAN NOMOR SATU** pada pasien **Akromegali** yang tidak diobati (sehingga kontrol IGF-1/GH & skrining organ sangat penting!) adalah...
+  - A. Kanker tiroid
+  - B. Gagal ginjal akut
+  - C. Perdarahan otak
+  - D. Batu empedu
+  - E. **Penyakit Kardiovaskular (Kardiomiopati Akromegali, Hipertensi, & Aritmia)** (selain OSA, DM, CTS bilateral, & peningkatan risiko Polip/Kanker Kolon → wajib **Kolonoskopi**!)
+  - **Kunci Jawaban: E** — Akromegali = tangan/kaki/rahang membesar + kematian #1 Kardiovaskular + wajib skrining Kolonoskopi!
 
-7. **(Preklinik)** Terapi **definitif lini pertama** untuk **Akromegali** (dan terapi medis lini pertama bila tumor residu/inoperabel!) secara berturut-turut adalah...
-  - A. **Reseksi Bedah Transsfenoidal Adenoma Hipofisis**; terapi medis lini pertama pascabedah/residu: **Analog Somatostatin (Oktreotid LAR / Lanreotid)** (atau antagonis reseptor GH **Pegvisomant** / Kabergolin)!
-  - B. Kabergolin tunggal sebagai lini pertama semua akromegali (ini untuk Prolaktinoma!)
-  - C. Adrenalektomi bilateral
-  - D. Tiroidektomi total
-  - E. Kemoterapi sisplatin
-  - **Kunci Jawaban: A** — Berbeda dari Prolaktinoma (lini pertama obat Kabergolin), **Akromegali** lini pertamanya adalah **Bedah Transsfenoidal**!
+6. **(Preklinik)** Tanda klinis kulit dan otot yang **PALING SPESIFIK** membedakan **Sindrom Cushing** dari Obesitas biasa adalah...
+  - A. Berat badan naik 5 kg saja
+  - B. **Striae lebar (> 1 cm) berwarna UNGU (*violaceous striae*), kelemahan otot proksimal (sulit bangun dari kursi), kulit sangat tipis mudah memar (*ecchymoses*), dan pletora wajah!**
+  - C. Akantosis nigrikans di leher
+  - D. Jerawat ringan di dahi
+  - E. Edema ringan tungkai
+  - **Kunci Jawaban: B** — Striae ungu lebar >1 cm + miopati proksimal + mudah memar = sangat spesifik untuk Sindrom Cushing!
 
-8. **(Preklinik)** Tiga sindrom genetik herediter klasik yang paling sering berasosiasi dengan **Feokromositoma** (sehingga tes genetik kini direkomendasikan pada semua pasien Feokromositoma!) adalah...
+7. **(Preklinik)** Tiga kelas **terapi medis** untuk **Akromegali** apabila kadar IGF-1 tetap tinggi pascaoperasi transsfenoidal adalah...
+  - A. **Analog Somatostatin (Oktreotid LAR / Lanreotid — lini pertama medis!), Antagonis Reseptor GH (Pegvisomant), dan Agonis Dopamin (Kabergolin)**!
+  - B. PTU, Metimazol, dan Lugol
+  - C. Spironolakton dan Eplerenon
+  - D. Fenoksibenzamin dan Propranolol
+  - E. Alendronat dan Denosumab
+  - **Kunci Jawaban: A** — Oktreotid/Lanreotid (SRL) & Pegvisomant (GH receptor antagonist) menormalkan IGF-1 pada Akromegali pascaoperasi.
+
+8. **(Preklinik)** Prosedur invasif **BAKU EMAS** untuk membedakan **Penyakit Cushing (Adenoma Hipofisis ACTH+)** dari **Sindrom ACTH Ektopik (mis. Karsinoid Bronkus / SCLC)** bila MRI hipofisis normal/meragukan (< 6 mm) adalah...
+  - A. Biopsi hipofisis terbuka
+  - B. Adrenal Venous Sampling (AVS)
+  - C. ***Bilateral Inferior Petrosal Sinus Sampling* (BIPSS)** (mengukur rasio ACTH sinus petrosus : perifer — bila tinggi, pasti sumbernya Hipofisis!)!
+  - D. Pungsi lumbal
+  - E. EUS Pankreas
+  - **Kunci Jawaban: C** — BIPSS membedakan sumber ACTH Hipofisis vs Ektopik dengan akurasi ~95–98%.
+
+9. **(Preklinik)** Tiga sindrom genetik herediter klasik yang membawa risiko tinggi **Feokromositoma** (sehingga tes genetik direkomendasikan pada semua pasien Feokromositoma!) adalah...
   - A. Sindrom Down, Turner, dan Klinefelter
   - B. Sindrom Alport, Bartter, dan Gitelman
-  - C. **MEN 2A & 2B (mutasi *RET*), Penyakit von Hippel-Lindau (VHL), dan Neurofibromatosis Tipe 1 (NF1)** (serta mutasi gen ***SDHx***)!
-  - D. Sindrom Marfan dan EDS
-  - E. Sindrom Lynch dan FAP
-  - **Kunci Jawaban: C** — MEN 2 (*RET*), VHL, NF1, dan *SDHB/SDHD* adalah 4 penyebab genetik utama Feokromositoma.
+  - C. Sindrom Marfan dan EDS
+  - D. **MEN 2A / 2B (mutasi *RET*), Penyakit von Hippel-Lindau (*VHL*), dan Neurofibromatosis Tipe 1 (*NF1*)** (serta mutasi ***SDHB/SDHD***)!
+  - E. Sindrom Peutz-Jeghers
+  - **Kunci Jawaban: D** — Sekitar 30–40% Feokromositoma bersifat herediter (*RET, VHL, NF1, SDHx*)!
 
-9. **(Preklinik)** Dua penyebab **KEMATIAN TERSERING** jangka panjang pada pasien **Akromegali** yang tidak terkontrol adalah...
-  - A. Gagal ginjal dan sirosis hati
-  - B. Meningitis dan ensefalitis
-  - C. Perdarahan GI dan ulkus
-  - D. **Penyakit Kardiovaskular (Kardiomiopati hipertrofik/gagal jantung & hipertensi) dan Gagal Napas / OSA** (serta peningkatan risiko **Polip & Kanker Kolon** → wajib **Kolonoskopi** saat diagnosis!)
-  - E. Anemia aplastik
-  - **Kunci Jawaban: D** — Semua pasien baru Akromegali direkomendasikan menjalani **Kolonoskopi** skrining polip/kanker kolon!
-
-10. **(Preklinik)** Penyebab tersering **Sindrom Cushing Ektopik (ACTH sangat tinggi, onset cepat dengan HIPOKALEMIA berat & hiperpigmentasi tanpa *moon face* lama)** pada perokok adalah...
-  - A. Adenoma adrenal jinak
-  - B. Prolaktinoma
-  - C. Kanker tiroid papiler
-  - D. Kanker prostat
-  - E. **Kanker Paru Sel Kecil (*Small Cell Lung Cancer* / SCLC)** (dan tumor karsinoid bronkus)!
-  - **Kunci Jawaban: E** — Perokok + ACTH sangat tinggi + hipokalemia berat = Sindrom Cushing Ektopik (SCLC).
+10. **(Preklinik)** Obat penghambat steroidogenesis oral yang digunakan untuk menurunkan cepat kadar Kortisol pada **Sindrom Cushing berat inoperabel** atau persiapan praoperasi meliputi...
+  - A. Levotiroksin dan Liotironin
+  - B. Oktreotid tunggal
+  - C. Fenoksibenzamin
+  - D. Somatropin
+  - E. **Osilodrostat (inhibitor 11β-hidroksilase baru paling poten!), Ketokonazol, Metirapon, atau Mifepriston** (antagonis reseptor glukokortikoid untuk hiperglikemia Cushing)!
+  - **Kunci Jawaban: E** — Osilodrostat, Ketokonazol, dan Metirapon efektif menekan sintesis kortisol pada Sindrom Cushing.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 38 th datang dengan episode berdebar, keringat dingin deras, dan sakit kepala berdenyut mendadak; TD melonjak **216/124 mmHg**, **Metanefrin Bebas Plasma 8× ULN**, dan CT menunjukkan massa adrenal kanan 4 cm (**Feokromositoma**). Persiapan praoperasi yang **BENAR** adalah...
-  - A. Mulai Propranolol 40 mg hari ini lalu operasi besok
-  - B. **Mulai Alfa-Bloker (Fenoksibenzamin atau Doksazosin) selama 7–14 hari + diet tinggi garam/cairan**, baru tambahkan **Beta-Bloker** bila HR tetap tinggi, lalu lakukan **Adrenalektomi Laparoskopi**!
-  - C. Lakukan biopsi jarum halus massa adrenal dulu
-  - D. Berikan Labetalol tunggal hari ini & operasi besok
+11. **(Klinik)** Pria 42 th datang dengan episode berulang **sakit kepala berdenyut, jantung berdebar hebat, dan keringat dingin bercucuran** disertai lonjakan **TD 220/124 mmHg**; **Metanefrin Bebas Plasma 8× ULN**, CT abdomen menunjukkan massa adrenal kanan 4 cm (**Feokromositoma**). Persiapan obat praoperasi yang **WAJIB** adalah...
+  - A. Langsung berikan Propranolol 40 mg hari ini
+  - B. **Mulai Blokade Alfa terlebih dahulu (Fenoksibenzamin atau Doksazosin selama 7–14 hari + asupan garam/cairan cukup), BARU tambahkan Beta-Bloker bila takikardia**, lalu lakukan **Adrenalektomi Laparoskopi**!
+  - C. Lakukan biopsi jarum halus adrenal dulu
+  - D. Berikan Ketokonazol
   - E. Observasi saja
-  - **Kunci Jawaban: B** — Alfa-bloker 7–14 hari (+ hidrasi/garam) → Beta-bloker → Adrenalektomi adalah protokol keselamatan emas Feokromositoma!
+  - **Kunci Jawaban: B** — Alpha-blocker dulu (7–14 hari) → baru Beta-blocker → Adrenalektomi Laparoskopi!
 
-12. **(Klinik)** Pria 48 th datang karena cincin kawin dan sepatunya tidak lagi muat selama 5 tahun terakhir, rahang bawah maju (*prognatisme*), lidah membesar, dan tidur mendengkur berat; **IGF-1 sangat tinggi**, **GH gagal tersupresi pada TTGO**, dan MRI menunjukkan makroadenoma hipofisis 1,8 cm (**Akromegali**). Tata laksana utama adalah...
-  - A. **Reseksi Bedah Transsfenoidal** (oleh ahli bedah hipofisis berpengalaman) + **Kolonoskopi skrining** + evaluasi OSA/kardiologi (berikan **Oktreotid LAR / Lanreotid** bila IGF-1 tetap tinggi pascaoperasi!)
-  - B. Observasi saja
-  - C. Mulai Kabergolin tunggal tanpa evaluasi bedah
-  - D. Lakukan adrenalektomi
-  - E. Berikan Levotiroksin
-  - **Kunci Jawaban: A** — Bedah transsfenoidal + skrining kolon/jantung/OSA adalah standar emas Akromegali.
+12. **(Klinik)** Pria 48 th mengeluh **cincin kawinnya tidak muat lagi, ukuran sepatunya naik 2 nomor dalam 4 tahun, dagu makin maju (*prognathism*), dan lidahnya membesar**; **IGF-1 serum sangat tinggi**, dan pada **OGTT 75 g kadar GH gagal tersupresi**; MRI menunjukkan makroadenoma hipofisis 1,8 cm (**Akromegali**). Terapi lini pertama terbaik adalah...
+  - A. **Reseksi Bedah Transsfenoidal** (+ terapi medis Oktreotid/Lanreotid atau Pegvisomant bila IGF-1 tetap tinggi pascaoperasi, serta skrining **Kolonoskopi & Ekokardiografi**!)
+  - B. Mulai Kabergolin tunggal sebagai lini pertama makroadenoma GH
+  - C. Radioterapi kepala langsung hari pertama
+  - D. Mulai Fenoksibenzamin
+  - E. Observasi saja
+  - **Kunci Jawaban: A** — Reseksi Transsfenoidal adalah terapi lini pertama kuratif Akromegali.
 
-13. **(Klinik)** Wanita 36 th dengan *moon face*, punuk kerbau, **striae ungu lebar di perut**, dan DM baru; **ODST 1 mg gagal tersupresi** & **UFC 24 jam tinggi**, dan **ACTH plasma TINGGI**; MRI hipofisis menunjukkan mikroadenoma 6 mm (**Penyakit Cushing**). Terapi kuratif lini pertama adalah...
+13. **(Klinik)** Wanita 36 th datang dengan BB naik sentral, *moon face*, **striae ungu lebar di perut**, dan kelemahan paha; ia tidak minum steroid/jamu; **ODST 1 mg gagal tersupresi, Kortisol urin 24 jam 4× ULN**, **ACTH serum TINGGI (85 pg/mL)**, dan MRI menunjukkan mikroadenoma hipofisis 8 mm (**Penyakit Cushing**). Terapi kuratif lini pertamanya adalah...
   - A. Adrenalektomi bilateral segera
-  - B. Ketokonazol seumur hidup
-  - C. Radioterapi kepala hari pertama
-  - D. **Reseksi Bedah Transsfenoidal mikroadenoma hipofisis** (diikuti penggantian Hidrokortison sementara pascaoperasi karena kelenjar normal tersupresi!)
-  - E. Berikan Prednison
-  - **Kunci Jawaban: D** — Reseksi transsfenoidal adalah terapi kuratif lini pertama Penyakit Cushing.
+  - B. Ketokonazol seumur hidup tanpa operasi
+  - C. Radioterapi kepala langsung
+  - D. **Operasi Reseksi Adenoma Hipofisis Transsfenoidal**!
+  - E. Spironolakton
+  - **Kunci Jawaban: D** — Reseksi Transsfenoidal adalah terapi kuratif lini pertama Penyakit Cushing.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Sindrom Cushing ACTH-Dependen** di mana hasil **MRI Hipofisis tampak NORMAL / tidak jelas (< 6 mm)**, pemeriksaan invasif **BAKU EMAS** untuk membedakan **Penyakit Cushing Hipofisis** dari **Sekresi ACTH Ektopik** adalah...
-  - A. CT scan dada saja
-  - B. Pungsi lumbal
-  - C. ***Bilateral Inferior Petrosal Sinus Sampling* (BIPSS)** — rasio ACTH sinus petrosus : perifer **≥ 2 (basal) atau ≥ 3 (pasca-CRH/DDAVP)** memastikan sumber di **HIPOFISIS**!
-  - D. Biopsi adrenal
-  - E. Tes stimulasi glukagon
-  - **Kunci Jawaban: C** — BIPSS adalah baku emas membedakan Penyakit Cushing vs ACTH Ektopik saat MRI hipofisis negatif/meragukan.
+14. **(PPDS)** Komplikasi pascaoperasi **Adrenalektomi Bilateral** pada Penyakit Cushing refrakter berupa pertumbuhan agresif adenoma hipofisis penghasil ACTH disertai **hiperpigmentasi kulit ekstrem** akibat hilangnya umpan balik negatif kortisol disebut...
+  - A. Sindrom Sheehan
+  - B. Sindrom Conn
+  - C. **Sindrom Nelson (*Nelson's Syndrome*)**!
+  - D. Sindrom Laron
+  - E. Sindrom Schmidt
+  - **Kunci Jawaban: C** — Adrenalektomi bilateral tanpa mengontrol hipofisis → hilangnya *negative feedback* → **Sindrom Nelson**!
 
-15. **(PPDS)** Pada pasien **Sindrom Cushing** yang menunggu operasi atau tidak dapat dioperasi, obat oral penghambat langsung enzim steroidogenesis **11β-hidroksilase** modern yang disetujui FDA (lebih poten & lebih aman bagi hati daripada Ketokonazol!) adalah...
-  - A. Spironolakton
-  - B. Sinakalset
-  - C. Pegvisomant
-  - D. Oktreotid
-  - E. **Osilodrostat** (atau Metyrapone / Levoketokonazol)!
-  - **Kunci Jawaban: E** — Osilodrostat secara cepat dan efektif menormalkan kortisol urin pada Sindrom Cushing.
+15. **(PPDS)** Pada pasien **Sindrom Cushing** yang telah menjalani **Reseksi Transsfenoidal sukses**, mengapa pasien **WAJIB diberi terapi sulih Hidrokortison pascaoperasi** selama beberapa bulan hingga 1 tahun?
+  - A. Karena operasi memicu hipertensi
+  - B. Karena operasi memicu Feokromositoma
+  - C. Karena pasien pasti menderita Addison permanen
+  - D. Karena Hidrokortison mengecilkan tumor
+  - E. Karena **sel kortikotrof hipofisis normal di sekitar tumor telah lama tersupresi (tidur!) oleh kortisol tinggi**, sehingga begitu tumor diangkat pasien langsung jatuh ke **Insufisiensi Adrenal Sekunder sementara** hingga aksis HPA pulih kembali!
+  - **Kunci Jawaban: E** — Suplementasi Hidrokortison pascaoperasi Cushing (dengan *tapering* perlahan) mencegah Krisis Adrenal pascabedah!
 
 ## Referensi
 
