@@ -1,0 +1,660 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import type { SystemLessonLite } from "./SystemLessonsClient";
+
+interface Props {
+  systemSlug: string;
+  systemName: string;
+  lessons: SystemLessonLite[];
+}
+
+interface ClinicalGroupData {
+  name: string;
+  ordinal: string;
+  description: string;
+  items: SystemLessonLite[];
+  subgroups: string[];
+  completedCount: number;
+}
+
+const CATEGORY_DESCRIPTIONS: Record<string, string> = {
+  "mata merah — visus normal":
+    "Kelainan permukaan okular, konjungtiva, palpebra, dan episklera tanpa penurunan tajam penglihatan.",
+  "mata merah — visus turun":
+    "Kegawatdaruratan kornea, uvea anterior, glaukoma akut, infeksi intraokular, dan trauma bola mata.",
+  "mata tenang — visus turun":
+    "Penurunan penglihatan progresif maupun mendadak pada lensa, retina, saraf optik, glaukoma kronik, dan refraksi.",
+  "kelainan struktural & khusus":
+    "Kelainan posisi palpebra, aparatus lakrimal, motilitas okular, glaukoma kongenital, serta neoplasma mata.",
+};
+
+const SKDI_PRIORITY = [
+  "mata merah — visus normal",
+  "mata merah — visus turun",
+  "mata tenang — visus turun",
+  "kelainan struktural",
+];
+
+function getSkdiRank(name: string): number {
+  const low = name.toLowerCase();
+  const idx = SKDI_PRIORITY.findIndex((k) => low.includes(k));
+  if (idx !== -1) return idx;
+  if (low.includes("lain-lain") || low.includes("khusus") || low.includes("struktural")) {
+    return 98;
+  }
+  return 50;
+}
+
+function getCategoryDescription(name: string): string {
+  const low = name.toLowerCase();
+  for (const [k, desc] of Object.entries(CATEGORY_DESCRIPTIONS)) {
+    if (low.includes(k)) return desc;
+  }
+  return "Kumpulan kondisi klinis dan topik SKDI yang dikelompokkan berdasarkan manifestasi serta pendekatan pemeriksaan.";
+}
+
+function getClinicalGroupName(group: string): string {
+  const parts = (group || "").split("/").filter(Boolean);
+  return parts[1] ?? "Daftar Penyakit SKDI";
+}
+
+function getSubgroupName(group: string): string {
+  const parts = (group || "").split("/").filter(Boolean);
+  return parts.slice(2).join(" · ") || "Umum";
+}
+
+function formatQuestionMeta(count: number): string {
+  if (count === 0) return "Draft · Belum ada soal";
+  return `${count} soal tersedia`;
+}
+
+function StatusLabel({ lesson }: { lesson: SystemLessonLite }) {
+  if (lesson.posttestScore === null) {
+    return (
+      <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
+        Belum dipelajari
+      </span>
+    );
+  }
+  const pass = lesson.posttestScore >= 70;
+  return (
+    <span
+      className="dr-tabular text-xs font-medium"
+      style={{ color: pass ? "var(--dr-forest, #1f5c4d)" : "#9a5b13" }}
+    >
+      Selesai · Nilai {Math.round(lesson.posttestScore)}
+      {lesson.isRetake ? " (Ulang)" : ""}
+    </span>
+  );
+}
+
+function ClinicalTopicCard({
+  systemSlug,
+  lesson,
+  parentGroup,
+}: {
+  systemSlug: string;
+  lesson: SystemLessonLite;
+  parentGroup?: string;
+}) {
+  const subgroup = getSubgroupName(lesson.group);
+  const isDraft = lesson.questionCount === 0;
+
+  return (
+    <Link
+      href={`/materi/${systemSlug}/${lesson.slug}`}
+      className="group flex flex-col justify-between gap-4 rounded-xl border border-black/12 bg-white/45 p-4 transition-all duration-200 hover:border-black/30 hover:bg-white/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black/50"
+    >
+      <div className="space-y-1.5">
+        <p
+          className="text-[10px] font-semibold uppercase tracking-[0.09em]"
+          style={{ color: "var(--dr-muted)" }}
+        >
+          {parentGroup ? `${parentGroup} · ${subgroup}` : subgroup}
+        </p>
+        <h4
+          className={`text-[15px] leading-snug tracking-[-0.01em] group-hover:underline ${
+            isDraft ? "font-normal text-black/75" : "font-medium text-black/95"
+          }`}
+        >
+          {lesson.title}
+        </h4>
+      </div>
+
+      <div className="flex items-end justify-between gap-3 border-t border-black/[0.06] pt-3">
+        <div className="space-y-0.5">
+          <p className="dr-tabular text-xs text-black/60">
+            {formatQuestionMeta(lesson.questionCount)}
+          </p>
+          <StatusLabel lesson={lesson} />
+        </div>
+        <span
+          aria-hidden="true"
+          className="text-sm text-black/35 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-black/75"
+        >
+          →
+        </span>
+      </div>
+    </Link>
+  );
+}
+
+export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props) {
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [globalQuery, setGlobalQuery] = useState("");
+  const [categoryQuery, setCategoryQuery] = useState("");
+  const [selectedSubgroup, setSelectedSubgroup] = useState<string>("Semua");
+  const [sortBy, setSortBy] = useState<"default" | "az" | "questions">("default");
+  const [activeLetter, setActiveLetter] = useState<string | null>(null);
+
+  // Bangun 4 kelompok klinis (Level 1 -> Level 2 -> Level 3)
+  const clinicalGroups = useMemo<ClinicalGroupData[]>(() => {
+    const map = new Map<string, SystemLessonLite[]>();
+    for (const l of lessons) {
+      const grp = getClinicalGroupName(l.group);
+      const arr = map.get(grp) ?? [];
+      arr.push(l);
+      map.set(grp, arr);
+    }
+
+    return Array.from(map.entries())
+      .sort((a, b) => {
+        const diff = getSkdiRank(a[0]) - getSkdiRank(b[0]);
+        return diff !== 0 ? diff : a[0].localeCompare(b[0], "id");
+      })
+      .map(([name, items], idx) => {
+        const subSet = new Set<string>();
+        let completedCount = 0;
+        for (const it of items) {
+          subSet.add(getSubgroupName(it.group));
+          if (it.posttestScore !== null) completedCount++;
+        }
+        return {
+          name,
+          ordinal: String(idx + 1).padStart(2, "0"),
+          description: getCategoryDescription(name),
+          items,
+          subgroups: Array.from(subSet),
+          completedCount,
+        };
+      });
+  }, [lessons]);
+
+  // Pencarian global lintas seluruh dataset SKDI
+  const globalResults = useMemo(() => {
+    const q = globalQuery.trim().toLowerCase();
+    if (!q) return [];
+    return lessons.filter((l) => {
+      const grp = getClinicalGroupName(l.group).toLowerCase();
+      const sub = getSubgroupName(l.group).toLowerCase();
+      return (
+        l.title.toLowerCase().includes(q) ||
+        sub.includes(q) ||
+        grp.includes(q)
+      );
+    });
+  }, [lessons, globalQuery]);
+
+  // Indeks alfabetis sekunder (A-Z)
+  const availableLetters = useMemo(() => {
+    const set = new Set<string>();
+    for (const l of lessons) {
+      const ch = l.title.trim().charAt(0).toUpperCase();
+      if (/[A-Z]/.test(ch)) set.add(ch);
+    }
+    return Array.from(set).sort();
+  }, [lessons]);
+
+  const letterResults = useMemo(() => {
+    if (!activeLetter) return [];
+    return lessons
+      .filter((l) => l.title.trim().charAt(0).toUpperCase() === activeLetter)
+      .sort((a, b) => a.title.localeCompare(b.title, "id"));
+  }, [lessons, activeLetter]);
+
+  // Data kategori yang sedang dibuka (View B: Clinical Topic Grid)
+  const activeGroup = useMemo(
+    () => clinicalGroups.find((g) => g.name === selectedCategory) ?? null,
+    [clinicalGroups, selectedCategory]
+  );
+
+  const categoryFilteredItems = useMemo(() => {
+    if (!activeGroup) return [];
+    const q = categoryQuery.trim().toLowerCase();
+    let list = activeGroup.items.filter((it) => {
+      const sub = getSubgroupName(it.group);
+      if (selectedSubgroup !== "Semua" && sub !== selectedSubgroup) return false;
+      if (!q) return true;
+      return it.title.toLowerCase().includes(q) || sub.toLowerCase().includes(q);
+    });
+
+    if (sortBy === "az") {
+      list = [...list].sort((a, b) => a.title.localeCompare(b.title, "id"));
+    } else if (sortBy === "questions") {
+      list = [...list].sort((a, b) => b.questionCount - a.questionCount);
+    }
+    return list;
+  }, [activeGroup, categoryQuery, selectedSubgroup, sortBy]);
+
+  function openCategory(name: string) {
+    setSelectedCategory(name);
+    setSelectedSubgroup("Semua");
+    setCategoryQuery("");
+    setSortBy("default");
+    setActiveLetter(null);
+  }
+
+  function backToOverview() {
+    setSelectedCategory(null);
+    setSelectedSubgroup("Semua");
+    setCategoryQuery("");
+  }
+
+  // =========================================================================
+  // VIEW B: CLINICAL TOPIC GRID (Kategori Terpilih)
+  // =========================================================================
+  if (activeGroup) {
+    return (
+      <section id="bagian-skdi" className="scroll-mt-24 space-y-6">
+        {/* Breadcrumb */}
+        <nav
+          aria-label="Breadcrumb Klinis SKDI"
+          className="flex flex-wrap items-center gap-1.5 text-xs"
+          style={{ color: "var(--dr-muted)" }}
+        >
+          <Link href="/materi" className="hover:underline">
+            Materi
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span>{systemName}</span>
+          <span aria-hidden="true">/</span>
+          <button
+            type="button"
+            onClick={backToOverview}
+            className="font-medium transition-opacity hover:underline"
+            style={{ color: "var(--dr-forest, #1f5c4d)" }}
+          >
+            Klinis SKDI
+          </button>
+          <span aria-hidden="true">/</span>
+          <span className="text-black/80">{activeGroup.name}</span>
+        </nav>
+
+        {/* Category Header */}
+        <div className="flex flex-col gap-4 border-b border-black/10 pb-6 sm:flex-row sm:items-end sm:justify-between">
+          <div className="max-w-2xl space-y-2">
+            <div className="flex items-center gap-2.5">
+              <span
+                className="dr-tabular text-[11px] font-semibold uppercase tracking-[0.12em]"
+                style={{ color: "var(--dr-forest, #1f5c4d)" }}
+              >
+                KELOMPOK {activeGroup.ordinal} · KLINIS SKDI
+              </span>
+              <span className="text-black/25">·</span>
+              <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
+                {activeGroup.items.length} penyakit dalam kelompok ini
+                {activeGroup.completedCount > 0
+                  ? ` · ${activeGroup.completedCount} selesai`
+                  : ""}
+              </span>
+            </div>
+            <h2 className="font-editorial text-2xl leading-tight sm:text-3xl">
+              {activeGroup.name}
+            </h2>
+            <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+              {activeGroup.description}
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={backToOverview}
+            className="inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full border border-black/15 px-3.5 py-2 text-xs font-medium transition-colors duration-200 hover:border-black/35 hover:bg-black/[0.03]"
+          >
+            <span aria-hidden="true">←</span>
+            <span>Semua kelompok klinis</span>
+          </button>
+        </div>
+
+        {/* Category Search + Sort */}
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="relative w-full sm:max-w-sm">
+            <input
+              type="search"
+              value={categoryQuery}
+              onChange={(e) => setCategoryQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") setCategoryQuery("");
+              }}
+              placeholder={`Cari di ${activeGroup.name}...`}
+              className="w-full rounded-full border border-black/15 bg-white/50 px-4 py-2 text-sm outline-none transition-colors focus:border-black/40 focus:bg-white/80"
+            />
+          </div>
+
+          <div className="flex items-center gap-2 text-xs">
+            <label htmlFor="skdi-sort" style={{ color: "var(--dr-muted)" }}>
+              Urutkan:
+            </label>
+            <select
+              id="skdi-sort"
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as "default" | "az" | "questions")}
+              className="rounded-full border border-black/15 bg-white/50 px-3 py-1.5 text-xs font-medium outline-none focus:border-black/40"
+            >
+              <option value="default">Urutan Kurikulum</option>
+              <option value="az">Abjad (A–Z)</option>
+              <option value="questions">Soal Terbanyak</option>
+            </select>
+          </div>
+        </div>
+
+        {/* Subgroup Filter Pills */}
+        {activeGroup.subgroups.length > 1 && (
+          <div
+            role="tablist"
+            aria-label="Filter Subkelompok"
+            className="flex flex-wrap gap-2"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={selectedSubgroup === "Semua"}
+              onClick={() => setSelectedSubgroup("Semua")}
+              className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors duration-150 ${
+                selectedSubgroup === "Semua"
+                  ? "border-transparent text-white"
+                  : "border-black/12 bg-white/40 text-black/75 hover:border-black/30"
+              }`}
+              style={
+                selectedSubgroup === "Semua"
+                  ? { backgroundColor: "var(--dr-forest, #1f5c4d)" }
+                  : undefined
+              }
+            >
+              Semua ({activeGroup.items.length})
+            </button>
+            {activeGroup.subgroups.map((sub) => {
+              const count = activeGroup.items.filter(
+                (it) => getSubgroupName(it.group) === sub
+              ).length;
+              const active = selectedSubgroup === sub;
+              return (
+                <button
+                  key={sub}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setSelectedSubgroup(sub)}
+                  className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors duration-150 ${
+                    active
+                      ? "border-transparent text-white"
+                      : "border-black/12 bg-white/40 text-black/75 hover:border-black/30"
+                  }`}
+                  style={
+                    active
+                      ? { backgroundColor: "var(--dr-forest, #1f5c4d)" }
+                      : undefined
+                  }
+                >
+                  {sub} <span className="opacity-70">({count})</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {/* Topic Grid */}
+        {categoryFilteredItems.length === 0 ? (
+          <div className="rounded-xl border border-black/10 bg-white/40 p-8 text-center space-y-3">
+            <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
+              Tidak ada penyakit yang cocok dengan pencarian &ldquo;{categoryQuery}&rdquo;.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setCategoryQuery("");
+                setSelectedSubgroup("Semua");
+              }}
+              className="rounded-full border border-black/15 px-3.5 py-1.5 text-xs font-medium hover:border-black/35"
+            >
+              Reset filter
+            </button>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+            {categoryFilteredItems.map((item) => (
+              <ClinicalTopicCard
+                key={item.slug}
+                systemSlug={systemSlug}
+                lesson={item}
+              />
+            ))}
+          </div>
+        )}
+      </section>
+    );
+  }
+
+  // =========================================================================
+  // VIEW A: CLINICAL CATEGORY LANDING + VIEW C: GLOBAL SEARCH & A-Z INDEX
+  // =========================================================================
+  const hasGlobalQuery = globalQuery.trim().length > 0;
+
+  return (
+    <section id="bagian-skdi" className="scroll-mt-24 space-y-7">
+      {/* Editorial Header + Global SKDI Search */}
+      <div className="flex flex-col gap-5 border-b border-black/10 pb-6 md:flex-row md:items-end md:justify-between">
+        <div className="max-w-xl space-y-2">
+          <p
+            className="text-[11px] font-semibold uppercase tracking-[0.12em]"
+            style={{ color: "var(--dr-forest, #1f5c4d)" }}
+          >
+            BAGIAN 02 · KLINIS SKDI
+          </p>
+          <h2 className="font-editorial text-3xl leading-[1.12] tracking-tight sm:text-4xl">
+            Daftar Penyakit {systemName}.
+          </h2>
+          <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+            Jelajahi berbagai kondisi klinis berdasarkan manifestasi dan pendekatan pemeriksaan.
+          </p>
+          <p className="dr-tabular pt-1 text-xs font-medium text-black/60">
+            {lessons.length} penyakit dan topik · {clinicalGroups.length} kelompok klinis
+          </p>
+        </div>
+
+        <div className="w-full md:w-80">
+          <div className="relative">
+            <input
+              type="search"
+              value={globalQuery}
+              onChange={(e) => {
+                setGlobalQuery(e.target.value);
+                if (e.target.value.trim()) setActiveLetter(null);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") setGlobalQuery("");
+              }}
+              placeholder="Cari penyakit atau topik..."
+              aria-label={`Cari penyakit atau topik di ${systemName}`}
+              className="w-full rounded-full border border-black/15 bg-white/55 px-4 py-2.5 text-sm outline-none transition-colors focus:border-black/40 focus:bg-white/85"
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* Mode 1: Hasil Pencarian Global SKDI */}
+      {hasGlobalQuery ? (
+        <div className="space-y-4">
+          <div className="flex items-center justify-between gap-3">
+            <p className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
+              Menampilkan <strong>{globalResults.length}</strong> hasil untuk &ldquo;{globalQuery}&rdquo;
+            </p>
+            <button
+              type="button"
+              onClick={() => setGlobalQuery("")}
+              className="text-xs font-medium underline underline-offset-2 hover:opacity-75"
+              style={{ color: "var(--dr-forest, #1f5c4d)" }}
+            >
+              Bersihkan pencarian
+            </button>
+          </div>
+
+          {globalResults.length === 0 ? (
+            <div className="rounded-xl border border-black/10 bg-white/40 p-8 text-center space-y-3">
+              <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
+                Tidak ditemukan penyakit atau subkelompok untuk &ldquo;{globalQuery}&rdquo;.
+              </p>
+              <button
+                type="button"
+                onClick={() => setGlobalQuery("")}
+                className="rounded-full border border-black/15 px-3.5 py-1.5 text-xs font-medium hover:border-black/35"
+              >
+                Kembali ke kelompok klinis
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+              {globalResults.map((item) => (
+                <ClinicalTopicCard
+                  key={item.slug}
+                  systemSlug={systemSlug}
+                  lesson={item}
+                  parentGroup={getClinicalGroupName(item.group)}
+                />
+              ))}
+            </div>
+          )}
+        </div>
+      ) : (
+        <>
+          {/* Mode 2: 4 Kartu Kategori Klinis Editorial */}
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {clinicalGroups.map((grp, idx) => (
+              <button
+                key={grp.name}
+                type="button"
+                onClick={() => openCategory(grp.name)}
+                className={`group flex flex-col justify-between gap-6 rounded-2xl border p-6 text-left transition-all duration-200 hover:border-black/35 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black/50 ${
+                  idx % 2 === 0
+                    ? "border-black/12 bg-white/50 hover:bg-white/80"
+                    : "border-black/12 bg-black/[0.018] hover:bg-white/75"
+                }`}
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-3">
+                    <span
+                      className="dr-tabular text-[11px] font-semibold uppercase tracking-[0.14em]"
+                      style={{ color: "var(--dr-forest, #1f5c4d)" }}
+                    >
+                      {grp.ordinal}
+                    </span>
+                    <span className="dr-tabular text-xs font-medium text-black/55">
+                      {grp.items.length} penyakit
+                    </span>
+                  </div>
+
+                  <h3 className="font-editorial text-2xl leading-snug tracking-[-0.01em] text-black/95 group-hover:underline">
+                    {grp.name}
+                  </h3>
+
+                  <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
+                    {grp.description}
+                  </p>
+                </div>
+
+                <div className="flex items-center justify-between gap-3 border-t border-black/[0.07] pt-4 text-xs">
+                  <span style={{ color: "var(--dr-muted)" }}>
+                    {grp.completedCount > 0
+                      ? `${grp.completedCount} dari ${grp.items.length} selesai`
+                      : `${grp.subgroups.length} subkelompok`}
+                  </span>
+                  <span
+                    className="inline-flex items-center gap-1 font-medium"
+                    style={{ color: "var(--dr-forest, #1f5c4d)" }}
+                  >
+                    <span>Jelajahi kelompok</span>
+                    <span
+                      aria-hidden="true"
+                      className="transition-transform duration-200 group-hover:translate-x-0.5"
+                    >
+                      →
+                    </span>
+                  </span>
+                </div>
+              </button>
+            ))}
+          </div>
+
+          {/* Mode 3: Indeks Alfabetis Sekunder (Kalem, tidak menyaingi 4 kartu utama) */}
+          {availableLetters.length > 0 && (
+            <div className="space-y-4 border-t border-black/10 pt-5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p
+                  className="text-[11px] font-semibold uppercase tracking-[0.1em]"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  Indeks Alfabetis Cepat
+                </p>
+                {activeLetter && (
+                  <button
+                    type="button"
+                    onClick={() => setActiveLetter(null)}
+                    className="text-xs underline underline-offset-2 hover:opacity-75"
+                    style={{ color: "var(--dr-muted)" }}
+                  >
+                    Tutup indeks ({activeLetter})
+                  </button>
+                )}
+              </div>
+
+              <div className="flex flex-wrap gap-1">
+                {availableLetters.map((letter) => {
+                  const isActive = activeLetter === letter;
+                  return (
+                    <button
+                      key={letter}
+                      type="button"
+                      onClick={() => setActiveLetter(isActive ? null : letter)}
+                      className={`dr-tabular h-7 w-7 rounded-md text-xs font-medium transition-colors duration-150 ${
+                        isActive
+                          ? "text-white"
+                          : "border border-black/10 bg-white/40 text-black/70 hover:border-black/30 hover:text-black"
+                      }`}
+                      style={
+                        isActive
+                          ? { backgroundColor: "var(--dr-forest, #1f5c4d)" }
+                          : undefined
+                      }
+                    >
+                      {letter}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {activeLetter && (
+                <div className="space-y-3 pt-2">
+                  <p className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
+                    Huruf <strong>{activeLetter}</strong> · {letterResults.length} penyakit
+                  </p>
+                  <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+                    {letterResults.map((item) => (
+                      <ClinicalTopicCard
+                        key={item.slug}
+                        systemSlug={systemSlug}
+                        lesson={item}
+                        parentGroup={getClinicalGroupName(item.group)}
+                      />
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+        </>
+      )}
+    </section>
+  );
+}
