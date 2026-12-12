@@ -132,6 +132,42 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Gagal napas tipe 1 dan 2, ARDS, aspirasi benda asing jalan napas, serta keracunan CO dan sianida.",
   "gangguan respirasi terkait tidur & lain-lain":
     "Obesitas hipoventilasi syndrome dan edema paru kardiogenik.",
+  "nyeri kepala":
+    "Nyeri kepala primer (migrain, TTH, cluster) dan nyeri kepala sekunder berisiko tinggi (SAH, IIH, GCA, CSVT).",
+  "stroke & penyakit serebrovaskular":
+    "Stroke iskemik akut, stroke hemoragik, stroke batang otak-serebelum, malformasi vaskular, dan tatalaksana golden period.",
+  "kejang & epilepsi":
+    "Epilepsi umum-fokal, status epileptikus, sindrom epilepsi, serta kejang simptomatik.",
+  "gangguan motorik & kelemahan non-stroke":
+    "Penyakit neuromuskular (GBS, MG, ALS), penyakit medula spinalis, dan paralisis wajah perifer.",
+  "gangguan kesadaran & sinkop":
+    "Pendekatan koma, ensefalopati metabolik-toksik, serta sinkop vasovagal dan ortostatik.",
+  "gangguan kognitif & demensia":
+    "Demensia Alzheimer, vaskular, frontotemporal, Lewy body, delirium, MCI, dan NPH.",
+  "gangguan bicara, bahasa & menelan":
+    "Afasia Broca-Wernicke-global, disartria berbagai tipe, dan disfagia neurogenik.",
+  "gangguan gerak":
+    "Parkinsonisme, gangguan hiperkinetik (Huntington, tremor, distonia), tic disorder, dan restless legs syndrome.",
+  "nyeri neuropatik & neuralgia":
+    "Neuralgia trigeminal, post-herpetik, nyeri neuropatik perifer, dan nyeri talamik.",
+  "gangguan tidur neurologis":
+    "Narkolepsi, insomnia neurologis, dan parasomnia.",
+  "infeksi sistem saraf pusat":
+    "Meningitis bakterial-TB-viral-jamur, ensefalitis, abses otak, infeksi SSP khusus, dan prion disease.",
+  "penyakit demielinasi":
+    "Sklerosis multipel, ADEM, dan leukodystrophy.",
+  "tumor otak & medula spinalis":
+    "Tumor otak primer, tumor medula spinalis, metastasis SSP, dan sindrom hipertensi intrakranial.",
+  "trauma neurologi":
+    "Trauma kepala (EDH, SDH, kontusio, concussion), trauma medula spinalis, dan cedera saraf perifer.",
+  "hidrosefalus & gangguan csf":
+    "Hidrosefalus komunikans-nonkomunikans, peningkatan TIK, herniasi serebri, dan kebocoran CSF.",
+  "neuropati perifer":
+    "Polineuropati, mononeuropati (CTS, tarsal tunnel), radikulopati, dan plexopathy.",
+  "gangguan perkembangan & neurokutaneus":
+    "ASD, ADHD, cerebral palsy, serta sindrom neurokutaneus (TSC, NF, Sturge-Weber).",
+  "neuro-oftalmologi & vestibular":
+    "Neuritis optik, papilledema, vertigo sentral, vestibular migrain, dan gangguan pendengaran neurologis.",
 };
 
 const SKDI_PRIORITY = [
@@ -191,6 +227,24 @@ const SKDI_PRIORITY = [
   "penyakit vaskular paru",
   "gagal napas & kegawatan respirasi",
   "gangguan respirasi terkait tidur",
+  "nyeri kepala",
+  "stroke & penyakit serebrovaskular",
+  "kejang & epilepsi",
+  "gangguan motorik & kelemahan non-stroke",
+  "gangguan kesadaran & sinkop",
+  "gangguan kognitif & demensia",
+  "gangguan bicara, bahasa & menelan",
+  "gangguan gerak",
+  "nyeri neuropatik & neuralgia",
+  "gangguan tidur neurologis",
+  "infeksi sistem saraf pusat",
+  "penyakit demielinasi",
+  "tumor otak & medula spinalis",
+  "trauma neurologi",
+  "hidrosefalus & gangguan csf",
+  "neuropati perifer",
+  "gangguan perkembangan & neurokutaneus",
+  "neuro-oftalmologi & vestibular",
 ];
 
 function getSkdiRank(name: string): number {
