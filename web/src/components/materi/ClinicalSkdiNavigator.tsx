@@ -56,6 +56,38 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Karsinoma nasofaring, limfadenopati, kista brankial, tumor kelenjar liur, dan pembesaran tiroid.",
   "kepala & leher — trauma & benda asing tht":
     "Tatalaksana benda asing telinga, hidung, tenggorok serta trauma hidung dan laring.",
+  "lesi eksematosa & dermatitis":
+    "Dermatitis atopik, kontak alergi-iritan, numularis, seboroik, dan liken simpleks kronikus.",
+  "lesi papuloskuamosa":
+    "Psoriasis vulgaris, pitiriasis rosea, pitiriasis versikolor, dan liken planus.",
+  "lesi vesikobulosa autoimun":
+    "Pemfigus vulgaris, pemfigoid bulosa, dermatitis herpetiformis, dan porfiria kutanea tarda.",
+  "lesi pustular & akne":
+    "Akne vulgaris, folikulitis, dan hidradenitis supurativa.",
+  "urtikaria & angioedema":
+    "Urtikaria akut-kronik, angioedema, serta pendekatan kegawatdaruratan anafilaksis.",
+  "infeksi bakteri kulit":
+    "Pioderma, SSSS, selulitis, erisipelas, kusta beserta reaksinya, dan sifilis kulit.",
+  "infeksi jamur kulit":
+    "Kandidiasis kutis-mukosa, dermatofitosis (tinea), onikomikosis, dan aspergillosis kulit.",
+  "infeksi virus kulit":
+    "Herpes simpleks, herpes zoster, varicella, moluskum kontagiosum, veruka, dan HFMD.",
+  "infeksi parasit kulit":
+    "Skabies, pedikulosis, dan cutaneous larva migrans.",
+  "gangguan pigmentasi":
+    "Vitiligo, melasma, dan hiperpigmentasi pascainflamasi.",
+  "gangguan rambut & kuku":
+    "Alopesia areata, alopesia androgenetik, dan paronikia.",
+  "tumor kulit & lesi prakanker":
+    "Karsinoma sel basal, karsinoma sel skuamosa, melanoma maligna, keratosis seboroik, dan aktinik.",
+  "reaksi obat & eritema reaktif":
+    "Fixed drug eruption, eritema multiforme, SJS-TEN, sindrom DRESS, dan eritema nodosum.",
+  "ulkus & nodul inflamasi":
+    "Pioderma gangrenosum, ulkus diabetikum, dan ulkus tropikum.",
+  "luka bakar & trauma kulit":
+    "Penilaian derajat, resusitasi luka bakar, serta luka robek dan kontusio.",
+  "manifestasi kulit penyakit sistemik":
+    "Sklerosis sistemik, lupus eritematosus sistemik, dan dermatomyositis.",
 };
 
 const SKDI_PRIORITY = [
@@ -77,6 +109,22 @@ const SKDI_PRIORITY = [
   "tenggorok — snoring",
   "kepala & leher — massa leher",
   "kepala & leher — trauma",
+  "lesi eksematosa",
+  "lesi papuloskuamosa",
+  "lesi vesikobulosa",
+  "lesi pustular",
+  "urtikaria & angioedema",
+  "infeksi bakteri kulit",
+  "infeksi jamur kulit",
+  "infeksi virus kulit",
+  "infeksi parasit kulit",
+  "gangguan pigmentasi",
+  "gangguan rambut & kuku",
+  "tumor kulit",
+  "reaksi obat",
+  "ulkus & nodul",
+  "luka bakar",
+  "manifestasi kulit",
 ];
 
 function getSkdiRank(name: string): number {
