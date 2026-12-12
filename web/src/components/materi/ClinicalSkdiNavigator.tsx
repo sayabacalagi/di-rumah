@@ -212,6 +212,28 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
     "Fimosis dan parafimosis, priapismus, varikokel, hidrokel, spermatocele, dan disfungsi ereksi.",
   "gangguan ginjal lain":
     "Nefropati akibat obat, nefropati kontras, rhabdomiolisis dengan AKI, dan sindrom lisis tumor.",
+  "artritis & penyakit sendi inflamasi":
+    "Rheumatoid arthritis, spondyloartritis, artritis kristal (gout, pseudogout), artritis infeksi, dan osteoartritis.",
+  "penyakit autoimun sistemik terkait msk":
+    "Sklerosis sistemik, polimiositis & dermatomiositis, vaskulitis sistemik, fibromialgia, dan sindrom antifosfolipid.",
+  "penyakit tulang metabolik":
+    "Osteoporosis, osteomalasia & rakhitis, penyakit Paget tulang, hiperparatiroidisme, dan osteodistrofi ginjal.",
+  "infeksi tulang & sendi":
+    "Osteomielitis akut-kronik-vertebra, infeksi prostesis sendi, serta selulitis, abses otot, dan fasciitis nekrotikans.",
+  "fraktur & trauma muskuloskeletal":
+    "Fraktur ekstremitas atas-bawah, tulang belakang & pelvis, dislokasi, cedera ligamen-meniskus, dan sindrom kompartemen.",
+  "nyeri punggung & tulang belakang":
+    "Nyeri punggung akut-kronik-radikular, HNP, stenosis spinal, spondilolistesis, skoliosis-kifosis-lordosis, dan spondilitis.",
+  "nekrosis & penyakit tulang non-infeksi":
+    "Nekrosis avaskular, penyakit tulang anak (Perthes, SCFE, Osgood-Schlatter), osteokondritis dissekans, dan kista tulang.",
+  "neoplasma tulang & jaringan lunak":
+    "Tumor tulang jinak dan ganas (osteosarkoma, kondrosarkoma, Ewing), metastasis tulang, tumor jaringan lunak, dan sendi.",
+  "tendinopati & bursitis":
+    "Tendinopati bahu, sikut, pergelangan-tangan, tungkai, serta bursitis regional.",
+  "neuropati kompresif terkait msk":
+    "Sindrom terowongan tarsal, sindrom thoracic outlet, dan sindrom piriformis.",
+  "gangguan muskuloskeletal lain":
+    "Deformitas kaki, nyeri panggul & bahu lain, kelainan tulang belakang lain, mialgia-miositis, dan komplikasi sistemik.",
 };
 
 const SKDI_PRIORITY = [
@@ -311,6 +333,17 @@ const SKDI_PRIORITY = [
   "trauma saluran kemih",
   "kelainan genitalia pria",
   "gangguan ginjal lain",
+  "artritis & penyakit sendi inflamasi",
+  "penyakit autoimun sistemik terkait msk",
+  "penyakit tulang metabolik",
+  "infeksi tulang & sendi",
+  "fraktur & trauma muskuloskeletal",
+  "nyeri punggung & tulang belakang",
+  "nekrosis & penyakit tulang non-infeksi",
+  "neoplasma tulang & jaringan lunak",
+  "tendinopati & bursitis",
+  "neuropati kompresif terkait msk",
+  "gangguan muskuloskeletal lain",
 ];
 
 function getSkdiRank(name: string): number {
