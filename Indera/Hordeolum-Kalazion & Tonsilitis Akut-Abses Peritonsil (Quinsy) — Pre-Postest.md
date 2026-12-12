@@ -6,137 +6,137 @@ updated: "2026-12"
 
 # Pre-Postest: Hordeolum-Kalazion & Tonsilitis Akut-Abses Peritonsil (Quinsy)
 
-Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Hordeolum vs Kalazion dan Tonsilitis Akut / Abses Peritonsil (Quinsy)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
+Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Hordeolum vs Kalazion serta Tonsilitis Akut (Centor) & Abses Peritonsil (Quinsy)** secara berjenjang (Preklinik, Klinik/Koas, dan Lanjut/PPDS).
 
 ## Soal Latihan Berjenjang (10 Preklinik · 3 Klinik · 2 PPDS)
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Perbedaan klinis PALING KLASIK antara **Hordeolum** dan **Kalazion** pada kelopak mata adalah...
-  - A. **Hordeolum**: infeksi bakteri akut (*S. aureus*) yang tampak **merah, bengkak, dan NYERI TEKAN**; **Kalazion**: inflamasi granulomatosa kronis steril kelenjar Meibom yang teraba keras dan **TIDAK NYERI (*painless*)**
-  - B. Hordeolum tidak pernah nyeri; Kalazion sangat nyeri berdenyut
-  - C. Kalazion disebabkan virus HSV; Hordeolum disebabkan jamur
-  - D. Keduanya selalu menyebabkan penurunan visus permanen
-  - E. Keduanya wajib langsung dioperasi pada hari pertama
-  - **Kunci Jawaban: A** — Nyeri akut merah (Hordeolum) vs benjolan keras kronis tidak nyeri (Kalazion) adalah pembeda utama di poliklinik.
+1. **(Preklinik)** Perbedaan klinis paling mendasar antara **Hordeolum** dan **Kalazion** pada kelopak mata adalah...
+  - A. **Hordeolum**: infeksi akut purulen (*S. aureus*) yang **merah, hangat, dan NYERI TEKAN**; **Kalazion**: inflamasi granulomatosa kronis steril kelenjar Meibom yang **keras dan TIDAK NYERI**!
+  - B. Kalazion selalu sangat nyeri dan bernanah
+  - C. Hordeolum selalu kronis tidak nyeri
+  - D. Keduanya wajib langsung dioperasi hari pertama
+  - E. Kalazion disebabkan virus HSV
+  - **Kunci Jawaban: A** — Nyeri akut = Hordeolum; Benjolan keras kronis tidak nyeri = Kalazion.
 
-2. **(Preklinik)** Empat tanda pemeriksaan fisik klasik yang menegakkan diagnosis **Abses Peritonsil (Quinsy)** adalah...
-  - A. Pseudomembran abu-abu melekat erat berdarah + *bull neck*
-  - B. **Nyeri tenggorok UNILATERAL hebat, Trismus (kesulitan membuka mulut akibat spasme otot pterigoid), suara bergumam seperti menelan kentang panas (***hot potato voice***), dan pembengkakan pilar tonsil unilateral yang mendorong UVULA ke sisi KONTRALATERAL (sisi sehat)!**
-  - C. Stridor inspirasi dengan *steeple sign*
-  - D. Batuk menggonggong dan suara serak
-  - E. Tonsil membesar simetris tanpa nyeri
-  - **Kunci Jawaban: B** — Deviasi uvula ke sisi sehat + trismus + *hot potato voice* = Abses Peritonsil (Quinsy).
+2. **(Preklinik)** Empat tanda klinis klasik **Abses Peritonsil (Quinsy)** (komplikasi tersering tonsilitis akut!) adalah...
+  - A. Batuk menggonggong dan *steeple sign*
+  - B. **Demam tinggi, nyeri tenggorok unilateral hebat, TRISMUS (sulit membuka mulut), suara bergumam (*Hot Potato Voice*), dan DEVIASI UVULA terdorong ke sisi KONTRALATERAL (sehat)!**
+  - C. Pseudomembran abu-abu melekat erat berdarah
+  - D. Kaku leher menolak ekstensi dan pelebaran prevertebral
+  - E. Pembengkakan dasar mulut bilateral mendorong lidah ke atas
+  - **Kunci Jawaban: B** — Trismus + *Hot potato voice* + Deviasi uvula ke sisi kontralateral = Abses Peritonsil (Quinsy)!
 
-3. **(Preklinik)** Empat kriteria klinis **Skor Centor** untuk memprediksi infeksi faringotonsilitis ***Streptococcus pyogenes* (GAS)** (memandu uji *Rapid Antigen Detection Test* [RADT] / terapi antibiotik!) adalah...
-  - A. Batuk berat, pilek encer, konjungtivitis, dan diare
-  - B. Demam, ruam kulit, sariawan, dan suara serak
-  - C. **(1) Demam (> 38°C), (2) Eksudat/pembengkakan tonsil, (3) Limfadenopati servikal anterior nyeri tekan, dan (4) TIDAK ADANYA BATUK (*absence of cough*)** (ditambah modifikasi usia McIsaac: +1 untuk usia 3–14 th!)
-  - D. Trismus, *drooling*, stridor, dan posisi tripod
-  - E. Hanya nyeri menelan 1 hari
-  - **Kunci Jawaban: C** — Adanya batuk, pilek, atau suara serak justru mengarahkan ke faringitis **VIRAL** (bukan GAS!).
+3. **(Preklinik)** Terapi **LINI PERTAMA** di rumah untuk **Hordeolum** maupun **Kalazion** dini adalah...
+  - A. Pencet paksa benjolan hingga pecah (DILARANG — risiko selulitis preseptal/orbita!)
+  - B. Tetes mata kortikosteroid kuat
+  - C. **Kompres hangat 10–15 menit sebanyak 4×/hari + pijatan lembut & *lid hygiene*** (Kalazion persisten > 1–2 bulan diterapi **Insisi & Kuretase** atau injeksi steroid intralesi!)
+  - D. Antibiotik vankomisin IV
+  - E. Operasi fakoemulsifikasi
+  - **Kunci Jawaban: C** — Kompres hangat rutin menyembuhkan mayoritas Hordeolum dan Kalazion dini.
 
-4. **(Preklinik)** Terapi **lini pertama** yang paling efektif dan aman untuk **Hordeolum** maupun **Kalazion awal** di layanan primer adalah...
-  - A. Memencet paksa benjolan hingga pecah keluar nanah (DILARANG — risiko selulitis preseptal/orbita!)
-  - B. Antibiotik oral vankomisin 14 hari
-  - C. Tetes mata pilokarpin
-  - D. **Kompres hangat basah selama 10–15 menit sebanyak 3–4 kali/hari** + menjaga kebersihan tepi kelopak (*lid hygiene*) (bila Kalazion menetap > 1–2 bulan → rujuk oftalmologi untuk **Insisi & Kuretase** atau injeksi triamsinolon intralesi!)
-  - E. Injeksi anti-VEGF
-  - **Kunci Jawaban: D** — Kompres hangat melunakkan sekret kelenjar Meibom/Zeis dan mempercepat drainase spontan.
+4. **(Preklinik)** Empat komponen klinis **Skor Centor** (untuk memperkirakan Faringitis/Tonsilitis ***Streptococcus pyogenes* [GAS]**) adalah...
+  - A. Batuk berat, pilek, suara serak, dan konjungtivitis (ini justru ciri VIRAL!)
+  - B. Demam, ruam vesikel, dan kaku kuduk
+  - C. Nyeri telinga, vertigo, dan tinitus
+  - D. **(1) Demam > 38°C, (2) TIDAK ADA batuk, (3) Limfadenopati servikal anterior nyeri tekan, dan (4) Eksudat/pembengkakan tonsil** (ditambah faktor usia 3–14 th pada McIsaac — bila ≥ 2–3 lakukan RADT/kultur → **Amoksisilin / Penisilin V 10 hari**!)
+  - E. Trismus dan deviasi uvula
+  - **Kunci Jawaban: D** — Ketiadaan batuk/pilek membedakan faringitis GAS dari faringitis viral.
 
-5. **(Preklinik)** Dua pilar tata laksana **utama** untuk **Abses Peritonsil (Quinsy)** adalah...
-  - A. Observasi rawat jalan dengan parasetamol saja
-  - B. Pemberian asiklovir oral 7 hari
-  - C. Pemberian kortikosteroid tunggal tanpa antibiotik
-  - D. Operasi tonsilektomi cito pada semua pasien tanpa aspirasi
-  - E. **Evakuasi pus segera (Aspirasi Jarum atau Insisi dan Drainase / I&D)** DITAMBAH **Antibiotik spektrum luas mencakup GAS, *S. aureus*, dan anaerob mulut (Ampisilin-Sulbaktam IV / Amoksisilin-Klavulanat oral atau Klindamisin)** + hidrasi & analgesik!
-  - **Kunci Jawaban: E** — Drainase pus (aspirasi jarum / I&D) langsung meredakan trismus dan nyeri hebat Quinsy.
+5. **(Preklinik)** Tata laksana **DEFINITIF** untuk **Abses Peritonsil (Quinsy)** adalah...
+  - A. Amoksisilin oral saja tanpa drainase
+  - B. Kumur air garam saja
+  - C. Kortikosteroid tunggal
+  - D. Observasi 1 minggu
+  - E. **Drainase pus (Aspirasi Jarum atau Insisi & Drainase) DITAMBAH Antibiotik cakupan *S. pyogenes*, *S. aureus*, & anaerob (Ampisilin-Sulbaktam / Amoksisilin-Klavulanat / Klindamisin)** + hidrasi/analgesik!
+  - **Kunci Jawaban: E** — Evakuasi pus + antibiotik cakupan anaerob langsung meredakan nyeri dan trismus Quinsy.
 
-6. **(Preklinik)** Antibiotik oral **lini pertama standar emas** menurut **IDSA** untuk **Tonsilitis Akut GAS (*Streptococcus pyogenes*)** (bertujuan utama **mencegah Demam Reumatik Akut**!) adalah...
-  - A. Siprofloksasin 5 hari
-  - B. **Penisilin V atau Amoksisilin oral selama 10 hari penuh** (atau **Benzatin Penisilin G IM dosis tunggal** bila kepatuhan diragukan — alternatif alergi penisilin ringan: Sefaleksin; anafilaksis penisilin: **Azitromisin/Klindamisin**!)
-  - C. Metronidazol 7 hari
-  - D. Doksisiklin 7 hari
-  - E. Gentamisin IM
-  - **Kunci Jawaban: B** — *Streptococcus pyogenes* (GAS) hingga hari ini masih 100% sensitif terhadap Penisilin/Amoksisilin!
-
-7. **(Preklinik)** Bila seorang **lansia (> 60 tahun)** mengalami **Kalazion yang terus KAMBUH BERULANG di lokasi kelopak mata yang sama** disertai rontoknya bulu mata (*madarosis*) dan penebalan tepi kelopak, keganasan ganas yang **WAJIB disingkirkan melalui BIOPSI** adalah...
-  - A. **Karsinoma Kelenjar Sebasea (*Sebaceous Gland Carcinoma*)** — keganasan kelopak mata agresif yang sering meniru persis kalazion/blefaritis kronis!
-  - B. Hordeolum interna biasa
+6. **(Preklinik)** Keganasan kelopak mata agresif yang **WAJIB disingkirkan melalui BIOPSI** apabila seorang **LANSIA** mengalami **Kalazion yang KAMBUH BERULANG di lokasi yang SAMA** disertai rontoknya bulu mata (*madarosis*) adalah...
+  - A. Karsinoma sel basal saja
+  - B. **Karsinoma Kelenjar Sebasea (*Sebaceous Gland Carcinoma*)**
   - C. Pterigium
-  - D. Katarak senilis
-  - E. Xantelasma
-  - **Kunci Jawaban: A** — Kalazion rekuren di titik yang sama pada lansia + *madarosis* = *red flag* **Karsinoma Kelenjar Sebasea** → wajib biopsi!
+  - D. Hordeolum eksterna
+  - E. Melanoma konjungtiva
+  - **Kunci Jawaban: B** — Kalazion rekuren di tempat sama pada lansia + *madarosis* = *red flag* Karsinoma Kelenjar Sebasea!
 
-8. **(Preklinik)** Indikasi **Tonsilektomi** pada anak dengan **Tonsilitis Rekuren** menurut **Kriteria Paradise (AAO-HNS)** adalah...
-  - A. 1 kali radang tenggorok dalam 1 tahun
-  - B. Semua anak dengan tonsil T2 asimtomatik
-  - C. **≥ 7 episode dalam 1 tahun terakhir**, ATAU **≥ 5 episode/tahun selama 2 tahun berturut-turut**, ATAU **≥ 3 episode/tahun selama 3 tahun berturut-turut** (terdokumentasi klinis!) — selain indikasi utama lainnya yaitu **Obstructive Sleep Apnea (OSA) anak akibat hipertrofi adenotonsil**!
-  - D. Setiap anak yang mengalami pilek 3 kali setahun
-  - E. Hanya bila usia > 40 tahun
-  - **Kunci Jawaban: C** — Kriteria Paradise (7-5-3) dan OSA anak adalah dua indikasi utama Tonsilektomi.
+7. **(Preklinik)** Kriteria **Paradise** yang menjadi indikasi klasik **Tonsilektomi** pada anak dengan **Tonsilitis Akut Rekuren** adalah...
+  - A. **≥ 7 episode dalam 1 tahun terakhir**, ATAU **≥ 5 episode/tahun selama 2 tahun berturut-turut**, ATAU **≥ 3 episode/tahun selama 3 tahun berturut-turut** (terdokumentasi klinis!) — serta indikasi OSA anak!
+  - B. 1 kali radang tenggorok dalam setahun
+  - C. Hanya karena ukuran tonsil T3 tanpa gejala
+  - D. Semua anak usia 5 tahun wajib tonsilektomi
+  - E. Hanya bila ada batuk pilek ringan
+  - **Kunci Jawaban: A** — Kriteria Paradise (7-5-3) adalah standar internasional indikasi Tonsilektomi pada tonsilitis rekuren.
 
-9. **(Preklinik)** Perbedaan lokasi kelenjar kelopak mata yang terinfeksi pada **Hordeolum Eksterna** dibandingkan **Hordeolum Interna** secara berturut-turut adalah...
-  - A. Kelenjar lakrimalis (Eksterna); Kelenjar Krause (Interna)
-  - B. Kelenjar Meibom (Eksterna); Kelenjar Zeis (Interna)
-  - C. Keduanya mengenai kornea
-  - D. **Hordeolum Eksterna**: kelenjar **Zeis atau Moll** (tepi luar kelopak di pangkal bulu mata); **Hordeolum Interna**: kelenjar **Meibom** (di dalam lempeng tarsus, lebih nyeri dan tampak dari konjungtiva tarsalis saat kelopak dibalik!)
-  - E. Keduanya mengenai sakus lakrimalis
-  - **Kunci Jawaban: D** — Hordeolum eksterna = Zeis/Moll; Hordeolum interna & Kalazion = Meibom.
+8. **(Preklinik)** Kelenjar kelopak mata yang meradang pada **Hordeolum Eksterna** dibandingkan **Hordeolum Interna / Kalazion** secara berturut-turut adalah...
+  - A. Kelenjar lakrimal; kelenjar parotis
+  - B. Kelenjar Meibom; kelenjar Zeis
+  - C. **Hordeolum Eksterna**: kelenjar **Zeis atau Moll** (tepi luar pangkal bulu mata); **Hordeolum Interna & Kalazion**: kelenjar **Meibom** (di dalam lempeng tarsal)!
+  - D. Kelenjar Bartholin; kelenjar Skene
+  - E. Kelenjar sublingual; kelenjar submandibula
+  - **Kunci Jawaban: C** — Zeis/Moll = Hordeolum Eksterna; Meibom = Hordeolum Interna & Kalazion.
 
-10. **(Preklinik)** Komplikasi penyebaran infeksi leher dalam berbahaya dari **Tonsilitis / Abses Peritonsil** berupa **tromboflebitis septik Vena Jugularis Interna** yang memicu **emboli septik paru berkavitas** (tersering akibat bakteri anaerob ***Fusobacterium necrophorum***!) disebut...
-  - A. Sindrom Gradenigo
-  - B. Sindrom Bezold
-  - C. Angina Ludwig
-  - D. Sindrom Ramsay Hunt
-  - E. **Sindrom Lemierre (*Lemierre's Syndrome*)** — wajib antibiotik IV cakupan anaerob (Ampisilin-Sulbaktam / Piperasilin-Tazobaktam / Metronidazol) jangka panjang!
-  - **Kunci Jawaban: E** — Remaja/dewasa muda pasca-faringitis → demam septik + nyeri leher unilateral + emboli septik paru = **Sindrom Lemierre** (*F. necrophorum*)!
+9. **(Preklinik)** Reaksi ruam kulit makulopapular luas yang secara klasik muncul apabila pasien **Mononukleosis Infeksiosa (EBV)** (yang sering meniru tonsilitis eksudatif GAS!) keliru diberikan **Amoksisilin atau Ampisilin** adalah...
+  - A. Sindrom Stevens-Johnson 100%
+  - B. Psoriasis gutata
+  - C. Eritema nodosum
+  - D. **Ruam makulopapular morbiliformis difus (non-alergi sejati!)** — muncul pada > 80–90% pasien EBV yang diberi Ampisilin/Amoksisilin!
+  - E. Urtikaria kronis
+  - **Kunci Jawaban: D** — Eksudat tonsil + KGB servikal POSTERIOR + splenomegali + ruam pasca-amoksisilin = Mononukleosis Infeksiosa (EBV)!
+
+10. **(Preklinik)** Mengapa **Penisilin / Amoksisilin selama 10 HARI PENUH** pada Faringitis/Tonsilitis GAS sangat penting (bahkan meski demam sudah turun di hari ke-2)?
+  - A. Untuk mencegah katarak
+  - B. Untuk mencegah sinusitis kronis
+  - C. Untuk mencegah hipertensi
+  - D. Untuk mengobati virus EBV
+  - E. **Untuk mengeradikasi tuntas *S. pyogenes* dari faring guna MENCEGAH Demam Reumatik Akut (ARF) & Penyakit Jantung Reumatik (RHD)**!
+  - **Kunci Jawaban: E** — Eradikasi tuntas GAS (10 hari oral atau 1 dosis Benzatin Penisilin G IM) mencegah Demam Reumatik Akut.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pria 24 tahun datang ke IGD karena nyeri tenggorok sisi kanan makin hebat sejak 4 hari hingga sulit menelan ludah dan hanya bisa membuka mulut 1,5 cm (**trismus**); suaranya terdengar bergumam (*hot potato voice*), suhu 38,9°C, dan tampak pilar tonsil kanan sangat membengkak kemerahan mendorong **uvula melengkung ke KIRI** (**Abses Peritonsil kanan**). Tindakan paling tepat adalah...
-  - A. Berikan amoksisilin oral dan pulangkan rawat jalan
-  - B. Amankan jalan napas, hidrasi IV, berikan analgesik/steroid singkat (meredakan edema), lakukan **Aspirasi Jarum atau Insisi-Drainase abses peritonsil kanan**, dan mulai **Ampisilin-Sulbaktam IV (atau Amoksisilin-Klavulanat / Klindamisin)**!
-  - C. Berikan ADS difteri segera
-  - D. Berikan asiklovir IV
-  - E. Lakukan trakeostomi rutin tanpa drainase abses
-  - **Kunci Jawaban: B** — Drainase (aspirasi/I&D) + antibiotik spektrum luas (cakupan GAS + anaerob) adalah standar emas Abses Peritonsil.
+11. **(Klinik)** Pria 24 th datang dengan nyeri tenggorok sisi kanan amat hebat 4 hari, demam 39°C, **sulit membuka mulut (trismus)**, suara bergumam (*hot potato*), dan tampak pembengkakan arkus faring kanan mendorong **uvula melengkung ke KIRI** (**Abses Peritonsil kanan**). Tindakan segera paling tepat adalah...
+  - A. Berikan parasetamol dan pulangkan
+  - B. **Aspirasi Jarum atau Insisi & Drainase abses peritonsil kanan + Antibiotik IV/oral cakupan anaerob (Ampisilin-Sulbaktam / Amoksisilin-Klavulanat / Klindamisin)** + hidrasi & analgesik!
+  - C. Berikan Asiklovir oral
+  - D. Berikan Azitromisin 3 hari saja tanpa drainase
+  - E. Lakukan trakeostomi segera meski jalan napas lega
+  - **Kunci Jawaban: B** — Drainase pus + antibiotik cakupan anaerob adalah standar emas Quinsy.
 
-12. **(Klinik)** Wanita 32 tahun datang dengan benjolan bulat keras berdiameter 6 mm di tengah kelopak mata atas kanan selama 3 bulan yang **tidak nyeri dan tidak merah**, gagal mengecil meski sudah dikompres hangat rutin selama 6 minggu (**Kalazion kronis**). Tata laksana definitif terbaik adalah...
-  - A. **Rujuk oftalmologi untuk Insisi dan Kuretase (melalui pendekatan transkonjungtiva agar tidak meninggalkan bekas luka di kulit!)** atau injeksi triamsinolon intralesi
-  - B. Berikan antibiotik sefaleksin oral 14 hari
-  - C. Pencet keras benjolan dari luar
-  - D. Berikan tetes mata pilokarpin
-  - E. Lakukan enukleasi
-  - **Kunci Jawaban: A** — Insisi & kuretase transkonjungtiva menyembuhkan Kalazion kronis dengan cepat tanpa bekas luka kulit.
+12. **(Klinik)** Wanita 32 th datang dengan benjolan bulat kenyal **tidak nyeri** berdiameter 6 mm di bagian tengah kelopak mata atas kanan sejak 3 bulan yang tidak mengecil meski sudah dikompres hangat rutin (**Kalazion kronis**). Tindakan definitif poliklinik terbaik adalah...
+  - A. **Insisi dan Kuretase (dari sisi konjungtiva tarsal dalam agar bebas bekas luka luar!)** atau injeksi Triamsinolon intralesi!
+  - B. Antibiotik oral 14 hari
+  - C. Pencet paksa dengan jari
+  - D. Tetes mata pilokarpin
+  - E. Observasi 5 tahun lagi
+  - **Kunci Jawaban: A** — Insisi & kuretase transkonjungtival menyembuhkan Kalazion kronis secara kosmetik sempurna.
 
-13. **(Klinik)** Anak 8 tahun datang dengan demam 38,8°C, nyeri menelan hebat, **tidak ada batuk maupun pilek**, kedua tonsil membesar T3/T3 dengan eksudat putih, dan KGB servikal anterior nyeri tekan (Skor Centor/McIsaac = 5). Terapi antibiotik oral lini pertama paling tepat adalah...
-  - A. Siprofloksasin 5 hari
-  - B. Metronidazol 7 hari
-  - C. Tidak perlu antibiotik
-  - D. **Amoksisilin oral (50 mg/kgBB/hari 1× atau terbagi 2 dosis) selama 10 hari penuh** (atau Penisilin V) — untuk eradikasi GAS dan mencegah Demam Reumatik Akut!
-  - E. Azitromisin 1 hari saja
-  - **Kunci Jawaban: D** — Amoksisilin 10 hari adalah lini pertama faringotonsilitis GAS anak.
+13. **(Klinik)** Anak 8 th datang dengan demam 38,8°C, nyeri telan, **tanpa batuk/pilek**, eksudat putih di kedua tonsil, KGB servikal anterior nyeri tekan (**Skor Centor/McIsaac = 5**), dan RADT GAS (+). Terapi lini pertama terbaik adalah...
+  - A. Observasi tanpa antibiotik
+  - B. Siprofloksasin 5 hari
+  - C. Metronidazol 7 hari
+  - D. **Amoksisilin oral (50 mg/kgBB/hari, maks 1.000 mg) selama 10 HARI PENUH** (atau Penisilin V / Benzatin Penisilin G IM tunggal)!
+  - E. Prednison 40 mg/hari
+  - **Kunci Jawaban: D** — Amoksisilin 10 hari adalah lini pertama Faringitis/Tonsilitis GAS.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Mengapa **Amoksisilin/Ampisilin** dapat memicu **ruam makulopapular kemerahan difus seluruh tubuh** pada pasien remaja yang datang dengan tonsilitis eksudatif berat + **limfadenopati servikal posterior + splenomegali** (yang ternyata bukan GAS, melainkan **Mononukleosis Infeksiosa / EBV**)?
-  - A. Karena pasien pasti alergi penisilin tipe I anafilaksis permanen
-  - B. Karena EBV mengubah amoksisilin menjadi toksin
-  - C. **Ruam imbas aminopenisilin pada infeksi EBV** (muncul pada ~70–90% pasien EBV yang diberi amoksisilin!) disebabkan reaksi hipersensitivitas sementara dimediasi sel T spesifik virus (bukan alergi penisilin IgE sejati seumur hidup!) — dan pasien EBV wajib **menghindari olahraga kontak selama 3–4 minggu** untuk mencegah **Ruptur Limpa**!
-  - D. Karena amoksisilin menyembuhkan EBV
-  - E. Karena ruam tersebut adalah SJS
-  - **Kunci Jawaban: C** — Tonsilitis eksudatif + KGB servikal posterior + splenomegali = curigai EBV (Mononukleosis), hindari amoksisilin & larang olahraga kontak 3–4 minggu!
+14. **(PPDS)** Komplikasi vaskular leher mematikan (jarang namun klasik pascafaringitis/abses peritonsil pada dewasa muda!) akibat infeksi anaerob ***Fusobacterium necrophorum*** yang menyebabkan **Tromboflebitis Septik Vena Jugularis Interna + Emboli Septik Paru berkavitas** disebut...
+  - A. Sindrom Gradenigo
+  - B. Angina Ludwig
+  - C. **Sindrom Lemierre (*Lemierre's Syndrome*)** — terapi: **Antibiotik IV anti-anaerob dosis tinggi (Ampisilin-Sulbaktam / Pip-Tazo / Meropenem + Metronidazol)** selama 4–6 minggu!
+  - D. Sindrom Ortner
+  - E. Abses Bezold
+  - **Kunci Jawaban: C** — Dewasa muda pascasakit tenggorok + nyeri leher lateral + emboli septik paru = **Sindrom Lemierre** (*F. necrophorum*)!
 
-15. **(PPDS)** Pada pasien **Abses Peritonsil**, lokasi anatomis penusukan jarum aspirasi/insisi yang paling aman dan pembuluh darah vital di posterior-lateral yang **WAJIB dihindari** agar tidak terjadi perdarahan fatal adalah...
-  - A. Tusuk di kutub inferior sedalam 4 cm
-  - B. Tusuk tepat di garis tengah uvula
-  - C. Tusuk menembus palatum durum
-  - D. Tidak ada pembuluh darah penting di sekitar tonsil
-  - E. Tusuk pada **kutub SUPEROMEDIAL** (titik paling fluktuatif/menonjol di atas tonsil, kedalaman terbatas < 1–1,5 cm dengan *needle guard*) untuk menghindari **Arteri Karotis Interna** yang terletak ~2–2,5 cm di posterolateral fosa tonsilaris!
-  - **Kunci Jawaban: E** — Membatasi kedalaman jarum (*needle guard*) di area superomedial melindungi Arteri Karotis Interna saat aspirasi Quinsy.
+15. **(PPDS)** Pada pasien **Tonsilitis/Faringitis GAS** yang memiliki riwayat **alergi Penisilin BERAT (anafilaksis/angioedema)**, pilihan antibiotik oral alternatif yang tepat menurut **IDSA** adalah...
+  - A. Amoksisilin-Klavulanat (KONTRAINDIKASI pada anafilaksis penisilin!)
+  - B. Siprofloksasin
+  - C. Metronidazol
+  - D. Tetrasiklin
+  - E. **Klindamisin (10 hari)** atau **Makrolida (Azitromisin 5 hari / Klaritromisin 10 hari)** — sedangkan bila alergi penisilin **RINGAN (non-anafilaksis)**, gunakan **Sefaleksin / Sefadroksil 10 hari**!
+  - **Kunci Jawaban: E** — Alergi penisilin ringan = Sefaleksin; Anafilaksis penisilin = Klindamisin / Azitromisin!
 
 ## Referensi
 
-[^1]: AAO Preferred Practice Pattern: Blepharitis, Hordeolum, and Chalazion.
-[^2]: IDSA Clinical Practice Guideline: Group A Streptococcal Pharyngitis & AAO-HNS Peritonsillar Abscess.
+[^1]: AAO Preferred Practice Pattern: Hordeolum & Chalazion.
+[^2]: IDSA / AAO-HNS Clinical Practice Guidelines: Group A Streptococcal Pharyngitis & Peritonsillar Abscess.
