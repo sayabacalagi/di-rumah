@@ -86,6 +86,17 @@ function normalizeOsceGroup(rawGroup: string, titleOrStem: string): string {
   return cleanDisplayTitle(rawGroup || "Keterampilan Klinis");
 }
 
+function normalizeFarmakologiLabel(raw: string): string {
+  return raw
+    .replace(/Antibiotik,\s*Antiviral,\s*Antiviral,\s*Antinematodalm/gi, "Antiinfeksi & Antimikroba")
+    .replace(/β-lactams\s*\(Beta-lactams,\s*Bacterial Cell Wall synth\)?/gi, "Beta-Laktam (Penisilin, Sefalosporin, Karbapenem)")
+    .replace(/Bacterial Cell Wall synth$/i, "Bacterial Cell Wall Synthesis")
+    .replace(/\bAgonis\b/g, "Agonist")
+    .replace(/\bAssesment\b/gi, "Assessment")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
 function slugify(text: string): string {
   return (
     text
@@ -728,7 +739,7 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
       }
     }
     if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
-    return { stem: cleanDisplayTitle(path.basename(filePath), ".md"), intro: introLines.join(" "), questions };
+    return { stem: cleanDisplayTitle(path.basename(filePath, ".md")), intro: introLines.join(" "), questions };
   }
 
   // Format lama: blok "Kunci Jawaban:" di bawah
@@ -777,7 +788,7 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
   }
   if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
 
-  return { stem: cleanDisplayTitle(path.basename(filePath), ".md"), intro: introLines.join(" "), questions };
+  return { stem: cleanDisplayTitle(path.basename(filePath, ".md")), intro: introLines.join(" "), questions };
 }
 
 function walkMdFiles(dir: string): string[] {
@@ -915,15 +926,11 @@ function collectSystemRoots(): { name: string; slug: string; folderPath: string 
   }
   const medDir = path.join(CONTENT_ROOT, "OSCE", "Medications");
   if (fs.existsSync(medDir)) {
-    roots.push({ name: "Farmakoterapi & Resep (Medications)", slug: "medications", folderPath: medDir });
+    roots.push({ name: "Farmakologi", slug: "farmakologi", folderPath: medDir });
   }
   const interpDir = path.join(CONTENT_ROOT, "OSCE", "Interpretasi Penunjang");
   if (fs.existsSync(interpDir)) {
     roots.push({ name: "Interpretasi Penunjang", slug: "interpretasi-penunjang", folderPath: interpDir });
-  }
-  const medDir = path.join(CONTENT_ROOT, "OSCE", "Medications");
-  if (fs.existsSync(medDir)) {
-    roots.push({ name: "Farmakologi", slug: "farmakologi", folderPath: medDir });
   }
   const osceDir = path.join(CONTENT_ROOT, "OSCE");
   if (fs.existsSync(osceDir)) {
@@ -942,7 +949,7 @@ function loadAllSystemsInternal(): InternalSystem[] {
     const { folderPath, slug: sysSlug, name: sysName } = rootEntry;
     const mdFiles = walkMdFiles(folderPath).filter((fp) => {
       if (sysSlug !== "osce") return true;
-      const rel = path.relative(osceDir, fp).replace(/\\/g, "/");
+      const rel = path.relative(folderPath, fp).replace(/\\/g, "/");
       return !rel.startsWith("Medications/") && !rel.startsWith("Interpretasi Penunjang/");
     });
     const quizzes: ParsedQuizFile[] = [];
@@ -1011,14 +1018,20 @@ function loadAllSystemsInternal(): InternalSystem[] {
       const authors = Array.isArray(rl.meta.authors)
         ? rl.meta.authors.join(", ")
         : String(rl.meta.authors || "Tim di-rumah");
+const group =
+        sysSlug === "farmakologi"
+          ? normalizeFarmakologiLabel(rl.group)
+          : sysSlug === "osce"
+            ? normalizeOsceGroup(rl.group, cleanDisplayTitle(rl.stem))
+            : cleanDisplayTitle(rl.group);
       lessons.push({
         systemSlug: sysSlug,
         systemName: sysName,
         slug: finalSlug,
         fullSlug: `${sysSlug}/${finalSlug}`,
-        stem: rl.stem,
-        title: rl.title,
-        group: rl.group,
+        stem: cleanDisplayTitle(rl.stem),
+        title: cleanDisplayTitle(rl.title),
+        group,
         meta: {
           title: rl.title,
           authors,

@@ -147,6 +147,7 @@ export function CatalogFilterClient({ systems }: Props) {
       materi: { modules: 0, lessons: 0 },
       osce: { modules: 0, lessons: 0 },
       penelitian: { modules: 0, lessons: 0 },
+      farmakologi: { modules: 0, lessons: 0 },
     };
     for (const s of systems) {
       c[s.pillar].modules += 1;
