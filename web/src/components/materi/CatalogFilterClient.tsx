@@ -138,6 +138,29 @@ interface DisplayCardItem {
   icon: LucideIcon;
 }
 
+function resolveSubgroupHref(sysSlug: string, groupName: string): string {
+  const low = groupName.toLowerCase();
+  if (sysSlug === "osce" || sysSlug === "osce-keterampilan-klinis") {
+    if (low.includes("anamnesis")) return "/materi/osce/anamnesis";
+    if (low.includes("pemeriksaan")) return "/materi/osce/pemeriksaan-fisik";
+    if (low.includes("psikiatri")) return "/materi/osce/psikiatri";
+    if (low.includes("keterampilan") || low.includes("prosedur") || low.includes("stasiun")) {
+      return "/materi/osce/keterampilan-klinis";
+    }
+    return "/materi/osce/keterampilan-klinis";
+  }
+  if (sysSlug === "farmakologi") {
+    if (low.includes("materi farmakologi") || low.includes("topik")) {
+      return "/materi/farmakologi/topik";
+    }
+    if (low.includes("symptom") || low.includes("medication") || low.includes("golongan")) {
+      return "/materi/farmakologi/golongan";
+    }
+    return "/materi/farmakologi/golongan";
+  }
+  return `/materi/${sysSlug}#${slugifyAnchor(groupName)}`;
+}
+
 export function CatalogFilterClient({ systems }: Props) {
   const [activeTab, setActiveTab] = useState<PillarKey>("materi");
   const [query, setQuery] = useState("");
@@ -189,10 +212,7 @@ export function CatalogFilterClient({ systems }: Props) {
           items.push({
             key: `${sys.slug}:${g.name}`,
             title: g.name,
-            href:
-              sys.slug === "osce"
-                ? `/materi/osce/${slugifyAnchor(g.name)}`
-                : `/materi/${sys.slug}#${slugifyAnchor(g.name)}`,
+            href: resolveSubgroupHref(sys.slug, g.name),
             icon: getSubgroupIcon(g.name, activeTab),
           });
         }
@@ -202,8 +222,13 @@ export function CatalogFilterClient({ systems }: Props) {
         }
         items.push({
           key: sys.slug,
-          title: sys.name,
-          href: `/materi/${sys.slug}`,
+          title: sys.slug === "osce-keterampilan-klinis" ? "Keterampilan Klinis" : sys.name,
+          href:
+            sys.slug === "osce-keterampilan-klinis"
+              ? "/materi/osce/keterampilan-klinis"
+              : sys.slug === "farmakologi"
+                ? "/materi/farmakologi/golongan"
+                : `/materi/${sys.slug}`,
           icon: getSystemIcon(sys.slug),
         });
       }
