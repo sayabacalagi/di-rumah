@@ -542,7 +542,7 @@ export function CommunityDetailClient({
               rows={4}
               value={content}
               onChange={(e) => setContent(e.target.value)}
-              placeholder={"Tulis topik thread...\n>gunakan > untuk kutipan sorotan\n(jaga privasi pasien)"}
+              placeholder="Tulis topik thread..."
               className="w-full resize-y rounded-lg border p-3 text-sm leading-relaxed outline-none"
               style={{
                 borderColor: "var(--dr-border)",
