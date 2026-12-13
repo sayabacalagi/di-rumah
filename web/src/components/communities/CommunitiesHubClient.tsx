@@ -136,7 +136,7 @@ export function CommunitiesHubClient({
         </div>
 
         {/* Kolom Boards */}
-        <div className="grid grid-cols-2 gap-x-6 gap-y-5 p-4 sm:grid-cols-3 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-7 gap-y-6 p-5 sm:grid-cols-3 md:grid-cols-4">
           {filteredGroups.map((grp) => (
             <div key={grp.key} className="min-w-0 space-y-1.5">
               <h3
@@ -148,7 +148,7 @@ export function CommunitiesHubClient({
               >
                 {grp.label}
               </h3>
-              <ul className="space-y-0.5 text-[13px] leading-snug">
+              <ul className="space-y-1.5 text-[13.5px] leading-normal tracking-[-0.005em]">
                 {grp.items.map((c) => (
                   <li key={c.id} className="truncate">
                     <Link
@@ -159,14 +159,7 @@ export function CommunitiesHubClient({
                     >
                       {c.name}
                     </Link>
-                    {c.isJoined && (
-                      <span
-                        className="ml-1.5 text-[10px] font-semibold"
-                        style={{ color: "var(--dr-forest)" }}
-                      >
-                        •
-                      </span>
-                    )}
+
                   </li>
                 ))}
               </ul>
