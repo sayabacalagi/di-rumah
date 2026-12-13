@@ -201,6 +201,23 @@ export function CatalogFilterClient({ systems }: Props) {
         }));
     }
 
+    if (activeTab === "farmakologi") {
+      return pillarSystems
+        .filter(
+          (s) =>
+            !q ||
+            s.name.toLowerCase().includes(q) ||
+            s.focusSummary.toLowerCase().includes(q) ||
+            (s.subgroups ?? []).some((g) => g.name.toLowerCase().includes(q))
+        )
+        .map((sys) => ({
+          key: sys.slug,
+          title: sys.name,
+          href: "/materi/farmakologi/topik",
+          icon: Pill,
+        }));
+    }
+
     // Tab OSCE & Penelitian: langsung tampilkan subkelompok sebagai kartu bergaya Materi (tanpa banner besar)
     const items: DisplayCardItem[] = [];
     for (const sys of pillarSystems) {

@@ -30,20 +30,13 @@ export default function FarmakologiGolonganPage() {
         <span>Golongan</span>
       </nav>
 
-      <header className="space-y-2 border-b border-black/10 pb-6">
-        <h1 className="font-editorial text-3xl sm:text-4xl">Golongan</h1>
-        <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
-          Medications / Symptomp(s)
-        </p>
-      </header>
-
       <section aria-label="Kartu Golongan Farmakologi" className="grid gap-5 md:grid-cols-2">
         {FARMAKOLOGI_SECTIONS.map((sec) => {
           const totalItems = sec.subnodes.reduce((acc, s) => acc + s.items.length, 0);
           return (
             <article
               key={sec.id}
-              className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
+              className="dr-card flex flex-col justify-between gap-4 rounded-2xl border  p-5"
             >
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">

@@ -37,16 +37,11 @@ export default async function FarmakologiSectionPage({
         <span>{sec.title}</span>
       </nav>
 
-      <header className="space-y-2 border-b border-black/10 pb-6">
-        <p className="dr-eyebrow">Medications / Symptomp(s)</p>
-        <h1 className="font-editorial text-3xl sm:text-4xl">{sec.title}</h1>
-      </header>
-
       <div className="grid gap-4 sm:grid-cols-2">
         {sec.subnodes.map((sub) => (
           <div
             key={sub.id}
-            className="dr-card rounded-2xl border border-black/10 bg-white/75 p-5 space-y-3"
+            className="dr-card rounded-2xl border  p-5 space-y-3"
           >
             <Link
               href={`/materi/farmakologi/${sec.id}/${sub.id}`}

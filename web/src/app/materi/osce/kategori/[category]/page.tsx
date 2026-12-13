@@ -48,13 +48,6 @@ export default async function OsceCategoryPage({
         <span>{meta.title}</span>
       </nav>
 
-      <header className="space-y-2 border-b border-black/10 pb-6">
-        <h1 className="font-editorial text-3xl sm:text-4xl">{meta.title}</h1>
-        <p className="max-w-2xl text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-          {meta.description}
-        </p>
-      </header>
-
       {sections.length > 0 ? (
         <section aria-label={`Kartu ${meta.title}`} className="grid gap-5 md:grid-cols-2">
           {sections.map((sec) => {
@@ -62,7 +55,7 @@ export default async function OsceCategoryPage({
             return (
               <article
                 key={sec.id}
-                className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
+                className="dr-card flex flex-col justify-between gap-4 rounded-2xl border  p-5"
               >
                 <div className="space-y-4">
                   <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
@@ -135,7 +128,7 @@ export default async function OsceCategoryPage({
             <Link
               key={ls.slug}
               href={`/materi/osce/${ls.slug}`}
-              className="dr-card flex items-center justify-between gap-3 rounded-xl border border-black/10 bg-white/75 px-4 py-3 text-sm font-medium transition hover:border-[var(--dr-forest)]"
+              className="dr-card flex items-center justify-between gap-3 rounded-xl border  px-4 py-3 text-sm font-medium transition hover:border-[var(--dr-forest)]"
             >
               <span className="truncate">{ls.title}</span>
               <span className="shrink-0 text-xs" style={{ color: "var(--dr-forest)" }}>
