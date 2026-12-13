@@ -101,6 +101,66 @@ function buildImageMap(): Map<string, string> {
   return map;
 }
 
+
+function normalizeMarkdownTablesAndMath(md: string): string {
+  const lines = md.split(/\r?\n/);
+  const out: string[] = [];
+  let inFence = false;
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+    if (/^\s*(```|~~~)/.test(line)) {
+      inFence = !inFence;
+      out.push(line);
+      i += 1;
+      continue;
+    }
+    if (inFence) {
+      out.push(line);
+      i += 1;
+      continue;
+    }
+
+    const trimmed = line.trim();
+    const isPipeLine = trimmed.startsWith("|") && trimmed.endsWith("|");
+    const cells = isPipeLine ? trimmed.slice(1, -1).split("|") : [];
+
+    // Jika baris pipe hanya punya 1 sel (bukan tabel multi-kolom), ubah menjadi blockquote bersih
+    if (isPipeLine && cells.length === 1) {
+      const group: string[] = [];
+      while (i < lines.length) {
+        const cur = lines[i].trim();
+        if (!cur.startsWith("|") || !cur.endsWith("|")) break;
+        const curCells = cur.slice(1, -1).split("|");
+        if (curCells.length !== 1) break;
+        if (!/^[:\-\s]+$/.test(curCells[0].trim())) {
+          group.push(curCells[0].trim());
+        }
+        i += 1;
+      }
+      if (group.length > 0) {
+        out.push(group.map((g) => `> ${g}`).join("\n>\n"));
+      }
+      continue;
+    }
+
+    // Rapikan tanda '$' ganjil di satu baris agar tidak bocor ke baris berikutnya
+    const unescapedDollars = (line.match(/(?<!\\)\$/g) ?? []).length;
+    let fixedLine = line;
+    if (unescapedDollars % 2 === 1) {
+      fixedLine = `${line}$`;
+    }
+    // Rapikan spasi/koma aneh sebelum tanda $ penutup atau setelah tanda $ pembuka
+    fixedLine = fixedLine.replace(/,\s*\$/g, "$");
+
+    out.push(fixedLine);
+    i += 1;
+  }
+
+  return out.join("\n");
+}
+
 function parseFrontmatter(raw: string): { meta: Record<string, string | string[]>; body: string } {
   const meta: Record<string, string | string[]> = {};
   let body = raw;
@@ -132,7 +192,7 @@ function parseFrontmatter(raw: string): { meta: Record<string, string | string[]
       }
     }
   }
-  return { meta, body };
+  return { meta, body: normalizeMarkdownTablesAndMath(body) };
 }
 
 function resolveImage(rawTarget: string, imgMap: Map<string, string>): string | null {
