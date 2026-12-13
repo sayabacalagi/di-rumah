@@ -225,18 +225,10 @@ export function CommunityDetailClient({
     }
   }
 
-  function openReplyWithQuote(postId: string, quoteNo?: string) {
+  function openReplyWithQuote(postId: string, _quoteNo?: string) {
     setReplyBoxPostId(postId);
     setExpandedThreads((prev) => ({ ...prev, [postId]: true }));
     setReplyError("");
-    if (quoteNo) {
-      setReplyDrafts((prev) => {
-        const cur = prev[postId] ?? "";
-        const tag = `>>${quoteNo}`;
-        if (cur.includes(tag)) return prev;
-        return { ...prev, [postId]: cur ? `${cur}\n${tag}\n` : `${tag}\n` };
-      });
-    }
   }
 
   async function submitReply(e: React.FormEvent, postId: string) {
