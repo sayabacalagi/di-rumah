@@ -16,7 +16,7 @@ export async function generateMetadata({
   params: Promise<{ system: string; slug: string }>;
 }): Promise<Metadata> {
   const { system, slug } = await params;
-  const data = getLessonWithPublicQuiz(system, slug);
+  const data = await getLessonWithPublicQuiz(system, slug);
   if (!data) return { title: "Submateri tidak ditemukan | di-rumah" };
   const title = `${data.lesson.title} — ${data.lesson.systemName} | di-rumah`;
   const description = `Ringkasan materi ${data.lesson.title} pada blok ${data.lesson.systemName} lengkap dengan latihan soal pretest dan posttest.`;
@@ -36,7 +36,7 @@ export default async function LessonDetailPage({
   params: Promise<{ system: string; slug: string }>;
 }) {
   const { system, slug } = await params;
-  const data = getLessonWithPublicQuiz(system, slug);
+  const data = await getLessonWithPublicQuiz(system, slug);
   if (!data) notFound();
 
   const sys = getOrganSystem(system);

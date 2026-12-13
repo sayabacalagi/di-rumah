@@ -7,7 +7,7 @@ import {
   SystemLessonsClient,
   type SystemLessonLite,
 } from "@/components/materi/SystemLessonsClient";
-import { getOrganSystem } from "@/lib/content/obsidian";
+import { getOrganSystem, getOrganSystemWithLanding } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -38,7 +38,7 @@ export default async function SystemDetailPage({
   params: Promise<{ system: string }>;
 }) {
   const { system } = await params;
-  const sys = getOrganSystem(system);
+  const sys = await getOrganSystemWithLanding(system);
   if (!sys) notFound();
 
   const progressMap = new Map<

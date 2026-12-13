@@ -1,4 +1,3 @@
-import { cookies } from "next/headers";
 import Link from "next/link";
 import { ScrollChapterReveal } from "@/components/home/ScrollChapterReveal";
 import { SeyaEmotionsShowcase } from "@/components/home/SeyaEmotionsShowcase";
@@ -8,30 +7,21 @@ import {
   MaterialRequestSection,
   type MaterialRequestItem,
 } from "@/components/home/MaterialRequestSection";
-import { getAllOrganSystems } from "@/lib/content/obsidian";
+import homeStats from "@/generated/home-stats.json";
 import { createClient } from "@/lib/supabase/server";
 
+export const revalidate = 60;
+
 export default async function HomePage() {
-  const systems = getAllOrganSystems();
-  const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
-
-  const cookieStore = await cookies();
-  const hasAuthCookie = cookieStore
-    .getAll()
-    .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
-
+  const { systemCount, totalLessons } = homeStats;
   const supabase = await createClient();
+  const { data: reqData } = await supabase
+    .from("material_requests")
+    .select("id, requester_label, organ_system, topic, note, status, created_at")
+    .order("created_at", { ascending: false })
+    .limit(12);
 
-  const [, reqRes] = await Promise.all([
-    hasAuthCookie ? supabase.auth.getUser() : Promise.resolve({ data: { user: null } }),
-    supabase
-      .from("material_requests")
-      .select("id, requester_label, organ_system, topic, note, status, created_at")
-      .order("created_at", { ascending: false })
-      .limit(12),
-  ]);
-
-  const initialRequests = (reqRes.data ?? []) as MaterialRequestItem[];
+  const initialRequests = (reqData ?? []) as MaterialRequestItem[];
 
   return (
     <div className="space-y-24 pb-12 sm:space-y-36">
@@ -46,7 +36,7 @@ export default async function HomePage() {
             className="mx-auto max-w-[54ch] text-base leading-[1.75] sm:text-lg"
             style={{ color: "var(--dr-muted)" }}
           >
-            Akses {totalLessons} submateri di {systems.length} sistem, cek baseline lewat Pretest,
+            Akses {totalLessons} submateri di {systemCount} sistem, cek baseline lewat Pretest,
             bedah konsep bersama Seya, dan pantau progres belajarmu.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
