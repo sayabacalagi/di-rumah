@@ -33,21 +33,21 @@ function renderNotification(n: NotificationItem): {
     return {
       text: `${actor} memulai diskusi di ${communityName}.`,
       preview: preview || undefined,
-      href: "/communities",
+      href: slug ? `/communities/${slug}` : "/communities",
     };
   }
   if (n.type === "reply") {
     return {
       text: `${actor} membalas komentarmu.`,
       preview: preview || undefined,
-      href: "/materi",
+      href: "/feed",
     };
   }
   if (n.type === "comment") {
     return {
       text: `${actor} mengomentari kirimanmu.`,
       preview: preview || undefined,
-      href: "/materi",
+      href: "/feed",
     };
   }
   if (n.type === "follow") {
@@ -59,10 +59,10 @@ function renderNotification(n: NotificationItem): {
   if (n.type === "helpful_answer") {
     return {
       text: "Jawabanmu ditandai sebagai jawaban membantu.",
-      href: "/materi",
+      href: "/feed",
     };
   }
-  return { text: "Ada pembaruan baru di-rumah.", href: "/materi" };
+  return { text: "Ada pembaruan baru di-rumah.", href: "/feed" };
 }
 
 function formatTime(iso: string): string {

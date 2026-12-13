@@ -100,11 +100,11 @@ export default async function SystemDetailPage({
       title: ls.title,
       group: ls.group,
       questionCount: ls.questionCount,
-      posttestScore: null,
-      posttestCorrect: null,
-      posttestTotal: null,
-      attemptCount: 0,
-      isRetake: false,
+      posttestScore: prog?.posttestScore ?? null,
+      posttestCorrect: prog?.posttestCorrect ?? null,
+      posttestTotal: prog?.posttestTotal ?? null,
+      attemptCount: prog?.attemptCount ?? 0,
+      isRetake: prog?.isRetake ?? false,
     };
   });
 

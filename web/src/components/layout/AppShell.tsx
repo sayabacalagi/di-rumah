@@ -22,7 +22,10 @@ import { OpenBetaTutorialModal } from "@/components/tutorial/OpenBetaTutorialMod
 
 const PRIMARY_NAV = [
   { href: "/materi", label: "Materi" },
-  { href: "/communities", label: "Peta Dominion" },
+  { href: "/feed", label: "Feed" },
+  { href: "/ranking", label: "Peringkat" },
+  { href: "/raport", label: "Rapor" },
+  { href: "/communities", label: "Komunitas" },
 ];
 
 const DIRECT_OR_COMMUNITY_TYPES = new Set([
@@ -288,13 +291,22 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                       Tersimpan
                     </Link>
 
+                    <Link
+                      href="/explore"
+                      onClick={() => setAccountOpen(false)}
+                      className="flex items-center gap-2 rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
+                    >
+                      <Compass className="h-3.5 w-3.5" />
+                      Jelajah
+                    </Link>
+
                     <div
                       className="my-1 border-t"
                       style={{ borderColor: "var(--dr-divider)" }}
                     />
 
                     <Link
-                      href="/materi"
+                      href="/raport"
                       onClick={() => setAccountOpen(false)}
                       className="block rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >

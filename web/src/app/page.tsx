@@ -28,7 +28,7 @@ export default async function HomePage() {
       {/* 1. HERO: ONE MESSAGE, ONE VISUAL (FRAMELESS SEYA FULL BODY) */}
       <section className="dr-reveal space-y-10 pt-6 sm:space-y-14 sm:pt-12">
         <div className="mx-auto max-w-4xl space-y-6 text-center">
-          <p className="dr-eyebrow">Open Beta · Ruang Belajar Kedokteran</p>
+          <p className="dr-eyebrow">Ruang Belajar &amp; Komunitas Sejawat</p>
           <h1 className="font-editorial dr-hero-display">
             Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna.
           </h1>
@@ -47,10 +47,10 @@ export default async function HomePage() {
               Jelajahi Materi
             </Link>
             <Link
-              href="/communities"
+              href="/feed"
               className="dr-btn-secondary rounded-full px-6 py-3.5 text-sm font-medium"
             >
-              Peta Dominion
+              Ke Feed
             </Link>
           </div>
         </div>

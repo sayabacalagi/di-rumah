@@ -596,7 +596,7 @@ export function LessonRunner({
       } else {
         setMaterialCompleted(true);
         setSharedDone(true);
-        window.location.assign("/materi");
+        window.location.assign("/feed");
       }
     } catch {
       setShareError("Terjadi gangguan jaringan saat menyelesaikan posttest.");
@@ -1920,7 +1920,7 @@ export function LessonRunner({
                   </div>
 
                   <Link
-                    href="/materi"
+                    href="/raport"
                     className="text-xs font-medium hover:underline sm:text-sm"
                     style={{ color: "var(--dr-forest)" }}
                   >
@@ -1994,7 +1994,7 @@ export function LessonRunner({
                       disabled={sharing}
                       onClick={() => {
                         if (sharedDone) {
-                          window.location.assign("/materi");
+                          window.location.assign("/feed");
                           return;
                         }
                         void finishPosttestAndPublish();
