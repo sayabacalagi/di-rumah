@@ -196,17 +196,6 @@ export default async function LessonDetailPage({
 
       {isDraftLesson ? (
         <section className="space-y-4">
-          <header className="space-y-2 border-b pb-5" style={{ borderColor: "var(--dr-divider)" }}>
-            <p
-              className="text-xs font-bold tracking-widest uppercase"
-              style={{ color: "var(--dr-terracotta)" }}
-            >
-              {data.lesson.systemName}
-            </p>
-            <h1 className="font-editorial text-3xl leading-tight sm:text-4xl">
-              {data.lesson.title}
-            </h1>
-          </header>
           <ComingSoonSeyaCard
             title={data.lesson.title}
             variant="draft"

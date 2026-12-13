@@ -747,22 +747,8 @@ export function LessonRunner({
       {/* PLACEHOLDER TAHAP 1: PRETEST (format seragam saat bank soal sedang disusun) */}
       {!hasQuiz && stage === "pretest" && (
         <section aria-label="Pretest segera hadir" className="mx-auto max-w-2xl space-y-8">
-          <header className="space-y-2.5 text-center sm:text-left">
-            <p className="dr-eyebrow">Pretest · {lesson.systemName}</p>
-            <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
-              {lesson.title}
-            </h1>
-            <p
-              className="text-sm leading-relaxed sm:text-base"
-              style={{ color: "var(--dr-muted)" }}
-            >
-              Bank soal pretest untuk submateri ini sedang disusun. Kamu bisa langsung membaca
-              ringkasan materinya terlebih dahulu.
-            </p>
-          </header>
-
-          <div
-            className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+            <div
+            className="grid grid-cols-3 gap-3 rounded-xl border p-4 sm:p-5"
             style={{
               borderColor: "var(--dr-border)",
               backgroundColor: "var(--dr-surface)",
@@ -826,22 +812,9 @@ export function LessonRunner({
         <section aria-label="Pretest" className="mx-auto max-w-2xl space-y-8">
           {!preStarted ? (
             <div className="space-y-8">
-              <header className="space-y-2.5 text-center sm:text-left">
-                <p className="dr-eyebrow">Pretest · {lesson.systemName}</p>
-                <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
-                  {lesson.title}
-                </h1>
-                <p
-                  className="text-sm leading-relaxed sm:text-base"
-                  style={{ color: "var(--dr-muted)" }}
-                >
-                  Petakan pemahaman awalmu sebelum membuka materi bacaan.
-                </p>
-              </header>
-
-              {/* Assessment Information Panel */}
+            {/* Assessment Information Panel */}
               <div
-                className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+                className="grid grid-cols-3 gap-3 rounded-xl border p-4 sm:p-5"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -1079,7 +1052,7 @@ export function LessonRunner({
                           return (
                             <label
                               key={letter}
-                              className="flex cursor-pointer items-start gap-3.5 rounded-2xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
+                              className="flex cursor-pointer items-start gap-3.5 rounded-xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
                               style={{
                                 borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
                                 backgroundColor: checked
@@ -1423,22 +1396,8 @@ export function LessonRunner({
       {/* PLACEHOLDER TAHAP 3: POSTTEST (format seragam saat bank soal sedang disusun) */}
       {!hasQuiz && stage === "posttest" && (
         <section aria-label="Posttest segera hadir" className="mx-auto max-w-2xl space-y-8">
-          <header className="space-y-2.5 text-center sm:text-left">
-            <p className="dr-eyebrow">Posttest · {lesson.systemName}</p>
-            <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
-              {lesson.title}
-            </h1>
-            <p
-              className="text-sm leading-relaxed sm:text-base"
-              style={{ color: "var(--dr-muted)" }}
-            >
-              Bank soal posttest untuk submateri ini belum tersedia dan sedang dalam proses
-              penyusunan.
-            </p>
-          </header>
-
-          <div
-            className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+            <div
+            className="grid grid-cols-3 gap-3 rounded-xl border p-4 sm:p-5"
             style={{
               borderColor: "var(--dr-border)",
               backgroundColor: "var(--dr-surface)",
@@ -1501,23 +1460,9 @@ export function LessonRunner({
         <section aria-label="Posttest" className="mx-auto max-w-2xl space-y-8">
           {!postStarted && !postResult ? (
             <div className="space-y-8">
-              <header className="space-y-2.5 text-center sm:text-left">
-                <p className="dr-eyebrow">Posttest · {lesson.systemName}</p>
-                <h1 className="font-editorial text-3xl leading-tight tracking-tight sm:text-4xl">
-                  {lesson.title}
-                </h1>
-                <p
-                  className="text-sm leading-relaxed sm:text-base"
-                  style={{ color: "var(--dr-muted)" }}
-                >
-                  Ukur peningkatan pemahamanmu setelah membaca materi.
-                  {preResult ? ` Skor Pretest sebelumnya: ${preResult.score}%.` : ""}
-                </p>
-              </header>
-
-              {/* Assessment Information Panel */}
+            {/* Assessment Information Panel */}
               <div
-                className="grid grid-cols-3 gap-4 rounded-2xl border p-4 sm:p-5"
+                className="grid grid-cols-3 gap-3 rounded-xl border p-4 sm:p-5"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -1757,7 +1702,7 @@ export function LessonRunner({
                           return (
                             <label
                               key={letter}
-                              className="flex cursor-pointer items-start gap-3.5 rounded-2xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
+                              className="flex cursor-pointer items-start gap-3.5 rounded-xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
                               style={{
                                 borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
                                 backgroundColor: checked
