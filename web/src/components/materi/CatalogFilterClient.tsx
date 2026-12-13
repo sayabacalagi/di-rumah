@@ -3,25 +3,32 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import {
+  Activity,
   Atom,
   Baby,
+  BarChart3,
   Bone,
   BookOpen,
   Brain,
   Bug,
+  ClipboardList,
   Cross,
   Droplet,
   Droplets,
   Ear,
   Eye,
+  FileSearch,
+  FileText,
   FlaskConical,
   HeartHandshake,
   HeartPulse,
   Layers,
+  MessageSquare,
   Microscope,
   Pill,
   Sparkles,
   Stethoscope,
+  Syringe,
   Users,
   Wind,
   type LucideIcon,
@@ -50,22 +57,10 @@ interface Props {
   systems: CatalogSystemCard[];
 }
 
-const TABS: { key: PillarKey; label: string; desc: string }[] = [
-  {
-    key: "materi",
-    label: "Materi",
-    desc: "Konsep Basic Science & 17 sistem penyakit SKDI (Preklinik, Koas, hingga PPDS).",
-  },
-  {
-    key: "osce",
-    label: "OSCE",
-    desc: "Keterampilan klinis, anamnesis, pemeriksaan fisik, prosedur, interpretasi penunjang, dan stasiun koas.",
-  },
-  {
-    key: "penelitian",
-    label: "Penelitian",
-    desc: "Evidence-Based Medicine (PICO), metodologi penelitian, biostatistik, dan penulisan ilmiah.",
-  },
+const TABS: { key: PillarKey; label: string }[] = [
+  { key: "materi", label: "Materi" },
+  { key: "osce", label: "OSCE" },
+  { key: "penelitian", label: "Penelitian" },
 ];
 
 const SYSTEM_ICONS: Record<string, LucideIcon> = {
@@ -106,6 +101,24 @@ function getSystemIcon(slug: string): LucideIcon {
   return BookOpen;
 }
 
+function getSubgroupIcon(name: string, pillar: PillarKey): LucideIcon {
+  const low = name.toLowerCase();
+  if (low.includes("anamnesis")) return ClipboardList;
+  if (low.includes("evidence") || low.includes("ebm") || low.includes("pico")) return FileSearch;
+  if (low.includes("farmakologi") || low.includes("resep") || low.includes("medication")) return Pill;
+  if (low.includes("interpretasi") || low.includes("penunjang") || low.includes("ekg")) return Activity;
+  if (low.includes("komunikasi")) return MessageSquare;
+  if (low.includes("obstetri") || low.includes("anc") || low.includes("antenatal")) return HeartHandshake;
+  if (low.includes("pemeriksaan")) return Stethoscope;
+  if (low.includes("prosedur") || low.includes("keterampilan")) return Syringe;
+  if (low.includes("stasiun") || low.includes("koas")) return Cross;
+  if (low.includes("statistik") || low.includes("biostat")) return BarChart3;
+  if (low.includes("penulisan") || low.includes("skripsi") || low.includes("publikasi")) return FileText;
+  if (low.includes("metodologi") || low.includes("penelitian")) return Microscope;
+  if (low.includes("pengantar")) return BookOpen;
+  return pillar === "penelitian" ? Microscope : Stethoscope;
+}
+
 function slugifyAnchor(text: string): string {
   return (
     text
@@ -113,6 +126,13 @@ function slugifyAnchor(text: string): string {
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-+|-+$/g, "") || "bagian"
   );
+}
+
+interface DisplayCardItem {
+  key: string;
+  title: string;
+  href: string;
+  icon: LucideIcon;
 }
 
 export function CatalogFilterClient({ systems }: Props) {
@@ -132,19 +152,57 @@ export function CatalogFilterClient({ systems }: Props) {
     return c;
   }, [systems]);
 
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return systems.filter((s) => {
-      if (s.pillar !== activeTab) return false;
-      if (!q) return true;
-      if (s.name.toLowerCase().includes(q) || s.focusSummary.toLowerCase().includes(q)) {
-        return true;
-      }
-      return Boolean(s.subgroups?.some((g) => g.name.toLowerCase().includes(q)));
-    });
-  }, [systems, activeTab, query]);
-
   const activeTabInfo = TABS.find((t) => t.key === activeTab)!;
+
+  const displayCards = useMemo<DisplayCardItem[]>(() => {
+    const q = query.trim().toLowerCase();
+    const pillarSystems = systems.filter((s) => s.pillar === activeTab);
+
+    if (activeTab === "materi") {
+      return pillarSystems
+        .filter(
+          (s) =>
+            !q ||
+            s.name.toLowerCase().includes(q) ||
+            s.focusSummary.toLowerCase().includes(q)
+        )
+        .map((sys) => ({
+          key: sys.slug,
+          title: sys.name,
+          href: `/materi/${sys.slug}`,
+          icon: getSystemIcon(sys.slug),
+        }));
+    }
+
+    // Tab OSCE & Penelitian: langsung tampilkan subkelompok sebagai kartu bergaya Materi (tanpa banner besar)
+    const items: DisplayCardItem[] = [];
+    for (const sys of pillarSystems) {
+      if (sys.subgroups && sys.subgroups.length > 0) {
+        for (const g of sys.subgroups) {
+          if (q && !g.name.toLowerCase().includes(q) && !sys.name.toLowerCase().includes(q)) {
+            continue;
+          }
+          items.push({
+            key: `${sys.slug}:${g.name}`,
+            title: g.name,
+            href: `/materi/${sys.slug}#${slugifyAnchor(g.name)}`,
+            icon: getSubgroupIcon(g.name, activeTab),
+          });
+        }
+      } else {
+        if (q && !sys.name.toLowerCase().includes(q) && !sys.focusSummary.toLowerCase().includes(q)) {
+          continue;
+        }
+        items.push({
+          key: sys.slug,
+          title: sys.name,
+          href: `/materi/${sys.slug}`,
+          icon: getSystemIcon(sys.slug),
+        });
+      }
+    }
+    return items;
+  }, [systems, activeTab, query]);
 
   return (
     <div className="space-y-7">
@@ -199,8 +257,8 @@ export function CatalogFilterClient({ systems }: Props) {
         </div>
       </div>
 
-      {/* Daftar Kartu */}
-      {filtered.length === 0 ? (
+      {/* Daftar Kartu Seragam (Materi, OSCE, Penelitian) */}
+      {displayCards.length === 0 ? (
         <div
           className="rounded-xl border p-8 text-center text-sm"
           style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
@@ -208,14 +266,14 @@ export function CatalogFilterClient({ systems }: Props) {
           Tidak ada modul yang cocok dengan pencarian &ldquo;{query}&rdquo; pada tab{" "}
           <strong>{activeTabInfo.label}</strong>.
         </div>
-      ) : activeTab === "materi" ? (
+      ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((sys) => {
-            const Icon = getSystemIcon(sys.slug);
+          {displayCards.map((item) => {
+            const Icon = item.icon;
             return (
               <Link
-                key={sys.slug}
-                href={`/materi/${sys.slug}`}
+                key={item.key}
+                href={item.href}
                 className="group flex flex-col justify-between rounded-xl border p-5 transition hover:border-[var(--dr-forest)]"
                 style={{
                   borderColor: "var(--dr-border)",
@@ -235,7 +293,7 @@ export function CatalogFilterClient({ systems }: Props) {
                     <Icon className="h-5 w-5" strokeWidth={1.6} />
                   </span>
                   <h2 className="font-editorial pt-1 text-xl leading-snug group-hover:underline">
-                    {sys.name}
+                    {item.title}
                   </h2>
                 </div>
 
@@ -254,86 +312,6 @@ export function CatalogFilterClient({ systems }: Props) {
                   </span>
                 </div>
               </Link>
-            );
-          })}
-        </div>
-      ) : (
-        <div className="space-y-6">
-          {filtered.map((sys) => {
-            const Icon = getSystemIcon(sys.slug);
-            return (
-              <div key={sys.slug} className="space-y-5">
-                <Link
-                  href={`/materi/${sys.slug}`}
-                  className="group flex items-center justify-between gap-4 rounded-xl border p-5 transition hover:border-[var(--dr-forest)] sm:p-6"
-                  style={{
-                    borderColor: "var(--dr-border)",
-                    backgroundColor: "var(--dr-surface)",
-                  }}
-                >
-                  <div className="flex items-center gap-4">
-                    <span
-                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border"
-                      style={{
-                        borderColor: "var(--dr-border)",
-                        backgroundColor: "var(--dr-surface-soft)",
-                        color: "var(--dr-forest)",
-                      }}
-                      aria-hidden="true"
-                    >
-                      <Icon className="h-5 w-5" strokeWidth={1.6} />
-                    </span>
-                    <h2 className="font-editorial text-2xl leading-tight group-hover:underline">
-                      {sys.name}
-                    </h2>
-                  </div>
-                  <div
-                    className="flex shrink-0 items-center gap-2 text-xs font-medium transition-colors group-hover:text-[var(--dr-forest)] sm:text-sm"
-                    style={{ color: "var(--dr-muted)" }}
-                  >
-                    <span>Buka modul</span>
-                    <span
-                      aria-hidden="true"
-                      className="transition-transform group-hover:translate-x-0.5"
-                    >
-                      →
-                    </span>
-                  </div>
-                </Link>
-
-                {sys.subgroups && sys.subgroups.length > 0 && (
-                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                    {sys.subgroups
-                      .filter(
-                        (g) =>
-                          !query.trim() ||
-                          g.name.toLowerCase().includes(query.trim().toLowerCase())
-                      )
-                      .map((g) => (
-                        <Link
-                          key={g.name}
-                          href={`/materi/${sys.slug}#${slugifyAnchor(g.name)}`}
-                          className="group flex items-center justify-between rounded-xl border px-4 py-3.5 transition hover:border-[var(--dr-forest)]"
-                          style={{
-                            borderColor: "var(--dr-border)",
-                            backgroundColor: "var(--dr-surface)",
-                          }}
-                        >
-                          <span className="text-sm font-medium group-hover:underline">
-                            {g.name}
-                          </span>
-                          <span
-                            aria-hidden="true"
-                            className="text-xs transition-transform group-hover:translate-x-0.5"
-                            style={{ color: "var(--dr-muted)" }}
-                          >
-                            →
-                          </span>
-                        </Link>
-                      ))}
-                  </div>
-                )}
-              </div>
             );
           })}
         </div>
