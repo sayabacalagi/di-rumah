@@ -24,6 +24,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://di-rumah.com"),
   title: "Ayo belajar bersama Seya",
+  icons: {
+    icon: [
+      { url: "/seya-icon.png?v=seya3", type: "image/png", sizes: "256x256" },
+      { url: "/favicon.ico?v=seya3", sizes: "32x32" },
+    ],
+    shortcut: "/favicon.ico?v=seya3",
+    apple: "/seya-apple-icon.png?v=seya3",
+  },
   description:
     "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
   openGraph: {

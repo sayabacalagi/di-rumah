@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import {
   CommunitiesHubClient,
-  type CommunityCategoryTab,
+  type CommunityCategoryGroup,
   type CommunityHubItem,
+  type PopularThreadItem,
   type UserDominionInfo,
 } from "@/components/communities/CommunitiesHubClient";
 import { CreateCommunityForm } from "@/components/communities/CreateCommunityForm";
@@ -84,7 +85,7 @@ export default async function CommunitiesPage() {
     }
   }
 
-  // 1. Tentukan 1 Dominion wilayah milik user (tidak bisa pilih Dominion daerah lain)
+  // 1. Dominion khusus wilayah universitas user
   const dominionRows = list.filter((c) => c.category === "dominion");
   const targetDominion = userCampus ? getDominionByCampus(userCampus) : null;
   const matchedDominion =
@@ -103,55 +104,98 @@ export default async function CommunitiesPage() {
       }
     : null;
 
-  // 2. Circle terbuka (tanpa 12 Dominion)
-  const catRank = (cat: string) => {
-    const idx = (OPEN_CATEGORY_ORDER as readonly string[]).indexOf(cat);
-    return idx === -1 ? 99 : idx;
-  };
+  // 2. Kelompokkan board terbuka (non-dominion)
+  const openRows = list.filter((c) => c.category !== "dominion");
+  const openById = new Map(openRows.map((c) => [c.id, c]));
+  const grouped = new Map<string, CommunityHubItem[]>();
 
-  const openItems: CommunityHubItem[] = list
-    .filter((c) => c.category !== "dominion")
-    .map((c) => {
-      const cat = c.category || "general";
-      return {
-        id: c.id,
-        slug: c.slug,
-        name: c.name,
-        category: cat,
-        categoryLabel: CAT_LABEL[cat] ?? cat,
-        description: c.description,
-        memberCount: countMap.get(c.id) ?? 0,
-        isJoined: joinedSet.has(c.id),
-      };
-    })
-    .sort((a, b) => {
-      const diff = catRank(a.category) - catRank(b.category);
-      if (diff !== 0) return diff;
-      return a.name.localeCompare(b.name, "id");
+  for (const c of openRows) {
+    const cat = c.category || "general";
+    const arr = grouped.get(cat) ?? [];
+    arr.push({
+      id: c.id,
+      slug: c.slug,
+      name: c.name,
+      category: cat,
+      categoryLabel: CAT_LABEL[cat] ?? cat,
+      description: c.description,
+      memberCount: countMap.get(c.id) ?? 0,
+      isJoined: joinedSet.has(c.id),
     });
-
-  const catCounts = new Map<string, number>();
-  for (const item of openItems) {
-    catCounts.set(item.category, (catCounts.get(item.category) ?? 0) + 1);
+    grouped.set(cat, arr);
   }
 
-  const orderedCategories: CommunityCategoryTab[] = [
-    ...OPEN_CATEGORY_ORDER.filter((k) => catCounts.has(k)),
-    ...Array.from(catCounts.keys()).filter(
+  const groups: CommunityCategoryGroup[] = [
+    ...OPEN_CATEGORY_ORDER.filter((k) => grouped.has(k)),
+    ...Array.from(grouped.keys()).filter(
       (k) => !(OPEN_CATEGORY_ORDER as readonly string[]).includes(k)
     ),
   ].map((key) => ({
     key,
     label: CAT_LABEL[key] ?? key,
-    count: catCounts.get(key) ?? 0,
+    items: (grouped.get(key) ?? []).sort((a, b) => a.name.localeCompare(b.name, "id")),
   }));
+
+  // 3. Ambil Thread Populer dari board terbuka (+ Dominion user jika ada)
+  const allowedIds = openRows.map((c) => c.id);
+  if (matchedDominion) allowedIds.push(matchedDominion.id);
+
+  let popularThreads: PopularThreadItem[] = [];
+  if (allowedIds.length > 0) {
+    const { data: postRows } = await supabase
+      .from("feed_posts_view")
+      .select("id, community_id, author_display_name, author_handle, is_anonymous, content, created_at")
+      .in("community_id", allowedIds)
+      .order("created_at", { ascending: false })
+      .limit(12);
+
+    const posts = postRows ?? [];
+    const postIds = posts.map((p) => String(p.id));
+    const replyCountMap = new Map<string, number>();
+
+    if (postIds.length > 0) {
+      const { data: commentRows } = await supabase
+        .from("feed_comments_view")
+        .select("post_id")
+        .in("post_id", postIds)
+        .limit(500);
+      for (const r of commentRows ?? []) {
+        const pid = String(r.post_id);
+        replyCountMap.set(pid, (replyCountMap.get(pid) ?? 0) + 1);
+      }
+    }
+
+    popularThreads = posts
+      .map((p) => {
+        const cid = String(p.community_id);
+        const board =
+          openById.get(cid) ?? (matchedDominion?.id === cid ? matchedDominion : null);
+        if (!board) return null;
+        const pid = String(p.id);
+        return {
+          id: pid,
+          shortNo: pid.replace(/-/g, "").slice(0, 7),
+          boardSlug: board.slug,
+          boardName: board.name,
+          authorLabel: p.is_anonymous
+            ? "Anonim"
+            : String(p.author_display_name || p.author_handle || "Sejawat"),
+          content: String(p.content || ""),
+          replyCount: replyCountMap.get(pid) ?? 0,
+          createdAt: String(p.created_at || ""),
+        };
+      })
+      .filter((x): x is PopularThreadItem => Boolean(x))
+      .sort((a, b) => b.replyCount - a.replyCount)
+      .slice(0, 8);
+  }
 
   return (
     <div className="dr-reveal pb-8 pt-2 sm:pt-4">
       <h1 className="sr-only">Komunitas</h1>
       <CommunitiesHubClient
-        communities={openItems}
-        categories={orderedCategories}
+        groups={groups}
+        popularThreads={popularThreads}
         userDominion={userDominion}
         userCampus={userCampus}
         isLoggedIn={Boolean(user)}
