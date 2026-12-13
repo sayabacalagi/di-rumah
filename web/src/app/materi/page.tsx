@@ -44,6 +44,10 @@ const FOCUS_SUMMARY: Record<string, string> = {
     "Perdarahan kehamilan, hipertensi kehamilan, persalinan, nifas, menstruasi, nyeri/massa panggul, payudara, KB, dan andrologi.",
   "tht-kl":
     "Otalgia, gangguan pendengaran, vertigo, tinitus, obstruksi hidung, epistaksis, nyeri tenggorok, serak, dan massa leher.",
+  medications:
+    "Prinsip penulisan resep rasional, farmakokinetik & farmakodinamik klinis, rekonsiliasi obat, serta pedoman terapi per gejala.",
+  "interpretasi-penunjang":
+    "Interpretasi sistematis EKG, foto polos toraks & abdomen, analisa gas darah, elektrolit, profil jantung, serta panel lab hati, ginjal, dan hematologi.",
   osce:
     "Anamnesis, pemeriksaan fisik umum & khusus sistem, interpretasi penunjang (EKG/CXR/Lab), resep, ANC, komunikasi SPIKES, prosedur, dan stasiun koas.",
   penelitian:
@@ -53,6 +57,7 @@ const FOCUS_SUMMARY: Record<string, string> = {
 function resolvePillar(slug: string): PillarKey {
   if (slug === "osce") return "osce";
   if (slug === "penelitian") return "penelitian";
+  if (slug === "medications" || slug === "interpretasi-penunjang") return "materi";
   return "materi";
 }
 

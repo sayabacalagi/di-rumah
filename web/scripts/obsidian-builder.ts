@@ -60,6 +60,32 @@ export interface OrganSystem {
   landingHtml: string | null;
 }
 
+
+function cleanDisplayTitle(rawTitle: string): string {
+  return rawTitle
+    .replace(/^(?:Pemeriksaan Khusus Sistem|Pemeriksaan Fisik|OSCE|MATERI)\s*\/\s*/i, "")
+    .replace(/\bAssesment\b/gi, "Assessment")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+function normalizeOsceGroup(rawGroup: string, titleOrStem: string): string {
+  const probe = `${rawGroup} ${titleOrStem}`.toLowerCase();
+  if (/anamnesis|rps|rpd|rpk|komunikasi|spikes|anc|obstetric|geriatri|pediatri|anak/.test(probe)) {
+    return "Anamnesis";
+  }
+  if (/pemeriksaan fisik|tanda vital|ttv|jantung|paru|abdomen|neurolog|mata|eyes|muskuloskeletal/.test(probe)) {
+    return "Pemeriksaan Fisik";
+  }
+  if (/interpretasi|penunjang|ekg|ecg|x-ray|toraks|cxr|laboratorium|elektrolit|agd|hematologi|lipid|ginjal|hati/.test(probe)) {
+    return "Pemeriksaan Penunjang";
+  }
+  if (/prosedur|keterampilan|resusitasi|bls|acls|rjp|kateter|infus|jahit|suturing|resep|koas|outpatient/.test(probe)) {
+    return "Keterampilan Klinis";
+  }
+  return cleanDisplayTitle(rawGroup || "Keterampilan Klinis");
+}
+
 function slugify(text: string): string {
   return (
     text
@@ -702,7 +728,7 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
       }
     }
     if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
-    return { stem: path.basename(filePath, ".md"), intro: introLines.join(" "), questions };
+    return { stem: cleanDisplayTitle(path.basename(filePath), ".md"), intro: introLines.join(" "), questions };
   }
 
   // Format lama: blok "Kunci Jawaban:" di bawah
@@ -751,7 +777,7 @@ function parseQuizFile(filePath: string, imgMap: Map<string, string>): ParsedQui
   }
   if (curr && Object.keys(curr.options).length > 0) questions.push(curr);
 
-  return { stem: path.basename(filePath, ".md"), intro: introLines.join(" "), questions };
+  return { stem: cleanDisplayTitle(path.basename(filePath), ".md"), intro: introLines.join(" "), questions };
 }
 
 function walkMdFiles(dir: string): string[] {
@@ -886,6 +912,14 @@ function collectSystemRoots(): { name: string; slug: string; folderPath: string 
   if (fs.existsSync(penDir)) {
     roots.push({ name: "Penelitian & EBM", slug: "penelitian", folderPath: penDir });
   }
+  const medDir = path.join(CONTENT_ROOT, "OSCE", "Medications");
+  if (fs.existsSync(medDir)) {
+    roots.push({ name: "Farmakoterapi & Resep (Medications)", slug: "medications", folderPath: medDir });
+  }
+  const interpDir = path.join(CONTENT_ROOT, "OSCE", "Interpretasi Penunjang");
+  if (fs.existsSync(interpDir)) {
+    roots.push({ name: "Interpretasi Penunjang", slug: "interpretasi-penunjang", folderPath: interpDir });
+  }
   const osceDir = path.join(CONTENT_ROOT, "OSCE");
   if (fs.existsSync(osceDir)) {
     roots.push({ name: "OSCE & Keterampilan Klinis", slug: "osce", folderPath: osceDir });
@@ -901,7 +935,11 @@ function loadAllSystemsInternal(): InternalSystem[] {
 
   for (const rootEntry of collectSystemRoots()) {
     const { folderPath, slug: sysSlug, name: sysName } = rootEntry;
-    const mdFiles = walkMdFiles(folderPath);
+    const mdFiles = walkMdFiles(folderPath).filter((fp) => {
+      if (sysSlug !== "osce") return true;
+      const rel = path.relative(osceDir, fp).replace(/\\/g, "/");
+      return !rel.startsWith("Medications/") && !rel.startsWith("Interpretasi Penunjang/");
+    });
     const quizzes: ParsedQuizFile[] = [];
     let landingHtml: string | null = null;
     const rawLessons: {
