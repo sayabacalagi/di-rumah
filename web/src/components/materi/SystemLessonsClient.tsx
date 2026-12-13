@@ -200,6 +200,34 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
 
   return (
     <div className="space-y-10">
+      {systemSlug === "osce" && (
+        <section aria-label="Halaman Kategori OSCE" className="space-y-2.5">
+          <p className="dr-eyebrow">Buka di Halaman Terpisah</p>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { key: "anamnesis", label: "Anamnesis", count: 65 },
+              { key: "pemeriksaan-fisik", label: "Pemeriksaan Fisik", count: 87 },
+              { key: "psikiatri", label: "Psikiatri", count: 14 },
+              { key: "keterampilan-klinis", label: "Keterampilan Klinis", count: 3 },
+            ].map((pill) => (
+              <Link
+                key={pill.key}
+                href={`/materi/osce/kategori/${pill.key}`}
+                className="inline-flex items-center gap-2 rounded-full border border-black/15 bg-white/75 px-4 py-2 text-xs font-semibold transition hover:border-[var(--dr-forest)] sm:text-sm"
+              >
+                <span>{pill.label}</span>
+                <span
+                  className="dr-tabular rounded-full px-2 py-0.5 text-[11px]"
+                  style={{ backgroundColor: "rgba(31, 92, 77, 0.12)", color: "var(--dr-forest)" }}
+                >
+                  {pill.count}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Header Sistem */}
       {(() => {
         const hideVisualHeader =
