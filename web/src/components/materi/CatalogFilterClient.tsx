@@ -106,6 +106,15 @@ function getSystemIcon(slug: string): LucideIcon {
   return BookOpen;
 }
 
+function slugifyAnchor(text: string): string {
+  return (
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "bagian"
+  );
+}
+
 export function CatalogFilterClient({ systems }: Props) {
   const [activeTab, setActiveTab] = useState<PillarKey>("materi");
   const [query, setQuery] = useState("");
@@ -303,7 +312,7 @@ export function CatalogFilterClient({ systems }: Props) {
                       .map((g) => (
                         <Link
                           key={g.name}
-                          href={`/materi/${sys.slug}`}
+                          href={`/materi/${sys.slug}#${slugifyAnchor(g.name)}`}
                           className="group flex items-center justify-between rounded-xl border px-4 py-3.5 transition hover:border-[var(--dr-forest)]"
                           style={{
                             borderColor: "var(--dr-border)",

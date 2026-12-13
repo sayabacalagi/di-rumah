@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ClinicalSkdiNavigator } from "./ClinicalSkdiNavigator";
 
 export interface SystemLessonLite {
@@ -88,6 +88,15 @@ function formatQuestionBadge(count: number) {
   return <span className="dr-tabular text-xs text-black/60">{count} soal</span>;
 }
 
+function slugifyAnchor(text: string): string {
+  return (
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "bagian"
+  );
+}
+
 export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) {
   const [query, setQuery] = useState("");
 
@@ -152,6 +161,40 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
     }
     return Array.from(map.entries()).sort((a, b) => a[0].localeCompare(b[0], "id"));
   }, [sections.other, query]);
+
+  const otherTopGroups = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const [groupName, items] of otherGroups) {
+      const top = groupName.split("/")[0].trim() || groupName;
+      map.set(top, (map.get(top) ?? 0) + items.length);
+    }
+    return Array.from(map.entries()).map(([name, count]) => ({
+      name,
+      count,
+      anchor: slugifyAnchor(name),
+    }));
+  }, [otherGroups]);
+
+  useEffect(() => {
+    const scrollToHash = () => {
+      const rawHash = window.location.hash.replace(/^#/, "");
+      if (!rawHash) return;
+      const targetId = decodeURIComponent(rawHash);
+      const el = document.getElementById(targetId);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    };
+    const raf = window.requestAnimationFrame(() => {
+      scrollToHash();
+      window.setTimeout(scrollToHash, 180);
+    });
+    window.addEventListener("hashchange", scrollToHash);
+    return () => {
+      window.cancelAnimationFrame(raf);
+      window.removeEventListener("hashchange", scrollToHash);
+    };
+  }, [systemSlug]);
 
   const completedCount = lessons.filter((l) => l.posttestScore !== null).length;
 
@@ -347,8 +390,31 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
       ) : (
         /* Tampilan default untuk sistem non-SKDI (OSCE, Penelitian, Basic Science, dll.) */
         <div className="space-y-8">
-          {otherGroups.map(([groupName, items]) => (
-            <section key={groupName} className="space-y-3">
+          {otherTopGroups.length > 1 && (
+            <nav aria-label="Lompat ke bagian" className="flex flex-wrap gap-2">
+              {otherTopGroups.map((g) => (
+                <a
+                  key={g.anchor}
+                  href={`#${g.anchor}`}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-black/12 bg-white/45 px-3.5 py-1.5 text-xs font-medium transition hover:border-[var(--dr-forest)]"
+                >
+                  <span>{g.name}</span>
+                  <span className="dr-tabular text-black/50">{g.count}</span>
+                </a>
+              ))}
+            </nav>
+          )}
+          {(() => {
+            const seenTopAnchors = new Set<string>();
+            return otherGroups.map(([groupName, items]) => {
+              const topName = groupName.split("/")[0].trim() || groupName;
+              const topAnchor = slugifyAnchor(topName);
+              const sectionId = seenTopAnchors.has(topAnchor)
+                ? slugifyAnchor(groupName)
+                : topAnchor;
+              seenTopAnchors.add(topAnchor);
+              return (
+            <section key={groupName} id={sectionId} className="scroll-mt-24 space-y-3">
               <div className="flex items-center justify-between border-b border-black/10 pb-2">
                 <h2 className="font-editorial text-xl">{groupName}</h2>
                 <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
@@ -373,7 +439,9 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
                 ))}
               </div>
             </section>
-          ))}
+              );
+            });
+          })()}
         </div>
       )}
     </div>
