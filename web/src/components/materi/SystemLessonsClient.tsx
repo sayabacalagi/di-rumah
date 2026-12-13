@@ -49,7 +49,7 @@ function getKonsepRank(name: string): number {
 function formatScoreBadge(lesson: SystemLessonLite) {
   if (lesson.posttestScore === null) {
     return (
-      <span className="text-xs text-black/30" aria-label="Belum dipelajari">
+      <span className="text-xs " aria-label="Belum dipelajari">
         —
       </span>
     );
@@ -70,8 +70,8 @@ function formatScoreBadge(lesson: SystemLessonLite) {
 function formatQuestionBadge(count: number) {
   if (count === 0) {
     return (
-      <span className="rounded-full bg-black/[0.04] px-2 py-0.5 text-[11px] text-black/45">
-        Draft
+      <span className="rounded-full px-2 py-0.5 text-[11px] font-medium" style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-muted)" }}>
+        Referensi
       </span>
     );
   }
@@ -85,7 +85,7 @@ function formatQuestionBadge(count: number) {
       </span>
     );
   }
-  return <span className="dr-tabular text-xs text-black/60">{count} soal</span>;
+  return <span className="dr-tabular text-xs ">{count} soal</span>;
 }
 
 function slugifyAnchor(text: string): string {
@@ -349,7 +349,7 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
                       {grp.subgroups.map(([subTitle, items]) => (
                         <div key={subTitle || "root"} className="space-y-1.5">
                           {subTitle && (
-                            <p className="text-[10px] font-semibold uppercase tracking-[0.09em] text-black/45">
+                            <p className="text-[10px] font-semibold uppercase tracking-[0.09em] ">
                               {subTitle}
                             </p>
                           )}
