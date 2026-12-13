@@ -59,6 +59,7 @@ const FOCUS_SUMMARY: Record<string, string> = {
 function resolvePillar(slug: string): PillarKey {
   if (slug === "osce") return "osce";
   if (slug === "penelitian") return "penelitian";
+  if (slug === "farmakologi") return "farmakologi";
   if (slug === "medications" || slug === "interpretasi-penunjang") return "materi";
   return "materi";
 }

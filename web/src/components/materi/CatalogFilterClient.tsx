@@ -189,7 +189,10 @@ export function CatalogFilterClient({ systems }: Props) {
           items.push({
             key: `${sys.slug}:${g.name}`,
             title: g.name,
-            href: `/materi/${sys.slug}#${slugifyAnchor(g.name)}`,
+            href:
+              sys.slug === "osce"
+                ? `/materi/osce/${slugifyAnchor(g.name)}`
+                : `/materi/${sys.slug}#${slugifyAnchor(g.name)}`,
             icon: getSubgroupIcon(g.name, activeTab),
           });
         }
