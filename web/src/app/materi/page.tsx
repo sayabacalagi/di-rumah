@@ -65,14 +65,18 @@ function resolvePillar(slug: string): PillarKey {
 }
 
 function buildTopSubgroups(lessons: { group: string }[]): CatalogSubgroup[] {
-  const map = new Map<string, number>();
+  const map = new Map<string, { name: string; count: number }>();
   for (const l of lessons) {
     const top = (l.group || "Materi Utama").split("/")[0].trim() || "Materi Utama";
-    map.set(top, (map.get(top) ?? 0) + 1);
+    const key = top.toLowerCase();
+    const existing = map.get(key);
+    if (existing) {
+      existing.count += 1;
+    } else {
+      map.set(key, { name: top, count: 1 });
+    }
   }
-  return Array.from(map.entries())
-    .map(([name, count]) => ({ name, count }))
-    .sort((a, b) => a.name.localeCompare(b.name, "id"));
+  return Array.from(map.values()).sort((a, b) => a.name.localeCompare(b.name, "id"));
 }
 
 export const metadata: Metadata = {
