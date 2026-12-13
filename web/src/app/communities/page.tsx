@@ -3,13 +3,19 @@ import {
   CommunitiesHubClient,
   type CommunityCategoryTab,
   type CommunityHubItem,
+  type UserDominionInfo,
 } from "@/components/communities/CommunitiesHubClient";
 import { CreateCommunityForm } from "@/components/communities/CreateCommunityForm";
+import { getDominionByCampus } from "@/lib/constants/fk";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 
-const CATEGORY_ORDER = [
+export const metadata: Metadata = {
+  title: "Komunitas",
+};
+
+const OPEN_CATEGORY_ORDER = [
   "exam_prep",
   "case_discussion",
   "study_group",
@@ -17,7 +23,6 @@ const CATEGORY_ORDER = [
   "specialty",
   "research",
   "general",
-  "dominion",
 ] as const;
 
 const CAT_LABEL: Record<string, string> = {
@@ -39,11 +44,6 @@ interface CommunityRow {
   description: string | null;
 }
 
-
-export const metadata: Metadata = {
-  title: "Komunitas",
-};
-
 export default async function CommunitiesPage() {
   const supabase = await createClient();
   const [authRes, commRes, membersRes] = await Promise.all([
@@ -64,6 +64,16 @@ export default async function CommunitiesPage() {
   const user = authRes.data.user;
   const list = (commRes.data ?? []) as CommunityRow[];
 
+  let userCampus: string | null = null;
+  if (user) {
+    const { data: profile } = await supabase
+      .from("profiles")
+      .select("academic_affiliation")
+      .eq("id", user.id)
+      .maybeSingle();
+    userCampus = profile?.academic_affiliation ? String(profile.academic_affiliation) : null;
+  }
+
   const countMap = new Map<string, number>();
   const joinedSet = new Set<string>();
   for (const row of membersRes.data ?? []) {
@@ -74,12 +84,33 @@ export default async function CommunitiesPage() {
     }
   }
 
+  // 1. Tentukan 1 Dominion wilayah milik user (tidak bisa pilih Dominion daerah lain)
+  const dominionRows = list.filter((c) => c.category === "dominion");
+  const targetDominion = userCampus ? getDominionByCampus(userCampus) : null;
+  const matchedDominion =
+    (targetDominion
+      ? dominionRows.find((r) => r.slug === targetDominion.slug)
+      : null) ??
+    (user ? dominionRows.find((r) => joinedSet.has(r.id)) : null) ??
+    null;
+
+  const userDominion: UserDominionInfo | null = matchedDominion
+    ? {
+        slug: matchedDominion.slug,
+        name: matchedDominion.name,
+        description: matchedDominion.description,
+        memberCount: countMap.get(matchedDominion.id) ?? 0,
+      }
+    : null;
+
+  // 2. Circle terbuka (tanpa 12 Dominion)
   const catRank = (cat: string) => {
-    const idx = (CATEGORY_ORDER as readonly string[]).indexOf(cat);
+    const idx = (OPEN_CATEGORY_ORDER as readonly string[]).indexOf(cat);
     return idx === -1 ? 99 : idx;
   };
 
-  const items: CommunityHubItem[] = list
+  const openItems: CommunityHubItem[] = list
+    .filter((c) => c.category !== "dominion")
     .map((c) => {
       const cat = c.category || "general";
       return {
@@ -100,14 +131,14 @@ export default async function CommunitiesPage() {
     });
 
   const catCounts = new Map<string, number>();
-  for (const item of items) {
+  for (const item of openItems) {
     catCounts.set(item.category, (catCounts.get(item.category) ?? 0) + 1);
   }
 
   const orderedCategories: CommunityCategoryTab[] = [
-    ...CATEGORY_ORDER.filter((k) => catCounts.has(k)),
+    ...OPEN_CATEGORY_ORDER.filter((k) => catCounts.has(k)),
     ...Array.from(catCounts.keys()).filter(
-      (k) => !(CATEGORY_ORDER as readonly string[]).includes(k)
+      (k) => !(OPEN_CATEGORY_ORDER as readonly string[]).includes(k)
     ),
   ].map((key) => ({
     key,
@@ -117,10 +148,13 @@ export default async function CommunitiesPage() {
 
   return (
     <div className="dr-reveal pb-8 pt-2 sm:pt-4">
-      <h1 className="sr-only">Komunitas &amp; Circle Belajar</h1>
+      <h1 className="sr-only">Komunitas</h1>
       <CommunitiesHubClient
-        communities={items}
+        communities={openItems}
         categories={orderedCategories}
+        userDominion={userDominion}
+        userCampus={userCampus}
+        isLoggedIn={Boolean(user)}
         createAction={<CreateCommunityForm isLoggedIn={Boolean(user)} />}
       />
     </div>
