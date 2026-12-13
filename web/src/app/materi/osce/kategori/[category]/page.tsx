@@ -72,25 +72,14 @@ export default async function OsceCategoryPage({
               >
                 <div className="space-y-4">
                   <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
-                    <div className="flex items-center gap-2.5">
-                      <span
-                        className="inline-flex h-7 items-center justify-center rounded-full px-2.5 text-xs font-bold"
-                        style={{
-                          backgroundColor: "rgba(31, 92, 77, 0.12)",
-                          color: "var(--dr-forest)",
-                        }}
+                    <h2 className="font-editorial text-lg leading-snug">
+                      <Link
+                        href={`/materi/osce/kategori/${meta.key}/${sec.id}`}
+                        className="hover:underline"
                       >
-                        {sec.code}
-                      </span>
-                      <h2 className="font-editorial text-lg leading-snug">
-                        <Link
-                          href={`/materi/osce/kategori/${meta.key}/${sec.id}`}
-                          className="hover:underline"
-                        >
-                          {sec.code}. {sec.title}
-                        </Link>
-                      </h2>
-                    </div>
+                        {sec.title}
+                      </Link>
+                    </h2>
                     <span className="dr-tabular shrink-0 text-xs text-black/50">
                       {totalItems} materi
                     </span>
@@ -104,9 +93,7 @@ export default async function OsceCategoryPage({
                           className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase"
                           style={{ color: "var(--dr-forest)" }}
                         >
-                          <span>
-                            {sub.code}. {sub.title}
-                          </span>
+                          <span>{sub.title}</span>
                           <span aria-hidden="true">→</span>
                         </Link>
 
@@ -156,7 +143,7 @@ export default async function OsceCategoryPage({
                     className="inline-flex items-center gap-1 text-xs font-semibold"
                     style={{ color: "var(--dr-forest)" }}
                   >
-                    <span>Lihat bagian {sec.code}</span>
+                    <span>Buka {sec.title}</span>
                     <span aria-hidden="true">→</span>
                   </Link>
                 </div>
