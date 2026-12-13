@@ -98,8 +98,8 @@ function renderModernText(text: string) {
 
 export function CommunityDetailClient({
   slug,
-  boardName,
-  boardDescription,
+  boardName: _boardName,
+  boardDescription: _boardDescription,
   boardCategory,
   navBoards,
   initialJoined,
@@ -436,24 +436,12 @@ export function CommunityDetailClient({
         </Link>
       </nav>
 
-      {/* 2. Header Board Modern */}
+      {/* 2. Bar Aksi Board (Tanpa Judul & Subjudul Board) */}
       <header
-        className="space-y-2.5 border-b pb-6 text-center"
+        className="space-y-2.5 border-b pb-5 text-center"
         style={{ borderColor: "var(--dr-divider)" }}
       >
-        <h1 className="font-editorial text-3xl font-normal tracking-tight sm:text-4xl">
-          {boardName}
-        </h1>
-        {boardDescription && (
-          <p
-            className="mx-auto max-w-xl text-sm leading-relaxed"
-            style={{ color: "var(--dr-muted)" }}
-          >
-            {boardDescription}
-          </p>
-        )}
-
-        <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1 text-xs">
+        <div className="flex flex-wrap items-center justify-center gap-2.5 text-xs">
           <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
             {memberCount} anggota · {posts.length} thread
           </span>
@@ -587,7 +575,7 @@ export function CommunityDetailClient({
       {/* 3. Daftar Thread & Balasan */}
       {posts.length === 0 ? (
         <div className="py-12 text-center text-sm" style={{ color: "var(--dr-muted)" }}>
-          Belum ada thread di <strong>{boardName}</strong>. Jadilah yang pertama membuka topik!
+          Belum ada thread di board ini. Jadilah yang pertama membuka topik!
         </div>
       ) : (
         <div className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
