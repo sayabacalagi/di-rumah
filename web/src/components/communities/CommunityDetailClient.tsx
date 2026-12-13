@@ -24,6 +24,7 @@ export interface BoardNavLink {
 
 interface ReplyTarget {
   id: string | null;
+  seqLabel: string;
   label: string;
   preview: string;
 }
@@ -139,16 +140,17 @@ export function CommunityDetailClient({
   const [replyIdentity, setReplyIdentity] = useState<IdentityMode>("anonymous");
   const [replySubmitting, setReplySubmitting] = useState(false);
   const [replyError, setReplyError] = useState("");
+  const [highlightedId, setHighlightedId] = useState<string | null>(null);
 
-  // Indeks berdasarkan shortNo maupun id penuh untuk pil chat sebelumnya & balas ke balasan
+  // Indeks pesan lengkap dengan nomor urut balasan (#1, #2, #3...) agar mudah dibedakan
   const messageIndex = useMemo(() => {
     const byShort = new Map<
       string,
-      { id: string; domId: string; author: string; preview: string }
+      { id: string; domId: string; seqLabel: string; author: string; preview: string; timeLabel: string }
     >();
     const byId = new Map<
       string,
-      { id: string; domId: string; author: string; preview: string }
+      { id: string; domId: string; seqLabel: string; author: string; preview: string; timeLabel: string }
     >();
 
     for (const p of posts) {
@@ -160,15 +162,17 @@ export function CommunityDetailClient({
       const entry = {
         id: p.id,
         domId: `t-${code}`,
+        seqLabel: "Thread",
         author,
-        preview: clean.slice(0, 68) || "Pesan thread",
+        preview: clean.slice(0, 64) || "Pesan utama",
+        timeLabel: formatBoardDate(p.created_at),
       };
       byShort.set(code, entry);
       byId.set(p.id, entry);
     }
 
     for (const arr of Object.values(repliesByPost)) {
-      for (const r of arr) {
+      arr.forEach((r, index) => {
         const code = shortNo(r.id);
         const author = r.is_anonymous
           ? "Anonim"
@@ -177,25 +181,27 @@ export function CommunityDetailClient({
         const entry = {
           id: r.id,
           domId: `p-${code}`,
+          seqLabel: `Balasan #${index + 1}`,
           author,
-          preview: clean.slice(0, 68) || "Balasan sebelumnya",
+          preview: clean.slice(0, 64) || "Balasan sebelumnya",
+          timeLabel: formatBoardDate(r.created_at),
         };
         byShort.set(code, entry);
         byId.set(r.id, entry);
-      }
+      });
     }
 
     return { byShort, byId };
   }, [posts, repliesByPost]);
 
-  function scrollToTarget(codeOrId: string) {
-    const info =
-      messageIndex.byShort.get(codeOrId.toLowerCase()) ??
-      messageIndex.byId.get(codeOrId);
-    const el =
-      (info && document.getElementById(info.domId)) ||
-      document.getElementById(`p-${codeOrId.toLowerCase()}`) ||
-      document.getElementById(`t-${codeOrId.toLowerCase()}`);
+  function jumpToTarget(targetId?: string, domId?: string) {
+    if (targetId) {
+      setHighlightedId(targetId);
+      window.setTimeout(() => {
+        setHighlightedId((cur) => (cur === targetId ? null : cur));
+      }, 1800);
+    }
+    const el = domId ? document.getElementById(domId) : null;
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "center" });
     }
@@ -249,7 +255,7 @@ export function CommunityDetailClient({
 
   function startReply(
     postId: string,
-    target: { id: string | null; label: string; preview: string }
+    target: { id: string | null; seqLabel: string; label: string; preview: string }
   ) {
     setReplyBoxPostId(postId);
     setExpandedThreads((prev) => ({ ...prev, [postId]: true }));
@@ -258,8 +264,9 @@ export function CommunityDetailClient({
       ...prev,
       [postId]: {
         id: target.id,
+        seqLabel: target.seqLabel,
         label: target.label,
-        preview: stripQuoteTokens(target.preview).replace(/\s+/g, " ").trim().slice(0, 68),
+        preview: stripQuoteTokens(target.preview).replace(/\s+/g, " ").trim().slice(0, 64),
       },
     }));
   }
@@ -288,9 +295,13 @@ export function CommunityDetailClient({
       }
       const created: BoardReplyItem | undefined = data.comment ?? data.item;
       if (created) {
+        const normalized: BoardReplyItem = {
+          ...created,
+          parent_comment_id: created.parent_comment_id ?? target?.id ?? null,
+        };
         setRepliesByPost((prev) => ({
           ...prev,
-          [postId]: [...(prev[postId] ?? []), created],
+          [postId]: [...(prev[postId] ?? []), normalized],
         }));
       } else {
         const reload = await fetch(`/api/posts/${postId}/comments`);
@@ -312,14 +323,23 @@ export function CommunityDetailClient({
   }
 
   function renderReplyContextPill(reply: BoardReplyItem) {
-    const pills: Array<{ key: string; domId?: string; targetName: string; preview: string }> = [];
+    const pills: Array<{
+      key: string;
+      targetId?: string;
+      domId?: string;
+      heading: string;
+      preview: string;
+    }> = [];
 
     if (reply.parent_comment_id) {
       const parentInfo = messageIndex.byId.get(reply.parent_comment_id);
       pills.push({
         key: `parent-${reply.parent_comment_id}`,
+        targetId: parentInfo?.id,
         domId: parentInfo?.domId,
-        targetName: parentInfo?.author ?? "balasan sebelumnya",
+        heading: parentInfo
+          ? `Membalas ${parentInfo.seqLabel} · ${parentInfo.author}`
+          : "Membalas balasan sebelumnya",
         preview: parentInfo?.preview ?? "",
       });
     }
@@ -329,8 +349,11 @@ export function CommunityDetailClient({
       if (info && info.id === reply.parent_comment_id) continue;
       pills.push({
         key: `quote-${code}`,
+        targetId: info?.id,
         domId: info?.domId,
-        targetName: info?.author ?? "pesan sebelumnya",
+        heading: info
+          ? `Membalas ${info.seqLabel} · ${info.author}`
+          : "Membalas pesan sebelumnya",
         preview: info?.preview ?? "",
       });
     }
@@ -343,10 +366,7 @@ export function CommunityDetailClient({
           <button
             key={pill.key}
             type="button"
-            onClick={() => {
-              const el = pill.domId ? document.getElementById(pill.domId) : null;
-              if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-            }}
+            onClick={() => jumpToTarget(pill.targetId, pill.domId)}
             className="inline-flex max-w-full items-center gap-1.5 rounded-t-md rounded-br-md border px-2.5 py-1 text-[11.5px] transition hover:border-[var(--dr-forest)]"
             style={{
               borderColor: "var(--dr-border)",
@@ -360,7 +380,7 @@ export function CommunityDetailClient({
               aria-hidden="true"
             />
             <span className="shrink-0 font-semibold" style={{ color: "var(--dr-forest)" }}>
-              Membalas {pill.targetName}
+              {pill.heading}
             </span>
             {pill.preview && (
               <span className="truncate" style={{ color: "var(--dr-muted)" }}>
@@ -576,9 +596,9 @@ export function CommunityDetailClient({
             const allReplies = repliesByPost[post.id] ?? [];
             const isExpanded = Boolean(expandedThreads[post.id]);
             const omittedCount =
-              !isExpanded && allReplies.length > 3 ? allReplies.length - 3 : 0;
+              !isExpanded && allReplies.length > 4 ? allReplies.length - 4 : 0;
             const visibleReplies =
-              omittedCount > 0 ? allReplies.slice(-3) : allReplies;
+              omittedCount > 0 ? allReplies.slice(-4) : allReplies;
             const opName = post.is_anonymous
               ? "Anonim"
               : post.author_display_name || post.author_handle || "Sejawat";
@@ -618,6 +638,7 @@ export function CommunityDetailClient({
                       onClick={() =>
                         startReply(post.id, {
                           id: null,
+                          seqLabel: "Thread",
                           label: opName,
                           preview: post.content,
                         })
@@ -670,27 +691,44 @@ export function CommunityDetailClient({
                   </div>
                 )}
 
-                {/* Daftar Balasan (Sejajar Rapi dengan Tab Penunjuk Membalas ke Siapa) */}
+                {/* Daftar Balasan dengan Nomor Urut (#1, #2, #3...) & Tab Target Jelas */}
                 {visibleReplies.length > 0 && (
                   <div className="space-y-2.5 pl-3 pt-1 sm:pl-6">
                     {visibleReplies.map((r) => {
+                      const fullIdx = allReplies.findIndex((item) => item.id === r.id);
+                      const seqNum = fullIdx >= 0 ? fullIdx + 1 : 1;
+                      const seqLabel = `Balasan #${seqNum}`;
                       const rNo = shortNo(r.id);
                       const rName = r.is_anonymous
                         ? "Anonim"
                         : r.author_display_name || r.author_handle || "Sejawat";
+                      const isHighlighted = highlightedId === r.id;
 
                       return (
                         <div
                           key={r.id}
                           id={`p-${rNo}`}
-                          className="max-w-2xl rounded-xl border px-4 py-3"
+                          className="max-w-2xl rounded-xl border px-4 py-3 transition"
                           style={{
-                            borderColor: "var(--dr-border)",
-                            backgroundColor: "var(--dr-surface)",
+                            borderColor: isHighlighted
+                              ? "var(--dr-forest)"
+                              : "var(--dr-border)",
+                            backgroundColor: isHighlighted
+                              ? "var(--dr-surface-soft)"
+                              : "var(--dr-surface)",
                           }}
                         >
                           <div className="mb-1.5 flex items-center justify-between gap-2 text-xs">
-                            <div className="flex items-center gap-2">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span
+                                className="dr-tabular rounded px-1.5 py-0.5 text-[10.5px] font-semibold"
+                                style={{
+                                  backgroundColor: "var(--dr-surface-soft)",
+                                  color: "var(--dr-muted)",
+                                }}
+                              >
+                                #{seqNum}
+                              </span>
                               <span
                                 className="font-semibold"
                                 style={{ color: "var(--dr-forest)" }}
@@ -711,6 +749,7 @@ export function CommunityDetailClient({
                               onClick={() =>
                                 startReply(post.id, {
                                   id: r.id,
+                                  seqLabel,
                                   label: rName,
                                   preview: r.content,
                                 })
@@ -739,7 +778,7 @@ export function CommunityDetailClient({
                   </div>
                 )}
 
-                {/* Kotak Balas Cepat (Mendukung Balas ke Thread Maupun Balas ke Balasan) */}
+                {/* Kotak Balas Cepat */}
                 {replyBoxPostId === post.id && (
                   <div className="pl-3 pt-2 sm:pl-6">
                     {!isLoggedIn ? (
@@ -769,8 +808,8 @@ export function CommunityDetailClient({
                               style={{ color: "var(--dr-muted)" }}
                             >
                               {activeTarget?.id
-                                ? `Balas ke ${activeTarget.label}`
-                                : `Balas ke ${opName}`}
+                                ? `Balas ke ${activeTarget.seqLabel} · ${activeTarget.label}`
+                                : `Balas ke Thread · ${opName}`}
                             </span>
                             {activeTarget?.id && activeTarget.preview && (
                               <span
@@ -791,6 +830,7 @@ export function CommunityDetailClient({
                                     ...prev,
                                     [post.id]: {
                                       id: null,
+                                      seqLabel: "Thread",
                                       label: opName,
                                       preview: post.content,
                                     },
