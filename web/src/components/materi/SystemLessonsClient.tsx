@@ -230,8 +230,7 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
 
       {/* Header Sistem */}
       {(() => {
-        const hideVisualHeader =
-          systemSlug === "osce" || systemSlug === "penelitian";
+        const hideVisualHeader = true;
         if (hideVisualHeader) {
           return (
             <div className="space-y-4">
