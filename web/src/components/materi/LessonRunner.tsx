@@ -9,6 +9,32 @@ import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPort
 import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
 
+
+const SPOTLIGHT_STOPWORDS = new Set([
+  "yang", "adalah", "berikut", "pada", "dengan", "kecuali", "pernyataan",
+  "benar", "salah", "untuk", "dalam", "dari", "atau", "dan", "terutama",
+  "disebabkan", "oleh", "menunjukkan", "paling", "tepat", "satu", "pilih",
+  "jawaban", "sebagai", "memiliki", "terjadi", "akibat", "karena", "dapat",
+  "pasien", "klinis", "kasus", "seorang", "datang", "keluhan", "pemeriksaan",
+  "tindakan", "langkah", "terapi", "diagnosis", "manakah", "apakah", "tersebut",
+]);
+
+function extractSpotlightKeywords(text: string): string[] {
+  const plain = text
+    .replace(/<[^>]+>/g, " ")
+    .toLowerCase()
+    .replace(/[^a-z0-9\u00c0-\u024f\s-]/g, " ");
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const w of plain.split(/\s+/)) {
+    if (w.length >= 4 && !SPOTLIGHT_STOPWORDS.has(w) && !seen.has(w)) {
+      seen.add(w);
+      out.push(w);
+    }
+  }
+  return out;
+}
+
 export interface GradeResult {
   score: number;
   correct: number;
@@ -233,11 +259,84 @@ export function LessonRunner({
   const [postReviewMode, setPostReviewMode] = useState(false);
   const [tocOpen, setTocOpen] = useState(false);
   const [readProgress, setReadProgress] = useState(0);
+  const articleBodyRef = useRef<HTMLDivElement | null>(null);
+  const [spotlightHits, setSpotlightHits] = useState<Record<number, string>>({});
 
   const { html: articleHtml, toc: articleToc } = useMemo(
     () => buildArticleWithToc(lesson.html),
     [lesson.html]
   );
+
+  useEffect(() => {
+    const container = articleBodyRef.current;
+    if (!container || stage !== "material") return;
+
+    // Bersihkan sorotan lama
+    container.querySelectorAll(".seya-spotlight-badge").forEach((el) => el.remove());
+    container.querySelectorAll(".seya-spotlight-hit").forEach((el) => {
+      el.classList.remove("seya-spotlight-hit");
+      if (el.id.startsWith("seya-spot-")) el.removeAttribute("id");
+    });
+
+    const wrongNums = preResult?.wrongNums ?? [];
+    if (wrongNums.length === 0 || postResult) {
+      setSpotlightHits({});
+      return;
+    }
+
+    const candidates = Array.from(
+      container.querySelectorAll<HTMLElement>("p, li, blockquote, tbody tr")
+    ).filter((el) => {
+      const txt = (el.textContent ?? "").trim();
+      return txt.length >= 30 && !el.closest(".seya-callout");
+    });
+
+    const usedEls = new Set<HTMLElement>();
+    const hits: Record<number, string> = {};
+
+    for (const qNum of wrongNums) {
+      const q = quiz.find((item) => item.num === qNum);
+      if (!q) continue;
+      const combined = `${q.question} ${Object.values(q.options ?? {}).join(" ")}`;
+      const keywords = extractSpotlightKeywords(combined);
+      if (keywords.length === 0) continue;
+
+      let bestEl: HTMLElement | null = null;
+      let bestScore = 0;
+
+      for (const el of candidates) {
+        if (usedEls.has(el)) continue;
+        const lower = (el.textContent ?? "").toLowerCase();
+        let score = 0;
+        for (const kw of keywords) {
+          if (lower.includes(kw)) score += kw.length >= 7 ? 2 : 1;
+        }
+        if (score > bestScore) {
+          bestScore = score;
+          bestEl = el;
+        }
+      }
+
+      if (bestEl && bestScore >= 2) {
+        usedEls.add(bestEl);
+        const spotId = `seya-spot-${qNum}`;
+        bestEl.id = spotId;
+        bestEl.classList.add("seya-spotlight-hit");
+
+        const badge = document.createElement("span");
+        badge.className = "seya-spotlight-badge";
+        badge.textContent = `Seya · Fokus Pretest #${qNum}`;
+        if (bestEl.tagName === "TR" && bestEl.firstElementChild) {
+          bestEl.firstElementChild.prepend(badge);
+        } else {
+          bestEl.prepend(badge);
+        }
+        hits[qNum] = spotId;
+      }
+    }
+
+    setSpotlightHits(hits);
+  }, [stage, articleHtml, preResult, postResult, quiz]);
 
   useEffect(() => {
     if (stage !== "material") {
@@ -1153,9 +1252,37 @@ export function LessonRunner({
                     {postResult
                       ? "Modul telah tuntas dan nilai terkunci. Kamu tetap bisa membaca ulang catatan ini kapan saja."
                       : preResult && preResult.wrongNums.length > 0
-                        ? `Perkuat nomor ${preResult.wrongNums.join(", ")} saat membaca. Kunci jawaban terbuka setelah Posttest.`
+                        ? `Seya sudah menandai bagian materi untuk nomor ${preResult.wrongNums.join(", ")}. Pahami bagian yang disorot sebelum Posttest.`
                         : "Semua soal Pretest tepat. Tinjau kembali ringkasan di bawah sebelum Posttest."}
                   </p>
+                  {!postResult && preResult && preResult.wrongNums.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5 pt-1.5">
+                      {preResult.wrongNums.map((num) => {
+                        const targetId = spotlightHits[num];
+                        return (
+                          <button
+                            key={num}
+                            type="button"
+                            disabled={!targetId}
+                            onClick={() => {
+                              if (!targetId) return;
+                              document
+                                .getElementById(targetId)
+                                ?.scrollIntoView({ behavior: "smooth", block: "center" });
+                            }}
+                            className="dr-tabular rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition hover:opacity-85 disabled:opacity-45"
+                            style={{
+                              borderColor: "var(--dr-terracotta)",
+                              color: "var(--dr-terracotta)",
+                              backgroundColor: "var(--dr-paper)",
+                            }}
+                          >
+                            Sorotan #{num} {targetId ? "↓" : ""}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
                 </div>
               </div>
 
@@ -1258,6 +1385,7 @@ export function LessonRunner({
                   setZoomImg({ src: img.src, alt: img.alt || lesson.title });
                 }
               }}
+              ref={articleBodyRef}
               dangerouslySetInnerHTML={{ __html: articleHtml }}
             />
 

@@ -896,3 +896,31 @@ a:hover > .dr-arrow-glide {
   border-radius: 0.35rem;
   background: var(--dr-surface-soft);
 }
+
+
+/* Sorotan Seya (Pretest Spotlight) pada paragraf/poin materi */
+.seya-spotlight-hit {
+  position: relative;
+  border-left: 3px solid var(--dr-terracotta) !important;
+  background-color: color-mix(in srgb, var(--dr-terracotta) 9%, transparent) !important;
+  padding: 0.65rem 0.9rem !important;
+  border-radius: 0.6rem;
+  scroll-margin-top: 6rem;
+  transition: background-color 0.25s ease;
+}
+
+.seya-spotlight-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 0.5rem;
+  margin-bottom: 0.25rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  background-color: var(--dr-terracotta);
+  color: #ffffff;
+  vertical-align: middle;
+}
