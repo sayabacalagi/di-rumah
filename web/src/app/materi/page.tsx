@@ -76,7 +76,6 @@ export const metadata: Metadata = {
 
 export default function MateriCatalogPage() {
   const systems = getAllOrganSystems();
-  const totalLessons = systems.reduce((sum, s) => sum + s.lessons.length, 0);
 
   const cards: CatalogSystemCard[] = systems.map((sys) => {
     const pillar = resolvePillar(sys.slug);
@@ -104,20 +103,8 @@ export default function MateriCatalogPage() {
   });
 
   return (
-    <div className="dr-reveal space-y-10 pb-8 sm:space-y-12">
-      <header className="max-w-3xl space-y-3 pt-4 sm:pt-8">
-        <p className="dr-eyebrow">Perpustakaan Kedokteran</p>
-        <h1 className="font-editorial text-4xl leading-[1.08] tracking-tight sm:text-5xl">
-          Jelajahi ilmu kedokteran.
-        </h1>
-        <p
-          className="dr-tabular text-sm leading-relaxed sm:text-base"
-          style={{ color: "var(--dr-muted)" }}
-        >
-          3 pilar utama (Materi · OSCE · Penelitian) · {systems.length} modul · {totalLessons} submateri.
-        </p>
-      </header>
-
+    <div className="dr-reveal pb-8 pt-2 sm:pt-4">
+      <h1 className="sr-only">Katalog Materi, OSCE &amp; Penelitian Kedokteran</h1>
       <CatalogFilterClient systems={cards} />
     </div>
   );

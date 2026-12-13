@@ -2,6 +2,30 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import {
+  Atom,
+  Baby,
+  Bone,
+  BookOpen,
+  Brain,
+  Bug,
+  Cross,
+  Droplet,
+  Droplets,
+  Ear,
+  Eye,
+  FlaskConical,
+  HeartHandshake,
+  HeartPulse,
+  Layers,
+  Microscope,
+  Pill,
+  Sparkles,
+  Stethoscope,
+  Users,
+  Wind,
+  type LucideIcon,
+} from "lucide-react";
 
 export type PillarKey = "materi" | "osce" | "penelitian";
 
@@ -44,6 +68,44 @@ const TABS: { key: PillarKey; label: string; desc: string }[] = [
   },
 ];
 
+const SYSTEM_ICONS: Record<string, LucideIcon> = {
+  "basic-science": Atom,
+  "bedah-gawat-darurat": Cross,
+  endokrinologi: FlaskConical,
+  gastrointestinal: Pill,
+  "hematoimunologi-onkologi": Droplet,
+  "ilmu-dasar-komunitas": Users,
+  "infeksi-tropis": Bug,
+  intergumen: Layers,
+  kardiovaskular: HeartPulse,
+  mata: Eye,
+  muskuloskeletal: Bone,
+  "nefrologi-urologi": Droplets,
+  neurologi: Brain,
+  "pediatri-neonatal": Baby,
+  psikiatri: Sparkles,
+  pulmonologi: Wind,
+  reproduksi: HeartHandshake,
+  "tht-kl": Ear,
+  osce: Stethoscope,
+  penelitian: Microscope,
+};
+
+function getSystemIcon(slug: string): LucideIcon {
+  if (SYSTEM_ICONS[slug]) return SYSTEM_ICONS[slug];
+  if (slug.includes("osce")) return Stethoscope;
+  if (slug.includes("penelitian")) return Microscope;
+  if (slug.includes("kardio")) return HeartPulse;
+  if (slug.includes("neuro")) return Brain;
+  if (slug.includes("pulmo")) return Wind;
+  if (slug.includes("nefro")) return Droplets;
+  if (slug.includes("hemato")) return Droplet;
+  if (slug.includes("pediatri")) return Baby;
+  if (slug.includes("psikiatri")) return Sparkles;
+  if (slug.includes("bedah")) return Cross;
+  return BookOpen;
+}
+
 export function CatalogFilterClient({ systems }: Props) {
   const [activeTab, setActiveTab] = useState<PillarKey>("materi");
   const [query, setQuery] = useState("");
@@ -76,9 +138,12 @@ export function CatalogFilterClient({ systems }: Props) {
   const activeTabInfo = TABS.find((t) => t.key === activeTab)!;
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-7">
       {/* Bar 3 Tab Pilar + Pencarian */}
-      <div className="flex flex-col gap-4 border-b border-black/10 pb-5 sm:flex-row sm:items-center sm:justify-between">
+      <div
+        className="flex flex-col gap-4 border-b pb-5 sm:flex-row sm:items-center sm:justify-between"
+        style={{ borderColor: "var(--dr-divider)" }}
+      >
         <div role="tablist" aria-label="Pilar Katalog" className="flex flex-wrap gap-2">
           {TABS.map((tab) => {
             const isActive = activeTab === tab.key;
@@ -125,105 +190,143 @@ export function CatalogFilterClient({ systems }: Props) {
         </div>
       </div>
 
-      {/* Ringkasan Pilar Aktif */}
-      <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-        {activeTabInfo.desc}
-      </p>
-
       {/* Daftar Kartu */}
       {filtered.length === 0 ? (
-        <div className="rounded-xl border border-black/10 p-8 text-center text-sm" style={{ color: "var(--dr-muted)" }}>
+        <div
+          className="rounded-xl border p-8 text-center text-sm"
+          style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+        >
           Tidak ada modul yang cocok dengan pencarian &ldquo;{query}&rdquo; pada tab{" "}
           <strong>{activeTabInfo.label}</strong>.
         </div>
       ) : activeTab === "materi" ? (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((sys) => (
-            <Link
-              key={sys.slug}
-              href={`/materi/${sys.slug}`}
-              className="group flex flex-col justify-between rounded-xl border border-black/10 p-5 transition hover:border-black/30"
-            >
-              <div className="space-y-2">
-                <div className="flex items-center justify-between gap-2">
-                  <span
-                    className="text-[11px] font-semibold uppercase tracking-wider"
-                    style={{ color: "var(--dr-forest, #1f5c4d)" }}
-                  >
-                    {sys.sublabel ?? "SKDI"}
-                  </span>
-                  <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
-                    {sys.lessonCount} submateri
-                  </span>
-                </div>
-                <h2 className="font-editorial text-xl leading-snug group-hover:underline">
-                  {sys.name}
-                </h2>
-                <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                  {sys.focusSummary}
-                </p>
-              </div>
-              <div className="mt-4 flex items-center justify-between border-t border-black/5 pt-3 text-xs font-medium">
-                <span>Buka modul</span>
-                <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
-                  →
-                </span>
-              </div>
-            </Link>
-          ))}
-        </div>
-      ) : (
-        <div className="space-y-6">
-          {filtered.map((sys) => (
-            <div key={sys.slug} className="space-y-5">
+          {filtered.map((sys) => {
+            const Icon = getSystemIcon(sys.slug);
+            return (
               <Link
+                key={sys.slug}
                 href={`/materi/${sys.slug}`}
-                className="group flex flex-col justify-between gap-4 rounded-xl border border-black/15 p-6 transition hover:border-black/35 sm:flex-row sm:items-center"
+                className="group flex flex-col justify-between rounded-xl border p-5 transition hover:border-[var(--dr-forest)]"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
               >
-                <div className="space-y-1.5">
-                  <p
-                    className="text-[11px] font-semibold uppercase tracking-wider"
-                    style={{ color: "var(--dr-forest, #1f5c4d)" }}
+                <div className="flex items-start gap-3.5">
+                  <span
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border transition-colors"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface-soft)",
+                      color: "var(--dr-forest)",
+                    }}
+                    aria-hidden="true"
                   >
-                    Pilar {activeTabInfo.label}
-                  </p>
-                  <h2 className="font-editorial text-2xl leading-tight group-hover:underline">
+                    <Icon className="h-5 w-5" strokeWidth={1.6} />
+                  </span>
+                  <h2 className="font-editorial pt-1 text-xl leading-snug group-hover:underline">
                     {sys.name}
                   </h2>
-                  <p className="max-w-2xl text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                    {sys.focusSummary}
-                  </p>
                 </div>
-                <div className="flex shrink-0 items-center gap-3 text-sm font-medium">
-                  <span className="dr-tabular rounded-full border border-black/15 px-3 py-1 text-xs">
-                    {sys.lessonCount} submateri
+
+                <div
+                  className="mt-5 flex items-center justify-between border-t pt-3 text-xs font-medium"
+                  style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
+                >
+                  <span className="transition-colors group-hover:text-[var(--dr-forest)]">
+                    Buka modul
                   </span>
-                  <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
-                    Buka semua →
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--dr-forest)]"
+                  >
+                    →
                   </span>
                 </div>
               </Link>
+            );
+          })}
+        </div>
+      ) : (
+        <div className="space-y-6">
+          {filtered.map((sys) => {
+            const Icon = getSystemIcon(sys.slug);
+            return (
+              <div key={sys.slug} className="space-y-5">
+                <Link
+                  href={`/materi/${sys.slug}`}
+                  className="group flex items-center justify-between gap-4 rounded-xl border p-5 transition hover:border-[var(--dr-forest)] sm:p-6"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-surface)",
+                  }}
+                >
+                  <div className="flex items-center gap-4">
+                    <span
+                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border"
+                      style={{
+                        borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-surface-soft)",
+                        color: "var(--dr-forest)",
+                      }}
+                      aria-hidden="true"
+                    >
+                      <Icon className="h-5 w-5" strokeWidth={1.6} />
+                    </span>
+                    <h2 className="font-editorial text-2xl leading-tight group-hover:underline">
+                      {sys.name}
+                    </h2>
+                  </div>
+                  <div
+                    className="flex shrink-0 items-center gap-2 text-xs font-medium transition-colors group-hover:text-[var(--dr-forest)] sm:text-sm"
+                    style={{ color: "var(--dr-muted)" }}
+                  >
+                    <span>Buka modul</span>
+                    <span
+                      aria-hidden="true"
+                      className="transition-transform group-hover:translate-x-0.5"
+                    >
+                      →
+                    </span>
+                  </div>
+                </Link>
 
-              {sys.subgroups && sys.subgroups.length > 0 && (
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {sys.subgroups
-                    .filter((g) => !query.trim() || g.name.toLowerCase().includes(query.trim().toLowerCase()))
-                    .map((g) => (
-                      <Link
-                        key={g.name}
-                        href={`/materi/${sys.slug}`}
-                        className="group flex items-center justify-between rounded-xl border border-black/10 px-4 py-3.5 transition hover:border-black/30"
-                      >
-                        <span className="text-sm font-medium group-hover:underline">{g.name}</span>
-                        <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
-                          {g.count} materi →
-                        </span>
-                      </Link>
-                    ))}
-                </div>
-              )}
-            </div>
-          ))}
+                {sys.subgroups && sys.subgroups.length > 0 && (
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    {sys.subgroups
+                      .filter(
+                        (g) =>
+                          !query.trim() ||
+                          g.name.toLowerCase().includes(query.trim().toLowerCase())
+                      )
+                      .map((g) => (
+                        <Link
+                          key={g.name}
+                          href={`/materi/${sys.slug}`}
+                          className="group flex items-center justify-between rounded-xl border px-4 py-3.5 transition hover:border-[var(--dr-forest)]"
+                          style={{
+                            borderColor: "var(--dr-border)",
+                            backgroundColor: "var(--dr-surface)",
+                          }}
+                        >
+                          <span className="text-sm font-medium group-hover:underline">
+                            {g.name}
+                          </span>
+                          <span
+                            aria-hidden="true"
+                            className="text-xs transition-transform group-hover:translate-x-0.5"
+                            style={{ color: "var(--dr-muted)" }}
+                          >
+                            →
+                          </span>
+                        </Link>
+                      ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       )}
     </div>
