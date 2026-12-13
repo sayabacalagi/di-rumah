@@ -87,7 +87,7 @@ function getTutorialForPath(pathname: string): TutorialDeck {
       {
         title: "Selamat Datang di Open Beta di-rumah!",
         body: "Terima kasih sudah ikut menguji di-rumah. Selama fase Open Beta, kami memfokuskan platform pada pengalaman belajar materi klinis yang bersih, cepat, dan bebas gangguan.",
-        tip: "Feed, peringkat, dan materi draft sengaja disembunyikan sementara agar kamu fokus ke materi yang sudah matang.",
+        tip: "Hanya materi yang sudah lengkap & siap uji yang ditampilkan agar kamu tidak menemui halaman kosong selama Open Beta.",
       },
       {
         title: "Jelajahi 3 Pilar Kurikulum",
@@ -97,7 +97,7 @@ function getTutorialForPath(pathname: string): TutorialDeck {
       {
         title: "Temukan Topik Lebih Cepat",
         body: "Ketik nama penyakit, sindrom, atau keterampilan klinis di kolom pencarian katalog untuk langsung melompat ke modul yang kamu cari.",
-        tip: "Jangan lupa cek menu 'Peta Dominion' di navigasi atas untuk melihat peta kampus FK se-Indonesia.",
+        tip: "Buka menu 'Komunitas' untuk berdiskusi di board sejawat dan melihat Peta Area Dominion FK di bagian bawah.",
       },
     ],
   };

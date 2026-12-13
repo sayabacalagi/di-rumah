@@ -192,9 +192,8 @@ export default async function CommunitiesPage() {
   }
 
   return (
-    <div className="dr-reveal pb-8 pt-2 sm:pt-4">
+    <div className="dr-reveal space-y-6 pb-8 pt-2 sm:pt-4">
       <h1 className="sr-only">Komunitas</h1>
-      <IndonesiaDominionMapClient />
       <CommunitiesHubClient
         groups={groups}
         popularThreads={popularThreads}
@@ -203,6 +202,7 @@ export default async function CommunitiesPage() {
         isLoggedIn={Boolean(user)}
         createAction={<CreateCommunityForm isLoggedIn={Boolean(user)} />}
       />
+      <IndonesiaDominionMapClient />
     </div>
   );
 }

@@ -2,17 +2,16 @@ import Link from "next/link";
 import { BrotyPortrait, pickSeyaEmotion } from "@/components/broty/BrotyPortrait";
 
 const SEYA_LINES = [
-  "Catatan lengkap untuk topik ini sedang disusun rapi bersama sejawat.",
-  "Seya lagi merangkum referensi klinis & soal latihan buat halaman ini.",
-  "Draft sudah terpetakan di kurikulum SKDI — isinya segera menyusul.",
-  "Bagian ini sedang dalam tahap kurasi supaya enak dibaca sebelum ujian blok.",
+  "Maaf ya, Seya dan tim masih membangun bagian ini supaya nanti makin nyaman dipakai.",
+  "Mohon maaf, fitur atau halaman ini masih dalam tahap pembangunan untuk fase berikutnya.",
+  "Seya minta maaf dulu ya — bagian ini sedang dikerjakan dan disempurnakan di balik layar.",
 ];
 
 export function ComingSoonSeyaCard({
   title,
   variant = "draft",
   backHref,
-  backLabel = "Kembali ke daftar materi",
+  backLabel = "Kembali ke materi",
 }: {
   title: string;
   variant?: "draft" | "quiz";
@@ -25,14 +24,11 @@ export function ComingSoonSeyaCard({
     Math.abs(seed.split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0)) %
     SEYA_LINES.length;
 
-  const badgeText = variant === "quiz" ? "Kuis Segera Hadir" : "Segera Hadir";
-  const headingText =
-    variant === "quiz"
-      ? "Paket 15 soal Pre/Posttest belum tersedia"
-      : `${title} sedang disiapkan`;
+  const badgeText = "Dalam Tahap Pembangunan";
+  const headingText = `Maaf, ${title} sedang dalam tahap pembangunan`;
   const bodyText =
     variant === "quiz"
-      ? "Kamu tetap bisa membaca ringkasan materinya sekarang. Paket soal evaluasi untuk topik ini sedang dikurasi agar akurat dan bebas salah kunci."
+      ? "Maaf ya, paket 15 soal evaluasi untuk topik ini masih dalam tahap pembangunan. Kamu tetap bisa membaca ringkasan materinya dulu."
       : SEYA_LINES[lineIndex];
 
   return (
@@ -88,7 +84,7 @@ export function ComingSoonSeyaCard({
                 color: "var(--dr-on-primary)",
               }}
             >
-              Prioritaskan topik ini
+              Kirim masukan ke Seya
             </Link>
           </div>
         </div>

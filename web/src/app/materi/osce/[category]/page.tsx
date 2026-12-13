@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import {
   classifyOsceLessonCategory,
   getSectionsForCategory,
@@ -8,6 +7,7 @@ import {
   type OsceCategoryKey,
 } from "@/lib/content/osce-hierarchy";
 import { getOrganSystem } from "@/lib/content/obsidian";
+import LessonDetailPage from "@/app/materi/[system]/[slug]/page";
 
 export const dynamic = "force-dynamic";
 
@@ -22,7 +22,9 @@ export default async function OsceShortCategoryPage({
 }) {
   const { category } = await params;
   const meta = OSCE_CATEGORY_PAGES[category as OsceCategoryKey];
-  if (!meta) notFound();
+  if (!meta) {
+    return LessonDetailPage({ params: Promise.resolve({ system: "osce", slug: category }) });
+  }
 
   const osceSys = getOrganSystem("osce");
   const lessons = osceSys?.lessons ?? [];
@@ -57,48 +59,60 @@ export default async function OsceShortCategoryPage({
 
       {sections.length > 0 ? (
         <section aria-label={`Kartu ${meta.title}`} className="grid gap-5 md:grid-cols-2">
-          {sections.map((sec) => {
-            const totalItems = sec.subnodes.reduce((acc, s) => acc + s.items.length, 0);
-            return (
-              <article
-                key={sec.id}
-                className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
-              >
-                <div className="space-y-4">
-                  <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
-                    <h2 className="font-editorial text-lg leading-snug">{sec.title}</h2>
-                    <span className="dr-tabular shrink-0 text-xs text-black/50">
-                      {totalItems} materi
-                    </span>
-                  </div>
+          {sections
+            .map((sec) => {
+              const visibleSubnodes = sec.subnodes
+                .map((sub) => {
+                  const visibleItems = sub.items
+                    .map((rawItem) => {
+                      const { cleanLabel, badge } = stripOsceBadge(rawItem);
+                      const normTarget = normalizeMatchText(cleanLabel);
+                      const matched = lessons.find((ls) => {
+                        const normTitle = normalizeMatchText(ls.title);
+                        return (
+                          normTitle.includes(normTarget) ||
+                          normTarget.includes(normTitle)
+                        );
+                      });
+                      return matched ? { rawItem, cleanLabel, badge, matched } : null;
+                    })
+                    .filter((x): x is NonNullable<typeof x> => x !== null);
+                  return { ...sub, visibleItems };
+                })
+                .filter((sub) => sub.visibleItems.length > 0);
+              return { ...sec, visibleSubnodes };
+            })
+            .filter((sec) => sec.visibleSubnodes.length > 0)
+            .map((sec) => {
+              const totalItems = sec.visibleSubnodes.reduce((acc, s) => acc + s.visibleItems.length, 0);
+              return (
+                <article
+                  key={sec.id}
+                  className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
+                >
+                  <div className="space-y-4">
+                    <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
+                      <h2 className="font-editorial text-lg leading-snug">{sec.title}</h2>
+                      <span className="dr-tabular shrink-0 text-xs text-black/50">
+                        {totalItems} materi
+                      </span>
+                    </div>
 
-                  <div className="space-y-3.5">
-                    {sec.subnodes.map((sub) => (
-                      <div key={sub.id} className="space-y-1.5">
-                        <Link
-                          href={`/materi/osce/${meta.key}/${sec.id}/${sub.id}`}
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase"
-                          style={{ color: "var(--dr-forest)" }}
-                        >
-                          <span>{sub.title}</span>
-                          <span aria-hidden="true">→</span>
-                        </Link>
+                    <div className="space-y-3.5">
+                      {sec.visibleSubnodes.map((sub) => (
+                        <div key={sub.id} className="space-y-1.5">
+                          <Link
+                            href={`/materi/osce/${meta.key}/${sec.id}/${sub.id}`}
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase"
+                            style={{ color: "var(--dr-forest)" }}
+                          >
+                            <span>{sub.title}</span>
+                            <span aria-hidden="true">→</span>
+                          </Link>
 
-                        <ul className="space-y-1 pl-1">
-                          {sub.items.map((rawItem) => {
-                            const { cleanLabel, badge } = stripOsceBadge(rawItem);
-                            const normTarget = normalizeMatchText(cleanLabel);
-                            const matched = lessons.find((ls) => {
-                              const normTitle = normalizeMatchText(ls.title);
-                              return (
-                                normTitle.includes(normTarget) ||
-                                normTarget.includes(normTitle)
-                              );
-                            });
-
-                            const href = matched
-                              ? `/materi/osce/${matched.slug}`
-                              : `/materi/osce/${meta.key}/${sec.id}/${sub.id}`;
+                          <ul className="space-y-1 pl-1">
+                            {sub.visibleItems.map(({ rawItem, cleanLabel, badge, matched }) => {
+                              const href = `/materi/osce/${matched.slug}`;
 
                             return (
                               <li key={rawItem}>

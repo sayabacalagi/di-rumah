@@ -266,17 +266,6 @@ export default async function PublicProfilePage({
                     <Settings className="h-3.5 w-3.5" />
                     Edit profil
                   </Link>
-                  <Link
-                    href="/toko"
-                    className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-opacity hover:opacity-80"
-                    style={{
-                      borderColor: "var(--dr-border)",
-                      backgroundColor: "var(--dr-surface)",
-                      color: themeVis.accentColor,
-                    }}
-                  >
-                    Toko poin
-                  </Link>
                 </>
               ) : (
                 <StartMessageButton targetHandle={cleanHandle} isLoggedIn={Boolean(user)} />

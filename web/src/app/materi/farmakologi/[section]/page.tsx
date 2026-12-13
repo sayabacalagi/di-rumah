@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import { FARMAKOLOGI_SECTIONS, stripOsceBadge } from "@/lib/content/osce-hierarchy";
 import { getOrganSystem } from "@/lib/content/obsidian";
+import LessonDetailPage from "@/app/materi/[system]/[slug]/page";
 
 export const dynamic = "force-dynamic";
 
@@ -16,7 +16,9 @@ export default async function FarmakologiSectionPage({
 }) {
   const { section } = await params;
   const sec = FARMAKOLOGI_SECTIONS.find((s) => s.id === section);
-  if (!sec) notFound();
+  if (!sec) {
+    return LessonDetailPage({ params: Promise.resolve({ system: "farmakologi", slug: section }) });
+  }
 
   const fkSys = getOrganSystem("farmakologi");
   const lessons = fkSys?.lessons ?? [];
