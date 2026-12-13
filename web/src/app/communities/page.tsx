@@ -1,14 +1,18 @@
-import Link from "next/link";
+import {
+  CommunitiesHubClient,
+  type CommunityCategoryTab,
+  type CommunityHubItem,
+} from "@/components/communities/CommunitiesHubClient";
 import { CreateCommunityForm } from "@/components/communities/CreateCommunityForm";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 
 const CATEGORY_ORDER = [
-  "faculty",
-  "study_group",
   "exam_prep",
   "case_discussion",
+  "study_group",
+  "faculty",
   "specialty",
   "research",
   "general",
@@ -17,9 +21,9 @@ const CATEGORY_ORDER = [
 
 const CAT_LABEL: Record<string, string> = {
   faculty: "Fakultas",
-  study_group: "Kelompok belajar",
+  study_group: "Kelompok Belajar",
   exam_prep: "OSCE & UKMPPD",
-  case_discussion: "Kasus klinis",
+  case_discussion: "Kasus Klinis",
   specialty: "Spesialis",
   research: "Riset",
   general: "Umum",
@@ -36,86 +40,83 @@ interface CommunityRow {
 
 export default async function CommunitiesPage() {
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const [authRes, commRes, membersRes] = await Promise.all([
+    supabase.auth.getUser(),
+    supabase
+      .from("communities")
+      .select("id, slug, name, category, description")
+      .is("deleted_at", null)
+      .order("name", { ascending: true })
+      .limit(120),
+    supabase
+      .from("community_members")
+      .select("community_id, user_id")
+      .eq("status", "active")
+      .limit(2000),
+  ]);
 
-  const { data: communities } = await supabase
-    .from("communities")
-    .select("id, slug, name, category, description")
-    .is("deleted_at", null)
-    .order("name", { ascending: true })
-    .limit(120);
+  const user = authRes.data.user;
+  const list = (commRes.data ?? []) as CommunityRow[];
 
-  const list = (communities ?? []) as CommunityRow[];
-
-  const grouped = new Map<string, CommunityRow[]>();
-  for (const c of list) {
-    const key = c.category || "general";
-    const arr = grouped.get(key) ?? [];
-    arr.push(c);
-    grouped.set(key, arr);
+  const countMap = new Map<string, number>();
+  const joinedSet = new Set<string>();
+  for (const row of membersRes.data ?? []) {
+    const cid = String(row.community_id);
+    countMap.set(cid, (countMap.get(cid) ?? 0) + 1);
+    if (user && String(row.user_id) === user.id) {
+      joinedSet.add(cid);
+    }
   }
 
-  const orderedCategories = [
-    ...CATEGORY_ORDER.filter((k) => grouped.has(k)),
-    ...Array.from(grouped.keys()).filter(
+  const catRank = (cat: string) => {
+    const idx = (CATEGORY_ORDER as readonly string[]).indexOf(cat);
+    return idx === -1 ? 99 : idx;
+  };
+
+  const items: CommunityHubItem[] = list
+    .map((c) => {
+      const cat = c.category || "general";
+      return {
+        id: c.id,
+        slug: c.slug,
+        name: c.name,
+        category: cat,
+        categoryLabel: CAT_LABEL[cat] ?? cat,
+        description: c.description,
+        memberCount: countMap.get(c.id) ?? 0,
+        isJoined: joinedSet.has(c.id),
+      };
+    })
+    .sort((a, b) => {
+      const diff = catRank(a.category) - catRank(b.category);
+      if (diff !== 0) return diff;
+      return a.name.localeCompare(b.name, "id");
+    });
+
+  const catCounts = new Map<string, number>();
+  for (const item of items) {
+    catCounts.set(item.category, (catCounts.get(item.category) ?? 0) + 1);
+  }
+
+  const orderedCategories: CommunityCategoryTab[] = [
+    ...CATEGORY_ORDER.filter((k) => catCounts.has(k)),
+    ...Array.from(catCounts.keys()).filter(
       (k) => !(CATEGORY_ORDER as readonly string[]).includes(k)
     ),
-  ];
+  ].map((key) => ({
+    key,
+    label: CAT_LABEL[key] ?? key,
+    count: catCounts.get(key) ?? 0,
+  }));
 
   return (
-    <div className="space-y-10">
-      <div className="flex items-center justify-end">
-        <h1 className="sr-only">Komunitas</h1>
-        <CreateCommunityForm isLoggedIn={Boolean(user)} />
-      </div>
-
-      {list.length === 0 ? (
-        <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>
-          <p className="font-editorial text-xl">Belum ada komunitas aktif.</p>
-          <p className="mt-1 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Buat lingkar belajar pertamamu di atas.
-          </p>
-        </div>
-      ) : (
-        <section
-          aria-label="Indeks papan komunitas"
-          className="grid grid-cols-2 gap-x-8 gap-y-10 border-t pt-8 sm:grid-cols-3 lg:grid-cols-4"
-          style={{ borderColor: "var(--dr-divider)" }}
-        >
-          {orderedCategories.map((cat) => {
-            const boards = grouped.get(cat) ?? [];
-            return (
-              <div key={cat} className="min-w-0 space-y-2.5">
-                <h2
-                  className="border-b pb-1.5 text-xs font-semibold tracking-wide"
-                  style={{
-                    borderColor: "var(--dr-divider)",
-                    color: "var(--dr-terracotta)",
-                  }}
-                >
-                  {CAT_LABEL[cat] ?? cat}
-                </h2>
-                <ul className="space-y-1">
-                  {boards.map((c) => (
-                    <li key={c.id} className="truncate">
-                      <Link
-                        href={`/communities/${c.slug}`}
-                        title={c.description || c.name}
-                        className="text-sm leading-6 transition-colors hover:underline"
-                        style={{ color: "var(--dr-forest)" }}
-                      >
-                        {c.name}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
-        </section>
-      )}
+    <div className="dr-reveal pb-8 pt-2 sm:pt-4">
+      <h1 className="sr-only">Komunitas &amp; Circle Belajar</h1>
+      <CommunitiesHubClient
+        communities={items}
+        categories={orderedCategories}
+        createAction={<CreateCommunityForm isLoggedIn={Boolean(user)} />}
+      />
     </div>
   );
 }
