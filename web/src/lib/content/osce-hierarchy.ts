@@ -282,3 +282,391 @@ export function classifyOsceLessonCategory(
   }
   return "anamnesis";
 }
+export const PEMERIKSAAN_FISIK_SECTIONS: OsceSectionNode[] = [
+  {
+    id: "a",
+    code: "A",
+    title: "Prinsip, Persiapan & Komunikasi",
+    subnodes: [
+      {
+        id: "a1",
+        code: "A1",
+        title: "Pendekatan, Kenyamanan & Persiapan",
+        items: [
+          "Adaptasi Pemeriksaan Fisik [15s]",
+          "Membuat Pasien Nyaman [D]",
+          "Menyesuaikan Lingkungan [D]",
+          "Pendekatan kepada Pasien [D]",
+          "Pencegahan Standar dan Universal [D]",
+          "Periksa Peralatan [D]",
+          "Urutan Pemeriksaan [D]",
+        ],
+      },
+      {
+        id: "a2",
+        code: "A2",
+        title: "Dokumentasi",
+        items: ["Contoh Laporan Klinis [D]"],
+      },
+      {
+        id: "a3",
+        code: "A3",
+        title: "Stasiun/OSCE",
+        items: ["Persiapan Stasiun, Pemeriksaan Umum, GCS & Tanda Vital (PE0–PE2) [15s]"],
+      },
+    ],
+  },
+  {
+    id: "b",
+    code: "B",
+    title: "Tanda Vital & Antropometri",
+    subnodes: [
+      {
+        id: "b1",
+        code: "B1",
+        title: "TTV & Pengukuran Dasar",
+        items: [
+          "Tanda-Tanda Vital (TTV) [15s]",
+          "Suhu Inti Tubuh [D]",
+          "Penilaian Laju dan Irama Pernapasan [D]",
+          "Memeriksa Denyut Nadi Arteri (HR), Detak Jantung [D]",
+          "Tinggi, Berat & BMI [D]",
+        ],
+      },
+      {
+        id: "b2",
+        code: "B2",
+        title: "Tekanan Darah (TKD)",
+        items: [
+          "Klasifikasi TKD Normal dan Abnormal [D]",
+          "Memilih dan Menempatkan Manset TKD [D]",
+          "Prosedur Pengukuran TKD [D]",
+          "Situasi Khusus Terkait Pasien dalam Pengukuran TKD [D]",
+          "TKD Persiapan Pasien [D]",
+          "TKD Sphygmomanometer [D]",
+        ],
+      },
+    ],
+  },
+  {
+    id: "c",
+    code: "C",
+    title: "Pemeriksaan Umum, Kulit, Kepala-Leher",
+    subnodes: [
+      {
+        id: "c1",
+        code: "C1",
+        title: "Umum & Kulit",
+        items: ["Penampilan Umum [D]", "Pemeriksaan Kulit [D]"],
+      },
+      {
+        id: "c2",
+        code: "C2",
+        title: "Kepala, Leher & Vaskular Leher",
+        items: [
+          "Pemeriksaan Kepala [15s]",
+          "Pemeriksaan Leher [15s]",
+          "Pemeriksaan Arteri Karotis [D]",
+          "Tekanan Vena Jugularis (JVP) [D]",
+          "Pemeriksaan Fisik Tanda Vital-Kepala Leher & Kelenjar Getah Bening [15s]",
+        ],
+      },
+      {
+        id: "c3",
+        code: "C3",
+        title: "Mata & THT",
+        items: [
+          "Pemeriksaan Mata [D]",
+          "Perangkat Lunak dalam Tes Hirschberg [D]",
+          "Pemeriksaan THT [D]",
+        ],
+      },
+      {
+        id: "c4",
+        code: "C4",
+        title: "Regional OSCE",
+        items: ["Pemeriksaan Fisik Regional Kepala, Leher, Toraks & Jantung (OSCE) [15s]"],
+      },
+    ],
+  },
+  {
+    id: "d",
+    code: "D",
+    title: "Kardiovaskular & Pulmonologi",
+    subnodes: [
+      {
+        id: "d1",
+        code: "D1",
+        title: "Jantung — Inspeksi, Palpasi & Auskultasi",
+        items: [
+          "Inspeksi Jantung [D]",
+          "Palpasi Jantung [D]",
+          "Auskultasi Jantung [D]",
+          "Ictus Cordis Apical Impulse Point of Maximal Impul [D]",
+          "Heaves and Thrills Examination [D]",
+          "Palpating Heart Sounds (S1, S2, S3, and S4) [D]",
+        ],
+      },
+      {
+        id: "d2",
+        code: "D2",
+        title: "Murmur & Area Jantung",
+        items: [
+          "Identifikasi Murmur Jantung [D]",
+          "Intensity and Grade Heart Murmurs [D]",
+          "Pitch & Quality of Murmurs [D]",
+          "Shape of Heart Murmurs [D]",
+          "Timing of Heart Murmurs [D]",
+          "Aortic Outflow Tract Examination [D]",
+          "Pulmonary Artery Examination [D]",
+          "Right Ventricular Area Examination [D]",
+        ],
+      },
+      {
+        id: "d3",
+        code: "D3",
+        title: "Pemeriksaan Jantung Terpadu",
+        items: ["PCD, Pemeriksaan Jantung [15s]", "Pemeriksaan Jantung Umum [15s]"],
+      },
+      {
+        id: "d4",
+        code: "D4",
+        title: "Toraks & Paru",
+        items: [
+          "Pemeriksaan Toraks Anterior [15s]",
+          "Pemeriksaan Toraks Posterior & Paru [15s]",
+          "Pemeriksaan Fisik Kardiovaskular & Pulmonologi [15s]",
+        ],
+      },
+    ],
+  },
+  {
+    id: "e",
+    code: "E",
+    title: "Abdomen",
+    subnodes: [
+      {
+        id: "e1",
+        code: "E1",
+        title: "Pemeriksaan Abdomen",
+        items: ["Pemeriksaan Abdomen [15s]"],
+      },
+    ],
+  },
+  {
+    id: "f",
+    code: "F",
+    title: "Neurologi",
+    subnodes: [
+      {
+        id: "f1",
+        code: "F1",
+        title: "Status Mental & GCS",
+        items: ["Glasgow Coma Scale (GCS) [D]"],
+      },
+      {
+        id: "f2",
+        code: "F2",
+        title: "Saraf Kranial & Meningeal",
+        items: ["Pemeriksaan Saraf Kranialis (CN) [15s]", "Rangsang Meningeal [D]"],
+      },
+      {
+        id: "f3",
+        code: "F3",
+        title: "Motorik, Sensorik & Refleks",
+        items: [
+          "Reflex Motorik General, Fisiologis & Patologis [D]",
+          "Sensorik Ekseroseptif, Proprioseptif & Serebral Ko [D]",
+          "Koordinasi [D]",
+        ],
+      },
+      {
+        id: "f4",
+        code: "F4",
+        title: "Neurologi Terpadu",
+        items: [
+          "Pemeriksaan Fisik Neurologis [15s]",
+          "Pemeriksaan Fisik Abdomen & Neurologi (GCS-Saraf Kranial-Motorik) [15s]",
+        ],
+      },
+    ],
+  },
+  {
+    id: "g",
+    code: "G",
+    title: "Muskuloskeletal & Regional",
+    subnodes: [
+      {
+        id: "g1",
+        code: "G1",
+        title: "Ekstremitas, Sendi & Tulang Belakang",
+        items: [
+          "Pemeriksaan Ekstremitas [D]",
+          "Bahu [D]",
+          "Sikut [D]",
+          "Pergelangan Telapak Tangan [D]",
+          "Panggul [D]",
+          "Lutut [D]",
+          "Betis [D]",
+          "Pergelangan Kaki [D]",
+          "Telapak kaki [D]",
+          "Tulang Belakang [D]",
+          "Pemeriksaan Punggung [D]",
+        ],
+      },
+      {
+        id: "g2",
+        code: "G2",
+        title: "Tes Ortopedi — Bahu, Siku & Tangan",
+        items: [
+          "Apprehension Test, Ligamen Glenohumeral (GHL) [D]",
+          "Finkelstein's Test, Tendon Ibu Jari [D]",
+          "Golfer’s elbow, Medial Epikondilitis [D]",
+          "Tennis elbow, Lateral Epikondilitis [D]",
+        ],
+      },
+      {
+        id: "g3",
+        code: "G3",
+        title: "Tes Ortopedi — Panggul & Lutut",
+        items: [
+          "Patrick FABER test, Sendi Panggul [D]",
+          "Thomas’s test, Illiopsoas Muscle [D]",
+          "Trendelenburg’s test, Hip abductor [D]",
+          "Lachman’s test, Anterior Cruciate Ligament (ACL) [D]",
+          "Anterior drawer test, Anterior Cruciate Ligament ( [D]",
+          "McMurray’s test (Valgus Varus), Meniskus [D]",
+          "Valgus (X) Stress Test, Medial Collateral Ligament [D]",
+          "Varus (O) Stress Test, Lateral Collateral Ligament [D]",
+        ],
+      },
+      {
+        id: "g4",
+        code: "G4",
+        title: "Tes Ortopedi — Ankle, Foot & Spine",
+        items: [
+          "Ankle Anterior Drawer Test, Anterior Talofibular L [D]",
+          "Talar Tilt Test, Lateral Ligament (Primarily CFL [D]",
+          "Windlass test, Plantar Fascia [D]",
+          "Slump test, Lumbar spine [D]",
+        ],
+      },
+      {
+        id: "g5",
+        code: "G5",
+        title: "Nyeri",
+        items: ["Pain atau Nyeri [D]"],
+      },
+    ],
+  },
+  {
+    id: "h",
+    code: "H",
+    title: "Psikiatri",
+    subnodes: [
+      {
+        id: "h1",
+        code: "H1",
+        title: "Pemeriksaan Psikiatri Umum",
+        items: [
+          "Asesmen Bicara & Bahasa [D]",
+          "Asesmen Fungsi Kognitif Luhur [D]",
+          "Asesmen Mood [D]",
+          "Asesmen Penampilan & Perilaku [D]",
+          "Asesmen Persepsi [D]",
+          "Asesmen Proses & Isi Pikir [D]",
+          "Pemeriksaan Status Mental [D]",
+        ],
+      },
+      {
+        id: "h2",
+        code: "H2",
+        title: "Mental Health Examination",
+        items: ["Diagnostic and Statistical Manual of Mental Disord [D]"],
+      },
+      {
+        id: "h3",
+        code: "H3",
+        title: "Perceptions Assessment",
+        items: [
+          "Attention Functions [D]",
+          "Cognitive Functions [D]",
+          "Insight Functions [D]",
+          "Judgment Functions [D]",
+          "Memory Functions [D]",
+          "Orientation Functions [D]",
+        ],
+      },
+    ],
+  },
+];
+
+export const PSIKIATRI_SECTIONS: OsceSectionNode[] = [
+  {
+    id: "ps-1",
+    code: "PS-1",
+    title: "Status Mental & Referensi Dasar",
+    subnodes: [
+      {
+        id: "ps-1a",
+        code: "PS-1A",
+        title: "Pemeriksaan Status Mental",
+        items: [
+          "Pemeriksaan Status Mental",
+          "Diagnostic and Statistical Manual of Mental Disorders",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ps-2",
+    code: "PS-2",
+    title: "Perilaku, Mood & Bahasa",
+    subnodes: [
+      {
+        id: "ps-2a",
+        code: "PS-2A",
+        title: "Asesmen Klinis Psikiatri",
+        items: [
+          "Asesmen Penampilan & Perilaku",
+          "Asesmen Mood",
+          "Asesmen Bicara & Bahasa",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ps-3",
+    code: "PS-3",
+    title: "Persepsi, Pikiran & Fungsi Kognitif",
+    subnodes: [
+      {
+        id: "ps-3a",
+        code: "PS-3A",
+        title: "Persepsi & Proses Pikir",
+        items: ["Asesmen Persepsi", "Asesmen Proses & Isi Pikir"],
+      },
+      {
+        id: "ps-3b",
+        code: "PS-3B",
+        title: "Fungsi Kognitif Luhur & Domain",
+        items: [
+          "Asesmen Fungsi Kognitif Luhur",
+          "Attention Functions",
+          "Cognitive Functions",
+          "Insight Functions",
+          "Judgment Functions",
+          "Memory Functions",
+          "Orientation Functions",
+        ],
+      },
+    ],
+  },
+];
+
+export function getSectionsForCategory(category: OsceCategoryKey): OsceSectionNode[] {
+  if (category === "anamnesis") return ANAMNESIS_SECTIONS;
+  if (category === "pemeriksaan-fisik") return PEMERIKSAAN_FISIK_SECTIONS;
+  if (category === "psikiatri") return PSIKIATRI_SECTIONS;
+  return [];
+}

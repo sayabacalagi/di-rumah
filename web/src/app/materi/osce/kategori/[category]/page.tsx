@@ -1,14 +1,19 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  ANAMNESIS_SECTIONS,
   classifyOsceLessonCategory,
+  getSectionsForCategory,
   OSCE_CATEGORY_PAGES,
+  stripOsceBadge,
   type OsceCategoryKey,
 } from "@/lib/content/osce-hierarchy";
 import { getOrganSystem } from "@/lib/content/obsidian";
 
 export const dynamic = "force-dynamic";
+
+function normalizeMatchText(s: string): string {
+  return s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
 
 export default async function OsceCategoryPage({
   params,
@@ -21,6 +26,7 @@ export default async function OsceCategoryPage({
 
   const osceSys = getOrganSystem("osce");
   const lessons = osceSys?.lessons ?? [];
+  const sections = getSectionsForCategory(meta.key);
 
   const matchingLessons = lessons.filter(
     (ls) => classifyOsceLessonCategory(ls.group, ls.title) === meta.key
@@ -49,72 +55,131 @@ export default async function OsceCategoryPage({
       </nav>
 
       <header className="space-y-2 border-b border-black/10 pb-6">
-        <p className="dr-eyebrow">Halaman Kategori OSCE</p>
         <h1 className="font-editorial text-3xl sm:text-4xl">{meta.title}</h1>
         <p className="max-w-2xl text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
           {meta.description}
         </p>
       </header>
 
-      {meta.key === "anamnesis" ? (
-        <section aria-label="Pil Bagian Anamnesis" className="space-y-4">
-          <h2 className="font-editorial text-xl">Pilih Bagian Anamnesis</h2>
-          <div className="flex flex-wrap gap-2.5">
-            {ANAMNESIS_SECTIONS.map((sec) => {
-              const totalItems = sec.subnodes.reduce((acc, s) => acc + s.items.length, 0);
-              return (
-                <Link
-                  key={sec.id}
-                  href={`/materi/osce/kategori/anamnesis/${sec.id}`}
-                  className="inline-flex items-center gap-2 rounded-full border border-black/15 bg-white/70 px-4 py-2 text-sm font-medium transition hover:border-[var(--dr-forest)]"
-                >
-                  <span
-                    className="inline-flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold"
-                    style={{ backgroundColor: "rgba(31, 92, 77, 0.12)", color: "var(--dr-forest)" }}
-                  >
-                    {sec.code}
-                  </span>
-                  <span>
-                    {sec.code}. {sec.title}
-                  </span>
-                  <span className="dr-tabular text-xs text-black/50">
-                    {sec.subnodes.length} pil · {totalItems} materi
-                  </span>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-      ) : null}
-
-      <section aria-label={`Daftar materi ${meta.title}`} className="space-y-3">
-        <h2 className="font-editorial text-xl">
-          Daftar Materi {meta.title} ({matchingLessons.length})
-        </h2>
-        {matchingLessons.length === 0 ? (
-          <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
-            Belum ada file materi terpetakan di kategori ini.
-          </p>
-        ) : (
-          <div className="divide-y divide-black/10 rounded-2xl border border-black/10 bg-white/60">
-            {matchingLessons.map((ls) => (
-              <Link
-                key={ls.slug}
-                href={`/materi/osce/${ls.slug}`}
-                className="flex items-center justify-between gap-4 px-5 py-3.5 text-sm transition hover:bg-black/[0.02]"
+      {sections.length > 0 ? (
+        <section aria-label={`Kartu ${meta.title}`} className="grid gap-5 md:grid-cols-2">
+          {sections.map((sec) => {
+            const totalItems = sec.subnodes.reduce((acc, s) => acc + s.items.length, 0);
+            return (
+              <article
+                key={sec.id}
+                className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
               >
-                <div className="min-w-0">
-                  <p className="truncate font-medium">{ls.title}</p>
-                  <p className="truncate text-xs text-black/50">{ls.group}</p>
+                <div className="space-y-4">
+                  <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
+                    <div className="flex items-center gap-2.5">
+                      <span
+                        className="inline-flex h-7 items-center justify-center rounded-full px-2.5 text-xs font-bold"
+                        style={{
+                          backgroundColor: "rgba(31, 92, 77, 0.12)",
+                          color: "var(--dr-forest)",
+                        }}
+                      >
+                        {sec.code}
+                      </span>
+                      <h2 className="font-editorial text-lg leading-snug">
+                        <Link
+                          href={`/materi/osce/kategori/${meta.key}/${sec.id}`}
+                          className="hover:underline"
+                        >
+                          {sec.code}. {sec.title}
+                        </Link>
+                      </h2>
+                    </div>
+                    <span className="dr-tabular shrink-0 text-xs text-black/50">
+                      {totalItems} materi
+                    </span>
+                  </div>
+
+                  <div className="space-y-3.5">
+                    {sec.subnodes.map((sub) => (
+                      <div key={sub.id} className="space-y-1.5">
+                        <Link
+                          href={`/materi/osce/kategori/${meta.key}/${sec.id}/${sub.id}`}
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase"
+                          style={{ color: "var(--dr-forest)" }}
+                        >
+                          <span>
+                            {sub.code}. {sub.title}
+                          </span>
+                          <span aria-hidden="true">→</span>
+                        </Link>
+
+                        <ul className="space-y-1 pl-1">
+                          {sub.items.map((rawItem) => {
+                            const { cleanLabel, badge } = stripOsceBadge(rawItem);
+                            const normTarget = normalizeMatchText(cleanLabel);
+                            const matched = lessons.find((ls) => {
+                              const normTitle = normalizeMatchText(ls.title);
+                              return (
+                                normTitle.includes(normTarget) ||
+                                normTarget.includes(normTitle)
+                              );
+                            });
+
+                            const href = matched
+                              ? `/materi/osce/${matched.slug}`
+                              : `/materi/osce/kategori/${meta.key}/${sec.id}/${sub.id}`;
+
+                            return (
+                              <li key={rawItem}>
+                                <Link
+                                  href={href}
+                                  className="group flex items-center justify-between gap-2 rounded-lg px-2 py-1 text-sm transition hover:bg-black/[0.03]"
+                                >
+                                  <span className="truncate group-hover:underline">
+                                    {cleanLabel}
+                                  </span>
+                                  {badge ? (
+                                    <span className="shrink-0 rounded bg-black/[0.06] px-1.5 py-0.5 text-[10px] font-medium text-black/60">
+                                      {badge}
+                                    </span>
+                                  ) : null}
+                                </Link>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-                <span className="shrink-0 text-xs font-medium" style={{ color: "var(--dr-forest)" }}>
-                  Buka →
-                </span>
-              </Link>
-            ))}
-          </div>
-        )}
-      </section>
+
+                <div className="pt-2">
+                  <Link
+                    href={`/materi/osce/kategori/${meta.key}/${sec.id}`}
+                    className="inline-flex items-center gap-1 text-xs font-semibold"
+                    style={{ color: "var(--dr-forest)" }}
+                  >
+                    <span>Lihat bagian {sec.code}</span>
+                    <span aria-hidden="true">→</span>
+                  </Link>
+                </div>
+              </article>
+            );
+          })}
+        </section>
+      ) : (
+        <section aria-label={`Daftar materi ${meta.title}`} className="grid gap-3 sm:grid-cols-2">
+          {matchingLessons.map((ls) => (
+            <Link
+              key={ls.slug}
+              href={`/materi/osce/${ls.slug}`}
+              className="dr-card flex items-center justify-between gap-3 rounded-xl border border-black/10 bg-white/75 px-4 py-3 text-sm font-medium transition hover:border-[var(--dr-forest)]"
+            >
+              <span className="truncate">{ls.title}</span>
+              <span className="shrink-0 text-xs" style={{ color: "var(--dr-forest)" }}>
+                →
+              </span>
+            </Link>
+          ))}
+        </section>
+      )}
     </div>
   );
 }
