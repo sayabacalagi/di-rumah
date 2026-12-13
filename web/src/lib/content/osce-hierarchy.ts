@@ -670,3 +670,366 @@ export function getSectionsForCategory(category: OsceCategoryKey): OsceSectionNo
   if (category === "psikiatri") return PSIKIATRI_SECTIONS;
   return [];
 }
+
+export const FARMAKOLOGI_SECTIONS: OsceSectionNode[] = [
+  {
+    id: "anti-gastric-acid",
+    code: "FK",
+    title: "Anti-Gastric Acid",
+    subnodes: [
+      { id: "anti-gastric-acid-umum", code: "FK", title: "Anti-Gastric Acid", items: ["Anti-Gastric Acid"] },
+    ],
+  },
+  {
+    id: "antianemik",
+    code: "FK",
+    title: "Antianemik",
+    subnodes: [
+      { id: "antianemik-umum", code: "FK", title: "Antianemik", items: ["Antianemik"] },
+    ],
+  },
+  {
+    id: "antianginal-vasodilator",
+    code: "FK",
+    title: "Antianginal, Vasodilator",
+    subnodes: [
+      { id: "antianginal-vasodilator-umum", code: "FK", title: "Antianginal, Vasodilator", items: ["Antianginal, Vasodilator"] },
+    ],
+  },
+  {
+    id: "antibiotik",
+    code: "FK",
+    title: "Antibiotik",
+    subnodes: [
+      {
+        id: "antitubercular-agents",
+        code: "FK",
+        title: "Antitubercular Agents",
+        items: ["Rifampicin (Rifampin)", "TB preventive treatment"],
+      },
+      {
+        id: "combination",
+        code: "FK",
+        title: "Combination",
+        items: ["Cotrimoxazole, TMP-SMX"],
+      },
+      {
+        id: "fluoroquinolone",
+        code: "FK",
+        title: "Fluoroquinolone",
+        items: ["Ciprofloxacin", "Ofloxacin"],
+      },
+      {
+        id: "karbapenem",
+        code: "FK",
+        title: "Karbapenem",
+        items: ["Mupirocin"],
+      },
+      {
+        id: "makrolida-macrolide",
+        code: "FK",
+        title: "Makrolida Macrolide",
+        items: ["Azithromycin", "Erythromycin"],
+      },
+      {
+        id: "nitroimidazole",
+        code: "FK",
+        title: "Nitroimidazole",
+        items: ["Metronidazole"],
+      },
+      {
+        id: "nucleic-acid-synthesis-inhibitors",
+        code: "FK",
+        title: "Nucleic Acid Synthesis Inhibitors",
+        items: ["Rifapentine"],
+      },
+      {
+        id: "penicillin",
+        code: "FK",
+        title: "Penicillin",
+        items: ["Cloxacillin, Dicloxacillin"],
+      },
+      {
+        id: "protein-synthesis-inhibitors",
+        code: "FK",
+        title: "Protein Synthesis Inhibitors",
+        items: ["Chloramphenicol", "Thiamphenicol"],
+      },
+      {
+        id: "tetracycline",
+        code: "FK",
+        title: "Tetracycline",
+        items: ["Doxicyclin", "Tetracyclin"],
+      },
+      {
+        id: "beta-lactams",
+        code: "FK",
+        title: "β-lactams (Beta-lactams, Bacterial Cell Wall synth)",
+        items: ["Amoxicillin (Amoksisilin)"],
+      },
+    ],
+  },
+  {
+    id: "antiviral",
+    code: "FK",
+    title: "Antiviral",
+    subnodes: [
+      {
+        id: "guanine",
+        code: "FK",
+        title: "Guanine",
+        items: ["Acyclovir"],
+      },
+    ],
+  },
+  {
+    id: "antinematodal",
+    code: "FK",
+    title: "Antinematodal",
+    subnodes: [
+      {
+        id: "antinematodal-umum",
+        code: "FK",
+        title: "Antinematodal",
+        items: ["Antinematodal"],
+      },
+    ],
+  },
+  {
+    id: "antifungal-macrolides",
+    code: "FK",
+    title: "Antifungal Macrolides",
+    subnodes: [
+      {
+        id: "antifungal-macrolides-umum",
+        code: "FK",
+        title: "Amphotericin B",
+        items: ["Amphotericin B"],
+      },
+    ],
+  },
+  {
+    id: "antimalarials-agents",
+    code: "FK",
+    title: "Antimalarials Agents",
+    subnodes: [
+      {
+        id: "antimalarials-umum",
+        code: "FK",
+        title: "Chloroquine",
+        items: ["Chloroquine"],
+      },
+    ],
+  },
+  {
+    id: "disinfectants",
+    code: "FK",
+    title: "Disinfectants",
+    subnodes: [
+      {
+        id: "disinfectants-umum",
+        code: "FK",
+        title: "Chlorhexidine",
+        items: ["Chlorhexidine"],
+      },
+    ],
+  },
+  {
+    id: "antidiabetik",
+    code: "FK",
+    title: "Antidiabetik",
+    subnodes: [{ id: "antidiabetik-umum", code: "FK", title: "Antidiabetik", items: ["Antidiabetik"] }],
+  },
+  {
+    id: "antiemetik",
+    code: "FK",
+    title: "Antiemetik",
+    subnodes: [{ id: "antiemetik-umum", code: "FK", title: "Antiemetik", items: ["Antiemetik"] }],
+  },
+  {
+    id: "antigout",
+    code: "FK",
+    title: "Antigout",
+    subnodes: [{ id: "antigout-umum", code: "FK", title: "Antigout", items: ["Antigout"] }],
+  },
+  {
+    id: "antihipertensive",
+    code: "FK",
+    title: "Antihipertensive",
+    subnodes: [{ id: "antihipertensive-umum", code: "FK", title: "Antihipertensive", items: ["Antihipertensive"] }],
+  },
+  {
+    id: "antimigraine-antivertigo",
+    code: "FK",
+    title: "Antimigraine, Antivertigo",
+    subnodes: [
+      { id: "antimigraine-antivertigo-umum", code: "FK", title: "Antimigraine, Antivertigo", items: ["Antimigraine, Antivertigo"] },
+    ],
+  },
+  {
+    id: "antipiretik-antiinflamasi-analgesik",
+    code: "FK",
+    title: "Antipiretik, Antiinflamasi & Analgesik",
+    subnodes: [
+      {
+        id: "antipiretik-antiinflamasi-analgesik-umum",
+        code: "FK",
+        title: "Antipiretik, Antiinflamasi & Analgesik",
+        items: ["Antipiretik, Antiinflamasi & Analgesik"],
+      },
+    ],
+  },
+  {
+    id: "antipsikotik",
+    code: "FK",
+    title: "Antipsikotik",
+    subnodes: [{ id: "antipsikotik-umum", code: "FK", title: "Antipsikotik", items: ["Antipsikotik"] }],
+  },
+  {
+    id: "antireumatik-autoimmune",
+    code: "FK",
+    title: "Antireumatik Autoimmune",
+    subnodes: [
+      { id: "antireumatik-autoimmune-umum", code: "FK", title: "Antireumatik Autoimmune", items: ["Antireumatik Autoimmune"] },
+    ],
+  },
+  {
+    id: "antithrombosis",
+    code: "FK",
+    title: "Antithrombosis",
+    subnodes: [{ id: "antithrombosis-umum", code: "FK", title: "Antithrombosis", items: ["Antithrombosis"] }],
+  },
+  {
+    id: "batuk",
+    code: "FK",
+    title: "Batuk",
+    subnodes: [{ id: "batuk-umum", code: "FK", title: "Batuk", items: ["Batuk"] }],
+  },
+  {
+    id: "pilek-dan-bersin",
+    code: "FK",
+    title: "Pilek dan bersin",
+    subnodes: [{ id: "pilek-dan-bersin-umum", code: "FK", title: "Pilek dan bersin", items: ["Pilek dan bersin"] }],
+  },
+  {
+    id: "suplemen",
+    code: "FK",
+    title: "Suplemen",
+    subnodes: [
+      {
+        id: "vitamin",
+        code: "FK",
+        title: "Vitamin",
+        items: [
+          "Folate Folic Acid (Vitamin B9)",
+          "Mecobalamin (Vitamin B12)",
+          "Multivitamin(s)",
+          "Prorenal",
+          "Pyridoxine (Vitamin B6)",
+          "Vitamin B9",
+          "Vitamin B12",
+          "Vitamin B6",
+        ],
+      },
+    ],
+  },
+  {
+    id: "vasopressor",
+    code: "FK",
+    title: "Vasopressor",
+    subnodes: [
+      {
+        id: "vasopressor-agent",
+        code: "FK",
+        title: "Vasopressor Agent",
+        items: ["Norepinephrine"],
+      },
+    ],
+  },
+  {
+    id: "antikonvulsan-antiparkinson",
+    code: "FK",
+    title: "Antikonvulsan Antiparkinson",
+    subnodes: [
+      {
+        id: "antikonvulsan-utama",
+        code: "FK",
+        title: "Antikonvulsan",
+        items: ["Antikonvulsan"],
+      },
+      {
+        id: "alter-sodium-channel",
+        code: "FK",
+        title: "Alter Sodium Channel",
+        items: ["Divalproex sodium (Valproate sodium, Valproic Acid)"],
+      },
+      {
+        id: "barbiturat",
+        code: "FK",
+        title: "Barbiturat",
+        items: ["Phenobarbital", "Thiopental (Pentolal)"],
+      },
+      {
+        id: "benzodiazepines",
+        code: "FK",
+        title: "Benzodiazepines",
+        items: ["Diazepam", "Midazolam"],
+      },
+      {
+        id: "calcium-channel-blockers",
+        code: "FK",
+        title: "Calcium Channel Blockers",
+        items: ["Calcium Channel Blockers (CCBs)"],
+      },
+      {
+        id: "excitatory-amino-acid-antagonists",
+        code: "FK",
+        title: "Excitatory Amino Acid Antagonists",
+        items: ["Gabapentine"],
+      },
+      {
+        id: "hypnotics-and-sedatives",
+        code: "FK",
+        title: "Hypnotics and Sedatives (Non-Barbiturat)",
+        items: ["Propofol"],
+      },
+      {
+        id: "hypoglycemic-agents",
+        code: "FK",
+        title: "Hypoglycemic Agents",
+        items: ["Topiramate"],
+      },
+      {
+        id: "sodium-channel-blockers",
+        code: "FK",
+        title: "Sodium Channel Blockers",
+        items: ["Carbamazepine", "Lamotrigine"],
+      },
+    ],
+  },
+  {
+    id: "woundcare",
+    code: "FK",
+    title: "Woundcare",
+    subnodes: [
+      {
+        id: "dressing",
+        code: "FK",
+        title: "Dressing",
+        items: [
+          "Calcium Alginate Dressing",
+          "Foam Dressing",
+          "Hydrocolloid Dressing",
+          "Melolin",
+          "Suprasorb°C",
+        ],
+      },
+      {
+        id: "hydrogel",
+        code: "FK",
+        title: "Hydrogel",
+        items: ["Hydrogel"],
+      },
+    ],
+  },
+];

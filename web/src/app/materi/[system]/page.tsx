@@ -7,6 +7,7 @@ import {
   SystemLessonsClient,
   type SystemLessonLite,
 } from "@/components/materi/SystemLessonsClient";
+import { FARMAKOLOGI_SECTIONS, stripOsceBadge } from "@/lib/content/osce-hierarchy";
 import { getOrganSystem, getOrganSystemWithLanding } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
 
@@ -174,11 +175,81 @@ export default async function SystemDetailPage({
         </section>
       )}
 
+      {sys.slug === "farmakologi" ? (
+        <section aria-label="Medications / Symptomp(s)" className="space-y-6">
+          <div className="space-y-1">
+            <p className="dr-eyebrow">Medications / Symptomp(s)</p>
+            <h1 className="font-editorial text-3xl sm:text-4xl">{sys.name}</h1>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-2">
+            {FARMAKOLOGI_SECTIONS.map((sec) => {
+              const totalItems = sec.subnodes.reduce((acc, s) => acc + s.items.length, 0);
+              return (
+                <article
+                  key={sec.id}
+                  className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
+                >
+                  <div className="space-y-4">
+                    <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
+                      <h2 className="font-editorial text-lg leading-snug">{sec.title}</h2>
+                      <span className="dr-tabular shrink-0 text-xs text-black/50">
+                        {totalItems} item
+                      </span>
+                    </div>
+
+                    <div className="space-y-3">
+                      {sec.subnodes.map((sub) => (
+                        <div key={sub.id} className="space-y-1">
+                          <Link
+                            href={`/materi/farmakologi/${sec.id}/${sub.id}`}
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase"
+                            style={{ color: "var(--dr-forest)" }}
+                          >
+                            <span>{sub.title}</span>
+                            <span aria-hidden="true">→</span>
+                          </Link>
+
+                          <ul className="space-y-1 pl-1">
+                            {sub.items.map((rawItem) => {
+                              const { cleanLabel } = stripOsceBadge(rawItem);
+                              const qNorm = cleanLabel.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+                              const matched = sys.lessons.find((ls) => {
+                                const tNorm = ls.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+                                return tNorm.includes(qNorm) || qNorm.includes(tNorm);
+                              });
+                              const href = matched
+                                ? `/materi/farmakologi/${matched.slug}`
+                                : `/materi/farmakologi/${sec.id}/${sub.id}`;
+
+                              return (
+                                <li key={rawItem}>
+                                  <Link
+                                    href={href}
+                                    className="block rounded-lg px-2 py-1 text-sm hover:bg-black/[0.03] hover:underline"
+                                  >
+                                    {cleanLabel}
+                                  </Link>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ) : (
       <SystemLessonsClient
         systemSlug={sys.slug}
         systemName={sys.name}
         lessons={liteLessons}
       />
+      )}
     </div>
   );
 }
