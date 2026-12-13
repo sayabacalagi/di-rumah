@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
 import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
@@ -24,6 +25,11 @@ function formatPointDelta(delta: number): string {
   if (delta < 0) return `Turun ${Math.abs(delta)} poin`;
   return "Stabil";
 }
+
+
+export const metadata: Metadata = {
+  title: "Rapor Kamu",
+};
 
 export default async function RaportPage() {
   const supabase = await createClient();

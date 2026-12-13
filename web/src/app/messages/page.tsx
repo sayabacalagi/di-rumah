@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { MessagesClient } from "@/components/messages/MessagesClient";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
+
+
+export const metadata: Metadata = {
+  title: "Pesan",
+};
 
 export default async function MessagesPage() {
   const supabase = await createClient();

@@ -17,8 +17,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { system, slug } = await params;
   const data = await getLessonWithPublicQuiz(system, slug);
-  if (!data) return { title: "Submateri tidak ditemukan | di-rumah" };
-  const title = `${data.lesson.title} — ${data.lesson.systemName} | di-rumah`;
+  if (!data) return { title: "Submateri tidak ditemukan" };
+  const title = data.lesson.title;
   const description = `Ringkasan materi ${data.lesson.title} pada blok ${data.lesson.systemName} lengkap dengan latihan soal pretest dan posttest.`;
   const url = `https://di-rumah.com/materi/${data.lesson.systemSlug}/${data.lesson.slug}`;
   return {

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { ShopClient } from "@/components/shop/ShopClient";
 import type { EquippedCosmetics, ShopItem } from "@/lib/shop/cosmetics";
 import { createClient } from "@/lib/supabase/server";
@@ -147,6 +148,11 @@ const FALLBACK_ITEMS: ShopItem[] = [
     badge_label: "XP",
   },
 ];
+
+
+export const metadata: Metadata = {
+  title: "Toko Seya",
+};
 
 export default async function TokoPage() {
   const supabase = await createClient();

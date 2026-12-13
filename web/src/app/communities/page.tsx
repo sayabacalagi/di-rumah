@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import {
   CommunitiesHubClient,
   type CommunityCategoryTab,
@@ -37,6 +38,11 @@ interface CommunityRow {
   category: string;
   description: string | null;
 }
+
+
+export const metadata: Metadata = {
+  title: "Komunitas",
+};
 
 export default async function CommunitiesPage() {
   const supabase = await createClient();

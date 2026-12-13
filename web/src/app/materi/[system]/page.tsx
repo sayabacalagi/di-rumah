@@ -19,8 +19,8 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { system } = await params;
   const sys = getOrganSystem(system);
-  if (!sys) return { title: "Materi tidak ditemukan | di-rumah" };
-  const title = `Materi ${sys.name} (${sys.lessons.length} Submateri) | di-rumah`;
+  if (!sys) return { title: "Materi tidak ditemukan" };
+  const title = sys.name;
   const description = `Pelajari ${sys.lessons.length} submateri ${sys.name} lengkap dengan ringkasan konsep inti, pretest, dan posttest di di-rumah.`;
   const url = `https://di-rumah.com/materi/${sys.slug}`;
   return {

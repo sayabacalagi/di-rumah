@@ -68,7 +68,7 @@ function buildTopSubgroups(lessons: { group: string }[]): CatalogSubgroup[] {
 }
 
 export const metadata: Metadata = {
-  title: "Katalog Materi, OSCE & Penelitian | di-rumah",
+  title: "Materi Belajar",
   description:
     "Kumpulan materi kedokteran SKDI, stasiun OSCE & keterampilan klinis, serta panduan penelitian & EBM lengkap dengan pretest dan posttest.",
   alternates: { canonical: "https://di-rumah.com/materi" },

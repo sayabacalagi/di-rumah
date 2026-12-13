@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CommunityDetailClient } from "@/components/communities/CommunityDetailClient";
@@ -5,6 +6,19 @@ import { createClient } from "@/lib/supabase/server";
 import type { FeedPost } from "@/types/social";
 
 export const dynamic = "force-dynamic";
+
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const label = decodeURIComponent(slug)
+    .replace(/[-_]+/g, " ")
+    .replace(/\b\w/g, (ch) => ch.toUpperCase());
+  return { title: label };
+}
 
 export default async function CommunityDetailPage({
   params,

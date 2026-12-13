@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { NotificationsClient } from "@/components/notifications/NotificationsClient";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
+
+
+export const metadata: Metadata = {
+  title: "Notifikasi",
+};
 
 export default async function NotificationsPage() {
   const supabase = await createClient();

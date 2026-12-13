@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -63,6 +64,17 @@ type PublicBadge =
       systemName: string;
       score: number;
     };
+
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ handle: string }>;
+}): Promise<Metadata> {
+  const { handle } = await params;
+  const clean = decodeURIComponent(handle).replace(/^@/, "");
+  return { title: `@${clean}` };
+}
 
 export default async function PublicProfilePage({
   params,

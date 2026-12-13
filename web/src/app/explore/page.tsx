@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import { ExploreClient } from "@/components/explore/ExploreClient";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
 import type { FeedPost } from "@/types/social";
 
 export const dynamic = "force-dynamic";
+
+
+export const metadata: Metadata = {
+  title: "Jelajah",
+};
 
 export default async function ExplorePage() {
   const supabase = await createClient();
