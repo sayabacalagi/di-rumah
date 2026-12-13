@@ -97,6 +97,18 @@ function normalizeFarmakologiLabel(raw: string): string {
     .trim();
 }
 
+function normalizePenelitianGroup(rawGroup: string): string {
+  const cleaned = rawGroup
+    .replace(/^\.\.\/OSCE\/Evidence-based Medicine\/?/i, "Evidence-based Medicine / ")
+    .replace(/\/\s*$/, "")
+    .replace(/\s*\/\s*$/, "")
+    .trim();
+  if (cleaned === "Evidence-based Medicine /" || cleaned === "") {
+    return "Evidence-based Medicine";
+  }
+  return cleaned.replace(/\s+\/\s+/g, " / ");
+}
+
 function slugify(text: string): string {
   return (
     text
@@ -947,11 +959,26 @@ function loadAllSystemsInternal(): InternalSystem[] {
 
   for (const rootEntry of collectSystemRoots()) {
     const { folderPath, slug: sysSlug, name: sysName } = rootEntry;
-    const mdFiles = walkMdFiles(folderPath).filter((fp) => {
-      if (sysSlug !== "osce") return true;
-      const rel = path.relative(folderPath, fp).replace(/\\/g, "/");
-      return !rel.startsWith("Medications/") && !rel.startsWith("Interpretasi Penunjang/");
-    });
+    const baseMdFiles = walkMdFiles(folderPath);
+    const osceEbmDir = path.join(CONTENT_ROOT, "OSCE", "Evidence-based Medicine");
+    const extraEbmFiles =
+      sysSlug === "penelitian" && fs.existsSync(osceEbmDir)
+        ? walkMdFiles(osceEbmDir)
+        : [];
+    const mdFiles = Array.from(
+      new Set([
+        ...baseMdFiles.filter((fp) => {
+          if (sysSlug !== "osce") return true;
+          const rel = path.relative(folderPath, fp).replace(/\\/g, "/").toLowerCase();
+          return (
+            !rel.startsWith("medications/") &&
+            !rel.startsWith("interpretasi penunjang/") &&
+            !rel.startsWith("evidence-based medicine/")
+          );
+        }),
+        ...extraEbmFiles,
+      ])
+    );
     const quizzes: ParsedQuizFile[] = [];
     let landingHtml: string | null = null;
     const rawLessons: {
@@ -1023,7 +1050,9 @@ const group =
           ? normalizeFarmakologiLabel(rl.group)
           : sysSlug === "osce"
             ? normalizeOsceGroup(rl.group, cleanDisplayTitle(rl.stem))
-            : cleanDisplayTitle(rl.group);
+            : sysSlug === "penelitian"
+              ? normalizePenelitianGroup(cleanDisplayTitle(rl.group))
+              : cleanDisplayTitle(rl.group);
       lessons.push({
         systemSlug: sysSlug,
         systemName: sysName,
