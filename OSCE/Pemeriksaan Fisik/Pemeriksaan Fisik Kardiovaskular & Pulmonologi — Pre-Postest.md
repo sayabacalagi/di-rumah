@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pemeriksa
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Empat lokasi auskultasi katup jantung standar (**APTM**) pada pemeriksaan fisik kardiovaskular OSCE adalah...
-  - A. **Aorta: ICS II parasternal KANAN; Pulmonal: ICS II parasternal KIRI; Trikuspid: ICS IV–V parasternal KIRI; Mitral (Apeks): ICS V garis midklavikula (MCL) KIRI!**
-  - B. Aorta di ICS V kiri; Mitral di ICS II kanan
-  - C. Trikuspid di ICS II kanan; Pulmonal di apeks
-  - D. Semua katup didengar di ICS III kanan
-  - E. Mitral di ICS IV kanan
-  - **Kunci Jawaban: A** — Selalu auskultasi keempat area katup ditambah **Erb's Point (ICS III kiri)** dengan diafragma & bel stetoskop!
+1. **(Preklinik)** Empat lokasi auskultasi katup jantung standar (**APTM**) pada pemeriksaan fisik kardiovaskular OSCE secara berurutan adalah...
+  - A. Aorta: ICS II parasternal kanan; Pulmonal: ICS II parasternal kiri; Trikuspid: ICS IV–V parasternal kiri; Mitral: ICS V midklavikula kiri.
+  - B. Aorta: ICS V midklavikula kiri; Pulmonal: ICS IV parasternal kiri; Trikuspid: ICS II parasternal kiri; Mitral: ICS II parasternal kanan.
+  - C. Aorta: ICS II parasternal kiri; Pulmonal: ICS II parasternal kanan; Trikuspid: ICS V midklavikula kiri; Mitral: ICS IV parasternal kiri.
+  - D. Aorta: ICS III parasternal kiri; Pulmonal: ICS V midklavikula kiri; Trikuspid: ICS II parasternal kanan; Mitral: ICS IV parasternal kanan.
+  - E. Aorta: ICS II parasternal kanan; Pulmonal: ICS IV parasternal kanan; Trikuspid: ICS II parasternal kiri; Mitral: ICS V aksilaris anterior kiri.
+  - **Kunci Jawaban: A** — Aorta di ICS II parasternal kanan, pulmonal di ICS II parasternal kiri, trikuspid di ICS IV–V parasternal kiri, dan mitral (apeks) di ICS V midklavikula kiri (diperiksa dengan diafragma dan *bell* stetoskop).
 
-2. **(Preklinik)** Perbedaan temuan **Fremitus Taktil, Perkusi, dan Suara Napas** antara **Konsolidasi Paru (Pneumonia)**, **Efusi Pleura**, dan **Pneumotoraks** adalah...
-  - A. Ketiganya menurunkan fremitus dan hipersonor
-  - B. **Konsolidasi (Pneumonia)**: **Fremitus MENINGKAT**, Perkusi **Redup**, Suara **Bronkial + Ronki basah**; **Efusi Pleura**: **Fremitus MENURUN/HILANG**, Perkusi **Redup/Pekak**, Suara **Menurun/Hilang**; **Pneumotoraks**: **Fremitus HILANG**, Perkusi **HIPERSONOR**, Suara **Hilang**!
-  - C. Efusi pleura meningkatkan fremitus dan hipersonor
-  - D. Pneumonia selalu hipersonor dengan fremitus hilang
-  - E. Pneumotoraks selalu perkusi redup
-  - **Kunci Jawaban: B** — Hafalan wajib OSCE Pulmo: Konsolidasi = **Fremitus ↑** + Redup; Efusi = **Fremitus ↓** + Redup; Pneumotoraks = **Fremitus ↓** + **Hipersonor**!
+2. **(Preklinik)** Bagaimana perbedaan temuan **fremitus taktil, perkusi, dan suara napas** antara konsolidasi paru (pneumonia), efusi pleura, dan pneumotoraks?
+  - A. Konsolidasi: fremitus menurun dan hipersonor; Efusi pleura: fremitus meningkat dan redup; Pneumotoraks: fremitus meningkat dan sonor.
+  - B. Konsolidasi: fremitus meningkat, perkusi redup, suara bronkial/ronki; Efusi pleura: fremitus menurun/hilang, perkusi redup/pekat, suara hilang; Pneumotoraks: fremitus hilang, perkusi hipersonor, suara hilang.
+  - C. Konsolidasi: fremitus hilang, perkusi hipersonor, suara hilang; Efusi pleura: fremitus meningkat, perkusi sonor, suara bronkial; Pneumotoraks: fremitus meningkat, perkusi redup.
+  - D. Konsolidasi: fremitus menurun, perkusi pekak, suara vesikular normal; Efusi pleura: fremitus meningkat, perkusi hipersonor, mengi difus; Pneumotoraks: fremitus normal, perkusi redup.
+  - E. Ketiga kondisi tersebut secara seragam menurunkan fremitus taktil dan menghasilkan bunyi perkusi hipersonor pada sisi lesi.
+  - **Kunci Jawaban: B** — Konsolidasi meningkatkan fremitus dengan perkusi redup dan suara bronkial; efusi pleura menurunkan/menghilangkan fremitus & suara napas dengan perkusi redup/pekat; pneumotoraks menghilangkan fremitus/suara napas dengan perkusi hipersonor.
 
-3. **(Preklinik)** Perbedaan fungsi sisi **Diafragma** vs sisi **Bel (*Bell*)** stetoskop pada auskultasi jantung adalah...
-  - A. Bel untuk nada tinggi; Diafragma untuk nada rendah
-  - B. Keduanya menghasilkan suara 100% sama
-  - C. **Diafragma** (ditekan mantap): untuk bunyi **NADA TINGGI** (S1, S2, AR, MR, AS, *friction rub*); **Bel** (ditempel SANGAT RINGAN di apeks!): untuk bunyi **NADA RENDAH** (**S3, S4, & murmur mid-diastolik Stenosis Mitral**)!**
-  - D. Bel harus ditekan sekuat tenaga ke kulit (SALAH — menekan bel terlalu keras merubah kulit menjadi diafragma!)
-  - E. Bel hanya digunakan untuk mengukur tekanan darah
-  - **Kunci Jawaban: C** — Tempelkan **Bel stetoskop dengan sangat ringan** di apeks pada posisi miring kiri (*left lateral decubitus*) untuk mendengar S3, S4, & Stenosis Mitral!
+3. **(Preklinik)** Perbedaan fungsi sisi **diafragma** dibandingkan sisi ***bell* (sungkup)** stetoskop pada auskultasi jantung adalah...
+  - A. *Bell* untuk bunyi bernada tinggi (S1, S2, AR, MR); diafragma ditempel sangat ringan untuk bunyi bernada rendah (S3, S4, murmur mitral diastolik).
+  - B. *Bell* harus ditekan sangat kuat pada kulit agar menyaring suara frekuensi tinggi dan memperjelas bunyi S3 serta S4.
+  - C. Diafragma untuk bunyi bernada tinggi (S1, S2, AR, MR, AS); *bell* ditempel ringan di apeks untuk bunyi bernada rendah (S3, S4, stenosis mitral).
+  - D. Diafragma hanya digunakan pada area katup aorta dan pulmonal, sedangkan *bell* hanya digunakan pada area trikuspid.
+  - E. Diafragma dan *bell* memiliki respons akustik yang sama sehingga pemilihan bergantung pada kenyamanan pemeriksa.
+  - **Kunci Jawaban: C** — Diafragma menangkap suara frekuensi tinggi; *bell* yang ditempelkan secara ringan menangkap suara frekuensi rendah seperti S3, S4, dan *mid-diastolic rumble* stenosis mitral (menekan *bell* terlalu kuat mengubah kulit menjadi membran diafragma).
 
-4. **(Preklinik)** Makna fisiologis bunyi jantung tambahan **S3 (*Ventricular Gallop* — irama *"Ken-tuc-ky"*)** dibandingkan **S4 (*Atrial Gallop* — irama *"Ten-nes-see"*)** adalah...
-  - A. S3 tanda katup aorta kaku; S4 tanda gagal jantung
-  - B. Keduanya selalu normal pada usia 70 tahun
-  - C. S4 terdengar pada Fibrilasi Atrium (SALAH — S4 hilang pada AF karena tidak ada kontraksi atrium!)
-  - D. **S3** (diastolik dini): tanda ***Volume Overload* / Gagal Jantung Kongestif (CHF)** (dapat fisiologis pada anak/dewasa muda < 30 th & hamil!); **S4** (diastolik akhir/prasisitolik): tanda **Ventrikel Kiri KAKU (*stiff LV*: Hipertensi/LVH, Stenosis Aorta, Iskemia)!**
-  - E. S3 terjadi saat sistole
-  - **Kunci Jawaban: D** — S3 = *Volume overload* (CHF); S4 = *Stiff ventricle* (LVH/Hipertensi, hilang pada AF!).
+4. **(Preklinik)** Apa perbedaan makna klinis bunyi jantung tambahan **S3 (*ventricular gallop*)** dibandingkan **S4 (*atrial gallop*)**?
+  - A. S3 mencerminkan kekakuan ventrikel kiri akibat hipertensi/LVH; S4 mencerminkan kelebihan volume ruang jantung dan dapat fisiologis pada usia muda.
+  - B. S3 dan S4 sama-sama merupakan temuan patologis berat yang selalu menandakan gagal jantung stadium lanjut pada segala usia.
+  - C. S3 muncul pada akhir diastol (prasisitolik) dan tetap terdengar jelas pada fibrilasi atrium; S4 muncul pada diastol awal dan menghilang pada AF.
+  - D. S3 mencerminkan *volume overload*/gagal jantung (bisa fisiologis pada anak/dewasa muda/hamil); S4 mencerminkan ventrikel kaku (*stiff LV*, mis. LVH/hipertensi/iskemia) dan hilang pada AF.
+  - E. S3 dihasilkan oleh penutupan katup trikuspid yang tertunda; S4 dihasilkan oleh getaran pembukaan katup mitral saat pengisian cepat.
+  - **Kunci Jawaban: D** — S3 (diastolik dini) terkait *volume overload* (dapat fisiologis pada usia muda/kehamilan), sedangkan S4 (diastolik akhir) terkait ventrikel kaku (*stiff LV*) dan tidak muncul pada fibrilasi atrium karena tidak ada kontraksi atrium yang efektif.
 
-5. **(Preklinik)** Posisi pemeriksaan fisik khusus yang memaksimalkan suara murmur **(1) Stenosis Mitral (MS)** dan **(2) Regurgitasi Aorta (AR)** secara berturut-turut adalah...
-  - A. Berbaring telentang datar untuk keduanya
-  - B. Berdiri tegak untuk keduanya
-  - C. Tengkurap untuk keduanya
-  - D. Jongkok untuk Stenosis Mitral
-  - E. **(1) Stenosis Mitral (MS)**: **Berbaring miring ke KIRI (*Left Lateral Decubitus*)** dengan **Bel** di apeks saat ekspirasi; **(2) Regurgitasi Aorta (AR)**: **Duduk CONDONG KE DEPAN & tahan napas saat EKSPIRASI PENUH** dengan **Diafragma** di ICS III kiri (*Erb's point*)!
-  - **Kunci Jawaban: E** — Posisi manuver auskultasi adalah poin bonus penting di stasiun OSCE Kardiovaskular!
+5. **(Preklinik)** Posisi dan manuver auskultasi yang paling tepat untuk memperjelas murmur **(1) stenosis mitral (MS)** dan **(2) regurgitasi aorta (AR)** secara berturut-turut adalah...
+  - A. MS: berbaring miring ke kiri (*left lateral decubitus*) dengan *bell* di apeks saat ekspirasi; AR: duduk condong ke depan dan tahan napas saat ekspirasi penuh dengan diafragma di ICS III kiri.
+  - B. MS: duduk condong ke depan dengan diafragma di ICS II kanan; AR: berbaring miring ke kiri dengan *bell* di apeks saat inspirasi.
+  - C. MS: berdiri tegak dengan diafragma di ICS IV kiri; AR: berbaring telentang datar dengan *bell* di linea aksilaris anterior.
+  - D. MS: berbaring miring ke kanan dengan diafragma di ICS V kiri; AR: posisi *squatting* dengan *bell* di sela iga ke-2 kiri.
+  - E. Keduanya paling jelas didengar pada posisi telentang datar dengan manuver inspirasi dalam menggunakan *bell* stetoskop.
+  - **Kunci Jawaban: A** — Stenosis mitral paling jelas pada posisi miring kiri (*left lateral decubitus*) memakai *bell* ringan di apeks; regurgitasi aorta paling jelas saat pasien duduk condong ke depan, ekspirasi penuh, memakai diafragma di ICS III kiri (*Erb's point*).
 
-6. **(Preklinik)** Derajat intensitas murmur jantung **Skala Levine (Grade 1 hingga Grade 6)** di mana **getaran mekanis murmur mulai DAPAT DIRABA oleh telapak tangan pemeriksa (***Thrill* POSITIF!**)** dimulai pada...
-  - A. Grade 2/6
-  - B. **Grade 4/6** (Grade 1–3: tidak ada *thrill*; Grade 4: keras + ***Thrill***; Grade 5: terdengar dengan tepi stetoskop menyentuh dada; Grade 6: terdengar meski stetoskop sedikit terangkat dari dada!)!
-  - C. Grade 1/6
-  - D. Grade 3/6
-  - E. Grade 6/6 saja
-  - **Kunci Jawaban: B** — Mulai **Grade 4/6** selalu disertai ***Thrill*** yang teraba pada palpasi!
+6. **(Preklinik)** Pada penilaian derajat intensitas murmur jantung **Skala Levine (1–6)**, mulai derajat berapakah getaran mekanis murmur (**thrill**) secara klasik teraba pada palpasi dinding dada?
+  - A. Grade 1/6
+  - B. Grade 2/6
+  - C. Grade 3/6
+  - D. Grade 4/6
+  - E. Grade 6/6
+  - **Kunci Jawaban: D** — Mulai **Grade 4/6** murmur disertai *thrill* yang dapat diraba; Grade 5 terdengar dengan tepi stetoskop menyentuh kulit, dan Grade 6 terdengar meski stetoskop sedikit terangkat.
 
-7. **(Preklinik)** Tanda pemeriksaan suara paru khusus pada **Konsolidasi Pneumonia** — di mana saat pasien mengucapkan huruf **"Eeeee"**, di stetoskop terdengar berubah menjadi suara sengau **"Aaaaa"** — disebut...
-  - A. **Egofoni (*Egophony* — *E-to-A Change*)** (bersama Bronkofoni & *Whispered Pectoriloquy*!)
-  - B. *Carvallo's Sign*
-  - C. *Hamman's Crunch*
-  - D. *Kussmaul's Sign*
-  - E. *Pemberton's Sign*
-  - **Kunci Jawaban: A** — Egofoni (*E-to-A*), Bronkofoni, & *Whispered Pectoriloquy* adalah 3 tanda klasik konsolidasi paru!
+7. **(Preklinik)** Tanda auskultasi suara paru pada konsolidasi pneumonia di mana bunyi huruf **"E"** yang diucapkan pasien terdengar berubah menjadi **"A"** pada stetoskop disebut...
+  - A. *Carvallo's sign*
+  - B. *Kussmaul's sign*
+  - C. *Egophony* (*E-to-A change*)
+  - D. *Pemberton's sign*
+  - E. *Hamman's crunch*
+  - **Kunci Jawaban: C** — ***Egophony*** (*E-to-A change*), bersama bronkofoni dan *whispered pectoriloquy*, merupakan tanda transmisi suara khas pada konsolidasi parenkim paru.
 
-8. **(Preklinik)** Lokasi anatomis normal **Iktus Kordis (*Point of Maximal Impulse* / PMI)** pada palpasi dinding dada dewasa sehat adalah...
-  - A. ICS II parasternal kanan
-  - B. ICS IV parasternal kanan
-  - C. **ICS V (ruang sela iga ke-5) pada garis Midklavikula Kiri (diameter < 2,5 cm)** — bila bergeser ke lateral & bawah (ICS VI garis aksila anterior), menandakan **Kardiomegali / Dilatasi LV!**
-  - D. ICS VII garis aksila posterior
-  - E. Tepat di bawah prosesus xifoideus
-  - **Kunci Jawaban: C** — Pergeseran iktus kordis ke inferolateral menandakan Kardiomegali / pembesaran LV.
+8. **(Preklinik)** Lokasi anatomis **iktus kordis (*Point of Maximal Impulse* / PMI)** normal pada dewasa sehat dan makna pergeserannya ke inferolateral adalah...
+  - A. ICS IV parasternal kanan; pergeseran ke lateral menandakan pembesaran atrium kanan.
+  - B. ICS V garis midklavikula kiri (< 2,5 cm); pergeseran ke lateral/bawah menandakan kardiomegali/pembesaran ventrikel kiri.
+  - C. ICS II garis parasternal kiri; pergeseran ke lateral menandakan efusi perikardial masif.
+  - D. ICS VI garis aksilaris media kiri; pergeseran ke medial menandakan hipertrofi ventrikel kanan.
+  - E. ICS III garis midklavikula kiri; pergeseran ke bawah menandakan dekstrokardia fisiologis.
+  - **Kunci Jawaban: B** — Iktus kordis normal berada di ICS V garis midklavikula kiri; pergeseran ke lateral dan inferior mengarah pada dilatasi/hipertrofi ventrikel kiri.
 
-9. **(Preklinik)** Urutan lokasi perkusi & auskultasi paru yang **BENAR** pada pemeriksaan fisik pulmonologi OSCE agar akurat mendeteksi asimetri kiri vs kanan adalah...
-  - A. Periksa seluruh paru kanan dari atas ke bawah dulu, baru pindah ke paru kiri
-  - B. Hanya periksa 1 titik di dada depan
-  - C. Hanya periksa punggung bawah saja
-  - D. **Pola Tangga / Zig-Zag (*Ladder Pattern*) membandingkan secara langsung sisi KIRI dan KANAN pada ketinggian simetris yang sama dari apeks ke basal** (baik dinding dada anterior maupun posterior!)!
-  - E. Langsung auskultasi tanpa inspeksi/palpasi/perkusi
-  - **Kunci Jawaban: D** — Selalu bandingkan kiri vs kanan pada level simetris secara bergantian (pola tangga)!
+9. **(Preklinik)** Pola pemeriksaan perkusi dan auskultasi paru yang paling tepat pada OSCE untuk membandingkan kedua sisi paru secara akurat adalah...
+  - A. Memeriksa seluruh lapang paru kanan dari apeks ke basal terlebih dahulu, lalu berpindah ke seluruh lapang paru kiri.
+  - B. Memeriksa satu titik tunggal di apeks kanan dan satu titik di basal kiri saja pada posisi duduk tegak.
+  - C. Melakukan auskultasi pada dinding dada anterior saja tanpa memeriksa dinding toraks posterior.
+  - D. Pola tangga (*ladder pattern*) membandingkan sisi kiri dan kanan secara bergantian pada ketinggian simetris dari atas ke bawah.
+  - E. Melakukan perkusi dan auskultasi hanya saat pasien menahan napas penuh pada akhir inspirasi.
+  - **Kunci Jawaban: D** — Pola tangga (*ladder/zig-zag pattern*) membandingkan kiri dan kanan pada level yang setara dari apeks ke basal sehingga asimetri mudah terdeteksi.
 
-10. **(Preklinik)** Bentuk dada khas pada pasien **PPOK / Emfisema lanjut** di mana **diameter anteroposterior (AP) membesar setara diameter transversal (rasio AP : Transversal ≥ 1 : 1)** disebut...
-  - A. *Pectus Excavatum*
-  - B. *Pectus Carinatum*
-  - C. *Flail Chest*
-  - D. *Shield Chest*
-  - E. ***Barrel Chest* (Dada Tong)**!
-  - **Kunci Jawaban: E** — *Barrel chest* + perkusi hipersonor + ekspirasi memanjang = Emfisema / PPOK.
+10. **(Preklinik)** Bentuk kelainan dinding dada pada pasien PPOK/emfisema berat dengan peningkatan diameter anteroposterior hingga mendekati atau menyamai diameter transversal disebut...
+  - A. *Pectus excavatum*
+  - B. *Pectus carinatum*
+  - C. *Barrel chest*
+  - D. *Flail chest*
+  - E. *Kyphoscoliosis*
+  - **Kunci Jawaban: C** — ***Barrel chest*** mencerminkan hiperinflasi paru kronis dengan peningkatan diameter anteroposterior dinding dada.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pada pemeriksaan fisik toraks pria 52 th dengan demam & batuk produktif, ditemukan di hemitoraks kanan bawah: **ekspansi dada kanan tertinggal, fremitus taktil MENINGKAT, perkusi REDUP, auskultasi suara napas BRONKIAL + ronki basah kasar + Egofoni (*E-to-A*) (+)**. Interpretasi klinisnya adalah...
+11. **(Klinik)** Pria 52 tahun dengan demam dan batuk produktif menunjukkan pada hemitoraks kanan bawah: ekspansi dada tertinggal, fremitus taktil meningkat, perkusi redup, suara napas bronkial disertai ronki basah, dan *egophony* positif. Temuan ini paling sesuai dengan...
   - A. Efusi pleura kanan masif
-  - B. **Konsolidasi Paru kanan bawah (Pneumonia Lobaris)**!
-  - C. Pneumotoraks kanan
-  - D. Emfisema PPOK
-  - E. Asma eksaserbasi
-  - **Kunci Jawaban: B** — Fremitus ↑ + Redup + Bronkial + Ronki + Egofoni = **Konsolidasi Pneumonia**!
+  - B. Pneumotoraks spontan kanan
+  - C. Emfisema paru dengan bula besar
+  - D. Konsolidasi paru kanan bawah (pneumonia lobaris)
+  - E. Atelektasis akibat obstruksi bronkus dengan hipersonor
+  - **Kunci Jawaban: D** — Fremitus meningkat, perkusi redup, suara napas bronkial, ronki, dan *egophony* positif merupakan kombinasi klasik konsolidasi parenkim paru (pneumonia).
 
-12. **(Klinik)** Pada stasiun OSCE Kardiovaskular, mahasiswa mendengar murmur diastolik halus di ICS III kiri; untuk membuktikan itu **Regurgitasi Aorta (AR)**, manuver yang harus ia instruksikan kepada pasien adalah...
-  - A. **Meminta pasien DUDUK CONDONG KE DEPAN, menarik napas lalu mengembuskan penuh & MENAHAN NAPAS SAAT EKSPIRASI PENUH**, sambil mendengarkan dengan **Diafragma** stetoskop di ICS III kiri!
-  - B. Meminta pasien berbaring miring kiri dengan Bel
-  - C. Meminta pasien melakukan manuver Valsalva sambil berdiri
-  - D. Meminta pasien menarik napas dalam (*Carvallo*)
-  - E. Meminta pasien tengkurap
-  - **Kunci Jawaban: A** — Duduk condong ke depan + ekspirasi penuh + Diafragma = posisi terbaik mendengar AR!
+12. **(Klinik)** Pada stasiun OSCE kardiovaskular, pemeriksa mendengar murmur diastolik halus di ICS III kiri dan ingin mengonfirmasi kecurigaan **regurgitasi aorta (AR)**. Manuver yang paling tepat dilakukan adalah...
+  - A. Pasien duduk condong ke depan, mengembuskan napas dan menahan saat ekspirasi penuh, diperiksa dengan diafragma di ICS III kiri.
+  - B. Pasien berbaring miring ke kiri, menarik napas dalam, diperiksa dengan *bell* ditekan kuat di ICS V midklavikula kiri.
+  - C. Pasien berdiri tegak, melakukan manuver Valsalva, diperiksa dengan *bell* ringan di ICS II parasternal kanan.
+  - D. Pasien berbaring telentang dengan tungkai diangkat, diperiksa dengan diafragma di ICS IV parasternal kanan.
+  - E. Pasien miring ke kanan dengan lengan kanan di atas kepala, diperiksa dengan *bell* di garis aksilaris anterior.
+  - **Kunci Jawaban: A** — Regurgitasi aorta paling baik didengar memakai diafragma di *Erb's point* (ICS III kiri) saat pasien duduk condong ke depan dan menahan napas pada fase ekspirasi.
 
-13. **(Klinik)** Pada pemeriksaan fisik paru pria 40 th sesak napas, ditemukan di hemitoraks kiri: **fremitus taktil HILANG, perkusi REDUP/PEKAK, suara napas HILANG, dan trakea terdorong ke kanan**. Interpretasi klinis paling tepat adalah...
-  - A. Konsolidasi Pneumonia kiri
-  - B. Atelektasis kiri
-  - C. Pneumotoraks kiri
-  - D. **Efusi Pleura Kiri Masif** (karena perkusi **Redup/Pekak** + fremitus/suara hilang + trakea terdorong ke sisi sehat!)
-  - E. Bronkitis kronis
-  - **Kunci Jawaban: D** — Fremitus ↓ + Perkusi Redup/Pekak + Suara hilang + Trakea terdorong = **Efusi Pleura Masif**!
+13. **(Klinik)** Pria 40 tahun sesak napas memiliki temuan pada hemitoraks kiri: fremitus taktil menghilang, perkusi redup/pekat, suara napas menghilang, dan trakea terdorong ke arah kanan. Diagnosis klinis yang paling sesuai adalah...
+  - A. Konsolidasi pneumonia lobus bawah kiri
+  - B. Atelektasis paru kiri tanpa hambatan bronkus
+  - C. Efusi pleura kiri masif
+  - D. Pneumotoraks kiri dengan hiperinflasi
+  - E. Asma bronkial eksaserbasi sedang
+  - **Kunci Jawaban: C** — Fremitus dan suara napas hilang disertai perkusi redup/pekat dan pendorongan trakea ke sisi kontralateral (kanan) khas untuk efusi pleura masif.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada auskultasi **Bunyi Jantung S2**, perbedaan mekanisme **Split S2 Fisiologis**, ***Wide Fixed Splitting* S2**, dan ***Paradoxical (Reversed) Splitting* S2** adalah...
-  - A. *Paradoxical split* melebar saat inspirasi
-  - B. *Fixed split* hanya terjadi pada LBBB
-  - C. **Fisiologis**: melebar saat inspirasi (penutupan $P_2$ terlambat); ***Wide Fixed Split***: lebar konstan tak berubah saat inspirasi/ekspirasi (**ASD!**); ***Paradoxical Split*** ($A_2$ terlambat hingga jatuh setelah $P_2$ → **menyempit saat inspirasi & melebar saat EKSPIRASI!**): **LBBB dan Stenosis Aorta Berat**!
-  - D. Semua split S2 adalah normal
-  - E. Fisiologis melebar saat ekspirasi
-  - **Kunci Jawaban: C** — Paradoxical split S2 (melebar saat ekspirasi!) = **LBBB** atau **Stenosis Aorta Berat**!
+14. **(PPDS)** Bagaimana perbedaan perubahan **split bunyi jantung S2** pada *wide fixed splitting* (mis. ASD) dibandingkan *paradoxical (reversed) splitting* (mis. LBBB atau stenosis aorta berat)?
+  - A. *Fixed split* melebar saat inspirasi; *paradoxical split* tetap konstan tidak berubah saat inspirasi maupun ekspirasi.
+  - B. *Fixed split* menetap lebar saat inspirasi maupun ekspirasi; *paradoxical split* menyempit saat inspirasi dan melebar saat ekspirasi.
+  - C. *Fixed split* menghilang saat ekspirasi; *paradoxical split* melebar saat inspirasi dan menghilang saat ekspirasi.
+  - D. *Fixed split* terjadi karena penutupan katup aorta terlambat; *paradoxical split* terjadi karena penutupan katup pulmonal lebih awal.
+  - E. Keduanya menandakan variasi fisiologis normal apabila tidak disertai murmur sistolik ejeksi pada area katup pulmonal.
+  - **Kunci Jawaban: B** — Pada *paradoxical split*, $A_2$ terlambat hingga jatuh setelah $P_2$; saat inspirasi aliran balik ke kanan menunda $P_2$ mendekati $A_2$ (split menyempit), sedangkan saat ekspirasi jaraknya justru melebar.
 
-15. **(PPDS)** Bila saat palpasi dinding dada di **batas sternum kiri bawah (*left lower sternal border*)** terasa dorongan angkat sistolik yang kuat (*Parasternal Heave / Lift*), ruang jantung manakah yang mengalami hipertrofi/pembesaran?
-  - A. Atrium Kiri
-  - B. Ventrikel Kiri (teraba di apeks ICS V MCL!)
-  - C. Aorta asendens
-  - D. Atrium Kanan saja
-  - E. **Ventrikel Kanan (RVH — mis. pada Hipertensi Pulmonal / *Cor Pulmonale* / Stenosis Pulmonal / ToF)**!
-  - **Kunci Jawaban: E** — *Left parasternal heave* = tanda fisik klasik Hipertrofi Ventrikel Kanan (RVH).
+15. **(PPDS)** Dorongan angkat sistolik yang teraba kuat di **area parasternal kiri bawah (*left lower sternal border*)** pada palpasi prekordial (*parasternal heave/lift*) paling khas mengarah pada...
+  - A. Pembesaran atrium kiri kronis
+  - B. Dilatasi aneurisma aorta asendens
+  - C. Kelebihan volume atrium kanan terisolasi
+  - D. Defek septum ventrikel kecil tanpa hipertensi pulmonal
+  - E. Hipertrofi/pembesaran ventrikel kanan (RVH)
+  - **Kunci Jawaban: E** — *Left parasternal heave/lift* mencerminkan beban atau hipertrofi ventrikel kanan (mis. pada hipertensi pulmonal atau *cor pulmonale*).
 
 ## Referensi
 

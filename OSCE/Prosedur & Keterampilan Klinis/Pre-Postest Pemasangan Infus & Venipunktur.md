@@ -1,128 +1,138 @@
 ---
 title: "Pre-Postest Pemasangan Infus & Venipunktur"
-topic_last_updated: "2026-12-09"
+topic_last_updated: "2026-12-13"
 ---
+
+# Pre-Postest Pemasangan Infus & Venipunktur
 
 Latihan 15 soal Pretest dan Posttest untuk modul **Pemasangan Infus & Venipunktur (*IV Cannulation & Venipuncture*)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
 
-1. Pada sistem ukuran jarum/kanul infus (**Gauge / G**), hubungan antara angka Gauge dan diameter lumen kanul yang benar adalah:
-A. Semakin besar angka Gauge, semakin besar diameter kanul
-B. **Semakin kecil angka Gauge, semakin besar diameter kanul** (mis. 16G–18G lebih besar dan lebih cepat alirannya dibanding 22G–24G)
-C. Semua angka Gauge memiliki diameter lumen yang sama
-D. Ukuran 24G digunakan khusus untuk resusitasi trauma masif dewasa
-E. Angka Gauge hanya menunjukkan panjang selang infus
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-2. Ukuran kanul infus (*IV catheter*) yang paling sesuai untuk **resusitasi cairan cepat atau transfusi darah** pada pasien dewasa di IGD adalah:
-A. 26G (ungu)
-B. 24G (kuning)
-C. **16G (abu-abu) atau 18G (hijau)**
-D. 22G (biru) sebagai pilihan tunggal pada syok hemoragik
-E. Jarum insulin 30G
+1. **(Preklinik)** Pada sistem ukuran jarum/kanul infus (**Gauge / G**), hubungan antara angka Gauge dan diameter lumen kanul yang tepat adalah...
+  - A. Semakin besar angka Gauge, semakin besar diameter internal lumen kanul.
+  - B. Semakin kecil angka Gauge, semakin besar diameter lumen kanul (mis. 16G–18G lebih besar dibanding 22G–24G).
+  - C. Seluruh nomor Gauge memiliki diameter lumen yang sama dan hanya dibedakan warna hub.
+  - D. Ukuran 24G merupakan ukuran standar utama untuk resusitasi trauma cepat dewasa.
+  - E. Angka Gauge menunjukkan panjang total selang infus dalam satuan sentimeter.
+  - **Kunci Jawaban: B** — Pada skala *Gauge*, angka yang lebih kecil menunjukkan diameter lumen yang lebih besar (sehingga aliran cairan lebih cepat).
 
-3. Posisi pemasangan **torniket** yang benar saat akan melakukan venipunktur atau pemasangan infus perifer adalah:
-A. Tepat di atas titik tusukan vena
-B. **Sekitar 7–10 cm (3–4 inci) proksimal di atas lokasi tusukan**, dan tidak dibiarkan terikat > 1 menit (mencegah hemokonsentrasi/stasis)
-C. Di bagian distal (di bawah) lokasi tusukan
-D. Melingkari pergelangan kaki meskipun menusuk lengan
-E. Dibiarkan terikat terus-menerus selama cairan infus menetes
+2. **(Preklinik)** Ukuran kanul infus (*IV catheter*) yang paling sesuai untuk **resusitasi cairan cepat atau transfusi darah** pada dewasa di IGD adalah...
+  - A. 26G (ungu)
+  - B. 24G (kuning)
+  - C. 16G (abu-abu) atau 18G (hijau)
+  - D. 22G (biru) sebagai pilihan tunggal pada syok hemoragik
+  - E. Jarum 30G berukuran mikro
+  - **Kunci Jawaban: C** — Kanul berdiameter lebih besar seperti **16G atau 18G** sesuai untuk resusitasi cairan cepat dan transfusi produk darah.
 
-4. Sebelum menusuk kulit dengan jarum infus, teknik antisepsis kulit yang benar adalah mengusap area tusukan dengan alkohol 70% atau klorheksidin 2%, lalu:
-A. Langsung menusuk saat kulit masih basah kuyup agar licin
-B. Meniup area tusukan dengan mulut agar cepat kering
-C. **Membiarkan antiseptik mengering sempurna secara alami** dan tidak lagi menyentuh/mempalpasi titik tusukan dengan jari tidak steril
-D. Mengelap kembali dengan kapas kering bekas
-E. Menyemprotkan air keran terlebih dahulu
+3. **(Preklinik)** Lokasi pemasangan **torniket** yang tepat saat akan melakukan venipunktur atau pemasangan infus perifer adalah...
+  - A. Tepat di atas titik penusukan jarum pada vena
+  - B. Sekitar 7–10 cm (3–4 inci) proksimal dari lokasi tusukan, dan tidak dibiarkan terikat > 1 menit
+  - C. Di bagian distal (di bawah) lokasi tusukan pada ekstremitas yang sama
+  - D. Melingkari pergelangan kaki meskipun akses vena dilakukan di lengan
+  - E. Dibiarkan terikat terus-menerus selama cairan infus mengalir
+  - **Kunci Jawaban: B** — Torniket dipasang sekitar 7–10 cm di sebelah proksimal lokasi tusukan dan dilepas segera setelah kanul masuk (hindari pemasangan terlalu lama > 1 menit).
 
-5. Sudut insersi jarum dan posisi lubang ujung jarum (*bevel*) yang benar saat menusuk vena perifer pada pemasangan infus adalah:
-A. Sudut 90° tegak lurus dengan *bevel* menghadap ke bawah
-B. **Sudut 15°–30° terhadap permukaan kulit dengan *bevel* menghadap ke atas**
-C. Sudut 60°–75° dengan *bevel* menghadap ke samping
-D. Sudut 0° sejajar kulit tanpa menembus dermis
-E. Sudut 45° menusuk langsung ke arah arteri
+4. **(Preklinik)** Setelah mengusap kulit dengan alkohol 70% atau klorheksidin 2% sebelum menusuk jarum infus, langkah yang tepat adalah...
+  - A. Langsung menusukkan jarum saat kulit masih basah agar ujung jarum lebih licin.
+  - B. Mengembuskan napas untuk mengeringkan cairan antiseptik pada permukaan kulit.
+  - C. Membiarkan antiseptik mengering sempurna secara alami dan tidak menyentuh ulang titik tusukan.
+  - D. Mengusap kembali area tusukan menggunakan kasa kering non-steril.
+  - E. Membilas permukaan kulit dengan air steril sebelum menusukkan jarum.
+  - **Kunci Jawaban: C** — Antiseptik perlu dibiarkan mengering sempurna agar efektif secara antimikroba dan meminimalkan iritasi, tanpa menyentuh ulang titik tusukan.
 
-6. Setelah tampak darah masuk ke dalam ruang indikator (*flashback chamber*) pada kanul infus, langkah berikutnya yang benar adalah:
-A. Langsung mencabut seluruh kanul dan jarum bersamaan
-B. **Menurunkan sudut jarum sedikit, memasukkan seluruh unit maju ~1–2 mm agar ujung plastik kanul masuk lumen vena, lalu mendorong kanul plastik masuk sambil menahan/menarik stilet jarum logam**
-C. Mendorong jarum logam sedalam mungkin hingga menembus dinding belakang vena
-D. Memasukkan kembali stilet jarum logam ke dalam kanul plastik yang sudah bengkok
-E. Membiarkan torniket tetap terpasang saat cairan mulai dialirkan
+5. **(Preklinik)** Sudut tusukan dan orientasi lubang ujung jarum (*bevel*) yang benar saat memasukkan kanul infus ke vena perifer adalah...
+  - A. Sudut 90° tegak lurus kulit dengan *bevel* menghadap ke bawah.
+  - B. Sudut 15°–30° terhadap kulit dengan *bevel* menghadap ke atas.
+  - C. Sudut 60°–75° terhadap kulit dengan *bevel* menghadap ke samping.
+  - D. Sudut 0° sejajar permukaan kulit tanpa menembus dermis.
+  - E. Sudut 45° mengarah langsung ke arteri terdekat.
+  - **Kunci Jawaban: B** — Insersi vena perifer umumnya dilakukan pada sudut dangkal **15°–30°** dengan *bevel* menghadap ke atas.
 
-7. Mengapa stilet jarum logam **tidak pernah boleh dimasukkan kembali** ke dalam kanul plastik yang sudah berada di dalam vena?
-A. Karena stilet akan berubah warna
-B. **Karena ujung tajam jarum dapat memotong kanul plastik dan menyebabkan emboli kateter ke dalam sirkulasi darah**
-C. Karena cairan infus menjadi dingin
-D. Karena torniket menjadi sulit dilepas
-E. Karena akan mengubah golongan darah pasien
+6. **(Preklinik)** Setelah tampak darah masuk ke ruang indikator (*flashback chamber*) kanul infus, langkah berikutnya yang tepat adalah...
+  - A. Langsung menarik keluar stilet jarum dan kanul plastik sekaligus.
+  - B. Menurunkan sudut sedikit, memajukan unit ~1–2 mm, lalu mendorong kanul plastik masuk sambil menarik stilet jarum.
+  - C. Mendorong stilet jarum logam lebih dalam hingga menembus dinding posterior vena.
+  - D. Memasukkan kembali stilet jarum ke dalam kanul plastik yang sudah masuk.
+  - E. Mempertahankan torniket terpasang erat saat selang infus disambungkan.
+  - **Kunci Jawaban: B** — Setelah *flashback* tampak, sudut diturunkan sedikit, dimajukan ~1–2 mm agar ujung plastik berada dalam lumen, lalu kanul plastik didorong masuk sambil menarik stilet dan melepas torniket.
 
-8. Lokasi vena yang paling umum dipilih untuk **pengambilan sampel darah vena (venipunktur)** rutin pada dewasa adalah:
-A. Vena jugularis interna
-B. **Vena mediana kubiti** (di fosa antekubiti)
-C. Vena femoralis sebagai pilihan pertama
-D. Vena safena magna di mata kaki
-E. Arteri radialis
+7. **(Preklinik)** Mengapa stilet jarum logam **tidak boleh dimasukkan kembali** ke dalam kanul plastik yang sudah berada di dalam vena?
+  - A. Ujung tajam jarum dapat mengiris/memotong kanul plastik dan memicu emboli kateter.
+  - B. Cairan infus akan membeku di dalam lumen kanul plastik.
+  - C. Torniket akan terkunci pada posisi semula dan sulit dilepaskan.
+  - D. Tekanan vena akan meningkat drastis hingga menimbulkan hematoma luas.
+  - E. Larutan elektrolit akan mengalami presipitasi di ujung jarum.
+  - **Kunci Jawaban: A** — Memasukkan ulang jarum logam ke dalam kanul plastik dapat memotong bagian kateter sehingga potongan plastik berisiko terbawa ke sirkulasi sebagai emboli.
 
-9. Setelah selesai menarik jarum logam dari kanul infus, cara pembuangan jarum yang aman untuk mencegah cedera tusuk jarum (*needlestick injury*) adalah:
-A. Menutup ulang (*recapping*) jarum dengan kedua tangan lalu membuangnya ke tempat sampah plastik biasa
-B. Membengkokkan jarum dengan tangan kosong
-C. **Langsung membuang jarum tanpa *recapping* ke dalam wadah benda tajam (*safety box / sharps container*) tahan tusuk**
-D. Meletakkan jarum terbuka di atas tempat tidur pasien
-E. Memasukkan jarum ke saku jas dokter sementara
+8. **(Preklinik)** Vena yang paling umum dipilih untuk **venipunktur** (pengambilan sampel darah vena) rutin pada orang dewasa adalah...
+  - A. Vena jugularis interna
+  - B. Vena mediana kubiti di fosa antekubiti
+  - C. Vena femoralis sebagai pilihan pertama
+  - D. Vena safena magna di regio maleolus
+  - E. Arteri brakialis di lipat siku
+  - **Kunci Jawaban: B** — Vena **mediana kubiti** pada fosa antekubiti umumnya relatif stabil, mudah diakses, dan kurang nyeri dibandingkan banyak vena perifer lain.
 
-10. Tanda klinis yang menunjukkan terjadinya **flebitis** (peradangan vena) di lokasi pemasangan infus adalah:
-A. Kulit dingin, pucat, dan lunak tanpa nyeri
-B. **Kemerahan (eritema), hangat, nyeri tekan, dan teraba jalur vena yang mengeras seperti tali (*palpable venous cord*)** di sepanjang jalur infus
-C. Tekanan darah naik menjadi 180/100 mmHg
-D. Pasien mengantuk ringan
-E. Tetesan infus berjalan sangat cepat tanpa bengkak
+9. **(Preklinik)** Setelah menarik stilet jarum dari kanul infus, prosedur pembuangan jarum yang aman untuk mencegah *needlestick injury* adalah...
+  - A. Menutup kembali (*recapping*) jarum dengan kedua tangan lalu membuangnya ke tempat sampah medis biasa.
+  - B. Membengkokkan ujung jarum secara manual sebelum memasukkannya ke kantong limbah.
+  - C. Membuang jarum langsung tanpa *recapping* ke dalam wadah benda tajam (*safety box*) tahan tusuk.
+  - D. Meletakkan jarum di atas nampan instrumen selama prosedur fiksasi selesai.
+  - E. Menyimpan jarum sementara di saku pakaian kerja hingga prosedur selesai.
+  - **Kunci Jawaban: C** — Jarum bekas langsung dimasukkan tanpa *recapping* ke *safety box* khusus benda tajam untuk mencegah cedera tertusuk jarum.
 
-11. Seorang pasien yang sedang terpasang infus di punggung tangan mengeluh nyeri perih; area sekitar tusukan tampak **bengkak, tegang, pucat, dan teraba dingin**, serta tetesan infus melambat (**infiltrasi** cairan ke jaringan ekstravaskular). Tindakan segera yang paling tepat adalah:
-A. Mempercepat tetesan infus agar sumbatan terdorong masuk
-B. **Menghentikan aliran infus segera, mencabut kanul infus, meninggikan ekstremitas, memberi kompres sesuai jenis cairan, dan memasang infus baru di lokasi proksimal/ekstremitas lain**
-C. Membiarkan infus tetap terpasang sambil menyuntikkan antibiotik lewat selang yang sama
-D. Mengikat pergelangan tangan dengan torniket ketat
-E. Memijat keras area yang bengkak selama 10 menit
+10. **(Preklinik)** Tanda klinis yang mengarah pada terjadinya **flebitis** pada lokasi pemasangan infus perifer adalah...
+  - A. Kulit pucat dan dingin tanpa nyeri tekan maupun perubahan jalur vena.
+  - B. Eritema, hangat, nyeri tekan, dan teraba jalur vena mengeras seperti tali (*palpable venous cord*).
+  - C. Peningkatan tekanan darah sistolik > 180 mmHg secara mendadak.
+  - D. Penurunan kesadaran somnolen tanpa tanda lokal di ekstremitas.
+  - E. Aliran tetesan infus sangat lancar tanpa pembengkakan jaringan sekitar.
+  - **Kunci Jawaban: B** — Flebitis ditandai tanda inflamasi lokal sepanjang vena (nyeri, hangat, eritema, dan kadang *venous cord* yang teraba).
 
-12. Seorang pasien wanita 58 tahun memiliki **fistula arteriovena (AV shunt)** untuk hemodialisis di lengan kiri dan riwayat **diseksi kelenjar getah bening aksila** kanan pascamastektomi. Prinsip pemilihan lokasi pemasangan infus perifer yang benar adalah:
-A. Langsung memasang infus di lengan kiri tepat di atas AV shunt
-B. **Menghindari ekstremitas dengan AV shunt dan ekstremitas pascadiseksi aksila/limfedema** (konsultasikan alternatif akses vena perifer aman lainnya atau akses sentral bila diperlukan)
-C. Memasang torniket sekuat mungkin di atas AV shunt agar vena menonjol
-D. Menyuntikkan cairan infus langsung ke arteri brakialis
-E. Menunda seluruh terapi cairan selamanya
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-13. Dokter menginstruksikan pemberian **500 mL Ringer Laktat dalam 8 jam** menggunakan set infus makro (**faktor tetes 20 tetes/mL**). Berapakah kecepatan tetesan yang harus diatur?
-A. 10 tetes/menit
-B. **~21 tetes/menit** ($rac{500 	imes 20}{8 	imes 60} = rac{10.000}{480} pprox 20{,}8$ tpm)
-C. 42 tetes/menit
-D. 60 tetes/menit
-E. 125 tetes/menit
+11. **(Klinik)** Pasien dengan infus di punggung tangan mengeluh nyeri perih; tampak bengkak, tegang, pucat, dan teraba dingin di sekitar tusukan dengan tetesan melambat (**infiltrasi**). Tindakan segera yang paling tepat adalah...
+  - A. Mempercepat tetesan infus agar tekanan cairan membuka sumbatan di ujung kanul.
+  - B. Menghentikan aliran infus segera, mencabut kanul, meninggikan ekstremitas, memberi kompres sesuai indikasi, dan memasang akses baru di lokasi lain.
+  - C. Mempertahankan kanul yang sama sambil memberikan obat injeksi bolus secara perlahan.
+  - D. Memasang torniket di proksimal pergelangan tangan untuk mengurangi pembengkakan.
+  - E. Melakukan pemijatan kuat pada area bengkak selama beberapa menit untuk meratakan cairan.
+  - **Kunci Jawaban: B** — Pada infiltrasi, hentikan infus dan cabut kanul segera, elevasikan ekstremitas, lakukan perawatan lokal sesuai jenis cairan, dan pasang akses baru di tempat lain.
 
-14. Seorang pasien syok hipovolemik berat di IGD mengalami kolaps vena perifer sehingga 2 kali percobaan pemasangan infus perifer gagal dalam 90 detik. Akses vaskular alternatif darurat yang paling cepat dan direkomendasikan pada kondisi resusitasi gawat darurat (anak maupun dewasa) adalah:
-A. Menunggu 1 jam sampai vena perifer terlihat lagi
-B. **Akses Intraoseus (IO)** (mis. di tibia proksimal atau kaput humerus) yang dapat mengalirkan cairan resusitasi dan obat darurat segera
-C. Pemberian cairan melalui jalur subkutan saja
-D. Pemberian cairan lewat oralit meski pasien tidak sadar
-E. Menunda resusitasi hingga esok pagi
+12. **(Klinik)** Wanita 58 tahun memiliki **fistula arteriovena (AV shunt)** hemodialisis di lengan kiri dan riwayat **diseksi kelenjar getah bening aksila** kanan pasca-mastektomi. Prinsip pemilihan lokasi infus perifer yang tepat adalah...
+  - A. Memasang infus langsung di atas pembuluh darah AV shunt lengan kiri.
+  - B. Menghindari ekstremitas dengan AV shunt dan ekstremitas pasca-diseksi aksila; pilih lokasi alternatif yang aman atau konsultasikan akses sentral.
+  - C. Memasang torniket ketat pada lengan kiri untuk memperjelas aliran AV shunt.
+  - D. Melakukan kanulasi langsung pada arteri radialis lengan kanan.
+  - E. Menunda seluruh pemberian cairan intravena hingga dialisis berikutnya.
+  - **Kunci Jawaban: B** — Ekstremitas dengan AV shunt atau riwayat diseksi aksila/limfedema umumnya dihindari untuk venipunktur/infus rutin dan tekanan manset.
 
-15. Apabila terjadi **ekstravasasi obat vasopresor** (seperti norepinefrin) dari jalur infus perifer yang menyebabkan pucat hebat dan ancaman nekrosis jaringan lokal, selain menghentikan infus segera dan mengaspirasi sisa obat, antidotum spesifik yang diinfiltrasikan secara lokal ke area ekstravasasi adalah:
-A. Epinefrin 1:1.000
-B. **Fentolamin (*phentolamine*)** (antagonis alfa-adrenergik yang membalikkan vasokonstriksi lokal; alternatif: nitrogliserin topikal)
-C. Vitamin K1
-D. Kalsium glukonas 10%
-E. Asam traneksamat
+13. **(Klinik)** Instruksi cairan: **500 mL Ringer Laktat dalam 8 jam** menggunakan set infus makro (**faktor tetes 20 tetes/mL**). Berapakah kecepatan tetesan per menit (TPM) yang tepat?
+  - A. 10 tetes/menit
+  - B. ~21 tetes/menit
+  - C. 42 tetes/menit
+  - D. 60 tetes/menit
+  - E. 125 tetes/menit
+  - **Kunci Jawaban: B** — $	ext{TPM} = (500 	imes 20) / (8 	imes 60) = 10.000 / 480 pprox 20{,}8 pprox 21$ tetes/menit.
 
-**Kunci Jawaban:**
-1. B
-2. C
-3. B
-4. C
-5. B
-6. B
-7. B
-8. B
-9. C
-10. B
-11. B
-12. B
-13. B
-14. B
-15. B
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada pasien syok berat di IGD dengan akses vena perifer sulit setelah beberapa kali percobaan gagal selama resusitasi darurat, jalur alternatif cepat yang direkomendasikan adalah...
+  - A. Menunggu hingga pembuluh darah perifer kembali tampak jelas tanpa intervensi.
+  - B. Akses intraoseus (IO), misalnya pada tibia proksimal atau kaput humerus.
+  - C. Pemberian cairan resusitasi secara subkutan dosis besar.
+  - D. Pemberian cairan oral pada pasien yang tidak sadar.
+  - E. Menunda terapi cairan hingga pemeriksaan radiologi selesai.
+  - **Kunci Jawaban: B** — Akses **intraoseus (IO)** menyediakan jalur vaskular darurat yang cepat dan andal untuk cairan serta obat resusitasi ketika akses IV perifer gagal/terhambat.
+
+15. **(PPDS)** Apabila terjadi **ekstravasasi obat vasopresor** (seperti norepinefrin) dari jalur infus perifer dengan iskemia/pucat lokal, setelah menghentikan infus dan mengaspirasi sisa obat, agen lokal spesifik yang dapat diinfiltrasikan adalah...
+  - A. Epinefrin 1:1.000
+  - B. Fentolamin (*phentolamine*)
+  - C. Fitomenadion (vitamin K1)
+  - D. Kalsium glukonas 10%
+  - E. Asam traneksamat
+  - **Kunci Jawaban: B** — **Fentolamin** (antagonis alfa-adrenergik) digunakan untuk membalikkan vasokonstriksi lokal akibat ekstravasasi vasopresor seperti norepinefrin.
+
+## Referensi
+
+[^1]: INS Infusion Therapy Standards of Practice & Panduan Keterampilan Klinis.

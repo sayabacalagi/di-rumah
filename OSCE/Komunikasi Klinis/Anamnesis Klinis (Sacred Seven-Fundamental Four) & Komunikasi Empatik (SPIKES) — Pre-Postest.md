@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Anamnesis
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Empat komponen utama ***Fundamental Four*** dalam struktur anamnesis medis OSCE adalah...
-  - A. **Riwayat Penyakit Sekarang (RPS), Riwayat Penyakit Dahulu (RPD), Riwayat Penyakit Keluarga (RPK), dan Riwayat Sosial-Ekonomi/Pribadi (RPSos)**!
-  - B. Inspeksi, Palpasi, Perkusi, dan Auskultasi
-  - C. Lokasi, Onset, Kualitas, dan Kuantitas
-  - D. Setting, Perception, Invitation, dan Knowledge
-  - E. Airway, Breathing, Circulation, dan Disability
-  - **Kunci Jawaban: A** — *Fundamental Four* adalah kerangka besar anamnesis; *Sacred Seven* adalah kerangka pendalaman keluhan utama di dalam RPS.
+1. **(Preklinik)** Empat komponen utama ***Fundamental Four*** dalam struktur anamnesis klinis OSCE adalah...
+  - A. Riwayat Penyakit Sekarang (RPS), Riwayat Penyakit Dahulu (RPD), Riwayat Penyakit Keluarga (RPK), dan Riwayat Sosial-Ekonomi/Pribadi.
+  - B. Inspeksi, palpasi, perkusi, dan auskultasi regio toraks dan abdomen.
+  - C. Lokasi, onset, kualitas, dan kuantitas keluhan utama pada riwayat sekarang.
+  - D. *Setting*, *Perception*, *Invitation*, dan *Knowledge* dalam komunikasi klinis.
+  - E. *Airway*, *Breathing*, *Circulation*, dan *Disability* pada penilaian awal.
+  - **Kunci Jawaban: A** — *Fundamental Four* mencakup RPS, RPD, RPK, dan Riwayat Sosial-Personal/Ekonomi, sedangkan *Sacred Seven* mendalami keluhan utama di dalam RPS.
 
-2. **(Preklinik)** Enam langkah sistematis **Protokol SPIKES** dalam menyampaikan berita buruk (*Breaking Bad News*, mis. diagnosis kanker / kematian janin!) secara berurutan adalah...
-  - A. Start, Plan, Inform, Kill, End, Stop
-  - B. **S**etting (persiapan ruang privat & empati), **P**erception (gali pemahaman pasien dulu), **I**nvitation (minta izin sejauh mana pasien ingin tahu), **K**nowledge (sampaikan informasi bertahap + *warning shot*), **E**mpathy (validasi emosi), dan **S**trategy & Summary (rencana lanjut)!
-  - C. Subjective, Plan, Intervention, Knowledge, Evaluation, Summary
-  - D. Symptom, Pain, Illness, Kindness, Exam, Support
-  - E. Speak, Pause, Inform, Know, Explain, Send
-  - **Kunci Jawaban: B** — Kunci poin tinggi OSCE SPIKES: jangan langsung 'menjatuhkan bom' diagnosis — selalu mulai dari **Setting → Perception → Invitation → *Warning Shot***!
+2. **(Preklinik)** Enam langkah berurutan dalam **Protokol SPIKES** untuk menyampaikan berita buruk (*breaking bad news*) secara empatik adalah...
+  - A. *Setting, Perception, Invitation, Knowledge, Empathy,* dan *Strategy & Summary*.
+  - B. *Situation, Perception, Information, Knowledge, Evaluation,* dan *Support*.
+  - C. *Setting, Preparation, Insight, Knowledge, Emotion,* dan *Schedule*.
+  - D. *Symptom, Pain, Illness, Kindness, Explanation,* dan *Summary*.
+  - E. *Screening, Perception, Invitation, Key-facts, Empathy,* dan *Safety*.
+  - **Kunci Jawaban: A** — Akrostik **SPIKES** terdiri dari *Setting, Perception, Invitation, Knowledge, Empathy,* dan *Strategy & Summary*.
 
-3. **(Preklinik)** Tujuh elemen ***Sacred Seven*** untuk menggali keluhan utama secara tuntas di dalam Riwayat Penyakit Sekarang (RPS) adalah...
-  - A. Nama, usia, alamat, pekerjaan, agama, suku, dan status nikah
-  - B. Tekanan darah, nadi, napas, suhu, SpO2, berat, dan tinggi
-  - C. **(1) Lokasi/Penjalaran, (2) Onset & Kronologi, (3) Kualitas, (4) Kuantitas/Keparahan, (5) Faktor Memperberat, (6) Faktor Memperingan, dan (7) Gejala Penyerta!**
-  - D. Inspeksi, palpasi, perkusi, auskultasi, lab, X-ray, dan resep
-  - E. RPS, RPD, RPK, RPSos, alergi, obat, dan imunisasi
-  - **Kunci Jawaban: C** — *Sacred Seven* (ekuivalen *OLDCAARTS* / *SOCRATES*) memastikan tidak ada detail klinis penting yang terlewat di stasiun OSCE.
+3. **(Preklinik)** Tujuh elemen ***Sacred Seven*** untuk menggali keluhan utama secara komprehensif di dalam Riwayat Penyakit Sekarang (RPS) meliputi...
+  - A. Identitas, usia, jenis kelamin, alamat, pekerjaan, status nikah, dan pendidikan.
+  - B. Tekanan darah, frekuensi nadi, frekuensi napas, suhu tubuh, SpO2, BB, dan TB.
+  - C. Lokasi/penjalaran, onset & kronologi, kualitas, kuantitas/keparahan, faktor memperberat, faktor memperingan, dan gejala penyerta.
+  - D. RPS, RPD, RPK, riwayat sosial, riwayat alergi obat, riwayat pengobatan, dan imunisasi.
+  - E. Inspeksi, palpasi, perkusi, auskultasi, pemeriksaan penunjang, diagnosis kerja, dan terapi.
+  - **Kunci Jawaban: C** — *Sacred Seven* menggali detail keluhan: lokasi/penjalaran, onset/kronologi, kualitas, kuantitas, faktor memperberat, faktor memperingan, dan gejala penyerta.
 
-4. **(Preklinik)** Bentuk pertanyaan **PERTAMA** yang paling dianjurkan pada awal wawancara medis setelah salam & perkenalan diri untuk membiarkan pasien menceritakan masalah utamanya tanpa bias adalah...
-  - A. Pertanyaan tertutup (*"Apakah dada Bapak sakit sebelah kiri?"*)
-  - B. Pertanyaan mengarahkan (*leading question*)
-  - C. Pertanyaan ganda bertubi-tubi
-  - D. **Pertanyaan TERBUKA (*Open-Ended Question*): *"Ada keluhan apa yang membawa Ibu/Bapak berobat hari ini?"*** diikuti mendengarkan aktif tanpa memotong!
-  - E. Langsung menanyakan riwayat kakek-nenek
-  - **Kunci Jawaban: D** — Mulai anamnesis dengan pertanyaan terbuka (*cone technique*: terbuka → terarah → tertutup).
+4. **(Preklinik)** Bentuk pertanyaan awal yang paling dianjurkan setelah salam dan perkenalan diri agar pasien dapat menyampaikan keluhan utamanya secara utuh adalah...
+  - A. Pertanyaan tertutup spesifik, misalnya *"Apakah nyeri dadanya terasa di sebelah kiri?"*
+  - B. Pertanyaan terbuka, misalnya *"Ada keluhan apa yang membuat Bapak/Ibu datang hari ini?"*
+  - C. Pertanyaan mengarahkan (*leading question*) untuk menguji kecurigaan diagnosis dokter.
+  - D. Pertanyaan ganda beruntun mengenai durasi, pemicu, dan obat yang sudah diminum.
+  - E. Pertanyaan mengenai riwayat penyakit kronis keluarga sebelum menanyakan keluhan saat ini.
+  - **Kunci Jawaban: B** — Pertanyaan terbuka di awal membuka ruang bagi pasien menyampaikan masalah utamanya tanpa terbatasi asumsi awal pemeriksa.
 
-5. **(Preklinik)** Arti kalimat pembuka ***"Warning Shot"*** tepat sebelum tahap **Knowledge (K)** dalam Protokol SPIKES (mis. *"Maaf Ibu, saya memiliki kabar yang kurang baik terkait hasil biopsi Ibu..."*) adalah...
-  - A. Mengancam pasien agar patuh minum obat
-  - B. Menyuruh pasien keluar ruangan
-  - C. Menggunakan istilah medis rumit seperti *Adenokarsinoma Stadium IV*
-  - D. Menunda memberi tahu diagnosis sampai bulan depan
-  - E. **Memberikan sinyal peringatan lembut sesaat sebelum berita buruk agar pasien siap secara emosional menerima informasi berat**!
-  - **Kunci Jawaban: E** — *Warning shot* mengurangi syok psikologis mendadak saat berita buruk disampaikan.
+5. **(Preklinik)** Apa fungsi ***Warning Shot*** tepat sebelum tahap *Knowledge* dalam Protokol SPIKES saat menyampaikan berita buruk?
+  - A. Menegaskan bahwa pasien harus segera menjalani tindakan operasi tanpa penundaan.
+  - B. Menyampaikan istilah patologi anatomi secara lengkap agar pasien memahami tingkat keparahan.
+  - C. Mengalihkan perhatian pasien ke rencana pembiayaan dan administrasi rawat inap.
+  - D. Menunda pemberian informasi diagnosis hingga pasien didampingi seluruh anggota keluarga.
+  - E. Memberikan sinyal peringatan lembut sebelum berita buruk agar pasien siap secara emosional.
+  - **Kunci Jawaban: E** — *Warning shot* (kalimat pembuka yang memberi tanda bahwa informasi yang akan datang bersifat berat) mempersiapkan kesiapan emosional pasien.
 
-6. **(Preklinik)** Poin **AUTO-FAIL / nilai krusial** di awal setiap stasiun OSCE Anamnesis & Konseling (sebelum masuk ke pertanyaan medis!) adalah...
-  - A. Langsung memeriksa tekanan darah tanpa bicara
-  - B. **Ucapkan salam, perkenalkan diri, verifikasi identitas pasien (nama & usia), bangun *rapport*, dan jaga kerahasiaan/privasi pasien!**
-  - C. Memakai stetoskop sambil menunduk melihat kertas
-  - D. Langsung menuliskan resep di menit ke-1
-  - E. Menanyakan penghasilan pasien terlebih dahulu
-  - **Kunci Jawaban: B** — Salam + perkenalan diri + verifikasi identitas + *rapport* selalu menjadi item penilaian pertama di *checklist* OSCE.
+6. **(Preklinik)** Langkah pembukaan yang sangat krusial pada setiap stasiun OSCE anamnesis dan konseling (sebelum masuk ke pertanyaan medis inti) adalah...
+  - A. Langsung memeriksa tanda vital dan menanyakan riwayat alergi obat sebelum menyapa.
+  - B. Menanyakan hasil pemeriksaan laboratorium terdahulu sambil menuliskan catatan di lembar status.
+  - C. Mengucapkan salam, memperkenalkan diri, memverifikasi identitas pasien, membangun *rapport*, dan menjaga privasi.
+  - D. Meminta pasien menjelaskan riwayat penyakit keluarga yang paling berat sejak masa kanak-kanak.
+  - E. Menjelaskan rincian diagnosis banding dan rencana pengobatan sebelum menggali keluhan utama.
+  - **Kunci Jawaban: C** — Salam, perkenalan diri, verifikasi identitas, *rapport*, dan privasi merupakan fondasi etika dan komunikasi di awal OSCE.
 
-7. **(Preklinik)** Ketika pasien menangis tersedu-sedu setelah mendengar diagnosis kanker pada tahap **Empathy (E)** protokol SPIKES, respons dokter yang **PALING TEPAT** adalah...
-  - A. **Diam sejenak memberi ruang (*silence*), sodorkan tisu bila ada, validasi emosinya (*"Saya mengerti kabar ini sangat berat dan mengejutkan bagi Ibu..."*), dan tunggu sampai pasien siap sebelum melanjutkan rencana terapi!**
-  - B. Langsung memotong tangisan dan cepat-cepat menjelaskan jadwal kemoterapi
-  - C. Mengatakan *"Jangan menangis, semua pasti baik-baik saja"* (meremehkan/menjanjikan palsu!)
-  - D. Meninggalkan pasien sendirian di ruangan
-  - E. Menertawakan agar suasana cair
-  - **Kunci Jawaban: A** — Validasi empatik & keheningan suportif adalah inti tahap **Empathy (E)** pada SPIKES.
+7. **(Preklinik)** Ketika pasien mulai menangis setelah mendengar kabar buruk pada tahap **Empathy (E)** protokol SPIKES, respons dokter yang paling tepat adalah...
+  - A. Memberi jeda keheningan suportif, memvalidasi emosi pasien secara tulus, dan menunggu kesiapan pasien sebelum melanjutkan rencana.
+  - B. Segera mengalihkan pembicaraan ke jadwal kontrol dan rincian dosis obat agar pasien cepat tenang.
+  - C. Meyakinkan pasien bahwa kondisinya pasti akan sembuh total agar tangisannya segera berhenti.
+  - D. Menjelaskan ulang mekanisme patofisiologi penyakit dengan bahasa yang lebih teknis dan rinci.
+  - E. Meminta pasien menghentikan tangisannya sejenak agar diskusi rencana tindakan dapat diselesaikan tepat waktu.
+  - **Kunci Jawaban: A** — Memvalidasi perasaan dan memberi ruang hening empatik membantu pasien memproses emosi sebelum melanjutkan ke *Strategy & Summary*.
 
-8. **(Preklinik)** Teknik penutup edukasi pasien yang paling efektif (terutama untuk cara minum obat/inhaler/tanda bahaya pulang!) untuk memastikan pasien benar-benar paham adalah...
-  - A. Bertanya *"Apakah Bapak sudah paham?"* (pasien sering menjawab 'ya' karena sungkan!)
-  - B. Memberikan brosur 20 halaman tanpa menjelaskan
-  - C. ***Teach-Back Method*: meminta pasien mengulangi kembali dengan kata-katanya sendiri cara minum obat & tanda bahaya yang baru dijelaskan!**
-  - D. Berbicara sangat cepat menggunakan bahasa Inggris
-  - E. Menyuruh pasien mencari sendiri di internet
-  - **Kunci Jawaban: C** — *Teach-Back Method* adalah standar emas edukasi & keselamatan pasien.
+8. **(Preklinik)** Teknik komunikasi penutup edukasi yang paling efektif untuk memastikan pasien memahami cara memakai obat atau mengenali tanda bahaya di rumah adalah...
+  - A. Menanyakan *"Apakah sudah jelas?"* dan mengakhiri konsultasi bila pasien mengangguk.
+  - B. Menyerahkan lembar informasi tertulis lengkap tanpa mengulas kembali poin pentingnya.
+  - C. *Teach-Back Method*: meminta pasien mengulangi kembali instruksi dengan kata-katanya sendiri.
+  - D. Mengulang penjelasan yang sama menggunakan istilah medis yang lebih baku dan terstruktur.
+  - E. Meminta anggota keluarga mencatat seluruh instruksi tanpa melibatkan pasien secara langsung.
+  - **Kunci Jawaban: C** — *Teach-Back* menguji pemahaman pasien secara objektif melalui penjelasan ulang dengan bahasa pasien sendiri.
 
-9. **(Preklinik)** Dalam menggali **Riwayat Obat & Alergi**, pertanyaan penting yang sering terlewat di stasiun OSCE namun sangat menentukan diagnosis (mis. Sindrom Cushing, AIN, DILI!) adalah...
-  - A. Hanya menanyakan obat resep dokter saja
-  - B. Tidak perlu menanyakan alergi bila pasien sehat
-  - C. Hanya menanyakan merk vitamin
-  - D. **Menanyakan obat bebas (OTC/NSAID), JAMU / HERBAL / suplemen tradisional, obat tetes/inhaler, serta riwayat alergi obat & jenis reaksinya (ruam vs sesak/anafilaksis)!**
-  - E. Hanya menanyakan obat tidur
-  - **Kunci Jawaban: D** — Di Indonesia, selalu tanyakan konsumsi **jamu/herbal & obat warung (NSAID/steroid)**!
+9. **(Preklinik)** Dalam menggali **riwayat obat dan alergi**, aspek klinis yang sering terlewat namun penting pada praktik di Indonesia adalah...
+  - A. Menanyakan nama obat generik saja tanpa perlu menanyakan jenis reaksi alergi yang pernah muncul.
+  - B. Menanyakan obat bebas (NSAID/OTC), jamu/herbal/suplemen, obat topikal/inhaler, serta riwayat alergi dan manifestasinya.
+  - C. Menanyakan obat yang dikonsumsi dalam 24 jam terakhir saja tanpa riwayat pengobatan jangka panjang.
+  - D. Melewatkan riwayat alergi apabila pasien tidak memiliki riwayat penyakit atopik atau asma.
+  - E. Menanyakan riwayat penggunaan antibiotik saja karena obat non-antibiotik jarang memicu reaksi merugikan.
+  - **Kunci Jawaban: B** — Penggunaan jamu/herbal dan obat warung (NSAID/steroid) sangat sering ditemukan dan penting untuk menilai toksisitas, interaksi, atau diagnosis terselubung.
 
-10. **(Preklinik)** Prinsip **Informed Consent** yang sah secara etik dan hukum sebelum prosedur medis invasif meliputi empat elemen wajib...
-  - A. Tanda tangan saja tanpa penjelasan
-  - B. Penjelasan oleh satpam RS
-  - C. Hanya menjelaskan manfaat tanpa risiko
-  - D. Memaksa pasien setuju demi kebaikannya
-  - E. **(1) Kapasitas/kompetensi pasien mengambil keputusan, (2) Pengungkapan informasi lengkap (diagnosis, manfaat, risiko, alternatif, & risiko jika menolak), (3) Pemahaman pasien, dan (4) Kesukarelaan tanpa paksaan!**
-  - **Kunci Jawaban: E** — Informed consent adalah proses komunikasi, bukan sekadar tanda tangan formulir.
+10. **(Preklinik)** Empat elemen utama yang membentuk **Informed Consent** yang sah secara etik dan medikolegal adalah...
+  - A. Persetujuan tertulis keluarga, biaya tindakan, jadwal operasi, dan nama dokter operator.
+  - B. Penjelasan risiko komplikasi, kesediaan menanggung biaya, rekam medis lengkap, dan saksi perawat.
+  - C. Pemahaman istilah medis, persetujuan lisan, surat rujukan, dan hasil pemeriksaan penunjang.
+  - D. Kapasitas/kompetensi pasien, tidak adanya komplikasi, persetujuan tertulis, dan pendampingan keluarga.
+  - E. Kapasitas/kompetensi pasien, pengungkapan informasi lengkap, pemahaman pasien, dan kesukarelaan tanpa paksaan.
+  - **Kunci Jawaban: E** — *Informed consent* yang valid memerlukan kapasitas mengambil keputusan, informasi memadai, pemahaman pasien, dan kebebasan dari paksaan.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pada stasiun OSCE, seorang pria 58 th datang untuk mengambil hasil biopsi massa paru yang ternyata **Karsinoma Paru Stadium III**; ia tampak cemas dan belum tahu hasilnya. Setelah memastikan ruang privat (**S**), kalimat **PERTAMA** terbaik sesuai langkah **Perception (P)** adalah...
-  - A. *"Bapak kena kanker paru stadium 3, besok kita kemoterapi ya."*
-  - B. **"Sebelum kita membahas hasilnya, boleh saya tahu sejauh mana pemahaman Bapak tentang pemeriksaan biopsi yang kemarin dilakukan dan apa yang Bapak khawatirkan?"**
-  - C. *"Bapak mau tahu hasilnya sekarang atau besok?"*
-  - D. *"Jangan sedih ya Pak, banyak kok yang sembuh."*
-  - E. *"Apakah Bapak masih merokok?"*
-  - **Kunci Jawaban: B** — Langkah **P (Perception)** menggali dulu apa yang sudah diketahui/diduga pasien sebelum dokter berbicara!
+11. **(Klinik)** Pria 58 tahun datang untuk mengetahui hasil biopsi massa paru (karsinoma paru stadium III) dan tampak cemas. Setelah menyiapkan ruang privat (*Setting*), pernyataan pertama yang paling sesuai dengan tahap **Perception (P)** adalah...
+  - A. *"Hasil biopsi menunjukkan karsinoma paru stadium tiga, sehingga kita perlu merencanakan terapi segera."*
+  - B. *"Bapak ingin saya menyampaikan hasil biopsinya sekarang, atau lebih baik bersama keluarga dulu?"*
+  - C. *"Sebelum kita bahas hasilnya, sejauh mana pemahaman Bapak tentang pemeriksaan biopsi kemarin dan apa yang dikhawatirkan?"*
+  - D. *"Kondisi ini memang berat, tetapi banyak pasien yang tetap bisa beraktivitas dengan pengobatan teratur."*
+  - E. *"Apakah Bapak masih merokok setiap hari dan sudah pernah melakukan foto toraks sebelumnya?"*
+  - **Kunci Jawaban: C** — Tahap *Perception* menanyakan persepsi dan pemahaman awal pasien sebelum dokter menguraikan informasi medis baru.
 
-12. **(Klinik)** Seorang ibu datang dengan keluhan nyeri dada; dokter bertanya: *"Nyeri dadanya seperti ditekan benda berat di dada kiri ya Bu, lalu menjalar ke rahang?"*. Kesalahan teknik anamnesis pada pertanyaan tersebut adalah...
-  - A. ***Leading Question* (pertanyaan mengarahkan yang menyugesti jawaban pasien!)** — seharusnya tanyakan secara terbuka: *"Bisa Ibu ceritakan seperti apa rasa nyerinya dan di bagian mana tepatnya terasa?"*
-  - B. Pertanyaan terlalu terbuka
-  - C. Pertanyaan terlalu empatik
-  - D. Sudah 100% benar untuk OSCE
-  - E. Kesalahan *Setting*
-  - **Kunci Jawaban: A** — Hindari *leading questions* agar data anamnesis murni berasal dari pasien.
+12. **(Klinik)** Saat menggali keluhan nyeri dada, dokter bertanya: *"Nyeri dadanya seperti ditekan beban berat di dada kiri ya Bu, lalu menjalar ke rahang?"* Kesalahan teknik wawancara pada kalimat tersebut adalah...
+  - A. Menggunakan pertanyaan terbuka yang terlalu luas sehingga jawaban pasien menjadi tidak terarah.
+  - B. Menggunakan *leading question* (pertanyaan mengarahkan) yang berpotensi menyugesti jawaban pasien.
+  - C. Melakukan *summarizing* terlalu awal sebelum riwayat penyakit dahulu selesai digali.
+  - D. Menggunakan istilah anatomi yang terlalu teknis sehingga membingungkan pasien awam.
+  - E. Mengabaikan aspek emosional pasien saat menyampaikan pertanyaan lanjutan.
+  - **Kunci Jawaban: B** — Pertanyaan yang sudah menyertakan deskripsi jawaban tertentu bersifat mengarahkan (*leading*) dan dapat mendistorsi laporan gejala asli pasien.
 
-13. **(Klinik)** Di akhir konsultasi pasien Asma baru yang diberi inhaler ICS-Formoterol, dokter meminta: *"Supaya saya yakin penjelasan saya sudah jelas, boleh Ibu peragakan dan ceritakan kembali bagaimana cara memakai inhaler ini di rumah?"*. Teknik komunikasi ini disebut...
-  - A. *Warning Shot*
-  - B. *Leading Question*
-  - C. *Active Silence*
-  - D. ***Teach-Back Method***!
-  - E. *Closed Question*
-  - **Kunci Jawaban: D** — *Teach-Back* memastikan pasien benar-benar menguasai instruksi pengobatan.
+13. **(Klinik)** Di akhir sesi edukasi pasien asma yang baru mendapat inhaler kombinasi, dokter meminta pasien memperagakan dan menjelaskan kembali cara penggunaan inhaler serta kapan harus mencari pertolongan darurat. Teknik ini disebut...
+  - A. *Warning shot*
+  - B. *Leading question*
+  - C. *Active silence*
+  - D. *Closed-ended questioning*
+  - E. *Teach-back method*
+  - **Kunci Jawaban: E** — Meminta pasien mendemonstrasikan dan mengulang kembali instruksi dengan kata-katanya sendiri adalah penerapan *teach-back*.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien yang menolak pengobatan penyelamat nyawa (mis. transfusi darah pada pasien dewasa sadar penuh yang kompeten!), bagaimana dokter menilai **Kapasitas Pengambilan Keputusan (*Decision-Making Capacity*)** menurut kriteria **Appelbaum (4 pilar)**?
-  - A. Hanya melihat skor GCS 15 saja
-  - B. Otomatis dianggap tidak kompeten karena menolak saran dokter
-  - C. **Mampu: (1) Memahami (*Understand*) informasi medis relevan, (2) Mengapresiasi (*Appreciate*) konsekuensi bagi dirinya, (3) Menalar (*Reason*) pilihan/alternatif, dan (4) Mengomunikasikan (*Communicate*) pilihannya secara konsisten!**
-  - D. Hanya berdasarkan persetujuan keluarga
-  - E. Hanya berdasarkan usia > 21 tahun
-  - **Kunci Jawaban: C** — Pasien dewasa yang memenuhi 4 kriteria kapasitas Appelbaum berhak secara otonomi menolak terapi medis meski berisiko fatal.
+14. **(PPDS)** Pada pasien dewasa sadar penuh yang menolak transfusi darah meski berisiko perdarahan berat, penilaian **kapasitas pengambilan keputusan** menurut kriteria Appelbaum mencakup kemampuan untuk...
+  - A. Memahami informasi relevan, mengapresiasi konsekuensi bagi dirinya, menalar pilihan, dan mengomunikasikan keputusan.
+  - B. Menyetujui rekomendasi medis utama dokter dan menandatangani formulir persetujuan tindakan.
+  - C. Menghadirkan anggota keluarga terdekat untuk menyetujui penolakan tindakan medis tersebut.
+  - D. Menyebutkan diagnosis medis lengkap dan pedoman terapi standar secara akurat.
+  - E. Menunjukkan hasil pemeriksaan psikiatri normal tanpa adanya riwayat kecemasan.
+  - **Kunci Jawaban: A** — Empat pilar kapasitas Appelbaum adalah *understanding, appreciation, reasoning,* dan *communicating a choice*.
 
-15. **(PPDS)** Dalam menghadapi **Pasien Marah / Komplain** di IGD atau poliklinik (sering menjadi stasiun OSCE komunikasi lanjut!), kerangka komunikasi empatik **NURSE** terdiri dari...
-  - A. *Never, Understand, Reject, Silence, Exit*
-  - B. *Notice, Urge, Report, Stop, End*
-  - C. *Need, Use, Respect, Speak, Educate*
-  - D. *Neutral, Urgent, Calm, Safe, Explain*
-  - E. **N**aming (menyebutkan emosi), **U**nderstanding (memahami sudut pandangnya), **R**especting (menghargai/memuji usahanya), **S**upporting (menawarkan bantuan nyata), dan **E**xploring (menggali lebih lanjut)!
-  - **Kunci Jawaban: E** — Kerangka **NURSE** sangat efektif meredakan emosi pasien/keluarga yang marah.
+15. **(PPDS)** Saat menghadapi pasien atau keluarga yang marah dan kecewa di layanan klinis, kerangka respons empatik **NURSE** terdiri dari...
+  - A. *Never, Understand, Reject, Silence,* dan *Exit*.
+  - B. *Notice, Urge, Report, Stop,* dan *End*.
+  - C. *Naming, Understanding, Respecting, Supporting,* dan *Exploring*.
+  - D. *Need, Use, Respect, Speak,* dan *Educate*.
+  - E. *Neutral, Urgent, Calm, Safe,* dan *Explain*.
+  - **Kunci Jawaban: C** — **NURSE** (*Naming, Understanding, Respecting, Supporting, Exploring*) membantu meredakan ketegangan emosional dan menjaga aliansi terapeutik.
 
 ## Referensi
 

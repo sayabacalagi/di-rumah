@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Pemeriksa
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Urutan sistematis pemeriksaan fisik sendi/ekstremitas menurut **Prinsip Apley** pada stasiun OSCE Muskuloskeletal (selalu bandingkan sisi sehat vs sakit!) adalah...
-  - A. ***LOOK* (inspeksi) → *FEEL* (palpasi suhu, nyeri, efusi, & neurovaskular distal) → *MOVE* (ROM Aktif dulu baru ROM Pasif + tes khusus)**!
-  - B. Move → Look → Feel
-  - C. Feel → Move → Look
-  - D. Langsung tes khusus tanpa inspeksi
-  - E. Hanya foto polos X-ray saja
-  - **Kunci Jawaban: A** — *Look – Feel – Move* (ROM aktif dulu sebelum pasif agar tidak menyakiti pasien secara tiba-tiba!) adalah kunci OSCE Ortopedi.
+1. **(Preklinik)** Urutan sistematis pemeriksaan ekstremitas/sendi berdasarkan **Prinsip Apley** pada OSCE muskuloskeletal (selalu membandingkan sisi kanan dan kiri) adalah...
+  - A. *Look* (inspeksi) → *Feel* (palpasi & neurovaskular) → *Move* (ROM aktif, ROM pasif, lalu tes khusus).
+  - B. *Move* (ROM aktif & pasif) → *Look* (inspeksi kontur & kulit) → *Feel* (palpasi & nadi distal).
+  - C. *Feel* (palpasi nyeri & suhu) → *Move* (tes khusus provokasi) → *Look* (inspeksi deformitas).
+  - D. *Look* (inspeksi deformitas) → *Move* (ROM pasif penuh) → *Feel* (palpasi nadi & sensasi).
+  - E. *Feel* (status neurovaskular) → *Look* (inspeksi luka) → *Move* (ROM pasif tanpa aktif).
+  - **Kunci Jawaban: A** — Urutan *Look – Feel – Move* dilakukan dengan menguji ROM aktif terlebih dahulu sebelum ROM pasif agar batas nyeri pasien terdeteksi secara aman.
 
-2. **(Preklinik)** Tujuan pemeriksaan masing-masing dari **4 Manuver Leopold** pada pemeriksaan fisik ibu hamil Trimester III adalah...
-  - A. Leopold I menilai DJJ; Leopold IV menilai tinggi fundus
-  - B. **Leopold I**: tinggi fundus & bagian janin di fundus; **Leopold II**: letak **punggung janin** (puka/puki — menentukan titik dengar **DJJ!**); **Leopold III**: menentukan **bagian terbawah janin** & apakah masih goyang; **Leopold IV** (menghadap ke KAKI ibu!): menilai **seberapa jauh bagian terbawah masuk pintu atas panggul (Konvergen vs Divergen)**!
-  - C. Semua manuver menghadap ke kaki ibu
-  - D. Leopold II untuk menilai pembukaan serviks
-  - E. Leopold III hanya dilakukan di trimester I
-  - **Kunci Jawaban: B** — Ingat posisi pemeriksa: **Leopold I–III menghadap ke WAJAH ibu**; **Leopold IV menghadap ke KAKI ibu**!
+2. **(Preklinik)** Fungsi utama pemeriksaan **Leopold I hingga Leopold IV** pada kehamilan trimester ketiga secara berturut-turut adalah...
+  - A. Leopold I: punggung janin; Leopold II: tinggi fundus; Leopold III: divergen/konvergen; Leopold IV: bagian terbawah.
+  - B. Leopold I: tinggi fundus & bagian di fundus; Leopold II: letak punggung; Leopold III: bagian terbawah; Leopold IV: penurunan ke PAP.
+  - C. Leopold I: DJJ & letak punggung; Leopold II: tinggi fundus; Leopold III: pembukaan serviks; Leopold IV: penurunan kepala.
+  - D. Leopold I: bagian terbawah; Leopold II: penurunan ke PAP; Leopold III: tinggi fundus; Leopold IV: letak punggung.
+  - E. Leopold I: tinggi fundus; Leopold II: bagian terbawah; Leopold III: letak punggung; Leopold IV: taksiran BB janin.
+  - **Kunci Jawaban: B** — Leopold I menilai TFU dan bagian di fundus; Leopold II menentukan punggung janin (acuan DJJ); Leopold III menentukan bagian terbawah; Leopold IV (menghadap ke kaki ibu) menilai masuknya bagian terbawah ke PAP.
 
-3. **(Preklinik)** Titik patokan anatomis tulang panggul ibu untuk **Stasion 0 (*Zero Station* / *Engagement*)** pada Pemeriksaan Dalam Vagina (VT) saat persalinan adalah...
-  - A. Simfisis pubis
-  - B. Promontorium sakrum
-  - C. **Spina Ischiadika (*Ischial Spines*)** (di atas spina = stasion **-1 hingga -3**; sejajar spina = **Stasion 0**; di bawah spina = **+1 hingga +3**!)!
-  - D. Krista iliaka
-  - E. Tulang koksigis
-  - **Kunci Jawaban: C** — Stasion 0 = bagian terbawah kepala janin sejajar **Spina Ischiadika** (*engaged*)!
+3. **(Preklinik)** Titik acuan anatomis panggul ibu untuk menentukan **Stasion 0 (*engagement*)** pada pemeriksaan dalam vagina (*vaginal toucher* / VT) saat persalinan adalah...
+  - A. Tepi inferior simfisis pubis
+  - B. Promontorium os sakrum
+  - C. *Spina ischiadica* (*ischial spines*)
+  - D. Krista iliaka anterior
+  - E. Apeks tulang koksigis
+  - **Kunci Jawaban: C** — Bagian terbawah janin yang sejajar dengan *spina ischiadica* berada pada **Stasion 0** (*engaged*).
 
-4. **(Preklinik)** Rentang **Denyut Jantung Janin (DJJ) Basal NORMAL** pada pemeriksaan Doppler/Laennec maupun CTG adalah...
+4. **(Preklinik)** Rentang **Denyut Jantung Janin (DJJ) basal normal** pada pemantauan obstetri adalah...
   - A. 60–100 kali/menit
   - B. 80–120 kali/menit
-  - C. 160–200 kali/menit
-  - D. **110 hingga 160 kali/menit** (< 110 = Bradikardia janin; > 160 = Takikardia janin)!
-  - E. 140–180 kali/menit
-  - **Kunci Jawaban: D** — DJJ normal = **110–160×/menit** (didengar di sisi punggung janin yang ditemukan pada Leopold II!).
+  - C. 110–160 kali/menit
+  - D. 140–180 kali/menit
+  - E. 160–200 kali/menit
+  - **Kunci Jawaban: C** — DJJ basal normal berada pada rentang **110–160 kali/menit**; di bawah 110 kali/menit disebut bradikardia janin dan di atas 160 kali/menit disebut takikardia janin.
 
-5. **(Preklinik)** Persiapan **WAJIB** sebelum melakukan **Manuver Leopold** pada ibu hamil di stasiun OSCE agar hasil akurat dan ibu nyaman adalah...
-  - A. Meminta ibu menahan kencing agar buli penuh
-  - B. Meminta ibu berbaring tengkurap
-  - C. Langsung menekan perut dengan tangan dingin tanpa izin
-  - D. Tidak perlu mencuci tangan
-  - E. **Minta ibu mengosongkan kandung kemih dulu, cuci tangan & hangatkan telapak tangan, jelaskan prosedur (*informed consent*), baringkan telentang dengan sedikit tekuk lutut (dan ganjal miring ringan bila hipotensi supinasi)!**
-  - **Kunci Jawaban: E** — Kosongkan buli + hangatkan tangan + tekuk lutut ringan adalah poin *checklist* wajib OSCE Leopold!
+5. **(Preklinik)** Persiapan pasien yang tepat sebelum melakukan **Manuver Leopold** pada ibu hamil adalah...
+  - A. Meminta ibu menahan berkemih agar kandung kemih penuh membantu menaikkan fundus uteri.
+  - B. Meminta ibu berbaring tengkurap dengan bantal di bawah panggul untuk mengurangi lordosis lumbal.
+  - C. Melakukan palpasi kuat segera setelah ibu berbaring tanpa menggosokkan telapak tangan terlebih dahulu.
+  - D. Meminta ibu mengosongkan kandung kemih, menghangatkan tangan, dan membaringkan telentang dengan lutut sedikit ditekuk.
+  - E. Memposisikan ibu duduk tegak dengan kaki menjuntai ke sisi tempat tidur agar dinding abdomen relaksasi.
+  - **Kunci Jawaban: D** — Kandung kemih yang kosong, telapak tangan yang hangat, serta posisi telentang dengan sedikit fleksi lutut membantu relaksasi otot abdomen dan keakuratan palpasi.
 
-6. **(Preklinik)** Uji palpasi lutut pada bagian ***FEEL*** untuk mendeteksi adanya **Efusi Sendi Lutut** derajat sedang–besar (menekan patela ke bawah lalu terasa memantul mengetuk tulang femur!) disebut...
-  - A. Tes Lachman
-  - B. ***Patellar Tap Test* (*Ballottement Test*)** (dan ***Bulge Sign*** untuk efusi lutut jumlah sedikit!)
-  - C. Tes McMurray
-  - D. Tes Thompson
-  - E. Tes Finkelstein
-  - **Kunci Jawaban: B** — *Ballottement / Patellar Tap* (efusi besar) & *Bulge sign* (efusi kecil) memastikan efusi cairan sendi lutut.
+6. **(Preklinik)** Uji palpasi pada lutut (langkah *Feel*) untuk mendeteksi adanya **efusi cairan sendi lutut** derajat sedang–besar melalui pantulan patela terhadap femur disebut...
+  - A. *Lachman test*
+  - B. *McMurray test*
+  - C. *Thompson test*
+  - D. *Patellar tap test* (*ballottement*)
+  - E. *Finkelstein test*
+  - **Kunci Jawaban: D** — *Patellar tap* (*ballottement*) mendeteksi efusi lutut yang cukup banyak, sedangkan *bulge sign* membantu mendeteksi efusi bervolume kecil.
 
-7. **(Preklinik)** Aturan korelasi **Tinggi Fundus Uteri (TFU)** dengan usia kehamilan menurut **Rumus McDonald** (pada usia gestasi **20–36 minggu**!) adalah...
-  - A. **TFU (dalam sentimeter, diukur dari tepi atas simfisis pubis ke puncak fundus) ≈ Usia Gestasi (dalam minggu) ± 2 cm** (dan pada usia **20 minggu**, puncak fundus tepat setinggi **PUSAR / Umbilikus**!)
-  - B. TFU 20 cm = usia 40 minggu
-  - C. TFU setinggi pusar = usia 12 minggu
-  - D. TFU 36 cm = usia 18 minggu
-  - E. TFU diukur dari pusar ke lutut
-  - **Kunci Jawaban: A** — TFU (cm) ≈ usia kehamilan (minggu) ± 2 cm (bila >3 cm lebih kecil → curiga IUGR/oligohidramnion; bila >3 cm lebih besar → makrosomia/kembar/polihidramnion!).
+7. **(Preklinik)** Berdasarkan **Rumus McDonald** (pada usia gestasi 20–36 minggu), bagaimana hubungan **Tinggi Fundus Uteri (TFU)** dengan usia kehamilan?
+  - A. TFU (cm) setara usia kehamilan (minggu) ± 2 cm, dan pada usia 20 minggu fundus berada sekitar setinggi umbilikus.
+  - B. TFU (cm) selalu setengah dari usia kehamilan dalam minggu, dan setinggi umbilikus pada usia 12 minggu.
+  - C. TFU (cm) ditambah 4 cm sama dengan usia kehamilan dalam minggu, dan setinggi umbilikus pada usia 28 minggu.
+  - D. TFU (cm) diukur dari umbilikus ke simfisis pubis dan bernilai sekitar 20 cm sejak usia 16 minggu.
+  - E. TFU (cm) tidak berkorelasi dengan usia kehamilan setelah melewati usia gestasi 24 minggu.
+  - **Kunci Jawaban: A** — Antara usia gestasi 20–36 minggu, TFU (cm) yang diukur dari tepi atas simfisis pubis ke puncak fundus kira-kira sama dengan usia kehamilan (minggu) ± 2 cm.
 
-8. **(Preklinik)** Arti temuan jari pemeriksa pada **Leopold IV** yang saling **BERTEMU (Konvergen)** dibandingkan **TIDAK BERTEMU / MENJAUH (Divergen)** adalah...
-  - A. Konvergen = kepala sudah masuk jauh ke panggul; Divergen = belum masuk
-  - B. Keduanya berarti letak lintang
-  - C. **Konvergen**: sebagian kecil kepala baru masuk / **BELUM masuk PAP** (*floating*); **Divergen**: sebagian besar kepala **SUDAH MASUK PAP (*Engaged*)**!
-  - D. Konvergen = bayi kembar
-  - E. Divergen = plasenta previa
-  - **Kunci Jawaban: C** — Konvergen = ujung jari bertemu (belum masuk PAP); Divergen = ujung jari menjauh (sudah masuk PAP)!
+8. **(Preklinik)** Pada **Leopold IV**, apa arti posisi kedua jari pemeriksa yang saling **bertemu (konvergen)** dibandingkan **tidak bertemu / menjauh (divergen)**?
+  - A. Konvergen berarti kepala sudah masuk penuh ke panggul; divergen berarti kepala masih melayang bebas.
+  - B. Konvergen berarti bagian terbawah belum masuk PAP (atau baru sebagian kecil); divergen berarti sudah masuk PAP (*engaged*).
+  - C. Konvergen menunjukkan presentasi bokong murni; divergen menunjukkan letak lintang dengan punggung di inferior.
+  - D. Konvergen menunjukkan kehamilan multipel; divergen menunjukkan adanya plasenta previa totalis.
+  - E. Konvergen dan divergen sama-sama menunjukkan kepala janin sudah melewati bidang *spina ischiadica*.
+  - **Kunci Jawaban: B** — Jari yang bertemu (konvergen) menandakan bagian terbawah belum masuk PAP (atau baru sedikit), sedangkan jari yang menjauh (divergen) menunjukkan bagian terbawah sudah masuk PAP.
 
-9. **(Preklinik)** Cara mengukur **Panjang Tungkai Sejati (*True Leg Length*)** dibandingkan **Panjang Tungkai Semu (*Apparent Leg Length*)** pada pemeriksaan panggul/ortopedi adalah...
-  - A. Keduanya diukur dari pusar ke lutut
-  - B. Keduanya diukur dari dagu ke tumit
-  - C. *True length* dari pusar ke tumit
-  - D. ***True Leg Length***: diukur dari **SIAS (*Spina Iliaca Anterior Superior*) ke Maleolus Medial**; ***Apparent Leg Length***: diukur dari **PUSAR (Umbilikus) ke Maleolus Medial** (membedakan pemendekan tulang sejati vs kemiringan panggul/*pelvic tilt*!)!
-  - E. Hanya dilihat secara visual tanpa meteran
-  - **Kunci Jawaban: D** — SIAS–Maleolus Medial = *True Leg Length*; Umbilikus–Maleolus Medial = *Apparent Leg Length*.
+9. **(Preklinik)** Perbedaan pengukuran **panjang tungkai sejati (*true leg length*)** dan **panjang tungkai semu (*apparent leg length*)** pada pemeriksaan ekstremitas bawah adalah...
+  - A. *True leg length* diukur dari umbilikus ke maleolus medialis; *apparent leg length* diukur dari SIAS ke maleolus medialis.
+  - B. *True leg length* diukur dari trokanter mayor ke kaput fibula; *apparent leg length* diukur dari SIAS ke tumit.
+  - C. *True leg length* diukur dari SIAS ke maleolus medialis; *apparent leg length* diukur dari umbilikus ke maleolus medialis.
+  - D. *True leg length* diukur saat berdiri; *apparent leg length* diukur saat lutut fleksi 90 derajat.
+  - E. *True leg length* menilai kemiringan panggul; *apparent leg length* menilai pemendekan tulang femur sejati.
+  - **Kunci Jawaban: C** — *True leg length* (SIAS ke maleolus medialis) menilai panjang anatomis tungkai, sedangkan *apparent leg length* (umbilikus ke maleolus medialis) dipengaruhi juga oleh kemiringan panggul (*pelvic obliquity*).
 
-10. **(Preklinik)** Kapan **Pemeriksaan Dalam Vagina (VT)** **DIKONTRAINDIKASIKAN** pada ibu hamil (poin *auto-fail* besar di OSCE ObsGyn!)?
-  - A. Pada ibu inpartu aterm dengan ketuban utuh tanpa perdarahan
-  - B. Pada pembukaan lengkap kala II
-  - C. Saat memasang balon Foley induksi
-  - D. Pada evaluasi prospektif panggul aterm normal
-  - E. **Pada Perdarahan Trimester III yang BELUM disingkirkan Plasenta Previa via USG, dan dihindari berulang pada PPROM / KPD belum inpartu!**
-  - **Kunci Jawaban: E** — NO VT pada perdarahan Trimester III sebelum USG menyingkirkan Plasenta Previa!
+10. **(Preklinik)** Kondisi manakah yang merupakan **kontraindikasi pemeriksaan dalam vagina (VT)** pada kehamilan?
+  - A. Ibu hamil aterm dengan kontraksi teratur dan ketuban utuh tanpa perdarahan pervaginam.
+  - B. Ibu inpartu kala II dengan pembukaan serviks lengkap dan kepala janin di dasar panggul.
+  - C. Evaluasi panggul antenatal pada usia gestasi 38 minggu tanpa riwayat perdarahan.
+  - D. Pemantauan kemajuan persalinan aktif setelah ketuban pecah spontan tanpa perdarahan aktif.
+  - E. Perdarahan pervaginam trimester ketiga yang belum disingkirkan plasenta previa melalui USG.
+  - **Kunci Jawaban: E** — Pada perdarahan antepartum trimester ketiga, VT tidak boleh dilakukan sebelum USG menyingkirkan plasenta previa karena dapat memicu perdarahan masif.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pada stasiun OSCE ANC, ibu G2P1 usia 36 minggu diperiksa **Leopold**: **Leopold I** teraba bagian bulat lunak kurang melenting di fundus; **Leopold II** teraba tahanan keras memanjang rata di sisi KANAN perut ibu; **Leopold III** teraba bagian bulat keras melenting; **Leopold IV** tangan pemeriksa **DIVERGEN**. Kesimpulan hasil pemeriksaan adalah...
-  - A. Presentasi bokong (sungsang), punggung kiri, belum masuk PAP
-  - B. **Presentasi KEPALA, Punggung Kanan (PUKA — dengarkan DJJ di kuadran kanan bawah!), dan kepala SUDAH MASUK PAP (*Engaged*)!**
-  - C. Letak lintang
-  - D. Kehamilan kembar
-  - E. Presentasi kepala belum masuk PAP
-  - **Kunci Jawaban: B** — Fundus lunak (bokong) + bawah bulat keras (kepala) + kanan rata keras (PUKA) + Divergen (sudah masuk PAP)!
+11. **(Klinik)** Pada pemeriksaan Leopold ibu G2P1 usia 36 minggu: Leopold I teraba bagian lunak kurang melenting di fundus, Leopold II teraba tahanan keras memanjang di sisi kanan, Leopold III teraba bagian bulat keras melenting, dan Leopold IV divergen. Kesimpulannya adalah...
+  - A. Presentasi bokong, punggung kanan, dan bagian terbawah belum masuk PAP.
+  - B. Letak lintang dengan kepala di sisi kanan dan punggung di bagian inferior.
+  - C. Presentasi kepala, punggung kanan (PUKA), dan kepala sudah masuk PAP (*engaged*).
+  - D. Presentasi kepala, punggung kiri (PUKI), dan kepala masih melayang di atas PAP.
+  - E. Kehamilan kembar dengan presentasi kepala di sisi kanan abdomen ibu.
+  - **Kunci Jawaban: C** — Fundus lunak, bagian terbawah bulat keras (kepala), punggung di sisi kanan (PUKA, acuan auskultasi DJJ kanan bawah), dan Leopold IV divergen (sudah masuk PAP).
 
-12. **(Klinik)** Pada stasiun OSCE Muskuloskeletal, pasien pascajatuh datang dengan fraktur lengan bawah; pada langkah ***FEEL*** sebelum memasang bidai (*splint*), 3 komponen **Status Neurovaskular Distal** yang WAJIB diperiksa & dicatat adalah...
-  - A. **(1) Perfusi vaskular (Nadi Radialis & *Capillary Refill Time* [CRT] < 2 dtk), (2) Sensasi saraf (N. Radialis, Medianus, & Ulnaris di jari), dan (3) Fungsi motorik distal jari** — dan **WAJIB dicek ulang SETELAH pasang bidai!**
-  - B. Hanya suhu ketiak
-  - C. Hanya tekanan darah kaki
-  - D. Hanya refleks patela
-  - E. Hanya tinggi badan
-  - **Kunci Jawaban: A** — Dokumentasi neurovaskular distal **sebelum dan sesudah** pembidaian adalah poin wajib OSCE trauma muskuloskeletal!
+12. **(Klinik)** Pada pemeriksaan ekstremitas bawah pasien pascatrauma sebelum pemasangan bidai (tahap *Feel*), tiga komponen **status neurovaskular distal** yang wajib diperiksa dan dicatat adalah...
+  - A. Lingkar betis, suhu aksila, dan refleks patela ipsilateral.
+  - B. Perfusi vaskular (nadi distal & CRT), sensasi saraf perifer, dan fungsi motorik distal.
+  - C. Tinggi fundus, bising usus, dan refleks plantar Babinski.
+  - D. Tekanan darah brakialis, frekuensi nadi karotis, dan saturasi oksigen jari.
+  - E. Kekuatan otot kuadrisep, tes Lachman, dan tes laci posterior.
+  - **Kunci Jawaban: B** — Evaluasi perfusi (nadi & CRT), sensasi, dan motorik distal wajib dilakukan sebelum dan sesudah pemasangan bidai.
 
-13. **(Klinik)** Pada pemeriksaan VT ibu inpartu G1P0 usia 39 minggu, pemeriksa menemukan **pembukaan serviks 6 cm, pendataran 80%, ketuban utuh menonjol, teraba ubun-ubun kecil (UUK) di depan, dan kepala sejajar Spina Ischiadika**. Pencatatan stasion dan fase persalinannya adalah...
-  - A. Kala I Fase Laten, Stasion -2
-  - B. Kala II, Stasion +3
-  - C. Kala III, Stasion 0
-  - D. **Kala I Fase Aktif (pembukaan ≥ 6 cm!), Presentasi Belakang Kepala (UUK), Stasion 0 (*Engaged*)**!
-  - E. Belum inpartu
-  - **Kunci Jawaban: D** — Pedoman modern ACOG/WHO menetapkan **Kala I Fase Aktif** dimulai pada pembukaan **6 cm** (sebelumnya 4 cm)!
+13. **(Klinik)** Pada pemeriksaan dalam vagina ibu G1P0 usia 39 minggu didapatkan pembukaan serviks 6 cm, pendataran 80%, ketuban utuh, ubun-ubun kecil di anterior, dan bagian terbawah sejajar *spina ischiadica*. Status persalinannya adalah...
+  - A. Kala I fase laten dengan stasion −2.
+  - B. Kala II persalinan dengan stasion +2.
+  - C. Kala III persalinan dengan stasion +3.
+  - D. Belum memasuki fase inpartu dengan stasion −3.
+  - E. Kala I fase aktif dengan stasion 0 (*engaged*).
+  - **Kunci Jawaban: E** — Pembukaan ≥ 6 cm menandakan Kala I fase aktif, dan kepala sejajar *spina ischiadica* menunjukkan Stasion 0.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pemeriksaan panggul ortopedi, **Uji Thomas (*Thomas Test*)** (meminta pasien berbaring telentang lalu memeluk erat satu lutut ke dada untuk meluruskan lordosis lumbal!) positif apabila tungkai sebelahnya terangkat dari kasur — hal ini mendeteksi...
-  - A. Dislokasi panggul posterior
-  - B. Robekan ACL
-  - C. **Kontraktur Fleksi Sendi Panggul (*Hip Flexion Contracture*)** pada tungkai yang terangkat!
-  - D. Robekan Meniskus
-  - E. Skoliosis
-  - **Kunci Jawaban: C** — *Thomas test* (+) = Kontraktur fleksi panggul; ***Trendelenburg test*** (+) = kelemahan otot abduktor panggul (*Gluteus Medius* / N. Gluteus Superior)!
+14. **(PPDS)** Pada pemeriksaan panggul ortopedi, **Uji Thomas (*Thomas test*)** dinyatakan positif apabila tungkai kontralateral terangkat dari meja periksa saat satu lutut dipeluk ke dada untuk meratakan lordosis lumbal. Temuan ini menunjukkan...
+  - A. Kontraktur fleksi sendi panggul pada tungkai yang terangkat.
+  - B. Instabilitas ligamen krusiatum anterior pada sendi lutut ipsilateral.
+  - C. Robekan meniskus medialis dengan penguncian sendi lutut.
+  - D. Kelemahan otot abduktor panggul (gluteus medius) sisi kontralateral.
+  - E. Dislokasi panggul anterior dengan pemendekan tungkai sejati.
+  - **Kunci Jawaban: A** — *Thomas test* positif mendeteksi kontraktur fleksi panggul; kelemahan abduktor panggul dinilai melalui *Trendelenburg test*.
 
-15. **(PPDS)** Pada evaluasi kesiapan serviks sebelum Induksi Persalinan, lima komponen **Skor Bishop** (skor **≥ 8** = serviks matang siap Oksitosin; **≤ 6** = belum matang butuh pematangan serviks!) adalah...
-  - A. DJJ, His, Ketuban, Warna, dan TD
-  - B. Leopold I, II, III, IV, dan TFU
-  - C. Usia ibu, Paritas, BMI, Hb, dan GDS
-  - D. APGAR 1 menit dan 5 menit
-  - E. **(1) Dilatasi (pembukaan), (2) *Effacement* (pendataran), (3) Konsistensi serviks, (4) Posisi serviks (posterior/tengah/anterior), dan (5) Stasion kepala janin!**
-  - **Kunci Jawaban: E** — Skor Bishop memandu keputusan pematangan serviks (Foley/Misoprostol) vs langsung Oksitosin.
+15. **(PPDS)** Lima komponen yang dinilai dalam **Skor Bishop** untuk menentukan kematangan serviks sebelum induksi persalinan adalah...
+  - A. DJJ, frekuensi his, keutuhan ketuban, warna ketuban, dan stasion janin.
+  - B. Pembukaan serviks, pendataran (*effacement*), konsistensi serviks, posisi serviks, dan stasion kepala.
+  - C. Pembukaan serviks, tinggi fundus uteri, taksiran berat janin, ketebalan serviks, dan DJJ.
+  - D. *Effacement*, konsistensi serviks, pembukaan serviks, tekanan darah ibu, dan usia gestasi.
+  - E. Posisi serviks, stasion kepala, skor APGAR, kontraksi uterus, dan ketebalan segmen bawah rahim.
+  - **Kunci Jawaban: B** — Skor Bishop menilai dilatasi, *effacement*, konsistensi, posisi serviks, dan stasion (skor ≥ 8 umumnya menandakan serviks matang).
 
 ## Referensi
 

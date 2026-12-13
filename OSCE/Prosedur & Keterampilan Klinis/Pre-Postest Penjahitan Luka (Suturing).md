@@ -1,128 +1,138 @@
 ---
 title: "Pre-Postest Penjahitan Luka (Suturing)"
-topic_last_updated: "2026-12-09"
+topic_last_updated: "2026-12-13"
 ---
+
+# Pre-Postest Penjahitan Luka (Suturing)
 
 Latihan 15 soal Pretest dan Posttest untuk modul **Penjahitan Luka (*Wound Closure & Suturing*)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
 
-1. Langkah persiapan luka yang **paling penting dan paling efektif** untuk menurunkan jumlah bakteri serta mencegah infeksi sebelum melakukan penjahitan luka traumatik adalah:
-A. Mengoleskan bubuk kopi atau salep antibiotik tebal
-B. **Irigasi luka bertekanan cukup dengan larutan NaCl 0,9% (normal salin) dalam volume banyak** disertai debridemen jaringan mati
-C. Menuangkan alkohol 96% langsung ke dalam jaringan luka terbuka
-D. Langsung menjahit luka kotor tanpa dicuci agar cepat kering
-E. Membiarkan tanah tetap di dasar luka
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-2. Pada sistem penomoran ketebalan benang jahit bedah (misalnya 2-0, 4-0, 6-0), pernyataan yang benar adalah:
-A. Semakin banyak angka nol (mis. 6-0), semakin tebal benangnya
-B. **Semakin banyak angka nol (mis. 6-0), semakin halus/tipis diameter benangnya** (sehingga 5-0 atau 6-0 cocok untuk kulit wajah, sedangkan 3-0 atau 4-0 untuk ekstremitas/badan)
-C. Benang 6-0 selalu berbahan kawat baja
-D. Benang 2-0 hanya digunakan untuk kornea mata
-E. Ukuran benang tidak memengaruhi hasil estetika bekas luka
+1. **(Preklinik)** Langkah persiapan luka yang paling efektif untuk menurunkan beban bakteri dan mencegah infeksi sebelum menjahit luka traumatik adalah...
+  - A. Mengoleskan bubuk atau salep antibiotik tebal langsung di atas kotoran luka.
+  - B. Irigasi luka bertekanan memadai dengan NaCl 0,9% steril dalam volume cukup disertai debridemen jaringan mati.
+  - C. Menuangkan alkohol 96% secara langsung ke dalam rongga jaringan luka terbuka.
+  - D. Menjahit luka kotor segera tanpa pencucian agar perdarahan cepat berhenti.
+  - E. Membiarkan partikel asing kecil tetap berada di dasar luka bila tidak nyeri.
+  - **Kunci Jawaban: B** — Irigasi NaCl 0,9% steril dalam jumlah memadai bersama debridemen jaringan nekrotik dan benda asing merupakan langkah kunci pencegahan infeksi luka.
 
-3. Golongan benang jahit yang paling tepat digunakan untuk menutup **lapisan kulit luar** pada luka laserasi biasa (karena reaksi jaringan minimal dan akan dilepas setelah luka menyatu) adalah:
-A. **Benang monofilamen tidak diserap (*non-absorbable*), seperti Nylon atau Prolene (polipropilen)**
-B. Benang *plain catgut* yang cepat hancur
-C. Benang jahit pakaian berbahan katun
-D. Benang absorpsi lambat khusus fasia
-E. Tidak perlu benang cukup diikat karet
+2. **(Preklinik)** Pada sistem penomoran ketebalan benang jahit bedah (misalnya 2-0, 4-0, 6-0), pernyataan yang benar adalah...
+  - A. Semakin banyak angka nol (mis. 6-0), semakin tebal diameter benangnya.
+  - B. Semakin banyak angka nol (mis. 6-0), semakin halus/kecil diameter benangnya.
+  - C. Benang dengan label 6-0 selalu terbuat dari kawat logam tahan karat.
+  - D. Benang 2-0 hanya dipergunakan untuk penjahitan kornea dan konjungtiva.
+  - E. Ketebalan benang tidak memengaruhi hasil kosmetik maupun kekuatan jahitan.
+  - **Kunci Jawaban: B** — Semakin banyak angka nol (seperti 5-0 atau 6-0), benang semakin halus (sesuai untuk area sensitif/kosmetik seperti wajah), sedangkan ukuran lebih besar (mis. 2-0/3-0) lebih tebal.
 
-4. Teknik jahitan kulit yang paling dasar, paling serbaguna, dan memiliki keuntungan dapat membuka satu jahitan saja bila terjadi infeksi lokal tanpa merusak seluruh luka adalah:
-A. Jahitan jelujur terus-menerus (*simple continuous*)
-B. **Jahitan simpul tunggal terputus (*simple interrupted suture*)**
-C. Jahitan *purse-string*
-D. Jahitan subkutikuler kontinu
-E. Stapler usus
+3. **(Preklinik)** Golongan benang jahit yang paling sesuai untuk menutup **lapisan kulit luar** pada laserasi biasa yang akan dilepas setelah penyembuhan adalah...
+  - A. Benang monofilamen *non-absorbable* (seperti *nylon* atau *polypropylene*)
+  - B. Benang *plain catgut* yang terurai cepat dalam beberapa hari
+  - C. Benang katun non-medis yang disterilkan dengan uap panas
+  - D. Benang absorpsi lambat khusus penutupan fasia abdominalis
+  - E. Klip karet elastis tanpa simpul maupun benang bedah
+  - **Kunci Jawaban: A** — Kulit luar umumnya ditutup menggunakan benang *non-absorbable* (terutama monofilamen seperti *nilon* atau *polypropylene*) karena reaksi jaringan minimal dan mudah dilepas.
 
-5. Cara menjepit jarum jahit lengkung (*curved needle*) yang benar pada ujung *needle holder* adalah:
-A. Tepat di ujung runcing jarum
-B. Tepat di pangkal sambungan benang (*swage*)
-C. **Pada sepertiga belakang hingga pertengahan badan jarum** (~2/3 dari ujung runcing) agar stabil dan tidak mudah bengkok/patah
-D. Memegang jarum langsung dengan jari telunjuk dan ibu jari
-E. Menjepit jarum menggunakan gunting benang
+4. **(Preklinik)** Teknik jahitan kulit yang paling dasar dan memungkinkan pelepasan satu jahitan saja bila terjadi infeksi lokal tanpa membuka seluruh luka adalah...
+  - A. *Simple continuous suture* (jelujur tunggal)
+  - B. *Simple interrupted suture* (simpul tunggal terputus)
+  - C. *Purse-string suture*
+  - D. *Subcuticular continuous suture*
+  - E. Penutupan dengan *skin staple* multipel
+  - **Kunci Jawaban: B** — ***Simple interrupted suture*** bersifat fleksibel dan aman karena jika satu jahitan bermasalah/terinfeksi, jahitan tersebut dapat dilepas tanpa mengganggu integritas jahitan lainnya.
 
-6. Sudut masuk jarum yang ideal saat menembus permukaan kulit pada penjahitan luka adalah **90° (tegak lurus)** agar tepi kulit yang bertemu mengalami:
-A. **Eversi (sedikit terangkat/menonjol keluar)** sehingga setelah sembuh jaringan parut rata dan tidak cekung
-B. Inversi (melipat masuk ke dalam rongga luka)
-C. Tumpang tindih satu sama lain
-D. Robek memanjang ke samping
-E. Terbuka lebar 1 cm
+5. **(Preklinik)** Posisi menjepit jarum jahit lengkung (*curved needle*) yang tepat pada ujung *needle holder* adalah...
+  - A. Tepat pada ujung runcing mata jarum
+  - B. Tepat pada pangkal sambungan benang (*swage*)
+  - C. Pada sekitar sepertiga belakang hingga pertengahan badan jarum (~2/3 dari ujung)
+  - D. Memegang jarum langsung dengan ujung jari telunjuk dan ibu jari
+  - E. Menjepit jarum menggunakan ujung gunting benang bedah
+  - **Kunci Jawaban: C** — Menjepit sekitar 1/2 hingga 2/3 dari ujung (sepertiga belakang/pertengahan badan jarum) menjaga kestabilan dan mencegah jarum bengkok atau patah.
 
-7. Perkiraan waktu **pelepasan jahitan (*suture removal*)** yang standar untuk luka bersih pada **wajah** dibandingkan pada **ekstremitas bawah/sendi** adalah:
-A. Wajah: 14–21 hari; ekstremitas bawah: 2 hari
-B. **Wajah: 3–5 hari** (vaskularisasi sangat kaya, mencegah *railroad track marks*); **ekstremitas bawah/sendi: 10–14 hari**
-C. Wajah: 1 hari; ekstremitas bawah: 30 hari
-D. Semua lokasi tubuh dilepas seragam pada hari ke-2
-E. Jahitan nylon di wajah tidak pernah dilepas
+6. **(Preklinik)** Sudut masuk jarum yang ideal saat menembus permukaan kulit (sekitar 90° tegak lurus) bertujuan agar tepi kulit yang bertemu mengalami...
+  - A. Eversi (sedikit terangkat keluar) sehingga bekas luka sembuh lebih rata
+  - B. Inversi (terlipat ke dalam rongga luka)
+  - C. Tumpang tindih antar-tepi epidermis
+  - D. Laserasi memanjang di sepanjang sisi tusukan
+  - E. Pemisahan tepi luka selebar beberapa milimeter
+  - **Kunci Jawaban: A** — Tusukan jarum tegak lurus (~90°) membantu membalikkan tepi kulit sedikit keluar (*eversion*) sehingga saat penyembuhan dan kontraksi parut hasilnya lebih rata.
 
-8. Obat anestesi lokal yang paling sering digunakan secara infiltrasi sebelum penjahitan luka di IGD adalah **Lidokain 1–2%**. Dosis maksimum aman Lidokain **tanpa epinefrin** pada orang dewasa adalah sekitar:
-A. **4,5 mg/kgBB** (maksimal ~300 mg); bila **dengan epinefrin** meningkat hingga **7 mg/kgBB** (maksimal ~500 mg)
-B. 0,5 mg/kgBB
-C. 25 mg/kgBB
-D. 50 mg/kgBB
-E. Tidak ada batas dosis maksimum untuk lidokain
+7. **(Preklinik)** Perkiraan waktu pelepasan jahitan (*suture removal*) yang umum untuk luka bersih pada **wajah** dibandingkan **ekstremitas bawah/sendi** adalah...
+  - A. Wajah: 14–21 hari; ekstremitas bawah/sendi: 2–3 hari.
+  - B. Wajah: 3–5 hari; ekstremitas bawah/sendi: 10–14 hari.
+  - C. Wajah: 1–2 hari; ekstremitas bawah/sendi: 21–28 hari.
+  - D. Wajah: 7–10 hari; ekstremitas bawah/sendi: 3–5 hari.
+  - E. Seluruh lokasi anatomis dilepas seragam pada hari ke-14.
+  - **Kunci Jawaban: B** — Jahitan di wajah umumnya diangkat lebih cepat (3–5 hari) karena vaskularisasi tinggi dan untuk mencegah bekas *track marks*, sedangkan area bertegangan tinggi seperti sendi/tungkai bawah umumnya 10–14 hari.
 
-9. Selain perawatan luka lokal, hal penting yang **selalu wajib dievaluasi** pada setiap pasien luka robek traumatik di IGD adalah:
-A. Status golongan darah Rhesus saja
-B. **Status imunisasi Tetanus pasien** (menentukan perlunya vaksin TT/Tdap dan/atau imunoglobulin tetanus / TIG)
-C. Pemeriksaan fungsi tiroid (TSH)
-D. Pemeriksaan spirometri
-E. Pemeriksaan profil lipid puasa
+8. **(Preklinik)** Batas dosis maksimal aman infiltrasi **lidokain** dewasa tanpa epinefrin dibandingkan dengan epinefrin (untuk mencegah LAST) adalah...
+  - A. Tanpa epinefrin: ≤ 4,5 mg/kgBB (~300 mg); dengan epinefrin: ≤ 7,0 mg/kgBB (~500 mg).
+  - B. Tanpa epinefrin: ≤ 1,0 mg/kgBB (~70 mg); dengan epinefrin: ≤ 2,0 mg/kgBB (~140 mg).
+  - C. Tanpa epinefrin: ≤ 15 mg/kgBB (~1.000 mg); dengan epinefrin: ≤ 20 mg/kgBB (~1.400 mg).
+  - D. Tanpa epinefrin: ≤ 10 mg/kgBB (~700 mg); dengan epinefrin: ≤ 10 mg/kgBB (~700 mg).
+  - E. Tanpa epinefrin: ≤ 2,5 mg/kgBB (~175 mg); dengan epinefrin: ≤ 12 mg/kgBB (~840 mg).
+  - **Kunci Jawaban: A** — Dosis maksimum lidokain infiltrasi umumnya ≤ 4,5 mg/kgBB tanpa epinefrin dan ≤ 7,0 mg/kgBB dengan epinefrin.
 
-10. Penyembuhan luka di mana tepi luka bersih segera didekatkan dan dijahit dalam hitungan jam sejak cedera disebut penyembuhan secara:
-A. **Intensi primer (*primary intention*)**
-B. Intensi sekunder (*secondary intention*)
-C. Intensi kuartener
-D. Regenerasi tulang murni
-E. Nekrosis koagulatif
+9. **(Preklinik)** Selain perawatan luka, aspek penting yang wajib dievaluasi pada pasien luka robek traumatik di IGD adalah...
+  - A. Status golongan darah Rhesus dan kadar kolesterol total
+  - B. Status imunisasi tetanus pasien (untuk menentukan kebutuhan vaksin dan/atau TIG)
+  - C. Kadar hormon tiroid TSH dan FT4 bebas
+  - D. Kapasitas vital paksa melalui pemeriksaan spirometri
+  - E. Kadar elektrolit kalsium dan magnesium serum rutin
+  - **Kunci Jawaban: B** — Evaluasi status imunisasi tetanus dan karakteristik luka menentukan perlunya profilaksis vaksin tetanus dan/atau *tetanus immune globulin* (TIG).
 
-11. Seorang pria 35 tahun datang ke IGD 2 jam setelah **digigit anjing** pada punggung tangan kanan, meninggalkan luka tusuk dalam dan robekan ireguler. Sikap penutupan luka yang paling tepat adalah:
-A. Langsung menjahit rapat seluruh luka tusuk agar tampak rapi
-B. **Melakukan irigasi NaCl 0,9% masif, debridemen hati-hati, TIDAK menutup rapat secara primer (biarkan terbuka / *secondary* atau *delayed primary closure*) karena risiko infeksi polimikrobial tinggi, berikan antibiotik profilaksis (amoksisilin-klavulanat), serta evaluasi profilaksis rabies & tetanus**
-C. Hanya menempelkan plester kedap air tanpa dicuci
-D. Merendam tangan dalam alkohol murni selama 30 menit
-E. Memberikan kortikosteroid dosis tinggi tanpa antibiotik
+10. **(Preklinik)** Penyembuhan luka di mana tepi luka bersih segera didekatkan dan dijahit dalam beberapa jam setelah cedera disebut penyembuhan secara...
+  - A. *Primary intention* (intensi primer)
+  - B. *Secondary intention* (intensi sekunder)
+  - C. *Tertiary intention* (intensi tersier / *delayed primary*)
+  - D. Metaplasia epitelial
+  - E. Nekrosis likuefaktif
+  - **Kunci Jawaban: A** — Penutupan langsung tepi luka bersih segera setelah cedera merupakan penyembuhan *primary intention*.
 
-12. Seorang pasien datang dengan luka laserasi dalam di daerah punggung yang memiliki **tegangan kulit (*skin tension*) tinggi** dan tepi luka cenderung terlipat ke dalam. Teknik jahitan kulit dengan prinsip *"far-far, near-near"* yang sangat efektif mengatasi tegangan sekaligus menghasilkan eversi tepi luka maksimal adalah:
-A. **Jahitan matras vertikal (*vertical mattress suture* / Donati)**
-B. Jahitan *simple continuous* longgar
-C. Plester kertas (*steri-strip*) tunggal
-D. Lem jaringan (*tissue adhesive*) saja
-E. Jahitan *purse-string*
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-13. Tiga hari setelah penjahitan luka di lengan bawah, pasien kembali kontrol dengan keluhan luka makin nyeri berdenyut, bengkak, kemerahan meluas, hangat, dan keluar cairan nanah (pus) dari sela jahitan. Tindakan paling tepat adalah:
-A. Menambah jahitan baru agar nanah tidak keluar
-B. **Membuka/melepas jahitan di area yang terinfeksi agar pus dapat mengalir keluar (drainase), membersihkan/irigasi luka, mengambil kultur bila perlu, dan memberikan terapi antibiotik sesuai indikasi**
-C. Menutup rapat luka dengan salep tebal tanpa membuka jahitan
-D. Menyuruh pasien menunggu sampai hari ke-10 baru dibuka
-E. Menyuntikkan lidokain ulangan di atas pus
+11. **(Klinik)** Pria 35 tahun datang 2 jam setelah **digigit anjing** di punggung tangan kanan dengan luka tusuk dalam dan robekan tidak beraturan. Sikap penutupan luka yang paling tepat adalah...
+  - A. Menjahit rapat seluruh luka tusuk secara primer segera setelah anamnesis.
+  - B. Melakukan irigasi NaCl 0,9% melimpah, debridemen hati-hati, tidak menutup rapat secara primer (pertimbangkan *delayed closure*/sekunder), beri antibiotik profilaksis, dan evaluasi rabies/tetanus.
+  - C. Menutup luka dengan kasa kering tanpa irigasi maupun evaluasi profilaksis infeksi.
+  - D. Merendam tangan dalam alkohol 96% selama 20 menit lalu menutup rapat dengan *nilon* 3-0.
+  - E. Memberikan kortikosteroid oral dosis tinggi tanpa antibiotik profilaksis.
+  - **Kunci Jawaban: B** — Luka gigitan hewan memiliki risiko infeksi tinggi sehingga irigasi, debridemen, kehati-hatian pada penutupan primer, antibiotik profilaksis yang sesuai, serta profilaksis rabies/tetanus sangat penting.
 
-14. Sesaat setelah dilakukan infiltrasi anestesi lokal dosis besar (bupivakain/lidokain) tanpa aspirasi yang tepat, pasien tiba-tiba mengeluh **baal di sekitar mulut (*perioral numbness*), rasa logam di lidah, telinga berdenging (*tinnitus*), lalu mengalami kejang dan gangguan irama jantung**. Kondisi gawat darurat ini dan antidotum spesifiknya adalah:
-A. Reaksi vasovagal ringan — cukup baringkan dan beri teh manis
-B. ***Local Anesthetic Systemic Toxicity* (LAST)** — segera hentikan injeksi anestesi, amankan jalan napas/oksigenasi, atasi kejang (benzodiazepin), jalankan ACLS bila henti jantung, dan segera berikan **Emulsi Lipid Intravena 20% (*Intralipid* bolus 1,5 mL/kgBB dilanjutkan infus)**
-C. Hipertermia maligna — berikan dantrolen
-D. Syok septik — berikan seftriakson IV
-E. Hipoglikemia akut — berikan dekstrosa 40%
+12. **(Klinik)** Luka laserasi dalam di punggung dengan tegangan kulit cukup tinggi dan tepi cenderung terlipat ke dalam paling sesuai dijahit menggunakan teknik...
+  - A. *Vertical mattress suture* (*far-far, near-near*)
+  - B. *Simple continuous suture* renggang
+  - C. Plester strip kulit tunggal tanpa jahitan
+  - D. Lem jaringan topikal saja
+  - E. *Purse-string suture* melingkar
+  - **Kunci Jawaban: A** — ***Vertical mattress suture*** membantu mengatasi tegangan sekaligus menghasilkan eversi tepi luka yang baik.
 
-15. Saat melakukan **penutupan luka berlapis (*layered closure*)** pada laserasi wajah yang dalam hingga menembus lapisan lemak subkutan/dermis dalam, mengapa penjahitan lapisan dermis dalam menggunakan benang *absorbable* (seperti Vicryl/Poliglecaprone dengan simpul terbenam / *buried dermal suture*) sangat menentukan hasil kosmetik jangka panjang?
-A. Karena membuat luka tidak perlu dicuci
-B. **Karena menghilangkan ruang mati (*dead space*) dan menanggung seluruh tegangan luka di lapisan dalam sehingga jahitan kulit superfisial bebas tegangan dan bekas luka jauh lebih halus**
-C. Karena benang *absorbable* otomatis menghentikan perdarahan arteri besar
-D. Karena jahitan kulit luar menjadi tidak perlu dilepas
-E. Karena mempercepat pertumbuhan rambut di atas luka
+13. **(Klinik)** Tiga hari pasca-penjahitan luka di lengan bawah, luka tampak makin nyeri, bengkak, kemerahan meluas, hangat, dan keluar pus dari sela jahitan. Tindakan yang paling tepat adalah...
+  - A. Menambahkan jahitan baru di atas area yang bengkak agar pus tertahan di dalam.
+  - B. Melepas jahitan pada area terinfeksi agar pus terdrainase, melakukan irigasi/pembersihan luka, serta memberikan antibiotik sesuai indikasi.
+  - C. Menutup rapat luka dengan salep tebal dan menunggu hingga hari ke-10 untuk membuka jahitan.
+  - D. Menginjeksikan anestesi lokal berulang ke dalam jaringan yang mengandung pus.
+  - E. Membalut luka dengan tekanan sangat ketat untuk menghentikan keluarnya cairan.
+  - **Kunci Jawaban: B** — Infeksi luka dengan pus memerlukan drainase/pembukaan jahitan di bagian yang terinfeksi, pembersihan luka, dan terapi antibiotik yang tepat.
 
-**Kunci Jawaban:**
-1. B
-2. B
-3. A
-4. B
-5. C
-6. A
-7. B
-8. A
-9. B
-10. A
-11. B
-12. A
-13. B
-14. B
-15. B
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Sesaat setelah infiltrasi anestesi lokal dosis besar tanpa aspirasi yang adekuat, pasien mengeluh baal perioral, rasa logam, tinitus, lalu kejang dan gangguan irama jantung. Diagnosis dan terapi spesifik utamanya adalah...
+  - A. Reaksi vasovagal ringan — posisi supinasi dan pemberian cairan oral.
+  - B. *Local Anesthetic Systemic Toxicity* (LAST) — hentikan anestesi, amankan jalan napas/atasi kejang/ACLS, dan berikan emulsi lipid 20% IV (*intralipid*).
+  - C. Hipertermia maligna — pemberian dantrolen sodium intravena.
+  - D. Syok septik — pemberian antibiotik spektrum luas dan cairan kristaloid.
+  - E. Hipoglikemia akut — pemberian dekstrosa 40% intravena.
+  - **Kunci Jawaban: B** — Gejala SSP (baal perioral, rasa logam, tinitus, kejang) diikuti kardiotoksisitas/aritmia khas untuk **LAST**, dengan **emulsi lipid 20% IV** sebagai antidotum spesifik di samping resusitasi suportif/ACLS.
+
+15. **(PPDS)** Pada *layered closure* laserasi dalam di wajah, apa keuntungan utama menjahit lapisan dermis dalam menggunakan benang *absorbable* (*buried dermal suture*) sebelum menutup kulit superfisial?
+  - A. Menghilangkan kebutuhan untuk melakukan irigasi atau debridemen luka.
+  - B. Mengurangi *dead space* dan menahan tegangan mekanis di lapisan dalam sehingga jahitan kulit superfisial bebas tegangan dan parut lebih halus.
+  - C. Menggantikan fungsi hemostasis pada pembuluh darah arteri berukuran besar.
+  - D. Membuat jahitan epidermis tidak perlu dilepas setelah penyembuhan.
+  - E. Mempercepat regenerasi folikel rambut di atas garis luka.
+  - **Kunci Jawaban: B** — Penjahitan dermis dalam (*buried dermal suture*) mengurangi ruang mati dan menanggung tegangan luka sehingga penutupan kulit superfisial lebih tenang dan hasil kosmetiknya lebih baik.
+
+## Referensi
+
+[^1]: Panduan Keterampilan Klinis Bedah Minor & Prinsip Penanganan Luka.

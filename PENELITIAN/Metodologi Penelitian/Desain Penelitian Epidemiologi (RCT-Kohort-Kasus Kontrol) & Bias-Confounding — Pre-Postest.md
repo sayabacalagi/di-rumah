@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Desain St
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Desain penelitian observasional yang **PALING EFISIEN dan CEPAT** untuk meneliti faktor risiko **Penyakit yang SANGAT LANGKA** (mis. Mesotelioma Pleura atau Sindrom Reye) beserta ukuran asosiasinya adalah...
-  - A. **Studi Kasus–Kontrol (*Case-Control Study*)** — mulai dari kelompok sakit (Kasus) vs sehat (Kontrol) lalu melacak paparan ke belakang → ukuran asosiasi: ***Odds Ratio* (OR = $ad/bc$)**!
-  - B. Studi Kohort Prospektif 20 tahun; Relative Risk
-  - C. Studi Potong Lintang; Prevalensi
-  - D. Uji Klinis Acak (RCT); NNT
-  - E. Studi Ekologi
-  - **Kunci Jawaban: A** — Penyakit langka / masa laten panjang = **Kasus-Kontrol (OR)**; Paparan langka = **Kohort (RR)**!
+1. **(Preklinik)** Desain penelitian observasional yang paling efisien untuk meneliti faktor risiko penyakit yang sangat langka (misalnya mesotelioma pleura atau sindrom Reye) beserta ukuran asosiasinya adalah...
+  - A. Studi kohort prospektif dengan ukuran asosiasi *Relative Risk* (RR)
+  - B. Studi potong lintang (*cross-sectional*) dengan ukuran asosiasi *Prevalence Ratio*
+  - C. Uji klinis acak (RCT) dengan ukuran asosiasi *Number Needed to Treat* (NNT)
+  - D. Studi kasus–kontrol (*case-control*) dengan ukuran asosiasi *Odds Ratio* (OR)
+  - E. Studi ekologi berbasis populasi dengan ukuran asosiasi koefisien korelasi
+  - **Kunci Jawaban: D** — Penyakit langka atau bermasa laten panjang paling efisien diteliti dengan desain kasus–kontrol (dimulai dari status penyakit, melacak paparan ke belakang) dengan ukuran asosiasi *Odds Ratio* ($ad/bc$).
 
-2. **(Preklinik)** Perbedaan mendasar arah pengamatan dan ukuran asosiasi antara **Studi Kohort** dan **Studi Potong Lintang (*Cross-Sectional*)** adalah...
-  - A. Potong lintang mengukur Insidens; Kohort hanya Prevalensi
-  - B. **Studi Kohort**: membagi kelompok berdasarkan **PAPARAN** lalu mengikuti ke depan → mengukur **INSIDENS & *Relative Risk* (RR)**; **Studi Potong Lintang**: mengukur paparan & penyakit **BERSAMAAN di satu waktu (*snapshot*)** → hanya mengukur **PREVALENSI** (tidak bisa memastikan mana sebab & mana akibat!)!
-  - C. Keduanya memberikan intervensi obat
-  - D. Potong lintang memakai *Odds Ratio* untuk insidens
-  - E. Kohort tidak bisa menilai beberapa luaran sekaligus
-  - **Kunci Jawaban: B** — Kohort = Insidens & **RR**; Potong Lintang = **Prevalensi** (*snapshot*); Kasus-Kontrol = **OR**!
+2. **(Preklinik)** Bagaimana perbedaan mendasar arah pengamatan dan ukuran frekuensi/asosiasi antara Studi Kohort dan Studi Potong Lintang (*Cross-Sectional*)?
+  - A. Studi kohort mengukur prevalensi pada satu titik waktu, sedangkan studi potong lintang mengikuti subjek ke depan untuk menghitung insidens.
+  - B. Studi kohort mengelompokkan subjek berdasarkan paparan lalu mengikuti ke depan (insidens & RR), sedangkan potong lintang mengukur paparan dan penyakit bersamaan (prevalensi).
+  - C. Studi kohort selalu memberikan intervensi obat secara acak, sedangkan studi potong lintang hanya meneliti pasien yang sudah sakit di rumah sakit.
+  - D. Studi kohort hanya dapat menilai satu luaran penyakit tunggal, sedangkan studi potong lintang mampu memastikan urutan waktu sebab-akibat.
+  - E. Studi kohort dan potong lintang sama-sama menghitung *Odds Ratio* sebagai ukuran asosiasi utama tanpa dapat menghitung risiko relatif.
+  - **Kunci Jawaban: B** — Kohort mengukur insidens dan *Relative Risk* (RR) secara longitudinal; potong lintang (*snapshot*) hanya mengukur prevalensi dan tidak dapat memastikan temporalitas sebab-akibat.
 
-3. **(Preklinik)** Definisi **Faktor Perancu (*Confounder*)** dalam penelitian epidemiologi (contoh klasik: **Kopi tampak berhubungan dengan Kanker Paru**, padahal peminum kopi berat lebih sering **MEROKOK!**) beserta 3 cara mengendalikannya adalah...
-  - A. Kesalahan alat timbang
-  - B. Ketidakjujuran pasien mengingat masa lalu
-  - C. **Variabel ketiga yang berhubungan dengan PAPARAN SEKALIGUS menjadi faktor risiko PENYAKIT (namun BUKAN jalur perantara kausal!)** → dikendalikan saat desain dengan **Randomisasi (paling kuat!), Restriksi, atau *Matching***, dan saat analisis dengan **Stratifikasi (Mantel-Haenszel) atau Regresi Multivariat**!
-  - D. Pasien berubah perilaku karena tahu sedang diteliti
-  - E. Perubahan waktu diagnosis dini skrining
-  - **Kunci Jawaban: C** — Randomisasi pada RCT secara unik mengendalikan baik *confounder* yang **diketahui MAUPUN yang tidak diketahui**!
+3. **(Preklinik)** Definisi faktor perancu (*confounder*) dalam epidemiologi beserta strategi pengendaliannya pada tahap desain dan tahap analisis yang paling tepat adalah...
+  - A. Kesalahan sistematis akibat kalibrasi alat ukur tidak tepat; dikendalikan dengan kalibrasi ulang dan *double-blinding*.
+  - B. Perbedaan ketajaman ingatan antara kelompok sakit dan sehat; dikendalikan dengan menggunakan rekam medis objektif.
+  - C. Perubahan perilaku subjek karena menyadari dirinya diamati; dikendalikan dengan pengamatan tersamar jangka panjang.
+  - D. Variabel perantara yang berada di dalam jalur kausal utama; dikendalikan dengan mengeluarkan variabel dari analisis akhir.
+  - E. Variabel ketiga yang terkait paparan sekaligus menjadi faktor risiko penyakit (bukan jalur kausal); dikendalikan dengan randomisasi, restriksi, *matching*, stratifikasi, atau regresi multivariat.
+  - **Kunci Jawaban: E** — *Confounder* berasosiasi dengan paparan dan penyakit secara independen (bukan mediator kausal); dikendalikan via randomisasi/restriksi/*matching* (desain) atau stratifikasi/regresi multivariat (analisis).
 
-4. **(Preklinik)** Jenis bias klasik pada **Studi Skrining Kanker** di mana pasien yang diskrining tampak 'hidup lebih lama sejak diagnosis' (mis. 7 th vs 4 th) **BUKAN karena kematiannya tertunda, melainkan semata-mata karena diagnosisnya dimajukan lebih awal 3 tahun** disebut...
-  - A. *Recall Bias*
-  - B. *Berkson's Bias*
-  - C. *Hawthorne Effect*
-  - D. ***Lead-Time Bias*** (sedangkan ***Length-Time Bias*** adalah skrining lebih mudah menangkap tumor tumbuh lambat yang prognosisnya memang lebih baik!)!
-  - E. *Attrition Bias*
-  - **Kunci Jawaban: D** — *Lead-time bias* = diagnosis maju lebih awal tanpa memperpanjang usia kematian sejati!
+4. **(Preklinik)** Pada studi skrining kanker, pasien yang diskrining tampak memiliki durasi hidup sejak diagnosis lebih panjang (7 tahun vs 4 tahun) bukan karena kematiannya tertunda, melainkan karena diagnosisnya dimajukan 3 tahun lebih awal. Fenomena ini disebut...
+  - A. *Recall bias*
+  - B. *Berkson's bias*
+  - C. *Lead-time bias*
+  - D. *Length-time bias*
+  - E. *Attrition bias*
+  - **Kunci Jawaban: C** — *Lead-time bias* terjadi saat deteksi dini memajukan waktu diagnosis tanpa mengubah waktu kematian sejati; *length-time bias* terjadi karena skrining lebih banyak menangkap tumor berprogresi lambat.
 
-5. **(Preklinik)** Jenis bias yang paling rentan terjadi pada **Studi Kasus–Kontrol (*Case-Control*)** — di mana ibu yang melahirkan bayi cacat jauh lebih kuat mengingat setiap obat yang pernah diminum saat hamil dibandingkan ibu dengan bayi sehat — disebut...
-  - A. *Lead-Time Bias*
-  - B. *Healthy Worker Effect*
-  - C. *Berkson's Bias*
-  - D. *Observer Bias*
-  - E. ***Recall Bias* (Bias Ingatan)**!
-  - **Kunci Jawaban: E** — *Recall bias* adalah kelemahan klasik studi retrospektif Kasus-Kontrol.
+5. **(Preklinik)** Kelemahan klasik studi kasus–kontrol di mana ibu yang melahirkan bayi dengan kelainan kongenital lebih tajam mengingat riwayat konsumsi obat selama hamil dibandingkan ibu dengan bayi sehat disebut...
+  - A. *Recall bias* (bias ingatan)
+  - B. *Observer bias* (bias pengamat)
+  - C. *Healthy worker effect*
+  - D. *Berkson's bias*
+  - E. *Lead-time bias*
+  - **Kunci Jawaban: A** — *Recall bias* merupakan jenis bias informasi yang paling sering muncul pada studi retrospektif kasus–kontrol.
 
-6. **(Preklinik)** Efek perubahan perilaku subjek penelitian (mis. dokter/perawat tiba-tiba jauh lebih rajin mencuci tangan 100% hanya karena sadar sedang diamati oleh peneliti!) disebut...
-  - A. *Pygmalion Effect*
-  - B. ***Hawthorne Effect***!
-  - C. *Placebo Effect*
-  - D. *Berkson's Bias*
-  - E. *Selection Bias*
-  - **Kunci Jawaban: B** — *Hawthorne effect* = subjek mengubah perilaku karena tahu dirinya sedang diobservasi.
+6. **(Preklinik)** Perubahan perilaku subjek penelitian—misalnya kepatuhan cuci tangan tenaga kesehatan tiba-tiba meningkat drastis hanya karena sadar sedang diamati peneliti—dikenal sebagai...
+  - A. *Placebo effect*
+  - B. *Pygmalion effect*
+  - C. *Berkson's bias*
+  - D. *Neyman bias*
+  - E. *Hawthorne effect*
+  - **Kunci Jawaban: E** — *Hawthorne effect* adalah perubahan perilaku subjek sebagai respons karena mengetahui dirinya sedang diobservasi.
 
-7. **(Preklinik)** Bias seleksi klasik yang terjadi apabila studi Kasus–Kontrol mengambil sampel kasus dan kontrol **HANYA dari pasien rawat inap Rumah Sakit** (karena pasien RS memiliki probabilitas dirawat lebih tinggi bila punya 2 penyakit sekaligus, menciptakan hubungan palsu!) disebut...
-  - A. ***Berkson's Bias***
-  - B. *Healthy Worker Effect*
-  - C. *Recall Bias*
-  - D. *Lead-Time Bias*
-  - E. *Neyman Bias*
-  - **Kunci Jawaban: A** — *Berkson's bias* adalah bias seleksi khas studi berbasis rumah sakit (*hospital-based*).
+7. **(Preklinik)** Bias seleksi yang timbul apabila studi kasus–kontrol mengambil seluruh kasus dan kontrol hanya dari pasien rawat inap rumah sakit (karena pasien dengan dua kondisi sekaligus lebih mungkin dirawat, sehingga memunculkan asosiasi palsu) disebut...
+  - A. *Healthy worker effect*
+  - B. *Recall bias*
+  - C. *Berkson's bias*
+  - D. *Lead-time bias*
+  - E. *Attrition bias*
+  - **Kunci Jawaban: C** — *Berkson's bias* adalah bias seleksi klasik pada studi berbasis rumah sakit (*hospital-based case-control*).
 
-8. **(Preklinik)** Dalam sebuah Studi Kasus–Kontrol mengenai hubungan merokok dan Kanker Paru: dari 100 pasien Kanker Paru, **80 merokok (a) & 20 tidak (c)**; dari 100 kontrol sehat, **40 merokok (b) & 60 tidak (d)**. Berapakah ***Odds Ratio* (OR)**-nya?
-  - A. OR = 2,0
-  - B. OR = 4,0
-  - C. **OR = $\frac{a \times d}{b \times c} = \frac{80 \times 60}{40 \times 20} = \frac{4800}{800} = 6,0$**!
-  - D. OR = 0,5
+8. **(Preklinik)** Pada studi kasus–kontrol hubungan merokok dengan kanker paru: dari 100 kasus, 80 merokok (a) dan 20 tidak merokok (c); dari 100 kontrol sehat, 40 merokok (b) dan 60 tidak merokok (d). Berapakah nilai *Odds Ratio* (OR)-nya?
+  - A. OR = 6,0
+  - B. OR = 2,0
+  - C. OR = 4,0
+  - D. OR = 3,0
   - E. OR = 12,0
-  - **Kunci Jawaban: C** — Rumus OR = $(a \times d) / (b \times c)$ (di sini $80 \times 60 / [40 \times 20] = 6,0$)!
+  - **Kunci Jawaban: A** — $	ext{OR} = (a 	imes d)/(b 	imes c) = (80 	imes 60)/(40 	imes 20) = 4800/800 = 6{,}0$.
 
-9. **(Preklinik)** Mengapa **Uji Klinis Acak (*Randomized Controlled Trial* / RCT)** menggunakan ***Double-Blinding*** (baik pasien maupun peneliti/penilai luaran tidak tahu siapa mendapat obat aktif vs plasebo)?
-  - A. Untuk mencegah *confounding* baseline
-  - B. Untuk meningkatkan *drop-out*
-  - C. Untuk menaikkan prevalensi
-  - D. **Untuk mencegah Bias Pengukuran / Bias Penilai (*Observer/Measurement Bias*) dan *Performance Bias* (efek plasebo/perlakuan berbeda)!**
-  - E. Untuk menggantikan randomisasi
-  - **Kunci Jawaban: D** — Randomisasi cegah *Selection Bias & Confounding*; *Blinding* cegah *Performance & Measurement Bias*!
+9. **(Preklinik)** Apa tujuan utama penerapan *double-blinding* (baik subjek maupun peneliti/penilai luaran tidak mengetahui alokasi obat aktif vs plasebo) dalam sebuah RCT?
+  - A. Menyeimbangkan faktor perancu yang diketahui maupun tidak diketahui pada awal penelitian.
+  - B. Mengurangi angka *loss to follow-up* pada kelompok kontrol selama periode penelitian panjang.
+  - C. Meningkatkan prevalensi luaran penyakit agar kebutuhan besar sampel menjadi lebih kecil.
+  - D. Mencegah bias pengukuran (*measurement/observer bias*) dan bias perlakuan (*performance bias*).
+  - E. Menggantikan proses pengacakan sehingga rekrutmen pasien dapat dilakukan secara berurutan.
+  - **Kunci Jawaban: D** — Randomisasi mengendalikan *selection bias* dan *confounding*, sedangkan *blinding* mencegah *performance bias* dan *measurement/observer bias*.
 
-10. **(Preklinik)** Desain **Uji Klinis *Crossover*** (di mana setiap subjek menerima Obat A dulu, lalu jeda ***Washout Period***, lalu berganti menerima Obat B — sehingga setiap pasien menjadi kontrol bagi dirinya sendiri!) paling cocok untuk penyakit...
-  - A. Penyakit akut yang sembuh total dalam 3 hari (mis. Apendisitis)
-  - B. Penyakit yang langsung fatal (kematian)
-  - C. Vaksinasi sekali seumur hidup
-  - D. Operasi amputasi
-  - E. **Penyakit kronis stabil berulang** (mis. Hipertensi stabil, Migrain, Asma stabil, Nyeri Kronis) — dengan syarat ada ***Washout Period*** cukup agar tidak terjadi ***Carry-Over Effect***!
-  - **Kunci Jawaban: E** — Desain *Crossover* sangat efisien (butuh sampel lebih kecil), namun hanya untuk penyakit kronis stabil & wajib *washout period*!
+10. **(Preklinik)** Desain uji klinis *crossover*—di mana setiap peserta menerima terapi A, melewati *washout period*, lalu beralih ke terapi B—paling sesuai digunakan untuk meneliti kondisi...
+  - A. Penyakit infeksi bedah akut yang sembuh total dalam beberapa hari (misalnya apendisitis akut)
+  - B. Penyakit kronis stabil dengan gejala berulang (misalnya hipertensi stabil, migrain, atau asma stabil)
+  - C. Penyakit berprognosis fatal cepat dengan luaran primer berupa kematian mendadak
+  - D. Intervensi vaksinasi dosis tunggal yang memberikan kekebalan permanen seumur hidup
+  - E. Prosedur pembedahan definitif seperti amputasi atau reseksi tumor padat
+  - **Kunci Jawaban: B** — Desain *crossover* membutuhkan kondisi kronis stabil yang reversibel serta *washout period* memadai untuk mencegah *carry-over effect*.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Peneliti ingin meneliti apakah paparan radiasi nuklir di sebuah pabrik (paparan sangat langka!) meningkatkan kejadian berbagai jenis kanker selama 15 tahun ke depan. Desain studi observasional **PALING TEPAT** adalah...
-  - A. Studi Kasus–Kontrol
-  - B. **Studi Kohort (Prospektif / Retrospektif)** — karena **Kohort paling unggul untuk PAPARAN LANGKA** dan dapat mengamati **beberapa luaran penyakit sekaligus**!
-  - C. Studi Potong Lintang
-  - D. RCT memberikan radiasi nuklir pada manusia (TIDAK ETIS!)
-  - E. Laporan kasus
-  - **Kunci Jawaban: B** — Paparan langka + banyak luaran = **Studi Kohort**!
+11. **(Klinik)** Seorang peneliti ingin mengetahui apakah pajanan radiasi nuklir di sebuah pabrik (paparan sangat langka) meningkatkan risiko berbagai jenis keganasan selama 15 tahun ke depan. Desain studi yang paling tepat dan etis adalah...
+  - A. Uji klinis acak (RCT) dengan membagi pekerja ke kelompok paparan radiasi dan kontrol.
+  - B. Studi kasus–kontrol berbasis satu rumah sakit untuk satu jenis keganasan tunggal.
+  - C. Studi potong lintang untuk mengukur prevalensi kanker pada satu hari pemeriksaan.
+  - D. Serial kasus deskriptif terhadap pekerja yang datang berobat ke poli onkologi.
+  - E. Studi kohort (prospektif atau retrospektif) karena unggul untuk paparan langka dan banyak luaran.
+  - **Kunci Jawaban: E** — Studi kohort adalah pilihan terbaik untuk meneliti paparan langka dan dapat mengamati berbagai luaran penyakit sekaligus secara etis.
 
-12. **(Klinik)** Sebuah studi menemukan korelasi kuat bahwa orang yang sering membawa korek api di saku berisiko 5× lebih tinggi terkena Kanker Paru. Setelah dilakukan analisis stratifikasi menurut status merokok, hubungan korek api dan Kanker Paru lenyap total (RR = 1,0). Dalam epidemiologi, status merokok di sini berperan sebagai...
-  - A. **Faktor Perancu (*Confounder*)** (berhubungan dengan membawa korek api sekaligus penyebab Kanker Paru)!
-  - B. *Effect Modifier* sejati
-  - C. *Recall Bias*
-  - D. *Lead-Time Bias*
-  - E. *Berkson's Bias*
-  - **Kunci Jawaban: A** — Korek api → Kanker Paru adalah contoh buku teks klasik ***Confounding*** oleh Merokok!
+12. **(Klinik)** Sebuah studi menemukan bahwa orang yang membawa korek api di saku berisiko 5× lebih tinggi terkena kanker paru. Setelah analisis distratifikasi menurut status merokok, hubungan membawa korek api dengan kanker paru hilang sepenuhnya (RR = 1,0 di tiap strata). Status merokok berperan sebagai...
+  - A. Faktor perancu (*confounder*)
+  - B. Pemodifikasi efek (*effect modifier*)
+  - C. Bias ingatan (*recall bias*)
+  - D. Bias waktu tunggu (*lead-time bias*)
+  - E. Bias seleksi rumah sakit (*Berkson's bias*)
+  - **Kunci Jawaban: A** — Status merokok berhubungan dengan membawa korek api sekaligus menjadi penyebab kanker paru; ketika dikontrol melalui stratifikasi, asosiasi palsu langsung lenyap.
 
-13. **(Klinik)** Dalam studi Kohort 5 tahun: dari **200 perokok**, **40 orang** menderita PPOK (insidens 20%); dari **200 bukan perokok**, **10 orang** menderita PPOK (insidens 5%). Berapakah ***Relative Risk* (RR)** dan ***Attributable Risk* (AR)**-nya?
-  - A. RR = 2,0; AR = 5%
-  - B. RR = 8,0; AR = 25%
-  - C. RR = 0,25; AR = 10%
-  - D. **RR = $20\% / 5\% = 4,0$**; **AR (*Risk Difference*) = $20\% - 5\% = 15\%$**!
-  - E. RR = 4,0; AR = 20%
-  - **Kunci Jawaban: D** — RR = Insidens Terpapar / Insidens Tidak Terpapar ($0,20 / 0,05 = 4,0$); AR = $0,20 - 0,05 = 0,15$ (15%)!
+13. **(Klinik)** Dalam studi kohort 5 tahun, dari 200 perokok terdapat 40 orang yang menderita PPOK (insidens 20%), sedangkan dari 200 bukan perokok terdapat 10 orang yang menderita PPOK (insidens 5%). Berapakah *Relative Risk* (RR) dan *Attributable Risk* (AR)-nya?
+  - A. RR = 2,0 dan AR = 5%
+  - B. RR = 4,0 dan AR = 20%
+  - C. RR = 4,0 dan AR = 15%
+  - D. RR = 0,25 dan AR = 15%
+  - E. RR = 8,0 dan AR = 25%
+  - **Kunci Jawaban: C** — $	ext{RR} = 20\% / 5\% = 4{,}0$; $	ext{AR (Risk Difference)} = 20\% - 5\% = 15\%$.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Perbedaan paling fundamental antara ***Confounding*** (bias yang harus dihilangkan!) dan ***Effect Modification* (Interaksi)** pada analisis stratifikasi epidemiologi adalah...
-  - A. Keduanya adalah bias yang harus dibuang
-  - B. Pada *Effect Modification*, RR di kedua strata sama persis
-  - C. **Pada *Confounding***: RR kasar berbeda dari RR strata, namun **RR di setiap strata bernilai SAMA/SERAGAM** (perlu dikoreksi!); **Pada *Effect Modification***: **RR berbeda nyata di antara strata** (mis. obat sangat efektif pada mutasi *EGFR+* [RR 0,3] tapi tidak efek pada *EGFR-* [RR 1,0]!) — **ini adalah fenomena BIOLOGIS NYATA yang harus DILAPORKAN TERPISAH, BUKAN dihilangkan!**
-  - D. *Effect modification* hanya terjadi pada *Recall bias*
-  - E. Keduanya dihilangkan dengan *Matching*
-  - **Kunci Jawaban: C** — *Confounding* = gangguan yang dibersihkan; *Effect Modification* = temuan biologis nyata yang dilaporkan terpisah per strata!
+14. **(PPDS)** Bagaimana perbedaan mendasar antara *Confounding* dan *Effect Modification* (interaksi) saat melihat hasil analisis stratifikasi epidemiologi?
+  - A. Keduanya merupakan jenis bias metodologis yang wajib dihilangkan menggunakan *matching* atau regresi multivariat.
+  - B. Pada *confounding*, RR antar-strata seragam tetapi berbeda dari RR kasar (perlu dikoreksi); pada *effect modification*, RR berbeda nyata antar-strata dan dilaporkan terpisah.
+  - C. Pada *effect modification*, RR di semua strata bernilai sama persis dengan RR kasar, sedangkan pada *confounding* RR antar-strata saling bertolak belakang.
+  - D. *Confounding* merupakan fenomena biologis nyata yang harus dilaporkan per subgrup, sedangkan *effect modification* adalah kesalahan acak sampel kecil.
+  - E. *Effect modification* hanya dapat dideteksi pada studi kasus–kontrol, sedangkan *confounding* hanya terjadi pada uji klinis acak.
+  - **Kunci Jawaban: B** — *Confounding* adalah gangguan yang dikoreksi (RR antar-strata sama, berbeda dari RR kasar), sedangkan *effect modification* adalah interaksi biologis nyata (mis. terapi efektif pada EGFR+ tapi tidak pada EGFR−) yang dilaporkan terpisah.
 
-15. **(PPDS)** Apa yang dimaksud dengan ***Ecological Fallacy* (Kesesatan Ekologi)** pada Studi Ekologi (mis. menemukan negara dengan konsumsi cokelat per kapita tertinggi memiliki pemenang Nobel terbanyak!)?
-  - A. Kesalahan menghitung *Odds Ratio*
-  - B. Bias ingatan pada lansia
-  - C. Kesalahan memilih *p-value*
-  - D. Efek plasebo pada RCT
-  - E. **Menarik kesimpulan pada tingkat INDIVIDU berdasarkan data agregat tingkat POPULASI/NEGARA** (padahal belum tentu individu pemenang Nobel yang paling banyak makan cokelat!)
-  - **Kunci Jawaban: E** — *Ecological fallacy* adalah keterbatasan utama Studi Ekologi.
+15. **(PPDS)** Apa yang dimaksud dengan *Ecological Fallacy* (kesesatan ekologi), misalnya menyimpulkan seseorang akan lebih cerdas jika makan cokelat hanya karena negara dengan konsumsi cokelat tertinggi punya pemenang Nobel terbanyak?
+  - A. Kesalahan menghitung *Odds Ratio* pada penyakit dengan prevalensi tinggi di populasi.
+  - B. Bias yang muncul karena kelompok kasus lebih mengingat paparan makanan dibandingkan kontrol.
+  - C. Kesalahan interpretasi kemaknaan statistik akibat melakukan terlalu banyak uji hipotesis sekaligus.
+  - D. Menarik kesimpulan kausal pada tingkat individu semata-mata berdasarkan data agregat tingkat populasi atau negara.
+  - E. Pergeseran angka kesintasan kanker akibat deteksi dini tanpa memperpanjang usia kematian sejati.
+  - **Kunci Jawaban: D** — *Ecological fallacy* adalah kesalahan menyimpulkan hubungan di tingkat individu berdasarkan data rata-rata/agregat kelompok atau negara.
 
 ## Referensi
 

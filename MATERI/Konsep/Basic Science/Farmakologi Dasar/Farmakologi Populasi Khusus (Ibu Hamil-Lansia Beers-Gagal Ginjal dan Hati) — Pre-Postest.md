@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Obat Tera
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Pasangan **Obat Teratogenik Kehamilan** dan **Cacat Bawaan Janin Khasnya** yang paling tepat untuk **(1) ACEi/ARB**, **(2) Asam Valproat**, **(3) Litium**, dan **(4) Tetrasiklin/Doksisiklin** secara berturut-turut adalah...
-  - A. **(1) ACEi/ARB**: **Disgenesis Ginjal Janin & Oligohidramnion**; **(2) Valproat**: **Defek Tabung Saraf (Spina Bifida)**; **(3) Litium**: **Anomali Ebstein**; **(4) Tetrasiklin**: **Pewarnaan Gigi permanen & hambatan pertumbuhan tulang**!
-  - B. ACEi: *Fokomelia*; Valproat: tuli; Litium: katarak
-  - C. Tetrasiklin: Anomali Ebstein; Litium: Spina Bifida
-  - D. Keempat obat tersebut 100% aman di semua trimester
-  - E. Warfarin aman di Trimester I
-  - **Kunci Jawaban: A** — Untuk antihipertensi ibu hamil pilih **Labetalol, Nifedipin, atau Metildopa**; untuk antikoagulan pilih **LMWH (Enoksaparin)**; untuk epilepsi pilih **Levetirasetam/Lamotrigin**!
+1. **(Preklinik)** Pasangan obat teratogenik kehamilan dan kelainan kongenital khasnya yang paling tepat untuk ACEi/ARB, asam valproat, litium, dan tetrasiklin secara berturut-turut adalah...
+  - A. Fokomelia; anomali Ebstein; disgenesis ginjal janin; serta tuli sensorineural kongenital.
+  - B. Disgenesis ginjal janin; defek tabung saraf (spina bifida); anomali Ebstein; serta pewarnaan gigi permanen.
+  - C. Defek tabung saraf; disgenesis ginjal janin; pewarnaan gigi permanen; serta anomali Ebstein.
+  - D. Hipoplasia nasal; katarak kongenital; penutupan dini duktus arteriosus; serta displasia tulang rawan.
+  - E. Anomali Ebstein; pewarnaan gigi permanen; defek tabung saraf; serta sindrom bayi abu-abu.
+  - **Kunci Jawaban: B** — ACEi/ARB memicu disgenesis ginjal & oligohidramnion; valproat memicu spina bifida; litium memicu anomali Ebstein; tetrasiklin memicu pewarnaan gigi & hambatan tulang.
 
-2. **(Preklinik)** Lima kelas obat utama dalam **Kriteria Beers (AGS 2023)** yang **HARUS DIHINDARI pada Lansia (≥ 65 tahun)** karena risiko tinggi **Delirium, Jatuh/Fraktur Panggul, Hipoglikemia Berat, & Perdarahan GI** adalah...
-  - A. Parasetamol, Amlodipin, dan Vitamin D
-  - B. **(1) Antihistamin Gen-1 & Antikolinergik kuat (Difenhidramin/CTM, Amitriptilin), (2) Benzodiazepin & Zolpidem, (3) Sulfonilurea kerja panjang (Glibenklamid), (4) NSAID kronis, dan (5) Antipsikotik rutin untuk agitasi Demensia!**
-  - C. Statin, Metformin, dan Aspirin pada PJK
-  - D. Vaksin Influenza dan PCV20
-  - E. Levotiroksin pada Hipotiroidisme
-  - **Kunci Jawaban: B** — Selalu lakukan **Deprescribing** (evaluasi & hentikan obat Beers tak perlu!) pada lansia polifarmasi!
+2. **(Preklinik)** Kelompok obat manakah yang masuk dalam Kriteria Beers (AGS 2023) dan harus dihindari rutin pada lansia (≥ 65 tahun) karena risiko delirium, jatuh, hipoglikemia berat, dan perdarahan GI?
+  - A. Parasetamol, amlodipin, kalsium karbonat, vitamin D, dan atorvastatin
+  - B. Metformin, ramipril, bisoprolol, furosemid dosis rendah, dan levotiroksin
+  - C. Pantoprazol jangka pendek, cetirizin, losartan, gliklazid, dan klopidogrel
+  - D. Difenhidramin, diazepam, glibenklamid, NSAID kronis, dan antipsikotik rutin demensia
+  - E. Salbutamol inhalasi, budesonid inhalasi, aspirin dosis rendah PJK, dan apiksaban
+  - **Kunci Jawaban: D** — Antihistamin generasi 1/antikolinergik kuat, benzodiazepin, sulfonilurea kerja panjang (glibenklamid), NSAID kronis, dan antipsikotik rutin pada demensia termasuk daftar utama Kriteria Beers.
 
-3. **(Preklinik)** Mengapa **NSAID (Ibuprofen, Ketorolak, Naproksen, Indometasin)** **DIKONTRAINDIKASIKAN pada Kehamilan Trimester Ketiga (≥ 20–30 minggu)**?
-  - A. Karena menyebabkan Spina Bifida
-  - B. Karena menyebabkan Anomali Ebstein
-  - C. **Karena penghambatan Prostaglandin menyebabkan PENUTUPAN DINI *Duktus Arteriosus* Janin (memicu Hipertensi Pulmonal PPHN fatal!) serta Disfungsi Ginjal Janin & Oligohidramnion** (FDA memperingatkan hindari NSAID sejak **≥ 20 minggu**!)!
-  - D. Karena menyebabkan *Fokomelia*
-  - E. Karena menyebabkan tuli janin
-  - **Kunci Jawaban: C** — Analgesik/antipiretik teraman sepanjang kehamilan adalah **Parasetamol (Asetaminofen)**!
+3. **(Preklinik)** Mengapa NSAID (ibuprofen, ketorolak, naproksen, indometasin) dikontraindikasikan pada kehamilan usia ≥ 20–30 minggu hingga trimester ketiga?
+  - A. Penghambatan prostaglandin memicu penutupan dini duktus arteriosus janin (PPHN) serta disfungsi ginjal janin dan oligohidramnion.
+  - B. Penghambatan tromboksan A2 memicu defek penutupan tabung saraf dan hidrosefalus berat pada janin trimester akhir.
+  - C. Akumulasi metabolit NSAID di hati janin memicu kolestasis intrahepatik berat dan kernikterus pascasalin.
+  - D. Penghambatan siklooksigenase-1 memicu anomali katup trikuspid Ebstein dan blok atrioventrikular kongenital.
+  - E. Penurunan aliran darah plasenta secara langsung memicu hipoplasia nasal dan kondrodisplasia punktata janin.
+  - **Kunci Jawaban: A** — Hambatan prostaglandin pada kehamilan ≥ 20–30 minggu menyebabkan penutupan dini *duktus arteriosus* (risiko hipertensi pulmonal persisten/PPHN) dan oligohidramnion.
 
-4. **(Preklinik)** Golongan **Antibiotik yang AMAN** digunakan pada **Ibu Hamil** (termasuk Trimester I–III) dibandingkan yang **DIKONTRAINDIKASIKAN** adalah...
-  - A. Tetrasiklin, Fluorokuinolon, dan Streptomisin aman
-  - B. Kloramfenikol aman saat persalinan (SALAH — memicu ***Grey Baby Syndrome*** pada neonatus!)
-  - C. Metronidazol dan Siprofloksasin adalah lini pertama semua infeksi hamil
-  - D. **AMAN: Penisilin (Amoksisilin, Ampisilin), Sefalosporin (Sefaleksin, Seftriakson), dan Azitromisin**; **DIHINDARI: Tetrasiklin/Doksisiklin, Fluorokuinolon (Sipro/Levofloksasin), Aminoglikosida (Streptomisin/Gentamisin), & TMP-SMX (Trimester I & aterm)!**
-  - E. Tidak ada antibiotik yang aman saat hamil
-  - **Kunci Jawaban: D** — Penisilin, Sefalosporin, & Azitromisin adalah antibiotik tulang punggung teraman pada ibu hamil!
+4. **(Preklinik)** Kelompok antibiotik manakah yang paling tepat diklasifikasikan sebagai lini aman sepanjang kehamilan dibandingkan antibiotik yang harus dihindari?
+  - A. Aman: doksisiklin, siprofloksasin, dan gentamisin; Dihindari: amoksisilin, sefaleksin, dan azitromisin.
+  - B. Aman: kloramfenikol, streptomisin, dan levofloksasin; Dihindari: ampisilin, seftriakson, dan eritromisin.
+  - C. Aman: tetrasiklin, kotrimoksazol aterm, dan amikasin; Dihindari: penisilin G, sefazolin, dan klindamisin.
+  - D. Aman: siprofloksasin, metronidazol trimester I, dan tobramisin; Dihindari: sefotaksim, amoksisilin, dan azitromisin.
+  - E. Aman: penisilin, sefalosporin, dan azitromisin; Dihindari: tetrasiklin, fluorokuinolon, aminoglikosida, dan kotrimoksazol trimester I/aterm.
+  - **Kunci Jawaban: E** — Penisilin (amoksisilin/ampisilin), sefalosporin (sefaleksin/seftriakson), dan azitromisin adalah tulang punggung antibiotik aman bagi ibu hamil.
 
-5. **(Preklinik)** Tiga obat umum sehari-hari yang **WAJIB DIHINDARI** pada pasien **Sirosis Hati Dekompensata** (dan batas dosis aman Parasetamol pada pasien Sirosis!) adalah...
-  - A. Laktulosa, Rifaksimin, dan Karvedilol
-  - B. Vitamin B1 dan Asam Folat
-  - C. Spironolakton dan Furosemid dosis tepat
-  - D. Seftriakson dan Albumin
-  - E. **NSAID (memicu UGIB varises, retensi natrium, & Sindrom Hepatorenal!), Opioid/Benzodiazepin (memicu Ensefalopati Hepatik!), & Aminoglikosida** — sedangkan **Parasetamol TETAP AMAN sebagai analgesik pilihan di Sirosis asalkan dibatasi ≤ 2 GRAM/hari!**
-  - **Kunci Jawaban: E** — Jebakan klinis klasik: **Parasetamol ≤ 2 g/hari** justru adalah analgesik **PALING AMAN** pada Sirosis Hati (jauh lebih aman daripada NSAID & Opioid!)!
+5. **(Preklinik)** Bagaimana prinsip pemilihan analgesik dan obat yang wajib dihindari pada pasien sirosis hati dekompensata?
+  - A. NSAID adalah analgesik pilihan pertama karena tidak dimetabolisme di hati, sedangkan parasetamol dikontraindikasikan mutlak.
+  - B. Opioid oral dosis rendah dan benzodiazepin lebih aman daripada parasetamol karena tidak memengaruhi sintesis faktor koagulasi.
+  - C. Hindari NSAID (risiko UGIB & sindrom hepatorenal) serta opioid/benzodiazepin (risiko ensefalopati); parasetamol tetap aman jika ≤ 2 g/hari.
+  - D. Aspirin dosis analgesik dan ketorolak oral lebih disarankan asalkan diberikan bersama PPI untuk mencegah varises berdarah.
+  - E. Parasetamol hanya boleh diberikan maksimal 4 g/hari bersamaan dengan NSAID topikal dan diazepam untuk mengatasi nyeri kronis.
+  - **Kunci Jawaban: C** — Pada sirosis hati, NSAID memicu perdarahan varises & sindrom hepatorenal, sedangkan opioid/BZD memicu ensefalopati hepatik; parasetamol ≤ 2 g/hari adalah analgesik oral teraman.
 
-6. **(Preklinik)** Periode kehamilan yang **PALING RENTAN terhadap efek Teratogenik Cacat Organ Mayor** (*Period of Organogenesis*) oleh obat-obatan adalah...
-  - A. Minggu ke-1–2 pascakonsepsi (hukum *All-or-None*)
-  - B. **Minggu ke-3 hingga Minggu ke-8 pascakonsepsi (usia gestasi 5–10 minggu — Trimester Pertama!)**
-  - C. Minggu ke-36–40
-  - D. Hanya saat persalinan
-  - E. Sebelum konsepsi
-  - **Kunci Jawaban: B** — Trimester I (minggu 3–8 pascakonsepsi) adalah periode organogenesis paling rentan teratogen.
+6. **(Preklinik)** Periode kehamilan manakah yang paling rentan terhadap terjadinya malformasi organ mayor (*period of organogenesis*) akibat pajanan obat teratogenik?
+  - A. Minggu ke-1 hingga minggu ke-2 pascakonsepsi (fase implantasi awal)
+  - B. Minggu ke-14 hingga minggu ke-24 pascakonsepsi (trimester kedua)
+  - C. Minggu ke-28 hingga minggu ke-36 pascakonsepsi (trimester ketiga awal)
+  - D. Minggu ke-3 hingga minggu ke-8 pascakonsepsi (usia gestasi 5–10 minggu)
+  - E. Minggu ke-37 hingga minggu ke-40 pascakonsepsi (periode aterm)
+  - **Kunci Jawaban: D** — Minggu ke-3 hingga ke-8 pascakonsepsi merupakan periode organogenesis paling sensitif terhadap teratogen struktural; minggu 1–2 mengikuti hukum *all-or-none*.
 
-7. **(Preklinik)** Antikoagulan **LINI PERTAMA TERAMAN** sepanjang kehamilan (untuk DVT/PE/APS) karena **berat molekulnya besar sehingga TIDAK MENEMBUS PLASENTA** adalah...
-  - A. **LMWH (Enoksaparin SC) atau UFH** (sedangkan **Warfarin & DOAC menembus plasenta** sehingga dihindari selama kehamilan, kecuali kasus khusus katup jantung mekanik!)
-  - B. Warfarin oral
-  - C. Rivaroksaban oral
-  - D. Apiksaban oral
-  - E. Dabigatran oral
-  - **Kunci Jawaban: A** — LMWH (Enoksaparin) tidak menembus plasenta → standar emas antikoagulasi kehamilan!
+7. **(Preklinik)** Antikoagulan lini pertama yang paling aman untuk terapi DVT/emboli paru sepanjang kehamilan karena ukuran molekulnya besar sehingga tidak menembus sawar plasenta adalah...
+  - A. Warfarin oral dosis disesuaikan target INR 2,0–3,0
+  - B. LMWH (enoksaparin subkutan) atau UFH
+  - C. Rivaroksaban oral dosis sekali sehari
+  - D. Apiksaban oral dosis dua kali sehari
+  - E. Dabigatran oral dengan pemantauan aPTT
+  - **Kunci Jawaban: B** — LMWH (enoksaparin) dan UFH tidak menembus plasenta sehingga aman bagi janin, berbeda dari warfarin dan DOAC.
 
-8. **(Preklinik)** Empat kelas obat umum yang **HARUS DIHINDARI atau DIHENTIKAN** saat fungsi ginjal turun berat (**CKD G4–G5, eGFR < 30 mL/menit**) adalah...
-  - A. Amlodipin, Atorvastatin, dan Parasetamol
-  - B. Insulin, Linagliptin, dan Karvedilol
-  - C. **Metformin (risiko Asidosis Laktat!), NSAID, Nitrofurantoin (gagal mencapai urin & neurotoksik!), dan Gabapentin/Pregabalin/Enoxaparin tanpa penyesuaian dosis!** (plus Sulfonilurea Glibenklamid!)
-  - D. Furosemid dan Kalsitriol
-  - E. Eritropoietin
-  - **Kunci Jawaban: C** — eGFR <30 = **STOP Metformin, NSAID, Nitrofurantoin, & Glibenklamid**! (Untuk DPP-4i yang 100% bebas penyesuaian dosis di CKD G5 → **Linagliptin**!).
+8. **(Preklinik)** Kelompok obat manakah yang harus dihentikan atau dihindari penggunaannya pada pasien penyakit ginjal kronis berat (CKD G4–G5, eGFR < 30 mL/menit)?
+  - A. Metformin, NSAID, nitrofurantoin, dan glibenklamid
+  - B. Amlodipin, atorvastatin, linagliptin, dan parasetamol
+  - C. Insulin basal, karvedilol, kalsium karbonat, dan asam folat
+  - D. Furosemid dosis titrasi, kalsitriol, dan eritropoietin
+  - E. Diltiazem, simvastatin, gliklazid, dan omeprazol
+  - **Kunci Jawaban: A** — Pada eGFR < 30 mL/menit, metformin berisiko asidosis laktat, NSAID memperburuk nefron, nitrofurantoin gagal mencapai urin & toksik, serta glibenklamid memicu hipoglikemia berkepanjangan.
 
-9. **(Preklinik)** Efek samping **Fatal Neonatus** (*Grey Baby Syndrome*: sianosis keabuan, hipotermia, perut buncit, syok kolaps!) yang terjadi bila **Kloramfenikol** diberikan pada neonatus / ibu menjelang bersalin disebabkan oleh...
-  - A. Alergi penisilin
-  - B. Defisiensi G6PD
-  - C. Penutupan dini PDA
-  - D. **Belum matangnya enzim *UDP-Glucuronosyltransferase* (glukuronidasi hati!) pada neonatus** sehingga Kloramfenikol menumpuk ke kadar toksik!
-  - E. Destruksi ginjal
-  - **Kunci Jawaban: D** — Enzim glukuronidasi hati neonatus belum matang → Kloramfenikol memicu ***Grey Baby Syndrome***!
+9. **(Preklinik)** Mekanisme biokimia yang mendasari terjadinya *Grey Baby Syndrome* (sianosis keabuan, hipotermia, distensi abdomen, kolaps sirkulasi) akibat pemberian kloramfenikol pada neonatus adalah...
+  - A. Reaksi hipersensitivitas tipe I terhadap cincin beta-laktam yang memicu syok anafilaktik neonatal.
+  - B. Hemolisis intravaskular masif akibat defisiensi enzim glukosa-6-fosfat dehidrogenase (G6PD) eritrosit.
+  - C. Belum matangnya enzim UDP-glukuronosiltransferase hati neonatus sehingga kloramfenikol terakumulasi hingga kadar toksik.
+  - D. Kompetisi pengikatan bilirubin pada albumin plasma yang menyebabkan hiperbilirubinemia indirek berat.
+  - E. Hambatan sintesis surfaktan paru oleh metabolit kloramfenikol yang memicu gagal napas hipoksemik akut.
+  - **Kunci Jawaban: C** — Imaturitas enzim glukuronidasi (UDP-glukuronosiltransferase) dan ekskresi ginjal neonatus menyebabkan penumpukan kloramfenikol bebas yang toksik terhadap mitokondria.
 
-10. **(Preklinik)** Alasan mengapa **Antipsikotik (Haloperidol, Risperidon, Quetiapin, Olanzapin)** memiliki ***Black Box Warning* FDA & Kriteria Beers** pada lansia dengan **Psikosis terkait Demensia** adalah...
-  - A. Karena menyembuhkan demensia terlalu cepat
-  - B. Karena menyebabkan hipoglikemia
-  - C. Karena menyebabkan hipertensi berat
-  - D. Karena tidak bekerja di otak
-  - E. **Karena meningkatkan secara signifikan risiko STROKE, Kematian Kardiovaskular, Jatuh, & Pneumonia pada lansia Demensia** — utamakan pendekatan perilaku non-farmakologis dulu!
-  - **Kunci Jawaban: E** — Hindari antipsikotik rutin pada agitasi Demensia kecuali membahayakan diri/orang lain dan gagal non-farmakologis.
+10. **(Preklinik)** Apa alasan utama pemberian antipsikotik (haloperidol, risperidon, quetiapin, olanzapin) mendapatkan *Black Box Warning* FDA dan masuk Kriteria Beers pada lansia dengan psikosis terkait demensia?
+  - A. Menurunkan kadar glukosa darah secara drastis sehingga memicu koma hipoglikemik mendadak pada malam hari.
+  - B. Memicu krisis hipertensi refrakter dan edema paru akut melalui aktivasi reseptor alfa-1 adrenergik.
+  - C. Menyebabkan gagal hati fulminan dalam dua minggu pertama terapi akibat induksi enzim Fase I.
+  - D. Menghambat absorpsi kolinesterase inhibitor sehingga fungsi memori hilang total dalam hitungan hari.
+  - E. Meningkatkan risiko stroke, kematian kardiovaskular, jatuh, dan pneumonia aspirasi secara bermakna.
+  - **Kunci Jawaban: E** — Antipsikotik pada demensia lansia meningkatkan mortalitas kardiovaskular dan risiko stroke; pendekatan non-farmakologis harus menjadi lini pertama.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Wanita 78 th datang ke IGD karena **jatuh terpeleset & patah tulang panggul** serta tampak bingung (delirium); daftar obat hariannya mencakup: **Difenhidramin 50 mg malam (untuk susah tidur!), Diazepam 5 mg, Glibenklamid 5 mg, dan Piroksikam**. Obat-obatan manakah yang melanggar **Kriteria Beers** dan wajib dihentikan (*deprescribing*)?
-  - A. Semua obat tersebut aman untuk lansia
-  - B. **KEEMPATNYA melanggar Kriteria Beers!** — Difenhidramin (antikolinergik pemicu delirium!), Diazepam (pemicu jatuh/fraktur!), Glibenklamid (risiko hipoglikemia berat!), dan Piroksikam (NSAID pemicu UGIB/AKI!) semuanya wajib dihentikan/diganti alternatif aman!
-  - C. Hanya Piroksikam saja
-  - D. Hanya Glibenklamid saja
-  - E. Hanya Diazepam saja
-  - **Kunci Jawaban: B** — Polifarmasi Beers (Difenhidramin + Diazepam + Glibenklamid + NSAID) adalah penyebab klasik jatuh & delirium lansia!
+11. **(Klinik)** Seorang wanita 78 tahun masuk IGD karena jatuh, fraktur panggul, dan delirium. Obat hariannya terdiri dari difenhidramin 50 mg malam, diazepam 5 mg, glibenklamid 5 mg, dan piroksikam. Bagaimana evaluasi *deprescribing* berdasarkan Kriteria Beers?
+  - A. Hanya difenhidramin dan diazepam yang perlu dihentikan karena memicu sedasi, sedangkan glibenklamid dan piroksikam tetap dilanjutkan.
+  - B. Hanya piroksikam yang dihentikan karena risiko perdarahan lambung, sedangkan tiga obat lain cukup diturunkan dosisnya separuh.
+  - C. Keempat obat tersebut melanggar Kriteria Beers (pemicu delirium, jatuh, hipoglikemia berat, serta UGIB/AKI) dan wajib dievaluasi untuk dihentikan atau diganti.
+  - D. Hanya glibenklamid dan piroksikam yang melanggar Kriteria Beers, sedangkan difenhidramin aman sebagai terapi insomnia lansia.
+  - E. Keempat obat tersebut aman dilanjutkan selama ditambahkan PPI untuk melindungi lambung dan suplemen vitamin D untuk tulang.
+  - **Kunci Jawaban: C** — Difenhidramin (antikolinergik), diazepam (benzodiazepin kerja panjang), glibenklamid (sulfonilurea kerja panjang), dan piroksikam (NSAID) semuanya termasuk obat berisiko tinggi pada Kriteria Beers.
 
-12. **(Klinik)** Ibu hamil 10 minggu penderita hipertensi kronis datang kontrol membawa obat lamanya **Ramipril 10 mg (ACEi)** dan **Atorvastatin 20 mg**. Tindakan segera yang **BENAR** adalah...
-  - A. **SEGERA hentikan Ramipril (teratogenik gagal ginjal janin!) & Atorvastatin, lalu ganti antihipertensi dengan Labetalol, Nifedipin ER, atau Metildopa yang aman bagi kehamilan!**
-  - B. Teruskan Ramipril dan ganti Atorvastatin dengan Losartan (ARB juga KONTRAINDIKASI MUTLAK!)
-  - C. Teruskan keduanya sampai melahirkan
-  - D. Ganti Ramipril dengan Spironolakton
-  - E. Hentikan semua obat tanpa pengganti meski TD 165/105
-  - **Kunci Jawaban: A** — STOP ACEi/ARB/Statin segera saat hamil → ganti ke **Labetalol / Nifedipin ER / Metildopa**!
+12. **(Klinik)** Ibu hamil usia gestasi 10 minggu dengan riwayat hipertensi kronis dan dislipidemia datang kontrol membawa obat lamanya, yaitu ramipril 10 mg dan atorvastatin 20 mg (TD saat ini 158/98 mmHg). Tata laksana yang paling tepat adalah...
+  - A. Lanjutkan ramipril hingga trimester kedua karena risiko ginjal janin baru muncul setelah 28 minggu, namun hentikan atorvastatin.
+  - B. Hentikan ramipril dan ganti dengan losartan sebagai alternatif penghambat RAAS yang lebih aman, serta lanjutkan atorvastatin.
+  - C. Hentikan ramipril dan atorvastatin tanpa memberikan antihipertensi pengganti sampai usia kehamilan melewati 20 minggu.
+  - D. Ganti ramipril dengan spironolakton 25 mg agar tekanan darah terkontrol baik, dan turunkan dosis atorvastatin menjadi 10 mg.
+  - E. Hentikan segera ramipril dan atorvastatin, lalu alihkan terapi antihipertensi ke labetalol, nifedipin ER, atau metildopa.
+  - **Kunci Jawaban: E** — ACEi, ARB, dan statin dikontraindikasikan pada kehamilan; antihipertensi pilihan yang aman adalah labetalol, nifedipin ER, atau metildopa.
 
-13. **(Klinik)** Pria 60 th dengan **Sirosis Hati Child-Pugh C** mengeluh nyeri lutut OA; ia bertanya obat pereda nyeri oral apakah yang paling aman diminum di rumah. Rekomendasi dokter yang **BENAR** adalah...
-  - A. Ibuprofen 800 mg 3×/hari
-  - B. Ketorolak oral
-  - C. Morfin oral rutin
-  - D. **Parasetamol (Asetaminofen) dengan batas dosis maksimal ≤ 2 GRAM/hari** (+ terapi topikal/non-farmakologis) — HINDARI NSAID (risiko UGIB & HRS!) dan hindari Opioid (risiko Ensefalopati Hepatik!)!
-  - E. Aspirin 500 mg 4×/hari
-  - **Kunci Jawaban: D** — Parasetamol ≤2 g/hari adalah analgesik oral teraman pada Sirosis Hati!
+13. **(Klinik)** Pria 60 tahun dengan sirosis hati Child-Pugh C mengeluh nyeri lutut osteoartritis derajat sedang dan menanyakan analgesik oral yang paling aman diminum di rumah. Rekomendasi yang paling tepat adalah...
+  - A. Ibuprofen 400 mg tiga kali sehari sesudah makan disertai omeprazol 20 mg
+  - B. Parasetamol oral dengan batas maksimal ≤ 2 gram/hari dikombinasikan dengan terapi topikal atau non-farmakologis
+  - C. Morfin oral lepas lambat dosis rendah agar terhindar dari toksisitas hepatoseluler parasetamol
+  - D. Ketorolak oral jangka pendek selama 5 hari diikuti aspirin 500 mg bila nyeri kambuh
+  - E. Meloksikam 15 mg sekali sehari karena selektivitas COX-2 lebih aman bagi fungsi hati
+  - **Kunci Jawaban: B** — Parasetamol maksimal ≤ 2 g/hari adalah analgesik oral teraman pada sirosis hati; NSAID (termasuk COX-2) dan opioid berisiko memicu HRS, UGIB, atau ensefalopati hepatik.
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **DMT2 dengan CKD Stadium 5 (Dialisis / eGFR < 15)**, dua obat diabetes oral yang **100% diekskresikan lewat empedu/hati sehingga TIDAK memerlukan penyesuaian dosis pada gagal ginjal berat** adalah...
-  - A. Metformin dan Glibenklamid
-  - B. Sitagliptin dan Empagliflozin
-  - C. **Linagliptin (DPP-4i)** dan **Repaglinid** (atau Glipizid/Gliklazid hati-hati — dan **Insulin** tetap pilihan utama dengan pengurangan dosis karena klirens insulin ginjal menurun!)!
-  - D. Akarbose dan Glimepirid
-  - E. Siprofloksasin
-  - **Kunci Jawaban: C** — **Linagliptin** adalah satu-satunya DPP-4i yang tidak perlu penyesuaian dosis hingga CKD G5/dialisis!
+14. **(PPDS)** Pada pasien diabetes melitus tipe 2 dengan CKD stadium 5 (dialisis / eGFR < 15 mL/menit), obat antidiabetik oral manakah yang hampir seluruhnya diekskresikan melalui empedu/hati sehingga tidak memerlukan penyesuaian dosis ginjal?
+  - A. Linagliptin dan repaglinid
+  - B. Sitagliptin dan empagliflozin
+  - C. Metformin dan glibenklamid
+  - D. Akarbose dan glimepirid
+  - E. Vildagliptin dan dapagliflozin
+  - **Kunci Jawaban: A** — Linagliptin (DPP-4i) dan repaglinid diekskresikan dominan via bilier/hepatik sehingga tidak memerlukan penyesuaian dosis pada CKD G5/dialisis.
 
-15. **(PPDS)** Pada **Ibu Menyusui (Laktasi)** yang membutuhkan analgesik pasca-SC, mengapa **Kodein dan Tramadol** kini diberi peringatan **KONTRAINDIKASI / DIHINDARI oleh FDA** selama menyusui?
-  - A. Karena tidak mengurangi nyeri
-  - B. Karena menyebabkan bayi kuning
-  - C. Karena menghentikan produksi ASI
-  - D. Karena menyebabkan gigi bayi kuning
-  - E. **Karena ibu dengan polimorfisme genetik *CYP2D6 Ultra-Rapid Metabolizer* mengubah Kodein/Tramadol secara ekstrem menjadi Morfin aktif yang masuk ke ASI dan dapat menyebabkan DEPRESI NAPAS & KEMATIAN MENDADAK PADA BAYI!** (Pilih Parasetamol & Ibuprofen yang 100% aman menyusui!)
-  - **Kunci Jawaban: E** — **NO Codeine / Tramadol during breastfeeding** (risiko *CYP2D6 ultra-rapid metabolizer* → depresi napas fatal pada bayi)!
+15. **(PPDS)** Mengapa kodein dan tramadol dikontraindikasikan atau dihindari oleh FDA sebagai analgesik pada ibu menyusui pasca-seksio sesarea?
+  - A. Menghambat sekresi prolaktin dan oksitosin secara permanen sehingga produksi ASI berhenti dalam 48 jam.
+  - B. Menggeser ikatan bilirubin pada albumin bayi sehingga memicu hiperbilirubinemia berat dan kernikterus.
+  - C. Terakumulasi pada email gigi dan tulang bayi yang sedang tumbuh sehingga menyebabkan hipoplasia permanen.
+  - D. Ibu dengan polimorfisme CYP2D6 ultra-rapid metabolizer mengubah obat menjadi morfin/metabolit aktif berlebih di ASI yang memicu depresi napas bayi.
+  - E. Menekan enzim glukuronidasi hati bayi secara akut sehingga memicu asidosis laktat dan syok sirkulasi neonatal.
+  - **Kunci Jawaban: D** — Polimorfisme *CYP2D6 ultra-rapid metabolizer* pada ibu menyebabkan konversi cepat kodein/tramadol menjadi metabolit opioid poten di ASI yang berisiko memicu depresi napas fatal pada bayi.
 
 ## Referensi
 

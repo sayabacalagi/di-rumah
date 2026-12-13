@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Evidence-
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Tiga pilar utama definisi **Evidence-Based Medicine (EBM)** menurut David Sackett (bukan semata-mata mengikuti jurnal secara buta!) adalah...
-  - A. **(1) Bukti penelitian ilmiah terbaik, (2) Keahlian klinis dokter (*clinical expertise*), dan (3) Nilai serta preferensi pasien (*patient values & preferences*)!**
-  - B. Hanya hasil RCT tanpa melihat pasien
-  - C. Hanya opini senior dan buku teks lama
-  - D. Hanya biaya termurah dan BPJS
-  - E. Hanya meta-analisis dan uji laboratorium
-  - **Kunci Jawaban: A** — EBM memadukan bukti terbaik + pengalaman klinis + pilihan/nilai pasien.
+1. **(Preklinik)** Tiga pilar utama yang membentuk definisi *Evidence-Based Medicine* (EBM) menurut David Sackett adalah...
+  - A. Bukti penelitian ilmiah terbaik, pedoman pembiayaan asuransi, dan konsensus pakar nasional.
+  - B. Bukti penelitian ilmiah terbaik, keahlian klinis dokter, serta nilai dan preferensi pasien.
+  - C. Hasil meta-analisis terbaru, protokol standar rumah sakit, dan evaluasi efektivitas biaya obat.
+  - D. Uji klinis acak multisenter, pengalaman klinis senior, dan ketersediaan fasilitas penunjang.
+  - E. Studi kohort prospektif, pemeriksaan laboratorium baku emas, dan kepatuhan pasien pada terapi.
+  - **Kunci Jawaban: B** — EBM mengintegrasikan bukti ilmiah terbaik, keahlian klinis (*clinical expertise*), serta nilai dan preferensi pasien.
 
-2. **(Preklinik)** Peringkat **TERTINGGI (Level 1a)** dalam **Piramida Hierarki Bukti EBM** untuk menjawab pertanyaan klinis mengenai **Efektivitas Terapi** adalah...
-  - A. Laporan Kasus (*Case Report*)
-  - B. **Tinjauan Sistematis & Meta-Analisis dari beberapa RCT (*Systematic Review & Meta-Analysis of RCTs*)**!
-  - C. Studi Kasus-Kontrol (*Case-Control*)
-  - D. Studi Potong Lintang (*Cross-Sectional*)
-  - E. Opini pakar (*Expert Opinion*)
-  - **Kunci Jawaban: B** — Systematic Review & Meta-Analysis of RCTs menduduki puncak piramida bukti terapi.
+2. **(Preklinik)** Desain penelitian manakah yang menduduki peringkat tertinggi (Level 1a) dalam hierarki bukti EBM untuk menjawab pertanyaan klinis mengenai efektivitas terapi?
+  - A. Uji klinis acak tunggal dengan ukuran sampel besar
+  - B. Studi kohort prospektif multisenter jangka panjang
+  - C. Studi kasus-kontrol bersarang (*nested case-control*)
+  - D. Tinjauan sistematis dan meta-analisis dari beberapa RCT
+  - E. Konsensus pedoman klinis berbasis opini pakar internasional
+  - **Kunci Jawaban: D** — *Systematic review* dan meta-analisis dari RCT menempati puncak piramida bukti untuk pertanyaan terapi.
 
-3. **(Preklinik)** Tiga komponen inti **Telaah Kritis (*Critical Appraisal* — VIA)** terhadap sebuah artikel jurnal penelitian klinis adalah...
-  - A. Volume, Index, dan Author
-  - B. Value, Impact, dan Abstract
-  - C. **V**alidity (kesahihan metodologi / bebas bias), **I**mportance (kepentingan klinis: ARR, NNT, RR, CI), dan **A**pplicability (kemampuan diterapkan pada pasien kita sendiri)!
-  - D. Vision, Intervention, dan Analysis
-  - E. Variable, Incidence, dan Association
-  - **Kunci Jawaban: C** — Selalu uji **V-I-A** secara berurutan: bila tidak Valid, tidak perlu melanjutkan ke Importance & Applicability!
+3. **(Preklinik)** Tiga komponen berurutan dalam telaah kritis (*critical appraisal*) artikel penelitian klinis menggunakan kerangka VIA adalah...
+  - A. Validity (kesahihan metodologi), Importance (kepentingan klinis), dan Applicability (kemampuan diterapkan pada pasien).
+  - B. Variable (definisi variabel), Incidence (angka kejadian), dan Association (kekuatan hubungan statistik).
+  - C. Value (nilai ekonomi), Impact (faktor dampak jurnal), dan Abstract (kelengkapan ringkasan penelitian).
+  - D. Variation (heterogenitas data), Intervention (jenis terapi), dan Analysis (pemilihan uji statistik).
+  - E. Verification (uji ulang laboratorium), Inclusion (kriteria inklusi), dan Accuracy (akurasi alat ukur).
+  - **Kunci Jawaban: A** — Telaah kritis VIA mengevaluasi *Validity*, *Importance* (RR, ARR, NNT, CI), lalu *Applicability* pada pasien kita.
 
-4. **(Preklinik)** Pasangan **Pedoman Pelaporan Standar (EQUATOR Network)** yang tepat untuk **(1) RCT**, **(2) Systematic Review/Meta-Analisis**, **(3) Studi Observasional (Kohort/Kasus-Kontrol)**, dan **(4) Uji Diagnostik** secara berturut-turut adalah...
-  - A. PRISMA; CONSORT; CARE; STROBE
-  - B. STROBE; STARD; PRISMA; CONSORT
-  - C. CARE; CONSORT; STARD; PRISMA
-  - D. **(1) CONSORT (RCT), (2) PRISMA (Systematic Review/Meta-Analisis), (3) STROBE (Observasional), dan (4) STARD (Uji Diagnostik)** (plus **CARE** untuk *Case Report*)!
-  - E. Semua desain memakai CONSORT
-  - **Kunci Jawaban: D** — Hafalan EQUATOR wajib PPDS/UKMPPD: **CONSORT** (RCT), **PRISMA** (SR/MA), **STROBE** (Observasional), **STARD** (Diagnostik)!
+4. **(Preklinik)** Pasangan pedoman pelaporan standar EQUATOR Network yang tepat untuk (1) RCT, (2) Systematic Review/Meta-Analisis, (3) Studi Observasional, dan (4) Uji Diagnostik secara berturut-turut adalah...
+  - A. PRISMA; CONSORT; CARE; dan STROBE.
+  - B. STROBE; STARD; PRISMA; dan CONSORT.
+  - C. CONSORT; STROBE; PRISMA; dan CARE.
+  - D. CARE; CONSORT; STARD; dan PRISMA.
+  - E. CONSORT; PRISMA; STROBE; dan STARD.
+  - **Kunci Jawaban: E** — CONSORT (RCT), PRISMA (SR/MA), STROBE (observasional), STARD (uji diagnostik), dan CARE (*case report*).
 
-5. **(Preklinik)** Pada grafik ***Forest Plot*** sebuah Meta-Analisis yang melaporkan **Relative Risk (RR) atau Odds Ratio (OR)**, garis vertikal tengah "garis tidak ada efek" (*Line of No Effect*) berada pada angka...
-  - A. Angka 0 (ini untuk *Mean Difference* / selisih rerata!)
-  - B. Angka 0,5
-  - C. Angka 2,0
-  - D. Angka 10
-  - E. **Angka 1,0** — jika **95% Confidence Interval (CI) (berlian/*diamond* hasil gabungan!) TIDAK menyentuh angka 1,0**, maka hasil **BERMAKNA SECARA STATISTIK ($p < 0,05$)!**
-  - **Kunci Jawaban: E** — Untuk rasio (RR/OR/HR), *line of no effect* = **1,0**; untuk selisih (*Mean Difference* / ARR), *line of no effect* = **0**!
+5. **(Preklinik)** Pada *Forest Plot* meta-analisis yang melaporkan ukuran efek berupa rasio (*Relative Risk* atau *Odds Ratio*), di angka berapakah garis vertikal *line of no effect* berada?
+  - A. Angka 0,0 (sama dengan ukuran efek selisih rerata)
+  - B. Angka 0,5 (menunjukkan penurunan risiko sebesar 50%)
+  - C. Angka 1,0 (bila 95% CI tidak menyentuh 1,0 maka bermakna secara statistik)
+  - D. Angka 1,96 (batas nilai kritis distribusi normal baku)
+  - E. Angka 0,05 (mengikuti ambang batas kemaknaan nilai p)
+  - **Kunci Jawaban: C** — Untuk ukuran rasio (RR/OR/HR), *line of no effect* adalah 1,0; sedangkan angka 0 berlaku untuk selisih (*Mean Difference* / ARR).
 
-6. **(Preklinik)** Fungsi grafik ***Funnel Plot*** (diagram corong terbalik) dalam sebuah Meta-Analisis adalah untuk mendeteksi adanya...
-  - A. Kesalahan randomisasi RCT
-  - B. ***Publication Bias*** (bias publikasi — jika titik-titik studi kecil di dasar corong tampak **ASIMETRIS / bolong satu sisi**, menandakan studi kecil berhasil negatif tidak dipublikasikan!)
-  - C. Ukuran sampel optimal
-  - D. Sensitivitas uji diagnostik
-  - E. Nilai *p-value* tunggal
-  - **Kunci Jawaban: B** — *Funnel plot* asimetris = kecurigaan kuat *Publication Bias*.
+6. **(Preklinik)** Apa fungsi utama grafik *Funnel Plot* (diagram corong terbalik) dalam penyajian hasil sebuah meta-analisis?
+  - A. Menilai kualitas randomisasi dan penyembunyian alokasi pada setiap RCT yang diinklusi.
+  - B. Menghitung besar sampel minimal yang diperlukan agar power meta-analisis mencapai 80%.
+  - C. Menentukan titik potong optimal antara sensitivitas dan spesifisitas pada studi diagnostik.
+  - D. Mendeteksi kemungkinan bias publikasi melalui simetri sebaran studi berukuran kecil dan besar.
+  - E. Membandingkan kesintasan antar-kelompok intervensi sepanjang periode tindak lanjut studi.
+  - **Kunci Jawaban: D** — Ketidaksimetrisan pada dasar *funnel plot* mengindikasikan kemungkinan *publication bias* (studi kecil ber hasil negatif tidak dipublikasikan).
 
-7. **(Preklinik)** Statistik indeks **Heterogenitas** dalam Meta-Analisis yang mengukur persentase variasi antar-studi (bukan karena kebetulan — bila **> 50–75%** menandakan heterogenitas tinggi sehingga wajib memakai ***Random-Effects Model***!) adalah...
-  - A. **Statistik $I^2$ (*I-squared*)**!
-  - B. Statistik *Kappa*
-  - C. Statistik *Cronbach's Alpha*
-  - D. Nilai *AUC-ROC*
-  - E. Nilai *NNT*
-  - **Kunci Jawaban: A** — $I^2 > 50\%$ menandakan heterogenitas antar-studi substansial → pakai *Random-Effects Model* & analisis subgrup!
+7. **(Preklinik)** Indeks statistik dalam meta-analisis yang mengukur persentase variabilitas antar-studi akibat heterogenitas nyata (bukan peluang acak), di mana nilai > 50–75% mendorong penggunaan *random-effects model*, adalah...
+  - A. Koefisien Kappa ($\kappa$)
+  - B. Statistik $I^2$ (*I-squared*)
+  - C. Nilai Cronbach's Alpha
+  - D. Nilai *Area Under Curve* (AUC)
+  - E. Koefisien determinasi ($R^2$)
+  - **Kunci Jawaban: B** — Statistik $I^2$ mengukur proporsi heterogenitas antar-studi; $I^2 > 50\%$ menandakan heterogenitas substansial sehingga *random-effects model* lebih sesuai.
 
-8. **(Preklinik)** Dalam menyusun pertanyaan klinis **PICO** untuk studi terapi (mis. *"Pada pasien DMT2 dewasa, apakah penambahan SGLT2i dibanding plasebo menurunkan rawat inap gagal jantung?"*), keempat elemen **P–I–C–O** masing-masing adalah...
-  - A. **P**asien DMT2 dewasa; **I**ntervensi SGLT2i; **C**omparison plasebo; **O**utcome rawat inap gagal jantung
-  - B. Population, Incidence, Cost, Outcome
-  - C. Patient, Index test, Control, Odds
-  - D. Problem, Investigation, Cure, Observation
-  - E. Prediction, Intervention, Cohort, Outcome
-  - **Kunci Jawaban: A** — Pertanyaan PICO yang tajam memudahkan pencarian literatur akurat di PubMed dengan *Boolean operators* (AND/OR) & *MeSH terms*.
+8. **(Preklinik)** Pada pertanyaan klinis: *"Pada pasien DMT2 dewasa, apakah penambahan SGLT2i dibanding plasebo menurunkan rawat inap gagal jantung?"*, keempat komponen P–I–C–O secara berurutan adalah...
+  - A. P: pasien DMT2 dewasa; I: penambahan SGLT2i; C: plasebo; O: rawat inap gagal jantung.
+  - B. P: rawat inap gagal jantung; I: pasien DMT2 dewasa; C: penambahan SGLT2i; O: plasebo.
+  - C. P: pasien gagal jantung; I: plasebo; C: SGLT2i; O: angka kejadian DMT2 dewasa.
+  - D. P: populasi lansia umum; I: terapi insulin; C: SGLT2i; O: kadar HbA1c dan mortalitas.
+  - E. P: pasien DMT2 dewasa; I: prevalensi gagal jantung; C: rawat jalan; O: efektivitas biaya obat.
+  - **Kunci Jawaban: A** — *Population* (pasien DMT2 dewasa), *Intervention* (SGLT2i), *Comparison* (plasebo), dan *Outcome* (rawat inap gagal jantung).
 
-9. **(Preklinik)** Alasan mengapa **Analisis *Intention-to-Treat* (ITT)** (menganalisis seluruh subjek tetap pada kelompok awal hasil randomisasinya meskipun mereka *drop-out* atau pindah obat!) dianggap **BAKU EMAS** pada telaah kritis **Validitas RCT** adalah...
-  - A. Agar hasil obat tampak 2× lebih hebat
-  - B. Agar sampel lebih sedikit
-  - C. Untuk menghilangkan semua efek samping
-  - D. **Untuk mempertahankan keseimbangan hasil randomisasi (mencegah bias seleksi/*attrition bias*) dan mencerminkan efektivitas nyata obat di praktik klinik sehari-hari (*real-world*)!**
-  - E. Untuk mempercepat publikasi
-  - **Kunci Jawaban: D** — Analisis ITT mempertahankan keseimbangan randomisasi (kebalikannya, analisis *Per-Protocol* hanya menganalisis pasien patuh sehingga rawan bias!).
+9. **(Preklinik)** Mengapa analisis *Intention-to-Treat* (ITT) dianggap sebagai standar emas dalam menilai validitas hasil sebuah RCT?
+  - A. Memperbesar ukuran efek obat dengan mengeluarkan subjek yang tidak patuh atau *drop-out* dari analisis.
+  - B. Mengurangi kebutuhan jumlah sampel penelitian sehingga hasil studi lebih cepat mencapai kemaknaan.
+  - C. Mempertahankan keseimbangan hasil randomisasi, mencegah bias seleksi/atrisi, dan mencerminkan kondisi praktik nyata.
+  - D. Menghilangkan seluruh efek samping obat yang muncul pada kelompok kontrol selama masa tindak lanjut.
+  - E. Menggantikan peran *double-blinding* sehingga penilai luaran tetap objektif meski mengetahui alokasi terapi.
+  - **Kunci Jawaban: C** — Analisis ITT menganalisis subjek sesuai kelompok awal hasil randomisasi agar keseimbangan *confounder* tetap terjaga dan sesuai kondisi *real-world*.
 
-10. **(Preklinik)** Perbedaan antara ***Randomization*** (pengacakan) dan ***Allocation Concealment*** (penyembunyian alokasi) pada penilaian Validitas RCT adalah...
-  - A. Keduanya berarti sama dengan *blinding*
-  - B. *Allocation concealment* dilakukan setelah obat diminum
-  - C. *Randomization* hanya untuk studi kohort
-  - D. Keduanya tidak memengaruhi bias
-  - E. ***Randomization*** menghasilkan urutan acak alokasi kelompok; ***Allocation Concealment*** memastikan peneliti/dokter yang merekrut pasien **TIDAK BISA menebak atau memanipulasi** kelompok mana yang akan didapat pasien berikutnya (mencegah *selection bias* sebelum masuk uji!)
-  - **Kunci Jawaban: E** — *Allocation concealment* (mis. amplop buram tersegel / sistem sentral komputer) mencegah bias seleksi saat rekrutmen!
+10. **(Preklinik)** Bagaimana perbedaan peran *Randomization* dibandingkan *Allocation Concealment* dalam menjaga validitas internal RCT?
+  - A. Randomization dilakukan setelah pasien selesai terapi, sedangkan allocation concealment dilakukan sebelum rekrutmen.
+  - B. Randomization mencegah bias pengukuran luaran, sedangkan allocation concealment sama artinya dengan *double-blinding*.
+  - C. Randomization hanya dipakai pada studi kohort, sedangkan allocation concealment hanya dipakai pada studi kasus-kontrol.
+  - D. Randomization menyeimbangkan faktor perancu pada saat analisis, sedangkan allocation concealment mencegah *recall bias*.
+  - E. Randomization membuat urutan alokasi acak, sedangkan allocation concealment mencegah perekrut menebak atau memanipulasi alokasi pasien berikutnya.
+  - **Kunci Jawaban: E** — *Allocation concealment* (mis. amplop buram tersegel atau sistem sentral) mencegah *selection bias* sebelum peserta masuk ke kelompok perlakuan.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pada *Forest Plot* Meta-Analisis efek obat baru X terhadap kematian stroke, berlian (*diamond*) gabungan menunjukkan **RR = 0,72 (95% CI: 0,58–0,89; $I^2 = 12\%$)**. Interpretasi paling tepat adalah...
-  - A. Tidak bermakna karena CI di bawah 1
-  - B. **Bermakna secara statistik menurunkan risiko kematian sebesar 28% (RRR = 1 − 0,72 = 28%) karena 95% CI (0,58–0,89) TIDAK melintasi angka 1,0, dengan heterogenitas antar-studi rendah ($I^2 = 12\%$)!**
-  - C. Meningkatkan kematian sebesar 72%
-  - D. Hasil tidak konsisten karena $I^2$ rendah
-  - E. Tidak dapat diinterpretasikan tanpa *p-value*
-  - **Kunci Jawaban: B** — RR < 1 dengan 95% CI seluruhnya < 1,0 = protektif & bermakna secara statistik!
+11. **(Klinik)** Pada *Forest Plot* meta-analisis obat baru X terhadap mortalitas stroke, hasil gabungan menunjukkan RR = 0,72 (95% CI: 0,58–0,89; $I^2 = 12\%$). Interpretasi klinis-statistik yang paling tepat adalah...
+  - A. Tidak bermakna secara statistik karena nilai batas atas dan batas bawah interval kepercayaan berada di bawah 1,0.
+  - B. Obat meningkatkan risiko kematian sebesar 72% dengan tingkat inkonsistensi antar-studi yang sangat tinggi.
+  - C. Bermakna secara statistik menurunkan risiko kematian sebesar 28% (CI tidak melintasi 1,0) dengan heterogenitas rendah.
+  - D. Bermakna secara statistik menurunkan risiko kematian sebesar 72% tetapi hasilnya tidak konsisten karena $I^2$ kecil.
+  - E. Belum dapat ditarik kesimpulan kemaknaan statistik sebelum peneliti melaporkan nilai *p-value* secara terpisah.
+  - **Kunci Jawaban: C** — RR 0,72 berarti penurunan risiko relatif (RRR) sebesar $1 - 0{,}72 = 28\%$; karena 95% CI (0,58–0,89) seluruhnya di bawah 1,0 maka bermakna statistik, dan $I^2 = 12\%$ menandakan heterogenitas rendah.
 
-12. **(Klinik)** Seorang dokter membaca RCT obat penurun kolesterol yang melaporkan **RR = 0,85 (95% CI: 0,68–1,06)** dengan $p = 0,14$. Kesimpulan validitas statistiknya adalah...
-  - A. **TIDAK bermakna secara statistik** karena rentang 95% CI (0,68 hingga 1,06) **MELINTASI angka 1,0** ($p > 0,05$)!
-  - B. Bermakna kuat menurunkan risiko 15%
-  - C. Obat berbahaya meningkatkan risiko 6%
-  - D. Pasti memiliki *publication bias*
-  - E. Wajib langsung diresepkan
-  - **Kunci Jawaban: A** — 95% CI yang melintasi 1,0 (untuk RR/OR) berarti tidak bermakna secara statistik!
+12. **(Klinik)** Sebuah RCT obat penurun kolesterol melaporkan hasil RR = 0,85 (95% CI: 0,68–1,06) dengan $p = 0,14$. Kesimpulan statistik yang paling tepat adalah...
+  - A. Bermakna kuat secara statistik menurunkan risiko kardiovaskular sebesar 15% pada seluruh populasi.
+  - B. Bermakna secara klinis membahayakan pasien karena batas atas interval kepercayaan melebihi 1,0.
+  - C. Pasti mengalami bias publikasi berat karena interval kepercayaannya tidak simetris terhadap angka 1,0.
+  - D. Tetap dianggap bermakna secara statistik selama nilai RR berada di bawah angka 0,90.
+  - E. Tidak bermakna secara statistik karena rentang 95% CI (0,68–1,06) melintasi garis tidak ada efek (1,0).
+  - **Kunci Jawaban: E** — Karena 95% CI mencakup angka 1,0 (dan $p = 0{,}14 > 0{,}05$), perbedaan risiko 15% tersebut tidak bermakna secara statistik.
 
-13. **(Klinik)** Seorang klinisi ingin mencari bukti terbaik mengenai **akurasi pemeriksaan MRI vs USG** untuk mendiagnosis Apendisitis pada ibu hamil. Desain penelitian primer yang paling tepat dicari adalah...
-  - A. *Randomized Controlled Trial* (RCT) terapi
-  - B. Laporan kasus 1 pasien
-  - C. Studi ekologi
-  - D. **Studi Uji Diagnostik Potong Lintang (*Cross-Sectional Diagnostic Accuracy Study*)** yang membandingkan tes indeks secara buta (*blinded*) terhadap Baku Emas (*Gold Standard*) dan dilaporkan mengikuti pedoman **STARD**!
-  - E. Opini pakar
-  - **Kunci Jawaban: D** — Desain terbaik bergantung pada jenis pertanyaan klinis: Terapi = **RCT**; Diagnostik = **Cross-Sectional vs Gold Standard**; Prognosis/Etiologi = **Kohort**!
+13. **(Klinik)** Seorang klinisi ingin mencari bukti primer terbaik mengenai akurasi diagnostik MRI dibandingkan USG untuk mendiagnosis apendisitis pada ibu hamil. Desain studi primer yang paling tepat dicari adalah...
+  - A. Randomized Controlled Trial (RCT) dengan analisis *Intention-to-Treat*
+  - B. Studi uji diagnostik potong lintang yang membandingkan tes indeks secara *blinded* terhadap baku emas (pedoman STARD)
+  - C. Studi kohort retrospektif selama 10 tahun yang melaporkan *Relative Risk* dan *Attributable Risk*
+  - D. Studi kasus-kontrol berbasis rumah sakit yang melaporkan *Odds Ratio* paparan pencitraan
+  - E. Serial kasus multisenter yang dilaporkan mengikuti pedoman pelaporan CARE
+  - **Kunci Jawaban: B** — Pertanyaan akurasi diagnostik dijawab paling tepat oleh studi potong lintang (*cross-sectional diagnostic accuracy study*) melawan *gold standard* secara *blinded* (STARD).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Dalam sistem penilaian kualitas bukti dan kekuatan rekomendasi pedoman klinis internasional modern (**GRADE — *Grading of Recommendations Assessment, Development and Evaluation***), lima faktor yang dapat **MENURUNKAN** tingkat kepastian bukti dari suatu RCT (dari *High* menjadi *Moderate/Low*) adalah...
-  - A. Ukuran sampel terlalu besar
-  - B. Hanya karena tidak memakai *Funnel plot*
-  - C. **(1) Risiko Bias (*Risk of Bias*), (2) Inkonsistensi / Heterogenitas tinggi, (3) Ketidaklangsungan (*Indirectness*), (4) Ketidaktepatan (*Imprecision* — CI amat lebar!), dan (5) Bias Publikasi (*Publication Bias*)!**
-  - D. Hanya karena dilakukan di Eropa
-  - E. Hanya karena $p < 0,001$
-  - **Kunci Jawaban: C** — Lima domain penurunan GRADE (*RoB, Inconsistency, Indirectness, Imprecision, Publication bias*) adalah standar penyusunan PNPK & pedoman WHO!
+14. **(PPDS)** Dalam sistem penilaian kepastian bukti GRADE (*Grading of Recommendations Assessment, Development and Evaluation*), lima domain yang dapat menurunkan tingkat kepastian bukti dari suatu RCT adalah...
+  - A. Risiko bias, inkonsistensi/heterogenitas, ketidaklangsungan (*indirectness*), ketidaktepatan (*imprecision*), dan bias publikasi.
+  - B. Besar efek terlalu kecil, tidak adanya analisis subgrup, durasi studi singkat, biaya obat mahal, dan konflik sponsor.
+  - C. Jumlah sampel terlalu besar, nilai $I^2$ rendah, penggunaan *random-effects model*, tidak ada *crossover*, dan *p-value* kecil.
+  - D. Rasio *odds* di bawah 1,0, desain multisenter, pengacakan blok, penggunaan plasebo aktif, dan analisis *Intention-to-Treat*.
+  - E. Ketidaklengkapan abstrak, jumlah referensi sedikit, bahasa non-Inggris, desain *open-label*, dan kurangnya uji normalitas.
+  - **Kunci Jawaban: A** — Lima domain penurunan kualitas bukti GRADE adalah *Risk of Bias, Inconsistency, Indirectness, Imprecision,* dan *Publication Bias*.
 
-15. **(PPDS)** Apa perbedaan utama antara **Uji Klinis *Non-Inferiority*** (seperti uji DOAC vs Warfarin atau Tenekteplase vs Alteplase!) dan **Uji *Superiority***?
-  - A. Uji *non-inferiority* membuktikan obat baru 2× lebih kuat
-  - B. Uji *non-inferiority* tidak butuh kelompok kontrol
-  - C. Uji *non-inferiority* selalu memakai analisis ITT saja (catatan: pada *non-inferiority*, baik ITT maupun *Per-Protocol* sama-sama dianalisis!)
-  - D. Uji *non-inferiority* tidak memiliki batas margin
-  - E. **Uji *Non-Inferiority*** bertujuan membuktikan obat baru **TIDAK LEBIH BURUK secara klinis** daripada standar lama melampaui batas toleransi yang ditetapkan sebelumnya (***Non-Inferiority Margin* $\Delta$**) — biasanya karena obat baru lebih praktis/aman/murah!
-  - **Kunci Jawaban: E** — Uji *Non-inferiority* mengecek apakah batas atas 95% CI masih berada di bawah margin toleransi $\Delta$.
+15. **(PPDS)** Apa tujuan utama dan cara interpretasi uji klinis *Non-Inferiority* (misalnya uji DOAC vs warfarin atau tenekteplase vs alteplase) dibandingkan uji *Superiority*?
+  - A. Membuktikan obat baru memiliki efektivitas minimal dua kali lebih unggul dibandingkan terapi standar lama.
+  - B. Menguji keamanan obat baru pada populasi sehat tanpa memerlukan kelompok kontrol pembanding.
+  - C. Membuktikan kedua obat memiliki angka efek samping yang identik melalui analisis *Intention-to-Treat* saja.
+  - D. Membuktikan obat baru tidak lebih buruk daripada standar lama melampaui batas toleransi (*non-inferiority margin* Δ) yang ditetapkan sebelumnya.
+  - E. Membandingkan efektivitas obat hanya pada pasien yang gagal merespons terapi lini pertama di rumah sakit.
+  - **Kunci Jawaban: D** — Uji *non-inferiority* menguji apakah batas kepercayaan obat baru tetap berada di dalam margin toleransi $\Delta$ (tidak lebih buruk secara klinis), biasanya karena keunggulan praktis, keamanan, atau biaya.
 
 ## Referensi
 

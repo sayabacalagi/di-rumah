@@ -13,129 +13,129 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Cara Baca
 
 ### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-1. **(Preklinik)** Cara paling akurat menghitung **Denyut Jantung (HR)** pada EKG dengan irama **REGULER** dibandingkan irama **IREGULER (Fibrilasi Atrium)** adalah...
-  - A. **Reguler**: **300 dibagi jumlah kotak besar R–R** (atau 1.500 dibagi kotak kecil); **Ireguler (AF)**: **hitung jumlah kompleks QRS dalam 6 detik (30 kotak besar) lalu KALIKAN 10!**
-  - B. AF dihitung dengan 300 dibagi 1 jarak R–R saja
-  - C. Reguler selalu dihitung 100 dibagi kotak besar
-  - D. Keduanya cukup ditebak dari gelombang P
-  - E. HR normal dewasa adalah 100–150/menit
-  - **Kunci Jawaban: A** — Hafalan cepat 300/kotak besar: **1=300, 2=150, 3=100, 4=75, 5=60, 6=50**!
+1. **(Preklinik)** Metode perhitungan denyut jantung (HR) pada kertas EKG standar (25 mm/detik) yang paling akurat untuk irama **reguler** dibandingkan irama **ireguler (fibrilasi atrium)** adalah...
+  - A. Reguler: 100 dibagi jumlah kotak besar R–R; Ireguler: 300 dibagi jarak R–R terpendek.
+  - B. Reguler: jumlah QRS dalam 3 detik dikali 20; Ireguler: 1.500 dibagi jumlah kotak kecil R–R pertama.
+  - C. Reguler dan ireguler sama-sama dihitung dengan rumus 300 dibagi rata-rata dua interval R–R pertama.
+  - D. Reguler: jumlah gelombang P dalam 10 detik dikali 6; Ireguler: 300 dibagi jarak R–R terpanjang.
+  - E. Reguler: 300 dibagi jumlah kotak besar R–R (atau 1.500/kotak kecil); Ireguler: jumlah QRS dalam 6 detik (30 kotak besar) dikali 10.
+  - **Kunci Jawaban: E** — Pada irama reguler dipakai 300/kotak besar (atau 1.500/kotak kecil), sedangkan pada irama ireguler (AF) dihitung jumlah QRS dalam 6 detik (30 kotak besar) × 10.
 
-2. **(Preklinik)** Nilai normal baku **Interval PR**, **Durasi Kompleks QRS**, dan **Interval QTc** pada kertas EKG standar kecepatan 25 mm/detik (1 kotak kecil = 0,04 dtk / 40 ms; 1 kotak besar = 0,20 dtk / 200 ms) adalah...
-  - A. PR 40–80 ms; QRS 200 ms; QTc 600 ms
-  - B. **PR: 120–200 ms (3–5 kotak kecil); QRS: < 120 ms (< 3 kotak kecil); QTc: < 450 ms (pria) / < 460 ms (wanita)**!
-  - C. PR > 300 ms; QRS > 160 ms
-  - D. PR < 80 ms; QRS 150 ms
-  - E. QTc normal selalu > 500 ms
-  - **Kunci Jawaban: B** — PR >200 ms = Blok AV derajat 1; PR <120 ms + gelombang delta = WPW; QRS ≥120 ms = BBB/VT!
+2. **(Preklinik)** Rentang nilai normal baku untuk **Interval PR**, **Durasi Kompleks QRS**, dan **Interval QTc** pada EKG dewasa (25 mm/detik) adalah...
+  - A. PR 80–120 ms; QRS 120–160 ms; QTc < 500 ms pada pria dan wanita.
+  - B. PR 160–240 ms; QRS < 100 ms; QTc < 400 ms pada pria dan wanita.
+  - C. PR 120–200 ms (3–5 kotak kecil); QRS < 120 ms (< 3 kotak kecil); QTc < 450 ms (pria) / < 460 ms (wanita).
+  - D. PR 100–160 ms; QRS < 140 ms; QTc 460–500 ms pada dewasa sehat.
+  - E. PR 200–240 ms; QRS < 120 ms; QTc < 420 ms pada pria dan wanita.
+  - **Kunci Jawaban: C** — PR normal 120–200 ms (>200 ms = blok AV derajat 1), QRS normal < 120 ms, dan QTc normal < 450 ms (pria) / < 460 ms (wanita).
 
-3. **(Preklinik)** Penentuan cepat **Aksis Jantung** menggunakan metode 2 sadapan (**Sadapan I dan Sadapan aVF**): bila **QRS dominan POSITIF di Sadapan I** dan **dominan NEGATIF di Sadapan aVF (serta negatif di Sadapan II!)**, maka aksisnya adalah...
-  - A. Aksis Normal
-  - B. Deviasi Aksis Kanan (RAD)
-  - C. **Deviasi Aksis Kiri (*Left Axis Deviation* / LAD)** (I ke atas, aVF & II ke bawah — *"Leaving each other = Left"*!)!
-  - D. Aksis Ekstrem (*Northwest*)
-  - E. Aksis Indeterminat
-  - **Kunci Jawaban: C** — I(+) & aVF(+) = Normal; I(+) & aVF(-) & II(-) = **LAD**; I(-) & aVF(+) = **RAD** (*"Reaching toward each other = Right"*)!
+3. **(Preklinik)** Pada penentuan aksis jantung menggunakan sadapan I, II, dan aVF: apabila kompleks QRS dominan **positif di Sadapan I** namun dominan **negatif di Sadapan aVF dan Sadapan II**, aksis jantung tersebut adalah...
+  - A. Deviasi aksis kiri (*Left Axis Deviation* / LAD)
+  - B. Aksis jantung normal (0° hingga +90°)
+  - C. Deviasi aksis kanan (*Right Axis Deviation* / RAD)
+  - D. Deviasi aksis ekstrem (*Northwest axis*)
+  - E. Aksis fisiologis normal variasi (-15° hingga 0°)
+  - **Kunci Jawaban: A** — I(+) dan aVF(−) serta II(−) menandakan aksis < −30° yaitu **Deviasi Aksis Kiri (LAD)**. (Bila II masih positif, aksis masih dalam rentang fisiologis −30° hingga 0°.)
 
-4. **(Preklinik)** Cara klasik membedakan **RBBB (*Right Bundle Branch Block*)** dari **LBBB (*Left Bundle Branch Block*)** pada EKG QRS lebar (≥ 120 ms) menggunakan mnemonik ***WiLLiaM MaRRoW*** (di sadapan **V1 dan V6**!) adalah...
-  - A. RBBB berbentuk W di V1; LBBB berbentuk M di V1
-  - B. Keduanya memiliki QRS sempit 80 ms
-  - C. LBBB selalu memiliki RSR' di V1
-  - D. **RBBB (*MaRRoW*)**: pola **M (RSR' 'telinga kelinci') di V1** dan gelombang S lebar/slurred di V6; **LBBB (*WiLLiaM*)**: pola **W (QS/rS dalam) di V1** dan pola **M (R lebar bertakik) di V6!**
-  - E. Keduanya adalah irama normal atlet
-  - **Kunci Jawaban: D** — ***WiLLiaM* (W di V1, M di V6) = LBBB**; ***MaRRoW* (M/RSR' di V1, W/S lebar di V6) = RBBB**!
+4. **(Preklinik)** Pola morfologi khas pada sadapan V1 dan V6 untuk membedakan **RBBB** dari **LBBB** (QRS ≥ 120 ms, mnemonik *WiLLiaM MaRRoW*) adalah...
+  - A. RBBB: pola W (QS dalam) di V1 dan M di V6; LBBB: pola M (RSR') di V1 dan S lebar di V6.
+  - B. RBBB: pola M (RSR') di V1 dan gelombang S lebar/slurred di V6; LBBB: pola W (QS/rS dalam) di V1 dan M (R lebar bertakik) di V6.
+  - C. RBBB: gelombang R monofasik di V1 dan Q patologis di V6; LBBB: QRS sempit < 100 ms dengan ST elevasi di V1–V3.
+  - D. RBBB: inversi T simetris di V5–V6 tanpa perubahan V1; LBBB: pola RSR' di V1 disertai deviasi aksis kanan.
+  - E. RBBB dan LBBB sama-sama menampilkan pola RSR' di V1, tetapi dibedakan berdasarkan durasi interval PR.
+  - **Kunci Jawaban: B** — *MaRRoW* = **RBBB** (M/RSR' di V1, W/S lebar di V6); *WiLLiaM* = **LBBB** (W/QS di V1, M/R lebar bertakik di V6).
 
-5. **(Preklinik)** Kriteria **Sokolow–Lyon** yang paling sering dipakai untuk mendiagnosis **Hipertrofi Ventrikel Kiri (LVH)** pada EKG 12 sadapan adalah...
-  - A. Gelombang P > 2,5 mm di sadapan II (ini *P Pulmonale* / RAE!)
-  - B. Gelombang P bifid > 120 ms di II (ini *P Mitrale* / LAE!)
-  - C. R > S di V1 (ini RVH!)
-  - D. QRS < 5 mm di semua sadapan (ini *Low Voltage*!)
-  - E. **Amplitudo gelombang S di V1 DITAMBAH gelombang R di V5 atau V6 ≥ 35 mm (7 kotak besar!)** (atau R di aVL > 11 mm)!
-  - **Kunci Jawaban: E** — LVH (*Sokolow-Lyon*): $S_{V1} + R_{V5/V6} \ge 35$ mm (sering disertai pola *LV Strain*: depresi ST & inversi T asimetris di V5–V6)!
+5. **(Preklinik)** Kriteria **Sokolow–Lyon** yang digunakan untuk mendiagnosis **Hipertrofi Ventrikel Kiri (LVH)** pada EKG 12 sadapan adalah...
+  - A. Amplitudo gelombang P > 2,5 mm di sadapan II disertai deviasi aksis kanan.
+  - B. Durasi gelombang P bifid > 120 ms di sadapan II dengan fase negatif dalam di V1.
+  - C. Rasio gelombang R > S di sadapan V1 disertai gelombang S dalam di V5–V6.
+  - D. Jumlah amplitudo gelombang S di V1 ditambah gelombang R di V5 atau V6 ≥ 35 mm (atau R di aVL > 11 mm).
+  - E. Amplitudo kompleks QRS < 5 mm di seluruh sadapan ekstremitas dan < 10 mm di prekordial.
+  - **Kunci Jawaban: D** — Kriteria Sokolow–Lyon untuk LVH adalah $S_{V1} + R_{V5/V6} \ge 35$ mm (7 kotak besar), sering disertai *LV strain pattern* di sadapan lateral.
 
-6. **(Preklinik)** Empat syarat untuk menyatakan suatu irama EKG adalah **Irama Sinus Normal (*Normal Sinus Rhythm* / NSR)** adalah...
-  - A. HR 140/menit tanpa gelombang P
-  - B. **(1) HR 60–100×/menit, (2) Irama REGULER, (3) Gelombang P normal (positif di II, negatif di aVR) yang selalu diikuti 1 kompleks QRS (rasio 1:1), dan (4) Interval PR normal & konstan (120–200 ms)!**
-  - C. HR 45/menit dengan PR 260 ms
-  - D. Irama ireguler dengan 3 bentuk gelombang P
-  - E. QRS lebar 160 ms tanpa P
-  - **Kunci Jawaban: B** — Gelombang P positif di II & negatif di aVR (jika P negatif di I & aVL → cek kemungkinan **salah pasang elektroda lengan kanan–kiri** atau Dekstrokardia!).
+6. **(Preklinik)** Empat kriteria lengkap untuk menyatakan suatu rekaman EKG sebagai **Irama Sinus Normal (*Normal Sinus Rhythm*)** adalah...
+  - A. HR 60–100×/menit, irama reguler, gelombang P normal (positif di II, negatif di aVR) diikuti 1 QRS (1:1), dan interval PR konstan 120–200 ms.
+  - B. HR 50–110×/menit, irama sedikit ireguler, gelombang P positif di aVR, dan durasi kompleks QRS maksimal 140 ms.
+  - C. HR 60–100×/menit, irama reguler, minimal dua morfologi gelombang P berbeda di sadapan II, dan interval PR < 120 ms.
+  - D. HR 60–90×/menit, irama reguler, gelombang P negatif di sadapan II dan aVF, dengan interval PR memanjang progresif.
+  - E. HR 60–100×/menit, irama reguler, kompleks QRS sempit < 120 ms meskipun tanpa gelombang P yang jelas di sadapan ekstremitas.
+  - **Kunci Jawaban: A** — NSR mensyaratkan laju 60–100×/menit, reguler, gelombang P sinus (positif di II, negatif di aVR) dengan rasio P:QRS = 1:1, serta PR normal dan konstan.
 
-7. **(Preklinik)** Kesalahan teknis pemasangan elektroda EKG **PALING SERING** di IGD yang menghasilkan gambaran **Gelombang P, QRS, dan T semuanya TERBALIK (NEGATIF) di Sadapan I** namun gelombang R di V1–V6 tetap tumbuh normal adalah...
-  - A. **Tertukarnya kabel elektroda Lengan Kanan (RA) dan Lengan Kiri (LA)** (berbeda dari Dekstrokardia sejati di mana progresi R di V1–V6 juga terbalik menghilang!)!
-  - B. Infark Miokard Lateral
-  - C. Hiperkalemia berat
-  - D. Tamponade jantung
-  - E. Sindrom Brugada
-  - **Kunci Jawaban: A** — P-QRS-T terbalik di Sadapan I + progresi R normal di V1–V6 = **kabel RA & LA tertukar**!
+7. **(Preklinik)** Pada rekaman EKG pasien tanpa keluhan, tampak gelombang P, QRS, dan T seluruhnya terbalik (negatif) di Sadapan I, namun progresi gelombang R dari V1 ke V6 tetap normal. Penyebab yang paling mungkin adalah...
+  - A. Dekstrokardia sejati dengan *situs inversus totalis*
+  - B. Infark miokard lateral lama dengan gelombang Q patologis
+  - C. Efusi perikardial masif dengan *electrical alternans*
+  - D. Tertukarnya pemasangan kabel elektroda Lengan Kanan (RA) dan Lengan Kiri (LA)
+  - E. Pemasangan elektroda prekordial V1 dan V2 terlalu tinggi di sela iga kedua
+  - **Kunci Jawaban: D** — P-QRS-T negatif di Sadapan I dengan progresi R normal di V1–V6 adalah tanda khas tertukarnya kabel RA dan LA (pada dekstrokardia sejati, progresi R di V1–V6 justru hilang/mengecil).
 
-8. **(Preklinik)** Tiga penyebab klasik gambaran ***Low-Voltage QRS*** pada EKG (amplitudo QRS < 5 mm di seluruh sadapan ekstremitas atau < 10 mm di seluruh sadapan prekordial!) adalah...
-  - A. Hipertensi berat dan Stenosis Aorta
-  - B. Hiperkalemia dan Hipokalsemia
-  - C. **Efusi Perikardial Masif / Tamponade Jantung, Amiloidosis Kardiak (infiltrasi!), dan Obesitas berat / PPOK (Emfisema) / Hipotiroidisme!**
-  - D. WPW dan Brugada
-  - E. STEMI Anterior
-  - **Kunci Jawaban: C** — *Low-voltage QRS* + dinding LV menebal di Ekokardiografi = **Amiloidosis Kardiak**!
+8. **(Preklinik)** Kelompok kondisi klinis manakah yang secara klasik menimbulkan gambaran ***Low-Voltage QRS*** (< 5 mm di seluruh sadapan ekstremitas atau < 10 mm di seluruh sadapan prekordial)?
+  - A. Hipertensi kronis berat, stenosis aorta berat, dan kardiomiopati hipertrofik
+  - B. Hiperkalemia berat, hipokalsemia, dan toksisitas digoksin
+  - C. Sindrom Wolff-Parkinson-White, sindrom Brugada, dan sindrom QT panjang
+  - D. STEMI anterior luas, aneurisma ventrikel kiri, dan blok cabang berkas kiri
+  - E. Efusi perikardial masif/tamponade, amiloidosis kardiak, PPOK (emfisema), obesitas berat, dan hipotiroidisme
+  - **Kunci Jawaban: E** — *Low-voltage QRS* muncul akibat redaman sinyal oleh cairan/udara/lemak (efusi perikardial, emfisema, obesitas) atau infiltrasi miokardium (amiloidosis kardiak).
 
-9. **(Preklinik)** Gelombang **EKG patognomonik** yang muncul pada **Hipotermia Berat (suhu inti < 32°C)** — berupa defleksi positif melengkung tepat di akhir kompleks QRS (*J-point*) — disebut...
-  - A. Gelombang *Delta* (WPW)
-  - B. Gelombang *Epsilon* (ARVC)
-  - C. Gelombang *U* (Hipokalemia)
-  - D. **Gelombang Osborn (*Osborn / J Wave*)**!
-  - E. Gelombang *Sawtooth* (Atrial Flutter)
-  - **Kunci Jawaban: D** — Hipotermia berat (<32°C) + bradikardia + ***Osborn (J) Wave***!
+9. **(Preklinik)** Defleksi positif melengkung tepat di akhir kompleks QRS (*J-point*) yang menjadi temuan EKG klasik pada pasien **hipotermia berat** (suhu inti < 32°C) disebut...
+  - A. Gelombang Delta
+  - B. Gelombang Epsilon
+  - C. Gelombang Osborn (*J wave*)
+  - D. Gelombang U menonjol
+  - E. Gelombang *Sawtooth*
+  - **Kunci Jawaban: C** — Gelombang Osborn (*J wave*) khas pada hipotermia berat; gelombang Delta = WPW, Epsilon = ARVC, gelombang U = hipokalemia, *sawtooth* = atrial flutter.
 
-10. **(Preklinik)** Tanda **EKG Sindrom *Wellens*** (inversi T bifasik atau inversi T dalam simetris di **V2–V3** pada pasien yang **NYERI DADANYA BARU SAJA REDA!**) adalah alarm bahaya ekstrem yang menandakan...
-  - A. Perikarditis akut jinak
-  - B. Emboli paru ringan
-  - C. Hipokalemia
-  - D. Hipertrofi LV biasa
-  - E. **Stenosis Kritis (> 90%) pada Arteri Koroner LAD Proksimal** → **KONTRAINDIKASI Uji *Treadmill / Stress Test* (bisa langsung STEMI Anterior masif / henti jantung!) → WAJIB Angiografi Koroner (PCI) dini!**
-  - **Kunci Jawaban: E** — *Wellens' Syndrome* (inversi T dalam/bifasik di V2–V3 saat bebas nyeri) = **Stenosis Kritis LAD Proksimal** → NO *stress test*!
+10. **(Preklinik)** Seorang pasien nyeri dada yang keluhannya baru saja mereda menunjukkan pola **Sindrom Wellens** (inversi T bifasik atau inversi T dalam simetris di V2–V3). Makna klinis dan tata laksana yang paling tepat adalah...
+  - A. Iskemia subendokardial ringan yang aman dievaluasi menggunakan uji *treadmill* (*exercise stress test*) elektif.
+  - B. Stenosis kritis (> 90%) arteri koroner LAD proksimal; kontraindikasi *stress test* dan memerlukan angiografi koroner (PCI) dini.
+  - C. Varian normal repolarisasi dini (*early repolarization*) pada atlet yang cukup dipantau dengan EKG ulang 1 bulan.
+  - D. Perikarditis akut fase subakut yang diobati dengan ibuprofen dosis tinggi dan kolkisin rawat jalan.
+  - E. Hipertrofi ventrikel kiri dengan pola *strain* yang memerlukan titrasi obat antihipertensi oral.
+  - **Kunci Jawaban: B** — Sindrom Wellens menandakan stenosis kritis LAD proksimal; *stress test* berisiko memicu infark anterior masif atau henti jantung, sehingga harus segera menuju angiografi/PCI.
 
 ### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-11. **(Klinik)** Pada stasiun OSCE interpretasi EKG, jarak R–R pada irama reguler tepat berjarak **2 kotak besar**; gelombang P tampak berbentuk gigi gergaji di II, III, aVF; QRS sempit. Laju jantung (HR) dan interpretasi iramanya adalah...
-  - A. HR 75/menit; Irama Sinus Normal
-  - B. **HR = 300 / 2 = 150 kali/menit; Atrial Flutter dengan konduksi 2 : 1!**
-  - C. HR 100/menit; Fibrilasi Atrium
-  - D. HR 60/menit; Blok AV derajat 2
-  - E. HR 300/menit; Ventrikel Takikardia
-  - **Kunci Jawaban: B** — 2 kotak besar = 300/2 = 150×/menit + *sawtooth* = Atrial Flutter 2:1!
+11. **(Klinik)** Pada stasiun OSCE EKG, tampak irama reguler dengan jarak antar-kompleks R–R tepat **2 kotak besar**, QRS sempit, dan garis dasar berbentuk gigi gergaji (*sawtooth*) di sadapan II, III, dan aVF. Laju jantung dan iramanya adalah...
+  - A. HR 150×/menit; takikardia sinus fisiologis
+  - B. HR 100×/menit; fibrilasi atrium respons ventrikel normal
+  - C. HR 150×/menit; *atrial flutter* dengan konduksi 2:1
+  - D. HR 75×/menit; *atrial flutter* dengan konduksi 4:1
+  - E. HR 150×/menit; takikardia ventrikel monomorfik
+  - **Kunci Jawaban: C** — 2 kotak besar = 300/2 = 150×/menit; disertai pola *sawtooth* di sadapan inferior dan QRS sempit merupakan gambaran khas *atrial flutter* konduksi 2:1.
 
-12. **(Klinik)** Pada EKG pria 64 th dengan nyeri dada akut, tampak **QRS lebar 150 ms dengan pola W (QS dalam) di V1 dan R lebar bertakik di V6 (LBBB)**, disertai **Elevasi ST konkordan (searah QRS positif!) sebesar 2 mm di V5–V6**. Kriteria apakah yang memastikan adanya **STEMI Akut di atas LBBB**?
-  - A. **Kriteria *Sgarbossa* (atau *Modified Sgarbossa*): Elevasi ST konkordan ≥ 1 mm pada sadapan dengan QRS positif (5 poin!)** → langsung aktivasi Cath Lab untuk **Primary PCI CITO!**
-  - B. Kriteria Sokolow-Lyon
-  - C. Kriteria Wells
-  - D. Kriteria Light
-  - E. Kriteria Centor
-  - **Kunci Jawaban: A** — Kriteria *Sgarbossa* (ST elevasi konkordan ≥1 mm, ST depresi konkordan ≥1 mm di V1–V3, atau elevasi ST diskordan ≥25% amplitudo S) mendeteksi STEMI di atas LBBB!
+12. **(Klinik)** Pria 64 tahun datang dengan nyeri dada akut; EKG menunjukkan LBBB (QRS 150 ms, QS di V1, R lebar bertakik di V6) disertai **elevasi ST konkordan (searah QRS positif) sebesar 2 mm di V5–V6**. Kriteria yang digunakan untuk menegakkan diagnosis STEMI akut pada LBBB adalah...
+  - A. Kriteria Sokolow–Lyon
+  - B. Kriteria Sgarbossa (*Modified Sgarbossa*)
+  - C. Kriteria Brugada untuk takikardia
+  - D. Kriteria Romhilt–Estes
+  - E. Kriteria Framingham
+  - **Kunci Jawaban: B** — Elevasi ST konkordan ≥ 1 mm pada sadapan ber-QRS positif memenuhi **Kriteria Sgarbossa** (5 poin) yang memastikan oklusi koroner akut (STEMI) di atas LBBB.
 
-13. **(Klinik)** Pada EKG pria 58 th nyeri dada, ditemukan **Depresi ST dalam horizontal 3 mm di V1–V3 dengan gelombang R tinggi di V1–V2**. Sadapan tambahan apakah yang wajib segera direkam karena pola ini adalah cerminan dari **STEMI Posterior**?
-  - A. Sadapan V4R saja
-  - B. Tidak perlu sadapan tambahan
-  - C. Sadapan aVR saja
-  - D. **Sadapan Posterior V7, V8, dan V9** (di punggung kiri sejajar V6) — bila tampak **Elevasi ST ≥ 0,5 mm di V7–V9**, memastikan **STEMI Posterior** (oklusi LCx/RCA → Primary PCI Cito!)!
-  - E. Sadapan ekstremitas ulang
-  - **Kunci Jawaban: D** — Depresi ST di V1–V3 + R tinggi di V1–V2 = curigai **STEMI Posterior** → rekam **V7–V9**!
+13. **(Klinik)** Pria 58 tahun nyeri dada akut memiliki EKG 12 sadapan dengan **depresi ST horizontal 3 mm dan gelombang R tinggi di V1–V3**. Sadapan tambahan manakah yang wajib segera direkam untuk mengonfirmasi kecurigaan **STEMI Posterior**?
+  - A. Sadapan dada kanan V3R dan V4R saja
+  - B. Sadapan ekstremitas ulang dengan kecepatan kertas 50 mm/detik
+  - C. Sadapan aVR dan aVL berulang dengan amplifikasi dua kali lipat
+  - D. Sadapan V1 dan V2 yang digeser satu sela iga lebih tinggi
+  - E. Sadapan posterior V7, V8, dan V9 (cek elevasi ST ≥ 0,5 mm)
+  - **Kunci Jawaban: E** — Depresi ST dan R tinggi di V1–V3 merupakan bayangan cermin (*mirror image*) dari infark dinding posterior; konfirmasi dengan merekam sadapan **V7–V9** (elevasi ST ≥ 0,5 mm).
 
 ### Bagian 3: Lanjut / PPDS (Nomor 14–15)
 
-14. **(PPDS)** Pada pasien **Takikardia QRS Lebar Reguler (HR 180/menit)** di IGD, bila dokter ragu membedakan **Takikardia Ventrikel (VT)** vs **SVT dengan Aberansi (BBB)**, aturan keselamatan ACLS dan dua temuan EKG yang **100% memastikan VT** adalah...
-  - A. Obati dulu dengan Verapamil IV untuk tes (FATAL bila ternyata VT!)
-  - B. Selalu anggap SVT sampai terbukti VT
-  - C. **Selalu anggap dan tangani sebagai VT sampai terbukti sebaliknya!** Dua temuan EKG yang memastikan 100% VT: **Disosiasi AV** dan adanya ***Capture Beats* / *Fusion Beats*** (serta *Concordance* di V1–V6)!
-  - D. Selalu berikan Adenosin 18 mg pada semua QRS lebar
-  - E. Hanya pasien usia < 30 th yang bisa VT
-  - **Kunci Jawaban: C** — Takikardia QRS lebar reguler = **VT hingga terbukti sebaliknya** (Disosiasi AV / *Capture* / *Fusion beats* = 100% VT)!
+14. **(PPDS)** Pada pasien dengan **takikardia QRS lebar reguler (HR 180×/menit)** di IGD ketika sulit membedakan VT dari SVT dengan aberansi, aturan keselamatan ACLS dan temuan EKG yang memastikan VT adalah...
+  - A. Selalu tangani sebagai VT hingga terbukti sebaliknya; temuan yang memastikan VT meliputi disosiasi AV serta *capture beats* atau *fusion beats*.
+  - B. Berikan verapamil IV sebagai uji diagnostik terlebih dahulu; bila frekuensi melambat berarti irama berasal dari supraventrikular.
+  - C. Selalu anggap sebagai SVT dengan aberansi bila pasien berusia di bawah 50 tahun dan tekanan darah sistolik masih di atas 100 mmHg.
+  - D. Berikan digoksin IV bolus cepat untuk memperlambat konduksi nodus AV agar gelombang P tersembunyi dapat terlihat jelas.
+  - E. Diagnosis VT hanya dapat ditegakkan apabila terdapat riwayat infark miokard lama disertai deviasi aksis kanan ekstrem.
+  - **Kunci Jawaban: A** — Takikardia QRS lebar reguler wajib dianggap VT sampai terbukti sebaliknya (verapamil dapat memicu kolaps fatal pada VT); disosiasi AV, *capture beats*, dan *fusion beats* memastikan VT.
 
-15. **(PPDS)** Pada pasien **Fibrilasi Atrium dengan Sindrom WPW (*Pre-Excited AF*: QRS lebar sangat cepat ireguler > 200–250/mnt!)**, mengapa **Adenosin, Beta-Bloker, Diltiazem, Verapamil, dan Digoksin KONTRAINDIKASI MUTLAK** dan apa obat IV yang benar (bila stabil)?
-  - A. Karena obat tersebut mempercepat Nodus AV
-  - B. Karena obat tersebut menyebabkan blok AV derajat 1
-  - C. Boleh diberikan Diltiazem IV dosis kecil
-  - D. Boleh diberikan Digoksin IV
-  - E. **Karena memblokir Nodus AV mengalihkan seluruh impuls AF melewati jalur aksesori cepat menuju ventrikel hingga langsung memicu FIBRILASI VENTRIKEL (VF) FATAL!** — terapi stabil: **Prokainamid IV** (atau Ibutilid); tak stabil: **Kardioversi Elektrik Sinkron CITO!**
-  - **Kunci Jawaban: E** — *Pre-excited AF* (WPW) = **NO ABCD** (Adenosin, Beta-blocker, CCB, Digoksin) → **Kardioversi atau Prokainamid IV**!
+15. **(PPDS)** Pada pasien **fibrilasi atrium dengan sindrom WPW (*pre-excited AF*: QRS lebar ireguler sangat cepat > 200×/menit)**, mengapa penghambat nodus AV (adenosin, beta-bloker, CCB non-DHP, digoksin) dikontraindikasikan mutlak, dan apa terapi yang tepat bila stabil?
+  - A. Obat tersebut memperpanjang fase refrakter jalur aksesori sehingga langsung menyebabkan asistol; terapi stabil: atropin IV.
+  - B. Obat tersebut mempercepat konduksi nodus AV sehingga menurunkan curah jantung; terapi stabil: diltiazem dosis rendah.
+  - C. Obat tersebut tidak diserap pada kondisi takikardia ekstrem; terapi stabil: amiodaron oral dosis tunggal.
+  - D. Memblokir nodus AV mengalihkan seluruh impuls AF melalui jalur aksesori cepat menuju ventrikel hingga memicu VF fatal; terapi stabil: prokainamid IV (atau ibutilid).
+  - E. Memblokir nodus AV memicu blok cabang berkas bilateral permanen; terapi stabil: verapamil IV titrasi lambat.
+  - **Kunci Jawaban: D** — Pada *pre-excited AF*, penghambatan nodus AV (ABCD: Adenosin, Beta-bloker, CCB, Digoksin) memicu konduksi tak terkendali lewat jalur aksesori hingga fibrilasi ventrikel (VF); gunakan kardioversi (tak stabil) atau prokainamid IV (stabil).
 
 ## Referensi
 

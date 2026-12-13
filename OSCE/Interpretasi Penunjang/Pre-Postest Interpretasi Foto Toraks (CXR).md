@@ -1,128 +1,138 @@
 ---
 title: "Pre-Postest Interpretasi Foto Toraks (CXR)"
-topic_last_updated: "2026-12-09"
+topic_last_updated: "2026-12-13"
 ---
+
+# Pre-Postest Interpretasi Foto Toraks (CXR)
 
 Latihan 15 soal Pretest dan Posttest untuk modul **Interpretasi Foto Toraks (*Chest X-Ray* / CXR)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
 
-1. Proyeksi foto toraks standar yang paling direkomendasikan untuk pasien yang mampu berdiri tegak (karena meminimalkan magnifikasi bayangan jantung) adalah:
-A. Proyeksi AP (*Anteroposterior*) berbaring telentang
-B. **Proyeksi PA (*Posteroanterior*) tegak saat inspirasi maksimal**
-C. Proyeksi *lateral decubitus* kiri rutin pada semua pasien sehat
-D. Proyeksi apikolordotik sebagai pemeriksaan tunggal
-E. Proyeksi oblik tanpa inspirasi
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-2. Pada foto toraks proyeksi **AP (berbaring/portabel)** dibandingkan proyeksi PA standar, bagaimana tampilan bayangan jantung?
-A. Jantung tampak jauh lebih kecil dari ukuran sebenarnya
-B. Jantung tidak terlihat sama sekali
-C. **Jantung tampak membesar semu (magnifikasi)** karena jarak jantung lebih jauh dari detektor/film sinar-X
-D. Kedua skapula selalu terlempar keluar dari lapang paru
-E. Diafragma selalu terlihat datar
+1. **(Preklinik)** Proyeksi foto toraks standar yang paling dianjurkan untuk pasien yang mampu berdiri tegak guna meminimalkan magnifikasi bayangan jantung adalah...
+  - A. Proyeksi AP (*anteroposterior*) berbaring telentang dengan eksposur rendah
+  - B. Proyeksi PA (*posteroanterior*) tegak saat inspirasi maksimal
+  - C. Proyeksi *lateral decubitus* kiri rutin pada seluruh pasien rawat jalan
+  - D. Proyeksi apikolordotik sebagai pemeriksaan tunggal untuk skrining paru
+  - E. Proyeksi oblik kanan-kiri tanpa tahan napas inspirasi
+  - **Kunci Jawaban: B** — Proyeksi PA tegak saat inspirasi penuh meminimalkan magnifikasi jantung dan mengangkat skapula menjauhi lapang paru.
 
-3. Untuk menilai apakah foto toraks diambil dengan **inspirasi yang adekuat**, jumlah tulang iga (*costae*) yang minimal harus terlihat di atas puncak diafragma kanan adalah:
-A. **5–6 iga anterior** atau **8–10 iga posterior**
-B. 2 iga anterior atau 3 iga posterior
-C. 12 iga anterior penuh
-D. 1 iga posterior saja
-E. Tidak ada hubungannya dengan jumlah iga
+2. **(Preklinik)** Bagaimana tampilan bayangan jantung pada foto toraks proyeksi **AP (berbaring/portabel)** dibandingkan proyeksi **PA** standar?
+  - A. Bayangan jantung tampak jauh lebih kecil karena jarak sumber sinar-X lebih jauh.
+  - B. Bayangan jantung terhalang seluruhnya oleh korpus vertebra torakalis.
+  - C. Bayangan jantung tampak membesar semu (magnifikasi) karena letak jantung lebih jauh dari detektor.
+  - D. Kedua kubah diafragma selalu tampak tertekan ke bawah seperti hiperinflasi.
+  - E. Rasio kardiotoraks menjadi lebih kecil sekitar 10–15% dibandingkan posisi berdiri.
+  - **Kunci Jawaban: C** — Pada proyeksi AP, jantung berada lebih jauh dari film/detektor sehingga terjadi magnifikasi geometris yang memicu kesan kardiomegali semu.
 
-4. Cara menilai **rotasi (simetris/tidaknya posisi pasien)** pada foto toraks adalah dengan melihat:
-A. Warna kuku jari tangan pasien
-B. **Jarak ujung medial kedua klavikula yang sama jauhnya (simetris) terhadap prosesus spinosus vertebra torakalis**
-C. Panjang tulang humerus kanan dan kiri
-D. Besar kecilnya gelembung udara lambung
-E. Jumlah ruang interkostal di bawah diafragma
+3. **(Preklinik)** Untuk memastikan **inspirasi yang adekuat** pada foto toraks, berapa jumlah minimal tulang iga (*costae*) yang harus terlihat di atas puncak hemidiafragma kanan?
+  - A. 5–6 iga anterior atau 8–10 iga posterior
+  - B. 2–3 iga anterior atau 4–5 iga posterior
+  - C. 11–12 iga anterior penuh termasuk iga palsu
+  - D. 1–2 iga posterior saja di bawah apeks paru
+  - E. 3–4 iga anterior atau 5–6 iga posterior
+  - **Kunci Jawaban: A** — Inspirasi adekuat ditandai tampak minimal 5–6 iga anterior atau 8–10 iga posterior di atas diafragma.
 
-5. Pada orang normal, posisi **hemidiafragma kanan** dibandingkan hemidiafragma kiri pada foto toraks tegak adalah:
-A. **Sedikit lebih tinggi** (~1–2 cm) karena didorong oleh organ hati (hepar) di bawahnya
-B. Jauh lebih rendah 5 cm dibanding sisi kiri
-C. Selalu rata dan sejajar di ketinggian tulang klavikula
-D. Tidak pernah terlihat pada foto PA normal
-E. Selalu terdapat udara bebas tebal di bawahnya
+4. **(Preklinik)** Bagaimana cara menilai **rotasi (kesimetrisan posisi pasien)** pada foto toraks?
+  - A. Membandingkan ketajaman corakan bronkovaskular pada apeks paru kanan dan kiri.
+  - B. Memeriksa jarak ujung medial kedua klavikula yang sama jauhnya terhadap prosesus spinosus vertebra.
+  - C. Mengukur ketinggian gelembung udara gaster terhadap sudut kostofrenikus kiri.
+  - D. Menghitung selisih panjang tulang humerus kanan dan kiri yang terlihat di tepi foto.
+  - E. Menilai kelengkungan arkus aorta terhadap garis tengah trakea pada proyeksi lateral.
+  - **Kunci Jawaban: B** — Pada posisi simetris (tanpa rotasi), jarak ujung medial klavikula kanan dan kiri ke prosesus spinosus vertebra torakalis tampak setara.
 
-6. Ambang batas **Cardiothoracic Ratio (CTR)** pada foto toraks proyeksi **PA tegak** yang menandakan adanya pembesaran jantung (**kardiomegali**) pada orang dewasa adalah:
-A. > 30%
-B. > 40%
-C. **> 50% (> 0,50)**
-D. > 75%
-E. > 90%
+5. **(Preklinik)** Pada foto toraks tegak normal, bagaimana posisi **hemidiafragma kanan** dibandingkan **hemidiafragma kiri**?
+  - A. Hemidiafragma kanan terletak lebih rendah 3–5 cm akibat tekanan rongga pleura.
+  - B. Hemidiafragma kanan selalu berada pada garis horizontal yang sama persis dengan sisi kiri.
+  - C. Hemidiafragma kanan sedikit lebih tinggi (~1–2 cm) karena letak organ hati di bawahnya.
+  - D. Hemidiafragma kanan biasanya tidak terlihat jelas karena tertutup bayangan jantung.
+  - E. Hemidiafragma kanan tampak datar, sedangkan hemidiafragma kiri selalu berbentuk kubah tinggi.
+  - **Kunci Jawaban: C** — Organ hepar di bawah hemidiafragma kanan mendorong posisinya sekitar 1–2 cm lebih tinggi daripada hemidiafragma kiri.
 
-7. Dalam pendekatan sistematis pembacaan foto toraks **ABCDEF**, huruf **"B"** (*Breathing / Lungs*) dan **"D"** (*Diaphragm / Disability*) mencakup evaluasi:
-A. Hanya tulang lengan atas
-B. **Lapang paru, pleura, sudut kostofrenikus (B) serta bentuk diafragma dan ada tidaknya udara bebas subdiafragma (D)**
-C. Hanya kadar hemoglobin darah
-D. Hanya ukuran tulang panggul
-E. Hanya posisi tabung infus di tangan
+6. **(Preklinik)** Berapakah ambang batas **Cardiothoracic Ratio (CTR)** pada foto toraks proyeksi **PA tegak** dewasa yang menunjukkan **kardiomegali**?
+  - A. CTR > 35% (> 0,35)
+  - B. CTR > 45% (> 0,45)
+  - C. CTR > 50% (> 0,50)
+  - D. CTR > 65% (> 0,65)
+  - E. CTR > 75% (> 0,75)
+  - **Kunci Jawaban: C** — Pada foto PA dewasa normal, CTR < 0,50 (< 50%); nilai > 0,50 mengindikasikan pembesaran jantung (setelah memastikan proyeksi PA dan inspirasi adekuat).
 
-8. Gambaran klasik **efusi pleura** dalam jumlah sedang pada foto toraks tegak adalah:
-A. Hiperlusen avaskular tanpa corakan paru
-B. **Penumpulan (*blunting*) sudut kostofrenikus disertai perselubungan homogen dengan batas atas cekung (*meniscus sign*)**
-C. Garis udara bebas sabit tepat di bawah diafragma kanan
-D. Konsolidasi berbatas tegas dengan *air bronchogram* di apeks saja
-E. Kalsifikasi seluruh lengkung aorta
+7. **(Preklinik)** Dalam pendekatan sistematis pembacaan foto toraks **ABCDEF**, aspek apakah yang dievaluasi pada huruf **"B"** (*Breathing / Lungs*) dan **"D"** (*Diaphragm*)?
+  - A. B: densitas tulang iga dan klavikula; D: posisi trakea dan jalur napas utama.
+  - B. B: lapang paru, pleura, dan sudut kostofrenikus; D: bentuk diafragma dan udara bebas subdiafragma.
+  - C. B: kontur jantung dan aorta; D: kelengkapan alat medis dan selang terpasang.
+  - D. B: jaringan lunak dinding dada; D: densitas korpus vertebra retrokardiak.
+  - E. B: pelebaran mediastinum superior; D: ukuran bayangan hilus pulmonalis.
+  - **Kunci Jawaban: B** — *Breathing/Lungs* menilai parenkim paru, pleura, dan sudut kostofrenikus; *Diaphragm* menilai kontur diafragma dan ada tidaknya udara bebas di bawahnya.
 
-9. Tanda radiologis klasik pada konsolidasi parenkim paru (seperti **pneumonia lobaris**), di mana saluran bronkus berisi udara tampak hitam bercabang di tengah jaringan paru yang memutih (opak), disebut:
-A. *Meniscus sign*
-B. ***Air bronchogram***
-C. *Deep sulcus sign*
-D. *Double density sign*
-E. *Boot-shaped heart*
+8. **(Preklinik)** Gambaran radiologis foto toraks tegak yang paling khas untuk **efusi pleura** volume sedang adalah...
+  - A. Hiperlusensi avaskular perifer tanpa corakan paru disertai garis pleura viseralis.
+  - B. Penumpulan sudut kostofrenikus disertai perselubungan homogen dengan batas atas cekung (*meniscus sign*).
+  - C. Garis udara bebas berbentuk bulan sabit tepat di bawah kubah diafragma kanan.
+  - D. Konsolidasi berbatas tegas dengan gambaran *air bronchogram* di apeks paru.
+  - E. Bayangan jantung menyempit memanjang disertai diafragma mendatar dan sela iga melebar.
+  - **Kunci Jawaban: B** — Cairan efusi pleura menumpulkan sudut kostofrenikus dan membentuk batas atas cekung ke lateral (*meniscus sign*) pada foto tegak.
 
-10. Tanda radiologis gawat darurat berupa **garis lusen (hitam) berbentuk bulan sabit di bawah hemidiafragma kanan** pada foto toraks tegak menunjukkan adanya **pneumoperitoneum**, yang paling sering disebabkan oleh:
-A. Asma bronkial akut
-B. Efusi pleura ringan
-C. **Perforasi organ berongga abdomen (mis. perforasi ulkus peptikum atau usus)**
-D. Bronkitis kronis
-E. Kardiomegali ringan
+9. **(Preklinik)** Tanda radiologis klasik pada konsolidasi alveolar (misalnya pneumonia lobaris) berupa cabang bronkus berisi udara tampak hitam di tengah parenkim paru yang memutih disebut...
+  - A. *Meniscus sign*
+  - B. *Deep sulcus sign*
+  - C. *Double density sign*
+  - D. *Air bronchogram*
+  - E. *Boot-shaped heart*
+  - **Kunci Jawaban: D** — ***Air bronchogram*** terjadi ketika alveoli terisi eksudat/cairan namun bronkus tetap paten berisi udara sehingga tampak lusen bercabang di tengah opasitas.
 
-11. Seorang pria 24 tahun kurus tinggi datang ke IGD karena nyeri dada kanan mendadak dan sesak napas. Foto toraks PA menunjukkan area **hiperlusen (hitam pekat) tanpa corakan vaskular paru di perifer hemitoraks kanan** disertai garis tepi pleura viseralis yang jelas terlihat. Diagnosis radiologis yang paling tepat adalah:
-A. Efusi pleura kanan masif
-B. Pneumonia lobus kanan bawah
-C. **Pneumotoraks kanan**
-D. Edema paru akut
-E. Abses paru kanan
+10. **(Preklinik)** Tanda radiologis berupa **garis lusen berbentuk bulan sabit di bawah hemidiafragma kanan** pada foto toraks tegak menunjukkan **pneumoperitoneum**, yang paling sering disebabkan oleh...
+  - A. Asma bronkial eksaserbasi akut
+  - B. Efusi pleura eksudatif ringan
+  - C. Perforasi organ berongga abdomen (mis. perforasi ulkus peptikum atau usus)
+  - D. Bronkitis kronis dengan bronkiektasis
+  - E. Kardiomegali dengan kongesti vena paru
+  - **Kunci Jawaban: C** — Udara bebas subdiafragma kanan (*pneumoperitoneum*) menandakan perforasi viskus berongga abdomen dan merupakan tanda bahaya bedah.
 
-12. Pada foto toraks pasien dengan **pneumotoraks tension (*tension pneumothorax*)** di sisi kiri, selain area hiperlusen avaskular, tanda bahaya klasik yang mengancam nyawa (meski idealnya didiagnosis klinis tanpa menunda dekompresi jarum) adalah:
-A. **Pergeseran trakea dan mediastinum menjauhi sisi lesi (ke arah kanan)** disertai pendataran/depresi hemidiafragma kiri
-B. Pergeseran trakea tertarik mendekati sisi kiri
-C. Penumpulan sudut kostofrenikus kanan saja
-D. Bayangan jantung mengecil di tengah tanpa pergeseran trakea
-E. Kalsifikasi nodul tunggal di apeks kanan
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-13. Prinsip ***Silhouette Sign*** (tanda siluet Felson) sangat membantu melokalisasi lesi paru pada foto toraks PA. Jika ditemukan konsolidasi paru yang **menghilangkan batas tegas tepi jantung kanan (*right heart border*)**, lobus paru manakah yang paling mungkin terkena?
-A. Lobus superior kiri
-B. Lobus inferior kanan
-C. **Lobus medius kanan (*right middle lobe*)**
-D. Lobus inferior kiri
-E. Lingula paru kiri
+11. **(Klinik)** Pria 24 tahun kurus tinggi datang ke IGD dengan nyeri dada kanan mendadak dan sesak napas. Foto toraks PA menunjukkan area hiperlusen avaskular tanpa corakan vaskular di perifer hemitoraks kanan dengan garis pleura viseralis jelas. Diagnosis radiologis yang paling tepat adalah...
+  - A. Efusi pleura kanan masif
+  - B. Konsolidasi pneumonia lobus kanan bawah
+  - C. Edema paru kardiogenik akut
+  - D. Pneumotoraks kanan
+  - E. Abses paru lobus atas kanan
+  - **Kunci Jawaban: D** — Udara di rongga pleura menimbulkan area hiperlusen avaskular dengan *visceral pleural line* yang terpisah dari dinding dada.
 
-14. Seorang pasien dengan karsinoma bronkogenik yang menyumbat total bronkus utama kiri mengalami kolaps paru total (**atelektasis total paru kiri**). Bagaimana arah pergeseran trakea dan mediastinum pada foto toraksnya dibandingkan efusi pleura masif kiri?
-A. Keduanya sama-sama mendorong trakea ke arah kanan
-B. **Pada atelektasis total kiri, trakea dan mediastinum TERTARIK ke arah lesi (ipsilateral / ke kiri)**; sedangkan pada efusi pleura masif kiri, trakea **TERDORONG menjauhi lesi (kontralateral / ke kanan)**
-C. Pada atelektasis total kiri, trakea terdorong jauh ke kanan
-D. Tidak ada pergeseran trakea pada kedua kondisi tersebut
-E. Atelektasis selalu menyebabkan gambaran hiperlusen avaskular
+12. **(Klinik)** Pada pasien **pneumotoraks tension** di sisi kiri, selain area hiperlusen avaskular, tanda radiologis klasik yang mencerminkan efek desakan tekanan tinggi di rongga pleura kiri adalah...
+  - A. Pergeseran trakea dan mediastinum menjauhi sisi lesi (ke arah kanan) disertai depresi hemidiafragma kiri.
+  - B. Penarikan trakea dan mediastinum ke sisi kiri disertai penyempitan ruang interkostal kiri.
+  - C. Penumpulan sudut kostofrenikus kanan tanpa perubahan posisi trakea maupun diafragma.
+  - D. Bayangan jantung tampak normal di garis tengah dengan garis *Kerley B* pada basal kiri.
+  - E. Opasitas homogen seluruh hemitoraks kiri disertai pergeseran trakea ke arah kiri.
+  - **Kunci Jawaban: A** — Tekanan positif pada *tension pneumothorax* kiri mendorong trakea dan mediastinum ke kontralateral (kanan) serta menekan diafragma ke bawah.
 
-15. Pada pasien ICU yang difoto toraks dalam **posisi berbaring telentang (*supine AP*)**, udara pneumotoraks cenderung berkumpul di bagian anterior-basal rongga pleura sehingga garis pleura apikal sering tidak tampak jelas. Tanda khas pneumotoraks pada foto *supine* berupa **sudut kostofrenikus yang tampak sangat dalam dan sangat hitam (lusen)** disebut:
-A. *Kerley B lines*
-B. ***Deep sulcus sign***
-C. *Westermark sign*
-D. *Bat-wing sign*
-E. *Hampton hump*
+13. **(Klinik)** Berdasarkan prinsip ***Silhouette Sign*** (tanda siluet Felson) pada foto toraks PA, konsolidasi paru yang **menghilangkan batas tegas tepi jantung kanan (*right heart border*)** paling mungkin terletak di...
+  - A. Lobus superior kiri
+  - B. Lobus inferior kanan
+  - C. Lobus medius kanan (*right middle lobe*)
+  - D. Lobus inferior kiri
+  - E. Lingula paru kiri
+  - **Kunci Jawaban: C** — *Right middle lobe* berbatasan langsung dengan tepi jantung kanan, sehingga konsolidasi di lobus ini mengaburkan batas jantung kanan.
 
-**Kunci Jawaban:**
-1. B
-2. C
-3. A
-4. B
-5. A
-6. C
-7. B
-8. B
-9. B
-10. C
-11. C
-12. A
-13. C
-14. B
-15. B
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pasien dengan sumbatan total bronkus utama kiri mengalami **atelektasis total paru kiri**. Bagaimana pergeseran trakea dan mediastinum pada foto toraksnya dibandingkan **efusi pleura masif kiri**?
+  - A. Keduanya sama-sama mendorong trakea dan mediastinum ke arah kanan (kontralateral).
+  - B. Pada atelektasis total kiri, trakea tertarik ke sisi kiri (ipsilateral); pada efusi pleura masif kiri, trakea terdorong ke kanan (kontralateral).
+  - C. Pada atelektasis total kiri, trakea terdorong ke kanan; pada efusi pleura masif kiri, trakea tertarik ke kiri.
+  - D. Tidak terjadi pergeseran trakea pada keduanya karena kompensasi paru kanan seimbang.
+  - E. Keduanya sama-sama menarik trakea dan mediastinum ke arah sisi kiri (ipsilateral).
+  - **Kunci Jawaban: B** — Volume paru yang kolaps pada atelektasis menarik struktur mediastinum/trakea ke sisi lesi, sedangkan cairan efusi masif mendorongnya menjauhi sisi lesi.
+
+15. **(PPDS)** Pada pasien ICU yang difoto toraks dalam **posisi berbaring telentang (*supine AP*)**, udara pneumotoraks berkumpul di bagian anterior-basal sehingga sudut kostofrenikus tampak sangat dalam dan hiperlusen. Tanda radiologis ini disebut...
+  - A. *Kerley B lines*
+  - B. *Westermark sign*
+  - C. *Deep sulcus sign*
+  - D. *Bat-wing sign*
+  - E. *Hampton's hump*
+  - **Kunci Jawaban: C** — ***Deep sulcus sign*** adalah tanda pneumotoraks pada foto toraks *supine* ketika udara di resesus kostofrenikus anterior-inferior memperdalam sudut kostofrenikus.
+
+## Referensi
+
+[^1]: Herring W. Learning Radiology: Recognizing the Basics (Chest X-Ray).

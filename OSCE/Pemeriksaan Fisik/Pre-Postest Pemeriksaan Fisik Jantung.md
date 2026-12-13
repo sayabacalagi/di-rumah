@@ -1,128 +1,138 @@
 ---
 title: "Pre-Postest Pemeriksaan Fisik Jantung"
-topic_last_updated: "2026-12-09"
+topic_last_updated: "2026-12-13"
 ---
+
+# Pre-Postest Pemeriksaan Fisik Jantung
 
 Latihan 15 soal Pretest dan Posttest untuk modul **Pemeriksaan Fisik Jantung** (*10 Preklinik · 3 Klinik · 2 PPDS*).
 
-1. Urutan empat langkah standar pemeriksaan fisik jantung (sama dengan pemeriksaan toraks pada umumnya) adalah:
-A. Auskultasi → Perkusi → Palpasi → Inspeksi
-B. **Inspeksi → Palpasi → Perkusi → Auskultasi**
-C. Palpasi → Inspeksi → Auskultasi → Perkusi
-D. Perkusi → Inspeksi → Palpasi → Auskultasi
-E. Auskultasi → Inspeksi → Palpasi → Perkusi
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-2. Posisi normal **iktus kordis** (*Point of Maximal Impulse* / PMI) saat inspeksi dan palpasi pada orang dewasa sehat adalah:
-A. ICS II garis parasternal kanan
-B. ICS III garis midklavikula kanan
-C. **ICS V garis midklavikula kiri** (sekitar 1–2 cm medial dari garis midklavikula kiri)
-D. ICS VI garis aksilaris posterior kiri
-E. Tepat di prosesus xifoideus
+1. **(Preklinik)** Urutan empat langkah standar **pemeriksaan fisik jantung** yang tepat adalah...
+  - A. Auskultasi → Perkusi → Palpasi → Inspeksi
+  - B. Palpasi → Inspeksi → Auskultasi → Perkusi
+  - C. Perkusi → Inspeksi → Palpasi → Auskultasi
+  - D. Inspeksi → Palpasi → Perkusi → Auskultasi
+  - E. Auskultasi → Inspeksi → Palpasi → Perkusi
+  - **Kunci Jawaban: D** — Pemeriksaan fisik jantung mengikuti urutan **Inspeksi → Palpasi → Perkusi → Auskultasi** (I–P–P–A).
 
-3. Bunyi jantung **S1 ("lub")** dan **S2 ("dub")** secara fisiologis masing-masing dihasilkan oleh penutupan katup:
-A. **S1: katup atrioventrikular (mitral & trikuspid); S2: katup semilunar (aorta & pulmonal)**
-B. S1: katup aorta & pulmonal; S2: katup mitral & trikuspid
-C. S1: pembukaan katup mitral; S2: pembukaan katup aorta
-D. S1: aliran darah vena kava; S2: kontraksi atrium kiri
-E. S1: katup trikuspid saja; S2: katup mitral saja
+2. **(Preklinik)** Lokasi normal **iktus kordis (*Point of Maximal Impulse* / PMI)** pada inspeksi dan palpasi dewasa sehat adalah...
+  - A. ICS II garis parasternal kanan
+  - B. ICS III garis midklavikula kanan
+  - C. ICS VI garis aksilaris posterior kiri
+  - D. Tepat di atas prosesus xifoideus
+  - E. ICS V garis midklavikula kiri (sekitar 1–2 cm medial garis midklavikula kiri)
+  - **Kunci Jawaban: E** — Iktus kordis normal teraba/terlihat di sekitar ICS V garis midklavikula kiri (atau sedikit medialnya).
 
-4. Lokasi auskultasi standar untuk mendengarkan bunyi **katup aorta** adalah:
-A. ICS V garis midklavikula kiri
-B. ICS IV–V tepi sternum kiri bawah
-C. ICS II tepi sternum kiri
-D. **ICS II tepi sternum kanan**
-E. ICS III garis midaksilaris kiri
+3. **(Preklinik)** Bunyi jantung **S1 ("lub")** dan **S2 ("dub")** secara fisiologis masing-masing dihasilkan oleh penutupan katup...
+  - A. S1: katup atrioventrikular (mitral & trikuspid); S2: katup semilunar (aorta & pulmonal)
+  - B. S1: katup semilunar (aorta & pulmonal); S2: katup atrioventrikular (mitral & trikuspid)
+  - C. S1: pembukaan katup mitral dan trikuspid; S2: pembukaan katup aorta dan pulmonal
+  - D. S1: katup trikuspid dan pulmonal; S2: katup mitral dan aorta
+  - E. S1: kontraksi ventrikel isovolumetrik; S2: pengisian cepat ventrikel awal diastol
+  - **Kunci Jawaban: A** — S1 terjadi saat penutupan katup AV (mitral & trikuspid) pada awal sistol; S2 terjadi saat penutupan katup semilunar (aorta & pulmonal) pada awal diastol.
 
-5. Lokasi auskultasi standar untuk mendengarkan bunyi **katup pulmonal** adalah:
-A. ICS II tepi sternum kanan
-B. **ICS II tepi sternum kiri**
-C. ICS V garis midklavikula kiri
-D. ICS IV tepi sternum kanan
-E. Fosa suprasternal
+4. **(Preklinik)** Lokasi auskultasi standar untuk mendengarkan bunyi **katup aorta** adalah...
+  - A. ICS V garis midklavikula kiri
+  - B. ICS II tepi sternum kanan
+  - C. ICS IV–V tepi sternum kiri bawah
+  - D. ICS II tepi sternum kiri
+  - E. ICS III garis midaksilaris kiri
+  - **Kunci Jawaban: B** — Area katup aorta berada di **ICS II tepi sternum kanan**.
 
-6. Bagian stetoskop yang paling ideal digunakan untuk mendengarkan bunyi jantung **bernada rendah** (seperti bunyi S3, S4, dan murmur diastolik stenosis mitral) adalah:
-A. Diafragma ditekan sangat kuat
-B. **Sungkup (*bell*) yang ditempelkan ringan pada kulit dada**
-C. Bagian ujung selang karet
-D. Tidak perlu stetoskop, cukup palpasi
-E. Hanya dengan menempelkan telinga langsung
+5. **(Preklinik)** Lokasi auskultasi standar untuk mendengarkan bunyi **katup pulmonal** adalah...
+  - A. ICS II tepi sternum kanan
+  - B. ICS V garis midklavikula kiri
+  - C. ICS II tepi sternum kiri
+  - D. ICS IV tepi sternum kanan
+  - E. Fosa suprasternal kanan
+  - **Kunci Jawaban: C** — Area katup pulmonal berada di **ICS II tepi sternum kiri**.
 
-7. Posisi tubuh pasien saat pemeriksaan **Tekanan Vena Jugularis (JVP)** agar pulsasi vena jugularis interna kanan terlihat paling optimal adalah:
-A. Berdiri tegak 90°
-B. Berbaring datar 0° tanpa bantal
-C. **Berbaring dengan elevasi sandaran kepala 30°–45°** dan kepala menoleh sedikit ke kiri
-D. Tengkurap dengan kepala menoleh ke kanan
-E. Posisi Trendelenburg (kepala lebih rendah dari kaki)
+6. **(Preklinik)** Bagian stetoskop yang paling sesuai digunakan untuk mendengarkan bunyi jantung **bernada rendah** (seperti S3, S4, dan murmur mid-diastolik stenosis mitral) adalah...
+  - A. Diafragma ditekan kuat ke dinding dada
+  - B. Diafragma ditempel ringan pada sela iga kedua
+  - C. Selang stetoskop dekat bagian *eartip*
+  - D. Sungkup (*bell*) yang ditempelkan ringan pada kulit dada
+  - E. Sungkup (*bell*) ditekan sekuat tenaga ke ruang interkostal
+  - **Kunci Jawaban: D** — Sungkup (*bell*) yang ditempelkan secara ringan paling sensitif terhadap frekuensi rendah seperti S3, S4, dan murmur stenosis mitral.
 
-8. Titik patokan anatomis standar yang digunakan saat mengukur tinggi pulsasi **JVP** adalah:
-A. Prosesus xifoideus
-B. **Angulus sternalis (Sudut Louis)**, yang letaknya ~5 cm di atas atrium kanan
-C. Ujung klavikula lateral
-D. Kartilago tiroid
-E. Umbilikus
+7. **(Preklinik)** Posisi tubuh pasien saat pemeriksaan **Tekanan Vena Jugularis (JVP)** agar pulsasi vena jugularis interna kanan terlihat paling jelas adalah...
+  - A. Berdiri tegak 90° dengan kepala menengadah
+  - B. Berbaring telentang datar 0° tanpa bantal
+  - C. Berbaring dengan elevasi kepala 30°–45° dan kepala sedikit menoleh ke kiri
+  - D. Posisi tengkurap dengan kepala menoleh ke kanan
+  - E. Posisi *Trendelenburg* dengan tungkai ditinggikan 30°
+  - **Kunci Jawaban: C** — Elevasi sandaran kepala 30°–45° dengan kepala sedikit menoleh ke kiri membantu menampilkan puncak pulsasi vena jugularis interna kanan secara optimal.
 
-9. Istilah klinis untuk **getaran halus** yang teraba oleh telapak tangan pada dinding dada saat palpasi prekordial (menandakan adanya murmur derajat >= 4/6) adalah:
-A. *Heave*
-B. ***Thrill***
-C. *Friction rub*
-D. *Gallop*
-E. *Bruit*
+8. **(Preklinik)** Titik patokan anatomis standar untuk mengukur tinggi vertikal pulsasi **JVP** adalah...
+  - A. Prosesus xifoideus
+  - B. Angulus sternalis (*Angle of Louis*), sekitar 5 cm di atas atrium kanan
+  - C. Ujung lateral tulang klavikula
+  - D. Kartilago tiroid bagian anterior
+  - E. Garis horizontal umbilikus
+  - **Kunci Jawaban: B** — Tinggi JVP diukur secara vertikal dari **angulus sternalis (*Angle of Louis*)**, yang letaknya sekitar 5 cm di atas pusat atrium kanan.
 
-10. Untuk membedakan apakah suatu murmur terdengar pada fase **sistolik** atau **diastolik** saat auskultasi, manuver sederhana yang wajib dilakukan bersamaan adalah:
-A. Meminta pasien menahan napas selama 60 detik
-B. **Meraba pulsasi arteri karotis** (bunyi yang bersamaan dengan denyut karotis adalah sistolik)
-C. Meminta pasien batuk keras
-D. Menekan abdomen kanan atas
-E. Mengukur suhu ketiak bersamaan
+9. **(Preklinik)** Istilah klinis untuk getaran halus yang teraba oleh telapak tangan saat palpasi prekordial (umumnya pada murmur derajat ≥ 4/6) adalah...
+  - A. *Heave*
+  - B. *Thrill*
+  - C. *Friction rub*
+  - D. *Gallop*
+  - E. *Bruit*
+  - **Kunci Jawaban: B** — ***Thrill*** adalah getaran palpasi akibat aliran turbulen murmur derajat ≥ 4/6 (sedangkan *heave/lift* adalah dorongan angkat otot jantung).
 
-11. Seorang pasien datang dengan sesak napas dan mudah lelah; pada auskultasi di **ICS II tepi sternum kanan** terdengar **murmur sistolik ejeksi (*crescendo-decrescendo*) kasar yang menjalar ke arteri karotis leher**, disertai nadi teraba lemah dan lambat (*pulsus parvus et tardus*). Kelainan katup yang paling khas adalah:
-A. Regurgitasi mitral
-B. **Stenosis aorta**
-C. Stenosis mitral
-D. Regurgitasi trikuspid
-E. Defek septum atrium
+10. **(Preklinik)** Untuk menentukan apakah suatu murmur terdengar pada fase **sistolik** atau **diastolik** saat auskultasi, manuver pendamping yang paling tepat dilakukan adalah...
+  - A. Meminta pasien menahan napas pada inspirasi maksimal
+  - B. Meraba pulsasi arteri karotis secara bersamaan
+  - C. Meminta pasien melakukan batuk berulang
+  - D. Menekan ringan area epigastrium
+  - E. Membandingkan tekanan darah brakialis kanan dan kiri
+  - **Kunci Jawaban: B** — Meraba pulsasi arteri karotis bersamaan dengan auskultasi membantu menentukan fase sistolik (seiring/segera setelah denyut karotis) versus diastolik.
 
-12. Seorang wanita 34 tahun dengan riwayat demam reumatik masa kecil mengeluh sesak saat aktivitas. Pada auskultasi di **apeks jantung (ICS V midklavikula kiri)** dengan pasien dimiringkan ke kiri (*left lateral decubitus*) memakai **bell stetoskop**, terdengar *opening snap* diikuti **murmur diastolik bergemuruh (*mid-diastolic rumble*)**. Diagnosis yang paling tepat adalah:
-A. **Stenosis mitral**
-B. Stenosis pulmonal
-C. Regurgitasi aorta
-D. Stenosis aorta
-E. Prolaps katup trikuspid
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-13. Seorang pria 66 tahun dengan gagal jantung kongestif memiliki bunyi jantung tambahan di fase **diastolik awal** tepat setelah S2 ("lub-dub-ta", irama derap kuda) yang terdengar jelas di apeks dengan *bell* stetoskop. Bunyi **S3 gallop** pada orang dewasa usia > 40 tahun paling kuat menandakan:
-A. **Kelebihan volume ventrikel kiri (*volume overload*) dan disfungsi sistolik gagal jantung**
-B. Katup aorta normal fisiologis
-C. Stenosis trikuspid murni
-D. Hipertensi jas putih ringan
-E. Blok AV derajat 1
+11. **(Klinik)** Pasien mengeluh sesak dan mudah lelah; pada auskultasi di **ICS II tepi sternum kanan** terdengar murmur sistolik ejeksi (*crescendo-decrescendo*) kasar yang menjalar ke karotis, disertai nadi teraba lemah dan lambat (*pulsus parvus et tardus*). Kelainan katup yang paling khas adalah...
+  - A. Regurgitasi mitral kronis
+  - B. Stenosis aorta
+  - C. Stenosis mitral reumatik
+  - D. Regurgitasi trikuspid fungsional
+  - E. Defek septum atrium sekundum
+  - **Kunci Jawaban: B** — Murmur sistolik ejeksi di area aorta yang menjalar ke karotis disertai *pulsus parvus et tardus* merupakan temuan klasik **stenosis aorta**.
 
-14. Seorang atlet muda 20 tahun mengalami pingsan saat latihan basket; pada auskultasi terdengar murmur sistolik di tepi sternum kiri bawah. Ketika pasien diminta melakukan **manuver Valsalva** (mengejan — menurunkan *preload*), **intensitas murmur justru bertambah keras**. Kondisi yang paling mungkin mendasari fenomena ini adalah:
-A. Stenosis aorta kalsifik (murmur melemah saat Valsalva)
-B. Regurgitasi mitral kronis (murmur melemah saat Valsalva)
-C. **Kardiomiopati Hipertrofik Obstruktif (HOCM)** (penurunan *preload* mempersempit *LV outflow tract* sehingga murmur mengeras; sebaliknya *squatting* melemahkan murmur)
-D. Defek septum ventrikel kecil
-E. Perikarditis akut
+12. **(Klinik)** Wanita 34 tahun dengan riwayat demam reumatik mengeluh sesak saat aktivitas. Pada auskultasi di apeks (ICS V midklavikula kiri) posisi miring kiri memakai *bell* stetoskop, terdengar *opening snap* diikuti *mid-diastolic rumble*. Diagnosis yang paling tepat adalah...
+  - A. Stenosis mitral
+  - B. Stenosis pulmonal
+  - C. Regurgitasi aorta
+  - D. Stenosis aorta
+  - E. Regurgitasi pulmonal
+  - **Kunci Jawaban: A** — *Opening snap* dan *mid-diastolic rumble* di apeks (paling jelas pada posisi *left lateral decubitus* dengan *bell*) merupakan tanda khas **stenosis mitral**.
 
-15. Pada pasien dengan keluhan nyeri dada tajam yang membaik saat membungkuk ke depan, ditemukan penurunan bunyi jantung (*muffled heart sounds*), distensi vena jugularis (JVP sangat tinggi), dan hipotensi (**Trias Beck**). Komplikasi gawat darurat dan tanda JVP khas bila terjadi **perikarditis konstriktif** (kenaikan JVP paradoksal saat inspirasi) berturut-turut adalah:
-A. Infark miokard anterior dan tanda Homans
-B. **Tamponade jantung (Trias Beck) dan Tanda Kussmaul (*Kussmaul's sign*)**
-C. Emboli paru ringan dan tanda Kernig
-D. Stenosis mitral dan tanda Osler
-E. Diseksi aorta dan tanda Murphy
+13. **(Klinik)** Pria 66 tahun dengan gagal jantung kongestif memiliki bunyi jantung tambahan pada fase **diastolik awal** segera setelah S2 ("lub-dub-ta") yang terdengar di apeks dengan *bell* stetoskop. Bunyi **S3 gallop** pada usia > 40 tahun paling mengarah pada...
+  - A. Kelebihan volume ventrikel kiri (*volume overload*) dan disfungsi sistolik gagal jantung
+  - B. Variasi fisiologis katup aorta normal tanpa kelainan hemodinamik
+  - C. Stenosis katup trikuspid terisolasi tanpa kongesti paru
+  - D. Hipertensi ringan terkontrol tanpa pembesaran ruang jantung
+  - E. Blok atrioventrikular derajat pertama murni
+  - **Kunci Jawaban: A** — Pada dewasa usia > 40 tahun, bunyi **S3 gallop** (diastolik awal) umumnya menandakan peningkatan pengisian cepat ventrikel akibat *volume overload* dan gagal jantung.
 
-**Kunci Jawaban:**
-1. B
-2. C
-3. A
-4. D
-5. B
-6. B
-7. C
-8. B
-9. B
-10. B
-11. B
-12. A
-13. A
-14. C
-15. B
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pada atlet muda usia 20 tahun dengan sinkop saat latihan, terdengar murmur sistolik di tepi sternum kiri bawah yang **bertambah keras saat manuver Valsalva** (menurunkan *preload*). Kondisi yang paling mungkin mendasari adalah...
+  - A. Stenosis aorta kalsifik berat
+  - B. Regurgitasi mitral kronis stabil
+  - C. Kardiomiopati Hipertrofik Obstruktif (HOCM)
+  - D. Defek septum ventrikel kecil restriktif
+  - E. Perikarditis fibrinous akut
+  - **Kunci Jawaban: C** — Pada **HOCM**, penurunan *preload* (seperti saat manuver Valsalva atau berdiri) mempersempit *left ventricular outflow tract* dan meningkatkan intensitas murmur (sebaliknya *squatting* menurunkannya).
+
+15. **(PPDS)** Pasien dengan keluhan nyeri dada yang membaik saat membungkuk ke depan menunjukkan bunyi jantung menjauh (*muffled*), distensi vena jugularis, dan hipotensi (**Trias Beck**). Komplikasi akut dan tanda JVP khas bila terjadi **perikarditis konstriktif** (peningkatan JVP saat inspirasi) berturut-turut adalah...
+  - A. Infark miokard anterior dan *Homans' sign*
+  - B. Tamponade jantung (Trias Beck) dan *Kussmaul's sign*
+  - C. Emboli paru akut dan *Kernig's sign*
+  - D. Stenosis mitral dan *Osler's nodes*
+  - E. Diseksi aorta torakalis dan *Murphy's sign*
+  - **Kunci Jawaban: B** — **Trias Beck** (bunyi jantung menjauh, peningkatan JVP, hipotensi) menandakan **tamponade jantung**, sedangkan peningkatan/kegagalan penurunan JVP saat inspirasi pada perikarditis konstriktif disebut ***Kussmaul's sign***.
+
+## Referensi
+
+[^1]: Bates' Guide to Physical Examination and History Taking (13th Ed): The Heart.

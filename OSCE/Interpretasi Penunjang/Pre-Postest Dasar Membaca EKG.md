@@ -1,128 +1,134 @@
 ---
 title: "Pre-Postest Dasar Membaca EKG"
-topic_last_updated: "2026-12-09"
+topic_last_updated: "2026-12-13"
 ---
+
+# Pre-Postest Dasar Membaca EKG
 
 Latihan 15 soal Pretest dan Posttest untuk modul **Dasar Membaca EKG (ECG 12 Sadapan)** (*10 Preklinik · 3 Klinik · 2 PPDS*).
 
-1. Pada kertas EKG standar dengan kecepatan perekaman **25 mm/detik** dan kalibrasi **10 mm/mV**, berapakah nilai durasi waktu untuk **1 kotak kecil (1 mm)** dan **1 kotak besar (5 mm)**?
-A. 1 kotak kecil = 0,10 detik; 1 kotak besar = 0,50 detik
-B. **1 kotak kecil = 0,04 detik; 1 kotak besar = 0,20 detik**
-C. 1 kotak kecil = 0,01 detik; 1 kotak besar = 0,05 detik
-D. 1 kotak kecil = 0,20 detik; 1 kotak besar = 1,00 detik
-E. 1 kotak kecil = 0,08 detik; 1 kotak besar = 0,40 detik
+### Bagian 1: Dasar & Preklinik (Nomor 1–10)
 
-2. Aktivitas listrik jantung yang diwakili oleh **gelombang P** pada rekaman EKG adalah:
-A. Repolarisasi ventrikel
-B. **Depolarisasi atrium**
-C. Depolarisasi ventrikel
-D. Perlambatan di serat Purkinje
-E. Kontraksi katup aorta
+1. **(Preklinik)** Pada kertas EKG standar dengan kecepatan perekaman **25 mm/detik** dan kalibrasi **10 mm/mV**, berapakah nilai durasi waktu untuk **1 kotak kecil (1 mm)** dan **1 kotak besar (5 mm)**?
+  - A. 1 kotak kecil = 0,10 detik; 1 kotak besar = 0,50 detik
+  - B. 1 kotak kecil = 0,01 detik; 1 kotak besar = 0,05 detik
+  - C. 1 kotak kecil = 0,20 detik; 1 kotak besar = 1,00 detik
+  - D. 1 kotak kecil = 0,08 detik; 1 kotak besar = 0,40 detik
+  - E. 1 kotak kecil = 0,04 detik; 1 kotak besar = 0,20 detik
+  - **Kunci Jawaban: E** — Pada kecepatan 25 mm/detik, 1 mm (kotak kecil) = 0,04 detik (40 ms) dan 5 mm (kotak besar) = 0,20 detik (200 ms).
 
-3. Aktivitas listrik jantung yang diwakili oleh **kompleks QRS** dan **gelombang T** berturut-turut adalah:
-A. Depolarisasi atrium dan depolarisasi ventrikel
-B. **Depolarisasi ventrikel (QRS) dan repolarisasi ventrikel (T)**
-C. Repolarisasi atrium dan repolarisasi septum
-D. Depolarisasi nodus SA dan repolarisasi nodus AV
-E. Hanya aktivitas ventrikel kanan
+2. **(Preklinik)** Aktivitas listrik jantung yang direpresentasikan oleh **gelombang P** pada rekaman EKG adalah...
+  - A. Repolarisasi ventrikel kanan dan kiri
+  - B. Depolarisasi ventrikel melalui berkas His
+  - C. Depolarisasi atrium kanan dan kiri
+  - D. Perlambatan impuls pada serabut Purkinje
+  - E. Repolarisasi atrium sebelum fase diastol
+  - **Kunci Jawaban: C** — Gelombang P menggambarkan depolarisasi atrium yang dicetuskan oleh nodus SA.
 
-4. Pada pemasangan elektroda prekordial (dada) EKG 12 sadapan, lokasi penempatan yang benar untuk sadapan **V1** dan **V2** adalah:
-A. Ruang interkostal (ICS) ke-2 garis midklavikula kanan dan kiri
-B. **ICS ke-4 tepi sternum kanan (V1) dan ICS ke-4 tepi sternum kiri (V2)**
-C. ICS ke-5 garis aksilaris anterior kiri dan midaksilaris kiri
-D. ICS ke-6 garis midklavikula kiri
-E. Tepat di atas tulang klavikula kanan dan kiri
+3. **(Preklinik)** Aktivitas listrik jantung yang diwakili oleh **kompleks QRS** dan **gelombang T** secara berturut-turut adalah...
+  - A. Depolarisasi ventrikel (QRS) dan repolarisasi ventrikel (T)
+  - B. Depolarisasi atrium (QRS) dan depolarisasi ventrikel (T)
+  - C. Repolarisasi atrium (QRS) dan repolarisasi septum (T)
+  - D. Depolarisasi nodus SA (QRS) dan repolarisasi nodus AV (T)
+  - E. Depolarisasi ventrikel kanan saja (QRS) dan atrium kiri (T)
+  - **Kunci Jawaban: A** — Kompleks QRS mencerminkan depolarisasi ventrikel, sedangkan gelombang T mencerminkan repolarisasi ventrikel.
 
-5. Lokasi penempatan elektroda prekordial yang benar untuk sadapan **V4** adalah:
-A. ICS ke-4 tepi sternum kiri
-B. **ICS ke-5 garis midklavikula kiri**
-C. ICS ke-5 garis midaksilaris kiri
-D. ICS ke-2 tepi sternum kanan
-E. ICS ke-7 garis skapularis kiri
+4. **(Preklinik)** Lokasi penempatan elektroda prekordial yang benar untuk sadapan **V1** dan **V2** pada pemeriksaan EKG 12 sadapan adalah...
+  - A. Ruang interkostal (ICS) ke-2 garis midklavikula kanan (V1) dan kiri (V2)
+  - B. ICS ke-5 garis aksilaris anterior kiri (V1) dan midaksilaris kiri (V2)
+  - C. ICS ke-3 tepi sternum kanan (V1) dan ICS ke-3 tepi sternum kiri (V2)
+  - D. ICS ke-4 tepi sternum kanan (V1) dan ICS ke-4 tepi sternum kiri (V2)
+  - E. ICS ke-5 garis midklavikula kanan (V1) dan ICS ke-5 garis midklavikula kiri (V2)
+  - **Kunci Jawaban: D** — Sadapan V1 ditempatkan di ICS ke-4 tepi sternum kanan dan V2 di ICS ke-4 tepi sternum kiri.
 
-6. Untuk menghitung laju jantung (*heart rate*) pada irama yang **teratur (reguler)**, rumus cepat berbasis jumlah kotak besar antara dua puncak gelombang R (interval R–R) adalah:
-A. 100 dibagi jumlah kotak besar
-B. **300 dibagi jumlah kotak besar** (atau 1.500 dibagi jumlah kotak kecil)
-C. 60 dikali jumlah kotak besar
-D. 500 dibagi jumlah kotak kecil
-E. 150 dikali jumlah kotak besar
+5. **(Preklinik)** Lokasi penempatan elektroda prekordial yang tepat untuk sadapan **V4** adalah...
+  - A. ICS ke-4 tepi sternum kiri
+  - B. ICS ke-5 garis midklavikula kiri
+  - C. ICS ke-5 garis midaksilaris kiri
+  - D. ICS ke-5 garis aksilaris anterior kiri
+  - E. ICS ke-4 garis midklavikula kiri
+  - **Kunci Jawaban: B** — V4 berada di ICS ke-5 garis midklavikula kiri (V3 di antara V2 dan V4; V5 di aksilaris anterior; V6 di midaksilaris sejajar V4).
 
-7. Rentang normal **interval PR** (dari awal gelombang P hingga awal kompleks QRS) pada EKG dewasa adalah:
-A. 0,04–0,08 detik (1–2 kotak kecil)
-B. **0,12–0,20 detik (3–5 kotak kecil)**
-C. 0,24–0,36 detik (6–9 kotak kecil)
-D. 0,40–0,50 detik (10–12 kotak kecil)
-E. < 0,10 detik selalu normal
+6. **(Preklinik)** Untuk menghitung laju jantung (*heart rate*) pada irama reguler, rumus cepat berbasis jarak antara dua puncak gelombang R (interval R–R) adalah...
+  - A. 100 dibagi jumlah kotak besar (atau 500 dibagi kotak kecil)
+  - B. 60 dikali jumlah kotak besar dalam satu interval R–R
+  - C. 150 dibagi jumlah kotak besar (atau 1.000 dibagi kotak kecil)
+  - D. 300 dibagi jumlah kotak besar (atau 1.500 dibagi jumlah kotak kecil)
+  - E. 500 dibagi jumlah kotak besar (atau 3.000 dibagi kotak kecil)
+  - **Kunci Jawaban: D** — Karena 1 menit = 300 kotak besar = 1.500 kotak kecil pada 25 mm/detik, HR reguler = 300/kotak besar atau 1.500/kotak kecil.
 
-8. Batas normal durasi **kompleks QRS** pada EKG dewasa sehat adalah:
-A. **< 0,12 detik (< 3 kotak kecil)**
-B. 0,16–0,24 detik (4–6 kotak kecil)
-C. 0,25–0,30 detik
-D. > 0,40 detik
-E. Selalu tepat 0,20 detik
+7. **(Preklinik)** Rentang normal **interval PR** (dari awal gelombang P hingga awal kompleks QRS) pada rekaman EKG dewasa adalah...
+  - A. 0,12–0,20 detik (3–5 kotak kecil)
+  - B. 0,04–0,08 detik (1–2 kotak kecil)
+  - C. 0,24–0,32 detik (6–8 kotak kecil)
+  - D. 0,36–0,44 detik (9–11 kotak kecil)
+  - E. 0,08–0,12 detik (2–3 kotak kecil)
+  - **Kunci Jawaban: A** — Interval PR normal adalah 0,12–0,20 detik (120–200 ms / 3–5 kotak kecil).
 
-9. Kriteria utama yang memastikan suatu rekaman EKG memiliki **irama sinus normal (*Normal Sinus Rhythm*)** adalah:
-A. Tidak ada gelombang P dan irama sangat tidak teratur
-B. **Gelombang P positif di sadapan I, II, aVF (negatif di aVR), setiap gelombang P diikuti 1 kompleks QRS dengan interval PR konstan normal, dan laju 60–100 kali/menit**
-C. Kompleks QRS selalu lebar > 0,16 detik dengan laju 180 kali/menit
-D. Gelombang P hanya muncul setelah gelombang T
-E. Laju jantung < 40 kali/menit tanpa gelombang P
+8. **(Preklinik)** Batas normal durasi **kompleks QRS** pada EKG dewasa sehat adalah...
+  - A. 0,16–0,20 detik (4–5 kotak kecil)
+  - B. 0,12–0,16 detik (3–4 kotak kecil)
+  - C. < 0,12 detik (< 3 kotak kecil)
+  - D. 0,20–0,24 detik (5–6 kotak kecil)
+  - E. 0,14–0,18 detik (3,5–4,5 kotak kecil)
+  - **Kunci Jawaban: C** — Durasi QRS normal < 0,12 detik (120 ms / < 3 kotak kecil); ≥ 0,12 detik menandakan pelebaran QRS (BBB, WPW, atau irama ventrikel).
 
-10. Untuk menentukan **aksis jantung normal** secara cepat menggunakan metode dua sadapan (**sadapan I dan aVF**), aksis dinyatakan **normal** (-30° hingga +90°) apabila:
-A. Kompleks QRS dominan negatif di sadapan I dan negatif di aVF
-B. **Kompleks QRS dominan positif di sadapan I dan positif di sadapan aVF** (keduanya "jempol ke atas")
-C. Kompleks QRS negatif di sadapan I dan positif di aVF
-D. Kompleks QRS positif di aVR saja
-E. Kompleks QRS isoelektrik di seluruh 12 sadapan
+9. **(Preklinik)** Kriteria lengkap yang memastikan suatu rekaman EKG memiliki **irama sinus normal (*Normal Sinus Rhythm*)** adalah...
+  - A. Irama reguler dengan laju 50–90×/menit, gelombang P negatif di sadapan II, dan interval PR 0,24 detik.
+  - B. Irama sedikit ireguler tanpa gelombang P jelas, kompleks QRS sempit, dan laju 60–100×/menit.
+  - C. Laju 60–100×/menit, gelombang P positif di aVR, dan setiap gelombang T diikuti kompleks QRS sempit.
+  - D. Laju 80–120×/menit, irama reguler, durasi QRS 0,14 detik, dan gelombang P bifasik di semua sadapan.
+  - E. Laju 60–100×/menit, reguler, gelombang P positif di I/II/aVF (negatif di aVR), rasio P:QRS 1:1, dan PR konstan normal.
+  - **Kunci Jawaban: E** — Irama sinus normal mensyaratkan laju 60–100×/menit, reguler, gelombang P sinus (positif di II, negatif di aVR) yang selalu diikuti 1 QRS, dengan PR normal konstan.
 
-11. Sebuah rekaman EKG menunjukkan **irama yang sangat tidak teratur (*irregularly irregular*)**, **tidak ditemukan gelombang P yang jelas** (digantikan garis dasar bergetar halus/gelombang fibrilasi), dengan kompleks QRS sempit dan laju ventrikel sekitar 130 kali/menit. Diagnosis irama EKG ini adalah:
-A. Sinus takikardia
-B. **Fibrilasi Atrium (*Atrial Fibrillation*) dengan respons ventrikel cepat (RVR)**
-C. Blok AV derajat 3 (total)
-D. Takikardia ventrikel monomorfik
-E. *Atrial flutter* dengan konduksi 2:1 reguler
+10. **(Preklinik)** Dengan metode dua sadapan cepat (sadapan **I** dan **aVF**), aksis jantung dinyatakan **normal** (0° hingga +90°) apabila...
+  - A. Kompleks QRS dominan negatif di sadapan I dan negatif di sadapan aVF
+  - B. Kompleks QRS dominan positif di sadapan I dan positif di sadapan aVF
+  - C. Kompleks QRS dominan negatif di sadapan I dan positif di sadapan aVF
+  - D. Kompleks QRS dominan positif di sadapan I dan negatif di sadapan aVF serta II
+  - E. Kompleks QRS dominan positif di sadapan aVR dan isoelektrik di sadapan I
+  - **Kunci Jawaban: B** — QRS positif di sadapan I dan positif di sadapan aVF ("jempol ke atas") memastikan aksis berada pada kuadran normal (0° sampai +90°).
 
-12. Pada rekaman EKG seorang pasien berusia 70 tahun yang mengeluh pusing, terlihat interval PR **memanjang secara progresif** dari denyut ke denyut (0,20 → 0,26 → 0,32 detik) hingga akhirnya ada **1 gelombang P yang tidak diikuti kompleks QRS (*dropped beat*)**, lalu siklus berulang. Kelainan konduksi ini adalah:
-A. Blok AV derajat 1
-B. **Blok AV derajat 2 tipe Mobitz I (Wenckebach)**
-C. Blok AV derajat 2 tipe Mobitz II
-D. Blok AV derajat 3 (total)
-E. Sindrom Wolff-Parkinson-White (WPW)
+### Bagian 2: Klinik / Koas (Nomor 11–13)
 
-13. Seorang pria 60 tahun datang dengan nyeri dada akut; hasil EKG menunjukkan elevasi segmen ST yang jelas di sadapan **V1, V2, V3, dan V4**. Wilayah dinding jantung dan arteri koroner yang paling mungkin mengalami oklusi adalah:
-A. Dinding inferior — *Right Coronary Artery* (RCA)
-B. **Dinding anteroseptal / anterior — *Left Anterior Descending* (LAD)**
-C. Dinding lateral tinggi — *Left Circumflex* (LCx)
-D. Ventrikel kanan terisolasi — arteri marginalis kanan
-E. Atrium kiri murni
+11. **(Klinik)** Rekaman EKG menunjukkan irama sangat tidak teratur (*irregularly irregular*), tanpa gelombang P yang jelas (garis dasar bergetar halus), kompleks QRS sempit, dan laju ventrikel sekitar 130×/menit. Diagnosis irama ini adalah...
+  - A. Takikardia sinus dengan artefak otot
+  - B. *Atrial flutter* dengan konduksi 2:1 reguler
+  - C. Fibrilasi atrium (*Atrial Fibrillation*) dengan respons ventrikel cepat (RVR)
+  - D. Blok AV derajat 3 (total) dengan irama lolos *junctional*
+  - E. Takikardia ventrikel monomorfik berkelanjutan
+  - **Kunci Jawaban: C** — Irama *irregularly irregular* tanpa gelombang P sejati dengan QRS sempit dan HR > 100×/menit adalah **Fibrilasi Atrium dengan RVR**.
 
-14. Seorang pasien gagal ginjal akut datang dengan lemah seluruh tubuh; rekaman EKG menunjukkan **gelombang T tinggi, simetris, dan runcing (*peaked/tented T waves*)**, interval PR memanjang, gelombang P mendatar, dan kompleks QRS mulai melebar. Gangguan elektrolit yang paling khas menimbulkan progresi EKG ini adalah:
-A. Hipokalemia ringan
-B. Hipokalsemia murni
-C. **Hiperkalemia berat** (ancaman fibrilasi ventrikel/asistol — segera berikan Kalsium Glukonas 10% IV!)
-D. Hiperkalsemia ringan
-E. Hiponatremia ringan
+12. **(Klinik)** Pasien 70 tahun mengeluh pusing; EKG memperlihatkan interval PR memanjang progresif (0,20 → 0,26 → 0,32 detik) hingga muncul 1 gelombang P yang tidak diikuti kompleks QRS (*dropped beat*), lalu siklus berulang. Kelainan konduksi ini adalah...
+  - A. Blok AV derajat 1
+  - B. Blok AV derajat 2 tipe Mobitz II
+  - C. Blok AV derajat 3 (blok total)
+  - D. Sindrom Wolff–Parkinson–White (WPW)
+  - E. Blok AV derajat 2 tipe Mobitz I (Wenckebach)
+  - **Kunci Jawaban: E** — Pemanjangan PR bertahap hingga terjadi *dropped beat* lalu siklus mengulang adalah ciri khas **Blok AV derajat 2 Mobitz I (Wenckebach)**.
 
-15. Rekaman EKG pasien yang tiba-tiba tidak sadar dan **tidak teraba nadi karotis** di IGD menunjukkan gambaran **kompleks QRS lebar yang terus berputar amplitudo dan aksisnya mengelilingi garis isoelektrik** (*twisting of the points*), pada pasien dengan riwayat pemanjangan interval QT (QTc 540 ms). Nama aritmia ini dan terapi farmakologis spesifiknya (selain defibrilasi segera bila tanpa nadi) adalah:
-A. *Atrial flutter* — berikan adenosin 6 mg IV
-B. ***Torsades de Pointes* (takikardia ventrikel polimorfik terkait QT panjang)** — **defibrilasi segera** bila tanpa nadi/tidak stabil + **Magnesium Sulfat ($	ext{MgSO}_4$) 2 gram IV** (dan hentikan obat pemanjang QT serta koreksi K+/Mg2+)
-C. Blok cabang berkas kiri — berikan atropin 1 mg IV
-D. Sinus bradikardia — observasi saja
-E. Takikardia supraventrikular stabil — lakukan manuver Valsalva
+13. **(Klinik)** Pria 60 tahun datang dengan nyeri dada akut; EKG menunjukkan elevasi segmen ST yang jelas di sadapan **V1, V2, V3, dan V4**. Wilayah dinding jantung dan arteri koroner penyebab yang paling mungkin adalah...
+  - A. Dinding anteroseptal / anterior — *Left Anterior Descending* (LAD)
+  - B. Dinding inferior — *Right Coronary Artery* (RCA)
+  - C. Dinding lateral tinggi — *Left Circumflex* (LCx)
+  - D. Ventrikel kanan terisolasi — arteri marginalis kanan
+  - E. Dinding posterior murni — arteri desendens posterior
+  - **Kunci Jawaban: A** — Elevasi ST di V1–V4 melokalisasi infark dinding anteroseptal/anterior akibat oklusi arteri **LAD**.
 
-**Kunci Jawaban:**
-1. B
-2. B
-3. B
-4. B
-5. B
-6. B
-7. B
-8. A
-9. B
-10. B
-11. B
-12. B
-13. B
-14. C
-15. B
+### Bagian 3: Lanjut / PPDS (Nomor 14–15)
+
+14. **(PPDS)** Pasien gagal ginjal akut datang dengan kelemahan menyeluruh; EKG menunjukkan gelombang T tinggi simetris runcing (*peaked T waves*), interval PR memanjang, gelombang P mendatar, dan kompleks QRS mulai melebar. Gangguan elektrolit penyebab dan terapi stabilisasi membran jantung segeranya adalah...
+  - A. Hipokalemia berat — segera berikan infus KCl pekat bolus cepat.
+  - B. Hipokalsemia berat — segera berikan infus magnesium sulfat 4 gram IV.
+  - C. Hiperkalsemia berat — segera berikan hidrasi salin dan kalsitonin subkutan.
+  - D. Hiperkalemia berat — segera berikan kalsium glukonas 10% IV untuk stabilisasi membran miokard.
+  - E. Hiponatremia berat — segera berikan salin hipertonik 3% 500 mL bolus cepat.
+  - **Kunci Jawaban: D** — Progresi *peaked T* → PR memanjang → P hilang → QRS melebar (*sine wave*) adalah **hiperkalemia berat**; terapi pertama stabilisasi membran adalah **kalsium glukonas 10% IV**.
+
+15. **(PPDS)** Pasien mendadak tidak sadar tanpa nadi karotis di IGD dengan EKG menampilkan kompleks QRS lebar yang aksis dan amplitudonya berputar mengelilingi garis isoelektrik (*twisting of the points*), berlatar belakang QTc 540 ms. Nama aritmia dan terapi spesifiknya (selain defibrilasi segera) adalah...
+  - A. *Atrial flutter* tidak stabil — berikan bolus adenosin 6 mg IV cepat.
+  - B. *Torsades de Pointes* — defibrilasi segera dan berikan Magnesium Sulfat ($	ext{MgSO}_4$) 2 gram IV serta koreksi $K^+$/hentikan obat pemanjang QT.
+  - C. Blok cabang berkas kiri akut — berikan bolus atropin sulfat 1 mg IV berulang.
+  - D. Takikardia supraventrikular dengan aberansi — berikan verapamil 5 mg IV perlahan.
+  - E. Fibrilasi ventrikel halus — berikan bolus digoksin 0,5 mg IV dan observasi monitor.
+  - **Kunci Jawaban: B** — ***Torsades de Pointes*** (VT polimorfik pada QT panjang) ditangani dengan defibrilasi segera (bila tanpa nadi/tak stabil) ditambah **Magnesium Sulfat ($	ext{MgSO}_4$) 2 gram IV**.
