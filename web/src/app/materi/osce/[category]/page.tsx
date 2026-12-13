@@ -137,16 +137,7 @@ export default async function OsceShortCategoryPage({
                   </div>
                 </div>
 
-                <div className="pt-2">
-                  <Link
-                    href={`/materi/osce/${meta.key}/${sec.id}`}
-                    className="inline-flex items-center gap-1 text-xs font-semibold"
-                    style={{ color: "var(--dr-forest)" }}
-                  >
-                    <span>Buka {sec.title}</span>
-                    <span aria-hidden="true">→</span>
-                  </Link>
-                </div>
+
               </article>
             );
           })}
