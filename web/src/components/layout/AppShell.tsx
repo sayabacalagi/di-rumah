@@ -18,13 +18,11 @@ import {
 import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
+import { OpenBetaTutorialModal } from "@/components/tutorial/OpenBetaTutorialModal";
 
 const PRIMARY_NAV = [
   { href: "/materi", label: "Materi" },
-  { href: "/feed", label: "Feed" },
-  { href: "/ranking", label: "Peringkat" },
-  { href: "/raport", label: "Rapor" },
-  { href: "/communities", label: "Komunitas" },
+  { href: "/communities", label: "Peta Dominion" },
 ];
 
 const DIRECT_OR_COMMUNITY_TYPES = new Set([
@@ -305,7 +303,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     />
 
                     <Link
-                      href="/raport"
+                      href="/materi"
                       onClick={() => setAccountOpen(false)}
                       className="block rounded-lg px-3 py-2 text-xs font-medium hover:opacity-80"
                     >
@@ -441,6 +439,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
         </div>
       </footer>
+    
+      <OpenBetaTutorialModal />
     </div>
   );
 }

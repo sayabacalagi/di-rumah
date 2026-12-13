@@ -47,7 +47,11 @@ export interface OrganSystem {
 
 type CompactKeyEntry = [number, string] | [number, string, string];
 
-const SYSTEMS = rawCatalogIndex as unknown as OrganSystem[];
+const RAW_SYSTEMS = rawCatalogIndex as unknown as OrganSystem[];
+const SYSTEMS: OrganSystem[] = RAW_SYSTEMS.map((sys) => ({
+  ...sys,
+  lessons: sys.lessons.filter((l) => l.questionCount > 0),
+})).filter((sys) => sys.lessons.length > 0);
 const QUIZ_KEYS = rawQuizKeys as unknown as Record<string, CompactKeyEntry[]>;
 
 async function readStaticAssetJson<T>(relPath: string): Promise<T | null> {
