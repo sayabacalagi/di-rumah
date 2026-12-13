@@ -176,71 +176,112 @@ export default async function SystemDetailPage({
       )}
 
       {sys.slug === "farmakologi" ? (
-        <section aria-label="Medications / Symptomp(s)" className="space-y-6">
-          <div className="space-y-1">
-            <p className="dr-eyebrow">Medications / Symptomp(s)</p>
+        <section aria-label="Farmakologi — Materi dan Golongan" className="space-y-8">
+          <div className="space-y-1 border-b border-black/10 pb-5">
             <h1 className="font-editorial text-3xl sm:text-4xl">{sys.name}</h1>
+            <p className="dr-tabular text-sm" style={{ color: "var(--dr-muted)" }}>
+              {sys.lessons.length} materi · {FARMAKOLOGI_SECTIONS.length} golongan
+            </p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2">
-            {FARMAKOLOGI_SECTIONS.map((sec) => {
-              const totalItems = sec.subnodes.reduce((acc, s) => acc + s.items.length, 0);
-              return (
-                <article
-                  key={sec.id}
-                  className="dr-card flex flex-col justify-between gap-4 rounded-2xl border border-black/10 bg-white/75 p-5"
-                >
-                  <div className="space-y-4">
-                    <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
-                      <h2 className="font-editorial text-lg leading-snug">{sec.title}</h2>
-                      <span className="dr-tabular shrink-0 text-xs text-black/50">
-                        {totalItems} item
+          <div className="grid gap-6 lg:grid-cols-2">
+            {/* Kartu 1: Materi */}
+            <article className="dr-card flex flex-col gap-4 rounded-2xl border border-black/10 bg-white/75 p-5">
+              <div className="flex items-center justify-between gap-3 border-b border-black/10 pb-3">
+                <h2 className="font-editorial text-xl leading-snug">Materi</h2>
+                <span className="dr-tabular text-xs text-black/55">
+                  {sys.lessons.length} materi
+                </span>
+              </div>
+
+              <ul className="divide-y divide-black/10">
+                {sys.lessons.map((ls) => (
+                  <li key={ls.slug}>
+                    <Link
+                      href={`/materi/farmakologi/${ls.slug}`}
+                      className="group flex items-center justify-between gap-3 py-2.5 text-sm transition hover:bg-black/[0.02]"
+                    >
+                      <div className="min-w-0">
+                        <p className="truncate font-medium group-hover:underline">{ls.title}</p>
+                        {ls.group ? (
+                          <p className="truncate text-xs text-black/50">{ls.group}</p>
+                        ) : null}
+                      </div>
+                      <span
+                        className="shrink-0 text-xs font-medium"
+                        style={{ color: "var(--dr-forest)" }}
+                      >
+                        →
                       </span>
-                    </div>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </article>
 
-                    <div className="space-y-3">
+            {/* Kartu 2: Golongan */}
+            <article className="dr-card flex flex-col gap-4 rounded-2xl border border-black/10 bg-white/75 p-5">
+              <div className="flex items-center justify-between gap-3 border-b border-black/10 pb-3">
+                <h2 className="font-editorial text-xl leading-snug">Golongan</h2>
+                <span className="dr-tabular text-xs text-black/55">
+                  {FARMAKOLOGI_SECTIONS.length} golongan
+                </span>
+              </div>
+
+              <div className="space-y-4">
+                {FARMAKOLOGI_SECTIONS.map((sec) => (
+                  <div key={sec.id} className="space-y-1.5 border-b border-black/[0.06] pb-3 last:border-b-0 last:pb-0">
+                    <Link
+                      href={`/materi/farmakologi/${sec.id}`}
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
+                      style={{ color: "var(--dr-forest)" }}
+                    >
+                      <span>{sec.title}</span>
+                      <span aria-hidden="true">→</span>
+                    </Link>
+
+                    <div className="flex flex-wrap gap-1.5 pt-1">
                       {sec.subnodes.map((sub) => (
-                        <div key={sub.id} className="space-y-1">
-                          <Link
-                            href={`/materi/farmakologi/${sec.id}/${sub.id}`}
-                            className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase"
-                            style={{ color: "var(--dr-forest)" }}
-                          >
-                            <span>{sub.title}</span>
-                            <span aria-hidden="true">→</span>
-                          </Link>
-
-                          <ul className="space-y-1 pl-1">
-                            {sub.items.map((rawItem) => {
-                              const { cleanLabel } = stripOsceBadge(rawItem);
-                              const qNorm = cleanLabel.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-                              const matched = sys.lessons.find((ls) => {
-                                const tNorm = ls.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-                                return tNorm.includes(qNorm) || qNorm.includes(tNorm);
-                              });
-                              const href = matched
-                                ? `/materi/farmakologi/${matched.slug}`
-                                : `/materi/farmakologi/${sec.id}/${sub.id}`;
-
-                              return (
-                                <li key={rawItem}>
-                                  <Link
-                                    href={href}
-                                    className="block rounded-lg px-2 py-1 text-sm hover:bg-black/[0.03] hover:underline"
-                                  >
-                                    {cleanLabel}
-                                  </Link>
-                                </li>
-                              );
-                            })}
-                          </ul>
-                        </div>
+                        <Link
+                          key={sub.id}
+                          href={`/materi/farmakologi/${sec.id}/${sub.id}`}
+                          className="rounded-full border border-black/12 bg-white/80 px-3 py-1 text-xs font-medium transition hover:border-[var(--dr-forest)]"
+                        >
+                          {sub.title}
+                        </Link>
                       ))}
                     </div>
+
+                    <ul className="space-y-0.5 pl-1 pt-1">
+                      {sec.subnodes.flatMap((sub) =>
+                        sub.items.map((rawItem) => {
+                          const { cleanLabel } = stripOsceBadge(rawItem);
+                          const qNorm = cleanLabel.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+                          const matched = sys.lessons.find((ls) => {
+                            const tNorm = ls.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+                            return tNorm.includes(qNorm) || qNorm.includes(tNorm);
+                          });
+                          const href = matched
+                            ? `/materi/farmakologi/${matched.slug}`
+                            : `/materi/farmakologi/${sec.id}/${sub.id}`;
+
+                          return (
+                            <li key={`${sub.id}-${rawItem}`}>
+                              <Link
+                                href={href}
+                                className="block rounded-lg px-2 py-1 text-xs text-black/80 hover:bg-black/[0.03] hover:underline"
+                              >
+                                {cleanLabel}
+                              </Link>
+                            </li>
+                          );
+                        })
+                      )}
+                    </ul>
                   </div>
-                </article>
-              );
-            })}
+                ))}
+              </div>
+            </article>
           </div>
         </section>
       ) : (
