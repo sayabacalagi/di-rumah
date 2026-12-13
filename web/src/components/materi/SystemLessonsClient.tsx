@@ -201,6 +201,28 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
   return (
     <div className="space-y-10">
       {/* Header Sistem */}
+      {(() => {
+        const hideVisualHeader =
+          systemSlug === "osce" || systemSlug === "penelitian";
+        if (hideVisualHeader) {
+          return (
+            <div className="space-y-4">
+              <h1 className="sr-only">{systemName}</h1>
+              {!sections.isStructured && (
+                <div className="w-full sm:w-72">
+                  <input
+                    type="search"
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                    placeholder={`Cari topik di ${systemName}...`}
+                    className="w-full rounded-full border border-black/15 bg-transparent px-4 py-2 text-sm outline-none transition focus:border-black/40"
+                  />
+                </div>
+              )}
+            </div>
+          );
+        }
+        return (
       <div className="space-y-5 border-b border-black/10 pb-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div className="space-y-1.5">
@@ -259,6 +281,8 @@ export function SystemLessonsClient({ systemSlug, systemName, lessons }: Props) 
           </nav>
         )}
       </div>
+        );
+      })()}
 
       {sections.isStructured ? (
         <div className="space-y-16">
