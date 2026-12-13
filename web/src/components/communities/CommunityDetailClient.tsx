@@ -22,6 +22,12 @@ export interface BoardNavLink {
   name: string;
 }
 
+interface ReplyTarget {
+  id: string | null;
+  label: string;
+  preview: string;
+}
+
 function shortNo(id: string): string {
   return id.replace(/-/g, "").slice(0, 7);
 }
@@ -51,16 +57,16 @@ function extractQuoteTargets(text: string): string[] {
   return out;
 }
 
-function stripQuoteLines(text: string): string {
+function stripQuoteTokens(text: string): string {
   return text
-    .split("\n")
-    .filter((line) => !/^\s*>>[a-f0-9]{6,8}\s*$/i.test(line))
-    .join("\n")
+    .replace(/>>[a-f0-9]{6,8}/gi, "")
+    .replace(/[ \t]{2,}/g, " ")
+    .replace(/\n{3,}/g, "\n\n")
     .trim();
 }
 
 function renderModernText(text: string) {
-  const cleaned = stripQuoteLines(text);
+  const cleaned = stripQuoteTokens(text);
   if (!cleaned) return null;
   return cleaned.split("\n").map((line, lineIdx) => {
     const trimmed = line.trim();
@@ -128,52 +134,68 @@ export function CommunityDetailClient({
 
   const [expandedThreads, setExpandedThreads] = useState<Record<string, boolean>>({});
   const [replyBoxPostId, setReplyBoxPostId] = useState<string | null>(null);
+  const [replyTargets, setReplyTargets] = useState<Record<string, ReplyTarget | null>>({});
   const [replyDrafts, setReplyDrafts] = useState<Record<string, string>>({});
   const [replyIdentity, setReplyIdentity] = useState<IdentityMode>("anonymous");
   const [replySubmitting, setReplySubmitting] = useState(false);
   const [replyError, setReplyError] = useState("");
 
-  // Indeks pesan berdasarkan shortNo (7 karakter) untuk merender pil chat sebelumnya
+  // Indeks berdasarkan shortNo maupun id penuh untuk pil chat sebelumnya & balas ke balasan
   const messageIndex = useMemo(() => {
-    const map = new Map<
+    const byShort = new Map<
       string,
-      { domId: string; author: string; preview: string }
+      { id: string; domId: string; author: string; preview: string }
     >();
+    const byId = new Map<
+      string,
+      { id: string; domId: string; author: string; preview: string }
+    >();
+
     for (const p of posts) {
       const code = shortNo(p.id);
       const author = p.is_anonymous
         ? "Anonim"
         : p.author_display_name || p.author_handle || "Sejawat";
-      const clean = stripQuoteLines(p.content).replace(/\s+/g, " ").trim();
-      map.set(code, {
+      const clean = stripQuoteTokens(p.content).replace(/\s+/g, " ").trim();
+      const entry = {
+        id: p.id,
         domId: `t-${code}`,
         author,
         preview: clean.slice(0, 68) || "Pesan thread",
-      });
+      };
+      byShort.set(code, entry);
+      byId.set(p.id, entry);
     }
+
     for (const arr of Object.values(repliesByPost)) {
       for (const r of arr) {
         const code = shortNo(r.id);
         const author = r.is_anonymous
           ? "Anonim"
           : r.author_display_name || r.author_handle || "Sejawat";
-        const clean = stripQuoteLines(r.content).replace(/\s+/g, " ").trim();
-        map.set(code, {
+        const clean = stripQuoteTokens(r.content).replace(/\s+/g, " ").trim();
+        const entry = {
+          id: r.id,
           domId: `p-${code}`,
           author,
           preview: clean.slice(0, 68) || "Balasan sebelumnya",
-        });
+        };
+        byShort.set(code, entry);
+        byId.set(r.id, entry);
       }
     }
-    return map;
+
+    return { byShort, byId };
   }, [posts, repliesByPost]);
 
-  function scrollToTarget(code: string) {
-    const info = messageIndex.get(code);
+  function scrollToTarget(codeOrId: string) {
+    const info =
+      messageIndex.byShort.get(codeOrId.toLowerCase()) ??
+      messageIndex.byId.get(codeOrId);
     const el =
       (info && document.getElementById(info.domId)) ||
-      document.getElementById(`p-${code}`) ||
-      document.getElementById(`t-${code}`);
+      document.getElementById(`p-${codeOrId.toLowerCase()}`) ||
+      document.getElementById(`t-${codeOrId.toLowerCase()}`);
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "center" });
     }
@@ -225,10 +247,21 @@ export function CommunityDetailClient({
     }
   }
 
-  function openReplyWithQuote(postId: string, _quoteNo?: string) {
+  function startReply(
+    postId: string,
+    target: { id: string | null; label: string; preview: string }
+  ) {
     setReplyBoxPostId(postId);
     setExpandedThreads((prev) => ({ ...prev, [postId]: true }));
     setReplyError("");
+    setReplyTargets((prev) => ({
+      ...prev,
+      [postId]: {
+        id: target.id,
+        label: target.label,
+        preview: stripQuoteTokens(target.preview).replace(/\s+/g, " ").trim().slice(0, 68),
+      },
+    }));
   }
 
   async function submitReply(e: React.FormEvent, postId: string) {
@@ -238,10 +271,15 @@ export function CommunityDetailClient({
     setReplySubmitting(true);
     setReplyError("");
     try {
+      const target = replyTargets[postId] ?? null;
       const res = await fetch(`/api/posts/${postId}/comments`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ content: text, identityMode: replyIdentity }),
+        body: JSON.stringify({
+          content: text,
+          identityMode: replyIdentity,
+          parentCommentId: target?.id ?? null,
+        }),
       });
       const data = await res.json();
       if (!res.ok || !data.ok) {
@@ -262,6 +300,7 @@ export function CommunityDetailClient({
         }
       }
       setReplyDrafts((prev) => ({ ...prev, [postId]: "" }));
+      setReplyTargets((prev) => ({ ...prev, [postId]: null }));
     } finally {
       setReplySubmitting(false);
     }
@@ -272,38 +311,59 @@ export function CommunityDetailClient({
     if (res.ok) setPosts((prev) => prev.filter((p) => p.id !== id));
   }
 
-  function renderPreviousChatPills(text: string) {
-    const targets = extractQuoteTargets(text);
-    if (targets.length === 0) return null;
+  function renderReplyContextPill(reply: BoardReplyItem) {
+    const pills: Array<{ key: string; domId?: string; text: string }> = [];
+
+    if (reply.parent_comment_id) {
+      const parentInfo = messageIndex.byId.get(reply.parent_comment_id);
+      pills.push({
+        key: `parent-${reply.parent_comment_id}`,
+        domId: parentInfo?.domId,
+        text: parentInfo
+          ? `Membalas ${parentInfo.author}: "${parentInfo.preview}"`
+          : "Membalas balasan sebelumnya",
+      });
+    }
+
+    for (const code of extractQuoteTargets(reply.content)) {
+      const info = messageIndex.byShort.get(code);
+      if (info && info.id === reply.parent_comment_id) continue;
+      pills.push({
+        key: `quote-${code}`,
+        domId: info?.domId,
+        text: info
+          ? `Membalas ${info.author}: "${info.preview}"`
+          : "Membalas pesan sebelumnya",
+      });
+    }
+
+    if (pills.length === 0) return null;
+
     return (
       <div className="mb-2 flex flex-wrap gap-1.5">
-        {targets.map((code) => {
-          const info = messageIndex.get(code);
-          return (
-            <button
-              key={code}
-              type="button"
-              onClick={() => scrollToTarget(code)}
-              className="inline-flex max-w-full items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11.5px] transition hover:border-[var(--dr-forest)]"
-              style={{
-                borderColor: "var(--dr-border)",
-                backgroundColor: "var(--dr-surface-soft)",
-                color: "var(--dr-muted)",
-              }}
-            >
-              <CornerUpLeft
-                className="h-3 w-3 shrink-0"
-                style={{ color: "var(--dr-forest)" }}
-                aria-hidden="true"
-              />
-              <span className="truncate">
-                {info
-                  ? `${info.author}: "${info.preview}"`
-                  : "Membalas chat sebelumnya"}
-              </span>
-            </button>
-          );
-        })}
+        {pills.map((pill) => (
+          <button
+            key={pill.key}
+            type="button"
+            onClick={() => {
+              const el = pill.domId ? document.getElementById(pill.domId) : null;
+              if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+            }}
+            className="inline-flex max-w-full items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11.5px] transition hover:border-[var(--dr-forest)]"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface-soft)",
+              color: "var(--dr-muted)",
+            }}
+          >
+            <CornerUpLeft
+              className="h-3 w-3 shrink-0"
+              style={{ color: "var(--dr-forest)" }}
+              aria-hidden="true"
+            />
+            <span className="truncate">{pill.text}</span>
+          </button>
+        ))}
       </div>
     );
   }
@@ -517,6 +577,7 @@ export function CommunityDetailClient({
             const opName = post.is_anonymous
               ? "Anonim"
               : post.author_display_name || post.author_handle || "Sejawat";
+            const activeTarget = replyTargets[post.id] ?? null;
 
             return (
               <article
@@ -525,7 +586,7 @@ export function CommunityDetailClient({
                 className="space-y-3 py-6 first:pt-1"
                 style={{ borderColor: "var(--dr-divider)" }}
               >
-                {/* Header OP Modern */}
+                {/* Header OP */}
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2 text-xs">
                     <span
@@ -549,7 +610,13 @@ export function CommunityDetailClient({
                     <button
                       type="button"
                       id={`p-${opNo}`}
-                      onClick={() => openReplyWithQuote(post.id, opNo)}
+                      onClick={() =>
+                        startReply(post.id, {
+                          id: null,
+                          label: opName,
+                          preview: post.content,
+                        })
+                      }
                       className="rounded-full border px-3 py-1 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
                       style={{
                         borderColor: "var(--dr-border)",
@@ -576,7 +643,6 @@ export function CommunityDetailClient({
                   className="text-[15px] tracking-[-0.008em]"
                   style={{ color: "var(--dr-ink)" }}
                 >
-                  {renderPreviousChatPills(post.content)}
                   {renderModernText(post.content)}
                 </div>
 
@@ -599,7 +665,7 @@ export function CommunityDetailClient({
                   </div>
                 )}
 
-                {/* Daftar Balasan Menjorok */}
+                {/* Daftar Balasan (Bisa Membalas Langsung ke Balasan Mana Pun) */}
                 {visibleReplies.length > 0 && (
                   <div className="space-y-2.5 pl-3 pt-1 sm:pl-6">
                     {visibleReplies.map((r) => {
@@ -607,14 +673,20 @@ export function CommunityDetailClient({
                       const rName = r.is_anonymous
                         ? "Anonim"
                         : r.author_display_name || r.author_handle || "Sejawat";
+                      const isNested = Boolean(r.parent_comment_id);
+
                       return (
                         <div
                           key={r.id}
                           id={`p-${rNo}`}
-                          className="max-w-2xl rounded-xl border px-4 py-3"
+                          className={`max-w-2xl rounded-xl border px-4 py-3 ${
+                            isNested ? "ml-3 sm:ml-6" : ""
+                          }`}
                           style={{
                             borderColor: "var(--dr-border)",
-                            backgroundColor: "var(--dr-surface)",
+                            backgroundColor: isNested
+                              ? "var(--dr-surface-soft)"
+                              : "var(--dr-surface)",
                           }}
                         >
                           <div className="mb-1.5 flex items-center justify-between gap-2 text-xs">
@@ -633,13 +705,24 @@ export function CommunityDetailClient({
                                 {formatBoardDate(r.created_at)}
                               </span>
                             </div>
+
                             <button
                               type="button"
-                              onClick={() => openReplyWithQuote(post.id, rNo)}
-                              className="text-[11px] font-medium hover:underline"
-                              style={{ color: "var(--dr-muted)" }}
+                              onClick={() =>
+                                startReply(post.id, {
+                                  id: r.id,
+                                  label: rName,
+                                  preview: r.content,
+                                })
+                              }
+                              className="rounded-full border px-2.5 py-0.5 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
+                              style={{
+                                borderColor: "var(--dr-border)",
+                                color: "var(--dr-forest)",
+                                backgroundColor: "var(--dr-paper)",
+                              }}
                             >
-                              Kutipan
+                              Balas
                             </button>
                           </div>
 
@@ -647,7 +730,7 @@ export function CommunityDetailClient({
                             className="text-[13.5px]"
                             style={{ color: "var(--dr-ink)" }}
                           >
-                            {renderPreviousChatPills(r.content)}
+                            {renderReplyContextPill(r)}
                             {renderModernText(r.content)}
                           </div>
                         </div>
@@ -656,7 +739,7 @@ export function CommunityDetailClient({
                   </div>
                 )}
 
-                {/* Kotak Balas Cepat */}
+                {/* Kotak Balas Cepat (Mendukung Balas ke Thread Maupun Balas ke Balasan) */}
                 {replyBoxPostId === post.id && (
                   <div className="pl-3 pt-2 sm:pl-6">
                     {!isLoggedIn ? (
@@ -679,14 +762,46 @@ export function CommunityDetailClient({
                           backgroundColor: "var(--dr-surface)",
                         }}
                       >
-                        <div className="flex items-center justify-between text-xs">
-                          <span
-                            className="font-semibold"
-                            style={{ color: "var(--dr-muted)" }}
-                          >
-                            Balas ke {opName}
-                          </span>
+                        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                          <div className="flex min-w-0 items-center gap-1.5">
+                            <span
+                              className="font-semibold"
+                              style={{ color: "var(--dr-muted)" }}
+                            >
+                              {activeTarget?.id
+                                ? `Balas ke ${activeTarget.label}`
+                                : `Balas ke ${opName}`}
+                            </span>
+                            {activeTarget?.id && activeTarget.preview && (
+                              <span
+                                className="truncate text-[11px]"
+                                style={{ color: "var(--dr-muted)" }}
+                              >
+                                · &ldquo;{activeTarget.preview}&rdquo;
+                              </span>
+                            )}
+                          </div>
+
                           <div className="flex items-center gap-2">
+                            {activeTarget?.id && (
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  setReplyTargets((prev) => ({
+                                    ...prev,
+                                    [post.id]: {
+                                      id: null,
+                                      label: opName,
+                                      preview: post.content,
+                                    },
+                                  }))
+                                }
+                                className="text-[11px] hover:underline"
+                                style={{ color: "var(--dr-forest)" }}
+                              >
+                                Balas ke thread
+                              </button>
+                            )}
                             <select
                               value={replyIdentity}
                               onChange={(e) =>
