@@ -43,13 +43,7 @@ export default async function OsceCategoryPage({
           Materi
         </Link>
         <span aria-hidden="true">/</span>
-        <Link
-          href="/materi/osce"
-          className="font-medium hover:underline"
-          style={{ color: "var(--dr-forest)" }}
-        >
-          OSCE &amp; Keterampilan Klinis
-        </Link>
+        <span>OSCE &amp; Keterampilan Klinis</span>
         <span aria-hidden="true">/</span>
         <span>{meta.title}</span>
       </nav>

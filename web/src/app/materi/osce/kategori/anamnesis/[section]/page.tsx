@@ -20,9 +20,7 @@ export default async function AnamnesisSectionPage({
           Materi
         </Link>
         <span aria-hidden="true">/</span>
-        <Link href="/materi/osce" className="font-medium hover:underline" style={{ color: "var(--dr-forest)" }}>
-          OSCE
-        </Link>
+        <span>OSCE</span>
         <span aria-hidden="true">/</span>
         <Link
           href="/materi/osce/kategori/anamnesis"
