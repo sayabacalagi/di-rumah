@@ -3,7 +3,7 @@ title: "Ileus Obstruktif & Paralitik"
 authors:
   - "Tim di-rumah"
 topic_last_updated: "2026-12-09"
-quiz: "Ileus Obstruktif & Paralitik — Pre-Postest"
+quiz: "Pre-Postest Ileus Obstruktif & Paralitik"
 ---
 
 # Ileus Obstruktif & Paralitik

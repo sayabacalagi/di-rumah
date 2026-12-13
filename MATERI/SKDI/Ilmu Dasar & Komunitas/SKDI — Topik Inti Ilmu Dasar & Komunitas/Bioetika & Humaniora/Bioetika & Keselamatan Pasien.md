@@ -3,7 +3,7 @@ title: "Bioetika & Keselamatan Pasien"
 authors:
   - "Tim di-rumah"
 topic_last_updated: "2026-12-09"
-quiz: "Bioetika & Keselamatan Pasien — Pre-Postest"
+quiz: "Pre-Postest Bioetika & Keselamatan Pasien"
 ---
 
 # Bioetika & Keselamatan Pasien

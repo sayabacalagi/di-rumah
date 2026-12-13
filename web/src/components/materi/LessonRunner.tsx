@@ -6,6 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { CheckCircle2, Lock, Share2 } from "lucide-react";
 import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPortrait";
+import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
 
 export interface GradeResult {
@@ -1125,7 +1126,7 @@ export function LessonRunner({
                 <BrotyPortrait
                   emotion={
                     postResult
-                      ? scoreToBrotyEmotion(postResult.score)
+                      ? scoreToBrotyEmotion(postResult.score, lesson.slug)
                       : preResult && preResult.wrongNums.length === 0
                         ? "celebrate"
                         : "explaining"
@@ -1268,6 +1269,9 @@ export function LessonRunner({
               buku teks resmi maupun keputusan klinis pada pasien.
             </div>
           </article>
+      {quiz.length === 0 && (
+        <ComingSoonSeyaCard title={lesson.title} variant="quiz" />
+      )}
 
           {hasQuiz && (
             <div className="flex justify-end pt-2">
@@ -1756,7 +1760,7 @@ export function LessonRunner({
                 <div className="flex flex-wrap items-center justify-between gap-4">
                   <div className="flex items-center gap-4">
                     <BrotyPortrait
-                      emotion={scoreToBrotyEmotion(postResult.score)}
+                      emotion={scoreToBrotyEmotion(postResult.score, lesson.slug)}
                       size={56}
                       className="shrink-0 border"
                       style={{ borderColor: "var(--dr-border)" }}
@@ -1895,7 +1899,7 @@ export function LessonRunner({
                   >
                     <div className="flex items-center gap-3">
                       <BrotyPortrait
-                        emotion={scoreToBrotyEmotion(postResult?.score ?? 0)}
+                        emotion={scoreToBrotyEmotion(postResult?.score ?? 0, lesson.slug)}
                         size={48}
                         className="border"
                         style={{ borderColor: "var(--dr-border)" }}

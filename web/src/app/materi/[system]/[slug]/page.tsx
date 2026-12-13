@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
+import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
 import { getLessonWithPublicQuiz, getOrganSystem, getServerQuizAnswers } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
@@ -128,6 +129,14 @@ export default async function LessonDetailPage({
     }
   }
 
+  const rawHtml = String((data.lesson as unknown as Record<string, unknown>).html ?? "");
+  const plainBody = rawHtml
+    .replace(/<h1[^>]*>[\s\S]*?<\/h1>/gi, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const isDraftLesson = plainBody.length < 40 && data.publicQuiz.length === 0;
+
   const lessonUrl = `https://di-rumah.com/materi/${data.lesson.systemSlug}/${data.lesson.slug}`;
   const systemUrl = `https://di-rumah.com/materi/${data.lesson.systemSlug}`;
   const jsonLd = {
@@ -185,13 +194,35 @@ export default async function LessonDetailPage({
         <span className="truncate">{data.lesson.title}</span>
       </nav>
 
-      <LessonRunner
-        lesson={data.lesson}
-        quiz={data.publicQuiz}
-        initialPreResult={initialPreResult}
-        initialPostResult={initialPostResult}
-        initialPostAnswers={initialPostAnswers}
-      />
+      {isDraftLesson ? (
+        <section className="space-y-4">
+          <header className="space-y-2 border-b pb-5" style={{ borderColor: "var(--dr-divider)" }}>
+            <p
+              className="text-xs font-bold tracking-widest uppercase"
+              style={{ color: "var(--dr-terracotta)" }}
+            >
+              {data.lesson.systemName}
+            </p>
+            <h1 className="font-editorial text-3xl leading-tight sm:text-4xl">
+              {data.lesson.title}
+            </h1>
+          </header>
+          <ComingSoonSeyaCard
+            title={data.lesson.title}
+            variant="draft"
+            backHref={`/materi/${data.lesson.systemSlug}`}
+            backLabel={`Kembali ke ${data.lesson.systemName}`}
+          />
+        </section>
+      ) : (
+        <LessonRunner
+          lesson={data.lesson}
+          quiz={data.publicQuiz}
+          initialPreResult={initialPreResult}
+          initialPostResult={initialPostResult}
+          initialPostAnswers={initialPostAnswers}
+        />
+      )}
 
       {(prevLesson || nextLesson) && (
         <nav

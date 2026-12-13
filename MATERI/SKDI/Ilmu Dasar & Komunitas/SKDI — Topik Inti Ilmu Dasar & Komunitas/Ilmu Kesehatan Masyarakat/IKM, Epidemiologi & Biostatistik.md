@@ -3,7 +3,7 @@ title: "IKM, Epidemiologi & Biostatistik"
 authors:
   - "Tim di-rumah"
 topic_last_updated: "2026-12-09"
-quiz: "IKM, Epidemiologi & Biostatistik — Pre-Postest"
+quiz: "Pre-Postest IKM, Epidemiologi & Biostatistik"
 ---
 
 # IKM, Epidemiologi & Biostatistik
