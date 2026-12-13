@@ -312,16 +312,15 @@ export function CommunityDetailClient({
   }
 
   function renderReplyContextPill(reply: BoardReplyItem) {
-    const pills: Array<{ key: string; domId?: string; text: string }> = [];
+    const pills: Array<{ key: string; domId?: string; targetName: string; preview: string }> = [];
 
     if (reply.parent_comment_id) {
       const parentInfo = messageIndex.byId.get(reply.parent_comment_id);
       pills.push({
         key: `parent-${reply.parent_comment_id}`,
         domId: parentInfo?.domId,
-        text: parentInfo
-          ? `Membalas ${parentInfo.author}: "${parentInfo.preview}"`
-          : "Membalas balasan sebelumnya",
+        targetName: parentInfo?.author ?? "balasan sebelumnya",
+        preview: parentInfo?.preview ?? "",
       });
     }
 
@@ -331,9 +330,8 @@ export function CommunityDetailClient({
       pills.push({
         key: `quote-${code}`,
         domId: info?.domId,
-        text: info
-          ? `Membalas ${info.author}: "${info.preview}"`
-          : "Membalas pesan sebelumnya",
+        targetName: info?.author ?? "pesan sebelumnya",
+        preview: info?.preview ?? "",
       });
     }
 
@@ -349,11 +347,11 @@ export function CommunityDetailClient({
               const el = pill.domId ? document.getElementById(pill.domId) : null;
               if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
             }}
-            className="inline-flex max-w-full items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11.5px] transition hover:border-[var(--dr-forest)]"
+            className="inline-flex max-w-full items-center gap-1.5 rounded-t-md rounded-br-md border px-2.5 py-1 text-[11.5px] transition hover:border-[var(--dr-forest)]"
             style={{
               borderColor: "var(--dr-border)",
               backgroundColor: "var(--dr-surface-soft)",
-              color: "var(--dr-muted)",
+              color: "var(--dr-ink)",
             }}
           >
             <CornerUpLeft
@@ -361,7 +359,14 @@ export function CommunityDetailClient({
               style={{ color: "var(--dr-forest)" }}
               aria-hidden="true"
             />
-            <span className="truncate">{pill.text}</span>
+            <span className="shrink-0 font-semibold" style={{ color: "var(--dr-forest)" }}>
+              Membalas {pill.targetName}
+            </span>
+            {pill.preview && (
+              <span className="truncate" style={{ color: "var(--dr-muted)" }}>
+                · &ldquo;{pill.preview}&rdquo;
+              </span>
+            )}
           </button>
         ))}
       </div>
@@ -665,45 +670,25 @@ export function CommunityDetailClient({
                   </div>
                 )}
 
-                {/* Daftar Balasan Bertingkat (Makin ke Kanan Tiap Balasan) */}
+                {/* Daftar Balasan (Sejajar Rapi dengan Tab Penunjuk Membalas ke Siapa) */}
                 {visibleReplies.length > 0 && (
-                  <div className="space-y-2.5 pt-1">
-                    {(() => {
-                      const byId = new Map(allReplies.map((item) => [item.id, item]));
-                      const depthCache = new Map<string, number>();
+                  <div className="space-y-2.5 pl-3 pt-1 sm:pl-6">
+                    {visibleReplies.map((r) => {
+                      const rNo = shortNo(r.id);
+                      const rName = r.is_anonymous
+                        ? "Anonim"
+                        : r.author_display_name || r.author_handle || "Sejawat";
 
-                      const getDepth = (item: BoardReplyItem, visiting = new Set<string>()): number => {
-                        if (depthCache.has(item.id)) return depthCache.get(item.id)!;
-                        if (visiting.has(item.id)) return 0;
-                        visiting.add(item.id);
-
-                        let d = 0;
-                        if (item.parent_comment_id && byId.has(item.parent_comment_id)) {
-                          const parent = byId.get(item.parent_comment_id)!;
-                          d = Math.min(8, getDepth(parent, visiting) + 1);
-                        } else if (item.parent_comment_id) {
-                          d = 1;
-                        }
-                        depthCache.set(item.id, d);
-                        return d;
-                      };
-
-                      return visibleReplies.map((r, idx) => {
-                        const rNo = shortNo(r.id);
-                        const rName = r.is_anonymous
-                          ? "Anonim"
-                          : r.author_display_name || r.author_handle || "Sejawat";
-                        const chainDepth = getDepth(r);
-                        const stepLevel = Math.min(8, Math.max(chainDepth, idx));
-                        const indentPx = stepLevel * 24;
-
-                        return (
-                          <div
-                            key={r.id}
-                            id={`p-${rNo}`}
-                            style={{ marginLeft: `${indentPx}px` }}
-                            className="max-w-2xl rounded-xl border px-4 py-3 transition-[margin]"
-                          >
+                      return (
+                        <div
+                          key={r.id}
+                          id={`p-${rNo}`}
+                          className="max-w-2xl rounded-xl border px-4 py-3"
+                          style={{
+                            borderColor: "var(--dr-border)",
+                            backgroundColor: "var(--dr-surface)",
+                          }}
+                        >
                           <div className="mb-1.5 flex items-center justify-between gap-2 text-xs">
                             <div className="flex items-center gap-2">
                               <span
@@ -750,8 +735,7 @@ export function CommunityDetailClient({
                           </div>
                         </div>
                       );
-                      });
-                    })()}
+                    })}
                   </div>
                 )}
 
