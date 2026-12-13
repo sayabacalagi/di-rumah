@@ -34,7 +34,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-export type PillarKey = "materi" | "osce" | "penelitian";
+export type PillarKey = "materi" | "osce" | "penelitian" | "farmakologi";
 
 export interface CatalogSubgroup {
   name: string;
@@ -61,6 +61,7 @@ const TABS: { key: PillarKey; label: string }[] = [
   { key: "materi", label: "Materi" },
   { key: "osce", label: "OSCE" },
   { key: "penelitian", label: "Penelitian" },
+  { key: "farmakologi", label: "Farmakologi" },
 ];
 
 const SYSTEM_ICONS: Record<string, LucideIcon> = {
@@ -84,12 +85,14 @@ const SYSTEM_ICONS: Record<string, LucideIcon> = {
   "tht-kl": Ear,
   osce: Stethoscope,
   penelitian: Microscope,
+  farmakologi: Pill,
 };
 
 function getSystemIcon(slug: string): LucideIcon {
   if (SYSTEM_ICONS[slug]) return SYSTEM_ICONS[slug];
   if (slug.includes("osce")) return Stethoscope;
   if (slug.includes("penelitian")) return Microscope;
+  if (slug.includes("farmako") || slug.includes("medication")) return Pill;
   if (slug.includes("kardio")) return HeartPulse;
   if (slug.includes("neuro")) return Brain;
   if (slug.includes("pulmo")) return Wind;

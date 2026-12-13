@@ -50,6 +50,8 @@ const FOCUS_SUMMARY: Record<string, string> = {
     "Interpretasi sistematis EKG, foto polos toraks & abdomen, analisa gas darah, elektrolit, profil jantung, serta panel lab hati, ginjal, dan hematologi.",
   osce:
     "Anamnesis, pemeriksaan fisik umum & khusus sistem, interpretasi penunjang (EKG/CXR/Lab), resep, ANC, komunikasi SPIKES, prosedur, dan stasiun koas.",
+  farmakologi:
+    "Farmakologi klinis, rekonsiliasi obat, formularium, resep rasional, serta panduan terapi berbasis gejala dan indikasi.",
   penelitian:
     "Evidence-Based Medicine (PICO, searching, telaah kritis), metodologi penelitian, biostatistik, serta penulisan ilmiah & skripsi.",
 };

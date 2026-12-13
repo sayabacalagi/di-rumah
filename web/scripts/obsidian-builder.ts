@@ -884,6 +884,7 @@ const STANDARD_SYSTEM_NAMES: Record<string, string> = {
   nefro: "Nefrologi & Urologi",
   neuro: "Neurologi",
   obsgyn: "Obstetri dan Ginekologi",
+  farmakologi: "Farmakologi",
   osce: "OSCE & Keterampilan Klinis",
   pediatri: "Pediatri & Neonatal",
   psikiatri: "Psikiatri",
@@ -919,6 +920,10 @@ function collectSystemRoots(): { name: string; slug: string; folderPath: string 
   const interpDir = path.join(CONTENT_ROOT, "OSCE", "Interpretasi Penunjang");
   if (fs.existsSync(interpDir)) {
     roots.push({ name: "Interpretasi Penunjang", slug: "interpretasi-penunjang", folderPath: interpDir });
+  }
+  const medDir = path.join(CONTENT_ROOT, "OSCE", "Medications");
+  if (fs.existsSync(medDir)) {
+    roots.push({ name: "Farmakologi", slug: "farmakologi", folderPath: medDir });
   }
   const osceDir = path.join(CONTENT_ROOT, "OSCE");
   if (fs.existsSync(osceDir)) {
