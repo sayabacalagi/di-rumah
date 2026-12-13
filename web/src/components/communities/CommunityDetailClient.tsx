@@ -436,71 +436,73 @@ export function CommunityDetailClient({
         </Link>
       </nav>
 
-      {/* 2. Bar Aksi Board (Tanpa Judul & Subjudul Board) */}
+      {/* 2. Bar Aksi Board Sejajar Ke Samping */}
       <header
-        className="space-y-2.5 border-b pb-5 text-center"
+        className="space-y-3 border-b pb-4"
         style={{ borderColor: "var(--dr-divider)" }}
       >
-        <div className="flex flex-wrap items-center justify-center gap-2.5 text-xs">
-          <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
-            {memberCount} anggota · {posts.length} thread
-          </span>
-
-          {isDominion ? (
-            <span
-              className="rounded-full px-3 py-1 text-[11px] font-semibold"
-              style={{
-                backgroundColor: "rgba(31, 92, 77, 0.12)",
-                color: "var(--dr-forest)",
-              }}
-            >
-              Dominion Wilayahmu
+        <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
+          <div className="flex flex-wrap items-center gap-2.5">
+            <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
+              {memberCount} anggota · {posts.length} thread
             </span>
-          ) : isLoggedIn ? (
-            <button
-              type="button"
-              disabled={loadingJoin}
-              onClick={() => void toggleMembership()}
-              className="rounded-full border px-3 py-1 text-[11px] font-semibold transition disabled:opacity-50"
-              style={{
-                borderColor: "var(--dr-border)",
-                color: "var(--dr-forest)",
-              }}
-            >
-              {joined ? "Keluar Board" : "Gabung Board"}
-            </button>
-          ) : (
-            <Link
-              href="/auth"
-              className="rounded-full border px-3 py-1 text-[11px] font-semibold"
-              style={{
-                borderColor: "var(--dr-border)",
-                color: "var(--dr-forest)",
-              }}
-            >
-              Masuk untuk ikut diskusi
-            </Link>
-          )}
-        </div>
 
-        <div className="pt-2">
-          {joined ? (
-            <button
-              type="button"
-              onClick={() => setComposerOpen((v) => !v)}
-              className="inline-flex items-center rounded-full px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90"
-              style={{
-                backgroundColor: "var(--dr-forest)",
-                color: "var(--dr-on-primary)",
-              }}
-            >
-              {composerOpen ? "Tutup Form Thread" : "+ Mulai Thread Baru"}
-            </button>
-          ) : isLoggedIn && !isDominion ? (
-            <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-              Klik <strong>Gabung Board</strong> di atas untuk membuat thread baru.
-            </p>
-          ) : null}
+            {isDominion ? (
+              <span
+                className="rounded-full px-3 py-1 text-[11px] font-semibold"
+                style={{
+                  backgroundColor: "rgba(31, 92, 77, 0.12)",
+                  color: "var(--dr-forest)",
+                }}
+              >
+                Dominion Wilayahmu
+              </span>
+            ) : isLoggedIn ? (
+              <button
+                type="button"
+                disabled={loadingJoin}
+                onClick={() => void toggleMembership()}
+                className="rounded-full border px-3 py-1 text-[11px] font-semibold transition disabled:opacity-50"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  color: "var(--dr-forest)",
+                }}
+              >
+                {joined ? "Keluar Board" : "Gabung Board"}
+              </button>
+            ) : (
+              <Link
+                href="/auth"
+                className="rounded-full border px-3 py-1 text-[11px] font-semibold"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  color: "var(--dr-forest)",
+                }}
+              >
+                Masuk untuk ikut diskusi
+              </Link>
+            )}
+          </div>
+
+          <div className="flex items-center gap-2.5">
+            {joined ? (
+              <button
+                type="button"
+                onClick={() => setComposerOpen((v) => !v)}
+                className="inline-flex items-center rounded-full px-4 py-1.5 text-xs font-semibold transition-opacity hover:opacity-90"
+                style={{
+                  backgroundColor: "var(--dr-forest)",
+                  color: "var(--dr-on-primary)",
+                }}
+              >
+                {composerOpen ? "Tutup Form Thread" : "+ Mulai Thread Baru"}
+              </button>
+            ) : isLoggedIn && !isDominion ? (
+              <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                Gabung board untuk mulai thread
+              </span>
+            ) : null}
+          </div>
         </div>
 
         {composerOpen && joined && (
