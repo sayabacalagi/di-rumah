@@ -665,30 +665,45 @@ export function CommunityDetailClient({
                   </div>
                 )}
 
-                {/* Daftar Balasan (Bisa Membalas Langsung ke Balasan Mana Pun) */}
+                {/* Daftar Balasan Bertingkat (Makin ke Kanan Tiap Balasan) */}
                 {visibleReplies.length > 0 && (
-                  <div className="space-y-2.5 pl-3 pt-1 sm:pl-6">
-                    {visibleReplies.map((r) => {
-                      const rNo = shortNo(r.id);
-                      const rName = r.is_anonymous
-                        ? "Anonim"
-                        : r.author_display_name || r.author_handle || "Sejawat";
-                      const isNested = Boolean(r.parent_comment_id);
+                  <div className="space-y-2.5 pt-1">
+                    {(() => {
+                      const byId = new Map(allReplies.map((item) => [item.id, item]));
+                      const depthCache = new Map<string, number>();
 
-                      return (
-                        <div
-                          key={r.id}
-                          id={`p-${rNo}`}
-                          className={`max-w-2xl rounded-xl border px-4 py-3 ${
-                            isNested ? "ml-3 sm:ml-6" : ""
-                          }`}
-                          style={{
-                            borderColor: "var(--dr-border)",
-                            backgroundColor: isNested
-                              ? "var(--dr-surface-soft)"
-                              : "var(--dr-surface)",
-                          }}
-                        >
+                      const getDepth = (item: BoardReplyItem, visiting = new Set<string>()): number => {
+                        if (depthCache.has(item.id)) return depthCache.get(item.id)!;
+                        if (visiting.has(item.id)) return 0;
+                        visiting.add(item.id);
+
+                        let d = 0;
+                        if (item.parent_comment_id && byId.has(item.parent_comment_id)) {
+                          const parent = byId.get(item.parent_comment_id)!;
+                          d = Math.min(8, getDepth(parent, visiting) + 1);
+                        } else if (item.parent_comment_id) {
+                          d = 1;
+                        }
+                        depthCache.set(item.id, d);
+                        return d;
+                      };
+
+                      return visibleReplies.map((r, idx) => {
+                        const rNo = shortNo(r.id);
+                        const rName = r.is_anonymous
+                          ? "Anonim"
+                          : r.author_display_name || r.author_handle || "Sejawat";
+                        const chainDepth = getDepth(r);
+                        const stepLevel = Math.min(8, Math.max(chainDepth, idx));
+                        const indentPx = stepLevel * 24;
+
+                        return (
+                          <div
+                            key={r.id}
+                            id={`p-${rNo}`}
+                            style={{ marginLeft: `${indentPx}px` }}
+                            className="max-w-2xl rounded-xl border px-4 py-3 transition-[margin]"
+                          >
                           <div className="mb-1.5 flex items-center justify-between gap-2 text-xs">
                             <div className="flex items-center gap-2">
                               <span
@@ -735,7 +750,8 @@ export function CommunityDetailClient({
                           </div>
                         </div>
                       );
-                    })}
+                      });
+                    })()}
                   </div>
                 )}
 
