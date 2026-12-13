@@ -72,14 +72,7 @@ export default async function OsceCategoryPage({
               >
                 <div className="space-y-4">
                   <div className="flex items-start justify-between gap-3 border-b border-black/10 pb-3">
-                    <h2 className="font-editorial text-lg leading-snug">
-                      <Link
-                        href={`/materi/osce/kategori/${meta.key}/${sec.id}`}
-                        className="hover:underline"
-                      >
-                        {sec.title}
-                      </Link>
-                    </h2>
+                    <h2 className="font-editorial text-lg leading-snug">{sec.title}</h2>
                     <span className="dr-tabular shrink-0 text-xs text-black/50">
                       {totalItems} materi
                     </span>
