@@ -34,23 +34,12 @@ export default async function AnamnesisSectionPage({
           {sec.code}. {sec.title}
         </span>
       </nav>
-
-      <header className="space-y-2 border-b border-black/10 pb-6">
-        <p className="dr-eyebrow">Bagian {sec.code} · Anamnesis</p>
-        <h1 className="font-editorial text-3xl sm:text-4xl">
-          {sec.code}. {sec.title}
-        </h1>
-        <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
-          Pilih pil sub-bagian di bawah untuk membuka halaman berikutnya.
-        </p>
-      </header>
-
       <div className="flex flex-wrap gap-3">
         {sec.subnodes.map((sub) => (
           <Link
             key={sub.id}
             href={`/materi/osce/kategori/anamnesis/${sec.id}/${sub.id}`}
-            className="inline-flex items-center gap-2.5 rounded-full border border-black/15 bg-white/75 px-4 py-2.5 text-sm font-medium transition hover:border-[var(--dr-forest)]"
+            className="inline-flex items-center gap-2.5 rounded-full border  px-4 py-2.5 text-sm font-medium transition hover:border-[var(--dr-forest)]"
           >
             <span
               className="inline-flex h-6 min-w-6 items-center justify-center rounded-full px-1.5 text-xs font-bold"

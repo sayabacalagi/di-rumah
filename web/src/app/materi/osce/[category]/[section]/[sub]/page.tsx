@@ -56,14 +56,6 @@ export default async function OsceShortSubPage({
         <span aria-hidden="true">/</span>
         <span>{subNode.title}</span>
       </nav>
-
-      <header className="space-y-2 border-b border-black/10 pb-6">
-        <p className="dr-eyebrow">
-          {meta.title} · {sec.title}
-        </p>
-        <h1 className="font-editorial text-3xl sm:text-4xl">{subNode.title}</h1>
-      </header>
-
       <div className="flex flex-wrap gap-2.5">
         {subNode.items.map((rawItem) => {
           const { cleanLabel, badge } = stripOsceBadge(rawItem);
@@ -79,7 +71,7 @@ export default async function OsceShortSubPage({
             <Link
               key={rawItem}
               href={href}
-              className="inline-flex items-center gap-2 rounded-full border border-black/15 bg-white/75 px-4 py-2 text-sm font-medium transition hover:border-[var(--dr-forest)]"
+              className="inline-flex items-center gap-2 rounded-full border  px-4 py-2 text-sm font-medium transition hover:border-[var(--dr-forest)]"
             >
               <span>{cleanLabel}</span>
               {badge ? (

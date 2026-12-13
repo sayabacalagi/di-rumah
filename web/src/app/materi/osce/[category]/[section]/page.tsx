@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Stethoscope } from "lucide-react";
+import { UniformMateriCard } from "@/components/materi/UniformMateriCard";
 import {
   getSectionsForCategory,
   OSCE_CATEGORY_PAGES,
@@ -22,7 +24,7 @@ export default async function OsceShortSectionPage({
   if (!sec) notFound();
 
   return (
-    <div className="dr-reveal space-y-8">
+    <div className="dr-reveal space-y-6 pb-8 pt-2 sm:pt-4">
       <nav aria-label="Breadcrumb" className="dr-meta-row pt-1">
         <Link href="/materi" className="font-medium hover:underline" style={{ color: "var(--dr-forest)" }}>
           Materi
@@ -39,21 +41,15 @@ export default async function OsceShortSectionPage({
         <span>{sec.title}</span>
       </nav>
 
-      <header className="space-y-2 border-b border-black/10 pb-6">
-        <p className="dr-eyebrow">{meta.title}</p>
-        <h1 className="font-editorial text-3xl sm:text-4xl">{sec.title}</h1>
-      </header>
-
-      <div className="flex flex-wrap gap-3">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {sec.subnodes.map((sub) => (
-          <Link
+          <UniformMateriCard
             key={sub.id}
             href={`/materi/osce/${meta.key}/${sec.id}/${sub.id}`}
-            className="inline-flex items-center gap-2.5 rounded-full border border-black/15 bg-white/75 px-4 py-2.5 text-sm font-medium transition hover:border-[var(--dr-forest)]"
-          >
-            <span>{sub.title}</span>
-            <span className="dr-tabular text-xs text-black/50">{sub.items.length} item</span>
-          </Link>
+            title={sub.title}
+            icon={Stethoscope}
+            meta={`${sub.items.length} item`}
+          />
         ))}
       </div>
     </div>
