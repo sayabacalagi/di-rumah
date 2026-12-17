@@ -14,7 +14,7 @@ tags:
   - antepartum-trimester-2-3
   - biometri-janin-keluhan-kehamilan
   - kolaborasi-tim-interprofesional
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -40,7 +40,7 @@ Perawatan antepartum pada **trimester kedua dan ketiga** (`[ANC.PE2]`) mengoptim
 | **Biometri & Penilaian** | BPD, HC, AC, FL (taksiran berat & pola pertumbuhan janin); tinggi fundus ($\ge 20$ mgg), Leopold (trimester 3), NST/BPP bila terindikasi |
 | **Skrining & Keluhan** | Glukosa (24–28 mgg), Rh antibodi (28 mgg bila Rh-), GBS (35–37 mgg), Tdap (27–36 mgg); mual/muntah, GERD, nyeri punggung, anemia |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Ambang Hb Kehamilan & Jadwal GBS/Tdap:** Waspadai ambang hemoglobin anemia kehamilan (**$< 11\text{ g/dL}$** pada trimester 1 dan 3, serta **$< 10,5\text{ g/dL}$** pada trimester 2), skrining **GBS** pada **35–37 minggu**, dan vaksin **Tdap** pada **27–36 minggu**!
 
 ---

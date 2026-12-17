@@ -1,3 +1,9 @@
+---
+title: "Gabapentine"
+tags:
+  - osce
+---
+
 # Gabapentine
 
 Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Herpes simplex virus (HSV) (https://app.notion.com/p/Herpes-simplex-virus-HSV-4afd466efe7e43f6b7af8ec3d1c9852e?pvs=21) Restless legs syndrome (RLS) (https://app.notion.com/p/Restless-legs-syndrome-RLS-a8e31ba246874c55b79e492787a261ec?pvs=21) 

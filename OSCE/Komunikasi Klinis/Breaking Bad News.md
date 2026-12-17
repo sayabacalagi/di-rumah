@@ -1,3 +1,9 @@
+---
+title: "Breaking Bad News"
+tags:
+  - osce
+---
+
 # Breaking Bad News
 
 ![image.png](/images/notion/bd53aef6_image.png)

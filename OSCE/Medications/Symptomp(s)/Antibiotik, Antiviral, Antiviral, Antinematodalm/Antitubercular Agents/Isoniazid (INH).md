@@ -1,3 +1,9 @@
+---
+title: "Isoniazid (INH)"
+tags:
+  - osce
+---
+
 # Isoniazid (INH)
 
 -: Mual, muntah, dan kencing merah

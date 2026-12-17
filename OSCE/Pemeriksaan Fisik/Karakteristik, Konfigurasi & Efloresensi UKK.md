@@ -14,7 +14,7 @@ tags:
   - konfigurasi-lesi
   - efloresensi-ukk
   - ukk-primer-sekunder
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -45,7 +45,7 @@ Penilaian status dermatologikus yang presisi menuntut kemampuan mendeskripsikan 
 | **Zosteriform** | Vesikel atau bula berkelompok sesuai dermatom |
 | **Serpiginosa** | Lesi menjalar ke satu arah, diikuti penyembuhan di bagian yang ditinggalkan |
 
-![Screenshot 2024-11-12 at 17.32.59.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.32.59.png)
+
 
 ### 2. Batas, Permukaan & Sifat Lesi
 * **Batas Lesi:** **Tegas** (batas lesi jelas terlihat) atau **Tidak tegas** (batas lesi sulit dibedakan dengan kulit normal).[^1]
@@ -54,11 +54,11 @@ Penilaian status dermatologikus yang presisi menuntut kemampuan mendeskripsikan 
   * **Rata / tidak rata:** menggambarkan tekstur permukaan lesi apakah halus atau kasar.[^1]
 * **Sifat Lesi:** **Basah** (mengeluarkan cairan atau terasa lembab) atau **Kering** (tidak mengeluarkan cairan dan terasa kering).[^1]
 
-![Screenshot 2024-11-12 at 17.33.35.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.33.35.png)
 
-![Screenshot 2024-11-12 at 17.33.58.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.33.58.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Zosteriform vs. Herpetiformis:** Keduanya dapat berupa vesikel atau bula berkelompok, tetapi **zosteriform** tersusun berkelompok sesuai **dermatom**!
 
 ---
@@ -76,7 +76,7 @@ Penilaian status dermatologikus yang presisi menuntut kemampuan mendeskripsikan 
 | **Urtikaria (*wheal*)** | Peninggian kulit karena edema, timbul cepat & mendadak namun hilang perlahan-lahan, eritem | Bervariasi | Gatal-gatal karena alergi |
 | **Kista** | Ruangan berkapsul (dinding tebal) dari jaringan ikat, berisi cairan/sel/sisa sel, lunak, timbul, permukaan bulat/lonjong | Bervariasi | Kista epidermoid |
 
-![Screenshot 2024-11-12 at 17.44.31.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.44.31.png)
+
 
 ### 2. Efloresensi — UKK Sekunder & Khusus
 | UKK Sekunder / Khusus | Karakteristik & Catatan Klinis | Contoh / Keterangan |
@@ -90,9 +90,9 @@ Penilaian status dermatologikus yang presisi menuntut kemampuan mendeskripsikan 
 | **Kanalikuli (*Burrow*)** | Terowongan dalam epidermis akibat infestasi parasit | Lesi khas pada skabies |
 | **Telangiektasis** | Pelebaran pembuluh darah kapiler | Menetap |
 
-![Screenshot 2024-11-12 at 17.53.02.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.53.02.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Batas Ukuran 1 cm pada UKK Primer:** **Makula** ($< 1\text{ cm}$) vs. ***patch*** ($> 1\text{ cm}$), **papul** ($< 1\text{ cm}$) vs. **plak** ($> 1\text{ cm}$), dan **vesikel** ($< 1\text{ cm}$) vs. **bula** ($> 1\text{ cm}$)—hafalkan batas $1\text{ cm}$ ini agar tidak tertukar saat OSCE!
 
 ---

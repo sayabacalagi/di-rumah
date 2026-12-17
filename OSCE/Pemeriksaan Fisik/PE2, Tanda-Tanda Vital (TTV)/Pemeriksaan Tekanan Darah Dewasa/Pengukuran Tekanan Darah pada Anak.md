@@ -28,4 +28,4 @@ Pemilihan ukuran manset yang tepat sangat penting untuk mendapatkan hasil penguk
 | C | Peletakan pita ukur yang salah |
 | D | Penandaan titik tengah panjang lengan atas |
 
-![Screenshot 2024-09-01 at 19.41.30.png](/images/notion/24ae3444_Screenshot_2024-09-01_at_19.41.30.png)
+

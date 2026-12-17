@@ -28,7 +28,7 @@ Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan
 
 > 🐱
 >
-> ![image.png](/images/notion/cb7b6793_image_1.png)
+> 
 >
 > ### **Labrum Glenoid:**
 >
@@ -40,7 +40,7 @@ Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan
 
 > 🐱
 >
-> ![image.png](/images/notion/0d4df18a_image_2.png)
+> 
 >
 > ### Ligamen Glenohumeral (GHL) — Soket Glenoid & Humerus
 >
@@ -53,7 +53,7 @@ Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan
 
 > 🐱
 >
-> ![image.png](/images/notion/b223267c_image_3.png)
+> 
 >
 > ### Grup Ligamen pada Sendi Separasi Bahu (CC-AC) — Klavikula & Friends
 >
@@ -72,7 +72,7 @@ Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan
 
 > 🐱
 >
-> ![image.png](/images/notion/2086f6aa_image_4.png)
+> 
 >
 > ### Grup Ligamen dan Struktur Penjaga Stabilitas GHL (CA-CH) - Korakodeus & Friends
 >
@@ -86,13 +86,13 @@ Karena kesesuaian tulangnya sangat longgar, bahu sangat bergantung pada jaringan
 > - **Lokasi:** Menghubungkan prosesus coracoideus ke humerus.
 > - **Fungsi Utama:** Memberikan dukungan di bagian atas sendi dan membantu menahan berat lengan melawan gravitasi.
 
-> ![image.png](/images/notion/3eb7cb5d_image_5.png)
+> 
 >
 > ### **Rotator Cuff:**
 >
 > Ini adalah kelompok otot yang paling penting untuk stabilitas bahu. Terdiri dari empat otot (disingkat **SITS**) yang mengelilingi kepala humeral dan bertindak seperti manset dinamis untuk menjaga agar tulang tetap terpusat pada soketnya.
 >
-> ![Screenshot 2025-09-13 at 13.51.06.png](/images/notion/47084486_Screenshot_2025-09-13_at_13.51.06.png)
+> 
 >
 > ### 1. Supraspinatus
 >

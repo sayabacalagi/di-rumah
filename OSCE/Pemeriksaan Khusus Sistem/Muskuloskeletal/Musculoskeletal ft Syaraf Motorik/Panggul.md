@@ -26,7 +26,7 @@ Ada dua fitur penting yang memberikan stabilitas luar biasa pada sendi panggul:
 
 > 🐱
 >
-> ![image.png](/images/notion/421e7c83_image_1.png)
+> 
 >
 > **Labrum panggul** adalah cincin tulang rawan yang kuat dan fleksibel (fibrokartilago) yang melapisi tepi acetabulum (mangkuk sendi).
 >
@@ -39,7 +39,7 @@ Ada dua fitur penting yang memberikan stabilitas luar biasa pada sendi panggul:
 
 > 🐱
 >
-> ![image.png](/images/notion/b125ea56_image_2.png)
+> 
 >
 > **Ligamen panggul** sangat kuat dan membentuk kapsul tebal di sekitar sendi. Fungsi utamanya adalah memberikan stabilitas yang besar. Ada tiga ligamen utama:
 >
@@ -53,7 +53,7 @@ Ada dua fitur penting yang memberikan stabilitas luar biasa pada sendi panggul:
 
 > 🐱
 >
-> ![image.png](/images/notion/0fd0a5e9_image_3.png)
+> 
 >
 > ### **Empat Kelompok Otot Utama Panggul**
 >

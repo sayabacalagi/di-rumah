@@ -14,7 +14,7 @@ tags:
   - genitalia-dan-rektum-wanita
   - posisi-litotomi
   - pe14-b
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -41,7 +41,7 @@ Pemeriksaan genitalia dan rektum pada wanita (`PE14-B`) meliputi tahapan pemerik
    * Palpasi uterus dan adneksa secara bimanual.
 3. **Pemeriksaan Rektal** (jika diindikasikan)[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Tiga Tahapan `PE14-B`:** Mulai dari pemeriksaan eksternal (pastikan pendamping hadir jika diperlukan), lanjut ke pemeriksaan internal (vagina & serviks, sampel *Pap smear*, palpasi bimanual uterus & adneksa), lalu pemeriksaan rektal jika diindikasikan![^1]
 
 ---
@@ -59,7 +59,7 @@ Pemeriksaan genitalia dan rektum pada wanita (`PE14-B`) meliputi tahapan pemerik
 > * Lakukan pemeriksaan sesuai urutan di atas untuk efisiensi optimal.
 > * Utamakan kenyamanan pasien selama prosedur.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Litotomi, Duduk vs. Berdiri:** Pasien berada pada posisi terlentang dengan posisi litotomi; pemeriksa **duduk** untuk pemeriksaan spekulum dan **berdiri** untuk pemeriksaan bimanual (uterus, adneksa, rektum), sambil mengutamakan kenyamanan pasien dan urutan yang efisien![^1]
 
 ---

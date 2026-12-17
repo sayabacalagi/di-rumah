@@ -1,3 +1,9 @@
+---
+title: "Vitamin B6"
+tags:
+  - osce
+---
+
 # Vitamin B6
 
 **Explanation of diseases related to Vitamin B6 deficiency:**

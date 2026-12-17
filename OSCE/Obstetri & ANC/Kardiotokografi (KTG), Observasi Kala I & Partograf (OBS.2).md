@@ -15,7 +15,7 @@ tags:
   - kardiotokografi
   - observasi-kala-i
   - partograf
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -41,7 +41,7 @@ Pemantauan lanjutan selama **Kala I persalinan** (`[OBS.2]`) meliputi *admission
 | **Frekuensi Observasi Kala I** | Nadi/suhu/napas **tiap 4 jam** (tiap 2 jam bila demam/partus `> 24 jam`); TD **tiap 5 jam**; BAK **tiap 3 jam**; infus glukosa 5% bila muntah banyak atau partus `> 12 jam` |
 | **Partograf Fase Aktif** | Mulai **pembukaan 4 cm**; DJJ/kontraksi/nadi **tiap 30 menit**; pembukaan/penurunan/TD **tiap 4 jam**; garis bertindak **4 jam (8 kotak)** ke kanan dari garis waspada |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Garis Bertindak & Puasa Pra-Narkose:** Garis bertindak pada partograf berada **4 jam (8 kotak) ke kanan** dari garis waspada, dan bila ada kemungkinan seksio sesarea **larang makan & minum** untuk mencegah muntah saat narkose!
 
 ---

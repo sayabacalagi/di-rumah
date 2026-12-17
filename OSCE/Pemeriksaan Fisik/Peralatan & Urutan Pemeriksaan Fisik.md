@@ -208,7 +208,7 @@ tags:
   - bmi
   - penampilan-umum
   - pupil
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -294,7 +294,7 @@ $$\text{BMI} = \frac{\text{berat (kg)}}{\text{tinggi (m)}^2}$$
   * **Genetik:** Riwayat keluarga dengan penyakit jantung dini.[^1]
 * **Pertimbangan Keselamatan & Konsistensi:** Gunakan pakaian yang sama setiap kali pemantauan berat badan, bantu pasien naik/turun timbangan, pastikan tidak bersandar pada benda apa pun saat ditimbang, catat dengan rapi, dan lakukan pengukuran berulang pada waktu yang sama setiap hari karena tinggi badan dapat berkurang sepanjang hari akibat kompresi tulang belakang.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Konsistensi Waktu & Pakaian:** Jika memantau perubahan tinggi atau berat badan berkala, jaga konsistensi pakaian, kosongkan kateter/stoma bila sesuai, dan ukur pada jam yang sama setiap hari agar variasi kompresi tulang belakang tidak mengaburkan tren![^1]
 
 ---
@@ -330,7 +330,7 @@ $$\text{BMI} = \frac{\text{berat (kg)}}{\text{tinggi (m)}^2}$$
 
 ![image.png](PE1-3,%20Penampilan%20Umum/image.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Selalu Cek Konteks Sebelum Menyimpulkan Pupil:** Cahaya terang, tetes mata/obat sistemik, usia lanjut, atau kelainan mata sebelumnya ikut memengaruhi ukuran dan reaktivitas pupil—selalu gabungkan pengamatan pupil dengan status kesadaran dan gejala neurologis keseluruhan![^1]
 
 ---

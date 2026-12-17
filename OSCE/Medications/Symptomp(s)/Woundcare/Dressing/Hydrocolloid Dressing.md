@@ -1,3 +1,9 @@
+---
+title: "Hydrocolloid Dressing"
+tags:
+  - osce
+---
+
 # Hydrocolloid Dressing
 
 +: Melembabkan

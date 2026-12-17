@@ -26,7 +26,7 @@ legacy_title: "PE9, Abdominal Examination"
 
 - Lightly percuss all four quadrants
 
-![image.png](/images/notion/a8d21ff5_image_1.png)
+
 
 - Note tympany, dullness, and areas of change
 - Perform "pekak samping dan pekak pindah" (flank dullness) test:
@@ -44,7 +44,7 @@ mapping liver
 | Use one hand | Use two hands |
 | Check for masses, tenderness, guarding | Feel for liver edge, masses, tenderness, pulsations |
 
-![Screenshot 2025-02-16 at 02.20.52.png](/images/notion/f4ebfafd_Screenshot_2025-02-16_at_02.20.52.png)
+
 
 ### Liver Examination
 
@@ -60,7 +60,7 @@ mapping liver
     - Hooking maneuver: Use fingertips to feel under right costal margin during deep inspiration
     - Scratch test: Use stethoscope to listen for change in sound while scratching from xiphoid to right lower quadrant
 
-![Screenshot 2025-02-16 at 02.20.33.png](/images/notion/3aa066b4_Screenshot_2025-02-16_at_02.20.33.png)
+
 
 ### Spleen Examination
 
@@ -76,9 +76,9 @@ mapping liver
     - Castell's method: Percuss lowest intercostal space in left anterior axillary line during inspiration
     - Nixon's method: Percuss 7th intercostal space posteriorly while patient takes deep breath
     
-    ![Screenshot 2025-02-16 at 02.19.14.png](/images/notion/35785697_Screenshot_2025-02-16_at_02.19.14.png)
     
-    ![Screenshot 2025-02-16 at 02.19.55.png](/images/notion/ec4aad2d_Screenshot_2025-02-16_at_02.19.55.png)
+    
+    
     
 
 ### Kidneys
@@ -89,7 +89,7 @@ mapping liver
     - Interpretation: Pain elicited suggests kidney inflammation or infection
     - Alternative method: Light percussion over the CVA using cupped hand
 
-![Screenshot 2024-09-25 at 21.07.51.png](/images/notion/925d02aa_Screenshot_2024-09-25_at_21.07.51.png)
+
 
 ### Urinary Bladder Examination
 
@@ -111,7 +111,7 @@ mapping liver
     - Palpable bladder suggests retention of >150-200 mL of urine
     - Tenderness may indicate infection or inflammation
 
-![Screenshot 2024-09-25 at 21.08.29.png](/images/notion/89ec349f_Screenshot_2024-09-25_at_21.08.29.png)
+
 
 ---
 

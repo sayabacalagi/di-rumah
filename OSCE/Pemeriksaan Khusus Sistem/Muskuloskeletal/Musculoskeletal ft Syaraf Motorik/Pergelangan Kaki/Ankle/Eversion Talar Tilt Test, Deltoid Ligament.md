@@ -12,6 +12,6 @@ legacy_title: "Eversion Talar Tilt Test, Deltoid Ligament"
 
 A positive is production of pain over the anterior and/or posterior tibiofibular ligaments and over the interosseous membrane.
 
-![Screenshot 2025-09-13 at 12.00.09.png](/images/notion/a94917fb_Screenshot_2025-09-13_at_12.00.09.png)
+
 
 [https://youtu.be/q6HYxNV28Vg](https://youtu.be/q6HYxNV28Vg)

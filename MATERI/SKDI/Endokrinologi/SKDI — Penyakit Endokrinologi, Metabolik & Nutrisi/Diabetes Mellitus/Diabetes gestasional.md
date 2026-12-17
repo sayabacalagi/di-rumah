@@ -64,10 +64,10 @@ legacy_title: "Diabetes gestasional (GDM)"
 >     - 2 jam: ≥155 mg/dL
 >     - 3 jam: ≥140 mg/dL
 >
-> <aside>
+> 
 > **Catatan Penting:** Pemilihan metode skrining perlu mempertimbangkan prevalensi faktor risiko GDM di komunitas dan preferensi klinis untuk sensitivitas dan spesifisitas tes.
 
-</aside>
+
 
 > ## Penanganan Non-Farmakologis
 >
@@ -97,14 +97,14 @@ legacy_title: "Diabetes gestasional (GDM)"
 >         - 1 jam post-prandial: <140 mg/dL
 >         - 2 jam post-prandial: <120 mg/dL
 >
-> <aside>
+> 
 > **Catatan Penting:**
 >
 > - Konsultasi dengan ahli gizi direkomendasikan
 > - Rencana diet disesuaikan dengan BMI pasien
 > - Pantau berat badan sesuai rekomendasi berdasarkan BMI pre-kehamilan
 
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -158,7 +158,7 @@ legacy_title: "Diabetes gestasional (GDM)"
 >
 > GDM umumnya teridentifikasi melalui tes skrining selama kehamilan. Skrining awal diindikasikan berdasarkan riwayat klinis, termasuk riwayat medis, hasil kehamilan sebelumnya, dan riwayat keluarga dengan diabetes tipe 2.
 >
-> <aside>
+> 
 >
 > ### Faktor Risiko Utama (ACOG)
 >
@@ -175,12 +175,12 @@ legacy_title: "Diabetes gestasional (GDM)"
 >
 > Penelitian menunjukkan bahwa faktor risiko yang paling signifikan adalah riwayat keluarga, GDM sebelumnya, etnis Asia Tenggara, paritas, dan BMI tinggi. Perbedaan etnis dan ras dalam faktor risiko ini perlu dipertimbangkan dalam pengembangan GDM.
 >
-> <aside>
+> 
 > **Catatan:** Studi terbaru menunjukkan bahwa skrining GDM dini tidak selalu mencegah hasil yang merugikan dan bahkan dapat menyebabkan hasil yang lebih buruk pada pasien tertentu. Hal ini menunjukkan kompleksitas patogenesis dan manajemen GDM.
 
-</aside>
 
-</aside>
+
+
 
 > ## Penanganan Farmakologis
 >
@@ -205,11 +205,11 @@ legacy_title: "Diabetes gestasional (GDM)"
 >     - Metformin: 500-3000 mg/hari
 >     - Glyburide: 2.5-20 mg/hari (bukan pilihan pertama)
 >
-> <aside>
+> 
 > **Perhatian:**
 >
 > - Metformin melewati plasenta
 > - 50% kasus memerlukan tambahan insulin
 > - Glyburide meningkatkan risiko komplikasi neonatal
 
-</aside>
+

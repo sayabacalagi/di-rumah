@@ -22,4 +22,4 @@ Perhatian: Tes ini tidak spesifik karena banyak kondisi lain yang dapat menyebab
 
 ![image.png](/images/notion/cac6efaa_image.png)
 
-![image.png](/images/notion/a2e4de80_image_1.png)
+

@@ -1,3 +1,9 @@
+---
+title: "Intrasite Gel 15g"
+tags:
+  - osce
+---
+
 # Intrasite Gel 15g
 
 ### **1. Carboxymethylcellulose (CMC) Polymer 2,3%**

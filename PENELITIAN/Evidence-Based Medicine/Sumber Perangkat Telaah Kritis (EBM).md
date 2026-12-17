@@ -1,3 +1,9 @@
+---
+title: "Sumber Perangkat Telaah Kritis (EBM)"
+tags:
+  - penelitian
+---
+
 # Sumber Perangkat Telaah Kritis
 
 - Berasal dari perangkat telaah kritis jurnal Center of Evidence-Based Medicine (CEBM) University of Oxford

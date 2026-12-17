@@ -14,7 +14,7 @@ tags:
   - inspeksi-dan-palpasi-payudara
   - kelenjar-getah-bening-aksila
   - pe13
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -51,7 +51,7 @@ Pemeriksaan payudara dan aksila (`PE13`) disesuaikan menurut kelompok pasien—*
   * Area: areola dan jaringan payudara.
   * Observasi: nodul.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Empat Posisi Inspeksi Payudara Wanita:** Periksa dengan lengan di sisi tubuh, di atas kepala, ditekan ke pinggul, serta condong ke depan untuk menilai kulit, ukuran, simetri, kontur, dan karakteristik puting![^1]
 
 ---
@@ -68,7 +68,7 @@ Pemeriksaan payudara dan aksila (`PE13`) disesuaikan menurut kelompok pasien—*
 | **Pria** | Inspeksi puting dan areola | Puting dan areola | Nodul, pembengkakan, ulserasi |
 | | Palpasi areola dan jaringan payudara | Areola dan jaringan payudara | Nodul |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Enam Karakteristik KGB Aksila:** Saat meraba kelenjar getah bening aksila pada semua pasien, catat ukuran, bentuk, delimitas, mobilitas, konsistensi, dan nyeri tekannya![^1]
 
 ---

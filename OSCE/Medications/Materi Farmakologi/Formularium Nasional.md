@@ -1,3 +1,9 @@
+---
+title: "Formularium Nasional"
+tags:
+  - osce
+---
+
 # Formularium Nasional
 
 AI summary: - Formularium Nasional (Fornas) adalah daftar obat yang efektif, aman, dan terjangkau, digunakan dalam program Jaminan Kesehatan Nasional (JKN).
@@ -72,7 +78,7 @@ AI summary: - Formularium Nasional (Fornas) adalah daftar obat yang efektif, ama
     - Contoh: injeksi fentanil hanya untuk nyeri berat, dan harus diberikan oleh tim medis yang dapat melakukan resusitasi.
     - Ketoprofen supp. hanya 2x per hari selama maksimal 3 hari; Kandesartan 8 mg maksimal 30 tablet per bulan.
 
-![Screenshot 2024-08-27 at 09.04.38.png](/images/notion/7cb2d38d_Screenshot_2024-08-27_at_09.04.38.png)
+
 
 **KESIMPULAN**
 

@@ -1,3 +1,9 @@
+---
+title: "ECG EKG Arrhythmia"
+tags:
+  - osce
+---
+
 # ECG/EKG Arrhythmia
 
 [https://www.youtube.com/watch?v=6LrptveKYus&t=92s](https://www.youtube.com/watch?v=6LrptveKYus&t=92s)
@@ -12,7 +18,7 @@
 | --- |
 | Irama atrial cepat dan teratur akibat sirkuit re-entrant di atrium |
 
-![image.png](/images/notion/e8d568cc_d6d3b1bc-70e0-494a-8ae8-2434fc1ad7e6.png)
+
 
 **Setiap siklus loop menghasilkan satu <u>kontraksi atrial</u>**
 
@@ -29,7 +35,7 @@ Dalam atrial flutter, laju atrial berkisar antara 250-400 denyut per menit (dpm)
 > - Contoh: Hanya 1 dari 3 impuls atrial yang mencapai ventrikel
 > - Hasil: Laju ventrikel 3 kali lebih lambat daripada laju atrial
 
-![Flutter waves (f-waves) present in saw-tooth patterns](/images/notion/88be29fb_98bfcd81-8cc0-44bc-bf65-e588ec68605c.png)
+
 
 Flutter waves (f-waves) present in saw-tooth patterns
 
@@ -65,7 +71,7 @@ Contoh: Seorang pasien dengan AVNRT mungkin memiliki detak jantung 180 detak per
 | --- |
 | Irama atrial tidak teratur dan sangat cepat akibat impuls listrik acak di atrium |
 
-![image.png](/images/notion/4c25fec2_image_1.png)
+
 
 | Aspek | Deskripsi |
 | --- | --- |
@@ -82,19 +88,19 @@ Karakteristik AF pada EKG:
     - Impuls yang masuk ke AV irregular/terlalu banyak
 - Garis dasar bisa bergelombang atau datar, tergantung jumlah situs ektopik
 
-![image.png](/images/notion/68fa8647_image_2.png)
+
 
 > 🐈 Contoh: Semakin banyak situs ektopik, semakin datar garis dasarnya. Situs ektopik adalah lokasi di luar jalur konduksi normal jantung yang menghasilkan impuls listrik
 
 ### Denyut Atrium Ektopik/Denyut Atrium Prematur/**Supraventricular Extrasystole** (PAC, SVES)
 
-> ![Screenshot 2025-01-14 at 15.41.32.png](/images/notion/d1f124b5_Screenshot_2025-01-14_at_15.41.32.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: Kondisi dimana gelombang **P abnormal muncul sebelum denyut ektopik diikuti jeda kompensasi kecil.** Juga dikenal sebagai depolarisasi atrium prematur atau Premature Atrial Contraction (PAC).
 
-</aside>
+
 
 > ### Tatalaksana
 >
@@ -157,7 +163,7 @@ V-tach dapat muncul dalam dua bentuk:
 
 > **Penting:** Takikardia ventrikel dapat berkembang menjadi fibrilasi ventrikel, aritmia yang lebih parah.
 
-![image.png](/images/notion/27c7926f_image_3.png)
+
 
 > 🐈 Kompleks QRS yang lebar dan terlihat aneh, gelombang P tidak ada karena tertutup oleh kencangnya Laju ventrikel
 
@@ -165,7 +171,7 @@ Contoh: Seorang pria berusia 60 tahun dengan riwayat infark miokard datang denga
 
 ### Kontraksi Ventrikel Prematur (PVC)
 
-![Screenshot 2025-01-14 at 20.27.34.png](/images/notion/a2c521e1_Screenshot_2025-01-14_at_20.27.34.png)
+
 
 Definisi: Kondisi ketika sel ventrikel berkontraksi lebih awal dari nodus SA atau pacemaker supraventrikular.
 
@@ -217,7 +223,7 @@ Karakteristik EKG V-fib:
 | Amplitudo | Bervariasi |
 | Gelombang P, Kompleks QRS, Gelombang T | Tidak dapat diidentifikasi |
 
-![image.png](/images/notion/250a542a_image_4.png)
+
 
 > 🐈 Sama seperti V-tach tapi lebih ***chaos***
 

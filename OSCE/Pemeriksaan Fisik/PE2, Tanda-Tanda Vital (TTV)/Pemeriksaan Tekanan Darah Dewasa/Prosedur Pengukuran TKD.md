@@ -74,15 +74,15 @@ graph TD
 
 **Catatan Penting:** Waspadai masalah potensial seperti celah auskultasi, suara Korotkoff lemah, atau suara tidak terdengar.
 
-![Screenshot 2024-09-23 at 20.31.54.png](/images/notion/4fba204d_42bade41-5e69-48a5-beaa-239fbdb77b4c.png)
+
 
 **FIGURE 8-3.** Auscultatory gap.
 
-![Screenshot 2024-09-23 at 20.32.08.png](/images/notion/334429d2_cceca6aa-021c-4c6a-acd3-c85d5d0bf2b4.png)
+
 
 **FIGURE 8-4.** Properly positioned arm and stethoscope over the brachial artery.
 
-![Screenshot 2024-09-23 at 20.32.17.png](/images/notion/f702727a_f759b9c0-bb8d-4d0c-aa97-599b2f6402c9.png)
+
 
 **FIGURE 8-5.** Auscultating systolic (phase I) and diastolic (phase V) Korotkoff sounds.
 

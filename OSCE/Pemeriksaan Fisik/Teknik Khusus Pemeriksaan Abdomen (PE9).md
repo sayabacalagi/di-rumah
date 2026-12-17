@@ -14,7 +14,7 @@ tags:
   - teknik-khusus-abdomen
   - tanda-apendisitis-dan-murphy
   - pe9
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -45,7 +45,7 @@ Selain pemeriksaan dasar dan organ abdomen, bagian *Special Techniques (if indic
 | **Asites** | *Fluid wave test*, *shifting dullness* | Gelombang transmisi antar-*flank*; perubahan *dullness* saat posisi berubah |
 | **Hernia ventralis** | Manuver Valsalva, palpasi | Benjolan saat tekanan intraabdomen meningkat; ukuran, reponibilitas, nyeri tekan |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cek Reponibilitas Hernia & Perubahan *Dullness* Asites:** Pada hernia ventralis, amati benjolan saat manuver Valsalva lalu palpasi ukuran, reponibilitas, dan nyeri tekannya; pada asites, gunakan *fluid wave test* dan *shifting dullness*![^1]
 
 ---
@@ -71,7 +71,7 @@ Selain pemeriksaan dasar dan organ abdomen, bagian *Special Techniques (if indic
 | **Kolesistitis** | Tanda Murphy, *sonographic Murphy sign* | Nyeri/menahan napas saat palpasi RUQ ketika inspirasi dalam; kompresi kandung empedu terpandu USG |
 | **Massa dinding abdomen** | Uji Carnett, pencitraan (USG atau CT) | Membedakan massa dinding abdomen vs. intraabdomen dengan menegangkan otot abdomen; karakterisasi lanjutan |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Bedakan Massa Dinding Abdomen dengan Uji Carnett:** Menegangkan otot abdomen pada uji Carnett membantu membedakan massa dinding abdomen dari massa intraabdomen, dan dapat dilengkapi USG atau CT untuk karakterisasi lebih lanjut![^1]
 
 ---

@@ -36,17 +36,17 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 > 4. Parosmia: Persepsi bau yang terdistorsi
 > 5. Fantosmia: Persepsi bau yang tidak ada |
 >
-> ![image.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/image.png)
+> /image.png)
 >
-> <aside>
+> 
 >
 > Catatan: Disfungsi olfaktori dapat mengindikasikan berbagai kondisi, termasuk infeksi saluran napas atas, trauma kepala, penyakit neurodegeneratif, atau gangguan endokrin. Evaluasi lebih lanjut mungkin diperlukan jika ditemukan abnormalitas.
 
-</aside>
+
 
 > [‣](https://app.notion.com/p/1250fd6d8077805d8961c85581709910?pvs=21) 
 >
-> <aside>
+> 
 >
 > **II (Optikus)**
 >
@@ -76,7 +76,7 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 > ·Refleks pupil cahaya tidak langsung
 > ·Refleks akomodasi |
 >
-> ![Screenshot 2024-10-19 at 13.09.36.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.09.36.png)
+> /Screenshot_2024-10-19_at_13.09.36.png)
 
 > **III (Okulomotor), IV (Trochlearis), VI (Abducen)**
 >
@@ -107,11 +107,11 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 > • Refleks cahaya kornea | • Pergerakan Bola Mata: Pemeriksa memegang pensil, membentuk huruf "H", pasien mengikuti dengan gerakan mata (fokus pada gerakan ke bawah dan ke dalam) | • Pergerakan Bola Mata: Pemeriksa memegang pensil, membentuk huruf "H", pasien mengikuti dengan gerakan mata (fokus pada gerakan lateral)
 > • Tes penutupan mata (Cover test) |
 >
-> ![Screenshot 2024-10-19 at 13.27.17.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.27.17.png)
+> /Screenshot_2024-10-19_at_13.27.17.png)
 >
-> ![Screenshot 2024-09-24 at 18.15.43.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-09-24_at_18.15.43.png)
+> /Screenshot_2024-09-24_at_18.15.43.png)
 
-</aside>
+
 
 > **V (Trigeminus)**
 >
@@ -126,7 +126,7 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 >     - Herpes zoster oftalmikus: Infeksi virus pada cabang oftalmikus
 >     - Gangguan pengunyahan jika ada kerusakan pada komponen motorik
 >
-> <aside>
+> 
 >
 > Penting untuk menilai sensasi wajah secara bilateral dan membandingkannya.
 
@@ -146,9 +146,9 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
   - Masseter
 • Tes tambahan: Jaw jerk |
 
-![Screenshot 2024-10-19 at 13.32.16.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.32.16.png)
+/Screenshot_2024-10-19_at_13.32.16.png)
 
-</aside>
+
 
 > **VII (Facialis)**
 >
@@ -178,7 +178,7 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 > ·Menyeringai
 > ·Chvostek's sign: Penekanan pada 2/3 sudut bibir dan zygomatic arch |
 >
-> ![Screenshot 2024-10-19 at 13.47.30.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.47.30.png)
+> /Screenshot_2024-10-19_at_13.47.30.png)
 
 > **VIII (Vestibulo-Choclearis)**
 >
@@ -210,7 +210,7 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 >   - Satu kaki maju, tangan disilangkan di dada
 > • Tes Unterberger |
 >
-> ![Screenshot 2024-10-19 at 13.59.47.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_13.59.47.png)
+> /Screenshot_2024-10-19_at_13.59.47.png)
 
 > **IX (Glossofaringeus) dan X (Vagus)**
 >
@@ -237,7 +237,7 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 > · Kedudukan Palatum Mole, Arkus Faring, dan Uvula
 > · Gag-reflex |
 >
-> ![Screenshot 2024-10-19 at 14.07.25.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.07.25.png)
+> /Screenshot_2024-10-19_at_14.07.25.png)
 
 > **XI (Accesorius)**
 >
@@ -264,7 +264,7 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 > · Pemeriksa mendorong dagu kiri ke kanan
 > · Pasien menahan |
 >
-> ![Screenshot 2024-10-19 at 14.12.06.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.12.06.png)
+> /Screenshot_2024-10-19_at_14.12.06.png)
 
 > **XII (Hipoglossus)**
 >
@@ -292,6 +292,6 @@ legacy_title: "Pemeriksaan Saraf Kranialis (CN)"
 >   - Gerakkan ke kanan
 >   - Julurkan |
 >
-> ![Screenshot 2024-10-19 at 14.15.52.png](Pemeriksaan%20Saraf%20Kranialis%20(CN)/Screenshot_2024-10-19_at_14.15.52.png)
+> /Screenshot_2024-10-19_at_14.15.52.png)
 
 > Catatan: Untuk pemeriksaan lebih lanjut, lakukan inspeksi Postur, Habitus, dan Gerakan Involunter, serta periksa Trofi dan Tonus (Pasif dan Aktif) pada Lengan dan Tungkai.

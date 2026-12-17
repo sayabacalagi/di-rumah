@@ -41,11 +41,11 @@ legacy_title: "Nephrotic syndrome (Nephrosis)"
 >     - Fatigue
 >     - Kehilangan nafsu makan
 >
-> <aside>
+> 
 >
 > Catatan: Sindrom nefrotik dapat terjadi dalam bentuk tipikal atau dengan sindrom nefritik (ditandai dengan peradangan glomerulus yang menyebabkan hematuria dan gangguan fungsi ginjal).
 
-</aside>
+
 
 > ## Pemeriksaan Penunjang
 >
@@ -265,11 +265,11 @@ legacy_title: "Nephrotic syndrome (Nephrosis)"
 > • Imunofluoresensi: pola granular
 > • Mikroskop elektron: gambaran "spike and dome" |
 >
-> <aside>
+> 
 >
 > Contoh: Seperti pada gambaran di atas, setiap jenis memiliki karakteristik mikroskopis yang khas untuk penegakan diagnosis.
 
-</aside>
+
 
 > ## Pemeriksaan Fisik
 >
@@ -305,11 +305,11 @@ legacy_title: "Nephrotic syndrome (Nephrosis)"
 > - Diabetes >10 tahun dengan neuropati: kemungkinan nefropati diabetik
 > - Diabetes lama: dapat ditemukan retinopati diabetik
 >
-> <aside>
+> 
 >
 > **Contoh:** Pasien dengan riwayat diabetes 15 tahun datang dengan keluhan bengkak pada kedua kaki, tekanan darah tinggi, dan gangguan penglihatan.
 
-</aside>
+
 
 > ## Penanganan Anak
 >

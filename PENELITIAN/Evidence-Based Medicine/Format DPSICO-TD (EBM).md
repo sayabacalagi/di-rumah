@@ -14,7 +14,7 @@ tags:
   - pico
   - peco
   - pertanyaan-klinis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

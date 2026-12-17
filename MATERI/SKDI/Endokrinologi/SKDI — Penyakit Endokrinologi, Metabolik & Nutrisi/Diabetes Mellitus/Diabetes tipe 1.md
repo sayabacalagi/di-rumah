@@ -44,7 +44,7 @@ legacy_title: "Diabetes tipe 1 (T1D, T1DM, DMT1)"
 >     - Hiperglikemia simtomatik (gula darah acak ≥200 mg/dL)
 >     - GDP ≥126 mg/dL atau TTGO ≥200 mg/dL atau HbA1c ≥6.5%
 >
-> <aside>
+> 
 >
 > **Catatan penting:** Pemeriksaan antibodi GAD65 direkomendasikan sebagai tes awal untuk diagnosis T1D pada dewasa. Jika negatif, lakukan pemeriksaan IA2 atau ZNT8.
 
@@ -57,7 +57,7 @@ legacy_title: "Diabetes tipe 1 (T1D, T1DM, DMT1)"
 >
 > Pemeriksaan C-peptide membantu menentukan fungsi sel β dan tingkat ketergantungan insulin ketika diagnosis belum jelas.
 
-</aside>
+
 
 > ## Penanganan
 >
@@ -87,7 +87,7 @@ legacy_title: "Diabetes tipe 1 (T1D, T1DM, DMT1)"
 >     - Penanganan hipoglikemia
 >     - Aktivitas fisik
 >
-> <aside>
+> 
 > **Perhatian terkait hipoglikemia:**
 >
 > - Gejala: keringat dingin, jantung berdebar, pusing, bingung
@@ -95,7 +95,7 @@ legacy_title: "Diabetes tipe 1 (T1D, T1DM, DMT1)"
 > - Penanganan: konsumsi 15-20 gram glukosa oral
 > - Glucagon untuk hipoglikemia berat
 
-</aside>
+
 
 > ## Differential Diagnosis
 >

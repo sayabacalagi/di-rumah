@@ -15,7 +15,7 @@ tags:
   - apd
   - kebersihan-tangan
   - isolasi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -57,7 +57,7 @@ Tindakan pencegahan universal dirancang untuk mencegah paparan patogen yang ditu
 * Imunisasi petugas kesehatan dengan vaksin HBV jika terpapar darah.
 * Laporkan segera setiap cedera dari jarum suntik atau instrumen tajam.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Jangan Lupa Bersihkan Stetoskop & Jas!** Stetoskop dan pakaian kerja sering berpindah antar-pasien. Biasakan membersihkan membran stetoskop dan menjaga kebersihan pakaian klinis secara rutin agar tidak menjadi perantara penularan.[^1]
 
 ---
@@ -84,7 +84,7 @@ Tindakan pencegahan universal dirancang untuk mencegah paparan patogen yang ditu
 
 * **Poin Penting:** Utamakan **ABHR** untuk kebersihan tangan rutin; bersihkan tangan pada titik perawatan kritis; gunakan teknik yang tepat (**tutupi semua permukaan tangan**, **gosok ABHR hingga kering**, atau **cuci dengan sabun selama 20+ detik**); jaga kesehatan kulit dengan losion; edukasi staf; dan ikuti protokol khusus fasilitas masing-masing.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Sabun + Air vs. ABHR:** Alkohol tidak cukup efektif menyingkirkan spora *C. difficile* atau tangan yang tampak kotor—pada kondisi tersebut, gunakan **sabun dan air** dan cuci minimal **20+ detik**![^1]
 
 ---

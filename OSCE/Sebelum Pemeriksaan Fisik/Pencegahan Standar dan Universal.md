@@ -1,3 +1,9 @@
+---
+title: "Pencegahan Standar dan Universal"
+tags:
+  - osce
+---
+
 # Pencegahan Standar dan Universal
 
 > ## Tindakan Pencegahan Standar
@@ -38,11 +44,11 @@
 >
 > **Catatan:** Pelindung mata (kacamata goggle atau pelindung wajah) harus digunakan ketika ada risiko percikan atau semprotan ke wajah, terlepas dari jenis tindakan pencegahan. Kebersihan tangan sangat penting sebelum dan sesudah semua kontak dengan pasien dan penggunaan APD.
 >
-> <aside>
+> 
 >
 > **Lingkungan Protektif (PE):** Digunakan untuk pasien immunocompromised (mis., penerima transplantasi sel punca hematopoietik) untuk meminimalkan risiko infeksi. Memerlukan filtrasi HEPA, tekanan udara ruangan positif, dan protokol ketat untuk staf dan pengunjung.
 
-</aside>
+
 
 > ## Pedoman Kebersihan Tangan
 >

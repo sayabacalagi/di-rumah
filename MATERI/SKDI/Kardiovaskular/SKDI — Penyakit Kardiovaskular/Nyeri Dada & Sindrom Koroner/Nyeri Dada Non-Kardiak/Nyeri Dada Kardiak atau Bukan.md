@@ -75,7 +75,7 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 
 > ### Pemeriksaan Penunjang
 >
-> <aside>
+> 
 > 1. EKG
 >
 > - Harus dilakukan dalam 10 menit sejak kedatangan
@@ -110,7 +110,7 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 >     - Diperlukan jika gejala intermiten
 >     - Cukup 1x jika gejala > 8-12 jam
 
-</aside>
+
 
 > ### Temuan Lain pada Iskemia Akut:
 >
@@ -240,7 +240,7 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 > - Nyeri tajam yang memberat saat gerakan dinding dada
 >     - Nyeri memberat saat ditekan/palpasi
 >
-> <aside>
+> 
 > Catatan Penting:
 >
 > Meskipun nyeri tekan dinding dada juga bisa ditemukan pada SKA atau penyakit serius lainnya, diagnosis muskuloskeletal dapat ditegakkan bila:
@@ -249,11 +249,11 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 > - Nyeri dapat direproduksi dengan sempurna
 > - Pasien tidak memiliki gejala atau faktor risiko lain
 
-</aside>
+
 
 > ## Ruptur Esofagus (Sindrom Boerhaave)
 >
-> <aside>
+> 
 > Presentasi Klinis:
 >
 > - Gejala Utama:
@@ -286,13 +286,13 @@ Jutaan pasien datang ke Unit Gawat Darurat (UGD) setiap tahun dengan keluhan nye
 >
 > Diagnosis pasti: CT toraks dengan kontras oral water-soluble
 
-</aside>
+
 
 > ## Perikarditis Akut
 >
 > Perikarditis adalah peradangan pada lapisan pembungkus jantung (perikardium).
 >
-> <aside>
+> 
 > Karakteristik Nyeri:
 >
 > - Sifat: Tajam, berat, terus-menerus, retrosternal
@@ -308,7 +308,7 @@ Temuan Diagnostik:
     - Depresi segmen PR
     - Elevasi segmen ST difus
     - Inversi gelombang T difus
-</aside>
+
 
 > ## Penyebab Gastrointestinal
 >
@@ -325,7 +325,7 @@ Temuan Diagnostik:
 > - Minum minuman dingin
 >     - Dapat membaik dengan nitrogliserin
 >
-> <aside>
+> 
 > Catatan Penting:
 >
 > - Diagnosis harus berdasarkan:
@@ -336,7 +336,7 @@ Temuan Diagnostik:
 >     - Cocktail GI
 >     - Nitrogliserin
 
-</aside>
+
 
 ## TATALAKSANA DI UNIT GAWAT DARURAT
 
@@ -383,7 +383,7 @@ Temuan Diagnostik:
 
 > ### E. Tatalaksana dan Disposisi
 >
-> <aside>
+> 
 > Pertimbangan penting:
 >
 > - Berikan aspirin jika dicurigai AMI
@@ -391,4 +391,4 @@ Temuan Diagnostik:
 > - Skor risiko rendah tidak menyingkirkan diagnosis SKA
 > - Rawat inap jika etiologi belum jelas setelah evaluasi UGD
 
-</aside>
+

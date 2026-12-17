@@ -1,3 +1,9 @@
+---
+title: "Konseling"
+tags:
+  - osce
+---
+
 # Konseling
 
 | Tahapan Konseling | Poin Penilaian |

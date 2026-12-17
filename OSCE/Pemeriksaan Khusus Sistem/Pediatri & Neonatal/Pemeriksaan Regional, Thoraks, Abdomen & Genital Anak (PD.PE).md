@@ -14,7 +14,7 @@ tags:
   - thoraks-abdomen-genital
   - neurologis-neonatus-ballard
   - pd-pe
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -64,7 +64,7 @@ Pemeriksaan regional dan sistem organ pada anak memiliki karakteristik khusus di
   * *Palpasi:* nyeri tekan per regio, pembesaran hepar/lien/ginjal, undulasi.
   * *Perkusi:* timpani, pekak sisi, pekak alih.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Hati Anak Indonesia:** Pada anak Indonesia, hati normal masih dapat teraba hingga usia **5–6 tahun** dengan karakteristik tepi tajam, konsistensi kenyal, permukaan rata, dan tidak nyeri tekan!
 
 ---
@@ -85,7 +85,7 @@ Pemeriksaan regional dan sistem organ pada anak memiliki karakteristik khusus di
 * Meliputi penilaian Apgar, cairan amnion/tali pusat/plasenta, keaktifan neonatus (posisi dan gerakan tungkai serta lengan), warna kulit (kemerahan, sianosis, pucat), serta penentuan usia gestasi (*Ballard score*, kriteria fisik luar, kriteria Dubowitz, pemeriksaan neurologis, dan tonus postural).
 * Pemeriksaan antropometri pada neonatus harus disesuaikan dengan usia gestasi untuk menentukan status gizi.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Antropometri Neonatus:** Selalu sesuaikan pemeriksaan antropometri neonatus dengan **usia gestasi** untuk menentukan status gizi, dan periksa genital neonatus untuk deteksi dini kelainan bawaan!
 
 ---

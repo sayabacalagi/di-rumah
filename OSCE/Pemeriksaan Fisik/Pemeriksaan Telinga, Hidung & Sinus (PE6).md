@@ -14,7 +14,7 @@ tags:
   - telinga-dan-pendengaran
   - hidung-dan-sinus
   - pe6
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -42,7 +42,7 @@ Pemeriksaan THT (`PE6`) pada OSCE diawali dengan evaluasi telinga serta hidung d
 | **Ketajaman pendengaran** | Tes bisik, audiometri | Gangguan pendengaran; konduktif vs. sensorineural |
 | **Evaluasi lanjutan** | Garputala (Weber, Rinne), timpanometer (timpanometri) | Lateralisasi, *air-bone gap*, efusi telinga tengah |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Padukan Otoskop & Tes Fungsional Telinga:** Setelah memeriksa aurikula, liang telinga, dan membran timpani dengan otoskop, lanjutkan ke penilaian ketajaman pendengaran (tes bisik/audiometri) serta tes Weber, Rinne, dan timpanometri sesuai indikasi untuk membedakan pola konduktif, sensorineural, atau efusi telinga tengah![^1]
 
 ---
@@ -59,7 +59,7 @@ Pemeriksaan THT (`PE6`) pada OSCE diawali dengan evaluasi telinga serta hidung d
 | **Struktur internal** | Spekulum hidung, endoskopi | Mukosa hidung, septum, turbinat; polip, perforasi septum, rinitis |
 | **Sinus frontalis & maksilaris** | Palpasi manual, perkusi, transluminasi | Nyeri tekan, opafikasi |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Urutkan Luar ke Dalam lalu Sinus:** Mulailah dari bentuk, simetri, dan kulit hidung luar, lanjutkan ke mukosa, septum, dan turbinat dengan spekulum hidung/endoskopi, lalu palpasi/perkusi/transluminasi sinus frontalis dan maksilaris untuk mencari nyeri tekan atau opafikasi![^1]
 
 ---

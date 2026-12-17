@@ -14,7 +14,7 @@ tags:
   - inspeksi-palpasi-ekspansi
   - tactile-fremitus
   - pe10
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -57,7 +57,7 @@ Berdiri pada posisi garis tengah di belakang pasien, visualisasikan lobus paru d
 * **Retraksi otot abnormal saat inspirasi**, terutama pada ruang interkostal bawah (terlihat pada **asma berat**, **PPOK**, atau **obstruksi saluran napas atas**).
 * **Gangguan gerakan pernapasan atau *lag* unilateral** (dapat mengarah pada **penyakit pleura akibat asbestosis atau silikosis**, atau **kerusakan/trauma nervus frenikus**).[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Lipat Lengan ke Depan:** Minta pasien melipat lengan agar skapula bergeser ke lateral, dan periksa kedua paru pada setiap posisi!
 
 ---
@@ -82,7 +82,7 @@ Gerakan ini terkadang disebut ***lung excursion***:
 4. Minta pasien menarik napas dalam.
 5. Amati jarak ibu jari dan rasakan gerakan sangkar iga.
 
-![Screenshot 2024-09-24 at 21.34.52.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.34.52.png)
+
 
 ### 3. *Tactile Fremitus*
 *Tactile fremitus* adalah getaran yang dapat diraba dan ditransmisikan melalui percabangan bronkopulmoner ke dinding dada saat berbicara; secara normal **simetris** dan **lebih menonjol di area interskapular**.
@@ -108,9 +108,9 @@ Gerakan ini terkadang disebut ***lung excursion***:
 | ***Fremitus* menurun** | Efusi pleura unilateral, pneumotoraks, atau neoplasma |
 | ***Fremitus* meningkat** | Pneumonia unilateral |
 
-![Screenshot 2024-09-24 at 21.26.37.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.26.37.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > ***Fremitus* Meningkat vs. Menurun:** *Fremitus* meningkat dapat mengarah pada **pneumonia unilateral**, sedangkan *fremitus* menurun/tidak ada dapat terjadi pada **efusi pleura unilateral**, **pneumotoraks**, **neoplasma**, **PPOK**, atau **obstruksi bronkus**!
 
 ---

@@ -21,7 +21,7 @@ Follow these steps to palpate for the systolic impulse of the RV:
 |  | Atrial septal defect | RV volume overload | Often asymptomatic in childhood |
 | Sustained movement later in systole | Mitral regurgitation | LV volume overload | May hear holosystolic murmur |
 
-![Screenshot 2024-09-25 at 18.01.47.png](/images/notion/e879d475_Screenshot_2024-09-25_at_18.01.47.png)
+
 
 Additional considerations:
 

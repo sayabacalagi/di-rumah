@@ -1,3 +1,9 @@
+---
+title: "Antikonvulsan"
+tags:
+  - osce
+---
+
 # Antikonvulsan
 
 | **Jenis Obat** | **Cara Kerja** | **Contoh Obat** | **Bentuk Obat** | **Merek Dagang** |

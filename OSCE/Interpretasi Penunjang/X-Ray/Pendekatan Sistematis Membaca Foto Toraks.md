@@ -50,7 +50,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >     - Siluet normal ventrikel kiri akan menghilang
 >     - Ini menandakan kelainan berada di bagian anterior dada
 >
-> <aside>
+> 
 >
 > ### **Tanda Siluet (2)**
 >
@@ -81,15 +81,15 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > ![image.png](/images/notion/57f1f726_image.png)
 >
-> ![image.png](/images/notion/3710112e_image_1.png)
+> 
 >
-> ![image.png](/images/notion/e23956fa_image_2.png)
+> 
 >
-> ![image.png](/images/notion/5e1c8b02_image_3.png)
+> 
 >
-> ![image.png](/images/notion/c6ba884e_image_4.png)
+> 
 >
-> ![image.png](/images/notion/953b0bcb_image_5.png)
+> 
 >
 > | Langkah Analisis | Penjelasan |
 > | --- | --- |
@@ -115,7 +115,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > *Contoh kasus di atas menunjukkan bahwa tidak selalu hilangnya siluet menandakan adanya kelainan, karena bergantung pada posisi anatomis struktur yang berdekatan.*
 
-</aside>
+
 
 > ### **Film Lama**
 >
@@ -135,13 +135,13 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >     - Perlu dibandingkan dengan film lama untuk konfirmasi
 >     - Penilaian akan lebih mudah setelah membandingkan dengan film sebelumnya
 >
-> <aside>
+> 
 >
 > Bandingkan dengan film lama untuk analisis yang lebih akurat.
 >
 > ![](https://radiologyassistant.nl/assets/_1-old-1.jpg)
 >
-> ![image.png](/images/notion/30b07126_image_6.png)
+> 
 >
 > Saat membandingkan film toraks dengan yang lama, beberapa tanda gagal jantung kongestif akan terlihat lebih jelas:
 >
@@ -151,7 +151,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 > | Tanda Interstitial | Terlihat samar akibat edema interstitial |
 > | Cairan Pleura | Terdapat bilateral, perhatikan perubahan batas infero-posterior lobus bawah |
 
-</aside>
+
 
 > ### **Area Tersembunyi pada Foto Toraks**
 >
@@ -170,11 +170,11 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > ![](https://radiologyassistant.nl/assets/a-1649102812.jpg)
 >
-> ![image.png](/images/notion/6c9a3d14_image_7.png)
+> 
 >
 > Perhatikan bahwa terdapat volume paru yang cukup besar di bawah kubah diafragma yang memerlukan perhatian khusus Anda (area biru).
 >
-> <aside>
+> 
 >
 > ### Area Tersembunyi (2)
 >
@@ -205,7 +205,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > ![](https://radiologyassistant.nl/assets/a0-1649104580.jpg)
 >
-> ![image.png](/images/notion/6ba75663_image_8.png)
+> 
 >
 > | Langkah | Penjelasan |
 > | --- | --- |
@@ -215,7 +215,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > *Catatan: Area di belakang jantung memerlukan perhatian khusus karena kelainan di area ini sering terlewatkan.*
 
-</aside>
+
 
 > Mari kita pelajari kasus berikut:
 >
@@ -232,7 +232,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > *Contoh ini menunjukkan pentingnya pemeriksaan teliti pada area-area tersembunyi dalam foto toraks.*
 >
-> <aside>
+> 
 >
 > Hasil pemeriksaan PET-CT menunjukkan:
 >
@@ -257,4 +257,4 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 
 *Catatan: Kasus ini menunjukkan pentingnya memperhatikan area tersembunyi saat membaca foto toraks.*
 
-</aside>
+

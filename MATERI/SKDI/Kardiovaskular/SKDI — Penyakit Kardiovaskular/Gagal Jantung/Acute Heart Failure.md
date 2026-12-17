@@ -49,7 +49,7 @@ legacy_title: "Acute Heart Failure"
 > • Hipertensi emergensi
 > • Gangguan irama jantung (takikardi) |
 >
-> <aside>
+> 
 > **Penyebab Utama (CHAMP):**
 >
 > - C - acute **C**oronary syndrome
@@ -58,13 +58,13 @@ legacy_title: "Acute Heart Failure"
 > - M - acute **M**echanical cause
 > - P - **P**ulmonary embolism
 
-</aside>
+
 
 > ## Pemeriksaan Penunjang
 
 > ## Anamnesis & Pemeriksaan Fisik
 >
-> <aside>
+> 
 >
 > ### Kriteria Framingham
 >
@@ -112,7 +112,7 @@ legacy_title: "Acute Heart Failure"
 > | 4-8 | 55/94 (58,5%) |
 > | ≥ 8 | 75/82 (91,5%) |
 
-</aside>
+
 
 > ## Differential Diagnosis
 

@@ -14,9 +14,9 @@ legacy_title: "PE4, Head Examination"
 > - Pattern: Observe hair growth patterns and any areas of thinning
 > - Scalp: Check for scaling, erythema, or lesions
 >
-> ![Screenshot 2024-10-20 at 15.25.28.png](/images/notion/3551f4db_Screenshot_2024-10-20_at_15.25.28.png)
+> 
 >
-> ![Tinea capitis: Scaly, erythematous patches with broken hairs](/images/notion/e2a4e1e4_d414cb3d-b1eb-47fe-82ae-3e4441109d9a.png)
+> 
 >
 > Tinea capitis: Scaly, erythematous patches with broken hairs
 

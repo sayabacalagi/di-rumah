@@ -1,3 +1,9 @@
+---
+title: "Troponin (hs-cTn, cTnT, cTnI)"
+tags:
+  - osce
+---
+
 # Troponin (hs-cTn, cTnT, cTnI)
 
 > ## Pendahuluan
@@ -48,10 +54,10 @@
 >     - Spesifisitas jantung sempurna
 >     - Tidak ditemukan pada otot rangka sehat/sakit
 >
-> <aside>
+> 
 > Catatan Penting: Pada pasien dengan distrofi otot, polimiositis, dermatomiositis, dan penyakit ginjal stadium akhir, isoform cTnT dapat terdeteksi pada otot rangka. Hal ini dapat menyebabkan hasil positif palsu, sehingga diperlukan kehati-hatian dalam pemilihan antibodi untuk uji cTnT.
 
-</aside>
+
 
 > ## Tes Diagnostik
 >
@@ -78,10 +84,10 @@
 >     - Peningkatan troponin baru terlihat 2-3 jam setelah serangan
 >     - Diperlukan pemeriksaan serial tiap 3-6 jam
 >
-> <aside>
+> 
 > Penting: Pada kasus nyeri dada dengan troponin awal normal namun dicurigai iskemik, pemeriksaan troponin serial wajib dilakukan untuk konfirmasi diagnosis.
 
-</aside>
+
 
 > ## Faktor-Faktor yang Mempengaruhi
 >
@@ -114,7 +120,7 @@
 >     - Level troponin PGK biasanya stabil
 >     - Perubahan 20% pada tes serial menunjukkan kemungkinan penyebab kardiak
 >
-> <aside>
+> 
 > Catatan: Hemolisis dapat mengganggu prosedur pemeriksaan troponin dan menyebabkan hasil false-positive/negative
 
 ### 4. Gangguan Terkait Spesimen
@@ -170,7 +176,7 @@ Contoh mekanisme gangguan: RF dapat berikatan dengan kompleks antigen-antibodi d
     - Berat molekul 100-200 kDa
     - Kemungkinan berupa protein
     - Efek terbesar pada konsentrasi troponin rendah
-</aside>
+
 
 > ## Etilogi dan Epidemiologi
 >
@@ -303,7 +309,7 @@ Contoh mekanisme gangguan: RF dapat berikatan dengan kompleks antigen-antibodi d
 >
 > ### Cedera & Infark Miokard Terkait Prosedur
 >
-> <aside>
+> 
 > **Cedera Miokard Prosedural:**
 >
 > - Kenaikan cTn >99th persentil pada baseline normal, atau
@@ -327,4 +333,4 @@ Contoh mekanisme gangguan: RF dapat berikatan dengan kompleks antigen-antibodi d
 > - Oklusi graft/arteri koroner baru
 > - Bukti pencitraan kehilangan miokardium viable
 
-</aside>
+

@@ -35,4 +35,4 @@ Karena intensitas nyeri tidak secara akurat mencerminkan tingkat kerusakan jarin
 
 Pastikan untuk membandingkan sisi yang terkena dan tidak terkena dan dokumentasikan **asimetri** dalam rentang gerakan.
 
-![image.png](/images/notion/880c0c18_0b27878d-bad7-4ec3-8048-83d8f4e23539.png)
+

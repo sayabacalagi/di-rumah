@@ -14,7 +14,7 @@ tags:
   - pupil-dan-rapd
   - ketajaman-penglihatan
   - lapang-pandang
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -53,13 +53,13 @@ Pemeriksaan mata pada OSCE mencakup inspeksi struktur okular dan adneksa, evalua
 * **Sklera & Konjungtiva:** Dinilai warna, vaskularisasi, dan permukaannya melalui inspeksi visual, lampu celah, atau pewarnaan *fluorescein*; temuan potensial meliputi *jaundice*, inflamasi, *pinguecula*, *pterygium*, perdarahan subkonjungtiva, anemia konjungtiva (mata tampak pucat, umumnya setelah penurunan Hb $> 2\text{–}3$ bulan), dan mata kering.
 * **Struktur Eksternal:** Mencakup area periorbital, kelopak mata, dan sistem lakrimal (inspeksi visual, palpasi, biomikroskopi lampu celah, dan **tes Jones** untuk mengevaluasi epifora/mata berair); temuan potensial meliputi ptosis, lagoftalmos, blefaritis, dakriosistitis, ektropion, dan entropion.
 
-![Screenshot 2024-10-20 at 16.37.48.png](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_16.37.48.png)
+
 
 ![Tes Jones pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)](PE5,%20Eyes%20Examination/image.png)
 
 *Keterangan gambar:* *Tes Jones pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)*.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Konjungtiva Anemis & Blefaritis:** Konjungtiva pucat biasanya baru tampak setelah penurunan Hb berlangsung $> 2\text{–}3$ bulan, sedangkan kemerahan dan bengkak pada tepi kelopak mata dengan evaluasi lampu celah mengarah pada blefaritis.
 
 ---
@@ -77,7 +77,7 @@ Pemeriksaan mata pada OSCE mencakup inspeksi struktur okular dan adneksa, evalua
 * ***Swinging Light Test* & RAPD:** Pasien melihat jauh sambil *penlight* diayunkan melewati batang hidung ($\pm 1\text{ detik}$ per pupil); konstriksi kedua pupil normal, sedangkan **RAPD** (pupil dilatasi saat disinari) menandakan lesi asimetri/unilateral jaras visual anterior (contoh: ablasio retina, endoftalmitis; dapat diuji dengan *reverse testing* pada anisokoria). Pada kondisi kritis, kematian otak menunjukkan midriasis total bilateral dengan refleks cahaya negatif, dan herniasi batang otak dapat menimbulkan anisokoria akibat penekanan CN III.
 * ***Near Response* & *Light-Near Dissociation* (LND):** Pasien diminta melihat jauh lalu melihat objek (jari/pena) pada jarak $\sim 25\text{ cm}$ untuk menilai konvergensi, akomodasi, dan konstriksi pupil; **LND** terjadi bila respons terhadap cahaya terganggu (misalnya gangguan nervus optikus) namun *near response* tetap ada.
 
-![Screenshot 2024-09-24 at 19.00.41.png](../../../Kowas/Freshmen,%20Ejkmann/Freshmen%20Phase/Station%201,%20Emergensi%20Trauma%20Jadwal%20dan%20Informasi%20M/Manajemen%20Disabilitas/Screenshot_2024-09-24_at_19.00.41.png)
+
 
 ---
 
@@ -88,31 +88,31 @@ Pemeriksaan mata pada OSCE mencakup inspeksi struktur okular dan adneksa, evalua
 * **Langkah Lanjutan Bila Visus Buruk:** Kurangi jarak menjadi 3 meter lalu 1 meter bila perlu (`3/X`), periksa hitung jari (*CF*, 1 meter = `1/60`), gerakan tangan (*HM*), serta persepsi cahaya (*PL*) atau tidak ada persepsi cahaya (*NPL*).
 * **Penglihatan Dekat:** Gunakan kartu uji jarak dekat, *Jaeger chart*, atau bacaan huruf cetak kecil (8-point) dengan satu mata tertutup sambil memakai kacamata baca bila biasa digunakan.
 
-![image.png](PE5,%20Eyes%20Examination/fdc497c8-6b77-4419-8999-3db739900599.png)
 
-![LogMAR chart](PE5,%20Eyes%20Examination/image%201.png)
 
-![Snellen chart](PE5,%20Eyes%20Examination/image%202.png)
 
-![Kurangi jarak menjadi 3 meter, kemudian 1 meter jika perlu → Penilaian menjadi 3/X](PE5,%20Eyes%20Examination/Screenshot_2024-10-20_at_16.05.13.png)
 
-![Uji kemampuan menghitung jari (CF), 1 meter =1/60 ](PE5,%20Eyes%20Examination/cf6e5d95-cd01-4043-8d9c-fac9dc30e961.png)
 
-![Periksa persepsi gerakan tangan (HM)](PE5,%20Eyes%20Examination/79c3e028-fc54-45e5-ab98-4e961d1d2308.png)
 
-![Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)](PE5,%20Eyes%20Examination/4a9dca3e-a04b-47dc-8384-fc221a09c3d0.png)
 
-![image.png](PE5,%20Eyes%20Examination/image%203.png)
+
+
+
+
+
+
+
+
 
 ### 2. Penilaian Lapang Pandang (Sentral & Perifer)
 * **Prosedur Konfrontasi:** Duduk berhadapan ($\pm 1\text{ meter}$ atau jarak lengan), pasien menutup satu mata dan pemeriksa menutup mata berlawanan, fiksasi saling menatap tanpa menggerakkan kepala/mata, skrining sentral (dapat memakai diagram **Amsler**), lalu nilai perifer di empat kuadran (1, 2, 5 jari / *finger rocket*) pada masing-masing mata.
 * **Metode Perifer:** Objek kecil/pena merah dari temporal ke nasal untuk menilai titik buta dan muncul kembali (Metode A), menggerakkan jari 1, 2, 5 dari perifer ke pusat di empat kuadran (Metode B), atau *finger wiggle* dengan jari telunjuk teracung di luar lapang pandang (Metode C); perimetri otomatis (*Humphrey Field Analyzer*) dapat dipakai untuk akurasi lebih tinggi.
 
-![Diagram Amsler ](PE5,%20Eyes%20Examination/image%204.png)
 
-![Fingger Wiggle](PE5,%20Eyes%20Examination/74628f86-6e33-486d-b278-aa5f585b4eff.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Urutan Visus Buruk:** Jika tidak terbaca pada 6 meter, dekati ke 3 m / 1 m (`3/X`), lalu berturut-turut uji hitung jari (**CF**, 1 m = `1/60`), gerakan tangan (**HM**), dan persepsi cahaya (**PL** atau **NPL**).
 
 ---

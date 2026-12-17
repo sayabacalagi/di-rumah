@@ -13,4 +13,4 @@ Cara melakukan Tes Neer:
 
 [https://www.youtube.com/watch?v=bXA8cblZUok](https://www.youtube.com/watch?v=bXA8cblZUok)
 
-![image.png](Neer%20test,%20Subacromial%20(Impingement)/image.png)
+/image.png)

@@ -131,7 +131,7 @@ legacy_title: "Coronary Artery Disease (CAD, PJK (SAP SIDH & ACS)"
 > - Step D: Pengukuran aliran koroner dengan Doppler
 > - Step E: Evaluasi heart rate reserve berbasis EKG
 >
-> <aside>
+> 
 >
 > *Catatan: Pemeriksaan ini bergantung pada keahlian operator dan biayanya lebih mahal dibanding EKG.*
 
@@ -198,7 +198,7 @@ Kateterisasi jantung adalah standar emas dan modalitas paling akurat untuk menge
 - Tingkat stenosis dan aliran darah:
     - Pengurangan aliran dimulai pada stenosis >50%
     - Aliran berkurang drastis pada stenosis >70%
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -263,7 +263,7 @@ Kateterisasi jantung adalah standar emas dan modalitas paling akurat untuk menge
 > - **[‣](https://app.notion.com/p/1ab0fd6d807781328765fcade8a1cdb9?pvs=21) :** Bekerja menekan platelet-derived growth factor, menurunkan risiko oklusi graft dan adverse cardiac events. Dosis 75 mg/hari.
 > - **[HMG-CoA Reductase Inhibitors (Statin)](https://app.notion.com/p/1aa0fd6d80778040b999c95a46275641?pvs=21) :** Diberikan untuk masalah dislipidemia dan menurunkan risiko pembentukan trombus.
 >
-> <aside>
+> 
 >
 > ### Strategi Terapi Berdasarkan Heart Rate
 >
@@ -279,4 +279,4 @@ Kateterisasi jantung adalah standar emas dan modalitas paling akurat untuk menge
 > - Anti-iskemia jangka pendek: ISDN
 > - Terapi jangka panjang: aspirin 1x75 mg ATAU clopidogrel 1x75 mg, plus statin
 
-</aside>
+

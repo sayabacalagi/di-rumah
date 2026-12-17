@@ -1,3 +1,9 @@
+---
+title: "Chlorhexidine"
+tags:
+  - osce
+---
+
 # Chlorhexidine
 
 Backlinks: Candidiasis (https://app.notion.com/p/Candidiasis-2e54681c921942438bfd9c582bcd395f?pvs=21) 

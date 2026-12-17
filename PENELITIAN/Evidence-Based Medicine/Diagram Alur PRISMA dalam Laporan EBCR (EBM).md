@@ -14,7 +14,7 @@ tags:
   - ebcr
   - systematic-review
   - seleksi-artikel
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -39,7 +39,7 @@ tags:
 | **B. Screening** | Tahap 1: membaca judul/abstrak; Tahap 2: mencari artikel utuh; Tahap 3: telaah artikel utuh (kriteria inklusi/eksklusi) |
 | **C. Included** | Jumlah akhir artikel yang memenuhi kriteria inklusi; ekstraksi dan analisis data sesuai pertanyaan klinis/PICO |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Judul/Abstrak vs. Artikel Utuh:** Bedakan **membaca judul/abstrak** (menilai kesesuaian dengan **PICO**) dari **telaah artikel utuh** (menilai **kriteria inklusi/eksklusi**), lalu catat jumlah artikel tiap tahap secara teliti beserta alasan/justifikasi eksklusi!
 
 ---

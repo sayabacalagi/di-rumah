@@ -18,7 +18,7 @@ tags:
   - cage
   - audit-c
   - withdrawal
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -111,7 +111,7 @@ Penggalian **Riwayat Adiksi (AN6-3)** dan **Riwayat Konsumsi Alkohol (AN6-4)** m
   * **Kejang *grand mal*:** Muncul **24–48 jam** setelah konsumsi alkohol terakhir.
   * ***Delirium tremens*:** Dapat muncul pada kondisi *withdrawal* berat (atau saat transisi intoksikasi/*withdrawal*).[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Wajib Tanya "Kapan Terakhir Minum?":** Mengetahui jam konsumsi terakhir sangat krusial di IGD maupun bangsal rawat inap untuk memprediksi jendela risiko **kejang *grand mal* (24–48 jam)** dan ***delirium tremens*** sebelum pasien jatuh ke kondisi gawat darurat![^1]
 
 ---

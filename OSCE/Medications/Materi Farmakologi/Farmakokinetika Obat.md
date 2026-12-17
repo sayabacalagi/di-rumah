@@ -1,3 +1,9 @@
+---
+title: "Farmakokinetika Obat"
+tags:
+  - osce
+---
+
 # Farmakokinetika Obat
 
 AI summary: - Obat adalah bahan yang digunakan untuk mempengaruhi sistem fisiologi atau keadaan patologi pada manusia, termasuk diagnosis, pencegahan, dan penyembuhan.

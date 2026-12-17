@@ -90,7 +90,7 @@ legacy_title: "Dietary and Nutritional Guidelines for Diabetes"
 >
 > Rumus umum:
 >
-> <aside>
+> 
 > Berat Badan Ideal = 90% × (Tinggi Badan dalam cm - 100) × 1 kg
 
 Khusus untuk:
@@ -125,7 +125,7 @@ Klasifikasi IMT (menurut standar Asia Pasifik):
 
 Sumber: WHO WPR/IASO/IOTF - The Asia-Pacific Perspective: Redefining Obesity and its Treatment
 
-</aside>
+
 
 > ## C. Faktor-Faktor yang Mempengaruhi Kebutuhan Kalori
 >
@@ -210,7 +210,7 @@ Sumber: WHO WPR/IASO/IOTF - The Asia-Pacific Perspective: Redefining Obesity and
 > - Jogging
 > - Berenang
 >
-> <aside>
+> 
 > Cara menghitung denyut jantung maksimal:
 > 220 - usia pasien
 
@@ -244,4 +244,4 @@ Untuk pasien tanpa kontraindikasi seperti:
 > • Pasien sehat: intensitas bisa ditingkatkan
 > • Pasien dengan komplikasi: intensitas dikurangi dan disesuaikan individu
 
-</aside>
+

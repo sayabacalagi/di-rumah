@@ -1,3 +1,9 @@
+---
+title: "Kriteria Inklusi dan Eksklusi - PICO Detail (EBM)"
+tags:
+  - penelitian
+---
+
 # Inklusi dan ekslusi - PICO
 
 ## (P) Kriteria untuk Populasi

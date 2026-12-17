@@ -26,7 +26,7 @@ legacy_title: "Chronic Obstructive Pulmonary Disease (COPD, PPOK)"
 > • Produksi dahak
 > • Bisa asimtomatik hingga gagal napas
 >
-> <aside>
+> 
 >
 > ### Emfisema
 >
@@ -74,7 +74,7 @@ Eksaserbasi adalah kondisi memburuknya gejala PPOK secara mendadak yang memerluk
 - Kelelahan yang sangat berat
 - Penurunan aktivitas sehari-hari
 - Gangguan tidur
-</aside>
+
 
 > ## Pemeriksaan Penunjang
 >
@@ -311,7 +311,7 @@ Eksaserbasi adalah kondisi memburuknya gejala PPOK secara mendadak yang memerluk
 > | Dahak | Produksi berlebih |
 > | Dada | Mengi dan rasa tertekan |
 >
-> <aside>
+> 
 >
 > PPOK umumnya terjadi pada orang dewasa dengan gejala yang memburuk saat cuaca dingin.
 
@@ -346,4 +346,4 @@ Eksaserbasi adalah kondisi memburuknya gejala PPOK secara mendadak yang memerluk
 | Kulit | • Sianosis sentral saat oksigenasi rendah |
 | Ekstremitas | • Jari tabuh
 • Edema tungkai bawah pada gagal jantung kanan |
-</aside>
+

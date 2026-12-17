@@ -1,3 +1,9 @@
+---
+title: "Antimigraine, Antivertigo"
+tags:
+  - osce
+---
+
 # Antimigraine, Antivertigo
 
 # 🥡 Neuronal/Vestibular-selective CCB

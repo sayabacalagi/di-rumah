@@ -1,3 +1,9 @@
+---
+title: "Ciprofloxacin"
+tags:
+  - osce
+---
+
 # Ciprofloxacin
 
 Created: February 11, 2025 3:22 AM

@@ -13,7 +13,7 @@ tags:
   - anamnesis-dermatologi
   - distribusi-lesi
   - status-dermatologikus
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -62,7 +62,7 @@ Evaluasi kelainan kulit pada OSCE memadukan anamnesis terarah—meliputi keluhan
   * *Penggunaan produk kulit* (produk perawatan/topikal baru, misalnya krim pemutih).
   * *Riwayat kontak seksual* (kontak seksual berisiko).[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Gatal Muncul Sebelum atau Sesudah Ruam?** Selalu tanyakan apakah gatal timbul *sebelum* (*preceding*) atau *setelah* (*following*) lesi muncul, serta cek paparan produk topikal, lingkungan, dan kontak erat di sekitar pasien![^1]
 
 ---
@@ -83,7 +83,7 @@ Evaluasi kelainan kulit pada OSCE memadukan anamnesis terarah—meliputi keluhan
   * **Unilateral:** mengenai satu sisi tubuh saja.
   * **Dermatomal:** mengenai satu area dermatom.[^1]
 
-![Screenshot 2024-11-12 at 17.00.11.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.00.11.png)
+
 
 ### 2. Karakteristik Dasar Lesi (Lokasi, Jumlah, Penyebaran, Ukuran & Bentuk)
 | Karakteristik | Kategori & Keterangan |
@@ -94,11 +94,11 @@ Evaluasi kelainan kulit pada OSCE memadukan anamnesis terarah—meliputi keluhan
 | **Ukuran** | **Milier** (seukuran jarum pentul); **Lentikular** (seukuran biji jagung); **Nummular** (sebesar uang logam); **Plakat** (masuk ke UKK primer) |
 | **Bentuk** | **Teratur**; **Tidak teratur** |
 
-![Screenshot 2024-11-12 at 17.28.57.png](PE3,%20Skin%20Examination/Screenshot_2024-11-12_at_17.28.57.png)
 
-![Screenshot 2024-11-12 at 17.23.37.png](PE3,%20Skin%20Examination/f9bb5b05-43d7-434c-bfac-f483669d2373.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Bedakan *Generalisata* vs. *Universalis*:** Pada **generalisata**, lesi menyebar ke sebagian besar tubuh tetapi masih ada bagian kulit sehat (seperti cacar air); pada **universalis**, lesi meliputi seluruh atau hampir seluruh tubuh ($> 90\%$, seperti eritroderma)![^1]
 
 ---

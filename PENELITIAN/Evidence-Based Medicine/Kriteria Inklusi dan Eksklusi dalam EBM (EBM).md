@@ -16,7 +16,7 @@ tags:
   - periode-publikasi
   - bahasa-publikasi
   - tipe-publikasi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

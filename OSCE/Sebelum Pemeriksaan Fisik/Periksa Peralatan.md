@@ -1,3 +1,9 @@
+---
+title: "Periksa Peralatan"
+tags:
+  - osce
+---
+
 # Periksa Peralatan
 
 ## Peralatan Utama untuk Pemeriksaan Fisik
@@ -53,4 +59,4 @@
 | Ultrasound genggam | Untuk pencitraan selama pemeriksaan |
 | Komputer | Untuk mengakses rekam medis elektronik |
 
-![Screenshot 2025-02-16 at 00.49.58.png](/images/notion/e7229848_Screenshot_2025-02-16_at_00.49.58.png)
+

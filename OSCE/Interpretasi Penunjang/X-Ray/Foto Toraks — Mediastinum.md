@@ -22,7 +22,7 @@ legacy_title: "[CXR] Mediastinum"
 > | Tengah | Terletak di bagian tengah |
 > | Posterior | Terletak di bagian belakang |
 >
-> <aside>
+> 
 >
 > ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a514ef9918c13d_7-TEK-anter-middle.jpg/f0b9a5910a11f9e23800376cf689bc02.jpg)
 >
@@ -36,7 +36,7 @@ legacy_title: "[CXR] Mediastinum"
 >
 > Contoh patologi yang dapat ditemukan pada kasus sebelumnya tetap sama seperti di atas.
 
-</aside>
+
 
 > ### **Jendela Aortopulmonal**
 >
@@ -55,7 +55,7 @@ legacy_title: "[CXR] Mediastinum"
 >     - Penyebab: Massa yang mengisi ruang retrosternal pada pandangan lateral
 >     - Signifikansi: Perubahan bentuk ini mengindikasikan adanya kelainan patologis
 >
-> <aside>
+> 
 >
 > Pada gambaran CT terlihat:
 >
@@ -93,7 +93,7 @@ legacy_title: "[CXR] Mediastinum"
 >
 > Diagnosis akhir: Karsinoma paru jenis sel kecil (small cell lung carcinoma)
 
-</aside>
+
 
 > ### **Garis Mediastinal**
 >
@@ -133,7 +133,7 @@ legacy_title: "[CXR] Mediastinum"
 >     - Menyebabkan pergeseran bagian atas garis
 >     - Terlihat di bawah area karina
 >
-> <aside>
+> 
 >
 > ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a5152c5eb660dd_27-es-az-recess-HD.jpg/b4accb992d2c2e12bf331a3642a3278e.jpg)
 >
@@ -220,4 +220,4 @@ legacy_title: "[CXR] Mediastinum"
 >     - Dilatasi esofagus masif
 >     - Aspirasi ke paru
 
-</aside>
+

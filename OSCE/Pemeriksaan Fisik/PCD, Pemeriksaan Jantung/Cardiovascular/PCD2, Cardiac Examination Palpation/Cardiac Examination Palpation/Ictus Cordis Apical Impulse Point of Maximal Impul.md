@@ -22,11 +22,11 @@ The apical impulse, also known as the point of maximal impulse (PMI), is a local
 - Horizontal: Distance in cm from midclavicular or midsternal line
 - Use anterior axillary line if apical impulse is displaced
 
-![Screenshot 2024-09-25 at 17.45.04.png](/images/notion/15bf1fcb_Screenshot_2024-09-25_at_17.45.04.png)
 
-![Screenshot 2024-09-25 at 18.00.35.png](/images/notion/9ce4337a_Screenshot_2024-09-25_at_18.00.35.png)
 
-![Screenshot 2024-09-25 at 18.00.47.png](/images/notion/23ea46af_Screenshot_2024-09-25_at_18.00.47.png)
+
+
+
 
 ### Assessing the Apical Impulse
 

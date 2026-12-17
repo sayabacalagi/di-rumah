@@ -224,15 +224,19 @@ export function LessonRunner({
         postAnswers?: Record<string, string>;
       };
       if (!initialPreResult && parsed.preResult) {
-        setPreResult(parsed.preResult);
-        if (!initialPostResult && !parsed.postResult) {
-          setStage("material");
-        }
+        queueMicrotask(() => {
+          setPreResult(parsed.preResult!);
+          if (!initialPostResult && !parsed.postResult) {
+            setStage("material");
+          }
+        });
       }
       if (!initialPostResult && parsed.postResult) {
-        setPostResult(parsed.postResult);
-        if (parsed.postAnswers) setPostAnswers(parsed.postAnswers);
-        if (!isAdminBypass) setStage("posttest");
+        queueMicrotask(() => {
+          setPostResult(parsed.postResult!);
+          if (parsed.postAnswers) setPostAnswers(parsed.postAnswers);
+          if (!isAdminBypass) setStage("posttest");
+        });
       }
     } catch {
       // Abaikan jika localStorage tidak tersedia
@@ -283,8 +287,8 @@ export function LessonRunner({
 
     const wrongNums = preResult?.wrongNums ?? [];
     if (wrongNums.length === 0 || postResult) {
-      setSpotlightHits({});
-      return;
+      const id = window.requestAnimationFrame(() => setSpotlightHits({}));
+      return () => window.cancelAnimationFrame(id);
     }
 
     const candidates = Array.from(
@@ -338,13 +342,14 @@ export function LessonRunner({
       }
     }
 
-    setSpotlightHits(hits);
+    const raf = window.requestAnimationFrame(() => setSpotlightHits(hits));
+    return () => window.cancelAnimationFrame(raf);
   }, [stage, articleHtml, preResult, postResult, quiz]);
 
   useEffect(() => {
     if (stage !== "material") {
-      setReadProgress(0);
-      return;
+      const id = window.requestAnimationFrame(() => setReadProgress(0));
+      return () => window.cancelAnimationFrame(id);
     }
     const onScroll = () => {
       const doc = document.documentElement;

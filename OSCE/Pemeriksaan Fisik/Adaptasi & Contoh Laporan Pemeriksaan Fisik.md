@@ -13,7 +13,7 @@ tags:
   - adaptasi-pemeriksaan
   - dokumentasi-pemeriksaan-fisik
   - laporan-klinis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -50,7 +50,7 @@ Pelaksanaan **Pemeriksaan Fisik** perlu disesuaikan dengan kondisi khusus pasien
 | **5. Dalam Keadaan Nyeri** | Mulai dengan observasi tanda distres; periksa tanda vital; pertimbangkan pengendalian nyeri sebelum pemeriksaan; pada pasien non-verbal, amati tanda vital, ekspresi wajah, dan tanda gelisah |
 | **6. Tindakan Pencegahan Khusus** | Gunakan APD sesuai; waspadai keterbatasan pemeriksaan akibat APD; dokumentasikan bagian pemeriksaan yang tidak dilakukan (lihat *Tindakan Pencegahan Berbasis Transmisi*) |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Catat yang Tidak Terlaksana:** Jika APD atau kondisi klinis pasien membuat suatu manuver tidak dilakukan atau terbatas, dokumentasikan secara jelas di laporan agar pembaca memahami batas evaluasi saat itu![^1]
 
 ---
@@ -70,11 +70,11 @@ Pelaksanaan **Pemeriksaan Fisik** perlu disesuaikan dengan kondisi khusus pasien
 ### 2. Vaskular Perifer & Refleks (Termasuk Gambar Referensi)
 * **Vaskular Perifer:** *Trace edema* pada kedua pergelangan kaki; tanpa varises di ekstremitas bawah; tanpa pigmentasi stasis atau ulkus; nadi (`2+ = brisk`, atau normal) tercatat pada tabel berikut:
 
-![Screenshot 2024-09-23 at 15.31.01.png](PE0,%20Contoh%20Laporan%20Klinis/Screenshot_2024-09-23_at_15.31.01.png)
+
 
 * **Refleks:** Diagram refleks pada kasus MN:
 
-![Screenshot 2024-09-23 at 15.31.36.png](PE0,%20Contoh%20Laporan%20Klinis/Screenshot_2024-09-23_at_15.31.36.png)
+
 
 ### 3. HEENT, Leher, KGB, Payudara, Abdomen, Genitalia, Muskuloskeletal & Neurologis
 | Bagian | Temuan Klinis |
@@ -88,7 +88,7 @@ Pelaksanaan **Pemeriksaan Fisik** perlu disesuaikan dengan kondisi khusus pasien
 | **Muskuloskeletal** | Tanpa deformitas atau pembengkakan sendi pada inspeksi dan palpasi; rentang gerak baik pada tangan, pergelangan tangan, siku, bahu, tulang belakang, pinggul, lutut, dan pergelangan kaki |
 | **Komponen Neurologis** | **Status Mental:** Waspada dan kooperatif; proses berpikir koheren, wawasan baik; berorientasi orang, tempat, dan waktu. **Saraf Kranial:** II sampai XII utuh. **Motorik:** Massa dan tonus otot baik. **Kekuatan:** 5/5 bilateral pada deltoid, biseps, triseps, genggaman tangan, iliopsoas, *hamstring*, *quadriceps*, tibialis anterior, dan gastroknemius. **Serebelar:** Gerakan *alternating* cepat (RAMs) dan *point-to-point* utuh; gaya berjalan stabil dan lancar. **Sensorik:** Tusukan jarum, sentuhan ringan, indra posisi, vibrasi, dan stereognosis utuh; Romberg negatif |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Akurasi Ukuran Manset:** Pada kasus MN, tekanan darah dengan manset standar tampak lebih tinggi (`164/98` kanan dan `160/96` kiri), lalu turun menjadi `152/88` saat memakai manset lebar—pengingat penting bahwa ukuran manset yang sesuai lingkar lengan sangat memengaruhi pembacaan tekanan darah![^1]
 
 ---

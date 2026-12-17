@@ -14,7 +14,7 @@ tags:
   - mulut-dan-faring
   - kelenjar-liur
   - pe6
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -38,9 +38,9 @@ Pemeriksaan rongga mulut, faring, dan kelenjar liur melengkapi evaluasi THT (`PE
 | **Gingiva & gigi** | Inspeksi visual | Tepi gusi (*gum margins*), papila interdental, kondisi gigi; eritem, bengkak, gigi tanggal atau berubah warna |
 | **Lidah & dasar mulut** | Inspeksi visual, uji CN XII | Simetri, warna, tekstur, lesi; glositis, protrusi asimetris |
 
-![image.png](PE6,%20Ears,%20Nose,%20Throat%20(ENT)%20Examination/image.png)
+%20Examination/image.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cek Simetri & Protrusi Lidah (CN XII):** Saat menilai lidah dan dasar mulut, perhatikan warna, tekstur, dan lesi sekaligus lakukan uji saraf kranial XII untuk mendeteksi adanya protrusi asimetris atau glositis![^1]
 
 ---
@@ -55,7 +55,7 @@ Pemeriksaan rongga mulut, faring, dan kelenjar liur melengkapi evaluasi THT (`PE
 | **Palatum lunak & faring** | Inspeksi visual, uji CN X | Tonsil, uvula, pilar anterior & posterior; hipertrofi tonsil, deviasi uvula, eksudat |
 | **Kelenjar liur (submandibularis & parotis)** | Palpasi bimanual | Pembesaran, nyeri tekan, batu |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Palpasi Bimanual Kelenjar Liur:** Gunakan palpasi bimanual saat memeriksa kelenjar submandibularis dan parotis untuk menilai pembesaran, nyeri tekan, maupun kemungkinan adanya batu kelenjar liur![^1]
 
 ---

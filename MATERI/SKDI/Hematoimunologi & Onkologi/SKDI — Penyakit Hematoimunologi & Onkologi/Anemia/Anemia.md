@@ -16,7 +16,7 @@ legacy_title: "Anemia"
 >     - Kecepatan onset
 >     - Adanya komorbiditas (terutama penyakit kardiovaskular)
 >
-> <aside>
+> 
 >
 > **Catatan:** Kebanyakan pasien mulai mengalami gejala saat hemoglobin turun di bawah 7.0 g/dL
 
@@ -57,7 +57,7 @@ Anemia dapat diklasifikasikan berdasarkan jumlah retikulosit terkoreksi:
     - Normositik (MCV 80-100 fl)
     - Makrositik (MCV >100 fl)
 - Anemia Hiperproliferatif (retikulosit >2%)
-</aside>
+
 
 > ## Pemeriksaan Penunjang
 >
@@ -69,7 +69,7 @@ Anemia dapat diklasifikasikan berdasarkan jumlah retikulosit terkoreksi:
 >
 > ### 2. Hitung Retikulosit Terkoreksi
 >
-> <aside>
+> 
 >
 > Rumus = % retikulosit × (HCT pasien/HCT normal)
 
@@ -148,7 +148,7 @@ Pemeriksaan tambahan yang mungkin diperlukan:
     - Kolonoskopi untuk perdarahan saluran cerna bawah
     - Pencitraan bila dicurigai keganasan/perdarahan internal
     - USG pelvik untuk evaluasi mioma pada perdarahan vagina berat
-</aside>
+
 
 > **Sematan:**
 >

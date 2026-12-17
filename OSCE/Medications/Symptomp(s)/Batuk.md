@@ -1,3 +1,9 @@
+---
+title: "Batuk"
+tags:
+  - osce
+---
+
 # Batuk
 
 > 🐱

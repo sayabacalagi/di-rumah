@@ -14,7 +14,7 @@ tags:
   - perkusi-dan-auskultasi
   - suara-tambahan-dan-transmisi
   - pe10
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -39,9 +39,9 @@ Perkusi berperan penting untuk menilai jaringan di bawah dinding dada. Poin utam
 * Lakukan perkusi dengan pola menyerupai tangga (*ladder-like pattern*) sambil membandingkan area yang simetris.
 * Nilai ekskursi diafragma (*diaphragmatic excursion*).[^1]
 
-![Screenshot 2024-09-24 at 21.28.43.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.28.43.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Lima Bunyi Perkusi & Pola Tangga:** Kenali ***flat*, *dull*, *resonant*, *hyperresonant*, dan *tympanitic***, lakukan perkusi dengan pola tangga sambil membandingkan area simetris, dan nilai ekskursi diafragma![^1]
 
 ---
@@ -61,9 +61,9 @@ Auskultasi merupakan teknik terpenting untuk menilai aliran udara, yang mencakup
 * Dengarkan ***crackles***, ***wheezes***, dan ***rhonchi***.
 * Nilai suara yang ditransmisikan (***egophony***, ***bronchophony***, ***pectoriloquy***) bila dicurigai adanya kelainan.[^1]
 
-![Screenshot 2024-09-24 at 21.28.43.png](PE10,%20Posterior%20Thorax%20and%20Lungs%20Examination/Screenshot_2024-09-24_at_21.28.43.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Suara Tambahan & Suara Transmisi:** Dengarkan ***crackles*, *wheezes*, dan *rhonchi*** menggunakan diafragma stetoskop dengan pola tangga simetris, serta periksa ***egophony*, *bronchophony*, dan *pectoriloquy*** bila dicurigai kelainan![^1]
 
 ---

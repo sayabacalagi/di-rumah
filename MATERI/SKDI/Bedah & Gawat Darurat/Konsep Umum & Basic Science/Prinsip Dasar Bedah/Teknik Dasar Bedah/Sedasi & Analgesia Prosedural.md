@@ -23,7 +23,7 @@ Sedasi prosedural adalah penggunaan obat-obatan untuk menginduksi penurunan kesa
 >     - Cadangan fisiologis pasien
 >     - Penyakit kronis/akut yang ada
 >
-> <aside>
+> 
 > Pertimbangkan Konsultasi Anestesi untuk:
 >
 > - Pasien dengan cadangan fisiologis terbatas
@@ -32,7 +32,7 @@ Sedasi prosedural adalah penggunaan obat-obatan untuk menginduksi penurunan kesa
 > - Usia ekstrem
 > - Prediksi jalan napas sulit
 
-</aside>
+
 
 > ### Peralatan dan Monitoring Wajib:
 >
@@ -156,7 +156,7 @@ Sedasi prosedural adalah penggunaan obat-obatan untuk menginduksi penurunan kesa
 > Midazolam: 0.1 mg/kg | Sedasi moderat-dalam
 > Rute: IV |
 >
-> <aside>
+> 
 > Panduan Dosis Ketamine
 >
 > - IV: 1 mg/kg
@@ -167,7 +167,7 @@ Sedasi prosedural adalah penggunaan obat-obatan untuk menginduksi penurunan kesa
 >     - Risiko laryngospasm
 >     - Kontraindikasi: bayi < 3 bulan
 
-</aside>
+
 
 ## OBAT SEDASI DAN ANALGESIA PROSEDURAL
 
@@ -215,11 +215,11 @@ Sedasi prosedural adalah penggunaan obat-obatan untuk menginduksi penurunan kesa
 >     - Dosis: Propofol 1 mg/kg + Ketamine 0.5 mg/kg
 >     - Keuntungan: Efek samping saling melengkapi
 >
-> <aside>
+> 
 > Catatan Penting:
 >
 > - Selalu monitor tanda vital
 > - Pertimbangkan premedikasi dengan ondansetron
 > - Siapkan obat reversal (flumazenil, naloxone)
 
-</aside>
+

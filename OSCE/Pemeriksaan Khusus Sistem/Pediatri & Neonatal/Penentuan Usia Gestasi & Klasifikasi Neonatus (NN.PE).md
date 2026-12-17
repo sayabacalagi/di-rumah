@@ -15,7 +15,7 @@ tags:
   - skor-new-ballard
   - bmk-smk-kmk
   - nn-pe
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -55,7 +55,7 @@ Semua bayi di Unit Pelayanan Neonatus harus mendapatkan penilaian usia kehamilan
   * Lakukan pengukuran spesifik: **postur**, ***square window***, ***arm recoil***, **sudut popliteal**, ***scarf sign***, dan ***heel-to-ear maneuver***.
   * Jumlahkan skor dan bandingkan dengan Grafik Penilaian Maturitas.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Enam Pengukuran Spesifik New Ballard:** Ingat *postur*, *square window*, *arm recoil*, *sudut popliteal*, *scarf sign*, dan *heel-to-ear maneuver*—dan ulangi penilaian neurologis setelah **24 jam** bila ada komplikasi persalinan atau efek obat!
 
 ---
@@ -73,7 +73,7 @@ Catat pengukuran fisik (**berat**, **panjang**, **lingkar kepala**) dan klasifik
 * **SMK (Sesuai masa kehamilan):** 10–90 persentil (`10–90 persentil`)
 * **KMK (Kecil masa kehamilan):** di bawah 10 persentil (`< 10 persentil`)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **BMK, SMK & KMK:** **BMK** `> 90 persentil`, **SMK** `10–90 persentil`, dan **KMK** `< 10 persentil`—berdasarkan pencatatan berat, panjang, dan lingkar kepala!
 
 ---

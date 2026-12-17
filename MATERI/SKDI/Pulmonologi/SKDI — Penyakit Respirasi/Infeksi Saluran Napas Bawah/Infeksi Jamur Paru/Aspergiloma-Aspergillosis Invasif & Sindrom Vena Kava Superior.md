@@ -17,4 +17,4 @@ legacy_title: "Aspergiloma-Aspergillosis Invasif & Sindrom Vena Kava Superior (S
 ## Referensi
 
 [^1]: IDSA Practice Guidelines for the Diagnosis and Management of Aspergillosis.
-[^2]: NCCN / UpToDate Clinical Guidance: Malignancy-Related Superior Vena Cava Syndrome (SVCS).
+[^2]: NCCN / sumber rujukan klinis Clinical Guidance: Malignancy-Related Superior Vena Cava Syndrome (SVCS).

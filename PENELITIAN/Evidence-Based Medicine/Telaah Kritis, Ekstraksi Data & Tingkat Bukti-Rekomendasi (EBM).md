@@ -15,7 +15,7 @@ tags:
   - kualitas-evidence
   - tingkat-bukti
   - rekomendasi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -41,7 +41,7 @@ Setelah seleksi artikel dan pelaporan alur penelusuran selesai, tahap lanjutan d
 | **Modifikasi Penilaian Kualitas Evidence** | Penilaian kualitas *evidence* dalam alur telaah bukti |
 | **Tingkat Bukti dan Rekomendasi** | Penentuan tingkat bukti dan rekomendasi klinis |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Alur Evaluasi Bukti di Indeks EBM:** Mulai dari **Sumber Perangkat Telaah Kritis** $\rightarrow$ lakukan **Ekstraksi data** $\rightarrow$ terapkan **Modifikasi Penilaian Kualitas Evidence** $\rightarrow$ simpulkan **Tingkat Bukti dan Rekomendasi**!
 
 ---

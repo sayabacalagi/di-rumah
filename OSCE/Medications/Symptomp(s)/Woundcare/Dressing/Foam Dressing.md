@@ -1,3 +1,9 @@
+---
+title: "Foam Dressing"
+tags:
+  - osce
+---
+
 # Foam Dressing
 
 +: Menyerap

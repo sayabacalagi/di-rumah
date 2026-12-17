@@ -16,7 +16,7 @@ tags:
   - noyes-popay-2007
   - lloyd-jones-2005
   - nice
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

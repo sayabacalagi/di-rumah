@@ -187,7 +187,7 @@ legacy_title: "Bacterial Pneumonia"
 > - Terapi kombinasi dapat meningkatkan survival pada CAP dengan syok
 > - Durasi antibiotik 5 hari cukup untuk kasus tanpa komplikasi (sesuai pedoman IDSA/ATS)
 >
-> <aside>
+> 
 >
 > Penggunaan kortikosteroid pada pneumonia bakterial masih kontroversial. Berikut beberapa pertimbangan penggunaannya:
 >
@@ -231,7 +231,7 @@ Tindakan pendukung lain yang terbukti efektif:
 - Dukungan ventilasi mekanik bila ada gagal napas akut
 - Nutrisi yang optimal
 - Mobilisasi bertahap
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -318,7 +318,7 @@ Tindakan pendukung lain yang terbukti efektif:
 > | Pneumonia Nosokomial (HAP) | Infeksi yang didapat dari lingkungan rumah sakit |
 > | Pneumonia Atipikal | Infeksi yang disebabkan patogen khusus |
 >
-> <aside>
+> 
 >
 > ### Perubahan Klasifikasi HCAP
 >
@@ -365,7 +365,7 @@ Tindakan pendukung lain yang terbukti efektif:
 | --- | --- |
 | *Mycobacterium tuberculosis* | Imunokompromis, malnutrisi |
 | *Nocardia*species | Transplantasi organ, terapi steroid |
-</aside>
+
 
 > ## Pemeriksaan Fisik
 >

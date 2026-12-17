@@ -1,3 +1,9 @@
+---
+title: "Antithrombosis"
+tags:
+  - osce
+---
+
 # Antithrombosis
 
 # ANTIPLATELET

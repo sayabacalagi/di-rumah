@@ -15,7 +15,7 @@ tags:
   - arteri-karotis
   - rentang-gerak-leher
   - pe7
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -39,7 +39,7 @@ Bagian lanjutan pemeriksaan leher (`PE7`) melengkapi penilaian struktur leher de
 | **Penilaian Vena Jugularis (JVP)** | Amati pulsasi vena jugularis dan ukur tekanan vena jugularis relatif terhadap sudut sternum (*sternal angle*) | Telentang, kepala ditinggikan sekitar $-30^\circ$ (sesuaikan bila perlu); meja periksa yang dapat diatur | Nilai pulsasi dan tekanan; sesuaikan posisi pasien sesuai kebutuhan |
 | **Arteri Karotis** | Inspeksi pulsasi dan auskultasi untuk mencari suara abnormal (*bruits*) | Duduk, kepala sedikit ekstensi; stetoskop | *Carotid bruits*, pulsasi abnormal; dengarkan adanya *bruits* |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Ukur JVP Relatif Terhadap Sudut Sternum:** Atur elevasi kepala sekitar $-30^\circ$ (dan sesuaikan bila perlu) saat menilai pulsasi serta tekanan vena jugularis relatif terhadap sudut sternum, lalu auskultasi arteri karotis dengan stetoskop pada posisi duduk dengan kepala sedikit ekstensi untuk mencari *bruits*!
 
 ---
@@ -50,7 +50,7 @@ Bagian lanjutan pemeriksaan leher (`PE7`) melengkapi penilaian struktur leher de
 | :--- | :--- | :--- | :--- |
 | **Rentang Gerak (*Range of Motion*)** | Nilai fleksi, ekstensi, rotasi, dan *lateral bending* leher; amati adanya keterbatasan atau nyeri | Duduk; tidak ada alat khusus | Keterbatasan rentang gerak, nyeri saat bergerak; periksa fleksi, ekstensi, rotasi, dan *lateral bending* |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Empat Gerakan Utama Leher:** Saat pasien duduk, periksa secara berurutan **fleksi**, **ekstensi**, **rotasi**, dan ***lateral bending*** leher sambil mengamati apakah ada keterbatasan rentang gerak atau nyeri saat bergerak!
 
 ---

@@ -14,7 +14,7 @@ tags:
   - hipertensi-jas-putih
   - hipertensi-terselubung
   - tkd-anak
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -51,7 +51,7 @@ Interpretasi tekanan darah (TKD) sering kali menghadapi tantangan klinis seperti
 * **Ambang Nilai TD yang Sesuai (mmHg):** Klinik `140/90` · Rumah `135/85` · Rata-rata ABPM 24 jam `130/80` · Rata-rata ABPM Siang hari (terjaga) `135/85` · Rata-rata ABPM Malam hari (tidur) `120/70`.
 * **Catatan Pemantauan Mandiri:** Edukasi pasien tentang pemilihan manset tepat dan kalibrasi ulang; monitor pergelangan tangan dan jari kurang akurat karena perbedaan arteri dan efek hidrostatik.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Hati-Hati Monitor Pergelangan Tangan & Jari:** Monitor pergelangan tangan atau jari kurang akurat akibat perbedaan arteri dan efek hidrostatik—utamakan pengukuran lengan atas dengan manset sesuai ukuran dan kalibrasi alat yang baik![^1]
 
 ---
@@ -72,9 +72,9 @@ Prinsip pengukuran tekanan darah pada anak dan dewasa sama, namun terdapat spesi
   * **C:** Peletakan pita ukur yang salah.
   * **D:** Penandaan titik tengah panjang lengan atas.[^1]
 
-![Screenshot 2024-09-01 at 19.41.30.png](Pengukuran%20Tekanan%20Darah%20pada%20Anak/Screenshot_2024-09-01_at_19.41.30.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cek Akromion, Olekranon & Lebar Manset Anak:** Pastikan lebar manset anak **$> 40\%$** LLA atau minimal **2/3** jarak akromion ke olekranon dan panjangnya minimal **80%** LLA agar tidak terjadi *overestimation* (manset terlalu sempit) maupun *underestimation* (manset terlalu lebar)!
 
 ---

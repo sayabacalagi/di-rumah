@@ -9,11 +9,11 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 >
 > Resistensi adalah hambatan aliran darah dalam pembuluh, dihitung dari pengukuran aliran darah dan perbedaan tekanan antara dua titik. 
 >
-> <aside>
+> 
 >
 > 1 PRU (peripheral resistance unit) = 1 mm Hg tekanan per 1 mL/detik aliran.
 
-</aside>
+
 
 > ## Resistensi Vaskular Total
 >
@@ -27,11 +27,11 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 > - Dilatasi maksimal: 0.2 PRU
 > - Konstriksi maksimal: 4 PRU
 >
-> <aside>
+> 
 >
 > Contoh: Saat berolahraga, pembuluh darah mengalami dilatasi, menurunkan resistensi dan meningkatkan aliran darah ke otot.
 
-</aside>
+
 
 > ## Konduktansi
 >
@@ -39,11 +39,11 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 > Konduktansi = 1 / Resistensi
 > $$
 >
-> <aside>
+> 
 >
 > Mengukur aliran darah per perbedaan tekanan (ml/detik/mmHg)
 
-</aside>
+
 
 > ## Pengaruh Diameter Pembuluh Darah
 >
@@ -67,7 +67,7 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 > F = (πΔPr⁴) / (8ηl)
 > $$
 >
-> <aside>
+> 
 >
 > - F = laju aliran darah
 > - ΔP = perbedaan tekanan
@@ -75,7 +75,7 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 > - l = panjang pembuluH
 > - η = viskositas darah
 
-</aside>
+
 
 > ## Resistensi Seri dan Paralel
 >
@@ -101,7 +101,7 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 >     - Pria: 40.7-50.3%
 >     - Wanita: 36.1-44.3%
 >
-> <aside>
+> 
 >
 > Viskositas darah normal: 3.5-5.5 centipoise (cP) pada 37°C
 
@@ -115,4 +115,4 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 
 Peningkatan viskositas darah dapat meningkatkan resistensi vaskular dan menurunkan aliran darah, yang berpotensi mempengaruhi perfusi jaringan.
 
-</aside>
+

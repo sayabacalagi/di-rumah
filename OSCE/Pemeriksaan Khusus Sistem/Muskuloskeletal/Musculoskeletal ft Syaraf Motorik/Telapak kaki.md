@@ -28,7 +28,7 @@ Tulang falang membentuk jari-jari kaki.
 
 > 🐱
 >
-> ![image.png](/images/notion/8f54f718_image_1.png)
+> 
 >
 > **Lengkungan Telapak Kaki**
 >
@@ -45,7 +45,7 @@ Tulang falang membentuk jari-jari kaki.
 
 > 🐱
 >
-> ![image.png](/images/notion/52b0cf65_image_2.png)
+> 
 >
 > **Plantar Fascia**
 >

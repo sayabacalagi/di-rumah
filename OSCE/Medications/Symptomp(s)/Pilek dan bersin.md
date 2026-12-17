@@ -1,3 +1,9 @@
+---
+title: "Pilek dan bersin"
+tags:
+  - osce
+---
+
 # Pilek dan bersin
 
 # 🪀 **Alpha-Adrenergic Agonist**

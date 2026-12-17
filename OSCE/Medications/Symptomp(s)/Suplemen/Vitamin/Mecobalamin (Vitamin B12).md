@@ -1,3 +1,9 @@
+---
+title: "Mecobalamin (Vitamin B12)"
+tags:
+  - osce
+---
+
 # Mecobalamin (Vitamin B12)
 
 AI summary: - Mecobalamin capsules are recommended at a dosage of 500 mcg, three times a day for adults, with adjustments possible based on the patient's age and severity of symptoms.

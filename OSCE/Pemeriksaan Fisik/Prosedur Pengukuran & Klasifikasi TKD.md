@@ -14,7 +14,7 @@ tags:
   - klasifikasi-tekanan-darah
   - hipotensi-ortostatik
   - celah-auskultasi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -59,13 +59,13 @@ Pelaksanaan teknik pengukuran tekanan darah (TKD) yang sistematis serta interpre
   * Frekuensi kontrol: stabil/terkontrol tiap 3–6 bulan; tidak terkontrol atau ubah terapi tiap 2–4 minggu.
   * Pengukuran di rumah: pagi dan malam selama 7 hari, hitung rata-rata semua pengukuran kecuali hari pertama; nilai rata-rata $> 135/85\text{ mmHg}$ dianggap hipertensi untuk pengukuran di rumah.[^1]
 
-![Screenshot 2024-09-23 at 20.31.54.png](Prosedur%20Pengukuran%20TKD/42bade41-5e69-48a5-beaa-239fbdb77b4c.png)
 
-![Screenshot 2024-09-23 at 20.32.08.png](Prosedur%20Pengukuran%20TKD/cceca6aa-021c-4c6a-acd3-c85d5d0bf2b4.png)
 
-![Screenshot 2024-09-23 at 20.32.17.png](Prosedur%20Pengukuran%20TKD/f759b9c0-bb8d-4d0c-aa97-599b2f6402c9.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Deflasi Perlahan 2–3 mmHg/Detik:** Deflasi terlalu cepat dapat menurunkan TDS palsu atau menaikkan TDD palsu serta melewatkan *auscultatory gap*—jaga kecepatan deflasi tetap stabil di 2–3 mmHg/detik![^1]
 
 ---
@@ -93,7 +93,7 @@ Pelaksanaan teknik pengukuran tekanan darah (TKD) yang sistematis serta interpre
 * **Penyebab Umum Hipotensi Ortostatik:** Dehidrasi, obat-obatan (antihipertensi, diuretik, antidepresan), gangguan neurologis (neuropati diabetik, Parkinson), gangguan endokrin (insufisiensi adrenal), dan penyakit jantung.[^1]
 * **Teknik Pemeriksaan Lain Terkait TD:** *Ankle-Brachial Index* (*ABI*) untuk penyakit arteri perifer, variabilitas tekanan darah, serta pemantauan tekanan darah ambulatori 24 jam.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Selalu Ambil Kategori Tertinggi:** Jika sistolik masuk Tahap 1 (`136 mmHg`) dan diastolik masih normal (`78 mmHg`), klasifikasinya tetap **Hipertensi Tahap 1** karena kita mengambil kategori yang lebih tinggi![^1]
 
 ---

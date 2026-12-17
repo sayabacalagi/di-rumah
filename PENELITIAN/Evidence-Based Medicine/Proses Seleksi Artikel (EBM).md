@@ -15,7 +15,7 @@ tags:
   - rayyan
   - prisma
   - pico
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

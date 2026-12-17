@@ -53,10 +53,10 @@ legacy_title: "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)"
 >     - Tes Toleransi Glukosa Oral (TTGO) 2 jam ≥200 mg/dL
 >     - Glukosa plasma sewaktu (GDS)  ≥200 mg/dL + gejala klasik
 >
-> <aside>
+> 
 > **Catatan:** Diagnosis harus dikonfirmasi dengan pengulangan tes pada hari yang berbeda kecuali ada hiperglikemia yang jelas dengan dekompensasi metabolik akut atau gejala yang nyata.
 
-</aside>
+
 
 > ## Penanganan
 >
@@ -71,7 +71,7 @@ legacy_title: "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)"
 >     - Lini kedua: Sulfonilurea, DPP-4 inhibitor, GLP-1 agonist
 >     - SGLT2 inhibitor untuk pasien dengan risiko kardiovaskular
 >
-> <aside>
+> 
 > Perhatian:
 >
 > - Target HbA1c < 7% untuk mencegah komplikasi
@@ -93,7 +93,7 @@ legacy_title: "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)"
 >     - < 70 mg/dL dengan ASCVD
 > - Terapi statin sebagai pilihan utama
 
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -151,7 +151,7 @@ legacy_title: "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)"
 
 > ## Pemeriksaan Fisik
 >
-> <aside>
+> 
 >
 > Gejala DMT2 umumnya meliputi poliuria (sering buang air kecil), polidipsia (haus berlebihan), kelelahan, dan penurunan berat badan. Pasien juga dapat mengalami infeksi bakteri dan jamur berulang, serta penyembuhan luka yang lambat.
 
@@ -178,4 +178,4 @@ legacy_title: "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)"
 | Neurologis | • Evaluasi neuropati perifer
 • Pemeriksaan refleks
 • Tes sensibilitas |
-</aside>
+

@@ -15,7 +15,7 @@ tags:
   - muskuloskeletal-dan-saraf
   - cara-berjalan-dan-romberg
   - pe12
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -61,7 +61,7 @@ Saat pasien berbaring terlentang, nilai tiga sistem berikut:
   * Refleks.
 * Amati gerakan abnormal.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Tiga Sistem Saat Terlentang:** Saat pasien terlentang, periksa **vaskular perifer** (nadi femoralis/popliteal, KGB inguinal, edema/*pitting edema*, warna, ulkus, varises), **muskuloskeletal** (deformitas/pembesaran sendi serta palpasi/ROM/manuver khusus bila diindikasikan), dan **saraf** (massa otot, tonus, kekuatan, sensasi, refleks, serta gerakan abnormal)!
 
 ---
@@ -90,7 +90,7 @@ Saat pasien berdiri, lanjutkan penilaian berikut:
 | **Pasien berdiri** | Cara berjalan & keseimbangan; muskuloskeletal | Cara berjalan normal, tumit-ke-jari, jari kaki, tumit, tes Romberg; kesejajaran tulang belakang & ROM, kesejajaran kaki, telapak kaki |
 | **Transisi posisi** | Evaluasi lanjutan antar-posisi | Setiap sistem dapat dinilai lebih lanjut saat pasien beralih dari posisi terlentang ke posisi berdiri |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cara Berjalan, Romberg & Transisi:** Saat berdiri, amati cara berjalan normal, tumit-ke-jari, jari kaki, dan tumit, lakukan tes Romberg, periksa kesejajaran tulang belakang/ROM, kaki, dan telapak kaki, serta lanjutkan evaluasi tiap sistem saat pasien beralih dari terlentang ke berdiri!
 
 ---

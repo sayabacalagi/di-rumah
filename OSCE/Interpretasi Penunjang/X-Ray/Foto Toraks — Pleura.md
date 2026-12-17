@@ -17,7 +17,7 @@ legacy_title: "[CXR] Pleura"
 >
 > Contoh: Perhatikan gambar di bawah yang menunjukkan bagaimana cairan pleura terlihat pada CXR.
 >
-> <aside>
+> 
 >
 > Opasifikasi total pada hemitoraks kanan pada pasien dengan pleuritis karsinomatosa di kedua sisi.
 >
@@ -49,7 +49,7 @@ Contoh: Cairan yang terperangkap dalam fisura.
 > | Lokasi | Biasanya di dalam fisura |
 > | Karakteristik | Dapat menghilang setelah pengobatan |
 
-</aside>
+
 
 > ### **Pneumothorax**
 >

@@ -61,7 +61,7 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 >
 > Penyebab **uremia** dapat dibagi menjadi dua kategori utama:
 >
-> <aside>
+> 
 >
 > ### 1. Gangguan Ginjal Primer
 >
@@ -80,7 +80,7 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 > - Purpura trombotik trombositopenik
 > - Sindrom uremik hemolitik
 
-</aside>
+
 
 > ### Penyebab Berdasarkan Prevalensi
 >
@@ -108,7 +108,7 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 
 > ## Tatalaksana / Penanganan
 >
-> <aside>
+> 
 >
 > ### 1. Dialisis
 >
@@ -157,7 +157,7 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 >     - Pengikat fosfat oral
 >     - Calcitriol untuk CKD dan ESRD
 
-</aside>
+
 
 > ### Perhatian Khusus untuk Obat-obatan
 >
@@ -172,7 +172,7 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 > • Beta blocker
 > • NSAID |
 >
-> <aside>
+> 
 >
 > ### Risiko Perdarahan
 >
@@ -186,7 +186,7 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 >     - NSAID
 >     - Antibiotik aminoglikosida
 
-</aside>
+
 
 > ### Pengaturan Diet
 >
@@ -200,14 +200,14 @@ legacy_title: "Uremia [↑Ureum, Urin]"
 >
 > Diet rendah protein terbukti dapat memperlambat progresivitas CKD. Meskipun ada kekhawatiran tentang malnutrisi, pemantauan nutrisi yang ketat dengan suplementasi dapat memenuhi kebutuhan metabolik.
 >
-> <aside>
+> 
 > Manfaat Diet Nabati:
 >
 > - Memperlambat progresivitas CKD
 > - Menunda kebutuhan dialisis
 > - Mengurangi uremia (protein hewani meningkatkan limbah nitrogen)
 
-</aside>
+
 
 > ### Pencitraan Radiologi
 >

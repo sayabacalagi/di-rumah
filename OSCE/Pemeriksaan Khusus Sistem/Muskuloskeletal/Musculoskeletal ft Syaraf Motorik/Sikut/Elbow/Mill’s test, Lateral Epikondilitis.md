@@ -12,4 +12,4 @@ legacy_title: "Mill’s test, Lateral Epikondilitis"
 
 [https://www.youtube.com/watch?v=r_A84ox9JRM](https://www.youtube.com/watch?v=r_A84ox9JRM)
 
-![Screenshot 2025-09-14 at 16.56.34.png](/images/notion/68c71782_Screenshot_2025-09-14_at_16.56.34.png)
+

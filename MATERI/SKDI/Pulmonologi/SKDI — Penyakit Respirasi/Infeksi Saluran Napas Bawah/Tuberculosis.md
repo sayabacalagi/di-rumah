@@ -150,7 +150,7 @@ legacy_title: "Tuberculosis (TB, TBC)"
 >
 > TB laten tidak selalu berarti bakteri *Mtb* dalam keadaan dormant. Penderita TB laten dapat mengalami siklus antara fase dormant dan penyakit TB sub-klinis.
 >
-> <aside>
+> 
 >
 > ### **TB Primer**
 >
@@ -190,7 +190,7 @@ legacy_title: "Tuberculosis (TB, TBC)"
 >     - Bronkiektasis
 >     - Fistula bronkopleura (jarang)
 
-</aside>
+
 
 > ## Pemeriksaan Fisik
 >
@@ -248,11 +248,11 @@ legacy_title: "Tuberculosis (TB, TBC)"
 > | PET-CT | • Berguna untuk menilai respons terapi
 > • Masih dalam tahap penelitian |
 >
-> <aside>
+> 
 >
 > Catatan: Gambaran TB bersifat tidak spesifik dan dapat menyerupai penyakit lain. CT scan umumnya memberikan sensitivitas yang lebih baik dibanding foto toraks dalam mendiagnosis TB.
 
-</aside>
+
 
 > ## Metode Deteksi Molekuler
 >
@@ -357,11 +357,11 @@ legacy_title: "Tuberculosis (TB, TBC)"
 > - Dapat dilakukan uji kepekaan obat (DST) secara cepat
 > - Identifikasi dengan metode probe DNA
 >
-> <aside>
+> 
 >
 > **Catatan:** Metode DST konvensional (fenotipik) membutuhkan waktu lebih lama dan sumber daya yang lebih besar.
 
-</aside>
+
 
 > ## Tes Diagnostik TB tanpa Uji Resistensi Obat
 >

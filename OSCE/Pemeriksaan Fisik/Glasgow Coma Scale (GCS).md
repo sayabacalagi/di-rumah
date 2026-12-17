@@ -35,8 +35,8 @@ legacy_title: "PE1-1, Glasgow Coma Scale (GCS)"
 > | 2 | Membuka terhadap nyeri |  |
 > | 1 | Tidak membuka |  |
 >
-> <aside>
+> 
 >
 > Catatan penting: Jika GCS < 8, pasien mungkin memerlukan jalan napas definitif karena penurunan refleks jalan napas.
 
-</aside>
+

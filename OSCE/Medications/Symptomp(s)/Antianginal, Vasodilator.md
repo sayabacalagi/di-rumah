@@ -1,3 +1,9 @@
+---
+title: "Antianginal, Vasodilator"
+tags:
+  - osce
+---
+
 # Antianginal, Vasodilator
 
 # ☔️ **Vasodilator Langsung Arteri**

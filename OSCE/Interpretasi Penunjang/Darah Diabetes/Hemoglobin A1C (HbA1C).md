@@ -1,3 +1,9 @@
+---
+title: "Hemoglobin A1C (HbA1C)"
+tags:
+  - osce
+---
+
 # Hemoglobin A1C (HbA1C)
 
 > ## Pendahuluan
@@ -137,8 +143,8 @@
 >     - Hasil HbA1c harus diinterpretasi dengan hati-hati
 >     - Perlu konfirmasi dengan pemeriksaan glukosa plasma untuk diagnosis diabetes mellitus
 >
-> <aside>
+> 
 >
 > Catatan tambahan: Suplementasi vitamin C dapat meningkatkan atau menurunkan kadar HbA1c tergantung metode pemeriksaan yang digunakan.
 
-</aside>
+

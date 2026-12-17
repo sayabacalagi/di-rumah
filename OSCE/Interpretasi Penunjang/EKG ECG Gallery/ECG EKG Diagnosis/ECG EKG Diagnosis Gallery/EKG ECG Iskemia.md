@@ -1,8 +1,14 @@
+---
+title: "EKG ECG Iskemia"
+tags:
+  - osce
+---
+
 # EKG/ECG Iskemia
 
 # [STEMI] *“rusak **total**: st elevasi dibanding pq”*
 
-![Screenshot 2025-01-14 at 20.09.46.png](/images/notion/c6ccd173_Screenshot_2025-01-14_at_20.09.46.png)
+
 
 > Lokasi EKG berdasarkan Lead:
 >
@@ -25,13 +31,13 @@
 
 ## Anterior STEMI
 
-> ![Screenshot 2025-01-13 at 20.01.22.png](/images/notion/1604616b_Screenshot_2025-01-13_at_20.01.22.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: STEMI Anterior adalah sumbatan pada arteri koroner desenden anterior kiri (LAD). Kondisi ini dianggap sebagai kasus infark yang **paling berbahaya.**
 
-</aside>
+
 
 > ### Tatalaksana
 >
@@ -78,13 +84,13 @@
 
 ## Lateral STEMI
 
-> ![Screenshot 2025-01-14 at 21.14.45.png](/images/notion/0618593e_Screenshot_2025-01-14_at_21.14.45.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: STEMI Lateral adalah infark miokard dengan elevasi segmen ST yang terjadi pada bagian lateral jantung.
 
-</aside>
+
 
 > ### Tatalaksana:
 >
@@ -109,4 +115,4 @@
 
 *NSTEMI vs UAP  —> **Troponin** naik vs Tidak*
 
-![Screenshot 2025-01-14 at 20.10.33.png](/images/notion/be5e4345_Screenshot_2025-01-14_at_20.10.33.png)
+

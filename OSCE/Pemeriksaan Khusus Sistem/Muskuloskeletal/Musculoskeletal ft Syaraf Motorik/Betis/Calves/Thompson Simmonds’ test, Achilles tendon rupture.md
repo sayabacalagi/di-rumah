@@ -19,4 +19,4 @@ legacy_title: "Thompson Simmonds’ test, Achilles tendon rupture"
 
 ![image.png](/images/notion/fba45aed_image.png)
 
-![image.png](/images/notion/3e1939c4_image_1.png)
+

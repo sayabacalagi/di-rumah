@@ -1,3 +1,9 @@
+---
+title: "Rifampicin (Rifampin)"
+tags:
+  - osce
+---
+
 # Rifampicin (Rifampin)
 
 | Condition | Route | Population | Dosage | Maximum Dosage |

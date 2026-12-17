@@ -40,7 +40,7 @@ legacy_title: "Upper Respiratory Tract Infection (URI, URTI)"
 >     - Tidak ada tanda infeksi bakteri
 >     - Tidak ada tanda penyakit pernapasan serius
 >
-> <aside>
+> 
 >
 > Catatan penting: Common cold adalah diagnosis klinis - tidak memerlukan tes diagnostik/lab
 
@@ -53,7 +53,7 @@ legacy_title: "Upper Respiratory Tract Infection (URI, URTI)"
 >
 > Rapid strep test dapat digunakan untuk menyingkirkan faringitis bakterial, sehingga membantu mengurangi penggunaan antibiotik yang tidak perlu.
 
-</aside>
+
 
 > ## Penanganan
 >
@@ -64,7 +64,7 @@ legacy_title: "Upper Respiratory Tract Infection (URI, URTI)"
 >     - Antihistamin H1 untuk mengurangi pilek dan bersin (2 hari pertama)
 >     - Dekongestan topikal dan oral (oxymetazoline, pseudoephedrine)
 >
-> <aside>
+> 
 > Perhatian:
 >
 > - Hindari obat batuk untuk anak-anak
@@ -96,7 +96,7 @@ legacy_title: "Upper Respiratory Tract Infection (URI, URTI)"
 >     - Pengendalian wabah di lingkungan institusi
 >     - Pasien risiko tinggi yang terpapar influenza
 
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -153,7 +153,7 @@ legacy_title: "Upper Respiratory Tract Infection (URI, URTI)"
 
 > ## Anamnesis & Pemeriksaan Fisik
 >
-> <aside>
+> 
 >
 > Gejala biasanya muncul 1-3 hari setelah terpapar dan berlangsung 7-10 hari, dapat bertahan hingga 3 minggu.
 
@@ -185,4 +185,4 @@ legacy_title: "Upper Respiratory Tract Infection (URI, URTI)"
 • Membran menutup kavum nasi bagian bawah
 • Membran lengket
 • Mudah berdarah jika diangkat |
-</aside>
+

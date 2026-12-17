@@ -1,3 +1,9 @@
+---
+title: "Penulisan Resep Obat"
+tags:
+  - osce
+---
+
 # Penulisan Resep Obat
 
 AI summary: - Obat dibagi menjadi empat kategori: Obat bebas, Obat bebas terbatas, Obat keras, dan Obat narkotika, masing-masing dengan regulasi dan cara penggunaan yang berbeda.
@@ -140,7 +146,7 @@ Jenis cara pemberian obat:
 
 ## Blanko Resep & Elemen Resep
 
-![Blanko resep](/images/notion/9bd26e4a_image_1.png)
+
 
 Blanko resep
 
@@ -194,7 +200,7 @@ Landasan hukum:
 - Bolpen dengan tinta biru/hitam
 - 1 Resep untuk 1 pasien. Jika tidak cukup, tulis di baliknya (verte) atau lembar kedua
 
-![Screenshot 2024-08-24 at 11.19.53.png](/images/notion/6d69da2b_Screenshot_2024-08-24_at_11.19.53.png)
+
 
 **Elemen Resep**
 
@@ -390,11 +396,11 @@ Obat Amoxilin, sediaan sirup dengan kekuatan 125 mg/5ml (= 1 sdt)
 | BERHUBUNGAN DENGAN WAKTU | Pagi | Ditulis pagi (atau o.m = omne mane) |
 |  | Malam | Ditulis malam (o.n = omne nocturna atau o.vesp = omne vespere) atau "jam 8 malam"  |
 
-![image.png](/images/notion/2707c58a_image_2.png)
+
 
 ## MASALAH DALAM PENULISAN RESEP
 
-![Screenshot 2024-08-24 at 16.15.28.png](/images/notion/21e73350_Screenshot_2024-08-24_at_16.15.28.png)
+
 
 ### 1. RESEP TIDAK LENGKAP
 
@@ -404,7 +410,7 @@ DAPAT MENYEBABKAN:
 - Mengganggu efikasi
 - Patient safety issues
 
-![Screenshot 2024-08-24 at 16.17.13.png](/images/notion/64a9c916_Screenshot_2024-08-24_at_16.17.13.png)
+
 
 ### 2. TULISAN JELEK
 
@@ -414,7 +420,7 @@ DAPAT MENYEBABKAN:
 - Adverse Events (patient safety issue)
 - Contoh: Buspar 10 mg (anti-anxiety) vs. Prozac 10 mg (anti-depressant)
 
-![Screenshot 2024-08-24 at 16.17.55.png](/images/notion/5e104fd9_Screenshot_2024-08-24_at_16.17.55.png)
+
 
 ### 3. KOMUNIKASI JELEK
 

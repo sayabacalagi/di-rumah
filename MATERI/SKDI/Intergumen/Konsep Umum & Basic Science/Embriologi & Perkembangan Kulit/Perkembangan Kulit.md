@@ -103,7 +103,7 @@ Setelah fertilisasi, zigot berkembang menjadi **morula** $\rightarrow$ **blastul
   * **Sel Langerhans** (APC spesifik epidermis) berasal dari prekursor mieloid **yolk sac** dan terdeteksi di epidermis pada usia gestasi **10 minggu** (gelombang hematopoiesis kedua berasal dari aorta dorsal dan hati janin).
   * Kulit juga dihuni oleh **resident tissue memory T cells** yang menetap jangka panjang untuk surveilans imun lokal. Mutasi pada **STAT3** mengganggu diferensiasi sel **$\text{T}_\text{H}17$** dan memicu dominasi $\text{T}_\text{H}2$, menyebabkan **sindrom hiper-IgE (sindrom Job)** dengan dermatitis eksematosa kronis, eosinofilia, dan abses kulit *Staphylococcus aureus* berulang.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Mosaikisme & Garis Blaschko:** Apabila mutasi genetik terjadi secara somatik pada satu sel embrio setelah fertilisasi (*postzygotic mutation*), seluruh sel anak keturunannya membawa mutasi tersebut sementara sel lainnya normal. Migrasi dan ekspansi klon mutan ini mengikuti jalur migrasi sel ektodermal embrionik yang dikenal sebagai **garis Blaschko**—berpola garis lurus vertikal di ekstremitas dan melengkung seperti huruf "S" atau pusaran (*whorled*) di batang tubuh.
 
 ---

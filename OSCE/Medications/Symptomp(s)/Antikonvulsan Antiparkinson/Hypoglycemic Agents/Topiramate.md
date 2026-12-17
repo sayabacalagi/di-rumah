@@ -1,3 +1,9 @@
+---
+title: "Topiramate"
+tags:
+  - osce
+---
+
 # Topiramate
 
 Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) Migraine (https://app.notion.com/p/Migraine-d0fa0540e0744535b81a6e252f76f468?pvs=21) Lennox-Gastaut syndrome (https://app.notion.com/p/Lennox-Gastaut-syndrome-336f6de0e16f4caa9d8880e7c94324bf?pvs=21) 

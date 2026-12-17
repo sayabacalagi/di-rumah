@@ -43,7 +43,7 @@ Waktu Penilaian: Penilaian keandalan biasanya dilakukan setelah wawancara selesa
 > - Contoh Dapat Diandalkan:Contoh Dapat Diandalkan:
 >     - Pasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkan
 >
-> <aside>
+> 
 > Penting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medisPenting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medis
 
-</aside>
+

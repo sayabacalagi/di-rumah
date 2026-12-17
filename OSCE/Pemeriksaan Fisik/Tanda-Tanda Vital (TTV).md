@@ -11,11 +11,11 @@ legacy_title: "PE2, Tanda-Tanda Vital (TTV)"
 > - Pastikan lingkungan yang tenang dan nyaman dengan pencahayaan yang memadai
 > - Biarkan pasien beristirahat selama 3-5 menit sebelum pengukuran
 >
-> <aside>
+> 
 >
 > Catatan: Selalu pastikan kenyamanan pasien, gunakan teknik yang tepat, dan pertimbangkan faktor-faktor individual pasien saat mengukur tanda vital. Interpretasikan hasil dalam konteks gambaran klinis pasien secara keseluruhan dan nilai-nilai yang berkembang.
 
-</aside>
+
 
 [Tanda-Tanda Vital (TTV)](PE2,%20Tanda-Tanda%20Vital%20(TTV)/Tanda-Tanda%20Vital%20(TTV)%2019b0fd6d8077803e9b29f325cdf5e776.csv)
 

@@ -42,10 +42,10 @@ legacy_title: "Functional Dyspepsia (FD)"
 > | Endokrin | Peningkatan kortisol |
 > | Gastrointestinal | Peningkatan permeabilitas usus |
 >
-> <aside>
+> 
 > Catatan: Trauma masa kecil meningkatkan risiko gangguan pencernaan fungsional.
 
-</aside>
+
 
 > ## Pemeriksaan Penunjang
 >

@@ -102,11 +102,11 @@ legacy_title: "Croup"
 > | Abses Retrofaring | Infeksi di belakang faring |
 > | Trakeitis Bakterial | Infeksi bakteri pada trakea |
 >
-> <aside>
+> 
 >
 > **Catatan:** Pertimbangkan kemungkinan infeksi bakteri jika tidak ada respons terhadap pengobatan standar
 
-</aside>
+
 
 > ## Pemeriksaan Fisik
 >

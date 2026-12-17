@@ -32,7 +32,7 @@ legacy_title: "AN4, Riwayat Medis (PMH, RPD)"
 >     - *"Apakah Anda pernah dirawat karena masalah kesehatan mental?"*
 >     - *"Bagaimana dengan anggota keluarga Anda?"*
 >
-> <aside>
+> 
 >
 > Skrining Depresi:
 >
@@ -43,7 +43,7 @@ legacy_title: "AN4, Riwayat Medis (PMH, RPD)"
 >
 > - *"Apakah Anda pernah berpikir untuk menyakiti diri sendiri atau mengakhiri hidup?"*
 
-</aside>
+
 
 > ### Penyakit Dewasa
 >

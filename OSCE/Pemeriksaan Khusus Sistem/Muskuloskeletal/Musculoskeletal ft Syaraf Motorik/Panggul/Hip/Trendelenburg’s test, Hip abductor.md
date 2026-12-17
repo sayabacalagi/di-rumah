@@ -46,4 +46,4 @@ Tanda Trendelenburg positif (patologis) melibatkan **penurunan** panggul pada **
 
 **Negatif palsu** dapat terjadi ketika pasien mengkompensasi dengan menggeser torso (dan pusat gravitasi) di atas pinggul yang menahan beban, jadi waspadai gerakan tubuh bagian atas.
 
-![Screenshot 2025-08-28 at 11.21.04.png](/images/notion/7c41fa77_Screenshot_2025-08-28_at_11.21.04.png)
+

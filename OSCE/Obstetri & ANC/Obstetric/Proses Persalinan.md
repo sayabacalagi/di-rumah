@@ -283,7 +283,7 @@ graph TD
     D --> E[Engagement Selesai]
 ```
 
-![Screenshot 2024-10-01 at 21.26.38.png](/images/notion/53ef1f25_Screenshot_2024-10-01_at_21.26.38.png)
+
 
 ### Jenis Sinklitismus
 
@@ -293,11 +293,11 @@ graph TD
 | Asinklitismus Anterior | Sutura sagitalis lebih dekat ke arah sakrum |
 | Asinklitismus Posterior | Sutura sagitalis lebih dekat ke arah simfisis pubis |
 
-![Screenshot 2024-10-01 at 21.27.44.png](/images/notion/69730107_d043e10d-d16d-496c-9dd4-9072ba8dc7c2.png)
 
-![Screenshot 2024-10-01 at 21.28.00.png](/images/notion/731d424a_b7de9ec7-de28-4ec9-a7a3-ca4ea98eea5b.png)
 
-![Screenshot 2024-10-01 at 21.28.10.png](/images/notion/512f0fcd_022a8ecc-6091-4363-b9b1-bd15fe9884a1.png)
+
+
+
 
 ### 2. Fleksi
 
@@ -319,7 +319,7 @@ graph TD
     D --> F[Descent]
 ```
 
-![Screenshot 2024-10-01 at 21.30.08.png](/images/notion/ac1d2b1c_e189e1a7-2b93-4f68-8e8f-e2c6b5185741.png)
+
 
 Catatan penting:
 
@@ -360,7 +360,7 @@ graph TD
     F --> G[Kelahiran janin]
 ```
 
-![Screenshot 2024-10-01 at 21.31.07.png](/images/notion/dbbb12cd_Screenshot_2024-10-01_at_21.31.07.png)
+
 
 **Gambar 9.8.** Rotasi internal (Dikutip dari *Physiology of labor*. Williams Obstetrics Edisi ke-25)
 
@@ -387,7 +387,7 @@ graph TD
     F --> G[Mencapai dasar panggul]
 ```
 
-![Screenshot 2024-10-01 at 21.31.41.png](/images/notion/e1436caa_Screenshot_2024-10-01_at_21.31.41.png)
+
 
 ### 5. Ekstensi
 
@@ -411,7 +411,7 @@ graph TD
     G --> H[Crowning]
 ```
 
-![Screenshot 2024-10-01 at 21.32.16.png](/images/notion/66e08db1_Screenshot_2024-10-01_at_21.32.16.png)
+
 
 Setelah kepala lahir, langkah-langkah penting yang harus dilakukan:
 
@@ -446,7 +446,7 @@ graph TD
     F --> G[Kelahiran sisa tubuh]
 ```
 
-![Screenshot 2024-10-01 at 21.32.44.png](/images/notion/b62eaebf_Screenshot_2024-10-01_at_21.32.44.png)
+
 
 Catatan penting:
 
@@ -485,8 +485,8 @@ graph TD
     E --> F[Kelahiran bahu belakang]
 ```
 
-![Screenshot 2024-10-01 at 21.33.07.png](/images/notion/26038ef8_Screenshot_2024-10-01_at_21.33.07.png)
 
-![Screenshot 2024-10-01 at 21.33.15.png](/images/notion/58f182a2_Screenshot_2024-10-01_at_21.33.15.png)
+
+
 
 **Gambar 9.12.** Melahirkan bahu depan dan belakang (Dikutip dari *Physiology of labor*. Williams Obstetrics)

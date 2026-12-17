@@ -16,7 +16,7 @@ tags:
   - osig
   - sogi
   - ims
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -70,7 +70,7 @@ Penggalian **Riwayat Seksual (AN6-2)** serta **Orientasi Seksual dan Identitas G
 | **P5 — Prevention of Pregnancy (*Rencana Kehamilan*)** | *Semua pasien:* *"Apakah Anda memiliki rencana atau keinginan untuk memiliki (lebih banyak) anak?"*<br>*Pasangan lawan jenis:* *"Apakah Anda khawatir tentang kehamilan? Apakah Anda menggunakan metode pencegahan kehamilan atau membutuhkan informasi kontrasepsi?"* |
 | **Plus (+)** | Mencakup penilaian **trauma, kekerasan, kepuasan seksual, keluhan kesehatan seksual**, serta **dukungan orientasi seksual dan identitas gender (OSIG)**.[^2] |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Jangan Bergantung pada Label:** Istilah *"aktif secara seksual"* sering ditafsirkan sempit oleh pasien (misalnya hanya menganggap seks vaginal). Begitu juga pasien dengan pasangan sesama jenis belum tentu mengidentifikasi diri sebagai gay/lesbian/biseksual, dan pasien gay/lesbian mungkin pernah memiliki pasangan lawan jenis—selalu tanyakan **praktik anatomis spesifik**![^1][^2]
 
 ---
@@ -105,7 +105,7 @@ Penggalian **Riwayat Seksual (AN6-2)** serta **Orientasi Seksual dan Identitas G
   * *"Bagaimana Anda menggambarkan identitas gender Anda?"*
   * *"Apa jenis kelamin yang tercantum pada akta kelahiran asli Anda?"*[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Menanyakan **jenis kelamin pada akta kelahiran** sekaligus **identitas gender saat ini** membantu dokter menyusun skrining berbasis organ yang tepat (misalnya *Pap smear* pada pria transgender yang masih memiliki serviks, atau skrining prostat pada wanita transgender) tanpa membuat pasien merasa tidak dihormati.[^1]
 
 ---

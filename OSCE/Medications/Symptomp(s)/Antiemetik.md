@@ -1,3 +1,9 @@
+---
+title: "Antiemetik"
+tags:
+  - osce
+---
+
 # Antiemetik
 
 > 🐱

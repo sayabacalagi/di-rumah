@@ -16,7 +16,7 @@ tags:
   - cohort
   - case-control
   - pertanyaan-klinis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

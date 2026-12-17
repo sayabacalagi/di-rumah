@@ -278,7 +278,7 @@ Perhatikan kaput suksedaneum yang dapat mempersulit penentuan. Pastikan ukuran t
 
 ![image.png](/images/notion/250bc72e_image.png)
 
-![image.png](/images/notion/b721481b_image_1.png)
+
 
 ### 5. Kaput Suksedaneum
 
@@ -405,7 +405,7 @@ graph TD
     F --> G[Denyut jantung janin]
 ```
 
-![Screenshot 2024-10-01 at 22.48.17.png](/images/notion/b1346e3f_Screenshot_2024-10-01_at_22.48.17.png)
+
 
 ### Perubahan Kadar Oksigen
 
@@ -472,7 +472,7 @@ DJJ basalis/frekuensi dasar: nilai rata-rata DJJ dalam keadaan stabil (tidak ter
 | Bradikardia | 100-110 bpm |
 | Gawat janin | >180 bpm atau <100 bpm |
 
-![Screenshot 2024-10-01 at 22.47.31.png](/images/notion/75896e3d_Screenshot_2024-10-01_at_22.47.31.png)
+
 
 ### Variabilitas DJJ
 
@@ -485,7 +485,7 @@ Fluktuasi pada frekuensi dasar janin, dinilai dari perbedaan titik tertinggi dan
 | Normal | 10-25 |
 | Meningkat (Saltatory/Sanatory) | >25 |
 
-![Screenshot 2024-10-01 at 22.50.17.png](/images/notion/9394258a_Screenshot_2024-10-01_at_22.50.17.png)
+
 
 ### Penyebab Penurunan Variabilitas
 
@@ -510,7 +510,7 @@ graph TD
 >
 > Penurunan DJJ > 15 kali dengan durasi > 15 detik. Merupakan tanda adanya permasalahan dalam oksigenasi janin.
 
-![Screenshot 2024-10-01 at 22.51.16.png](/images/notion/7bcf5795_Screenshot_2024-10-01_at_22.51.16.png)
+
 
 | Jenis Deselerasi | Karakteristik | Penyebab |
 | --- | --- | --- |
@@ -525,7 +525,7 @@ graph TD
 • Tidak berhubungan dengan kontraksi
 • Bentuk bervariasi (U, V, atau W) | Lilitan, oklusi, kompresi, prolaps tali pusat, atau oligohidramnion |
 
-![Screenshot 2024-10-01 at 22.51.36.png](/images/notion/ad4422b7_Screenshot_2024-10-01_at_22.51.36.png)
+
 
 ### Derajat Deselerasi Variabel
 
@@ -539,7 +539,7 @@ graph TD
     D --> G[Penurunan DJJ < 70 dpm, > 60 detik]
 ```
 
-![Screenshot 2024-10-01 at 22.53.58.png](/images/notion/a81dc865_Screenshot_2024-10-01_at_22.53.58.png)
+
 
 ### Deselerasi Variabel Tidak Berbahaya
 
@@ -547,7 +547,7 @@ graph TD
 - Variabilitas DJJ masih normal
 - Terdapat akselerasi DJJ
 
-![Screenshot 2024-10-01 at 22.54.47.png](/images/notion/680291e5_Screenshot_2024-10-01_at_22.54.47.png)
+
 
 ### Kriteria Patologi Deselerasi Variabel
 
@@ -559,7 +559,7 @@ graph TD
 - Perubahan frekuensi dasar DJJ setelah deselerasi
 - Deselerasi bifasik
 
-![Screenshot 2024-10-01 at 22.55.16.png](/images/notion/153e7d9f_Screenshot_2024-10-01_at_22.55.16.png)
+
 
 ### Deselerasi Memanjang
 
@@ -596,15 +596,15 @@ Gambaran DJJ reguler dengan periode 2-5 siklus per menit, amplitudo 5-15 dpm. Ti
 |  | Bradikardia |
 |  | Pola sinusoid |
 
-![Screenshot 2024-10-01 at 22.55.58.png](/images/notion/073a6e80_Screenshot_2024-10-01_at_22.55.58.png)
 
-![Screenshot 2024-10-01 at 22.56.28.png](/images/notion/5e621d59_Screenshot_2024-10-01_at_22.56.28.png)
 
-![Screenshot 2024-10-01 at 22.57.02.png](/images/notion/8bed7132_Screenshot_2024-10-01_at_22.57.02.png)
 
-![Screenshot 2024-10-01 at 22.57.20.png](/images/notion/c34fabaa_Screenshot_2024-10-01_at_22.57.20.png)
 
-![Screenshot 2024-10-01 at 22.57.47.png](/images/notion/4e69487b_Screenshot_2024-10-01_at_22.57.47.png)
+
+
+
+
+
 
 ```mermaid
 graph TD
@@ -1063,7 +1063,7 @@ graph TD
     M --> B
 ```
 
-Contoh pencatatan: ••• (kurang dari 20 detik), ═══ (20-40 detik), ■■■ (lebih dari 40 detik)
+Contoh pencatatan: ••• (kurang dari 20 detik), ═══ (20-40 detik),  (lebih dari 40 detik)
 
 ### 6. Pencatatan Obat-obatan dan Cairan IV
 

@@ -14,7 +14,7 @@ tags:
   - kala-iii
   - mekanisme-schultze-duncan
   - perdarahan-kala-iii
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -39,7 +39,7 @@ tags:
 | **Schultze vs. Duncan** | **Schultze**: mulai bagian tengah, hematom retroplasenter mengangkat, permukaan fetal tampak di vulva; **Duncan**: mulai pinggir, lahir pinggir dulu, sering pada plasenta letak rendah |
 | **Perdarahan Kala III** | Normal **$\pm 250\text{ cc}$**; patologis **$> 500\text{ cc}$**; faktor uterus besar: anak besar, multipara, gemeli, hidramnion |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Schultze vs. Duncan & Batas 500 cc:** Ingat **Schultze = tengah / permukaan fetal**, **Duncan = pinggir / plasenta letak rendah**, dan perdarahan Kala III patologis bila **$> 500\text{ cc}$** (normal **$\pm 250\text{ cc}$**)!
 
 ---

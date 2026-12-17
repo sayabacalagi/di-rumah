@@ -14,7 +14,7 @@ legacy_title: "Mini Nutritional Assessment (MNA)"
 | E. Mengalami masalah neuropsikologis? |  |
 | F. Nilai IMT (Indeks Massa Tubuh)? |  |
 
-![image.png](Mini%20Nutritional%20Assessment%20(MNA)/image.png)
+/image.png)
 
 ## Penjelasan Skor
 

@@ -32,7 +32,7 @@ legacy_title: "Shock (Syok)"
 >
 > Syok berkembang dalam spektrum perubahan fisiologis, mulai dari tahap awal yang reversibel hingga tahap akhir yang irreversibel dengan kegagalan multi-organ dan kematian.
 >
-> <aside>
+> 
 >
 > ### Tahapan Syok:
 >
@@ -50,7 +50,7 @@ legacy_title: "Shock (Syok)"
 >     - Kegagalan multi-organ
 >     - Dapat berakhir dengan kematian
 
-</aside>
+
 
 > ## Pemeriksaan Penunjang
 >
@@ -178,7 +178,7 @@ legacy_title: "Shock (Syok)"
 >
 > ### Detail Penyebab:
 >
-> <aside>
+> 
 > **Syok Septik:**
 >
 > - Disfungsi organ akibat respon tubuh yang tidak teratur terhadap infeksi
@@ -205,7 +205,7 @@ legacy_title: "Shock (Syok)"
 > - Aritmia: takikardia atau bradikardia berat
 > - Masalah mekanis: insufisiensi katup, ruptur otot papilaris
 
-</aside>
+
 
 > ## Anamnesis & Pemeriksaan Fisik
 >

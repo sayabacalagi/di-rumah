@@ -1,6 +1,12 @@
+---
+title: "Urutan Pemeriksaan"
+tags:
+  - osce
+---
+
 # Urutan Pemeriksaan
 
-> ![Screenshot 2024-09-23 at 12.40.53.png](/images/notion/1c15e44d_Screenshot_2024-09-23_at_12.40.53.png)
+> 
 >
 > Saat Anda memulai pemeriksaan fisik, fokus pada empat teknik utama:
 >
@@ -31,7 +37,7 @@
 >
 > Alur pemeriksaan yang direkomendasikan:
 >
-> <aside>
+> 
 >
 > **Poin-poin penting yang perlu diingat:**
 >
@@ -42,4 +48,4 @@
 
 Ingat, tujuannya adalah menciptakan pengalaman yang nyaman bagi pasien sambil melakukan pemeriksaan yang menyeluruh. Teknik Anda akan membaik seiring waktu dan latihan.
 
-</aside>
+

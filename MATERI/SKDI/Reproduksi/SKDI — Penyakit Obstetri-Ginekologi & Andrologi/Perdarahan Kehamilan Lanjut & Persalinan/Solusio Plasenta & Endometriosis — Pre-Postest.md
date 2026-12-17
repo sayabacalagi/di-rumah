@@ -139,5 +139,5 @@ Evaluasi formatif (*pretest* dan *posttest*) untuk menguji pemahaman **Solusio P
 
 ## Referensi
 
-[^1]: ACOG Practice Bulletin & UpToDate Clinical Guidance: Placental Abruption (Solusio Plasenta).
+[^1]: ACOG Practice Bulletin & sumber rujukan klinis Clinical Guidance: Placental Abruption (Solusio Plasenta).
 [^2]: ESHRE 2022 Guideline: Endometriosis & ACOG Practice Bulletin No. 114.

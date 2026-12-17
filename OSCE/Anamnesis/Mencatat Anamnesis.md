@@ -13,7 +13,7 @@ tags:
   - dokumentasi-klinis
   - rekam-medis
   - menulis-anamnesis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -56,7 +56,7 @@ tags:
 8. **Riwayat Pribadi dan Sosial (*Personal and Social History*)** (latar belakang kehidupan, pekerjaan, dukungan sosial, spiritualitas, olahraga & pola makan, tindakan keselamatan, tembakau/alkohol/obat, riwayat seksual).
 9. **Tinjauan Sistem (*Review of Systems*)** (pemindaian sistematis dari umum hingga endokrin).[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Perhatikan cara penulisan kasus **MN** di bawah: karena karakteristik sakit kepala sudah diuraikan lengkap di **RPS**, pada bagian **ROS (HEENT)** penulis cukup merujuk silang (*"Lihat Penyakit Sekarang"*) lalu melengkapi gejala mata, telinga, hidung/sinus, dan tenggorokan agar laporan tetap ringkas tanpa pengulangan berlebih! Pada dokumentasi nyata, pastikan pula menggunakan **nama jelas obat** (misalnya parasetamol / *acetaminophen*) sesuai standar keselamatan pasien.[^1]
 
 ---

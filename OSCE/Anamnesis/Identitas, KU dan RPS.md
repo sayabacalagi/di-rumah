@@ -15,7 +15,7 @@ tags:
   - rps
   - hpi
   - skdi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -50,7 +50,7 @@ Anamnesis yang terstruktur merupakan fondasi utama dalam menegakkan diagnosis kl
 | **Dapat Diandalkan** | *"Pasangan pasien adalah narasumber yang dapat diandalkan."* |
 | **Tidak Dapat Diandalkan** | *"Pasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkan."* |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Selalu dokumentasikan **sumber** dan **tingkat keandalan informasi** secara eksplisit. Pada pasien delirium, demensia, intoksikasi, atau anak kecil, kualitas keputusan klinis sangat bergantung pada kejelasan apakah data berasal dari pasien sendiri atau pendamping yang terpercaya.[^2]
 
 ---
@@ -72,7 +72,7 @@ Anamnesis yang terstruktur merupakan fondasi utama dalam menegakkan diagnosis kl
 
 ### 2. Daftar Keluhan Utama Berdasarkan Sistem Organ (SKDI)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Saat membaca *door chart* di luar stasiun OSCE, langsung petakan keluhan utama ke sistem organ di bawah ini untuk menyiapkan **3–4 diagnosis banding teratas** serta daftar *pertinent positives* dan *pertinent negatives* yang wajib digali.[^1]
 
 #### A. Sistem Saraf dan Perilaku / Psikiatri (30 Keluhan)

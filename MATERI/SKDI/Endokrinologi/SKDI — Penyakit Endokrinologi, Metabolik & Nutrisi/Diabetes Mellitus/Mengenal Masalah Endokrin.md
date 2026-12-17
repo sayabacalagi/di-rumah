@@ -52,7 +52,7 @@ Istilah *endokrin* diperkenalkan oleh Starling untuk membedakan hormon yang dise
   * Mutasi aktivasi pada protein **$G_s\alpha$** (yang mengaktivasi adenilat siklase dan meningkatkan cAMP) menyebabkan **sindrom McCune-Albright** jika terjadi dini saat perkembangan embrio, atau tumor somatotrof penghasil GH (**akromegali**) jika terbatas pada sel somatotrof hipofisis.
 * **Autoimunitas & Penyebab Lain:** Pada **penyakit Graves**, autoantibodi menstimulasi reseptor TSH dengan menginduksi perubahan konformasi reseptor menyerupai ikatan TSH. Penyebab lain meliputi produksi ektopik (ACTH ektopik, SIADH), iatrogenik (sindrom Cushing eksogen), dan inflamasi akut (tiroiditis subakut).
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Bedakan mekanisme molekuler **MEN1 vs. MEN2**: MEN1 adalah kelainan gen supresor tumor (*loss-of-function*, butuh *two-hit* seperti retinoblastoma), sedangkan MEN2 adalah kelainan proto-onkogen **RET** (*gain-of-function* cukup pada 1 alel). Karena penetransi karsinoma tiroid meduler pada pembawa mutasi *RET* sangat tinggi, skrining genetik keluarga menentukan indikasi tiroidektomi profilaksis sebelum kanker muncul.
 
 ### 2. Penyebab Defisiensi Hormon (*Hormone Deficiency / Hypofunction*)
@@ -88,7 +88,7 @@ Pengukuran pasangan hormon dalam satu aksis sering kali langsung menentukan loka
 * **Adrenal:** **Kortisol tinggi + ACTH tersupresi** = adenoma adrenal hiperfungsi (independen-ACTH).
 * **Gonad:** **Testosteron rendah + LH tinggi** = hipogonadisme primer (kelainan testis); **Testosteron rendah + LH rendah** = kelainan hipotalamus-hipofisis.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Aturan Emas Uji Dinamis Endokrin:**
 > * Curiga **KELEBIHAN** hormon (*hyperfunction*) $\rightarrow$ Lakukan **UJI SUPRESI** (contoh: *dexamethasone suppression test* untuk sindrom Cushing).
 > * Curiga **KEKURANGAN** hormon (*hypofunction*) $\rightarrow$ Lakukan **UJI STIMULASI** (contoh: *ACTH stimulation test* untuk insufisiensi adrenal; tes CRH, GHRH, atau hipoglikemia terinduksi insulin untuk cadangan hipofisis).

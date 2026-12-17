@@ -27,6 +27,6 @@ Posisikan pasien duduk dengan lutut menggantung di tepi meja pemeriksaan.
 
 Tes dianggap positif jika pasien melaporkan nyeri atau jika terdapat celah berlebihan dibandingkan dengan sisi yang tidak terkena.
 
-![Screenshot 2025-09-13 at 11.11.55.png](/images/notion/89e3a548_Screenshot_2025-09-13_at_11.11.55.png)
+
 
 [https://www.youtube.com/watch?v=UHNbm6Z3XK4](https://www.youtube.com/watch?v=UHNbm6Z3XK4)

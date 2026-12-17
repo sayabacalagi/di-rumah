@@ -60,7 +60,7 @@ legacy_title: "Pulmonary Hypertension (PH)"
 > • Trombositemia esensial
 > • Dosis tinggi pengganti tiroid |
 >
-> <aside>
+> 
 > Rujukan segera ke pusat hipertensi pulmonal diperlukan jika ditemukan:
 >
 > - Gagal ventrikel kanan yang cepat memburuk
@@ -69,7 +69,7 @@ legacy_title: "Pulmonary Hypertension (PH)"
 > - Dekompensasi hemodinamik
 > - Aritmia yang tidak tertoleransi dengan baik
 
-</aside>
+
 
 > ## Penanganan
 >
@@ -112,7 +112,7 @@ legacy_title: "Pulmonary Hypertension (PH)"
 > | mPAP abnormal | ≥25 mmHg | >20 mmHg |
 > | PVR abnormal | >3 Wood units | >2 Wood units |
 >
-> <aside>
+> 
 >
 > Catatan: Efektivitas obat-obatan pada pasien dengan mPAP 21-24 mmHg dan PVR 2-3 Wood units masih belum pasti, karena penelitian sebelumnya dilakukan pada pasien dengan nilai yang lebih tinggi.
 
@@ -131,7 +131,7 @@ Berdasarkan pengalaman global dan uji klinis terkontrol, pedoman ESC/ERS terbaru
 | Pasien dengan Komorbiditas Kardiopulmonal | • Terapi awal: PDE5i atau ERA
 • Follow-up rutin
 • Terapi individual sesuai kebutuhan |
-</aside>
+
 
 > ## Differential Diagnosis
 >

@@ -1,16 +1,22 @@
+---
+title: "ECG EKG — Pola Tambahan & Kasus Khusus"
+tags:
+  - osce
+---
+
 # ECG/EKG Bentar blm di klasifikasi
 
 ---
 
 ## Irama Idioventrikular Dipercepat (AIVR, Accelerated Idioventricular Rhythm)
 
-> ![Screenshot 2025-01-13 at 19.48.43.png](/images/notion/14c71d29_Screenshot_2025-01-13_at_19.48.43.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: Irama yang terjadi ketika pacemaker ventrikular ektopik bekerja lebih cepat dari nodus sinus.
 
-</aside>
+
 
 > ### Tatalaksana AIVR
 >
@@ -55,20 +61,20 @@
 >     - Kembalinya sirkulasi spontan (ROSC) setelah henti jantung
 >     - Pasca trombolisis (pemecahan gumpalan darah)
 >
-> <aside>
+> 
 > Catatan: Pada atlet, irama ini bisa terjadi dan umumnya tidak berbahaya.
 
-</aside>
+
 
 ## Irama **Junctional** Dipercepat (AJR, Accelerated Junctional Rhythm)
 
-> ![Screenshot 2025-01-13 at 19.56.58.png](/images/notion/a958cad1_Screenshot_2025-01-13_at_19.56.58.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: Irama yang terjadi ketika pacemaker AV junction bekerja lebih cepat dari pacemaker normal (nodus sinus). Nodus AV mengalami peningkatan automatisitas, sementara nodus sinus mengalami penurunan.
 
-</aside>
+
 
 > ### Tatalaksana
 >
@@ -107,13 +113,13 @@
 
 ## Displasia/Cardiomiopati Ventrikel Kanan Aritmogenik (ARVD, ARVC)
 
-> ![Screenshot 2025-01-13 at 20.09.18.png](/images/notion/1fd3a572_Screenshot_2025-01-13_at_20.09.18.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: Displasia Ventrikel Kanan Aritmogenik (ARVD) atau Kardiomiopati Ventrikel Kanan Aritmogenik (ARVC) adalah kelainan otot jantung yang diturunkan, di mana otot normal diganti oleh jaringan lemak fibrosa.
 
-</aside>
+
 
 > ### Tatalaksana
 >

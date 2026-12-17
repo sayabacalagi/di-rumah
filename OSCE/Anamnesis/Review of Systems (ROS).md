@@ -13,7 +13,7 @@ tags:
   - ros
   - review-of-systems
   - tinjauan-sistem
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -54,7 +54,7 @@ tags:
    * *"Bagaimana dengan pencernaan?"*
    * *"Bagaimana dengan buang air besar?"*[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Fleksibilitas Klinis:** ROS bukan interogasi kaku yang harus dibacakan kata demi kata secara mekanis. Sesuaikan kedalaman pertanyaan dengan usia, risiko penyakit, dan keluhan pasien—serta pindahkan temuan penting yang relevan dengan keluhan utama ke **Riwayat Penyakit Sekarang (RPS)** saat menyusun laporan.[^1]
 
 ---

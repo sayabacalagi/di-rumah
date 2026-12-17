@@ -15,7 +15,7 @@ tags:
   - meta-analysis
   - scoping-review
   - rapid-review
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -42,7 +42,7 @@ Dalam praktik **Evidence-Based Medicine (EBM)** dan penulisan ilmiah medis, pemi
 | **Scoping Review** | Topik luas & kompleks, tanpa penilaian kualitas formal | Umumnya kualitatif (dapat kuantitatif); memetakan konsep/bukti, menilai cakupan & celah riset |
 | **Rapid Review** | Topik sensitif waktu dengan proses sistematis dipercepat | Umumnya naratif & tabel; menyediakan bukti tepat waktu untuk keputusan mendesak |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Memilih Jenis Review:** Gunakan **Systematic review** untuk pertanyaan PICO dengan kriteria ketat demi meminimalkan bias, **Meta-analysis** untuk menggabungkan data studi serupa secara statistik, **Scoping review** untuk memetakan cakupan/celah topik luas, dan **Rapid review** saat keputusan mendesak menuntut proses dipercepat!
 
 ---

@@ -10,11 +10,11 @@ legacy_title: "Suhu Inti Tubuh"
 > - Terendah: Pagi hari
 > - Tertinggi: Siang dan sore hari
 >
-> <aside>
+> 
 >
 > Catatan: Wanita memiliki rentang suhu normal yang lebih lebar dibandingkan pria.
 
-</aside>
+
 
 > ### Metode Pengukuran Suhu
 >
@@ -49,7 +49,7 @@ legacy_title: "Suhu Inti Tubuh"
 > | Hiperpireksia | Peningkatan suhu yang ekstrem | Di atas 41,1°C (106°F) |
 > | Hipotermia | Suhu abnormal rendah | Di bawah 35°C (95°F) secara rektal |
 
-![Screenshot 2025-02-16 at 01.56.43.png](/images/notion/c6877d89_Screenshot_2025-02-16_at_01.56.43.png)
+
 
 ### Perbandingan Pengukuran Suhu
 

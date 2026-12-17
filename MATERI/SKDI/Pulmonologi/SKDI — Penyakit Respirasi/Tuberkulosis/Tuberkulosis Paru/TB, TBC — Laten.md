@@ -42,7 +42,7 @@ legacy_title: "TB, TBC — Laten"
 > • Ketersediaan terbatas | • Alternatif baru
 > • Ideal jika dana mencukupi |
 >
-> <aside>
+> 
 >
 > - **Negara Maju:**
 >     - IGRA sebagai pilihan utama & TST sebagai alternatif jika IGRA tidak tersedia/terlalu mahal
@@ -59,7 +59,7 @@ legacy_title: "TB, TBC — Laten"
 - Pasien dengan silikosis/riwayat paparan silika
 - Populasi di daerah dengan prevalensi TB ≥0.5%
 - Kelompok berisiko struktural (miskin, tunawisma, migran, tahanan)
-</aside>
+
 
 > ## Penanganan
 >

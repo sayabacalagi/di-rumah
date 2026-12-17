@@ -16,4 +16,4 @@ Tujuan: Mengevaluasi adanya impingement subacromial pada bahu.
 
 [https://www.youtube.com/watch?v=6GkKB2oXi3o](https://www.youtube.com/watch?v=6GkKB2oXi3o)
 
-![image.png](Hawkins-Kennedy%20test,%20Subacromial%20(Impingement)/image.png)
+/image.png)

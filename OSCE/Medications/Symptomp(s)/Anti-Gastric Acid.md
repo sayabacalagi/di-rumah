@@ -1,3 +1,9 @@
+---
+title: "Anti-Gastric Acid"
+tags:
+  - osce
+---
+
 # Anti-Gastric Acid
 
 # 🛞 Antasida

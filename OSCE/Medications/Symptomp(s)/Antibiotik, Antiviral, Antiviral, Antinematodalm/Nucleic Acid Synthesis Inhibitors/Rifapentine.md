@@ -1,3 +1,9 @@
+---
+title: "Rifapentine"
+tags:
+  - osce
+---
+
 # Rifapentine
 
 Backlinks: Tuberculosis (TB, TBC) (https://app.notion.com/p/Tuberculosis-TB-TBC-583ec0847434464c9b5680c3ae9690ba?pvs=21) 

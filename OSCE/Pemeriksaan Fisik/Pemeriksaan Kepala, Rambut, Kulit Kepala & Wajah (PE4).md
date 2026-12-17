@@ -14,7 +14,7 @@ tags:
   - rambut-dan-kulit-kepala
   - kulit-wajah
   - pe4
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -40,9 +40,9 @@ Dilakukan dengan **inspeksi visual dan palpasi** pada area berikut:
 * **Pola (*Pattern*):** Mengamati pola pertumbuhan rambut serta area penipisan.
 * **Kulit Kepala (*Scalp*):** Memeriksa adanya skuama (*scaling*), eritem (*erythema*), atau lesi.[^1]
 
-![Screenshot 2024-10-20 at 15.25.28.png](PE4,%20Head%20Examination/Screenshot_2024-10-20_at_15.25.28.png)
 
-![Tinea capitis: Scaly, erythematous patches with broken hairs](PE4,%20Head%20Examination/d414cb3d-b1eb-47fe-82ae-3e4441109d9a.png)
+
+
 
 *Keterangan gambar:* *Tinea capitis: Scaly, erythematous patches with broken hairs* (*bercak berskuama dan eritematosa dengan rambut yang patah*).[^1]
 
@@ -67,7 +67,7 @@ Dilakukan dengan **inspeksi visual dan palpasi** untuk menilai:
 | **Kondisi autoimun** | *Alopecia areata*, *discoid lupus erythematosus* |
 | **Tanda neurologis** | Nyeri terlokalisasi, perubahan sensasi, atau defek teraba yang mengarah pada kondisi yang mendasari |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Palpasi Lembut & Cek Mobilitas:** Saat memeriksa kulit kepala dan tengkorak, jangan hanya melihat—raba dengan lembut untuk menilai mobilitas kulit kepala, nyeri tekan, benjolan/massa, atau defek tengkorak, dan perhatikan bercak berskuama dengan rambut patah yang khas pada *tinea capitis*![^1]
 
 ---
@@ -92,7 +92,7 @@ Dilakukan melalui **inspeksi visual dan palpasi** untuk menilai:
 | **Penyakit sistemik** | *Lupus erythematosus*, skleroderma |
 | **Neoplasma** | *Basal cell carcinoma*, melanoma, lipoma |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Gabungkan Inspeksi & Palpasi Wajah:** Amati simetri, *drooping* wajah, gerakan involunter/tremor, dan edema periorbital/pipi sejak awal tatap muka, lalu palpasi benjolan atau massa secara terarah sambil mengaitkannya dengan kemungkinan kelainan kulit, saraf, vaskular, endokrin, atau sistemik![^1]
 
 ---

@@ -15,8 +15,8 @@ legacy_title: "Tulang Belakang"
 | Tes Patrick (Fig. 4) | Lakukan di 2 kaki | Apakah ada nyeri di sendi panggul? |
 | Tes Kontra-Patrick | Lakukan di 2 kaki | Apakah ada nyeri di sendi panggul? |
 
-![Screenshot 2024-10-19 at 15.35.04.png](/images/notion/413bd68d_266ee532-615d-4afa-bd2b-96533c27af20.png)
 
-![image.png](/images/notion/28dd455e_7d731222-df2f-4dea-8f22-74e0cfe8327e.png)
 
-![Screenshot 2024-10-19 at 15.39.29.png](/images/notion/8d3cc9f3_Screenshot_2024-10-19_at_15.39.29.png)
+
+
+

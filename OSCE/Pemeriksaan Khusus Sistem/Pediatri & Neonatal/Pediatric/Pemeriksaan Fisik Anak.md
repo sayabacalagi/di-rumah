@@ -35,7 +35,7 @@ Pemeriksaan fisik anak memerlukan pendekatan khusus, mengingat anak bukan sekeda
 
 ![image.png](/images/notion/0504dd0f_image.png)
 
-![image.png](/images/notion/7c75043d_image_1.png)
+
 
 ### Langkah-langkah Pemeriksaan Fisik Anak
 
@@ -122,7 +122,7 @@ Secara umum mirip dengan pemeriksaan dewasa, dengan beberapa pertimbangan khusus
 | Perkusi | Batas-batas jantung |
 | Auskultasi | Bunyi jantung I dan II, bising, gallop, thrill |
 
-![image.png](/images/notion/9b8f6516_image_2.png)
+
 
 ### Pemeriksaan Fisik Anak
 

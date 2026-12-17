@@ -22,7 +22,7 @@ export default function FarmakologiTopikPage() {
     lessons = [];
   }
 
-  let sections = Array.isArray(FARMAKOLOGI_SECTIONS) ? FARMAKOLOGI_SECTIONS : [];
+  const sections = Array.isArray(FARMAKOLOGI_SECTIONS) ? FARMAKOLOGI_SECTIONS : [];
   const matchedSlugs = new Set<string>();
 
   const groups: HierarchyCardGroup[] = sections.map((sec, sIdx) => {

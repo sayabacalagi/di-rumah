@@ -15,7 +15,7 @@ tags:
   - kesehatan-mental
   - pengobatan
   - alergi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -48,7 +48,7 @@ tags:
 | **Kebidanan & Kandungan** | Riwayat kehamilan, riwayat menstruasi, metode kontrasepsi, dan fungsi seksual.[^1] |
 | **Kejiwaan** | Depresi, kecemasan, serta ide atau upaya bunuh diri—lengkapi dengan **waktu, diagnosis, rawat inap, dan pengobatan**.[^1] |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Notasi Obstetri (G/P):** **Gravida (G)** menunjukkan jumlah total kehamilan, sedangkan **Paritas (P)** menunjukkan jumlah persalinan yang dapat dirinci dalam format empat angka (**cukup bulan – prematur – keguguran – anak hidup**), misalnya `G3P3 (3-0-0-3)`.[^1]
 
 ---
@@ -68,7 +68,7 @@ Ajukan dua pertanyaan skrining utama berikut untuk menilai gejala dalam **2 ming
 1. *"Dalam 2 minggu terakhir, apakah Anda merasa sedih, tertekan, atau putus asa?"*
 2. *"Dalam 2 minggu terakhir, apakah Anda merasa kurang tertarik atau senang melakukan berbagai hal?"*[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Aturan Keselamatan Klinis:** Jika terdapat indikasi depresi dari pertanyaan di atas, **jangan berhenti**—wajib tanyakan risiko bunuh diri secara langsung dan empatik: *"Apakah Anda pernah berpikir untuk menyakiti diri sendiri atau mengakhiri hidup?"*[^1]
 
 ---
@@ -100,7 +100,7 @@ Tanyakan **reaksi spesifik** terhadap setiap obat, serta gali riwayat alergi ter
 | **Alergi** | Reaksi obat yang merugikan yang **dimediasi oleh respons imun** | Ruam menyeluruh, mengi, atau gatal-gatal (urtikaria) |
 | **Efek Samping** | Efek yang diharapkan dan diketahui dari suatu obat yang bukan merupakan tujuan terapeutik utama | Mengantuk akibat antihistamin |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Pasien sering melaporkan keluhan sebagai **"alergi"** padahal sebenarnya hanya **efek samping** biasa. Verifikasi bentuk reaksinya sangat krusial agar dokter tidak keliru menyingkirkan lini pertama terapi di masa depan.[^1]
 
 ---

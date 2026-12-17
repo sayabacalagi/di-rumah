@@ -25,8 +25,8 @@ Tes ini **tidak boleh dilakukan** pada pasien yang telah menjalani **penggantian
 
 ![image.png](/images/notion/8b253227_image.png)
 
-![image.png](/images/notion/bb61c1c3_image_1.png)
 
-![Screenshot 2025-09-12 at 18.52.56.png](/images/notion/5c3924e1_Screenshot_2025-09-12_at_18.52.56.png)
+
+
 
 [https://www.youtube.com/watch?v=NMDd-4NspHs](https://www.youtube.com/watch?v=NMDd-4NspHs)

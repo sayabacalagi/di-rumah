@@ -14,7 +14,7 @@ tags:
   - inspeksi-palpasi-rom
   - rentang-gerak-vertebra
   - pe11
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -47,7 +47,7 @@ Pemeriksaan postur dan vertebra (`PE11`) pada tahap awal mencakup **inspeksi** p
 | **Penilaian otot** | Palpasi kelompok otot utama | Tonus, simetri, spasme |
 | **Pemeriksaan suhu dan pembengkakan** | Sentuhan ringan dan perbandingan | Area kehangatan atau pembengkakan |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Lembut Saat Palpasi Vertebra:** Berikan tekanan yang lembut saat menyusuri vertebra untuk mencatat nyeri tekan, iregularitas, atau deformitas, lalu bandingkan tonus, simetri, spasme otot, serta kehangatan atau pembengkakan!
 
 ---
@@ -60,7 +60,7 @@ Pemeriksaan postur dan vertebra (`PE11`) pada tahap awal mencakup **inspeksi** p
 | ***Lateral bending*** | Minta pasien membungkuk ke samping | Simetri gerakan, keterbatasan |
 | **Rotasi** | Minta pasien memutar tubuh bagian atas | Rentang rotasi, adanya ketidaknyamanan |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Empat Arah Gerak Utama:** Evaluasi fleksi dan ekstensi (derajat gerak & awitan nyeri), *lateral bending* (simetri gerak & keterbatasan), serta rotasi tubuh bagian atas (rentang rotasi & ketidaknyamanan)!
 
 ---

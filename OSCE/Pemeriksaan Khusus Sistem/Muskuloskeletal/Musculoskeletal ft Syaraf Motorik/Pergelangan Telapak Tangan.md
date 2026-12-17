@@ -15,7 +15,7 @@ legacy_title: "Pergelangan Telapak Tangan"
 
 > 🐱
 >
-> ![image.png](/images/notion/f986e902_image_1.png)
+> 
 >
 > **Terowongan Karpal (Carpal Tunnel)**
 >
@@ -23,7 +23,7 @@ legacy_title: "Pergelangan Telapak Tangan"
 
 > 🐱
 >
-> ![image.png](/images/notion/ef537404_image_2.png)
+> 
 >
 > **Anatomical Snuffbox**
 >

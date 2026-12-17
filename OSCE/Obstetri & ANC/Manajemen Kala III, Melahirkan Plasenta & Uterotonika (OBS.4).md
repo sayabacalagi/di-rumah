@@ -14,7 +14,7 @@ tags:
   - manajemen-kala-iii
   - inversio-uteri
   - uterotonika
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -39,7 +39,7 @@ Manajemen **Kala III persalinan** (`[OBS.4]`) berfokus pada pemantauan perdaraha
 | **Penyebab Perdarahan (> 500 cc)** | Atonia uteri, perlukaan jalan lahir (terutama robekan serviks), sisa plasenta (periksa rongga uterus & lepaskan dengan tangan), gangguan pembekuan darah |
 | **Obat & Dosis Standar** | Ekstraktum sekale (ergonovin, metergin), hipofisis posterior (pitosin, pitresin), prostaglandin (PGE & PGF); **10 satuan pitocin i.m.** segera setelah bayi lahir & **0,2 mg metergin i.m.** setelah plasenta lahir |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Waspada Inversio Uteri & Waktu Pemberian Obat:** Jangan menekan fundus uteri bila belum berkontraksi baik/masih lunak karena risiko **inversio uteri**; perhatikan waktu pemberian pada modul: **10 satuan pitocin i.m. segera setelah bayi lahir** dan **0,2 mg metergin i.m. setelah plasenta lahir**!
 
 ---

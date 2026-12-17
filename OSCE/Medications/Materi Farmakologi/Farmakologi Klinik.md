@@ -1,3 +1,9 @@
+---
+title: "Farmakologi Klinik"
+tags:
+  - osce
+---
+
 # Farmakologi Klinik
 
 AI summary: - Modul ini bertujuan untuk membantu peserta didik memahami peranan farmakologi di klinik dengan rangkaian kegiatan selama 1 minggu.

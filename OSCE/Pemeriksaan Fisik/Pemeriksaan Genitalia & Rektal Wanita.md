@@ -25,10 +25,10 @@ legacy_title: "PE14-B, Genital and Rectal Examination for Women"
 > | Pemeriksaan spekulu | Duduk |
 > | Pemeriksaan bimanual (uterus, adneksa, rektum) | Berdiri |
 >
-> <aside>
+> 
 > Catatan Penting:
 >
 > - Lakukan pemeriksaan sesuai urutan di atas untuk efisiensi optimal
 > - Utamakan kenyamanan pasien selama prosedur
 
-</aside>
+

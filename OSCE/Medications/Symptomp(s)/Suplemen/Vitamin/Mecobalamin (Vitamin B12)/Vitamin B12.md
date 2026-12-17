@@ -1,3 +1,9 @@
+---
+title: "Vitamin B12"
+tags:
+  - osce
+---
+
 # Vitamin B12
 
 Cobalamin, also known as vitamin B12, consists of four compounds with different biological functions, although these molecules are chemically similar. Cobalamin is a tetrapyrrolic corrin ring with a central cobalt moiety. Cyanocobalamin and hydroxocobalamin are synthetic forms of cobalamin, whereas adenosylcobalamin (AdoCbl) and methylcobalamin have biological activity to act as cofactors in enzymatic reactions that play a role in the synthesis of DNA, myelin, and fatty acids, which are vital for cell division and growth. The bioavailability of cyanocobalamin and hydroxocobalamin differs, has distinct pharmacologic properties, and can be used according to approved standards in a particular country.

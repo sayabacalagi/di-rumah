@@ -14,7 +14,7 @@ tags:
   - hepar-dan-limpa
   - ginjal-dan-kandung-kemih
   - pe9
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -45,7 +45,7 @@ Setelah pemeriksaan dasar empat kuadran, evaluasi organ abdomen pada `PE9` menca
   * ***Hooking maneuver*:** Gunakan ujung jari untuk meraba di bawah batas kosta kanan saat inspirasi dalam.
   * ***Scratch test*:** Gunakan stetoskop untuk mendengarkan perubahan bunyi saat menggores dari prosesus xifoideus ke arah kuadran kanan bawah.
 
-![Screenshot 2025-02-16 at 02.20.33.png](PE9,%20Abdominal%20Examination/Screenshot_2025-02-16_at_02.20.33.png)
+
 
 ### 2. Pemeriksaan Limpa (*Spleen Examination*)
 * **Inspeksi:** Cari pembesaran limpa yang tampak atau kepenuhan (*fullness*) pada kuadran kiri atas.
@@ -60,11 +60,11 @@ Setelah pemeriksaan dasar empat kuadran, evaluasi organ abdomen pada `PE9` menca
   * **Metode Castell:** Perkusi ruang interkostal terendah pada garis aksilaris anterior kiri saat inspirasi.
   * **Metode Nixon:** Perkusi ruang interkostal ke-7 secara posterior sementara pasien menarik napas dalam.
 
-![Screenshot 2025-02-16 at 02.19.14.png](PE9,%20Abdominal%20Examination/Screenshot_2025-02-16_at_02.19.14.png)
 
-![Screenshot 2025-02-16 at 02.19.55.png](PE9,%20Abdominal%20Examination/Screenshot_2025-02-16_at_02.19.55.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Rentang Hepar & Ruang Traube:** Rentang hepar normal di garis midklavikula kanan adalah **$6\text{–}12\text{ cm}$** pada dewasa, sedangkan ruang Traube normal bersifat resonan dan redup pada ruang Traube mengarah pada splenomegali!
 
 ---
@@ -77,7 +77,7 @@ Setelah pemeriksaan dasar empat kuadran, evaluasi organ abdomen pada `PE9` menca
 * **Interpretasi:** Nyeri yang timbul mengarah pada inflamasi atau infeksi ginjal.
 * **Metode Alternatif:** Perkusi ringan di atas CVA menggunakan tangan yang ditangkupkan (*cupped hand*).
 
-![Screenshot 2024-09-25 at 21.07.51.png](PE9,%20Abdominal%20Examination/Screenshot_2024-09-25_at_21.07.51.png)
+
 
 ### 2. Pemeriksaan Kandung Kemih (*Urinary Bladder Examination*)
 | Tahap / Metode | Langkah & Fokus Penilaian |
@@ -88,9 +88,9 @@ Setelah pemeriksaan dasar empat kuadran, evaluasi organ abdomen pada `PE9` menca
 | **Teknik Khusus** | **Pemeriksaan bimanual:** kombinasikan palpasi suprapubik dengan pemeriksaan rektal atau vaginal untuk menilai posisi dan mobilitas kandung kemih. **USG (*Ultrasound*):** gunakan *bedside ultrasound* untuk menilai volume kandung kemih dan residu pascaberkemih (*post-void residual*) secara akurat |
 | **Interpretasi** | Kandung kemih normal tidak teraba saat kosong; teraba mengarah pada retensi **$>150\text{–}200\text{ mL}$** urin, dan nyeri tekan dapat mengarah pada infeksi atau inflamasi |
 
-![Screenshot 2024-09-25 at 21.08.29.png](PE9,%20Abdominal%20Examination/Screenshot_2024-09-25_at_21.08.29.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Ambang Retensi Kandung Kemih:** Kandung kemih normal tidak teraba saat kosong, sedangkan kandung kemih yang teraba mengarah pada retensi **$>150\text{–}200\text{ mL}$** urin!
 
 ---

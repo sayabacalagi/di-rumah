@@ -14,7 +14,7 @@ legacy_title: "PCD0, Cardiac Examination"
 > 3. Untuk pemeriksaan PMI, S3, S4: Posisi left lateral decubitus
 > 4. Untuk regurgitasi aorta: Pasien duduk, condong ke depan, menghembuskan nafas
 
-![Screenshot 2024-09-25 at 17.23.58.png](/images/notion/73dcfe62_Screenshot_2024-09-25_at_17.23.58.png)
+
 
 > ### Lokasi dan Waktu Temuan Jantung
 >

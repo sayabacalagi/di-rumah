@@ -15,6 +15,6 @@ Tes FADIR terutama dilakukan untuk mengevaluasi beberapa kondisi, termasuk:
 
 ![image.png](/images/notion/56a6d179_image.png)
 
-![image.png](/images/notion/27683d97_d3dd2c63-7066-4e03-845d-6a122a8e387a.png)
+
 
 [https://www.youtube.com/watch?app=desktop&v=xyJUIhsL4lg](https://www.youtube.com/watch?app=desktop&v=xyJUIhsL4lg)

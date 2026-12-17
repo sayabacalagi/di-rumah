@@ -13,7 +13,7 @@ tags:
   - auskultasi-jantung
   - murmur-jantung
   - pcd-3
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -50,7 +50,7 @@ Auskultasi bunyi jantung dan murmur merupakan keterampilan klinis inti untuk dia
 * **Pola *apex to base*:** mulai dari PMI → ke medial menuju tepi sternum kiri → naik ke ICS 2 kiri → menyilang sternum ke ICS 2 kanan.
 * **Observasi utama:** S1 lebih keras pada denyut jantung cepat dan interval PR lebih pendek; S2 yang menetap tunggal dapat mengindikasikan penyakit katup aorta atau pulmonal; *expiratory splitting* mengarah pada kelainan katup; *persistent splitting* dapat terjadi akibat penutupan katup pulmonal terlambat atau penutupan katup aorta dini; P2 keras dapat mengindikasikan hipertensi pulmonal; *systolic click* pada prolaps katup mitral adalah suara tambahan tersering.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **S1 Sebelum Upstroke Karotis:** Palpasi karotis kanan saat auskultasi membantu memastikan waktu—S1 muncul tepat sebelum *carotid upstroke*, dan *bell* harus ditempelkan ringan agar bunyi bernada rendah tidak hilang!
 
 ---
@@ -68,7 +68,7 @@ Auskultasi bunyi jantung dan murmur merupakan keterampilan klinis inti untuk dia
 | **Pitch & Kualitas** | Nilai *pitch* (tinggi, sedang, rendah) dan kualitas (berhembus, kasar, bergemuruh, musikal) |
 | **Fitur Terkait & Lingkungan** | Perhatikan kualitas S1 dan S2, keberadaan suara tambahan (S3, S4, *opening snap*, *ejection sound*, *click*), atau murmur tambahan; lakukan di ruangan tenang |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Skala Intensitas Murmur:** Ingat gradasi pada modul—**1–6** untuk murmur sistolik dan **1–4** untuk murmur diastolik, serta latih perbandingan bunyi dengan rekaman atau dokter berpengalaman!
 
 ---

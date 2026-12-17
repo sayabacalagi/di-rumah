@@ -148,7 +148,7 @@ Aktivitas uterus selama kehamilan dan persalinan diatur oleh kompleks interaksi 
 | 3. Stimulasi | Kontraksi aktif uterus | Oksitosin, prostaglandin, endothelin-1 |
 | 4. Involusi | Kembalinya uterus ke ukuran normal | Oksitosin, prostaglandin |
 
-![Screenshot 2024-10-01 at 21.19.06.png](/images/notion/a5a1a438_Screenshot_2024-10-01_at_21.19.06.png)
+
 
 ### Peran Utama Prostaglandin dalam Persalinan
 
@@ -287,4 +287,4 @@ Initially aided by amniotic fluid pressure, later by the descending fetal head p
 
 After full cervical dilation, maternal intra-abdominal pressure becomes the primary force for fetal expulsion. This pressure is most effective when the cervix is fully dilated, providing additional support to uterine contractions during the second stage of labor.
 
-![Screenshot 2024-10-01 at 21.20.09.png](/images/notion/79cb0e7c_Screenshot_2024-10-01_at_21.20.09.png)
+

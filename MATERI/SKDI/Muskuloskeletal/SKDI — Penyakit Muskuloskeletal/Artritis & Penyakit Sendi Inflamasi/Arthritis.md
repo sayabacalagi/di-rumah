@@ -5,10 +5,10 @@ legacy_title: "Arthritis"
 
 # Arthritis
 
-<aside>
+
 💡 Arthritis, derived from Greek for “disease of the joints,” is the chronic or acute inflammation of joints, which is often accompanied by structural damage and pain. In contrast, rheumatism is an informal term used to describe joint diseases or syndromes.
 
-</aside>
+
 
 - Defined as acute or chronic joint inflammation often accompanied by pain and structural damage.
 - Arthritis is different from arthralgia, which refers to pain localized to a joint and may not involve inflammation.

@@ -14,7 +14,7 @@ tags:
   - perkusi-dan-auskultasi
   - suara-napas-dan-jantung
   - pe8
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -47,7 +47,7 @@ Setelah inspeksi dan palpasi, pemeriksaan toraks anterior (`PE8`) dilanjutkan de
   * **Atas:** Perkusi ke bawah sepanjang garis parasternal kiri untuk mencari batas atas redup jantung (*cardiac dullness*); normal pada **ICS ke-3**.
 * **Catatan Khusus:** Lakukan perkusi jantung secara lembut agar pasien tidak merasa tidak nyaman; batas dapat kurang jelas pada pasien emfisema atau obesitas. Pada wanita, geser payudara dengan lembut atau minta pasien memindahkannya agar perkusi akurat, serta identifikasi dan tentukan lokasi area dengan bunyi perkusi abnormal.
 
-![Screenshot 2024-09-24 at 21.48.40.png](PE8,%20Anterior%20Thorax%20Examination/Screenshot_2024-09-24_at_21.48.40.png)
+
 
 ### 2. Interpretasi Temuan Perkusi
 | Temuan Perkusi | Deskripsi | Makna Klinis |
@@ -59,7 +59,7 @@ Setelah inspeksi dan palpasi, pemeriksaan toraks anterior (`PE8`) dilanjutkan de
 
 * **Contoh Klinis:** Pada PPOK, paru yang hiperinflasi sering menggeser batas atas hati ke bawah dan menurunkan tingkat ketumpulan diafragma posterior.
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Batas Jantung & *Hyperresonance* PPOK:** Batas kiri jantung normal berada **8–9 cm lateral** garis midsternal pada ICS 5 MCL, batas kanan **1–2 cm lateral** tepi sternum kanan pada ICS 4, dan batas atas pada ICS 3 parasternal kiri—sedangkan *hyperresonance* pada PPOK dapat menutupi redup jantung dan menggeser batas atas hati ke bawah!
 
 ---
@@ -79,7 +79,7 @@ Auskultasi merupakan langkah penting pada pemeriksaan toraks anterior dan paru u
 | **Trikuspid (*Tricuspid*)** | *Linea sternalis* kiri bawah |
 | **Mitral** | Apeks jantung |
 
-![Screenshot 2025-02-16 at 02.16.43.png](PE8,%20Anterior%20Thorax%20Examination/Screenshot_2025-02-16_at_02.16.43.png)
+
 
 | Jenis Suara | Deskripsi | Lokasi |
 | :--- | :--- | :--- |
@@ -94,7 +94,7 @@ Auskultasi merupakan langkah penting pada pemeriksaan toraks anterior dan paru u
 | **Kepala ditinggikan** | Naikkan kepala meja pemeriksaan atau tempat tidur | Untuk pasien dengan kesulitan bernapas |
 | **Duduk condong ke depan** | Pasien duduk condong ke depan, lengan ditopang | Lebih disukai oleh pasien dengan PPOK berat |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Sesuaikan Posisi Saat Auskultasi:** Gunakan posisi terlentang (dengan lengan sedikit diangkat), naikkan kepala tempat tidur bila pasien sesak, atau posisikan duduk condong ke depan dengan lengan ditopang bila pasien PPOK berat merasa lebih nyaman!
 
 ---

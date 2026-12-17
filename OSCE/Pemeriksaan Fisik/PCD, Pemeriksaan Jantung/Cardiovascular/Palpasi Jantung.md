@@ -10,7 +10,7 @@ legacy_title: "PCD2, Cardiac Examination Palpation"
 > - Begin with general palpation of the chest wall
 > - For women, gently lift the breast or ask the patient to do so, keeping the right chest draped
 >
-> ![Screenshot 2024-09-25 at 17.36.48.png](/images/notion/bcba4e9e_Screenshot_2024-09-25_at_17.36.48.png)
+> 
 >
 > Palpate in the following areas:
 >

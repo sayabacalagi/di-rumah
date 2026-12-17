@@ -1,3 +1,9 @@
+---
+title: "Menyesuaikan Lingkungan"
+tags:
+  - osce
+---
+
 # Menyesuaikan Lingkungan
 
 > ### Kenyamanan dan Posisi Pasien

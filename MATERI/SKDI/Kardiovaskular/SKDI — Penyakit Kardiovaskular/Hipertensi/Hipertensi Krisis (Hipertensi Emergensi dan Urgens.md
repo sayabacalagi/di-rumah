@@ -42,11 +42,11 @@ legacy_title: "Hipertensi Krisis (Hipertensi Emergensi dan Urgens"
 >
 > Dalam 3 minggu terakhir, pasien mengalami sesak napas progresif saat beraktivitas dan edema kaki sedang; akhirnya dia datang ke IGD setempat dalam keadaan edema paru.
 >
-> <aside>
+> 
 >
 > Pertanyaan: Apakah pasien ini mengalami urgensi hipertensi atau emergensi hipertensi?
 
-</aside>
+
 
 ## DEFINISI KRISIS HIPERTENSI
 

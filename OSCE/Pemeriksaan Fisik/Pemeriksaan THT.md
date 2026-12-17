@@ -33,4 +33,4 @@ Evaluate soft palate and pharynx: Tonsils, uvula, anterior and posterior pillars
 
 Check salivary glands: Palpate submandibular and parotid glands using bimanual palpation. May find enlargement, tenderness, stones.
 
-![image.png](PE6,%20Ears,%20Nose,%20Throat%20(ENT)%20Examination/image.png)
+%20Examination/image.png)

@@ -1,3 +1,9 @@
+---
+title: "Antipiretik, Antiinflamasi & Analgesik"
+tags:
+  - osce
+---
+
 # Antipiretik, Antiinflamasi & Analgesik
 
 > 🐱

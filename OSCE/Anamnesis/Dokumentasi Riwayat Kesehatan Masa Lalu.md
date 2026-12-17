@@ -59,11 +59,11 @@ legacy_title: "AN4-1, Dokumentasi Riwayat Kesehatan Masa Lalu (PM"
 >
 > **Kejiwaan:** Tidak ada.
 >
-> <aside>
+> 
 >
 > **Catatan:** Gravida (G) mengacu pada jumlah kehamilan, sedangkan Paritas (P) menunjukkan jumlah persalinan (cukup bulan, prematur, keguguran, dan anak hidup).
 
-</aside>
+
 
 > ## Alergi
 >

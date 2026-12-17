@@ -16,7 +16,7 @@ tags:
   - boolean-operators
   - truncation
   - wildcard
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

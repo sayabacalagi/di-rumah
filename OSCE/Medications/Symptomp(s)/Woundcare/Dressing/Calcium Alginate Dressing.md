@@ -1,3 +1,9 @@
+---
+title: "Calcium Alginate Dressing"
+tags:
+  - osce
+---
+
 # Calcium Alginate Dressing
 
 +: Menyerap

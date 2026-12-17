@@ -1,3 +1,9 @@
+---
+title: "Folate Folic Acid (Vitamin B9)"
+tags:
+  - osce
+---
+
 # Folate/Folic Acid (Vitamin B9)
 
 AI summary: - The recommended daily dose for adults is 400 mcg, with higher doses for pregnancy and anemia.

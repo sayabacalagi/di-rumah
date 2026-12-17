@@ -18,7 +18,7 @@ legacy_title: "Pain atau Nyeri"
 >
 > Catatan: Prevalensi bervariasi berdasarkan etnis dan status sosial ekonomi.
 >
-> <aside>
+> 
 >
 > ### Komponen Penting dalam Penilaian Nyeri
 >
@@ -37,4 +37,4 @@ legacy_title: "Pain atau Nyeri"
 > |  | Dukungan sosial |
 > |  | Riwayat kejiwaan |
 
-</aside>
+

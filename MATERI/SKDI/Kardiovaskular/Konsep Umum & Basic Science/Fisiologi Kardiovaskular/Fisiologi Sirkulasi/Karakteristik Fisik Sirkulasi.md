@@ -32,11 +32,11 @@ Sistem sirkulasi dibagi menjadi dua bagian utama:
 >     - Jantung: 7%
 >     - Pembuluh darah pulmoner: 9%
 >
-> <aside>
+> 
 >
 > Catatan: Meskipun volume darahnya rendah, kapiler memainkan peran penting dalam difusi zat antara darah dan jaringan (dijelaskan secara rinci di Bab 16).
 
-</aside>
+
 
 ## Luas Penampang Pembuluh Darah
 

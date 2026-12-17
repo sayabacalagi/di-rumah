@@ -1,3 +1,9 @@
+---
+title: "Phenobarbital"
+tags:
+  - osce
+---
+
 # Phenobarbital
 
 Backlinks: Epilepsy & Seizure (https://app.notion.com/p/Epilepsy-Seizure-4e15eabf0b234cc6b9c483778f5fb37f?pvs=21) 

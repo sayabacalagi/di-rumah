@@ -1,3 +1,9 @@
+---
+title: "Ofloxacin"
+tags:
+  - osce
+---
+
 # Ofloxacin
 
 Created: February 11, 2025 3:25 AM

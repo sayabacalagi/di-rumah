@@ -14,7 +14,7 @@ tags:
   - gcs
   - glasgow-coma-scale
   - tingkat-kesadaran
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -46,7 +46,7 @@ Observasi dilakukan secara terus-menerus sejak pertemuan awal dengan pasien dan 
 | **Bicara** | Dengarkan dan catat pola bicara |
 | **Kesadaran** | Keadaan kesadaran, tingkat kesadaran |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Jangan Tunggu Meja Periksa:** Observasi pola bicara, ekspresi wajah, postur, bau, dan kerapian pasien sudah berjalan sejak pasien melangkah masuk atau memulai percakapan—bahkan sebelum alat ukur disentuh![^1]
 
 ---
@@ -83,7 +83,7 @@ Observasi dilakukan secara terus-menerus sejak pertemuan awal dengan pasien dan 
 | | 2 | Membuka terhadap nyeri |
 | | 1 | Tidak membuka |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Ambang Kritis GCS < 8:** Jika **GCS < 8**, pasien mungkin memerlukan jalan napas definitif karena penurunan refleks jalan napas—dan pada komponen verbal yang terintubasi, catat dengan notasi `1T` agar tidak disalahartikan sebagai bisu tanpa konteks selang endotrakeal![^1]
 
 ---

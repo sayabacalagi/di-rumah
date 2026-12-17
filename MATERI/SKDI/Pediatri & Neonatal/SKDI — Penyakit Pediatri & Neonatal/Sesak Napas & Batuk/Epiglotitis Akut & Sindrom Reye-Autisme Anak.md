@@ -15,5 +15,5 @@ quiz: "Epiglotitis Akut & Sindrom Reye-Autisme Anak — Pre-Postest"
 
 ## Referensi
 
-[^1]: AAP Red Book & UpToDate Clinical Guidance: Acute Epiglottitis & Reye Syndrome.
+[^1]: AAP Red Book & sumber rujukan klinis Clinical Guidance: Acute Epiglottitis & Reye Syndrome.
 [^2]: AAP Clinical Report: Identification, Evaluation, and Management of Children With Autism Spectrum Disorder (ASD).

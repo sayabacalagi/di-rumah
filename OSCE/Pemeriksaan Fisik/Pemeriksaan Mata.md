@@ -7,7 +7,7 @@ legacy_title: "PE5, Eyes Examination"
 
 > ## Inspeksi mata
 >
-> <aside>
+> 
 >
 > ### Pemeriksaan Mata
 >
@@ -30,12 +30,12 @@ legacy_title: "PE5, Eyes Examination"
 > - Iris: Nempel ke kornea anterior
 > - Inferior: Nempel ke lensa
 >
-> <aside>
+> 
 > **Contoh dokumentasi lengkap:**
 >
 > Cilia tidak menunjukkan tanda trichiasis. PS/PI, CTS/CTI, dan CB dalam keadaan tenang. Kornea jernih. COA sedang. Pupil bulat dengan reaksi cahaya normal. Iris tanpa kelainan sinechia. Lensa jernih.
 
-</aside>
+
 
 **Sclera and Conjunctiva**
 
@@ -55,7 +55,7 @@ legacy_title: "PE5, Eyes Examination"
 
 > **Contoh:** Konjungtiva anemis (mata tampak pucat). Gejala ini biasanya muncul setelah penurunan kadar Hb berlangsung selama lebih dari 2-3 bulan.
 
-![Screenshot 2024-10-20 at 16.37.48.png](/images/notion/98fb5fca_Screenshot_2024-10-20_at_16.37.48.png)
+
 
 > **Konjungtiva anemis (mata tampak pucat).** Gejala ini biasanya muncul setelah penurunan kadar Hb berlangsung selama lebih dari 2-3 bulan.
 
@@ -113,7 +113,7 @@ legacy_title: "PE5, Eyes Examination"
 > - Bentuk (normal: bulat, reguler)
 > - Kesimetrisan (normal: isokor)
 >
-> <aside>
+> 
 > Catatan Penting:
 >
 > - Pupil putih (leukokoria) bisa mengindikasikan kelainan mata segmen posterior
@@ -141,12 +141,12 @@ Pemeriksaan lanjutan untuk anisokoria:
 > - Pemeriksaan tekanan bola mata
 > - Terapi segera untuk mencegah kebutaan (*vision threatening*)
 >
-> <aside>
+> 
 > ⚠️ Penting: Kondisi ini memerlukan penanganan segera karena dapat berakibat kebutaan.
 
-</aside>
 
-</aside>
+
+
 
 > 🐈 **Pemeriksaan Refleks Cahaya (Swinging Light Test)**
 >
@@ -186,7 +186,7 @@ Pemeriksaan lanjutan untuk anisokoria:
 >
 > RAPD mengindikasikan adanya lesi asimetri atau unilateral pada jaras visual anterior.
 >
-> <aside>
+> 
 >
 > **—Pemeriksaan RAPD pada Anisokoria dan Kondisi Kritis**
 >
@@ -204,17 +204,17 @@ Pemeriksaan lanjutan untuk anisokoria:
 > | Kematian otak (*brain death*) | Midriasis total bilateral, respon cahaya negatif |
 > | Herniasi batang otak | Anisokoria (akibat penekanan saraf kranial III) |
 >
-> <aside>
+> 
 >
 > Catatan: Pemeriksaan pupil sangat penting dalam menilai kondisi neurologis kritis pasien.
 
-</aside>
 
-</aside>
+
+
 
 > 🐈 **Pemeriksaan Near Response**
 >
-> ![Screenshot 2024-09-24 at 19.00.41.png](/images/notion/6abcc2ea_Screenshot_2024-09-24_at_19.00.41.png)
+> 
 >
 > Prosedur pemeriksaan *near response*:
 >
@@ -238,7 +238,7 @@ Pemeriksaan lanjutan untuk anisokoria:
 > | Contoh defek | Gangguan pada nervus optikus |
 > | Hasil | Pupil tidak bereaksi terhadap cahaya, tetapi tetap memberikan refleks akomodasi |
 
-</aside>
+
 
 > ## **Penilaian Ketajaman Penglihatan**
 >
@@ -248,13 +248,13 @@ Pemeriksaan lanjutan untuk anisokoria:
 >
 > ### Alat dan Metode
 >
-> ![image.png](/images/notion/c14097bf_fdc497c8-6b77-4419-8999-3db739900599.png)
+> 
 >
-> ![LogMAR chart](/images/notion/353e2e61_image_1.png)
+> 
 >
 > LogMAR chart
 >
-> ![Snellen chart](/images/notion/08939d72_image_2.png)
+> 
 >
 > Snellen chart
 >
@@ -278,7 +278,7 @@ Pemeriksaan lanjutan untuk anisokoria:
 > - Jika salah lebih dari 2 huruf, catat baris sebelumnya (misalnya, 20/70 f+2)
 > - Tentukan apakah penglihatan diuji tanpa alat bantu (UA), dengan kacamata, atau dengan lubang stenopeik (PH)
 >
-> <aside>
+> 
 >
 > **Cara membaca: 20/200** 
 > Mampu melihat pada jarak 20 feet apa yang seharusnya terlihat pada jarak 200 feet
@@ -287,19 +287,19 @@ Pemeriksaan lanjutan untuk anisokoria:
 
 Jika pasien tidak dapat membaca baris teratas pada jarak 6 meter, lakukan langkah berikut:
 
-![Kurangi jarak menjadi 3 meter, kemudian 1 meter jika perlu → Penilaian menjadi 3/X](/images/notion/e27ff71f_Screenshot_2024-10-20_at_16.05.13.png)
+
 
 Kurangi jarak menjadi 3 meter, kemudian 1 meter jika perlu → Penilaian menjadi 3/X
 
-![Uji kemampuan menghitung jari (CF), 1 meter =1/60 ](/images/notion/41d7b4df_cf6e5d95-cd01-4043-8d9c-fac9dc30e961.png)
+
 
 Uji kemampuan menghitung jari (CF), 1 meter =1/60 
 
-![Periksa persepsi gerakan tangan (HM)](/images/notion/cd872a33_79c3e028-fc54-45e5-ab98-4e961d1d2308.png)
+
 
 Periksa persepsi gerakan tangan (HM)
 
-![Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)](/images/notion/c613a27f_4a9dca3e-a04b-47dc-8384-fc221a09c3d0.png)
+
 
 Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 
@@ -308,13 +308,13 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 - Penurunan ketajaman
 - Kesalahan refraksi
 - Ambliopia
-</aside>
+
 
 > ## **Penilaian Penglihatan Jarak Dekat**
 >
 > Gunakan kartu uji penglihatan jarak dekat untuk menilai penglihatan jarak dekat pasien. Pastikan pasien mengenakan kacamata baca jika biasa digunakan. Anda juga dapat menggunakan Jaeger chart untuk penilaian ini.
 >
-> ![image.png](/images/notion/4aa3c735_image_3.png)
+> 
 >
 > ### **Prosedur Penilaian**
 >
@@ -331,13 +331,13 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > | Ukuran Font | 8-point |
 > | Prosedur | Pasien membaca teks dengan satu mata tertutup, lalu ulangi untuk mata lainnya |
 >
-> <aside>
+> 
 >
 > ### **Contoh Teks untuk Dibaca**
 >
 > "Singa yang perkasa melompat dengan lincah melewati semak belukar"
 
-</aside>
+
 
 > ### **Penilaian Lapang Pandang**
 >
@@ -360,7 +360,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > | 8 | Ulangi proses untuk mata lain |
 > | 9 | Dokumentasikan temuan |
 >
-> ![Diagram Amsler ](/images/notion/6d7e8666_image_4.png)
+> 
 >
 > Diagram Amsler 
 >
@@ -390,7 +390,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 >
 > ### 3. Metode C
 >
-> ![Fingger Wiggle](/images/notion/d32a1442_74628f86-6e33-486d-b278-aa5f585b4eff.png)
+> 
 >
 > Fingger Wiggle
 >
@@ -404,16 +404,16 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 >
 > Untuk penilaian yang lebih akurat, perimetri otomatis seperti Humphrey Field Analyzer dapat digunakan.
 >
-> <aside>
+> 
 > **Contoh dokumentasi:** "Lapang pandang sentral normal pada kedua mata menggunakan tes Amsler grid (jika perlu/belum snellen). Lapang pandang perifer dengan metode konfrontasi menunjukkan penurunan ringan pada kuadran temporal atas mata kanan. Direkomendasikan perimetri otomatis untuk evaluasi lebih lanjut."
 
-</aside>
+
 
 > ## **Penilaian Penglihatan Warna (Lempeng Ishihara)**
 >
 > Lempeng Ishihara adalah alat untuk menilai penglihatan warna, terdiri dari lingkaran berwarna dengan titik-titik yang membentuk angka atau bentuk. Pola ini terlihat jelas bagi mereka dengan penglihatan warna normal, namun sulit atau tidak terlihat bagi mereka dengan cacat penglihatan warna merah-hijau.
 >
-> ![image.png](/images/notion/2340ad56_image_5.png)
+> 
 >
 > ### Prosedur Penggunaan
 >
@@ -427,12 +427,12 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > | Langkah 5 | Dokumentasikan hasil |
 > | Langkah 6 | Ulangi prosedur untuk mata lainnya |
 >
-> <aside>
+> 
 > **Catatan:** Jika pasien tidak dapat membaca lempeng uji, dokumentasikan hal tersebut.
 
 **Contoh dokumentasi:** "13/13 lempeng teridentifikasi dengan benar"
 
-</aside>
+
 
 > ## **Posisi dan Keselarasan Mata**
 >
@@ -440,7 +440,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > - Alat/Metode: Uji tutup, uji tutup bergantian, tes Hirschberg, tes Krimsky
 > - Temuan Potensial: Strabismus, foria, tropia, kelumpuhan saraf kranial
 >
-> <aside>
+> 
 >
 > ## Uji Refleks Cahaya Kornea (Tes Hirschberg & Tes Krimsky)
 >
@@ -451,7 +451,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > - Kelebihan: Membutuhkan kooperasi minimal dari pasien
 > - Kekurangan: Hasil pemeriksaan kurang akurat dibanding uji tutup
 >
-> ![Screenshot 2024-09-24 at 18.15.09.png](/images/notion/a5ac1264_Screenshot_2024-09-24_at_18.15.09.png)
+> 
 >
 > ### Jenis Pemeriksaan
 >
@@ -483,13 +483,13 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > - Mengatur kekuatan prisma hingga terdapat netralisasi atau sentrasi dari refleks cahaya
 > - Besar prisma yang digunakan untuk menetralisir adalah besaran dari deviasi bola mata
 >
-> ![Screenshot 2024-10-10 at 08.58.56.png](/images/notion/e5cc233a_Screenshot_2024-10-10_at_08.58.56.png)
+> 
 >
-> <aside>
+> 
 >
 > Perangkat Lunak dalam Tes Hirschberg
 
-</aside>
+
 
 > ## Uji Tutup (Cover Test)
 >
@@ -536,7 +536,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > | Gerakan ke luar | Esotropia |
 > | Gerakan ke dalam | Exotropia |
 >
-> ![Screenshot 2024-10-10 at 08.58.06.png](/images/notion/43f36c5d_Screenshot_2024-10-10_at_08.58.06.png)
+> 
 
 > ## Pemeriksaan Subjektif — Penilaian dari Pasien (Batang Maddox)
 >
@@ -566,14 +566,14 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > • Siklotropia: Garis tampak berotasi |
 > | Pengukuran | Derajat rotasi lensa untuk membuat garis paralel |
 >
-> <aside>
+> 
 > **Contoh:** Pada pemeriksaan Maddox Tunggal, jika pasien melihat garis merah di sebelah kanan cahaya, ini menunjukkan adanya deviasi mata ke arah esoforia atau esotropia.
 
-![Screenshot 2024-10-10 at 08.57.43.png](/images/notion/4041cedc_Screenshot_2024-10-10_at_08.57.43.png)
 
-</aside>
 
-</aside>
+
+
+
 
 > ## Menulis Hasil Pemeriksaan Fisik untuk Motilitas Okular
 >
@@ -655,7 +655,7 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > | Alat/Metode | Tonometri (Goldmann, non-kontak, iCare), tonopen |
 > | Temuan Potensial | Hipertensi okular, glaukoma, hipotoni |
 >
-> ![Screenshot 2024-10-20 at 17.40.44.png](/images/notion/5db30bc4_Screenshot_2024-10-20_at_17.40.44.png)
+> 
 
 > ### Pemeriksaan Funduskopi
 >
@@ -675,11 +675,11 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 > |  | Ablasio retina |
 > |  | Retinopati hipertensi |
 >
-> <aside>
+> 
 >
 > ## **Langkah-langkah Penggunaan Oftalmoskop**
 >
-> ![Screenshot 2024-09-24 at 19.02.58.png](/images/notion/6a1ba573_Screenshot_2024-09-24_at_19.02.58.png)
+> 
 >
 > ### 1. Persiapan
 >
@@ -715,4 +715,4 @@ Nilai persepsi cahaya (PL) atau tidak ada persepsi cahaya (NPL)
 >
 > Dengan latihan, Anda akan terbiasa menggunakan mata non-dominan Anda. Jika Anda rabun dekat dan telah melepas kacamata, sesuaikan roda fokus ke arah dioptri minus/merah untuk fokus pada struktur yang jauh.
 
-</aside>
+

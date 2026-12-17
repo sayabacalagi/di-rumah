@@ -1,3 +1,9 @@
+---
+title: "Ekstraksi Data - Catatan Lengkap (EBM)"
+tags:
+  - penelitian
+---
+
 # Ekstraksi data
 
 Ekstraksi data merupakan tahap kritis dalam penelitian sistematis. Untuk memastikan akurasi dan mengurangi bias, disarankan agar proses ini dilakukan oleh lebih dari satu orang. Khususnya untuk informasi yang memerlukan interpretasi subjektif atau krusial untuk hasil penelitian, ekstraksi harus dilakukan secara independen oleh minimal dua peneliti.

@@ -1,3 +1,9 @@
+---
+title: "Dermatix Wound Care 20g"
+tags:
+  - osce
+---
+
 # Dermatix Wound Care 20g
 
 ### Komposisi Aktif

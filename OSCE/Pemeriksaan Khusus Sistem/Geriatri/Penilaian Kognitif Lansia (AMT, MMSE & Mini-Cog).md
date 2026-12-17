@@ -15,7 +15,7 @@ tags:
   - mmse
   - mini-cog
   - clock-drawing-test
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -54,7 +54,7 @@ Penilaian fungsi kognitif pada lansia dalam praktik klinis maupun OSCE mencakup 
 | **11. Menggambar** | 1 poin | Salin gambar (contoh: dua segi lima yang berpotongan) |
 | **Total Skor Maksimal** | **30 poin** | Evaluasi fungsi kognitif lebih menyeluruh |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Batas Kognitif Cepat:** Pada **AMT**, skor `<= 6` mengarah pada gangguan kognitif, sedangkan **MMSE** menilai fungsi kognitif lebih menyeluruh hingga total maksimal **30 poin**!
 
 ---
@@ -73,7 +73,7 @@ Penilaian fungsi kognitif pada lansia dalam praktik klinis maupun OSCE mencakup 
 | **Clock Draw** | `0` atau `2` poin | `2` poin = jam normal (semua angka berurutan dan di posisi tepat, 12/3/6/9 di posisi jangkar, tanpa angka hilang/ganda, jarum menunjuk ke 11 dan 2; panjang jarum tidak dinilai); `0` poin = tidak mampu atau menolak menggambar jam |
 | **Total Skor** | `0-5` poin | *Word Recall* + *Clock Draw*; titik potong `< 3` tervalidasi untuk skrining demensia dan `< 4` direkomendasikan bila ingin sensitivitas lebih tinggi |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Skor Mini-Cog:** *Clock Draw* bernilai **0 atau 2** (jarum di **10 lewat 11**), *Word Recall* **0-3**, total **0-5**, dengan titik potong `< 3` untuk skrining demensia dan `< 4` untuk sensitivitas lebih tinggi!
 
 ---

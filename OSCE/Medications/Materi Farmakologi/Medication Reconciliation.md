@@ -1,3 +1,9 @@
+---
+title: "Medication Reconciliation"
+tags:
+  - osce
+---
+
 # Medication Reconciliation
 
 AI summary: - Medication reconciliation ensures accurate medication prescriptions, dosages, and timing to minimize errors and enhance patient safety.

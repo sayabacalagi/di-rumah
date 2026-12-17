@@ -85,10 +85,10 @@ Poor performance may indicate:
 - Parietal lobe damage
 - Intellectual disability
 
-![Screenshot 2024-09-24 at 10.56.34.png](/images/notion/7edbf7ee_Screenshot_2024-09-24_at_10.56.34.png)
 
-![Screenshot 2024-09-24 at 10.56.52.png](/images/notion/e23cf349_Screenshot_2024-09-24_at_10.56.52.png)
 
-![Screenshot 2024-09-24 at 10.57.08.png](/images/notion/58ace993_Screenshot_2024-09-24_at_10.57.08.png)
 
-![Screenshot 2024-09-24 at 10.57.31.png](/images/notion/5998ee0a_Screenshot_2024-09-24_at_10.57.31.png)
+
+
+
+

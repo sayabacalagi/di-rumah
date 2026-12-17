@@ -1,3 +1,9 @@
+---
+title: "Interpretasi Foto Rontgen Dada"
+tags:
+  - osce
+---
+
 # Interpretasi Foto Rontgen Dada
 
 ![image.png](/images/notion/cae4157b_image.png)
@@ -46,12 +52,12 @@ Gunakan pendekatan **ABCDE** untuk interpretasi terstruktur:
 >
 > Periksa trakea untuk melihat adanya **deviasi**:
 >
-> <aside>
+> 
 > **Posisi Normal Trakea:**
 >
 > - Berada di tengah atau sedikit berdeviasi ke kanan
 >
-> ![image.png](/images/notion/6fac9267_image_1.png)
+> 
 
 Jika trakea terlihat berdeviasi signifikan:
 
@@ -70,13 +76,13 @@ Jika trakea terlihat berdeviasi signifikan:
 >
 > Deviasi trakea yang tampak bisa disebabkan oleh rotasi posisi pasien saat foto. Selalu periksa posisi klavikula untuk memastikan tidak ada rotasi.
 
-</aside>
+
 
 > # **Hilus**
 >
 > Hilus terdiri dari pembuluh darah paru utama dan bronkus mayor.
 >
-> <aside>
+> 
 > **Anatomi Dasar Hilus**
 >
 > - Setiap hilus mengandung kelenjar getah bening (tidak terlihat pada orang sehat)
@@ -95,15 +101,15 @@ Jika trakea terlihat berdeviasi signifikan:
 | Pembesaran Unilateral/Asimetris | Keganasan | Pembesaran hilus tidak sama besar |
 | Perubahan Posisi | Dorongan atau tarikan | - Massa jaringan lunak yang membesar
 - Kolaps lobus |
-</aside>
+
 
 > ## **Karina dan Bronkus**
 >
 > Karina adalah tulang rawan yang terletak di titik percabangan **trakea** menjadi **bronkus utama kiri** dan **kanan**.
 >
-> ![image.png](/images/notion/c8fb1778_image_2.png)
+> 
 >
-> <aside>
+> 
 > **Identifikasi pada Foto Rontgen**
 >
 > - Percabangan harus terlihat jelas pada foto yang terpapar dengan baik
@@ -120,7 +126,7 @@ Jika trakea terlihat berdeviasi signifikan:
 
 Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus utama menjadi bronkus yang lebih kecil.
 
-</aside>
+
 
 ![image.png](/images/notion/cae4157b_image.png)
 
@@ -130,7 +136,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 >
 > **Periksa** area **paru-paru** untuk menemukan **kelainan**:
 >
-> ![Screenshot 2025-01-15 at 18.52.45.png](/images/notion/1e41c3c5_Screenshot_2025-01-15_at_18.52.45.png)
+> 
 >
 > ### Pembagian Zona Paru
 >
@@ -155,20 +161,20 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 >     - Peningkatan bayangan bisa menandakan patologi
 >     - Contoh: konsolidasi atau lesi ganas
 >
-> <aside>
+> 
 > **Penting!**
 >
 > Hilangnya markings paru completely harus dicurigai sebagai pneumotoraks
 
-</aside>
+
 
 > ## **Pleura**
 >
 > Periksa pleura untuk menemukan kelainan:
 >
-> ![Screenshot 2025-01-15 at 18.49.43.png](/images/notion/c971b574_5fa3cf96-8962-4405-bedc-6f10250c1d31.png)
+> 
 >
-> <aside>
+> 
 > **Karakteristik Normal**
 >
 > - Pleura biasanya tidak terlihat pada orang sehat
@@ -189,7 +195,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 >
 > **PENTING:** Jika dicurigai tension pneumotoraks (sesak nafas dan deviasi trakea), lakukan intervensi segera tanpa menunggu hasil foto karena dapat berakibat fatal jika tidak ditangani.
 
-</aside>
+
 
 # **Cardiac**
 
@@ -221,7 +227,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 > | Batas Kanan | Sebagian besar dibentuk oleh atrium kanan |
 > | Batas Kiri | Sebagian besar dibentuk oleh ventrikel kiri |
 >
-> <aside>
+> 
 >
 > **Perhatian:** Batas jantung dapat menjadi sulit dibedakan dari area paru karena beberapa kondisi patologis yang meningkatkan opasitas jaringan paru:
 
@@ -229,15 +235,15 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
     - Batas kanan jantung kurang jelas: Biasanya terkait dengan konsolidasi lobus tengah kanan
     - Batas kiri jantung kurang jelas: Biasanya terkait dengan konsolidasi lingula
     
-    ![image.png](/images/notion/79517636_image_3.png)
     
-</aside>
+    
+
 
 # **Diaphragm**
 
 > # **Sudut Kostofrenikus**
 >
-> ![image.png](/images/notion/6bcaf92c_image_4.png)
+> 
 >
 > Sudut kostofrenikus terbentuk dari pertemuan antara **kubah diafragma** dan **dinding dada lateral**.
 >
@@ -252,7 +258,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 > - Hilangnya sudut lancip
 > (contoh: penyakit paru obstruktif kronik) |
 
-> ![image.png](/images/notion/3a24dbeb_7fe32839-52ae-45d9-bcd2-007684bdc182.png)
+> 
 >
 > Pada individu sehat, **hemidiafragma kanan** biasanya terletak **lebih tinggi dari kiri** (karena adanya hati). Lambung berada di bawah hemidiafragma kiri dan dapat diidentifikasi dari gelembung udara lambung.
 >
@@ -263,7 +269,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 > | Normal | Diafragma tidak dapat dibedakan dari hati yang berada di bawahnya pada foto toraks posisi tegak |
 > | Udara Bebas | Terlihat pemisahan antara diafragma dan hati akibat akumulasi udara (sering karena perforasi usus) |
 >
-> <aside>
+> 
 > **Peringatan!**
 >
 > - Jika menemukan udara bebas di bawah diafragma:
@@ -279,14 +285,14 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 >     - Dinding usus dan diafragma sulit dibedakan karena posisinya yang berdekatan
 >     - Dapat terlihat seperti udara bebas di bawah diafragma
 >
-> <aside>
+> 
 > **Catatan Penting:**
 >
 > Sebagai dokter muda, SELALU diskusikan dengan senior jika menemukan gambaran yang mencurigakan adanya udara bebas.
 
-</aside>
 
-</aside>
+
+
 
 # **Everything else**
 
@@ -301,7 +307,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 > | Jaringan limfoid | Bagian dari sistem kekebalan tubuh |
 > | Ruang potensial | Area yang dapat terisi cairan/massa pada kondisi patologis |
 >
-> ![Screenshot 2025-01-15 at 19.14.52.png](/images/notion/9163ffe1_Screenshot_2025-01-15_at_19.14.52.png)
+> 
 >
 > Meskipun batas mediastinum tidak selalu jelas pada foto rontgen dada, ada beberapa struktur penting yang perlu dinilai:
 >
@@ -357,7 +363,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 > | Katup Jantung Buatan | Struktur berbentuk cincin di area jantung | Penggantian katup aorta |
 > | Alat Pacu Jantung | Bentuk oval/disk radioopak di bawah klavikula dengan kabel ke jantung | Permanent pacemaker |
 >
-> <aside>
+> 
 > **Poin Penting:**
 >
 > - Selang NG
@@ -373,7 +379,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 >     - Periksa posisi generator di area infraklavikular
 >     - Pastikan kabel tersambung dengan baik ke jantung
 
-</aside>
+
 
 # **Review areas**
 

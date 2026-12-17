@@ -15,7 +15,7 @@ tags:
   - pemeriksaan-dalam
   - ketuban-robek
   - prognosis-persalinan
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -41,7 +41,7 @@ Pemantauan dan tindakan selama **Kala I persalinan** (`[OBS.2]`) mencakup penila
 | **Cuci Tangan Pemeriksaan Dalam** | Tangan **1 menit**, lengan **0,5 menit** (bila >24 jam: tangan **1,5 menit**, lengan bawah **1 menit**) |
 | **Tes Ketuban Robek** | Nitrazin (sens. 90–97%, spes. 16–70%); Fern (sens. 51–98%, spes. 70–88%); AmniSure® (sens. 98,9–100%, spes. 87,5–100%); Actim® PROM (sens. 95–99%, spes. 93–98%) |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Kontraksi Persalinan vs. Non-Persalinan:** Kontraksi persalinan intervalnya **teratur & memendek**, intensitas **bertambah**, serviks **mendatar/membuka**, dan **tidak hilang dengan sedatif**—sebaliknya kontraksi non-persalinan **hilang dengan sedatif** dan tidak membuka serviks!
 
 ---

@@ -79,7 +79,7 @@ legacy_title: "[CXR] Hilum, Hili"
 > - Tanda 1-2-3 merupakan temuan karakteristik
 > - Tidak semua kasus menunjukkan limfadenopati
 
-> ![Screenshot 2025-01-23 at 17.48.56.png](/images/notion/7d1da422_Screenshot_2025-01-23_at_17.48.56.png)
+> 
 >
 > Arteri pulmonalis kiri berjalan di atas bronkus utama kiri, sementara arteri pulmonalis kanan berjalan di depan bronkus utama kanan yang biasanya posisinya lebih rendah dari bronkus utama kiri.
 >

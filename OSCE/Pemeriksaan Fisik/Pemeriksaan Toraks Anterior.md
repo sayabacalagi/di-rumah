@@ -11,37 +11,37 @@ During inspection, observe the patient's chest shape and wall movement. Key area
 
 - **Deformities or asymmetry of the thorax**
 
-![Screenshot 2024-10-07 at 12.13.45.png](/images/notion/798c1bc5_5da0b547-39a6-40de-8915-e1cd117afa00.png)
+
 
 **Normal Adult**
 
 In a normal adult, the lateral diameter of the thorax exceeds its anteroposterior (AP) diameter. The ratio of AP to lateral diameter typically ranges from 0.7 to 0.9 and tends to increase with age.
 
-![Screenshot 2024-10-07 at 12.14.04.png](/images/notion/ffeade72_48f9fe14-742d-43f0-9e23-c4609aa48c16.png)
+
 
 **Barrel Chest**
 
 There is an increased anteroposterior (AP) diameter. This shape is normal during infancy and often accompanies aging and chronic obstructive pulmonary disease (COPD).
 
-![Screenshot 2024-10-07 at 12.14.59.png](/images/notion/3e65f075_47a4f578-2000-4175-b46b-8550b42817a2.png)
+
 
 **Traumatic Flail Chest**
 
 Multiple rib fractures can cause paradoxical movements of the thorax. During inspiration, as the diaphragm descends and decreases intrathoracic pressure, the injured area caves inward. Conversely, during expiration, it moves outward.
 
-![Screenshot 2024-10-07 at 12.15.15.png](/images/notion/301197a2_996b73df-45f3-4981-9d9c-0f2e18635034.png)
+
 
 **Funnel Chest (*Pectus Excavatum*)**
 
 Note the depression in the lower portion of the sternum. This compression of the heart and great vessels may cause murmurs.
 
-![Screenshot 2024-10-07 at 12.19.36.png](/images/notion/b3e36250_a278f05a-9bf3-4e71-8425-8068521f666c.png)
+
 
 **Pigeon Chest (*Pectus Carinatum*)**
 
 The sternum protrudes forward, increasing the anteroposterior (AP) diameter. The costal cartilages adjacent to the protruding sternum are depressed.
 
-![Screenshot 2024-10-07 at 12.19.51.png](/images/notion/920b1556_106e1128-f801-4c8d-bf8e-59a528415564.png)
+
 
 **Thoracic Kyphoscoliosis**
 
@@ -67,7 +67,7 @@ Palpate the anterior chest wall using the following techniques:
 | Identify tender areas | Gently press on pectoral muscles and costal cartilages | May suggest localized musculoskeletal origin of chest pain |
 | Assess skin changes | Look for bruising, sinus tracts, or other abnormalities | Identify potential underlying conditions |
 
-![Screenshot 2025-02-16 at 02.13.39.png](/images/notion/2911c63b_Screenshot_2025-02-16_at_02.13.39.png)
+
 
 *Note:* Fremitus is usually decreased or absent over the precordium. When examining a woman, gently displace the breasts as necessary.
 
@@ -77,9 +77,9 @@ PCD2, Cardiac Examination: Palpation
 
 Ictus Cordis/Apical Impulse/Point of Maximal Impulse (PMI) 
 
-![Screenshot 2024-09-25 at 17.45.04.png](/images/notion/15bf1fcb_Screenshot_2024-09-25_at_17.45.04.png)
 
-![Screenshot 2024-09-25 at 18.00.35.png](/images/notion/9ce4337a_Screenshot_2024-09-25_at_18.00.35.png)
+
+
 
 *Example:* Tender pectoral muscles or costal cartilages suggest, but do not prove, that chest pain has a localized musculoskeletal origin.
 
@@ -102,7 +102,7 @@ dull padat
 | 5. Right Inframammary | Percuss at the 6th intercostal space, right midclavicular line | Assess right lower lobe |
 | 6. Left Inframammary | Percuss at the 6th intercostal space, left midclavicular line | Evaluate left lower lobe |
 
-![Screenshot 2024-09-24 at 21.48.40.png](/images/notion/d6d9b5d7_Screenshot_2024-09-24_at_21.48.40.png)
+
 
 batas paru hepar - tahan nafas perkusi
 
@@ -154,7 +154,7 @@ Auskultasi adalah langkah penting dalam pemeriksaan toraks anterior dan paru-par
     | Tricuspid | Linea sternalis kiri bawah |
     | Mitral | Apeks jantung |
     
-    ![Screenshot 2025-02-16 at 02.16.43.png](/images/notion/ba16d30a_Screenshot_2025-02-16_at_02.16.43.png)
+    
     
 
 | Jenis Suara | Deskripsi | Lokasi |

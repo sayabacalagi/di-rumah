@@ -14,7 +14,7 @@ tags:
   - genitalia-dan-rektum-pria
   - posisi-sims
   - pe14-a
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -41,7 +41,7 @@ Pemeriksaan genitalia dan rektum pada pria (`PE14-A`) mengikuti urutan sistemati
 > [!important] Catatan Penting
 > Jika pasien tidak dapat berdiri, lakukan pemeriksaan genitalia sebelum pemeriksaan rektal.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Urutan Tiga Langkah `PE14-A`:** Mulai dari area sakrokoksigeal & perianal, lanjut palpasi kanal anal, rektum, dan prostat, lalu periksa genitalia eksternal (penis, isi skrotum, hernia indirek)—dan dahulukan genitalia sebelum rektal jika pasien tidak dapat berdiri![^1]
 
 ---
@@ -51,7 +51,7 @@ Pemeriksaan genitalia dan rektum pada pria (`PE14-A`) mengikuti urutan sistemati
 * **Posisi utama:** **Berbaring miring ke kiri** (posisi Sims).
 * **Posisi alternatif:** Berdiri dan membungkuk ke depan.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Posisi Sims vs. Alternatif:** Posisi utama pemeriksaan rektal pada pria adalah berbaring miring ke kiri (posisi Sims), dengan posisi alternatif berdiri dan membungkuk ke depan![^1]
 
 ---

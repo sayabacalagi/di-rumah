@@ -1,3 +1,9 @@
+---
+title: "Pyridoxine (Vitamin B6)"
+tags:
+  - osce
+---
+
 # Pyridoxine (Vitamin B6)
 
 AI summary: - Pyridoxine, also known as Vitamin B6, is found in foods like legumes, vegetables, chicken, beef, eggs, bananas, wheat, and avocados.

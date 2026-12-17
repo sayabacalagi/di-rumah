@@ -15,7 +15,7 @@ tags:
   - perdarahan-postpartum
   - atonia-uteri
   - uterotonika
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -40,7 +40,7 @@ tags:
 | **Tanda Perdarahan** | Nadi cepat & kecil, pernapasan cepat, tensi turun, pucat, berkeringat dingin, gelisah, kesadaran berkurang (jika kontraksi baik, curigai perlukaan) |
 | **Uterotonika & Tamponade** | Oksitosin: `10–40 IU`/1000 mL kristaloid IV `125 mL/jam`; Methergine: `0,2 mg` IM tiap `2–4 jam` (KI hipertensi); Misoprostol: `800–1000 mcg` per rektal; balon tamponade hindari operasi pada **75%** kasus |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Kontraksi Baik vs. Lunak & Kontraindikasi Methergine:** Bila perdarahan terjadi dengan kontraksi rahim baik, curigai **perlukaan**; bila uterus lunak dan tidak responsif uterotonika, **balon tamponade** dapat menghindari operasi pada **75%** kasus, dan ingat **metilergometrin kontraindikasi pada hipertensi**!
 
 ---

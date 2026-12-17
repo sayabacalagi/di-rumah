@@ -57,7 +57,7 @@ legacy_title: "[CXR] Jantung & Pericardium"
 >     - Jangan salah mengartikan sebagai kelainan di lingula atau lobus tengah
 >     - Dapat memiliki berbagai variasi bentuk
 >
-> <aside>
+> 
 >
 > ![](https://radiologyassistant.nl/assets/chest-x-ray-basic-interpretation/a518e2d0a4a260_ct-incisura.jpg)
 >
@@ -69,7 +69,7 @@ legacy_title: "[CXR] Jantung & Pericardium"
 >
 > *Catatan: Perhatikan gambaran CT di atas sebagai contoh anatomis.*
 
-</aside>
+
 
 > ### Kalsifikasi Jantung
 >
@@ -207,7 +207,7 @@ legacy_title: "[CXR] Jantung & Pericardium"
 > - Pada foto toraks: Tampak gambaran pembesaran jantung
 >     - Namun pada pemeriksaan CT Scan: Terlihat jelas bahwa pembesaran tersebut disebabkan oleh efusi perikardium
 >
-> <aside>
+> 
 >
 > ![](https://radiologyassistant.nl/img/containers/main/chest-x-ray-basic-interpretation/a5140419e9b811_pericard-bleeding.jpg/6f8b085114848b897140354ec4f5a5b8.jpg)
 >
@@ -255,4 +255,4 @@ legacy_title: "[CXR] Jantung & Pericardium"
 > | Tujuan | Membantu mendeteksi perubahan yang terjadi setelah operasi |
 > | Contoh | Seperti pada gambar CT di atas yang menunjukkan efusi perikardium besar |
 
-</aside>
+

@@ -14,7 +14,7 @@ tags:
   - inspeksi-auskultasi-perkusi-palpasi
   - pekak-samping-dan-pekak-pindah
   - pe9
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -42,7 +42,7 @@ Pemeriksaan abdomen (`PE9`) pada OSCE memiliki urutan khas—inspeksi, auskultas
 
 ![image.png](PE9,%20Abdominal%20Examination/image.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Auskultasi Sebelum Perkusi & Palpasi:** Dengarkan bising usus pada regio abdomen dan catat karakteristik maupun *bruits* sebelum melakukan perkusi dan palpasi pada empat kuadran!
 
 ---
@@ -54,7 +54,7 @@ Pemeriksaan abdomen (`PE9`) pada OSCE memiliki urutan khas—inspeksi, auskultas
 * **Uji *"Pekak Samping dan Pekak Pindah"* (*Flank Dullness*):** Pasien berbaring miring, lalu perkusi dari aksila ke bawah menyusuri sisi/*flank*; adanya redup (*dullness*) di area dependen mengarah pada kemungkinan cairan bebas.
 * **Pemetaan Hepar (*Mapping Liver*):** Perhatikan batas dan pemetaan hepar sebagai bagian dari evaluasi perkusi abdomen.
 
-![image.png](PE9,%20Abdominal%20Examination/image%201.png)
+
 
 ### 2. Palpasi Dangkal (*Light Palpation*) vs. Palpasi Dalam (*Deep Palpation*)
 | Aspek | *Light Palpation* (Palpasi Dangkal) | *Deep Palpation* (Palpasi Dalam) |
@@ -62,9 +62,9 @@ Pemeriksaan abdomen (`PE9`) pada OSCE memiliki urutan khas—inspeksi, auskultas
 | **Teknik tangan** | Menggunakan satu tangan | Menggunakan dua tangan |
 | **Hal yang dinilai** | Massa, nyeri tekan, *guarding* | Tepi hepar, massa, nyeri tekan, pulsasi |
 
-![Screenshot 2025-02-16 at 02.20.52.png](PE9,%20Abdominal%20Examination/Screenshot_2025-02-16_at_02.20.52.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Satu Tangan vs. Dua Tangan:** Palpasi dangkal menggunakan **satu tangan** untuk mencari massa, nyeri tekan, dan *guarding*, sedangkan palpasi dalam menggunakan **dua tangan** untuk meraba tepi hepar, massa, nyeri tekan, dan pulsasi!
 
 ---

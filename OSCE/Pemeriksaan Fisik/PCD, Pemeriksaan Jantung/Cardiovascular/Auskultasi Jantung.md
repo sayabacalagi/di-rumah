@@ -14,7 +14,7 @@ Review six key areas (Figure 16-29), but remember:
 - Avoid using terms like "aortic area" as murmurs may be loudest elsewhere
 - These areas may not apply to patients with cardiac abnormalities or dextrocardia
 
-![Screenshot 2024-10-12 at 12.23.21.png](/images/notion/03083ee6_Screenshot_2024-10-12_at_12.23.21.png)
+
 
 ![image.png](/images/notion/d296c8a1_image.png)
 

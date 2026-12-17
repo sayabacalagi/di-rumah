@@ -15,7 +15,7 @@ tags:
   - tali-pusat
   - kaput-suksedaneum
   - mulase-sefal-hematom
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -40,7 +40,7 @@ Langkah teknis kelahiran bayi, penanganan tali pusat, serta evaluasi perubahan b
 | **Batas Anatomis** | **Melewati** batas tulang tengkorak | Penyesuaian antar-sutura (terlalu kuat berisiko perdarahan intrakranial) | **Tidak melampaui** batas tulang tengkorak |
 | **Durasi / Evolusi** | Hilang dalam **beberapa jam** | Menentukan kemungkinan persalinan spontan pada panggul sempit | Membutuhkan **beberapa minggu** untuk diabsorpsi |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Kaput vs. Sefal Hematom:** Kaput suksedaneum **melewati** batas tulang tengkorak dan hilang dalam **beberapa jam**, sedangkan sefal hematom **tidak melampaui** batas tulang tengkorak dan perlu **beberapa minggu** untuk diabsorpsi!
 
 ---

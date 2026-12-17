@@ -1,10 +1,16 @@
+---
+title: "ECG EKG Block"
+tags:
+  - osce
+---
+
 # ECG/EKG Block
 
 ## Blok AV Derajat 1 / First-Degree Heart Block
 
 > Contoh: Blok nodus AV menunjukkan interval PR yang memanjang
 >
-> ![Screenshot 2025-01-14 at 21.44.54.png](/images/notion/96b992ce_Screenshot_2025-01-14_at_21.44.54.png)
+> 
 
 > ### Penyebab:
 >
@@ -44,7 +50,7 @@
 
 > Kondisi ini lebih serius dibanding Mobitz I karena dapat berkembang menjadi blok jantung komplit.
 >
-> ![Screenshot 2025-01-14 at 21.52.32.png](/images/notion/f7bee3a0_Screenshot_2025-01-14_at_21.52.32.png)
+> 
 
 > ### Penyebab:
 >
@@ -85,13 +91,13 @@
 
 > Blok AV 2:1 dimana setiap gelombang P kedua terkonduksi; tidak dapat dikategorikan sebagai pola Mobitz tipe I atau II
 >
-> ![Screenshot 2025-01-14 at 21.48.08.png](/images/notion/bd66a330_Screenshot_2025-01-14_at_21.48.08.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: Kondisi ini disebabkan oleh nodus AV yang sakit dengan periode refrakter yang memanjang. Meskipun demikian, blok konduksi ini bersifat reversibel dan umumnya jinak.
 
-</aside>
+
 
 > ### Penyebab:
 >
@@ -114,7 +120,7 @@
 > | Rasio P:QRS | Bervariasi (2:1, 5:4, 4:3, dll) |
 > | Lebar QRS | Normal |
 >
-> <aside>
+> 
 > Perbedaan Utama Mobitz I dan II:
 >
 > | Karakteristik | Mobitz I (Wenckebach) | Mobitz II |
@@ -126,7 +132,7 @@
 > | Risiko Progresi | Jarang menjadi blok total | Sering menjadi blok total |
 > | Kebutuhan Pacu Jantung | Jarang diperlukan | Sering diperlukan |
 
-</aside>
+
 
 > ### Tatalaksana:
 >
@@ -183,7 +189,7 @@
 
 > LBBB terjadi ketika depolarisasi septal menjadi terbalik (dari kanan ke kiri, bukan kiri ke kanan seperti biasanya).
 >
-> ![Screenshot 2025-01-15 at 12.37.04.png](/images/notion/a723efd8_Screenshot_2025-01-15_at_12.37.04.png)
+> 
 
 > ### Penyebab:
 >
@@ -246,7 +252,7 @@
 
 > RBBB terjadi ketika aktivasi ventrikel kanan tertunda karena depolarisasi terpaksa menyeberang septum untuk mencapai ventrikel kiri.
 >
-> ![Screenshot 2025-01-14 at 21.41.16.png](/images/notion/e993a294_Screenshot_2025-01-14_at_21.41.16.png)
+> 
 
 > ### Penyebab:
 >
@@ -270,7 +276,7 @@
 
 > ### RBBB Inkomplit:
 >
-> ![Screenshot 2025-01-14 at 21.41.45.png](/images/notion/33c3dc12_Screenshot_2025-01-14_at_21.41.45.png)
+> 
 >
 > RBBB dianggap inkomplit bila terdapat pola RSR' di V1-V3 dengan QRS < 120 ms.
 >

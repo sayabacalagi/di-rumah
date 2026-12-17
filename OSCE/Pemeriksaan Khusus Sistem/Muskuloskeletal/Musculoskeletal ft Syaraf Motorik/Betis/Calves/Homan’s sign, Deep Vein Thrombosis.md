@@ -15,4 +15,4 @@ Mekanisme teknik ini dijelaskan sebagai berikut: dorsofleksi pergelangan kaki se
 
 [https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s](https://www.youtube.com/watch?v=2cp2DikKRwg&t=2s)
 
-![Screenshot 2025-09-13 at 12.54.21.png](/images/notion/b5d81e14_Screenshot_2025-09-13_at_12.54.21.png)
+

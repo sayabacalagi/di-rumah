@@ -13,7 +13,7 @@ tags:
   - pico
   - pico-diagnosis
   - pertanyaan-klinis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

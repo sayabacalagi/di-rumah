@@ -1,3 +1,9 @@
+---
+title: "Pendekatan kepada Pasien"
+tags:
+  - osce
+---
+
 # Pendekatan kepada Pasien
 
 > ### Interaksi Awal

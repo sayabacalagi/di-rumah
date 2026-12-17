@@ -1,3 +1,9 @@
+---
+title: "Chloroquine"
+tags:
+  - osce
+---
+
 # Chloroquine
 
 Created: August 28, 2024 9:15 AM

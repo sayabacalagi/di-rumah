@@ -1,3 +1,9 @@
+---
+title: "TB preventive treatment"
+tags:
+  - osce
+---
+
 # TB preventive treatment
 
 > 💡 TB infection, also known as latent TB infection (LTBI), is caused by the bacterium *Mycobacterium tuberculosis*. If left untreated, TB infection can progress into active TB disease, the contagious form that makes people sick and can be transmitted from one person to another.

@@ -1,14 +1,20 @@
+---
+title: "ECG EKG Hipertrofi"
+tags:
+  - osce
+---
+
 # ECG/EKG Hipertrofi
 
 ## Pembesaran/Hipertrofi Atrium Kiri (LAH, LAE)
 
-> ![Screenshot 2025-01-14 at 19.21.49.png](/images/notion/6c11e51b_Screenshot_2025-01-14_at_19.21.49.png)
+> 
 >
-> <aside>
+> 
 >
 > **Definisi:** Pembesaran ruang atrium kiri akibat tekanan atau volume berlebih yang dapat menyebabkan fibrilasi atrium.
 
-</aside>
+
 
 > ### Gambaran EKG
 >
@@ -21,11 +27,11 @@
 > - Komponen negatif terminal > 40 ms
 > - Kedalaman > 1 mm |
 >
-> ![Screenshot 2025-01-14 at 19.32.24.png](/images/notion/84ba90e7_Screenshot_2025-01-14_at_19.32.24.png)
+> 
 >
-> ![Screenshot 2025-01-14 at 19.32.13.png](/images/notion/871efac9_Screenshot_2025-01-14_at_19.32.13.png)
+> 
 >
-> ![Screenshot 2025-01-14 at 19.24.41.png](/images/notion/1ec4e773_Screenshot_2025-01-14_at_19.24.41.png)
+> 
 
 > ### Penyebab
 >
@@ -50,13 +56,13 @@
 
 ## Pembesaran/Hipertrofi Atrium Kanan (RAH, RAE)
 
-> ![Screenshot 2025-01-14 at 19.37.14.png](/images/notion/159e8367_Screenshot_2025-01-14_at_19.37.14.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: Pembesaran ruang atrium kanan yang dapat disebabkan oleh berbagai kondisi jantung dan paru.
 
-</aside>
+
 
 > ### Gambaran EKG
 >
@@ -67,7 +73,7 @@
 > | Lead II, III, aVF | Gelombang P > 2.5 mm |
 > | Lead V1 dan V2 | Gelombang P > 1.5 mm |
 >
-> ![Screenshot 2025-01-14 at 19.37.32.png](/images/notion/94ba52c1_Screenshot_2025-01-14_at_19.37.32.png)
+> 
 
 > ### Penyebab
 >
@@ -86,25 +92,25 @@
 
 > **Tambahan:**
 >
-> ![Screenshot 2025-01-14 at 19.44.44.png](/images/notion/6650c7de_Screenshot_2025-01-14_at_19.44.44.png)
+> 
 
 ## Hipertrofi Ventrikel Kiri (LVH & LVH Strain)
 
-> ![Screenshot 2025-01-14 at 15.50.16.png](/images/notion/1e0b0527_Screenshot_2025-01-14_at_15.50.16.png)
+> 
 >
-> <aside>
+> 
 >
 > Definisi: **Pembesaran ventrikel** kiri yang disebabkan oleh tekanan berlebih dalam ruang jantung.
 
 Jika ada "Strain" berarti:
 
-![IMG_6619.jpeg](/images/notion/7e151f54_IMG_6619.jpeg)
+
 
 | Tanda EKG | Makna Klinis |
 | --- | --- |
 | - Depresi segmen ST
 - Gelombang T terbalik | Menandakan **beban tekanan kronis pada ventrikel kiri** |
-</aside>
+
 
 > Tanda-tanda tambahan:
 >
@@ -113,7 +119,7 @@ Jika ada "Strain" berarti:
 > - Elevasi ST di lead prekordial kanan (V1-V3) yang berlawanan dengan gelombang S dalam
 > - Gelombang U yang menonjol sebanding dengan peningkatan amplitudo QRS
 >
-> ![Screenshot 2025-01-14 at 19.56.00.png](/images/notion/843d62d6_Screenshot_2025-01-14_at_19.56.00.png)
+> 
 
 > ### Penyebab
 >
@@ -149,15 +155,15 @@ Jika ada "Strain" berarti:
 
 ## Hipertrofi Ventrikel Kanan (RVH)
 
-> ![Screenshot 2025-01-14 at 19.44.19.png](/images/notion/bce96f0a_Screenshot_2025-01-14_at_19.44.19.png)
+> 
 >
-> <aside>
+> 
 >
 > **Definisi:** Pembesaran ventrikel kanan yang dapat disebabkan oleh berbagai kondisi jantung dan paru.
 >
 > Contoh kasus: Irama tidak teratur, gelombang P tidak terlihat, dan deviasi aksis kanan.
 
-</aside>
+
 
 > ### Kriteria Diagnosis EKG
 >

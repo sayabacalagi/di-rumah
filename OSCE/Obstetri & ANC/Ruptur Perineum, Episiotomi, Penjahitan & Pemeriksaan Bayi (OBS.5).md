@@ -15,7 +15,7 @@ tags:
   - episiotomi
   - penjahitan-luka
   - pemeriksaan-bayi
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -40,7 +40,7 @@ Selain manajemen perdarahan pascasalin, asuhan **Kala IV persalinan** (`[OBS.5]`
 | **Waktu Jahit & Episiotomi** | Jahit optimal **24 jam pertama** (bila `> 24 jam`, tunda hingga **3 bulan postpartum**); episiotomi saat kepala tampak **2–3 cm**; derajat 3: rektum *inverted* + **2–3 jahitan *chromic catgut*** pada sfingter ani |
 | **Kelainan Bawaan Bayi** | Kepala (anensefal, hidrosefal, mikrosefal), mulut/bibir (chelio/palatoschizis), perut (tumor/asites), pusat (omfalokel), kemaluan ((pseudo) hermafroditisme), anus (atresia ani), punggung (spina bifida), anggota tubuh (sindaktili, polidaktili) |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Batas 24 Jam & Derajat 3a/3b/3c:** Jahit ruptur perineum optimal dalam **24 jam pertama** (jika `> 24 jam`, tunda sampai **3 bulan postpartum**), dan hafalkan **3a** (`< 50%` sfingter ani eksterna), **3b** (`> 50%` eksterna), serta **3c** (hingga sfingter interna)!
 
 ---

@@ -14,7 +14,7 @@ tags:
   - pico-prognosis
   - cohort
   - pertanyaan-klinis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

@@ -13,7 +13,7 @@ tags:
   - kenyamanan-pasien
   - lingkungan-pemeriksaan
   - pendekatan-klinis
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -52,11 +52,11 @@ Akses terhadap tubuh pasien adalah hak istimewa klinis yang menuntut tanggung ja
 ### 3. Posisi dan Penutupan
 Posisi dan penutupan yang tepat sangat penting untuk kenyamanan pasien sekaligus efektivitas pemeriksaan (lihat panduan posisi pasien yang umum dan tips penutupan).[^1]
 
-![Screenshot 2025-02-16 at 00.54.12.png](Membuat%20Pasien%20Nyaman/Screenshot_2025-02-16_at_00.54.12.png)
 
-![Screenshot 2025-02-16 at 00.54.33.png](Membuat%20Pasien%20Nyaman/Screenshot_2025-02-16_at_00.54.33.png)
 
-![Screenshot 2024-09-23 at 12.27.03.png](Membuat%20Pasien%20Nyaman/Screenshot_2024-09-23_at_12.27.03.png)
+
+
+
 
 ---
 
@@ -69,7 +69,7 @@ Posisi dan penutupan yang tepat sangat penting untuk kenyamanan pasien sekaligus
 | **Pencahayaan** | Pastikan pencahayaan memadai; gunakan lampu atas, lampu samping tempat tidur, atau cahaya alami; gunakan senter kecil untuk pemeriksaan area tertentu secara fokus |
 | **Lingkungan yang Tenang** | Minimalkan gangguan untuk pertemuan yang sukses; sopan meminta pengurangan volume televisi di sekitar jika diperlukan; berterima kasih atas kerja sama pasien |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cek Ergonomi Sebelum Selesai:** Setelah memeriksa pasien di tempat tidur tinggi, biasakan menurunkannya kembali ke posisi aman (dan menaikkan pagar tempat tidur pada pasien rawat inap) sebelum melangkah ke pasien berikutnya agar tidak terjadi risiko jatuh.[^1]
 
 ---
@@ -95,7 +95,7 @@ Posisi dan penutupan yang tepat sangat penting untuk kenyamanan pasien sekaligus
 4. Sampaikan proses secara transparan agar pasien tidak salah sangka saat pemeriksaan berlangsung lebih lama.
 5. Kembali secara teratur ke prinsip empati, privasi, dan persetujuan pasien di setiap tahap.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Wajah Tetap Tenang Saat Menemukan Kelainan:** Ekspresi kaget, cemas, atau berbisik pelan saat memeriksa dapat memicu kepanikan pasien. Pertahankan ekspresi netral dan profesional, lalu diskusikan temuan serta kekhawatiran pasien bersama pengajar.[^1]
 
 ---

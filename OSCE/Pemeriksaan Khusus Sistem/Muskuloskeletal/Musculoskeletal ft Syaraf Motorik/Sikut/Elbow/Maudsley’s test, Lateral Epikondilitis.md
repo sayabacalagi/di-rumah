@@ -12,4 +12,4 @@ legacy_title: "Maudsley’s test, Lateral Epikondilitis"
 
 [https://youtu.be/BaxgmHT_2eQ](https://youtu.be/BaxgmHT_2eQ)
 
-![Screenshot 2025-09-14 at 17.10.31.png](/images/notion/a2bdad1b_Screenshot_2025-09-14_at_17.10.31.png)
+

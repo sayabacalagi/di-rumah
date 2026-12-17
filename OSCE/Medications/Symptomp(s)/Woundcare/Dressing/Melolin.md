@@ -1,3 +1,9 @@
+---
+title: "Melolin"
+tags:
+  - osce
+---
+
 # Melolin
 
 +: Menyerap, Mencegah luka menempel pada kasa

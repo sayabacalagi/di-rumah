@@ -1,3 +1,9 @@
+---
+title: "Arterial Blood Gas (ABG, AGD)"
+tags:
+  - osce
+---
+
 # Arterial Blood Gas (ABG, AGD)
 
 > Analisis Gas Darah (AGD) adalah alat diagnostik yang umum digunakan untuk mengevaluasi tekanan parsial gas dalam darah dan kandungan asam-basa. Pemahaman tentang analisis ini membantu tenaga medis dalam menginterpretasi gangguan pernapasan, sirkulasi, dan metabolisme.
@@ -36,7 +42,7 @@
 >     - Harus anaerob (tanpa paparan udara)
 >     - Menggunakan heparin liofilisasi sebagai antikoagulan
 >
-> <aside>
+> 
 >
 > ### Hal yang Perlu Diperhatikan
 >
@@ -44,7 +50,7 @@
 >     - Masih mengandung oksigen
 >     - Mempengaruhi akurasi pengukuran PO2
 
-</aside>
+
 
 > ### Efek Paparan Udara pada Sampel
 >
@@ -94,7 +100,7 @@
 > | Vena | Alternatif pengambilan sampel |
 > | Kapiler | Pilihan terakhir jika diperlukan |
 >
-> <aside>
+> 
 >
 > ### Perbedaan Nilai Gas Darah
 >
@@ -104,7 +110,7 @@
 > | PCO2 | 2-8 mmHg lebih tinggi di vena |
 > | pH | 0.02-0.05 unit lebih rendah di vena |
 
-</aside>
+
 
 > ### Pengukuran Asam-Basa
 >
@@ -166,7 +172,7 @@
 >
 > Diperlukan sebelum pengambilan AGD dari ekstremitas atas untuk memeriksa aliran kolateral yang adekuat. 
 >
-> <aside>
+> 
 >
 > Alternatif: gunakan pulse oximetry dan USG duplex.
 
@@ -185,7 +191,7 @@ Prosedur Tes Allen Modifikasi:
 3. Lepaskan tekanan pada arteri ulnaris, pertahankan tekanan pada arteri radialis
     - Dalam 10-15 detik, warna telapak tangan kembali normal = tes normal
     - Jika warna tidak kembali = tes abnormal, tidak aman untuk puncture arteri radialis
-</aside>
+
 
 ## Hasil, Pelaporan, dan Temuan Penting
 
@@ -264,8 +270,8 @@ Prosedur Tes Allen Modifikasi:
 >     - HCO3 masih dalam rentang normal (23 mEq/L)
 > - Oksigenasi normal (PaO2 138 mmHg)
 >
-> <aside>
+> 
 >
 > Penting: Dalam mengevaluasi status asam-basa pasien, perlu juga memperhatikan ketidakseimbangan elektrolit atau anion gap. Sebagai contoh, pada pasien dengan ketoasidosis diabetik, meskipun keton sudah dieliminasi dan anion gap sudah tertutup, asidosis metabolik bisa tetap ada karena hiperkloremia.
 
-</aside>
+

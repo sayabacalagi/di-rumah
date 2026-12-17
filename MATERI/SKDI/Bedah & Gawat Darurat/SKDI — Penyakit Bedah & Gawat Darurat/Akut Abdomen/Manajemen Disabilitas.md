@@ -101,10 +101,10 @@ legacy_title: "Manajemen Disabilitas"
 > > - Pemeriksaan tekanan bola mata
 > > - Terapi segera untuk mencegah kebutaan (*vision threatening*)
 > >
-> > <aside>
+> > 
 > > ⚠️ Penting: Kondisi ini memerlukan penanganan segera karena dapat berakibat kebutaan.
 
-</aside>
+
 
 > 🐈 **Pemeriksaan Refleks Cahaya (Swinging Light Test)**
 >
@@ -161,11 +161,11 @@ legacy_title: "Manajemen Disabilitas"
 > > | Kematian otak (*brain death*) | Midriasis total bilateral, respon cahaya negatif |
 > > | Herniasi batang otak | Anisokoria (akibat penekanan saraf kranial III) |
 > >
-> > <aside>
+> > 
 > >
 > > Catatan: Pemeriksaan pupil sangat penting dalam menilai kondisi neurologis kritis pasien.
 
-</aside>
+
 
 > 🐈 **Pemeriksaan Near Response**
 >

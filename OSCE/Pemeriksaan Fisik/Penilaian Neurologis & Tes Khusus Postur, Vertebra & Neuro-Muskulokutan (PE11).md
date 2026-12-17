@@ -14,7 +14,7 @@ tags:
   - penilaian-neurologis
   - tes-khusus-vertebra
   - pe11
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -38,7 +38,7 @@ Setelah inspeksi, palpasi, dan rentang gerak, pemeriksaan postur dan vertebra (`
 | **Kekuatan motorik** | Uji tahanan untuk kelompok otot utama | Kelemahan pada kelompok otot spesifik |
 | **Refleks tendon dalam** | Palu refleks pada tendon yang sesuai | Hiper- atau hiporefleksia |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Sensorik, Motorik & Refleks:** Nilai sentuhan ringan sepanjang dermatom, uji tahanan otot utama untuk kelemahan spesifik, serta refleks tendon dalam dengan palu refleks untuk mencatat hiper- atau hiporefleksia!
 
 ---
@@ -51,7 +51,7 @@ Setelah inspeksi, palpasi, dan rentang gerak, pemeriksaan postur dan vertebra (`
 | ***Slump Test*** | Fleksi posisi duduk disertai ekstensi tungkai | Reproduksi gejala |
 | ***FABER Test*** | Fleksi, abduksi, dan rotasi eksternal panggul | Nyeri sendi panggul atau sakroiliaka |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Tiga Tes Khusus Utama:** *Straight Leg Raise* (tungkai lurus saat terlentang; nyeri radikuler & sudut awitan), *Slump Test* (fleksi duduk + ekstensi tungkai; reproduksi gejala), dan *FABER Test* (fleksi, abduksi, rotasi eksternal panggul; nyeri panggul atau sakroiliaka)!
 
 ---

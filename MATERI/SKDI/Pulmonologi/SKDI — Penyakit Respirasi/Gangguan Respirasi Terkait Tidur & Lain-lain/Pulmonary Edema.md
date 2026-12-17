@@ -111,11 +111,11 @@ legacy_title: "Pulmonary Edema"
 >     - Terdengar saat inspirasi
 >     - Terjadi saat saluran napas kecil yang tertutup saat ekspirasi terbuka mendadak
 >
-> <aside>
+> 
 >
 > *Catatan: Temuan di atas merupakan contoh klasik dan dapat bervariasi pada setiap pasien*
 
-</aside>
+
 
 > ## Differential Diagnosis
 >

@@ -68,7 +68,7 @@ legacy_title: "PE3, Skin Examination"
 >
 > *Contoh: "Gatal sangat mengganggu, sulit tidur nyenyak"*
 >
-> <aside>
+> 
 >
 > ## **2.1** Status Dermatologikus
 >
@@ -79,7 +79,7 @@ legacy_title: "PE3, Skin Examination"
 > - **Generalisata**: Menyebar ke sebagian besar tubuh, masih ada bagian sehat, contohnya cacar air (varicella).
 > - **Universalis**: Tersebar pada seluruh atau hampir seluruh tubuh (>90%), contohnya eritroderma.
 >
-> ![Screenshot 2024-11-12 at 17.00.11.png](/images/notion/d3c0c654_Screenshot_2024-11-12_at_17.00.11.png)
+> 
 >
 > ### B. Distribusi Berdasarkan Karakteristik Khusus
 >
@@ -120,9 +120,9 @@ legacy_title: "PE3, Skin Examination"
 > - Teratur
 > - Tidak teratur
 >
-> ![Screenshot 2024-11-12 at 17.28.57.png](/images/notion/4e57883d_Screenshot_2024-11-12_at_17.28.57.png)
+> 
 >
-> ![Screenshot 2024-11-12 at 17.23.37.png](/images/notion/a57b6451_f9bb5b05-43d7-434c-bfac-f483669d2373.png)
+> 
 >
 > ### D. Susunan / Konfigurasi Lesi Kulit
 >
@@ -135,7 +135,7 @@ legacy_title: "PE3, Skin Examination"
 > - **Zosteriform:** Vesikel atau bula berkelompok sesuai dermatom
 > - **Serpiginosa:** Lesi menjalar ke satu arah, diikuti penyembuhan di bagian yang ditinggalkan
 >
-> ![Screenshot 2024-11-12 at 17.32.59.png](/images/notion/c782a873_Screenshot_2024-11-12_at_17.32.59.png)
+> 
 >
 > ### E. Karakteristik Lesi Kulit Lainnya
 >
@@ -144,14 +144,14 @@ legacy_title: "PE3, Skin Examination"
 > - **Tegas:** Batas lesi jelas terlihat
 > - **Tidak tegas:** Batas lesi sulit dibedakan dengan kulit normal
 >
-> ![Screenshot 2024-11-12 at 17.33.35.png](/images/notion/0b00ceaa_Screenshot_2024-11-12_at_17.33.35.png)
+> 
 >
 > ### Permukaan
 >
 > - **Timbul / tidak timbul**: Menunjukkan apakah lesi menonjol dari permukaan kulit atau rata dengan kulit
 > - **Rata / tidak rata**: Menggambarkan tekstur permukaan lesi apakah halus atau kasar
 >
-> ![Screenshot 2024-11-12 at 17.33.58.png](/images/notion/060e5e94_Screenshot_2024-11-12_at_17.33.58.png)
+> 
 >
 > **Sifat Lesi:**
 >
@@ -202,7 +202,7 @@ legacy_title: "PE3, Skin Examination"
 > - **Ukuran:** Bervariasi
 > - **Contoh:** Kista epidermoid
 >
-> ![Screenshot 2024-11-12 at 17.44.31.png](/images/notion/9236fd57_Screenshot_2024-11-12_at_17.44.31.png)
+> 
 >
 > ### **G. Efloresensi - UKK Sekunder & Khusus**
 >
@@ -248,9 +248,9 @@ legacy_title: "PE3, Skin Examination"
 > - Pelebaran pembuluh darah kapiler
 > - Menetap
 >
-> ![Screenshot 2024-11-12 at 17.53.02.png](/images/notion/3ed75e04_Screenshot_2024-11-12_at_17.53.02.png)
+> 
 
-</aside>
+
 
 > ## **3. Riwayat Penyakit Dahulu**
 >

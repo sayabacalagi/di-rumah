@@ -14,7 +14,7 @@ tags:
   - sfigmomanometer
   - manset-tkd
   - persiapan-pasien
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -72,7 +72,7 @@ Pengukuran tekanan darah (TKD) yang akurat bergantung pada persiapan pasien, kea
   * *Prosedural:* ketergantungan pada pengukuran tunggal dan variabilitas antar lengan.
   * *Terkait pengamat:* defisit pendengaran pengamat, kesalahan interpretasi suara Korotkoff (menggunakan fase IV alih-alih fase V yang menyebabkan peningkatan TDD), serta preferensi digit terminal untuk nol (pembulatan ke nol).[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Cek Kandung Kemih & Posisi Kaki Dulu!** Distensi kandung kemih dapat menaikkan TD hingga 27/22 mmHg, sedangkan kaki disilangkan, lengan tidak ditopang, atau berbicara saat diukur juga ikut mengerek angka—pastikan pasien sudah buang air, duduk bersandar, kaki rata di lantai, dan diam selama pengukuran![^1]
 
 ---
@@ -114,7 +114,7 @@ Pilih ukuran manset sesuai **lingkar lengan atas (LLA)** dengan prinsip dasar le
   * Lengan sangat kecil: pertimbangkan manset anak, *probe* Doppler, atau alat osilometrik.
   * **Hindari** lengan dengan fistula untuk dialisis atau limfedema akibat diseksi/radiasi kelenjar aksila.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Waspadai Lengan Fistula & Limfedema:** Jangan memasang manset TKD pada lengan yang memiliki fistula dialisis atau limfedema pasca-diseksi/radiasi aksila agar tidak mengganggu aliran darah/limfe maupun merusak akses vaskular![^1]
 
 ---

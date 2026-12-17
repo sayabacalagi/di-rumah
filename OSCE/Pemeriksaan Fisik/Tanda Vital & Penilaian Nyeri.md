@@ -15,7 +15,7 @@ tags:
   - laju-napas
   - suhu-tubuh
   - penilaian-nyeri
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -60,7 +60,7 @@ Tanda vital dan penilaian nyeri merupakan indikator fisiologis serta keluhan kli
   * **S2 (*dub*):** Penutupan katup aorta dan pulmonal (terdiri dari A2 dan P2); lebih menonjol di area pulmonal dan aorta serta paling jelas di **dasar jantung (ruang interkostal ke-2)**.
   * Detak jantung istirahat yang meningkat berkaitan dengan risiko penyakit kardiovaskular; perubahan intensitas atau waktu S1 dan S2 dapat menandakan kondisi patologis sehingga perlu dikorelasikan dengan data klinis dan evaluasi lanjutan bila abnormal.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Pakai 60 Detik Bila Ragu atau Ada Aritmia:** Menghitung 15 atau 10 detik praktis untuk skrining cepat atau triase, tetapi **60 detik** tetap standar emas akurasi—terutama bila irama tampak tidak teratur![^1]
 
 ---
@@ -99,9 +99,9 @@ Suhu inti tubuh sekitar **$37^\circ\text{C}$ ($98{,}6^\circ\text{F}$)** dan berf
 | **Hiperpireksia** | Peningkatan suhu ekstrem di atas **$41{,}1^\circ\text{C}$ ($106^\circ\text{F}$)** | Kedaruratan hipertermia berat yang perlu penanganan segera |
 | **Hipotermia** | Suhu abnormal rendah di bawah **$35^\circ\text{C}$ ($95^\circ\text{F}$)** secara rektal | Paparan dingin (penyebab utama), imobilitas/kelumpuhan, gangguan vasokonstriksi (sepsis, alkohol berlebih), kelaparan, hipotiroidisme, hipoglikemia; lansia rentan hipotermia dan cenderung tidak demam |
 
-![Screenshot 2025-02-16 at 01.56.43.png](Suhu%20Inti%20Tubuh/Screenshot_2025-02-16_at_01.56.43.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Arah Tarikan Daun Telinga Saat Suhu Timpani:** Pada **anak $\le 1$ tahun**, tarik daun telinga **lurus ke belakang**; pada **anak $> 1$ tahun dan dewasa**, tarik **ke atas dan belakang** agar kanal telinga lurus dan *probe* mengarah tepat ke membran timpani![^1]
 
 ---

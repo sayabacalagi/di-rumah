@@ -57,10 +57,10 @@ legacy_title: "Hyponatremia [↓Na, Sodium]"
 > - Status volume cairan
 > - Status neurologis
 >
-> <aside>
+> 
 > **PENTING:** Pasien dengan gejala neurologis memerlukan penanganan segera untuk mencegah kerusakan neurologis permanen.
 
-</aside>
+
 
 > ## Etiologi
 >
@@ -79,7 +79,7 @@ legacy_title: "Hyponatremia [↓Na, Sodium]"
 >     - Hipotiroid
 >     - Insufisiensi adrenal
 >
-> <aside>
+> 
 >
 > ### Penyebab Hiponatremia Berdasarkan Status Volume
 >
@@ -103,10 +103,10 @@ legacy_title: "Hyponatremia [↓Na, Sodium]"
 > • Iatrogenik
 > • Obat-obatan |
 >
-> <aside>
+> 
 > **Catatan:** Pada hiponatremia euvolemik, pelepasan vasopresin patologis non-osmotik dapat terjadi meskipun status volume normal.
 
-</aside>
+
 
 Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 
@@ -117,7 +117,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 | Penghambat Pengenceran Urin | Diuretik thiazide |
 | Penyebab Hiponatremia Langsung | Carbamazepine, Vincristine, Nikotin, Antipsikotik, Chlorpropamide, Cyclophosphamide, NSAID |
 | Obat Terlarang | MDMA (Ekstasi) |
-</aside>
+
 
 > ## Tatalaksana Hiponatremia
 >
@@ -135,7 +135,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > • Berikan NaCl 3% (15-30 mL/jam)
 > • Pertimbangkan desmopressin untuk mencegah koreksi terlalu cepat |
 >
-> <aside>
+> 
 >
 > ### 1. Hiponatremia Akut Simptomatik
 >
@@ -155,7 +155,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > • Diuretik loop |
 > | Euvolemik | Restriksi cairan < 1L/hari |
 
-</aside>
+
 
 > ### Tatalaksana Hiponatremia Berat dan Kronik
 >
@@ -181,7 +181,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > | Kontraindikasi | Gagal hati |
 > | Waktu Pemberian | Setelah terapi lini pertama gagal |
 >
-> <aside>
+> 
 > **Target Koreksi Natrium**
 >
 > - Maksimal 10-12 mEq/L dalam 24 jam pertama
@@ -198,7 +198,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > - Risiko tinggi ODS: kurang dari 8 mEq/L dalam 24 jam
 > - Risiko rata-rata ODS: kurang dari 10 mEq/L dalam 24 jam
 
-</aside>
+
 
 > ### Tatalaksana SIADH (Syndrome of Inappropriate Antidiuretic Hormone Secretion)
 >
@@ -242,7 +242,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 >
 > Contoh perhitungan sama seperti rumus di atas
 >
-> <aside>
+> 
 >
 > Penanganan hiponatremia bergantung pada beberapa faktor:
 >
@@ -251,7 +251,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > - Beratnya gejala
 > - Status volume
 
-</aside>
+
 
 > Koreksi natrium hanya dilakukan pada kondisi berikut:
 >
@@ -270,7 +270,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > - Ada tidaknya faktor risiko ODS (Osmotic Demyelination Syndrome)
 > - Kapasitas monitoring ketat elektrolit
 >
-> <aside>
+> 
 > **PERHATIAN:**
 >
 > Koreksi natrium yang terlalu cepat dapat menyebabkan komplikasi serius:
@@ -279,7 +279,7 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 > - Kerusakan neurologis permanen
 > - Kematian
 
-</aside>
+
 
 > ## Contoh
 >
@@ -302,11 +302,11 @@ Berikut adalah obat-obatan yang dapat menyebabkan **hiponatremia**:
 >     - Laju per jam: 6 ÷ 24 = 0,25 mEq/L/jam
 >     - Perhitungan: (1000 × 0,25) ÷ 13,0 = 19,2 mL/jam
 >
-> <aside>
+> 
 > **Rekomendasi Tatalaksana:**
 >
 > - Berikan NaCl 3% dengan kecepatan 19 mL/jam
 > - Lakukan pemantauan Na serum setiap 4-6 jam
 > - Sesuaikan kecepatan pemberian berdasarkan hasil Na serum terbaru
 
-</aside>
+

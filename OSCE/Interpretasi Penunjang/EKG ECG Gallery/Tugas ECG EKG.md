@@ -1,3 +1,9 @@
+---
+title: "Tugas ECG EKG"
+tags:
+  - osce
+---
+
 # Tugas ECG/EKG
 
 ### Paper 1
@@ -50,7 +56,7 @@
 
 ### Paper 2
 
-![image.png](/images/notion/6de6f2aa_image_1.png)
+
 
 - ST depresi di V2-V6
 - PR interval: 12ms
@@ -107,7 +113,7 @@
 
 ### Paper 3
 
-![image.png](/images/notion/2470a473_image_2.png)
+
 
 > **V2 dan V6:**
 >
@@ -175,7 +181,7 @@
 
 ### Paper 4
 
-![image.png](/images/notion/5899b6b3_image_3.png)
+
 
 - PR interval: 6ms
 
@@ -221,7 +227,7 @@
 
 ### Paper 5
 
-![image.png](/images/notion/47c36b51_image_4.png)
+
 
 > **V2 dan V6:**
 >

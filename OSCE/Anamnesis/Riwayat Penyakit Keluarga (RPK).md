@@ -14,7 +14,7 @@ tags:
   - family-history
   - genetik
   - rme
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -50,7 +50,7 @@ tags:
 | **Generasi Sejajar** | Saudara kandung | Kakak, Adik |
 | **Generasi di Bawah** | Anak dan cucu | Anak pertama, Cucu dari anak kedua |
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Usia Onset Sangat Menentukan:** Mencatat usia saat anggota keluarga didiagnosis atau meninggal (misalnya serangan jantung atau stroke di usia muda) jauh lebih bernilai klinis daripada sekadar menulis *"ada riwayat penyakit jantung di keluarga"*, karena membantu menilai tingkat risiko genetik pasien secara akurat.[^1]
 
 ---
@@ -73,7 +73,7 @@ Evaluasi riwayat keganasan pada keluarga inti maupun generasi di atasnya untuk m
 * **Kanker usus besar (*kolorektal*)**
 * **Kanker prostat**
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Saat stasiun OSCE, kaitkan pertanyaan RPK dengan **keluhan utama** pasien terlebih dahulu (misalnya tanyakan TBC serumah pada pasien batuk kronis, atau riwayat stroke/hipertensi pada pasien nyeri kepala), baru lengkapi kategori penyakit mayor dan empat kanker prioritas di atas.[^1]
 
 ---

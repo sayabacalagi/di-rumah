@@ -16,7 +16,7 @@ tags:
   - fica
   - kekerasan
   - aks
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -92,7 +92,7 @@ Apabila teridentifikasi adanya **pergumulan spiritual**, pasien dapat dirujuk ke
 * **Keahlian:** Terlatih khusus melayani pasien dari berbagai agama, spiritualitas, maupun tanpa afiliasi.
 * **Penilaian, Perencanaan & Intervensi:** Melakukan asesmen spiritual menyeluruh, menyusun rencana perawatan yang selaras dengan rencana dokter, serta memberikan intervensi sesuai kebutuhan spiritual pasien.[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > Jika pasien menjawab **"tidak religius"** saat ditanya huruf **F (*Faith*)**, jangan langsung menutup topik! Lanjutkan dengan pertanyaan terbuka *"Apa yang memberi makna dalam hidup Anda?"* karena sumber kekuatan pasien bisa berasal dari keluarga, alam, seni, atau nilai hidup pribadi.[^1]
 
 ---
@@ -126,7 +126,7 @@ Hubungan yang penuh tekanan, terlalu membebani, tegang, berkonflik, atau kasar/a
   2. Gunakan **alasan pemeriksaan fisik** untuk meminta pendamping/orang lain meninggalkan ruangan.
   3. **Jika pasien menolak, jangan memaksa situasi.**[^1]
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Keselamatan Pasien Nomor Satu:** Jangan pernah menanyakan pertanyaan skrining kekerasan di depan pasangan atau anggota keluarga yang dicurigai sebagai pelaku—hal ini justru dapat membahayakan pasien setelah keluar dari klinik.[^1]
 
 ---

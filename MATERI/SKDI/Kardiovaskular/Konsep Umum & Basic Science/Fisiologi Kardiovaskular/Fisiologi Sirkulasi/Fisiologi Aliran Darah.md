@@ -115,11 +115,11 @@ Kecepatan aliran darah maksimum di tengah pembuluh, menurun bertahap ke tepi
 > - ρ = Densitas darah
 > - η = Viskositas darah
 >
-> <aside>
+> 
 >
 > Catatan: η (viskositas) dalam poise. Viskositas darah normal ≈ 1/30 poise, densitas sedikit > 1.
 
-</aside>
+
 
 > ### Hubungan Bilangan Reynolds dengan Aliran Turbulen
 >
@@ -140,8 +140,8 @@ Kecepatan aliran darah maksimum di tengah pembuluh, menurun bertahap ke tepi
 > 3. Perubahan diameter mendadak
 > 4. Diameter besar
 >
-> <aside>
+> 
 >
 > Catatan: Pembuluh kecil jarang mengalami turbulensi (Bilangan Reynolds rendah).
 
-</aside>
+

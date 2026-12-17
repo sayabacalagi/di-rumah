@@ -16,7 +16,7 @@ tags:
   - telaah-kritis
   - cebm-oxford
   - grade
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION

@@ -47,7 +47,7 @@ legacy_title: "MODY (Maturity-Onset Diabetes of the Young)"
 >     - HbA1C dan glukosa plasma puasa
 >     - C-peptide (umumnya >0.6 mg/dL saat hiperglikemia)
 >
-> <aside>
+> 
 > **Catatan penting:** Tes genetik diperlukan untuk konfirmasi diagnosis MODY dan menentukan subtipenya
 
 ### Indikasi Tes Genetik
@@ -57,7 +57,7 @@ legacy_title: "MODY (Maturity-Onset Diabetes of the Young)"
 | Riwayat Keluarga | Diabetes onset usia 20-50 tahun |
 | Fenotipe | Berat badan normal, sensitivitas insulin baik |
 | Laboratorium | Autoantibodi negatif, C-peptide terdeteksi |
-</aside>
+
 
 > ## Penanganan
 >
@@ -74,7 +74,7 @@ legacy_title: "MODY (Maturity-Onset Diabetes of the Young)"
 > • Tidak responsif terhadap sulfonylurea
 > • Perlu monitoring fungsi ginjal ketat |
 >
-> <aside>
+> 
 > **Penanganan pada Usia Muda**
 >
 > - Obat yang disetujui:
@@ -90,7 +90,7 @@ legacy_title: "MODY (Maturity-Onset Diabetes of the Young)"
 >     - Jika >75 persentil: berikan insulin untuk mencegah makrosomia
 >     - Jika <75 persentil: tidak memerlukan insulin
 
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -216,8 +216,8 @@ legacy_title: "MODY (Maturity-Onset Diabetes of the Young)"
 > - Tes mikroalbumin urin
 > - Profil lipid
 >
-> <aside>
+> 
 >
 > **Catatan:** Pasien MODY umumnya memiliki berat badan normal, namun obesitas dapat terjadi bersamaan.
 
-</aside>
+

@@ -1,3 +1,9 @@
+---
+title: "Antireumatik Autoimmune"
+tags:
+  - osce
+---
+
 # Antireumatik/Autoimmune
 
 # 🙈 **Antimetabolite** (Folic acid analogue) + **Immunosuppressant**. + **DMARD**

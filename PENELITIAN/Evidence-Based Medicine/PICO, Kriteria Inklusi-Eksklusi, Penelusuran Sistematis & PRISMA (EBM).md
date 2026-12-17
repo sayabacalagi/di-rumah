@@ -15,7 +15,7 @@ tags:
   - systematic-searching
   - rayyan
   - prisma
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -40,7 +40,7 @@ tags:
 | **Seleksi Artikel & Rayyan** | Proses seleksi artikel dalam penyusunan *systematic review* | Rayyan.ai (`new.rayyan.ai`) |
 | **Diagram Flow PRISMA** | Cara mempergunakan dan membuat diagram PRISMA pada laporan EBCR | PRISMA Flow Diagram (`estech.shinyapps.io/prisma_flowdiagram`) & folder rujukan |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Urutan Tahap Awal EBM:** Susun **PICO** dan **kriteria inklusi-eksklusi** $\rightarrow$ jalankan ***systematic searching*** (PubMed & MeSH) $\rightarrow$ lakukan **seleksi artikel** (Rayyan) $\rightarrow$ dokumentasikan alur penelusuran dan seleksi ke dalam **diagram PRISMA**!
 
 ---

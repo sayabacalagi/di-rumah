@@ -1,3 +1,9 @@
+---
+title: "Antidiabetik"
+tags:
+  - osce
+---
+
 # Antidiabetik
 
 # **Pencernaan (Di Mulut dan Usus)**

@@ -126,10 +126,10 @@ legacy_title: "Hypertension (HTN, Arterial hypertension)"
 >     - Ankle-brachial index (jika ada gejala PAD)
 >     - Pencitraan (Doppler karotis, ekokardiografi, CT otak bila diperlukan)
 >
-> <aside>
+> 
 > **Catatan:** Pemeriksaan tekanan darah ambulatori 24 jam adalah metode paling akurat untuk diagnosis hipertensi dan membantu mengidentifikasi hipertensi terselubung serta efek jas putih.
 
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -219,7 +219,7 @@ legacy_title: "Hypertension (HTN, Arterial hypertension)"
 >     - Kombinasi obat berdasarkan komorbid dan faktor risiko
 >     - Beta blocker untuk kasus spesifik (post MI, gagal jantung)
 >
-> <aside>
+> 
 > Target Pengobatan:
 >
 > - Tekanan darah <140/90 mmHg untuk populasi umum
@@ -240,7 +240,7 @@ legacy_title: "Hypertension (HTN, Arterial hypertension)"
 > - Hipertensi sekunder yang dicurigai
 > - Komplikasi organ target yang berat
 
-</aside>
+
 
 > **Sematan:**
 >

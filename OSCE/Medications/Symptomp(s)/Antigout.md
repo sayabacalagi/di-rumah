@@ -1,3 +1,9 @@
+---
+title: "Antigout"
+tags:
+  - osce
+---
+
 # Antigout
 
 # 🌽 **Anti-gout + Anti-inflammatory agent**

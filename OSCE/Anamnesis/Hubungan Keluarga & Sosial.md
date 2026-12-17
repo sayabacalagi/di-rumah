@@ -58,7 +58,7 @@ legacy_title: "AN6-5, Hubungan Keluarga dan Sosial"
 > - Gunakan pertanyaan penjajakan diikuti pertanyaan langsung yang mendalam
 > - Berikan respon yang empatik, memvalidasi, dan tidak menghakimi
 >
-> <aside>
+> 
 >
 > ### Contoh Pertanyaan
 >
@@ -69,7 +69,7 @@ legacy_title: "AN6-5, Hubungan Keluarga dan Sosial"
 > - "Apakah ada seseorang yang Anda takuti?"
 > - "Pernahkah Anda dipukul, ditendang, ditinju, atau disakiti oleh seseorang yang Anda kenal?"
 
-</aside>
+
 
 > ## Tanda-tanda Kekerasan Fisik dan Seksual
 >

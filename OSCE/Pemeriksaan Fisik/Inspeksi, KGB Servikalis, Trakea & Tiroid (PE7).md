@@ -14,7 +14,7 @@ tags:
   - kgb-servikalis
   - trakea-dan-tiroid
   - pe7
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -37,11 +37,11 @@ Pemeriksaan leher (`PE7`) pada OSCE diawali dengan evaluasi menyeluruh terhadap 
 | **Inspeksi** | Amati leher dari semua sudut; perhatikan asimetri, massa, jaringan parut, perubahan kulit, pulsasi tampak, atau pembengkakan | Berdiri atau duduk; pencahayaan baik | Massa tampak, lesi kulit, jaringan parut operasi; catat pulsasi atau pembengkakan yang terlihat |
 | **Kelenjar Getah Bening Servikalis** | Palpasi secara sistematis seluruh kelompok KGB; nilai ukuran, konsistensi, mobilitas, dan nyeri tekan | Berdiri atau duduk; sarung tangan | Limfadenopati, nyeri tekan, fiksasi; periksa ukuran, konsistensi, mobilitas, dan nyeri tekan |
 
-![Screenshot 2024-09-24 at 17.52.57.png](PE7,%20Neck%20Examination/84b848e7-2038-411e-bb24-f6585a2625da.png)
 
-![Screenshot 2025-02-16 at 02.08.42.png](PE7,%20Neck%20Examination/Screenshot_2025-02-16_at_02.08.42.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Empat Kata Kunci Palpasi KGB Servikalis:** Selalu nilai **ukuran**, **konsistensi**, **mobilitas**, dan **nyeri tekan** (serta waspadai fiksasi atau limfadenopati) saat meraba seluruh kelompok KGB servikalis![^1]
 
 ---
@@ -53,13 +53,13 @@ Pemeriksaan leher (`PE7`) pada OSCE diawali dengan evaluasi menyeluruh terhadap 
 | **Trakea** | Palpasi posisi dan mobilitas; periksa posisi garis tengah serta adanya deviasi | Berdiri atau duduk; tidak ada alat khusus | Deviasi trakea, penurunan mobilitas; periksa posisi dan mobilitas |
 | **Kelenjar Tiroid** | Inspeksi, palpasi dari depan dan belakang, serta amati saat menelan; nilai ukuran, simetri, nodul, dan konsistensi | Duduk untuk palpasi posterior; segelas air, sarung tangan | *Goiter*, nodul, nyeri tekan, asimetri; periksa ukuran, simetri, nodul, konsistensi, dan gerakan saat menelan |
 
-![Screenshot 2024-09-24 at 18.00.47.png](PE7,%20Neck%20Examination/Screenshot_2024-09-24_at_18.00.47.png)
 
-![Screenshot 2025-02-16 at 02.10.46.png](PE7,%20Neck%20Examination/Screenshot_2025-02-16_at_02.10.46.png)
 
-![Screenshot 2024-09-24 at 18.01.43.png](PE7,%20Neck%20Examination/06648da3-5ebb-4cd1-a1bf-eec98aaefa83.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Minta Pasien Menelan Saat Memeriksa Tiroid:** Siapkan segelas air saat pasien duduk untuk palpasi tiroid dari depan maupun belakang, lalu amati pergerakannya saat menelan serta cek posisi garis tengah trakea![^1]
 
 ---

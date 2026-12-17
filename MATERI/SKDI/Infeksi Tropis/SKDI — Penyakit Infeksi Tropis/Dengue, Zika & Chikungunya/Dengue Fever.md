@@ -46,11 +46,11 @@ legacy_title: "Dengue Fever"
 > - Serologi untuk melihat peningkatan immunoglobulin
 > - Kultur, deteksi antigen, atau tes serologis untuk konfirmasi diagnosis
 >
-> <aside>
+> 
 >
 > Catatan penting: Pada pasien hamil dengan dengue perlu evaluasi hati-hati karena gejalanya dapat menyerupai preeklamsia.
 
-</aside>
+
 
 > ## Penanganan
 >
@@ -90,11 +90,11 @@ legacy_title: "Dengue Fever"
 >     - Jika trombosit <20.000/μL
 >     - Ada risiko perdarahan tinggi
 >
-> <aside>
+> 
 >
 > Penting: Hindari pemberian aspirin, NSAID, dan antikoagulan. Tidak ada antivirus yang direkomendasikan. Belum ada tes laboratorium yang dapat memprediksi progresivitas penyakit dengan akurat.
 
-</aside>
+
 
 > ## AnamPemFis
 >
@@ -223,7 +223,7 @@ legacy_title: "Dengue Fever"
 > - Muntah persisten
 > - Tekanan darah menyempit atau tidak terukur
 >
-> <aside>
+> 
 >
 > Demam berdarah memiliki 3 tingkat keparahan utama:
 >
@@ -254,10 +254,10 @@ legacy_title: "Dengue Fever"
 > - Gangguan organ
 > - Syok
 >
-> <aside>
+> 
 >
 > Catatan: DBD merupakan manifestasi yang lebih parah dari demam dengue biasa, sementara SSD adalah komplikasi paling mengancam jiwa dari DBD.
 
-</aside>
 
-</aside>
+
+

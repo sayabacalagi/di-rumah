@@ -21,6 +21,6 @@ Interpretasi hasil:
     - 2: laksitas sedang
     - 3: laksitas berat
 
-![Screenshot 2025-09-13 at 10.59.39.png](/images/notion/2723b67c_Screenshot_2025-09-13_at_10.59.39.png)
+
 
 [https://www.youtube.com/watch?v=Z4rvAT3a7OY](https://www.youtube.com/watch?v=Z4rvAT3a7OY)

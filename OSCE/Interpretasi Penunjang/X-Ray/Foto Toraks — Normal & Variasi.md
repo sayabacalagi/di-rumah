@@ -40,7 +40,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 > ### **Vena Azigos Lobe**
 >
-> ![image.png](/images/notion/1b9ffe0d_image_1.png)
+> 
 >
 > Vena azigos lobe adalah varian normal yang umum ditemukan pada foto toraks.
 >
@@ -58,7 +58,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 > ### **Pectus Excavatum**
 >
-> ![image.png](/images/notion/d041ae89_image_2.png)
+> 
 >
 > Pectus excavatum adalah kelainan bawaan pada tulang rusuk dan sternum yang menyebabkan dinding dada anterior tampak cekung.
 >
@@ -68,18 +68,18 @@ legacy_title: "[CXR] Normal dan Variasi"
 > | Tanda Radiologis | Menghasilkan silhouette sign yang dapat menyerupai konsolidasi atau atelektasis lobus tengah kanan |
 > | Pemeriksaan Tambahan | Foto toraks lateral sangat membantu dalam kasus ini |
 >
-> <aside>
+> 
 >
 > Contoh kasus:
 >
 > - Pasien dengan pectus excavatum menunjukkan batas jantung kanan yang tidak jelas pada foto toraks PA
 > - Foto lateral membantu membedakan dari kondisi patologis lobus tengah
 
-</aside>
+
 
 > ### **Resesus Azigo-esofageal**
 >
-> ![image.png](/images/notion/c6dc272a_image_3.png)
+> 
 >
 > Resesus azigo-esofageal adalah area di bawah lengkung **vena azigos** dimana paru kanan membentuk batas dengan mediastinum antara jantung (di anterior) dan kolom vertebra (di posterior).
 >
@@ -95,16 +95,16 @@ legacy_title: "[CXR] Normal dan Variasi"
 > | Limfadenopati Subkarina | Pembesaran kelenjar getah bening di area subkarina |
 > | Kista Bronkogenik | Kelainan kongenital berupa kista berisi cairan di mediastinum |
 >
-> <aside>
+> 
 >
 > Contoh kasus deviasi garis azigo-esofageal:
 >
 > - Pasien dengan karsinoma esofagus menunjukkan deviasi ke lateral
 > - Pembesaran atrium kiri dapat mendorong garis ke posterior
 
-</aside>
 
-> ![image.png](/images/notion/7432afc3_image_4.png)
+
+> 
 >
 > Perhatikan pada film PA:
 >
@@ -121,13 +121,13 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 > Berikut contoh kasus lain pasien dengan lobus azigos:
 >
-> ![image.png](/images/notion/7617a14d_image_5.png)
+> 
 >
 > | Temuan | Deskripsi |
 > | --- | --- |
 > | Vena Azigos | Terlihat sebagai struktur tebal di dalam fisura azigos |
 >
-> ![image.png](/images/notion/359faf23_image_6.png)
+> 
 >
 > | Temuan | Deskripsi |
 > | --- | --- |
@@ -138,7 +138,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 > Pada pandangan lateral normal, kita dapat melihat:
 >
-> ![image.png](/images/notion/92f0f1a0_image_7.png)
+> 
 >
 > | Struktur | Karakteristik Normal |
 > | --- | --- |
@@ -155,15 +155,15 @@ legacy_title: "[CXR] Normal dan Variasi"
 >     - Periksa kemungkinan patologi di lobus bawah
 >     - Perhatikan perubahan densitas yang tidak normal
 >
-> <aside>
+> 
 >
 > Contoh kasus: Pada foto lateral normal, terlihat gradasi yang baik dari area vertebra superior ke inferior (tanda panah putih), dengan ruang retrosternal yang jernih sampai ke batas ventrikel kanan (tanda panah hitam kecil).
 
-</aside>
+
 
 > ### **Pembuluh Darah Paru**
 >
-> ![image.png](/images/notion/d4ef4531_image_8.png)
+> 
 >
 > | Struktur | Karakteristik |
 > | --- | --- |
@@ -176,7 +176,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 > ### Contoh Kasus 2: Spondilosis
 >
-> ![image.png](/images/notion/c757d308_image_9.png)
+> 
 >
 > - Pada pandangan lateral:
 >     - Dapat menyerupai massa paru
@@ -189,7 +189,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 >
 > Kontur diafragma kiri dan kanan harus terlihat jelas pada foto toraks lateral.
 >
-> ![image.png](/images/notion/34cf618b_image_10.png)
+> 
 >
 > | Diafragma | Karakteristik |
 > | --- | --- |
@@ -198,18 +198,18 @@ legacy_title: "[CXR] Normal dan Variasi"
 > | Kiri | - Hanya terlihat sampai berbatasan dengan jantung (tanda panah biru)
 > - Batas menghilang karena densitas jantung sama dengan struktur di bawah diafragma |
 >
-> <aside>
+> 
 > **Contoh kasus:**
 >
 > - Pada foto lateral normal:
 >     - Diafragma kanan terlihat jelas sampai dinding dada anterior
 >     - Diafragma kiri terlihat sebagian karena tertutup bayangan jantung
 
-</aside>
+
 
 > ### Contoh Kasus 1: Pembesaran Kelenjar Getah Bening
 >
-> ![image.png](/images/notion/9701fb62_image_11.png)
+> 
 >
 > - Tampilan pada foto PA:
 >     - Terlihat pembesaran hilus
@@ -221,7 +221,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 > ### Contoh Kasus 3: Limfoma Hodgkin
 >
-> ![image.png](/images/notion/276fbdfd_image_12.png)
+> 
 >
 > - Tampilan pada foto PA:
 >     - Pelebaran mediastinum superior

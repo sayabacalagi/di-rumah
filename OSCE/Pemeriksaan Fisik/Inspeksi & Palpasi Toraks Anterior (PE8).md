@@ -14,7 +14,7 @@ tags:
   - inspeksi-dan-palpasi
   - tactile-fremitus
   - pe8
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -47,19 +47,19 @@ Saat menginspeksi, amati bentuk dada dan gerakan dinding dada pasien dengan foku
 * **Kelambatan atau gangguan lokal pada gerakan pernapasan:**
   * Mengarah pada penyakit paru atau pleura yang mendasarinya.[^1]
 
-![Screenshot 2024-10-07 at 12.13.45.png](PE8,%20Anterior%20Thorax%20Examination/5da0b547-39a6-40de-8915-e1cd117afa00.png)
 
-![Screenshot 2024-10-07 at 12.14.04.png](PE8,%20Anterior%20Thorax%20Examination/48f9fe14-742d-43f0-9e23-c4609aa48c16.png)
 
-![Screenshot 2024-10-07 at 12.14.59.png](PE8,%20Anterior%20Thorax%20Examination/47a4f578-2000-4175-b46b-8550b42817a2.png)
 
-![Screenshot 2024-10-07 at 12.15.15.png](PE8,%20Anterior%20Thorax%20Examination/996b73df-45f3-4981-9d9c-0f2e18635034.png)
 
-![Screenshot 2024-10-07 at 12.19.36.png](PE8,%20Anterior%20Thorax%20Examination/a278f05a-9bf3-4e71-8425-8068521f666c.png)
 
-![Screenshot 2024-10-07 at 12.19.51.png](PE8,%20Anterior%20Thorax%20Examination/106e1128-f801-4c8d-bf8e-59a528415564.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+
+
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Gerakan Paradoksal pada *Flail Chest*:** Pada *traumatic flail chest*, area fraktur iga multipel bergerak ke dalam saat inspirasi dan ke luar saat ekspirasi—berlawanan dengan dinding dada normal![^1]
 
 ---
@@ -77,13 +77,13 @@ Saat menginspeksi, amati bentuk dada dan gerakan dinding dada pasien dengan foku
 * **Contoh Klinis:** Nyeri tekan pada otot pektoralis atau kartilago kosta mengarahkan—tetapi tidak membuktikan—bahwa nyeri dada berasal dari muskuloskeletal lokal.
 * **Tautan Terkait:** Lihat juga *PCD2, Cardiac Examination: Palpation* dan *Ictus Cordis/Apical Impulse/Point of Maximal Impulse (PMI)*.[^1]
 
-![Screenshot 2025-02-16 at 02.13.39.png](PE8,%20Anterior%20Thorax%20Examination/Screenshot_2025-02-16_at_02.13.39.png)
 
-![Screenshot 2024-09-25 at 17.45.04.png](PE8,%20Anterior%20Thorax%20Examination/Screenshot_2024-09-25_at_17.45.04.png)
 
-![Screenshot 2024-09-25 at 18.00.35.png](PE8,%20Anterior%20Thorax%20Examination/Screenshot_2024-09-25_at_18.00.35.png)
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+
+
+
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Bandingkan Kiri & Kanan Saat Cek *Fremitus*:** Gunakan pangkal atau permukaan ulnar tangan untuk membandingkan getaran saat pasien berbicara pada kedua sisi dada, dan ingat *fremitus* umumnya berkurang/tidak ada di atas prekordium![^1]
 
 ---

@@ -15,7 +15,7 @@ tags:
   - manajemen-kala-ii
   - teknik-mengejan
   - persiapan-penolong
-  - uptodate-style
+  - sumber rujukan klinis-style
 ---
 
 ## INTRODUCTION
@@ -41,7 +41,7 @@ tags:
 | **His & Tanda Kala II** | His 50–100 detik tiap 2–3 menit (~1 menit tiap $1\frac{1}{2}$ menit); ketuban pecah; dorongan mengejan; perineum menonjol; vulva menganga; anus/rektum terbuka |
 | **APD Penolong** | **Topi & tutup mulut** sebelum cuci tangan $\rightarrow$ cuci tangan $\rightarrow$ **jas steril** & **sarung tangan steril** setelah cuci tangan |
 
-> [!tip] Kata Broty
+> [!tip] Kata Seya
 > **Durasi Kala II & Urutan APD:** Nullipara rata-rata **50 menit** (maks **2 jam**), multipara rata-rata **20 menit** (maks **1 jam**); kenakan **topi & tutup mulut sebelum mencuci tangan**, dan **jas steril + sarung tangan steril setelah mencuci tangan**!
 
 ---

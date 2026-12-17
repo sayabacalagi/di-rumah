@@ -189,7 +189,7 @@ legacy_title: "Pulmonary Embolism (PE)"
 > | MRPA + MR venografi (48% gambar adekuat) | • Sensitivitas: 92%
 > • Spesifisitas: 96% |
 >
-> <aside>
+> 
 >
 > Catatan: MRA dapat dipertimbangkan jika CTPA dan V/Q scan tidak dapat dilakukan.
 
@@ -268,7 +268,7 @@ Lakukan CTPA segera dengan syarat:
 
 > Untuk pasien tidak stabil yang tidak dapat menjalani pencitraan definitif, ekokardiografi atau USG kompresi vena dapat digunakan untuk diagnosis presumptif PE dan membenarkan pemberian terapi penyelamat nyawa.
 
-</aside>
+
 
 > ## Pemeriksaan Fisik
 >
@@ -297,7 +297,7 @@ Lakukan CTPA segera dengan syarat:
 >     - Menandakan PE sentral/luas
 >     - Cadangan hemodinamik sangat berkurang
 >
-> <aside>
+> 
 >
 > Penting untuk diingat: Pasien dengan PE besar terkadang bisa asimptomatik atau hanya menunjukkan gejala ringan. PE juga sering ditemukan secara tidak sengaja saat pemeriksaan untuk penyakit lain. Oleh karena itu, selain memperhatikan gejala, dokter harus mencari faktor risiko VTE untuk menentukan probabilitas klinis PE.
 
@@ -335,7 +335,7 @@ Pada pemeriksaan, pasien dengan PE dapat menunjukkan:
 
 > Penting: PE harus dipertimbangkan pada pasien dengan hipotensi disertai distensi vena jugularis setelah menyingkirkan infark miokard akut, tamponade perikardial, atau pneumotoraks tension.
 
-</aside>
+
 
 > ## Differential Diagnosis
 >
@@ -389,11 +389,11 @@ Pada pemeriksaan, pasien dengan PE dapat menunjukkan:
 > - Disfungsi ventrikel kanan | • Spektrum luas dari PE ringan hingga sedang
 > • Prognosis lebih baik dibanding PE tidak stabil |
 >
-> <aside>
+> 
 >
 > Contoh: Pasien dengan PE masif datang dengan tekanan darah 80/50 mmHg, membutuhkan norepinefrin untuk stabilisasi, dan menunjukkan tanda-tanda gagal ventrikel kanan berat pada ekokardiografi.
 
-</aside>
+
 
 > ## Penanganan
 >
@@ -411,7 +411,7 @@ Pada pemeriksaan, pasien dengan PE dapat menunjukkan:
 > | Dukungan Hemodinamik | • Vasopressor bila diperlukan
 > • ECMO untuk kasus tidak stabil berat |
 >
-> <aside>
+> 
 > **Contoh Kasus:**
 >
 > Pasien PE masif dengan gagal ventrikel kanan akut. Pemberian cairan agresif dihindari karena dapat memperburuk fungsi ventrikel. Vasopressor diberikan untuk stabilisasi hemodinamik.
@@ -554,7 +554,7 @@ Catatan: Tidak ada perbedaan mortalitas dengan trombolisis, namun risiko stroke 
 >     - Antikoagulasi diperpanjang jika risiko perdarahan rendah/sedang
 >     - LMWH dan antikoagulan oral langsung (apixaban, rivaroxaban) lebih disukai daripada VKA
 
-</aside>
+
 
 > ## **Kriteria Diagnosis Emboli Paru Akut**
 >
@@ -633,7 +633,7 @@ Catatan: Tidak ada perbedaan mortalitas dengan trombolisis, namun risiko stroke 
 > | 7. Tidak ada pembengkakan tungkai unilateral |
 > | 8. Tidak ada riwayat operasi/trauma yang memerlukan rawat inap dalam 4 minggu terakhir |
 >
-> <aside>
+> 
 > **Penting:** PERC hanya valid pada kondisi dengan prevalensi PE rendah (<15%). Tidak boleh digunakan pada pasien dengan kecurigaan PE sedang/tinggi atau pasien rawat inap.
 
-</aside>
+

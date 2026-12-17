@@ -1,3 +1,9 @@
+---
+title: "Mupirocin"
+tags:
+  - osce
+---
+
 # Mupirocin
 
 +: Tp

@@ -39,7 +39,7 @@ legacy_title: "AN3-1, Dokumentasi RPS"
 > | 6. Faktor Modifikasi | Membaik dengan parasetamol, tidak ada perbaikan dengan ibuprofen |
 > | 7. Manifestasi Terkait | Sering dan mendesak BAK, sakit kepala dengan penglihatan kabur |
 >
-> ![Screenshot 2025-02-15 at 19.36.46.png](/images/notion/cbd0e045_Screenshot_2025-02-15_at_19.36.46.png)
+> 
 >
 > ## Menjaga Kejelasan Kronologi
 >
@@ -98,7 +98,7 @@ legacy_title: "AN3-1, Dokumentasi RPS"
 > | Manfaat | Membantu menyingkirkan diagnosis yang kurang mungkin |
 > | Penggunaan | Bagian dari dokumentasi riwayat penyakit sekarang (HPI) |
 >
-> <aside>
+> 
 >
 > ### Contoh Kasus: Pasien dengan <u>Sesak Napas</u>
 >
@@ -124,7 +124,7 @@ legacy_title: "AN3-1, Dokumentasi RPS"
 | --- |
 | MN adalah wanita berusia 54 tahun dengan riwayat sakit kepala intermiten yang menyatakan bahwa "kepalanya sudah sakit selama 3 bulan terakhir." Dia dalam kondisi sehat seperti biasa sampai 3 bulan sebelum konsultasi ketika dia mulai mengalami episode sakit kepala. Episode ini terjadi di kedua sisi depan kepalanya tanpa ada penyebaran. Dijelaskan sebagai berdenyut, dan intensitas ringan sampai sedang (dinilai 3 sampai 6 dari 10 dalam skala nyeri). Sakit kepala biasanya berlangsung 4-6 jam, awalnya satu sampai dua episode sebulan tetapi sekarang rata-rata seminggu sekali. Episode ini biasanya terkait dengan stres. Sakit kepala reda dengan tidur dan menempatkan handuk dingin lembab di dahinya. Ada sedikit peredaan dari acetaminophen. |
 | *MN telah beberapa kali tidak masuk kerja karena mual dan kadang muntah selama episode. Tidak ada gangguan penglihatan, defisit motorik-sensorik, kehilangan kesadaran, atau parestesia yang menyertai.* |
-</aside>
+
 
 > ## Gejala Penyerta & Informasi Lain
 >

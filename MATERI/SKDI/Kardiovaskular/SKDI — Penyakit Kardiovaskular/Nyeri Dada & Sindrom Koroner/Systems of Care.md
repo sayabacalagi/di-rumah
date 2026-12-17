@@ -90,7 +90,7 @@ Hanya ~20% pasien henti jantung di dalam rumah sakit (*in-hospital cardiac arres
 * **Peran *Team Member*:** Memahami peran diri sendiri dan anggota lain, terampil menjalankan tugas sesuai kompetensi (tidak mencoba teknik baru yang belum dikuasai saat resusitasi), serta mengikuti urutan algoritma ACLS.
 * **8 Elemen Dinamika Tim yang Baik:** (1) Peran dan tanggung jawab yang jelas, (2) Mengetahui keterbatasan diri, (3) Intervensi konstruktif, (4) Berbagi pengetahuan (*knowledge sharing*), (5) Merangkum dan mengevaluasi ulang (*summarizing & reevaluating*), (6) **Komunikasi tertutup (*closed-loop communication*)**, (7) Pesan yang jelas, dan (8) Saling menghormati (*mutual respect*).
 
-> [!tip] Kata Broty ꒰(˶• ᴗ •˶)꒱
+> [!tip] Kata Seya ꒰(˶• ᴗ •˶)꒱
 > **Alur *Closed-Loop Communication* (4 Langkah Anti-Miskomunikasi):**
 > 1. *Team Leader* memberikan tugas spesifik dengan memanggil nama/peran anggota tim.
 > 2. Anggota tim merespons dengan **kontak mata dan suara** mengonfirmasi perintah.

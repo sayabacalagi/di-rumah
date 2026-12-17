@@ -1,3 +1,9 @@
+---
+title: "Antipsikotik"
+tags:
+  - osce
+---
+
 # Antipsikotik
 
 > 🐱
