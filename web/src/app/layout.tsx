@@ -26,10 +26,10 @@ export const metadata: Metadata = {
   title: "Ayo belajar bersama Seya",
   icons: {
     icon: [
-      { url: "/seya-icon.png?v=seya4", type: "image/png", sizes: "256x256" },
-      { url: "/favicon.ico?v=seya4", sizes: "32x32" },
+      { url: "/icon.svg?v=fav1", type: "image/svg+xml", sizes: "256x256" },
+      { url: "/favicon.ico?v=fav1", sizes: "32x32" },
     ],
-    shortcut: "/favicon.ico?v=seya4",
+    shortcut: "/favicon.ico?v=fav1",
     apple: "/seya-apple-icon.png?v=seya4",
   },
   description:
