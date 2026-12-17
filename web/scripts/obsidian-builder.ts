@@ -15,6 +15,7 @@ const IGNORE_DIRS = new Set([
   "MEDIA",
   "web",
   "supabase",
+  "docs",
 ]);
 const IMAGE_EXTS = new Set([".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"]);
 

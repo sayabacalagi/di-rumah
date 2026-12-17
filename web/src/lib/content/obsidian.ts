@@ -52,10 +52,7 @@ const SYSTEMS: OrganSystem[] = RAW_SYSTEMS
   .filter((sys) => sys.slug !== "osce-keterampilan-klinis")
   .map((sys) => ({
     ...sys,
-    lessons:
-      sys.slug === "farmakologi"
-        ? sys.lessons
-        : sys.lessons.filter((l) => l.questionCount > 0),
+    lessons: sys.lessons.filter((l) => l.questionCount > 0),
   }))
   .filter((sys) => sys.lessons.length > 0);
 const QUIZ_KEYS = rawQuizKeys as unknown as Record<string, CompactKeyEntry[]>;

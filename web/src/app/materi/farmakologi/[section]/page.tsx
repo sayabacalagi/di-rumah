@@ -1,12 +1,16 @@
 import Link from "next/link";
+import { Pill } from "lucide-react";
+import {
+  OsceStyleHierarchyGrid,
+  type HierarchyCardGroup,
+} from "@/components/materi/OsceStyleHierarchyGrid";
 import { FARMAKOLOGI_SECTIONS, stripOsceBadge } from "@/lib/content/osce-hierarchy";
 import { getOrganSystem } from "@/lib/content/obsidian";
-import LessonDetailPage from "@/app/materi/[system]/[slug]/page";
 
 export const dynamic = "force-dynamic";
 
-function norm(s: string): string {
-  return s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+function norm(v: string): string {
+  return (v || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
 export default async function FarmakologiSectionPage({
@@ -15,16 +19,57 @@ export default async function FarmakologiSectionPage({
   params: Promise<{ section: string }>;
 }) {
   const { section } = await params;
-  const sec = FARMAKOLOGI_SECTIONS.find((s) => s.id === section);
-  if (!sec) {
-    return LessonDetailPage({ params: Promise.resolve({ system: "farmakologi", slug: section }) });
+  let lessons: Array<{ slug: string; title: string }> = [];
+  try {
+    const fk = getOrganSystem("farmakologi");
+    if (fk?.lessons) lessons = fk.lessons;
+  } catch {
+    lessons = [];
   }
 
-  const fkSys = getOrganSystem("farmakologi");
-  const lessons = fkSys?.lessons ?? [];
+  const matched = FARMAKOLOGI_SECTIONS.find(
+    (s) => s.id === section || norm(s.title) === norm(section)
+  );
+  const sectionsToRender = matched ? [matched] : FARMAKOLOGI_SECTIONS;
+
+  const groups: HierarchyCardGroup[] = sectionsToRender.map((sec) => {
+    const subgroups = (sec.subnodes ?? []).map((sub) => {
+      const items = (sub.items ?? []).map((raw, idx) => {
+        const { cleanLabel, badge } = stripOsceBadge(raw);
+        const keyNorm = norm(cleanLabel);
+        const found = lessons.find((ls) => {
+          const t = norm(ls.title);
+          return t.includes(keyNorm) || keyNorm.includes(t);
+        });
+        return {
+          key: `${sec.id}-${sub.id}-${idx}`,
+          label: cleanLabel,
+          href: found
+            ? `/materi/farmakologi/${found.slug}`
+            : `/materi/farmakologi/${sec.id}/${sub.id}`,
+          badge: badge || undefined,
+        };
+      });
+      return {
+        key: sub.id,
+        title: sub.title,
+        href: `/materi/farmakologi/${sec.id}/${sub.id}`,
+        items,
+      };
+    });
+
+    const total = subgroups.reduce((acc, s) => acc + s.items.length, 0);
+    return {
+      key: sec.id,
+      title: sec.title,
+      countLabel: `${total} item`,
+      iconKey: "pill",
+      subgroups,
+    };
+  });
 
   return (
-    <div className="dr-reveal space-y-8">
+    <div className="dr-reveal space-y-6 pb-8 pt-2 sm:pt-4">
       <nav aria-label="Breadcrumb" className="dr-meta-row pt-1">
         <Link href="/materi" className="font-medium hover:underline" style={{ color: "var(--dr-forest)" }}>
           Materi
@@ -34,51 +79,10 @@ export default async function FarmakologiSectionPage({
           Farmakologi
         </Link>
         <span aria-hidden="true">/</span>
-        <span>{sec.title}</span>
+        <span>{matched ? matched.title : section}</span>
       </nav>
 
-      <div className="grid gap-4 sm:grid-cols-2">
-        {sec.subnodes.map((sub) => (
-          <div
-            key={sub.id}
-            className="dr-card rounded-2xl border  p-5 space-y-3"
-          >
-            <Link
-              href={`/materi/farmakologi/${sec.id}/${sub.id}`}
-              className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
-              style={{ color: "var(--dr-forest)" }}
-            >
-              <span>{sub.title}</span>
-              <span aria-hidden="true">→</span>
-            </Link>
-
-            <ul className="space-y-1">
-              {sub.items.map((rawItem) => {
-                const { cleanLabel } = stripOsceBadge(rawItem);
-                const target = norm(cleanLabel);
-                const matched = lessons.find((ls) => {
-                  const t = norm(ls.title);
-                  return t.includes(target) || target.includes(t);
-                });
-                const href = matched
-                  ? `/materi/farmakologi/${matched.slug}`
-                  : `/materi/farmakologi/${sec.id}/${sub.id}`;
-
-                return (
-                  <li key={rawItem}>
-                    <Link
-                      href={href}
-                      className="block rounded-lg px-2 py-1 text-sm hover:bg-black/[0.03] hover:underline"
-                    >
-                      {cleanLabel}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        ))}
-      </div>
+      <OsceStyleHierarchyGrid groups={groups} ariaLabel="Hierarki Bagian Farmakologi" />
     </div>
   );
 }

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import { Pill } from "lucide-react";
 import {
   OsceStyleHierarchyGrid,
@@ -10,68 +9,82 @@ import { getOrganSystem } from "@/lib/content/obsidian";
 
 export const dynamic = "force-dynamic";
 
-function norm(s: string): string {
-  return s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+function norm(v: string): string {
+  return (v || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
-export default function FarmakologiHierarchyPage() {
-  const fkSys = getOrganSystem("farmakologi");
-  if (!fkSys) notFound();
+export default function FarmakologiPage() {
+  let lessons: Array<{ slug: string; title: string }> = [];
+  try {
+    const fk = getOrganSystem("farmakologi");
+    if (Array.isArray(fk?.lessons)) lessons = fk.lessons;
+  } catch {
+    lessons = [];
+  }
 
-  const lessons = fkSys.lessons ?? [];
-  const usedSlugs = new Set<string>();
+  const sections = Array.isArray(FARMAKOLOGI_SECTIONS) ? FARMAKOLOGI_SECTIONS : [];
+  const matchedSlugs = new Set<string>();
 
-  const groups: HierarchyCardGroup[] = FARMAKOLOGI_SECTIONS.map((sec) => {
-    const subgroups = sec.subnodes.map((sub) => {
-      const items = sub.items.map((rawItem, idx) => {
-        const { cleanLabel, badge } = stripOsceBadge(rawItem);
-        const target = norm(cleanLabel);
-        const matched = lessons.find((ls) => {
-          const t = norm(ls.title);
-          return t.includes(target) || target.includes(t);
+  const groups: HierarchyCardGroup[] = sections.map((sec, sIdx) => {
+    const secId = sec?.id || `sec-${sIdx}`;
+    const rawSubnodes = Array.isArray(sec?.subnodes) ? sec.subnodes : [];
+
+    const subgroups = rawSubnodes.map((sub, subIdx) => {
+      const subId = sub?.id || `sub-${subIdx}`;
+      const rawItems = Array.isArray(sub?.items) ? sub.items : [];
+
+      const items = rawItems.map((raw, idx) => {
+        const { cleanLabel, badge } = stripOsceBadge(String(raw ?? ""));
+        const label = cleanLabel || String(raw ?? "Materi");
+        const keyNorm = norm(label);
+        const found = lessons.find((ls) => {
+          const t = norm(ls.title || "");
+          return Boolean(keyNorm && t && (t.includes(keyNorm) || keyNorm.includes(t)));
         });
-        if (matched) usedSlugs.add(matched.slug);
+        if (found?.slug) matchedSlugs.add(found.slug);
+
         return {
-          key: `${sec.id}-${sub.id}-${idx}`,
-          label: cleanLabel,
-          href: matched
-            ? `/materi/farmakologi/${matched.slug}`
-            : `/materi/farmakologi/${sec.id}/${sub.id}`,
+          key: `${secId}-${subId}-${idx}`,
+          label,
+          href: found?.slug
+            ? `/materi/farmakologi/${found.slug}`
+            : `/materi/farmakologi/${encodeURIComponent(secId)}`,
           badge: badge || undefined,
         };
       });
+
       return {
-        key: sub.id,
-        title: sub.title,
-        href: `/materi/farmakologi/${sec.id}/${sub.id}`,
+        key: `${secId}-${subId}`,
+        title: sub?.title || "Subbagian",
+        href: `/materi/farmakologi/${encodeURIComponent(secId)}`,
         items,
       };
     });
 
-    const totalItems = subgroups.reduce((acc, s) => acc + s.items.length, 0);
+    const total = subgroups.reduce((acc, s) => acc + s.items.length, 0);
     return {
-      key: sec.id,
-      title: sec.title,
-      countLabel: `${totalItems} item`,
-      icon: Pill,
+      key: secId,
+      title: sec?.title || "Farmakologi",
+      countLabel: `${total} item`,
+      iconKey: "pill",
       subgroups,
     };
   });
 
-  const extraLessons = lessons.filter((ls) => !usedSlugs.has(ls.slug));
-  if (extraLessons.length > 0) {
+  const extra = lessons.filter((ls) => ls?.slug && !matchedSlugs.has(ls.slug));
+  if (extra.length > 0) {
     groups.push({
-      key: "topik-lainnya",
-      title: "Topik & Referensi Lainnya",
-      countLabel: `${extraLessons.length} item`,
-      icon: Pill,
+      key: "farmakologi-topik-lain",
+      title: "Farmakologi Topik",
+      countLabel: `${extra.length} item`,
+      iconKey: "pill",
       subgroups: [
         {
-          key: "daftar-topik",
-          title: "Daftar Topik",
-          items: extraLessons.map((ls) => ({
+          key: "daftar-obat-topik",
+          title: "Daftar Obat & Topik",
+          items: extra.map((ls) => ({
             key: ls.slug,
-            label: ls.title,
+            label: ls.title || ls.slug,
             href: `/materi/farmakologi/${ls.slug}`,
           })),
         },

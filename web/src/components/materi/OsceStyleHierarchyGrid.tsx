@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { FolderTree, type LucideIcon } from "lucide-react";
+import { BookOpen, FolderTree, Pill } from "lucide-react";
+
+export type HierarchyIconKey = "book" | "pill" | "folder";
 
 export interface HierarchySubgroupBlock {
   key: string;
@@ -20,8 +22,14 @@ export interface HierarchyCardGroup {
   key: string;
   title: string;
   countLabel: string;
-  icon?: LucideIcon;
+  iconKey?: HierarchyIconKey;
   subgroups: HierarchySubgroupBlock[];
+}
+
+function resolveIcon(iconKey?: HierarchyIconKey) {
+  if (iconKey === "pill") return Pill;
+  if (iconKey === "book") return BookOpen;
+  return FolderTree;
 }
 
 export function OsceStyleHierarchyGrid({
@@ -36,7 +44,7 @@ export function OsceStyleHierarchyGrid({
   return (
     <section aria-label={ariaLabel} className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       {groups.map((grp) => {
-        const Icon = grp.icon ?? FolderTree;
+        const Icon = resolveIcon(grp.iconKey);
         return (
           <article
             key={grp.key}

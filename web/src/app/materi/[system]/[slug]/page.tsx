@@ -52,6 +52,7 @@ export default async function LessonDetailPage({
   let initialPreResult: GradeResult | null = null;
   let initialPostResult: GradeResult | null = null;
   let initialPostAnswers: Record<string, string> = {};
+  let isAdminBypass = false;
 
   const supabase = await createClient();
   const {
@@ -59,14 +60,24 @@ export default async function LessonDetailPage({
   } = await supabase.auth.getUser();
 
   if (user) {
-    const { data: progress } = await supabase
-      .from("learning_progress")
-      .select(
-        "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
-      )
-      .eq("user_id", user.id)
-      .eq("module_slug", fullSlug)
-      .maybeSingle();
+    const [{ data: profile }, { data: progress }] = await Promise.all([
+      supabase
+        .from("profiles")
+        .select("handle")
+        .eq("id", user.id)
+        .maybeSingle(),
+      supabase
+        .from("learning_progress")
+        .select(
+          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+        )
+        .eq("user_id", user.id)
+        .eq("module_slug", fullSlug)
+        .maybeSingle(),
+    ]);
+
+    const normalizedHandle = (profile?.handle ?? "").replace(/^@+/, "").trim().toLowerCase();
+    isAdminBypass = normalizedHandle === "jujubrot";
 
     if (progress) {
       const raw =
@@ -210,6 +221,7 @@ export default async function LessonDetailPage({
           initialPreResult={initialPreResult}
           initialPostResult={initialPostResult}
           initialPostAnswers={initialPostAnswers}
+          isAdminBypass={isAdminBypass}
         />
       )}
 

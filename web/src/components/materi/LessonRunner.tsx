@@ -170,23 +170,26 @@ export function LessonRunner({
   initialPreResult = null,
   initialPostResult = null,
   initialPostAnswers = {},
+  isAdminBypass = false,
 }: {
   lesson: LessonItem;
   quiz: PublicQuizQuestion[];
   initialPreResult?: GradeResult | null;
   initialPostResult?: GradeResult | null;
   initialPostAnswers?: Record<string, string>;
+  isAdminBypass?: boolean;
 }) {
   const hasQuiz = quiz.length > 0;
   const durationSec = Math.max(5, quiz.length) * 60;
 
-  const initialStage: "pretest" | "material" | "posttest" = !hasQuiz
-    ? "material"
-    : initialPostResult
-      ? "posttest"
-      : initialPreResult
-        ? "material"
-        : "pretest";
+  const initialStage: "pretest" | "material" | "posttest" =
+    !hasQuiz || isAdminBypass
+      ? "material"
+      : initialPostResult
+        ? "posttest"
+        : initialPreResult
+          ? "material"
+          : "pretest";
 
   const [stage, setStage] = useState<"pretest" | "material" | "posttest">(initialStage);
   const [zoomImg, setZoomImg] = useState<{ src: string; alt: string } | null>(null);
@@ -229,12 +232,12 @@ export function LessonRunner({
       if (!initialPostResult && parsed.postResult) {
         setPostResult(parsed.postResult);
         if (parsed.postAnswers) setPostAnswers(parsed.postAnswers);
-        setStage("posttest");
+        if (!isAdminBypass) setStage("posttest");
       }
     } catch {
       // Abaikan jika localStorage tidak tersedia
     }
-  }, [initialPostResult, initialPreResult, quizStorageKey]);
+  }, [initialPostResult, initialPreResult, isAdminBypass, quizStorageKey]);
 
   useEffect(() => {
     if (!preResult && !postResult) return;
@@ -429,8 +432,10 @@ export function LessonRunner({
         if (mode === "pretest") {
           setPreResult(graded);
           setStage("material");
+          window.dispatchEvent(new CustomEvent("dirumah:pretest-submitted", { detail: { score: graded.score } }));
         } else {
           setPostResult(graded);
+          window.dispatchEvent(new CustomEvent("dirumah:posttest-submitted", { detail: { score: graded.score } }));
           if (graded.score < DEFAULT_PASSING_SCORE) {
             setRemedialPopupOpen(true);
           }
@@ -617,11 +622,25 @@ export function LessonRunner({
     setShareError("");
   }
 
-  const canOpenMaterial = !hasQuiz || Boolean(preResult) || Boolean(postResult);
-  const canOpenPosttest = !hasQuiz || (Boolean(preResult) || Boolean(postResult));
+  const canOpenMaterial = isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult);
+  const canOpenPosttest = isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult);
 
   return (
     <div className="dr-reveal space-y-12">
+      {isAdminBypass && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-2 rounded-xl border px-3.5 py-2 text-xs"
+          style={{
+            borderColor: "rgba(37,76,67,0.28)",
+            backgroundColor: "rgba(37,76,67,0.08)",
+            color: "var(--dr-forest)",
+          }}
+        >
+          <span>
+            <strong>Mode Admin (@jujubrot):</strong> Bypass Pretest &amp; Posttest aktif untuk cek materi.
+          </span>
+        </div>
+      )}
       {/* Stepper 1 baris tipis gaya Apple */}
       
         <div
@@ -634,9 +653,9 @@ export function LessonRunner({
             type="button"
             role="tab"
             aria-selected={stage === "pretest"}
-            disabled={Boolean(preResult)}
+            disabled={Boolean(preResult) && !isAdminBypass}
             onClick={() => {
-              if (!preResult) setStage("pretest");
+              if (!preResult || isAdminBypass) setStage("pretest");
             }}
             className="dr-tabular relative shrink-0 pb-3 transition-colors disabled:cursor-default"
             style={{

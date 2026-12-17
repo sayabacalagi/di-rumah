@@ -92,18 +92,19 @@ export default function MateriCatalogPage() {
   const cards: CatalogSystemCard[] = systems.map((sys) => {
     const pillar = resolvePillar(sys.slug);
     const isBasicScience = sys.slug === "basic-science";
+    const displayName = isBasicScience ? "Konsep" : sys.name;
     return {
       slug: sys.slug,
-      name: sys.name,
+      name: displayName,
       lessonCount: sys.lessons.length,
       pillar,
-      sublabel: isBasicScience ? "Konsep · Basic Science" : "SKDI",
+      sublabel: isBasicScience ? "Konsep" : "SKDI",
       stageTag: "keduanya",
       stageLabel: "Preklinik & Koas",
       focusSummary:
         FOCUS_SUMMARY[sys.slug] ??
         "Ringkasan konsep inti, Seya, dan latihan soal pre/posttest.",
-      subgroups: pillar === "materi" ? undefined : buildTopSubgroups(sys.lessons),
+      subgroups: buildTopSubgroups(sys.lessons),
     };
   });
 

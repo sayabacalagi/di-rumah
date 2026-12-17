@@ -603,8 +603,7 @@ function getSubgroupName(group: string): string {
 }
 
 function formatQuestionMeta(count: number): string {
-  if (count === 0) return "Draft · Belum ada soal";
-  return `${count} soal tersedia`;
+    return `${count} soal tersedia`;
 }
 
 function StatusLabel({ lesson }: { lesson: SystemLessonLite }) {
@@ -637,12 +636,11 @@ function ClinicalTopicCard({
   parentGroup?: string;
 }) {
   const subgroup = getSubgroupName(lesson.group);
-  const isDraft = lesson.questionCount === 0;
-
+  
   return (
     <Link
       href={`/materi/${systemSlug}/${lesson.slug}`}
-      className="group flex flex-col justify-between gap-4 rounded-xl border border-black/12 bg-white/45 p-4 transition-all duration-200 hover:border-black/30 hover:bg-white/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black/50"
+      className="group flex flex-col justify-between gap-4 rounded-xl border border-[var(--dr-border)] bg-[var(--dr-surface)] p-4 transition-all duration-200 hover:border-black/30 hover:bg-white/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black/50"
     >
       <div className="space-y-1.5">
         <p
@@ -653,23 +651,23 @@ function ClinicalTopicCard({
         </p>
         <h4
           className={`text-[15px] leading-snug tracking-[-0.01em] group-hover:underline ${
-            isDraft ? "font-normal text-black/75" : "font-medium text-black/95"
+            "font-medium text-[var(--dr-ink)]"
           }`}
         >
           {lesson.title}
         </h4>
       </div>
 
-      <div className="flex items-end justify-between gap-3 border-t border-black/[0.06] pt-3">
+      <div className="flex items-end justify-between gap-3 border-t border-[var(--dr-divider)] pt-3">
         <div className="space-y-0.5">
-          <p className="dr-tabular text-xs text-black/60">
+          <p className="dr-tabular text-xs text-[var(--dr-muted)]">
             {formatQuestionMeta(lesson.questionCount)}
           </p>
           <StatusLabel lesson={lesson} />
         </div>
         <span
           aria-hidden="true"
-          className="text-sm text-black/35 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-black/75"
+          className="text-sm text-[var(--dr-muted)] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-[var(--dr-ink)]"
         >
           →
         </span>
@@ -805,7 +803,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
             Materi
           </Link>
           <span aria-hidden="true">/</span>
-          <span>{systemName}</span>
+          <Link href={`/materi/${systemSlug}`} className="hover:underline">{systemSlug === "basic-science" ? "Konsep" : systemName}</Link>
           <span aria-hidden="true">/</span>
           <button
             type="button"
@@ -816,11 +814,11 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
             Klinis SKDI
           </button>
           <span aria-hidden="true">/</span>
-          <span className="text-black/80">{activeGroup.name}</span>
+          <span className="text-[var(--dr-ink)]">{activeGroup.name}</span>
         </nav>
 
         {/* Category Header */}
-        <div className="flex flex-col gap-4 border-b border-black/10 pb-6 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-4 border-b border-[var(--dr-divider)] pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl space-y-2">
             <div className="flex items-center gap-2.5">
               <span
@@ -829,7 +827,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
               >
                 KELOMPOK {activeGroup.ordinal} · KLINIS SKDI
               </span>
-              <span className="text-black/25">·</span>
+              <span className="text-[var(--dr-ink)]/25">·</span>
               <span className="dr-tabular text-xs" style={{ color: "var(--dr-muted)" }}>
                 {activeGroup.items.length} penyakit dalam kelompok ini
                 {activeGroup.completedCount > 0
@@ -848,7 +846,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
           <button
             type="button"
             onClick={backToOverview}
-            className="inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full border border-black/15 px-3.5 py-2 text-xs font-medium transition-colors duration-200 hover:border-black/35 hover:bg-black/[0.03]"
+            className="inline-flex w-fit shrink-0 items-center gap-1.5 rounded-full border border-[var(--dr-border)] px-3.5 py-2 text-xs font-medium transition-colors duration-200 hover:border-black/35 hover:bg-black/[0.03]"
           >
             <span aria-hidden="true">←</span>
             <span>Semua kelompok klinis</span>
@@ -866,7 +864,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                 if (e.key === "Escape") setCategoryQuery("");
               }}
               placeholder={`Cari di ${activeGroup.name}...`}
-              className="w-full rounded-full border border-black/15 bg-white/50 px-4 py-2 text-sm outline-none transition-colors focus:border-black/40 focus:bg-white/80"
+              className="w-full rounded-full border border-[var(--dr-border)] bg-[var(--dr-surface)] px-4 py-2 text-sm outline-none transition-colors focus:border-black/40 focus:bg-white/80"
             />
           </div>
 
@@ -878,7 +876,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
               id="skdi-sort"
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as "default" | "az" | "questions")}
-              className="rounded-full border border-black/15 bg-white/50 px-3 py-1.5 text-xs font-medium outline-none focus:border-black/40"
+              className="rounded-full border border-[var(--dr-border)] bg-[var(--dr-surface)] px-3 py-1.5 text-xs font-medium outline-none focus:border-black/40"
             >
               <option value="default">Urutan Kurikulum</option>
               <option value="az">Abjad (A–Z)</option>
@@ -902,7 +900,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
               className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors duration-150 ${
                 selectedSubgroup === "Semua"
                   ? "border-transparent text-white"
-                  : "border-black/12 bg-white/40 text-black/75 hover:border-black/30"
+                  : "border-black/12 bg-white/40 text-[var(--dr-ink)] hover:border-black/30"
               }`}
               style={
                 selectedSubgroup === "Semua"
@@ -927,7 +925,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                   className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors duration-150 ${
                     active
                       ? "border-transparent text-white"
-                      : "border-black/12 bg-white/40 text-black/75 hover:border-black/30"
+                      : "border-black/12 bg-white/40 text-[var(--dr-ink)] hover:border-black/30"
                   }`}
                   style={
                     active
@@ -944,7 +942,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
 
         {/* Topic Grid */}
         {categoryFilteredItems.length === 0 ? (
-          <div className="rounded-xl border border-black/10 bg-white/40 p-8 text-center space-y-3">
+          <div className="rounded-xl border border-[var(--dr-border)] bg-[var(--dr-surface)] p-8 text-center space-y-3">
             <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
               Tidak ada penyakit yang cocok dengan pencarian &ldquo;{categoryQuery}&rdquo;.
             </p>
@@ -954,7 +952,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                 setCategoryQuery("");
                 setSelectedSubgroup("Semua");
               }}
-              className="rounded-full border border-black/15 px-3.5 py-1.5 text-xs font-medium hover:border-black/35"
+              className="rounded-full border border-[var(--dr-border)] px-3.5 py-1.5 text-xs font-medium hover:border-black/35"
             >
               Reset filter
             </button>
@@ -981,25 +979,11 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
 
   return (
     <section id="bagian-skdi" className="scroll-mt-24 space-y-7">
-      {/* Editorial Header + Global SKDI Search */}
-      <div className="flex flex-col gap-5 border-b border-black/10 pb-6 md:flex-row md:items-end md:justify-between">
-        <div className="max-w-xl space-y-2">
-          <p
-            className="text-[11px] font-semibold uppercase tracking-[0.12em]"
-            style={{ color: "var(--dr-forest, #1f5c4d)" }}
-          >
-            BAGIAN 02 · KLINIS SKDI
-          </p>
-          <h2 className="font-editorial text-3xl leading-[1.12] tracking-tight sm:text-4xl">
-            Daftar Penyakit {systemName}.
-          </h2>
-          <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-            Jelajahi berbagai kondisi klinis berdasarkan manifestasi dan pendekatan pemeriksaan.
-          </p>
-          <p className="dr-tabular pt-1 text-xs font-medium text-black/60">
-            {lessons.length} penyakit dan topik · {clinicalGroups.length} kelompok klinis
-          </p>
-        </div>
+      {/* Global SKDI Search */}
+      <div className="flex flex-col gap-4 border-b pb-5 sm:flex-row sm:items-center sm:justify-between" style={{ borderColor: "var(--dr-divider)" }}>
+        <p className="dr-tabular text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+          {lessons.length} penyakit dan topik · {clinicalGroups.length} kelompok klinis
+        </p>
 
         <div className="w-full md:w-80">
           <div className="relative">
@@ -1015,7 +999,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
               }}
               placeholder="Cari penyakit atau topik..."
               aria-label={`Cari penyakit atau topik di ${systemName}`}
-              className="w-full rounded-full border border-black/15 bg-white/55 px-4 py-2.5 text-sm outline-none transition-colors focus:border-black/40 focus:bg-white/85"
+              className="w-full rounded-full border border-[var(--dr-border)] bg-[var(--dr-surface)] px-4 py-2.5 text-sm outline-none transition-colors focus:border-black/40 focus:bg-white/85"
             />
           </div>
         </div>
@@ -1039,14 +1023,14 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
           </div>
 
           {globalResults.length === 0 ? (
-            <div className="rounded-xl border border-black/10 bg-white/40 p-8 text-center space-y-3">
+            <div className="rounded-xl border border-[var(--dr-border)] bg-[var(--dr-surface)] p-8 text-center space-y-3">
               <p className="text-sm" style={{ color: "var(--dr-muted)" }}>
                 Tidak ditemukan penyakit atau subkelompok untuk &ldquo;{globalQuery}&rdquo;.
               </p>
               <button
                 type="button"
                 onClick={() => setGlobalQuery("")}
-                className="rounded-full border border-black/15 px-3.5 py-1.5 text-xs font-medium hover:border-black/35"
+                className="rounded-full border border-[var(--dr-border)] px-3.5 py-1.5 text-xs font-medium hover:border-black/35"
               >
                 Kembali ke kelompok klinis
               </button>
@@ -1075,8 +1059,8 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                 onClick={() => openCategory(grp.name)}
                 className={`group flex flex-col justify-between gap-6 rounded-2xl border p-6 text-left transition-all duration-200 hover:border-black/35 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black/50 ${
                   idx % 2 === 0
-                    ? "border-black/12 bg-white/50 hover:bg-white/80"
-                    : "border-black/12 bg-black/[0.018] hover:bg-white/75"
+                    ? "border-[var(--dr-border)] bg-[var(--dr-surface)] hover:border-[var(--dr-forest)]"
+                    : "border-[var(--dr-border)] bg-[var(--dr-surface)] hover:border-[var(--dr-forest)]"
                 }`}
               >
                 <div className="space-y-3">
@@ -1087,12 +1071,12 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                     >
                       {grp.ordinal}
                     </span>
-                    <span className="dr-tabular text-xs font-medium text-black/55">
+                    <span className="dr-tabular text-xs font-medium text-[var(--dr-muted)]">
                       {grp.items.length} penyakit
                     </span>
                   </div>
 
-                  <h3 className="font-editorial text-2xl leading-snug tracking-[-0.01em] text-black/95 group-hover:underline">
+                  <h3 className="font-editorial text-2xl leading-snug tracking-[-0.01em] text-[var(--dr-ink)] group-hover:underline">
                     {grp.name}
                   </h3>
 
@@ -1101,7 +1085,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                   </p>
                 </div>
 
-                <div className="flex items-center justify-between gap-3 border-t border-black/[0.07] pt-4 text-xs">
+                <div className="flex items-center justify-between gap-3 border-t border-[var(--dr-divider)] pt-4 text-xs">
                   <span style={{ color: "var(--dr-muted)" }}>
                     {grp.completedCount > 0
                       ? `${grp.completedCount} dari ${grp.items.length} selesai`
@@ -1126,7 +1110,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
 
           {/* Mode 3: Indeks Alfabetis Sekunder (Kalem, tidak menyaingi 4 kartu utama) */}
           {availableLetters.length > 0 && (
-            <div className="space-y-4 border-t border-black/10 pt-5">
+            <div className="space-y-4 border-t border-[var(--dr-divider)] pt-5">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <p
                   className="text-[11px] font-semibold uppercase tracking-[0.1em]"
@@ -1157,7 +1141,7 @@ export function ClinicalSkdiNavigator({ systemSlug, systemName, lessons }: Props
                       className={`dr-tabular h-7 w-7 rounded-md text-xs font-medium transition-colors duration-150 ${
                         isActive
                           ? "text-white"
-                          : "border border-black/10 bg-white/40 text-black/70 hover:border-black/30 hover:text-black"
+                          : "border border-[var(--dr-border)] bg-[var(--dr-surface)] text-[var(--dr-muted)] hover:border-black/30 hover:text-[var(--dr-ink)]"
                       }`}
                       style={
                         isActive
