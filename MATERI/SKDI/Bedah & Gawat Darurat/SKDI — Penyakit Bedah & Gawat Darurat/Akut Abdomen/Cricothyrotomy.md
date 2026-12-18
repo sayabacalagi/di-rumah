@@ -5,7 +5,7 @@ legacy_title: "Cricothyrotomy"
 
 # Cricothyrotomy
 
-![image.png](/images/cricothyrotomy/71da6551_image.png)
+![image.png](/images/bedah-gawat-darurat/cricothyrotomy/71da6551_image.png)
 
 Cricothyrotomy, a surgical airway procedure, has a rich history dating back to ancient Egypt. Key milestones include:
 

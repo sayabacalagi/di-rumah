@@ -227,7 +227,7 @@ Neonates
 
 > An. 5 tahun datang dibawa ibunya dengan keluhan sesak nafas sejak 2 jam yang lalu. Keluhan disertai demam, air liur keluar, sulit menelan. Keluhan batuk dan pilek tidak ada. Pemeriksaan fisik ditemukan N 110 x/m, RR 40x/m, S 39 C, retraksi epigastrik (+), retraksi interkostal (+), stridor (+). Pemeriksaan Xray ditemukan gambaran berikut. Apakah diagnosis penyakit pasien?
 >
-> ![Screenshot 2025-07-01 at 09.17.21.png](/images/ringkasan-blok-pediatri/97c90d66_Screenshot_2025-07-01_at_09.17.21.png)
+> ![Screenshot 2025-07-01 at 09.17.21.png](/images/pediatri-neonatal/ringkasan-blok-pediatri/97c90d66_Screenshot_2025-07-01_at_09.17.21.png)
 >
 > a. Laringitis
 >

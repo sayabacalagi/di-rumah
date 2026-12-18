@@ -72,7 +72,7 @@ legacy_title: "Menilai Luka"
 | Eksudat: Jumlah | Sedikit, sedang, banyak |
 | Eksudat: Konsistensi | Encer, kental |
 
-![image.png](/images/manajemen-eksposure/0ea8fec4_image.png)
+![image.png](/images/bedah-gawat-darurat/manajemen-eksposure/0ea8fec4_image.png)
 
 Gunakan **teknik log roll** untuk memeriksa punggung sambil melindungi tulang belakang
 

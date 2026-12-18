@@ -7,7 +7,7 @@ legacy_title: "[CXR] Jantung & Pericardium"
 
 > ### Anatomi Ruang Jantung pada Foto Posteroanterior (PA)
 >
-> ![image.png](/images/foto-toraks-jantung-perikardium/c617036e_image.png)
+> ![image.png](/images/interpretasi-penunjang/foto-toraks-jantung-perikardium/c617036e_image.png)
 >
 > | Ruang Jantung | Lokasi | Tanda Pembesaran |
 > | --- | --- | --- |

@@ -8,7 +8,7 @@ tags:
 
 ### Paper 1
 
-![image.png](/images/tugas-ecg-ekg/825a36af_image.png)
+![image.png](/images/interpretasi-penunjang/tugas-ecg-ekg/825a36af_image.png)
 
 - ST depresi di V2-V6
 - PR interval: Tidak dapat diinterpretasikan

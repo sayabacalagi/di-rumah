@@ -169,7 +169,7 @@ legacy_title: "Manajemen Disabilitas"
 
 > 🐈 **Pemeriksaan Near Response**
 >
-> ![Screenshot 2024-09-24 at 19.00.41.png](/images/manajemen-disabilitas/c69c530b_Screenshot_2024-09-24_at_19.00.41.png)
+> ![Screenshot 2024-09-24 at 19.00.41.png](/images/bedah-gawat-darurat/manajemen-disabilitas/c69c530b_Screenshot_2024-09-24_at_19.00.41.png)
 >
 > Prosedur pemeriksaan *near response*:
 >

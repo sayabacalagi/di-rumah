@@ -7,7 +7,7 @@ legacy_title: "Systemic lupus erythematosus"
 
 Untitled
 
-![Screenshot 2024-08-29 at 13.07.57.png](/images/systemic-lupus-erythematosus/1c5b724d_Screenshot_2024-08-29_at_13.07.57.png)
+![Screenshot 2024-08-29 at 13.07.57.png](/images/muskuloskeletal/systemic-lupus-erythematosus/1c5b724d_Screenshot_2024-08-29_at_13.07.57.png)
 
 Systemic lupus erythematosus (SLE) is a systemic autoimmune disease that affects multiple organ systems. The disease manifests in various phenotypes, ranging from mild mucocutaneous symptoms to severe central nervous system involvement. Several immunopathogenic pathways contribute to the development of SLE. While the exact cause of SLE remains unknown, numerous genetic, hormonal, and environmental factors play a role. Diagnosis is often challenging due to the disease's complexity and variability, and multiple classification criteria have been proposed to aid in its diagnosis. Treatment and management of SLE depend on the specific organ systems involved, and despite available treatments, the disease carries a significant risk of morbidity and mortality.
 

@@ -22,15 +22,15 @@ legacy_title: "Manajemen Luka"
 
 ***— Memulihkan perfusi jaringan, mencegah kerusakan organ, dan mempertahankan homeostasis fisiologis.***
 
-![Needle Holder](/images/manajemen-eksposure/46e8289f_image.png)
+![Needle Holder](/images/bedah-gawat-darurat/manajemen-eksposure/46e8289f_image.png)
 
 Needle Holder
 
-![Forceps](/images/manajemen-eksposure/b6af1a02_image_1.png)
+![Forceps](/images/bedah-gawat-darurat/manajemen-eksposure/b6af1a02_image_1.png)
 
 Forceps
 
-![Masa harus gua kasih tau lagi kocak](/images/manajemen-eksposure/d66171cc_3f8022aa-85f6-467f-b5e1-c9c84a444204.png)
+![Masa harus gua kasih tau lagi kocak](/images/bedah-gawat-darurat/manajemen-eksposure/d66171cc_3f8022aa-85f6-467f-b5e1-c9c84a444204.png)
 
 Masa harus gua kasih tau lagi kocak
 

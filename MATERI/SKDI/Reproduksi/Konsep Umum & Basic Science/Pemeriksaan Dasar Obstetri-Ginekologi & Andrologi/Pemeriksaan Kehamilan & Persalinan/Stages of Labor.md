@@ -44,7 +44,7 @@ Current best practices for managing low-risk labor include:
 
 ### Stages of Labor
 
-![image.png](/images/stages-of-labor/052e0591_image.png)
+![image.png](/images/reproduksi/stages-of-labor/052e0591_image.png)
 
 | **Stage** | **Description** | **Duration** |
 | --- | --- | --- |

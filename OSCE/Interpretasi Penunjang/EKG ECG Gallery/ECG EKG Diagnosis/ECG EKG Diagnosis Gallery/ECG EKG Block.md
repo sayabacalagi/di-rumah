@@ -148,7 +148,7 @@ tags:
 
 > Blok total pada nodus AV dimana atrium dan ventrikel berdenyut secara independen. Irama sinus bisa normal, lebih cepat, atau lebih lambat dari yang diharapkan. Denyut escape bisa berasal dari junction atau ventrikel.
 >
-> ![image.png](/images/ecg-ekg-block/e353592c_image.png)
+> ![image.png](/images/interpretasi-penunjang/ecg-ekg-block/e353592c_image.png)
 
 > ### Penyebab:
 >

@@ -33,7 +33,7 @@ Pemeriksaan fisik anak memerlukan pendekatan khusus, mengingat anak bukan sekeda
 • Lingkar kepala
 • Lingkar lengan atas |
 
-![image.png](/images/pemeriksaan-fisik-anak/0504dd0f_image.png)
+![image.png](/images/osce/pemeriksaan-fisik-anak/0504dd0f_image.png)
 
 
 

@@ -77,7 +77,7 @@ legacy_title: "PE5, Eyes Examination"
 |  | Ektropion |
 |  | Entropion |
 
-![***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)](/images/pemeriksaan-mata/f8cc23f7_image.png)
+![***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)](/images/osce/pemeriksaan-mata/f8cc23f7_image.png)
 
 ***Tes Jones*** pada awalnya merupakan pemeriksaan untuk mengevaluasi gejala epifora (mata berair)
 

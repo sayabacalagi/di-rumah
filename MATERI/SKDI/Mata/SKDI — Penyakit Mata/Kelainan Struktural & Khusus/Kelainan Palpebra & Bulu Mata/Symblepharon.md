@@ -44,7 +44,7 @@ Riwayat symblepharon bervariasi, tergantung pada etiologi spesifik yang mendasar
 
 ## **Pemeriksaan Fisik**
 
-![image.png](/images/symblepharon/986fe8b7_image.png)
+![image.png](/images/mata/symblepharon/986fe8b7_image.png)
 
 Symblepharon memiliki tingkat keparahan dan keterlibatan jaringan yang bervariasi.
 

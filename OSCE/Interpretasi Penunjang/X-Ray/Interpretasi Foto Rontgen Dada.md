@@ -6,7 +6,7 @@ tags:
 
 # Interpretasi Foto Rontgen Dada
 
-![image.png](/images/interpretasi-foto-rontgen-dada/cae4157b_image.png)
+![image.png](/images/interpretasi-penunjang/interpretasi-foto-rontgen-dada/cae4157b_image.png)
 
 # **Konfirmasi Detail**
 
@@ -128,7 +128,7 @@ Tergantung kualitas foto rontgen, Anda mungkin dapat melihat percabangan bronkus
 
 
 
-![image.png](/images/interpretasi-foto-rontgen-dada/cae4157b_image.png)
+![image.png](/images/interpretasi-penunjang/interpretasi-foto-rontgen-dada/cae4157b_image.png)
 
 # Breathing
 

@@ -46,7 +46,7 @@ Gangguan napas adalah kegawatan umum pada neonatus, ditandai oleh:
 
 Penilaian gangguan napas menggunakan skor Downe, yang mempertimbangkan frekuensi pernapasan, sianosis, aliran udara, merintih, dan retraksi.
 
-![Screenshot 2024-09-12 at 13.49.00.png](/images/kegawatan-neonatal-dengan-penampakan-klinis-biru/933ec31b_Screenshot_2024-09-12_at_13.49.00.png)
+![Screenshot 2024-09-12 at 13.49.00.png](/images/pediatri-neonatal/kegawatan-neonatal-dengan-penampakan-klinis-biru/933ec31b_Screenshot_2024-09-12_at_13.49.00.png)
 
 ---
 

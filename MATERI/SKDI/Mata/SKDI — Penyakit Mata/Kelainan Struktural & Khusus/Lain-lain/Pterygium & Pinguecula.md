@@ -28,7 +28,7 @@ legacy_title: "Pterygium & Pinguecula"
 
 ## Pterygium
 
-![Screenshot 2025-06-24 at 09.26.01.png](/images/pterygium-pinguecula/017d613b_Screenshot_2025-06-24_at_09.26.01.png)
+![Screenshot 2025-06-24 at 09.26.01.png](/images/mata/pterygium-pinguecula/017d613b_Screenshot_2025-06-24_at_09.26.01.png)
 
 ### Etiologi Spesifik Pterygium
 
@@ -47,7 +47,7 @@ legacy_title: "Pterygium & Pinguecula"
 
 ### Klasifikasi dan Penatalaksanaan Pterygium
 
-![Screenshot 2025-06-24 at 09.29.17.png](/images/pterygium-pinguecula/4add3c7e_Screenshot_2025-06-24_at_09.29.17.png)
+![Screenshot 2025-06-24 at 09.29.17.png](/images/mata/pterygium-pinguecula/4add3c7e_Screenshot_2025-06-24_at_09.29.17.png)
 
 | Grade | Karakteristik | Tatalaksana |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ legacy_title: "Pterygium & Pinguecula"
 
 ### Pemeriksaan Penunjang
 
-![Screenshot 2025-06-24 at 09.31.37.png](/images/pterygium-pinguecula/8a93a66b_Screenshot_2025-06-24_at_09.31.37.png)
+![Screenshot 2025-06-24 at 09.31.37.png](/images/mata/pterygium-pinguecula/8a93a66b_Screenshot_2025-06-24_at_09.31.37.png)
 
 - Tes sonde/Bowman's probe test:
     - Memasukkan sonde antara pterygium dan kornea
@@ -78,7 +78,7 @@ legacy_title: "Pterygium & Pinguecula"
 
 ## Pinguecula
 
-![Screenshot 2025-06-24 at 09.26.11.png](/images/pterygium-pinguecula/829af3e3_Screenshot_2025-06-24_at_09.26.11.png)
+![Screenshot 2025-06-24 at 09.26.11.png](/images/mata/pterygium-pinguecula/829af3e3_Screenshot_2025-06-24_at_09.26.11.png)
 
 ### Etiologi Spesifik
 

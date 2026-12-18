@@ -5,7 +5,7 @@ legacy_title: "Lutut"
 
 # Lutut
 
-![image.png](/images/lutut/4e627ac5_image.png)
+![image.png](/images/osce/lutut/4e627ac5_image.png)
 
 ### Struktur Tulang
 

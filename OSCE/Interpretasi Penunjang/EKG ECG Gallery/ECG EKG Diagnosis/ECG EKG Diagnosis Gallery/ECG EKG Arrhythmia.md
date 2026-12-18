@@ -63,7 +63,7 @@ Pada AVNRT, impuls membentuk sirkuit re-entrant yang melibatkan nodus AV:
 
 Contoh: Seorang pasien dengan AVNRT mungkin memiliki detak jantung 180 detak per menit, dengan atrium dan ventrikel yang berkontraksi pada kecepatan cepat dan teratur ini.
 
-![image.png](/images/ecg-ekg-arrhythmia/1b113ad5_image.png)
+![image.png](/images/interpretasi-penunjang/ecg-ekg-arrhythmia/1b113ad5_image.png)
 
 ### **Atrial Fibrillation (AF, A-Fib)**
 

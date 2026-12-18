@@ -5,7 +5,7 @@ legacy_title: "Panggul"
 
 # Panggul
 
-![image.png](/images/panggul/77ee5820_image.png)
+![image.png](/images/osce/panggul/77ee5820_image.png)
 
 ### **Anatomi Dasar Sendi Panggul**
 

@@ -78,7 +78,7 @@ legacy_title: "Station 2, Emergensi Medis Nyeri dada"
 > - Troponin
 > - CK-MB
 >
-> ![Screenshot 2024-10-17 at 15.03.55.png](/images/stasiun-emergensi-medis-nyeri-dada/9171b1d8_Screenshot_2024-10-17_at_15.03.55.png)
+> ![Screenshot 2024-10-17 at 15.03.55.png](/images/osce-keterampilan-klinis/stasiun-emergensi-medis-nyeri-dada/9171b1d8_Screenshot_2024-10-17_at_15.03.55.png)
 
 > ### STEMI, Pemberian Fibrinolitik:
 >

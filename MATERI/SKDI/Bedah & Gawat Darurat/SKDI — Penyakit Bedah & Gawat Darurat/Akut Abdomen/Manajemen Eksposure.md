@@ -72,7 +72,7 @@ legacy_title: "Manajemen Eksposure"
 | Eksudat: Jumlah | Sedikit, sedang, banyak |
 | Eksudat: Konsistensi | Encer, kental |
 
-![image.png](/images/manajemen-eksposure/0ea8fec4_image.png)
+![image.png](/images/bedah-gawat-darurat/manajemen-eksposure/0ea8fec4_image.png)
 
 Gunakan **teknik log roll** untuk memeriksa punggung sambil melindungi tulang belakang
 
@@ -108,11 +108,11 @@ Gunakan **teknik log roll** untuk memeriksa punggung sambil melindungi tulang be
 | Intra-artikular | Melibatkan permukaan sendi |
 - Pola: Transversal, oblik, spiral, komminuted
 
-![image.png](/images/manajemen-eksposure/0c4befa0_5f02af77-2542-4939-9bc3-0b5ab24c0ebc.png)
+![image.png](/images/bedah-gawat-darurat/manajemen-eksposure/0c4befa0_5f02af77-2542-4939-9bc3-0b5ab24c0ebc.png)
 
 - Keterlibatan kulit: Tertutup, terbuka (grade I-III)
 
-![image.png](/images/manajemen-eksposure/48e11897_12bf9734-8cf3-480e-af19-31caf9bc2e16.png)
+![image.png](/images/bedah-gawat-darurat/manajemen-eksposure/48e11897_12bf9734-8cf3-480e-af19-31caf9bc2e16.png)
 
 - Stabilitas: Stabil, tidak stabil
 - Mekanisme: Traumatik, patologis, stres
@@ -280,15 +280,15 @@ Gunakan **teknik log roll** untuk memeriksa punggung sambil melindungi tulang be
 >
 > ***— Memulihkan perfusi jaringan, mencegah kerusakan organ, dan mempertahankan homeostasis fisiologis.***
 >
-> ![Needle Holder](/images/manajemen-eksposure/46e8289f_image.png)
+> ![Needle Holder](/images/bedah-gawat-darurat/manajemen-eksposure/46e8289f_image.png)
 >
 > Needle Holder
 >
-> ![Forceps](/images/manajemen-eksposure/b6af1a02_image_1.png)
+> ![Forceps](/images/bedah-gawat-darurat/manajemen-eksposure/b6af1a02_image_1.png)
 >
 > Forceps
 >
-> ![Masa harus gua kasih tau lagi kocak](/images/manajemen-eksposure/d66171cc_3f8022aa-85f6-467f-b5e1-c9c84a444204.png)
+> ![Masa harus gua kasih tau lagi kocak](/images/bedah-gawat-darurat/manajemen-eksposure/d66171cc_3f8022aa-85f6-467f-b5e1-c9c84a444204.png)
 >
 > Masa harus gua kasih tau lagi kocak
 >

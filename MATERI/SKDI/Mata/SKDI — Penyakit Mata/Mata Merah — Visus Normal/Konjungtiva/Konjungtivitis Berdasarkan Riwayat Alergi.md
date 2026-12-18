@@ -42,7 +42,7 @@ Catatan: Penggunaan steroid topikal hanya untuk kasus berat dan dalam pengawasan
 
 ### Varian Konjungtivitis Alergi
 
-![Screenshot 2025-06-24 at 10.40.38.png](/images/konjungtivitis-berdasarkan-riwayat-alergi/8cd78fe3_Screenshot_2025-06-24_at_10.40.38.png)
+![Screenshot 2025-06-24 at 10.40.38.png](/images/mata/konjungtivitis-berdasarkan-riwayat-alergi/8cd78fe3_Screenshot_2025-06-24_at_10.40.38.png)
 
 | **Perbandingan** | **Vernal (Pertaining to the spring)** | **Atopik** |
 | --- | --- | --- |
@@ -60,14 +60,14 @@ Catatan: Penggunaan steroid topikal hanya untuk kasus berat dan dalam pengawasan
 
 > **Perbedaan Penting:**
 >
-> ![Screenshot 2025-06-24 at 10.40.57.png](/images/konjungtivitis-berdasarkan-riwayat-alergi/c23c531b_Screenshot_2025-06-24_at_10.40.57.png)
+> ![Screenshot 2025-06-24 at 10.40.57.png](/images/mata/konjungtivitis-berdasarkan-riwayat-alergi/c23c531b_Screenshot_2025-06-24_at_10.40.57.png)
 >
 > - Horner Trantas dot → ditemukan pada Konjungtivitis Vernal
 > - Herbert's pits → ditemukan pada infeksi Chlamydia trachomatis
 
 ### Varian Konjungtivitis Alergi Lainnya
 
-![Screenshot 2025-06-24 at 10.41.31.png](/images/konjungtivitis-berdasarkan-riwayat-alergi/017e47ec_Screenshot_2025-06-24_at_10.41.31.png)
+![Screenshot 2025-06-24 at 10.41.31.png](/images/mata/konjungtivitis-berdasarkan-riwayat-alergi/017e47ec_Screenshot_2025-06-24_at_10.41.31.png)
 
 | **Perbandingan** | **Giant Papillary Conjunctivitis** | **Konjungtivitis Fliktenularis** |
 | --- | --- | --- |

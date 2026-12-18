@@ -276,7 +276,7 @@ graph TD
 
 Perhatikan kaput suksedaneum yang dapat mempersulit penentuan. Pastikan ukuran terbesar kepala sudah melewati pintu atas panggul.
 
-![image.png](/images/pemantauan-tindakan-persalinan/250bc72e_image.png)
+![image.png](/images/osce/pemantauan-tindakan-persalinan/250bc72e_image.png)
 
 
 

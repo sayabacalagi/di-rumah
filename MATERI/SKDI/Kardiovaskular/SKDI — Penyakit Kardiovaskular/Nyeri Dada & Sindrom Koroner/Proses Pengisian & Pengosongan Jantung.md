@@ -34,7 +34,7 @@ legacy_title: "Proses Pengisian & Pengosongan Jantung"
 
 ## Catatan Mendalam (Arsip Kitabonlen)
 
-![image.png](/images/proses-pengisian-pengosongan-jantung/e3bb3de6_image.png)
+![image.png](/images/kardiovaskular/proses-pengisian-pengosongan-jantung/e3bb3de6_image.png)
 
 ## Fase Siklus Jantung:
 
@@ -108,4 +108,4 @@ legacy_title: "Proses Pengisian & Pengosongan Jantung"
 
 Selain Diagram Wigger, untuk melihat hubungan antara tekanan dan volume yang terjadi dalam keseluruhan siklus jantung adalah kurva tekanan-volume, yang tidak memasukkan elemen waktu tetapi merupakan alat visualisasi yang bagus untuk melihat perubahan tekanan dan volume sewaktu katup membuka dan menutup dan darah mengalir masuk dan keluar dari ventrikel
 
-![image.png](/images/proses-pengisian-pengosongan-jantung/dc85843e_image_1.png)
+![image.png](/images/kardiovaskular/proses-pengisian-pengosongan-jantung/dc85843e_image_1.png)

@@ -6,7 +6,7 @@ tags:
 
 # Breaking Bad News
 
-![image.png](/images/breaking-bad-news/bd53aef6_image.png)
+![image.png](/images/osce/breaking-bad-news/bd53aef6_image.png)
 
 | No. | Tahapan | Deskripsi |
 | --- | --- | --- |

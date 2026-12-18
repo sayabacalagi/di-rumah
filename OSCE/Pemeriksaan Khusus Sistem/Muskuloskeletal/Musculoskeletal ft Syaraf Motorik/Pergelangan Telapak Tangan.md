@@ -5,7 +5,7 @@ legacy_title: "Pergelangan Telapak Tangan"
 
 # Pergelangan Telapak Tangan
 
-![image.png](/images/pergelangan-telapak-tangan/2c925e42_image.png)
+![image.png](/images/osce/pergelangan-telapak-tangan/2c925e42_image.png)
 
 ### Anatomi Pergelangan Telapak Tangan
 

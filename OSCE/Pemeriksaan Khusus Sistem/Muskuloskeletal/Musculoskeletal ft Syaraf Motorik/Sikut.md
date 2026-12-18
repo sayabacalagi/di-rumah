@@ -5,7 +5,7 @@ legacy_title: "Sikut"
 
 # Sikut
 
-![image.png](/images/sikut/a4e17c89_image.png)
+![image.png](/images/osce/sikut/a4e17c89_image.png)
 
 ### Tulang Sikut
 

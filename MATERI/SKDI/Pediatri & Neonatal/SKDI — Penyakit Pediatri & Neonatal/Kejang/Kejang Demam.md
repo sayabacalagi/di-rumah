@@ -31,4 +31,4 @@ Kejang yang berlangsung lebih dari 30 menit termasuk dalam **STATUS EPILEPTIKUS!
 
 Terjadi pada anak usia **6 bulan – 60 bulan, > 60 bulan: Kejang Demam Plus**
 
-![Screenshot 2025-08-23 at 09.07.37.png](/images/kejang-demam/a7f3fdd3_Screenshot_2025-08-23_at_09.07.37.png)
+![Screenshot 2025-08-23 at 09.07.37.png](/images/pediatri-neonatal/kejang-demam/a7f3fdd3_Screenshot_2025-08-23_at_09.07.37.png)

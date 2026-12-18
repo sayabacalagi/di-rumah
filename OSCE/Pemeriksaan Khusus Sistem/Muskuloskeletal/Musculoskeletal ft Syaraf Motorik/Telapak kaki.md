@@ -5,7 +5,7 @@ legacy_title: "Telapak kaki"
 
 # Telapak kaki
 
-![image.png](/images/telapak-kaki/1746b40d_image.png)
+![image.png](/images/osce/telapak-kaki/1746b40d_image.png)
 
 ### Tulang Telapak Kaki
 

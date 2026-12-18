@@ -16,7 +16,7 @@ legacy_title: "PE9, Abdominal Examination"
 
 - Listen for bowel sounds in one abdominal region
 
-![image.png](/images/pemeriksaan-abdomen/ff4d5074_image.png)
+![image.png](/images/osce/pemeriksaan-abdomen/ff4d5074_image.png)
 
 - Note presence, characteristics, and any bruits
 

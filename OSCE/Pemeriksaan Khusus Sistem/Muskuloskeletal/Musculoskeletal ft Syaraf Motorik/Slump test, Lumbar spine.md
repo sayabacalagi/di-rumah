@@ -31,7 +31,7 @@ Untuk mengkonfirmasi apakah tes positif, minta pasien untuk **ekstensi tulang be
 
 Ingat bahwa sensasi peregangan yang meningkat tidak menunjukkan tes positif kecuali **gejala** muncul.
 
-![image.png](/images/slump-test-lumbar-spine/363189d9_image.png)
+![image.png](/images/osce/slump-test-lumbar-spine/363189d9_image.png)
 
 # **Latar Belakang**
 

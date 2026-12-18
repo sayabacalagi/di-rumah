@@ -5,7 +5,7 @@ legacy_title: "Pergelangan Kaki"
 
 # Pergelangan Kaki
 
-![image.png](/images/pergelangan-kaki/ae168204_image.png)
+![image.png](/images/osce/pergelangan-kaki/ae168204_image.png)
 
 ### Anatomi Pergelangan Kaki
 
