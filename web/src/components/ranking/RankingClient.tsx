@@ -479,10 +479,10 @@ export function RankingClient({
               className="dr-tabular mt-2 rounded-lg px-2.5 py-1.5 text-xs font-semibold"
               style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-ink)" }}
             >
-              Skor Posttest + Bonus Kenaikan
+              Skor Posttest + Bonus Kenaikan (maks. +20)
             </p>
             <p className="mt-2 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-              Bonus dihitung dari selisih kenaikan Posttest terhadap Pretest pada tiap modul.
+              Bonus sebesar 25% dari selisih kenaikan Posttest terhadap Pretest (maksimal +20 poin per modul agar adil).
             </p>
           </div>
 

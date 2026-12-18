@@ -26,6 +26,7 @@ export const RANKING_SUBJECTS: readonly SubjectDefinition[] = [
   { code: "PULM", label: "Pulmonologi" },
   { code: "OBGY", label: "Reproduksi" },
   { code: "THTK", label: "THT-KL" },
+  { code: "BASE", label: "Kedokteran Dasar" },
   { code: "FARM", label: "Farmakologi" },
   { code: "OSCE", label: "OSCE & Keterampilan Klinis" },
   { code: "RSET", label: "Penelitian" },
@@ -70,6 +71,7 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
     return "OBGY";
   }
   if (sys.startsWith("tht")) return "THTK";
+  if (sys.includes("kedokteran-dasar") || sys === "dasar" || sys === "base") return "BASE";
   if (sys.startsWith("farmako")) return "FARM";
   if (sys.includes("osce") || sys.includes("keterampilan")) return "OSCE";
   if (sys.startsWith("penelitian") || sys.startsWith("riset") || sys.startsWith("ebm")) return "RSET";
@@ -152,7 +154,8 @@ function accumulateStat(map: Map<string, UserStat>, row: ProgressRow) {
   prev.modulesCompleted += 1;
   prev.totalPosttest += row.posttest_score;
   if (typeof row.pretest_score === "number" && row.posttest_score > row.pretest_score) {
-    prev.totalImprovement += row.posttest_score - row.pretest_score;
+    const diff = row.posttest_score - row.pretest_score;
+    prev.totalImprovement += Math.min(20, Math.round(diff * 0.25));
   }
   map.set(row.user_id, prev);
 }
