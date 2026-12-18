@@ -4,7 +4,11 @@
 import Link from "next/link";
 import { useState } from "react";
 import { BrotyPortrait } from "@/components/broty/BrotyPortrait";
-import { RankHandlePill, type TopRank } from "@/components/ranking/RankHandlePill";
+import {
+  RankHandlePill,
+  SubjectRankBadge,
+  type TopRank,
+} from "@/components/ranking/RankHandlePill";
 import type {
   RankingPeriod,
   RankingResponse,
@@ -19,12 +23,17 @@ const STAGE_LABEL: Record<string, string> = {
   umum: "Umum",
 };
 
+const VIEW_TABS = [
+  { id: "umum", label: "Peringkat umum" },
+  { id: "materi", label: "Per materi" },
+] as const;
+
 const PERIOD_TABS = [
   { id: "all", label: "Sepanjang waktu" },
   { id: "monthly", label: "Bulan ini" },
 ] as const;
 
-const SCOPE_OPTIONS = [
+const GENERAL_SCOPE_OPTIONS = [
   { id: "global", label: "Semua sejawat" },
   { id: "preklinik", label: "Preklinik" },
   { id: "koas", label: "Klinik & Koas" },
@@ -45,22 +54,38 @@ export function RankingClient({
   const [data, setData] = useState<RankingResponse>(initialData);
   const [period, setPeriod] = useState<RankingPeriod>(initialData.period);
   const [scope, setScope] = useState<RankingScope>(initialData.scope);
+  const [lastGeneralScope, setLastGeneralScope] = useState<Exclude<RankingScope, "materi">>(
+    initialData.scope === "materi" ? "global" : initialData.scope
+  );
   const [campus, setCampus] = useState<string>(initialData.campus || userCampus);
+  const [subject, setSubject] = useState<string>(
+    initialData.subject ||
+      initialData.subjects.find((s) => s.participantCount > 0)?.code ||
+      "OBGY"
+  );
   const [loading, setLoading] = useState(false);
+
+  const isMateriView = scope === "materi";
 
   async function loadRanking(
     nextPeriod: RankingPeriod,
     nextScope: RankingScope,
-    nextCampus: string
+    nextCampus: string,
+    nextSubject: string
   ) {
     setLoading(true);
     try {
       const qs = new URLSearchParams({ period: nextPeriod, scope: nextScope });
       if (nextScope === "campus" && nextCampus) qs.set("campus", nextCampus);
+      if (nextScope === "materi" && nextSubject) qs.set("subject", nextSubject);
       const res = await fetch(`/api/ranking?${qs.toString()}`);
       const json = await res.json();
       if (res.ok && json.ok) {
-        setData(json as RankingResponse);
+        const nextData = json as RankingResponse;
+        setData(nextData);
+        if (nextScope === "materi" && nextData.subject) {
+          setSubject(nextData.subject);
+        }
       }
     } finally {
       setLoading(false);
@@ -71,100 +96,201 @@ export function RankingClient({
     new Set([...(userCampus ? [userCampus] : []), ...data.campuses])
   ).sort((a, b) => a.localeCompare(b, "id"));
 
+  const activeSubjectInfo = data.subjects.find((s) => s.code === subject) ?? null;
+
   return (
-    <div className="space-y-8">
-      {/* Kontrol filter 1 baris */}
+    <div className="space-y-6">
+      {/* Baris kontrol utama: Tab Umum / Per Materi + Periode + Filter */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <div
-          role="tablist"
-          aria-label="Periode peringkat"
-          className="inline-flex w-fit items-center gap-1 rounded-full p-1"
-          style={{ backgroundColor: "var(--dr-surface-soft)" }}
-        >
-          {PERIOD_TABS.map((p) => {
-            const active = period === p.id;
-            return (
-              <button
-                key={p.id}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => {
-                  setPeriod(p.id);
-                  void loadRanking(p.id, scope, campus);
-                }}
-                className="rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
-                style={{
-                  backgroundColor: active ? "var(--dr-surface)" : "transparent",
-                  color: active ? "var(--dr-ink)" : "var(--dr-muted)",
-                  fontWeight: active ? 600 : 500,
-                }}
-              >
-                {p.label}
-              </button>
-            );
-          })}
+        <div className="flex flex-wrap items-center gap-2">
+          <div
+            role="tablist"
+            aria-label="Jenis papan peringkat"
+            className="inline-flex w-fit items-center gap-1 rounded-full p-1"
+            style={{ backgroundColor: "var(--dr-surface-soft)" }}
+          >
+            {VIEW_TABS.map((tab) => {
+              const active = (tab.id === "materi") === isMateriView;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => {
+                    if (tab.id === "materi") {
+                      setScope("materi");
+                      void loadRanking(period, "materi", campus, subject);
+                    } else {
+                      setScope(lastGeneralScope);
+                      void loadRanking(period, lastGeneralScope, campus, subject);
+                    }
+                  }}
+                  className="rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
+                  style={{
+                    backgroundColor: active ? "var(--dr-forest)" : "transparent",
+                    color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                    fontWeight: active ? 600 : 500,
+                  }}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+
+          <div
+            role="tablist"
+            aria-label="Periode peringkat"
+            className="inline-flex w-fit items-center gap-1 rounded-full p-1"
+            style={{ backgroundColor: "var(--dr-surface-soft)" }}
+          >
+            {PERIOD_TABS.map((p) => {
+              const active = period === p.id;
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => {
+                    setPeriod(p.id);
+                    void loadRanking(p.id, scope, campus, subject);
+                  }}
+                  className="rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors sm:text-sm"
+                  style={{
+                    backgroundColor: active ? "var(--dr-surface)" : "transparent",
+                    color: active ? "var(--dr-ink)" : "var(--dr-muted)",
+                    fontWeight: active ? 600 : 500,
+                  }}
+                >
+                  {p.label}
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <label htmlFor="ranking-scope-select" className="sr-only">
-            Cakupan peringkat
-          </label>
-          <select
-            id="ranking-scope-select"
-            value={scope}
-            onChange={(e) => {
-              const nextScope = e.target.value as RankingScope;
-              const targetCampus =
-                nextScope === "campus" ? campus || availableCampuses[0] || "" : campus;
-              setScope(nextScope);
-              if (nextScope === "campus" && !campus && targetCampus) setCampus(targetCampus);
-              void loadRanking(period, nextScope, targetCampus);
-            }}
-            className="rounded-full border px-4 py-2 text-xs font-medium outline-none sm:text-sm"
-            style={{
-              borderColor: "var(--dr-border)",
-              backgroundColor: "var(--dr-surface)",
-              color: "var(--dr-ink)",
-            }}
-          >
-            {SCOPE_OPTIONS.map((opt) => (
-              <option key={opt.id} value={opt.id}>
-                {opt.label}
-              </option>
-            ))}
-          </select>
+        {!isMateriView && (
+          <div className="flex flex-wrap items-center gap-2">
+            <label htmlFor="ranking-scope-select" className="sr-only">
+              Cakupan peringkat
+            </label>
+            <select
+              id="ranking-scope-select"
+              value={scope}
+              onChange={(e) => {
+                const nextScope = e.target.value as Exclude<RankingScope, "materi">;
+                const targetCampus =
+                  nextScope === "campus" ? campus || availableCampuses[0] || "" : campus;
+                setScope(nextScope);
+                setLastGeneralScope(nextScope);
+                if (nextScope === "campus" && !campus && targetCampus) setCampus(targetCampus);
+                void loadRanking(period, nextScope, targetCampus, subject);
+              }}
+              className="rounded-full border px-4 py-2 text-xs font-medium outline-none sm:text-sm"
+              style={{
+                borderColor: "var(--dr-border)",
+                backgroundColor: "var(--dr-surface)",
+                color: "var(--dr-ink)",
+              }}
+            >
+              {GENERAL_SCOPE_OPTIONS.map((opt) => (
+                <option key={opt.id} value={opt.id}>
+                  {opt.label}
+                </option>
+              ))}
+            </select>
 
-          {scope === "campus" && (
-            <>
-              <label htmlFor="ranking-campus-select" className="sr-only">
-                Pilih Fakultas Kedokteran atau Universitas
-              </label>
-              <select
-                id="ranking-campus-select"
-                value={campus}
-                onChange={(e) => {
-                  setCampus(e.target.value);
-                  void loadRanking(period, "campus", e.target.value);
-                }}
-                className="max-w-[240px] rounded-full border px-4 py-2 text-xs font-medium outline-none sm:text-sm"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-surface)",
-                  color: "var(--dr-ink)",
-                }}
-              >
-                <option value="">Pilih FK / Universitas…</option>
-                {availableCampuses.map((c) => (
-                  <option key={c} value={c}>
-                    {c}
-                  </option>
-                ))}
-              </select>
-            </>
+            {scope === "campus" && (
+              <>
+                <label htmlFor="ranking-campus-select" className="sr-only">
+                  Pilih Fakultas Kedokteran atau Universitas
+                </label>
+                <select
+                  id="ranking-campus-select"
+                  value={campus}
+                  onChange={(e) => {
+                    setCampus(e.target.value);
+                    void loadRanking(period, "campus", e.target.value, subject);
+                  }}
+                  className="max-w-[240px] rounded-full border px-4 py-2 text-xs font-medium outline-none sm:text-sm"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-surface)",
+                    color: "var(--dr-ink)",
+                  }}
+                >
+                  <option value="">Pilih FK / Universitas…</option>
+                  {availableCampuses.map((c) => (
+                    <option key={c} value={c}>
+                      {c}
+                    </option>
+                  ))}
+                </select>
+              </>
+            )}
+          </div>
+        )}
+      </div>
+
+      {/* Pemilih 4-huruf Per Materi */}
+      {isMateriView && (
+        <div
+          className="rounded-2xl border p-3.5 sm:p-4"
+          style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-surface)" }}
+        >
+          <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Pilih materi">
+            {data.subjects.map((item) => {
+              const active = item.code === subject;
+              return (
+                <button
+                  key={item.code}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  title={`${item.code} — ${item.label}`}
+                  onClick={() => {
+                    setSubject(item.code);
+                    void loadRanking(period, "materi", campus, item.code);
+                  }}
+                  className="dr-tabular inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs transition-colors"
+                  style={{
+                    borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
+                    backgroundColor: active ? "var(--dr-forest)" : "var(--dr-paper)",
+                    color: active ? "var(--dr-on-primary)" : "var(--dr-ink)",
+                    fontWeight: active ? 600 : 500,
+                  }}
+                >
+                  <span className="font-bold tracking-wide">{item.code}</span>
+                  <span className="hidden opacity-85 sm:inline">· {item.label}</span>
+                  {item.participantCount > 0 && (
+                    <span
+                      className="rounded-full px-1.5 py-0.5 text-[10px] font-semibold"
+                      style={{
+                        backgroundColor: active
+                          ? "rgba(255,255,255,0.18)"
+                          : "var(--dr-surface-soft)",
+                        color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                      }}
+                    >
+                      {item.participantCount}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+          {activeSubjectInfo && (
+            <p className="mt-2.5 text-xs" style={{ color: "var(--dr-muted)" }}>
+              Menampilkan peringkat khusus{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>
+                {activeSubjectInfo.code} — {activeSubjectInfo.label}
+              </strong>
+            </p>
           )}
         </div>
-      </div>
+      )}
 
       {/* Ringkasan status & posisi pengguna */}
       <div
@@ -177,19 +303,23 @@ export function RankingClient({
         {data.myEntry && (
           <p className="dr-tabular">
             Posisimu saat ini:{" "}
-            <strong style={{ color: "var(--dr-forest)" }}>#{data.myEntry.rank}</strong>
+            <strong style={{ color: "var(--dr-forest)" }}>
+              {isMateriView ? `${subject} #${data.myEntry.rank}` : `#${data.myEntry.rank}`}
+            </strong>
             {" · "}Indeks{" "}
             <strong style={{ color: "var(--dr-ink)" }}>{data.myEntry.compositeScore}</strong>
           </p>
         )}
       </div>
 
-      {/* Daftar leaderboard flat dengan avatar & mahkota Top 3 */}
+      {/* Daftar leaderboard flat dengan avatar, mahkota Top 3, & tag 4-huruf per materi */}
       {data.entries.length === 0 ? (
         <div className="border-t py-14 text-center" style={{ borderColor: "var(--dr-divider)" }}>
           <p className="font-editorial text-xl">Belum ada peserta pada filter ini.</p>
           <p className="mx-auto mt-1.5 max-w-[46ch] text-sm" style={{ color: "var(--dr-muted)" }}>
-            Selesaikan posttest pertamamu di halaman Materi untuk mulai mencatat skor.
+            {isMateriView && activeSubjectInfo
+              ? `Jadilah sejawat pertama yang meraih tag ${activeSubjectInfo.code} #1 dengan menuntaskan Posttest di modul ${activeSubjectInfo.label}.`
+              : "Selesaikan posttest pertamamu di halaman Materi untuk mulai mencatat skor."}
           </p>
           <Link
             href="/materi"
@@ -220,6 +350,18 @@ export function RankingClient({
                 STAGE_LABEL[entry.educationStage] ||
                 entry.educationStage;
               const initial = (entry.displayName || "S").slice(0, 1).toUpperCase();
+
+              const visibleTags = isMateriView
+                ? topRank
+                  ? [
+                      {
+                        code: subject,
+                        label: activeSubjectInfo?.label ?? subject,
+                        rank: topRank,
+                      },
+                    ]
+                  : []
+                : entry.subjectTags.slice(0, 4);
 
               return (
                 <li
@@ -262,7 +404,7 @@ export function RankingClient({
                     </Link>
 
                     <div className="min-w-0 space-y-0.5">
-                      <div className="flex flex-wrap items-center gap-2">
+                      <div className="flex flex-wrap items-center gap-1.5">
                         <Link
                           href={`/u/${slug}`}
                           className="truncate text-sm font-medium hover:underline sm:text-base"
@@ -270,9 +412,17 @@ export function RankingClient({
                         >
                           {entry.displayName}
                         </Link>
-                        {topRank && (
+                        {!isMateriView && topRank && (
                           <RankHandlePill handle={slug} rank={topRank} href={`/u/${slug}`} />
                         )}
+                        {visibleTags.map((tag) => (
+                          <SubjectRankBadge
+                            key={`${tag.code}-${tag.rank}`}
+                            code={tag.code}
+                            rank={tag.rank}
+                            label={tag.label}
+                          />
+                        ))}
                       </div>
                       <p className="truncate text-xs" style={{ color: "var(--dr-muted)" }}>
                         {subline}
@@ -364,15 +514,16 @@ export function RankingClient({
             style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-paper)" }}
           >
             <p className="text-xs font-semibold" style={{ color: "var(--dr-forest)" }}>
-              3. Keistimewaan Top 3
+              3. Keistimewaan Top 3 & Tag Materi
             </p>
             <p className="mt-2 text-xs leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-              Pil @handle bermahkota tampil di Feed, Profil Publik, dan Papan Peringkat.
+              Top 3 global mendapat pil mahkota, dan Top 3 tiap sistem mendapat tag 4 huruf khusus.
             </p>
             <div className="mt-2.5 flex flex-wrap gap-1.5">
               <RankHandlePill handle="rank1" rank={1} />
-              <RankHandlePill handle="rank2" rank={2} />
-              <RankHandlePill handle="rank3" rank={3} />
+              <SubjectRankBadge code="OBGY" rank={1} label="Reproduksi" />
+              <SubjectRankBadge code="ORTH" rank={2} label="Muskuloskeletal" />
+              <SubjectRankBadge code="PEDI" rank={3} label="Pediatri & Neonatal" />
             </div>
           </div>
         </div>
