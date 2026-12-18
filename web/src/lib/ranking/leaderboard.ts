@@ -27,7 +27,7 @@ export const RANKING_SUBJECTS: readonly SubjectDefinition[] = [
   { code: "OBGY", label: "Reproduksi" },
   { code: "THTK", label: "THT-KL" },
   { code: "FARM", label: "Farmakologi" },
-  { code: "OSCE", label: "OSCE & Klinis" },
+  { code: "OSCE", label: "OSCE & Keterampilan Klinis" },
   { code: "RSET", label: "Penelitian" },
 ] as const;
 
@@ -43,8 +43,10 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
   const parts = moduleSlug.toLowerCase().trim().split("/").filter(Boolean);
   if (parts.length === 0) return null;
 
-  const sys = parts[0];
-  const rest = parts.slice(1).join("/");
+  const pillarPrefixes = new Set(["materi", "skdi", "konsep"]);
+  const startIdx = parts.length > 1 && pillarPrefixes.has(parts[0]) ? 1 : 0;
+  const sys = parts[startIdx];
+  const rest = parts.slice(startIdx + 1).join("/");
 
   if (sys === "gawat-darurat" || sys === "igd" || sys === "emergensi") return "EMER";
   if (sys === "bedah") return "SURG";
@@ -69,7 +71,7 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
   }
   if (sys.startsWith("tht")) return "THTK";
   if (sys.startsWith("farmako")) return "FARM";
-  if (sys.startsWith("osce")) return "OSCE";
+  if (sys.includes("osce") || sys.includes("keterampilan")) return "OSCE";
   if (sys.startsWith("penelitian") || sys.startsWith("riset") || sys.startsWith("ebm")) return "RSET";
 
   return null;

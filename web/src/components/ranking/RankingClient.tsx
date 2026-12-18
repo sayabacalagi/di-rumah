@@ -524,6 +524,7 @@ export function RankingClient({
               <SubjectRankBadge code="OBGY" rank={1} label="Reproduksi" />
               <SubjectRankBadge code="ORTH" rank={2} label="Muskuloskeletal" />
               <SubjectRankBadge code="PEDI" rank={3} label="Pediatri & Neonatal" />
+              <SubjectRankBadge code="OSCE" rank={1} label="OSCE & Keterampilan Klinis" />
             </div>
           </div>
         </div>
