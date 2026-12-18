@@ -63,7 +63,7 @@ export default async function HomePage() {
             style={{ backgroundColor: "var(--dr-sage)" }}
           />
           <img
-            src="/images/seya-full.png"
+            src="/images/seya/seya-full.png"
             alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
             loading="eager"
             className="dr-seya-frameless relative max-h-[440px] w-auto object-contain sm:max-h-[520px]"

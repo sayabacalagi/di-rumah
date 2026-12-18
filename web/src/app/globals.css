@@ -240,7 +240,7 @@ li {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/images/broty-emotions.jpg");
+  background-image: url("/images/seya/broty-emotions.jpg");
   background-size: 400% 300%;
   background-position: 33.3333% 0%;
   background-repeat: no-repeat;
@@ -517,7 +517,7 @@ li {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/images/broty-emotions.jpg");
+  background-image: url("/images/seya/broty-emotions.jpg");
   background-size: 400% 300%;
   background-repeat: no-repeat;
   image-rendering: pixelated;

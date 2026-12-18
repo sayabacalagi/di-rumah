@@ -135,7 +135,7 @@ export function BrotyPortrait({
         aria-hidden="true"
         className="h-full w-full"
         style={{
-          backgroundImage: "url('/images/broty-emotions.jpg')",
+          backgroundImage: "url('/images/seya/broty-emotions.jpg')",
           backgroundSize: "400% 300%",
           backgroundPosition: `${x}% ${y}%`,
           backgroundRepeat: "no-repeat",

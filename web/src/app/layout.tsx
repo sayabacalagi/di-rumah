@@ -44,7 +44,7 @@ export const metadata: Metadata = {
       "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
     images: [
       {
-        url: "/images/og-card.jpg",
+        url: "/images/seya/og-card.jpg",
         width: 1200,
         height: 630,
         alt: "di-rumah — Ruang Belajar & Komunitas Sejawat",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title: "Ayo belajar bersama Seya",
     description:
       "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
-    images: ["/images/og-card.jpg"],
+    images: ["/images/seya/og-card.jpg"],
   },
 };
 
