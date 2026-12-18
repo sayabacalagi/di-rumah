@@ -18,4 +18,4 @@ Langkah-langkah pemeriksaan:
 
 Tes positif: Kombinasi dari tekanan kuat pada epikondilus medial dan fleksi melawan tahanan akan menimbulkan rasa nyeri yang familiar bagi pasien di area epikondilus medial.
 
-![image.png](/images/notion/7b66a51a_image.png)
+![image.png](/images/golfer-s-elbow-medial-epikondilitis/7b66a51a_image.png)

@@ -56,15 +56,15 @@ Meskipun KUHAP tidak memberikan definisi tegas, beberapa sumber memberikan penge
 
 **Catatan Penting:** Pembuatan VeR harus mengikuti standar etika kedokteran dan hukum yang berlaku. Dokter wajib menjaga kerahasiaan informasi pasien dan hanya mengungkapkan informasi yang relevan dengan kepentingan peradilan.
 
-![image.png](/images/notion/f01e39f6_image.png)
+![image.png](/images/dokumentasi-visum-et-repertum/f01e39f6_image.png)
 
-![image.png](/images/notion/a3295924_image_1.png)
+![image.png](/images/dokumentasi-visum-et-repertum/a3295924_image_1.png)
 
-![image.png](/images/notion/25ecae2e_image_2.png)
+![image.png](/images/dokumentasi-visum-et-repertum/25ecae2e_image_2.png)
 
-![image.png](/images/notion/e06f8363_image_3.png)
+![image.png](/images/dokumentasi-visum-et-repertum/e06f8363_image_3.png)
 
-![image.png](/images/notion/9dc96fc3_image_4.png)
+![image.png](/images/dokumentasi-visum-et-repertum/9dc96fc3_image_4.png)
 
 ---
 
@@ -82,9 +82,9 @@ SPV adalah dokumen resmi yang diperlukan untuk memulai proses pembuatan Visum et
 
 **Penting:** Tidak diperbolehkan mengajukan permintaan VeR untuk korban/mayat yang telah lampau (Instruksi Kapolri No.INS/E/20/75)
 
-![image.png](/images/notion/245c0823_image_5.png)
+![image.png](/images/dokumentasi-visum-et-repertum/245c0823_image_5.png)
 
-![image.png](/images/notion/d87e57ff_image_6.png)
+![image.png](/images/dokumentasi-visum-et-repertum/d87e57ff_image_6.png)
 
 ### Pemeriksaan Korban
 

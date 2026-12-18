@@ -79,7 +79,7 @@ legacy_title: "[CXR] Pendekatan Sistematis dalam Membaca Foto Tor"
 >
 > ![](https://radiologyassistant.nl/assets/naamloos-1.jpg)
 >
-> ![image.png](/images/notion/57f1f726_image.png)
+> ![image.png](/images/pendekatan-sistematis-membaca-foto-toraks/57f1f726_image.png)
 >
 > 
 >

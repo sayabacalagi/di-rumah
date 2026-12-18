@@ -19,7 +19,7 @@ legacy_title: "Manajemen Sirkulasi dan Cairan"
 - Tutup luka dengan kain (Protektif)
 - Berikan balut tekan (Hemostatik)
 
-![Balut tekan](/images/notion/283eeb27_image.png)
+![Balut tekan](/images/manajemen-sirkulasi-dan-cairan/283eeb27_image.png)
 
 Balut tekan
 
@@ -43,11 +43,11 @@ Balut tekan
 | --- |
 | Pasang 2 kateter intravena perifer ukuran besar (minimal 16G untuk dewasa), dapat dilakukan akses vena sentral bila dibutuhkan |
 
-![Abocath](/images/notion/13996a32_5ad51b04-dc66-41b6-915b-d0307a029432.png)
+![Abocath](/images/manajemen-sirkulasi-dan-cairan/13996a32_5ad51b04-dc66-41b6-915b-d0307a029432.png)
 
 Abocath
 
-![Akses Vena Sentral](/images/notion/ed4f7fcf_d562ed97-ae08-4841-8e1f-785861487805.png)
+![Akses Vena Sentral](/images/manajemen-sirkulasi-dan-cairan/ed4f7fcf_d562ed97-ae08-4841-8e1f-785861487805.png)
 
 Akses Vena Sentral
 
@@ -72,13 +72,13 @@ Akses Vena Sentral
     6. Letakkan bantal di bawah lengan pasien untuk kenyamanan.
     7. Pasang alas di bawah lengan pasien untuk menghindari tumpahan darah.
 
-![image.png](/images/notion/a1e42496_image_1.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/a1e42496_image_1.png)
 
-![image.png](/images/notion/43b1165b_image_2.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/43b1165b_image_2.png)
 
-![image.png](/images/notion/94292b60_image_3.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/94292b60_image_3.png)
 
-![image.png](/images/notion/33f48a43_image_4.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/33f48a43_image_4.png)
 
 1. Cari Vena:
     1. Periksa lengan pasien untuk lokasi kanulasi yang tepat:
@@ -95,13 +95,13 @@ Akses Vena Sentral
         - Bersihkan dari pusat ke luar, area 5 cm atau lebih
         - Jangan sentuh area yang telah dibersihkan
 
-![image.png](/images/notion/dee00a8b_image_5.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/dee00a8b_image_5.png)
 
-![image.png](/images/notion/ec65b0e7_image_6.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/ec65b0e7_image_6.png)
 
-![image.png](/images/notion/fc5a4924_image_7.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/fc5a4924_image_7.png)
 
-![image.png](/images/notion/58cf8147_image_8.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/58cf8147_image_8.png)
 
 1. Insersi:
     1. Cuci tangan kembali, lepaskan sarung tangan jika digunakan saat menyiapkan bilas salin.
@@ -130,35 +130,35 @@ Akses Vena Sentral
     > Catatan: Ada variasi signifikan dalam metode kanulasi yang direkomendasikan, oleh karena itu, Anda harus selalu merujuk pada pedoman fakultas kedokteran atau rumah sakit setempat.
     
 
-![image.png](/images/notion/74b0702b_image_9.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/74b0702b_image_9.png)
 
-![image.png](/images/notion/a26b111b_image_10.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/a26b111b_image_10.png)
 
-![image.png](/images/notion/592b7b8c_image_11.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/592b7b8c_image_11.png)
 
-![image.png](/images/notion/bb5a0ea5_image_12.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/bb5a0ea5_image_12.png)
 
-![image.png](/images/notion/b414a7ca_image_13.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/b414a7ca_image_13.png)
 
-![image.png](/images/notion/efba55d5_image_14.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/efba55d5_image_14.png)
 
-![image.png](/images/notion/de358a40_image_15.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/de358a40_image_15.png)
 
-![image.png](/images/notion/db2cab68_image_16.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/db2cab68_image_16.png)
 
-![image.png](/images/notion/a67f0605_image_17.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/a67f0605_image_17.png)
 
-![image.png](/images/notion/7d003b71_image_18.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/7d003b71_image_18.png)
 
-![image.png](/images/notion/4e7652a1_image_19.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/4e7652a1_image_19.png)
 
-![image.png](/images/notion/846cfc0f_image_20.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/846cfc0f_image_20.png)
 
-![image.png](/images/notion/c2e36060_image_21.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/c2e36060_image_21.png)
 
-![image.png](/images/notion/153d1172_image_22.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/153d1172_image_22.png)
 
-![image.png](/images/notion/ac365e72_image_23.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/ac365e72_image_23.png)
 
 1. Bilas Saline:
     1. Suntikkan salin normal ke dalam kanula menggunakan bilas yang telah disiapkan sebelumnya:
@@ -167,9 +167,9 @@ Akses Vena Sentral
     2. Tutup port kanula (jika berport).
     3. Pasang perban pada kanula jika pembilasan kanula berhasil.
 
-![image.png](/images/notion/6389482b_image_24.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/6389482b_image_24.png)
 
-![image.png](/images/notion/bf5a437c_image_25.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/bf5a437c_image_25.png)
 
 1. Dokumentasi:
     - Catat waktu, lokasi, dan ukuran kateter
@@ -177,7 +177,7 @@ Akses Vena Sentral
 
 > **Catatan:** Gunakan teknik visualisasi ultrasonik untuk meningkatkan keberhasilan pada pasien dengan akses vena sulit.
 
-![image.png](/images/notion/45b5e6ab_image_26.png)
+![image.png](/images/manajemen-sirkulasi-dan-cairan/45b5e6ab_image_26.png)
 
 ### 5. Pengambilan Sampel Darah untuk Crossmatch
 

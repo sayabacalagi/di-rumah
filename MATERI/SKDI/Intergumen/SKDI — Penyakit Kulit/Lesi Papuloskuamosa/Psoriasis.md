@@ -13,9 +13,9 @@ Created: August 8, 2024 10:35 PM
 
 The eye is involved in about 10% of patients, mostly women. Typically, eye involvement is almost always associated with skin features.
 
-![Untitled](/images/notion/789bfa8f_3c31999d-9083-460b-bd2a-b39ac3c4ea4f.png)
+![Untitled](/images/psoriasis/789bfa8f_3c31999d-9083-460b-bd2a-b39ac3c4ea4f.png)
 
-![Untitled](/images/notion/758d3e78_Untitled.png)
+![Untitled](/images/psoriasis/758d3e78_Untitled.png)
 
 ## Classification and Explanation:
 

@@ -76,4 +76,4 @@ legacy_title: "PE1-3, Penampilan Umum"
 >
 > Periksa perubahan warna kulit, bekas luka, plak, atau tahi lalat. Perhatikan kepucatan, sianosis, jaundice, ruam, memar, atau bercak pada ekstremitas.
 
-![image.png](/images/notion/663c95bf_image.png)
+![image.png](/images/penampilan-umum/663c95bf_image.png)

@@ -7,7 +7,7 @@ legacy_title: "[CXR] Normal dan Variasi"
 
 # **Pandangan PA**
 
-> ![image.png](/images/notion/17fb5ec4_image.png)
+> ![image.png](/images/foto-toraks-normal-variasi/17fb5ec4_image.png)
 >
 > Pada foto toraks PA, penting untuk memeriksa semua area dimana paru berbatasan dengan diafragma, jantung dan struktur mediastinal lainnya.
 >

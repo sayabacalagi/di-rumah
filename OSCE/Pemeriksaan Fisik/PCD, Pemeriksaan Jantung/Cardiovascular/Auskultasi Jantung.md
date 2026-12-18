@@ -16,7 +16,7 @@ Review six key areas (Figure 16-29), but remember:
 
 
 
-![image.png](/images/notion/d296c8a1_image.png)
+![image.png](/images/auskultasi-jantung/d296c8a1_image.png)
 
 ### Stethoscope Technique
 

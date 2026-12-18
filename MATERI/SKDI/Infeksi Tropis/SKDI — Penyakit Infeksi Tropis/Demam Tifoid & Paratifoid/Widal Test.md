@@ -73,7 +73,7 @@ While commercially available kits are common, antigens can be prepared in the la
 
 > ## Rapid Slide Agglutination Test
 >
-> ![image.png](/images/notion/852bb338_image.png)
+> ![image.png](/images/widal-test/852bb338_image.png)
 >
 > This widely used test is performed on a Widal test card and comes in two types:
 >
@@ -102,7 +102,7 @@ While commercially available kits are common, antigens can be prepared in the la
 
 > ## Tube Agglutination Test (Quantitative)
 >
-> ![image.png](/images/notion/2a40a312_image_1.png)
+> ![image.png](/images/widal-test/2a40a312_image_1.png)
 >
 > Performed in glass tubes (e.g., Kahn tubes). Detects antibodies and measures titer.
 >

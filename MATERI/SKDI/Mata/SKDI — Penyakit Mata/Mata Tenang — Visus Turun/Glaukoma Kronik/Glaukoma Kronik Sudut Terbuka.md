@@ -20,7 +20,7 @@ Belum diketahui secara pasti.
 
 ## Patomekanisme
 
-![Screenshot 2025-06-25 at 11.23.02.png](/images/notion/e1426fc3_Screenshot_2025-06-25_at_11.23.02.png)
+![Screenshot 2025-06-25 at 11.23.02.png](/images/glaukoma-kronik-sudut-terbuka/e1426fc3_Screenshot_2025-06-25_at_11.23.02.png)
 
 Glaukoma sudut terbuka (Open Angle Glaucoma) adalah jenis glaukoma yang paling umum terjadi. Kondisi ini disebabkan oleh:
 

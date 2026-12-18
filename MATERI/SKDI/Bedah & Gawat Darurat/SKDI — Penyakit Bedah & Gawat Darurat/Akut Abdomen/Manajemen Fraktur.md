@@ -30,11 +30,11 @@ legacy_title: "Manajemen Fraktur"
 | Intra-artikular | Melibatkan permukaan sendi |
 - Pola: Transversal, oblik, spiral, komminuted
 
-![image.png](/images/notion/0c4befa0_5f02af77-2542-4939-9bc3-0b5ab24c0ebc.png)
+![image.png](/images/manajemen-eksposure/0c4befa0_5f02af77-2542-4939-9bc3-0b5ab24c0ebc.png)
 
 - Keterlibatan kulit: Tertutup, terbuka (grade I-III)
 
-![image.png](/images/notion/48e11897_12bf9734-8cf3-480e-af19-31caf9bc2e16.png)
+![image.png](/images/manajemen-eksposure/48e11897_12bf9734-8cf3-480e-af19-31caf9bc2e16.png)
 
 - Stabilitas: Stabil, tidak stabil
 - Mekanisme: Traumatik, patologis, stres

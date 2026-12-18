@@ -7,7 +7,7 @@ legacy_title: "[GH14 2 1] Aliran Darah"
 
 Aliran darah biasanya dinyatakan dalam ml/menit atau L/menit. Curah jantung orang dewasa saat istirahat sekitar 5000 ml/menit.
 
-![Screenshot 2024-10-28 at 13.15.13.png](/images/notion/f911910d_1a3f9dcf-909f-4aeb-b0f4-d6444b614847.png)
+![Screenshot 2024-10-28 at 13.15.13.png](/images/fisiologi-aliran-darah/f911910d_1a3f9dcf-909f-4aeb-b0f4-d6444b614847.png)
 
 > ### Flowmeter Elektromagnetik
 >
@@ -24,13 +24,13 @@ Aliran darah biasanya dinyatakan dalam ml/menit atau L/menit. Curah jantung oran
 > 3. Menghasilkan tegangan yang sebanding dengan laju aliran darah
 > 4. Merekam tegangan dengan voltmeter atau peralatan elektronik
 >
-> ![Screenshot 2024-10-28 at 13.15.30.png](/images/notion/668a8a93_Screenshot_2024-10-28_at_13.15.30.png)
+> ![Screenshot 2024-10-28 at 13.15.30.png](/images/fisiologi-aliran-darah/668a8a93_Screenshot_2024-10-28_at_13.15.30.png)
 
 > ### Flowmeter Doppler Ultrasonik
 >
 > Metode non-invasif lain untuk mengukur aliran darah, mirip dengan flowmeter elektromagnetik.
 >
-> ![Screenshot 2024-10-28 at 13.19.24.png](/images/notion/4e435263_Screenshot_2024-10-28_at_13.19.24.png)
+> ![Screenshot 2024-10-28 at 13.19.24.png](/images/fisiologi-aliran-darah/4e435263_Screenshot_2024-10-28_at_13.19.24.png)
 >
 > ### Komponen Utama dan Mekanisme
 >
@@ -68,7 +68,7 @@ Aliran darah biasanya dinyatakan dalam ml/menit atau L/menit. Curah jantung oran
 
 Kecepatan aliran darah maksimum di tengah pembuluh, menurun bertahap ke tepi 
 
-![Screenshot 2024-10-28 at 13.20.45.png](/images/notion/e0060253_Screenshot_2024-10-28_at_13.20.45.png)
+![Screenshot 2024-10-28 at 13.20.45.png](/images/fisiologi-aliran-darah/e0060253_Screenshot_2024-10-28_at_13.20.45.png)
 
 ### Karakteristik Profil Parabolik:
 

@@ -7,7 +7,7 @@ legacy_title: "Episkleritis"
 
 Inflamasi pada episklera, umumnya disebabkan oleh penyakit autoimun.
 
-![Screenshot 2025-06-24 at 10.49.41.png](/images/notion/7abc2add_Screenshot_2025-06-24_at_10.49.41.png)
+![Screenshot 2025-06-24 at 10.49.41.png](/images/episkleritis/7abc2add_Screenshot_2025-06-24_at_10.49.41.png)
 
 ## Etiologi
 
@@ -25,7 +25,7 @@ Inflamasi pada episklera, umumnya disebabkan oleh penyakit autoimun.
 
 ## Klasifikasi
 
-![Screenshot 2025-06-24 at 10.50.01.png](/images/notion/2483b7d8_Screenshot_2025-06-24_at_10.50.01.png)
+![Screenshot 2025-06-24 at 10.50.01.png](/images/episkleritis/2483b7d8_Screenshot_2025-06-24_at_10.50.01.png)
 
 | Tipe | Karakteristik |
 | --- | --- |

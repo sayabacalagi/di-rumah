@@ -7,7 +7,7 @@ legacy_title: "Keratitis"
 
 > ## Anatomi Kornea
 >
-> ![Screenshot 2025-06-24 at 11.19.58.png](/images/notion/84a75aac_Screenshot_2025-06-24_at_11.19.58.png)
+> ![Screenshot 2025-06-24 at 11.19.58.png](/images/keratitis/84a75aac_Screenshot_2025-06-24_at_11.19.58.png)
 >
 > | Lapisan | Informasi |
 > | --- | --- |

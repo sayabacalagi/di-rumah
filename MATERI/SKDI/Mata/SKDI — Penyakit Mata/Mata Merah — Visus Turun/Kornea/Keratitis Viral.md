@@ -35,9 +35,9 @@ legacy_title: "Keratitis Viral"
 
 ## Pemeriksaan Penunjang
 
-![Screenshot 2025-06-24 at 11.08.17.png](/images/notion/734422ff_Screenshot_2025-06-24_at_11.08.17.png)
+![Screenshot 2025-06-24 at 11.08.17.png](/images/keratitis-viral/734422ff_Screenshot_2025-06-24_at_11.08.17.png)
 
-![Screenshot 2025-06-24 at 11.08.55.png](/images/notion/289e2fe3_Screenshot_2025-06-24_at_11.08.55.png)
+![Screenshot 2025-06-24 at 11.08.55.png](/images/keratitis-viral/289e2fe3_Screenshot_2025-06-24_at_11.08.55.png)
 
 - Fluorescin test
 - Corneal Sensitivity test

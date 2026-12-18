@@ -7,7 +7,7 @@ legacy_title: "Mini Cog dan Clock Drawing Test"
 
 > “Menilai fungsi kognitif dan memori visual-spasial.”
 
-![image.png](/images/notion/440ff44e_image.png)
+![image.png](/images/mini-cog-dan-clock-drawing-test/440ff44e_image.png)
 
 # Mini-Cog and Clock Drawing Test
 

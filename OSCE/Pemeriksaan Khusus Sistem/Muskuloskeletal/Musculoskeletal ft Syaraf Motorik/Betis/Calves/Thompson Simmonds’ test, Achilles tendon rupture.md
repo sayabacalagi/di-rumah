@@ -17,6 +17,6 @@ legacy_title: "Thompson Simmonds’ test, Achilles tendon rupture"
 - Pada **individu sehat**, **kaki** akan **melakukan plantarfleksi** ketika Anda **menekan betis** karena kontraksi otot gastrocnemius dan gaya tarikan yang ditransmisikan melalui tendon Achilles.
 - Tidak akan ada **gerakan kaki jika tendon Achilles ruptur** karena hilangnya kontinuitas antara otot gastrocnemius dan kaki.
 
-![image.png](/images/notion/fba45aed_image.png)
+![image.png](/images/thompson-simmonds-test-achilles-tendon-rupture/fba45aed_image.png)
 
 

@@ -20,6 +20,6 @@ Impingement atau tendonitis supraspinatus biasanya menyebabkan **nyeri antara 60
 
 Perhatian: Tes ini tidak spesifik karena banyak kondisi lain yang dapat menyebabkan nyeri pada busur gerakan ini, sehingga tidak boleh digunakan sebagai satu-satunya dasar diagnosis.
 
-![image.png](/images/notion/cac6efaa_image.png)
+![image.png](/images/the-painful-arc-drop-arm-test-supraspinatus-arm/cac6efaa_image.png)
 
 

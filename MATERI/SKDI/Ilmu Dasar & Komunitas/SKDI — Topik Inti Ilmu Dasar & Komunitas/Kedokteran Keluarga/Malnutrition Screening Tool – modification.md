@@ -23,4 +23,4 @@ legacy_title: "Malnutrition Screening Tool – modification"
 
 Catatan: Bila skor ≥ 2 atau dengan kondisi khusus maka tatalaksana pasien disertai dengan terapi gizi
 
-![image.png](/images/notion/1dfb850c_image.png)
+![image.png](/images/malnutrition-screening-tool-modification/1dfb850c_image.png)

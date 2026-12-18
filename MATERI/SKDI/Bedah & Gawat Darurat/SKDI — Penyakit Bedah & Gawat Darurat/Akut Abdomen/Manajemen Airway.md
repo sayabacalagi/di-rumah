@@ -11,9 +11,9 @@ legacy_title: "Manajemen Airway"
 
 Pada kasus trauma, selalu asumsikan adanya cedera servikal sampai terbukti sebaliknya. Gunakan teknik ***in-line manual stabilization*** untuk menjaga posisi kepala dan leher selama penilaian dan manajemen airway. Collar neck dapat digunakan, namun harus dipasang dengan hati-hati dan sementara dilepas selama manajemen airway untuk memudahkan akses.
 
-![Screenshot 2024-10-08 at 13.50.16.png](/images/notion/ecb4c43a_930120b8-ac65-495f-8de3-7bd6dc01c7e2.png)
+![Screenshot 2024-10-08 at 13.50.16.png](/images/manajemen-airway/ecb4c43a_930120b8-ac65-495f-8de3-7bd6dc01c7e2.png)
 
-![image.png](/images/notion/3a4e47fe_3609e0e4-f6a9-4e90-82ce-20693399aa2b.png)
+![image.png](/images/manajemen-airway/3a4e47fe_3609e0e4-f6a9-4e90-82ce-20693399aa2b.png)
 
 ### 2. Penilaian Jalan Napas
 
@@ -47,12 +47,12 @@ Pada kasus trauma, selalu asumsikan adanya cedera servikal sampai terbukti sebal
 | E | Evaluate 3-3-2 rule | Jarak antar insisivus, hyoid-mentum, thyroid-mouth floor |
 | --- | --- | --- |
 
-![Screenshot 2024-10-08 at 13.41.19.png](/images/notion/a0ecc299_Screenshot_2024-10-08_at_13.41.19.png)
+![Screenshot 2024-10-08 at 13.41.19.png](/images/manajemen-airway/a0ecc299_Screenshot_2024-10-08_at_13.41.19.png)
 
 | M | Mallampati score ≥3 | Penilaian visualisasi struktur faring |
 | --- | --- | --- |
 
-![image.png](/images/notion/5c2f33a0_image.png)
+![image.png](/images/manajemen-airway/5c2f33a0_image.png)
 
 | O | Obstruction/Obesity | Adanya obstruksi atau obesitas |
 | --- | --- | --- |
@@ -69,15 +69,15 @@ Temuan-temuan ini dapat mengindikasikan kebutuhan untuk intervensi airway segera
     - Suction untuk membersihkan darah/sekret
     - Pertimbangkan penggunaan oropharyngeal airway (OPA, Guedel) atau nasopharyngeal airway (NPA) untuk pasien dengan GCS ≤ 8-12
 
-![Oropharyngeal airway & Nasopharyngeal airway](/images/notion/455dabcf_image_1.png)
+![Oropharyngeal airway & Nasopharyngeal airway](/images/manajemen-airway/455dabcf_image_1.png)
 
 Oropharyngeal airway & Nasopharyngeal airway
 
-![Suction darah](/images/notion/3f1af800_3e79635a-e9dc-4719-94b8-8a95ed65d315.png)
+![Suction darah](/images/manajemen-airway/3f1af800_3e79635a-e9dc-4719-94b8-8a95ed65d315.png)
 
 Suction darah
 
-![Jaw thrust with ILS](/images/notion/1c5df985_83fbb6ec-7182-43c3-b5eb-9b979aaeed9c.png)
+![Jaw thrust with ILS](/images/manajemen-airway/1c5df985_83fbb6ec-7182-43c3-b5eb-9b979aaeed9c.png)
 
 Jaw thrust with ILS
 
@@ -94,11 +94,11 @@ Jaw thrust with ILS
 
 Catatan penting: Heimlich maneuver harus dilakukan dengan hati-hati untuk menghindari cedera internal. Tindak lanjut medis diperlukan setelah prosedur ini.
 
-![Heimlich maneuver](/images/notion/1fc36e2c_b6a423c1-2242-4905-80e8-426fdcaf1b19.png)
+![Heimlich maneuver](/images/manajemen-airway/1fc36e2c_b6a423c1-2242-4905-80e8-426fdcaf1b19.png)
 
 Heimlich maneuver
 
-![Forsep Magill](/images/notion/579907f7_65cdd23c-a18e-4145-92f1-4a3e2275ce7f.png)
+![Forsep Magill](/images/manajemen-airway/579907f7_65cdd23c-a18e-4145-92f1-4a3e2275ce7f.png)
 
 Forsep Magill
 
@@ -107,11 +107,11 @@ Forsep Magill
     - Metode: Rapid Sequence Intubation (RSI) dengan in-line stabilization
     - Konfirmasi: Kapnografi, auskultasi, chest X-ray
 
-![Rapid Sequence Intubation (RSI) with ILS](/images/notion/03cb2bfe_34b086c2-c157-4520-b008-f7f18fb4c0f7.png)
+![Rapid Sequence Intubation (RSI) with ILS](/images/manajemen-airway/03cb2bfe_34b086c2-c157-4520-b008-f7f18fb4c0f7.png)
 
 Rapid Sequence Intubation (RSI) with ILS
 
-![Kapnograph](/images/notion/46fabdf3_bedeceeb-af17-4e04-833b-3c08eb8db5b9.png)
+![Kapnograph](/images/manajemen-airway/46fabdf3_bedeceeb-af17-4e04-833b-3c08eb8db5b9.png)
 
 Kapnograph
 
@@ -119,15 +119,15 @@ Kapnograph
     - Supraglottic airway devices (e.g., laryngeal mask airway)
     - Surgical airway (krikotiroidotomi) sebagai pilihan terakhir
 
-![Laryngeal Mask Airway](/images/notion/b34871dc_cfd4793f-5ec1-4997-a05f-627cdfac69b6.png)
+![Laryngeal Mask Airway](/images/manajemen-airway/b34871dc_cfd4793f-5ec1-4997-a05f-627cdfac69b6.png)
 
 Laryngeal Mask Airway
 
-![Cricothyrotomy](/images/notion/1a20c54d_cd0d912b-874f-4983-b849-8063354d1b7c.png)
+![Cricothyrotomy](/images/manajemen-airway/1a20c54d_cd0d912b-874f-4983-b849-8063354d1b7c.png)
 
 Cricothyrotomy
 
-![Tracheostomy](/images/notion/a8401e0d_2e39854f-8cfa-4ee7-952e-fdd2ae77234e.png)
+![Tracheostomy](/images/manajemen-airway/a8401e0d_2e39854f-8cfa-4ee7-952e-fdd2ae77234e.png)
 
 Tracheostomy
 

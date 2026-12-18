@@ -15,6 +15,6 @@ legacy_title: "Empty Can test Jobe’s test, Supraspinatus (Arm Abd"
 
 Tes ini menilai adanya **kelemahan** dan/atau **impingement** pada **supraspinatus**. Kelemahan dapat menunjukkan adanya robekan pada tendon supraspinatus atau nyeri akibat impingement.
 
-![image.png](/images/notion/c5fe1357_image.png)
+![image.png](/images/empty-can-test-jobe-s-test-supraspinatus-arm-abd/c5fe1357_image.png)
 
 [https://www.youtube.com/watch?v=5BjDQ-jcBek](https://www.youtube.com/watch?v=5BjDQ-jcBek)

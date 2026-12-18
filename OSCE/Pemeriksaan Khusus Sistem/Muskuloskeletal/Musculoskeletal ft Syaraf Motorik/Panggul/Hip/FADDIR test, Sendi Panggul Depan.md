@@ -13,7 +13,7 @@ Tes FADIR terutama dilakukan untuk mengevaluasi beberapa kondisi, termasuk:
     - Pincer impingement: Tepi acetabulum menutupi bagian besar dari kepala femur
 - Tes FADIR sangat berguna dalam mendiagnosis gejala FAI karena memposisikan pasien dalam posisi yang meniru gerakan yang menimbulkan nyeri.
 
-![image.png](/images/notion/56a6d179_image.png)
+![image.png](/images/faddir-test-sendi-panggul-depan/56a6d179_image.png)
 
 
 

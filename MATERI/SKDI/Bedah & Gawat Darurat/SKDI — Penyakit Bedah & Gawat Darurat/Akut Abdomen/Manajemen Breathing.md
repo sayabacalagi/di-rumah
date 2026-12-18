@@ -53,15 +53,15 @@ legacy_title: "Manajemen Breathing"
 - Flail chest:
     - Ventilasi tekanan positif
 
-![Dekompresi jarum](/images/notion/1da694e7_59460149-f350-4bb9-a223-7a8e69dea23b.png)
+![Dekompresi jarum](/images/manajemen-breathing/1da694e7_59460149-f350-4bb9-a223-7a8e69dea23b.png)
 
 Dekompresi jarum
 
-![Penutup oklusif tiga sisi](/images/notion/898ea3d8_image.png)
+![Penutup oklusif tiga sisi](/images/manajemen-breathing/898ea3d8_image.png)
 
 Penutup oklusif tiga sisi
 
-![Pemasangan selang](/images/notion/a7e485b2_db0833f8-99ce-413e-bdd9-46449c62ef11.png)
+![Pemasangan selang](/images/manajemen-breathing/a7e485b2_db0833f8-99ce-413e-bdd9-46449c62ef11.png)
 
 Pemasangan selang
 
@@ -77,7 +77,7 @@ Pemasangan selang
 |  | Pastikan posisi pasien benar, dengan kepala agak naik dan dagu mundur |
 |  | Ulangi langkah ini sampai pasien stabil atau sampai ambulans tiba |
 
-![image.png](/images/notion/5ff55974_image_1.png)
+![image.png](/images/manajemen-breathing/5ff55974_image_1.png)
 
 | **Terapi oksigen** | Indikasi |
 | --- | --- |
@@ -99,27 +99,27 @@ Pemasangan selang
 | Venturi Mask | Memberikan konsentrasi oksigen yang tepat dan terkontrol | 3-10 L/menit | 24-60% | Pasien PPOK untuk menghindari retensi CO₂ |
 | Face Tent | Memberikan oksigen tanpa menempel langsung pada wajah | Bervariasi | Bervariasi | Trauma wajah atau ketidaknyamanan dengan masker |
 
-![Nasal Cannula](/images/notion/b4b03c58_2e6b5f33-10a7-4b61-b75d-f8cf74717d29.png)
+![Nasal Cannula](/images/manajemen-breathing/b4b03c58_2e6b5f33-10a7-4b61-b75d-f8cf74717d29.png)
 
 Nasal Cannula
 
-![Simple Mask](/images/notion/7e600a4a_c25c02a5-f43c-4765-80dd-baa894cd4a90.png)
+![Simple Mask](/images/manajemen-breathing/7e600a4a_c25c02a5-f43c-4765-80dd-baa894cd4a90.png)
 
 Simple Mask
 
-![Non-rebreather Mask](/images/notion/86bfbd03_b593068c-d0a8-43be-b810-0471d0591089.png)
+![Non-rebreather Mask](/images/manajemen-breathing/86bfbd03_b593068c-d0a8-43be-b810-0471d0591089.png)
 
 Non-rebreather Mask
 
-![High-flow Nasal Prong (HFNC)](/images/notion/6af2fcaa_5f75faf5-8d97-43f5-84c9-112f9aebb0eb.png)
+![High-flow Nasal Prong (HFNC)](/images/manajemen-breathing/6af2fcaa_5f75faf5-8d97-43f5-84c9-112f9aebb0eb.png)
 
 High-flow Nasal Prong (HFNC)
 
-![Venturi Mask](/images/notion/de02a6b8_a9be3c12-6a46-484a-b33b-85a37b358cc4.png)
+![Venturi Mask](/images/manajemen-breathing/de02a6b8_a9be3c12-6a46-484a-b33b-85a37b358cc4.png)
 
 Venturi Mask
 
-![Face Tent](/images/notion/b882703e_8345d2d7-2945-467c-a181-cf3d3d413bbd.png)
+![Face Tent](/images/manajemen-breathing/b882703e_8345d2d7-2945-467c-a181-cf3d3d413bbd.png)
 
 Face Tent
 
@@ -134,11 +134,11 @@ Face Tent
 | Full-Face Mask dan Oral-Nasal Mask | Jarang digunakan dalam ventilasi mekanis | Dapat digunakan dalam terapi oksigenasi konservatif |
 | Kateter Endotrakeal (ETT) | Paling umum digunakan dalam ventilasi mekanis | Kontrol lebih presisi atas pernapasan pasien, menghilangkan potensi kesalahan distribusi oksigen |
 
-![Oral-Nasal Mask](/images/notion/2cba7186_835795d4-153d-4a00-903f-1a2c3c27ecd6.png)
+![Oral-Nasal Mask](/images/manajemen-breathing/2cba7186_835795d4-153d-4a00-903f-1a2c3c27ecd6.png)
 
 Oral-Nasal Mask
 
-![Full-Face Mask](/images/notion/3723d510_a273ade8-9f91-4b35-a030-213e0965ce63.png)
+![Full-Face Mask](/images/manajemen-breathing/3723d510_a273ade8-9f91-4b35-a030-213e0965ce63.png)
 
 Full-Face Mask
 

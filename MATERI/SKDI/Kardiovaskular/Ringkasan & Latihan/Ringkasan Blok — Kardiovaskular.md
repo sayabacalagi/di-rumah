@@ -49,7 +49,7 @@ General Cardiology Gallery
 
 > Tn. Tom Riddle 70 tahun datang ke IGD dengan keluhan nyeri dada kiri sejak 4 jam SMRS. Nyeri dada menjalar ke punggung disertai keringat dingin dan mual muntah. Pasien memiliki riwayat merokok. Pemeriksaan fisik: tekanan darah 148/87 mmHg, denyut nadi 96 kali/menit, napas 24 kali/menit. EKG 12 lead terlampir. Hasil troponin I menunjukan hasil +.
 >
-> ![Screenshot 2025-06-27 at 15.51.07.png](/images/notion/c4a22d40_Screenshot_2025-06-27_at_15.51.07.png)
+> ![Screenshot 2025-06-27 at 15.51.07.png](/images/ringkasan-blok-kardiovaskular/c4a22d40_Screenshot_2025-06-27_at_15.51.07.png)
 >
 > Diagnosis paling tepat saat ini untuk pasien ini adalah…
 >
@@ -92,7 +92,7 @@ General Cardiology Gallery
 > d. AV Block derajat 2 mobitz 2
 > e. AV Block derajat 3
 >
-> ![Screenshot 2025-06-27 at 15.39.53.png](/images/notion/e64cc9fa_Screenshot_2025-06-27_at_15.39.53.png)
+> ![Screenshot 2025-06-27 at 15.39.53.png](/images/ringkasan-blok-kardiovaskular/e64cc9fa_Screenshot_2025-06-27_at_15.39.53.png)
 >
 > Berdasarkan kasus pasien Ny. Diana Spencer, gambaran klinis dan pemeriksaan fisik menunjukkan bahwa diagnosis yang paling mungkin adalah **Premature Ventricular Contraction (PVC)**.
 >
@@ -117,7 +117,7 @@ General Cardiology Gallery
 
 > Ny. Camila 52 tahun dibawa ke IGD karena pingsan di rumah. 5 hari yang lalu, pasien menjalani operasi total tiroidektomi karena kanker tiroid. Pemeriksaan fisik saat ini TD 120/80 mmHg, nadi 70, respirasi 16x/menit, tidak ada temuan bermakna di PF. Gambaran EKG di monitor menunjukkan gambaran seperti ini:
 >
-> ![Screenshot 2025-06-27 at 15.51.39.png](/images/notion/900714ae_Screenshot_2025-06-27_at_15.51.39.png)
+> ![Screenshot 2025-06-27 at 15.51.39.png](/images/ringkasan-blok-kardiovaskular/900714ae_Screenshot_2025-06-27_at_15.51.39.png)
 >
 > Apa penyebab pingsan pada pasien?
 >
@@ -157,7 +157,7 @@ General Cardiology Gallery
 > d. Adenosin 6 mg IV bolus cepat
 > e. Epinefrin 1 mg IV
 >
-> ![Screenshot 2025-06-27 at 16.00.45.png](/images/notion/707e30c4_Screenshot_2025-06-27_at_16.00.45.png)
+> ![Screenshot 2025-06-27 at 16.00.45.png](/images/ringkasan-blok-kardiovaskular/707e30c4_Screenshot_2025-06-27_at_16.00.45.png)
 >
 > Berdasarkan kasus yang diberikan, jawaban yang paling tepat adalah **a. Atropin 1 mg IV bolus**.
 >
@@ -190,7 +190,7 @@ General Cardiology Gallery
 > d. RJP
 > e. Epinefrin 1 mg IV
 >
-> ![Screenshot 2025-06-29 at 19.56.18.png](/images/notion/3ac1ab32_Screenshot_2025-06-29_at_19.56.18.png)
+> ![Screenshot 2025-06-29 at 19.56.18.png](/images/ringkasan-blok-kardiovaskular/3ac1ab32_Screenshot_2025-06-29_at_19.56.18.png)
 >
 > Berdasarkan kasus Ny. Ginny Weasley, jawaban yang paling tepat adalah **a. Vagal manuver**.
 >

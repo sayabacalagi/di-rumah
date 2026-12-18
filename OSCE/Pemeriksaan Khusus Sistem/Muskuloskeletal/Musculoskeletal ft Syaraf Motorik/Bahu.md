@@ -5,7 +5,7 @@ legacy_title: "Bahu"
 
 # Bahu
 
-![image.png](/images/notion/c0c215c5_image.png)
+![image.png](/images/bahu/c0c215c5_image.png)
 
 Anatomi bahu merupakan keseimbangan antara rentang gerak yang luas dan stabilitas yang dibutuhkan untuk menjaganya tetap pada tempatnya.
 

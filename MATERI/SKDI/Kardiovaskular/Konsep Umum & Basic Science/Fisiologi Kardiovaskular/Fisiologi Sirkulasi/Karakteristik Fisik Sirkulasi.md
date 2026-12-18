@@ -42,7 +42,7 @@ Sistem sirkulasi dibagi menjadi dua bagian utama:
 
 Tabel di bawah ini menunjukkan perkiraan total luas penampang untuk berbagai jenis pembuluh pada manusia rata-rata:
 
-![Screenshot 2024-10-28 at 10.58.09.png](/images/notion/f98f2436_Screenshot_2024-10-28_at_10.58.09.png)
+![Screenshot 2024-10-28 at 10.58.09.png](/images/karakteristik-fisik-sirkulasi/f98f2436_Screenshot_2024-10-28_at_10.58.09.png)
 
 | Pembuluh | Luas Penampang (cm2) |
 | --- | --- |

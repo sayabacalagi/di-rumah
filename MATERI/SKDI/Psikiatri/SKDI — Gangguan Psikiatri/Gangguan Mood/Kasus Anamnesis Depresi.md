@@ -84,4 +84,4 @@ What further evaluations, psychometric assessments, or treatment options would y
 
 Outline a plan for follow-up appointments, monitoring of symptoms, and assessment of treatment efficacy.
 
-![image.png](/images/notion/1ad83523_image.png)
+![image.png](/images/kasus-anamnesis-depresi/1ad83523_image.png)

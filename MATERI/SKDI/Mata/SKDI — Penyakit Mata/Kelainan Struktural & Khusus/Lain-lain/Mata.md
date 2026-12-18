@@ -7,7 +7,7 @@ legacy_title: "Mata"
 
 ## Struktur Mata: Anterior dan Posterior
 
-![Screenshot 2025-06-23 at 12.59.08.png](/images/notion/a2afe24d_ce4fab03-c6fd-41e3-a005-04bfb6a75f4e.png)
+![Screenshot 2025-06-23 at 12.59.08.png](/images/mata/a2afe24d_ce4fab03-c6fd-41e3-a005-04bfb6a75f4e.png)
 
 ### Bagian Anterior
 
@@ -48,7 +48,7 @@ legacy_title: "Mata"
 
 ## Iris dan Otot Siliaris
 
-![Screenshot 2025-06-23 at 13.03.30.png](/images/notion/9d4f5742_Screenshot_2025-06-23_at_13.03.30.png)
+![Screenshot 2025-06-23 at 13.03.30.png](/images/mata/9d4f5742_Screenshot_2025-06-23_at_13.03.30.png)
 
 **Fungsi Pupil: Miosis (Pupil Mengecil)**
 
@@ -66,7 +66,7 @@ Efek: Memperbanyak cahaya yang masuk
 
 Stimulasi: Simpatik
 
-![Screenshot 2025-06-23 at 13.03.47.png](/images/notion/a4cd95a3_Screenshot_2025-06-23_at_13.03.47.png)
+![Screenshot 2025-06-23 at 13.03.47.png](/images/mata/a4cd95a3_Screenshot_2025-06-23_at_13.03.47.png)
 
 **Jenis Penglihatan Jarak Jauh:**
 

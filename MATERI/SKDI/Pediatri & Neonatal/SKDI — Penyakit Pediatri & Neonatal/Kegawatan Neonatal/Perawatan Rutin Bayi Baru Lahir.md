@@ -208,7 +208,7 @@ Pantau setiap 15 menit dengan memperhatikan:
 
 **Jadwal pemantauan: 15, 30, 45, 60, 75, 90, dan 120 menit setelah IMD**
 
-![Screenshot 2024-09-11 at 16.14.31.png](/images/notion/75ef36fa_Screenshot_2024-09-11_at_16.14.31.png)
+![Screenshot 2024-09-11 at 16.14.31.png](/images/perawatan-rutin-bayi-baru-lahir/75ef36fa_Screenshot_2024-09-11_at_16.14.31.png)
 
 ### Langkah 5: Pemantauan Pasca IMD, menjaga bayi tetap hangat
 
@@ -342,7 +342,7 @@ Imunisasi Hepatitis B sangat penting untuk mencegah infeksi Hepatitis B pada bay
 - Imunisasi dini melindungi sekitar 75% bayi dari penularan
 - Efektivitas menurun jika diberikan setelah 24 jam
     
-    ![Screenshot 2024-09-11 at 19.47.50.png](/images/notion/9ccbcebb_Screenshot_2024-09-11_at_19.47.50.png)
+    ![Screenshot 2024-09-11 at 19.47.50.png](/images/perawatan-rutin-bayi-baru-lahir/9ccbcebb_Screenshot_2024-09-11_at_19.47.50.png)
     
 
 ### Langkah-langkah Pemberian Imunisasi HB-0 dengan Uniject

@@ -11,4 +11,4 @@ Cara melakukan Tes Speed:
 - Pemeriksa kemudian memberikan tahanan manual ke arah bawah.
 - Tes dianggap positif jika timbul nyeri pada tendon bisipital atau alur bisipital.
 
-![image.png](/images/notion/d9ad9b0f_image.png)
+![image.png](/images/speed-palm-up-straight-arm-test-biceps-tendon/d9ad9b0f_image.png)

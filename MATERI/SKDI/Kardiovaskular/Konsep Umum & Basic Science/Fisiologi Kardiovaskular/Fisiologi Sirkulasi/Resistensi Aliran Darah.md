@@ -91,7 +91,7 @@ legacy_title: "[GH14 2 3] Resistensi Aliran Darah"
 > 1/Rtotal = 1/R1 + 1/R2 + 1/R3 + 1/R4
 > $$
 >
-> ![Screenshot 2024-10-28 at 13.43.30.png](/images/notion/207b061c_Screenshot_2024-10-28_at_13.43.30.png)
+> ![Screenshot 2024-10-28 at 13.43.30.png](/images/resistensi-aliran-darah/207b061c_Screenshot_2024-10-28_at_13.43.30.png)
 
 > ## Pengaruh Hematokrit dan Viskositas
 >

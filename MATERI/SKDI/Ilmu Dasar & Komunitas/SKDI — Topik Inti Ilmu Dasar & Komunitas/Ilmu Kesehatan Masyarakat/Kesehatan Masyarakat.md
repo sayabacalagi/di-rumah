@@ -81,7 +81,7 @@ Berbagai teori menunjukkan peran berbagai faktor dalam meningkatkan kesehatan ma
 
 Faktor-faktor ini menunjukkan bahwa peningkatan kesehatan masyarakat memerlukan pendekatan yang multifaset, menekankan pentingnya upaya kolaboratif lintas berbagai sektor dan disiplin ilmu.
 
-![Screenshot 2024-08-31 at 12.13.58.png](/images/notion/07501bad_81d41b35-6804-4c8f-9081-53810f1ad1df.png)
+![Screenshot 2024-08-31 at 12.13.58.png](/images/kesehatan-masyarakat/07501bad_81d41b35-6804-4c8f-9081-53810f1ad1df.png)
 
 ---
 
@@ -97,7 +97,7 @@ Teori Mandala of Health menyatakan bahwa derajat kesehatan seseorang dipengaruhi
 | Sistem Manusia | Mencakup aspek budaya, ekonomi, dan infrastruktur |
 | Biosfer | Lingkungan alam yang lebih luas yang mempengaruhi kesehatan |
 
-![Screenshot 2024-08-31 at 12.15.46.png](/images/notion/e7c27d54_88c78614-94a9-4d18-906a-fbd45e3e5c3c.png)
+![Screenshot 2024-08-31 at 12.15.46.png](/images/kesehatan-masyarakat/e7c27d54_88c78614-94a9-4d18-906a-fbd45e3e5c3c.png)
 
 Berdasarkan teori Blum dan Mandala of Health, untuk meningkatkan derajat kesehatan individu dan masyarakat, diperlukan:
 

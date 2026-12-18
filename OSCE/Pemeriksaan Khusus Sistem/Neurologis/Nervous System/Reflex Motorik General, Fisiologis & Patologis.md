@@ -194,7 +194,7 @@ legacy_title: "Reflex Motorik General, Fisiologis & Patologis"
 > | --- | --- |
 > | Interpretasi | Mulut mencucu |
 >
-> ![image.png](/images/notion/251e450c_image.png)
+> ![image.png](/images/reflex-motorik-general-fisiologis-patologis/251e450c_image.png)
 
 > **Rooting Reflex**
 >

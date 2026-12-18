@@ -8,11 +8,11 @@ legacy_title: "Ulkus Kornea"
 - Hilangnya sebagian permukaan kornea akibat kematian jaringan kornea
 - Diskontinuitas jaringan kornea dapat terjadi mulai dari epitel hingga stroma
 
-![Screenshot 2025-06-24 at 11.21.24.png](/images/notion/efec8705_Screenshot_2025-06-24_at_11.21.24.png)
+![Screenshot 2025-06-24 at 11.21.24.png](/images/ulkus-kornea/efec8705_Screenshot_2025-06-24_at_11.21.24.png)
 
 ## Manifestasi Klinis
 
-![Screenshot 2025-06-24 at 11.21.33.png](/images/notion/c9f7fa10_Screenshot_2025-06-24_at_11.21.33.png)
+![Screenshot 2025-06-24 at 11.21.33.png](/images/ulkus-kornea/c9f7fa10_Screenshot_2025-06-24_at_11.21.33.png)
 
 | Tanda | Keterangan |
 | --- | --- |
@@ -21,6 +21,6 @@ legacy_title: "Ulkus Kornea"
 
 ## Pemeriksaan Penunjang
 
-![Screenshot 2025-06-24 at 11.21.47.png](/images/notion/0700aa12_Screenshot_2025-06-24_at_11.21.47.png)
+![Screenshot 2025-06-24 at 11.21.47.png](/images/ulkus-kornea/0700aa12_Screenshot_2025-06-24_at_11.21.47.png)
 
 - Tes Seidel menggunakan Fluorescein 10% (Resorcinolphthalein) → sering disebut Tes Fluorescein

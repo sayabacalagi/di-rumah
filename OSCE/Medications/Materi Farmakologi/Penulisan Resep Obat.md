@@ -20,7 +20,7 @@ AI summary: - Obat dibagi menjadi empat kategori: Obat bebas, Obat bebas terbata
 
 Each drug has distinct characteristics, mechanisms of action, and purposes. Therefore, it is essential to know which of the drug classifications will be used to ensure the safety and optimal management of the condition being treated.
 
-![image.png](/images/notion/61817f41_image.png)
+![image.png](/images/penulisan-resep-obat/61817f41_image.png)
 
 In Indonesia, the drugs are generally classified into 4 groups, which are:
 

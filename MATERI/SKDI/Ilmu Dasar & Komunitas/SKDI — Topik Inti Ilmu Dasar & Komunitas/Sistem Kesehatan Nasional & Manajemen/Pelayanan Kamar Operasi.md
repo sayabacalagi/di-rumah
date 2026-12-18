@@ -48,7 +48,7 @@ Created: August 24, 2024 6:30 PM
 12. BEDAH OBGIN
 13. ENDOSKOPI/ERCP
 
-![Screenshot 2024-08-24 at 18.39.02.png](/images/notion/d4b89e3e_Screenshot_2024-08-24_at_18.39.02.png)
+![Screenshot 2024-08-24 at 18.39.02.png](/images/pelayanan-kamar-operasi/d4b89e3e_Screenshot_2024-08-24_at_18.39.02.png)
 
 ---
 
@@ -68,9 +68,9 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
 - Merupakan tempat pendidikan tenaga kesehatan.
 - Merupakan tempat penelitian, pengembangan ilmu kedokteran klinis dan keperawatan dalam rangka meningkatkan derajat kesehatan masyarakat.
 
-![image.png](/images/notion/67cecd25_image.png)
+![image.png](/images/pelayanan-kamar-operasi/67cecd25_image.png)
 
-![image.png](/images/notion/4ec5e974_image_1.png)
+![image.png](/images/pelayanan-kamar-operasi/4ec5e974_image_1.png)
 
 ---
 
@@ -92,9 +92,9 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
 
 > 👉 One Day Surgery (**ODS**) adalah pelayanan untuk memfasilitasi pasien yang akan dilakukan tindakan **operasi** tertentu dengan pengawasan kurang lebih 1-2 jam setelah **operasi** di ruang pemulihan tanpa memerlukan rawat inap di rumah sakit.
 
-![Screenshot 2024-08-24 at 18.51.34.png](/images/notion/1031205c_Screenshot_2024-08-24_at_18.51.34.png)
+![Screenshot 2024-08-24 at 18.51.34.png](/images/pelayanan-kamar-operasi/1031205c_Screenshot_2024-08-24_at_18.51.34.png)
 
-![Screenshot 2024-08-24 at 18.58.19.png](/images/notion/7f0d8986_Screenshot_2024-08-24_at_18.58.19.png)
+![Screenshot 2024-08-24 at 18.58.19.png](/images/pelayanan-kamar-operasi/7f0d8986_Screenshot_2024-08-24_at_18.58.19.png)
 
 ---
 
@@ -108,4 +108,4 @@ Unit pelaksana pelayanan di bawah Direktur Medik & Keperawatan dengan fungsi mem
     - Hampir 50% pasien RS perlu pembedahan
 - Unit yang sangat mahal (syarat ruangan/peralatan)
 
-![Screenshot 2024-08-24 at 18.59.37.png](/images/notion/eff15231_Screenshot_2024-08-24_at_18.59.37.png)
+![Screenshot 2024-08-24 at 18.59.37.png](/images/pelayanan-kamar-operasi/eff15231_Screenshot_2024-08-24_at_18.59.37.png)
