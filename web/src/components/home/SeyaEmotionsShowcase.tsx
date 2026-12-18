@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { BrotyPortrait, type BrotyEmotion } from "@/components/broty/BrotyPortrait";
 
 const EMOTIONS: ReadonlyArray<{
@@ -66,16 +66,43 @@ const EMOTIONS: ReadonlyArray<{
   {
     key: "sleepy",
     label: "Jaga Malam",
-    caption: "Menemani sejawat yang masih mengulang catatan larut malam menjelang ujian.",
+    caption: "Masih belajar lewat jam 10 malam? Pelan-pelan saja, Seya temani—jangan lupa istirahat juga ya.",
   },
 ];
 
+const SLEEPY_INDEX = 11;
+const noopSubscribe = () => () => {};
+const getIsLateNightClient = () => {
+  const h = new Date().getHours();
+  return h >= 22 || h < 5;
+};
+const getIsLateNightServer = () => false;
+
 export function SeyaEmotionsShowcase() {
-  const [activeIndex, setActiveIndex] = useState(1);
+  const isLateNight = useSyncExternalStore(
+    noopSubscribe,
+    getIsLateNightClient,
+    getIsLateNightServer
+  );
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const activeIndex = selectedIndex ?? (isLateNight ? SLEEPY_INDEX : 1);
   const current = EMOTIONS[activeIndex];
 
   return (
     <div className="flex flex-col items-center gap-6 text-center">
+      {isLateNight && activeIndex === SLEEPY_INDEX && (
+        <p
+          className="rounded-full border px-3.5 py-1 text-xs font-medium"
+          style={{
+            borderColor: "var(--dr-border)",
+            backgroundColor: "var(--dr-surface-soft)",
+            color: "var(--dr-muted)",
+          }}
+        >
+          Mode Jaga Malam aktif · Semangat belajarnya, jangan lupa tidur
+        </p>
+      )}
+
       {/* Frameless Apple-style spotlight stage */}
       <div className="relative flex items-center justify-center py-4">
         <div
@@ -102,7 +129,7 @@ export function SeyaEmotionsShowcase() {
               type="button"
               role="tab"
               aria-selected={active}
-              onClick={() => setActiveIndex(idx)}
+              onClick={() => setSelectedIndex(idx)}
               className="rounded-full px-3 py-1.5 text-xs font-medium transition-all"
               style={{
                 backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface-soft)",

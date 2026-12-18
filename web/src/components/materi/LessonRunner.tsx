@@ -911,15 +911,36 @@ export function LessonRunner({
                 }}
               >
                 <div className="flex items-center justify-between gap-3 text-sm">
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-                      Pretest · {lesson.title}
-                    </p>
-                    <p className="dr-tabular font-semibold" style={{ color: "var(--dr-ink)" }}>
-                      {preReviewMode
-                        ? "Tinjauan jawaban"
-                        : `Soal ${Math.min(preQuestionIdx + 1, quiz.length)} dari ${quiz.length}`}
-                    </p>
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <BrotyPortrait
+                      emotion={
+                        remainingSec <= 60
+                          ? "shocked"
+                          : remainingSec <= 120
+                            ? "worried"
+                            : "thinking"
+                      }
+                      size={36}
+                      className="shrink-0 border"
+                      style={{
+                        borderColor:
+                          remainingSec <= 60
+                            ? "#dc2626"
+                            : remainingSec <= 120
+                              ? "var(--dr-terracotta)"
+                              : "var(--dr-border)",
+                      }}
+                    />
+                    <div className="min-w-0">
+                      <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+                        Pretest · {lesson.title}
+                      </p>
+                      <p className="dr-tabular font-semibold" style={{ color: "var(--dr-ink)" }}>
+                        {preReviewMode
+                          ? "Tinjauan jawaban"
+                          : `Soal ${Math.min(preQuestionIdx + 1, quiz.length)} dari ${quiz.length}`}
+                      </p>
+                    </div>
                   </div>
 
                   <div className="flex items-center gap-3">
@@ -1564,15 +1585,36 @@ export function LessonRunner({
                 }}
               >
                 <div className="flex items-center justify-between gap-3 text-sm">
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-                      Posttest · {lesson.title}
-                    </p>
-                    <p className="dr-tabular font-semibold" style={{ color: "var(--dr-ink)" }}>
-                      {postReviewMode
-                        ? "Tinjauan jawaban"
-                        : `Soal ${Math.min(postQuestionIdx + 1, quiz.length)} dari ${quiz.length}`}
-                    </p>
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <BrotyPortrait
+                      emotion={
+                        remainingSec <= 60
+                          ? "shocked"
+                          : remainingSec <= 120
+                            ? "worried"
+                            : "determined"
+                      }
+                      size={36}
+                      className="shrink-0 border"
+                      style={{
+                        borderColor:
+                          remainingSec <= 60
+                            ? "#dc2626"
+                            : remainingSec <= 120
+                              ? "var(--dr-terracotta)"
+                              : "var(--dr-border)",
+                      }}
+                    />
+                    <div className="min-w-0">
+                      <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
+                        Posttest · {lesson.title}
+                      </p>
+                      <p className="dr-tabular font-semibold" style={{ color: "var(--dr-ink)" }}>
+                        {postReviewMode
+                          ? "Tinjauan jawaban"
+                          : `Soal ${Math.min(postQuestionIdx + 1, quiz.length)} dari ${quiz.length}`}
+                      </p>
+                    </div>
                   </div>
 
                   <div className="flex items-center gap-3">
