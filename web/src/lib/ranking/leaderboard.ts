@@ -27,7 +27,7 @@ export const RANKING_SUBJECTS: readonly SubjectDefinition[] = [
   { code: "OBGY", label: "Reproduksi" },
   { code: "THTK", label: "THT-KL" },
   { code: "BASE", label: "Kedokteran Dasar" },
-  { code: "FARM", label: "Farmakologi" },
+  { code: "DRUG", label: "Farmakologi" },
   { code: "OSCE", label: "OSCE & Keterampilan Klinis" },
   { code: "RSET", label: "Penelitian" },
 ] as const;
@@ -72,7 +72,7 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
   }
   if (sys.startsWith("tht")) return "THTK";
   if (sys.includes("kedokteran-dasar") || sys === "dasar" || sys === "base") return "BASE";
-  if (sys.startsWith("farmako")) return "FARM";
+  if (sys.startsWith("farmako") || sys === "drug") return "DRUG";
   if (sys.includes("osce") || sys.includes("keterampilan")) return "OSCE";
   if (sys.startsWith("penelitian") || sys.startsWith("riset") || sys.startsWith("ebm")) return "RSET";
 
