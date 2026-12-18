@@ -300,7 +300,7 @@ export function RankingClient({
           style={{ borderColor: "var(--dr-divider)" }}
         >
           <BrotyPortrait
-            emotion="explaining"
+            emotion="proud"
             size={52}
             className="shrink-0 border"
             style={{ borderColor: "var(--dr-border)" }}
