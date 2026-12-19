@@ -158,7 +158,7 @@ function resolveSubgroupHref(sysSlug: string, groupName: string): string {
     }
     return "/materi/farmakologi/golongan";
   }
-  return `/materi/${sysSlug}#${slugifyAnchor(groupName)}`;
+  return `/materi/${sysSlug}`;
 }
 
 export function CatalogFilterClient({ systems }: Props) {
