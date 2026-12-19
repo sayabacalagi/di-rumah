@@ -202,20 +202,53 @@ export function CatalogFilterClient({ systems }: Props) {
     }
 
     if (activeTab === "farmakologi") {
-      return pillarSystems
-        .filter(
-          (s) =>
-            !q ||
-            s.name.toLowerCase().includes(q) ||
-            s.focusSummary.toLowerCase().includes(q) ||
-            (s.subgroups ?? []).some((g) => g.name.toLowerCase().includes(q))
-        )
-        .map((sys) => ({
-          key: sys.slug,
-          title: sys.name,
-          href: "/materi/farmakologi/topik",
-          icon: Pill,
-        }));
+      const folderOrder = [
+        "farmakologi-dasar",
+        "materi-farmakologi",
+        "penulisan-resep",
+        "symptomp-s",
+      ];
+      const toSlug = (v: string) =>
+        v.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+      const cards: DisplayCardItem[] = [];
+      for (const sys of pillarSystems) {
+        const subs = (sys.subgroups ?? [])
+          .map((g) => g.name.split("/")[0].trim())
+          .filter(Boolean);
+        const uniqueFolders = Array.from(new Set(subs));
+        const folders =
+          uniqueFolders.length > 0
+            ? uniqueFolders
+            : ["Farmakologi Dasar", "Materi Farmakologi", "Penulisan Resep", "Symptomp(s)"];
+
+        folders.sort((a, b) => {
+          const ia = folderOrder.indexOf(toSlug(a));
+          const ib = folderOrder.indexOf(toSlug(b));
+          if (ia !== -1 || ib !== -1) {
+            return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+          }
+          return a.localeCompare(b, "id");
+        });
+
+        for (const folderName of folders) {
+          if (
+            q &&
+            !folderName.toLowerCase().includes(q) &&
+            !sys.name.toLowerCase().includes(q)
+          ) {
+            continue;
+          }
+          const slug = toSlug(folderName) || "farmakologi-dasar";
+          cards.push({
+            key: `farm:${slug}`,
+            title: folderName,
+            href: `/materi/farmakologi/${encodeURIComponent(slug)}`,
+            icon: Pill,
+          });
+        }
+      }
+      return cards;
     }
 
     // Tab OSCE & Penelitian: langsung tampilkan subkelompok sebagai kartu bergaya Materi (tanpa banner besar)
