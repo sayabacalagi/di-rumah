@@ -1,16 +1,23 @@
 import Link from "next/link";
-import { Pill } from "lucide-react";
 import {
   OsceStyleHierarchyGrid,
   type HierarchyCardGroup,
 } from "@/components/materi/OsceStyleHierarchyGrid";
-import { FARMAKOLOGI_SECTIONS, stripOsceBadge } from "@/lib/content/osce-hierarchy";
 import { getOrganSystem } from "@/lib/content/obsidian";
 
 export const dynamic = "force-dynamic";
 
-function norm(v: string): string {
-  return (v || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+type FarmLesson = {
+  slug: string;
+  title?: string;
+  group?: string;
+};
+
+function toFolderSlug(name: string): string {
+  return (name || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 }
 
 export default async function FarmakologiSectionPage({
@@ -19,49 +26,104 @@ export default async function FarmakologiSectionPage({
   params: Promise<{ section: string }>;
 }) {
   const { section } = await params;
-  let lessons: Array<{ slug: string; title: string }> = [];
+  const decodedSection = decodeURIComponent(section || "");
+  const targetSlug = toFolderSlug(decodedSection);
+
+  let lessons: FarmLesson[] = [];
   try {
     const fk = getOrganSystem("farmakologi");
-    if (fk?.lessons) lessons = fk.lessons;
+    if (Array.isArray(fk?.lessons)) lessons = fk.lessons;
   } catch {
     lessons = [];
   }
 
-  const matched = FARMAKOLOGI_SECTIONS.find(
-    (s) => s.id === section || norm(s.title) === norm(section)
-  );
-  const sectionsToRender = matched ? [matched] : FARMAKOLOGI_SECTIONS;
+  const folders = new Map<
+    string,
+    {
+      title: string;
+      slug: string;
+      direct: FarmLesson[];
+      subgroups: Map<string, FarmLesson[]>;
+    }
+  >();
 
-  const groups: HierarchyCardGroup[] = sectionsToRender.map((sec) => {
-    const subgroups = (sec.subnodes ?? []).map((sub) => {
-      const items = (sub.items ?? []).map((raw, idx) => {
-        const { cleanLabel, badge } = stripOsceBadge(raw);
-        const keyNorm = norm(cleanLabel);
-        const found = lessons.find((ls) => {
-          const t = norm(ls.title);
-          return t.includes(keyNorm) || keyNorm.includes(t);
-        });
-        return {
-          key: `${sec.id}-${sub.id}-${idx}`,
-          label: cleanLabel,
-          href: found
-            ? `/materi/farmakologi/${found.slug}`
-            : `/materi/farmakologi/${sec.id}/${sub.id}`,
-          badge: badge || undefined,
-        };
+  for (const ls of lessons) {
+    if (!ls?.slug) continue;
+    const parts = (ls.group || "Lainnya")
+      .split("/")
+      .map((p) => p.trim())
+      .filter(Boolean);
+    const topTitle = parts[0] || "Lainnya";
+    const topSlug = toFolderSlug(topTitle) || "lainnya";
+
+    if (!folders.has(topSlug)) {
+      folders.set(topSlug, {
+        title: topTitle,
+        slug: topSlug,
+        direct: [],
+        subgroups: new Map(),
       });
-      return {
-        key: sub.id,
-        title: sub.title,
-        href: `/materi/farmakologi/${sec.id}/${sub.id}`,
-        items,
-      };
-    });
+    }
 
-    const total = subgroups.reduce((acc, s) => acc + s.items.length, 0);
+    const bucket = folders.get(topSlug)!;
+    if (parts.length <= 1) {
+      bucket.direct.push(ls);
+    } else {
+      const subTitle = parts.slice(1).join(" / ");
+      const arr = bucket.subgroups.get(subTitle) ?? [];
+      arr.push(ls);
+      bucket.subgroups.set(subTitle, arr);
+    }
+  }
+
+  const matched = folders.get(targetSlug);
+  const foldersToRender = matched ? [matched] : Array.from(folders.values());
+
+  const groups: HierarchyCardGroup[] = foldersToRender.map((folder) => {
+    const subgroups: HierarchyCardGroup["subgroups"] = [];
+
+    if (folder.direct.length > 0) {
+      const sortedDirect = [...folder.direct].sort((a, b) =>
+        (a.title || a.slug).localeCompare(b.title || b.slug, "id")
+      );
+      subgroups.push({
+        key: `${folder.slug}-direct`,
+        title: folder.title,
+        href: `/materi/farmakologi/${encodeURIComponent(folder.slug)}`,
+        items: sortedDirect.map((ls) => ({
+          key: ls.slug,
+          label: ls.title || ls.slug,
+          href: `/materi/farmakologi/${ls.slug}`,
+        })),
+      });
+    }
+
+    const sortedSubs = Array.from(folder.subgroups.entries()).sort((a, b) =>
+      a[0].localeCompare(b[0], "id")
+    );
+    for (const [subTitle, subLessons] of sortedSubs) {
+      const sortedSub = [...subLessons].sort((a, b) =>
+        (a.title || a.slug).localeCompare(b.title || b.slug, "id")
+      );
+      subgroups.push({
+        key: `${folder.slug}-${toFolderSlug(subTitle)}`,
+        title: subTitle,
+        href: `/materi/farmakologi/${encodeURIComponent(folder.slug)}`,
+        items: sortedSub.map((ls) => ({
+          key: ls.slug,
+          label: ls.title || ls.slug,
+          href: `/materi/farmakologi/${ls.slug}`,
+        })),
+      });
+    }
+
+    const total =
+      folder.direct.length +
+      Array.from(folder.subgroups.values()).reduce((acc, arr) => acc + arr.length, 0);
+
     return {
-      key: sec.id,
-      title: sec.title,
+      key: folder.slug,
+      title: folder.title,
       countLabel: `${total} item`,
       iconKey: "pill",
       subgroups,
@@ -79,7 +141,7 @@ export default async function FarmakologiSectionPage({
           Farmakologi
         </Link>
         <span aria-hidden="true">/</span>
-        <span>{matched ? matched.title : section}</span>
+        <span>{matched ? matched.title : decodedSection}</span>
       </nav>
 
       <OsceStyleHierarchyGrid groups={groups} ariaLabel="Hierarki Bagian Farmakologi" />
