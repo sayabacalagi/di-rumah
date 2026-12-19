@@ -13,3 +13,6 @@ tmp_migration/
 node_modules/
 .next/
 *.csv
+
+web/public/_content/
+web/src/generated/

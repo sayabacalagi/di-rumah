@@ -1,1 +1,0 @@
-# Gambar Pemberian Salep Mata Antibiotika untuk Pencegahan Infeksi Mata

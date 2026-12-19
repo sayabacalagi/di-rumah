@@ -145,7 +145,7 @@ export function PostCard({
               </button>
             )}
 
-            {post.is_owner && onDelete && (
+            {post.is_owner && onDelete && post.post_type !== "achievement" && (
               <button
                 type="button"
                 onClick={() => onDelete(post.id)}

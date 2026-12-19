@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { FeedClient } from "@/components/feed/FeedClient";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
 import type { CurrentUserProfile, FeedPost } from "@/types/social";
+
+
+export const metadata: Metadata = {
+  title: "Feed Sejawat",
+};
 
 export default async function FeedPage() {
   const cookieStore = await cookies();

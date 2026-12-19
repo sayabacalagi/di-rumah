@@ -1,0 +1,7 @@
+---
+title: "Foto Toraks"
+authors: "Tim di-rumah"
+updated: "2026-12"
+---
+
+# Foto Toraks

@@ -9,6 +9,48 @@ const RANK_TITLE: Record<TopRank, string> = {
   3: "Peringkat 3 Global",
 };
 
+const SUBJECT_BADGE_STYLE: Record<
+  TopRank,
+  { backgroundColor: string; borderColor: string; color: string }
+> = {
+  1: {
+    backgroundColor: "rgba(217, 119, 6, 0.12)",
+    borderColor: "rgba(217, 119, 6, 0.35)",
+    color: "#b45309",
+  },
+  2: {
+    backgroundColor: "rgba(100, 116, 139, 0.12)",
+    borderColor: "rgba(100, 116, 139, 0.35)",
+    color: "#475569",
+  },
+  3: {
+    backgroundColor: "rgba(199, 123, 91, 0.14)",
+    borderColor: "rgba(199, 123, 91, 0.4)",
+    color: "#9a3412",
+  },
+};
+
+export function SubjectRankBadge({
+  code,
+  rank,
+  label,
+}: {
+  code: string;
+  rank: TopRank;
+  label?: string;
+}) {
+  const palette = SUBJECT_BADGE_STYLE[rank];
+  return (
+    <span
+      title={label ? `Peringkat #${rank} ${label}` : `Peringkat #${rank} ${code}`}
+      className="dr-tabular inline-flex items-center rounded-md border px-1.5 py-0.5 text-[10px] font-bold tracking-wide uppercase"
+      style={palette}
+    >
+      {code} #{rank}
+    </span>
+  );
+}
+
 export function RankHandlePill({
   handle,
   rank,

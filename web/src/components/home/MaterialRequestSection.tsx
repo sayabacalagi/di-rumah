@@ -63,33 +63,7 @@ export function MaterialRequestSection({
 
   return (
     <div className="space-y-12">
-      <section className="grid grid-cols-1 gap-6 lg:grid-cols-12" id="tentang-di-rumah">
-        <div className="lg:col-span-5">
-          <p
-            className="text-xs font-bold tracking-widest uppercase"
-            style={{ color: "var(--dr-terracotta)" }}
-          >
-            TENTANG DI-RUMAH
-          </p>
-          <blockquote className="font-editorial mt-3 text-2xl leading-snug sm:text-3xl">
-            “Belajar bersama. Bertumbuh sebagai sejawat.”
-          </blockquote>
-        </div>
-        <div className="space-y-3 text-sm leading-relaxed lg:col-span-7" style={{ color: "var(--dr-muted)" }}>
-          <p>
-            <strong style={{ color: "var(--dr-ink)" }}>di-rumah</strong> lahir dari hal-hal yang
-            telah kita pelajari, catat, diskusikan, dan lalui bersama selama perjalanan pendidikan
-            kedokteran.
-          </p>
-          <p>
-            Tempat ini bukan pengganti buku teks, jurnal ilmiah, ataupun bimbingan klinis. Ia adalah
-            ruang tambahan untuk memahami kembali ilmu yang kita pelajari, menguji pemahaman, dan
-            berbagi pengetahuan dengan sesama sejawat.
-          </p>
-        </div>
-      </section>
-
-      <section
+<section
         id="request-materi"
         className="rounded-lg border p-6 sm:p-8"
         style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}

@@ -13,18 +13,35 @@ export async function POST(
     } = await supabase.auth.getUser();
 
     if (!user) {
-      return NextResponse.json({ ok: false, error: "Masuk dulu untuk bergabung ke komunitas." }, { status: 401 });
+      return NextResponse.json(
+        { ok: false, error: "Masuk dulu untuk bergabung ke komunitas." },
+        { status: 401 }
+      );
     }
 
     const { data: community } = await supabase
       .from("communities")
-      .select("id, visibility")
+      .select("id, visibility, category")
       .eq("slug", slug)
       .is("deleted_at", null)
       .maybeSingle();
 
     if (!community) {
-      return NextResponse.json({ ok: false, error: "Komunitas tidak ditemukan." }, { status: 404 });
+      return NextResponse.json(
+        { ok: false, error: "Komunitas tidak ditemukan." },
+        { status: 404 }
+      );
+    }
+
+    if (community.category === "dominion") {
+      return NextResponse.json(
+        {
+          ok: false,
+          error:
+            "Dominion ditentukan otomatis berdasarkan wilayah universitas di Pengaturan.",
+        },
+        { status: 403 }
+      );
     }
 
     const { data: existing } = await supabase
@@ -52,11 +69,17 @@ export async function POST(
     });
 
     if (joinErr) {
-      return NextResponse.json({ ok: false, error: "Gagal bergabung ke komunitas." }, { status: 500 });
+      return NextResponse.json(
+        { ok: false, error: "Gagal bergabung ke komunitas." },
+        { status: 500 }
+      );
     }
 
     return NextResponse.json({ ok: true, joined: true, status });
   } catch {
-    return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
+    return NextResponse.json(
+      { ok: false, error: "Terjadi kesalahan server." },
+      { status: 500 }
+    );
   }
 }

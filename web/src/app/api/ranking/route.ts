@@ -12,10 +12,14 @@ export async function GET(req: Request) {
     const periodParam = searchParams.get("period");
     const scopeParam = searchParams.get("scope");
     const campus = searchParams.get("campus") ?? "";
+    const subject = searchParams.get("subject") ?? "";
 
     const period: RankingPeriod = periodParam === "monthly" ? "monthly" : "all";
     const scope: RankingScope =
-      scopeParam === "preklinik" || scopeParam === "koas" || scopeParam === "campus"
+      scopeParam === "preklinik" ||
+      scopeParam === "koas" ||
+      scopeParam === "campus" ||
+      scopeParam === "materi"
         ? scopeParam
         : "global";
 
@@ -28,6 +32,7 @@ export async function GET(req: Request) {
       period,
       scope,
       campus,
+      subject,
       currentUserId: user?.id ?? null,
     });
 

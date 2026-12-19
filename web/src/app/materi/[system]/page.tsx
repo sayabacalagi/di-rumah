@@ -1,32 +1,22 @@
-import { JsonLd } from "@/components/seo/JsonLd";
-import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronDown } from "lucide-react";
+import { BookOpen } from "lucide-react";
 import {
-  SystemLessonsClient,
-  type SystemLessonLite,
-} from "@/components/materi/SystemLessonsClient";
+  OsceStyleHierarchyGrid,
+  type HierarchyCardGroup,
+} from "@/components/materi/OsceStyleHierarchyGrid";
 import { getOrganSystem } from "@/lib/content/obsidian";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ system: string }>;
-}): Promise<Metadata> {
-  const { system } = await params;
-  const sys = getOrganSystem(system);
-  if (!sys) return { title: "Materi tidak ditemukan | di-rumah" };
-  const title = `Materi ${sys.name} (${sys.lessons.length} Submateri) | di-rumah`;
-  const description = `Pelajari ${sys.lessons.length} submateri ${sys.name} lengkap dengan ringkasan konsep inti, pretest, dan posttest di di-rumah.`;
-  const url = `https://di-rumah.com/materi/${sys.slug}`;
-  return {
-    title,
-    description,
-    alternates: { canonical: url },
-    openGraph: {
-      images: [{ url: "/images/og-card.jpg", width: 1200, height: 630 }], title, description, url, type: "website" },
-  };
+export const dynamic = "force-dynamic";
+
+function splitGroup(raw: string): { main: string; sub: string } {
+  const parts = (raw || "")
+    .split("/")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  if (parts.length === 0) return { main: "Konsep Dasar", sub: "Daftar Topik" };
+  if (parts.length === 1) return { main: parts[0], sub: "Daftar Topik" };
+  return { main: parts[0], sub: parts.slice(1).join(" · ") };
 }
 
 export default async function SystemDetailPage({
@@ -38,42 +28,75 @@ export default async function SystemDetailPage({
   const sys = getOrganSystem(system);
   if (!sys) notFound();
 
-  const liteLessons: SystemLessonLite[] = sys.lessons.map((ls) => ({
-    slug: ls.slug,
-    title: ls.title,
-    group: ls.group,
-    questionCount: ls.questionCount,
-  }));
+  const displaySystemName =
+    sys.slug === "basic-science" || sys.name === "Konsep — Basic Science" ? "Konsep" : sys.name;
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
+  const grouped = new Map<
+    string,
+    Map<string, Array<{ slug: string; title: string; questionCount: number }>>
+  >();
+
+  for (const ls of sys.lessons ?? []) {
+    const { main, sub } = splitGroup(ls.group);
+    if (!grouped.has(main)) grouped.set(main, new Map());
+    const subMap = grouped.get(main)!;
+    const list = subMap.get(sub) ?? [];
+    list.push({
+      slug: ls.slug,
+      title: ls.title,
+      questionCount: ls.questionCount ?? 0,
+    });
+    subMap.set(sub, list);
+  }
+
+  let groups: HierarchyCardGroup[] = Array.from(grouped.entries()).map(([mainTitle, subMap], i) => {
+    const subgroups = Array.from(subMap.entries()).map(([subTitle, items], j) => ({
+      key: `${sys.slug}-${i}-${j}`,
+      title: subTitle,
+      items: items.map((it) => ({
+        key: it.slug,
+        label: it.title,
+        href: `/materi/${sys.slug}/${it.slug}`,
+        meta: it.questionCount > 0 ? `${it.questionCount} soal` : undefined,
+      })),
+    }));
+    const total = subgroups.reduce((acc, s) => acc + s.items.length, 0);
+    return {
+      key: `${sys.slug}-grp-${i}`,
+      title: mainTitle,
+      countLabel: `${total} item`,
+      iconKey: "book",
+      subgroups,
+    };
+  });
+
+  if (groups.length === 0) {
+    groups = [
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Beranda", item: "https://di-rumah.com" },
-          { "@type": "ListItem", position: 2, name: "Materi", item: "https://di-rumah.com/materi" },
-          { "@type": "ListItem", position: 3, name: sys.name, item: `https://di-rumah.com/materi/${sys.slug}` },
+        key: `${sys.slug}-empty`,
+        title: displaySystemName,
+        countLabel: "0 item",
+        iconKey: "book",
+        subgroups: [
+          {
+            key: `${sys.slug}-empty-sub`,
+            title: "Submateri",
+            items: [
+              {
+                key: "kembali-materi",
+                label: "Kembali ke daftar materi",
+                href: "/materi",
+              },
+            ],
+          },
         ],
       },
-      {
-        "@type": "Course",
-        name: `Materi ${sys.name}`,
-        description: `Pelajari ${sys.lessons.length} submateri ${sys.name} lengkap dengan ringkasan konsep inti, pretest, dan posttest di di-rumah.`,
-        inLanguage: "id-ID",
-        url: `https://di-rumah.com/materi/${sys.slug}`,
-        provider: {
-          "@type": "Organization",
-          name: "di-rumah",
-          url: "https://di-rumah.com",
-        },
-      },
-    ],
-  };
+    ];
+  }
+
   return (
-    <div className="space-y-6">
-      <JsonLd data={jsonLd} />
-      <nav aria-label="Breadcrumb" className="dr-meta-row pt-2">
+    <div className="dr-reveal space-y-6 pb-8 pt-2 sm:pt-4">
+      <nav aria-label="Breadcrumb" className="dr-meta-row pt-1">
         <Link
           href="/materi"
           className="font-medium hover:underline"
@@ -82,39 +105,12 @@ export default async function SystemDetailPage({
           Materi
         </Link>
         <span aria-hidden="true">/</span>
-        <span>{sys.name}</span>
+        <span>{displaySystemName}</span>
       </nav>
 
-      {sys.landingHtml && (
-        <section aria-label={`Catatan pengantar dan peta kompetensi ${sys.name}`}>
-          <details className="dr-card group overflow-hidden">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 sm:px-6">
-              <div className="space-y-0.5">
-                <p className="dr-eyebrow">Pengantar &amp; SKDI</p>
-                <h2 className="font-editorial text-lg leading-snug sm:text-xl">
-                  Catatan pengantar &amp; peta kompetensi {sys.name}
-                </h2>
-              </div>
-              <ChevronDown
-                className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180"
-                style={{ color: "var(--dr-muted)" }}
-                aria-hidden="true"
-              />
-            </summary>
-
-            <div
-              className="dr-article-content dr-landing-editorial border-t px-5 py-8 sm:px-8"
-              style={{ borderColor: "var(--dr-divider)" }}
-              dangerouslySetInnerHTML={{ __html: sys.landingHtml }}
-            />
-          </details>
-        </section>
-      )}
-
-      <SystemLessonsClient
-        systemSlug={sys.slug}
-        systemName={sys.name}
-        lessons={liteLessons}
+      <OsceStyleHierarchyGrid
+        groups={groups}
+        ariaLabel={`Hierarki materi ${displaySystemName}`}
       />
     </div>
   );

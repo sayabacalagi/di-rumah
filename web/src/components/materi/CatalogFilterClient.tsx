@@ -1,394 +1,403 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronDown } from "lucide-react";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
-  OSCE_CATEGORIES,
-  PREKLINIK_PHASES,
-} from "@/lib/content/curriculum";
+  Activity,
+  Atom,
+  Baby,
+  BarChart3,
+  Bone,
+  BookOpen,
+  Brain,
+  Bug,
+  ClipboardList,
+  Cross,
+  Droplet,
+  Droplets,
+  Ear,
+  Eye,
+  FileSearch,
+  FileText,
+  FlaskConical,
+  HeartHandshake,
+  HeartPulse,
+  Layers,
+  MessageSquare,
+  Microscope,
+  Pill,
+  Sparkles,
+  Stethoscope,
+  Syringe,
+  Users,
+  Wind,
+  type LucideIcon,
+} from "lucide-react";
+
+export type PillarKey = "materi" | "osce" | "penelitian" | "farmakologi";
+
+export interface CatalogSubgroup {
+  name: string;
+  count: number;
+}
 
 export interface CatalogSystemCard {
   slug: string;
   name: string;
   lessonCount: number;
-  stageTag: "preklinik" | "koas" | "keduanya";
-  stageLabel: string;
+  pillar: PillarKey;
+  sublabel?: string;
+  stageTag?: string;
+  stageLabel?: string;
   focusSummary: string;
+  subgroups?: CatalogSubgroup[];
 }
 
-type ViewTab = "aktif" | "preklinik" | "osce";
+interface Props {
+  systems: CatalogSystemCard[];
+}
 
-const VIEW_TABS: Array<{ id: ViewTab; label: string }> = [
-  { id: "aktif", label: "Modul Aktif" },
-  { id: "preklinik", label: "Preklinik (Tahun 1–4)" },
-  { id: "osce", label: "OSCE & Misc." },
+const TABS: { key: PillarKey; label: string }[] = [
+  { key: "materi", label: "Materi" },
+  { key: "osce", label: "OSCE" },
+  { key: "penelitian", label: "Penelitian" },
+  { key: "farmakologi", label: "Farmakologi" },
 ];
 
-export function CatalogFilterClient({ systems }: { systems: CatalogSystemCard[] }) {
-  const [activeTab, setActiveTab] = useState<ViewTab>("aktif");
+const SYSTEM_ICONS: Record<string, LucideIcon> = {
+  "basic-science": Atom,
+  "bedah-gawat-darurat": Cross,
+  endokrinologi: FlaskConical,
+  gastrointestinal: Pill,
+  "hematoimunologi-onkologi": Droplet,
+  "ilmu-dasar-komunitas": Users,
+  "infeksi-tropis": Bug,
+  intergumen: Layers,
+  kardiovaskular: HeartPulse,
+  mata: Eye,
+  muskuloskeletal: Bone,
+  "nefrologi-urologi": Droplets,
+  neurologi: Brain,
+  "pediatri-neonatal": Baby,
+  psikiatri: Sparkles,
+  pulmonologi: Wind,
+  reproduksi: HeartHandshake,
+  "tht-kl": Ear,
+  osce: Stethoscope,
+  penelitian: Microscope,
+  farmakologi: Pill,
+};
+
+function getSystemIcon(slug: string): LucideIcon {
+  if (SYSTEM_ICONS[slug]) return SYSTEM_ICONS[slug];
+  if (slug.includes("osce")) return Stethoscope;
+  if (slug.includes("penelitian")) return Microscope;
+  if (slug.includes("farmako") || slug.includes("medication")) return Pill;
+  if (slug.includes("kardio")) return HeartPulse;
+  if (slug.includes("neuro")) return Brain;
+  if (slug.includes("pulmo")) return Wind;
+  if (slug.includes("nefro")) return Droplets;
+  if (slug.includes("hemato")) return Droplet;
+  if (slug.includes("pediatri")) return Baby;
+  if (slug.includes("psikiatri")) return Sparkles;
+  if (slug.includes("bedah")) return Cross;
+  return BookOpen;
+}
+
+function getSubgroupIcon(name: string, pillar: PillarKey): LucideIcon {
+  const low = name.toLowerCase();
+  if (low.includes("anamnesis")) return ClipboardList;
+  if (low.includes("evidence") || low.includes("ebm") || low.includes("pico")) return FileSearch;
+  if (low.includes("farmakologi") || low.includes("resep") || low.includes("medication")) return Pill;
+  if (low.includes("interpretasi") || low.includes("penunjang") || low.includes("ekg")) return Activity;
+  if (low.includes("komunikasi")) return MessageSquare;
+  if (low.includes("obstetri") || low.includes("anc") || low.includes("antenatal")) return HeartHandshake;
+  if (low.includes("pemeriksaan")) return Stethoscope;
+  if (low.includes("prosedur") || low.includes("keterampilan")) return Syringe;
+  if (low.includes("stasiun") || low.includes("koas")) return Cross;
+  if (low.includes("statistik") || low.includes("biostat")) return BarChart3;
+  if (low.includes("penulisan") || low.includes("skripsi") || low.includes("publikasi")) return FileText;
+  if (low.includes("metodologi") || low.includes("penelitian")) return Microscope;
+  if (low.includes("pengantar")) return BookOpen;
+  return pillar === "penelitian" ? Microscope : Stethoscope;
+}
+
+function slugifyAnchor(text: string): string {
+  return (
+    text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "bagian"
+  );
+}
+
+interface DisplayCardItem {
+  key: string;
+  title: string;
+  href: string;
+  icon: LucideIcon;
+}
+
+function resolveSubgroupHref(sysSlug: string, groupName: string): string {
+  const low = groupName.toLowerCase();
+  if (sysSlug === "osce" || sysSlug === "osce-keterampilan-klinis") {
+    if (low.includes("anamnesis")) return "/materi/osce/anamnesis";
+    if (low.includes("pemeriksaan")) return "/materi/osce/pemeriksaan-fisik";
+    if (low.includes("psikiatri")) return "/materi/osce/psikiatri";
+    if (low.includes("keterampilan") || low.includes("prosedur") || low.includes("stasiun")) {
+      return "/materi/osce/keterampilan-klinis";
+    }
+    return "/materi/osce/keterampilan-klinis";
+  }
+  if (sysSlug === "farmakologi") {
+    if (low.includes("materi farmakologi") || low.includes("topik")) {
+      return "/materi/farmakologi/topik";
+    }
+    if (low.includes("symptom") || low.includes("medication") || low.includes("golongan")) {
+      return "/materi/farmakologi/golongan";
+    }
+    return "/materi/farmakologi/golongan";
+  }
+  return `/materi/${sysSlug}#${slugifyAnchor(groupName)}`;
+}
+
+export function CatalogFilterClient({ systems }: Props) {
+  const [activeTab, setActiveTab] = useState<PillarKey>("materi");
   const [query, setQuery] = useState("");
 
-  const q = query.trim().toLowerCase();
-  const activeSystemSlugs = new Set(systems.map((s) => s.slug));
-  const systemBySlug = new Map(systems.map((s) => [s.slug, s]));
-
-  const filteredSystems = systems.filter(
-    (sys) =>
-      !q ||
-      sys.name.toLowerCase().includes(q) ||
-      sys.focusSummary.toLowerCase().includes(q) ||
-      sys.stageLabel.toLowerCase().includes(q),
-  );
-
-  const filteredPreklinik = PREKLINIK_PHASES.map((phase) => ({
-    ...phase,
-    blocks: phase.blocks.filter(
-      (b) =>
-        !q ||
-        phase.year.toLowerCase().includes(q) ||
-        phase.title.toLowerCase().includes(q) ||
-        b.name.toLowerCase().includes(q) ||
-        b.description.toLowerCase().includes(q),
-    ),
-  })).filter((phase) => phase.blocks.length > 0);
-
-  const filteredOsce = OSCE_CATEGORIES.map((cat) => {
-    if (!q) return cat;
-    const catHit =
-      cat.title.toLowerCase().includes(q) ||
-      cat.subtitle.toLowerCase().includes(q);
-    if (catHit) return cat;
-
-    const matchedItems = cat.items?.filter((it) => it.toLowerCase().includes(q));
-    const matchedSubgroups = cat.subgroups
-      ?.map((sg) => ({
-        ...sg,
-        items: sg.title.toLowerCase().includes(q)
-          ? sg.items
-          : sg.items.filter((it) => it.toLowerCase().includes(q)),
-      }))
-      .filter((sg) => sg.items.length > 0);
-
-    if (
-      (matchedItems && matchedItems.length > 0) ||
-      (matchedSubgroups && matchedSubgroups.length > 0)
-    ) {
-      return {
-        ...cat,
-        items: matchedItems,
-        subgroups: matchedSubgroups,
-      };
+  const counts = useMemo(() => {
+    const c: Record<PillarKey, { modules: number; lessons: number }> = {
+      materi: { modules: 0, lessons: 0 },
+      osce: { modules: 0, lessons: 0 },
+      penelitian: { modules: 0, lessons: 0 },
+      farmakologi: { modules: 0, lessons: 0 },
+    };
+    for (const s of systems) {
+      c[s.pillar].modules += 1;
+      c[s.pillar].lessons += s.lessonCount;
     }
-    return null;
-  }).filter((c): c is NonNullable<typeof c> => c !== null);
+    return c;
+  }, [systems]);
+
+  const activeTabInfo = TABS.find((t) => t.key === activeTab)!;
+
+  const displayCards = useMemo<DisplayCardItem[]>(() => {
+    const q = query.trim().toLowerCase();
+    const pillarSystems = systems.filter((s) => s.pillar === activeTab);
+
+    if (activeTab === "materi") {
+      return pillarSystems
+        .filter(
+          (s) =>
+            !q ||
+            s.name.toLowerCase().includes(q) ||
+            s.focusSummary.toLowerCase().includes(q)
+        )
+        .map((sys) => ({
+          key: sys.slug,
+          title: sys.name,
+          href: `/materi/${sys.slug}`,
+          icon: getSystemIcon(sys.slug),
+        }));
+    }
+
+    if (activeTab === "farmakologi") {
+      const folderOrder = [
+        "farmakologi-dasar",
+        "materi-farmakologi",
+        "penulisan-resep",
+        "symptomp-s",
+      ];
+      const toSlug = (v: string) =>
+        v.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+      const cards: DisplayCardItem[] = [];
+      for (const sys of pillarSystems) {
+        const subs = (sys.subgroups ?? [])
+          .map((g) => g.name.split("/")[0].trim())
+          .filter(Boolean);
+        const uniqueFolders = Array.from(new Set(subs));
+        const folders =
+          uniqueFolders.length > 0
+            ? uniqueFolders
+            : ["Farmakologi Dasar", "Materi Farmakologi", "Penulisan Resep", "Symptomp(s)"];
+
+        folders.sort((a, b) => {
+          const ia = folderOrder.indexOf(toSlug(a));
+          const ib = folderOrder.indexOf(toSlug(b));
+          if (ia !== -1 || ib !== -1) {
+            return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+          }
+          return a.localeCompare(b, "id");
+        });
+
+        for (const folderName of folders) {
+          if (
+            q &&
+            !folderName.toLowerCase().includes(q) &&
+            !sys.name.toLowerCase().includes(q)
+          ) {
+            continue;
+          }
+          const slug = toSlug(folderName) || "farmakologi-dasar";
+          cards.push({
+            key: `farm:${slug}`,
+            title: folderName,
+            href: `/materi/farmakologi/${encodeURIComponent(slug)}`,
+            icon: Pill,
+          });
+        }
+      }
+      return cards;
+    }
+
+    // Tab OSCE & Penelitian: langsung tampilkan subkelompok sebagai kartu bergaya Materi (tanpa banner besar)
+    const items: DisplayCardItem[] = [];
+    for (const sys of pillarSystems) {
+      if (sys.subgroups && sys.subgroups.length > 0) {
+        for (const g of sys.subgroups) {
+          if (q && !g.name.toLowerCase().includes(q) && !sys.name.toLowerCase().includes(q)) {
+            continue;
+          }
+          items.push({
+            key: `${sys.slug}:${g.name}`,
+            title: g.name,
+            href: resolveSubgroupHref(sys.slug, g.name),
+            icon: getSubgroupIcon(g.name, activeTab),
+          });
+        }
+      } else {
+        if (q && !sys.name.toLowerCase().includes(q) && !sys.focusSummary.toLowerCase().includes(q)) {
+          continue;
+        }
+        items.push({
+          key: sys.slug,
+          title: sys.slug === "osce-keterampilan-klinis" ? "Keterampilan Klinis" : sys.name,
+          href:
+            sys.slug === "osce-keterampilan-klinis"
+              ? "/materi/osce/keterampilan-klinis"
+              : sys.slug === "farmakologi"
+                ? "/materi/farmakologi/golongan"
+                : `/materi/${sys.slug}`,
+          icon: getSystemIcon(sys.slug),
+        });
+      }
+    }
+    return items;
+  }, [systems, activeTab, query]);
 
   return (
-    <div className="space-y-8">
-      {/* Bar Filter Tab + Pencarian */}
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div
-          role="tablist"
-          aria-label="Kategori katalog materi"
-          className="inline-flex w-fit max-w-full items-center gap-1 overflow-x-auto rounded-full p-1"
-          style={{ backgroundColor: "var(--dr-surface-soft)" }}
-        >
-          {VIEW_TABS.map((tab) => {
-            const active = activeTab === tab.id;
+    <div className="space-y-7">
+      {/* Bar 3 Tab Pilar + Pencarian */}
+      <div
+        className="flex flex-col gap-4 border-b pb-5 sm:flex-row sm:items-center sm:justify-between"
+        style={{ borderColor: "var(--dr-divider)" }}
+      >
+        <div role="tablist" aria-label="Pilar Katalog" className="flex flex-wrap gap-2">
+          {TABS.map((tab) => {
+            const isActive = activeTab === tab.key;
+            const totalSub = counts[tab.key].lessons;
             return (
               <button
-                key={tab.id}
+                key={tab.key}
                 type="button"
                 role="tab"
-                aria-selected={active}
-                onClick={() => setActiveTab(tab.id)}
-                className="shrink-0 rounded-full px-4 py-1.5 text-xs font-medium transition-colors sm:text-sm"
-                style={{
-                  backgroundColor: active ? "var(--dr-surface)" : "transparent",
-                  color: active ? "var(--dr-ink)" : "var(--dr-muted)",
-                  fontWeight: active ? 600 : 500,
-                }}
+                aria-selected={isActive}
+                onClick={() => setActiveTab(tab.key)}
+                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition ${
+                  isActive
+                    ? "border-transparent text-white shadow-sm"
+                    : "border-black/15 bg-transparent hover:border-black/30"
+                }`}
+                style={
+                  isActive
+                    ? { backgroundColor: "var(--dr-forest, #1f5c4d)" }
+                    : { color: "var(--dr-ink, inherit)" }
+                }
               >
-                {tab.label}
+                <span>{tab.label}</span>
+                <span
+                  className={`dr-tabular rounded-full px-2 py-0.5 text-xs ${
+                    isActive ? "bg-white/20 text-white" : "bg-black/5"
+                  }`}
+                >
+                  {totalSub}
+                </span>
               </button>
             );
           })}
         </div>
 
-        <div className="w-full sm:flex sm:max-w-[420px] sm:flex-1 sm:justify-end">
-          <label htmlFor="catalog-search" className="sr-only">
-            Cari blok, pemeriksaan OSCE, atau parameter lab
-          </label>
+        <div className="w-full sm:w-64">
           <input
-            id="catalog-search"
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Cari blok, OSCE, lab (mis. Troponin, PRISMA)…"
-            className="w-full rounded-xl border px-4 py-2.5 text-sm outline-none transition-colors"
-            style={{
-              borderColor: "var(--dr-border)",
-              backgroundColor: "var(--dr-surface)",
-              color: "var(--dr-ink)",
-            }}
+            placeholder={`Cari di ${activeTabInfo.label}...`}
+            className="w-full rounded-full border border-black/15 bg-transparent px-4 py-2 text-sm outline-none transition focus:border-black/40"
           />
         </div>
       </div>
 
-      {/* TAB 1: MODUL AKTIF */}
-      {activeTab === "aktif" &&
-        (filteredSystems.length === 0 ? (
-          <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
-            
-            <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
-              Coba pindah ke tab Preklinik atau OSCE &amp; Misc. untuk melihat peta materi lengkap.
-            </p>
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {filteredSystems.map((sys) => (
+      {/* Daftar Kartu Seragam (Materi, OSCE, Penelitian) */}
+      {displayCards.length === 0 ? (
+        <div
+          className="rounded-xl border p-8 text-center text-sm"
+          style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+        >
+          Tidak ada modul yang cocok dengan pencarian &ldquo;{query}&rdquo; pada tab{" "}
+          <strong>{activeTabInfo.label}</strong>.
+        </div>
+      ) : (
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {displayCards.map((item) => {
+            const Icon = item.icon;
+            return (
               <Link
-                key={sys.slug}
-                href={`/materi/${sys.slug}`}
-                className="dr-card group flex min-w-0 flex-col justify-between gap-4 p-6 transition-colors hover:border-[var(--dr-forest)] sm:p-7"
+                key={item.key}
+                href={item.href}
+                className="group flex flex-col justify-between rounded-xl border p-5 transition hover:border-[var(--dr-forest)]"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
               >
-                <div className="space-y-2.5">
-                  <p className="dr-meta-row dr-tabular">
-                    <span>{sys.stageLabel}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{sys.lessonCount} submateri</span>
-                  </p>
-                  <h2 className="font-editorial text-xl leading-snug sm:text-[22px]">
-                    {sys.name}
-                  </h2>
-                  <p
-                    className="line-clamp-2 text-sm leading-relaxed"
-                    style={{ color: "var(--dr-muted)" }}
+                <div className="flex items-start gap-3.5">
+                  <span
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border transition-colors"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface-soft)",
+                      color: "var(--dr-forest)",
+                    }}
+                    aria-hidden="true"
                   >
-                    {sys.focusSummary}
-                  </p>
+                    <Icon className="h-5 w-5" strokeWidth={1.6} />
+                  </span>
+                  <h2 className="font-editorial pt-1 text-xl leading-snug group-hover:underline">
+                    {item.title}
+                  </h2>
                 </div>
-                <span
-                  className="inline-block w-fit text-sm font-medium transition-opacity group-hover:underline"
-                  style={{ color: "var(--dr-forest)" }}
+
+                <div
+                  className="mt-5 flex items-center justify-between border-t pt-3 text-xs font-medium"
+                  style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
                 >
-                  Buka modul
-                </span>
+                  <span className="transition-colors group-hover:text-[var(--dr-forest)]">
+                    Buka modul
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--dr-forest)]"
+                  >
+                    →
+                  </span>
+                </div>
               </Link>
-            ))}
-          </div>
-        ))}
-
-      {/* TAB 2: KURIKULUM PREKLINIK (TAHUN 1-4) */}
-      {activeTab === "preklinik" &&
-        (filteredPreklinik.length === 0 ? (
-          <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
-            <p className="font-editorial text-xl">Tidak ada blok preklinik yang cocok.</p>
-            <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
-              Bersihkan pencarian untuk melihat seluruh 4 fase kurikulum preklinik.
-            </p>
-          </div>
-        ) : (
-          <div className="space-y-10">
-            {filteredPreklinik.map((phase) => (
-              <section key={phase.year} className="space-y-4">
-                <div className="space-y-1">
-                  <p className="dr-eyebrow">{phase.year}</p>
-                  <h2 className="font-editorial text-2xl leading-snug sm:text-3xl">
-                    {phase.title}
-                  </h2>
-                  <p className="max-w-[68ch] text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-                    {phase.summary}
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                  {phase.blocks.map((block) => {
-                    const isAvailable =
-                      Boolean(block.systemSlug) &&
-                      activeSystemSlugs.has(block.systemSlug as string);
-                    const matchedSys = block.systemSlug
-                      ? systemBySlug.get(block.systemSlug)
-                      : undefined;
-
-                    const cardInner = (
-                      <>
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between gap-2">
-                            <span
-                              className="text-xs font-medium"
-                              style={{
-                                color: isAvailable ? "var(--dr-forest)" : "var(--dr-muted)",
-                              }}
-                            >
-                              {isAvailable && matchedSys
-                                ? `Tersedia · ${matchedSys.lessonCount} submateri`
-                                : "Segera hadir"}
-                            </span>
-                          </div>
-                          <h3 className="font-editorial text-lg leading-snug sm:text-xl">
-                            {block.name}
-                          </h3>
-                          <p
-                            className="text-sm leading-relaxed"
-                            style={{ color: "var(--dr-muted)" }}
-                          >
-                            {block.description}
-                          </p>
-                        </div>
-
-                        {isAvailable ? (
-                          <span
-                            className="inline-block w-fit text-sm font-medium group-hover:underline"
-                            style={{ color: "var(--dr-forest)" }}
-                          >
-                            Buka modul
-                          </span>
-                        ) : (
-                          <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                            Dalam penyusunan
-                          </span>
-                        )}
-                      </>
-                    );
-
-                    if (isAvailable && block.systemSlug) {
-                      return (
-                        <Link
-                          key={block.name}
-                          href={`/materi/${block.systemSlug}`}
-                          className="dr-card group flex flex-col justify-between gap-4 p-5 transition-colors hover:border-[var(--dr-forest)] sm:p-6"
-                        >
-                          {cardInner}
-                        </Link>
-                      );
-                    }
-
-                    return (
-                      <div
-                        key={block.name}
-                        className="dr-card flex flex-col justify-between gap-4 p-5 opacity-85 sm:p-6"
-                      >
-                        {cardInner}
-                      </div>
-                    );
-                  })}
-                </div>
-              </section>
-            ))}
-          </div>
-        ))}
-
-      {/* TAB 3: OSCE & MISC. */}
-      {activeTab === "osce" &&
-        (filteredOsce.length === 0 ? (
-          <div className="dr-card p-8 text-center" style={{ borderStyle: "dashed" }}>
-            <p className="font-editorial text-xl">Tidak ada topik OSCE &amp; Misc. yang cocok.</p>
-            <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
-              Coba kata kunci lain seperti Anamnesis, EKG, Hematologi, atau PRISMA.
-            </p>
-          </div>
-        ) : (
-          <div className="space-y-4">
-            {filteredOsce.map((cat, idx) => {
-              const isAvailable =
-                Boolean(cat.systemSlug) &&
-                activeSystemSlugs.has(cat.systemSlug as string);
-              const totalCount =
-                (cat.items?.length ?? 0) +
-                (cat.subgroups?.reduce((acc, g) => acc + g.items.length, 0) ?? 0);
-
-              return (
-                <details
-                  key={cat.id}
-                  open={Boolean(q) || idx === 0}
-                  className="dr-card group overflow-hidden"
-                >
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-5 sm:px-6">
-                    <div className="min-w-0 space-y-1">
-                      <p className="dr-meta-row dr-tabular">
-                        <span>{cat.subtitle}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>{totalCount} topik</span>
-                      </p>
-                      <h2 className="font-editorial text-xl leading-snug sm:text-2xl">
-                        {cat.title}
-                      </h2>
-                    </div>
-
-                    <div className="flex shrink-0 items-center gap-3">
-                      {isAvailable && cat.systemSlug && (
-                        <Link
-                          href={`/materi/${cat.systemSlug}`}
-                          className="rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors hover:border-[var(--dr-forest)]"
-                          style={{
-                            borderColor: "var(--dr-border)",
-                            color: "var(--dr-forest)",
-                          }}
-                        >
-                          Buka modul
-                        </Link>
-                      )}
-                      <ChevronDown
-                        className="h-5 w-5 transition-transform duration-200 group-open:rotate-180"
-                        style={{ color: "var(--dr-muted)" }}
-                        aria-hidden="true"
-                      />
-                    </div>
-                  </summary>
-
-                  <div
-                    className="space-y-6 border-t px-5 py-5 sm:px-6"
-                    style={{ borderColor: "var(--dr-divider)" }}
-                  >
-                    {cat.items && cat.items.length > 0 && (
-                      <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                        {cat.items.map((item) => (
-                          <li
-                            key={item}
-                            className="rounded-lg px-3 py-2 text-sm leading-snug"
-                            style={{
-                              backgroundColor: "var(--dr-surface-soft)",
-                              color: "var(--dr-ink)",
-                            }}
-                          >
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-
-                    {cat.subgroups &&
-                      cat.subgroups.map((sg) => (
-                        <div key={sg.title} className="space-y-2.5">
-                          <h3
-                            className="text-xs font-semibold uppercase tracking-wider"
-                            style={{ color: "var(--dr-forest)" }}
-                          >
-                            {sg.title}
-                          </h3>
-                          <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                            {sg.items.map((item) => (
-                              <li
-                                key={item}
-                                className="rounded-lg px-3 py-2 text-sm leading-snug"
-                                style={{
-                                  backgroundColor: "var(--dr-surface-soft)",
-                                  color: "var(--dr-ink)",
-                                }}
-                              >
-                                {item}
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
-                  </div>
-                </details>
-              );
-            })}
-          </div>
-        ))}
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 }

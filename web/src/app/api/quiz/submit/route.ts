@@ -1,15 +1,20 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getServerQuizAnswers } from "@/lib/content/obsidian";
+import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 const submitSchema = z.object({
   systemSlug: z.string().min(1),
   lessonSlug: z.string().min(1),
+  lessonTitle: z.string().trim().max(180).optional(),
+  systemName: z.string().trim().max(120).optional(),
   mode: z.enum(["pretest", "posttest"]),
   answers: z.record(z.string(), z.string()),
   timedOut: z.boolean().default(false),
   durationSec: z.number().int().min(0).max(7200).default(0),
+  materialCompleted: z.boolean().default(true),
+  isRetake: z.boolean().default(false),
 });
 
 export async function POST(req: Request) {
@@ -20,7 +25,17 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Payload kuis tidak valid." }, { status: 400 });
     }
 
-    const { systemSlug, lessonSlug, mode, answers, timedOut, durationSec } = parsed.data;
+    const {
+      systemSlug,
+      lessonSlug,
+      mode,
+      answers,
+      timedOut,
+      durationSec,
+      materialCompleted,
+      isRetake,
+    } = parsed.data;
+
     const questions = getServerQuizAnswers(systemSlug, lessonSlug);
     if (!questions || questions.length === 0) {
       return NextResponse.json({ ok: false, error: "Bank soal tidak ditemukan." }, { status: 404 });
@@ -29,10 +44,12 @@ export async function POST(req: Request) {
     let correct = 0;
     const wrongNums: number[] = [];
     const answerKey: Record<number, string> = {};
+    const explanationMap: Record<number, string> = {};
     const normalizedAnswers: Record<string, string> = {};
 
     for (const q of questions) {
       answerKey[q.num] = q.answer;
+      if (q.explanation) explanationMap[q.num] = q.explanation;
       const chosen = String(answers[String(q.num)] ?? "").toUpperCase();
       if (chosen) normalizedAnswers[String(q.num)] = chosen;
       if (chosen === q.answer) {
@@ -50,6 +67,7 @@ export async function POST(req: Request) {
     let saved = false;
     let alreadyLocked = false;
     let pointsEarned = 0;
+    let attemptNumber = 1;
 
     let finalScore = score;
     let finalCorrect = correct;
@@ -66,7 +84,7 @@ export async function POST(req: Request) {
       const { data: existing } = await supabase
         .from("learning_progress")
         .select(
-          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, completed, raw_record"
         )
         .eq("user_id", user.id)
         .eq("module_slug", fullSlug)
@@ -77,10 +95,15 @@ export async function POST(req: Request) {
           ? (existing.raw_record as Record<string, unknown>)
           : {};
 
+      const prevAttempts = Array.isArray(prevRaw.posttestAttempts)
+        ? (prevRaw.posttestAttempts as Array<Record<string, unknown>>)
+        : [];
+      const canOverwritePosttest = true;
+
       const isAlreadyDone =
         mode === "pretest"
           ? Boolean(existing?.pretest_submitted_at)
-          : Boolean(existing?.posttest_submitted_at);
+          : !canOverwritePosttest;
 
       if (isAlreadyDone && existing) {
         alreadyLocked = true;
@@ -98,11 +121,28 @@ export async function POST(req: Request) {
           finalCorrect = existing.posttest_correct ?? correct;
           finalTotal = existing.posttest_total ?? total;
           finalTimedOut = Boolean(existing.posttest_timed_out);
+          attemptNumber = Math.max(1, prevAttempts.length);
           if (Array.isArray(prevRaw.posttestWrongNums)) {
             finalWrongNums = prevRaw.posttestWrongNums as number[];
           }
         }
       } else {
+        attemptNumber = mode === "posttest" ? prevAttempts.length + 1 : 1;
+        const nextAttempts =
+          mode === "posttest"
+            ? [
+                ...prevAttempts,
+                {
+                  attemptNumber,
+                  score,
+                  correctCount: correct,
+                  totalQuestions: total,
+                  isRetake: isRetake || prevAttempts.length > 0,
+                  submittedAt: now,
+                },
+              ]
+            : prevAttempts;
+
         const mergedRaw =
           mode === "pretest"
             ? {
@@ -115,9 +155,11 @@ export async function POST(req: Request) {
             : {
                 ...prevRaw,
                 lastMode: mode,
+                materialCompleted: Boolean(materialCompleted || prevRaw.materialCompleted),
                 posttestDurationSec: durationSec,
                 posttestWrongNums: wrongNums,
                 posttestAnswers: normalizedAnswers,
+                posttestAttempts: nextAttempts,
               };
 
         const updateRow: Record<string, unknown> =
@@ -140,7 +182,7 @@ export async function POST(req: Request) {
                 posttest_total: total,
                 posttest_timed_out: timedOut,
                 posttest_submitted_at: now,
-                completed: true,
+                completed: Boolean(materialCompleted || existing?.completed),
                 raw_record: mergedRaw,
               };
 
@@ -160,7 +202,7 @@ export async function POST(req: Request) {
                 p_reason: `Selesai Pretest (${lessonSlug})`,
               });
               pointsEarned += Number(p1 ?? 0);
-            } else {
+            } else if (materialCompleted) {
               const { data: p2 } = await admin.rpc("award_learning_points", {
                 p_user_id: user.id,
                 p_event_key: `posttest:${fullSlug}`,
@@ -180,11 +222,13 @@ export async function POST(req: Request) {
               }
             }
           } catch {
-            // Diabaikan bila fungsi SQL 0005 belum terpasang
+            // Diabaikan bila fungsi SQL belum terpasang
           }
         }
       }
     }
+
+    const remedial = mode === "posttest" && isScoreRemedial(finalScore, DEFAULT_PASSING_SCORE);
 
     return NextResponse.json({
       ok: true,
@@ -197,7 +241,16 @@ export async function POST(req: Request) {
       saved,
       alreadyLocked,
       pointsEarned,
+      attemptNumber,
+      passingScore: DEFAULT_PASSING_SCORE,
+      isRemedial: remedial,
+      canRetake: remedial && !alreadyLocked,
+      autoPostedToFeed: false,
       correctAnswers: mode === "posttest" ? answerKey : undefined,
+      explanations:
+        mode === "posttest" && Object.keys(explanationMap).length > 0
+          ? explanationMap
+          : undefined,
     });
   } catch {
     return NextResponse.json({ ok: false, error: "Gagal menilai kuis di server." }, { status: 500 });

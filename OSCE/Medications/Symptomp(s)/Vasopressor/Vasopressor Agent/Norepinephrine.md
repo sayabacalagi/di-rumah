@@ -1,3 +1,0 @@
-# Norepinephrine
-
-+: lini pertama

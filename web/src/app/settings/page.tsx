@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { AccountSecurityForm } from "@/components/profile/AccountSecurityForm";
 import {
@@ -23,6 +24,11 @@ interface SettingsProfileRow {
   show_detailed_scores?: boolean | null;
   default_identity_mode?: string | null;
 }
+
+
+export const metadata: Metadata = {
+  title: "Pengaturan",
+};
 
 export default async function SettingsPage() {
   const supabase = await createClient();

@@ -1,6 +1,12 @@
+import type { Metadata } from "next";
 import { RankingClient } from "@/components/ranking/RankingClient";
 import { getRankingData } from "@/lib/ranking/leaderboard";
 import { createClient } from "@/lib/supabase/server";
+
+
+export const metadata: Metadata = {
+  title: "Peringkat",
+};
 
 export default async function RankingPage() {
   const supabase = await createClient();

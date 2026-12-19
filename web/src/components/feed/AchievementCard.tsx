@@ -10,32 +10,98 @@ export interface ParsedAchievement {
   reflection?: string;
 }
 
-export function parseAchievementContent(content: string): ParsedAchievement | null {
-  const m = content.match(
-    /menuntaskan materi\s+[""“](.+?)[""”]\s+pada blok\s+(.+?)\s+dengan skor Posttest\s+(\d+)%(?:\s*\((\d+)\/(\d+)\s+benar\))?(?:\s*\(Pretest\s+(\d+)%\))?\.?(?:\s*Catatan refleksi:\s*([\s\S]+))?$/i
-  );
-  if (!m) return null;
+function extractScoreMeta(tail: string): {
+  correct?: number;
+  total?: number;
+  preScore?: number;
+  reflection?: string;
+} {
+  const refMatch = tail.match(/Catatan\s+refleksi:\s*([\s\S]+)$/i);
+  const reflection = refMatch ? refMatch[1].trim() : undefined;
+  const beforeRef = refMatch ? tail.slice(0, refMatch.index) : tail;
 
-  return {
-    title: m[1].trim(),
-    block: m[2].trim(),
-    postScore: Number(m[3]),
-    correct: m[4] ? Number(m[4]) : undefined,
-    total: m[5] ? Number(m[5]) : undefined,
-    preScore: m[6] ? Number(m[6]) : undefined,
-    reflection: m[7]?.trim() || undefined,
-  };
+  const fracMatch = beforeRef.match(/\(?(\d+)\s*(?:\/|dari)\s*(\d+)\s*benar\)?/i);
+  const correct = fracMatch ? Number(fracMatch[1]) : undefined;
+  const total = fracMatch ? Number(fracMatch[2]) : undefined;
+
+  const preMatch = beforeRef.match(/\(Pretest\s+(\d+)%\)/i);
+  const preScore = preMatch ? Number(preMatch[1]) : undefined;
+
+  return { correct, total, preScore, reflection };
+}
+
+export function parseAchievementContent(content: string): ParsedAchievement | null {
+  const cleaned = content.trim();
+
+  // Format 1: "... menuntaskan materi "..." pada blok ... dengan skor Posttest 67% (10/15 benar) (Pretest 67%). Catatan refleksi: ..."
+  const m = cleaned.match(
+    /menuntaskan\s+materi\s+["“”](.+?)["“”]?\s+pada\s+blok\s+(.+?)\s+dengan\s+skor\s+Posttest\s+(\d+)%([\s\S]*)$/i
+  );
+  if (m) {
+    const meta = extractScoreMeta(m[4] || "");
+    return {
+      title: m[1].trim(),
+      block: m[2].trim(),
+      postScore: Number(m[3]),
+      ...meta,
+    };
+  }
+
+  // Format 2a (dengan tanda kutip judul, aman walau judul mengandung tanda kurung seperti "(T2D, T2DM, DMT2)"):
+  // Skor Posttest: 100% — "Diabetes Mellitus Tipe 2 (T2D, T2DM, DMT2)" (Endokrinologi)
+  const altQuoted = cleaned.match(
+    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*["“](.+?)["”](?:\s*\(([^()]+)\))?([\s\S]*)$/i
+  );
+  if (altQuoted) {
+    const tail = altQuoted[4] || "";
+    const trailingBlockMatch = tail.match(/^\s*\(([^()]+)\)([\s\S]*)$/);
+    const blockName = (
+      trailingBlockMatch?.[1] ||
+      altQuoted[3] ||
+      "Umum"
+    ).trim();
+    const restTail = trailingBlockMatch ? trailingBlockMatch[2] : tail;
+    const meta = extractScoreMeta(restTail);
+
+    return {
+      title: altQuoted[2].trim(),
+      block: blockName,
+      postScore: Number(altQuoted[1]),
+      ...meta,
+    };
+  }
+
+  // Format 2b (tanpa tanda kutip judul):
+  const altPlain = cleaned.match(
+    /^Skor\s+Posttest:\s*(\d+)%\s*[—–-]\s*([^(]+?)(?:\s*\(([^()]+)\))?([\s\S]*)$/i
+  );
+  if (altPlain) {
+    const meta = extractScoreMeta(altPlain[4] || "");
+    return {
+      title: altPlain[2].replace(/^["“”]+|["“”]+$/g, "").trim(),
+      block: (altPlain[3] || "Umum").trim(),
+      postScore: Number(altPlain[1]),
+      ...meta,
+    };
+  }
+
+  return null;
 }
 
 export function AchievementCard({ data }: { data: ParsedAchievement }) {
   const score = Math.max(0, Math.min(100, data.postScore));
-  const pre = data.preScore !== undefined ? Math.max(0, Math.min(100, data.preScore)) : null;
-  const delta = pre !== null ? score - pre : null;
+  const pre = data.preScore !== undefined ? Math.max(0, Math.min(100, data.preScore)) : score;
+  const delta = score - pre;
+
+  const hasExactCount =
+    typeof data.correct === "number" &&
+    typeof data.total === "number" &&
+    data.total > 0;
 
   const radius = 26;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference * (1 - score / 100);
-  const accentColor = score >= 70 ? "var(--dr-forest)" : "var(--dr-terracotta)";
+  const accentColor = score >= 65 ? "var(--dr-forest)" : "var(--dr-terracotta)";
 
   return (
     <div
@@ -45,7 +111,6 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
         backgroundColor: "var(--dr-paper)",
       }}
     >
-      {/* Header pita blok */}
       <div
         className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2 text-[11px] font-bold tracking-wider uppercase"
         style={{
@@ -55,34 +120,23 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
         }}
       >
         <span>Laporan Posttest • Blok {data.block}</span>
-        {delta !== null && (
-          <span
-            className="rounded-full px-2 py-0.5 text-[10px] font-bold tracking-normal normal-case"
-            style={{
-              backgroundColor: "var(--dr-paper)",
-              color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
-            }}
-          >
-            {delta > 0 ? `+${delta}% dari Pretest` : delta === 0 ? "Stabil dari Pretest" : `${delta}% dari Pretest`}
-          </span>
-        )}
+        <span
+          className="rounded-full px-2 py-0.5 text-[10px] font-bold tracking-normal normal-case"
+          style={{
+            backgroundColor: "var(--dr-paper)",
+            color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
+          }}
+        >
+          {delta > 0 ? `+${delta}% dari Pretest` : delta === 0 ? "Stabil dari Pretest" : `${delta}% dari Pretest`}
+        </span>
       </div>
 
-      {/* Isi utama: Figure skor + Judul materi + Ekspresi Seya */}
       <div className="p-4 sm:p-5">
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3.5">
-            {/* SVG Score Ring */}
             <div className="relative flex h-16 w-16 shrink-0 items-center justify-center">
               <svg className="h-16 w-16 -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
-                <circle
-                  cx="32"
-                  cy="32"
-                  r={radius}
-                  fill="none"
-                  stroke="var(--dr-border)"
-                  strokeWidth="5"
-                />
+                <circle cx="32" cy="32" r={radius} fill="none" stroke="var(--dr-border)" strokeWidth="5" />
                 <circle
                   cx="32"
                   cy="32"
@@ -111,7 +165,7 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
                 <span className="font-editorial text-3xl leading-none tabular-nums" style={{ color: "var(--dr-ink)" }}>
                   {score}%
                 </span>
-                {data.correct !== undefined && data.total !== undefined && (
+                {hasExactCount && (
                   <span className="text-xs font-semibold tabular-nums" style={{ color: "var(--dr-muted)" }}>
                     ({data.correct}/{data.total} benar)
                   </span>
@@ -128,47 +182,36 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
           />
         </div>
 
-        {/* Judul Materi Editorial */}
         <h3 className="font-editorial mt-4 text-lg leading-snug sm:text-xl" style={{ color: "var(--dr-ink)" }}>
           {data.title}
         </h3>
 
-        {/* Perbandingan Visual Pretest vs Posttest */}
-        {pre !== null && (
-          <div
-            className="mt-3.5 grid grid-cols-2 gap-3 rounded-lg border p-3 text-xs"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
-          >
-            <div>
-              <div className="flex items-center justify-between font-medium" style={{ color: "var(--dr-muted)" }}>
-                <span>Pretest</span>
-                <span className="tabular-nums font-bold">{pre}%</span>
-              </div>
-              <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
-                <div
-                  className="h-full rounded-full"
-                  style={{ width: `${pre}%`, backgroundColor: "var(--dr-sage)" }}
-                />
-              </div>
+        <div
+          className="mt-3.5 grid grid-cols-2 gap-3 rounded-lg border p-3 text-xs"
+          style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+        >
+          <div>
+            <div className="flex items-center justify-between font-medium" style={{ color: "var(--dr-muted)" }}>
+              <span>Pretest</span>
+              <span className="tabular-nums font-bold">{pre}%</span>
             </div>
-            <div>
-              <div className="flex items-center justify-between font-medium" style={{ color: "var(--dr-ink)" }}>
-                <span>Posttest</span>
-                <span className="tabular-nums font-bold" style={{ color: accentColor }}>
-                  {score}%
-                </span>
-              </div>
-              <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
-                <div
-                  className="h-full rounded-full"
-                  style={{ width: `${score}%`, backgroundColor: accentColor }}
-                />
-              </div>
+            <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
+              <div className="h-full rounded-full" style={{ width: `${pre}%`, backgroundColor: "var(--dr-sage)" }} />
             </div>
           </div>
-        )}
+          <div>
+            <div className="flex items-center justify-between font-medium" style={{ color: "var(--dr-ink)" }}>
+              <span>Posttest</span>
+              <span className="tabular-nums font-bold" style={{ color: accentColor }}>
+                {score}%
+              </span>
+            </div>
+            <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full" style={{ backgroundColor: "var(--dr-border)" }}>
+              <div className="h-full rounded-full" style={{ width: `${score}%`, backgroundColor: accentColor }} />
+            </div>
+          </div>
+        </div>
 
-        {/* Catatan Refleksi sebagai Pull-Quote */}
         {data.reflection && (
           <blockquote
             className="mt-3.5 border-l-2 pl-3.5 text-sm italic leading-relaxed"

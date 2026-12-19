@@ -199,7 +199,16 @@ li {
 .dr-article-content ul,
 .dr-article-content ol,
 .dr-article-content blockquote {
-  max-width: var(--dr-reading-max);
+  max-width: 100%;
+  width: 100%;
+}
+
+.dr-article-content p,
+.dr-article-content li,
+.dr-article-content blockquote {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .dr-article-content table {
@@ -231,7 +240,7 @@ li {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/images/broty-emotions.jpg");
+  background-image: url("/images/seya/broty-emotions.jpg");
   background-size: 400% 300%;
   background-position: 33.3333% 0%;
   background-repeat: no-repeat;
@@ -508,7 +517,7 @@ li {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/images/broty-emotions.jpg");
+  background-image: url("/images/seya/broty-emotions.jpg");
   background-size: 400% 300%;
   background-repeat: no-repeat;
   image-rendering: pixelated;
@@ -527,3 +536,391 @@ li {
 .dr-seya-emo-dizzy::before { background-position: 33.3333% 100%; }
 .dr-seya-emo-proud::before { background-position: 66.6667% 100%; }
 .dr-seya-emo-explaining::before { background-position: 100% 100%; }
+
+/* === Editorial Polish & Apple-Inspired Motion Tokens === */
+:root {
+  --dr-header-bg: rgba(244, 241, 234, 0.82);
+  --dr-shadow-soft: 0 1px 2px rgba(41, 46, 43, 0.04), 0 8px 24px -12px rgba(41, 46, 43, 0.08);
+  --dr-shadow-lift: 0 2px 6px rgba(41, 46, 43, 0.05), 0 16px 36px -14px rgba(41, 46, 43, 0.14);
+}
+
+[data-theme="dark"] {
+  --dr-header-bg: rgba(20, 26, 24, 0.82);
+  --dr-shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 26px -12px rgba(0, 0, 0, 0.45);
+  --dr-shadow-lift: 0 4px 12px rgba(0, 0, 0, 0.35), 0 18px 40px -14px rgba(0, 0, 0, 0.6);
+}
+
+.dr-hero-title {
+  font-size: clamp(2.35rem, 1.8rem + 2.4vw, 3.65rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.dr-section-title {
+  font-size: clamp(1.65rem, 1.35rem + 1.1vw, 2.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.dr-card-elevated {
+  box-shadow: var(--dr-shadow-soft);
+}
+
+.dr-card-interactive {
+  box-shadow: var(--dr-shadow-soft);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 220ms ease;
+}
+
+.dr-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--dr-forest);
+  box-shadow: var(--dr-shadow-lift);
+}
+
+.dr-btn-primary {
+  background-color: var(--dr-forest);
+  color: var(--dr-on-primary);
+  box-shadow: 0 1px 2px rgba(28, 59, 52, 0.18);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.dr-btn-primary:hover {
+  background-color: var(--dr-forest-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px -6px rgba(37, 76, 67, 0.45);
+}
+
+.dr-btn-secondary {
+  border: 1px solid var(--dr-border);
+  background-color: var(--dr-surface);
+  color: var(--dr-ink);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+.dr-btn-secondary:hover {
+  border-color: var(--dr-forest);
+  background-color: var(--dr-surface-soft);
+  transform: translateY(-1px);
+}
+
+.dr-arrow-glide {
+  display: inline-block;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .dr-arrow-glide,
+a:hover > .dr-arrow-glide {
+  transform: translateX(3px);
+}
+
+@keyframes drFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dr-reveal {
+  animation: drFadeUp 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.dr-reveal-delay-1 {
+  animation-delay: 80ms;
+}
+
+.dr-reveal-delay-2 {
+  animation-delay: 160ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-reveal,
+  .dr-reveal-delay-1,
+  .dr-reveal-delay-2 {
+    animation: none !important;
+  }
+
+  .dr-card-interactive,
+  .dr-btn-primary,
+  .dr-btn-secondary,
+  .dr-arrow-glide {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* === Scroll-Driven Storytelling & Editorial Chapters === */
+.dr-scroll-chapter {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 640ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 640ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dr-scroll-chapter[data-revealed="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dr-chapter-display {
+  font-size: clamp(2rem, 1.45rem + 2.2vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.dr-hero-display {
+  font-size: clamp(2.65rem, 1.85rem + 3.4vw, 4.5rem);
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+}
+
+.dr-contrast-band {
+  background-color: #16211D;
+  color: #F4F1EA;
+  border-color: rgba(244, 241, 234, 0.12);
+}
+
+.dr-contrast-muted {
+  color: rgba(244, 241, 234, 0.72);
+}
+
+.dr-contrast-surface {
+  background-color: rgba(250, 248, 243, 0.05);
+  border-color: rgba(244, 241, 234, 0.14);
+}
+
+.dr-story-media {
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid var(--dr-border);
+  background-color: var(--dr-surface);
+  box-shadow: var(--dr-shadow-soft);
+}
+
+.dr-story-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dr-story-media:hover img {
+  transform: scale(1.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-scroll-chapter {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .dr-story-media img {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* === Full-Bleed Editorial Stage === */
+.dr-full-bleed {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.dr-hero-stage {
+  background: radial-gradient(circle at 50% 0%, rgba(167, 181, 160, 0.14), transparent 65%), #141E1A;
+  border: 1px solid rgba(244, 241, 234, 0.1);
+  box-shadow: var(--dr-shadow-lift);
+}
+
+.dr-curriculum-row {
+  transition: background-color 200ms ease, border-color 200ms ease, transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dr-curriculum-row:hover {
+  background-color: var(--dr-surface);
+  border-color: var(--dr-forest);
+}
+
+/* === Frameless Seya Hero & Spotlight === */
+.dr-seya-frameless {
+  filter: drop-shadow(0 28px 42px rgba(20, 30, 26, 0.16));
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1), filter 650ms ease;
+}
+
+.dr-seya-frameless:hover {
+  transform: translateY(-4px) scale(1.015);
+  filter: drop-shadow(0 34px 52px rgba(20, 30, 26, 0.22));
+}
+
+[data-theme="dark"] .dr-seya-frameless {
+  filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.45));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-seya-frameless {
+    transition: none !important;
+  }
+  .dr-seya-frameless:hover {
+    transform: none !important;
+  }
+}
+
+/* Editorial Reading Polish — Baca Materi */
+.dr-article-content > * + * {
+  margin-top: 1.05em;
+}
+
+.dr-article-content h1,
+.dr-article-content h2 {
+  font-family: var(--font-editorial), Georgia, serif;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  color: var(--dr-ink);
+  scroll-margin-top: 5.5rem;
+}
+
+.dr-article-content h2 {
+  font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.65rem);
+  margin-top: 2.35rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--dr-divider);
+}
+
+.dr-article-content h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.dr-article-content h3 {
+  font-size: 1.08rem;
+  font-weight: 650;
+  line-height: 1.38;
+  color: var(--dr-forest);
+  margin-top: 1.65rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.dr-article-content h4 {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--dr-ink);
+  margin-top: 1.25rem;
+}
+
+.dr-article-content ul,
+.dr-article-content ol {
+  padding-left: 1.35rem;
+}
+
+.dr-article-content li + li {
+  margin-top: 0.4rem;
+}
+
+.dr-article-content blockquote {
+  border-left: 3px solid var(--dr-forest);
+  background: var(--dr-surface-soft);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 0.9rem 0.9rem 0;
+  color: var(--dr-ink);
+  font-size: 0.95em;
+}
+
+.dr-article-content hr {
+  border: 0;
+  border-top: 1px solid var(--dr-divider);
+  margin: 2rem 0;
+}
+
+.dr-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+}
+
+.dr-article-content table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+.dr-article-content thead th {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.65rem 0.85rem;
+  background: var(--dr-surface-soft);
+  border-bottom: 1.5px solid var(--dr-border);
+  color: var(--dr-ink);
+  white-space: nowrap;
+}
+
+.dr-article-content tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--dr-divider);
+  vertical-align: top;
+}
+
+.dr-article-content tbody tr:hover {
+  background: color-mix(in srgb, var(--dr-surface-soft) 45%, transparent);
+}
+
+.dr-article-content img {
+  border-radius: 0.9rem;
+  border: 1px solid var(--dr-divider);
+  margin: 1.25rem 0;
+}
+
+.dr-article-content code {
+  font-size: 0.88em;
+  padding: 0.12em 0.38em;
+  border-radius: 0.35rem;
+  background: var(--dr-surface-soft);
+}
+
+
+/* Sorotan Seya (Pretest Spotlight) pada paragraf/poin materi */
+.seya-spotlight-hit {
+  position: relative;
+  border-left: 3px solid var(--dr-terracotta) !important;
+  background-color: color-mix(in srgb, var(--dr-terracotta) 9%, transparent) !important;
+  padding: 0.65rem 0.9rem !important;
+  border-radius: 0.6rem;
+  scroll-margin-top: 6rem;
+  transition: background-color 0.25s ease;
+}
+
+.seya-spotlight-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 0.5rem;
+  margin-bottom: 0.25rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  background-color: var(--dr-terracotta);
+  color: #ffffff;
+  vertical-align: middle;
+}

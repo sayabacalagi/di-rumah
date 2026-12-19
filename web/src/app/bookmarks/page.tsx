@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PostCard } from "@/components/feed/PostCard";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
@@ -5,6 +6,11 @@ import { createClient } from "@/lib/supabase/server";
 import type { FeedPost } from "@/types/social";
 
 export const dynamic = "force-dynamic";
+
+
+export const metadata: Metadata = {
+  title: "Bookmark",
+};
 
 export default async function BookmarksPage() {
   const supabase = await createClient();

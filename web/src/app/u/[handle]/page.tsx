@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -63,6 +64,17 @@ type PublicBadge =
       systemName: string;
       score: number;
     };
+
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ handle: string }>;
+}): Promise<Metadata> {
+  const { handle } = await params;
+  const clean = decodeURIComponent(handle).replace(/^@/, "");
+  return { title: `@${clean}` };
+}
 
 export default async function PublicProfilePage({
   params,
@@ -253,17 +265,6 @@ export default async function PublicProfilePage({
                   >
                     <Settings className="h-3.5 w-3.5" />
                     Edit profil
-                  </Link>
-                  <Link
-                    href="/toko"
-                    className="rounded-full border px-3.5 py-1.5 text-xs font-medium transition-opacity hover:opacity-80"
-                    style={{
-                      borderColor: "var(--dr-border)",
-                      backgroundColor: "var(--dr-surface)",
-                      color: themeVis.accentColor,
-                    }}
-                  >
-                    Toko poin
                   </Link>
                 </>
               ) : (

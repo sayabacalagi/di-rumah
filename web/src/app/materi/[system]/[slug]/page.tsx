@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
+import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
 import { getLessonWithPublicQuiz, getOrganSystem, getServerQuizAnswers } from "@/lib/content/obsidian";
 import { createClient } from "@/lib/supabase/server";
@@ -15,9 +16,9 @@ export async function generateMetadata({
   params: Promise<{ system: string; slug: string }>;
 }): Promise<Metadata> {
   const { system, slug } = await params;
-  const data = getLessonWithPublicQuiz(system, slug);
-  if (!data) return { title: "Submateri tidak ditemukan | di-rumah" };
-  const title = `${data.lesson.title} — ${data.lesson.systemName} | di-rumah`;
+  const data = await getLessonWithPublicQuiz(system, slug);
+  if (!data) return { title: "Submateri tidak ditemukan" };
+  const title = data.lesson.title;
   const description = `Ringkasan materi ${data.lesson.title} pada blok ${data.lesson.systemName} lengkap dengan latihan soal pretest dan posttest.`;
   const url = `https://di-rumah.com/materi/${data.lesson.systemSlug}/${data.lesson.slug}`;
   return {
@@ -25,7 +26,7 @@ export async function generateMetadata({
     description,
     alternates: { canonical: url },
     openGraph: {
-      images: [{ url: "/images/og-card.jpg", width: 1200, height: 630 }], title, description, url, type: "article" },
+      images: [{ url: "/images/seya/og-card.jpg", width: 1200, height: 630 }], title, description, url, type: "article" },
   };
 }
 
@@ -35,7 +36,7 @@ export default async function LessonDetailPage({
   params: Promise<{ system: string; slug: string }>;
 }) {
   const { system, slug } = await params;
-  const data = getLessonWithPublicQuiz(system, slug);
+  const data = await getLessonWithPublicQuiz(system, slug);
   if (!data) notFound();
 
   const sys = getOrganSystem(system);
@@ -51,6 +52,7 @@ export default async function LessonDetailPage({
   let initialPreResult: GradeResult | null = null;
   let initialPostResult: GradeResult | null = null;
   let initialPostAnswers: Record<string, string> = {};
+  let isAdminBypass = false;
 
   const supabase = await createClient();
   const {
@@ -58,14 +60,24 @@ export default async function LessonDetailPage({
   } = await supabase.auth.getUser();
 
   if (user) {
-    const { data: progress } = await supabase
-      .from("learning_progress")
-      .select(
-        "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
-      )
-      .eq("user_id", user.id)
-      .eq("module_slug", fullSlug)
-      .maybeSingle();
+    const [{ data: profile }, { data: progress }] = await Promise.all([
+      supabase
+        .from("profiles")
+        .select("handle")
+        .eq("id", user.id)
+        .maybeSingle(),
+      supabase
+        .from("learning_progress")
+        .select(
+          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+        )
+        .eq("user_id", user.id)
+        .eq("module_slug", fullSlug)
+        .maybeSingle(),
+    ]);
+
+    const normalizedHandle = (profile?.handle ?? "").replace(/^@+/, "").trim().toLowerCase();
+    isAdminBypass = normalizedHandle === "jujubrot";
 
     if (progress) {
       const raw =
@@ -97,8 +109,10 @@ export default async function LessonDetailPage({
       if (hasPost && typeof progress.posttest_score === "number") {
         const serverQuestions = getServerQuizAnswers(system, slug) ?? [];
         const answerKey: Record<number, string> = {};
+        const explanationMap: Record<number, string> = {};
         for (const q of serverQuestions) {
           answerKey[q.num] = q.answer;
+          if (q.explanation) explanationMap[q.num] = q.explanation;
         }
 
         const postWrong = Array.isArray(raw.posttestWrongNums)
@@ -120,10 +134,19 @@ export default async function LessonDetailPage({
           saved: true,
           alreadyLocked: true,
           correctAnswers: Object.keys(answerKey).length > 0 ? answerKey : undefined,
+          explanations: Object.keys(explanationMap).length > 0 ? explanationMap : undefined,
         };
       }
     }
   }
+
+  const rawHtml = String((data.lesson as unknown as Record<string, unknown>).html ?? "");
+  const plainBody = rawHtml
+    .replace(/<h1[^>]*>[\s\S]*?<\/h1>/gi, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const isDraftLesson = plainBody.length < 40 && data.publicQuiz.length === 0;
 
   const lessonUrl = `https://di-rumah.com/materi/${data.lesson.systemSlug}/${data.lesson.slug}`;
   const systemUrl = `https://di-rumah.com/materi/${data.lesson.systemSlug}`;
@@ -182,13 +205,25 @@ export default async function LessonDetailPage({
         <span className="truncate">{data.lesson.title}</span>
       </nav>
 
-      <LessonRunner
-        lesson={data.lesson}
-        quiz={data.publicQuiz}
-        initialPreResult={initialPreResult}
-        initialPostResult={initialPostResult}
-        initialPostAnswers={initialPostAnswers}
-      />
+      {isDraftLesson ? (
+        <section className="space-y-4">
+          <ComingSoonSeyaCard
+            title={data.lesson.title}
+            variant="draft"
+            backHref={`/materi/${data.lesson.systemSlug}`}
+            backLabel={`Kembali ke ${data.lesson.systemName}`}
+          />
+        </section>
+      ) : (
+        <LessonRunner
+          lesson={data.lesson}
+          quiz={data.publicQuiz}
+          initialPreResult={initialPreResult}
+          initialPostResult={initialPostResult}
+          initialPostAnswers={initialPostAnswers}
+          isAdminBypass={isAdminBypass}
+        />
+      )}
 
       {(prevLesson || nextLesson) && (
         <nav

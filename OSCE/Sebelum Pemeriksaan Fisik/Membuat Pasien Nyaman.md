@@ -1,3 +1,9 @@
+---
+title: "Membuat Pasien Nyaman"
+tags:
+  - osce
+---
+
 # Membuat Pasien Nyaman
 
 | Tahap | Tindakan |
@@ -29,29 +35,29 @@
 
 Sebagai tenaga medis, akses Anda ke tubuh pasien adalah sebuah hak istimewa yang datang dengan tanggung jawab besar. Mengutamakan kenyamanan dan privasi pasien sangat penting untuk membangun kepercayaan dan memberikan perawatan yang berkualitas.
 
-## Panduan Komunikasi
+> ## Panduan Komunikasi
+>
+> | Bersikap sopan | Gunakan instruksi yang jelas |
+> | --- | --- |
+> | Jelaskan setiap langkah | Beri peringatan tentang kemungkinan ketidaknyamanan |
+> | Tawarkan informasi tentang temuan | Tanggapi keingintahuan pasien |
 
-| Bersikap sopan | Gunakan instruksi yang jelas |
-| --- | --- |
-| Jelaskan setiap langkah | Beri peringatan tentang kemungkinan ketidaknyamanan |
-| Tawarkan informasi tentang temuan | Tanggapi keingintahuan pasien |
-
-## Mengakhiri Pemeriksaan
-
-- Sampaikan kesan umum
-    - Jelaskan langkah selanjutnya
-    - Pastikan kenyamanan pasien
-    - Turunkan tempat tidur dan naikkan pagar tempat tidur (untuk pasien rawat inap)
-    - Cuci tangan dan bersihkan peralatan
-
-Dengan mengikuti panduan ini, Anda dapat menciptakan lingkungan yang nyaman dan penuh rasa hormat bagi pasien selama pemeriksaan, memupuk kepercayaan dan meningkatkan kualitas perawatan secara keseluruhan.
+> ## Mengakhiri Pemeriksaan
+>
+> - Sampaikan kesan umum
+>     - Jelaskan langkah selanjutnya
+>     - Pastikan kenyamanan pasien
+>     - Turunkan tempat tidur dan naikkan pagar tempat tidur (untuk pasien rawat inap)
+>     - Cuci tangan dan bersihkan peralatan
+>
+> Dengan mengikuti panduan ini, Anda dapat menciptakan lingkungan yang nyaman dan penuh rasa hormat bagi pasien selama pemeriksaan, memupuk kepercayaan dan meningkatkan kualitas perawatan secara keseluruhan.
 
 ## Posisi dan Penutupan
 
 Posisi dan penutupan yang tepat sangat penting untuk kenyamanan pasien dan pemeriksaan yang efektif. Lihat Kotak 4-3 untuk posisi pasien yang umum dan Kotak 4-4 untuk tips penutupan.
 
-![Screenshot 2025-02-16 at 00.54.12.png](Membuat%20Pasien%20Nyaman/Screenshot_2025-02-16_at_00.54.12.png)
 
-![Screenshot 2025-02-16 at 00.54.33.png](Membuat%20Pasien%20Nyaman/Screenshot_2025-02-16_at_00.54.33.png)
 
-![Screenshot 2024-09-23 at 12.27.03.png](Membuat%20Pasien%20Nyaman/Screenshot_2024-09-23_at_12.27.03.png)
+
+
+
