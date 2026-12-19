@@ -13,11 +13,24 @@ type FarmLesson = {
   group?: string;
 };
 
+const ALLOWED_FARM_DASAR_KEYS = [
+  "farmako (kinetika + dinamika)",
+  "pengantar farmakologi",
+];
+
 function toFolderSlug(name: string): string {
   return (name || "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
+}
+
+function normalizeTitle(v: string): string {
+  return (v || "")
+    .replace(/\.md$/i, "")
+    .replace(/^(farmakologi dasar\/)+/i, "")
+    .trim()
+    .toLowerCase();
 }
 
 export default async function FarmakologiSectionPage({
@@ -37,96 +50,79 @@ export default async function FarmakologiSectionPage({
     lessons = [];
   }
 
+  const isFarmDasar = targetSlug === "farmakologi-dasar";
+
+  const filteredLessons = isFarmDasar
+    ? lessons.filter((ls) => {
+        if (!ls?.slug) return false;
+        const normTitle = normalizeTitle(ls.title || ls.slug);
+        const normGroup = (ls.group || "").toLowerCase();
+        if (normGroup.includes("pre-postest") || normTitle.includes("pre-postest")) {
+          return false;
+        }
+        return ALLOWED_FARM_DASAR_KEYS.some(
+          (k) => normTitle === k || normTitle.includes(k)
+        );
+      })
+    : lessons;
+
   const folders = new Map<
     string,
     {
       title: string;
       slug: string;
-      direct: FarmLesson[];
-      subgroups: Map<string, FarmLesson[]>;
+      items: FarmLesson[];
     }
   >();
 
-  for (const ls of lessons) {
+  for (const ls of filteredLessons) {
     if (!ls?.slug) continue;
-    const parts = (ls.group || "Lainnya")
-      .split("/")
-      .map((p) => p.trim())
-      .filter(Boolean);
-    const topTitle = parts[0] || "Lainnya";
-    const topSlug = toFolderSlug(topTitle) || "lainnya";
+    const rawGroup = (ls.group || "Farmakologi Dasar").trim();
+    const topTitle = rawGroup.split("/")[0]?.trim() || "Farmakologi Dasar";
+    const topSlug = toFolderSlug(topTitle) || "farmakologi-dasar";
 
     if (!folders.has(topSlug)) {
       folders.set(topSlug, {
         title: topTitle,
         slug: topSlug,
-        direct: [],
-        subgroups: new Map(),
+        items: [],
       });
     }
-
-    const bucket = folders.get(topSlug)!;
-    if (parts.length <= 1) {
-      bucket.direct.push(ls);
-    } else {
-      const subTitle = parts.slice(1).join(" / ");
-      const arr = bucket.subgroups.get(subTitle) ?? [];
-      arr.push(ls);
-      bucket.subgroups.set(subTitle, arr);
-    }
+    folders.get(topSlug)!.items.push(ls);
   }
 
   const matched = folders.get(targetSlug);
   const foldersToRender = matched ? [matched] : Array.from(folders.values());
 
   const groups: HierarchyCardGroup[] = foldersToRender.map((folder) => {
-    const subgroups: HierarchyCardGroup["subgroups"] = [];
-
-    if (folder.direct.length > 0) {
-      const sortedDirect = [...folder.direct].sort((a, b) =>
-        (a.title || a.slug).localeCompare(b.title || b.slug, "id")
-      );
-      subgroups.push({
-        key: `${folder.slug}-direct`,
-        title: folder.title,
-        href: `/materi/farmakologi/${encodeURIComponent(folder.slug)}`,
-        items: sortedDirect.map((ls) => ({
-          key: ls.slug,
-          label: ls.title || ls.slug,
-          href: `/materi/farmakologi/${ls.slug}`,
-        })),
-      });
-    }
-
-    const sortedSubs = Array.from(folder.subgroups.entries()).sort((a, b) =>
-      a[0].localeCompare(b[0], "id")
-    );
-    for (const [subTitle, subLessons] of sortedSubs) {
-      const sortedSub = [...subLessons].sort((a, b) =>
-        (a.title || a.slug).localeCompare(b.title || b.slug, "id")
-      );
-      subgroups.push({
-        key: `${folder.slug}-${toFolderSlug(subTitle)}`,
-        title: subTitle,
-        href: `/materi/farmakologi/${encodeURIComponent(folder.slug)}`,
-        items: sortedSub.map((ls) => ({
-          key: ls.slug,
-          label: ls.title || ls.slug,
-          href: `/materi/farmakologi/${ls.slug}`,
-        })),
-      });
-    }
-
-    const total =
-      folder.direct.length +
-      Array.from(folder.subgroups.values()).reduce((acc, arr) => acc + arr.length, 0);
+    const sortedItems = [...folder.items].sort((a, b) => {
+      const na = normalizeTitle(a.title || a.slug);
+      const nb = normalizeTitle(b.title || b.slug);
+      const ia = ALLOWED_FARM_DASAR_KEYS.findIndex((k) => na.includes(k));
+      const ib = ALLOWED_FARM_DASAR_KEYS.findIndex((k) => nb.includes(k));
+      if (ia !== -1 || ib !== -1) {
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      }
+      return (a.title || a.slug).localeCompare(b.title || b.slug, "id");
+    });
 
     return {
       key: folder.slug,
       title: folder.title,
-      countLabel: `${total} item`,
+      countLabel: `${sortedItems.length} item`,
       iconKey: "pill",
-      subgroups,
+      subgroups: [
+        {
+          key: `${folder.slug}-items`,
+          title: folder.title,
+          href: `/materi/farmakologi/${encodeURIComponent(folder.slug)}`,
+          items: sortedItems.map((ls) => ({
+            key: ls.slug,
+            label: (ls.title || ls.slug).replace(/\.md$/i, ""),
+            href: `/materi/farmakologi/${ls.slug}`,
+          })),
+        },
+      ],
     };
   });
 
