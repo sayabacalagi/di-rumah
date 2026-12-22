@@ -1,0 +1,95 @@
+import Link from "next/link";
+import { notFound, redirect } from "next/navigation";
+import tree from "@/generated/folder-tree.json";
+import { LessonRunner } from "@/components/materi/LessonRunner";
+import {
+  findPrePostest,
+  readPrePostestMarkdown,
+  stripQuizAffixes,
+  toCatalogSlug,
+} from "@/lib/prepostest/catalog";
+import {
+  parseServerQuizMarkdown,
+  toPublicQuizQuestions,
+} from "@/lib/content/markdown-runtime";
+import type { LessonItem } from "@/lib/content/obsidian";
+
+export const dynamic = "force-dynamic";
+
+type FileNode = { name: string; slug: string; path: string; kind: "md" | "quiz" };
+type DirNode = { name: string; slug: string; files?: FileNode[]; dirs?: DirNode[] };
+type BranchNode = { name: string; slug: string; files?: FileNode[]; dirs?: DirNode[] };
+
+function collectMdFiles(dirs: DirNode[] = []): FileNode[] {
+  const out: FileNode[] = [];
+  for (const d of dirs) {
+    if (Array.isArray(d.files)) out.push(...d.files.filter((f) => f.kind === "md"));
+    if (Array.isArray(d.dirs)) out.push(...collectMdFiles(d.dirs));
+  }
+  return out;
+}
+
+export default async function BranchQuizPage({
+  params,
+}: {
+  params: Promise<{ branch: string; quizSlug: string }>;
+}) {
+  const { branch, quizSlug } = await params;
+  const entry = findPrePostest(branch, quizSlug);
+  if (!entry) notFound();
+
+  const branches = (tree as { branches?: BranchNode[] }).branches ?? [];
+  const branchNode = branches.find((b) => b.slug === entry.branchSlug);
+  if (branchNode) {
+    const mdFiles = [
+      ...(branchNode.files ?? []).filter((f) => f.kind === "md"),
+      ...collectMdFiles(branchNode.dirs ?? []),
+    ];
+    const targetBase = stripQuizAffixes(toCatalogSlug(entry.slug));
+    const pairedLesson = mdFiles.find(
+      (f) =>
+        toCatalogSlug(f.slug) === targetBase || toCatalogSlug(f.name) === targetBase
+    );
+    if (pairedLesson) {
+      redirect(`/materi/${branchNode.slug}/${pairedLesson.slug}`);
+    }
+  }
+
+  const rawMarkdown = await readPrePostestMarkdown(entry);
+  const serverQuiz = parseServerQuizMarkdown(rawMarkdown);
+  const publicQuiz = toPublicQuizQuestions(serverQuiz);
+
+  const standaloneLesson: LessonItem = {
+    systemSlug: entry.branchSlug,
+    systemName: entry.branch,
+    slug: entry.slug,
+    fullSlug: `${entry.branchSlug}/${entry.slug}`,
+    stem: entry.title,
+    title: entry.title,
+    group: entry.submateri || entry.branch,
+    meta: { title: entry.title, authors: "Tim di-rumah", updated: "" },
+    html: `<p>Bank soal Pre-test &amp; Post-test untuk <strong>${entry.title}</strong>.</p>`,
+    questionCount: publicQuiz.length,
+  };
+
+  const mutedStyle = { color: "var(--dr-muted)" };
+  const forestStyle = { color: "var(--dr-forest)" };
+  const branchHref = `/materi/${entry.branchSlug}`;
+
+  return (
+    <div className="space-y-5">
+      <nav className="text-xs" style={mutedStyle}>
+        <Link href="/materi" className="font-semibold hover:underline" style={forestStyle}>
+          Materi
+        </Link>{" "}
+        /{" "}
+        <Link href={branchHref} className="font-semibold hover:underline" style={forestStyle}>
+          {entry.branch}
+        </Link>{" "}
+        / <span>{entry.title}</span>
+      </nav>
+
+      <LessonRunner lesson={standaloneLesson} quiz={publicQuiz} />
+    </div>
+  );
+}

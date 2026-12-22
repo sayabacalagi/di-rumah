@@ -1,0 +1,216 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import tree from "@/generated/folder-tree.json";
+import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
+import { readMarkdownContent } from "@/lib/content/r2-markdown";
+import {
+  extractLessonMeta,
+  markdownToHtml,
+  parseFrontmatter,
+  parseServerQuizMarkdown,
+  toPublicQuizQuestions,
+} from "@/lib/content/markdown-runtime";
+import { findPrePostest, readPrePostestMarkdown, toCatalogSlug } from "@/lib/prepostest/catalog";
+import type { LessonItem } from "@/lib/content/obsidian";
+import { createClient } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
+
+type FileNode = {
+  name: string;
+  slug: string;
+  path: string;
+  kind: "md" | "quiz";
+};
+
+type GroupedFileNode = FileNode & {
+  group: string;
+};
+
+type DirNode = {
+  name: string;
+  slug: string;
+  path: string;
+  files?: FileNode[];
+  dirs?: DirNode[];
+};
+
+type BranchNode = {
+  root: string;
+  name: string;
+  slug: string;
+  route: string;
+  files?: FileNode[];
+  dirs?: DirNode[];
+};
+
+function collectFiles(dirs: DirNode[] = [], parentGroup = ""): GroupedFileNode[] {
+  const out: GroupedFileNode[] = [];
+  for (const d of dirs) {
+    const groupLabel = parentGroup ? `${parentGroup} / ${d.name}` : d.name;
+    if (Array.isArray(d.files)) {
+      for (const f of d.files) out.push({ ...f, group: groupLabel });
+    }
+    if (Array.isArray(d.dirs)) {
+      out.push(...collectFiles(d.dirs, groupLabel));
+    }
+  }
+  return out;
+}
+
+export default async function MateriLessonPage({
+  params,
+}: {
+  params: Promise<{ branch: string; lessonSlug: string }>;
+}) {
+  const { branch, lessonSlug } = await params;
+  const decodedSlug = decodeURIComponent(lessonSlug);
+  const normalizedTarget = toCatalogSlug(decodedSlug);
+
+  const branches = (tree as { branches?: BranchNode[] }).branches ?? [];
+  const branchNode = branches.find((b) => b.slug === branch);
+  if (!branchNode) notFound();
+
+  const allFiles: GroupedFileNode[] = [
+    ...(branchNode.files ?? []).map((f) => ({ ...f, group: branchNode.name })),
+    ...collectFiles(branchNode.dirs ?? []),
+  ];
+
+  const matched =
+    allFiles.find(
+      (f) =>
+        f.kind === "md" &&
+        (toCatalogSlug(f.slug) === normalizedTarget || toCatalogSlug(f.name) === normalizedTarget)
+    ) ?? null;
+
+  if (!matched) notFound();
+
+  const rawMd = await readMarkdownContent(matched.path);
+  const { meta: fm } = parseFrontmatter(rawMd);
+  const lessonMeta = extractLessonMeta(fm, matched.name);
+  const html = rawMd
+    ? markdownToHtml(rawMd)
+    : "<p>Konten Markdown belum terbaca dari penyimpanan.</p>";
+
+  const pairedQuizEntry = findPrePostest(
+    branchNode.slug,
+    matched.slug,
+    lessonMeta.quiz || matched.name
+  );
+  const rawQuizMd = pairedQuizEntry ? await readPrePostestMarkdown(pairedQuizEntry) : "";
+  const serverQuiz = rawQuizMd ? parseServerQuizMarkdown(rawQuizMd) : [];
+  const publicQuiz = toPublicQuizQuestions(serverQuiz);
+
+  const fullSlug = `${branchNode.slug}/${matched.slug}`;
+  const lesson: LessonItem = {
+    systemSlug: branchNode.slug,
+    systemName: branchNode.name,
+    slug: matched.slug,
+    fullSlug,
+    stem: matched.name,
+    title: lessonMeta.title || matched.name,
+    group: matched.group || branchNode.name,
+    meta: lessonMeta,
+    html,
+    questionCount: publicQuiz.length,
+  };
+
+  let initialPreResult: GradeResult | null = null;
+  let initialPostResult: GradeResult | null = null;
+  let initialPostAnswers: Record<string, string> = {};
+
+  try {
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (user) {
+      const { data: progress } = await supabase
+        .from("learning_progress")
+        .select(
+          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+        )
+        .eq("user_id", user.id)
+        .eq("module_slug", fullSlug)
+        .maybeSingle();
+
+      if (progress) {
+        const raw =
+          progress.raw_record && typeof progress.raw_record === "object"
+            ? (progress.raw_record as Record<string, unknown>)
+            : {};
+
+        if (progress.pretest_submitted_at || typeof progress.pretest_score === "number") {
+          initialPreResult = {
+            score: Number(progress.pretest_score ?? 0),
+            correct: Number(progress.pretest_correct ?? 0),
+            total: Number(progress.pretest_total ?? publicQuiz.length),
+            wrongNums: Array.isArray(raw.pretestWrongNums)
+              ? (raw.pretestWrongNums as number[])
+              : [],
+            timedOut: Boolean(progress.pretest_timed_out),
+            saved: true,
+            alreadyLocked: true,
+          };
+        }
+
+        if (progress.posttest_submitted_at || typeof progress.posttest_score === "number") {
+          const answerKey: Record<number, string> = {};
+          const explanationMap: Record<number, string> = {};
+          for (const q of serverQuiz) {
+            if (q.answer) answerKey[q.num] = q.answer;
+            if (q.explanation) explanationMap[q.num] = q.explanation;
+          }
+
+          initialPostResult = {
+            score: Number(progress.posttest_score ?? 0),
+            correct: Number(progress.posttest_correct ?? 0),
+            total: Number(progress.posttest_total ?? publicQuiz.length),
+            wrongNums: Array.isArray(raw.posttestWrongNums)
+              ? (raw.posttestWrongNums as number[])
+              : [],
+            timedOut: Boolean(progress.posttest_timed_out),
+            saved: true,
+            alreadyLocked: Boolean(raw.posttestFinishedAt),
+            correctAnswers: Object.keys(answerKey).length > 0 ? answerKey : undefined,
+            explanations: Object.keys(explanationMap).length > 0 ? explanationMap : undefined,
+          };
+
+          if (raw.posttestAnswers && typeof raw.posttestAnswers === "object") {
+            initialPostAnswers = raw.posttestAnswers as Record<string, string>;
+          }
+        }
+      }
+    }
+  } catch {
+    // Tetap tampilkan materi jika sesi auth belum aktif
+  }
+
+  const mutedStyle = { color: "var(--dr-muted)" };
+  const forestStyle = { color: "var(--dr-forest)" };
+  const branchHref = `/materi/${branchNode.slug}`;
+
+  return (
+    <div className="space-y-5">
+      <nav className="text-xs" style={mutedStyle}>
+        <Link href="/materi" className="font-semibold hover:underline" style={forestStyle}>
+          Materi
+        </Link>{" "}
+        /{" "}
+        <Link href={branchHref} className="font-semibold hover:underline" style={forestStyle}>
+          {branchNode.name}
+        </Link>{" "}
+        / <span>{lesson.title}</span>
+      </nav>
+
+      <LessonRunner
+        lesson={lesson}
+        quiz={publicQuiz}
+        initialPreResult={initialPreResult}
+        initialPostResult={initialPostResult}
+        initialPostAnswers={initialPostAnswers}
+      />
+    </div>
+  );
+}

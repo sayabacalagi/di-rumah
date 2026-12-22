@@ -10,8 +10,8 @@ export interface MirrorBranchCard {
   name: string;
   slug: string;
   route: string;
-  mdCount: number;
-  quizCount: number;
+  mdCount?: number;
+  quizCount?: number;
 }
 
 const TABS: Array<{ key: PillarRoot; label: string }> = [
@@ -22,7 +22,7 @@ const TABS: Array<{ key: PillarRoot; label: string }> = [
 ];
 
 export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }) {
-  const [activeTab, setActiveTab] = useState<PillarRoot>("MATERI");
+  const [activeTab, setActiveTab] = useState<PillarRoot>(() => TABS.find((t) => branches.some((b) => b.root === t.key))?.key ?? "MATERI");
   const [query, setQuery] = useState("");
 
   const counts = useMemo(() => {
@@ -32,9 +32,7 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
       OSCE: 0,
       PENELITIAN: 0,
     };
-    for (const b of branches) {
-      map[b.root] += 1;
-    }
+    for (const b of branches) map[b.root] += 1;
     return map;
   }, [branches]);
 
@@ -49,7 +47,10 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-3 border-b pb-4 sm:flex-row sm:items-center sm:justify-between">
+      <div
+        className="flex flex-col gap-3 pb-4 sm:flex-row sm:items-center sm:justify-between"
+        style={{ borderBottom: "1px solid var(--dr-border)" }}
+      >
         <div role="tablist" aria-label="Pilar Direktori" className="flex flex-wrap gap-2">
           {TABS.map((t) => {
             const active = activeTab === t.key;
@@ -60,12 +61,23 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
                 role="tab"
                 aria-selected={active}
                 onClick={() => setActiveTab(t.key)}
-                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition ${
-                  active ? "border-black bg-black text-white" : "border-black/15 hover:border-black/40"
-                }`}
+                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium transition"
+                style={{
+                  borderRadius: "var(--dr-radius-pill)",
+                  backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
+                  color: active ? "var(--dr-on-primary)" : "var(--dr-ink)",
+                  border: `1px solid ${active ? "var(--dr-forest)" : "var(--dr-border)"}`,
+                }}
               >
                 <span>{t.label}</span>
-                <span className="rounded-full bg-black/10 px-2 py-0.5 text-xs">
+                <span
+                  className="px-2 py-0.5 text-xs"
+                  style={{
+                    borderRadius: "var(--dr-radius-pill)",
+                    backgroundColor: active ? "rgba(250, 248, 243, 0.18)" : "var(--dr-surface-soft)",
+                    color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                  }}
+                >
                   {counts[t.key]}
                 </span>
               </button>
@@ -78,12 +90,26 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={`Cari di ${activeTab.toLowerCase()}...`}
-          className="w-full rounded-full border border-black/15 px-4 py-2 text-sm outline-none sm:w-64"
+          className="w-full px-4 py-2 text-sm outline-none sm:w-64"
+          style={{
+            borderRadius: "var(--dr-radius-pill)",
+            backgroundColor: "var(--dr-surface)",
+            color: "var(--dr-ink)",
+            border: "1px solid var(--dr-border)",
+          }}
         />
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-xl border p-8 text-center text-sm opacity-75">
+        <div
+          className="p-8 text-center text-sm"
+          style={{
+            borderRadius: "var(--dr-radius-card)",
+            backgroundColor: "var(--dr-surface)",
+            color: "var(--dr-muted)",
+            border: "1px solid var(--dr-border)",
+          }}
+        >
           Tidak ada folder yang cocok pada tab {activeTab}.
         </div>
       ) : (
@@ -92,12 +118,21 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
             <Link
               key={`${b.root}:${b.slug}`}
               href={b.route}
-              className="rounded-xl border p-5 transition hover:border-black/40"
+              className="p-5 transition"
+              style={{
+                borderRadius: "var(--dr-radius-card)",
+                backgroundColor: "var(--dr-surface)",
+                border: "1px solid var(--dr-border)",
+              }}
             >
-              <div className="text-xs uppercase opacity-60">{b.root}</div>
-              <div className="mt-1 text-base font-medium">{b.name}</div>
-              <div className="mt-2 text-xs opacity-65">
-                {b.mdCount} MD · {b.quizCount} Pre/Postest
+              <div
+                className="text-xs font-medium uppercase"
+                style={{ color: b.root === "FARMAKOLOGI" ? "var(--dr-terracotta)" : "var(--dr-forest)" }}
+              >
+                {b.root}
+              </div>
+              <div className="mt-1 text-base font-medium" style={{ color: "var(--dr-ink)" }}>
+                {b.name}
               </div>
             </Link>
           ))}

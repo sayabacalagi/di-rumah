@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
+import folderTree from "@/generated/folder-tree.json";
 import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
 import { createClient } from "@/lib/supabase/server";
 
@@ -91,6 +92,39 @@ export default async function RaportPage() {
         systemName: sys.name,
         systemSlug: sys.slug,
       });
+    }
+  }
+
+  const treeData = folderTree as {
+    branches?: Array<{
+      name: string;
+      slug: string;
+      files?: Array<{ name: string; slug: string }>;
+      dirs?: Array<unknown>;
+    }>;
+    quizzes?: Array<{ branch: string; branchSlug: string; title: string; slug: string }>;
+  };
+
+  const walkTreeFiles = (node: { files?: Array<{ name: string; slug: string }>; dirs?: Array<unknown> }): Array<{ name: string; slug: string }> => {
+    const out = [...(node.files ?? [])];
+    for (const d of (node.dirs ?? []) as Array<{ files?: Array<{ name: string; slug: string }>; dirs?: Array<unknown> }>) {
+      out.push(...walkTreeFiles(d));
+    }
+    return out;
+  };
+
+  for (const b of treeData.branches ?? []) {
+    for (const f of walkTreeFiles(b)) {
+      const key = `${b.slug}/${f.slug}`;
+      if (!lessonTitleMap.has(key)) {
+        lessonTitleMap.set(key, { title: f.name, systemName: b.name, systemSlug: b.slug });
+      }
+    }
+  }
+  for (const q of treeData.quizzes ?? []) {
+    const key = `${q.branchSlug}/${q.slug}`;
+    if (!lessonTitleMap.has(key)) {
+      lessonTitleMap.set(key, { title: q.title, systemName: q.branch, systemSlug: q.branchSlug });
     }
   }
 

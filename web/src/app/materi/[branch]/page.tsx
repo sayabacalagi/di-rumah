@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import tree from "@/generated/folder-tree.json";
+import { hasActivePrePostest } from "@/lib/prepostest/catalog";
 
 export const dynamic = "force-dynamic";
 
@@ -35,30 +36,57 @@ export default async function MateriBranchPage({
   if (!found) notFound();
 
   const allFiles = [...(found.files ?? []), ...collectFiles(found.dirs ?? [])];
+  const activeLessons = allFiles.filter(
+    (f) => f.kind === "md" && hasActivePrePostest(found.slug, f.slug, f.name)
+  );
 
   return (
     <main className="mx-auto max-w-6xl space-y-6 px-6 py-10">
       <nav className="text-sm opacity-75">
-        <Link href="/materi" className="hover:underline">Materi</Link>
+        <Link href="/materi" className="hover:underline">
+          Materi
+        </Link>
         <span> / </span>
         <span>{found.name}</span>
       </nav>
       <h1 className="text-2xl font-semibold">{found.name}</h1>
 
-      <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {allFiles.map((f) => (
+      {activeLessons.length === 0 ? (
+        <div
+          className="rounded-2xl border p-8 text-center text-sm"
+          style={{
+            borderColor: "var(--dr-border)",
+            backgroundColor: "var(--dr-surface)",
+            color: "var(--dr-muted)",
+          }}
+        >
+          Materi pada cabang ini sedang dilengkapi soal Pre-postest.{" "}
           <Link
-            key={f.path}
-            href={`${found.route}/${encodeURIComponent(f.slug)}`}
-            className="rounded-xl border p-5 transition hover:border-black/40"
+            href="/materi"
+            className="font-semibold underline"
+            style={{ color: "var(--dr-forest)" }}
           >
-            <div className="text-xs uppercase opacity-60">
-              {f.kind === "quiz" ? "Pre / Postest" : "MD"}
-            </div>
-            <div className="mt-1 text-base font-medium">{f.name}</div>
+            Kembali ke katalog
           </Link>
-        ))}
-      </section>
+        </div>
+      ) : (
+        <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {activeLessons.map((f) => (
+            <Link
+              key={f.path}
+              href={`${found.route}/${encodeURIComponent(f.slug)}`}
+              className="rounded-xl border p-5 transition hover:border-black/40"
+              style={{
+                borderColor: "var(--dr-border)",
+                backgroundColor: "var(--dr-surface)",
+              }}
+            >
+              <div className="text-xs uppercase opacity-60">Pretest · Materi · Posttest</div>
+              <div className="mt-1 text-base font-medium">{f.name}</div>
+            </Link>
+          ))}
+        </section>
+      )}
     </main>
   );
 }

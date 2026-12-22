@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getServerQuizAnswers } from "@/lib/content/obsidian";
+import { findPrePostest, parseServerQuizQuestions, readPrePostestMarkdownWithMeta } from "@/lib/prepostest/catalog";
 import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
@@ -36,9 +37,42 @@ export async function POST(req: Request) {
       isRetake,
     } = parsed.data;
 
-    const questions = getServerQuizAnswers(systemSlug, lessonSlug);
+    const legacyQuestions = getServerQuizAnswers(systemSlug, lessonSlug);
+    let questions: Array<{ num: number; answer: string; explanation?: string }> =
+      legacyQuestions ? [...legacyQuestions] : [];
+    let debugInfo: Record<string, unknown> | undefined;
+
+    if (questions.length === 0) {
+      const entry = findPrePostest(systemSlug, lessonSlug, parsed.data.lessonTitle);
+      if (entry) {
+        const readRes = await readPrePostestMarkdownWithMeta(entry);
+        const parsedAll = parseServerQuizQuestions(readRes.text);
+        questions = parsedAll
+          .filter((q) => Boolean(q.answer))
+          .map((q) => ({
+            num: q.num,
+            answer: q.answer.toUpperCase(),
+            explanation: q.explanation,
+          }));
+        if (questions.length === 0) {
+          debugInfo = {
+            entryFound: true,
+            source: readRes.source,
+            hasBucket: readRes.hasBucket ?? null,
+            readError: readRes.error ?? null,
+            mdLen: readRes.text.length,
+            parsedTotal: parsedAll.length,
+          };
+        }
+      } else {
+        debugInfo = { entryFound: false, systemSlug, lessonSlug };
+      }
+    }
     if (!questions || questions.length === 0) {
-      return NextResponse.json({ ok: false, error: "Bank soal tidak ditemukan." }, { status: 404 });
+      return NextResponse.json(
+        { ok: false, error: "Bank soal tidak ditemukan.", debug: debugInfo },
+        { status: 404 }
+      );
     }
 
     let correct = 0;
