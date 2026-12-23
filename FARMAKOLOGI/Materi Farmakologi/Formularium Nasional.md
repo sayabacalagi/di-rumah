@@ -1,98 +1,100 @@
 ---
-title: "Formularium Nasional"
+title: Formularium Nasional
+authors:
+  - Anonim
+section_editors:
+  - "Kementerian Kesehatan RI (Fornas & JKN) — Farmakologi Klinik"
+quiz: Formularium Nasional Pre-postest
+topic_last_updated: 2026-12-24
 tags:
-  - osce
+  - farmakologi
+  - fornas
+  - jkn
+  - formularium-rs
+  - terapi-rasional
 ---
+## Chapter 1: Konsep Dasar, Lingkup & Tujuan Formularium Nasional (Fornas)
 
-# Formularium Nasional
+*Pengenalan daftar obat terpilih berbasis bukti ilmiah untuk menjamin kendali mutu, kendali biaya, dan ketersediaan obat dalam sistem Jaminan Kesehatan Nasional (JKN)[^1][^2].*
 
-AI summary: - Formularium Nasional (Fornas) adalah daftar obat yang efektif, aman, dan terjangkau, digunakan dalam program Jaminan Kesehatan Nasional (JKN).
-- Penyusunan formularium melibatkan Komite Nasional dan pakar di bidang kesehatan, serta mempertimbangkan kebutuhan fasilitas kesehatan.
-- Formularium berfungsi sebagai panduan bagi tenaga kesehatan dalam perencanaan, penyediaan, dan monitoring penggunaan obat.
+### 1. Definisi & Perbedaan Fornas vs Formularium Rumah Sakit
 
-- **Panduan untuk Dokter**:
-    - Penting untuk memberikan panduan kepada dokter agar tidak membebani pasien dan pemerintah.
-    - Daftar obat yang terbukti efikasinya dapat diresepkan oleh dokter serta ditanggung oleh BPJS dan asuransi.
-- **Formularium Nasional (Fornas)**:
-    - Merupakan daftar obat terpilih berdasarkan bukti ilmiah terkini yang berkhasiat, aman, dan terjangkau.
-    - Digunakan dalam pelayanan kesehatan untuk pelaksanaan program Jaminan Kesehatan Nasional (JKN) sesuai Kepmenkes 624 tahun 2015.
-- **Formularium Rumah Sakit**:
-    - Daftar obat yang disepakati oleh staf medis dan disusun oleh komite farmasi dan terapi yang ditetapkan oleh pimpinan rumah sakit sesuai Kepmenkes 2014.
-- **Perubahan Obat di Formularium**:
-    - Daftar obat dalam formularium bisa berubah sesuai dengan bukti terbaru dan perubahan harga.
-- **Lingkup Pelayanan Kesehatan**:
-    - Meliputi pelayanan promotif, preventif, kuratif, dan rehabilitatif, termasuk pelayanan obat dalam lingkup JKN.
-- **Manajemen Obat**:
-    - Obat harus selalu tersedia, dapat diakses, dan terjangkau.
-    - Pemerintah menyusun Fornas sebagai acuan dalam pelayanan kesehatan di seluruh fasilitas kesehatan (PPK 1, 2, dan 3).
+Penerapan formularium penting sebagai **panduan bagi dokter** agar peresepan tidak membebani pasien maupun pemerintah—obat yang terbukti efikasinya dapat diresepkan serta ditanggung oleh **BPJS dan asuransi**[^1].
 
-**Tujuan Umum:**
+| Jenis Formularium | Definisi | Penyusun & Penetapan | Dasar Kebijakan |
+| :--- | :--- | :--- | :--- |
+| **Formularium Nasional (Fornas)** | Daftar obat terpilih berdasarkan **bukti ilmiah terkini** yang **berkhasiat, aman, dan terjangkau** untuk pelaksanaan program **JKN** | Disusun oleh **Komite Nasional (Komnas) Penyusunan Fornas** dan disahkan oleh **Menteri Kesehatan** | **Kepmenkes 624 tahun 2015**[^1] |
+| **Formularium Rumah Sakit (For-RS)** | Daftar obat yang **disepakati oleh staf medis** untuk kebutuhan pelayanan di rumah sakit | Disusun oleh **Komite Farmasi dan Terapi (KFT)** dan ditetapkan oleh **pimpinan/direktur rumah sakit** | **Kepmenkes 2014**[^2] |
 
-- Menjadi acuan bagi Faskes dalam perencanaan, penyediaan, penggunaan, dan monitoring obat dalam sistem JKN.
+* **Sifat Dinamis:** Daftar obat dalam formularium **dapat berubah** seiring munculnya **bukti ilmiah terbaru** maupun **perubahan harga** obat.
+* **Lingkup Pelayanan Kesehatan:** Mencakup pelayanan **promotif, preventif, kuratif, dan rehabilitatif**, termasuk pelayanan obat dalam lingkup JKN.
+* **Prinsip Manajemen Obat:** Obat harus selalu **tersedia, dapat diakses, dan terjangkau**. Pemerintah menyusun Fornas sebagai acuan pelayanan kesehatan di seluruh tingkatan fasilitas kesehatan (**PPK 1, PPK 2, dan PPK 3**)[^1].
 
-**Tujuan Khusus:**
+> [!tip] Kata Seya
+> **Fornas itu bukan daftar obat murah sembarangan!** Tiga syarat mutlak obat masuk Fornas adalah **berkhasiat (berbasis bukti ilmiah terkini), aman, dan terjangkau (*cost effective*)**. Karena daftar ini dinamis mengikuti bukti terbaru dan perubahan harga, selalu cek edisi Fornas yang berlaku (seperti Fornas 2023) sebelum meresepkan obat JKN!
 
-- Menyediakan panduan bagi tenaga medis (Nakes) dalam memilih obat yang efektif, aman, dan terjangkau dalam sistem JKN.
-1. Mendorong penggunaan obat secara rasional.
-2. Memastikan kendali mutu dan kendali biaya.
-3. Mengoptimalkan layanan kesehatan kepada pasien.
-4. Menjamin ketersediaan obat yang diperlukan untuk pelayanan kesehatan.
+### 2. Tujuan Umum & Tujuan Khusus Fornas
 
-**Penyusunan Fornas:**
+* **Tujuan Umum:** Menjadi acuan bagi fasilitas kesehatan (**Faskes**) dalam **perencanaan, penyediaan, penggunaan, dan monitoring obat** dalam sistem JKN.
+* **Tujuan Khusus:** Menyediakan panduan bagi tenaga kesehatan (**Nakes**) dalam memilih obat yang efektif, aman, dan terjangkau dalam sistem JKN, guna:
+  1. **Mendorong penggunaan obat secara rasional.**
+  2. **Memastikan kendali mutu dan kendali biaya.**
+  3. **Mengoptimalkan layanan kesehatan kepada pasien.**
+  4. **Menjamin ketersediaan obat** yang diperlukan untuk pelayanan kesehatan[^1].
 
-- Disusun oleh Komite Nasional (Komnas) Penyusunan Fornas dan disahkan oleh Menteri Kesehatan.
-- Melibatkan pakar di bidang kedokteran, farmakologi klinik, praktisi perguruan tinggi, apoteker, BPOM, dan unit program terkait di Kemenkes.
+## Chapter 2: Penyusunan, Dasar Pertimbangan & Restriksi Formularium
 
-**Tahapan Penyusunan Fornas:**
+*Mekanisme penyusunan Fornas di tingkat nasional dan For-RS di tingkat rumah sakit, faktor penentu variasi isi formularium, serta penerapan restriksi klinis obat[^1][^2].*
 
-1. Pengusulan oleh RS pemerintah/swasta, organisasi profesi, dan Dinkes Provinsi/Kabupaten/Kota.
-2. Menggunakan formulir khusus untuk kompilasi usulan.
-3. Pembahasan teknis dan rapat pleno.
+### 1. Proses Penyusunan Fornas vs Formularium Rumah Sakit
 
-**Formularium Rumah Sakit:**
+#### A. Penyusunan Fornas
 
-- Disusun oleh Komite Farmasi dan Terapi.
+* **Pihak yang Terlibat:** Komnas Penyusunan Fornas melibatkan pakar di bidang **kedokteran**, **farmakologi klinik**, **praktisi perguruan tinggi**, **apoteker**, **BPOM**, serta **unit program terkait di Kemenkes**, lalu disahkan oleh **Menteri Kesehatan**.
+* **Tahapan Penyusunan Fornas:**
+  1. **Pengusulan** oleh RS pemerintah/swasta, organisasi profesi, dan Dinas Kesehatan (Dinkes) Provinsi/Kabupaten/Kota.
+  2. **Kompilasi usulan** menggunakan formulir khusus.
+  3. **Pembahasan teknis dan rapat pleno**[^1].
 
-**Tahapan Penyusunan:**
+#### B. Penyusunan Formularium Rumah Sakit (For-RS)
 
-1. Meminta usulan dari staf medis sesuai Panduan Praktik Klinik.
-2. Rekapitulasi dan pengelompokan usulan berdasarkan kelas terapi.
-3. Umpan balik kepada pengusul, penyusunan formularium, penetapan oleh direktur, dan monitoring.
+* **Penyusun:** **Komite Farmasi dan Terapi (KFT)** rumah sakit.
+* **Tahapan Penyusunan For-RS:**
+  1. Meminta usulan dari **staf medis** sesuai **Panduan Praktik Klinik (PPK)**.
+  2. **Rekapitulasi dan pengelompokan** usulan berdasarkan **kelas terapi**.
+  3. **Umpan balik** kepada pengusul, penyusunan formularium, **penetapan oleh direktur**, dan **monitoring**[^2].
 
-**Dasar Pertimbangan Penyusunan For-RS:**
+### 2. Dasar Pertimbangan Penyusunan For-RS & Restriksi Obat
 
-**Faktor Faskes:**
+| Faktor Pertimbangan | Prinsip & Penjelasan | Contoh Penerapan |
+| :--- | :--- | :--- |
+| **Faktor Faskes** | Menyesuaikan **pola penyakit**, **populasi penderita**, dan **kebijakan RS** | RS pemerintah cenderung menggunakan **obat generik**, sedangkan RS swasta lebih banyak menggunakan **obat bermerek** |
+| **Faktor Obat** | Memerlukan **fasilitas atau SDM terlatih** untuk penyimpanan atau penanganan khusus; obat terbaru dan khusus hanya tersedia di **RS pemerintah atau PPK 3** | **Obat kemoterapi**, ***valganciclovir*** |
+| **Restriksi dalam Formularium Faskes** | **Sediaan, indikasi, kompetensi pemberi, dan durasi/jumlah penggunaan** obat ditetapkan secara ketat | **Injeksi fentanil:** hanya untuk nyeri berat & harus diberikan oleh tim medis yang mampu melakukan resusitasi; **Ketoprofen supp.:** hanya $2\times/\text{hari}$ maksimal $3$ hari; **Kandesartan $8\text{ mg}$:** maksimal $30$ tablet/bulan |
 
-- Menyesuaikan pola penyakit, populasi penderita, dan kebijakan RS.
-    - Misalnya, RS pemerintah cenderung menggunakan obat generik, sedangkan RS swasta lebih banyak menggunakan obat bermerek.
+![[7.1.png]]
 
-**Faktor Obat:**
+> [!tip] Kata Seya
+> **Kenapa ada restriksi di Fornas/For-RS?** Bukan untuk mempersulit dokter, melainkan untuk **keselamatan pasien sekaligus kendali biaya**! Perhatikan tiga contoh kunci yang sering keluar di soal:
+> * **Injeksi fentanil** dibatasi ketat (nyeri berat + tim mampu resusitasi) karena risiko **depresi napas**.
+> * **Ketoprofen supositoria** dibatasi **$2\times/\text{hari}$ maksimal $3$ hari** untuk mencegah efek samping jangka panjang/penyalahgunaan.
+> * **Kandesartan $8\text{ mg}$** dibatasi **maksimal $30$ tablet/bulan** agar sesuai regimen rutin bulanan pasien hipertensi ($1\times 1$ tablet/hari).
 
-- Memerlukan fasilitas atau SDM terlatih untuk penyimpanan atau penanganan khusus.
-    - Contoh: obat kemoterapi, valganciclovir.
-- Obat terbaru dan khusus hanya tersedia di RS pemerintah atau PPK 3.
+### 3. Prinsip Kunci Implementasi Formularium
 
-**Restriksi dalam Formularium Faskes:**
+1. **Peran Formularium:** Daftar obat yang harus tersedia sebagai panduan Faskes dalam perencanaan, penyediaan, dan pemantauan penggunaan obat.
+2. **Panduan Nakes Lintas Level:** Menjadi acuan tenaga kesehatan dalam memilih obat di setiap Faskes pada semua level (**PPK 1, 2, dan 3**) dalam konteks pembiayaan JKN.
+3. **Variabilitas Isi Formularium:** Isi formularium **dapat bervariasi** antar Faskes di **level yang sama maupun level yang berbeda** (menyesuaikan pola penyakit, SDM, fasilitas, dan kebijakan RS).
+4. **Efektivitas Biaya (*Cost Effectiveness*):** Memastikan pemilihan obat yang tidak hanya efektif dan aman, tetapi juga terjangkau[^1][^2].
 
-- Sediaan dan durasi penggunaan obat ditetapkan dengan ketat.
-    - Contoh: injeksi fentanil hanya untuk nyeri berat, dan harus diberikan oleh tim medis yang dapat melakukan resusitasi.
-    - Ketoprofen supp. hanya 2x per hari selama maksimal 3 hari; Kandesartan 8 mg maksimal 30 tablet per bulan.
-
-
-
-**KESIMPULAN**
-
-- **Peran Formularium:**
-    - Formularium adalah daftar obat yang harus tersedia sebagai panduan bagi fasilitas kesehatan (Faskes) dalam perencanaan, penyediaan, dan pemantauan penggunaan obat.
-- **Panduan untuk Tenaga Kesehatan (Nakes):**
-    - Formularium berfungsi sebagai panduan bagi tenaga kesehatan dalam memilih obat di setiap Faskes pada semua level, dalam konteks pembiayaan JKN.
-- **Variabilitas Isi Formularium:**
-    - Isi formularium dapat bervariasi antara Faskes di level yang sama maupun berbeda.
-- **Efektivitas Biaya:**
-    - Penggunaan formularium memastikan pemilihan obat yang tidak hanya efektif dan aman, tetapi juga terjangkau (cost effectiveness).
+**Jangkar Klinis Formularium Nasional:**  
+- **Fornas (Kepmenkes 624/2015)** → Disusun **Komnas** + disahkan **Menkes**; acuan **PPK 1, 2, 3** pada layanan promotif–preventif–kuratif–rehabilitatif; 4 tujuan khusus (**rasional, kendali mutu–biaya, optimalisasi layanan, jaminan ketersediaan**).  
+- **For-RS (Kepmenkes 2014)** → Disusun **Komite Farmasi dan Terapi** berdasarkan usulan staf medis (sesuai PPK) & ditetapkan **direktur RS**; isinya boleh bervariasi antar Faskes.  
+- **Restriksi Kunci** → **Fentanil inj.** (nyeri berat + tim mampu resusitasi), **Ketoprofen supp.** ($2\times/\text{hari}$, maks. $3$ hari), **Kandesartan $8\text{ mg}$** (maks. $30$ tab/bulan), dan obat khusus (kemoterapi, *valganciclovir*) di fasilitas/SDM terlatih atau PPK 3[^1][^2][^3].
 
 ---
 
-Sematan:
-
-[Formularium Nasional 2023](Formularium%20Nasional/Fornas_23.pdf)
+## REFERENCES
+[^1]: Kementerian Kesehatan Republik Indonesia. *Keputusan Menteri Kesehatan RI Nomor 624 Tahun 2015 tentang Formularium Nasional dalam Pelaksanaan Program Jaminan Kesehatan Nasional (JKN)*.
+[^2]: Kementerian Kesehatan Republik Indonesia. *Keputusan Menteri Kesehatan RI Tahun 2014 tentang Standar Pelayanan Kefarmasian & Penyusunan Formularium Rumah Sakit*.
+[^3]: Kementerian Kesehatan Republik Indonesia. *Formularium Nasional Tahun 2023 (Fornas 2023)*.

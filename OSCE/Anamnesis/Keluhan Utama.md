@@ -1,33 +1,57 @@
 ---
-title: "Keluhan Utama"
-legacy_title: "AN2, Keluhan Utama (KU, CC)"
+title: Keluhan Utama
+authors:
+  - Anonim
+section_editors:
+  - Bates' Guide to Physical Examination and History Taking (12th Ed) & Standar Kompetensi Dokter Indonesia (SKDI)
+quiz: Keluhan Utama Pre-postest
+topic_last_updated: 2026-12-23
+tags:
+  - anamnesis
+  - keterampilan-klinik
+  - osce
 ---
+## Chapter 1: Konsep, Pengumpulan & Dokumentasi Keluhan Utama
 
-# AN2, Keluhan Utama (KU, CC)
+*Langkah inti setelah informasi awal untuk menangkap alasan utama pasien mencari pertolongan medis menggunakan kata-kata pasien sendiri[^1].*
 
-> **Definisi:** Masalah atau kondisi utama yang membuat pasien datang ke dokter. Juga dikenal sebagai "keluhan yang disampaikan" atau "keluhan utama".
+> **Definisi:** Masalah atau kondisi utama yang membuat pasien datang ke dokter. Juga dikenal sebagai *"keluhan yang disampaikan"* atau *"keluhan utama"*[^1].
 
 ### Cara Pengumpulan Informasi
 
-| **Langkah** | **Keterangan** |
-| --- | --- |
-| 1. Membangun hubungan | Menciptakan suasana yang nyaman dengan pasien |
-| 2. Bertanya | Mengajukan pertanyaan "Apa keluhan yang membawa Anda berobat hari ini?" |
-| 3. Mendengarkan | - Keluhan utama
-- Gejala tambahan yang menyertai |
+| Langkah | Keterangan |
+| :--- | :--- |
+| **1. Membangun hubungan** | Menciptakan suasana yang nyaman dengan pasien[^1] |
+| **2. Bertanya** | Mengajukan pertanyaan *"Apa keluhan yang membawa Anda berobat hari ini?"*[^1] |
+| **3. Mendengarkan** | Keluhan utama; gejala tambahan yang menyertai[^1] |
+
+> [!tip] Kata Seya
+> Saat masuk ke keluhan utama, pakai **pertanyaan terbuka** dulu, jangan langsung mengarahkan! Biarkan pasien menyelesaikan ceritanya tanpa dipotong supaya kamu bisa menangkap mana **keluhan utama** dan mana **gejala penyerta**.
 
 ### Panduan Dokumentasi
 
-| **Panduan** | **Contoh** |
-| --- | --- |
-| Kutip kata-kata pasien | "Perut saya sakit dan saya merasa tidak enak badan." |
-| Catat deskripsi unik | "Rasanya seperti ada gajah duduk di dada saya." |
-| Catat gejala tidak biasa | "Air kencing saya berwarna gelap dan berbau aneh." |
+| Panduan | Contoh |
+| :--- | :--- |
+| **Kutip kata-kata pasien** | *"Perut saya sakit dan saya merasa tidak enak badan."*[^1] |
+| **Catat deskripsi unik** | *"Rasanya seperti ada gajah duduk di dada saya."*[^1] |
+| **Catat gejala tidak biasa** | *"Air kencing saya berwarna gelap dan berbau aneh."*[^1] |
 
-**Contoh:** Seorang pasien mengeluhkan nyeri dada (utama) disertai dengan jantung berdebar dan sesak nafas.
+**Contoh:** Seorang pasien mengeluhkan **nyeri dada** (utama) disertai dengan **jantung berdebar** dan **sesak nafas**[^1].
 
-| **No.** | **Keluhan Sistem Saraf dan Perilaku/Psikiatri** |
-| --- | --- |
+> [!tip] Kata Seya
+> Jangan langsung menerjemahkan keluhan utama menjadi istilah diagnosis! Kalau pasien bilang *"rasanya seperti ada gajah duduk di dada saya"*, tulis persis seperti itu—bukan langsung menulis *"angina pektoris"*. Deskripsi asli pasien justru menyimpan petunjuk klinis yang sangat berharga.
+
+## Chapter 2: Daftar Keluhan Utama per Sistem
+
+*Pemetaan keluhan klinis yang paling sering membawa pasien berobat di layanan primer dan stasiun OSCE berdasarkan pembagian sistem organ[^2].*
+
+> [!tip] Kata Seya
+> Tabel di bawah ini **bukan untuk dihafal mentah-mentah satu per satu**, ya. Jadikan ini peta orientasi: begitu mendengar satu keluhan di klinik atau OSCE, otakmu langsung tahu sistem organ mana yang perlu digali lebih dalam dan diagnosis banding apa yang mungkin terkait.
+
+### 1. Keluhan Sistem Saraf dan Perilaku/Psikiatri
+
+| No. | Keluhan Sistem Saraf dan Perilaku/Psikiatri |
+| :--- | :--- |
 | 1 | Penurunan kesadaran |
 | 2 | Gangguan pembauan |
 | 3 | Gangguan bicara (Termasuk aphasia) |
@@ -59,8 +83,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 29 | Gaduh gelisah organik (delirium, demensia, penggunaan zat psikoaktif) |
 | 30 | Gaduh gelisah non-organik (psikosis, gangguan mood, cemas, reaksi stres akut, gangguan disosiatif, RM) |
 
-| **No.** | **Keluhan Sistem Pencernaan dan Hepatobilier** |
-| --- | --- |
+### 2. Keluhan Sistem Pencernaan dan Hepatobilier
+
+| No. | Keluhan Sistem Pencernaan dan Hepatobilier |
+| :--- | :--- |
 | 1 | Mata kuning |
 | 2 | Mulut kering |
 | 3 | Mulut berbau |
@@ -92,8 +118,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 29 | Benjolan / kutil di anus |
 | 30 | Keluar cacing dari mulut, hidung dan dubur |
 
-| **No.** | **Keluhan Sistem Ginjal dan Saluran Kemih** |
-| --- | --- |
+### 3. Keluhan Sistem Ginjal dan Saluran Kemih
+
+| No. | Keluhan Sistem Ginjal dan Saluran Kemih |
+| :--- | :--- |
 | 1 | Gangguan frekuensi berkemih (Sering buang air kecil, sedikit buang air kecil, tidak bisa buang air kecil) |
 | 2 | Tidak buang air kecil / tidak bisa buang air kecil |
 | 3 | Sedikit Kencing |
@@ -116,8 +144,13 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 20 | Kemaluan / penis tidak lurus/ bengkok ke bawah |
 | 21 | Kencing berpasir/batu |
 
-| **No.** | **Keluhan Sistem Kulit dan Integumen** |
-| --- | --- |
+> [!tip] Kata Seya
+> Perhatikan perbedaan warna dan sifat tinja/urin sebagai petunjuk cepat! Misalnya **feses seperti dempul** dan **mata kuning** mengarah ke obstruksi bilier, **tinja berwarna hitam** ke perdarahan saluran cerna atas, sementara **air seni berbusa** sering jadi sinyal proteinuria.
+
+### 4. Keluhan Sistem Kulit dan Integumen
+
+| No. | Keluhan Sistem Kulit dan Integumen |
+| :--- | :--- |
 | 1 | Kulit Gatal |
 | 2 | Perubahan warna kulit (bercak putih, merah, hitam, kuning) |
 | 3 | Kulit bersisik (termasuk kulit kepala) |
@@ -144,8 +177,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 24 | Tahi lalat berubah sifat (bertambah besar, berubah warna, nyeri, berambut) |
 | 25 | Luka pada kelamin |
 
-| **No.** | **Keluhan Sistem Hematologi Imunologi** |
-| --- | --- |
+### 5. Keluhan Sistem Hematologi Imunologi
+
+| No. | Keluhan Sistem Hematologi Imunologi |
+| :--- | :--- |
 | 1 | Masalah pasca imunisasi |
 | 2 | Perdarahan spontan |
 | 3 | Bercak merah/biru di kulit |
@@ -156,8 +191,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 8 | Nyeri sendi, rambut rontok, ruam di muka dan pipi |
 | 9 | Kekakuan pada otot / otot kaku seperti papan |
 
-| **No.** | **Keluhan Sistem Endokrin, Metabolisme dan Nutrisi** |
-| --- | --- |
+### 6. Keluhan Sistem Endokrin, Metabolisme dan Nutrisi
+
+| No. | Keluhan Sistem Endokrin, Metabolisme dan Nutrisi |
+| :--- | :--- |
 | 1 | Nafsu makan hilang/ turun/ berlebihan |
 | 2 | Gangguan gizi (gizi buruk, kurang, berlebih) |
 | 3 | Berat bayi lahir rendah |
@@ -171,8 +208,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 11 | Sering lapar dan atau sering haus |
 | 12 | Buang air kecil banyak dan sering |
 
-| **No.** | **Keluhan Sistem Indra** |
-| --- | --- |
+### 7. Keluhan Sistem Indra
+
+| No. | Keluhan Sistem Indra |
+| :--- | :--- |
 | 1 | Mata merah |
 | 2 | Mata gatal |
 | 3 | Mata berair |
@@ -209,8 +248,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 34 | Trauma/luka di telinga |
 | 35 | Gangguan pembauan |
 
-| **No.** | **Keluhan Sistem Respirasi dan Kardiovaskuler** |
-| --- | --- |
+### 8. Keluhan Sistem Respirasi dan Kardiovaskuler
+
+| No. | Keluhan Sistem Respirasi dan Kardiovaskuler |
+| :--- | :--- |
 | 1 | Bersin-bersin |
 | 2 | Pilek (ingusan) |
 | 3 | Mimisan |
@@ -236,8 +277,13 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 23 | Bayi sulit menyusu |
 | 24 | Tekanan darah tinggi |
 
-| **No.** | **Keluhan Sistem Reproduksi** |
-| --- | --- |
+> [!tip] Kata Seya
+> Di sistem respirasi dan kardiovaskuler, bedakan sejak awal **nyeri dada saat bernafas (pleuritik)** vs **nyeri dada kiri/angina**—dan ingat, angina juga bisa muncul tidak khas di **ulu hati dan punggung**! Pada bayi, **sulit menyusu** sering jadi tanda terselubung dari sesak atau gagal jantung.
+
+### 9. Keluhan Sistem Reproduksi
+
+| No. | Keluhan Sistem Reproduksi |
+| :--- | :--- |
 | 1 | ASI tidak keluar/ kurang |
 | 2 | Benjolan di daerah payudara |
 | 3 | Pembesaran payudara tanpa benjolan |
@@ -272,8 +318,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 32 | Gangguan libido |
 | 33 | Benda asing dalam vagina |
 
-| **No.** | **Keluhan Sistem Muskuloskeletal** |
-| --- | --- |
+### 10. Keluhan Sistem Muskuloskeletal
+
+| No. | Keluhan Sistem Muskuloskeletal |
+| :--- | :--- |
 | 1 | Patah tulang |
 | 2 | Terkilir |
 | 3 | Gangguan jalan (sakit, pincang, tidak bisa jalan) |
@@ -288,8 +336,10 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 12 | Benjolan di tulang |
 | 13 | Nyeri tulang |
 
-| **No.** | **Keluhan Multi Sistem** |
-| --- | --- |
+### 11. Keluhan Multi Sistem
+
+| No. | Keluhan Multi Sistem |
+| :--- | :--- |
 | 1 | Demam |
 | 2 | Kelainan/ cacat bawaan |
 | 3 | Bengkak/ edema di seluruh atau sebagian tubuh (tungkai) |
@@ -309,3 +359,17 @@ legacy_title: "AN2, Keluhan Utama (KU, CC)"
 | 17 | Gangguan tumbuh kembang/ gagal tumbuh |
 | 18 | Nyeri punggung/ nyeri pinggang |
 | 19 | Nyeri abdomen |
+
+> [!tip] Kata Seya
+> Keluhan di kategori **Multi Sistem** (seperti demam, edema, kejang, sesak, pingsan/sinkop, atau nyeri abdomen) adalah *"keluhan lintas batas"*—penyebabnya bisa datang dari lebih dari satu sistem organ. Jadi jangan langsung mengunci satu diagnosis sebelum menggali riwayat penyakit sekarang (RPS) dengan lengkap!
+
+**Jangkar OSCE:**  
+- **Tiga langkah pengumpulan** → bangun hubungan, tanya pertanyaan terbuka, dengarkan keluhan utama beserta gejala penyerta.  
+- **Dokumentasi autentik** → kutip kata-kata pasien, catat deskripsi unik, dan tulis gejala yang tidak biasa apa adanya.  
+- **Orientasi sistem** → bedakan keluhan spesifik satu sistem vs keluhan **multi sistem** agar tidak terjebak *tunnel vision*[^1][^2].
+
+---
+
+## REFERENCES
+[^1]: Bickley LS, Szilagyi PG, Hoffman RM. *Bates' Guide to Physical Examination and History Taking*. 12th ed. Philadelphia: Wolters Kluwer; 2017.
+[^2]: Konsil Kedokteran Indonesia (KKI). *Standar Kompetensi Dokter Indonesia (SKDI)*. Jakarta: Konsil Kedokteran Indonesia; 2012.

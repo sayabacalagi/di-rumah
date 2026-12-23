@@ -1,7 +1,0 @@
----
-title: "Anatomi Pulau Langerhans"
-authors: "Tim di-rumah"
-updated: "2026-12"
----
-
-# Anatomi Pulau Langerhans

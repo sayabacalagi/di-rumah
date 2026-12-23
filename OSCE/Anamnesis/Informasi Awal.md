@@ -1,49 +1,68 @@
 ---
-title: "Informasi Awal"
-legacy_title: "AN1, Informasi Awal"
+title: Informasi Awal
+authors:
+  - Anonim
+section_editors:
+  - Bates' Guide to Physical Examination and History Taking (12th Ed)
+quiz: Informasi Awal Pre-postest
+topic_last_updated: 2026-12-23
+tags:
+  - anamnesis
+  - keterampilan-klinik
+  - osce
 ---
+## Chapter 1: Informasi Awal
 
-# AN1, Informasi Awal
+*Langkah pembuka dokumentasi medis yang mencatat waktu evaluasi, identitas pasien secara rahasia, serta sumber dan keandalan informasi klinis[^1].*
 
 ### 1. Tanggal dan Waktu
 
-Selalu catat tanggal dan waktu evaluasi, terutama penting dalam situasi gawat darurat atau di rumah sakit.
+Selalu catat **tanggal dan waktu evaluasi** pada setiap pemeriksaan. Pencatatan ini terutama sangat penting dalam situasi **gawat darurat** atau saat pasien dirawat di **rumah sakit**[^1].
+
+> [!tip] Kata Seya
+> Jangan sampai lupa tulis jam pemeriksaan, apalagi di IGD atau stasiun OSCE! Kondisi pasien bisa berubah dalam hitungan menit, jadi tanggal dan waktu adalah patokan penting kalau nanti gejala pasien memburuk atau perlu dibandingkan dengan evaluasi berikutnya.
 
 ### 2. Data Identitas
 
-Informasi Data Pribadi:
+Data identitas membantu memetakan konteks demografis, sosial, dan komunikasi pasien sebelum masuk ke keluhan utama[^1].
 
-- Usia dan tanggal lahir
-- Identitas gender dan jenis kelamin saat lahirRas dan etnis
-- Status pernikahan
+| Kategori | Komponen yang Dicatat |
+| :--- | :--- |
+| **Informasi Data Pribadi** | Usia dan tanggal lahir; identitas gender dan jenis kelamin saat lahir; ras dan etnis; status pernikahan[^1] |
+| **Informasi Data Tambahan** | Pekerjaan; bahasa utama dan kebutuhan penerjemah; status asuransi[^1] |
 
-Informasi Data Tambahan:
+Untuk menjaga **privasi dan kerahasiaan**, gunakan **nomor rekam medis** sebagai pengenal pasien. Jika diperlukan mencantumkan nama, gunakan **inisial** atau **nama samaran**[^1].
 
-- Pekerjaan
-- Bahasa utama dan kebutuhan penerjemah
-- Status asuransi
-
-Untuk menjaga privasi dan kerahasiaan, gunakan nomor rekam medis sebagai pengenal pasien. Jika diperlukan mencantumkan nama, gunakan inisial atau nama samaran.
+> [!tip] Kata Seya
+> Hm... bagian **bahasa utama dan kebutuhan penerjemah** sering banget kelewat padahal krusial. Kalau dari awal sudah beda bahasa, anamnesis sepanjang apa pun bisa meleset. Satu lagi: biasakan langsung pakai **nomor rekam medis atau inisial** di catatan kasus supaya privasi pasien tetap aman.
 
 ### 3. Sumber dan Keandalan Informasi
 
-Kategori Sumber Informasi:
+Informasi klinis dapat berasal dari beberapa kategori sumber[^1]:
 
-- Pasien
-- Anggota keluarga/teman
-- Konsultan
-- Catatan klinis
+* **Pasien**
+* **Anggota keluarga / teman**
+* **Konsultan**
+* **Catatan klinis**
 
-Waktu Penilaian: Penilaian keandalan biasanya dilakukan setelah wawancara selesai
+**Waktu Penilaian:** Penilaian keandalan sumber informasi biasanya dilakukan **setelah wawancara selesai**[^1].
 
-> ### Contoh Dokumentasi KeandalanContoh Dokumentasi Keandalan
->
-> - Contoh Tidak Dapat Diandalkan:Contoh Tidak Dapat Diandalkan:
->     - Pasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkanPasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkanPasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkan
-> - Contoh Dapat Diandalkan:Contoh Dapat Diandalkan:
->     - Pasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkanPasangan pasien adalah narasumber yang dapat diandalkan
->
-> 
-> Penting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medisPenting: Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medis
+| Tingkat Keandalan | Contoh Dokumentasi |
+| :--- | :--- |
+| **Dapat Diandalkan** | *"Pasangan pasien adalah narasumber yang dapat diandalkan."*[^1] |
+| **Tidak Dapat Diandalkan** | *"Pasien memberikan keterangan yang tidak jelas saat menjelaskan gejala, dan detailnya membingungkan."*[^1] |
 
+> **Penting:** Selalu dokumentasikan tingkat keandalan sumber informasi untuk memastikan akurasi data medis[^1].
 
+> [!tip] Kata Seya
+> Kunci bagian ini simpel: **jangan menilai keandalan di awal wawancara**. Dengarkan dulu sampai selesai, baru simpulkan apakah sumbernya konsisten atau membingungkan—misalnya saat pasien sedang delirium, nyeri berat, atau memori terganggu sehingga kamu lebih mengandalkan keluarga.
+
+**Jangkar OSCE:**  
+- **Tanggal & waktu** → wajib dicatat, terutama pada kasus gawat darurat dan rawat inap.  
+- **Identitas & privasi** → lengkapi data pribadi + tambahan, gunakan nomor rekam medis/inisial.  
+- **Keandalan sumber** → nilai **setelah** wawancara selesai dan selalu dokumentasikan[^1].
+
+---
+
+## REFERENCES
+[^1]: Bickley LS, Szilagyi PG, Hoffman RM. *Bates' Guide to Physical Examination and History Taking*. 12th ed. Philadelphia: Wolters Kluwer; 2017.
