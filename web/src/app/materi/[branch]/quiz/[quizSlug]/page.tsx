@@ -13,8 +13,11 @@ import {
   toPublicQuizQuestions,
 } from "@/lib/content/markdown-runtime";
 import type { LessonItem } from "@/lib/content/obsidian";
+import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
+
+const ADMIN_BYPASS_HANDLES = new Set(["jujubrot"]);
 
 type FileNode = { name: string; slug: string; path: string; kind: "md" | "quiz" };
 type DirNode = { name: string; slug: string; files?: FileNode[]; dirs?: DirNode[] };
@@ -55,6 +58,28 @@ export default async function BranchQuizPage({
     }
   }
 
+  let isAdminBypass = false;
+  try {
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    if (user) {
+      const { data: profile } = await supabase
+        .from("profiles")
+        .select("handle")
+        .eq("id", user.id)
+        .maybeSingle();
+      const cleanHandle = String(profile?.handle ?? "")
+        .trim()
+        .replace(/^@+/, "")
+        .toLowerCase();
+      isAdminBypass = ADMIN_BYPASS_HANDLES.has(cleanHandle);
+    }
+  } catch {
+    // Abaikan bila belum login
+  }
+
   const rawMarkdown = await readPrePostestMarkdown(entry);
   const serverQuiz = parseServerQuizMarkdown(rawMarkdown);
   const publicQuiz = toPublicQuizQuestions(serverQuiz);
@@ -79,17 +104,17 @@ export default async function BranchQuizPage({
   return (
     <div className="space-y-5">
       <nav className="text-xs" style={mutedStyle}>
-        <Link href="/materi" className="font-semibold hover:underline" style={forestStyle}>
+        <Link className="font-semibold hover:underline" href="/materi" style={forestStyle}>
           Materi
         </Link>{" "}
         /{" "}
-        <Link href={branchHref} className="font-semibold hover:underline" style={forestStyle}>
+        <Link className="font-semibold hover:underline" href={branchHref} style={forestStyle}>
           {entry.branch}
         </Link>{" "}
         / <span>{entry.title}</span>
       </nav>
 
-      <LessonRunner lesson={standaloneLesson} quiz={publicQuiz} />
+      <LessonRunner isAdminBypass={isAdminBypass} lesson={standaloneLesson} quiz={publicQuiz}/>
     </div>
   );
 }

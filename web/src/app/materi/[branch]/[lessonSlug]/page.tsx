@@ -16,6 +16,8 @@ import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 
+const ADMIN_BYPASS_HANDLES = new Set(["jujubrot"]);
+
 type FileNode = {
   name: string;
   slug: string;
@@ -89,7 +91,11 @@ export default async function MateriLessonPage({
   const { meta: fm } = parseFrontmatter(rawMd);
   const lessonMeta = extractLessonMeta(fm, matched.name);
   const html = rawMd
-    ? markdownToHtml(rawMd)
+    ? markdownToHtml(rawMd, {
+        branchSlug: branchNode.slug,
+        lessonSlug: matched.slug,
+        rootSlug: branchNode.root.toLowerCase(),
+      })
     : "<p>Konten Markdown belum terbaca dari penyimpanan.</p>";
 
   const pairedQuizEntry = findPrePostest(
@@ -118,6 +124,7 @@ export default async function MateriLessonPage({
   let initialPreResult: GradeResult | null = null;
   let initialPostResult: GradeResult | null = null;
   let initialPostAnswers: Record<string, string> = {};
+  let isAdminBypass = false;
 
   try {
     const supabase = await createClient();
@@ -126,14 +133,31 @@ export default async function MateriLessonPage({
     } = await supabase.auth.getUser();
 
     if (user) {
-      const { data: progress } = await supabase
-        .from("learning_progress")
-        .select(
-          "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
-        )
-        .eq("user_id", user.id)
-        .eq("module_slug", fullSlug)
-        .maybeSingle();
+      const [{ data: profile }, { data: progress }] = await Promise.all([
+        supabase.from("profiles").select("handle").eq("id", user.id).maybeSingle(),
+        supabase
+          .from("learning_progress")
+          .select(
+            "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+          )
+          .eq("user_id", user.id)
+          .eq("module_slug", fullSlug)
+          .maybeSingle(),
+      ]);
+
+      const cleanHandle = String(profile?.handle ?? "")
+        .trim()
+        .replace(/^@+/, "")
+        .toLowerCase();
+      const metaHandle = String(
+        (user.user_metadata as Record<string, unknown> | undefined)?.handle ?? ""
+      )
+        .trim()
+        .replace(/^@+/, "")
+        .toLowerCase();
+
+      isAdminBypass =
+        ADMIN_BYPASS_HANDLES.has(cleanHandle) || ADMIN_BYPASS_HANDLES.has(metaHandle);
 
       if (progress) {
         const raw =
@@ -194,23 +218,17 @@ export default async function MateriLessonPage({
   return (
     <div className="space-y-5">
       <nav className="text-xs" style={mutedStyle}>
-        <Link href="/materi" className="font-semibold hover:underline" style={forestStyle}>
+        <Link className="font-semibold hover:underline" href="/materi" style={forestStyle}>
           Materi
         </Link>{" "}
         /{" "}
-        <Link href={branchHref} className="font-semibold hover:underline" style={forestStyle}>
+        <Link className="font-semibold hover:underline" href={branchHref} style={forestStyle}>
           {branchNode.name}
         </Link>{" "}
         / <span>{lesson.title}</span>
       </nav>
 
-      <LessonRunner
-        lesson={lesson}
-        quiz={publicQuiz}
-        initialPreResult={initialPreResult}
-        initialPostResult={initialPostResult}
-        initialPostAnswers={initialPostAnswers}
-      />
+      <LessonRunner initialPostAnswers={initialPostAnswers} initialPostResult={initialPostResult} initialPreResult={initialPreResult} isAdminBypass={isAdminBypass} lesson={lesson} quiz={publicQuiz}/>
     </div>
   );
 }
