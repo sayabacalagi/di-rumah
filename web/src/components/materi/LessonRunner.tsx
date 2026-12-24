@@ -194,6 +194,7 @@ export function LessonRunner({
 
   const [stage, setStage] = useState<"pretest" | "material" | "posttest">(initialStage);
   const [zoomImg, setZoomImg] = useState<{ src: string; alt: string } | null>(null);
+  const [zoomScale, setZoomScale] = useState<1 | 2>(1);
   const [readScale, setReadScale] = useState<0.92 | 1 | 1.12>(1);
   const readingMinutes = Math.max(
     1,
@@ -1135,7 +1136,7 @@ export function LessonRunner({
                           return (
                             <label
                               key={letter}
-                              className="flex cursor-pointer items-start gap-3.5 rounded-xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
+                              className="flex min-h-[52px] cursor-pointer select-none items-start gap-3.5 rounded-xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] active:scale-[0.99] sm:text-[15px]"
                               style={{
                                 borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
                                 backgroundColor: checked
@@ -1840,7 +1841,7 @@ export function LessonRunner({
                           return (
                             <label
                               key={letter}
-                              className="flex cursor-pointer items-start gap-3.5 rounded-xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] sm:text-[15px]"
+                              className="flex min-h-[52px] cursor-pointer select-none items-start gap-3.5 rounded-xl border px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] active:scale-[0.99] sm:text-[15px]"
                               style={{
                                 borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
                                 backgroundColor: checked
@@ -2280,33 +2281,91 @@ export function LessonRunner({
             role="dialog"
             aria-modal="true"
             aria-label={zoomImg.alt}
-            onClick={() => setZoomImg(null)}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+            onClick={() => {
+              setZoomImg(null);
+              setZoomScale(1);
+            }}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 p-2 backdrop-blur-sm sm:p-4"
+            style={{
+              paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))",
+            }}
           >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[90vh] max-w-5xl overflow-auto rounded-2xl bg-[var(--dr-paper)] p-3 shadow-2xl"
-          >
-            <div className="mb-2 flex items-center justify-between gap-4 px-1">
-              <p className="truncate text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-                {zoomImg.alt}
-              </p>
-              <button
-                type="button"
-                onClick={() => setZoomImg(null)}
-                className="rounded-full border px-3 py-1 text-xs font-medium"
-                style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="relative flex max-h-[92dvh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl bg-[var(--dr-paper)] p-2.5 shadow-2xl sm:p-3.5"
+            >
+              <div
+                className="mb-2 flex items-center justify-between gap-2 border-b pb-2"
+                style={{ borderColor: "var(--dr-divider)" }}
               >
-                Tutup
-              </button>
+                <p
+                  className="min-w-0 flex-1 truncate pl-1 text-xs font-medium"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  {zoomImg.alt}
+                </p>
+                <div className="flex shrink-0 items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setZoomScale((s) => (s === 1 ? 2 : 1))}
+                    aria-pressed={zoomScale === 2}
+                    className="dr-tabular inline-flex min-h-[36px] cursor-pointer items-center justify-center rounded-full border px-3 text-xs font-semibold transition-colors active:scale-95"
+                    style={{
+                      borderColor: zoomScale === 2 ? "var(--dr-forest)" : "var(--dr-border)",
+                      backgroundColor:
+                        zoomScale === 2 ? "var(--dr-forest)" : "var(--dr-surface)",
+                      color: zoomScale === 2 ? "var(--dr-on-primary)" : "var(--dr-ink)",
+                    }}
+                  >
+                    {zoomScale === 2 ? "1× Fit" : "2× Zoom"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setZoomImg(null);
+                      setZoomScale(1);
+                    }}
+                    aria-label="Tutup gambar"
+                    className="inline-flex min-h-[36px] cursor-pointer items-center justify-center rounded-full border px-3.5 text-xs font-semibold transition-colors active:scale-95"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                      color: "var(--dr-ink)",
+                    }}
+                  >
+                    Tutup
+                  </button>
+                </div>
+              </div>
+
+              <div
+                className="flex-1 overflow-auto overscroll-contain rounded-xl bg-[var(--dr-surface)]"
+                style={{
+                  WebkitOverflowScrolling: "touch",
+                  touchAction: "pan-x pan-y pinch-zoom",
+                }}
+              >
+                <img
+                  src={zoomImg.src}
+                  alt={zoomImg.alt}
+                  onClick={() => setZoomScale((s) => (s === 1 ? 2 : 1))}
+                  className={
+                    zoomScale === 2
+                      ? "block w-[200%] max-w-none cursor-zoom-out sm:w-[165%]"
+                      : "mx-auto block max-h-[78dvh] w-auto max-w-full cursor-zoom-in object-contain"
+                  }
+                />
+              </div>
+
+              <p
+                className="mt-1.5 text-center text-[11px]"
+                style={{ color: "var(--dr-muted)" }}
+              >
+                {zoomScale === 2
+                  ? "Geser dengan jari untuk melihat detail · ketuk gambar untuk kembali"
+                  : "Ketuk gambar atau tekan 2× Zoom untuk memperbesar detail"}
+              </p>
             </div>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={zoomImg.src}
-              alt={zoomImg.alt}
-              className="max-h-[80vh] w-auto rounded-xl object-contain"
-            />
-          </div>
           </div>
         </ModalPortal>
       )}
