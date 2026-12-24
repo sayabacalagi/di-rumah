@@ -73,6 +73,8 @@ export default async function HomePage() {
           />
           <img
             src="/images/seya/seya-full.png"
+            width={620}
+            height={720}
             alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
             loading="eager"
             fetchPriority="high"
