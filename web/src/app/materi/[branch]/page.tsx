@@ -4,7 +4,6 @@ import { ArrowLeft, ArrowUpRight, ChevronRight } from "lucide-react";
 import tree from "@/generated/folder-tree.json";
 import { hasActivePrePostest } from "@/lib/prepostest/catalog";
 
-export const dynamic = "force-dynamic";
 
 type FileItem = { name: string; slug: string; path: string; kind: "md" | "quiz" };
 type DirNode = { name: string; slug: string; files?: FileItem[]; dirs?: DirNode[] };
@@ -24,6 +23,11 @@ function collectFiles(dirs: DirNode[] = []): FileItem[] {
     if (Array.isArray(d.dirs)) out.push(...collectFiles(d.dirs));
   }
   return out;
+}
+
+export function generateStaticParams() {
+  const branches = (tree.branches as BranchNode[]) ?? [];
+  return branches.map((b) => ({ branch: b.slug }));
 }
 
 export default async function MateriBranchPage({

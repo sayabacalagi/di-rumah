@@ -13,21 +13,36 @@ export interface MarkdownReadResult {
   hasBucket?: boolean;
 }
 
+const MAX_CACHE_ENTRIES = 150;
+const r2Cache = new Map<string, string>();
+
+function setCache(key: string, value: string) {
+  if (r2Cache.size >= MAX_CACHE_ENTRIES) {
+    const oldest = r2Cache.keys().next().value;
+    if (oldest) r2Cache.delete(oldest);
+  }
+  r2Cache.set(key, value);
+}
+
 export function readLocalMarkdown(relPath: string): string {
+  if (process.env.NODE_ENV === "production") return "";
   const cleanKey = relPath.replace(/^\/+/, "");
   if (!cleanKey || cleanKey.includes("..")) return "";
   try {
     const candidates = [
-      path.resolve(process.cwd(), "..", cleanKey),
-      path.resolve(process.cwd(), cleanKey),
+      path.resolve(/* turbopackIgnore: true */ process.cwd(), "..", cleanKey),
+      path.resolve(/* turbopackIgnore: true */ process.cwd(), cleanKey),
     ];
     for (const full of candidates) {
-      if (fs.existsSync(full) && fs.statSync(full).isFile()) {
-        return fs.readFileSync(full, "utf8");
+      if (
+        fs.existsSync(/* turbopackIgnore: true */ full) &&
+        fs.statSync(/* turbopackIgnore: true */ full).isFile()
+      ) {
+        return fs.readFileSync(/* turbopackIgnore: true */ full, "utf8");
       }
     }
   } catch {
-    // Worker runtime tidak punya akses filesystem lokal
+    // Worker runtime does not have local filesystem access
   }
   return "";
 }
@@ -37,13 +52,19 @@ export async function readR2MarkdownWithMeta(relPath: string): Promise<MarkdownR
   if (!cleanKey || cleanKey.includes("..")) {
     return { text: "", source: "none", error: "invalid_key" };
   }
+
+  const cached = r2Cache.get(cleanKey);
+  if (cached !== undefined) {
+    return { text: cached, source: "r2", hasBucket: true };
+  }
+
   try {
     const { env } = await getCloudflareContext({ async: true });
     const envMap = env as unknown as Record<string, unknown>;
     const bucket = envMap["MEDIA_BUCKET"] as R2TextBucketLike | undefined;
 
     if (!bucket) {
-      return { text: "", source: "none", hasBucket: false, error: "missing_binding_" + "MEDIA_BUCKET" };
+      return { text: "", source: "none", hasBucket: false, error: "missing_binding_MEDIA_BUCKET" };
     }
 
     const obj = await bucket.get(cleanKey);
@@ -51,6 +72,7 @@ export async function readR2MarkdownWithMeta(relPath: string): Promise<MarkdownR
       return { text: "", source: "none", hasBucket: true, error: "object_not_found" };
     }
     const text = await obj.text();
+    setCache(cleanKey, text);
     return { text, source: "r2", hasBucket: true };
   } catch (err) {
     return {

@@ -6,7 +6,6 @@ import {
   type PillarRoot,
 } from "@/components/materi/MirrorCatalogTabs";
 
-export const dynamic = "force-dynamic";
 
 type RawFile = { name: string; slug: string; path: string; kind: "md" | "quiz" };
 type RawDir = { files?: RawFile[]; dirs?: RawDir[] };
