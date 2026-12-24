@@ -18,6 +18,7 @@ import {
 import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
 import { TopProgressBar } from "./TopProgressBar";
+import { MobileBottomNav } from "./MobileBottomNav";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
 import { OpenBetaTutorialModal } from "@/components/tutorial/OpenBetaTutorialModal";
 
@@ -146,7 +147,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const cleanHandle = activeUser ? activeUser.handle.replace(/^@+/, "") : "";
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
+    <div className="min-h-dvh pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
       <Suspense fallback={null}>
         <TopProgressBar />
       </Suspense>
@@ -459,6 +460,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </footer>
     
       <OpenBetaTutorialModal />
+      <MobileBottomNav />
     </div>
   );
 }

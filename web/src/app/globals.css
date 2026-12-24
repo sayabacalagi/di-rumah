@@ -1706,3 +1706,25 @@ html {
   text-align: center;
   color: var(--dr-muted);
 }
+
+
+/* dr-mobile-ux-v1 */
+@media (max-width: 639px) {
+  input:not([type="checkbox"]):not([type="radio"]),
+  textarea,
+  select {
+    font-size: 16px;
+  }
+
+  .dr-article-content table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
