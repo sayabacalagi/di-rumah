@@ -48,12 +48,6 @@ export default function MateriIndexPage() {
 
   return (
     <main className="mx-auto max-w-6xl space-y-6 px-6 py-10">
-      <header className="space-y-1">
-        <h1 className="text-2xl font-semibold">Materi</h1>
-        <p className="text-sm opacity-75">
-          Menampilkan materi yang sudah dilengkapi Pre-test &amp; Post-test.
-        </p>
-      </header>
       <MirrorCatalogTabs branches={branches} />
     </main>
   );
