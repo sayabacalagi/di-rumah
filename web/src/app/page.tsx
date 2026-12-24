@@ -8,20 +8,29 @@ import {
   type MaterialRequestItem,
 } from "@/components/home/MaterialRequestSection";
 import homeStats from "@/generated/home-stats.json";
-import { createClient } from "@/lib/supabase/server";
+import { createAdminClient } from "@/lib/supabase/server";
 
 export const revalidate = 60;
 
-export default async function HomePage() {
-  const { systemCount, totalLessons } = homeStats;
-  const supabase = await createClient();
-  const { data: reqData } = await supabase
+let homeReqCache: { expiresAt: number; items: MaterialRequestItem[] } | null = null;
+
+async function getInitialRequests(): Promise<MaterialRequestItem[]> {
+  const now = Date.now();
+  if (homeReqCache && homeReqCache.expiresAt > now) return homeReqCache.items;
+  const supabase = createAdminClient();
+  const { data } = await supabase
     .from("material_requests")
     .select("id, requester_label, organ_system, topic, note, status, created_at")
     .order("created_at", { ascending: false })
     .limit(12);
+  const items = (data ?? []) as MaterialRequestItem[];
+  homeReqCache = { expiresAt: now + 60_000, items };
+  return items;
+}
 
-  const initialRequests = (reqData ?? []) as MaterialRequestItem[];
+export default async function HomePage() {
+  const { systemCount, totalLessons } = homeStats;
+  const initialRequests = await getInitialRequests();
 
   return (
     <div className="space-y-24 pb-12 sm:space-y-36">
@@ -66,6 +75,8 @@ export default async function HomePage() {
             src="/images/seya/seya-full.png"
             alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
             loading="eager"
+            fetchPriority="high"
+            decoding="async"
             className="dr-seya-frameless relative max-h-[440px] w-auto object-contain sm:max-h-[520px]"
           />
         </div>

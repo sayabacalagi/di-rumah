@@ -1,4 +1,20 @@
+import rawImageMap from "@/generated/image-map.json";
 import type { LessonMeta, PublicQuizQuestion, ServerQuizQuestion } from "@/lib/content/obsidian";
+
+export interface MarkdownRenderContext {
+  branchSlug?: string;
+  lessonSlug?: string;
+  rootSlug?: string;
+}
+
+interface ImageManifest {
+  byRelPath?: Record<string, string>;
+  byName?: Record<string, string[]>;
+  dims?: Record<string, number[]>;
+}
+
+const IMAGE_MANIFEST = rawImageMap as unknown as ImageManifest;
+const CODE_FENCE = "\x60\x60\x60";
 
 export function parseFrontmatter(raw: string): {
   meta: Record<string, string | string[]>;
@@ -61,6 +77,59 @@ export function extractLessonMeta(
   };
 }
 
+const SEYA_FALLBACK_EMOS = [
+  "explaining",
+  "encouraging",
+  "thinking",
+  "happy",
+  "determined",
+  "proud",
+] as const;
+
+function detectSeyaEmotion(text: string): { emo: string; label: string } {
+  const t = text.toLowerCase();
+  if (/awas|hati-hati|bahaya|emergensi|red flag|fatal|jangan sampai|jebakan|trap|kaget|waspada/.test(t)) {
+    return { emo: "shocked", label: "Seya mengingatkan dengan tegas" };
+  }
+  if (/osce|ujian|remedial|takut|gugup|sering salah|sering tertukar|lupa|keliru/.test(t)) {
+    return { emo: "worried", label: "Seya gugup tapi peduli" };
+  }
+  if (/pusing|rumit|kompleks|hafal|siklus|jalur|patofisiologi|panjang/.test(t)) {
+    return { emo: "dizzy", label: "Seya ikut pusing" };
+  }
+  if (/jaga malam|begadang|ngantuk|lelah|capek|istirahat/.test(t)) {
+    return { emo: "sleepy", label: "Seya mode jaga malam" };
+  }
+  if (/selamat|keren|mantap|hebat|juara|mudah|bonus/.test(t)) {
+    return { emo: "celebrate", label: "Seya ikut senang" };
+  }
+  if (/fokus|wajib|kunci|inti|ingat|prioritas|target|skdi/.test(t)) {
+    return { emo: "determined", label: "Seya fokus penuh" };
+  }
+  if (/semangat|tenang|pelan-pelan|tips|trik|jembatan keledai|mnemonik|mudah diingat/.test(t)) {
+    return { emo: "encouraging", label: "Seya menyemangati" };
+  }
+  if (/klinis|koas|dokter|stase|pasien|diagnosis|tatalaksana/.test(t)) {
+    return { emo: "proud", label: "Seya mode klinis" };
+  }
+  if (/kenapa|mengapa|bayangkan|perhatikan|bedakan|bandingkan/.test(t)) {
+    return { emo: "thinking", label: "Seya sedang berpikir" };
+  }
+  let hash = 0;
+  for (let idx = 0; idx < t.length; idx++) {
+    hash = (hash * 31 + t.charCodeAt(idx)) >>> 0;
+  }
+  const emo = SEYA_FALLBACK_EMOS[hash % SEYA_FALLBACK_EMOS.length];
+  return { emo, label: "Seya menjelaskan" };
+}
+
+function replaceBrotyKaomoji(html: string): string {
+  return html.replace(
+    /꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g,
+    '<span class="dr-broty-inline-emoji" role="img" aria-label="Seya" title="Seya"></span>'
+  );
+}
+
 function escapeHtml(raw: string): string {
   return raw
     .replace(/&/g, "&amp;")
@@ -69,24 +138,421 @@ function escapeHtml(raw: string): string {
     .replace(/"/g, "&quot;");
 }
 
-function formatInline(raw: string): string {
-  let out = escapeHtml(raw);
-  out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
-  out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-  out = out.replace(/__([^_]+)__/g, "<strong>$1</strong>");
-  out = out.replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, "<em>$1</em>");
-  out = out.replace(/~~([^~]+)~~/g, "<del>$1</del>");
-  out = out.replace(
-    /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,
-    '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
-  );
-  out = out.replace(/\[\[([^\]\vert{}]+)\Vert{}([^\]]+)\]\]/g, "$2");
-  out = out.replace(/\[\[([^\]]+)\]\]/g, "$1");
+function safeDecode(v: string): string {
+  try {
+    return decodeURIComponent(v);
+  } catch {
+    return v;
+  }
+}
+
+function resolveImageUrl(rawTarget: string, ctx: MarkdownRenderContext): string | null {
+  const cleaned = safeDecode(rawTarget.trim()).replace(/^\/+/, "").replace(/^\.\//, "");
+  if (!cleaned) return null;
+  if (/^https?:\/\//i.test(cleaned) || cleaned.startsWith("images/")) {
+    return cleaned.startsWith("images/") ? `/${cleaned}` : cleaned;
+  }
+
+  const byRel = IMAGE_MANIFEST.byRelPath ?? {};
+  const byName = IMAGE_MANIFEST.byName ?? {};
+  const lower = cleaned.toLowerCase();
+
+  if (byRel[lower]) return byRel[lower];
+
+  const base = (lower.split("/").pop() ?? lower).trim();
+  const candidates =
+    byName[base] ??
+    byName[base.replace(/\s+/g, "_")] ??
+    byName[base.replace(/_+/g, " ")] ??
+    [];
+
+  if (candidates.length === 0) return null;
+  if (candidates.length === 1) return candidates[0];
+
+  const hints = [ctx.lessonSlug, ctx.branchSlug, ctx.rootSlug]
+    .filter((h): h is string => Boolean(h))
+    .map((h) => h.toLowerCase());
+
+  for (const hint of hints) {
+    const matched = candidates.find((url) =>
+      safeDecode(url).toLowerCase().includes(`/${hint}/`)
+    );
+    if (matched) return matched;
+  }
+
+  return candidates[0];
+}
+
+function getImageDims(url: string | null): [number, number] | null {
+  if (!url) return null;
+  const d = IMAGE_MANIFEST.dims?.[url];
+  return d && d.length >= 2 && d[0] > 0 && d[1] > 0 ? [d[0], d[1]] : null;
+}
+
+function isPortraitDims(dims: [number, number] | null): boolean {
+  return Boolean(dims && dims[1] > dims[0] * 1.05);
+}
+
+function buildFigureData(
+  rawSpec: string,
+  ctx: MarkdownRenderContext,
+  explicitAlt?: string
+): { html: string; isPortrait: boolean } {
+  const parts = rawSpec.split("|").map((p) => p.trim());
+  const target = parts[0] ?? "";
+  const extra = parts[1] ?? "";
+  const widthPx = /^\d{2,4}$/.test(extra) ? Number(extra) : null;
+  const caption = widthPx ? "" : extra;
+
+  const src = resolveImageUrl(target, ctx);
+  const dims = getImageDims(src);
+  const isPortrait = isPortraitDims(dims);
+  const fallbackAlt =
+    explicitAlt ||
+    caption ||
+    target
+      .split("/")
+      .pop()
+      ?.replace(/\.[^.]+$/, "") ||
+    "Ilustrasi materi";
+
+  if (!src) {
+    return {
+      isPortrait: false,
+      html: `<div class="my-4 rounded-xl border border-dashed px-4 py-3 text-xs" style="border-color:var(--dr-border);color:var(--dr-muted)">Gambar belum tersedia: ${escapeHtml(target)}</div>`,
+    };
+  }
+
+  const dimAttrs = dims ? ` width="${dims[0]}" height="${dims[1]}"` : "";
+  const styleAttr = widthPx && !isPortrait ? ` style="max-width:${widthPx}px;"` : "";
+  const capHtml = caption
+    ? `<figcaption class="dr-figure-caption">${escapeHtml(caption)}</figcaption>`
+    : "";
+  const figClass = isPortrait ? "dr-figure dr-figure-portrait" : "dr-figure dr-figure-landscape";
+
+  return {
+    isPortrait,
+    html: `<figure class="${figClass}"><img src="${escapeHtml(src)}" alt="${escapeHtml(fallbackAlt)}"${dimAttrs} loading="lazy" decoding="async" class="dr-figure-img"${styleAttr} />${capHtml}</figure>`,
+  };
+}
+
+function readBraceGroup(str: string, openIdx: number): { content: string; nextIdx: number } | null {
+  if (str[openIdx] !== "{") return null;
+  let depth = 0;
+  for (let i = openIdx; i < str.length; i++) {
+    if (str[i] === "{" && str[i - 1] !== "\\") depth++;
+    else if (str[i] === "}" && str[i - 1] !== "\\") {
+      depth--;
+      if (depth === 0) {
+        return { content: str.slice(openIdx + 1, i), nextIdx: i + 1 };
+      }
+    }
+  }
+  return null;
+}
+
+function replaceLatexCommand(
+  input: string,
+  cmdNames: string[],
+  argCount: 1 | 2,
+  builder: (args: string[]) => string
+): string {
+  const regex = new RegExp(`\\\\(?:${cmdNames.join("|")})(?![A-Za-z])\\s*`, "g");
+  let result = "";
+  let cursor = 0;
+
+  while (cursor < input.length) {
+    regex.lastIndex = cursor;
+    const m = regex.exec(input);
+    if (!m) {
+      result += input.slice(cursor);
+      break;
+    }
+
+    result += input.slice(cursor, m.index);
+    let pos = m.index + m[0].length;
+    const args: string[] = [];
+    let ok = true;
+
+    for (let k = 0; k < argCount; k++) {
+      while (pos < input.length && /\s/.test(input[pos])) pos++;
+      const grp = readBraceGroup(input, pos);
+      if (!grp) {
+        ok = false;
+        break;
+      }
+      args.push(grp.content);
+      pos = grp.nextIdx;
+    }
+
+    if (ok) {
+      result += builder(args);
+      cursor = pos;
+    } else {
+      result += m[0];
+      cursor = m.index + m[0].length;
+    }
+  }
+
+  return result;
+}
+
+function replaceScriptGroup(input: string, marker: "^" | "_", tag: "sup" | "sub"): string {
+  let out = "";
+  let i = 0;
+  while (i < input.length) {
+    if (input[i] === marker && input[i + 1] === "{") {
+      const grp = readBraceGroup(input, i + 1);
+      if (grp) {
+        out += `<${tag}>${renderLatexInner(grp.content)}</${tag}>`;
+        i = grp.nextIdx;
+        continue;
+      }
+    }
+    out += input[i];
+    i++;
+  }
   return out;
+}
+
+function renderLatexInner(rawExpr: string): string {
+  let s = rawExpr.trim();
+  if (!s) return "";
+
+  const htmlSlots: string[] = [];
+  const stash = (html: string) => {
+    const idx = htmlSlots.length;
+    htmlSlots.push(html);
+    return `@@MS${idx}@@`;
+  };
+
+  s = replaceLatexCommand(s, ["frac", "dfrac", "tfrac"], 2, ([num, den]) =>
+    stash(
+      `<span style="display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 0.25em;line-height:1.25;text-align:center;"><span style="padding:0 0.35em 0.15em;border-bottom:1px solid currentColor;">${renderLatexInner(num)}</span><span style="padding:0.15em 0.35em 0;">${renderLatexInner(den)}</span></span>`
+    )
+  );
+
+  s = replaceLatexCommand(s, ["sqrt"], 1, ([rad]) =>
+    stash(
+      `<span style="display:inline-flex;align-items:baseline;">√<span style="border-top:1px solid currentColor;padding:0 0.15em;margin-left:0.05em;">${renderLatexInner(rad)}</span></span>`
+    )
+  );
+
+  s = replaceLatexCommand(s, ["text", "mathrm", "operatorname", "rm"], 1, ([txt]) =>
+    stash(`<span style="font-style:normal;">${escapeHtml(txt)}</span>`)
+  );
+
+  s = replaceLatexCommand(s, ["mathbf", "textbf", "boldsymbol"], 1, ([txt]) =>
+    stash(`<strong style="font-style:normal;">${renderLatexInner(txt)}</strong>`)
+  );
+
+  s = replaceLatexCommand(s, ["textit", "mathit"], 1, ([txt]) =>
+    stash(`<em>${renderLatexInner(txt)}</em>`)
+  );
+
+  s = replaceScriptGroup(s, "^", "sup");
+  s = replaceScriptGroup(s, "_", "sub");
+
+  s = s.replace(/<(sup|sub)>([\s\S]*?)<\/\1>/g, (full) => stash(full));
+
+  s = escapeHtml(s);
+
+  const symbols: Array<[RegExp, string]> = [
+    [/\\rightleftharpoons\b/g, "⇌"],
+    [/\\leftrightarrow\b/g, "↔"],
+    [/\\Rightarrow\b/g, "⇒"],
+    [/\\rightarrow\b|\\to\b/g, "→"],
+    [/\\leftarrow\b/g, "←"],
+    [/\\times\b/g, "×"],
+    [/\\cdot\b/g, "·"],
+    [/\\div\b/g, "÷"],
+    [/\\pm\b/g, "±"],
+    [/\\mp\b/g, "∓"],
+    [/\\approx\b/g, "≈"],
+    [/\\neq\b|\\ne\b/g, "≠"],
+    [/\\leq\b|\\le\b/g, "≤"],
+    [/\\geq\b|\\ge\b/g, "≥"],
+    [/\\propto\b/g, "∝"],
+    [/\\infty\b/g, "∞"],
+    [/\\alpha\b/g, "α"],
+    [/\\beta\b/g, "β"],
+    [/\\gamma\b/g, "γ"],
+    [/\\delta\b/g, "δ"],
+    [/\\Delta\b/g, "Δ"],
+    [/\\mu\b/g, "μ"],
+    [/\\lambda\b/g, "λ"],
+    [/\\pi\b/g, "π"],
+    [/\\sigma\b/g, "σ"],
+    [/\\tau\b/g, "τ"],
+    [/\\theta\b/g, "θ"],
+    [/\\omega\b/g, "ω"],
+    [/\\Omega\b/g, "Ω"],
+    [/\\(log|ln|exp|max|min|sin|cos|tan)\b/g, "$1"],
+    [/\\(?:left|right)(?=[\(\)\[\]\|.]|\s|$)/g, ""],
+    [/\\(?:quad|qquad)\b/g, " "],
+    [/\\[,;:!]/g, " "],
+    [/\\%/g, "%"],
+  ];
+
+  for (const [re, rep] of symbols) {
+    s = s.replace(re, rep);
+  }
+
+  s = s.replace(/\^([A-Za-z0-9+\-])/g, "<sup>$1</sup>");
+  s = s.replace(/_([A-Za-z0-9+\-])/g, "<sub>$1</sub>");
+
+  return s.replace(/@@MS(\d+)@@/g, (_, idx) => htmlSlots[Number(idx)] ?? "");
+}
+
+function renderDisplayMathBlock(rawExpr: string): string {
+  return `<div class="dr-math-block">${renderLatexInner(rawExpr)}</div>`;
+}
+
+function renderInlineMathSpan(rawExpr: string): string {
+  return `<span class="dr-math-inline">${renderLatexInner(rawExpr)}</span>`;
+}
+
+function formatInline(raw: string, ctx: MarkdownRenderContext): string {
+  const tokens: string[] = [];
+  const hold = (html: string) => {
+    const idx = tokens.length;
+    tokens.push(html);
+    return `@@TOK${idx}@@`;
+  };
+
+  let s = raw;
+
+  s = s.replace(/\$\$([\s\S]+?)\$\$/g, (_, expr: string) => hold(renderDisplayMathBlock(expr)));
+
+  s = s.replace(/(?<!\\)\$(?!\s)([^$\n]+?)(?<!\s)\$/g, (_, expr: string) =>
+    hold(renderInlineMathSpan(expr))
+  );
+
+  s = s.replace(/!\[\[([^\]]+)\]\]/g, (_, spec: string) => hold(buildFigureData(spec, ctx).html));
+
+  s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt: string, pathRaw: string) =>
+    hold(buildFigureData(pathRaw.split(/\s+/)[0] ?? "", ctx, alt).html)
+  );
+
+  s = s.replace(/\x60([^\x60]+)\x60/g, (_, code: string) =>
+    hold(
+      `<code class="rounded px-1.5 py-0.5 text-[0.88em]" style="background-color:var(--dr-surface-soft);">${escapeHtml(code)}</code>`
+    )
+  );
+
+  s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, label: string, url: string) =>
+    hold(
+      `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:opacity-80" style="color:var(--dr-forest);">${escapeHtml(label)}</a>`
+    )
+  );
+
+  s = s.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2");
+  s = s.replace(/\[\[([^\]]+)\]\]/g, "$1");
+
+  s = escapeHtml(s);
+
+  s = s.replace(/\[\^([^\]]+)\]/g, (_, id: string) =>
+    `<sup class="dr-fn-ref">[${escapeHtml(id)}]</sup>`
+  );
+
+  s = s.replace(/(?<!\*)\*\*\*([^*\n]+)\*\*\*(?!\*)/g, "<strong><em>$1</em></strong>");
+  s = s.replace(/\*\*([^\n]+?)\*\*(?!\*)/g, "<strong>$1</strong>");
+  s = s.replace(/__([^\n]+?)__(?!_)/g, "<strong>$1</strong>");
+  s = s.replace(/(?<!\*)\*([^*\n]+)\*(?!\*)/g, "<em>$1</em>");
+  s = s.replace(/(?<![A-Za-z0-9_])_([^_\n]+)_(?![A-Za-z0-9_])/g, "<em>$1</em>");
+  s = s.replace(/~~([^~]+)~~/g, "<del>$1</del>");
+
+  return replaceBrotyKaomoji(s.replace(/@@TOK(\d+)@@/g, (_, idx) => tokens[Number(idx)] ?? ""));
 }
 
 function isTableSeparator(line: string): boolean {
   return /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/.test(line.trim());
+}
+
+function computeTableColWidths(
+  headers: string[],
+  rows: string[][]
+): { widths: number[]; compactCols: boolean[] } {
+  const n = headers.length;
+  if (n <= 1) return { widths: [100], compactCols: [false] };
+
+  const stripMd = (s: string) =>
+    s
+      .replace(/\[\^[^\]]+\]/g, "")
+      .replace(/\$\$?([^$]+)\$\$?/g, "$1")
+      .replace(/\\(?:text|mathrm|mathbf|textit)\{([^}]*)\}/g, "$1")
+      .replace(/\\[a-zA-Z]+/g, " ")
+      .replace(/[*_\x60~{}]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+
+  const scores: number[] = [];
+  const minPcts: number[] = [];
+  const compactCols: boolean[] = [];
+  const maxMinCap = Math.min(24, Math.floor(78 / n));
+
+  for (let c = 0; c < n; c++) {
+    const hText = stripMd(headers[c] ?? "");
+    const hWords = hText.split(/[\s/\-—–]+/).filter(Boolean);
+    const maxHWord = hWords.reduce((m, w) => Math.max(m, w.length), 0);
+
+    const cellTexts = rows.map((r) => stripMd(r[c] ?? ""));
+    const lens = cellTexts.map((t) => t.length);
+    const maxCell = lens.reduce((m, v) => Math.max(m, v), 0);
+    const avgCell = lens.length > 0 ? lens.reduce((a, b) => a + b, 0) / lens.length : 0;
+
+    // Kolom dengan teks lebih panjang otomatis mendapat porsi persentase lebih besar
+    const effectiveLen = Math.max(hText.length * 0.8, avgCell * 0.65 + maxCell * 0.35, 6);
+    scores.push(Math.pow(effectiveLen, 0.78));
+
+    // Lebar minimum agar kata terpanjang pada header tidak terpotong di tengah
+    const neededPx = Math.max(maxHWord * 8.2 + 28, 72);
+    const minPct = Math.min(maxMinCap, Math.max(11, Math.ceil((neededPx / 680) * 100)));
+    minPcts.push(minPct);
+
+    // Hanya kolom benar-benar ringkas (mis. "≈ 14 L", "UGT") yang diberi nowrap
+    compactCols.push(maxCell > 0 && maxCell <= 11 && hText.length <= 16);
+  }
+
+  const maxPct = n === 2 ? 72 : n === 3 ? 62 : 52;
+  const widths = new Array<number>(n).fill(0);
+  const fixed = new Array<boolean>(n).fill(false);
+
+  for (let iter = 0; iter < n + 2; iter++) {
+    let used = 0;
+    let freeWeight = 0;
+    for (let c = 0; c < n; c++) {
+      if (fixed[c]) used += widths[c];
+      else freeWeight += scores[c];
+    }
+    const remaining = Math.max(0, 100 - used);
+    if (freeWeight <= 0) break;
+
+    let changed = false;
+    for (let c = 0; c < n; c++) {
+      if (fixed[c]) continue;
+      const share = (scores[c] / freeWeight) * remaining;
+      if (share < minPcts[c]) {
+        widths[c] = minPcts[c];
+        fixed[c] = true;
+        changed = true;
+      } else if (share > maxPct) {
+        widths[c] = maxPct;
+        fixed[c] = true;
+        changed = true;
+      } else {
+        widths[c] = share;
+      }
+    }
+    if (!changed) break;
+  }
+
+  const rounded = widths.map((w) => Math.round(w * 10) / 10);
+  const sum = rounded.reduce((a, b) => a + b, 0);
+  const widestIdx = rounded.reduce((best, v, idx) => (v > rounded[best] ? idx : best), 0);
+  rounded[widestIdx] = Math.round((rounded[widestIdx] + (100 - sum)) * 10) / 10;
+
+  return { widths: rounded, compactCols };
 }
 
 function splitTableRow(line: string): string[] {
@@ -94,12 +560,212 @@ function splitTableRow(line: string): string[] {
   return trimmed.split("|").map((cell) => cell.trim());
 }
 
-export function markdownToHtml(rawMarkdown: string): string {
+function extractFootnotes(body: string): {
+  cleanedBody: string;
+  footnotes: Array<{ id: string; text: string }>;
+} {
+  const lines = body.replace(/\r\n/g, "\n").split("\n");
+  const keep: string[] = [];
+  const footnotes: Array<{ id: string; text: string }> = [];
+
+  let i = 0;
+  while (i < lines.length) {
+    const defMatch = lines[i].match(/^\[\^([^\]]+)\]:\s*(.+)$/);
+    if (defMatch) {
+      const id = defMatch[1].trim();
+      const parts = [defMatch[2].trim()];
+      i++;
+      while (i < lines.length && /^(?:\s{2,}|\t)\S/.test(lines[i])) {
+        parts.push(lines[i].trim());
+        i++;
+      }
+      footnotes.push({ id, text: parts.join(" ") });
+      continue;
+    }
+    keep.push(lines[i]);
+    i++;
+  }
+
+  return { cleanedBody: keep.join("\n"), footnotes };
+}
+
+type RenderBlockKind =
+  | "heading"
+  | "text"
+  | "list"
+  | "portrait-img"
+  | "landscape-img"
+  | "math"
+  | "seya"
+  | "quote"
+  | "table"
+  | "code"
+  | "hr"
+  | "flow";
+
+interface RenderBlock {
+  kind: RenderBlockKind;
+  html: string;
+  colCount?: number;
+}
+
+const FLOWABLE_KINDS = new Set<RenderBlockKind>(["text", "list"]);
+
+function plainTextLen(html: string): number {
+  return html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().length;
+}
+
+function wrapSoloPortraitStage(figureHtml: string): string {
+  const staged = figureHtml.replace("dr-figure-portrait", "dr-figure-stage");
+  return staged.replace(
+    "</figure>",
+    '<div class="dr-figure-stage-bar"><span>Ilustrasi Materi</span><span>Klik gambar untuk perbesar</span></div></figure>'
+  );
+}
+
+function isCompactTable(block: RenderBlock | undefined): boolean {
+  return Boolean(block && block.kind === "table" && (block.colCount ?? 99) <= 2);
+}
+
+function composePortraitSideBySide(blocks: RenderBlock[]): string[] {
+  const result: RenderBlock[] = [];
+  let i = 0;
+
+  while (i < blocks.length) {
+    const cur = blocks[i];
+
+    // 0. Dua gambar berurutan -> sejajarkan 2 kolom 50/50 penuh
+    const nextBlock = blocks[i + 1];
+    if (
+      (cur.kind === "portrait-img" || cur.kind === "landscape-img") &&
+      nextBlock &&
+      (nextBlock.kind === "portrait-img" || nextBlock.kind === "landscape-img")
+    ) {
+      result.push({
+        kind: "flow",
+        html: `<div class="dr-figure-pair">${cur.html}${nextBlock.html}</div>`,
+      });
+      i += 2;
+      continue;
+    }
+
+    if (cur.kind !== "portrait-img") {
+      result.push(cur);
+      i++;
+      continue;
+    }
+
+    // 1. Pasangkan dengan 1-2 blok teks/list tepat SESUDAH gambar (budget karakter seimbang)
+    const afterText: RenderBlock[] = [];
+    let charBudget = 0;
+    let j = i + 1;
+    while (j < blocks.length && FLOWABLE_KINDS.has(blocks[j].kind) && afterText.length < 2) {
+      const nb = blocks[j];
+      const nextLen = plainTextLen(nb.html);
+      if (afterText.length > 0 && charBudget + nextLen > 560) break;
+      afterText.push(nb);
+      charBudget += nextLen;
+      j++;
+      if (nb.kind === "list" && charBudget >= 140) break;
+    }
+
+    if (afterText.length > 0) {
+      const leadIn: RenderBlock[] = [];
+      const prev = result[result.length - 1];
+      if (prev && prev.kind === "text" && /:(?:<\/[^>]+>)*\s*<\/p>$/.test(prev.html)) {
+        leadIn.push(result.pop()!);
+      }
+      const copyHtml = [...leadIn, ...afterText].map((b) => b.html).join("\n");
+      result.push({
+        kind: "flow",
+        html: `<div class="dr-portrait-flow"><div class="dr-portrait-copy">${copyHtml}</div>${cur.html}</div>`,
+      });
+      i = j;
+      continue;
+    }
+
+    // 2. Pasangkan dengan kartu Kata Seya tepat SEBELUM gambar (seperti Kata Seya Vd + diagram Total Body Water)
+    const prevBlock = result[result.length - 1];
+    if (prevBlock && prevBlock.kind === "seya") {
+      result.pop();
+      result.push({
+        kind: "flow",
+        html: `<div class="dr-portrait-flow dr-portrait-with-seya"><div class="dr-portrait-copy">${prevBlock.html}</div>${cur.html}</div>`,
+      });
+      i++;
+      continue;
+    }
+
+    // 3. Pasangkan dengan kartu Kata Seya tepat SESUDAH gambar
+    if (nextBlock && nextBlock.kind === "seya") {
+      result.push({
+        kind: "flow",
+        html: `<div class="dr-portrait-flow dr-portrait-with-seya"><div class="dr-portrait-copy">${nextBlock.html}</div>${cur.html}</div>`,
+      });
+      i += 2;
+      continue;
+    }
+
+    // 4. Pasangkan dengan 1-2 blok teks/list SEBELUM gambar
+    const beforeText: RenderBlock[] = [];
+    let beforeChars = 0;
+    while (
+      result.length > 0 &&
+      FLOWABLE_KINDS.has(result[result.length - 1].kind) &&
+      beforeText.length < 2
+    ) {
+      const candidate = result[result.length - 1];
+      const candLen = plainTextLen(candidate.html);
+      if (beforeText.length > 0 && beforeChars + candLen > 560) break;
+      beforeText.unshift(result.pop()!);
+      beforeChars += candLen;
+    }
+
+    if (beforeText.length > 0) {
+      const copyHtml = beforeText.map((b) => b.html).join("\n");
+      result.push({
+        kind: "flow",
+        html: `<div class="dr-portrait-flow"><div class="dr-portrait-copy">${copyHtml}</div>${cur.html}</div>`,
+      });
+      i++;
+      continue;
+    }
+
+    // 5. Pasangkan dengan tabel ringkas (<=2 kolom) jika ada di dekatnya
+    if (isCompactTable(nextBlock)) {
+      result.push({
+        kind: "flow",
+        html: `<div class="dr-portrait-flow"><div class="dr-portrait-copy">${nextBlock.html}</div>${cur.html}</div>`,
+      });
+      i += 2;
+      continue;
+    }
+
+    // 6. Portrait berdiri sendiri -> Full-Width Editorial Figure Stage (rata 100% kiri-kanan)
+    result.push({
+      kind: "landscape-img",
+      html: wrapSoloPortraitStage(cur.html),
+    });
+    i++;
+  }
+
+  return result.map((b) => b.html);
+}
+
+function isBlockStartLine(trimmed: string): boolean {
+  return (
+    trimmed.startsWith(CODE_FENCE) ||
+    /^(#{1,6}\s|\$\$|!\[\[|!\[|>|[-*+]\s|\d+[\).]\s|---$|\*\*\*$)/.test(trimmed)
+  );
+}
+
+export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext = {}): string {
   const { body } = parseFrontmatter(rawMarkdown);
   if (!body.trim()) return "";
 
-  const lines = body.replace(/\r\n/g, "\n").split("\n");
-  const out: string[] = [];
+  const { cleanedBody, footnotes } = extractFootnotes(body);
+  const lines = cleanedBody.split("\n");
+  const blocks: RenderBlock[] = [];
   let i = 0;
 
   while (i < lines.length) {
@@ -111,43 +777,84 @@ export function markdownToHtml(rawMarkdown: string): string {
       continue;
     }
 
-    // Fenced code / Mermaid block
-    const fenceMatch = trimmed.match(/^```([\w-]*)$/);
-    if (fenceMatch) {
-      const lang = (fenceMatch[1] || "").toLowerCase();
+    if (trimmed === "$$") {
       const buf: string[] = [];
       i++;
-      while (i < lines.length && !lines[i].trim().startsWith("```")) {
+      while (i < lines.length && lines[i].trim() !== "$$") {
+        buf.push(lines[i].trim());
+        i++;
+      }
+      i++;
+      blocks.push({ kind: "math", html: renderDisplayMathBlock(buf.join(" ")) });
+      continue;
+    }
+
+    if (trimmed.startsWith("$$") && trimmed.endsWith("$$") && trimmed.length > 4) {
+      blocks.push({ kind: "math", html: renderDisplayMathBlock(trimmed.slice(2, -2)) });
+      i++;
+      continue;
+    }
+
+    const standaloneObsImg = trimmed.match(/^!\[\[([^\]]+)\]\]$/);
+    if (standaloneObsImg) {
+      const fig = buildFigureData(standaloneObsImg[1], ctx);
+      blocks.push({
+        kind: fig.isPortrait ? "portrait-img" : "landscape-img",
+        html: fig.html,
+      });
+      i++;
+      continue;
+    }
+
+    const standaloneMdImg = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (standaloneMdImg) {
+      const fig = buildFigureData(standaloneMdImg[2].split(/\s+/)[0] ?? "", ctx, standaloneMdImg[1]);
+      blocks.push({
+        kind: fig.isPortrait ? "portrait-img" : "landscape-img",
+        html: fig.html,
+      });
+      i++;
+      continue;
+    }
+
+    if (trimmed.startsWith(CODE_FENCE)) {
+      const lang = trimmed.slice(CODE_FENCE.length).trim().toLowerCase();
+      const buf: string[] = [];
+      i++;
+      while (i < lines.length && !lines[i].trim().startsWith(CODE_FENCE)) {
         buf.push(lines[i]);
         i++;
       }
       i++;
       const codeText = buf.join("\n");
       if (lang === "mermaid") {
-        out.push(`<div class="mermaid">${escapeHtml(codeText)}</div>`);
+        blocks.push({ kind: "code", html: `<div class="mermaid">${escapeHtml(codeText)}</div>` });
       } else {
-        out.push(`<pre><code class="language-${escapeHtml(lang || "text")}">${escapeHtml(codeText)}</code></pre>`);
+        blocks.push({
+          kind: "code",
+          html: `<pre class="my-4 overflow-x-auto rounded-xl border p-4 text-xs" style="border-color:var(--dr-border);background-color:var(--dr-surface-soft);"><code class="language-${escapeHtml(lang || "text")}">${escapeHtml(codeText)}</code></pre>`,
+        });
       }
       continue;
     }
 
-    // Horizontal rule
     if (/^(-{3,}|\*{3,}|_{3,})$/.test(trimmed)) {
-      out.push("<hr />");
+      blocks.push({
+        kind: "hr",
+        html: '<hr class="my-8" style="border-color:var(--dr-divider);" />',
+      });
       i++;
       continue;
     }
 
-    // Heading
     const hMatch = trimmed.match(/^(#{1,6})\s+(.+)$/);
     if (hMatch) {
       const lvl = hMatch[1].length;
-      out.push(`<h${lvl}>${formatInline(hMatch[2].trim())}</h${lvl}>`);
+      blocks.push({ kind: "heading", html: `<h${lvl}>${formatInline(hMatch[2].trim(), ctx)}</h${lvl}>` });
       i++;
       continue;
     }
 
-    // Table
     if (trimmed.includes("|") && i + 1 < lines.length && isTableSeparator(lines[i + 1])) {
       const headers = splitTableRow(trimmed);
       i += 2;
@@ -156,72 +863,138 @@ export function markdownToHtml(rawMarkdown: string): string {
         rows.push(splitTableRow(lines[i]));
         i++;
       }
-      const thead = `<thead><tr>${headers.map((h) => `<th>${formatInline(h)}</th>`).join("")}</tr></thead>`;
+      const { widths, compactCols } = computeTableColWidths(headers, rows);
+      const colgroup = `<colgroup>${widths.map((w) => `<col style="width:${w}%" />`).join("")}</colgroup>`;
+      const thead = `<thead><tr>${headers.map((h) => `<th>${formatInline(h, ctx)}</th>`).join("")}</tr></thead>`;
       const tbody = `<tbody>${rows
-        .map((r) => `<tr>${headers.map((_, idx) => `<td>${formatInline(r[idx] ?? "")}</td>`).join("")}</tr>`)
+        .map(
+          (r) =>
+            `<tr>${headers
+              .map(
+                (_, idx) =>
+                  `<td${compactCols[idx] ? ' class="dr-col-compact"' : ""}>${formatInline(r[idx] ?? "", ctx)}</td>`
+              )
+              .join("")}</tr>`
+        )
         .join("")}</tbody>`;
-      out.push(`<div class="overflow-x-auto my-4"><table>${thead}${tbody}</table></div>`);
+      blocks.push({
+        kind: "table",
+        colCount: headers.length,
+        html: `<div class="dr-table-wrap"><table data-cols="${headers.length}">${colgroup}${thead}${tbody}</table></div>`,
+      });
       continue;
     }
 
-    // Blockquote / Obsidian Callout
     if (trimmed.startsWith(">")) {
       const qLines: string[] = [];
       while (i < lines.length && lines[i].trim().startsWith(">")) {
         qLines.push(lines[i].trim().replace(/^>\s?/, ""));
         i++;
       }
-      const calloutMatch = qLines[0]?.match(/^\[!([^\]]+)\]\s*(.*)$/i);
-      if (calloutMatch) {
-        const kind = calloutMatch[1].trim().toLowerCase();
-        const title = calloutMatch[2].trim() || kind.toUpperCase();
-        const inner = qLines.slice(1).map((l) => (l ? `<p>${formatInline(l)}</p>` : "")).join("");
-        out.push(
-          `<blockquote data-callout="${escapeHtml(kind)}"><p><strong>${formatInline(title)}</strong></p>${inner}</blockquote>`
-        );
+      const first = qLines[0] ?? "";
+      const isCallout = first.startsWith("[!");
+      const isSeya = /\[!tip\]|broty|seya/i.test(first);
+      const isPlainSeyaHeader =
+        !isCallout && /^[*_\s]*(?:kata|catatan)\s+(?:seya|broty)[*_\s:]*$/i.test(first);
+
+      const bodyLines = (isCallout || isPlainSeyaHeader ? qLines.slice(1) : qLines).filter(
+        (l) => l.trim().length > 0
+      );
+      const rawTitle = isCallout
+        ? first.replace(/^\[![^\]]+\]\s*/, "").trim()
+        : isPlainSeyaHeader
+          ? first.replace(/[*_\x60:]/g, "").trim()
+          : "";
+
+      if (isSeya) {
+        const cleanTitle =
+          (rawTitle || "Kata Seya")
+            .replace(/broty/gi, "Seya")
+            .replace(/꒰\s*\(\s*˶•\s*ᴗ\s*•˶\s*\)\s*꒱/g, "")
+            .trim() || "Kata Seya";
+        const combinedText = cleanTitle + " " + bodyLines.join(" ");
+        const { emo, label } = detectSeyaEmotion(combinedText);
+
+        const seyaParts: string[] = [];
+        let listBuf: string[] = [];
+        const flushSeyaList = () => {
+          if (listBuf.length > 0) {
+            seyaParts.push(`<ul class="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed">${listBuf.join("")}</ul>`);
+            listBuf = [];
+          }
+        };
+        for (const l of bodyLines) {
+          if (/^[-*+]\s+/.test(l)) {
+            listBuf.push(`<li>${replaceBrotyKaomoji(formatInline(l.replace(/^[-*+]\s+/, ""), ctx))}</li>`);
+          } else {
+            flushSeyaList();
+            seyaParts.push(`<p class="dr-seya-callout-text">${replaceBrotyKaomoji(formatInline(l, ctx))}</p>`);
+          }
+        }
+        flushSeyaList();
+
+        blocks.push({
+          kind: "seya",
+          html: `<aside class="dr-seya-callout" aria-label="${escapeHtml(cleanTitle)}"><div class="dr-seya-portrait dr-seya-emo-${emo}" role="img" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"></div><div class="dr-seya-callout-body"><p class="dr-seya-callout-title">${escapeHtml(cleanTitle)}</p>${seyaParts.join("")}</div></aside>`,
+        });
       } else {
-        const inner = qLines.map((l) => (l ? `<p>${formatInline(l)}</p>` : "")).join("");
-        out.push(`<blockquote>${inner}</blockquote>`);
+        const bodyHtml = bodyLines
+          .map((l) => replaceBrotyKaomoji(formatInline(l, ctx)))
+          .join("<br />");
+        const titleHtml = rawTitle
+          ? `<p class="mb-1 text-xs font-bold tracking-wide uppercase">${replaceBrotyKaomoji(escapeHtml(rawTitle))}</p>`
+          : "";
+        blocks.push({
+          kind: "quote",
+          html: `<blockquote class="my-5 rounded-xl border-l-4 border-amber-600 bg-amber-500/5 px-5 py-3.5">${titleHtml}<p class="text-sm leading-relaxed">${bodyHtml}</p></blockquote>`,
+        });
       }
       continue;
     }
 
-    // Unordered list
     if (/^[-*+]\s+/.test(trimmed)) {
       const items: string[] = [];
       while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) {
-        items.push(`<li>${formatInline(lines[i].trim().replace(/^[-*+]\s+/, ""))}</li>`);
+        items.push(`<li>${formatInline(lines[i].trim().replace(/^[-*+]\s+/, ""), ctx)}</li>`);
         i++;
       }
-      out.push(`<ul>${items.join("")}</ul>`);
+      blocks.push({ kind: "list", html: `<ul class="dr-list-ul">${items.join("")}</ul>` });
       continue;
     }
 
-    // Ordered list
     if (/^\d+[\).]\s+/.test(trimmed)) {
       const items: string[] = [];
       while (i < lines.length && /^\s*\d+[\).]\s+/.test(lines[i])) {
-        items.push(`<li>${formatInline(lines[i].trim().replace(/^\d+[\).]\s+/, ""))}</li>`);
+        items.push(`<li>${formatInline(lines[i].trim().replace(/^\d+[\).]\s+/, ""), ctx)}</li>`);
         i++;
       }
-      out.push(`<ol>${items.join("")}</ol>`);
+      blocks.push({ kind: "list", html: `<ol class="dr-list-ol">${items.join("")}</ol>` });
       continue;
     }
 
-    // Paragraph
     const pLines: string[] = [];
-    while (
-      i < lines.length &&
-      lines[i].trim() !== "" &&
-      !/^(#{1,6}\s|```|>|[-*+]\s|\d+[\).]\s|---$|\*\*\*$)/.test(lines[i].trim())
-    ) {
+    while (i < lines.length && lines[i].trim() !== "" && !isBlockStartLine(lines[i].trim())) {
       pLines.push(lines[i].trim());
       i++;
     }
-    out.push(`<p>${formatInline(pLines.join(" "))}</p>`);
+    blocks.push({ kind: "text", html: `<p>${formatInline(pLines.join(" "), ctx)}</p>` });
   }
 
-  return out.join("\n");
+  const composed = composePortraitSideBySide(blocks);
+
+  if (footnotes.length > 0) {
+    const items = footnotes
+      .map(
+        (fn) =>
+          `<li><span class="font-semibold" style="color:var(--dr-forest);">[${escapeHtml(fn.id)}]</span> ${formatInline(fn.text, ctx)}</li>`
+      )
+      .join("");
+    composed.push(
+      `<section class="dr-footnotes"><p class="mb-2 font-bold tracking-wider uppercase">Catatan Kaki &amp; Sumber</p><ul class="space-y-1.5">${items}</ul></section>`
+    );
+  }
+
+  return composed.join("\n");
 }
 
 export function parseServerQuizMarkdown(rawMarkdown: string): ServerQuizQuestion[] {
@@ -235,7 +1008,7 @@ export function parseServerQuizMarkdown(rawMarkdown: string): ServerQuizQuestion
       .trim()
       .replace(/^>+\s*/, "")
       .replace(/^#{1,6}\s*/, "")
-      .replace(/[*_`~]/g, "")
+      .replace(/[*_\x60~]/g, "")
       .replace(/[:\-—–\s]+$/, "")
       .trim();
     return /^(?:kunci(?:\s+jawaban)?|jawaban|answer\s*key)(?:\s*(?:&|dan|\+|\/)\s*(?:pembahasan|penjelasan|rasional))?(?:\s*\([^)]*\))?$/i.test(
@@ -334,13 +1107,12 @@ export function parseServerQuizMarkdown(rawMarkdown: string): ServerQuizQuestion
       const trimmed = rawLine.trim().replace(/^>+\s*/, "");
       if (!trimmed) continue;
 
-      // Format tabel: | 1 | C | Pembahasan |
       if (trimmed.startsWith("|")) {
         const cells = trimmed
           .replace(/^\|/, "")
           .replace(/\|$/, "")
           .split("|")
-          .map((c) => c.replace(/[*_`]/g, "").trim());
+          .map((c) => c.replace(/[*_\x60]/g, "").trim());
         const numCell = cells[0]?.match(/^(\d+)$/);
         const ansCell = cells[1]?.match(/^([A-E])(?:$|[\s\).:\-–—,;(])/i);
         if (numCell && ansCell) {
@@ -355,8 +1127,7 @@ export function parseServerQuizMarkdown(rawMarkdown: string): ServerQuizQuestion
         }
       }
 
-      // Format daftar bernomor: 1. C / **1. C** / - 1. C — Pembahasan
-      const cleanedKeyLine = trimmed.replace(/[*_`]/g, "");
+      const cleanedKeyLine = trimmed.replace(/[*_\x60]/g, "");
       const keyMatch = cleanedKeyLine.match(
         /^(?:[-•]\s*)?(?:no\.?\s*|soal\s*)?(\d+)\s*[\).:\-]\s*([A-E])(?=$|[\s\).:\-–—,;(])(.*)$/i
       );

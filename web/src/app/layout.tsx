@@ -7,18 +7,21 @@ const dmSerif = DM_Serif_Display({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-editorial",
+  display: "swap",
 });
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
   variable: "--font-sans",
+  display: "swap",
 });
 
 const inter = Inter({
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   variable: "--font-medical",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -26,11 +29,11 @@ export const metadata: Metadata = {
   title: "Ayo belajar bersama Seya",
   icons: {
     icon: [
-      { url: "/icon.svg?v=fav1", type: "image/svg+xml", sizes: "256x256" },
-      { url: "/favicon.ico?v=fav1", sizes: "32x32" },
+      { url: "/favicon.ico?v=seya5", sizes: "any" },
+      { url: "/seya-icon.png?v=seya5", type: "image/png", sizes: "256x256" },
     ],
-    shortcut: "/favicon.ico?v=fav1",
-    apple: "/seya-apple-icon.png?v=seya4",
+    shortcut: "/favicon.ico?v=seya5",
+    apple: "/seya-apple-icon.png?v=seya5",
   },
   description:
     "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",

@@ -3,7 +3,9 @@
   "name": "di-rumah",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-01-01",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -12,6 +14,16 @@
     {
       "binding": "MEDIA_BUCKET",
       "bucket_name": "di-rumah-media"
+    },
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "di-rumah-media"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "di-rumah"
     }
   ]
 }
