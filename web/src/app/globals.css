@@ -1756,3 +1756,58 @@ html {
     line-height: 1.16;
   }
 }
+
+
+/* dr-mobile-table-fix-v2 */
+.dr-article-content table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: auto;
+}
+
+.dr-article-content thead th,
+.dr-article-content tbody td {
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+  line-height: 1.5 !important;
+}
+
+@media (max-width: 639px) {
+  .dr-article-content table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    white-space: normal !important;
+    font-size: 0.85em;
+  }
+
+  .dr-article-content thead th,
+  .dr-article-content tbody td {
+    min-width: 115px;
+    padding: 0.65em 0.75em;
+    vertical-align: top;
+  }
+}
+
+/* Responsive 16:9 YouTube embed */
+.dr-video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1.5em 0;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--dr-border);
+  background-color: #000;
+}
+
+.dr-video-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
