@@ -1,3 +1,4 @@
+import { cookies } from "next/headers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import tree from "@/generated/folder-tree.json";
@@ -87,7 +88,22 @@ export default async function MateriLessonPage({
 
   if (!matched) notFound();
 
-  const rawMd = await readMarkdownContent(matched.path);
+  const defaultQuizEntry = findPrePostest(branchNode.slug, matched.slug, matched.name);
+  const cookieStore = await cookies();
+  const hasAuthCookie = cookieStore
+    .getAll()
+    .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
+
+  const [rawMd, defaultRawQuizMd, authUser] = await Promise.all([
+    readMarkdownContent(matched.path),
+    defaultQuizEntry ? readPrePostestMarkdown(defaultQuizEntry) : Promise.resolve(""),
+    hasAuthCookie
+      ? createClient()
+          .then((sb) => sb.auth.getUser().then((r) => ({ sb, user: r.data.user })))
+          .catch(() => null)
+      : Promise.resolve(null),
+  ]);
+
   const { meta: fm } = parseFrontmatter(rawMd);
   const lessonMeta = extractLessonMeta(fm, matched.name);
   const html = rawMd
@@ -98,12 +114,13 @@ export default async function MateriLessonPage({
       })
     : "<p>Konten Markdown belum terbaca dari penyimpanan.</p>";
 
-  const pairedQuizEntry = findPrePostest(
-    branchNode.slug,
-    matched.slug,
-    lessonMeta.quiz || matched.name
-  );
-  const rawQuizMd = pairedQuizEntry ? await readPrePostestMarkdown(pairedQuizEntry) : "";
+  const pairedQuizEntry = lessonMeta.quiz
+    ? findPrePostest(branchNode.slug, matched.slug, lessonMeta.quiz)
+    : defaultQuizEntry;
+  const rawQuizMd =
+    pairedQuizEntry && pairedQuizEntry.path !== defaultQuizEntry?.path
+      ? await readPrePostestMarkdown(pairedQuizEntry)
+      : defaultRawQuizMd;
   const serverQuiz = rawQuizMd ? parseServerQuizMarkdown(rawQuizMd) : [];
   const publicQuiz = toPublicQuizQuestions(serverQuiz);
 
@@ -127,12 +144,10 @@ export default async function MateriLessonPage({
   let isAdminBypass = false;
 
   try {
-    const supabase = await createClient();
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
+    const supabase = authUser?.sb;
+    const user = authUser?.user ?? null;
 
-    if (user) {
+    if (supabase && user) {
       const [{ data: profile }, { data: progress }] = await Promise.all([
         supabase.from("profiles").select("handle").eq("id", user.id).maybeSingle(),
         supabase

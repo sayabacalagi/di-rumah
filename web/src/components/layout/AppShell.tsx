@@ -60,8 +60,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const [unreadNotifCount, setUnreadNotifCount] = useState(0);
   const [unreadMessageCount, setUnreadMessageCount] = useState(0);
   const accountMenuRef = useRef<HTMLDivElement | null>(null);
+  const lastNavSyncRef = useRef<{ ts: number; path: string }>({ ts: 0, path: "" });
 
   useEffect(() => {
+    const now = Date.now();
+    const prevPath = lastNavSyncRef.current.path;
+    const forceRefresh =
+      prevPath === "" ||
+      prevPath === "/auth" ||
+      pathname === "/notifications" ||
+      pathname === "/messages" ||
+      now - lastNavSyncRef.current.ts > 60_000;
+    lastNavSyncRef.current = { ts: forceRefresh ? now : lastNavSyncRef.current.ts, path: pathname };
+    if (!forceRefresh) return;
     let active = true;
     fetch("/api/auth/me")
       .then((res) => (res.ok ? res.json() : null))

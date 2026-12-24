@@ -2,34 +2,38 @@ import { createAdminClient } from "@/lib/supabase/server";
 
 export type RankingPeriod = "all" | "monthly";
 export type RankingScope = "global" | "preklinik" | "koas" | "campus" | "materi";
+export type SubjectGroup = "skdi" | "pilar";
 
 export interface SubjectDefinition {
   code: string;
   label: string;
+  group: SubjectGroup;
 }
 
 export const RANKING_SUBJECTS: readonly SubjectDefinition[] = [
-  { code: "SURG", label: "Bedah" },
-  { code: "EMER", label: "Gawat Darurat" },
-  { code: "ENDO", label: "Endokrinologi" },
-  { code: "GAST", label: "Gastrointestinal" },
-  { code: "HEMO", label: "Hematoimunologi & Onkologi" },
-  { code: "TROP", label: "Infeksi Tropis" },
-  { code: "DERM", label: "Intergumen" },
-  { code: "CARD", label: "Kardiovaskular" },
-  { code: "OPHT", label: "Mata" },
-  { code: "ORTH", label: "Muskuloskeletal" },
-  { code: "NEFR", label: "Nefrologi & Urologi" },
-  { code: "NEUR", label: "Neurologi" },
-  { code: "PEDI", label: "Pediatri & Neonatal" },
-  { code: "PSYC", label: "Psikiatri" },
-  { code: "PULM", label: "Pulmonologi" },
-  { code: "OBGY", label: "Reproduksi" },
-  { code: "THTK", label: "THT-KL" },
-  { code: "BASE", label: "Kedokteran Dasar" },
-  { code: "DRUG", label: "Farmakologi" },
-  { code: "OSCE", label: "OSCE & Keterampilan Klinis" },
-  { code: "RSET", label: "Penelitian" },
+  { code: "SURG", label: "Bedah", group: "skdi" },
+  { code: "EMER", label: "Gawat Darurat", group: "skdi" },
+  { code: "ENDO", label: "Endokrinologi", group: "skdi" },
+  { code: "GAST", label: "Gastrointestinal", group: "skdi" },
+  { code: "HEMO", label: "Hematoimunologi & Onkologi", group: "skdi" },
+  { code: "IKMK", label: "Ilmu Dasar & Komunitas", group: "skdi" },
+  { code: "TROP", label: "Infeksi Tropis", group: "skdi" },
+  { code: "DERM", label: "Integumen", group: "skdi" },
+  { code: "CARD", label: "Kardiovaskular", group: "skdi" },
+  { code: "OPHT", label: "Mata", group: "skdi" },
+  { code: "ORTH", label: "Muskuloskeletal", group: "skdi" },
+  { code: "NEFR", label: "Nefrologi & Urologi", group: "skdi" },
+  { code: "NEUR", label: "Neurologi", group: "skdi" },
+  { code: "PEDI", label: "Pediatri & Neonatal", group: "skdi" },
+  { code: "PSYC", label: "Psikiatri", group: "skdi" },
+  { code: "PULM", label: "Pulmonologi", group: "skdi" },
+  { code: "OBGY", label: "Reproduksi", group: "skdi" },
+  { code: "THTK", label: "THT-KL", group: "skdi" },
+  { code: "BASE", label: "Konsep", group: "pilar" },
+  { code: "DRUG", label: "Farmakologi", group: "pilar" },
+  { code: "INTR", label: "Interpretasi Penunjang", group: "pilar" },
+  { code: "OSCE", label: "OSCE & Keterampilan Klinis", group: "pilar" },
+  { code: "RSET", label: "Penelitian & EBM", group: "pilar" },
 ] as const;
 
 const SUBJECT_LABEL_MAP = new Map<string, string>(
@@ -57,6 +61,7 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
   if (sys.startsWith("endokrin")) return "ENDO";
   if (sys.startsWith("gastro")) return "GAST";
   if (sys.startsWith("hemato")) return "HEMO";
+  if (sys.includes("komunitas") || sys.includes("ilmu-dasar")) return "IKMK";
   if (sys.includes("infeksi") || sys.includes("tropis")) return "TROP";
   if (sys.startsWith("intergumen") || sys.startsWith("integumen") || sys.startsWith("derm")) return "DERM";
   if (sys.startsWith("kardio") || sys.startsWith("cardio")) return "CARD";
@@ -71,8 +76,17 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
     return "OBGY";
   }
   if (sys.startsWith("tht")) return "THTK";
-  if (sys.includes("kedokteran-dasar") || sys === "dasar" || sys === "base") return "BASE";
+  if (
+    sys === "basic-science" ||
+    sys === "konsep" ||
+    sys.includes("kedokteran-dasar") ||
+    sys === "dasar" ||
+    sys === "base"
+  ) {
+    return "BASE";
+  }
   if (sys.startsWith("farmako") || sys === "drug") return "DRUG";
+  if (sys.includes("interpretasi") || sys.includes("penunjang")) return "INTR";
   if (sys.includes("osce") || sys.includes("keterampilan")) return "OSCE";
   if (sys.startsWith("penelitian") || sys.startsWith("riset") || sys.startsWith("ebm")) return "RSET";
 
@@ -88,6 +102,7 @@ export interface SubjectRankTag {
 export interface RankingSubjectOption {
   code: string;
   label: string;
+  group: SubjectGroup;
   participantCount: number;
 }
 
@@ -167,7 +182,37 @@ function compareEntries(a: Omit<RankingEntry, "rank">, b: Omit<RankingEntry, "ra
   return b.pointsBalance - a.pointsBalance;
 }
 
-export async function getRankingData({
+const RANKING_CACHE_TTL_MS = 45_000;
+const rankingResponseCache = new Map<string, { expiresAt: number; data: RankingResponse }>();
+
+export async function getRankingData(params: {
+  period?: RankingPeriod;
+  scope?: RankingScope;
+  campus?: string;
+  subject?: string;
+  currentUserId?: string | null;
+}): Promise<RankingResponse> {
+  const key = [
+    params.period ?? "all",
+    params.scope ?? "global",
+    (params.campus ?? "").trim(),
+    (params.subject ?? "").trim(),
+    params.currentUserId ?? "anon",
+  ].join("|");
+  const now = Date.now();
+  const hit = rankingResponseCache.get(key);
+  if (hit && hit.expiresAt > now) return hit.data;
+
+  const data = await computeRankingData(params);
+  if (rankingResponseCache.size >= 100) {
+    const oldest = rankingResponseCache.keys().next().value;
+    if (oldest) rankingResponseCache.delete(oldest);
+  }
+  rankingResponseCache.set(key, { expiresAt: now + RANKING_CACHE_TTL_MS, data });
+  return data;
+}
+
+async function computeRankingData({
   period = "all",
   scope = "global",
   campus = "",
@@ -199,6 +244,7 @@ export async function getRankingData({
   const emptySubjects: RankingSubjectOption[] = RANKING_SUBJECTS.map((s) => ({
     code: s.code,
     label: s.label,
+    group: s.group,
     participantCount: 0,
   }));
 
@@ -246,7 +292,6 @@ export async function getRankingData({
     if (aff) campusSet.add(aff);
   }
 
-  // Hitung Top 3 per materi untuk menghasilkan tag seperti OBGY #1, ORTH #2, PEDI #1
   const userSubjectTags = new Map<string, SubjectRankTag[]>();
   const subjectCounts = new Map<string, number>();
 
@@ -294,6 +339,7 @@ export async function getRankingData({
   const subjects: RankingSubjectOption[] = RANKING_SUBJECTS.map((s) => ({
     code: s.code,
     label: s.label,
+    group: s.group,
     participantCount: subjectCounts.get(s.code) ?? 0,
   }));
 
