@@ -60,6 +60,10 @@ export function PostCard({
             <img
               src={post.author_avatar_url}
               alt={post.author_display_name}
+              width={40}
+              height={40}
+              loading="lazy"
+              decoding="async"
               className="mt-0.5 h-10 w-10 shrink-0 rounded-full object-cover"
             />
           ) : (
