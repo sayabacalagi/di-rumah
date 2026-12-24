@@ -1,5 +1,6 @@
 "use client";
 import { DEFAULT_PASSING_SCORE } from "@/lib/feed-and-raport";
+import { ModalPortal } from "@/components/ui/ModalPortal";
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -193,6 +194,7 @@ export function LessonRunner({
 
   const [stage, setStage] = useState<"pretest" | "material" | "posttest">(initialStage);
   const [zoomImg, setZoomImg] = useState<{ src: string; alt: string } | null>(null);
+  const [readScale, setReadScale] = useState<0.92 | 1 | 1.12>(1);
   const readingMinutes = Math.max(
     1,
     Math.round(
@@ -213,6 +215,42 @@ export function LessonRunner({
   const [postResult, setPostResult] = useState<GradeResult | null>(initialPostResult);
 
   const quizStorageKey = `dr_lesson_quiz:${lesson.systemSlug}/${lesson.slug}`;
+  const autoFinishedKeyRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    if (!postResult) return;
+    const finishKey = `${lesson.systemSlug}/${lesson.slug}:${postResult.score}`;
+    const payload = JSON.stringify({
+      systemSlug: lesson.systemSlug,
+      lessonSlug: lesson.slug,
+      lessonTitle: lesson.title,
+      systemName: lesson.systemName,
+      materialCompleted: true,
+    });
+
+    const sendFinish = () => {
+      if (autoFinishedKeyRef.current === finishKey) return;
+      autoFinishedKeyRef.current = finishKey;
+      try {
+        void fetch("/api/quiz/finish", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: payload,
+          keepalive: true,
+        });
+      } catch {
+        // Abaikan kegagalan jaringan saat keluar
+      }
+    };
+
+    const onPageHide = () => sendFinish();
+    window.addEventListener("pagehide", onPageHide);
+
+    return () => {
+      window.removeEventListener("pagehide", onPageHide);
+      sendFinish();
+    };
+  }, [postResult, lesson.systemSlug, lesson.slug, lesson.title, lesson.systemName]);
 
   useEffect(() => {
     try {
@@ -295,7 +333,7 @@ export function LessonRunner({
       container.querySelectorAll<HTMLElement>("p, li, blockquote, tbody tr")
     ).filter((el) => {
       const txt = (el.textContent ?? "").trim();
-      return txt.length >= 30 && !el.closest(".seya-callout");
+      return txt.length >= 30 && !el.closest(".seya-callout, .dr-seya-callout, figcaption");
     });
 
     const usedEls = new Set<HTMLElement>();
@@ -1335,7 +1373,7 @@ export function LessonRunner({
               document.body
             )}
 
-          <article className="mx-auto max-w-3xl space-y-6">
+          <article className="mx-auto w-full max-w-[680px] space-y-6">
             <div
               className="flex flex-wrap items-center justify-between gap-3 border-b pb-3 text-xs"
               style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
@@ -1394,8 +1432,42 @@ export function LessonRunner({
               </nav>
             )}
 
+            <div className="flex items-center justify-end gap-1.5 pb-1">
+              <span className="mr-1 text-[11px] font-medium" style={{ color: "var(--dr-muted)" }}>
+                Ukuran teks
+              </span>
+              {(
+                [
+                  { label: "A-", val: 0.92 as const, title: "Teks lebih ringkas" },
+                  { label: "A", val: 1 as const, title: "Teks standar" },
+                  { label: "A+", val: 1.12 as const, title: "Teks lebih besar" },
+                ]
+              ).map((opt) => {
+                const active = readScale === opt.val;
+                return (
+                  <button
+                    key={opt.label}
+                    type="button"
+                    title={opt.title}
+                    aria-pressed={active}
+                    onClick={() => setReadScale(opt.val)}
+                    className="dr-tabular cursor-pointer rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition-colors"
+                    style={{
+                      borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
+                      backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
+                      color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                    }}
+                  >
+                    {opt.label}
+                  </button>
+                );
+              })}
+            </div>
+
             <div
+              lang="id"
               className="dr-article-content dr-landing-editorial pt-2 [&_img]:cursor-zoom-in"
+              style={{ ["--dr-read-scale" as string]: readScale }}
               onClick={(e) => {
                 const target = e.target as HTMLElement | null;
                 if (target && target.tagName === "IMG") {
@@ -2023,12 +2095,13 @@ export function LessonRunner({
               </div>
 
               {remedialPopupOpen && (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE && (
-                <div
-                  role="dialog"
-                  aria-modal="true"
-                  aria-label="Nilai Remedial — Retake Posttest"
-                  className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-xs"
-                >
+                <ModalPortal>
+                  <div
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Nilai Remedial — Retake Posttest"
+                    className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 p-4 backdrop-blur-[2px]"
+                  >
                   <div
                     className="w-full max-w-md space-y-4 rounded-2xl border p-6 shadow-xl"
                     style={{
@@ -2078,7 +2151,8 @@ export function LessonRunner({
                       </button>
                     </div>
                   </div>
-                </div>
+                  </div>
+                </ModalPortal>
               )}
 
               {/* Daftar kunci jawaban & pembahasan lengkap */}
@@ -2201,13 +2275,14 @@ export function LessonRunner({
       )}
 
       {zoomImg && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label={zoomImg.alt}
-          onClick={() => setZoomImg(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
-        >
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={zoomImg.alt}
+            onClick={() => setZoomImg(null)}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+          >
           <div
             onClick={(e) => e.stopPropagation()}
             className="relative max-h-[90vh] max-w-5xl overflow-auto rounded-2xl bg-[var(--dr-paper)] p-3 shadow-2xl"
@@ -2232,7 +2307,8 @@ export function LessonRunner({
               className="max-h-[80vh] w-auto rounded-xl object-contain"
             />
           </div>
-        </div>
+          </div>
+        </ModalPortal>
       )}
     </div>
   );
