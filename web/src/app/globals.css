@@ -50,7 +50,7 @@
 
 html {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: var(--dr-paper);
   color: var(--dr-ink);
   font-family: var(--font-sans), system-ui, sans-serif;
@@ -62,7 +62,7 @@ html {
 body {
   margin: 0;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   background-color: var(--dr-paper);
   color: var(--dr-ink);
   font-size: 16px;
@@ -1727,4 +1727,32 @@ html {
 button,
 a {
   touch-action: manipulation;
+}
+
+
+/* dr-mobile-360-guard */
+html {
+  overscroll-behavior-x: none;
+  -webkit-text-size-adjust: 100%;
+}
+
+.dr-article-content .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.25rem;
+}
+
+.dr-article-content pre {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 380px) {
+  .dr-hero-display {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+    line-height: 1.16;
+  }
 }

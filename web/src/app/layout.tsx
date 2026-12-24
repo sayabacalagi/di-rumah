@@ -37,6 +37,15 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://di-rumah.com"),
   title: "Ayo belajar bersama Seya",
+  applicationName: "di-rumah",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "di-rumah",
+  },
+  formatDetection: {
+    telephone: false,
+  },
   icons: {
     icon: [
       { url: "/favicon.ico?v=seya5", sizes: "any" },
