@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import {
   Bell,
   Bookmark,
@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
+import { TopProgressBar } from "./TopProgressBar";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
 import { OpenBetaTutorialModal } from "@/components/tutorial/OpenBetaTutorialModal";
 
@@ -146,6 +147,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
+      <Suspense fallback={null}>
+        <TopProgressBar />
+      </Suspense>
       <header
         className="sticky top-0 z-30 border-b backdrop-blur-md transition-colors"
         style={{
