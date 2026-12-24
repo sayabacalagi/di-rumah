@@ -1,3 +1,4 @@
+import { cookies } from "next/headers";
 import type { Metadata } from "next";
 import { ExploreClient } from "@/components/explore/ExploreClient";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
@@ -12,6 +13,10 @@ export const metadata: Metadata = {
 };
 
 export default async function ExplorePage() {
+  const cookieStore = await cookies();
+  const hasAuthCookie = cookieStore
+    .getAll()
+    .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   const supabase = await createClient();
   const [{ data: authData }, postsRes, commRes] = await Promise.all([
     supabase.auth.getUser(),

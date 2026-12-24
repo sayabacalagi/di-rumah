@@ -1,3 +1,4 @@
+import { cookies } from "next/headers";
 import { IndonesiaDominionMapClient } from "@/components/communities/IndonesiaDominionMapClient";
 import type { Metadata } from "next";
 import {
@@ -47,6 +48,10 @@ interface CommunityRow {
 }
 
 export default async function CommunitiesPage() {
+  const cookieStore = await cookies();
+  const hasAuthCookie = cookieStore
+    .getAll()
+    .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   const supabase = await createClient();
   const [authRes, commRes, membersRes] = await Promise.all([
     supabase.auth.getUser(),
@@ -202,7 +207,7 @@ export default async function CommunitiesPage() {
         isLoggedIn={Boolean(user)}
         createAction={<CreateCommunityForm isLoggedIn={Boolean(user)} />}
       />
-      <IndonesiaDominionMapClient />
+      <IndonesiaDominionMapClient userDominionSlug={userDominion?.slug ?? null} />
     </div>
   );
 }
