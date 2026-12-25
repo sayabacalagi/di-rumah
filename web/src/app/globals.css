@@ -1814,3 +1814,121 @@ html {
     letter-spacing: 0.02em;
   }
 }
+
+/* DR_MATERI_TYPOGRAPHY_POLISH */
+.dr-article-body p, .dr-prose p { text-align: justify; text-justify: inter-word; hyphens: none; }
+.dr-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.dr-table-wrap table, .dr-article-body table { width: 100%; table-layout: auto; border-collapse: collapse; }
+.dr-table-wrap th, .dr-table-wrap td, .dr-article-body th, .dr-article-body td { text-align: left; word-break: normal; overflow-wrap: normal; hyphens: none; white-space: normal; vertical-align: top; }
+
+/* DR_TABLE_WORD_WRAP_GUARD */
+.dr-article-body table {
+  width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+}
+.dr-article-body th,
+.dr-article-body td {
+  text-align: left;
+  vertical-align: top;
+  word-break: normal;
+  overflow-wrap: normal;
+  hyphens: none;
+  white-space: normal;
+}
+.dr-article-body th:first-child,
+.dr-article-body td:first-child {
+  word-break: keep-all;
+}
+
+/* DR_SOFT_TRANSITION_POLISH */
+@keyframes drFadeSlideUp {
+  from { opacity: 0; transform: translate3d(-50%, 10px, 0); }
+  to { opacity: 1; transform: translate3d(-50%, 0, 0); }
+}
+.dr-tutorial-dialog {
+  animation: drFadeSlideUp 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+.dr-tutorial-spotlight {
+  transition: top 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              left 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              width 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              height 260ms cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 200ms ease;
+  will-change: top, left, width, height;
+}
+
+/* DR_APPLE_MICRO_MOBILE_PERF */
+:root {
+  --dr-ease-apple: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --dr-ease-spring-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Tactile press & hover (ringan, GPU-only) */
+.dr-pressable {
+  transition: transform 180ms var(--dr-ease-apple), opacity 180ms var(--dr-ease-apple);
+  -webkit-tap-highlight-color: transparent;
+}
+.dr-pressable:active {
+  transform: scale(0.975);
+}
+
+/* Soft card / panel entrance */
+@keyframes drAppleEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+.dr-apple-enter {
+  animation: drAppleEnter 280ms var(--dr-ease-spring-soft) both;
+}
+
+/* Tutorial dialog & spotlight */
+@keyframes drFadeSlideUp {
+  from { opacity: 0; transform: translate3d(-50%, 10px, 0); }
+  to { opacity: 1; transform: translate3d(-50%, 0, 0); }
+}
+.dr-tutorial-dialog {
+  animation: drFadeSlideUp 240ms var(--dr-ease-spring-soft) both;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.dr-tutorial-spotlight {
+  transition:
+    top 240ms var(--dr-ease-spring-soft),
+    left 240ms var(--dr-ease-spring-soft),
+    width 240ms var(--dr-ease-spring-soft),
+    height 240ms var(--dr-ease-spring-soft),
+    opacity 180ms ease;
+}
+
+/* Ringankan render blok panjang di mobile */
+.dr-article-body section,
+.dr-article-body table,
+.dr-feed-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
+}
+
+/* Matikan blur/animasi berat di layar kecil atau reduced motion */
+@media (max-width: 640px) {
+  .dr-tutorial-dialog {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dr-pressable,
+  .dr-apple-enter,
+  .dr-tutorial-dialog,
+  .dr-tutorial-spotlight {
+    animation: none !important;
+    transition: none !important;
+  }
+}

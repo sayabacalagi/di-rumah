@@ -245,16 +245,6 @@ export default async function MateriLessonPage({
 
   return (
     <div className="space-y-5">
-      <nav className="text-xs" style={mutedStyle}>
-        <Link className="font-semibold hover:underline" href="/materi" style={forestStyle}>
-          Materi
-        </Link>{" "}
-        /{" "}
-        <Link className="font-semibold hover:underline" href={branchHref} style={forestStyle}>
-          {branchNode.name}
-        </Link>{" "}
-        / <span>{lesson.title}</span>
-      </nav>
 
       <LessonRunner initialCompleted={initialCompleted} initialPostAnswers={initialPostAnswers} initialPostResult={initialPostResult} initialPreResult={initialPreResult} initialReflection={initialReflection} isAdminBypass={isAdminBypass} lesson={lesson} quiz={publicQuiz}/>
     </div>

@@ -1,3 +1,4 @@
+import { sanitizeLessonHtml } from "./LessonRunner";
 "use client";
 
 import Link from "next/link";
@@ -122,7 +123,7 @@ export function SystemDetailTabs({
       ) : (
         <article
           className="dr-article-content dr-landing-editorial pb-6"
-          dangerouslySetInnerHTML={{ __html: landingHtml ?? "" }}
+          dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(sanitizeLessonHtml(landingHtml ?? "")) }}
         />
       )}
     </div>

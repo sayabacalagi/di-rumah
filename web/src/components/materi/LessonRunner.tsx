@@ -52,6 +52,19 @@ export interface GradeResult {
   alreadyLocked?: boolean;
 }
 
+export function sanitizeLessonHtml(html: string): string {
+  return html
+    .replace(/&lt;br\s*\/?&gt;/gi, "<br />")
+    .replace(/([A-Za-z0-9])<br\s*\/?>/gi, "$1<br />")
+    .replace(/\\{1,2}uparrow(?![a-zA-Z])/g, "↑")
+    .replace(/\\{1,2}downarrow(?![a-zA-Z])/g, "↓")
+    .replace(/\\{1,2}rightarrow(?![a-zA-Z])/g, "→")
+    .replace(/\\{1,2}leftarrow(?![a-zA-Z])/g, "←")
+    .replace(/\\{1,2}leftrightarrow(?![a-zA-Z])/g, "↔")
+    .replace(/\\&/g, "&")
+    .replace(/\\text\{([^{}]+)\}/g, "$1");
+}
+
 function formatMMSS(sec: number): string {
   const s = Math.max(0, Math.floor(sec));
   const mm = String(Math.floor(s / 60)).padStart(2, "0");
@@ -100,6 +113,8 @@ function DifficultyPill({ level }: { level: "Mudah" | "Sedang" | "Sulit" | null 
           color: "var(--dr-ink)",
           dot: "#292E2B",
         };
+
+
 
   return (
     <span
@@ -673,6 +688,75 @@ export function LessonRunner({
 
   const isLocked = Boolean(sharedDone || initialCompleted || postResult?.alreadyLocked);
 
+
+  // DR_AUTO_TABLE_COL_WIDTH
+  useEffect(() => {
+    const container = articleBodyRef.current;
+    if (!container) return;
+
+    const tables = container.querySelectorAll("table");
+    tables.forEach((table: Element) => {
+      const htmlTable = table as HTMLTableElement;
+      const rows = Array.from(htmlTable.rows);
+      if (rows.length === 0) return;
+
+      const colCount = Math.max(...rows.map((r) => r.cells.length));
+      const maxWordCh = Array.from({ length: colCount }, () => 0);
+
+      rows.forEach((row) => {
+        Array.from(row.cells).forEach((cell, idx) => {
+          const text = (cell.textContent || "").trim();
+          const words = text.split(/\s+/);
+          for (const w of words) {
+            const cleanLen = w.replace(/[^\p{L}\p{N}-]/gu, "").length;
+            if (cleanLen > maxWordCh[idx]) {
+              maxWordCh[idx] = cleanLen;
+            }
+          }
+        });
+      });
+
+      const parent = htmlTable.parentElement;
+      if (parent && !parent.classList.contains("dr-table-scroll")) {
+        parent.style.overflowX = "auto";
+        (parent.style as CSSStyleDeclaration & { webkitOverflowScrolling?: string }).webkitOverflowScrolling =
+          "touch";
+      }
+
+      htmlTable.style.tableLayout = "auto";
+      htmlTable.style.width = "100%";
+      htmlTable.style.borderCollapse = "collapse";
+
+      htmlTable.querySelector("colgroup[data-auto-col]")?.remove();
+      const colgroup = document.createElement("colgroup");
+      colgroup.setAttribute("data-auto-col", "true");
+
+      maxWordCh.forEach((wordLen, idx) => {
+        const col = document.createElement("col");
+        const baseCh =
+          idx === 0
+            ? Math.min(Math.max(wordLen + 4, 11), 24)
+            : Math.min(Math.max(wordLen + 3, 14), 34);
+        col.style.minWidth = `${baseCh}ch`;
+        colgroup.appendChild(col);
+      });
+
+      htmlTable.prepend(colgroup);
+
+      rows.forEach((row) => {
+        Array.from(row.cells).forEach((cell, idx) => {
+          const el = cell as HTMLElement;
+          el.style.wordBreak = "normal";
+          el.style.overflowWrap = "normal";
+          el.style.hyphens = "none";
+          el.style.whiteSpace = "normal";
+          if (idx === 0) {
+            el.style.wordBreak = "keep-all";
+          }
+        });
+      });
+    });
+  }, [articleHtml]);
   return (
     <div className="dr-reveal space-y-12">
       {isAdminBypass && (
@@ -1041,7 +1125,7 @@ export function LessonRunner({
                             </span>
                             <DifficultyPill level={level} />
                           </span>
-                          <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                          <span dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(cleanHtml) }} />
                         </span>
                       </legend>
 
@@ -1071,9 +1155,7 @@ export function LessonRunner({
                                 className="mt-1"
                               />
                               <span
-                                dangerouslySetInnerHTML={{
-                                  __html: `<strong>${letter}.</strong> ${optHtml}`,
-                                }}
+                                dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(`<strong>${letter}.</strong> ${optHtml}`,) }}
                               />
                             </label>
                           );
@@ -1400,7 +1482,7 @@ export function LessonRunner({
                 }
               }}
               ref={articleBodyRef}
-              dangerouslySetInnerHTML={{ __html: articleHtml }}
+              dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(articleHtml) }}
             />
 
             <div
@@ -1764,7 +1846,7 @@ export function LessonRunner({
                             </span>
                             <DifficultyPill level={level} />
                           </span>
-                          <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                          <span dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(cleanHtml) }} />
                         </span>
                       </legend>
 
@@ -1794,9 +1876,7 @@ export function LessonRunner({
                                 className="mt-1"
                               />
                               <span
-                                dangerouslySetInnerHTML={{
-                                  __html: `<strong>${letter}.</strong> ${optHtml}`,
-                                }}
+                                dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(`<strong>${letter}.</strong> ${optHtml}`,) }}
                               />
                             </label>
                           );
@@ -2208,7 +2288,7 @@ export function LessonRunner({
                                 </span>
                                 <DifficultyPill level={level} />
                               </span>
-                              <span dangerouslySetInnerHTML={{ __html: cleanHtml }} />
+                              <span dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(cleanHtml) }} />
                             </span>
                           );
                         })()}
@@ -2252,9 +2332,7 @@ export function LessonRunner({
                                   className="mt-1"
                                 />
                                 <span
-                                  dangerouslySetInnerHTML={{
-                                    __html: `<strong>${letter}.</strong> ${optHtml}`,
-                                  }}
+                                  dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(`<strong>${letter}.</strong> ${optHtml}`,) }}
                                 />
                               </span>
                               {isRight && (
@@ -2287,9 +2365,7 @@ export function LessonRunner({
                             Pembahasan
                           </p>
                           <div
-                            dangerouslySetInnerHTML={{
-                              __html: postResult.explanations[q.num],
-                            }}
+                            dangerouslySetInnerHTML={{ __html: sanitizeLessonHtml(postResult.explanations[q.num],) }}
                           />
                         </div>
                       )}

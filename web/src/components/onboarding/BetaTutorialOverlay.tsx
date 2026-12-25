@@ -1,0 +1,264 @@
+"use client";
+
+import React, { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import {
+  BETA_TUTORIAL_CONFIG,
+  BETA_TUTORIAL_STEPS,
+  type BetaTutorialStep,
+} from "./betaTutorialSteps";
+
+interface BetaTutorialOverlayProps {
+  isAuthenticated: boolean;
+  completedLessonsCount: number;
+  hasCompletedPosttest: boolean;
+  forceActive?: boolean;
+}
+
+const emptySubscribe = () => () => {};
+
+function escapeRegExp(v: string): string {
+  return v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function readStoredTutorialState(): { stepIdx: number; completed: boolean } {
+  if (typeof window === "undefined") {
+    return { stepIdx: 0, completed: false };
+  }
+  try {
+    const raw = window.localStorage.getItem(BETA_TUTORIAL_CONFIG.storageKey);
+    if (!raw) return { stepIdx: 0, completed: false };
+    const parsed = JSON.parse(raw) as { stepIdx?: number; completed?: boolean };
+    const stepIdx =
+      typeof parsed.stepIdx === "number"
+        ? Math.min(Math.max(parsed.stepIdx, 0), BETA_TUTORIAL_STEPS.length - 1)
+        : 0;
+    return { stepIdx, completed: Boolean(parsed.completed) };
+  } catch {
+    return { stepIdx: 0, completed: false };
+  }
+}
+
+function renderHighlightedBody(body: string, terms: string[]) {
+  const cleanTerms = terms.filter(Boolean);
+  if (cleanTerms.length === 0) return body;
+
+  const pattern = new RegExp(`(${cleanTerms.map(escapeRegExp).join("|")})`, "gi");
+  const parts = body.split(pattern);
+
+  return parts.map((part, idx) => {
+    const isSeya = part.toLowerCase() === "seya";
+    const isTerm = cleanTerms.some((t) => t.toLowerCase() === part.toLowerCase());
+    if (!isTerm) return <React.Fragment key={idx}>{part}</React.Fragment>;
+
+    return (
+      <mark
+        key={idx}
+        className="rounded px-1.5 py-0.5 font-semibold"
+        style={{
+          backgroundColor: isSeya ? "rgba(37, 76, 67, 0.18)" : "rgba(180, 120, 20, 0.18)",
+          color: isSeya ? "var(--dr-forest)" : "var(--dr-ink)",
+          outline: isSeya ? "1px solid rgba(37, 76, 67, 0.35)" : undefined,
+        }}
+      >
+        {part}
+      </mark>
+    );
+  });
+}
+
+export function BetaTutorialOverlay({
+  isAuthenticated,
+  completedLessonsCount,
+  hasCompletedPosttest,
+  forceActive = false,
+}: BetaTutorialOverlayProps) {
+  const router = useRouter();
+  const pathname = usePathname();
+
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
+
+  const initialState = useMemo(() => readStoredTutorialState(), []);
+  const [stepIdx, setStepIdx] = useState<number>(initialState.stepIdx);
+  const [completed, setCompleted] = useState<boolean>(initialState.completed);
+  const [rect, setRect] = useState<DOMRect | null>(null);
+
+  const lastIdx = BETA_TUTORIAL_STEPS.length - 1;
+  const isCompleted = completed || (completedLessonsCount >= 1 && stepIdx === lastIdx);
+
+  useEffect(() => {
+    if (!mounted) return;
+    try {
+      window.localStorage.setItem(
+        BETA_TUTORIAL_CONFIG.storageKey,
+        JSON.stringify({ stepIdx, completed: isCompleted })
+      );
+    } catch {
+      // ignore storage errors
+    }
+  }, [mounted, stepIdx, isCompleted]);
+
+  const eligibleForTutorial = !hasCompletedPosttest;
+  const active = mounted && (forceActive || (eligibleForTutorial && !isCompleted && completedLessonsCount < 1));
+  const step: BetaTutorialStep = BETA_TUTORIAL_STEPS[stepIdx] ?? BETA_TUTORIAL_STEPS[0];
+
+  useEffect(() => {
+    if (!active) return;
+
+    let rafId = 0;
+    let scrolledOnce = false;
+    const updateRect = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
+        const el = document.querySelector(step.targetSelector) as HTMLElement | null;
+        if (!el) {
+          setRect(null);
+          return;
+        }
+        if (!scrolledOnce) {
+          scrolledOnce = true;
+          el.scrollIntoView({ behavior: "auto", block: "center" });
+        }
+        setRect(el.getBoundingClientRect());
+      });
+    };
+
+    const timer = window.setTimeout(updateRect, 180);
+    const observer = new MutationObserver(updateRect);
+    observer.observe(document.body, { childList: true, subtree: true });
+    const stopObs = window.setTimeout(() => observer.disconnect(), 2500);
+
+    window.addEventListener("resize", updateRect);
+    window.addEventListener("scroll", updateRect, { capture: true, passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      window.clearTimeout(stopObs);
+      observer.disconnect();
+      window.removeEventListener("resize", updateRect);
+      if (rafId) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", updateRect, { capture: true } as AddEventListenerOptions);
+    };
+  }, [active, step, pathname]);
+
+  const persistStep = (nextIdx: number) => {
+    const clamped = Math.min(Math.max(nextIdx, 0), lastIdx);
+    setStepIdx(clamped);
+    const done = clamped === lastIdx && completedLessonsCount >= 1;
+    if (done) setCompleted(true);
+    try {
+      window.localStorage.setItem(
+        BETA_TUTORIAL_CONFIG.storageKey,
+        JSON.stringify({ stepIdx: clamped, completed: done || isCompleted })
+      );
+    } catch {
+      // ignore
+    }
+  };
+
+  const handlePrimaryAction = () => {
+    if (step.id === "pick_lesson" && !isAuthenticated) {
+      router.push(step.authRoute || BETA_TUTORIAL_CONFIG.authPath);
+      return;
+    }
+
+    if (step.routeHint && pathname !== step.routeHint) {
+      router.push(step.routeHint);
+    }
+
+    if (!step.requireUserAction) {
+      persistStep(stepIdx + 1);
+    }
+  };
+
+  const spotlightStyle = useMemo<React.CSSProperties | undefined>(() => {
+    if (!rect) return undefined;
+    const pad = 8;
+    return {
+      position: "fixed",
+      top: Math.max(8, rect.top - pad),
+      left: Math.max(8, rect.left - pad),
+      width: rect.width + pad * 2,
+      height: rect.height + pad * 2,
+      borderRadius: 14,
+      boxShadow: "0 0 0 9999px rgba(15, 23, 20, 0.72)",
+      border: "2px solid var(--dr-forest)",
+      pointerEvents: "none",
+      zIndex: 9990,
+    };
+  }, [rect]);
+
+  if (!active) return null;
+
+  const needsAuthOnStep1 = step.id === "pick_lesson" && !isAuthenticated;
+
+  return (
+    <>
+      <div
+        className="fixed inset-0 z-[9989]"
+        style={{ backgroundColor: rect ? "transparent" : "rgba(15, 23, 20, 0.72)" }}
+        aria-hidden="true"
+      />
+      {spotlightStyle && (
+        <div className="dr-tutorial-spotlight" style={spotlightStyle} aria-hidden="true" />
+      )}
+
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Tutorial Beta Test Wajib"
+        className="dr-tutorial-dialog fixed bottom-4 left-1/2 z-[9995] w-[min(94vw,520px)] -translate-x-1/2 rounded-2xl border p-5 shadow-2xl"
+        style={{
+          backgroundColor: "var(--dr-surface)",
+          borderColor: "var(--dr-forest)",
+          color: "var(--dr-ink)",
+        }}
+      >
+        <div
+          className="mb-2 flex items-center justify-between text-xs font-semibold uppercase tracking-wider"
+          style={{ color: "var(--dr-forest)" }}
+        >
+          <span>
+            Langkah {stepIdx + 1} dari {BETA_TUTORIAL_STEPS.length}
+          </span>
+          <span>Wajib (Tanpa Lewati)</span>
+        </div>
+
+        <h3 className="text-base font-bold">{step.title}</h3>
+        <p className="mt-1.5 text-sm leading-relaxed">
+          {renderHighlightedBody(step.body, step.highlightTerms)}
+        </p>
+
+        {needsAuthOnStep1 && (
+          <p
+            className="mt-2 rounded-lg border px-3 py-2 text-xs"
+            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface-soft)" }}
+          >
+            Materi harus login dulu. Kamu akan diarahkan ke <strong>/auth</strong>.
+          </p>
+        )}
+
+        <div className="mt-4 flex items-center justify-end gap-2">
+          <button
+            type="button"
+            onClick={handlePrimaryAction}
+            className="dr-pressable rounded-xl px-4 py-2 text-sm font-semibold text-white"
+            style={{ backgroundColor: "var(--dr-forest)" }}
+          >
+            {needsAuthOnStep1
+              ? "Login ke /auth dulu"
+              : step.routeHint && pathname !== step.routeHint
+                ? `Buka ${step.routeHint}`
+                : step.requireUserAction
+                  ? "Menunggu aksimu di halaman"
+                  : "Lanjut"}
+          </button>
+        </div>
+      </div>
+    </>
+  );
+}
