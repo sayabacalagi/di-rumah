@@ -1160,6 +1160,36 @@ export function LessonRunner({
                             </label>
                           );
                         })}
+                        {(() => {
+                          const checked = preAnswers[String(q.num)] === "UNSURE";
+                          return (
+                            <label
+                              data-tutorial="pretest-unsure-option"
+                              className="flex min-h-[52px] cursor-pointer select-none items-start gap-3.5 rounded-xl border border-dashed px-4 py-3.5 text-sm transition-all duration-150 hover:border-[var(--dr-forest)] active:scale-[0.99] sm:text-[15px]"
+                              style={{
+                                borderColor: checked ? "var(--dr-forest)" : "var(--dr-border)",
+                                backgroundColor: checked
+                                  ? "var(--dr-surface-soft)"
+                                  : "var(--dr-surface)",
+                              }}
+                            >
+                              <input
+                                type="radio"
+                                name={`pre_${q.num}`}
+                                value="UNSURE"
+                                checked={checked}
+                                onChange={() => {
+                                  setErrorMsg("");
+                                  setPreAnswers((prev) => ({ ...prev, [String(q.num)]: "UNSURE" }));
+                                }}
+                                className="mt-1"
+                              />
+                              <span className="italic opacity-90">
+                                Hehe, saya belum tahu
+                              </span>
+                            </label>
+                          );
+                        })()}
                       </div>
                     </fieldset>
                   );
