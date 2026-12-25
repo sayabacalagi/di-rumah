@@ -126,14 +126,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         setAccountOpen(false);
       }
     }
-    document.addEventListener("mousedown", handleOutsideClick);
-    return () => document.removeEventListener("mousedown", handleOutsideClick);
     const onPosttest = () => {
       setHasCompletedPosttest(true);
       try { window.localStorage.setItem("dirumah_posttest_completed_v1", "1"); } catch {}
     };
+    document.addEventListener("mousedown", handleOutsideClick);
     window.addEventListener("dirumah:posttest-submitted", onPosttest);
-    return () => window.removeEventListener("dirumah:posttest-submitted", onPosttest);
+    return () => {
+      document.removeEventListener("mousedown", handleOutsideClick);
+      window.removeEventListener("dirumah:posttest-submitted", onPosttest);
+    };
   }, []);
 
   function isActive(href: string) {
