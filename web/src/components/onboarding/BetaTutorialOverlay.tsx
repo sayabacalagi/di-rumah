@@ -146,7 +146,9 @@ export function BetaTutorialOverlay({
             ? ((authForm?.closest("section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']") as HTMLElement | null) ?? authForm)
             : ((document.querySelector(step.targetSelector) as HTMLElement | null) ??
               (step.id === "pick_lesson" && pathname.startsWith("/materi")
-                ? (document.querySelector('main a[href^="/materi/"]') as HTMLElement | null)
+                ? (Array.from(document.querySelectorAll('main a[href^="/materi/"]')).find(
+                    (a) => !a.textContent?.toLowerCase().includes("kembali")
+                  ) as HTMLElement | null) ?? null
                 : null));
         if (!el) {
           setRect(null);
@@ -210,14 +212,14 @@ export function BetaTutorialOverlay({
 
   const spotlightStyle = useMemo<React.CSSProperties | undefined>(() => {
     if (!rect) return undefined;
-    const pad = 8;
+    const pad = 4;
     return {
       position: "fixed",
       top: Math.max(8, rect.top - pad),
       left: Math.max(8, rect.left - pad),
       width: rect.width + pad * 2,
       height: rect.height + pad * 2,
-      borderRadius: 14,
+      borderRadius: 12,
       boxShadow: "0 0 0 9999px rgba(15, 23, 20, 0.72)",
       border: "2px solid var(--dr-forest)",
       pointerEvents: "none",
@@ -267,12 +269,44 @@ export function BetaTutorialOverlay({
     }
 
     if (rect) {
+      if (vw >= 1024) {
+        const cardW = Math.min(360, Math.max(300, vw - 48));
+        const gap = 18;
+        const spaceRight = vw - rect.right;
+        const spaceLeft = rect.left;
+        const clampedTop = Math.max(130, Math.min(rect.top + rect.height / 2, vh - 150));
+
+        if (spaceRight >= cardW + gap + 16) {
+          return {
+            position: "fixed",
+            zIndex: 9995,
+            left: `${Math.round(rect.right + gap)}px`,
+            top: `${Math.round(clampedTop)}px`,
+            width: `${cardW}px`,
+            transform: "translate3d(0, -50%, 0)",
+            transition: baseTransition,
+          };
+        }
+
+        if (spaceLeft >= cardW + gap + 16) {
+          return {
+            position: "fixed",
+            zIndex: 9995,
+            left: `${Math.round(rect.left - cardW - gap)}px`,
+            top: `${Math.round(clampedTop)}px`,
+            width: `${cardW}px`,
+            transform: "translate3d(0, -50%, 0)",
+            transition: baseTransition,
+          };
+        }
+      }
+
       return {
         position: "fixed",
         zIndex: 9995,
         left: "50%",
         top: "calc(100dvh - 16px)",
-        width: "min(92vw, 500px)",
+        width: "min(92vw, 480px)",
         transform: "translate3d(-50%, -100%, 0)",
         transition: baseTransition,
       };
