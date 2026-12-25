@@ -260,30 +260,38 @@ function detectLessonPhase(pathname: string): LessonPhase {
   return "none";
 }
 
-function measureSpotlight(el: HTMLElement, vw: number, vh: number): SpotlightRect | null {
+function measureSpotlight(
+  el: HTMLElement,
+  vw: number,
+  vh: number,
+  options?: { spacious?: boolean }
+): SpotlightRect | null {
   const raw = el.getBoundingClientRect();
   if (raw.width < 8 || raw.height < 8) return null;
 
   const isPillOrCompact = raw.height <= 56;
-  const pad = isPillOrCompact ? 2 : 4;
+  const padX = isPillOrCompact ? 3 : options?.spacious ? 14 : 8;
+  const padY = isPillOrCompact ? 3 : options?.spacious ? 12 : 8;
   const headerOffset = vw < 768 ? 64 : 74;
   const isTallSection = raw.height > vh - headerOffset - 48;
 
-  const top = isTallSection ? Math.max(headerOffset, raw.top - pad) : raw.top - pad;
-  const bottom = isTallSection ? Math.min(vh - 8, raw.bottom + pad) : raw.bottom + pad;
-  const left = Math.max(4, raw.left - pad);
-  const right = Math.min(vw - 4, raw.right + pad);
+  const top = isTallSection ? Math.max(headerOffset, raw.top - padY) : Math.max(8, raw.top - padY);
+  const bottom = isTallSection ? Math.min(vh - 8, raw.bottom + padY) : Math.min(vh - 8, raw.bottom + padY);
+  const left = Math.max(8, raw.left - padX);
+  const right = Math.min(vw - 8, raw.right + padX);
 
   const width = Math.max(0, right - left);
   const height = Math.max(0, bottom - top);
   if (width < 10 || height < 10) return null;
 
-  const computedRadius = Number.parseFloat(window.getComputedStyle(el).borderRadius) || 12;
+  const computedRadius = Number.parseFloat(window.getComputedStyle(el).borderRadius) || 14;
   const maxNaturalRadius = Math.round(Math.min(width, height) / 2);
   const radius =
     isPillOrCompact && computedRadius >= height / 2 - 4
       ? maxNaturalRadius
-      : Math.min(Math.max(computedRadius + pad, 10), maxNaturalRadius);
+      : options?.spacious
+        ? Math.min(20, maxNaturalRadius)
+        : Math.min(Math.max(computedRadius + 4, 12), maxNaturalRadius);
 
   return { top, left, width, height, right, bottom, radius };
 }
@@ -597,8 +605,19 @@ export function BetaTutorialOverlay({
         }
 
         if (!isVisibleElement(el)) {
-          setRect(null);
+          if (!settleTimer1) {
+            settleTimer1 = window.setTimeout(() => {
+              settleTimer1 = 0;
+              if (!observedTarget || !isVisibleElement(observedTarget)) {
+                setRect(null);
+              }
+            }, 140);
+          }
           return;
+        }
+        if (settleTimer1) {
+          window.clearTimeout(settleTimer1);
+          settleTimer1 = 0;
         }
 
         const raw = el.getBoundingClientRect();
@@ -611,12 +630,14 @@ export function BetaTutorialOverlay({
           settleTimer2 = window.setTimeout(updateRect, 450);
         }
 
-        setRect(measureSpotlight(el, vw, vh));
+        const isWideCatalog =
+          step.id === "pick_lesson" &&
+          (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname));
+        setRect(measureSpotlight(el, vw, vh, { spacious: isWideCatalog }));
       });
     };
 
     const clearId = window.requestAnimationFrame(() => {
-      setRect(null);
       updateRect();
     });
 
@@ -676,7 +697,7 @@ export function BetaTutorialOverlay({
       pointerEvents: "none",
       zIndex: 9990,
       transition:
-        "top 240ms cubic-bezier(0.22,1,0.36,1), left 240ms cubic-bezier(0.22,1,0.36,1), width 240ms cubic-bezier(0.22,1,0.36,1), height 240ms cubic-bezier(0.22,1,0.36,1), border-radius 200ms ease",
+        "top 380ms cubic-bezier(0.22,1,0.36,1), left 380ms cubic-bezier(0.22,1,0.36,1), width 380ms cubic-bezier(0.22,1,0.36,1), height 380ms cubic-bezier(0.22,1,0.36,1), border-radius 300ms ease",
     };
   }, [rect, clearReadingMode, isPageReviewMode]);
 
@@ -746,7 +767,7 @@ export function BetaTutorialOverlay({
       width: `${targetW}px`,
       transform: `translate3d(${clampedX}px, ${clampedY}px, 0)`,
       transition:
-        "transform 320ms cubic-bezier(0.22, 1, 0.36, 1), width 260ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "transform 400ms cubic-bezier(0.22, 1, 0.36, 1), width 320ms cubic-bezier(0.22, 1, 0.36, 1)",
       willChange: "transform",
     };
   }, [viewport, dialogSize.h, rect, clearReadingMode, isPageReviewMode]);

@@ -791,16 +791,7 @@ export function LessonRunner({
             <strong>Posttest</strong> sebelum keluar agar nilai akhir dan poin belajar tercatat di{" "}
             <strong>Raport &amp; Ranking</strong>.
           </p>
-          <button
-            type="button"
-            onClick={() => {
-              setStage("posttest");
-              setErrorMsg("");
-            }}
-            className="dr-btn-primary shrink-0 rounded-full px-4 py-2 text-xs font-semibold"
-          >
-            Lanjut ke Posttest →
-          </button>
+          
         </div>
       )}
 
