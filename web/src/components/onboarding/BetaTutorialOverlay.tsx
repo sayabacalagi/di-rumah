@@ -144,7 +144,10 @@ export function BetaTutorialOverlay({
           ? dominionEl
           : isAuthTarget
             ? ((authForm?.closest("section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']") as HTMLElement | null) ?? authForm)
-            : (document.querySelector(step.targetSelector) as HTMLElement | null);
+            : ((document.querySelector(step.targetSelector) as HTMLElement | null) ??
+              (step.id === "pick_lesson" && pathname.startsWith("/materi")
+                ? (document.querySelector('main a[href^="/materi/"]') as HTMLElement | null)
+                : null));
         if (!el) {
           setRect(null);
           return;
@@ -289,7 +292,7 @@ export function BetaTutorialOverlay({
   return (
     <>
       <div
-        className={`fixed inset-0 z-[9989] transition-colors duration-300 ${rect || isAuthSideDock ? "pointer-events-none" : ""}`}
+        className={`fixed inset-0 z-[9989] transition-colors duration-300 ${rect || isAuthSideDock || (step.requireUserAction && (!step.routeHint || pathname.startsWith(step.routeHint))) ? "pointer-events-none" : ""}`}
         style={{ backgroundColor: rect ? "transparent" : isAuthSideDock ? "rgba(15, 23, 20, 0.35)" : "rgba(15, 23, 20, 0.72)" }}
         aria-hidden="true"
       />
