@@ -14,9 +14,7 @@ export function PostComposer({
   onCreated: (post: FeedPost) => void;
 }) {
   const [content, setContent] = useState("");
-  const [identityMode, setIdentityMode] = useState<IdentityMode>(
-    user?.default_identity_mode ?? "pseudonymous"
-  );
+  const identityMode: IdentityMode = "pseudonymous";
   const [postType, setPostType] = useState<PostType>("discussion");
   const [referenceSource, setReferenceSource] = useState("");
   const [showRef, setShowRef] = useState(false);
@@ -44,7 +42,7 @@ export function PostComposer({
   }
 
   const initial =
-    identityMode === "anonymous"
+    false
       ? "?"
       : (user.display_name || user.handle || "S").slice(0, 1).toUpperCase();
 
@@ -95,7 +93,7 @@ export function PostComposer({
       className="grid grid-cols-[40px_1fr] gap-3 border-b py-4"
       style={{ borderColor: "var(--dr-divider)" }}
     >
-      {identityMode !== "anonymous" && user.avatar_url ? (
+      {user.avatar_url ? (
         <img
           src={user.avatar_url}
           alt={user.display_name}
@@ -106,9 +104,9 @@ export function PostComposer({
           className="font-editorial mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base"
           style={{
             backgroundColor:
-              identityMode === "anonymous" ? "var(--dr-surface-soft)" : "var(--dr-forest)",
+              false ? "var(--dr-surface-soft)" : "var(--dr-forest)",
             color:
-              identityMode === "anonymous" ? "var(--dr-muted)" : "var(--dr-on-primary)",
+              false ? "var(--dr-muted)" : "var(--dr-on-primary)",
           }}
         >
           {initial}
@@ -125,7 +123,7 @@ export function PostComposer({
           value={content}
           onChange={(e) => setContent(e.target.value)}
           placeholder={
-            identityMode === "anonymous"
+            false
               ? "Tanya secara anonim… (tanpa data identitas pasien)"
               : "Bagikan catatan, pertanyaan, atau kasus hari ini…"
           }
@@ -164,20 +162,6 @@ export function PostComposer({
               <option value="note">Catatan</option>
               <option value="experience">Cerita</option>
               <option value="checkin">Check-in</option>
-            </select>
-
-            <span aria-hidden="true">·</span>
-
-            <select
-              aria-label="Mode identitas"
-              value={identityMode}
-              onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
-              className="bg-transparent font-medium outline-none"
-              style={{ color: "var(--dr-muted)" }}
-            >
-              <option value="pseudonymous">@{user.handle.replace(/^@+/, "")}</option>
-              <option value="professional">{user.display_name}</option>
-              <option value="anonymous">Anonim</option>
             </select>
 
             <button

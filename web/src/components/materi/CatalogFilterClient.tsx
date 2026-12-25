@@ -57,11 +57,11 @@ interface Props {
   systems: CatalogSystemCard[];
 }
 
-const TABS: { key: PillarKey; label: string }[] = [
-  { key: "materi", label: "Materi" },
-  { key: "osce", label: "OSCE" },
-  { key: "penelitian", label: "Penelitian" },
-  { key: "farmakologi", label: "Farmakologi" },
+const TABS: { key: PillarKey; label: string; icon: LucideIcon }[] = [
+  { key: "materi", label: "Materi", icon: BookOpen },
+  { key: "osce", label: "OSCE", icon: Stethoscope },
+  { key: "penelitian", label: "Penelitian", icon: Microscope },
+  { key: "farmakologi", label: "Farmakologi", icon: Pill },
 ];
 
 const SYSTEM_ICONS: Record<string, LucideIcon> = {
@@ -289,14 +289,17 @@ export function CatalogFilterClient({ systems }: Props) {
           {TABS.map((tab) => {
             const isActive = activeTab === tab.key;
             const totalSub = counts[tab.key].lessons;
+            const TabIcon = tab.icon;
             return (
               <button
                 key={tab.key}
                 type="button"
                 role="tab"
                 aria-selected={isActive}
+                aria-label={`${tab.label} (${totalSub} materi)`}
+                title={`${tab.label} (${totalSub})`}
                 onClick={() => setActiveTab(tab.key)}
-                className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition ${
+                className={`inline-flex h-10 w-10 items-center justify-center gap-2 rounded-full border p-0 text-sm font-medium transition sm:h-auto sm:w-auto sm:px-4 sm:py-2 ${
                   isActive
                     ? "border-transparent text-white shadow-sm"
                     : "border-black/15 bg-transparent hover:border-black/30"
@@ -307,9 +310,10 @@ export function CatalogFilterClient({ systems }: Props) {
                     : { color: "var(--dr-ink, inherit)" }
                 }
               >
-                <span>{tab.label}</span>
+                <TabIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="hidden sm:inline">{tab.label}</span>
                 <span
-                  className={`dr-tabular rounded-full px-2 py-0.5 text-xs ${
+                  className={`dr-tabular hidden rounded-full px-2 py-0.5 text-xs sm:inline ${
                     isActive ? "bg-white/20 text-white" : "bg-black/5"
                   }`}
                 >

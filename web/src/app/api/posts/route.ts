@@ -11,7 +11,7 @@ const createPostSchema = z.object({
     .trim()
     .min(3, "Tulisan minimal 3 karakter.")
     .max(5000, "Tulisan maksimal 5000 karakter."),
-  identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous"),
+  identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous").transform(() => "pseudonymous" as const),
   postType: z.enum(["discussion", "note", "experience", "achievement", "checkin"]).default("discussion"),
   medicalLabel: z.enum(["community_discussion", "student_notes"]).default("community_discussion"),
   referenceSource: z.string().trim().max(240).optional().default(""),
@@ -118,7 +118,7 @@ export async function POST(req: Request) {
     }
 
     const { content, identityMode, postType, medicalLabel, referenceSource } = parsed.data;
-    const isAnonymous = identityMode === "anonymous";
+    const isAnonymous = false;
 
     const { data: inserted, error: insErr } = await supabase
       .from("posts")

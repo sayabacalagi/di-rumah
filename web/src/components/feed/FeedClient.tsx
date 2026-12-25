@@ -6,11 +6,8 @@ import { PostCard } from "./PostCard";
 import { PostComposer } from "./PostComposer";
 
 const TABS = [
-  { id: "all", label: "Terbaru" },
-  { id: "discussion", label: "Diskusi" },
-  { id: "note", label: "Catatan" },
-  { id: "achievement", label: "Pencapaian" },
-  { id: "experience", label: "Cerita" },
+  { id: "all", label: "Semua" },
+  { id: "community", label: "Komunitas" },
 ];
 
 const SCOPES = [
@@ -106,7 +103,7 @@ export function FeedClient({
           })}
         </div>
 
-        <div className="shrink-0 pb-2">
+        <div className="hidden shrink-0 pb-2 sm:block">
           <label htmlFor="feed-scope-select" className="sr-only">
             Ruang lingkup feed
           </label>

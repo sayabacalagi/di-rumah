@@ -8,7 +8,7 @@ const commentSchema = z.object({
     .trim()
     .min(2, "Balasan minimal 2 karakter.")
     .max(2500, "Balasan maksimal 2500 karakter."),
-  identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous"),
+  identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous").transform(() => "pseudonymous" as const),
   parentCommentId: z.string().uuid().nullable().optional().default(null),
   referenceSource: z.string().trim().max(240).optional().default(""),
 });
@@ -69,7 +69,7 @@ export async function POST(
         parent_comment_id: parentCommentId,
         author_id: user.id,
         identity_mode: identityMode,
-        is_anonymous: identityMode === "anonymous",
+        is_anonymous: false,
         content,
         reference_meta: referenceSource ? { source: referenceSource } : null,
       })
@@ -92,7 +92,7 @@ export async function POST(
       ]);
 
       const senderLabel =
-        identityMode === "anonymous" ? "Anonim" : senderRes.data?.handle ?? "@sejawat";
+        senderRes.data?.handle ?? "@sejawat";
       const notifRows: Array<{
         recipient_id: string;
         actor_id: string;

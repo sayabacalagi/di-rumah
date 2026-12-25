@@ -64,12 +64,6 @@ const CAT_LABEL: Record<string, string> = {
   dominion: "Dominion Wilayah",
 };
 
-const IDENTITY_OPTIONS: readonly { value: IdentityMode; label: string }[] = [
-  { value: "anonymous", label: "Anonim" },
-  { value: "pseudonymous", label: "@handle" },
-  { value: "professional", label: "Profesional" },
-] as const;
-
 const THREAD_TEMPLATES = [
   {
     id: "case",
@@ -191,7 +185,7 @@ export function CommunityDetailClient({
 
   const [composerOpen, setComposerOpen] = useState(false);
   const [content, setContent] = useState("");
-  const [identityMode, setIdentityMode] = useState<IdentityMode>("anonymous");
+  const identityMode: IdentityMode = "pseudonymous";
   const [loadingJoin, setLoadingJoin] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -200,7 +194,7 @@ export function CommunityDetailClient({
   const [replyBoxPostId, setReplyBoxPostId] = useState<string | null>(null);
   const [replyTargets, setReplyTargets] = useState<Record<string, ReplyTarget | null>>({});
   const [replyDrafts, setReplyDrafts] = useState<Record<string, string>>({});
-  const [replyIdentity, setReplyIdentity] = useState<IdentityMode>("anonymous");
+  const replyIdentity: IdentityMode = "pseudonymous";
   const [replySubmitting, setReplySubmitting] = useState(false);
   const [replyError, setReplyError] = useState("");
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
@@ -803,26 +797,6 @@ export function CommunityDetailClient({
                   </button>
                 ))}
               </div>
-
-              <div className="inline-flex items-center gap-1 rounded-full border p-0.5 text-[11px]" style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-surface)" }}>
-                {IDENTITY_OPTIONS.map((opt) => {
-                  const active = identityMode === opt.value;
-                  return (
-                    <button
-                      key={opt.value}
-                      type="button"
-                      onClick={() => setIdentityMode(opt.value)}
-                      className="rounded-full px-2.5 py-1 font-medium transition-colors"
-                      style={{
-                        backgroundColor: active ? "var(--dr-forest)" : "transparent",
-                        color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
-                      }}
-                    >
-                      {opt.label}
-                    </button>
-                  );
-                })}
-              </div>
             </div>
 
             <textarea
@@ -1345,26 +1319,6 @@ export function CommunityDetailClient({
                                 Ke thread utama
                               </button>
                             )}
-
-                            <div className="inline-flex items-center gap-0.5 rounded-full border p-0.5 text-[10.5px]" style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-surface)" }}>
-                              {IDENTITY_OPTIONS.map((opt) => {
-                                const active = replyIdentity === opt.value;
-                                return (
-                                  <button
-                                    key={opt.value}
-                                    type="button"
-                                    onClick={() => setReplyIdentity(opt.value)}
-                                    className="rounded-full px-2 py-0.5 font-medium transition-colors"
-                                    style={{
-                                      backgroundColor: active ? "var(--dr-forest)" : "transparent",
-                                      color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
-                                    }}
-                                  >
-                                    {opt.label}
-                                  </button>
-                                );
-                              })}
-                            </div>
 
                             <button
                               type="button"

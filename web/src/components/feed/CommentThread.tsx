@@ -33,7 +33,7 @@ export function CommentThread({
   const [comments, setComments] = useState<FeedComment[]>([]);
   const [loading, setLoading] = useState(true);
   const [content, setContent] = useState("");
-  const [identityMode, setIdentityMode] = useState<IdentityMode>("pseudonymous");
+  const identityMode: IdentityMode = "pseudonymous";
   const [referenceSource, setReferenceSource] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
@@ -190,17 +190,6 @@ export function CommentThread({
 
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2">
-            <select
-              aria-label="Mode identitas komentar"
-              value={identityMode}
-              onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
-              className="rounded-lg border px-2 py-1 text-[11px] font-semibold outline-none"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
-            >
-              <option value="pseudonymous">as @handle</option>
-              <option value="professional">Profesional</option>
-              <option value="anonymous">Anonim</option>
-            </select>
 
             <input
               type="text"
