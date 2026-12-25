@@ -145,6 +145,8 @@ export default async function MateriLessonPage({
   let initialPreResult: GradeResult | null = null;
   let initialPostResult: GradeResult | null = null;
   let initialPostAnswers: Record<string, string> = {};
+  let initialCompleted = false;
+  let initialReflection = "";
   let isAdminBypass = false;
 
   try {
@@ -157,7 +159,7 @@ export default async function MateriLessonPage({
         supabase
           .from("learning_progress")
           .select(
-            "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, raw_record"
+            "pretest_score, pretest_correct, pretest_total, pretest_timed_out, pretest_submitted_at, posttest_score, posttest_correct, posttest_total, posttest_timed_out, posttest_submitted_at, completed, raw_record"
           )
           .eq("user_id", user.id)
           .eq("module_slug", fullSlug)
@@ -192,6 +194,9 @@ export default async function MateriLessonPage({
             wrongNums: Array.isArray(raw.pretestWrongNums)
               ? (raw.pretestWrongNums as number[])
               : [],
+            idkNums: Array.isArray(raw.pretestIdkNums)
+              ? (raw.pretestIdkNums as number[])
+              : [],
             timedOut: Boolean(progress.pretest_timed_out),
             saved: true,
             alreadyLocked: true,
@@ -215,13 +220,17 @@ export default async function MateriLessonPage({
               : [],
             timedOut: Boolean(progress.posttest_timed_out),
             saved: true,
-            alreadyLocked: Boolean(raw.posttestFinishedAt),
+            alreadyLocked: Boolean(progress.completed || raw.posttestFinishedAt),
             correctAnswers: Object.keys(answerKey).length > 0 ? answerKey : undefined,
             explanations: Object.keys(explanationMap).length > 0 ? explanationMap : undefined,
           };
 
           if (raw.posttestAnswers && typeof raw.posttestAnswers === "object") {
             initialPostAnswers = raw.posttestAnswers as Record<string, string>;
+          }
+          initialCompleted = Boolean(progress.completed || raw.posttestFinishedAt);
+          if (typeof raw.posttestReflection === "string") {
+            initialReflection = raw.posttestReflection;
           }
         }
       }
@@ -247,7 +256,7 @@ export default async function MateriLessonPage({
         / <span>{lesson.title}</span>
       </nav>
 
-      <LessonRunner initialPostAnswers={initialPostAnswers} initialPostResult={initialPostResult} initialPreResult={initialPreResult} isAdminBypass={isAdminBypass} lesson={lesson} quiz={publicQuiz}/>
+      <LessonRunner initialCompleted={initialCompleted} initialPostAnswers={initialPostAnswers} initialPostResult={initialPostResult} initialPreResult={initialPreResult} initialReflection={initialReflection} isAdminBypass={isAdminBypass} lesson={lesson} quiz={publicQuiz}/>
     </div>
   );
 }

@@ -43,6 +43,7 @@ export interface GradeResult {
   correct: number;
   total: number;
   wrongNums: number[];
+  idkNums?: number[];
   timedOut: boolean;
   saved: boolean;
   correctAnswers?: Record<number, string>;
@@ -173,6 +174,8 @@ export function LessonRunner({
   initialPreResult = null,
   initialPostResult = null,
   initialPostAnswers = {},
+  initialCompleted = false,
+  initialReflection = "",
   isAdminBypass = false,
 }: {
   lesson: LessonItem;
@@ -180,6 +183,8 @@ export function LessonRunner({
   initialPreResult?: GradeResult | null;
   initialPostResult?: GradeResult | null;
   initialPostAnswers?: Record<string, string>;
+  initialCompleted?: boolean;
+  initialReflection?: string;
   isAdminBypass?: boolean;
 }) {
   const hasQuiz = quiz.length > 0;
@@ -217,7 +222,7 @@ export function LessonRunner({
   const durationSec = Math.max(5, quiz.length) * 60;
 
   const initialStage: "pretest" | "material" | "posttest" =
-    !hasQuiz || isAdminBypass
+    !hasQuiz || isAdminBypass || initialCompleted || initialPostResult?.alreadyLocked
       ? "material"
       : initialPostResult
         ? "posttest"
@@ -273,13 +278,13 @@ export function LessonRunner({
         queueMicrotask(() => {
           setPostResult(parsed.postResult!);
           if (parsed.postAnswers) setPostAnswers(parsed.postAnswers);
-          if (!isAdminBypass) setStage("posttest");
+          if (!isAdminBypass && !parsed.postResult?.alreadyLocked && !initialCompleted) setStage("posttest");
         });
       }
     } catch {
       // Abaikan jika localStorage tidak tersedia
     }
-  }, [initialPostResult, initialPreResult, isAdminBypass, quizStorageKey]);
+  }, [initialCompleted, initialPostResult, initialPreResult, isAdminBypass, quizStorageKey]);
 
   useEffect(() => {
     if (!preResult && !postResult) return;
@@ -400,12 +405,15 @@ export function LessonRunner({
     return () => window.removeEventListener("scroll", onScroll);
   }, [stage]);
 
-  const [shareNote, setShareNote] = useState("");
+  const [shareNote, setShareNote] = useState(initialReflection);
+  const [showScoreInFeed, setShowScoreInFeed] = useState(false);
   const [sharing, setSharing] = useState(false);
   const [, setMaterialCompleted] = useState(Boolean(initialStage === "posttest"));
   const [isRetakeAttempt, setIsRetakeAttempt] = useState(false);
   const [retakeSeed] = useState(0);
-  const [sharedDone, setSharedDone] = useState(false);
+  const [sharedDone, setSharedDone] = useState(
+    Boolean(initialCompleted || initialPostResult?.alreadyLocked)
+  );
   const [shareError, setShareError] = useState("");
   const [remedialPopupOpen, setRemedialPopupOpen] = useState(false);
   const [, setAutoUploadTriggered] = useState(false);
@@ -583,7 +591,7 @@ export function LessonRunner({
 
   useEffect(() => {
     /* REFLECTION_EXIT_GUARD */
-    if (!postResult || shareNote.trim().length > 0) return;
+    if (!postResult || sharedDone || initialCompleted || postResult.alreadyLocked || shareNote.trim().length > 0) return;
 
     const handleExitClick = (e: MouseEvent) => {
       if (e.defaultPrevented || e.button !== 0) return;
@@ -611,7 +619,7 @@ export function LessonRunner({
     return () => {
       document.removeEventListener("click", handleExitClick, true);
     };
-  }, [postResult, shareNote, focusReflectionRequired]);
+  }, [initialCompleted, postResult, shareNote, sharedDone, focusReflectionRequired]);
 
   async function finishPosttestAndPublish() {
     if (!postResult || sharing || sharedDone || isLocked) return;
@@ -633,6 +641,7 @@ export function LessonRunner({
           systemName: lesson.systemName,
           materialCompleted: true,
           reflection: trimmedNote,
+          showScoreInFeed,
         }),
       });
       const data = await res.json();
@@ -662,9 +671,7 @@ export function LessonRunner({
     setShareError("");
   }
 
-  const isLocked = Boolean(false || sharedDone);
-  const canOpenMaterial = isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult);
-  const canOpenPosttest = !isLocked && (isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult));
+  const isLocked = Boolean(sharedDone || initialCompleted || postResult?.alreadyLocked);
 
   return (
     <div className="dr-reveal space-y-12">
@@ -684,97 +691,7 @@ export function LessonRunner({
       )}
       {/* Stepper 1 baris tipis gaya Apple */}
       
-        <div
-          role="tablist"
-          aria-label="Tahap belajar"
-          className="flex items-center gap-6 overflow-x-auto border-b text-sm"
-          style={{ borderColor: "var(--dr-divider)" }}
-        >
-          <button
-            type="button"
-            role="tab"
-            aria-selected={stage === "pretest"}
-            disabled={Boolean(preResult) && !isAdminBypass}
-            onClick={() => {
-              if (!preResult || isAdminBypass) setStage("pretest");
-            }}
-            className="dr-tabular relative shrink-0 pb-3 transition-colors disabled:cursor-default"
-            style={{
-              color:
-                stage === "pretest"
-                  ? "var(--dr-ink)"
-                  : preResult
-                    ? "var(--dr-forest)"
-                    : "var(--dr-muted)",
-              fontWeight: stage === "pretest" || preResult ? 600 : 500,
-            }}
-          >
-            1. Pretest {preResult ? `· ${preResult.score}%` : ""}
-            {stage === "pretest" && (
-              <span
-                className="absolute inset-x-0 bottom-0 h-[2px] rounded-full"
-                style={{ backgroundColor: "var(--dr-forest)" }}
-              />
-            )}
-          </button>
-
-          <button
-            type="button"
-            role="tab"
-            aria-selected={stage === "material"}
-            disabled={!canOpenMaterial}
-            onClick={() => {
-              if (canOpenMaterial) {
-                setStage("material");
-                setErrorMsg("");
-              }
-            }}
-            className="relative shrink-0 pb-3 transition-colors disabled:opacity-40"
-            style={{
-              color: stage === "material" ? "var(--dr-ink)" : "var(--dr-muted)",
-              fontWeight: stage === "material" ? 600 : 500,
-            }}
-          >
-            2. Baca materi
-            {stage === "material" && (
-              <span
-                className="absolute inset-x-0 bottom-0 h-[2px] rounded-full"
-                style={{ backgroundColor: "var(--dr-forest)" }}
-              />
-            )}
-          </button>
-
-          <button
-            type="button"
-            role="tab"
-            aria-selected={stage === "posttest"}
-            disabled={!canOpenPosttest}
-            onClick={() => {
-              if (canOpenPosttest) {
-                setStage("posttest");
-                setErrorMsg("");
-              }
-            }}
-            className="dr-tabular relative shrink-0 pb-3 transition-colors disabled:opacity-40"
-            style={{
-              color:
-                stage === "posttest"
-                  ? "var(--dr-ink)"
-                  : postResult
-                    ? "var(--dr-forest)"
-                    : "var(--dr-muted)",
-              fontWeight: stage === "posttest" || postResult ? 600 : 500,
-            }}
-          >
-            3. Posttest {postResult ? `· ${postResult.score}%` : ""}
-            {stage === "posttest" && (
-              <span
-                className="absolute inset-x-0 bottom-0 h-[2px] rounded-full"
-                style={{ backgroundColor: "var(--dr-forest)" }}
-              />
-            )}
-          </button>
-        </div>
+        
 
       {mustFinishPosttest && stage === "material" && (
         <div
@@ -904,14 +821,15 @@ export function LessonRunner({
                 style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
               >
                 <p className="font-semibold" style={{ color: "var(--dr-ink)" }}>
-                  Petunjuk pengerjaan
+                  Kenali dulu apa yang sudah kamu pahami
                 </p>
                 <p>
-                  Hitung mundur dimulai segera setelah kamu menekan tombol <strong>Mulai pretest</strong>{" "}
-                  dan jawaban terkunci otomatis saat waktu mencapai 00:00.
+                  Pretest ini bukan penilaian akhir—salah atau belum tahu adalah bagian normal dari belajar.
+                  Jika belum yakin, kamu bisa memilih <strong>&ldquo;Hehe, saya belum tahu&rdquo;</strong>{" "}
+                  agar Seya bisa menandai bagian materi yang paling berguna untuk dipelajari.
                 </p>
                 <p>
-                  Setelah pretest selesai, ringkasan materi terbuka otomatis sebelum masuk ke posttest.
+                  Setelah pretest selesai, materi terbuka otomatis dan kamu bebas mengatur ritme belajarmu sebelum posttest.
                 </p>
               </div>
 
@@ -1304,10 +1222,18 @@ export function LessonRunner({
                   </p>
                   <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
                     {postResult
-                      ? "Modul telah tuntas dan nilai terkunci. Kamu tetap bisa membaca ulang catatan ini kapan saja."
+                      ? "Modul telah tuntas dan catatan tersimpan. Kamu tetap bisa membaca ulang materi ini kapan saja."
                       : preResult && preResult.wrongNums.length > 0
-                        ? `Seya sudah menandai bagian materi untuk nomor ${preResult.wrongNums.join(", ")}. Pahami bagian yang disorot sebelum Posttest.`
-                        : "Semua soal Pretest tepat. Tinjau kembali ringkasan di bawah sebelum Posttest."}
+                        ? (() => {
+                            const idkCount = preResult.idkNums?.length ?? 0;
+                            const reinforceCount = Math.max(0, preResult.wrongNums.length - idkCount);
+                            const parts: string[] = [];
+                            if (preResult.correct > 0) parts.push(`${preResult.correct} sudah cukup dipahami`);
+                            if (reinforceCount > 0) parts.push(`${reinforceCount} bisa diperkuat`);
+                            if (idkCount > 0) parts.push(`${idkCount} mari pelajari lebih lanjut`);
+                            return `Titik awalmu: ${parts.join(" · ")}. Seya menandai bagian terkait di bawah untuk membantumu fokus.`;
+                          })()
+                        : "Semua konsep dasar di Pretest sudah cukup dipahami. Tinjau ringkasan di bawah lalu cek perkembanganmu di Posttest."}
                   </p>
                   {!postResult && preResult && preResult.wrongNums.length > 0 && (
                     <div className="flex flex-wrap gap-1.5 pt-1.5">
@@ -1607,15 +1533,15 @@ export function LessonRunner({
                 style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
               >
                 <p className="font-semibold" style={{ color: "var(--dr-ink)" }}>
-                  Petunjuk pengerjaan
+                  Mari lihat perkembanganmu
                 </p>
                 <p>
-                  Hitung mundur dimulai segera setelah kamu menekan tombol{" "}
-                  <strong>Mulai posttest</strong> dan jawaban terkunci otomatis di 00:00.
+                  Kamu sudah mempelajari materi ini. Tujuannya bukan sekadar mengejar nilai sempurna,
+                  melainkan melihat konsep apa yang sekarang sudah lebih kamu pahami.
                 </p>
                 <p>
-                  Setelah dikunci, skor akhir tersimpan permanen di Rapor, kunci jawaban &amp;
-                  pembahasan terbuka penuh, dan pencapaianmu otomatis dibagikan ke Feed.
+                  Belum sempat sekarang? Kamu bisa menunda posttest—pengingat lembut akan muncul di{" "}
+                  <strong>Notifikasi</strong> sampai kamu siap melanjutkannya.
                 </p>
               </div>
 
@@ -1630,18 +1556,28 @@ export function LessonRunner({
                   className="dr-btn-primary w-full rounded-full px-6 py-3 text-sm font-semibold sm:w-auto"
                   style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
                 >
-                  Mulai posttest
+                  Cek perkembangan saya
                 </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setStage("material");
-                    setErrorMsg("");
-                  }}
-                  className="dr-btn-secondary w-full rounded-full px-5 py-2.5 text-xs font-medium sm:w-auto sm:text-sm"
-                >
-                  Baca ulang materi
-                </button>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setStage("material");
+                      setErrorMsg("");
+                    }}
+                    className="dr-btn-secondary rounded-full px-4 py-2.5 text-xs font-medium sm:text-sm"
+                  >
+                    Baca ulang materi
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => router.push("/materi")}
+                    className="rounded-full border px-4 py-2.5 text-xs font-medium transition-opacity hover:opacity-80 sm:text-sm"
+                    style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+                  >
+                    Kerjakan nanti
+                  </button>
+                </div>
               </div>
             </div>
           ) : !postResult ? (
@@ -2012,85 +1948,179 @@ export function LessonRunner({
 
               </div>
 
-              <div
-                className="space-y-4 rounded-2xl border p-5"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-surface)",
-                }}
-              >
-                <div className="space-y-1.5">
-                  <label
-                    htmlFor="posttest-reflection-input"
-                    className="block text-xs font-semibold uppercase tracking-wider"
-                    style={{ color: "var(--dr-muted)" }}
-                  >
-                    Catatan Refleksi Posttest (wajib sebelum ke Feed)
-                  </label>
-                  <textarea
-                    id="posttest-reflection-input" disabled={isLocked} readOnly={isLocked}
-                    rows={2}
-                    maxLength={500}
-                    value={shareNote}
-                    onChange={(e) => setShareNote(e.target.value)}
-                    placeholder="Tulis poin kunci atau evaluasi singkat setelah mengerjakan posttest…"
-                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm"
-                    style={{
-                      borderColor: "var(--dr-border)",
-                      backgroundColor: "var(--dr-paper)",
-                      color: "var(--dr-ink)",
-                    }}
-                  />
+              {isLocked ? (
+                <div
+                  className="space-y-3 rounded-2xl border p-5"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-surface)",
+                  }}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span
+                      className="text-xs font-semibold uppercase tracking-wider"
+                      style={{ color: "var(--dr-forest)" }}
+                    >
+                      Modul Tuntas · Sudah Dibagikan ke Feed
+                    </span>
+                    <div className="flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setStage("material")}
+                        className="dr-btn-secondary rounded-full px-4 py-1.5 text-xs font-medium"
+                      >
+                        Baca ulang materi
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => router.push("/feed")}
+                        className="dr-btn-primary rounded-full px-4 py-1.5 text-xs font-semibold"
+                        style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+                      >
+                        Ke Feed
+                      </button>
+                    </div>
+                  </div>
+                  {shareNote.trim().length > 0 && (
+                    <blockquote
+                      className="border-l-2 pl-3.5 text-sm italic leading-relaxed"
+                      style={{ borderColor: "var(--dr-terracotta)", color: "var(--dr-muted)" }}
+                    >
+                      “{shareNote.trim()}”
+                    </blockquote>
+                  )}
                 </div>
+              ) : (
+                <div
+                  className="space-y-4 rounded-2xl border p-5"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-surface)",
+                  }}
+                >
+                  <div className="space-y-1.5">
+                    <label
+                      htmlFor="posttest-reflection-input"
+                      className="block text-xs font-semibold uppercase tracking-wider"
+                      style={{ color: "var(--dr-muted)" }}
+                    >
+                      Catatan Refleksi Posttest (wajib sebelum ke Feed)
+                    </label>
+                    <textarea
+                      id="posttest-reflection-input"
+                      rows={2}
+                      maxLength={500}
+                      value={shareNote}
+                      onChange={(e) => setShareNote(e.target.value)}
+                      placeholder="Tulis poin kunci atau hal baru yang kamu pahami setelah mempelajari materi ini…"
+                      className="w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                      style={{
+                        borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-paper)",
+                        color: "var(--dr-ink)",
+                      }}
+                    />
+                  </div>
 
-                {shareError && (
-                  <p className="text-xs font-medium text-red-700 dark:text-red-300">
-                    {shareError}
-                  </p>
-                )}
+                  <div
+                    className="space-y-2 rounded-xl border p-3.5"
+                    style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                  >
+                    <p
+                      className="text-[11px] font-semibold uppercase tracking-wider"
+                      style={{ color: "var(--dr-muted)" }}
+                    >
+                      Tampilan di Feed
+                    </p>
+                    <div className="grid gap-2 sm:grid-cols-2">
+                      <label
+                        className="flex cursor-pointer items-start gap-2.5 rounded-lg border p-2.5 text-xs"
+                        style={{
+                          borderColor: !showScoreInFeed ? "var(--dr-forest)" : "var(--dr-border)",
+                          backgroundColor: !showScoreInFeed ? "var(--dr-surface-soft)" : "transparent",
+                        }}
+                      >
+                        <input
+                          type="radio"
+                          name="feed_visibility_mode"
+                          checked={!showScoreInFeed}
+                          onChange={() => setShowScoreInFeed(false)}
+                          className="mt-0.5"
+                        />
+                        <span>
+                          <strong className="block" style={{ color: "var(--dr-ink)" }}>
+                            Sembunyikan angka nilai
+                          </strong>
+                          <span style={{ color: "var(--dr-muted)" }}>
+                            Tampilkan modul tuntas, status kenaikan, &amp; catatan refleksi.
+                          </span>
+                        </span>
+                      </label>
+                      <label
+                        className="flex cursor-pointer items-start gap-2.5 rounded-lg border p-2.5 text-xs"
+                        style={{
+                          borderColor: showScoreInFeed ? "var(--dr-forest)" : "var(--dr-border)",
+                          backgroundColor: showScoreInFeed ? "var(--dr-surface-soft)" : "transparent",
+                        }}
+                      >
+                        <input
+                          type="radio"
+                          name="feed_visibility_mode"
+                          checked={showScoreInFeed}
+                          onChange={() => setShowScoreInFeed(true)}
+                          className="mt-0.5"
+                        />
+                        <span>
+                          <strong className="block" style={{ color: "var(--dr-ink)" }}>
+                            Tampilkan nilai ({postResult?.score ?? 0}%)
+                          </strong>
+                          <span style={{ color: "var(--dr-muted)" }}>
+                            Bagikan skor Pretest → Posttest secara terbuka.
+                          </span>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
 
-                <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-                  <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                    {sharedDone
-                      ? `Skor ${postResult?.score ?? 0}% (${postResult?.correct ?? 0}/${postResult?.total ?? 0} benar) sudah diposting ke Feed.`
-                      : (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE
-                        ? `Nilai remedial (< ${DEFAULT_PASSING_SCORE}%). Pilih Retake atau Selesai untuk mengunggah ke Feed.`
-                        : `Skor ${postResult?.score ?? 0}% (${postResult?.correct ?? 0}/${postResult?.total ?? 0} benar) otomatis diunggah ke Feed saat Selesai.`}
-                  </span>
+                  {shareError && (
+                    <p className="text-xs font-medium text-red-700 dark:text-red-300">
+                      {shareError}
+                    </p>
+                  )}
 
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    {true && (
+                  <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+                    <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                      {(postResult?.score ?? 0) < DEFAULT_PASSING_SCORE
+                        ? `Nilai masih di bawah ${DEFAULT_PASSING_SCORE}%. Kamu bisa Retake untuk memperkuat pemahaman atau langsung Selesai.`
+                        : "Hasilmu tersimpan di Rapor dan akan dibagikan ke Feed sesuai pilihan di atas."}
+                    </span>
+
+                    <div className="flex flex-wrap items-center gap-2.5">
                       <button
                         type="button"
                         disabled={sharing}
-                        onClick={isLocked ? undefined : handleRetakePosttest}
+                        onClick={handleRetakePosttest}
                         className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
                       >
                         Retake
                       </button>
-                    )}
 
-                    <button
-                      type="button"
-                      disabled={sharing}
-                      onClick={() => {
-                        if (sharedDone) {
-                          router.push("/feed");
-                          return;
-                        }
-                        void finishPosttestAndPublish();
-                      }}
-                      className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
-                      style={{
-                        backgroundColor: "var(--dr-forest)",
-                        color: "var(--dr-on-primary)",
-                      }}
-                    >
-                      {sharing ? "Mengunggah…" : sharedDone ? "Ke Feed" : "Selesai & ke Feed"}
-                    </button>
+                      <button
+                        type="button"
+                        disabled={sharing}
+                        onClick={() => void finishPosttestAndPublish()}
+                        className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
+                        style={{
+                          backgroundColor: "var(--dr-forest)",
+                          color: "var(--dr-on-primary)",
+                        }}
+                      >
+                        {sharing ? "Mengunggah…" : "Selesai & ke Feed"}
+                      </button>
+                    </div>
                   </div>
                 </div>
-              </div>
+              )}
 
               {remedialPopupOpen && (postResult?.score ?? 0) < DEFAULT_PASSING_SCORE && (
                 <ModalPortal>

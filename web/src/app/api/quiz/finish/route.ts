@@ -9,6 +9,7 @@ const finishSchema = z.object({
   systemName: z.string().trim().max(120).optional(),
   materialCompleted: z.boolean(),
   reflection: z.string().trim().max(500).optional(),
+  showScoreInFeed: z.boolean().default(false),
 });
 
 export async function POST(req: Request) {
@@ -19,7 +20,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Payload tidak valid." }, { status: 400 });
     }
 
-    const { systemSlug, lessonSlug, lessonTitle, systemName, materialCompleted, reflection } = parsed.data;
+    const { systemSlug, lessonSlug, lessonTitle, systemName, materialCompleted, reflection, showScoreInFeed } = parsed.data;
     if (!materialCompleted) {
       return NextResponse.json(
         { ok: false, error: "Selesaikan materi terlebih dahulu sebelum memposting skor." },
@@ -77,8 +78,11 @@ export async function POST(req: Request) {
 
     const mergedRaw = {
       ...prevRaw,
+      ...(lessonTitle ? { lessonTitle } : {}),
+      ...(systemName ? { systemName } : {}),
       materialCompleted: true,
       posttestFinishedAt: now,
+      showScoreInFeed,
       ...(cleanReflection ? { posttestReflection: cleanReflection } : {}),
     };
 
@@ -126,7 +130,18 @@ export async function POST(req: Request) {
         const prePart =
           typeof existing.pretest_score === "number" ? ` (Pretest ${existing.pretest_score}%)` : "";
         const refPart = cleanReflection ? ` Catatan refleksi: ${cleanReflection}` : "";
-        const autoContent = `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})${scorePart}${prePart}.${refPart}`;
+        const growthStatus =
+          typeof existing.pretest_score === "number"
+            ? existing.posttest_score > existing.pretest_score
+              ? "Pemahaman meningkat"
+              : existing.posttest_score === existing.pretest_score
+                ? "Pemahaman terjaga"
+                : "Materi tuntas diulas"
+            : "Materi tuntas dipelajari";
+
+        const autoContent = showScoreInFeed
+          ? `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})${scorePart}${prePart}.${refPart}`
+          : `Menyelesaikan modul "${finalTitle}" (${finalSystem}) — ${growthStatus}.${refPart}`;
 
         const { error: postErr } = await admin.from("posts").insert({
           author_id: user.id,
@@ -135,7 +150,12 @@ export async function POST(req: Request) {
           post_type: "achievement",
           medical_label: "community_discussion",
           content: autoContent,
-          reference_meta: { source: `Modul ${finalSystem} — ${finalTitle}`, moduleSlug: fullSlug },
+          reference_meta: {
+            source: `Modul ${finalSystem} — ${finalTitle}`,
+            moduleSlug: fullSlug,
+            hideScore: !showScoreInFeed,
+            growthStatus,
+          },
         });
 
         if (!postErr) {

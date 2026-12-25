@@ -77,6 +77,7 @@ export async function POST(req: Request) {
 
     let correct = 0;
     const wrongNums: number[] = [];
+    const idkNums: number[] = [];
     const answerKey: Record<number, string> = {};
     const explanationMap: Record<number, string> = {};
     const normalizedAnswers: Record<string, string> = {};
@@ -90,6 +91,9 @@ export async function POST(req: Request) {
         correct++;
       } else {
         wrongNums.push(q.num);
+        if (mode === "pretest" && chosen === "IDK") {
+          idkNums.push(q.num);
+        }
       }
     }
 
@@ -108,6 +112,7 @@ export async function POST(req: Request) {
     let finalTotal = total;
     let finalTimedOut = timedOut;
     let finalWrongNums = wrongNums;
+    let finalIdkNums = idkNums;
 
     const supabase = await createClient();
     const {
@@ -157,6 +162,9 @@ export async function POST(req: Request) {
           if (Array.isArray(prevRaw.pretestWrongNums)) {
             finalWrongNums = prevRaw.pretestWrongNums as number[];
           }
+          if (Array.isArray(prevRaw.pretestIdkNums)) {
+            finalIdkNums = prevRaw.pretestIdkNums as number[];
+          }
         } else {
           finalScore = existing.posttest_score ?? score;
           finalCorrect = existing.posttest_correct ?? correct;
@@ -190,7 +198,10 @@ export async function POST(req: Request) {
                 ...prevRaw,
                 lastMode: mode,
                 pretestDurationSec: durationSec,
+                ...(parsed.data.lessonTitle ? { lessonTitle: parsed.data.lessonTitle } : {}),
+                ...(parsed.data.systemName ? { systemName: parsed.data.systemName } : {}),
                 pretestWrongNums: wrongNums,
+                pretestIdkNums: idkNums,
                 pretestAnswers: normalizedAnswers,
               }
             : {
@@ -288,6 +299,7 @@ export async function POST(req: Request) {
       correct: finalCorrect,
       total: finalTotal,
       wrongNums: finalWrongNums,
+      idkNums: mode === "pretest" ? finalIdkNums : undefined,
       timedOut: finalTimedOut,
       saved,
       alreadyLocked,

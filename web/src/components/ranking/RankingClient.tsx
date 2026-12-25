@@ -913,7 +913,7 @@ export function RankingClient({
                   <strong style={{ color: "var(--dr-ink)" }}>2.</strong> Jumlah modul tuntas
                 </li>
                 <li>
-                  <strong style={{ color: "var(--dr-ink)" }}>3.</strong> Total saldo XP belajar
+                  <strong style={{ color: "var(--dr-ink)" }}>3.</strong> Konsistensi aktivitas belajar
                 </li>
               </ol>
             </div>

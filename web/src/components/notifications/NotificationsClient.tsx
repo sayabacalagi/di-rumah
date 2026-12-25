@@ -20,6 +20,15 @@ function renderNotification(n: NotificationItem): {
   const actor = n.payload?.senderHandle || n.payload?.actorHandle || "Sejawat";
   const preview = n.payload?.preview?.trim();
 
+  if (n.type === "pending_posttest") {
+    const title = n.payload?.title || "Modul belajar";
+    const href = n.payload?.href || "/materi";
+    return {
+      text: `Posttest modul "${title}" belum dikerjakan.`,
+      preview: preview || "Lanjutkan baca materi dan cek perkembanganmu lewat Posttest.",
+      href,
+    };
+  }
   if (n.type === "message") {
     return {
       text: `${actor} mengirim pesan langsung.`,
@@ -94,6 +103,7 @@ export function NotificationsClient({ initialItems }: { initialItems: Notificati
   }
 
   function markOneRead(id: string) {
+    if (id.startsWith("pending-posttest:")) return;
     setItems((prev) => prev.map((i) => (i.id === id ? { ...i, is_read: true } : i)));
     void fetch("/api/notifications", {
       method: "PATCH",

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { NotificationsClient } from "@/components/notifications/NotificationsClient";
 import { createClient } from "@/lib/supabase/server";
+import { getPendingPosttestNotifications } from "@/lib/notifications/pending-posttest";
 
 export const dynamic = "force-dynamic";
 
@@ -46,10 +47,12 @@ export default async function NotificationsPage() {
     .order("created_at", { ascending: false })
     .limit(40);
 
+  const pendingPosttests = await getPendingPosttestNotifications(supabase, user.id);
+
   return (
     <div className="mx-auto max-w-[620px] space-y-8">
       <h1 className="sr-only">Notifikasi</h1>
-      <NotificationsClient initialItems={data ?? []} />
+      <NotificationsClient initialItems={[...pendingPosttests, ...(data ?? [])]} />
     </div>
   );
 }

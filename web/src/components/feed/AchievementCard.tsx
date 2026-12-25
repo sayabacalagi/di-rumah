@@ -8,6 +8,8 @@ export interface ParsedAchievement {
   total?: number;
   preScore?: number;
   reflection?: string;
+  hideScore?: boolean;
+  growthStatus?: string;
 }
 
 function extractScoreMeta(tail: string): {
@@ -85,10 +87,94 @@ export function parseAchievementContent(content: string): ParsedAchievement | nu
     };
   }
 
+  // Format 3 (Mode Ramah — tanpa angka mentah):
+  // Menyelesaikan modul "Judul" (Blok) — Pemahaman meningkat. Catatan refleksi: ...
+  const friendlyMatch = cleaned.match(
+    /^Menyelesaikan\s+modul\s+["“](.+?)["”]\s*(?:\(([^()]+)\))?\s*[—–-]\s*([^.\n]+)\.?([\s\S]*)$/i
+  );
+  if (friendlyMatch) {
+    const meta = extractScoreMeta(friendlyMatch[4] || "");
+    return {
+      title: friendlyMatch[1].trim(),
+      block: (friendlyMatch[2] || "Umum").trim(),
+      postScore: 100,
+      hideScore: true,
+      growthStatus: friendlyMatch[3].trim(),
+      reflection: meta.reflection,
+    };
+  }
+
   return null;
 }
 
 export function AchievementCard({ data }: { data: ParsedAchievement }) {
+  if (data.hideScore) {
+    return (
+      <div
+        className="mt-3 overflow-hidden rounded-xl border"
+        style={{
+          borderColor: "var(--dr-border)",
+          backgroundColor: "var(--dr-paper)",
+        }}
+      >
+        <div
+          className="flex flex-wrap items-center justify-between gap-2 border-b px-4 py-2 text-[11px] font-bold tracking-wider uppercase"
+          style={{
+            borderColor: "var(--dr-border)",
+            backgroundColor: "var(--dr-surface-soft)",
+            color: "var(--dr-forest)",
+          }}
+        >
+          <span>Modul Tuntas • Blok {data.block}</span>
+          <span
+            className="rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-normal normal-case"
+            style={{
+              backgroundColor: "var(--dr-paper)",
+              color: "var(--dr-forest)",
+            }}
+          >
+            {data.growthStatus || "Pemahaman meningkat"}
+          </span>
+        </div>
+
+        <div className="p-4 sm:p-5">
+          <div className="flex items-start justify-between gap-4">
+            <div className="space-y-1">
+              <p className="text-[11px] font-semibold tracking-wider uppercase" style={{ color: "var(--dr-muted)" }}>
+                Menyelesaikan Modul
+              </p>
+              <h3 className="font-editorial text-lg leading-snug sm:text-xl" style={{ color: "var(--dr-ink)" }}>
+                {data.title}
+              </h3>
+            </div>
+
+            <BrotyPortrait
+              emotion="happy"
+              size={52}
+              className="shrink-0 border"
+              style={{ borderColor: "var(--dr-border)" }}
+            />
+          </div>
+
+          {data.reflection && (
+            <blockquote
+              className="mt-3.5 border-l-2 pl-3.5 text-sm italic leading-relaxed"
+              style={{ borderColor: "var(--dr-terracotta)", color: "var(--dr-muted)" }}
+            >
+              <span
+                className="mb-0.5 block text-[10px] font-bold not-italic tracking-wider uppercase"
+                style={{ color: "var(--dr-terracotta)" }}
+              >
+                Catatan Refleksi
+              </span>
+              “{data.reflection}”
+            </blockquote>
+          )}
+        </div>
+      </div>
+    );
+  }
+
   const score = Math.max(0, Math.min(100, data.postScore));
   const pre = data.preScore !== undefined ? Math.max(0, Math.min(100, data.preScore)) : score;
   const delta = score - pre;

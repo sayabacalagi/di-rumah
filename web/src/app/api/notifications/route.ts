@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
+import { getPendingPosttestNotifications } from "@/lib/notifications/pending-posttest";
 
 const markSchema = z.object({
   id: z.string().uuid().optional(),
@@ -28,7 +29,8 @@ export async function GET() {
     return NextResponse.json({ ok: false, error: "Gagal memuat notifikasi." }, { status: 500 });
   }
 
-  return NextResponse.json({ ok: true, items: data ?? [] });
+  const pendingPosttests = await getPendingPosttestNotifications(supabase, user.id);
+  return NextResponse.json({ ok: true, items: [...pendingPosttests, ...(data ?? [])] });
 }
 
 export async function PATCH(req: Request) {
