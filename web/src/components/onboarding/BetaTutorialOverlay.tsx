@@ -25,23 +25,40 @@ interface SpotlightRect {
   radius: number;
 }
 
+interface ViewportMetrics {
+  w: number;
+  h: number;
+  offsetTop: number;
+  keyboardOpen: boolean;
+}
+
 const emptySubscribe = () => () => {};
 
-function readStoredTutorialState(): { stepIdx: number; completed: boolean } {
-  if (typeof window === "undefined") {
-    return { stepIdx: 0, completed: false };
-  }
+// Hidup hanya selama satu sesi SPA; otomatis reset ke false saat user reload atau tutup/buka web.
+let hasInitializedPageLoad = false;
+let inMemoryStepIdx = 0;
+
+function readCompletedFromStorage(): boolean {
+  if (typeof window === "undefined") return false;
   try {
     const raw = window.localStorage.getItem(BETA_TUTORIAL_CONFIG.storageKey);
-    if (!raw) return { stepIdx: 0, completed: false };
-    const parsed = JSON.parse(raw) as { stepIdx?: number; completed?: boolean };
-    const stepIdx =
-      typeof parsed.stepIdx === "number"
-        ? Math.min(Math.max(parsed.stepIdx, 0), BETA_TUTORIAL_STEPS.length - 1)
-        : 0;
-    return { stepIdx, completed: Boolean(parsed.completed) };
+    if (!raw) return false;
+    const parsed = JSON.parse(raw) as { completed?: boolean };
+    return Boolean(parsed.completed);
   } catch {
-    return { stepIdx: 0, completed: false };
+    return false;
+  }
+}
+
+function writeCompletedToStorage(completed: boolean): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(
+      BETA_TUTORIAL_CONFIG.storageKey,
+      JSON.stringify({ completed })
+    );
+  } catch {
+    // ignore storage errors
   }
 }
 
@@ -55,8 +72,6 @@ function getRouteLabel(routeHint: string): string {
       return "Buka Feed";
     case "/communities":
       return "Buka Komunitas & Dominion";
-    case "/explore":
-      return "Buka Dominion";
     case "/ranking":
       return "Buka Peringkat";
     case "/neverending":
@@ -206,12 +221,20 @@ function measureSpotlight(el: HTMLElement, vw: number, vh: number): SpotlightRec
   return { top, left, width, height, right, bottom, radius };
 }
 
+function clamp(value: number, min: number, max: number): number {
+  if (max < min) return min;
+  return Math.min(Math.max(value, min), max);
+}
+
 export function BetaTutorialOverlay({
   isAuthenticated,
   completedLessonsCount,
   hasCompletedPosttest,
   forceActive = false,
 }: BetaTutorialOverlayProps) {
+  void completedLessonsCount;
+  void hasCompletedPosttest;
+
   const router = useRouter();
   const pathname = usePathname();
   const dialogRef = useRef<HTMLDivElement | null>(null);
@@ -223,43 +246,58 @@ export function BetaTutorialOverlay({
     () => false
   );
 
-  const initialState = useMemo(() => readStoredTutorialState(), []);
-  const [stepIdx, setStepIdx] = useState<number>(initialState.stepIdx);
-  const [completed, setCompleted] = useState<boolean>(initialState.completed);
+  const [stepIdx, setStepIdx] = useState<number>(() => (hasInitializedPageLoad ? inMemoryStepIdx : 0));
+  const [completed, setCompleted] = useState<boolean>(() => readCompletedFromStorage());
   const [rect, setRect] = useState<SpotlightRect | null>(null);
   const [isDominionCardVisible, setIsDominionCardVisible] = useState(false);
   const [isPretestStartVisible, setIsPretestStartVisible] = useState(false);
   const [isDeferButtonVisible, setIsDeferButtonVisible] = useState(false);
-  const [viewport, setViewport] = useState<{ w: number; h: number }>({ w: 1280, h: 800 });
-  const [dialogHeight, setDialogHeight] = useState<number>(210);
+  const [viewport, setViewport] = useState<ViewportMetrics>({
+    w: 1280,
+    h: 800,
+    offsetTop: 0,
+    keyboardOpen: false,
+  });
+  const [dialogSize, setDialogSize] = useState<{ w: number; h: number }>({ w: 352, h: 210 });
 
-  void completedLessonsCount;
-  void hasCompletedPosttest;
   const lastIdx = BETA_TUTORIAL_STEPS.length - 1;
-  const isCompleted = completed;
+  const active = mounted && (forceActive || !completed);
+  const step: BetaTutorialStep = BETA_TUTORIAL_STEPS[stepIdx] ?? BETA_TUTORIAL_STEPS[0];
 
-  const persistStep = useCallback(
+  const updateStep = useCallback(
     (nextIdx: number) => {
       if (nextIdx > lastIdx) {
+        inMemoryStepIdx = 0;
         setCompleted(true);
+        writeCompletedToStorage(true);
         return;
       }
-      setStepIdx(Math.min(Math.max(nextIdx, 0), lastIdx));
+      const clamped = Math.min(Math.max(nextIdx, 0), lastIdx);
+      inMemoryStepIdx = clamped;
+      setStepIdx(clamped);
     },
     [lastIdx]
   );
 
+  // Jika user reload atau baru membuka web lagi saat tutorial belum selesai:
+  // mulai bersih dari Langkah 1 (index 0) dan kembali ke halaman "/"
   useEffect(() => {
     if (!mounted) return;
-    try {
-      window.localStorage.setItem(
-        BETA_TUTORIAL_CONFIG.storageKey,
-        JSON.stringify({ stepIdx, completed: isCompleted })
-      );
-    } catch {
-      // ignore storage errors
+    if (hasInitializedPageLoad) return;
+    hasInitializedPageLoad = true;
+
+    if (!completed && !forceActive) {
+      inMemoryStepIdx = 0;
+      const id = window.requestAnimationFrame(() => {
+        setStepIdx(0);
+        setRect(null);
+      });
+      if (pathname !== "/") {
+        router.replace("/");
+      }
+      return () => window.cancelAnimationFrame(id);
     }
-  }, [mounted, stepIdx, isCompleted]);
+  }, [mounted, completed, forceActive, pathname, router]);
 
   // Clear back-navigation guard once user leaves lesson runner route
   useEffect(() => {
@@ -268,10 +306,7 @@ export function BetaTutorialOverlay({
     }
   }, [pathname]);
 
-  const active = mounted && (forceActive || !isCompleted);
-  const step: BetaTutorialStep = BETA_TUTORIAL_STEPS[stepIdx] ?? BETA_TUTORIAL_STEPS[0];
-
-  // Track viewport size accurately on Desktop + Mobile Safari
+  // Track viewport size + virtual keyboard state accurately (Desktop & Mobile Safari)
   useEffect(() => {
     if (!active) return;
     let rafId = 0;
@@ -280,57 +315,64 @@ export function BetaTutorialOverlay({
       rafId = window.requestAnimationFrame(() => {
         rafId = 0;
         const vv = window.visualViewport;
-        setViewport({
-          w: Math.round(vv?.width ?? window.innerWidth),
-          h: Math.round(vv?.height ?? window.innerHeight),
-        });
+        const w = Math.round(vv?.width ?? window.innerWidth);
+        const h = Math.round(vv?.height ?? window.innerHeight);
+        const offsetTop = Math.round(vv?.offsetTop ?? 0);
+        const keyboardOpen = w < 1024 && window.innerHeight - h > 140;
+        setViewport({ w, h, offsetTop, keyboardOpen });
       });
     };
     syncViewport();
     window.addEventListener("resize", syncViewport, { passive: true });
     window.visualViewport?.addEventListener("resize", syncViewport, { passive: true });
+    window.visualViewport?.addEventListener("scroll", syncViewport, { passive: true });
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
       window.removeEventListener("resize", syncViewport);
       window.visualViewport?.removeEventListener("resize", syncViewport);
+      window.visualViewport?.removeEventListener("scroll", syncViewport);
     };
   }, [active]);
 
-  // Measure actual dialog height for collision-free placement
+  // Measure actual rendered dialog box for exact collision-free placement
   useEffect(() => {
     if (!active || !dialogRef.current) return;
     const node = dialogRef.current;
-    const ro = new ResizeObserver((entries) => {
-      const h = Math.round(entries[0]?.contentRect.height ?? 0);
-      if (h > 40) setDialogHeight(h + 32);
-    });
+    const syncSize = () => {
+      const box = node.getBoundingClientRect();
+      if (box.width > 40 && box.height > 40) {
+        setDialogSize({ w: Math.round(box.width), h: Math.round(box.height) });
+      }
+    };
+    syncSize();
+    const ro = new ResizeObserver(syncSize);
     ro.observe(node);
     return () => ro.disconnect();
-  }, [active, stepIdx, isDominionCardVisible, isPretestStartVisible]);
+  }, [active, stepIdx, isDominionCardVisible, isPretestStartVisible, viewport.w]);
 
   // Auto-advance Step 1 -> Step 2 when entering a lesson runner route (unless navigating back)
   useEffect(() => {
     if (!active || navigatingBackRef.current) return;
     if (step.id === "pick_lesson" && /^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
       const id = window.requestAnimationFrame(() => {
-        persistStep(stepIdx + 1);
+        updateStep(stepIdx + 1);
       });
       return () => window.cancelAnimationFrame(id);
     }
-  }, [active, step.id, pathname, stepIdx, persistStep]);
+  }, [active, step.id, pathname, stepIdx, updateStep]);
 
   // Auto-advance Step 3 -> Step 4 when posttest defer screen ("Kerjakan nanti") appears
   useEffect(() => {
     if (!active) return;
     if (step.id === "seya_companion" && isDeferButtonVisible) {
       const id = window.requestAnimationFrame(() => {
-        persistStep(stepIdx + 1);
+        updateStep(stepIdx + 1);
       });
       return () => window.cancelAnimationFrame(id);
     }
-  }, [active, step.id, isDeferButtonVisible, stepIdx, persistStep]);
+  }, [active, step.id, isDeferButtonVisible, stepIdx, updateStep]);
 
-  // Track spotlight target smoothly across route/DOM/resize/scroll changes
+  // Track spotlight target smoothly with zero drift across DOM/resize/scroll changes
   useEffect(() => {
     if (!active) return;
 
@@ -338,6 +380,8 @@ export function BetaTutorialOverlay({
     let settleTimer1 = 0;
     let settleTimer2 = 0;
     let scrolledOnce = false;
+    let observedTarget: HTMLElement | null = null;
+    const targetResizeObserver = new ResizeObserver(() => updateRect());
 
     const updateRect = () => {
       if (rafId) return;
@@ -379,37 +423,52 @@ export function BetaTutorialOverlay({
           el = isVisibleElement(direct) ? direct : findFallbackTarget(step, pathname);
         }
 
+        if (el !== observedTarget) {
+          targetResizeObserver.disconnect();
+          observedTarget = el;
+          if (el) targetResizeObserver.observe(el);
+        }
+
         if (!isVisibleElement(el)) {
           setRect(null);
           return;
         }
 
         const raw = el.getBoundingClientRect();
-        if (!scrolledOnce && (raw.top < 76 || raw.bottom > vh - 32)) {
+        const headerOffset = vw < 768 ? 68 : 78;
+        if (!scrolledOnce && (raw.top < headerOffset || raw.bottom > vh - 32)) {
           scrolledOnce = true;
-          el.scrollIntoView({ behavior: "smooth", block: "center" });
-          settleTimer1 = window.setTimeout(updateRect, 180);
-          settleTimer2 = window.setTimeout(updateRect, 420);
+          const isTall = raw.height > vh * 0.65;
+          el.scrollIntoView({ behavior: "smooth", block: isTall ? "start" : "center" });
+          settleTimer1 = window.setTimeout(updateRect, 200);
+          settleTimer2 = window.setTimeout(updateRect, 460);
         }
 
         setRect(measureSpotlight(el, vw, vh));
       });
     };
 
-    updateRect();
-    const observer = new MutationObserver(updateRect);
-    observer.observe(document.body, { childList: true, subtree: true });
+    // Reset stale rect immediately on route/step transition
+    const clearId = window.requestAnimationFrame(() => {
+      setRect(null);
+      updateRect();
+    });
+
+    const mutationObserver = new MutationObserver(updateRect);
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
     window.addEventListener("resize", updateRect, { passive: true });
-    window.addEventListener("scroll", updateRect, { passive: true });
+    window.addEventListener("scroll", updateRect, { passive: true, capture: true });
     window.visualViewport?.addEventListener("resize", updateRect, { passive: true });
 
     return () => {
+      window.cancelAnimationFrame(clearId);
       if (rafId) window.cancelAnimationFrame(rafId);
       if (settleTimer1) window.clearTimeout(settleTimer1);
       if (settleTimer2) window.clearTimeout(settleTimer2);
-      observer.disconnect();
+      mutationObserver.disconnect();
+      targetResizeObserver.disconnect();
       window.removeEventListener("resize", updateRect);
-      window.removeEventListener("scroll", updateRect);
+      window.removeEventListener("scroll", updateRect, true);
       window.visualViewport?.removeEventListener("resize", updateRect);
     };
   }, [active, pathname, step, isAuthenticated]);
@@ -420,7 +479,6 @@ export function BetaTutorialOverlay({
   const onTargetRoute = isOnStepRoute(step, pathname);
   const allowPageInteraction = Boolean(rect) || isAuthSideDock || onTargetRoute;
 
-  // True when user should click the spotlighted element on the page instead of a card "Lanjut" button
   const waitingForPageClick =
     isDominionCardVisible ||
     isAuthSideDock ||
@@ -446,167 +504,89 @@ export function BetaTutorialOverlay({
     };
   }, [rect]);
 
+  // GPU-composited single-origin positioning: always top: 0, left: 0, translate3d(x, y, 0)
   const dialogPositionStyle = useMemo<React.CSSProperties>(() => {
-    const baseTransition =
-      "left 360ms cubic-bezier(0.22, 1, 0.36, 1), top 360ms cubic-bezier(0.22, 1, 0.36, 1), transform 360ms cubic-bezier(0.22, 1, 0.36, 1), width 300ms cubic-bezier(0.22, 1, 0.36, 1)";
-    const vw = viewport.w;
-    const vh = viewport.h;
-    const estH = Math.min(Math.max(dialogHeight, 170), vh * 0.45);
+    const { w: vw, h: vh, offsetTop, keyboardOpen } = viewport;
+    const isDesktop = vw >= 1024;
+    const margin = isDesktop ? 20 : 12;
+    const headerSafeTop = (isDesktop ? 82 : 66) + offsetTop;
+    const bottomSafeEdge = offsetTop + vh - margin;
 
-    // Desktop (>= 1024px)
-    if (vw >= 1024) {
-      const cardW = Math.min(352, Math.max(296, vw - 48));
+    const targetW = isDesktop
+      ? rect && vw - rect.right < 370 && rect.left < 370
+        ? Math.min(440, vw - margin * 2)
+        : !allowPageInteraction
+          ? Math.min(460, vw - margin * 2)
+          : Math.min(352, vw - margin * 2)
+      : Math.min(440, vw - margin * 2);
+
+    const cardH = Math.min(Math.max(dialogSize.h, 150), Math.round(vh * 0.48));
+    let x = Math.round((vw - targetW) / 2);
+    let y = Math.round(offsetTop + (vh - cardH) / 2);
+
+    if (isDesktop) {
       const gap = 20;
-      const safeTopMin = 84;
-      const safeBottomMax = vh - 20;
-
       if (rect) {
         const spaceRight = vw - rect.right;
         const spaceLeft = rect.left;
         const spaceBelow = vh - rect.bottom;
-        const spaceAbove = rect.top - safeTopMin;
+        const spaceAbove = rect.top - headerSafeTop;
 
-        const idealCenterY = rect.top + rect.height / 2;
-        const clampedCenterY = Math.max(
-          safeTopMin + estH / 2,
-          Math.min(idealCenterY, safeBottomMax - estH / 2)
-        );
-
-        // 1. Samping kanan spotlight
-        if (spaceRight >= cardW + gap + 16) {
-          return {
-            position: "fixed",
-            zIndex: 9995,
-            left: `${Math.round(rect.right + gap)}px`,
-            top: `${Math.round(clampedCenterY)}px`,
-            width: `${cardW}px`,
-            transform: "translate3d(0, -50%, 0)",
-            transition: baseTransition,
-          };
+        if (spaceRight >= targetW + gap + margin) {
+          // 1. Samping kanan spotlight
+          x = Math.round(rect.right + gap);
+          y = Math.round(rect.top + rect.height / 2 - cardH / 2);
+        } else if (spaceLeft >= targetW + gap + margin) {
+          // 2. Samping kiri spotlight
+          x = Math.round(rect.left - targetW - gap);
+          y = Math.round(rect.top + rect.height / 2 - cardH / 2);
+        } else if (spaceBelow >= cardH + gap + margin) {
+          // 3. Tepat di bawah spotlight
+          x = Math.round(rect.left + rect.width / 2 - targetW / 2);
+          y = Math.round(rect.bottom + gap);
+        } else if (spaceAbove >= cardH + gap + margin) {
+          // 4. Tepat di atas spotlight
+          x = Math.round(rect.left + rect.width / 2 - targetW / 2);
+          y = Math.round(rect.top - cardH - gap);
+        } else {
+          // 5. Pojok kanan-bawah
+          x = Math.round(vw - targetW - margin);
+          y = Math.round(bottomSafeEdge - cardH);
         }
-
-        // 2. Samping kiri spotlight
-        if (spaceLeft >= cardW + gap + 16) {
-          return {
-            position: "fixed",
-            zIndex: 9995,
-            left: `${Math.round(rect.left - cardW - gap)}px`,
-            top: `${Math.round(clampedCenterY)}px`,
-            width: `${cardW}px`,
-            transform: "translate3d(0, -50%, 0)",
-            transition: baseTransition,
-          };
-        }
-
-        // 3. Tepat di bawah spotlight
-        if (spaceBelow >= estH + gap + 12) {
-          const wideW = Math.min(440, vw - 32);
-          const centerX = Math.max(
-            wideW / 2 + 16,
-            Math.min(rect.left + rect.width / 2, vw - wideW / 2 - 16)
-          );
-          return {
-            position: "fixed",
-            zIndex: 9995,
-            left: `${Math.round(centerX)}px`,
-            top: `${Math.round(rect.bottom + gap)}px`,
-            width: `${wideW}px`,
-            transform: "translate3d(-50%, 0, 0)",
-            transition: baseTransition,
-          };
-        }
-
-        // 4. Tepat di atas spotlight
-        if (spaceAbove >= estH + gap + 12) {
-          const wideW = Math.min(440, vw - 32);
-          const centerX = Math.max(
-            wideW / 2 + 16,
-            Math.min(rect.left + rect.width / 2, vw - wideW / 2 - 16)
-          );
-          return {
-            position: "fixed",
-            zIndex: 9995,
-            left: `${Math.round(centerX)}px`,
-            top: `${Math.round(rect.top - gap)}px`,
-            width: `${wideW}px`,
-            transform: "translate3d(-50%, -100%, 0)",
-            transition: baseTransition,
-          };
-        }
-
-        // 5. Fallback pojok kanan-bawah
-        return {
-          position: "fixed",
-          zIndex: 9995,
-          left: `${Math.round(vw - cardW - 20)}px`,
-          top: `${Math.round(vh - 20)}px`,
-          width: `${cardW}px`,
-          transform: "translate3d(0, -100%, 0)",
-          transition: baseTransition,
-        };
+      } else if (allowPageInteraction) {
+        x = Math.round(vw - targetW - margin);
+        y = Math.round(bottomSafeEdge - cardH);
       }
-
-      if (allowPageInteraction) {
-        return {
-          position: "fixed",
-          zIndex: 9995,
-          left: `${Math.round(vw - cardW - 24)}px`,
-          top: `${Math.round(vh - 24)}px`,
-          width: `${cardW}px`,
-          transform: "translate3d(0, -100%, 0)",
-          transition: baseTransition,
-        };
+    } else if (allowPageInteraction) {
+      // Mobile & Tablet: hindari keyboard & hindari menimpa target spotlight
+      if (keyboardOpen) {
+        x = Math.round((vw - targetW) / 2);
+        y = Math.round(headerSafeTop);
+      } else {
+        const targetInLowerHalf = rect
+          ? rect.top + rect.height / 2 > vh * 0.52 && rect.top > cardH + headerSafeTop + 12
+          : false;
+        x = Math.round((vw - targetW) / 2);
+        y = targetInLowerHalf ? Math.round(headerSafeTop) : Math.round(bottomSafeEdge - cardH);
       }
-
-      return {
-        position: "fixed",
-        zIndex: 9995,
-        left: "50%",
-        top: "50%",
-        width: "min(92vw, 460px)",
-        transform: "translate3d(-50%, -50%, 0)",
-        transition: baseTransition,
-      };
     }
 
-    // Mobile & Tablet (< 1024px)
-    if (allowPageInteraction) {
-      const targetInLowerHalf = rect
-        ? rect.top + rect.height / 2 > vh * 0.54 && rect.top > estH + 84
-        : false;
-      if (targetInLowerHalf) {
-        return {
-          position: "fixed",
-          zIndex: 9995,
-          left: "50%",
-          top: "calc(env(safe-area-inset-top, 0px) + 68px)",
-          width: "min(94vw, 440px)",
-          transform: "translate3d(-50%, 0, 0)",
-          transition: baseTransition,
-        };
-      }
-
-      return {
-        position: "fixed",
-        zIndex: 9995,
-        left: "50%",
-        top: "calc(100dvh - env(safe-area-inset-bottom, 0px) - 12px)",
-        width: "min(94vw, 440px)",
-        transform: "translate3d(-50%, -100%, 0)",
-        transition: baseTransition,
-      };
-    }
+    // Clamp ketat agar kartu tidak pernah keluar layar
+    const clampedX = Math.round(clamp(x, margin, vw - targetW - margin));
+    const clampedY = Math.round(clamp(y, headerSafeTop, bottomSafeEdge - cardH));
 
     return {
       position: "fixed",
+      top: 0,
+      left: 0,
       zIndex: 9995,
-      left: "50%",
-      top: "50%",
-      width: "min(92vw, 440px)",
-      transform: "translate3d(-50%, -50%, 0)",
-      transition: baseTransition,
+      width: `${targetW}px`,
+      transform: `translate3d(${clampedX}px, ${clampedY}px, 0)`,
+      transition:
+        "transform 340ms cubic-bezier(0.22, 1, 0.36, 1), width 280ms cubic-bezier(0.22, 1, 0.36, 1)",
+      willChange: "transform",
     };
-  }, [viewport, dialogHeight, rect, allowPageInteraction]);
+  }, [viewport, dialogSize.h, rect, allowPageInteraction]);
 
   if (!active) return null;
 
@@ -616,11 +596,11 @@ export function BetaTutorialOverlay({
     const prevStep = BETA_TUTORIAL_STEPS[prevIdx];
     if (prevStep.id === "pick_lesson") {
       navigatingBackRef.current = true;
-      persistStep(prevIdx);
+      updateStep(prevIdx);
       router.push("/materi");
       return;
     }
-    persistStep(prevIdx);
+    updateStep(prevIdx);
     if (prevStep.routeHint && !isOnStepRoute(prevStep, pathname)) {
       router.push(prevStep.routeHint);
     }
@@ -642,9 +622,8 @@ export function BetaTutorialOverlay({
     }
 
     const nextIdx = stepIdx + 1;
-    persistStep(nextIdx);
+    updateStep(nextIdx);
 
-    // 1-click tour progression: advance step AND open next step's route automatically
     const nextStep = BETA_TUTORIAL_STEPS[nextIdx];
     if (nextStep?.routeHint && !isOnStepRoute(nextStep, pathname)) {
       router.push(nextStep.routeHint);
@@ -708,7 +687,7 @@ export function BetaTutorialOverlay({
           aria-modal="true"
           aria-live="polite"
           aria-label="Panduan Seya"
-          className="dr-tutorial-dialog pointer-events-auto w-full max-h-[42dvh] sm:max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-2xl border shadow-2xl"
+          className="dr-tutorial-dialog pointer-events-auto w-full max-h-[44dvh] sm:max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-2xl border shadow-2xl"
           style={{
             backgroundColor: "var(--dr-surface)",
             borderColor: "var(--dr-forest)",
@@ -761,7 +740,7 @@ export function BetaTutorialOverlay({
 
               {waitingForPageClick ? (
                 <span
-                  className="inline-flex min-h-[40px] items-center rounded-xl px-3 py-2 text-xs font-medium opacity-80"
+                  className="inline-flex min-h-[40px] items-center rounded-xl px-3 py-2 text-xs font-medium opacity-85"
                   style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}
                 >
                   {waitingHintText}
