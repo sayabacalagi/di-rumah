@@ -5,6 +5,7 @@ import { getAllOrganSystems } from "@/lib/content/obsidian";
 import folderTree from "@/generated/folder-tree.json";
 import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
 import { createClient } from "@/lib/supabase/server";
+import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 
 interface ProgressItem {
   module_slug: string;
@@ -69,6 +70,7 @@ export const metadata: Metadata = {
 };
 
 export default async function RaportPage() {
+  await requireCompleteProfile();
   const supabase = await createClient();
   const {
     data: { user },

@@ -56,6 +56,17 @@ export async function POST(req: Request) {
         ? (existing.raw_record as Record<string, unknown>)
         : {};
 
+    // Sudah dikunci sebelumnya: jangan timpa refleksi dan jangan insert post baru ke feed
+    if (existing.completed || Boolean(prevRaw.posttestFinishedAt)) {
+      return NextResponse.json({
+        ok: true,
+        alreadyFinished: true,
+        locked: true,
+        score: existing.posttest_score,
+        autoPostedToFeed: false,
+      });
+    }
+
     const now = new Date().toISOString();
     const cleanReflection =
       reflection && reflection.length > 0
@@ -83,41 +94,53 @@ export async function POST(req: Request) {
     let autoPostedToFeed = false;
     try {
       const admin = createAdminClient();
-      const { data: prof } = await admin
-        .from("profiles")
-        .select("default_identity_mode")
-        .eq("id", user.id)
-        .maybeSingle();
 
-      const identityMode =
-        prof?.default_identity_mode === "professional" ||
-        prof?.default_identity_mode === "anonymous"
-          ? prof.default_identity_mode
-          : "pseudonymous";
+      // Guard idempoten di level posts sebelum insert
+      const { data: existingPosts } = await admin
+        .from("posts")
+        .select("id")
+        .eq("author_id", user.id)
+        .eq("post_type", "achievement")
+        .contains("reference_meta", { moduleSlug: fullSlug })
+        .limit(1);
 
-      const finalTitle = lessonTitle && lessonTitle.length > 0 ? lessonTitle : lessonSlug;
-      const finalSystem = systemName && systemName.length > 0 ? systemName : systemSlug;
-      const scorePart =
-        typeof existing.posttest_correct === "number" && typeof existing.posttest_total === "number"
-          ? ` (${existing.posttest_correct}/${existing.posttest_total} benar)`
-          : "";
-      const prePart =
-        typeof existing.pretest_score === "number" ? ` (Pretest ${existing.pretest_score}%)` : "";
-      const refPart = cleanReflection ? ` Catatan refleksi: ${cleanReflection}` : "";
-      const autoContent = `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})${scorePart}${prePart}.${refPart}`;
+      if (!existingPosts || existingPosts.length === 0) {
+        const { data: prof } = await admin
+          .from("profiles")
+          .select("default_identity_mode")
+          .eq("id", user.id)
+          .maybeSingle();
 
-      const { error: postErr } = await admin.from("posts").insert({
-        author_id: user.id,
-        identity_mode: identityMode,
-        is_anonymous: identityMode === "anonymous",
-        post_type: "achievement",
-        medical_label: "community_discussion",
-        content: autoContent,
-        reference_meta: { source: `Modul ${finalSystem} — ${finalTitle}`, moduleSlug: fullSlug },
-      });
+        const identityMode =
+          prof?.default_identity_mode === "professional" ||
+          prof?.default_identity_mode === "anonymous"
+            ? prof.default_identity_mode
+            : "pseudonymous";
 
-      if (!postErr) {
-        autoPostedToFeed = true;
+        const finalTitle = lessonTitle && lessonTitle.length > 0 ? lessonTitle : lessonSlug;
+        const finalSystem = systemName && systemName.length > 0 ? systemName : systemSlug;
+        const scorePart =
+          typeof existing.posttest_correct === "number" && typeof existing.posttest_total === "number"
+            ? ` (${existing.posttest_correct}/${existing.posttest_total} benar)`
+            : "";
+        const prePart =
+          typeof existing.pretest_score === "number" ? ` (Pretest ${existing.pretest_score}%)` : "";
+        const refPart = cleanReflection ? ` Catatan refleksi: ${cleanReflection}` : "";
+        const autoContent = `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})${scorePart}${prePart}.${refPart}`;
+
+        const { error: postErr } = await admin.from("posts").insert({
+          author_id: user.id,
+          identity_mode: identityMode,
+          is_anonymous: identityMode === "anonymous",
+          post_type: "achievement",
+          medical_label: "community_discussion",
+          content: autoContent,
+          reference_meta: { source: `Modul ${finalSystem} — ${finalTitle}`, moduleSlug: fullSlug },
+        });
+
+        if (!postErr) {
+          autoPostedToFeed = true;
+        }
       }
     } catch {
       // Tetap kembalikan ok jika penyimpanan status selesai berhasil
@@ -125,7 +148,8 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       ok: true,
-      alreadyFinished: Boolean(prevRaw.posttestFinishedAt),
+      alreadyFinished: false,
+      locked: true,
       score: existing.posttest_score,
       autoPostedToFeed,
     });

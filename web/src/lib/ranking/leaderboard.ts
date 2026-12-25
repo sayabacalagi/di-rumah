@@ -72,7 +72,15 @@ export function resolveSubjectCode(moduleSlug: string | null | undefined): strin
   if (sys.startsWith("pediatri") || sys.includes("neonat")) return "PEDI";
   if (sys.startsWith("psikiatri") || sys.startsWith("psych")) return "PSYC";
   if (sys.startsWith("pulmo")) return "PULM";
-  if (sys.startsWith("reproduksi") || sys.startsWith("obsgyn") || sys.startsWith("obgyn") || sys.startsWith("obstetri")) {
+  if (
+    sys.startsWith("reproduksi") ||
+    sys.startsWith("obsgyn") ||
+    sys.startsWith("obgyn") ||
+    sys.startsWith("obstetri") ||
+    rest.includes("maternal") ||
+    rest.includes("obstetri") ||
+    rest.includes("ginekologi")
+  ) {
     return "OBGY";
   }
   if (sys.startsWith("tht")) return "THTK";
@@ -185,6 +193,13 @@ function compareEntries(a: Omit<RankingEntry, "rank">, b: Omit<RankingEntry, "ra
 const RANKING_CACHE_TTL_MS = 45_000;
 const rankingResponseCache = new Map<string, { expiresAt: number; data: RankingResponse }>();
 
+const EXCLUDED_RANKING_HANDLES = new Set(["jujubrot"]);
+
+function isExcludedRankingHandle(handle: string | null | undefined): boolean {
+  const normalized = (handle ?? "").replace(/^@/, "").trim().toLowerCase();
+  return EXCLUDED_RANKING_HANDLES.has(normalized);
+}
+
 export async function getRankingData(params: {
   period?: RankingPeriod;
   scope?: RankingScope;
@@ -279,6 +294,17 @@ async function computeRankingData({
   }
 
   const userIds = Array.from(globalAgg.keys());
+  const { data: roleRows } = await admin
+    .from("user_roles")
+    .select("user_id, role")
+    .in("role", ["admin", "superadmin"]);
+
+  const adminUserIds = new Set(
+    (roleRows ?? [])
+      .map((r: { user_id?: string | null }) => r.user_id)
+      .filter((id): id is string => typeof id === "string" && id.length > 0)
+  );
+
   const { data: profData } = await admin
     .from("profiles")
     .select("id, handle, display_name, avatar_url, education_stage, academic_affiliation, points_balance")
@@ -286,6 +312,10 @@ async function computeRankingData({
 
   const profiles = (profData ?? []) as ProfileRow[];
   const profileById = new Map<string, ProfileRow>(profiles.map((p) => [p.id, p]));
+  const excludedUserIds = new Set<string>([
+    ...profiles.filter((p) => isExcludedRankingHandle(p.handle)).map((p) => p.id),
+    ...adminUserIds,
+  ]);
   const campusSet = new Set<string>();
   for (const p of profiles) {
     const aff = (p.academic_affiliation ?? "").trim();
@@ -296,10 +326,11 @@ async function computeRankingData({
   const subjectCounts = new Map<string, number>();
 
   for (const [code, subMap] of subjectAggMap.entries()) {
+    for (const excludedId of excludedUserIds) subMap.delete(excludedId);
     const subEntries: Omit<RankingEntry, "rank">[] = [];
     for (const [uid, stat] of subMap.entries()) {
       const p = profileById.get(uid);
-      if (!p || stat.modulesCompleted === 0) continue;
+      if (!p || excludedUserIds.has(uid) || stat.modulesCompleted === 0) continue;
       subEntries.push({
         userId: p.id,
         handle: p.handle,
@@ -356,7 +387,7 @@ async function computeRankingData({
 
   for (const [uid, stat] of targetAgg.entries()) {
     const p = profileById.get(uid);
-    if (!p || stat.modulesCompleted === 0) continue;
+    if (!p || excludedUserIds.has(uid) || stat.modulesCompleted === 0) continue;
 
     const aff = (p.academic_affiliation ?? "").trim();
     const avgPosttest = Math.round(stat.totalPosttest / stat.modulesCompleted);

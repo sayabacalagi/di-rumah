@@ -671,7 +671,7 @@ export function CommunityDetailClient({
                 style={{ color: "var(--dr-muted)" }}
               >
                 <Users className="h-3.5 w-3.5" aria-hidden="true" />
-                {memberCount} anggota · {posts.length} thread
+                {posts.length} thread
               </span>
             </div>
 

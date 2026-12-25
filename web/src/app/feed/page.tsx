@@ -4,6 +4,7 @@ import { FeedClient } from "@/components/feed/FeedClient";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import type { CurrentUserProfile, FeedPost } from "@/types/social";
+import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 
 export const metadata: Metadata = {
   title: "Feed Sejawat",
@@ -42,6 +43,7 @@ async function getPublicFeedCached(): Promise<{ posts: FeedPost[]; cursor: strin
 }
 
 export default async function FeedPage() {
+  await requireCompleteProfile();
   const cookieStore = await cookies();
   const hasAuthCookie = cookieStore
     .getAll()

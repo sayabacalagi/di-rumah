@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { RankingClient } from "@/components/ranking/RankingClient";
 import { getRankingData } from "@/lib/ranking/leaderboard";
 import { createClient } from "@/lib/supabase/server";
+import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 
 
 export const metadata: Metadata = {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default async function RankingPage() {
+  await requireCompleteProfile();
   const supabase = await createClient();
   const {
     data: { user },

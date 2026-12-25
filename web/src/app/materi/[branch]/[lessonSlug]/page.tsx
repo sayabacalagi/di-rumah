@@ -1,6 +1,6 @@
 import { cookies } from "next/headers";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { redirect, notFound } from "next/navigation";
 import tree from "@/generated/folder-tree.json";
 import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
 import { readMarkdownContent } from "@/lib/content/r2-markdown";
@@ -103,6 +103,10 @@ export default async function MateriLessonPage({
           .catch(() => null)
       : Promise.resolve(null),
   ]);
+  if (!authUser?.user) {
+    redirect("/auth");
+  }
+
 
   const { meta: fm } = parseFrontmatter(rawMd);
   const lessonMeta = extractLessonMeta(fm, matched.name);

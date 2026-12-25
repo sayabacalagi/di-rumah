@@ -1,3 +1,4 @@
+import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 import tree from "@/generated/folder-tree.json";
 import { hasActivePrePostest } from "@/lib/prepostest/catalog";
 import {
@@ -28,7 +29,8 @@ function collectMdFiles(files: RawFile[] = [], dirs: RawDir[] = []): RawFile[] {
 
 export const dynamic = "force-dynamic";
 
-export default function MateriIndexPage() {
+export default async function MateriIndexPage() {
+  await requireCompleteProfile();
   const rawBranches = (tree as { branches?: RawBranch[] }).branches ?? [];
   const branches: MirrorBranchCard[] = [];
 

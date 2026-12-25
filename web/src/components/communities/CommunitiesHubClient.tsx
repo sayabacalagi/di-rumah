@@ -78,7 +78,7 @@ export function CommunitiesHubClient({
   const filteredGroups = useMemo(() => {
     const q = query.trim().toLowerCase();
     return groups
-      .filter((g) => activeCategory === "all" || g.key === activeCategory)
+      
       .map((g) => ({
         ...g,
         items: g.items.filter((item) => {
@@ -141,55 +141,10 @@ export function CommunitiesHubClient({
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
-              {totalVisibleBoards} ruang tersedia
-            </span>
           </div>
         </div>
 
         {/* Pil Kategori */}
-        <div
-          className="flex flex-wrap items-center gap-1.5"
-          role="tablist"
-          aria-label="Filter kategori komunitas"
-        >
-          <button
-            type="button"
-            role="tab"
-            aria-selected={activeCategory === "all"}
-            onClick={() => setActiveCategory("all")}
-            className="rounded-full border px-3 py-1 text-xs transition-colors"
-            style={{
-              borderColor: activeCategory === "all" ? "var(--dr-forest)" : "var(--dr-divider)",
-              backgroundColor: activeCategory === "all" ? "var(--dr-forest)" : "var(--dr-surface)",
-              color: activeCategory === "all" ? "var(--dr-on-primary)" : "var(--dr-muted)",
-              fontWeight: activeCategory === "all" ? 600 : 500,
-            }}
-          >
-            Semua
-          </button>
-          {groups.map((g) => {
-            const active = activeCategory === g.key;
-            return (
-              <button
-                key={g.key}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setActiveCategory(g.key)}
-                className="dr-tabular rounded-full border px-3 py-1 text-xs transition-colors"
-                style={{
-                  borderColor: active ? "var(--dr-forest)" : "var(--dr-divider)",
-                  backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
-                  color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
-                  fontWeight: active ? 600 : 500,
-                }}
-              >
-                {g.label} <span className="opacity-70">· {g.items.length}</span>
-              </button>
-            );
-          })}
-        </div>
       </div>
 
       {/* 3. Direktori Ruang Komunitas */}
@@ -234,38 +189,26 @@ export function CommunitiesHubClient({
                 >
                   {group.label}
                 </h3>
-                <span className="dr-tabular text-[11px]" style={{ color: "var(--dr-muted)" }}>
-                  {group.items.length} ruang
-                </span>
               </div>
-
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {group.items.map((item) => (
                   <Link
-                    key={item.id}
+                    key={item.slug}
                     href={`/communities/${item.slug}`}
-                    className="group flex items-center justify-between gap-3 rounded-2xl border px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-[var(--dr-forest)] hover:shadow-xs"
+                    className="group flex items-center justify-between gap-3 rounded-2xl border p-4 transition-colors hover:border-[var(--dr-forest)]"
                     style={{
                       borderColor: "var(--dr-divider)",
                       backgroundColor: "var(--dr-surface)",
                     }}
                   >
-                    <div className="min-w-0 space-y-1">
+                    <div className="min-w-0">
                       <h4
                         className="truncate text-sm font-semibold leading-snug group-hover:text-[var(--dr-forest)] sm:text-[15px]"
                         style={{ color: "var(--dr-ink)" }}
                       >
                         {item.name}
                       </h4>
-                      <span
-                        className="dr-tabular inline-flex items-center gap-1.5 text-[11px]"
-                        style={{ color: "var(--dr-muted)" }}
-                      >
-                        <Users className="h-3 w-3 shrink-0" aria-hidden="true" />
-                        {item.memberCount} anggota
-                      </span>
                     </div>
-
                     <span
                       className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all group-hover:translate-x-0.5 group-hover:border-[var(--dr-forest)]"
                       style={{

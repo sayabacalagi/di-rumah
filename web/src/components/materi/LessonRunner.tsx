@@ -253,41 +253,6 @@ export function LessonRunner({
   const autoFinishedKeyRef = useRef<string | null>(null);
 
   useEffect(() => {
-    if (!postResult) return;
-    const finishKey = `${lesson.systemSlug}/${lesson.slug}:${postResult.score}`;
-    const payload = JSON.stringify({
-      systemSlug: lesson.systemSlug,
-      lessonSlug: lesson.slug,
-      lessonTitle: lesson.title,
-      systemName: lesson.systemName,
-      materialCompleted: true,
-    });
-
-    const sendFinish = () => {
-      if (autoFinishedKeyRef.current === finishKey) return;
-      autoFinishedKeyRef.current = finishKey;
-      try {
-        void fetch("/api/quiz/finish", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: payload,
-          keepalive: true,
-        });
-      } catch {
-        // Abaikan kegagalan jaringan saat keluar
-      }
-    };
-
-    const onPageHide = () => sendFinish();
-    window.addEventListener("pagehide", onPageHide);
-
-    return () => {
-      window.removeEventListener("pagehide", onPageHide);
-      sendFinish();
-    };
-  }, [postResult, lesson.systemSlug, lesson.slug, lesson.title, lesson.systemName]);
-
-  useEffect(() => {
     try {
       const raw = window.localStorage.getItem(quizStorageKey);
       if (!raw) return;
@@ -649,7 +614,7 @@ export function LessonRunner({
   }, [postResult, shareNote, focusReflectionRequired]);
 
   async function finishPosttestAndPublish() {
-    if (!postResult || sharing || sharedDone) return;
+    if (!postResult || sharing || sharedDone || isLocked) return;
     const trimmedNote = shareNote.trim();
     if (!trimmedNote && document.getElementById("posttest-reflection-input")) {
       focusReflectionRequired();
@@ -697,8 +662,9 @@ export function LessonRunner({
     setShareError("");
   }
 
+  const isLocked = Boolean(false || sharedDone);
   const canOpenMaterial = isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult);
-  const canOpenPosttest = isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult);
+  const canOpenPosttest = !isLocked && (isAdminBypass || !hasQuiz || Boolean(preResult) || Boolean(postResult));
 
   return (
     <div className="dr-reveal space-y-12">
@@ -2062,7 +2028,7 @@ export function LessonRunner({
                     Catatan Refleksi Posttest (wajib sebelum ke Feed)
                   </label>
                   <textarea
-                    id="posttest-reflection-input"
+                    id="posttest-reflection-input" disabled={isLocked} readOnly={isLocked}
                     rows={2}
                     maxLength={500}
                     value={shareNote}
@@ -2097,7 +2063,7 @@ export function LessonRunner({
                       <button
                         type="button"
                         disabled={sharing}
-                        onClick={handleRetakePosttest}
+                        onClick={isLocked ? undefined : handleRetakePosttest}
                         className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-semibold sm:text-sm"
                       >
                         Retake
@@ -2172,7 +2138,7 @@ export function LessonRunner({
                       </button>
                       <button
                         type="button"
-                        onClick={handleRetakePosttest}
+                        onClick={isLocked ? undefined : handleRetakePosttest}
                         className="dr-btn-primary rounded-full px-5 py-2 text-xs font-semibold sm:text-sm"
                         style={{
                           backgroundColor: "var(--dr-forest)",

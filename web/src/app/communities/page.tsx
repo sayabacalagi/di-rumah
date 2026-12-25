@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import { IndonesiaDominionMapClient } from "@/components/communities/IndonesiaDominionMapClient";
 import type { Metadata } from "next";
+import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 import {
   CommunitiesHubClient,
   type CommunityCategoryGroup,
@@ -48,6 +49,7 @@ interface CommunityRow {
 }
 
 export default async function CommunitiesPage() {
+  await requireCompleteProfile();
   const cookieStore = await cookies();
   const hasAuthCookie = cookieStore
     .getAll()

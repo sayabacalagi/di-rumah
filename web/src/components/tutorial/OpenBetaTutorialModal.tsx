@@ -142,8 +142,8 @@ export function OpenBetaTutorialModal() {
 
       {isModal && (
         <ModalPortal>
-          <div role="dialog" aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]">
-          <div className="w-full max-w-lg rounded-2xl border border-black/15 p-6 shadow-2xl" style={{ backgroundColor: "var(--dr-surface, #faf8f3)", color: "var(--dr-ink, #1d2621)" }}>
+          <div role="dialog" aria-modal="true" className="fixed inset-0 z-[200] flex items-center justify-center touch-none overscroll-none bg-black/60 p-4 backdrop-blur-[2px]" style={{ backgroundColor: "rgba(15, 23, 42, 0.62)" }}>
+          <div className="touch-auto max-h-[88dvh] overflow-y-auto w-full max-w-lg rounded-2xl border border-black/15 p-6 shadow-2xl" style={{ backgroundColor: "var(--dr-surface, #faf8f3)", color: "var(--dr-ink, #1d2621)" }}>
             <div className="flex items-center justify-between gap-3">
               <span className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase" style={{ backgroundColor: "rgba(37,76,67,0.14)", color: "var(--dr-forest)" }}>
                 {stage === "welcome" && <Sparkles className="h-3.5 w-3.5" />}
@@ -237,7 +237,7 @@ export function OpenBetaTutorialModal() {
       )}
 
       {tour.active && !isModal && !tour.minimized && (
-        <aside className="fixed right-4 bottom-4 left-4 z-40 ml-auto max-w-md rounded-2xl border border-black/15 p-4 shadow-2xl sm:left-auto" style={{ backgroundColor: "var(--dr-surface, #faf8f3)", color: "var(--dr-ink, #1d2621)" }}>
+        <aside className="fixed right-4 bottom-20 left-4 z-[60] ml-auto max-w-md rounded-2xl border border-black/15 p-4 shadow-2xl sm:bottom-4 sm:left-auto" style={{ backgroundColor: "var(--dr-surface, #faf8f3)", color: "var(--dr-ink, #1d2621)" }}>
           <div className="flex items-center justify-between gap-2">
             <span className="rounded-full px-2.5 py-0.5 text-[11px] font-semibold" style={{ backgroundColor: "rgba(37,76,67,0.14)", color: "var(--dr-forest)" }}>
               Langkah {idx + 1}/{STAGES.length}

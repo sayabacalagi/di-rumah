@@ -112,7 +112,14 @@ export async function POST(req: Request) {
     const supabase = await createClient();
     const {
       data: { user },
+      error: authErr,
     } = await supabase.auth.getUser();
+    if (authErr || !user) {
+      return NextResponse.json(
+        { ok: false, error: "Buat akun dan masuk dulu untuk mengerjakan tes." },
+        { status: 401 }
+      );
+    }
 
     if (user) {
       const { data: existing } = await supabase
@@ -228,31 +235,41 @@ export async function POST(req: Request) {
           saved = true;
           try {
             const admin = createAdminClient();
-            if (mode === "pretest") {
-              const { data: p1 } = await admin.rpc("award_learning_points", {
-                p_user_id: user.id,
-                p_event_key: `pretest:${fullSlug}`,
-                p_points: 10,
-                p_reason: `Selesai Pretest (${lessonSlug})`,
-              });
-              pointsEarned += Number(p1 ?? 0);
-            } else if (materialCompleted) {
-              const { data: p2 } = await admin.rpc("award_learning_points", {
-                p_user_id: user.id,
-                p_event_key: `posttest:${fullSlug}`,
-                p_points: 30,
-                p_reason: `Selesai Posttest (${lessonSlug})`,
-              });
-              pointsEarned += Number(p2 ?? 0);
+            const { data: roleRows } = await admin
+              .from("user_roles")
+              .select("role")
+              .eq("user_id", user.id)
+              .in("role", ["admin", "superadmin"])
+              .limit(1);
+            const isAdminAccount = Boolean(roleRows && roleRows.length > 0);
 
-              if (score >= 80) {
-                const { data: p3 } = await admin.rpc("award_learning_points", {
+            if (!isAdminAccount) {
+              if (mode === "pretest") {
+                const { data: p1 } = await admin.rpc("award_learning_points", {
                   p_user_id: user.id,
-                  p_event_key: `posttest_high:${fullSlug}`,
-                  p_points: 20,
-                  p_reason: `Bonus Nilai ≥ 80% (${lessonSlug})`,
+                  p_event_key: `pretest:${fullSlug}`,
+                  p_points: 10,
+                  p_reason: `Selesai Pretest (${lessonSlug})`,
                 });
-                pointsEarned += Number(p3 ?? 0);
+                pointsEarned += Number(p1 ?? 0);
+              } else if (materialCompleted) {
+                const { data: p2 } = await admin.rpc("award_learning_points", {
+                  p_user_id: user.id,
+                  p_event_key: `posttest:${fullSlug}`,
+                  p_points: 30,
+                  p_reason: `Selesai Posttest (${lessonSlug})`,
+                });
+                pointsEarned += Number(p2 ?? 0);
+
+                if (score >= 80) {
+                  const { data: p3 } = await admin.rpc("award_learning_points", {
+                    p_user_id: user.id,
+                    p_event_key: `posttest_high:${fullSlug}`,
+                    p_points: 20,
+                    p_reason: `Bonus Nilai ≥ 80% (${lessonSlug})`,
+                  });
+                  pointsEarned += Number(p3 ?? 0);
+                }
               }
             }
           } catch {

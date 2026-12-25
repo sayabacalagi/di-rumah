@@ -1,478 +1,538 @@
-import type { Metadata } from "next";
-import Link from "next/link";
-import { getAllOrganSystems } from "@/lib/content/obsidian";
-import folderTree from "@/generated/folder-tree.json";
-import { DEFAULT_PASSING_SCORE, isScoreRemedial } from "@/lib/feed-and-raport";
-import { createClient } from "@/lib/supabase/server";
+"use client";
 
-interface ProgressItem {
-  module_slug: string;
-  pretest_score: number | null;
-  posttest_score: number | null;
-  completed: boolean;
-  raw_record?: Record<string, unknown> | null;
-  updated_at: string;
+import { Suspense, useState, type FormEvent } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { getDominionByCampus, INDONESIAN_FK_LIST } from "@/lib/constants/fk";
+import { TurnstileWidget } from "@/components/auth/TurnstileWidget";
+
+type Mode = "login" | "register" | "forgot";
+
+interface ApiDominionPayload {
+  slug?: string;
+  name: string;
+  region?: string;
+  animal?: string;
+  campuses?: string[];
 }
 
-interface LedgerItem {
-  id: string;
-  points: number;
-  reason: string;
-  created_at: string;
+interface WelcomeDominionInfo {
+  slug: string;
+  name: string;
+  region: string;
+  animal: string;
+  campuses: readonly string[];
 }
 
-function formatPointDelta(delta: number): string {
-  if (delta > 0) return `Naik ${delta} poin`;
-  if (delta < 0) return `Turun ${Math.abs(delta)} poin`;
-  return "Stabil";
-}
-
-
-export const metadata: Metadata = {
-  title: "Rapor Kamu",
-};
-
-export default async function RaportPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (!user) {
-    return (
-      <div className="dr-reveal py-16 text-center">
-        <h1 className="font-editorial text-3xl leading-tight sm:text-4xl">
-          Masuk untuk melihat rapor belajar.
-        </h1>
-        <p
-          className="mx-auto mt-3 max-w-[46ch] text-sm leading-relaxed"
-          style={{ color: "var(--dr-muted)" }}
-        >
-          Skor pretest, posttest, dan poin belajar tersimpan otomatis di akunmu.
-        </p>
-        <Link
-          href="/auth"
-          className="dr-btn-primary mt-7 inline-block rounded-full px-6 py-3 text-sm font-medium"
-          style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
-        >
-          Masuk atau buat akun
-        </Link>
-      </div>
-    );
-  }
-
-  const [{ data: profile }, { data: progressRows }, { data: ledgerRows }] = await Promise.all([
-    supabase
-      .from("profiles")
-      .select("handle, display_name, education_stage, academic_affiliation, points_balance")
-      .eq("id", user.id)
-      .maybeSingle(),
-    supabase
-      .from("learning_progress")
-      .select("module_slug, pretest_score, posttest_score, completed, raw_record, updated_at")
-      .eq("user_id", user.id)
-      .order("updated_at", { ascending: false }),
-    supabase
-      .from("learning_points_ledger")
-      .select("id, points, reason, created_at")
-      .eq("user_id", user.id)
-      .order("created_at", { ascending: false })
-      .limit(10),
-  ]);
-
-  const rawProgress = (progressRows ?? []) as ProgressItem[];
-  const progress = rawProgress.filter((p) => Boolean(p.completed) || Boolean(p.raw_record?.materialCompleted));
-  const ledger = (ledgerRows ?? []) as LedgerItem[];
-
-  const lessonTitleMap = new Map<string, { title: string; systemName: string; systemSlug: string }>();
-  for (const sys of getAllOrganSystems()) {
-    for (const ls of sys.lessons) {
-      lessonTitleMap.set(`${sys.slug}/${ls.slug}`, {
-        title: ls.title,
-        systemName: sys.name,
-        systemSlug: sys.slug,
-      });
-    }
-  }
-
-  const treeData = folderTree as {
-    branches?: Array<{
-      name: string;
-      slug: string;
-      files?: Array<{ name: string; slug: string }>;
-      dirs?: Array<unknown>;
-    }>;
-    quizzes?: Array<{ branch: string; branchSlug: string; title: string; slug: string }>;
-  };
-
-  const walkTreeFiles = (node: { files?: Array<{ name: string; slug: string }>; dirs?: Array<unknown> }): Array<{ name: string; slug: string }> => {
-    const out = [...(node.files ?? [])];
-    for (const d of (node.dirs ?? []) as Array<{ files?: Array<{ name: string; slug: string }>; dirs?: Array<unknown> }>) {
-      out.push(...walkTreeFiles(d));
-    }
-    return out;
-  };
-
-  for (const b of treeData.branches ?? []) {
-    for (const f of walkTreeFiles(b)) {
-      const key = `${b.slug}/${f.slug}`;
-      if (!lessonTitleMap.has(key)) {
-        lessonTitleMap.set(key, { title: f.name, systemName: b.name, systemSlug: b.slug });
-      }
-    }
-  }
-  for (const q of treeData.quizzes ?? []) {
-    const key = `${q.branchSlug}/${q.slug}`;
-    if (!lessonTitleMap.has(key)) {
-      lessonTitleMap.set(key, { title: q.title, systemName: q.branch, systemSlug: q.branchSlug });
-    }
-  }
-
-  const systemSummaryMap = new Map<
-    string,
-    {
-      systemName: string;
-      systemSlug: string;
-      totalModules: number;
-      passedCount: number;
-      remedialCount: number;
-      scoreSum: number;
-      scoredCount: number;
-    }
-  >();
-
-  for (const item of progress) {
-    const meta = lessonTitleMap.get(item.module_slug);
-    const fallbackSlug = item.module_slug.split("/")[0] ?? "";
-    const systemName = meta?.systemName ?? (fallbackSlug || "Lainnya");
-    const systemSlug = meta?.systemSlug ?? fallbackSlug;
-    const cur = systemSummaryMap.get(systemName) ?? {
-      systemName,
-      systemSlug,
-      totalModules: 0,
-      passedCount: 0,
-      remedialCount: 0,
-      scoreSum: 0,
-      scoredCount: 0,
+function toWelcomePayload(
+  campus: string,
+  fromApi?: ApiDominionPayload
+): WelcomeDominionInfo | null {
+  const matched = getDominionByCampus(campus);
+  if (fromApi?.name) {
+    return {
+      slug: fromApi.slug ?? matched?.slug ?? "",
+      name: fromApi.name,
+      region: fromApi.region ?? matched?.region ?? "Indonesia",
+      animal: fromApi.animal ?? matched?.animal ?? "",
+      campuses: fromApi.campuses ?? matched?.campuses ?? [],
     };
-    cur.totalModules += 1;
-    if (typeof item.posttest_score === "number") {
-      cur.scoreSum += item.posttest_score;
-      cur.scoredCount += 1;
-      if (isScoreRemedial(item.posttest_score, DEFAULT_PASSING_SCORE)) {
-        cur.remedialCount += 1;
-      } else {
-        cur.passedCount += 1;
-      }
-    }
-    systemSummaryMap.set(systemName, cur);
   }
+  if (!matched) return null;
+  return {
+    slug: matched.slug,
+    name: matched.name,
+    region: matched.region,
+    animal: matched.animal,
+    campuses: matched.campuses,
+  };
+}
 
-  const systemSummaries = Array.from(systemSummaryMap.values()).sort(
-    (a, b) => b.remedialCount - a.remedialCount || b.totalModules - a.totalModules
-  );
+function DominionMapPreview({ dominion }: { dominion: WelcomeDominionInfo }) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const regionLower = dominion.region.toLowerCase();
 
-  const completedPost = progress.filter((p) => typeof p.posttest_score === "number");
-  const avgPost =
-    completedPost.length > 0
-      ? Math.round(
-          completedPost.reduce((sum, p) => sum + (p.posttest_score ?? 0), 0) / completedPost.length
-        )
-      : null;
+  const highlightSumatra = regionLower.includes("sumatra") || regionLower.includes("aceh");
+  const highlightJava =
+    regionLower.includes("jawa") ||
+    regionLower.includes("jakarta") ||
+    regionLower.includes("banten") ||
+    regionLower.includes("yogyakarta");
+  const highlightKalimantan = regionLower.includes("kalimantan") || regionLower.includes("borneo");
+  const highlightSulawesi = regionLower.includes("sulawesi");
+  const highlightBaliNusa =
+    regionLower.includes("bali") || regionLower.includes("nusa") || regionLower.includes("ntb") || regionLower.includes("ntt");
+  const highlightMalukuPapua = regionLower.includes("maluku") || regionLower.includes("papua");
 
-  const paired = progress.filter(
-    (p) => typeof p.pretest_score === "number" && typeof p.posttest_score === "number"
-  );
-  const avgDelta =
-    paired.length > 0
-      ? Math.round(
-          paired.reduce(
-            (sum, p) => sum + ((p.posttest_score ?? 0) - (p.pretest_score ?? 0)),
-            0
-          ) / paired.length
-        )
-      : null;
-
-  const pointsBalance = Number(profile?.points_balance ?? 0);
+  const activeColor = "var(--dr-forest)";
+  const baseColor = "color-mix(in srgb, var(--dr-muted) 22%, transparent)";
 
   return (
-    <div className="dr-reveal space-y-16 sm:space-y-20">
-      <h1 className="sr-only">Rapor belajar</h1>
+    <div
+      className="mt-4 overflow-hidden rounded-2xl border p-3"
+      style={{
+        borderColor: "var(--dr-border)",
+        backgroundColor: "var(--dr-paper)",
+      }}
+    >
+      {dominion.slug && !imgFailed ? (
+        <img
+          src={`/images/dominions/${dominion.slug}.svg`}
+          alt={`Peta ${dominion.name}`}
+          onError={() => setImgFailed(true)}
+          className="h-44 w-full rounded-xl object-contain"
+        />
+      ) : (
+        <svg
+          viewBox="0 0 640 240"
+          className="h-44 w-full"
+          role="img"
+          aria-label={`Peta wilayah ${dominion.name}`}
+        >
+          {/* Sumatra */}
+          <path
+            d="M58 68 L138 122 L196 184 L178 196 L118 136 L44 82 Z"
+            fill={highlightSumatra ? activeColor : baseColor}
+          />
+          {/* Jawa */}
+          <path
+            d="M192 192 L292 198 L292 212 L190 206 Z"
+            fill={highlightJava ? activeColor : baseColor}
+          />
+          {/* Kalimantan */}
+          <path
+            d="M242 94 L326 84 L352 134 L314 166 L246 154 Z"
+            fill={highlightKalimantan ? activeColor : baseColor}
+          />
+          {/* Sulawesi */}
+          <path
+            d="M376 112 L416 102 L404 146 L442 162 L428 176 L386 154 L364 172 L356 156 Z"
+            fill={highlightSulawesi ? activeColor : baseColor}
+          />
+          {/* Bali & Nusa Tenggara */}
+          <path
+            d="M306 204 L348 206 L396 214 L394 222 L305 212 Z"
+            fill={highlightBaliNusa ? activeColor : baseColor}
+          />
+          {/* Maluku & Papua */}
+          <path
+            d="M466 118 L496 124 L486 158 L462 152 Z"
+            fill={highlightMalukuPapua ? activeColor : baseColor}
+          />
+          <path
+            d="M512 126 L608 134 L616 186 L568 194 L516 168 Z"
+            fill={highlightMalukuPapua ? activeColor : baseColor}
+          />
+        </svg>
+      )}
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: "var(--dr-muted)" }}>
+        <span className="font-semibold" style={{ color: "var(--dr-forest)" }}>
+          Wilayah: {dominion.region}
+        </span>
+        {dominion.animal ? <span>Simbol: {dominion.animal}</span> : null}
+      </div>
+    </div>
+  );
+}
 
-      {/* 3 metrik utama langsung di atas kanvas (tanpa border kartu) */}
-      <section
-        aria-label="Ringkasan capaian belajar"
-        className="grid grid-cols-1 gap-8 border-y py-8 sm:grid-cols-3 sm:gap-0 sm:divide-x"
-        style={{ borderColor: "var(--dr-divider)" }}
+function AuthPageContent() {
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const isCompleteProfileMode = searchParams.get("mode") === "complete-profile";
+
+  const [mode, setMode] = useState<Mode>("login");
+  const [handle, setHandle] = useState("");
+  const [password, setPassword] = useState("");
+  const [displayName, setDisplayName] = useState("");
+  const [educationStage, setEducationStage] = useState("preklinik");
+  const [academicAffiliation, setAcademicAffiliation] = useState("");
+  const [customCampus, setCustomCampus] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [resetMsg, setResetMsg] = useState<string | null>(null);
+  const [welcomeModal, setWelcomeModal] = useState<WelcomeDominionInfo | null>(null);
+
+  const resolvedCampus = (
+    academicAffiliation === "Lainnya" ? customCampus : academicAffiliation
+  ).trim();
+
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setError(null);
+    setResetMsg(null);
+    setLoading(true);
+
+    try {
+      if (isCompleteProfileMode) {
+        if (!resolvedCampus) {
+          setError("Pilih asal kampus terlebih dahulu.");
+          return;
+        }
+        const res = await fetch("/api/auth/complete-profile", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            academicAffiliation: resolvedCampus,
+            educationStage,
+          }),
+        });
+        const data = (await res.json().catch(() => ({}))) as {
+          error?: string;
+          dominion?: ApiDominionPayload;
+        };
+        if (!res.ok) {
+          setError(data.error || "Gagal menyimpan profil.");
+          return;
+        }
+        const dom = toWelcomePayload(resolvedCampus, data.dominion);
+        if (dom) {
+          setWelcomeModal(dom);
+          return;
+        }
+        router.replace("/materi");
+        router.refresh();
+        return;
+      }
+
+      if (mode === "forgot") {
+        const res = await fetch("/api/auth/forgot-password", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ handle: handle.trim() }),
+        });
+        const data = (await res.json().catch(() => ({}))) as {
+          error?: string;
+          message?: string;
+        };
+        if (!res.ok) {
+          setError(data.error || "Gagal mengirim permintaan reset password.");
+        } else {
+          setResetMsg(data.message || "Permintaan reset password telah dicatat.");
+        }
+        return;
+      }
+
+      const endpoint = mode === "login" ? "/api/auth/login" : "/api/auth/register";
+      const payload =
+        mode === "login"
+          ? { handle: handle.trim(), password, turnstileToken }
+          : {
+              handle: handle.trim(),
+              password,
+              displayName: displayName.trim() || handle.trim(),
+              educationStage,
+              academicAffiliation: resolvedCampus,
+              turnstileToken,
+            };
+
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = (await res.json().catch(() => ({}))) as {
+        error?: string;
+        dominion?: ApiDominionPayload;
+      };
+
+      if (!res.ok) {
+        setError(data.error || "Gagal memproses autentikasi.");
+        return;
+      }
+
+      if (mode === "register") {
+        const dom = toWelcomePayload(resolvedCampus, data.dominion);
+        if (dom) {
+          setWelcomeModal(dom);
+          return;
+        }
+      }
+
+      router.replace("/materi");
+      router.refresh();
+    } catch {
+      setError("Koneksi bermasalah. Coba lagi.");
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  function closeWelcomeAndGo() {
+    setWelcomeModal(null);
+    router.replace("/materi");
+    router.refresh();
+  }
+
+  const showCampusFields = isCompleteProfileMode || mode === "register";
+
+  return (
+    <div className="mx-auto max-w-md py-10">
+      <div
+        className="rounded-2xl border p-6 sm:p-7"
+        style={{
+          borderColor: "var(--dr-border)",
+          backgroundColor: "var(--dr-surface)",
+        }}
       >
-        <div className="sm:pr-8">
-          <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-            Poin belajar
-          </p>
-          <p className="dr-tabular font-editorial mt-2 text-4xl leading-none">
-            {pointsBalance}{" "}
-            <span className="font-sans text-sm font-medium" style={{ color: "var(--dr-muted)" }}>
-              XP
-            </span>
-          </p>
-        </div>
-
-        <div className="sm:px-8" style={{ borderColor: "var(--dr-divider)" }}>
-          <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-            Modul tuntas
-          </p>
-          <p className="dr-tabular font-editorial mt-2 text-4xl leading-none">
-            {completedPost.length}
-          </p>
-        </div>
-
-        <div className="sm:pl-8" style={{ borderColor: "var(--dr-divider)" }}>
-          <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
-            Rata-rata posttest
-          </p>
-          <p className="dr-tabular font-editorial mt-2 text-4xl leading-none">
-            {avgPost !== null ? `${avgPost}%` : "—"}
-          </p>
-          {avgDelta !== null && (
-            <p
-              className="dr-tabular mt-2 text-xs font-medium"
-              style={{ color: avgDelta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)" }}
+        {!isCompleteProfileMode && (
+          <div
+            className="mb-6 flex gap-2 rounded-full border p-1"
+            style={{ borderColor: "var(--dr-divider)" }}
+          >
+            <button
+              type="button"
+              onClick={() => {
+                setMode("login");
+                setError(null);
+                setResetMsg(null);
+              }}
+              className="flex-1 rounded-full py-2 text-xs font-semibold transition-colors"
+              style={{
+                backgroundColor: mode === "login" ? "var(--dr-forest)" : "transparent",
+                color: mode === "login" ? "var(--dr-on-primary)" : "var(--dr-muted)",
+              }}
             >
-              {formatPointDelta(avgDelta)} dari pretest
+              Masuk
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setMode("register");
+                setError(null);
+                setResetMsg(null);
+              }}
+              className="flex-1 rounded-full py-2 text-xs font-semibold transition-colors"
+              style={{
+                backgroundColor: mode === "register" ? "var(--dr-forest)" : "transparent",
+                color: mode === "register" ? "var(--dr-on-primary)" : "var(--dr-muted)",
+              }}
+            >
+              Buat akun
+            </button>
+          </div>
+        )}
+
+        <h1 className="font-editorial text-2xl">
+          {isCompleteProfileMode
+            ? "Lengkapi asal kampus"
+            : mode === "login"
+              ? "Masuk ke di-rumah"
+              : mode === "register"
+                ? "Buat akun sejawat"
+                : "Lupa password"}
+        </h1>
+        <p className="mt-1 text-xs" style={{ color: "var(--dr-muted)" }}>
+          {isCompleteProfileMode
+            ? "Akunmu sudah masuk. Pilih asal kampus agar tergabung ke Dominion dan bisa membuka materi."
+            : "Wajib masuk untuk memilih materi dan mengerjakan pretest/posttest."}
+        </p>
+
+        <form onSubmit={onSubmit} className="mt-5 space-y-4">
+          {!isCompleteProfileMode && mode === "register" && (
+            <div>
+              <label className="block text-xs font-medium">Nama panggilan</label>
+              <input
+                type="text"
+                required
+                value={displayName}
+                onChange={(e) => setDisplayName(e.target.value)}
+                className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+              />
+            </div>
+          )}
+
+          {showCampusFields && (
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div>
+                <label className="block text-xs font-medium">Tahap</label>
+                <select
+                  value={educationStage}
+                  onChange={(e) => setEducationStage(e.target.value)}
+                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                  style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                >
+                  <option value="preklinik">Preklinik</option>
+                  <option value="koas">Klinik / Koas</option>
+                  <option value="dokter">Dokter</option>
+                </select>
+              </div>
+              <div>
+                <label className="block text-xs font-medium">Asal kampus (wajib)</label>
+                <select
+                  required
+                  value={academicAffiliation}
+                  onChange={(e) => setAcademicAffiliation(e.target.value)}
+                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                  style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                >
+                  <option value="">Pilih kampus</option>
+                  {INDONESIAN_FK_LIST.map((campus) => (
+                    <option key={campus} value={campus}>
+                      {campus}
+                    </option>
+                  ))}
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+              {academicAffiliation === "Lainnya" && (
+                <div className="sm:col-span-2">
+                  <input
+                    type="text"
+                    required
+                    placeholder="Tulis nama kampus"
+                    value={customCampus}
+                    onChange={(e) => setCustomCampus(e.target.value)}
+                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                    style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                  />
+                </div>
+              )}
+            </div>
+          )}
+
+          {!isCompleteProfileMode && (
+            <>
+              <div>
+                <label className="block text-xs font-medium">Handle / username</label>
+                <input
+                  type="text"
+                  required
+                  autoComplete="username"
+                  value={handle}
+                  onChange={(e) => setHandle(e.target.value)}
+                  placeholder="@sejawat"
+                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                  style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                />
+              </div>
+
+              {mode !== "forgot" && (
+                <div>
+                  <label className="block text-xs font-medium">Password</label>
+                  <input
+                    type="password"
+                    required
+                    autoComplete={mode === "login" ? "current-password" : "new-password"}
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                    style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
+                  />
+                </div>
+              )}
+
+              {process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && mode !== "forgot" ? (
+                <TurnstileWidget
+                  siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY}
+                  onToken={setTurnstileToken}
+                />
+              ) : null}
+
+              {mode === "login" && (
+                <div className="text-right">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setMode("forgot");
+                      setError(null);
+                      setResetMsg(null);
+                    }}
+                    className="text-xs underline"
+                    style={{ color: "var(--dr-muted)" }}
+                  >
+                    Lupa password?
+                  </button>
+                </div>
+              )}
+            </>
+          )}
+
+          {resetMsg && (
+            <p className="rounded-xl border border-emerald-600/30 bg-emerald-600/10 px-3.5 py-2 text-xs text-emerald-800">
+              {resetMsg}
             </p>
           )}
-        </div>
-      </section>
 
-      {/* Ringkasan penguasaan per sistem organ */}
-      {systemSummaries.length > 0 && (
-        <section className="space-y-5">
-          <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 className="font-editorial text-2xl leading-snug">Ringkasan per sistem</h2>
-            <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-              Diurutkan dari sistem yang perlu review (remedial &lt; {DEFAULT_PASSING_SCORE}%)
+          {error && (
+            <p className="rounded-xl border border-red-500/30 bg-red-500/10 px-3.5 py-2 text-xs text-red-700">
+              {error}
             </p>
-          </div>
+          )}
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {systemSummaries.map((sys) => {
-              const avg =
-                sys.scoredCount > 0 ? Math.round(sys.scoreSum / sys.scoredCount) : null;
-              return (
-                <div
-                  key={sys.systemName}
-                  className="space-y-2.5 border-t pt-4"
-                  style={{ borderColor: "var(--dr-divider)" }}
-                >
-                  <div className="flex items-baseline justify-between gap-3">
-                    {sys.systemSlug ? (
-                      <Link
-                        href={`/materi/${sys.systemSlug}`}
-                        className="text-sm font-semibold hover:underline"
-                      >
-                        {sys.systemName}
-                      </Link>
-                    ) : (
-                      <span className="text-sm font-semibold">{sys.systemName}</span>
-                    )}
-                    <span className="dr-tabular text-xs font-semibold">
-                      {avg !== null ? `Rata-rata ${avg}%` : "—"}
-                    </span>
-                  </div>
-
-                  <div className="flex flex-wrap items-center gap-2 text-xs">
-                    <span style={{ color: "var(--dr-muted)" }}>
-                      {sys.totalModules} modul tuntas
-                    </span>
-                    <span aria-hidden="true" style={{ color: "var(--dr-muted)" }}>
-                      ·
-                    </span>
-                    <span style={{ color: "var(--dr-forest)" }}>
-                      {sys.passedCount} lulus
-                    </span>
-                    {sys.remedialCount > 0 && (
-                      <>
-                        <span aria-hidden="true" style={{ color: "var(--dr-muted)" }}>
-                          ·
-                        </span>
-                        <span
-                          className="font-semibold"
-                          style={{ color: "var(--dr-terracotta)" }}
-                        >
-                          {sys.remedialCount} remedial
-                        </span>
-                      </>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-      )}
-
-      {/* Progres per modul (flat, 1 bar bertumpuk) */}
-      {progress.length === 0 ? (
-        <div className="py-10 text-center">
-          <p className="font-editorial text-xl">Belum ada progres tercatat.</p>
-          <p className="mt-1.5 text-sm" style={{ color: "var(--dr-muted)" }}>
-            Mulai pretest pada salah satu modul di katalog materi.
-          </p>
-          <Link
-            href="/materi"
-            className="mt-5 inline-block rounded-full px-5 py-2 text-sm font-medium transition-opacity hover:opacity-90"
+          <button
+            type="submit"
+            disabled={loading}
+            className="dr-btn-primary w-full rounded-full py-2.5 text-sm font-semibold disabled:opacity-60"
             style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
-            Buka katalog materi
-          </Link>
-        </div>
-      ) : (
-        <section className="space-y-6">
-          <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 className="font-editorial text-2xl leading-snug">Progres modul</h2>
-            <p className="dr-meta-row">
-              <span>Garis tipis: pretest</span>
-              <span aria-hidden="true">·</span>
-              <span>Batang: posttest</span>
+            {loading
+              ? "Memproses…"
+              : isCompleteProfileMode
+                ? "Simpan & lanjut ke materi"
+                : mode === "login"
+                  ? "Masuk"
+                  : mode === "register"
+                    ? "Daftar akun"
+                    : "Kirim permintaan reset"}
+          </button>
+        </form>
+      </div>
+
+      {welcomeModal && (
+        <div className="fixed inset-0 z-[200] flex items-center justify-center bg-black/65 px-4 py-6">
+          <div
+            className="max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-3xl border p-6 sm:p-8"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+            }}
+          >
+            <p
+              className="text-sm font-bold uppercase tracking-wider"
+              style={{ color: "var(--dr-forest)" }}
+            >
+              Selamat datang di Dominion
             </p>
+            <h2 className="mt-1 font-editorial text-3xl leading-tight sm:text-4xl">
+              {welcomeModal.name}
+            </h2>
+
+            <DominionMapPreview dominion={welcomeModal} />
+
+            {welcomeModal.campuses.length > 0 && (
+              <div className="mt-5">
+                <p className="text-sm font-semibold" style={{ color: "var(--dr-forest)" }}>
+                  Daftar kampus di {welcomeModal.name}:
+                </p>
+                <p
+                  className="mt-2 text-base leading-relaxed"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  {welcomeModal.campuses.join(", ")}.
+                </p>
+              </div>
+            )}
+
+            <button
+              type="button"
+              onClick={closeWelcomeAndGo}
+              className="dr-btn-primary mt-7 w-full rounded-full py-3.5 text-base font-semibold"
+              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
+            >
+              Lanjut ke materi
+            </button>
           </div>
-
-          <ul
-            className="divide-y border-t"
-            style={{ borderColor: "var(--dr-divider)" }}
-          >
-            {progress.map((item) => {
-              const meta = lessonTitleMap.get(item.module_slug);
-              const pre = item.pretest_score;
-              const post = item.posttest_score;
-              const delta =
-                typeof pre === "number" && typeof post === "number" ? post - pre : null;
-              const attempts = Array.isArray(item.raw_record?.posttestAttempts)
-                ? (item.raw_record?.posttestAttempts as Array<unknown>).length
-                : post !== null
-                  ? 1
-                  : 0;
-              const remedial = isScoreRemedial(post, DEFAULT_PASSING_SCORE);
-
-              return (
-                <li
-                  key={item.module_slug}
-                  className="space-y-3 py-5"
-                  style={{ borderColor: "var(--dr-divider)" }}
-                >
-                  <div className="flex flex-wrap items-baseline justify-between gap-3">
-                    <div className="min-w-0">
-                      <Link
-                        href={`/materi/${item.module_slug}`}
-                        className="text-base font-medium hover:underline"
-                      >
-                        {meta?.title ?? item.module_slug}
-                      </Link>
-                      {meta?.systemName && (
-                        <span
-                          className="ml-2 text-xs"
-                          style={{ color: "var(--dr-muted)" }}
-                        >
-                          {meta.systemName}
-                        </span>
-                      )}
-                      {post !== null && (
-                        <span
-                          className="ml-2 rounded-full px-2 py-0.5 text-[11px] font-medium"
-                          style={{
-                            backgroundColor: remedial
-                              ? "color-mix(in srgb, var(--dr-terracotta) 14%, transparent)"
-                              : "color-mix(in srgb, var(--dr-forest) 14%, transparent)",
-                            color: remedial ? "var(--dr-terracotta)" : "var(--dr-forest)",
-                          }}
-                        >
-                          {remedial ? `Remedial (< ${DEFAULT_PASSING_SCORE}%)` : "Lulus"}
-                          {attempts > 1 ? ` · ${attempts}x percobaan` : ""}
-                        </span>
-                      )}
-                    </div>
-
-                    <div className="dr-meta-row dr-tabular shrink-0">
-                      <span>
-                        {pre !== null ? `${pre}%` : "—"} →{" "}
-                        <strong style={{ color: "var(--dr-ink)" }}>
-                          {post !== null ? `${post}%` : "Belum"}
-                        </strong>
-                      </span>
-                      {delta !== null && (
-                        <>
-                          <span aria-hidden="true">·</span>
-                          <span
-                            style={{
-                              color: delta >= 0 ? "var(--dr-forest)" : "var(--dr-terracotta)",
-                              fontWeight: 600,
-                            }}
-                          >
-                            {formatPointDelta(delta)}
-                          </span>
-                        </>
-                      )}
-                    </div>
-                  </div>
-
-                  {/* 1 bar bertumpuk: Posttest sebagai batang, Pretest sebagai penanda */}
-                  <div
-                    className="relative h-2 w-full overflow-hidden rounded-full"
-                    style={{ backgroundColor: "var(--dr-surface-soft)" }}
-                  >
-                    {post !== null && (
-                      <div
-                        className="h-full rounded-full transition-all"
-                        style={{
-                          width: `${Math.min(100, Math.max(0, post))}%`,
-                          backgroundColor: "var(--dr-forest)",
-                        }}
-                      />
-                    )}
-                    {pre !== null && (
-                      <span
-                        title={`Pretest ${pre}%`}
-                        className="absolute top-0 bottom-0 w-[2px]"
-                        style={{
-                          left: `${Math.min(100, Math.max(0, pre))}%`,
-                          backgroundColor: "var(--dr-terracotta)",
-                        }}
-                      />
-                    )}
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      )}
-
-      {/* Riwayat Poin Belajar (flat) */}
-      {ledger.length > 0 && (
-        <section className="space-y-4">
-          <h2 className="font-editorial text-2xl leading-snug">Riwayat poin</h2>
-          <ul
-            className="divide-y border-t"
-            style={{ borderColor: "var(--dr-divider)" }}
-          >
-            {ledger.map((row) => (
-              <li
-                key={row.id}
-                className="flex items-center justify-between gap-4 py-3.5 text-sm"
-                style={{ borderColor: "var(--dr-divider)" }}
-              >
-                <span style={{ color: "var(--dr-ink)" }}>{row.reason}</span>
-                <span
-                  className="dr-tabular shrink-0 text-right text-xs font-semibold"
-                  style={{ color: "var(--dr-forest)" }}
-                >
-                  +{row.points} XP
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
+        </div>
       )}
     </div>
+  );
+}
+
+export default function AuthPage() {
+  return (
+    <Suspense fallback={<div className="py-12 text-center text-sm">Memuat…</div>}>
+      <AuthPageContent />
+    </Suspense>
   );
 }

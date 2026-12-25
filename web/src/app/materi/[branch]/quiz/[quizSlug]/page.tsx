@@ -64,6 +64,9 @@ export default async function BranchQuizPage({
     const {
       data: { user },
     } = await supabase.auth.getUser();
+  if (!user) {
+    redirect(`/auth?next=${encodeURIComponent(`/materi/${branch}/quiz/${quizSlug}`)}`);
+  }
     if (user) {
       const { data: profile } = await supabase
         .from("profiles")
