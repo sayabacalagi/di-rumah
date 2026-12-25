@@ -35,7 +35,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     body: "Arahkan ke kartu materi pertama dan buka ruang belajarnya. Jika belum login, kamu perlu login dulu di halaman masuk.",
     highlightTerms: ["kartu materi pertama", "ruang belajarnya", "halaman masuk"],
     targetSelector: '[data-tutorial="lesson-card-first"]',
-    routeHint: "katalog materi",
+    routeHint: "/materi",
     authRoute: "halaman masuk",
     requireUserAction: true,
   },
@@ -45,7 +45,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     body: "Jika kamu belum tahu, tenang saja—ada pilihan ini.",
     highlightTerms: ["pilihan ini"],
     targetSelector: '[data-tutorial="pretest-unsure-option"]',
-    routeHint: "katalog materi",
+    routeHint: "/materi",
     requireUserAction: true,
   },
   {
@@ -54,7 +54,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     body: "Seya selalu ada di sampingmu.",
     highlightTerms: ["Seya"],
     targetSelector: '[data-tutorial="seya-callout"]',
-    routeHint: "katalog materi",
+    routeHint: "/materi",
     requireUserAction: false,
   },
   {
