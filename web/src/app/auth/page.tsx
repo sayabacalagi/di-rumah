@@ -2,6 +2,7 @@
 
 import { Suspense, useState, type FormEvent } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import { getSafeInternalPath } from "@/lib/auth/safe-redirect";
 import { getDominionByCampus, INDONESIAN_FK_LIST } from "@/lib/constants/fk";
 import { TurnstileWidget } from "@/components/auth/TurnstileWidget";
 
@@ -138,6 +139,7 @@ function AuthPageContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const isCompleteProfileMode = searchParams.get("mode") === "complete-profile";
+  const safeNextPath = getSafeInternalPath(searchParams.get("next") ?? searchParams.get("returnTo"), "/materi");
 
   const [mode, setMode] = useState<Mode>("login");
   const [handle, setHandle] = useState("");
@@ -189,7 +191,7 @@ function AuthPageContent() {
           setWelcomeModal(dom);
           return;
         }
-        router.replace("/materi");
+        router.replace(safeNextPath);
         router.refresh();
         return;
       }
@@ -248,7 +250,7 @@ function AuthPageContent() {
         }
       }
 
-      router.replace("/materi");
+      router.replace(safeNextPath);
       router.refresh();
     } catch {
       setError("Koneksi bermasalah. Coba lagi.");
@@ -259,7 +261,7 @@ function AuthPageContent() {
 
   function closeWelcomeAndGo() {
     setWelcomeModal(null);
-    router.replace("/materi");
+    router.replace(safeNextPath);
     router.refresh();
   }
 

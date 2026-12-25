@@ -26,7 +26,7 @@ export function UniformMateriCard({
         borderColor: "var(--dr-border)",
         backgroundColor: "var(--dr-surface)",
       }}
-    >
+     data-tutorial="lesson-card-first">
       <div className="flex items-start gap-3.5">
         <span
           className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border transition-colors"
