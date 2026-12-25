@@ -25,7 +25,7 @@ export const BETA_TUTORIAL_CONFIG = {
   allowSkip: false,
   requireOneCompletedLesson: true,
   storageKey: "dr_beta_tutorial_v1",
-  authPath: "halaman masuk",
+  authPath: "/auth",
 } as const;
 
 export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
@@ -36,7 +36,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     highlightTerms: ["kartu materi pertama", "ruang belajarnya", "halaman masuk"],
     targetSelector: '[data-tutorial="lesson-card-first"]',
     routeHint: "/materi",
-    authRoute: "halaman masuk",
+    authRoute: "/auth",
     requireUserAction: true,
   },
   {
@@ -105,7 +105,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "neverending",
     title: "NEVERENDING",
-    body: "Buka kartu atau menu NEVERENDING di katalog materi atau /neverending sebagai latihan lanjutan tanpa batas.",
+    body: "Buka kartu atau menu NEVERENDING di katalog materi atau menu Neverending sebagai latihan lanjutan tanpa batas.",
     highlightTerms: ["NEVERENDING", "/neverending"],
     targetSelector: '[data-tutorial="neverending-entry"]',
     routeHint: "/neverending",
