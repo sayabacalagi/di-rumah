@@ -42,7 +42,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "pretest_unsure",
     title: "Pretest tanpa tekanan",
-    body: "Mulai pretest dulu ya. Kalau belum yakin jawabannya, tenang saja—kamu bisa pilih opsi belum tahu.",
+    body: "Mulai pretest dulu ya. Kalau belum yakin jawabannya, kamu bisa pilih opsi “Hehe, saya belum tahu”.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="pretest-unsure-option"]',
     routeHint: "/materi",
@@ -51,7 +51,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "seya_companion",
     title: "Temani dengan Seya",
-    body: "Seya selalu ada di sampingmu untuk bantu bedah konsep pelan-pelan.",
+    body: "Seya selalu ada di sampingmu untuk bantu bedah konsep pelan-pelan tanpa terburu-buru.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="seya-callout"]',
     routeHint: "/materi",
@@ -69,7 +69,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "hide_score",
     title: "Kontrol nilai di Feed",
-    body: "Kamu bisa menyembunyikan nilai saat berbagi progres belajar ke Feed.",
+    body: "Kamu bebas menyembunyikan nilai saat berbagi progres belajar ke Feed agar tetap nyaman.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="feed-hide-score-toggle"]',
     routeHint: "/feed",
@@ -78,7 +78,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "community",
     title: "Ruang Komunitas",
-    body: "Diskusi, saling menguatkan, dan pantau aktivitas belajar bareng di Komunitas.",
+    body: "Diskusi, saling menguatkan, dan pantau aktivitas belajar bareng sejawat di Komunitas.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="community-section"]',
     routeHint: "/communities",
@@ -87,7 +87,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "dominion",
     title: "Mode Dominion",
-    body: "Kenali arena dan tantangan di Dominion untuk menguji konsistensi pemahamanmu.",
+    body: "Kenali arena dan peta wilayah Dominion untuk menguji konsistensi pemahamanmu.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="dominion-section"]',
     routeHint: "/explore",
@@ -95,8 +95,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "leaderboard",
-    title: "Leaderboard baru",
-    body: "Pantau progres di Peringkat tanpa mengekspos EXP mentah bila tidak diizinkan.",
+    title: "Peringkat baru",
+    body: "Pantau progres di Peringkat dengan tampilan yang bersih dan tetap menjaga privasi belajarmu.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="leaderboard-card"]',
     routeHint: "/ranking",
@@ -105,7 +105,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "neverending",
     title: "Mode Neverending",
-    body: "Buka menu Neverending kapan pun kamu ingin latihan lanjutan tanpa batas.",
+    body: "Buka menu Neverending kapan pun kamu ingin latihan campuran lintas materi tanpa batas.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="neverending-entry"]',
     routeHint: "/neverending",
