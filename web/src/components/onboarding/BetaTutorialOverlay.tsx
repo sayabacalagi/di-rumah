@@ -42,7 +42,7 @@ type LessonPhase =
 
 const emptySubscribe = () => () => {};
 
-// Hidup selama 1 sesi SPA; reset ke false otomatis saat reload / tutup-buka tab
+// Hidup selama 1 sesi SPA; reset otomatis ke Langkah 1 di "/" saat reload atau tutup-buka web
 let hasInitializedPageLoad = false;
 let inMemoryStepIdx = 0;
 
@@ -85,7 +85,7 @@ function isElementInViewport(el: HTMLElement | null): boolean {
   if (!isVisibleElement(el)) return false;
   const r = el.getBoundingClientRect();
   const vh = window.visualViewport?.height ?? window.innerHeight;
-  return r.top < vh - 40 && r.bottom > 70;
+  return r.top < vh - 60 && r.bottom > 70;
 }
 
 function findButtonByText(keywords: string[], scope: ParentNode = document): HTMLElement | null {
@@ -133,7 +133,6 @@ function findDominionWelcomeCard(pathname: string): HTMLElement | null {
   const explicit = document.querySelector("[data-tutorial='dominion-card']") as HTMLElement | null;
   if (isVisibleElement(explicit)) return explicit;
 
-  // Cari di seluruh document.body secara case-insensitive (teks di DOM bisa title-case dengan CSS uppercase)
   const lanjutBtn = findButtonByText(["lanjut ke materi"]);
   if (lanjutBtn) {
     let cur: HTMLElement | null = lanjutBtn.parentElement;
@@ -194,6 +193,40 @@ function findNeverendingBannerOnMateri(): HTMLElement | null {
   return link;
 }
 
+function findPendingNotificationsBlock(): HTMLElement | null {
+  const mainEl = document.querySelector("main");
+  if (!mainEl) return null;
+  const pendingLink = Array.from(mainEl.querySelectorAll("a, li, article, div")).find((n) => {
+    const el = n as HTMLElement;
+    const t = (el.textContent ?? "").toLowerCase();
+    return (
+      isVisibleElement(el) &&
+      t.includes("belum dikerjakan") &&
+      el.offsetHeight >= 48 &&
+      el.offsetHeight <= 420 &&
+      el.offsetWidth >= 260
+    );
+  }) as HTMLElement | null;
+  if (pendingLink) {
+    const listWrap = pendingLink.parentElement;
+    if (isVisibleElement(listWrap) && listWrap.offsetHeight <= window.innerHeight * 0.72) {
+      return listWrap;
+    }
+    return pendingLink;
+  }
+  const fallback = mainEl.querySelector("section, ul, div") as HTMLElement | null;
+  return isVisibleElement(fallback) ? fallback : null;
+}
+
+function findFeedShowcaseBlock(): HTMLElement | null {
+  const mainEl = document.querySelector("main");
+  if (!mainEl) return null;
+  const direct = mainEl.querySelector('[data-tutorial="feed-hide-score-toggle"]') as HTMLElement | null;
+  if (isVisibleElement(direct)) return direct;
+  const firstCard = mainEl.querySelector("article, form, section") as HTMLElement | null;
+  return isVisibleElement(firstCard) ? firstCard : null;
+}
+
 function detectLessonPhase(pathname: string): LessonPhase {
   if (!/^\/materi\/[^/]+\/[^/]+/.test(pathname)) return "none";
 
@@ -215,7 +248,9 @@ function detectLessonPhase(pathname: string): LessonPhase {
   const unsureEl = document.querySelector('[data-tutorial="pretest-unsure-option"]') as HTMLElement | null;
   if (isVisibleElement(unsureEl) || mainText.includes("pretest")) {
     const isQ1 = mainText.includes("soal 1 dari");
-    const hasAnsweredAny = /[1-9]\d*\/\d+\s+terjawab/i.test(mainText) || Boolean(mainEl.querySelector('input[type="radio"]:checked'));
+    const hasAnsweredAny =
+      /[1-9]\d*\/\d+\s+terjawab/i.test(mainText) ||
+      Boolean(mainEl.querySelector('input[type="radio"]:checked'));
     if (isQ1 && !hasAnsweredAny) {
       return "pretest_q1";
     }
@@ -245,9 +280,10 @@ function measureSpotlight(el: HTMLElement, vw: number, vh: number): SpotlightRec
 
   const computedRadius = Number.parseFloat(window.getComputedStyle(el).borderRadius) || 12;
   const maxNaturalRadius = Math.round(Math.min(width, height) / 2);
-  const radius = isPillOrCompact && computedRadius >= height / 2 - 4
-    ? maxNaturalRadius
-    : Math.min(Math.max(computedRadius + pad, 10), maxNaturalRadius);
+  const radius =
+    isPillOrCompact && computedRadius >= height / 2 - 4
+      ? maxNaturalRadius
+      : Math.min(Math.max(computedRadius + pad, 10), maxNaturalRadius);
 
   return { top, left, width, height, right, bottom, radius };
 }
@@ -312,7 +348,6 @@ export function BetaTutorialOverlay({
     [lastIdx]
   );
 
-  // Simpan URL materi terakhir agar tombol Kembali bisa mundur ke ruang belajar
   useEffect(() => {
     if (/^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
       lastLessonUrlRef.current = pathname;
@@ -338,7 +373,6 @@ export function BetaTutorialOverlay({
     }
   }, [mounted, completed, forceActive, pathname, router]);
 
-  // Sinkronisasi ukuran viewport & keyboard mobile (iOS Safari / Android)
   useEffect(() => {
     if (!active) return;
     let rafId = 0;
@@ -366,7 +400,6 @@ export function BetaTutorialOverlay({
     };
   }, [active]);
 
-  // Ukur ukuran asli kartu dialog untuk penempatan presisi anti-tabrakan
   useEffect(() => {
     if (!active || !dialogRef.current) return;
     const node = dialogRef.current;
@@ -382,46 +415,31 @@ export function BetaTutorialOverlay({
     return () => ro.disconnect();
   }, [active, stepIdx, isDominionCardVisible, lessonPhase, posttestBtnInView, viewport.w]);
 
-  // Progresi otomatis berbasis aksi nyata di halaman (tanpa tombol "Lanjut" di kartu)
+  // Progresi otomatis berbasis aksi nyata di halaman
   useEffect(() => {
     if (!active) return;
     if (backGuardRef.current === stepIdx) return;
 
     let nextIdx: number | null = null;
 
-    // 1 -> 2: masuk ruang belajar (/materi/[branch]/[lessonSlug])
     if (step.id === "pick_lesson" && /^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
       nextIdx = 1;
-    }
-    // 2 -> 3: selesai pretest dan masuk tampilan baca materi
-    else if (step.id === "pretest_unsure" && lessonPhase === "material") {
+    } else if (step.id === "pretest_unsure" && lessonPhase === "material") {
       nextIdx = 2;
-    }
-    // 3 -> 4: klik "Lanjut ke posttest" sehingga masuk layar intro posttest (atau langsung klik lonceng /notifications)
-    else if (
+    } else if (
       step.id === "seya_companion" &&
       (lessonPhase === "posttest_intro" || pathname.startsWith("/notifications"))
     ) {
       nextIdx = 3;
-    }
-    // 4 -> 5: user klik menu Feed masuk /feed
-    else if (step.id === "defer_posttest" && pathname.startsWith("/feed")) {
+    } else if (step.id === "defer_posttest" && pathname.startsWith("/feed")) {
       nextIdx = 4;
-    }
-    // 5 -> 6: user klik menu Komunitas masuk /communities
-    else if (step.id === "hide_score" && pathname.startsWith("/communities")) {
+    } else if (step.id === "hide_score" && pathname.startsWith("/communities")) {
       nextIdx = 5;
-    }
-    // 6 -> 7: user scroll di /communities sampai bertemu peta Dominion
-    else if (step.id === "community" && pathname.startsWith("/communities") && dominionSectionInView) {
+    } else if (step.id === "community" && pathname.startsWith("/communities") && dominionSectionInView) {
       nextIdx = 6;
-    }
-    // 7 -> 8: user klik menu Peringkat masuk /ranking
-    else if (step.id === "dominion" && pathname.startsWith("/ranking")) {
+    } else if (step.id === "dominion" && pathname.startsWith("/ranking")) {
       nextIdx = 7;
-    }
-    // 8 -> 9: user klik menu Materi (/materi) atau langsung /neverending
-    else if (
+    } else if (
       step.id === "leaderboard" &&
       (pathname === "/materi" || pathname.startsWith("/neverending"))
     ) {
@@ -437,12 +455,11 @@ export function BetaTutorialOverlay({
     }
   }, [active, step.id, stepIdx, pathname, lessonPhase, dominionSectionInView, updateStep]);
 
-  // Reset back-guard begitu user berpindah rute
   useEffect(() => {
     backGuardRef.current = null;
   }, [pathname]);
 
-  // Lacak target spotlight secara presisi di semua 9 langkah
+  // Lacak target spotlight sesuai isi halaman yang sedang diulas
   useEffect(() => {
     if (!active) return;
 
@@ -468,7 +485,9 @@ export function BetaTutorialOverlay({
         setLessonPhase(phase);
 
         const posttestBtn =
-          phase === "material" ? findButtonByText(["lanjut ke posttest"], document.querySelector("main") ?? document) : null;
+          phase === "material"
+            ? findButtonByText(["lanjut ke posttest"], document.querySelector("main") ?? document)
+            : null;
         setPosttestBtnInView(isElementInViewport(posttestBtn));
 
         const domSection = pathname.startsWith("/communities")
@@ -507,12 +526,10 @@ export function BetaTutorialOverlay({
           } else if (phase === "pretest_q1") {
             el = document.querySelector('[data-tutorial="pretest-unsure-option"]') as HTMLElement | null;
           } else if (phase === "pretest_active") {
-            // Habis soal 1 dijawab: tanpa spotlight & tanpa penggelap (0%) sampai selesai pretest
             el = null;
             shouldAutoScroll = false;
           }
         } else if (step.id === "seya_companion") {
-          // Saat membaca materi: biarkan user bebas scroll (tanpa auto-scroll paksa), sorot "Lanjut ke posttest" saat sudah terlihat di bawah
           shouldAutoScroll = false;
           if (posttestBtn && isElementInViewport(posttestBtn)) {
             el = posttestBtn;
@@ -522,10 +539,9 @@ export function BetaTutorialOverlay({
         } else if (step.id === "defer_posttest") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/notifications")) {
-            // Sudah di Notifikasi: sorot menu Feed di navbar untuk klik lanjut
-            el = findHeaderLink("/feed");
+            // Tampilkan & bingkai daftar posttest tertunda terlebih dulu (bukan menu Feed)
+            el = findPendingNotificationsBlock();
           } else if (phase === "posttest_intro") {
-            // Di intro posttest: sorot tombol "Kerjakan nanti" (atau tombol lonceng)
             el =
               findButtonByText(["kerjakan nanti", "tunda posttest"], document.querySelector("main") ?? document) ??
               findNotificationBell();
@@ -535,7 +551,8 @@ export function BetaTutorialOverlay({
         } else if (step.id === "hide_score") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/feed")) {
-            el = findHeaderLink("/communities");
+            // Tampilkan isi Feed Sejawat terlebih dulu (bukan menu Komunitas)
+            el = findFeedShowcaseBlock();
           } else {
             el = findHeaderLink("/feed");
           }
@@ -549,14 +566,16 @@ export function BetaTutorialOverlay({
         } else if (step.id === "dominion") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/communities")) {
-            el = findHeaderLink("/ranking");
+            // Tampilkan & bingkai Peta Dominion FK Indonesia terlebih dulu (bukan menu Peringkat)
+            el = domSection;
           } else {
             el = findHeaderLink("/communities");
           }
         } else if (step.id === "leaderboard") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/ranking")) {
-            el = findHeaderLink("/materi");
+            // Tampilkan & bingkai kartu Peringkat + tab Materi terlebih dulu (bukan menu Materi di navbar)
+            el = document.querySelector('[data-tutorial="leaderboard-card"]') as HTMLElement | null;
           } else {
             el = findHeaderLink("/ranking");
           }
@@ -602,7 +621,12 @@ export function BetaTutorialOverlay({
     });
 
     const mutationObserver = new MutationObserver(updateRect);
-    mutationObserver.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["checked", "class", "style"] });
+    mutationObserver.observe(document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["checked", "class", "style"],
+    });
     window.addEventListener("resize", updateRect, { passive: true });
     window.addEventListener("scroll", updateRect, { passive: true, capture: true });
     window.addEventListener("change", updateRect, { passive: true, capture: true });
@@ -622,17 +646,21 @@ export function BetaTutorialOverlay({
     };
   }, [active, pathname, step.id, isAuthenticated]);
 
-  // Mode layar terang 0% penggelap:
-  // - Saat pretest soal 1 sudah terjawab sampai pretest selesai
-  // - Saat membaca materi sebelum tombol "Lanjut ke posttest" masuk layar
-  // - Saat di Komunitas agar user bebas scroll ke bawah bertemu Dominion
-  const zeroDimMode =
+  // Mode terang penuh (0% penggelap) untuk membaca soal pretest Q2+ dan membaca materi
+  const clearReadingMode =
     (step.id === "pretest_unsure" && lessonPhase === "pretest_active") ||
-    (step.id === "seya_companion" && lessonPhase === "material" && !posttestBtnInView) ||
-    (step.id === "community" && pathname.startsWith("/communities"));
+    (step.id === "seya_companion" && lessonPhase === "material" && !posttestBtnInView);
+
+  // Mode ulasan halaman: bingkai konten utama dengan ring hijau tegas + 0% penggelap agar konten & navbar sama-sama jelas
+  const isPageReviewMode =
+    (step.id === "defer_posttest" && pathname.startsWith("/notifications")) ||
+    (step.id === "hide_score" && pathname.startsWith("/feed")) ||
+    (step.id === "community" && pathname.startsWith("/communities")) ||
+    (step.id === "dominion" && pathname.startsWith("/communities")) ||
+    (step.id === "leaderboard" && pathname.startsWith("/ranking"));
 
   const spotlightStyle = useMemo<React.CSSProperties | undefined>(() => {
-    if (!rect || zeroDimMode) return undefined;
+    if (!rect || clearReadingMode) return undefined;
     return {
       position: "fixed",
       boxSizing: "border-box",
@@ -641,16 +669,17 @@ export function BetaTutorialOverlay({
       width: rect.width,
       height: rect.height,
       borderRadius: rect.radius,
-      boxShadow: "0 0 0 9999px rgba(15, 23, 20, 0.64)",
+      boxShadow: isPageReviewMode
+        ? "0 0 0 4px rgba(37, 76, 67, 0.16)"
+        : "0 0 0 9999px rgba(15, 23, 20, 0.62)",
       border: "2px solid var(--dr-forest)",
       pointerEvents: "none",
       zIndex: 9990,
       transition:
         "top 240ms cubic-bezier(0.22,1,0.36,1), left 240ms cubic-bezier(0.22,1,0.36,1), width 240ms cubic-bezier(0.22,1,0.36,1), height 240ms cubic-bezier(0.22,1,0.36,1), border-radius 200ms ease",
     };
-  }, [rect, zeroDimMode]);
+  }, [rect, clearReadingMode, isPageReviewMode]);
 
-  // GPU-composited single-origin positioning: selalu top: 0, left: 0, translate3d(x, y, 0)
   const dialogPositionStyle = useMemo<React.CSSProperties>(() => {
     const { w: vw, h: vh, offsetTop, keyboardOpen } = viewport;
     const isDesktop = vw >= 1024;
@@ -658,20 +687,19 @@ export function BetaTutorialOverlay({
     const headerSafeTop = (isDesktop ? 82 : 66) + offsetTop;
     const bottomSafeEdge = offsetTop + vh - margin;
 
-    const effectiveRect = zeroDimMode ? null : rect;
+    const effectiveRect = clearReadingMode ? null : rect;
     const targetW = isDesktop ? Math.min(352, vw - margin * 2) : Math.min(420, vw - margin * 2);
     const cardH = Math.min(Math.max(dialogSize.h, 140), Math.round(vh * 0.46));
 
-    // Default: pojok kanan-bawah (desktop) atau bawah-tengah (mobile) agar tidak menutupi konten
+    // Default: pojok kanan-bawah (desktop) atau bawah-tengah (mobile)
     let x = isDesktop ? Math.round(vw - targetW - margin) : Math.round((vw - targetW) / 2);
     let y = Math.round(bottomSafeEdge - cardH);
 
-    if (isDesktop && effectiveRect) {
+    if (isDesktop && effectiveRect && !isPageReviewMode) {
       const gap = 18;
       const isNavbarTarget = effectiveRect.top < 76;
 
       if (isNavbarTarget) {
-        // Target di navbar atas: posisikan tepat di bawah tombol navbar yang disorot
         x = Math.round(effectiveRect.left + effectiveRect.width / 2 - targetW / 2);
         y = Math.round(effectiveRect.bottom + 14);
       } else {
@@ -698,7 +726,7 @@ export function BetaTutorialOverlay({
       if (keyboardOpen) {
         x = Math.round((vw - targetW) / 2);
         y = Math.round(headerSafeTop);
-      } else if (effectiveRect) {
+      } else if (effectiveRect && !isPageReviewMode) {
         const targetInLowerHalf =
           effectiveRect.top + effectiveRect.height / 2 > vh * 0.52 &&
           effectiveRect.top > cardH + headerSafeTop + 12;
@@ -721,7 +749,7 @@ export function BetaTutorialOverlay({
         "transform 320ms cubic-bezier(0.22, 1, 0.36, 1), width 260ms cubic-bezier(0.22, 1, 0.36, 1)",
       willChange: "transform",
     };
-  }, [viewport, dialogSize.h, rect, zeroDimMode]);
+  }, [viewport, dialogSize.h, rect, clearReadingMode, isPageReviewMode]);
 
   if (!active) return null;
 
@@ -740,11 +768,20 @@ export function BetaTutorialOverlay({
       router.push("/notifications");
     } else if (prevStep.id === "hide_score") {
       router.push("/feed");
-    } else if (prevStep.id === "community" || prevStep.id === "dominion") {
+    } else if (prevStep.id === "community") {
       if (!pathname.startsWith("/communities")) {
         router.push("/communities");
-      } else if (prevStep.id === "community") {
+      } else {
         window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    } else if (prevStep.id === "dominion") {
+      if (!pathname.startsWith("/communities")) {
+        router.push("/communities");
+      } else {
+        document.querySelector('[data-tutorial="dominion-section"]')?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
       }
     } else if (prevStep.id === "leaderboard") {
       router.push("/ranking");
@@ -755,97 +792,103 @@ export function BetaTutorialOverlay({
   const canGoBack = stepIdx > 0 && !isDominionCardVisible;
   const isFinishedReady = step.id === "neverending" && pathname.startsWith("/neverending");
 
-  // Copy dinamis sesuai konteks posisi user saat ini
+  // Copy natural Seya tanpa 4th-wall break
   let displayTitle = step.title;
   let displayBody = step.body;
-  let actionHint = "Klik area yang disorot di halaman";
+  let actionHint = "Lanjutkan di halaman";
 
   if (isDominionCardVisible) {
     displayTitle = "Kenalan dengan Dominion-mu!";
     displayBody =
-      "Ini Dominion tempat kampusmu bernaung—wilayah belajar bareng sejawat satu region. Cek profilnya lalu klik Lanjut ke materi.";
-    actionHint = "Klik “Lanjut ke materi” di kartu";
+      "Ini Dominion tempat kampusmu bernaung—wilayah belajar bareng sejawat satu region. Cek profilnya, lalu pilih Lanjut ke materi.";
+    actionHint = "Klik “Lanjut ke materi”";
   } else if (step.id === "pick_lesson") {
     if (!isAuthenticated) {
       if (pathname.startsWith("/auth")) {
         displayTitle = "Masuk dulu ya";
-        displayBody = "Silakan masuk atau buat akun terlebih dahulu supaya progres belajarmu tersimpan.";
-        actionHint = "Selesaikan masuk di form";
+        displayBody = "Silakan masuk atau buat akun supaya progres belajarmu selalu tersimpan.";
+        actionHint = "Masuk atau buat akun";
       } else {
         displayTitle = "Masuk dulu untuk mulai";
-        displayBody = "Klik tombol Masuk yang disorot di atas agar Seya bisa menyimpan progres belajarmu.";
-        actionHint = "Klik “Masuk” di atas";
+        displayBody = "Klik tombol Masuk agar Seya bisa menyimpan catatan dan progres belajarmu.";
+        actionHint = "Klik “Masuk”";
       }
     } else if (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname)) {
-      actionHint = "Pilih salah satu kartu materi";
+      actionHint = "Pilih satu materi";
     } else {
       displayTitle = "Buka katalog materi";
-      displayBody = "Klik Jelajahi Materi atau menu Materi yang disorot untuk memilih satu materi pertamamu.";
-      actionHint = "Klik tombol Materi yang disorot";
+      displayBody = "Pilih Jelajahi Materi atau menu Materi untuk mulai belajar dari satu topik dulu.";
+      actionHint = "Buka menu “Materi”";
     }
   } else if (step.id === "pretest_unsure") {
     if (lessonPhase === "pretest_intro") {
       displayTitle = "Mulai pretest dulu ya";
-      displayBody = "Klik tombol Mulai pretest yang disorot. Tenang saja, pretest ini bukan penilaian akhir.";
+      displayBody =
+        "Pretest ini bukan penilaian akhir—cuma bantu Seya tahu bagian mana yang paling berguna untukmu. Yuk mulai.";
       actionHint = "Klik “Mulai pretest”";
     } else if (lessonPhase === "pretest_q1") {
       displayTitle = "Pretest tanpa tekanan";
-      displayBody = "Kalau belum yakin, kamu bisa pilih pil “Hehe, saya belum tahu” yang disorot di bawah opsi E.";
-      actionHint = "Pilih jawaban di Soal 1";
+      displayBody =
+        "Kalau ketemu soal yang belum yakin jawabannya, kamu bisa pilih “Hehe, saya belum tahu” di bawah opsi E.";
+      actionHint = "Pilih jawaban Soal 1";
     } else if (lessonPhase === "pretest_active") {
-      displayTitle = "Lanjutkan sampai selesai";
-      displayBody = "Bagus! Layar sudah bersih tanpa penggelap. Selesaikan pretest sampai kunci jawaban agar materi terbuka.";
-      actionHint = "Selesaikan & kunci pretest";
+      displayTitle = "Pelan-pelan saja ya";
+      displayBody = "Lanjutkan sampai semua soal selesai dan terkunci supaya materinya langsung terbuka.";
+      actionHint = "Selesaikan pretest";
     }
   } else if (step.id === "seya_companion") {
     if (posttestBtnInView) {
-      displayTitle = "Siap lanjut ke posttest";
-      displayBody = "Kamu sudah sampai di akhir materi. Klik tombol Lanjut ke posttest yang disorot.";
+      displayTitle = "Siap cek perkembanganmu?";
+      displayBody = "Kamu sudah sampai di akhir materi. Pilih Lanjut ke posttest untuk melihat langkah berikutnya.";
       actionHint = "Klik “Lanjut ke posttest”";
     } else {
       displayTitle = "Bedah materi bersama Seya";
-      displayBody = "Di sini materi disusun rapi bersama Seya. Baca sekilas lalu scroll ke paling bawah untuk menemukan Lanjut ke posttest.";
-      actionHint = "Scroll ke bawah materi";
+      displayBody =
+        "Di sini materi disusun ringkas dan rapi bareng Seya. Baca sekilas, lalu gulir ke paling bawah untuk lanjut ke posttest.";
+      actionHint = "Gulir ke bawah materi";
     }
   } else if (step.id === "defer_posttest") {
     if (pathname.startsWith("/notifications")) {
-      displayTitle = "Pengingat ada di Notifikasi";
-      displayBody = "Semua posttest yang kamu tunda muncul rapi di sini. Sekarang klik menu Feed di atas untuk lanjut.";
-      actionHint = "Klik menu “Feed” di atas";
+      displayTitle = "Pengingat posttest di Notifikasi";
+      displayBody =
+        "Semua posttest yang masih tertunda tersimpan rapi di sini agar bisa kamu lanjutkan kapan saja. Yuk mampir ke Feed.";
+      actionHint = "Buka menu “Feed”";
     } else if (lessonPhase === "posttest_intro") {
-      displayTitle = "Bisa tunda posttest";
-      displayBody = "Kalau belum sempat sekarang, klik Kerjakan nanti—pengingatnya tersimpan di ikon lonceng Notifikasi di atas.";
-      actionHint = "Klik “Kerjakan nanti” / ikon lonceng";
+      displayTitle = "Bisa tunda posttest kapan saja";
+      displayBody =
+        "Kalau belum sempat sekarang, pilih Kerjakan nanti—Seya simpan pengingatnya di ikon lonceng Notifikasi.";
+      actionHint = "Klik “Kerjakan nanti” / lonceng";
     } else {
-      displayTitle = "Buka Notifikasi";
-      displayBody = "Klik ikon lonceng Notifikasi yang disorot di atas untuk melihat pengingat posttest-mu.";
-      actionHint = "Klik ikon lonceng di atas";
+      displayTitle = "Cek ikon lonceng Notifikasi";
+      displayBody = "Buka ikon lonceng di kanan atas untuk melihat daftar posttest yang masih tertunda.";
+      actionHint = "Klik ikon lonceng";
     }
   } else if (step.id === "hide_score") {
-    actionHint = pathname.startsWith("/feed") ? "Klik menu “Komunitas” di atas" : "Klik menu “Feed” di atas";
+    actionHint = pathname.startsWith("/feed") ? "Buka menu “Komunitas”" : "Buka menu “Feed”";
   } else if (step.id === "community") {
-    actionHint = pathname.startsWith("/communities") ? "Scroll ke bawah ke peta Dominion" : "Klik menu “Komunitas” di atas";
+    actionHint = pathname.startsWith("/communities") ? "Gulir ke Peta Dominion" : "Buka menu “Komunitas”";
   } else if (step.id === "dominion") {
-    actionHint = "Klik menu “Peringkat” di atas";
+    actionHint = "Buka menu “Peringkat”";
   } else if (step.id === "leaderboard") {
-    actionHint = "Klik menu “Materi” di atas";
+    actionHint = "Buka menu “Materi”";
   } else if (step.id === "neverending") {
     if (pathname.startsWith("/neverending")) {
       displayTitle = "Mode Neverending siap!";
-      displayBody = "Kamu sudah mengenal seluruh fitur di-rumah. Kapan pun mau latihan tanpa batas, buka Neverending di sini.";
+      displayBody =
+        "Kamu sudah mengenal seluruh ruang di-rumah. Kapan pun ingin latihan lintas materi tanpa batas, ruang ini selalu terbuka.";
     } else {
-      displayTitle = "Buka Mode Neverending";
-      displayBody = "Klik kartu NEVERENDING yang disorot untuk mencoba mode latihan campuran tanpa batas.";
-      actionHint = "Klik kartu “NEVERENDING”";
+      displayTitle = "Kenalan dengan Neverending";
+      displayBody = "Buka mode Neverending di bawah katalog untuk latihan campuran lintas materi tanpa batas.";
+      actionHint = "Klik “NEVERENDING”";
     }
   }
 
   return (
     <>
-      {!zeroDimMode && !spotlightStyle && (
+      {!clearReadingMode && !isPageReviewMode && !spotlightStyle && (
         <div
           className="fixed inset-0 z-[9989] pointer-events-none transition-opacity duration-300"
-          style={{ backgroundColor: "rgba(15, 23, 20, 0.22)" }}
+          style={{ backgroundColor: "rgba(15, 23, 20, 0.2)" }}
           aria-hidden="true"
         />
       )}

@@ -32,7 +32,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "pick_lesson",
     title: "Mulai dari satu materi dulu",
-    body: "Pilih kategori dan kartu materi yang ingin kamu pelajari, lalu buka ruang belajarnya.",
+    body: "Pilih kategori dan satu materi yang ingin kamu pelajari untuk membuka ruang belajarnya.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="lesson-card-first"]',
     routeHint: "/materi",
@@ -42,7 +42,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "pretest_unsure",
     title: "Pretest tanpa tekanan",
-    body: "Kalau belum yakin jawabannya, pilih opsi “Hehe, saya belum tahu”. Setelah soal pertama dijawab, layar akan bersih agar kamu fokus sampai selesai.",
+    body: "Kalau ketemu soal yang belum yakin jawabannya, kamu bisa pilih “Hehe, saya belum tahu” di bawah opsi E.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="pretest-unsure-option"]',
     routeHint: "/materi",
@@ -51,7 +51,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "seya_companion",
     title: "Bedah materi bersama Seya",
-    body: "Di sini materi disusun ringkas dan terstruktur bersama Seya. Baca sekilas lalu scroll ke paling bawah untuk menemukan tombol Lanjut ke posttest.",
+    body: "Di ruang baca ini materinya disusun ringkas bareng Seya. Baca sekilas, lalu gulir ke paling bawah untuk lanjut ke posttest.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="seya-callout"]',
     routeHint: "/materi",
@@ -59,8 +59,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "defer_posttest",
-    title: "Tunda posttest & Notifikasi",
-    body: "Belum sempat posttest sekarang? Kamu bisa klik Kerjakan nanti, lalu buka ikon lonceng Notifikasi di atas untuk melihat pengingatnya kapan saja.",
+    title: "Pengingat posttest di Notifikasi",
+    body: "Semua posttest yang masih tertunda tersimpan di sini supaya kamu bisa lanjut kapan saja. Kalau sudah lihat, mampir ke Feed yuk.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="defer-posttest-btn"]',
     routeHint: "/notifications",
@@ -68,8 +68,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "hide_score",
-    title: "Kontrol nilai di Feed",
-    body: "Di Feed, kamu bebas menyembunyikan nilai saat berbagi progres belajar. Sekarang klik menu Komunitas di atas untuk lanjut.",
+    title: "Feed Sejawat & privasi nilai",
+    body: "Di Feed kamu bisa berbagi catatan, pertanyaan, atau progres belajar—dan bebas menyembunyikan nilai kalau mau. Yuk lanjut ke Komunitas.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="feed-hide-score-toggle"]',
     routeHint: "/feed",
@@ -78,7 +78,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "community",
     title: "Ruang Komunitas",
-    body: "Diskusi dan saling menguatkan bareng sejawat di Komunitas. Coba scroll ke bawah sampai bertemu peta Dominion.",
+    body: "Di sini ada ruang diskusi OSCE, kasus klinis, dan Diskusi Hangat bareng sejawat. Coba gulir ke bawah sampai bertemu Peta Dominion.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="community-section"]',
     routeHint: "/communities",
@@ -86,8 +86,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "dominion",
-    title: "Mode Dominion",
-    body: "Ini peta wilayah Dominion tempat kampusmu bernaung. Setelah melihatnya, klik menu Peringkat di atas untuk lanjut.",
+    title: "Peta Dominion FK Indonesia",
+    body: "Ini peta 12 wilayah Dominion tempat kampus-kampus FK bernaung. Setelah melihatnya, coba buka Peringkat.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="dominion-section"]',
     routeHint: "/communities",
@@ -95,8 +95,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "leaderboard",
-    title: "Peringkat baru",
-    body: "Pantau progres belajarmu di Peringkat dengan tampilan yang bersih. Sekarang klik menu Materi di atas untuk membuka mode Neverending.",
+    title: "Peringkat Umum & Materi",
+    body: "Di sini kamu bisa memantau capaian secara umum maupun lewat tab Materi tanpa memaksa menampilkan EXP mentah. Terakhir, buka Materi untuk kenalan dengan Neverending.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="leaderboard-card"]',
     routeHint: "/ranking",
