@@ -1,11 +1,13 @@
 "use client";
+
+import { useRouter } from "next/navigation";
 import { DEFAULT_PASSING_SCORE } from "@/lib/feed-and-raport";
 import { ModalPortal } from "@/components/ui/ModalPortal";
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { CheckCircle2, Lock, Share2 } from "lucide-react";
+import { Lock } from "lucide-react";
 import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPortrait";
 import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
@@ -181,6 +183,37 @@ export function LessonRunner({
   isAdminBypass?: boolean;
 }) {
   const hasQuiz = quiz.length > 0;
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(
+        "dirumah_last_lesson_v1",
+        JSON.stringify({
+          fullSlug: lesson.fullSlug,
+          title: lesson.title,
+          systemName: lesson.systemName,
+          group: lesson.group,
+        })
+      );
+    } catch {
+      // Abaikan jika localStorage tidak tersedia
+    }
+  }, [lesson.fullSlug, lesson.title, lesson.systemName, lesson.group]);
+
+  useEffect(() => {
+    const syncTableHints = () => {
+      document.querySelectorAll<HTMLElement>(".dr-table-wrap").forEach((wrap) => {
+        const overflows = wrap.scrollWidth > wrap.clientWidth + 6;
+        wrap.dataset.scrollable = overflows ? "true" : "false";
+      });
+    };
+    const t = window.setTimeout(syncTableHints, 120);
+    window.addEventListener("resize", syncTableHints, { passive: true });
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener("resize", syncTableHints);
+    };
+  }, [lesson.fullSlug]);
   const durationSec = Math.max(5, quiz.length) * 60;
 
   const initialStage: "pretest" | "material" | "posttest" =
@@ -193,6 +226,7 @@ export function LessonRunner({
           : "pretest";
 
   const [stage, setStage] = useState<"pretest" | "material" | "posttest">(initialStage);
+  const router = useRouter();
   const [zoomImg, setZoomImg] = useState<{ src: string; alt: string } | null>(null);
   const [zoomScale, setZoomScale] = useState<1 | 2>(1);
   const [readScale, setReadScale] = useState<0.92 | 1 | 1.12>(1);
@@ -402,17 +436,14 @@ export function LessonRunner({
   }, [stage]);
 
   const [shareNote, setShareNote] = useState("");
-  const [shareIdentity, setShareIdentity] = useState<"pseudonymous" | "professional">(
-    "pseudonymous"
-  );
   const [sharing, setSharing] = useState(false);
-  const [materialCompleted, setMaterialCompleted] = useState(Boolean(initialStage === "posttest"));
+  const [, setMaterialCompleted] = useState(Boolean(initialStage === "posttest"));
   const [isRetakeAttempt, setIsRetakeAttempt] = useState(false);
-  const [retakeSeed, setRetakeSeed] = useState(0);
+  const [retakeSeed] = useState(0);
   const [sharedDone, setSharedDone] = useState(false);
   const [shareError, setShareError] = useState("");
   const [remedialPopupOpen, setRemedialPopupOpen] = useState(false);
-  const [autoUploadTriggered, setAutoUploadTriggered] = useState(false);
+  const [, setAutoUploadTriggered] = useState(false);
 
   const deadlineRef = useRef<number | null>(null);
   const lockedRef = useRef<boolean>(false);
@@ -645,7 +676,7 @@ export function LessonRunner({
       } else {
         setMaterialCompleted(true);
         setSharedDone(true);
-        window.location.assign("/feed");
+        router.push("/feed");
       }
     } catch {
       setShareError("Terjadi gangguan jaringan saat menyelesaikan posttest.");
@@ -2078,7 +2109,7 @@ export function LessonRunner({
                       disabled={sharing}
                       onClick={() => {
                         if (sharedDone) {
-                          window.location.assign("/feed");
+                          router.push("/feed");
                           return;
                         }
                         void finishPosttestAndPublish();
@@ -2345,6 +2376,7 @@ export function LessonRunner({
                   touchAction: "pan-x pan-y pinch-zoom",
                 }}
               >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={zoomImg.src}
                   alt={zoomImg.alt}

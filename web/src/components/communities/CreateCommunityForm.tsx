@@ -1,21 +1,58 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { ModalPortal } from "@/components/ui/ModalPortal";
+import { useEffect, useMemo, useState } from "react";
+import { Plus, X } from "lucide-react";
+
+const CATEGORY_OPTIONS = [
+  { value: "study_group", label: "Kelompok Belajar" },
+  { value: "exam_prep", label: "OSCE & UKMPPD" },
+  { value: "case_discussion", label: "Kasus Klinis" },
+  { value: "faculty", label: "Fakultas Kedokteran" },
+  { value: "specialty", label: "Minat Spesialis" },
+  { value: "research", label: "Riset & Ilmiah" },
+  { value: "general", label: "Umum" },
+] as const;
+
+function previewSlug(name: string): string {
+  return name
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\s-]/g, "")
+    .replace(/[\s_-]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 60);
+}
 
 export function CreateCommunityForm({ isLoggedIn }: { isLoggedIn: boolean }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
-  const [category, setCategory] = useState("study_group");
+  const [category, setCategory] = useState<string>("study_group");
   const [description, setDescription] = useState("");
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    if (!open) return;
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") setOpen(false);
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const slugPreview = useMemo(() => previewSlug(name), [name]);
 
   if (!isLoggedIn) return null;
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (name.trim().length < 3) {
+      setError("Nama komunitas minimal 3 karakter.");
+      return;
+    }
     setSaving(true);
     setError("");
     try {
@@ -39,133 +76,197 @@ export function CreateCommunityForm({ isLoggedIn }: { isLoggedIn: boolean }) {
     }
   }
 
-  const fieldStyle = {
-    borderColor: "var(--dr-border)",
-    backgroundColor: "var(--dr-paper)",
-    color: "var(--dr-ink)",
-  };
-
   return (
-    <div className="min-w-0">
+    <>
       <button
         type="button"
-        onClick={() => setOpen((v) => !v)}
-        className="inline-flex items-center justify-center rounded-xl px-4 py-2.5 text-xs font-semibold shadow-sm transition hover:opacity-95 focus-visible:outline-2 focus-visible:outline-offset-2"
-        style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary, #ffffff)" }}
+        onClick={() => {
+          setError("");
+          setOpen(true);
+        }}
+        className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold shadow-sm transition-opacity hover:opacity-90 sm:text-sm"
+        style={{
+          backgroundColor: "var(--dr-forest)",
+          color: "var(--dr-on-primary, #ffffff)",
+        }}
       >
-        {open ? "Tutup Form" : "+ Buat Circle / Komunitas"}
+        <Plus className="h-4 w-4" aria-hidden="true" />
+        <span>Buat Komunitas</span>
       </button>
 
       {open && (
-        <form
-          onSubmit={onSubmit}
-          className="mt-4 space-y-4 rounded-2xl border p-4 shadow-sm sm:p-5"
-          style={{
-            borderColor: "var(--dr-border)",
-            backgroundColor: "var(--dr-surface)",
-            color: "var(--dr-ink)",
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="create-community-title"
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
+          onMouseDown={(e) => {
+            if (e.target === e.currentTarget) setOpen(false);
           }}
         >
-          <div className="space-y-1">
-            <h2
-              className="font-editorial text-xl leading-snug"
-              style={{ color: "var(--dr-ink)" }}
-            >
-              Buat Komunitas Belajar Baru
-            </h2>
-            <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-              Mulai ruang diskusi topik, persiapan ujian, atau studi kasus bersama.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
-            <div className="min-w-0">
-              <label
-                className="mb-1.5 block text-xs font-semibold"
-                style={{ color: "var(--dr-ink)" }}
+          <div
+            className="max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl border p-5 shadow-2xl sm:p-6"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+              color: "var(--dr-ink)",
+            }}
+          >
+            <div className="flex items-start justify-between gap-3 border-b pb-4" style={{ borderColor: "var(--dr-divider)" }}>
+              <div className="space-y-1">
+                <p
+                  className="text-[10px] font-semibold uppercase tracking-[0.14em]"
+                  style={{ color: "var(--dr-forest)" }}
+                >
+                  Ruang Belajar Baru
+                </p>
+                <h2 id="create-community-title" className="font-editorial text-2xl leading-tight">
+                  Buat Komunitas Sejawat
+                </h2>
+              </div>
+              <button
+                type="button"
+                onClick={() => setOpen(false)}
+                aria-label="Tutup dialog"
+                className="rounded-full border p-1.5 transition hover:opacity-80"
+                style={{
+                  borderColor: "var(--dr-divider)",
+                  color: "var(--dr-muted)",
+                  backgroundColor: "var(--dr-paper)",
+                }}
               >
-                Nama Komunitas / Circle
-              </label>
-              <input
-                type="text"
-                required
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                placeholder="Contoh: Renal Study Club"
-                className="w-full min-w-0 rounded-xl border px-3.5 py-2.5 text-sm outline-none transition focus:border-[var(--dr-forest)] placeholder:text-[var(--dr-muted)]"
-                style={fieldStyle}
-              />
+                <X className="h-4 w-4" />
+              </button>
             </div>
 
-            <div className="min-w-0">
-              <label
-                className="mb-1.5 block text-xs font-semibold"
-                style={{ color: "var(--dr-ink)" }}
+            <form onSubmit={onSubmit} className="mt-4 space-y-4">
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="comm-name-input"
+                  className="block text-xs font-semibold"
+                  style={{ color: "var(--dr-ink)" }}
+                >
+                  Nama Komunitas / Circle
+                </label>
+                <input
+                  id="comm-name-input"
+                  type="text"
+                  required
+                  autoFocus
+                  maxLength={100}
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="Contoh: Renal Study Club, Pejuang UKMPPD Mei"
+                  className="w-full rounded-xl border px-3.5 py-2.5 text-sm outline-none transition focus:border-[var(--dr-forest)]"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-paper)",
+                    color: "var(--dr-ink)",
+                  }}
+                />
+                {slugPreview && (
+                  <p className="text-[11px]" style={{ color: "var(--dr-muted)" }}>
+                    Tautan: <span className="font-mono">/communities/{slugPreview}</span>
+                  </p>
+                )}
+              </div>
+
+              <div className="space-y-1.5">
+                <span className="block text-xs font-semibold" style={{ color: "var(--dr-ink)" }}>
+                  Kategori
+                </span>
+                <div className="flex flex-wrap gap-1.5">
+                  {CATEGORY_OPTIONS.map((opt) => {
+                    const active = category === opt.value;
+                    return (
+                      <button
+                        key={opt.value}
+                        type="button"
+                        onClick={() => setCategory(opt.value)}
+                        className="rounded-full border px-3 py-1.5 text-xs transition-colors"
+                        style={{
+                          borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
+                          backgroundColor: active ? "var(--dr-forest)" : "var(--dr-paper)",
+                          color: active ? "var(--dr-on-primary)" : "var(--dr-ink)",
+                          fontWeight: active ? 600 : 500,
+                        }}
+                      >
+                        {opt.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between text-xs">
+                  <label
+                    htmlFor="comm-desc-input"
+                    className="font-semibold"
+                    style={{ color: "var(--dr-ink)" }}
+                  >
+                    Deskripsi Singkat
+                  </label>
+                  <span className="dr-tabular text-[11px]" style={{ color: "var(--dr-muted)" }}>
+                    {description.length}/1000
+                  </span>
+                </div>
+                <textarea
+                  id="comm-desc-input"
+                  rows={3}
+                  maxLength={1000}
+                  value={description}
+                  onChange={(e) => setDescription(e.target.value)}
+                  placeholder="Jelaskan fokus pembahasan, target ujian, atau aturan diskusi kelompok ini..."
+                  className="w-full resize-y rounded-xl border px-3.5 py-2.5 text-sm leading-relaxed outline-none transition focus:border-[var(--dr-forest)]"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    backgroundColor: "var(--dr-paper)",
+                    color: "var(--dr-ink)",
+                  }}
+                />
+              </div>
+
+              {error && (
+                <p className="rounded-xl border border-red-300 bg-red-50 px-3 py-2 text-xs font-medium text-red-700 dark:border-red-900 dark:bg-red-950/40 dark:text-red-300">
+                  {error}
+                </p>
+              )}
+
+              <div
+                className="flex items-center justify-end gap-2 border-t pt-4"
+                style={{ borderColor: "var(--dr-divider)" }}
               >
-                Kategori
-              </label>
-              <select
-                value={category}
-                onChange={(e) => setCategory(e.target.value)}
-                className="w-full min-w-0 rounded-xl border px-3.5 py-2.5 text-sm outline-none transition focus:border-[var(--dr-forest)]"
-                style={fieldStyle}
-              >
-                <option value="study_group" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Study Group / Circle
-                </option>
-                <option value="faculty" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Fakultas Kedokteran
-                </option>
-                <option value="exam_prep" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Persiapan OSCE / UKMPPD
-                </option>
-                <option value="case_discussion" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Diskusi Kasus Klinis
-                </option>
-                <option value="specialty" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Minat Spesialis
-                </option>
-                <option value="research" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Riset &amp; Karya Ilmiah
-                </option>
-                <option value="general" style={{ backgroundColor: "var(--dr-surface)", color: "var(--dr-ink)" }}>
-                  Umum
-                </option>
-              </select>
-            </div>
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  className="rounded-full border px-4 py-2 text-xs font-medium transition hover:opacity-80"
+                  style={{
+                    borderColor: "var(--dr-border)",
+                    color: "var(--dr-muted)",
+                    backgroundColor: "var(--dr-paper)",
+                  }}
+                >
+                  Batal
+                </button>
+                <button
+                  type="submit"
+                  disabled={saving || name.trim().length < 3}
+                  className="rounded-full px-5 py-2 text-xs font-semibold shadow-sm transition hover:opacity-95 disabled:opacity-45"
+                  style={{
+                    backgroundColor: "var(--dr-forest)",
+                    color: "var(--dr-on-primary, #ffffff)",
+                  }}
+                >
+                  {saving ? "Membuat..." : "Buat & Buka Ruang"}
+                </button>
+              </div>
+            </form>
           </div>
-
-          <div className="min-w-0">
-            <label
-              className="mb-1.5 block text-xs font-semibold"
-              style={{ color: "var(--dr-ink)" }}
-            >
-              Deskripsi Singkat
-            </label>
-            <textarea
-              rows={3}
-              value={description}
-              onChange={(e) => setDescription(e.target.value)}
-              placeholder="Jelaskan topik diskusi atau tujuan belajar kelompok ini..."
-              className="w-full min-w-0 rounded-xl border px-3.5 py-2.5 text-sm outline-none transition focus:border-[var(--dr-forest)] placeholder:text-[var(--dr-muted)]"
-              style={fieldStyle}
-            />
           </div>
-
-          {error && <p className="text-xs font-semibold text-red-700 dark:text-red-300">{error}</p>}
-
-          <div className="flex items-center justify-end gap-2 pt-1">
-            <button
-              type="submit"
-              disabled={saving}
-              className="w-full rounded-xl px-4 py-2.5 text-sm font-semibold shadow-sm transition hover:opacity-95 disabled:opacity-50 sm:w-auto"
-              style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary, #ffffff)" }}
-            >
-              {saving ? "Membuat..." : "Buat Komunitas"}
-            </button>
-          </div>
-        </form>
+        </ModalPortal>
       )}
-    </div>
+    </>
   );
 }

@@ -71,6 +71,7 @@ export default async function HomePage() {
             className="pointer-events-none absolute h-72 w-72 rounded-full blur-3xl opacity-30 sm:h-96 sm:w-96"
             style={{ backgroundColor: "var(--dr-sage)" }}
           />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/seya/seya-full.png"
             width={620}

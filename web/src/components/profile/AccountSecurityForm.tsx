@@ -81,20 +81,29 @@ export function AccountSecurityForm({ currentEmail }: { currentEmail: string }) 
     }
   }
 
+  const inputStyle = {
+    borderColor: "var(--dr-border)",
+    backgroundColor: "var(--dr-paper)",
+    color: "var(--dr-ink)",
+  };
+
   return (
     <section
-      className="space-y-8 border-t pt-8"
-      style={{ borderColor: "var(--dr-divider)" }}
+      className="space-y-6 rounded-2xl border p-5 sm:p-6"
+      style={{
+        borderColor: "var(--dr-divider)",
+        backgroundColor: "var(--dr-surface)",
+      }}
     >
-      <div className="space-y-1">
-        <h2 className="font-editorial text-2xl leading-snug">Keamanan akun</h2>
+      <div className="space-y-0.5">
+        <h2 className="font-editorial text-xl leading-snug">Keamanan Akun</h2>
         <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
           Perbarui email login atau ganti password akunmu.
         </p>
       </div>
 
       {/* Ganti Email */}
-      <form onSubmit={handleUpdateEmail} className="space-y-3">
+      <form onSubmit={handleUpdateEmail} className="space-y-2.5">
         <label
           htmlFor="settings-email-input"
           className="inline-flex items-center gap-1.5 text-xs font-semibold"
@@ -112,15 +121,15 @@ export function AccountSecurityForm({ currentEmail }: { currentEmail: string }) 
             onChange={(e) => setNewEmail(e.target.value)}
             placeholder="nama@email.com"
             className="flex-1 rounded-xl border px-3.5 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+            style={inputStyle}
           />
           <button
             type="submit"
             disabled={emailSaving}
-            className="shrink-0 rounded-full border px-4 py-2 text-xs font-medium transition-opacity hover:opacity-80 disabled:opacity-50"
+            className="shrink-0 rounded-full border px-4 py-2 text-xs font-medium transition hover:border-[var(--dr-forest)] disabled:opacity-50"
             style={{
               borderColor: "var(--dr-border)",
-              backgroundColor: "var(--dr-surface)",
+              backgroundColor: "var(--dr-paper)",
               color: "var(--dr-ink)",
             }}
           >
@@ -140,7 +149,7 @@ export function AccountSecurityForm({ currentEmail }: { currentEmail: string }) 
       {/* Ganti Password */}
       <form
         onSubmit={handleUpdatePassword}
-        className="space-y-3 border-t pt-6"
+        className="space-y-3 border-t pt-5"
         style={{ borderColor: "var(--dr-divider)" }}
       >
         <p
@@ -165,7 +174,7 @@ export function AccountSecurityForm({ currentEmail }: { currentEmail: string }) 
               onChange={(e) => setNewPassword(e.target.value)}
               placeholder="Password baru (min. 6 karakter)"
               className="w-full rounded-xl border px-3.5 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+              style={inputStyle}
             />
           </div>
 
@@ -182,7 +191,7 @@ export function AccountSecurityForm({ currentEmail }: { currentEmail: string }) 
               onChange={(e) => setConfirmPassword(e.target.value)}
               placeholder="Ulangi password baru"
               className="w-full rounded-xl border px-3.5 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
-              style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
+              style={inputStyle}
             />
           </div>
         </div>
@@ -199,7 +208,7 @@ export function AccountSecurityForm({ currentEmail }: { currentEmail: string }) 
         <button
           type="submit"
           disabled={passSaving || !newPassword || !confirmPassword}
-          className="rounded-full px-5 py-2 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-40"
+          className="rounded-full px-5 py-2 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-40"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           {passSaving ? "Memperbarui…" : "Perbarui password"}

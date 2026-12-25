@@ -31,7 +31,7 @@ export function getFrameStyle(token: string): {
     case "terracotta":
       return { ringColor: "var(--dr-terracotta)", ringWidth: "3px", label: "Terakota" };
     case "gold":
-      return { ringColor: "#eab308", ringWidth: "3px", label: "Stetoskop Emas" };
+      return { ringColor: "#d99b1e", ringWidth: "3px", label: "Stetoskop Emas" };
     default:
       return { ringColor: "var(--dr-border)", ringWidth: "2px", label: "Klasik" };
   }
@@ -40,25 +40,33 @@ export function getFrameStyle(token: string): {
 export function getBannerStyle(token: string): {
   background: string;
   subtitle: string;
+  isDark?: boolean;
+  labelColor?: string;
 } {
   switch (token) {
     case "botanical":
       return {
         background:
-          "linear-gradient(120deg, rgba(37,76,67,0.16) 0%, rgba(167,181,160,0.34) 100%)",
-        subtitle: "Grid Anatomi & Catatan Blok",
+          "repeating-linear-gradient(90deg, rgba(37,76,67,0.06) 0 1px, transparent 1px 28px), repeating-linear-gradient(0deg, rgba(37,76,67,0.06) 0 1px, transparent 1px 28px), linear-gradient(125deg, rgba(37,76,67,0.18) 0%, rgba(167,181,160,0.38) 100%)",
+        subtitle: "Grid Anatomi · Catatan Blok",
+        isDark: false,
+        labelColor: "var(--dr-forest)",
       };
     case "nightshift":
       return {
         background:
-          "linear-gradient(120deg, rgba(28,59,52,0.92) 0%, rgba(199,123,91,0.45) 100%)",
-        subtitle: "Night Shift • Jaga & Ulas Kasus",
+          "radial-gradient(circle at 85% 20%, rgba(199,123,91,0.38), transparent 48%), linear-gradient(125deg, rgba(22,46,40,0.96) 0%, rgba(42,74,66,0.92) 60%, rgba(124,69,48,0.86) 100%)",
+        subtitle: "Night Shift · Jaga & Ulas Kasus",
+        isDark: true,
+        labelColor: "rgba(250,248,243,0.82)",
       };
     default:
       return {
         background:
-          "linear-gradient(120deg, var(--dr-surface-soft) 0%, var(--dr-paper) 100%)",
+          "radial-gradient(circle at 90% 10%, rgba(37,76,67,0.09), transparent 55%), linear-gradient(120deg, var(--dr-surface-soft) 0%, var(--dr-paper) 100%)",
         subtitle: "Ruang Belajar Sejawat",
+        isDark: false,
+        labelColor: "var(--dr-muted)",
       };
   }
 }

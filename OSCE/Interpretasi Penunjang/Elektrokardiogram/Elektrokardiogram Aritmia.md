@@ -13,16 +13,7 @@ tags:
   - interpretasi-penunjang
 ---
 
-<div class="dr-video-embed">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/6LrptveKYus?start=92"
-    title="ECG/EKG Arrhythmia Instructional Video"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowFullScreen
-  ></iframe>
-</div>
+[YOUTUBE:6LrptveKYus?start=92]
 
 > **Tonton langsung di YouTube:** [ECG/EKG Arrhythmia Instructional Video (mulai 01:32)](https://www.youtube.com/watch?v=6LrptveKYus&t=92s)[^1]
 

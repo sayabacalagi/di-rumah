@@ -54,7 +54,7 @@ export default async function CommunitiesPage() {
     .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   const supabase = await createClient();
   const [authRes, commRes, membersRes] = await Promise.all([
-    supabase.auth.getUser(),
+    hasAuthCookie ? supabase.auth.getUser() : Promise.resolve({ data: { user: null }, error: null }),
     supabase
       .from("communities")
       .select("id, slug, name, category, description")

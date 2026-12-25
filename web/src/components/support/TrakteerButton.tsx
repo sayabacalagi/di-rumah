@@ -2,6 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 
 import { useEffect, useState } from "react";
+import { ModalPortal } from "@/components/ui/ModalPortal";
 import { X } from "lucide-react";
 
 const TRAKTEER_MODAL_URL =
@@ -47,11 +48,12 @@ export function TrakteerButton({
       </button>
 
       {open && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-label="Dukung di Trakteer"
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4 backdrop-blur-xs"
+        <ModalPortal>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Dukung di Trakteer"
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
           onClick={() => setOpen(false)}
         >
           <div
@@ -93,7 +95,8 @@ export function TrakteerButton({
               loading="lazy"
             />
           </div>
-        </div>
+          </div>
+        </ModalPortal>
       )}
     </>
   );

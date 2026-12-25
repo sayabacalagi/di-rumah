@@ -5,7 +5,13 @@ import {
   ProfileEditForm,
   type CompletedAchievementOption,
 } from "@/components/profile/ProfileEditForm";
+import {
+  inferSubjectMetaFromSlug,
+  resolveModulePresentation,
+  type ModuleLookupEntry,
+} from "@/lib/constants/badges";
 import { getAllOrganSystems } from "@/lib/content/obsidian";
+import { getRankingData, type SubjectRankTag } from "@/lib/ranking/leaderboard";
 import { createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -23,8 +29,12 @@ interface SettingsProfileRow {
   pinned_achievements?: string[] | null;
   show_detailed_scores?: boolean | null;
   default_identity_mode?: string | null;
+  points_balance?: number | null;
+  equipped_frame?: string | null;
+  equipped_banner?: string | null;
+  equipped_theme?: string | null;
+  equipped_avatar?: string | null;
 }
-
 
 export const metadata: Metadata = {
   title: "Pengaturan",
@@ -93,40 +103,63 @@ export default async function SettingsPage() {
     .order("posttest_score", { ascending: false })
     .limit(50);
 
-  const lessonMap = new Map<string, { title: string; systemName: string }>();
+  const byFullSlug = new Map<string, ModuleLookupEntry>();
+  const byLeafSlug = new Map<string, ModuleLookupEntry>();
   for (const sys of getAllOrganSystems()) {
+    const sysMeta = inferSubjectMetaFromSlug(sys.slug);
     for (const ls of sys.lessons) {
-      lessonMap.set(`${sys.slug}/${ls.slug}`, { title: ls.title, systemName: sys.name });
+      const fullKey = `${sys.slug}/${ls.slug}`.toLowerCase();
+      const entry: ModuleLookupEntry = {
+        canonicalSlug: `${sys.slug}/${ls.slug}`,
+        title: ls.title,
+        systemName: sys.name,
+        systemCode: sysMeta.code,
+      };
+      byFullSlug.set(fullKey, entry);
+      if (!byLeafSlug.has(ls.slug.toLowerCase())) {
+        byLeafSlug.set(ls.slug.toLowerCase(), entry);
+      }
     }
   }
 
   const completedOptions: CompletedAchievementOption[] = (completedRows ?? []).map((r) => {
-    const meta = lessonMap.get(r.module_slug);
+    const resolved = resolveModulePresentation(String(r.module_slug), byFullSlug, byLeafSlug);
     return {
-      moduleSlug: r.module_slug,
-      title: meta?.title ?? r.module_slug,
-      systemName: meta?.systemName ?? "Materi",
+      moduleSlug: String(r.module_slug),
+      canonicalSlug: resolved.canonicalSlug,
+      title: resolved.title,
+      systemName: resolved.systemName,
+      systemCode: resolved.systemCode,
       score: Number(r.posttest_score ?? 0),
     };
   });
 
+  let overallRank: number | null = null;
+  let profileRank: 1 | 2 | 3 | null = null;
+  let subjectTags: SubjectRankTag[] = [];
+
+  try {
+    const rankRes = await getRankingData({ period: "all", scope: "global" });
+    const entry = rankRes.entries.find((e) => e.userId === profile.id) ?? null;
+    if (entry) {
+      overallRank = entry.rank;
+      if (entry.rank === 1 || entry.rank === 2 || entry.rank === 3) {
+        profileRank = entry.rank;
+      }
+      subjectTags = entry.subjectTags;
+    }
+  } catch {
+    // Abaikan jika gagal mengambil ranking
+  }
+
   const cleanHandle = String(profile.handle ?? "").replace(/^@+/, "");
 
   return (
-    <div className="mx-auto max-w-[680px] space-y-10">
-      <div className="flex items-center justify-end">
-        <h1 className="sr-only">Pengaturan akun</h1>
-        <Link
-          href={`/u/${cleanHandle}`}
-          className="text-xs font-medium hover:underline sm:text-sm"
-          style={{ color: "var(--dr-forest)" }}
-        >
-          Lihat profil publik
-        </Link>
-      </div>
+    <div className="mx-auto max-w-5xl space-y-6 pb-10">
 
       <ProfileEditForm
         profile={{
+          handle: cleanHandle,
           display_name: profile.display_name || cleanHandle,
           bio: profile.bio ?? "",
           academic_affiliation: profile.academic_affiliation ?? "",
@@ -139,11 +172,20 @@ export default async function SettingsPage() {
             : [],
           show_detailed_scores: Boolean(profile.show_detailed_scores),
           default_identity_mode: profile.default_identity_mode ?? "pseudonymous",
+          points_balance: Number(profile.points_balance ?? 0),
+          equipped_frame: profile.equipped_frame ?? "frame_classic",
+          equipped_banner: profile.equipped_banner ?? "banner_paper",
+          equipped_theme: profile.equipped_theme ?? "theme_editorial",
+          equipped_avatar: profile.equipped_avatar ?? "broty_default",
         }}
         completedModules={completedOptions}
+        honors={{
+          profileRank,
+          overallRank,
+          subjectTags,
+        }}
+        afterForm={<AccountSecurityForm currentEmail={user.email ?? ""} />}
       />
-
-      <AccountSecurityForm currentEmail={user.email ?? ""} />
     </div>
   );
 }

@@ -1,8 +1,22 @@
 "use client";
+/* eslint-disable @next/next/no-img-element */
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
-import { CornerUpLeft } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  Check,
+  ChevronDown,
+  CornerUpLeft,
+  FileText,
+  MessageSquare,
+  Plus,
+  Search,
+  Share2,
+  ShieldAlert,
+  Trash2,
+  Users,
+  X,
+} from "lucide-react";
 import type { FeedPost, IdentityMode } from "@/types/social";
 
 export interface BoardReplyItem {
@@ -28,6 +42,51 @@ interface ReplyTarget {
   label: string;
   preview: string;
 }
+
+type ThreadSort = "latest" | "active" | "unanswered";
+
+const STAGE_LABEL: Record<string, string> = {
+  preklinik: "Preklinik",
+  koas: "Klinik & Koas",
+  internship: "Internship",
+  dokter: "Dokter",
+  umum: "Umum",
+};
+
+const CAT_LABEL: Record<string, string> = {
+  faculty: "Fakultas",
+  study_group: "Kelompok Belajar",
+  exam_prep: "OSCE & UKMPPD",
+  case_discussion: "Kasus Klinis",
+  specialty: "Spesialis",
+  research: "Riset & Ilmiah",
+  general: "Umum",
+  dominion: "Dominion Wilayah",
+};
+
+const IDENTITY_OPTIONS: readonly { value: IdentityMode; label: string }[] = [
+  { value: "anonymous", label: "Anonim" },
+  { value: "pseudonymous", label: "@handle" },
+  { value: "professional", label: "Profesional" },
+] as const;
+
+const THREAD_TEMPLATES = [
+  {
+    id: "case",
+    label: "Kasus Klinis",
+    text: "Keluhan utama: \nAnamnesis & PF singkat: \nPenunjang utama: \nPertanyaan diskusi: ",
+  },
+  {
+    id: "ukmppd",
+    label: "Tanya Soal / UKMPPD",
+    text: "Topik / Sistem: \nInti soal atau keraguan: \nOpsi / alasan yang membuat bingung: ",
+  },
+  {
+    id: "osce",
+    label: "Tips / Checklist OSCE",
+    text: "Stasiun OSCE: \nLangkah krusial / jebakan umum: \nCatatan pengalaman: ",
+  },
+] as const;
 
 function shortNo(id: string): string {
   return id.replace(/-/g, "").slice(0, 7);
@@ -77,15 +136,15 @@ function renderModernText(text: string) {
     return (
       <p
         key={lineIdx}
-        className="whitespace-pre-wrap break-words leading-[1.62] tracking-[-0.006em]"
+        className="whitespace-pre-wrap break-words leading-[1.65] tracking-[-0.006em]"
         style={
           isGreen
             ? {
                 color: "var(--dr-forest)",
                 borderLeft: "2px solid var(--dr-forest)",
-                paddingLeft: "0.65rem",
-                marginTop: "0.2rem",
-                marginBottom: "0.2rem",
+                paddingLeft: "0.7rem",
+                marginTop: "0.25rem",
+                marginBottom: "0.25rem",
               }
             : undefined
         }
@@ -98,8 +157,8 @@ function renderModernText(text: string) {
 
 export function CommunityDetailClient({
   slug,
-  boardName: _boardName,
-  boardDescription: _boardDescription,
+  boardName,
+  boardDescription,
   boardCategory,
   navBoards,
   initialJoined,
@@ -126,6 +185,10 @@ export function CommunityDetailClient({
   const [repliesByPost, setRepliesByPost] =
     useState<Record<string, BoardReplyItem[]>>(initialRepliesByPost);
 
+  const [boardMenuOpen, setBoardMenuOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
+  const [sortBy, setSortBy] = useState<ThreadSort>("latest");
+
   const [composerOpen, setComposerOpen] = useState(false);
   const [content, setContent] = useState("");
   const [identityMode, setIdentityMode] = useState<IdentityMode>("anonymous");
@@ -141,8 +204,70 @@ export function CommunityDetailClient({
   const [replySubmitting, setReplySubmitting] = useState(false);
   const [replyError, setReplyError] = useState("");
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
+  const [copiedPostId, setCopiedPostId] = useState<string | null>(null);
+  const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
 
-  // Indeks pesan lengkap dengan nomor urut balasan (#1, #2, #3...) agar mudah dibedakan
+  const switcherRef = useRef<HTMLDivElement | null>(null);
+  const replyTextareaRef = useRef<HTMLTextAreaElement | null>(null);
+
+  // Tutup dropdown board switcher saat klik di luar / Esc
+  useEffect(() => {
+    if (!boardMenuOpen) return;
+    function onClick(e: MouseEvent) {
+      if (switcherRef.current && !switcherRef.current.contains(e.target as Node)) {
+        setBoardMenuOpen(false);
+      }
+    }
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "Escape") setBoardMenuOpen(false);
+    }
+    document.addEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [boardMenuOpen]);
+
+  // Auto-fokus kotak balas saat dibuka
+  useEffect(() => {
+    if (replyBoxPostId && replyTextareaRef.current) {
+      replyTextareaRef.current.focus();
+    }
+  }, [replyBoxPostId]);
+
+  // Auto-highlight saat mendarat lewat deep-link #t-xxxxxxx
+  useEffect(() => {
+    let highlightTimer: number | null = null;
+    let clearTimer: number | null = null;
+
+    const syncFromHash = () => {
+      const hash = window.location.hash.replace(/^#/, "");
+      if (!hash.startsWith("t-")) return;
+      const targetCode = hash.slice(2).toLowerCase();
+      const match = posts.find((p) => shortNo(p.id) === targetCode);
+      if (!match) return;
+
+      highlightTimer = window.setTimeout(() => {
+        setExpandedThreads((prev) => ({ ...prev, [match.id]: true }));
+        setHighlightedId(match.id);
+        document.getElementById(hash)?.scrollIntoView({ behavior: "smooth", block: "center" });
+      }, 60);
+
+      clearTimer = window.setTimeout(() => {
+        setHighlightedId((cur) => (cur === match.id ? null : cur));
+      }, 2200);
+    };
+
+    syncFromHash();
+    window.addEventListener("hashchange", syncFromHash);
+    return () => {
+      window.removeEventListener("hashchange", syncFromHash);
+      if (highlightTimer !== null) window.clearTimeout(highlightTimer);
+      if (clearTimer !== null) window.clearTimeout(clearTimer);
+    };
+  }, [posts]);
+
   const messageIndex = useMemo(() => {
     const byShort = new Map<
       string,
@@ -194,6 +319,30 @@ export function CommunityDetailClient({
     return { byShort, byId };
   }, [posts, repliesByPost]);
 
+  const visiblePosts = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    const filtered = posts.filter((p) => {
+      const replies = repliesByPost[p.id] ?? [];
+      if (sortBy === "unanswered" && replies.length > 0) return false;
+      if (!q) return true;
+      const inOp =
+        p.content.toLowerCase().includes(q) ||
+        (p.author_display_name ?? "").toLowerCase().includes(q) ||
+        (p.author_handle ?? "").toLowerCase().includes(q);
+      if (inOp) return true;
+      return replies.some((r) => r.content.toLowerCase().includes(q));
+    });
+
+    if (sortBy === "active") {
+      return [...filtered].sort((a, b) => {
+        const diff = (repliesByPost[b.id]?.length ?? 0) - (repliesByPost[a.id]?.length ?? 0);
+        if (diff !== 0) return diff;
+        return new Date(b.created_at).getTime() - new Date(a.created_at).getTime();
+      });
+    }
+    return filtered;
+  }, [posts, repliesByPost, searchQuery, sortBy]);
+
   function jumpToTarget(targetId?: string, domId?: string) {
     if (targetId) {
       setHighlightedId(targetId);
@@ -207,7 +356,7 @@ export function CommunityDetailClient({
     }
   }
 
-  async function toggleMembership() {
+  async function toggleMembership(openComposerAfter = false) {
     if (isDominion) return;
     setLoadingJoin(true);
     setError("");
@@ -221,14 +370,17 @@ export function CommunityDetailClient({
       const next = Boolean(data.joined);
       setJoined(next);
       setMemberCount((c) => Math.max(0, c + (next ? 1 : -1)));
+      if (next && openComposerAfter) {
+        setComposerOpen(true);
+      }
     } finally {
       setLoadingJoin(false);
     }
   }
 
-  async function submitThread(e: React.FormEvent) {
-    e.preventDefault();
-    if (content.trim().length < 3) return;
+  async function submitThread(e?: React.FormEvent) {
+    e?.preventDefault();
+    if (content.trim().length < 3 || submitting) return;
     setSubmitting(true);
     setError("");
     try {
@@ -245,6 +397,7 @@ export function CommunityDetailClient({
       if (data.post) {
         setPosts((prev) => [data.post, ...prev]);
         setRepliesByPost((prev) => ({ ...prev, [data.post.id]: [] }));
+        setSortBy("latest");
       }
       setContent("");
       setComposerOpen(false);
@@ -271,10 +424,10 @@ export function CommunityDetailClient({
     }));
   }
 
-  async function submitReply(e: React.FormEvent, postId: string) {
-    e.preventDefault();
+  async function submitReply(e: React.FormEvent | null, postId: string) {
+    e?.preventDefault();
     const text = (replyDrafts[postId] ?? "").trim();
-    if (text.length < 2) return;
+    if (text.length < 2 || replySubmitting) return;
     setReplySubmitting(true);
     setReplyError("");
     try {
@@ -319,7 +472,19 @@ export function CommunityDetailClient({
 
   async function handleDeletePost(id: string) {
     const res = await fetch(`/api/posts/${id}`, { method: "DELETE" });
-    if (res.ok) setPosts((prev) => prev.filter((p) => p.id !== id));
+    if (res.ok) {
+      setPosts((prev) => prev.filter((p) => p.id !== id));
+      setConfirmDeleteId(null);
+    }
+  }
+
+  function handleCopyThreadLink(postId: string) {
+    const url = `${window.location.origin}/communities/${slug}#t-${shortNo(postId)}`;
+    void navigator.clipboard?.writeText(url);
+    setCopiedPostId(postId);
+    window.setTimeout(() => {
+      setCopiedPostId((cur) => (cur === postId ? null : cur));
+    }, 1800);
   }
 
   function renderReplyContextPill(reply: BoardReplyItem) {
@@ -367,10 +532,10 @@ export function CommunityDetailClient({
             key={pill.key}
             type="button"
             onClick={() => jumpToTarget(pill.targetId, pill.domId)}
-            className="inline-flex max-w-full items-center gap-1.5 rounded-t-md rounded-br-md border px-2.5 py-1 text-[11.5px] transition hover:border-[var(--dr-forest)]"
+            className="inline-flex max-w-full items-center gap-1.5 rounded-lg border px-2.5 py-1 text-[11px] transition hover:border-[var(--dr-forest)]"
             style={{
-              borderColor: "var(--dr-border)",
-              backgroundColor: "var(--dr-surface-soft)",
+              borderColor: "var(--dr-divider)",
+              backgroundColor: "var(--dr-paper)",
               color: "var(--dr-ink)",
             }}
           >
@@ -394,194 +559,432 @@ export function CommunityDetailClient({
   }
 
   return (
-    <div className="space-y-7">
-      {/* 1. Navigasi Board */}
+    <div className="space-y-5">
+      {/* 1. Breadcrumb & Prestige Board Switcher Dropdown */}
       <nav
-        aria-label="Navigasi cepat antar board"
-        className="flex flex-wrap items-center justify-between gap-2 border-b pb-3 text-xs"
-        style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
+        aria-label="Navigasi ruang komunitas"
+        className="flex flex-wrap items-center justify-between gap-2 text-xs"
       >
-        <div className="flex flex-wrap items-center gap-1.5">
-          {navBoards.map((b) => {
-            const active = b.slug === slug;
-            return (
-              <Link
-                key={b.slug}
-                href={`/communities/${b.slug}`}
-                className="rounded-full px-2.5 py-1 text-xs font-medium transition"
-                style={
-                  active
-                    ? {
-                        backgroundColor: "var(--dr-forest)",
-                        color: "var(--dr-on-primary)",
-                      }
-                    : {
-                        backgroundColor: "var(--dr-surface-soft)",
-                        color: "var(--dr-ink)",
-                      }
-                }
-              >
-                {b.name}
-              </Link>
-            );
-          })}
+        <div className="flex items-center gap-2" style={{ color: "var(--dr-muted)" }}>
+          <Link
+            href="/communities"
+            className="font-semibold hover:underline"
+            style={{ color: "var(--dr-forest)" }}
+          >
+            ← Komunitas
+          </Link>
+          <span>/</span>
+          <span className="truncate font-medium" style={{ color: "var(--dr-ink)" }}>
+            {boardName}
+          </span>
         </div>
 
-        <Link
-          href="/communities"
-          className="text-xs font-semibold hover:underline"
-          style={{ color: "var(--dr-forest)" }}
-        >
-          ← Semua Board
-        </Link>
+        {navBoards.length > 0 && (
+          <div ref={switcherRef} className="relative">
+            <button
+              type="button"
+              aria-haspopup="menu"
+              aria-expanded={boardMenuOpen}
+              onClick={() => setBoardMenuOpen((v) => !v)}
+              className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
+              style={{
+                borderColor: boardMenuOpen ? "var(--dr-forest)" : "var(--dr-border)",
+                backgroundColor: "var(--dr-surface)",
+                color: "var(--dr-ink)",
+              }}
+            >
+              <span>Pindah ruang</span>
+              <ChevronDown
+                className="h-3.5 w-3.5 transition-transform"
+                style={{
+                  color: "var(--dr-muted)",
+                  transform: boardMenuOpen ? "rotate(180deg)" : "rotate(0deg)",
+                }}
+              />
+            </button>
+
+            {boardMenuOpen && (
+              <div
+                role="menu"
+                className="absolute right-0 z-30 mt-2 max-h-72 w-64 overflow-y-auto rounded-2xl border p-1.5 shadow-xl"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
+              >
+                {navBoards.map((b) => {
+                  const active = b.slug === slug;
+                  return (
+                    <Link
+                      key={b.slug}
+                      href={`/communities/${b.slug}`}
+                      onClick={() => setBoardMenuOpen(false)}
+                      className="flex items-center justify-between rounded-xl px-3 py-2 text-xs transition-colors"
+                      style={{
+                        backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
+                        color: active ? "var(--dr-forest)" : "var(--dr-ink)",
+                        fontWeight: active ? 600 : 500,
+                      }}
+                    >
+                      <span className="truncate">{b.name}</span>
+                      {active && <Check className="h-3.5 w-3.5 shrink-0" />}
+                    </Link>
+                  );
+                })}
+                <div
+                  className="mt-1 border-t pt-1"
+                  style={{ borderColor: "var(--dr-divider)" }}
+                >
+                  <Link
+                    href="/communities"
+                    onClick={() => setBoardMenuOpen(false)}
+                    className="block rounded-xl px-3 py-2 text-xs font-semibold hover:underline"
+                    style={{ color: "var(--dr-forest)" }}
+                  >
+                    Lihat semua ruang →
+                  </Link>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
       </nav>
 
-      {/* 2. Bar Aksi Board Sejajar Ke Samping */}
+      {/* 2. Masthead Board (Editorial) */}
       <header
-        className="space-y-3 border-b pb-4"
-        style={{ borderColor: "var(--dr-divider)" }}
+        className="rounded-2xl border p-5 sm:p-6"
+        style={{
+          borderColor: "var(--dr-divider)",
+          backgroundColor: "var(--dr-surface)",
+        }}
       >
-        <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
-              {memberCount} anggota · {posts.length} thread
-            </span>
-
-            {isDominion ? (
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+          <div className="space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2">
               <span
-                className="rounded-full px-3 py-1 text-[11px] font-semibold"
+                className="rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em]"
                 style={{
-                  backgroundColor: "rgba(31, 92, 77, 0.12)",
+                  backgroundColor: isDominion
+                    ? "rgba(31, 92, 77, 0.14)"
+                    : "var(--dr-surface-soft)",
                   color: "var(--dr-forest)",
                 }}
               >
-                Dominion Wilayahmu
+                {CAT_LABEL[boardCategory] ?? boardCategory}
               </span>
-            ) : isLoggedIn ? (
-              <button
-                type="button"
-                disabled={loadingJoin}
-                onClick={() => void toggleMembership()}
-                className="rounded-full border px-3 py-1 text-[11px] font-semibold transition disabled:opacity-50"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  color: "var(--dr-forest)",
-                }}
+              <span
+                className="dr-tabular inline-flex items-center gap-1 text-xs"
+                style={{ color: "var(--dr-muted)" }}
               >
-                {joined ? "Keluar Board" : "Gabung Board"}
-              </button>
-            ) : (
-              <Link
-                href="/auth"
-                className="rounded-full border px-3 py-1 text-[11px] font-semibold"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  color: "var(--dr-forest)",
-                }}
+                <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                {memberCount} anggota · {posts.length} thread
+              </span>
+            </div>
+
+            <h1
+              className="font-editorial text-2xl leading-tight sm:text-3xl"
+              style={{ color: "var(--dr-ink)" }}
+            >
+              {boardName}
+            </h1>
+
+            {boardDescription && (
+              <p
+                className="max-w-[60ch] text-xs leading-relaxed sm:text-sm"
+                style={{ color: "var(--dr-muted)" }}
               >
-                Masuk untuk ikut diskusi
-              </Link>
+                {boardDescription}
+              </p>
             )}
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex shrink-0 flex-wrap items-center gap-2">
+            {!isDominion && isLoggedIn && joined && (
+              <button
+                type="button"
+                disabled={loadingJoin}
+                onClick={() => void toggleMembership(false)}
+                className="rounded-full border px-3.5 py-2 text-xs font-medium transition hover:opacity-80 disabled:opacity-50"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-paper)",
+                  color: "var(--dr-muted)",
+                }}
+              >
+                Keluar
+              </button>
+            )}
+
             {joined ? (
               <button
                 type="button"
                 onClick={() => setComposerOpen((v) => !v)}
-                className="inline-flex items-center rounded-full px-4 py-1.5 text-xs font-semibold transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold shadow-sm transition-opacity hover:opacity-90"
                 style={{
                   backgroundColor: "var(--dr-forest)",
                   color: "var(--dr-on-primary)",
                 }}
               >
-                {composerOpen ? "Tutup Form Thread" : "+ Mulai Thread Baru"}
+                {composerOpen ? (
+                  <>
+                    <X className="h-3.5 w-3.5" />
+                    <span>Tutup Form</span>
+                  </>
+                ) : (
+                  <>
+                    <Plus className="h-3.5 w-3.5" />
+                    <span>Mulai Thread</span>
+                  </>
+                )}
               </button>
             ) : isLoggedIn && !isDominion ? (
-              <span className="text-xs" style={{ color: "var(--dr-muted)" }}>
-                Gabung board untuk mulai thread
-              </span>
-            ) : null}
+              <button
+                type="button"
+                disabled={loadingJoin}
+                onClick={() => void toggleMembership(true)}
+                className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold shadow-sm transition-opacity hover:opacity-90 disabled:opacity-50"
+                style={{
+                  backgroundColor: "var(--dr-forest)",
+                  color: "var(--dr-on-primary)",
+                }}
+              >
+                <Plus className="h-3.5 w-3.5" />
+                <span>{loadingJoin ? "Bergabung..." : "Gabung & Mulai Thread"}</span>
+              </button>
+            ) : (
+              <Link
+                href="/auth"
+                className="rounded-full px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90"
+                style={{
+                  backgroundColor: "var(--dr-forest)",
+                  color: "var(--dr-on-primary)",
+                }}
+              >
+                Masuk untuk diskusi
+              </Link>
+            )}
           </div>
         </div>
 
+        {/* Composer Thread dengan Template Klinis & Etika Medis */}
         {composerOpen && joined && (
           <form
             onSubmit={submitThread}
-            className="mx-auto mt-4 max-w-lg space-y-3 rounded-xl border p-4 text-left"
+            className="mt-5 space-y-3.5 rounded-xl border p-4"
             style={{
               borderColor: "var(--dr-border)",
-              backgroundColor: "var(--dr-surface)",
+              backgroundColor: "var(--dr-paper)",
             }}
           >
-            <div className="flex items-center justify-between gap-2 text-xs">
-              <label
-                htmlFor="chan-identity"
-                className="font-medium"
-                style={{ color: "var(--dr-muted)" }}
-              >
-                Tampil sebagai
-              </label>
-              <select
-                id="chan-identity"
-                value={identityMode}
-                onChange={(e) => setIdentityMode(e.target.value as IdentityMode)}
-                className="rounded-lg border px-2.5 py-1 text-xs outline-none"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-paper)",
-                }}
-              >
-                <option value="anonymous">Anonim</option>
-                <option value="pseudonymous">as @handle</option>
-                <option value="professional">Profesional</option>
-              </select>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span
+                  className="inline-flex items-center gap-1 text-[11px] font-medium"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  <FileText className="h-3.5 w-3.5" />
+                  Template:
+                </span>
+                {THREAD_TEMPLATES.map((tpl) => (
+                  <button
+                    key={tpl.id}
+                    type="button"
+                    onClick={() =>
+                      setContent((prev) => (prev.trim() ? `${prev.trim()}\n\n${tpl.text}` : tpl.text))
+                    }
+                    className="rounded-full border px-2.5 py-0.5 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
+                    style={{
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                      color: "var(--dr-ink)",
+                    }}
+                  >
+                    + {tpl.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="inline-flex items-center gap-1 rounded-full border p-0.5 text-[11px]" style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-surface)" }}>
+                {IDENTITY_OPTIONS.map((opt) => {
+                  const active = identityMode === opt.value;
+                  return (
+                    <button
+                      key={opt.value}
+                      type="button"
+                      onClick={() => setIdentityMode(opt.value)}
+                      className="rounded-full px-2.5 py-1 font-medium transition-colors"
+                      style={{
+                        backgroundColor: active ? "var(--dr-forest)" : "transparent",
+                        color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                      }}
+                    >
+                      {opt.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             <textarea
-              rows={4}
+              rows={5}
+              autoFocus
               value={content}
               onChange={(e) => setContent(e.target.value)}
-              placeholder="Tulis topik thread..."
-              className="w-full resize-y rounded-lg border p-3 text-sm leading-relaxed outline-none"
+              onKeyDown={(e) => {
+                if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+                  void submitThread();
+                }
+              }}
+              placeholder="Tulis topik diskusi, kasus klinis, atau pertanyaan... (pakai > di awal baris untuk sorotan)"
+              className="w-full resize-y rounded-xl border p-3.5 text-sm leading-relaxed outline-none transition focus:border-[var(--dr-forest)]"
               style={{
                 borderColor: "var(--dr-border)",
-                backgroundColor: "var(--dr-paper)",
+                backgroundColor: "var(--dr-surface)",
                 color: "var(--dr-ink)",
               }}
             />
 
             {error && (
-              <p className="text-xs font-medium text-red-700 dark:text-red-300">
-                {error}
-              </p>
+              <p className="text-xs font-medium text-red-700 dark:text-red-300">{error}</p>
             )}
 
-            <div className="flex justify-end">
-              <button
-                type="submit"
-                disabled={submitting || content.trim().length < 3}
-                className="rounded-full px-4 py-1.5 text-xs font-semibold disabled:opacity-40"
-                style={{
-                  backgroundColor: "var(--dr-forest)",
-                  color: "var(--dr-on-primary)",
-                }}
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+              <span
+                className="inline-flex items-center gap-1.5"
+                style={{ color: "var(--dr-muted)" }}
               >
-                {submitting ? "Mengirim..." : "Kirim Thread"}
-              </button>
+                <ShieldAlert className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-forest)" }} />
+                Pastikan tanpa nama pasien, no. RM, atau foto wajah tanpa izin.
+              </span>
+
+              <div className="flex items-center gap-3">
+                <span className="hidden sm:inline" style={{ color: "var(--dr-muted)" }}>
+                  ⌘/Ctrl + Enter
+                </span>
+                <button
+                  type="submit"
+                  disabled={submitting || content.trim().length < 3}
+                  className="rounded-full px-5 py-1.5 text-xs font-semibold shadow-sm transition-opacity hover:opacity-95 disabled:opacity-40"
+                  style={{
+                    backgroundColor: "var(--dr-forest)",
+                    color: "var(--dr-on-primary)",
+                  }}
+                >
+                  {submitting ? "Mengirim..." : "Kirim Thread"}
+                </button>
+              </div>
             </div>
           </form>
         )}
       </header>
 
-      {/* 3. Daftar Thread & Balasan */}
-      {posts.length === 0 ? (
-        <div className="py-12 text-center text-sm" style={{ color: "var(--dr-muted)" }}>
-          Belum ada thread di board ini. Jadilah yang pertama membuka topik!
+      {/* 3. Bar Pencarian & Urutkan Thread */}
+      {posts.length > 0 && (
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            className="flex flex-1 items-center gap-2 rounded-full border px-3.5 py-1.5 sm:max-w-xs"
+            style={{
+              borderColor: "var(--dr-border)",
+              backgroundColor: "var(--dr-surface)",
+            }}
+          >
+            <Search className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-muted)" }} />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Cari di dalam ruang ini..."
+              className="w-full bg-transparent text-xs outline-none"
+              style={{ color: "var(--dr-ink)" }}
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery("")}
+                aria-label="Hapus pencarian"
+                style={{ color: "var(--dr-muted)" }}
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            )}
+          </div>
+
+          <div
+            role="tablist"
+            aria-label="Urutkan diskusi"
+            className="inline-flex w-fit items-center gap-1 rounded-full border p-1 text-xs"
+            style={{
+              borderColor: "var(--dr-divider)",
+              backgroundColor: "var(--dr-surface)",
+            }}
+          >
+            {(
+              [
+                { id: "latest", label: "Terbaru" },
+                { id: "active", label: "Teraktif" },
+                { id: "unanswered", label: "Belum dibalas" },
+              ] as const
+            ).map((opt) => {
+              const active = sortBy === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setSortBy(opt.id)}
+                  className="rounded-full px-3 py-1 text-xs font-medium transition-colors"
+                  style={{
+                    backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
+                    color: active ? "var(--dr-ink)" : "var(--dr-muted)",
+                    fontWeight: active ? 600 : 500,
+                  }}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* 4. Daftar Thread & Balasan */}
+      {visiblePosts.length === 0 ? (
+        <div
+          className="rounded-2xl border px-6 py-14 text-center"
+          style={{
+            borderColor: "var(--dr-divider)",
+            backgroundColor: "var(--dr-surface)",
+          }}
+        >
+          <p className="font-editorial text-xl" style={{ color: "var(--dr-ink)" }}>
+            {posts.length === 0
+              ? "Belum ada diskusi di ruang ini."
+              : "Tidak ada thread yang sesuai filter."}
+          </p>
+          <p className="mx-auto mt-1.5 max-w-[46ch] text-xs sm:text-sm" style={{ color: "var(--dr-muted)" }}>
+            {posts.length === 0
+              ? "Ada kasus menarik di jaga atau topik yang ingin dibahas? Mulai thread pertama untuk sejawat lain."
+              : "Coba ubah kata kunci pencarian atau pilih tab Terbaru."}
+          </p>
+          {posts.length === 0 && joined && (
+            <button
+              type="button"
+              onClick={() => setComposerOpen(true)}
+              className="mt-4 inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold"
+              style={{
+                backgroundColor: "var(--dr-forest)",
+                color: "var(--dr-on-primary)",
+              }}
+            >
+              <Plus className="h-3.5 w-3.5" />
+              Mulai Thread Pertama
+            </button>
+          )}
         </div>
       ) : (
-        <div className="divide-y" style={{ borderColor: "var(--dr-divider)" }}>
-          {posts.map((post) => {
+        <div className="space-y-4">
+          {visiblePosts.map((post) => {
             const opNo = shortNo(post.id);
             const allReplies = repliesByPost[post.id] ?? [];
             const isExpanded = Boolean(expandedThreads[post.id]);
@@ -592,36 +995,103 @@ export function CommunityDetailClient({
             const opName = post.is_anonymous
               ? "Anonim"
               : post.author_display_name || post.author_handle || "Sejawat";
+            const cleanHandle = post.author_handle?.replace(/^@/, "") ?? "";
+            const opSubline = !post.is_anonymous
+              ? post.author_affiliation ||
+                (post.author_stage ? STAGE_LABEL[post.author_stage] || post.author_stage : "")
+              : "";
             const activeTarget = replyTargets[post.id] ?? null;
+            const isHighlighted = highlightedId === post.id;
 
             return (
               <article
                 key={post.id}
                 id={`t-${opNo}`}
-                className="space-y-3 py-6 first:pt-1"
-                style={{ borderColor: "var(--dr-divider)" }}
+                className="rounded-2xl border p-5 transition-colors sm:p-6"
+                style={{
+                  borderColor: isHighlighted ? "var(--dr-forest)" : "var(--dr-divider)",
+                  backgroundColor: "var(--dr-surface)",
+                  boxShadow: isHighlighted ? "0 0 0 2px rgba(31, 92, 77, 0.14)" : "none",
+                }}
               >
                 {/* Header OP */}
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2 text-xs">
-                    <span
-                      className="font-semibold tracking-[-0.01em]"
-                      style={{ color: "var(--dr-forest)" }}
-                    >
-                      {opName}
-                    </span>
-                    {!post.is_anonymous && post.author_handle && (
-                      <span style={{ color: "var(--dr-muted)" }}>
-                        @{post.author_handle.replace(/^@/, "")}
-                      </span>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="flex min-w-0 items-center gap-3">
+                    {!post.is_anonymous && post.author_avatar_url ? (
+                      <img
+                        src={post.author_avatar_url}
+                        alt={opName}
+                        className="h-9 w-9 shrink-0 rounded-full object-cover"
+                      />
+                    ) : (
+                      <div
+                        className="font-editorial flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
+                        style={{
+                          backgroundColor: "var(--dr-surface-soft)",
+                          color: "var(--dr-forest)",
+                        }}
+                      >
+                        {post.is_anonymous ? "?" : opName.slice(0, 1).toUpperCase()}
+                      </div>
                     )}
-                    <span style={{ color: "var(--dr-muted)" }}>·</span>
-                    <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
-                      {formatBoardDate(post.created_at)}
-                    </span>
+
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                        {!post.is_anonymous && cleanHandle ? (
+                          <Link
+                            href={`/u/${cleanHandle}`}
+                            className="font-semibold hover:underline"
+                            style={{ color: "var(--dr-forest)" }}
+                          >
+                            {opName}
+                          </Link>
+                        ) : (
+                          <span className="font-semibold" style={{ color: "var(--dr-forest)" }}>
+                            {opName}
+                          </span>
+                        )}
+                        {!post.is_anonymous && cleanHandle && (
+                          <span style={{ color: "var(--dr-muted)" }}>@{cleanHandle}</span>
+                        )}
+                        <span style={{ color: "var(--dr-muted)" }}>·</span>
+                        <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
+                          {formatBoardDate(post.created_at)}
+                        </span>
+                      </div>
+                      {opSubline && (
+                        <p className="truncate text-[11px]" style={{ color: "var(--dr-muted)" }}>
+                          {opSubline}
+                        </p>
+                      )}
+                    </div>
                   </div>
 
-                  <div className="flex items-center gap-2 text-xs">
+                  {/* Aksi OP */}
+                  <div className="flex items-center gap-1.5 text-xs">
+                    <button
+                      type="button"
+                      onClick={() => handleCopyThreadLink(post.id)}
+                      title="Salin tautan thread"
+                      className="inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
+                      style={{
+                        borderColor: "var(--dr-divider)",
+                        backgroundColor: "var(--dr-paper)",
+                        color: copiedPostId === post.id ? "var(--dr-forest)" : "var(--dr-muted)",
+                      }}
+                    >
+                      {copiedPostId === post.id ? (
+                        <>
+                          <Check className="h-3 w-3" />
+                          <span>Tersalin</span>
+                        </>
+                      ) : (
+                        <>
+                          <Share2 className="h-3 w-3" />
+                          <span className="hidden sm:inline">Salin</span>
+                        </>
+                      )}
+                    </button>
+
                     <button
                       type="button"
                       id={`p-${opNo}`}
@@ -633,57 +1103,88 @@ export function CommunityDetailClient({
                           preview: post.content,
                         })
                       }
-                      className="rounded-full border px-3 py-1 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
+                      className="inline-flex items-center gap-1 rounded-full border px-3 py-1 text-[11px] font-semibold transition hover:border-[var(--dr-forest)]"
                       style={{
                         borderColor: "var(--dr-border)",
+                        backgroundColor: "var(--dr-paper)",
                         color: "var(--dr-forest)",
                       }}
                     >
-                      Balas
+                      <MessageSquare className="h-3 w-3" />
+                      <span>Balas</span>
+                      {allReplies.length > 0 && (
+                        <span className="dr-tabular opacity-75">({allReplies.length})</span>
+                      )}
                     </button>
-                    {post.is_owner && (
-                      <button
-                        type="button"
-                        onClick={() => void handleDeletePost(post.id)}
-                        className="rounded-full px-2.5 py-1 text-[11px] font-medium hover:underline"
-                        style={{ color: "var(--dr-terracotta)" }}
-                      >
-                        Hapus
-                      </button>
-                    )}
+
+                    {post.is_owner &&
+                      (confirmDeleteId === post.id ? (
+                        <div className="inline-flex items-center gap-1">
+                          <button
+                            type="button"
+                            onClick={() => void handleDeletePost(post.id)}
+                            className="rounded-full bg-red-600 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-red-700"
+                          >
+                            Hapus
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setConfirmDeleteId(null)}
+                            className="rounded-full border px-2 py-1 text-[11px]"
+                            style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+                          >
+                            Batal
+                          </button>
+                        </div>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => setConfirmDeleteId(post.id)}
+                          aria-label="Hapus thread"
+                          className="rounded-full p-1.5 transition hover:opacity-80"
+                          style={{ color: "var(--dr-terracotta)" }}
+                        >
+                          <Trash2 className="h-3.5 w-3.5" />
+                        </button>
+                      ))}
                   </div>
                 </div>
 
                 {/* Isi OP */}
                 <div
-                  className="text-[15px] tracking-[-0.008em]"
+                  className="mt-3.5 text-[15px] tracking-[-0.008em]"
                   style={{ color: "var(--dr-ink)" }}
                 >
                   {renderModernText(post.content)}
                 </div>
 
-                {/* Baris Balasan Tersembunyi */}
-                {omittedCount > 0 && (
-                  <div className="pt-0.5">
+                {/* Baris Balasan Tersembunyi / Collapse */}
+                {allReplies.length > 4 && (
+                  <div className="mt-3.5">
                     <button
                       type="button"
                       onClick={() =>
-                        setExpandedThreads((prev) => ({ ...prev, [post.id]: true }))
+                        setExpandedThreads((prev) => ({ ...prev, [post.id]: !isExpanded }))
                       }
-                      className="rounded-full px-3 py-1 text-xs font-medium transition hover:opacity-80"
+                      className="rounded-full px-3 py-1 text-xs font-medium transition hover:opacity-85"
                       style={{
                         backgroundColor: "var(--dr-surface-soft)",
-                        color: "var(--dr-muted)",
+                        color: "var(--dr-forest)",
                       }}
                     >
-                      + {omittedCount} balasan sebelumnya
+                      {omittedCount > 0
+                        ? `Lihat ${omittedCount} balasan sebelumnya`
+                        : "Ringkas balasan"}
                     </button>
                   </div>
                 )}
 
-                {/* Daftar Balasan dengan Nomor Urut (#1, #2, #3...) & Tab Target Jelas */}
+                {/* Daftar Balasan */}
                 {visibleReplies.length > 0 && (
-                  <div className="space-y-2.5 pl-3 pt-1 sm:pl-6">
+                  <div
+                    className="mt-4 space-y-2.5 border-l-2 pl-3.5 sm:pl-5"
+                    style={{ borderColor: "var(--dr-divider)" }}
+                  >
                     {visibleReplies.map((r) => {
                       const fullIdx = allReplies.findIndex((item) => item.id === r.id);
                       const seqNum = fullIdx >= 0 ? fullIdx + 1 : 1;
@@ -692,20 +1193,21 @@ export function CommunityDetailClient({
                       const rName = r.is_anonymous
                         ? "Anonim"
                         : r.author_display_name || r.author_handle || "Sejawat";
-                      const isHighlighted = highlightedId === r.id;
+                      const rHandle = r.author_handle?.replace(/^@/, "") ?? "";
+                      const isReplyHighlighted = highlightedId === r.id;
 
                       return (
                         <div
                           key={r.id}
                           id={`p-${rNo}`}
-                          className="max-w-2xl rounded-xl border px-4 py-3 transition"
+                          className="rounded-xl border px-4 py-3 transition"
                           style={{
-                            borderColor: isHighlighted
+                            borderColor: isReplyHighlighted
                               ? "var(--dr-forest)"
-                              : "var(--dr-border)",
-                            backgroundColor: isHighlighted
+                              : "var(--dr-divider)",
+                            backgroundColor: isReplyHighlighted
                               ? "var(--dr-surface-soft)"
-                              : "var(--dr-surface)",
+                              : "var(--dr-paper)",
                           }}
                         >
                           <div className="mb-1.5 flex items-center justify-between gap-2 text-xs">
@@ -713,18 +1215,28 @@ export function CommunityDetailClient({
                               <span
                                 className="dr-tabular rounded px-1.5 py-0.5 text-[10.5px] font-semibold"
                                 style={{
-                                  backgroundColor: "var(--dr-surface-soft)",
+                                  backgroundColor: "var(--dr-surface)",
                                   color: "var(--dr-muted)",
                                 }}
                               >
                                 #{seqNum}
                               </span>
-                              <span
-                                className="font-semibold"
-                                style={{ color: "var(--dr-forest)" }}
-                              >
-                                {rName}
-                              </span>
+                              {!r.is_anonymous && rHandle ? (
+                                <Link
+                                  href={`/u/${rHandle}`}
+                                  className="font-semibold hover:underline"
+                                  style={{ color: "var(--dr-forest)" }}
+                                >
+                                  {rName}
+                                </Link>
+                              ) : (
+                                <span
+                                  className="font-semibold"
+                                  style={{ color: "var(--dr-forest)" }}
+                                >
+                                  {rName}
+                                </span>
+                              )}
                               <span style={{ color: "var(--dr-muted)" }}>·</span>
                               <span
                                 className="dr-tabular text-[11px]"
@@ -748,17 +1260,14 @@ export function CommunityDetailClient({
                               style={{
                                 borderColor: "var(--dr-border)",
                                 color: "var(--dr-forest)",
-                                backgroundColor: "var(--dr-paper)",
+                                backgroundColor: "var(--dr-surface)",
                               }}
                             >
                               Balas
                             </button>
                           </div>
 
-                          <div
-                            className="text-[13.5px]"
-                            style={{ color: "var(--dr-ink)" }}
-                          >
+                          <div className="text-[13.5px]" style={{ color: "var(--dr-ink)" }}>
                             {renderReplyContextPill(r)}
                             {renderModernText(r.content)}
                           </div>
@@ -770,7 +1279,7 @@ export function CommunityDetailClient({
 
                 {/* Kotak Balas Cepat */}
                 {replyBoxPostId === post.id && (
-                  <div className="pl-3 pt-2 sm:pl-6">
+                  <div className="mt-4 border-l-2 pl-3.5 sm:pl-5" style={{ borderColor: "var(--dr-forest)" }}>
                     {!isLoggedIn ? (
                       <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
                         <Link
@@ -785,21 +1294,25 @@ export function CommunityDetailClient({
                     ) : (
                       <form
                         onSubmit={(e) => void submitReply(e, post.id)}
-                        className="max-w-lg space-y-2.5 rounded-xl border p-3.5"
+                        className="space-y-2.5 rounded-xl border p-3.5"
                         style={{
                           borderColor: "var(--dr-border)",
-                          backgroundColor: "var(--dr-surface)",
+                          backgroundColor: "var(--dr-paper)",
                         }}
                       >
                         <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                           <div className="flex min-w-0 items-center gap-1.5">
+                            <CornerUpLeft
+                              className="h-3.5 w-3.5 shrink-0"
+                              style={{ color: "var(--dr-forest)" }}
+                            />
                             <span
                               className="font-semibold"
-                              style={{ color: "var(--dr-muted)" }}
+                              style={{ color: "var(--dr-ink)" }}
                             >
                               {activeTarget?.id
-                                ? `Balas ke ${activeTarget.seqLabel} · ${activeTarget.label}`
-                                : `Balas ke Thread · ${opName}`}
+                                ? `Balas ${activeTarget.seqLabel} · ${activeTarget.label}`
+                                : `Balas Thread · ${opName}`}
                             </span>
                             {activeTarget?.id && activeTarget.preview && (
                               <span
@@ -811,7 +1324,7 @@ export function CommunityDetailClient({
                             )}
                           </div>
 
-                          <div className="flex items-center gap-2">
+                          <div className="flex flex-wrap items-center gap-2">
                             {activeTarget?.id && (
                               <button
                                 type="button"
@@ -829,36 +1342,43 @@ export function CommunityDetailClient({
                                 className="text-[11px] hover:underline"
                                 style={{ color: "var(--dr-forest)" }}
                               >
-                                Balas ke thread
+                                Ke thread utama
                               </button>
                             )}
-                            <select
-                              value={replyIdentity}
-                              onChange={(e) =>
-                                setReplyIdentity(e.target.value as IdentityMode)
-                              }
-                              className="rounded-lg border px-2 py-0.5 text-xs outline-none"
-                              style={{
-                                borderColor: "var(--dr-border)",
-                                backgroundColor: "var(--dr-paper)",
-                              }}
-                            >
-                              <option value="anonymous">Anonim</option>
-                              <option value="pseudonymous">as @handle</option>
-                              <option value="professional">Profesional</option>
-                            </select>
+
+                            <div className="inline-flex items-center gap-0.5 rounded-full border p-0.5 text-[10.5px]" style={{ borderColor: "var(--dr-divider)", backgroundColor: "var(--dr-surface)" }}>
+                              {IDENTITY_OPTIONS.map((opt) => {
+                                const active = replyIdentity === opt.value;
+                                return (
+                                  <button
+                                    key={opt.value}
+                                    type="button"
+                                    onClick={() => setReplyIdentity(opt.value)}
+                                    className="rounded-full px-2 py-0.5 font-medium transition-colors"
+                                    style={{
+                                      backgroundColor: active ? "var(--dr-forest)" : "transparent",
+                                      color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
+                                    }}
+                                  >
+                                    {opt.label}
+                                  </button>
+                                );
+                              })}
+                            </div>
+
                             <button
                               type="button"
                               onClick={() => setReplyBoxPostId(null)}
-                              className="text-xs hover:underline"
+                              aria-label="Tutup form balasan"
                               style={{ color: "var(--dr-muted)" }}
                             >
-                              Tutup
+                              <X className="h-3.5 w-3.5" />
                             </button>
                           </div>
                         </div>
 
                         <textarea
+                          ref={replyTextareaRef}
                           rows={3}
                           value={replyDrafts[post.id] ?? ""}
                           onChange={(e) =>
@@ -867,11 +1387,16 @@ export function CommunityDetailClient({
                               [post.id]: e.target.value,
                             }))
                           }
-                          placeholder="Tulis balasan... (pakai > untuk kutipan sorotan)"
-                          className="w-full resize-y rounded-lg border p-2.5 text-xs leading-relaxed outline-none"
+                          onKeyDown={(e) => {
+                            if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+                              void submitReply(null, post.id);
+                            }
+                          }}
+                          placeholder="Tulis balasan sejawat... (pakai > untuk kutipan sorotan)"
+                          className="w-full resize-y rounded-xl border p-2.5 text-xs leading-relaxed outline-none transition focus:border-[var(--dr-forest)]"
                           style={{
                             borderColor: "var(--dr-border)",
-                            backgroundColor: "var(--dr-paper)",
+                            backgroundColor: "var(--dr-surface)",
                             color: "var(--dr-ink)",
                           }}
                         />
@@ -882,7 +1407,10 @@ export function CommunityDetailClient({
                           </p>
                         )}
 
-                        <div className="flex justify-end">
+                        <div className="flex items-center justify-between text-[11px]">
+                          <span style={{ color: "var(--dr-muted)" }}>
+                            ⌘/Ctrl + Enter untuk kirim cepat
+                          </span>
                           <button
                             type="submit"
                             disabled={

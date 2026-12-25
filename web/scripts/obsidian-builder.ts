@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
 import fs from "node:fs";
 import path from "node:path";
 
@@ -320,7 +321,7 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
     const alt = escapeHtml(path.basename(target, path.extname(target)));
     const idx = imgTokens.length;
     imgTokens.push(
-      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" decoding="async" class="max-w-full rounded-xl border border-black/10" /></figure>`
     );
     return `@@IMG${idx}@@`;
   });
@@ -332,7 +333,7 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
       const alt = escapeHtml(path.basename(target, path.extname(target)));
       const idx = imgTokens.length;
       imgTokens.push(
-        `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+        `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" decoding="async" class="max-w-full rounded-xl border border-black/10" /></figure>`
       );
       return `@@IMG${idx}@@`;
     }
@@ -346,7 +347,7 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
     if (/^https?:\/\//i.test(cleaned)) {
       const idx = imgTokens.length;
       imgTokens.push(
-        `<figure class="my-4"><img src="${escapeHtml(cleaned)}" alt="${escapeHtml(altRaw || "Ilustrasi")}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+        `<figure class="my-4"><img src="${escapeHtml(cleaned)}" alt="${escapeHtml(altRaw || "Ilustrasi")}" loading="lazy" decoding="async" class="max-w-full rounded-xl border border-black/10" /></figure>`
       );
       return `@@IMG${idx}@@`;
     }
@@ -355,7 +356,7 @@ function formatInline(raw: string, imgMap: Map<string, string>): string {
     const alt = escapeHtml(altRaw || path.basename(cleaned, path.extname(cleaned)));
     const idx = imgTokens.length;
     imgTokens.push(
-      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" class="max-w-full rounded-xl border border-black/10" /></figure>`
+      `<figure class="my-4"><img src="${src}" alt="${alt}" loading="lazy" decoding="async" class="max-w-full rounded-xl border border-black/10" /></figure>`
     );
     return `@@IMG${idx}@@`;
   });
@@ -487,7 +488,21 @@ function normalizeBrokenNotionTables(md: string): string {
   return out.join("\n");
 }
 
+function renderYoutubeEmbeds(html: string): string {
+  return html.replace(
+    /<p[^>]*>\s*\[YOUTUBE:([A-Za-z0-9_-]{6,20})(?:\?start=(\d+))?\]\s*<\/p>/g,
+    (_m, id: string, start?: string) => {
+      const qs = start ? `?start=${start}` : "";
+      return `<div class="dr-video-embed"><iframe src="https://www.youtube-nocookie.com/embed/${id}${qs}" title="Video Referensi YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>`;
+    }
+  );
+}
+
 function mdToHtml(md: string, imgMap: Map<string, string>): string {
+  return renderYoutubeEmbeds(mdToHtmlCore(md, imgMap));
+}
+
+function mdToHtmlCore(md: string, imgMap: Map<string, string>): string {
   const lines = normalizeBrokenNotionTables(md).split("\n");
   const out: string[] = [];
   let i = 0;

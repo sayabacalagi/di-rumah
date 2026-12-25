@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import { ThemeToggle } from "./ThemeToggle";
+import { QuickSearch } from "./QuickSearch";
 import { TopProgressBar } from "./TopProgressBar";
 import { MobileBottomNav } from "./MobileBottomNav";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
@@ -193,6 +194,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </nav>
 
           <div className="flex shrink-0 items-center gap-2">
+            <QuickSearch />
             <div className="hidden sm:block">
               <ThemeToggle />
             </div>

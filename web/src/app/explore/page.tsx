@@ -19,7 +19,7 @@ export default async function ExplorePage() {
     .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
   const supabase = await createClient();
   const [{ data: authData }, postsRes, commRes] = await Promise.all([
-    supabase.auth.getUser(),
+    hasAuthCookie ? supabase.auth.getUser() : Promise.resolve({ data: { user: null }, error: null }),
     supabase
       .from("feed_posts_view")
       .select(

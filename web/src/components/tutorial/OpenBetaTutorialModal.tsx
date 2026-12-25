@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { ModalPortal } from "@/components/ui/ModalPortal";
 import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowRight, BookOpen, CheckCircle2, Crown, HelpCircle, Lock,
@@ -140,7 +141,8 @@ export function OpenBetaTutorialModal() {
       )}
 
       {isModal && (
-        <div role="dialog" aria-modal="true" className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]">
+        <ModalPortal>
+          <div role="dialog" aria-modal="true" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]">
           <div className="w-full max-w-lg rounded-2xl border border-black/15 p-6 shadow-2xl" style={{ backgroundColor: "var(--dr-surface, #faf8f3)", color: "var(--dr-ink, #1d2621)" }}>
             <div className="flex items-center justify-between gap-3">
               <span className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold uppercase" style={{ backgroundColor: "rgba(37,76,67,0.14)", color: "var(--dr-forest)" }}>
@@ -230,7 +232,8 @@ export function OpenBetaTutorialModal() {
               </div>
             )}
           </div>
-        </div>
+          </div>
+        </ModalPortal>
       )}
 
       {tour.active && !isModal && !tour.minimized && (

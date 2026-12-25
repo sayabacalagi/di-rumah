@@ -16,3 +16,4 @@ node_modules/
 
 web/public/_content/
 web/src/generated/
+.obsidian/

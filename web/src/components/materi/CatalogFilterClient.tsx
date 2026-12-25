@@ -122,14 +122,6 @@ function getSubgroupIcon(name: string, pillar: PillarKey): LucideIcon {
   return pillar === "penelitian" ? Microscope : Stethoscope;
 }
 
-function slugifyAnchor(text: string): string {
-  return (
-    text
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "") || "bagian"
-  );
-}
 
 interface DisplayCardItem {
   key: string;
