@@ -693,21 +693,6 @@ export function CommunityDetailClient({
           </div>
 
           <div className="flex shrink-0 flex-wrap items-center gap-2">
-            {!isDominion && isLoggedIn && joined && (
-              <button
-                type="button"
-                disabled={loadingJoin}
-                onClick={() => void toggleMembership(false)}
-                className="rounded-full border px-3.5 py-2 text-xs font-medium transition hover:opacity-80 disabled:opacity-50"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "var(--dr-paper)",
-                  color: "var(--dr-muted)",
-                }}
-              >
-                Keluar
-              </button>
-            )}
 
             {(isDominion ? joined : isLoggedIn) ? (
               <button
@@ -941,7 +926,7 @@ export function CommunityDetailClient({
               ? "Ada kasus menarik di jaga atau topik yang ingin dibahas? Mulai thread pertama untuk sejawat lain."
               : "Coba ubah kata kunci pencarian atau pilih tab Terbaru."}
           </p>
-          {posts.length === 0 && joined && (
+          {posts.length === 0 && (isDominion ? joined : isLoggedIn) && (
             <button
               type="button"
               onClick={() => setComposerOpen(true)}
