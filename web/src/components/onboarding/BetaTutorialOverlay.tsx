@@ -144,11 +144,23 @@ export function BetaTutorialOverlay({
           ? dominionEl
           : isAuthTarget
             ? ((authForm?.closest("section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']") as HTMLElement | null) ?? authForm)
-            : ((document.querySelector(step.targetSelector) as HTMLElement | null) ??
-              (step.id === "pick_lesson" && pathname.startsWith("/materi")
-                ? (Array.from(document.querySelectorAll('main a[href^="/materi/"]')).find(
-                    (a) => !a.textContent?.toLowerCase().includes("kembali")
-                  ) as HTMLElement | null) ?? null
+            : ((step.id === "pick_lesson" && pathname === "/materi" ? null : (document.querySelector(step.targetSelector) as HTMLElement | null)) ??
+              (step.id === "pick_lesson" && pathname === "/materi"
+                ? (() => {
+                    const firstCard = Array.from(document.querySelectorAll('main a[href^="/materi/"]')).find(
+                      (a) => !a.textContent?.toLowerCase().includes("kembali")
+                    ) as HTMLElement | null;
+                    if (!firstCard) return null;
+                    const tabsEl = document.querySelector("main [role='tablist'], main button") as HTMLElement | null;
+                    let cur: HTMLElement | null = firstCard.parentElement;
+                    while (cur && cur.tagName !== "MAIN" && cur !== document.body) {
+                      if (tabsEl && cur.contains(tabsEl) && !cur.textContent?.includes("NEVERENDING")) {
+                        return cur;
+                      }
+                      cur = cur.parentElement;
+                    }
+                    return (firstCard.closest("section") as HTMLElement | null) ?? firstCard.parentElement ?? firstCard;
+                  })()
                 : null));
         if (!el) {
           setRect(null);
