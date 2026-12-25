@@ -111,6 +111,8 @@ export function BetaTutorialOverlay({
 
     let rafId = 0;
     let scrolledOnce = false;
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    void Boolean(conn?.saveData);
     const updateRect = () => {
       if (rafId) return;
       rafId = window.requestAnimationFrame(() => {
@@ -130,8 +132,9 @@ export function BetaTutorialOverlay({
 
     const timer = window.setTimeout(updateRect, 180);
     const observer = new MutationObserver(updateRect);
-    observer.observe(document.body, { childList: true, subtree: true });
-    const stopObs = window.setTimeout(() => observer.disconnect(), 2500);
+    const observeRoot = document.querySelector("main") ?? document.body;
+    observer.observe(observeRoot, { childList: true, subtree: true });
+    const stopObs = window.setTimeout(() => observer.disconnect(), 1600);
 
     window.addEventListener("resize", updateRect);
     window.addEventListener("scroll", updateRect, { capture: true, passive: true });

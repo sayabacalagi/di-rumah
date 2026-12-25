@@ -1932,3 +1932,107 @@ html {
     transition: none !important;
   }
 }
+
+/* DR_MOBILE_CLEAN_POLISH_V2 */
+.dr-quiz-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-height: 54px;
+  border-radius: 1rem;
+  padding: 0.875rem 0.9rem;
+  min-width: 0;
+  touch-action: manipulation;
+}
+.dr-quiz-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-top: 0.1rem;
+}
+.dr-quiz-text {
+  min-width: 0;
+  flex: 1 1 0%;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+.dr-quiz-text > p {
+  margin: 0;
+}
+.dr-quiz-text > p + p {
+  margin-top: 0.5rem;
+}
+.dr-quiz-text table,
+.dr-article-body table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 640px) {
+  .dr-quiz-text {
+    font-size: 0.875rem;
+    line-height: 1.58;
+  }
+  .dr-article-body section,
+  .dr-feed-card {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 280px;
+  }
+}
+
+/* DR_LOW_SPEC_MOBILE_SOFT_MOTION */
+.dr-article-body table {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+}
+.dr-quiz-text table {
+  display: table;
+  max-width: 100%;
+  table-layout: auto;
+}
+.dr-table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+/* Blur hanya di layar lebih lebar agar GPU mobile tidak terbebani */
+.dr-tutorial-dialog {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+@media (min-width: 768px) {
+  .dr-tutorial-dialog {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+}
+
+/* Kurangi beban render di bawah lipatan pada mobile */
+@media (max-width: 640px) {
+  .dr-article-body section,
+  .dr-feed-card {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 240px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
