@@ -107,7 +107,7 @@ export function CommunitiesHubClient({
   const totalVisibleBoards = filteredGroups.reduce((acc, g) => acc + g.items.length, 0);
 
   return (
-    <div className="mx-auto max-w-5xl space-y-6">
+    <div className="mx-auto max-w-5xl space-y-6" data-tutorial="community-section">
       {/* 1. Masthead Komunitas */}
       {/* 2. Kontrol Pencarian & Filter Kategori */}
       <div className="space-y-3">

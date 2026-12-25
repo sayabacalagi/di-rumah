@@ -351,7 +351,7 @@ export function NeverendingClient() {
     const current = queue[currentIdx];
 
     return (
-      <div className="mx-auto max-w-2xl space-y-6">
+      <div className="mx-auto max-w-2xl space-y-6" data-tutorial="neverending-entry">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <button
             type="button"

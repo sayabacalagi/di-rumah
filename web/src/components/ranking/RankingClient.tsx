@@ -232,7 +232,7 @@ export function RankingClient({
   }
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5" data-tutorial="leaderboard-card">
       {/* Baris kontrol utama terpadu */}
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap items-center gap-2.5">

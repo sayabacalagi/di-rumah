@@ -22,6 +22,7 @@ import { TopProgressBar } from "./TopProgressBar";
 import { MobileBottomNav } from "./MobileBottomNav";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
 import { OpenBetaTutorialModal } from "@/components/tutorial/OpenBetaTutorialModal";
+import { BetaTutorialOverlay } from "@/components/onboarding/BetaTutorialOverlay";
 
 const PRIMARY_NAV = [
   { href: "/materi", label: "Materi" },
@@ -58,6 +59,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [hasCompletedPosttest, setHasCompletedPosttest] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
   const [activeUser, setActiveUser] = useState<NavUser | null>(null);
   const [unreadNotifCount, setUnreadNotifCount] = useState(0);
@@ -126,6 +128,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     }
     document.addEventListener("mousedown", handleOutsideClick);
     return () => document.removeEventListener("mousedown", handleOutsideClick);
+    const onPosttest = () => {
+      setHasCompletedPosttest(true);
+      try { window.localStorage.setItem("dirumah_posttest_completed_v1", "1"); } catch {}
+    };
+    window.addEventListener("dirumah:posttest-submitted", onPosttest);
+    return () => window.removeEventListener("dirumah:posttest-submitted", onPosttest);
   }, []);
 
   function isActive(href: string) {
@@ -452,7 +460,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </footer>
     
-      <OpenBetaTutorialModal />
+      <BetaTutorialOverlay
+        isAuthenticated={Boolean(activeUser)}
+        completedLessonsCount={0}
+        hasCompletedPosttest={hasCompletedPosttest}
+      />
+      {hasCompletedPosttest && <OpenBetaTutorialModal />}
       <MobileBottomNav />
     </div>
   );
