@@ -188,7 +188,7 @@ export function IndonesiaDominionMapClient({
         borderColor: "var(--dr-divider)",
         backgroundColor: "var(--dr-surface)",
       }}
-    >
+     data-tutorial="dominion-section">
       {/* 1. Header Ramping + 1 Dropdown Terpadu */}
       <div
         className="flex flex-wrap items-center justify-between gap-3 border-b px-5 py-3.5 sm:px-6"
