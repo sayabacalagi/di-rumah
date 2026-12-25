@@ -213,8 +213,8 @@ export function BetaTutorialOverlay({
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Tutorial Beta Test Wajib"
-        className="dr-tutorial-dialog fixed bottom-4 left-1/2 z-[9995] w-[min(94vw,520px)] -translate-x-1/2 rounded-2xl border p-5 shadow-2xl"
+        aria-label="Panduan Seya"
+        className={`dr-tutorial-dialog fixed left-1/2 z-[9995] w-[min(94vw,520px)] -translate-x-1/2 rounded-2xl border p-5 shadow-2xl ${rect ? "bottom-4" : "top-1/2 -translate-y-1/2"}`}
         style={{
           backgroundColor: "var(--dr-surface)",
           borderColor: "var(--dr-forest)",
@@ -228,7 +228,6 @@ export function BetaTutorialOverlay({
           <span>
             Langkah {stepIdx + 1} dari {BETA_TUTORIAL_STEPS.length}
           </span>
-          <span>Wajib (Tanpa Lewati)</span>
         </div>
 
         <h3 className="text-base font-bold">{step.title}</h3>

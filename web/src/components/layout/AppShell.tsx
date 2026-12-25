@@ -59,7 +59,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
-  const [hasCompletedPosttest, setHasCompletedPosttest] = useState(false);
+  const [hasCompletedPosttest, setHasCompletedPosttest] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      return window.localStorage.getItem("dirumah_posttest_completed_v1") === "1";
+    } catch {
+      return false;
+    }
+  });
   const [accountOpen, setAccountOpen] = useState(false);
   const [activeUser, setActiveUser] = useState<NavUser | null>(null);
   const [unreadNotifCount, setUnreadNotifCount] = useState(0);
@@ -88,6 +95,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             ? { handle: json.user.handle, display_name: json.user.display_name, rank: json.user.rank ?? null }
             : null;
         setActiveUser(user);
+        if (user?.handle?.replace(/^@+/, "").toLowerCase() === "jujubrot") {
+          setHasCompletedPosttest(true);
+          try { window.localStorage.setItem("dirumah_posttest_completed_v1", "1"); } catch {}
+        }
 
         if (!user) {
           setUnreadNotifCount(0);

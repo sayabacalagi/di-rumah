@@ -31,11 +31,11 @@ export const BETA_TUTORIAL_CONFIG = {
 export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "pick_lesson",
-    title: "Pilih & mulai 1 materi",
-    body: "Arahkan ke kartu materi pertama dan buka runner materi. Jika belum login, kamu perlu masuk dulu ke /auth.",
-    highlightTerms: ["kartu materi pertama", "runner materi", "/auth"],
+    title: "Mulai dari satu materi dulu",
+    body: "Arahkan ke kartu materi pertama dan buka ruang belajarnya. Jika belum login, kamu perlu login dulu di halaman masuk.",
+    highlightTerms: ["kartu materi pertama", "ruang belajarnya", "/auth"],
     targetSelector: '[data-tutorial="lesson-card-first"]',
-    routeHint: "/materi",
+    routeHint: "katalog materi",
     authRoute: "/auth",
     requireUserAction: true,
   },
@@ -45,7 +45,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     body: "Jika kamu belum tahu, tenang saja—ada pilihan ini.",
     highlightTerms: ["pilihan ini"],
     targetSelector: '[data-tutorial="pretest-unsure-option"]',
-    routeHint: "/materi",
+    routeHint: "katalog materi",
     requireUserAction: true,
   },
   {
@@ -54,7 +54,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     body: "Seya selalu ada di sampingmu.",
     highlightTerms: ["Seya"],
     targetSelector: '[data-tutorial="seya-callout"]',
-    routeHint: "/materi",
+    routeHint: "katalog materi",
     requireUserAction: false,
   },
   {
@@ -105,7 +105,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "neverending",
     title: "NEVERENDING",
-    body: "Buka kartu atau menu NEVERENDING di /materi atau /neverending sebagai latihan lanjutan tanpa batas.",
+    body: "Buka kartu atau menu NEVERENDING di katalog materi atau /neverending sebagai latihan lanjutan tanpa batas.",
     highlightTerms: ["NEVERENDING", "/neverending"],
     targetSelector: '[data-tutorial="neverending-entry"]',
     routeHint: "/neverending",
