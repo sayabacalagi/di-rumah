@@ -25,7 +25,7 @@ export const BETA_TUTORIAL_CONFIG = {
   allowSkip: false,
   requireOneCompletedLesson: true,
   storageKey: "dr_beta_tutorial_v1",
-  authPath: "/auth",
+  authPath: "halaman masuk",
 } as const;
 
 export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
@@ -33,10 +33,10 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     id: "pick_lesson",
     title: "Mulai dari satu materi dulu",
     body: "Arahkan ke kartu materi pertama dan buka ruang belajarnya. Jika belum login, kamu perlu login dulu di halaman masuk.",
-    highlightTerms: ["kartu materi pertama", "ruang belajarnya", "/auth"],
+    highlightTerms: ["kartu materi pertama", "ruang belajarnya", "halaman masuk"],
     targetSelector: '[data-tutorial="lesson-card-first"]',
     routeHint: "katalog materi",
-    authRoute: "/auth",
+    authRoute: "halaman masuk",
     requireUserAction: true,
   },
   {

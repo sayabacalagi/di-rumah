@@ -210,11 +210,19 @@ export function BetaTutorialOverlay({
         <div className="dr-tutorial-spotlight" style={spotlightStyle} aria-hidden="true" />
       )}
 
+      <style dangerouslySetInnerHTML={{ __html: `
+.dr-tutorial-dialog kbd,
+.dr-tutorial-dialog code {
+  all: unset;
+  font: inherit;
+  color: inherit;
+}
+` }} />
       <div
         role="dialog"
         aria-modal="true"
         aria-label="Panduan Seya"
-        className={`dr-tutorial-dialog fixed left-1/2 z-[9995] w-[min(94vw,520px)] -translate-x-1/2 rounded-2xl border p-5 shadow-2xl ${rect ? "bottom-4" : "top-1/2 -translate-y-1/2"}`}
+        className={`dr-tutorial-dialog fixed left-1/2 z-[9995] w-[min(92vw,500px)] -translate-x-1/2 rounded-2xl border p-5 shadow-2xl ${rect ? "bottom-4" : "top-1/2 -translate-y-1/2"}`}
         style={{
           backgroundColor: "var(--dr-surface)",
           borderColor: "var(--dr-forest)",
@@ -240,7 +248,7 @@ export function BetaTutorialOverlay({
             className="mt-2 rounded-lg border px-3 py-2 text-xs"
             style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface-soft)" }}
           >
-            Materi harus login dulu. Kamu akan diarahkan ke <strong>/auth</strong>.
+            Materi harus login dulu. Kamu akan diarahkan ke <strong>halaman masuk</strong>.
           </p>
         )}
 
@@ -252,7 +260,7 @@ export function BetaTutorialOverlay({
             style={{ backgroundColor: "var(--dr-forest)" }}
           >
             {needsAuthOnStep1
-              ? "Login ke /auth dulu"
+              ? "Masuk sekarang"
               : step.routeHint && pathname !== step.routeHint
                 ? `Buka ${step.routeHint}`
                 : step.requireUserAction
