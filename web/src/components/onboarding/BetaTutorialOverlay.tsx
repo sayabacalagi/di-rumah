@@ -336,6 +336,8 @@ export function BetaTutorialOverlay({
     keyboardOpen: false,
   });
   const [dialogSize, setDialogSize] = useState<{ w: number; h: number }>({ w: 352, h: 200 });
+  const [isMobileInputFocused, setIsMobileInputFocused] = useState(false);
+  const [minimizedKey, setMinimizedKey] = useState<string | null>(null);
 
   const lastIdx = BETA_TUTORIAL_STEPS.length - 1;
   const active = mounted && (forceActive || !completed);
@@ -392,7 +394,7 @@ export function BetaTutorialOverlay({
         const w = Math.round(vv?.width ?? window.innerWidth);
         const h = Math.round(vv?.height ?? window.innerHeight);
         const offsetTop = Math.round(vv?.offsetTop ?? 0);
-        const keyboardOpen = w < 1024 && window.innerHeight - h > 140;
+        const keyboardOpen = w < 1024 && window.innerHeight - h > 110;
         setViewport({ w, h, offsetTop, keyboardOpen });
       });
     };
@@ -407,6 +409,48 @@ export function BetaTutorialOverlay({
       window.visualViewport?.removeEventListener("scroll", syncViewport);
     };
   }, [active]);
+
+  // Sembunyikan tutorial saat keyboard atau picker <select> aktif di mobile
+  useEffect(() => {
+    if (!active) return;
+    let blurTimer = 0;
+    const isFormField = (target: EventTarget | null) =>
+      target instanceof HTMLElement &&
+      Boolean(target.closest("input, textarea, select, [contenteditable='true']"));
+
+    const onFocusIn = (e: FocusEvent) => {
+      if (window.innerWidth >= 1024) return;
+      if (isFormField(e.target)) {
+        if (blurTimer) window.clearTimeout(blurTimer);
+        setIsMobileInputFocused(true);
+      }
+    };
+
+    const onFocusOut = () => {
+      if (blurTimer) window.clearTimeout(blurTimer);
+      blurTimer = window.setTimeout(() => {
+        setIsMobileInputFocused(isFormField(document.activeElement));
+      }, 120);
+    };
+
+    document.addEventListener("focusin", onFocusIn, true);
+    document.addEventListener("focusout", onFocusOut, true);
+    return () => {
+      if (blurTimer) window.clearTimeout(blurTimer);
+      document.removeEventListener("focusin", onFocusIn, true);
+      document.removeEventListener("focusout", onFocusOut, true);
+    };
+  }, [active]);
+
+  // Tambah ruang scroll bawah di mobile agar tombol paling bawah tidak pernah ketutup kartu panduan
+  useEffect(() => {
+    if (!active || viewport.w >= 1024) return;
+    const prevPadding = document.body.style.paddingBottom;
+    document.body.style.paddingBottom = `${Math.min(Math.max(dialogSize.h + 40, 180), 280)}px`;
+    return () => {
+      document.body.style.paddingBottom = prevPadding;
+    };
+  }, [active, viewport.w, dialogSize.h]);
 
   useEffect(() => {
     if (!active || !dialogRef.current) return;
@@ -508,9 +552,11 @@ export function BetaTutorialOverlay({
 
         if (dominionWelcome) {
           el = dominionWelcome;
+          shouldAutoScroll = false;
         } else if (step.id === "pick_lesson") {
           if (!isAuthenticated) {
             if (onAuthRoute) {
+              shouldAutoScroll = false;
               const authForm = document.querySelector("main form") as HTMLElement | null;
               el =
                 (authForm?.closest(
@@ -680,8 +726,16 @@ export function BetaTutorialOverlay({
     (step.id === "dominion" && pathname.startsWith("/communities")) ||
     (step.id === "leaderboard" && pathname.startsWith("/ranking"));
 
+  const isMobile = viewport.w < 1024;
+  const isMobileHidden = isMobile && (viewport.keyboardOpen || isMobileInputFocused);
+  const currentContextKey = `${stepIdx}:${pathname}:${isDominionCardVisible ? "dom" : "std"}`;
+  const isMobileMinimized =
+    isMobile &&
+    (minimizedKey === currentContextKey ||
+      (isDominionCardVisible && minimizedKey !== `open:${currentContextKey}`));
+
   const spotlightStyle = useMemo<React.CSSProperties | undefined>(() => {
-    if (!rect || clearReadingMode) return undefined;
+    if (!rect || clearReadingMode || isMobileHidden) return undefined;
     return {
       position: "fixed",
       boxSizing: "border-box",
@@ -699,7 +753,7 @@ export function BetaTutorialOverlay({
       transition:
         "top 380ms cubic-bezier(0.22,1,0.36,1), left 380ms cubic-bezier(0.22,1,0.36,1), width 380ms cubic-bezier(0.22,1,0.36,1), height 380ms cubic-bezier(0.22,1,0.36,1), border-radius 300ms ease",
     };
-  }, [rect, clearReadingMode, isPageReviewMode]);
+  }, [rect, clearReadingMode, isPageReviewMode, isMobileHidden]);
 
   const dialogPositionStyle = useMemo<React.CSSProperties>(() => {
     const { w: vw, h: vh, offsetTop, keyboardOpen } = viewport;
@@ -744,6 +798,21 @@ export function BetaTutorialOverlay({
         }
       }
     } else if (!isDesktop) {
+      if (isMobileMinimized) {
+        const pillW = 196;
+        return {
+          position: "fixed",
+          top: 0,
+          left: 0,
+          zIndex: 9995,
+          width: `${pillW}px`,
+          transform: `translate3d(${Math.max(10, vw - pillW - 12)}px, ${Math.max(10, offsetTop + 12)}px, 0)`,
+          transition: "transform 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease",
+          opacity: isMobileHidden ? 0 : 1,
+          pointerEvents: isMobileHidden ? "none" : "auto",
+          willChange: "transform",
+        };
+      }
       if (keyboardOpen) {
         x = Math.round((vw - targetW) / 2);
         y = Math.round(headerSafeTop);
@@ -768,9 +837,11 @@ export function BetaTutorialOverlay({
       transform: `translate3d(${clampedX}px, ${clampedY}px, 0)`,
       transition:
         "transform 400ms cubic-bezier(0.22, 1, 0.36, 1), width 320ms cubic-bezier(0.22, 1, 0.36, 1)",
+      opacity: isMobileHidden ? 0 : 1,
+      pointerEvents: isMobileHidden ? "none" : "auto",
       willChange: "transform",
     };
-  }, [viewport, dialogSize.h, rect, clearReadingMode, isPageReviewMode]);
+  }, [viewport, dialogSize.h, rect, clearReadingMode, isPageReviewMode, isMobileHidden, isMobileMinimized]);
 
   if (!active) return null;
 
@@ -906,7 +977,7 @@ export function BetaTutorialOverlay({
 
   return (
     <>
-      {!clearReadingMode && !isPageReviewMode && !spotlightStyle && (
+      {!isMobileHidden && !clearReadingMode && !isPageReviewMode && !spotlightStyle && (
         <div
           className="fixed inset-0 z-[9989] pointer-events-none transition-opacity duration-300"
           style={{ backgroundColor: "rgba(15, 23, 20, 0.2)" }}
@@ -918,6 +989,25 @@ export function BetaTutorialOverlay({
       )}
 
       <div style={dialogPositionStyle}>
+        {isMobileMinimized ? (
+          <button
+            type="button"
+            onClick={() => setMinimizedKey(`open:${currentContextKey}`)}
+            className="dr-pressable flex w-full items-center justify-between gap-2 rounded-full border px-3.5 py-2 text-xs font-semibold shadow-lg"
+            style={{
+              backgroundColor: "var(--dr-surface)",
+              borderColor: "var(--dr-forest)",
+              color: "var(--dr-forest)",
+            }}
+          >
+            <span className="truncate">
+              {isDominionCardVisible ? "Klik Lanjut ke materi" : "Panduan Seya"}
+            </span>
+            <span className="shrink-0 opacity-75">
+              {stepIdx + 1}/{BETA_TUTORIAL_STEPS.length}
+            </span>
+          </button>
+        ) : (
         <div
           ref={dialogRef}
           role="dialog"
@@ -947,8 +1037,21 @@ export function BetaTutorialOverlay({
               style={{ color: "var(--dr-forest)" }}
             >
               <span>Panduan Seya</span>
-              <span>
-                {stepIdx + 1} / {BETA_TUTORIAL_STEPS.length}
+              <span className="flex items-center gap-2">
+                <span>
+                  {stepIdx + 1} / {BETA_TUTORIAL_STEPS.length}
+                </span>
+                {isMobile && (
+                  <button
+                    type="button"
+                    onClick={() => setMinimizedKey(currentContextKey)}
+                    className="rounded-md border px-1.5 py-0.5 text-[10px] font-semibold normal-case tracking-normal"
+                    style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
+                    aria-label="Lipat panduan sementara"
+                  >
+                    Lipat
+                  </button>
+                )}
               </span>
             </div>
 
@@ -989,6 +1092,7 @@ export function BetaTutorialOverlay({
             </div>
           </div>
         </div>
+        )}
       </div>
     </>
   );
