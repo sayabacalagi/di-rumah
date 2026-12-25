@@ -71,6 +71,9 @@ function isOnStepRoute(step: BetaTutorialStep, pathname: string): boolean {
   if (step.routeHint === "/materi") {
     return pathname === "/materi" || pathname.startsWith("/materi/");
   }
+  if (step.id === "defer_posttest" && /^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
+    return true;
+  }
   return pathname === step.routeHint || pathname.startsWith(`${step.routeHint}/`);
 }
 
@@ -120,14 +123,31 @@ function findWideMateriContainer(): HTMLElement | null {
   return (firstCard.closest("section") as HTMLElement | null) ?? firstCard.parentElement ?? firstCard;
 }
 
+function findPretestStartButton(): HTMLElement | null {
+  const buttons = Array.from(document.querySelectorAll("main button, main a")) as HTMLElement[];
+  return (
+    buttons.find(
+      (b) => isVisibleElement(b) && (b.textContent ?? "").toLowerCase().includes("mulai pretest")
+    ) ?? null
+  );
+}
+
+function findDeferPosttestButton(): HTMLElement | null {
+  const btns = Array.from(document.querySelectorAll("main button, main a")) as HTMLElement[];
+  return (
+    btns.find((b) => {
+      const t = (b.textContent ?? "").toLowerCase();
+      return (
+        isVisibleElement(b) &&
+        (t.includes("kerjakan nanti") || t.includes("tunda posttest") || t.includes("nanti saja"))
+      );
+    }) ?? null
+  );
+}
+
 function findFallbackTarget(step: BetaTutorialStep, pathname: string): HTMLElement | null {
   if (step.id === "pretest_unsure" && /^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
-    const buttons = Array.from(document.querySelectorAll("main button, main a")) as HTMLElement[];
-    return (
-      buttons.find(
-        (b) => isVisibleElement(b) && (b.textContent ?? "").toLowerCase().includes("mulai pretest")
-      ) ?? null
-    );
+    return findPretestStartButton();
   }
 
   if (step.id === "seya_companion" && pathname.startsWith("/materi")) {
@@ -139,11 +159,7 @@ function findFallbackTarget(step: BetaTutorialStep, pathname: string): HTMLEleme
   }
 
   if (step.id === "defer_posttest") {
-    const btns = Array.from(document.querySelectorAll("main button, main a")) as HTMLElement[];
-    const deferBtn = btns.find((b) => {
-      const t = (b.textContent ?? "").toLowerCase();
-      return isVisibleElement(b) && (t.includes("tunda posttest") || t.includes("nanti saja"));
-    });
+    const deferBtn = findDeferPosttestButton();
     if (deferBtn) return deferBtn;
     if (pathname.startsWith("/notifications")) {
       const notifMain = document.querySelector("main section, main > div") as HTMLElement | null;
@@ -172,10 +188,10 @@ function measureSpotlight(el: HTMLElement, vw: number, vh: number): SpotlightRec
 
   const headerOffset = vw < 768 ? 64 : 74;
   const pad = 4;
+  const isTallSection = raw.height > vh - headerOffset - 48;
 
-  // Clamp very tall sections so the spotlight frame stays crisp inside the viewport
-  const top = Math.max(headerOffset, raw.top - pad);
-  const bottom = Math.min(vh - 8, raw.bottom + pad);
+  const top = isTallSection ? Math.max(headerOffset, raw.top - pad) : raw.top - pad;
+  const bottom = isTallSection ? Math.min(vh - 8, raw.bottom + pad) : raw.bottom + pad;
   const left = Math.max(6, raw.left - pad);
   const right = Math.min(vw - 6, raw.right + pad);
 
@@ -184,7 +200,8 @@ function measureSpotlight(el: HTMLElement, vw: number, vh: number): SpotlightRec
   if (width < 12 || height < 12) return null;
 
   const computedRadius = Number.parseFloat(window.getComputedStyle(el).borderRadius) || 12;
-  const radius = Math.min(Math.max(computedRadius + 2, 10), 24);
+  const maxNaturalRadius = Math.round(Math.min(width, height) / 2);
+  const radius = Math.min(Math.max(computedRadius + 2, 10), maxNaturalRadius);
 
   return { top, left, width, height, right, bottom, radius };
 }
@@ -198,6 +215,7 @@ export function BetaTutorialOverlay({
   const router = useRouter();
   const pathname = usePathname();
   const dialogRef = useRef<HTMLDivElement | null>(null);
+  const navigatingBackRef = useRef(false);
 
   const mounted = useSyncExternalStore(
     emptySubscribe,
@@ -210,6 +228,8 @@ export function BetaTutorialOverlay({
   const [completed, setCompleted] = useState<boolean>(initialState.completed);
   const [rect, setRect] = useState<SpotlightRect | null>(null);
   const [isDominionCardVisible, setIsDominionCardVisible] = useState(false);
+  const [isPretestStartVisible, setIsPretestStartVisible] = useState(false);
+  const [isDeferButtonVisible, setIsDeferButtonVisible] = useState(false);
   const [viewport, setViewport] = useState<{ w: number; h: number }>({ w: 1280, h: 800 });
   const [dialogHeight, setDialogHeight] = useState<number>(210);
 
@@ -239,12 +259,19 @@ export function BetaTutorialOverlay({
     }
   }, [mounted, stepIdx, isCompleted]);
 
+  // Clear back-navigation guard once user leaves lesson runner route
+  useEffect(() => {
+    if (!/^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
+      navigatingBackRef.current = false;
+    }
+  }, [pathname]);
+
   const eligibleForTutorial = !hasCompletedPosttest;
   const active =
     mounted && (forceActive || (eligibleForTutorial && !isCompleted && completedLessonsCount < 1));
   const step: BetaTutorialStep = BETA_TUTORIAL_STEPS[stepIdx] ?? BETA_TUTORIAL_STEPS[0];
 
-  // Track viewport size accurately on Desktop + Mobile Safari (visualViewport)
+  // Track viewport size accurately on Desktop + Mobile Safari
   useEffect(() => {
     if (!active) return;
     let rafId = 0;
@@ -275,15 +302,15 @@ export function BetaTutorialOverlay({
     const node = dialogRef.current;
     const ro = new ResizeObserver((entries) => {
       const h = Math.round(entries[0]?.contentRect.height ?? 0);
-      if (h > 40) setDialogHeight(h + 36);
+      if (h > 40) setDialogHeight(h + 32);
     });
     ro.observe(node);
     return () => ro.disconnect();
-  }, [active, stepIdx, isDominionCardVisible]);
+  }, [active, stepIdx, isDominionCardVisible, isPretestStartVisible]);
 
-  // Auto-advance Step 1 (pick_lesson) as soon as user enters a lesson runner route
+  // Auto-advance Step 1 -> Step 2 when entering a lesson runner route (unless navigating back)
   useEffect(() => {
-    if (!active) return;
+    if (!active || navigatingBackRef.current) return;
     if (step.id === "pick_lesson" && /^\/materi\/[^/]+\/[^/]+/.test(pathname)) {
       const id = window.requestAnimationFrame(() => {
         persistStep(stepIdx + 1);
@@ -292,11 +319,24 @@ export function BetaTutorialOverlay({
     }
   }, [active, step.id, pathname, stepIdx, persistStep]);
 
+  // Auto-advance Step 3 -> Step 4 when posttest defer screen ("Kerjakan nanti") appears
+  useEffect(() => {
+    if (!active) return;
+    if (step.id === "seya_companion" && isDeferButtonVisible) {
+      const id = window.requestAnimationFrame(() => {
+        persistStep(stepIdx + 1);
+      });
+      return () => window.cancelAnimationFrame(id);
+    }
+  }, [active, step.id, isDeferButtonVisible, stepIdx, persistStep]);
+
   // Track spotlight target smoothly across route/DOM/resize/scroll changes
   useEffect(() => {
     if (!active) return;
 
     let rafId = 0;
+    let settleTimer1 = 0;
+    let settleTimer2 = 0;
     let scrolledOnce = false;
 
     const updateRect = () => {
@@ -308,6 +348,16 @@ export function BetaTutorialOverlay({
         const onAuthRoute = pathname.startsWith("/auth");
         const dominionEl = findDominionCard(pathname);
         setIsDominionCardVisible(Boolean(dominionEl));
+
+        const pretestStartEl =
+          step.id === "pretest_unsure" && /^\/materi\/[^/]+\/[^/]+/.test(pathname)
+            ? findPretestStartButton()
+            : null;
+        setIsPretestStartVisible(Boolean(pretestStartEl));
+
+        const deferBtnEl =
+          /^\/materi\/[^/]+\/[^/]+/.test(pathname) ? findDeferPosttestButton() : null;
+        setIsDeferButtonVisible(Boolean(deferBtnEl));
 
         let el: HTMLElement | null = null;
 
@@ -338,6 +388,8 @@ export function BetaTutorialOverlay({
         if (!scrolledOnce && (raw.top < 76 || raw.bottom > vh - 32)) {
           scrolledOnce = true;
           el.scrollIntoView({ behavior: "smooth", block: "center" });
+          settleTimer1 = window.setTimeout(updateRect, 180);
+          settleTimer2 = window.setTimeout(updateRect, 420);
         }
 
         setRect(measureSpotlight(el, vw, vh));
@@ -353,6 +405,8 @@ export function BetaTutorialOverlay({
 
     return () => {
       if (rafId) window.cancelAnimationFrame(rafId);
+      if (settleTimer1) window.clearTimeout(settleTimer1);
+      if (settleTimer2) window.clearTimeout(settleTimer2);
       observer.disconnect();
       window.removeEventListener("resize", updateRect);
       window.removeEventListener("scroll", updateRect);
@@ -366,10 +420,18 @@ export function BetaTutorialOverlay({
   const onTargetRoute = isOnStepRoute(step, pathname);
   const allowPageInteraction = Boolean(rect) || isAuthSideDock || onTargetRoute;
 
+  // True when user should click the spotlighted element on the page instead of a card "Lanjut" button
+  const waitingForPageClick =
+    isDominionCardVisible ||
+    isAuthSideDock ||
+    (step.id === "pick_lesson" && !needsAuthOnStep1 && onTargetRoute) ||
+    (step.id === "pretest_unsure" && isPretestStartVisible);
+
   const spotlightStyle = useMemo<React.CSSProperties | undefined>(() => {
     if (!rect) return undefined;
     return {
       position: "fixed",
+      boxSizing: "border-box",
       top: rect.top,
       left: rect.left,
       width: rect.width,
@@ -380,21 +442,21 @@ export function BetaTutorialOverlay({
       pointerEvents: "none",
       zIndex: 9990,
       transition:
-        "top 320ms cubic-bezier(0.22,1,0.36,1), left 320ms cubic-bezier(0.22,1,0.36,1), width 320ms cubic-bezier(0.22,1,0.36,1), height 320ms cubic-bezier(0.22,1,0.36,1), border-radius 260ms ease",
+        "top 260ms cubic-bezier(0.22,1,0.36,1), left 260ms cubic-bezier(0.22,1,0.36,1), width 260ms cubic-bezier(0.22,1,0.36,1), height 260ms cubic-bezier(0.22,1,0.36,1), border-radius 220ms ease",
     };
   }, [rect]);
 
   const dialogPositionStyle = useMemo<React.CSSProperties>(() => {
     const baseTransition =
-      "left 380ms cubic-bezier(0.22, 1, 0.36, 1), top 380ms cubic-bezier(0.22, 1, 0.36, 1), transform 380ms cubic-bezier(0.22, 1, 0.36, 1), width 320ms cubic-bezier(0.22, 1, 0.36, 1)";
+      "left 360ms cubic-bezier(0.22, 1, 0.36, 1), top 360ms cubic-bezier(0.22, 1, 0.36, 1), transform 360ms cubic-bezier(0.22, 1, 0.36, 1), width 300ms cubic-bezier(0.22, 1, 0.36, 1)";
     const vw = viewport.w;
     const vh = viewport.h;
-    const estH = Math.min(Math.max(dialogHeight, 175), vh * 0.45);
+    const estH = Math.min(Math.max(dialogHeight, 170), vh * 0.45);
 
     // Desktop (>= 1024px)
     if (vw >= 1024) {
       const cardW = Math.min(352, Math.max(296, vw - 48));
-      const gap = 18;
+      const gap = 20;
       const safeTopMin = 84;
       const safeBottomMax = vh - 20;
 
@@ -436,7 +498,7 @@ export function BetaTutorialOverlay({
           };
         }
 
-        // 3. Tepat di bawah spotlight (untuk kontainer lebar seperti katalog /materi)
+        // 3. Tepat di bawah spotlight
         if (spaceBelow >= estH + gap + 12) {
           const wideW = Math.min(440, vw - 32);
           const centerX = Math.max(
@@ -472,7 +534,7 @@ export function BetaTutorialOverlay({
           };
         }
 
-        // 5. Fallback untuk section setinggi layar penuh: pojok kanan-bawah
+        // 5. Fallback pojok kanan-bawah
         return {
           position: "fixed",
           zIndex: 9995,
@@ -507,9 +569,11 @@ export function BetaTutorialOverlay({
       };
     }
 
-    // Mobile & Tablet (< 1024px): hindari menimpa target dengan flip atas/bawah otomatis
+    // Mobile & Tablet (< 1024px)
     if (allowPageInteraction) {
-      const targetInLowerHalf = rect ? rect.top + rect.height / 2 > vh * 0.54 && rect.top > estH + 84 : false;
+      const targetInLowerHalf = rect
+        ? rect.top + rect.height / 2 > vh * 0.54 && rect.top > estH + 84
+        : false;
       if (targetInLowerHalf) {
         return {
           position: "fixed",
@@ -546,8 +610,25 @@ export function BetaTutorialOverlay({
 
   if (!active) return null;
 
+  const handleGoBack = () => {
+    if (stepIdx <= 0) return;
+    const prevIdx = stepIdx - 1;
+    const prevStep = BETA_TUTORIAL_STEPS[prevIdx];
+    if (prevStep.id === "pick_lesson") {
+      navigatingBackRef.current = true;
+      persistStep(prevIdx);
+      router.push("/materi");
+      return;
+    }
+    persistStep(prevIdx);
+    if (prevStep.routeHint && !isOnStepRoute(prevStep, pathname)) {
+      router.push(prevStep.routeHint);
+    }
+  };
+
   const handlePrimaryAction = () => {
-    if (isDominionCardVisible) return;
+    if (waitingForPageClick) return;
+
     if (needsAuthOnStep1) {
       if (!pathname.startsWith("/auth")) {
         router.push(step.authRoute || BETA_TUTORIAL_CONFIG.authPath);
@@ -560,32 +641,48 @@ export function BetaTutorialOverlay({
       return;
     }
 
-    if (!step.requireUserAction) {
-      persistStep(stepIdx + 1);
+    const nextIdx = stepIdx + 1;
+    persistStep(nextIdx);
+
+    // 1-click tour progression: advance step AND open next step's route automatically
+    const nextStep = BETA_TUTORIAL_STEPS[nextIdx];
+    if (nextStep?.routeHint && !isOnStepRoute(nextStep, pathname)) {
+      router.push(nextStep.routeHint);
     }
   };
 
   const progressPct = Math.round(((stepIdx + 1) / BETA_TUTORIAL_STEPS.length) * 100);
   const canGoBack = stepIdx > 0 && !isDominionCardVisible && !isAuthSideDock;
 
-  const ctaLabel = isDominionCardVisible
-    ? "Klik Lanjut ke materi di kartu"
-    : isAuthSideDock
-      ? "Menunggu kamu masuk..."
-      : needsAuthOnStep1
-        ? "Masuk sekarang"
-        : !onTargetRoute && step.routeHint
-          ? getRouteLabel(step.routeHint)
-          : step.requireUserAction
-            ? "Pilih materi di halaman"
-            : stepIdx === lastIdx
-              ? "Selesai"
-              : "Lanjut";
+  const displayTitle = isDominionCardVisible
+    ? "Kenalan dengan Dominion-mu!"
+    : step.id === "pretest_unsure" && isPretestStartVisible
+      ? "Mulai pretest dulu ya"
+      : step.title;
 
-  const ctaDisabled =
-    isDominionCardVisible ||
-    isAuthSideDock ||
-    (onTargetRoute && step.requireUserAction && !needsAuthOnStep1);
+  const displayBody = isDominionCardVisible
+    ? "Ini Dominion tempat kampusmu bernaung—wilayah belajar bareng sejawat satu region. Cek profil singkatnya, lalu klik Lanjut ke materi."
+    : step.id === "pretest_unsure" && isPretestStartVisible
+      ? "Klik tombol Mulai pretest yang disorot di halaman. Tenang saja, nanti kalau ada soal yang belum yakin kamu bisa pilih “Hehe, saya belum tahu”."
+      : step.id === "defer_posttest" && isDeferButtonVisible
+        ? "Belum sempat posttest sekarang? Klik Kerjakan nanti untuk menundanya—pengingatnya akan selalu siap di halaman Notifikasi."
+        : step.body;
+
+  const waitingHintText = isDominionCardVisible
+    ? "Klik “Lanjut ke materi” di kartu Dominion"
+    : isAuthSideDock
+      ? "Silakan masuk atau buat akun dulu ya"
+      : step.id === "pretest_unsure" && isPretestStartVisible
+        ? "Klik “Mulai pretest” di halaman"
+        : "Pilih salah satu materi di halaman";
+
+  const ctaLabel = needsAuthOnStep1
+    ? "Masuk sekarang"
+    : !onTargetRoute && step.routeHint
+      ? getRouteLabel(step.routeHint)
+      : stepIdx === lastIdx
+        ? "Selesai"
+        : "Lanjut";
 
   return (
     <>
@@ -618,7 +715,6 @@ export function BetaTutorialOverlay({
             color: "var(--dr-ink)",
           }}
         >
-          {/* Progress bar tipis di bagian atas kartu */}
           <div
             className="h-1 w-full overflow-hidden rounded-t-2xl"
             style={{ backgroundColor: "var(--dr-surface-soft)" }}
@@ -640,20 +736,12 @@ export function BetaTutorialOverlay({
               </span>
             </div>
 
-            <h3 className="text-[15px] font-bold leading-snug sm:text-base">
-              {isDominionCardVisible ? "Kenalan dengan Dominion-mu!" : step.title}
-            </h3>
-            <p className="mt-1.5 text-[13px] leading-relaxed opacity-90 sm:text-sm">
-              {isDominionCardVisible
-                ? "Ini Dominion tempat kampusmu bernaung—wilayah belajar bareng sejawat satu region. Cek profil singkatnya, lalu klik Lanjut ke materi untuk mulai."
-                : step.body}
-            </p>
+            <h3 className="text-[15px] font-bold leading-snug sm:text-base">{displayTitle}</h3>
+            <p className="mt-1.5 text-[13px] leading-relaxed opacity-90 sm:text-sm">{displayBody}</p>
 
-            {needsAuthOnStep1 && !isDominionCardVisible && (
+            {needsAuthOnStep1 && !isDominionCardVisible && !isAuthSideDock && (
               <p className="mt-2 text-xs opacity-75">
-                {isAuthSideDock
-                  ? "Silakan masuk atau buat akun dulu ya—begitu selesai, Seya langsung lanjutkan panduannya."
-                  : "Masuk dulu ya, nanti Seya antar ke halaman masuk."}
+                Masuk dulu ya, nanti Seya antar ke halaman masuk.
               </p>
             )}
 
@@ -661,8 +749,8 @@ export function BetaTutorialOverlay({
               {canGoBack ? (
                 <button
                   type="button"
-                  onClick={() => persistStep(stepIdx - 1)}
-                  className="dr-pressable min-h-[42px] rounded-xl border px-3.5 py-2 text-xs font-semibold sm:text-sm"
+                  onClick={handleGoBack}
+                  className="dr-pressable min-h-[40px] rounded-xl border px-3.5 py-2 text-xs font-semibold sm:text-sm"
                   style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
                 >
                   Kembali
@@ -671,15 +759,23 @@ export function BetaTutorialOverlay({
                 <span />
               )}
 
-              <button
-                type="button"
-                disabled={ctaDisabled}
-                onClick={handlePrimaryAction}
-                className="dr-pressable min-h-[42px] rounded-xl px-4 py-2 text-xs font-semibold text-white disabled:opacity-65 sm:text-sm"
-                style={{ backgroundColor: "var(--dr-forest)" }}
-              >
-                {ctaLabel}
-              </button>
+              {waitingForPageClick ? (
+                <span
+                  className="inline-flex min-h-[40px] items-center rounded-xl px-3 py-2 text-xs font-medium opacity-80"
+                  style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}
+                >
+                  {waitingHintText}
+                </span>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handlePrimaryAction}
+                  className="dr-pressable min-h-[40px] rounded-xl px-4 py-2 text-xs font-semibold text-white sm:text-sm"
+                  style={{ backgroundColor: "var(--dr-forest)" }}
+                >
+                  {ctaLabel}
+                </button>
+              )}
             </div>
           </div>
         </div>
