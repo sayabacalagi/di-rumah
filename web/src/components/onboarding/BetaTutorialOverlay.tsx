@@ -225,10 +225,13 @@ export function BetaTutorialOverlay({
 }
 ` }} />
       <div
+        className={`fixed inset-0 z-[9995] pointer-events-none flex justify-center p-4 ${rect ? "items-end pb-4 sm:pb-5" : "items-center"}`}
+      >
+      <div
         role="dialog"
         aria-modal="true"
         aria-label="Panduan Seya"
-        className={`dr-tutorial-dialog fixed z-[9995] w-[min(92vw,520px)] rounded-2xl border p-5 shadow-2xl ${rect ? "bottom-4 left-1/2 -translate-x-1/2" : "inset-0 m-auto h-fit"}`}
+        className="dr-tutorial-dialog pointer-events-auto w-full max-w-[500px] max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-2xl border p-4 sm:p-5 shadow-2xl"
         style={{
           backgroundColor: "var(--dr-surface)",
           borderColor: "var(--dr-forest)",
@@ -250,11 +253,8 @@ export function BetaTutorialOverlay({
         </p>
 
         {needsAuthOnStep1 && (
-          <p
-            className="mt-2 rounded-lg border px-3 py-2 text-xs"
-            style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface-soft)" }}
-          >
-            Materi harus login dulu. Kamu akan diarahkan ke <strong>halaman masuk</strong>.
+          <p className="mt-2 text-xs opacity-75">
+            Masuk dulu ya, nanti Seya antar ke halaman masuk.
           </p>
         )}
 
@@ -268,12 +268,13 @@ export function BetaTutorialOverlay({
             {needsAuthOnStep1
               ? "Masuk sekarang"
               : step.routeHint && pathname !== step.routeHint
-                ? `Buka ${step.routeHint}`
+                ? (step.routeHint === "/materi" ? "Buka katalog materi" : step.routeHint === "/feed" ? "Buka Feed" : step.routeHint === "/rapor" ? "Buka Rapor" : "Lanjut ke halaman")
                 : step.requireUserAction
                   ? "Menunggu aksimu di halaman"
                   : "Lanjut"}
           </button>
         </div>
+      </div>
       </div>
     </>
   );
