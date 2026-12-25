@@ -117,7 +117,11 @@ export function BetaTutorialOverlay({
       if (rafId) return;
       rafId = window.requestAnimationFrame(() => {
         rafId = 0;
-        const el = document.querySelector(step.targetSelector) as HTMLElement | null;
+        const isAuthTarget = step.id === "pick_lesson" && !isAuthenticated && pathname.startsWith("/auth");
+        const authForm = isAuthTarget ? (document.querySelector("main form") as HTMLElement | null) : null;
+        const el = isAuthTarget
+          ? ((authForm?.closest("section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']") as HTMLElement | null) ?? authForm)
+          : (document.querySelector(step.targetSelector) as HTMLElement | null);
         if (!el) {
           setRect(null);
           return;
@@ -198,12 +202,72 @@ export function BetaTutorialOverlay({
   if (!active) return null;
 
   const needsAuthOnStep1 = step.id === "pick_lesson" && !isAuthenticated;
+  const isAuthSideDock = needsAuthOnStep1 && pathname.startsWith("/auth");
+
+  const dialogPositionStyle: React.CSSProperties = (() => {
+    const baseTransition =
+      "left 420ms cubic-bezier(0.22, 1, 0.36, 1), top 420ms cubic-bezier(0.22, 1, 0.36, 1), transform 420ms cubic-bezier(0.22, 1, 0.36, 1), width 360ms cubic-bezier(0.22, 1, 0.36, 1)";
+    const vw = typeof window !== "undefined" ? window.innerWidth : 1280;
+    const vh = typeof window !== "undefined" ? window.innerHeight : 800;
+
+    if (isAuthSideDock) {
+      if (vw >= 1024) {
+        const cardW = Math.min(340, Math.max(280, vw - 48));
+        const leftPx = rect
+          ? Math.min(rect.right + 24, vw - cardW - 20)
+          : Math.min(Math.round(vw / 2) + 250, vw - cardW - 20);
+        const topPx = rect
+          ? Math.max(120, Math.min(rect.top + rect.height / 2, vh - 160))
+          : Math.round(vh / 2);
+        return {
+          position: "fixed",
+          zIndex: 9995,
+          left: `${leftPx}px`,
+          top: `${topPx}px`,
+          width: `${cardW}px`,
+          transform: "translate3d(0, -50%, 0)",
+          transition: baseTransition,
+        };
+      }
+      return {
+        position: "fixed",
+        zIndex: 9995,
+        left: "50%",
+        top: "calc(100dvh - 16px)",
+        width: "min(92vw, 460px)",
+        transform: "translate3d(-50%, -100%, 0)",
+        transition: baseTransition,
+      };
+    }
+
+    if (rect) {
+      return {
+        position: "fixed",
+        zIndex: 9995,
+        left: "50%",
+        top: "calc(100dvh - 16px)",
+        width: "min(92vw, 500px)",
+        transform: "translate3d(-50%, -100%, 0)",
+        transition: baseTransition,
+      };
+    }
+
+    return {
+      position: "fixed",
+      zIndex: 9995,
+      left: "50%",
+      top: "50%",
+      width: "min(92vw, 500px)",
+      transform: "translate3d(-50%, -50%, 0)",
+      transition: baseTransition,
+    };
+  })();
 
   return (
     <>
       <div
-        className="fixed inset-0 z-[9989]"
-        style={{ backgroundColor: rect ? "transparent" : "rgba(15, 23, 20, 0.72)" }}
+        className={`fixed inset-0 z-[9989] transition-colors duration-300 ${rect || isAuthSideDock ? "pointer-events-none" : ""}`}
+        style={{ backgroundColor: rect ? "transparent" : isAuthSideDock ? "rgba(15, 23, 20, 0.35)" : "rgba(15, 23, 20, 0.72)" }}
         aria-hidden="true"
       />
       {spotlightStyle && (
@@ -224,9 +288,7 @@ export function BetaTutorialOverlay({
   box-shadow: none !important;
 }
 ` }} />
-      <div
-        className={`fixed inset-0 z-[9995] pointer-events-none flex justify-center p-4 ${rect ? "items-end pb-4 sm:pb-5" : "items-center"}`}
-      >
+      <div style={dialogPositionStyle}>
       <div
         role="dialog"
         aria-modal="true"
@@ -254,19 +316,22 @@ export function BetaTutorialOverlay({
 
         {needsAuthOnStep1 && (
           <p className="mt-2 text-xs opacity-75">
-            Masuk dulu ya, nanti Seya antar ke halaman masuk.
+            {isAuthSideDock ? "Silakan masuk atau buat akun dulu ya—begitu selesai, Seya langsung lanjutkan panduannya." : "Masuk dulu ya, nanti Seya antar ke halaman masuk."}
           </p>
         )}
 
         <div className="mt-4 flex items-center justify-end gap-2">
           <button
             type="button"
+            disabled={isAuthSideDock}
             onClick={handlePrimaryAction}
             className="dr-pressable rounded-xl px-4 py-2 text-sm font-semibold text-white"
             style={{ backgroundColor: "var(--dr-forest)" }}
           >
-            {needsAuthOnStep1
-              ? "Masuk sekarang"
+            {isAuthSideDock
+              ? "Menunggu kamu masuk..."
+              : needsAuthOnStep1
+                ? "Masuk sekarang"
               : step.routeHint && pathname !== step.routeHint
                 ? (step.routeHint === "/materi" ? "Buka katalog materi" : step.routeHint === "/feed" ? "Buka Feed" : step.routeHint === "/rapor" ? "Buka Rapor" : "Lanjut ke halaman")
                 : step.requireUserAction
