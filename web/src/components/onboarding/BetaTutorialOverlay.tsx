@@ -86,6 +86,7 @@ export function BetaTutorialOverlay({
   const [stepIdx, setStepIdx] = useState<number>(initialState.stepIdx);
   const [completed, setCompleted] = useState<boolean>(initialState.completed);
   const [rect, setRect] = useState<DOMRect | null>(null);
+  const [isDominionCardVisible, setIsDominionCardVisible] = useState(false);
 
   const lastIdx = BETA_TUTORIAL_STEPS.length - 1;
   const isCompleted = completed || (completedLessonsCount >= 1 && stepIdx === lastIdx);
@@ -117,11 +118,33 @@ export function BetaTutorialOverlay({
       if (rafId) return;
       rafId = window.requestAnimationFrame(() => {
         rafId = 0;
-        const isAuthTarget = step.id === "pick_lesson" && !isAuthenticated && pathname.startsWith("/auth");
-        const authForm = isAuthTarget ? (document.querySelector("main form") as HTMLElement | null) : null;
-        const el = isAuthTarget
-          ? ((authForm?.closest("section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']") as HTMLElement | null) ?? authForm)
-          : (document.querySelector(step.targetSelector) as HTMLElement | null);
+        const onAuthRoute = pathname.startsWith("/auth");
+        const findDominionCard = (): HTMLElement | null => {
+          if (!onAuthRoute) return null;
+          const explicit = document.querySelector("[data-tutorial='dominion-card']") as HTMLElement | null;
+          if (explicit) return explicit;
+          const nodes = Array.from(document.querySelectorAll("main section, main article, main div, [role='dialog']")) as HTMLElement[];
+          const hit = nodes.find(
+            (n) =>
+              !n.closest(".dr-tutorial-dialog") &&
+              n.textContent?.includes("SELAMAT DATANG DI DOMINION") &&
+              n.offsetWidth > 260 &&
+              n.offsetWidth < window.innerWidth * 0.92
+          );
+          if (!hit) return null;
+          return (hit.closest("[class*='rounded-2xl'], [class*='rounded-3xl'], section, article") as HTMLElement | null) ?? hit;
+        };
+
+        const dominionEl = findDominionCard();
+        setIsDominionCardVisible(Boolean(dominionEl));
+
+        const isAuthTarget = step.id === "pick_lesson" && !isAuthenticated && onAuthRoute;
+        const authForm = isAuthTarget && !dominionEl ? (document.querySelector("main form") as HTMLElement | null) : null;
+        const el = dominionEl
+          ? dominionEl
+          : isAuthTarget
+            ? ((authForm?.closest("section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']") as HTMLElement | null) ?? authForm)
+            : (document.querySelector(step.targetSelector) as HTMLElement | null);
         if (!el) {
           setRect(null);
           return;
@@ -202,7 +225,7 @@ export function BetaTutorialOverlay({
   if (!active) return null;
 
   const needsAuthOnStep1 = step.id === "pick_lesson" && !isAuthenticated;
-  const isAuthSideDock = needsAuthOnStep1 && pathname.startsWith("/auth");
+  const isAuthSideDock = (needsAuthOnStep1 && pathname.startsWith("/auth")) || (isDominionCardVisible && pathname.startsWith("/auth"));
 
   const dialogPositionStyle: React.CSSProperties = (() => {
     const baseTransition =
@@ -309,12 +332,12 @@ export function BetaTutorialOverlay({
           </span>
         </div>
 
-        <h3 className="text-base font-bold">{step.title}</h3>
+        <h3 className="text-base font-bold">{isDominionCardVisible ? "Kenalan dengan Dominion-mu!" : step.title}</h3>
         <p className="mt-1.5 text-sm leading-relaxed">
-          {renderHighlightedBody(step.body, step.highlightTerms)}
+          {isDominionCardVisible ? "Ini Dominion tempat kampusmu bernaung—wilayah belajar bareng sejawat satu region. Cek profil singkatnya, lalu klik Lanjut ke materi untuk mulai." : renderHighlightedBody(step.body, step.highlightTerms)}
         </p>
 
-        {needsAuthOnStep1 && (
+        {needsAuthOnStep1 && !isDominionCardVisible && (
           <p className="mt-2 text-xs opacity-75">
             {isAuthSideDock ? "Silakan masuk atau buat akun dulu ya—begitu selesai, Seya langsung lanjutkan panduannya." : "Masuk dulu ya, nanti Seya antar ke halaman masuk."}
           </p>
@@ -328,8 +351,10 @@ export function BetaTutorialOverlay({
             className="dr-pressable rounded-xl px-4 py-2 text-sm font-semibold text-white"
             style={{ backgroundColor: "var(--dr-forest)" }}
           >
-            {isAuthSideDock
-              ? "Menunggu kamu masuk..."
+            {isDominionCardVisible
+              ? "Klik Lanjut ke materi di kartu"
+              : isAuthSideDock
+                ? "Menunggu kamu masuk..."
               : needsAuthOnStep1
                 ? "Masuk sekarang"
               : step.routeHint && pathname !== step.routeHint
