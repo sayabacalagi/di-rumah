@@ -26,6 +26,8 @@ function collectMdFiles(files: RawFile[] = [], dirs: RawDir[] = []): RawFile[] {
   return out;
 }
 
+export const dynamic = "force-dynamic";
+
 export default function MateriIndexPage() {
   const rawBranches = (tree as { branches?: RawBranch[] }).branches ?? [];
   const branches: MirrorBranchCard[] = [];

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowUpRight, Search, X } from "lucide-react";
+import { ArrowUpRight, BookOpen, FlaskConical, Pill, Stethoscope } from "lucide-react";
 
 export type PillarRoot = "FARMAKOLOGI" | "MATERI" | "OSCE" | "PENELITIAN";
 
@@ -15,18 +15,17 @@ export interface MirrorBranchCard {
   quizCount?: number;
 }
 
-const TABS: Array<{ key: PillarRoot; label: string }> = [
-  { key: "MATERI", label: "Materi" },
-  { key: "FARMAKOLOGI", label: "Farmakologi" },
-  { key: "OSCE", label: "OSCE" },
-  { key: "PENELITIAN", label: "Penelitian" },
+const TABS: Array<{ key: PillarRoot; label: string; icon: typeof BookOpen }> = [
+  { key: "MATERI", label: "Materi", icon: BookOpen },
+  { key: "FARMAKOLOGI", label: "Farmakologi", icon: Pill },
+  { key: "OSCE", label: "OSCE", icon: Stethoscope },
+  { key: "PENELITIAN", label: "Penelitian", icon: FlaskConical },
 ];
 
 export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }) {
   const [activeTab, setActiveTab] = useState<PillarRoot>(
     () => TABS.find((t) => branches.some((b) => b.root === t.key))?.key ?? "MATERI"
   );
-  const [query, setQuery] = useState("");
 
   const counts = useMemo(() => {
     const map: Record<PillarRoot, number> = {
@@ -39,16 +38,10 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
     return map;
   }, [branches]);
 
-  const activeLabel = TABS.find((t) => t.key === activeTab)?.label ?? "Materi";
-
-  const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return branches.filter((b) => {
-      if (b.root !== activeTab) return false;
-      if (!q) return true;
-      return b.name.toLowerCase().includes(q) || b.route.toLowerCase().includes(q);
-    });
-  }, [branches, activeTab, query]);
+  const filtered = useMemo(
+    () => branches.filter((b) => b.root === activeTab),
+    [branches, activeTab]
+  );
 
   return (
     <div className="space-y-8">
@@ -63,14 +56,17 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
         >
           {TABS.map((t) => {
             const active = activeTab === t.key;
+            const TabIcon = t.icon;
             return (
               <button
                 key={t.key}
                 type="button"
                 role="tab"
                 aria-selected={active}
+                aria-label={`${t.label} (${counts[t.key]})`}
+                title={`${t.label} (${counts[t.key]})`}
                 onClick={() => setActiveTab(t.key)}
-                className="inline-flex cursor-pointer items-center gap-2 px-4 py-2 text-sm font-medium transition-all duration-200"
+                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center gap-2 p-0 text-sm font-medium transition-all duration-200 sm:h-auto sm:w-auto sm:px-4 sm:py-2"
                 style={{
                   borderRadius: "var(--dr-radius-pill)",
                   backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
@@ -79,9 +75,10 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
                   boxShadow: active ? "0 6px 18px -10px rgba(37, 76, 67, 0.55)" : "none",
                 }}
               >
-                <span>{t.label}</span>
+                <TabIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="hidden sm:inline">{t.label}</span>
                 <span
-                  className="dr-tabular px-2 py-0.5 text-[11px] font-semibold"
+                  className="dr-tabular hidden px-2 py-0.5 text-[11px] font-semibold sm:inline"
                   style={{
                     borderRadius: "var(--dr-radius-pill)",
                     backgroundColor: active
@@ -96,63 +93,21 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
             );
           })}
         </div>
-
-        <div className="relative w-full sm:w-72">
-          <Search
-            className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2"
-            style={{ color: "var(--dr-muted)" }}
-            strokeWidth={1.75}
-            aria-hidden="true"
-          />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={`Cari di ${activeLabel}...`}
-            className="w-full py-2.5 pr-9 pl-10 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
-            style={{
-              borderRadius: "var(--dr-radius-pill)",
-              backgroundColor: "var(--dr-surface)",
-              color: "var(--dr-ink)",
-              border: "1px solid var(--dr-border)",
-            }}
-          />
-          {query && (
-            <button
-              type="button"
-              onClick={() => setQuery("")}
-              aria-label="Hapus pencarian"
-              className="absolute top-1/2 right-3 -translate-y-1/2 rounded-full p-0.5 transition-opacity hover:opacity-100"
-              style={{ color: "var(--dr-muted)" }}
-            >
-              <X className="h-3.5 w-3.5" />
-            </button>
-          )}
-        </div>
       </div>
 
       {filtered.length === 0 ? (
         <div
-          className="px-6 py-14 text-center text-sm"
-          style={{
-            borderRadius: "var(--dr-radius-card)",
-            backgroundColor: "var(--dr-surface)",
-            color: "var(--dr-muted)",
-            border: "1px dashed var(--dr-border)",
-          }}
+          className="rounded-2xl border p-8 text-center text-sm"
+          style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
         >
-          Tidak ada topik yang cocok pada tab{" "}
-          <span className="font-semibold" style={{ color: "var(--dr-ink)" }}>
-            {activeLabel}
-          </span>
-          .
+          Belum ada modul pada pilar ini.
         </div>
       ) : (
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((b, idx) => (
+          {filtered.map((item, idx) => (
             <Link
-              key={`${b.root}:${b.slug}`}
-              href={b.route}
+              key={item.route}
+              href={item.route}
               className="group relative flex min-h-[124px] flex-col justify-between overflow-hidden p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--dr-forest)] hover:shadow-[0_14px_32px_-18px_rgba(37,76,67,0.28)]"
               style={{
                 borderRadius: "var(--dr-radius-card)",
@@ -169,21 +124,17 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
                 </span>
                 <span
                   className="flex h-8 w-8 items-center justify-center rounded-full border transition-all duration-200 group-hover:border-[var(--dr-forest)] group-hover:bg-[var(--dr-forest)] group-hover:text-[var(--dr-on-primary)]"
-                  style={{
-                    borderColor: "var(--dr-border)",
-                    color: "var(--dr-muted)",
-                  }}
+                  style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
                   aria-hidden="true"
                 >
                   <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </span>
               </div>
-
               <h2
                 className="font-editorial mt-5 text-xl leading-snug tracking-tight transition-colors group-hover:text-[var(--dr-forest)]"
                 style={{ color: "var(--dr-ink)" }}
               >
-                {b.name}
+                {item.name}
               </h2>
             </Link>
           ))}
