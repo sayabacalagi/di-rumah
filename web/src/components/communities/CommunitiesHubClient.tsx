@@ -63,7 +63,7 @@ function formatShortDate(iso: string): string {
 export function CommunitiesHubClient({
   groups,
   popularThreads,
-  isLoggedIn,
+  isLoggedIn: _isLoggedIn,
 }: {
   groups: CommunityCategoryGroup[];
   popularThreads: PopularThreadItem[];
@@ -74,13 +74,6 @@ export function CommunitiesHubClient({
 }) {
   const [query, setQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState<string>("all");
-  const [onlyJoined, setOnlyJoined] = useState(false);
-
-  const allBoards = useMemo(() => groups.flatMap((g) => g.items), [groups]);
-  const joinedCount = useMemo(
-    () => allBoards.filter((b) => b.isJoined).length,
-    [allBoards]
-  );
 
   const filteredGroups = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -89,7 +82,6 @@ export function CommunitiesHubClient({
       .map((g) => ({
         ...g,
         items: g.items.filter((item) => {
-          if (onlyJoined && !item.isJoined) return false;
           if (!q) return true;
           return (
             item.name.toLowerCase().includes(q) ||
@@ -99,7 +91,7 @@ export function CommunitiesHubClient({
         }),
       }))
       .filter((g) => g.items.length > 0);
-  }, [groups, activeCategory, onlyJoined, query]);
+  }, [groups, activeCategory, query]);
 
   const filteredThreads = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -149,20 +141,6 @@ export function CommunitiesHubClient({
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-xs">
-            {isLoggedIn && joinedCount > 0 && (
-              <button
-                type="button"
-                onClick={() => setOnlyJoined((v) => !v)}
-                className="dr-tabular rounded-full border px-3 py-1.5 font-medium transition-colors"
-                style={{
-                  borderColor: onlyJoined ? "var(--dr-forest)" : "var(--dr-border)",
-                  backgroundColor: onlyJoined ? "var(--dr-surface-soft)" : "var(--dr-surface)",
-                  color: onlyJoined ? "var(--dr-forest)" : "var(--dr-muted)",
-                }}
-              >
-                {onlyJoined ? `Semua ruang (${allBoards.length})` : `Diikuti (${joinedCount})`}
-              </button>
-            )}
             <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
               {totalVisibleBoards} ruang tersedia
             </span>
@@ -234,7 +212,6 @@ export function CommunitiesHubClient({
             onClick={() => {
               setQuery("");
               setActiveCategory("all");
-              setOnlyJoined(false);
             }}
             className="mt-4 rounded-full border px-4 py-1.5 text-xs font-semibold"
             style={{
@@ -267,56 +244,38 @@ export function CommunitiesHubClient({
                   <Link
                     key={item.id}
                     href={`/communities/${item.slug}`}
-                    className="group flex flex-col justify-between gap-3 rounded-2xl border p-4 transition-all hover:border-[var(--dr-forest)]"
+                    className="group flex items-center justify-between gap-3 rounded-2xl border px-4 py-3.5 transition-all hover:-translate-y-0.5 hover:border-[var(--dr-forest)] hover:shadow-xs"
                     style={{
                       borderColor: "var(--dr-divider)",
                       backgroundColor: "var(--dr-surface)",
                     }}
                   >
-                    <div className="space-y-1.5">
-                      <div className="flex items-start justify-between gap-2">
-                        <h4
-                          className="text-sm font-semibold leading-snug group-hover:underline sm:text-[15px]"
-                          style={{ color: "var(--dr-ink)" }}
-                        >
-                          {item.name}
-                        </h4>
-                        {item.isJoined && (
-                          <span
-                            className="shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold"
-                            style={{
-                              backgroundColor: "rgba(31, 92, 77, 0.11)",
-                              color: "var(--dr-forest)",
-                            }}
-                          >
-                            Anggota
-                          </span>
-                        )}
-                      </div>
-                      <p
-                        className="line-clamp-2 text-xs leading-relaxed"
+                    <div className="min-w-0 space-y-1">
+                      <h4
+                        className="truncate text-sm font-semibold leading-snug group-hover:text-[var(--dr-forest)] sm:text-[15px]"
+                        style={{ color: "var(--dr-ink)" }}
+                      >
+                        {item.name}
+                      </h4>
+                      <span
+                        className="dr-tabular inline-flex items-center gap-1.5 text-[11px]"
                         style={{ color: "var(--dr-muted)" }}
                       >
-                        {item.description || "Ruang diskusi terbuka bersama sejawat."}
-                      </p>
-                    </div>
-
-                    <div
-                      className="flex items-center justify-between border-t pt-2.5 text-[11px]"
-                      style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
-                    >
-                      <span className="dr-tabular inline-flex items-center gap-1.5">
-                        <Users className="h-3.5 w-3.5" aria-hidden="true" />
+                        <Users className="h-3 w-3 shrink-0" aria-hidden="true" />
                         {item.memberCount} anggota
                       </span>
-                      <span
-                        className="inline-flex items-center gap-1 font-medium transition-transform group-hover:translate-x-0.5"
-                        style={{ color: "var(--dr-forest)" }}
-                      >
-                        Buka
-                        <ArrowRight className="h-3 w-3" aria-hidden="true" />
-                      </span>
                     </div>
+
+                    <span
+                      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all group-hover:translate-x-0.5 group-hover:border-[var(--dr-forest)]"
+                      style={{
+                        borderColor: "var(--dr-divider)",
+                        backgroundColor: "var(--dr-paper)",
+                        color: "var(--dr-forest)",
+                      }}
+                    >
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </span>
                   </Link>
                 ))}
               </div>

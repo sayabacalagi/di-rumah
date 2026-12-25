@@ -26,7 +26,7 @@ export async function POST(
 
     const { data: community } = await supabase
       .from("communities")
-      .select("id, slug, name")
+      .select("id, slug, name, category")
       .eq("slug", slug)
       .is("deleted_at", null)
       .maybeSingle();
@@ -44,14 +44,28 @@ export async function POST(
       );
     }
 
-    const { content, identityMode, postType, referenceSource } = parsed.data;
+    const { content, postType, referenceSource } = parsed.data;
+    const identityMode = "pseudonymous" as const;
+
+    // Untuk komunitas non-Dominion, semua user login otomatis bisa langsung berdiskusi tanpa perlu tombol Gabung
+    if (community.category !== "dominion") {
+      try {
+        const admin = createAdminClient();
+        await admin.from("community_members").upsert(
+          { community_id: community.id, user_id: user.id, role: "member", status: "active" },
+          { onConflict: "community_id,user_id", ignoreDuplicates: true }
+        );
+      } catch {
+        // Lanjutkan; jika sudah anggota atau RLS mengizinkan, insert tetap berhasil
+      }
+    }
     const { data: inserted, error: insErr } = await supabase
       .from("posts")
       .insert({
         author_id: user.id,
         community_id: community.id,
         identity_mode: identityMode,
-        is_anonymous: identityMode === "anonymous",
+        is_anonymous: false,
         post_type: postType,
         medical_label: postType === "note" ? "student_notes" : "community_discussion",
         content,
@@ -82,7 +96,7 @@ export async function POST(
       ]);
 
       const senderLabel =
-        identityMode === "anonymous" ? "Anonim" : senderProf?.handle ?? "@sejawat";
+        senderProf?.handle ?? "@sejawat";
       const basePayload = {
         communitySlug: community.slug,
         communityName: community.name,

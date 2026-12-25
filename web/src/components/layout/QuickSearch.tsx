@@ -167,12 +167,12 @@ export function QuickSearch() {
           role="dialog"
           aria-modal="true"
           aria-label="Pencarian cepat materi"
-          onClick={() => setOpen(false)}
+          onPointerDown={(e) => { if (e.target === e.currentTarget) setOpen(false); }}
           className="fixed inset-0 z-[90] flex items-start justify-center bg-black/55 px-3 pt-4 backdrop-blur-xs sm:px-4 sm:pt-16"
           style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
         >
           <div
-            onClick={(e) => e.stopPropagation()}
+            onPointerDown={(e) => e.stopPropagation()}
             className="flex max-h-[82dvh] w-full max-w-lg flex-col overflow-hidden rounded-2xl border shadow-2xl"
             style={{
               borderColor: "var(--dr-border)",

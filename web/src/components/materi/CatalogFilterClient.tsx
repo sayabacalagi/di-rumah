@@ -155,7 +155,7 @@ function resolveSubgroupHref(sysSlug: string, groupName: string): string {
 
 export function CatalogFilterClient({ systems }: Props) {
   const [activeTab, setActiveTab] = useState<PillarKey>("materi");
-  const [query, setQuery] = useState("");
+  const query = "";
 
   const counts = useMemo(() => {
     const c: Record<PillarKey, { modules: number; lessons: number }> = {
@@ -322,16 +322,6 @@ export function CatalogFilterClient({ systems }: Props) {
               </button>
             );
           })}
-        </div>
-
-        <div className="w-full sm:w-64">
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={`Cari di ${activeTabInfo.label}...`}
-            className="w-full rounded-full border border-black/15 bg-transparent px-4 py-2 text-sm outline-none transition focus:border-black/40"
-          />
         </div>
       </div>
 

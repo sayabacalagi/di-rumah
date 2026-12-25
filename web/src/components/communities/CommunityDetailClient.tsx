@@ -709,7 +709,7 @@ export function CommunityDetailClient({
               </button>
             )}
 
-            {joined ? (
+            {(isDominion ? joined : isLoggedIn) ? (
               <button
                 type="button"
                 onClick={() => setComposerOpen((v) => !v)}
@@ -761,7 +761,7 @@ export function CommunityDetailClient({
         </div>
 
         {/* Composer Thread dengan Template Klinis & Etika Medis */}
-        {composerOpen && joined && (
+        {composerOpen && (isDominion ? joined : isLoggedIn) && (
           <form
             onSubmit={submitThread}
             className="mt-5 space-y-3.5 rounded-xl border p-4"
