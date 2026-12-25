@@ -90,7 +90,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
     body: "Kenali arena dan peta wilayah Dominion untuk menguji konsistensi pemahamanmu.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="dominion-section"]',
-    routeHint: "/explore",
+    routeHint: "/communities",
     requireUserAction: false,
   },
   {

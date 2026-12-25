@@ -1202,7 +1202,7 @@ a:hover > .dr-arrow-glide {
 
 .dr-article-content .dr-table-wrap table {
   display: table !important;
-  table-layout: fixed !important;
+  table-layout: auto !important;
   width: 100% !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -1910,7 +1910,6 @@ html {
 
 /* Ringankan render blok panjang di mobile */
 .dr-article-body section,
-.dr-article-body table,
 .dr-feed-card {
   content-visibility: auto;
   contain-intrinsic-size: auto 320px;
@@ -2035,4 +2034,26 @@ html {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+
+/* DR_TABLE_LAYOUT_RESCUE_V1 */
+.dr-article-content table,
+.dr-article-content .dr-table-wrap table,
+.dr-article-body table {
+  display: table !important;
+  table-layout: auto !important;
+  width: 100% !important;
+  content-visibility: visible !important;
+  contain: none !important;
+}
+.dr-article-content .dr-table-wrap th,
+.dr-article-content .dr-table-wrap td,
+.dr-article-body th,
+.dr-article-body td {
+  min-width: 96px;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+  text-align: left !important;
 }

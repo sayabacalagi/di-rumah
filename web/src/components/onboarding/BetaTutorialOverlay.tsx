@@ -54,7 +54,7 @@ function getRouteLabel(routeHint: string): string {
     case "/feed":
       return "Buka Feed";
     case "/communities":
-      return "Buka Komunitas";
+      return "Buka Komunitas & Dominion";
     case "/explore":
       return "Buka Dominion";
     case "/ranking":
@@ -233,8 +233,10 @@ export function BetaTutorialOverlay({
   const [viewport, setViewport] = useState<{ w: number; h: number }>({ w: 1280, h: 800 });
   const [dialogHeight, setDialogHeight] = useState<number>(210);
 
+  void completedLessonsCount;
+  void hasCompletedPosttest;
   const lastIdx = BETA_TUTORIAL_STEPS.length - 1;
-  const isCompleted = completed || (completedLessonsCount >= 1 && stepIdx === lastIdx);
+  const isCompleted = completed;
 
   const persistStep = useCallback(
     (nextIdx: number) => {
@@ -266,9 +268,7 @@ export function BetaTutorialOverlay({
     }
   }, [pathname]);
 
-  const eligibleForTutorial = !hasCompletedPosttest;
-  const active =
-    mounted && (forceActive || (eligibleForTutorial && !isCompleted && completedLessonsCount < 1));
+  const active = mounted && (forceActive || !isCompleted);
   const step: BetaTutorialStep = BETA_TUTORIAL_STEPS[stepIdx] ?? BETA_TUTORIAL_STEPS[0];
 
   // Track viewport size accurately on Desktop + Mobile Safari
