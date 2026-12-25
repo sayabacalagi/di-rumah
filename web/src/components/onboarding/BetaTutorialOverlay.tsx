@@ -212,17 +212,23 @@ export function BetaTutorialOverlay({
 
       <style dangerouslySetInnerHTML={{ __html: `
 .dr-tutorial-dialog kbd,
-.dr-tutorial-dialog code {
-  all: unset;
-  font: inherit;
-  color: inherit;
+.dr-tutorial-dialog code,
+.dr-tutorial-dialog mark {
+  all: unset !important;
+  font: inherit !important;
+  color: inherit !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
 }
 ` }} />
       <div
         role="dialog"
         aria-modal="true"
         aria-label="Panduan Seya"
-        className={`dr-tutorial-dialog fixed left-1/2 z-[9995] w-[min(92vw,500px)] -translate-x-1/2 rounded-2xl border p-5 shadow-2xl ${rect ? "bottom-4" : "top-1/2 -translate-y-1/2"}`}
+        className={`dr-tutorial-dialog fixed z-[9995] w-[min(92vw,520px)] rounded-2xl border p-5 shadow-2xl ${rect ? "bottom-4 left-1/2 -translate-x-1/2" : "inset-0 m-auto h-fit"}`}
         style={{
           backgroundColor: "var(--dr-surface)",
           borderColor: "var(--dr-forest)",
