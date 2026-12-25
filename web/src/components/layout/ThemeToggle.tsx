@@ -37,20 +37,26 @@ export function ThemeToggle() {
     window.dispatchEvent(new Event(THEME_EVENT));
   }
 
+  const label = theme === "dark" ? "Ganti ke Mode Terang" : "Ganti ke Mode Gelap";
+
   return (
     <button
       type="button"
       onClick={toggle}
-      aria-label="Ganti tema tampilan"
-      className="inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-xs font-semibold transition-colors"
+      aria-label={label}
+      title={label}
+      className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border transition-colors hover:opacity-80 active:scale-95"
       style={{
         borderColor: "var(--dr-border)",
         backgroundColor: "var(--dr-surface)",
         color: "var(--dr-ink)",
       }}
     >
-      {theme === "light" ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
-      <span>{theme === "light" ? "Mode Gelap" : "Mode Terang"}</span>
+      {theme === "dark" ? (
+        <Sun className="h-4 w-4" aria-hidden="true" />
+      ) : (
+        <Moon className="h-4 w-4" aria-hidden="true" />
+      )}
     </button>
   );
 }
