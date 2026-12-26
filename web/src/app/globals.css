@@ -2057,3 +2057,17 @@ html {
   overflow-wrap: break-word !important;
   text-align: left !important;
 }
+
+/* DR_MOBILE_SCALE_80 */
+@media (max-width: 767px) {
+  html {
+    font-size: 80%;
+  }
+
+  /* Cegah iOS Safari auto-zoom saat fokus ke kolom input/dropdown */
+  input:not([type="checkbox"]):not([type="radio"]),
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
