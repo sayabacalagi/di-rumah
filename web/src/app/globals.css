@@ -2549,3 +2549,90 @@ html[data-zen="1"] main {
 .dr-article-content .dr-seya-callout[data-safety="1"] {
   border-left: 3px solid var(--dr-terracotta);
 }
+
+/* DR_CALLOUT_BLOCKS_V6 */
+.dr-article-content .dr-callout-kicker {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.dr-article-content .dr-tldr-box {
+  margin-block: 1.5rem;
+  border-radius: 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--dr-forest) 24%, var(--dr-border));
+  background-color: color-mix(in srgb, var(--dr-forest) 5%, var(--dr-surface));
+  padding: 1rem 1.2rem;
+}
+.dr-article-content .dr-tldr-box .dr-callout-kicker {
+  color: var(--dr-forest);
+}
+.dr-article-content .dr-tldr-list {
+  list-style-type: disc;
+  padding-left: 1.15rem;
+  margin: 0;
+  font-size: 0.95em;
+}
+.dr-article-content .dr-tldr-list li + li {
+  margin-top: 0.4rem;
+}
+
+.dr-article-content .dr-recall-box {
+  margin-block: 1.5rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--dr-border);
+  background-color: var(--dr-surface);
+  overflow: hidden;
+}
+.dr-article-content .dr-recall-summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.dr-article-content .dr-recall-summary::-webkit-details-marker {
+  display: none;
+}
+.dr-article-content .dr-recall-summary .dr-callout-kicker {
+  color: var(--dr-forest);
+  margin-bottom: 0.15rem;
+}
+.dr-article-content .dr-recall-q {
+  font-weight: 600;
+  color: var(--dr-ink);
+  text-align: left;
+}
+.dr-article-content .dr-recall-cta {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--dr-forest);
+  opacity: 0.8;
+  margin-top: 0.2rem;
+}
+.dr-article-content .dr-recall-box[open] .dr-recall-cta {
+  display: none;
+}
+.dr-article-content .dr-recall-answer {
+  border-top: 1px solid var(--dr-divider);
+  padding: 0.9rem 1.2rem 1.05rem;
+  background-color: color-mix(in srgb, var(--dr-paper) 70%, var(--dr-surface));
+  font-size: 0.96em;
+}
+
+.dr-article-content .dr-redflag-box {
+  margin-block: 1.5rem;
+  border-radius: 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--dr-terracotta) 35%, var(--dr-border));
+  border-left: 3.5px solid var(--dr-terracotta);
+  background-color: color-mix(in srgb, var(--dr-terracotta) 6%, var(--dr-surface));
+  padding: 1rem 1.2rem;
+}
+.dr-article-content .dr-redflag-box .dr-callout-kicker {
+  color: var(--dr-terracotta);
+}

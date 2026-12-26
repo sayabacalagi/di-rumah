@@ -16,6 +16,83 @@ interface ImageManifest {
 const IMAGE_MANIFEST = rawImageMap as unknown as ImageManifest;
 const CODE_FENCE = "\x60\x60\x60";
 
+
+function buildNestedListHtml(rawLines: string[], ctx: Parameters<typeof formatInline>[1]): string {
+  type ListNode = {
+    type: "ul" | "ol";
+    indent: number;
+    items: Array<{ html: string; children: ListNode[] }>;
+  };
+
+  const getIndent = (line: string) => {
+    const expanded = line.replace(/\t/g, "  ");
+    const m = expanded.match(/^ */);
+    return m ? m[0].length : 0;
+  };
+
+  const parseItem = (line: string): { type: "ul" | "ol"; indent: number; text: string } | null => {
+    const indent = getIndent(line);
+    const trimmed = line.trim();
+    if (/^[-*+]\s+/.test(trimmed)) {
+      return { type: "ul", indent, text: trimmed.replace(/^[-*+]\s+/, "") };
+    }
+    if (/^\d+[\).]\s+/.test(trimmed)) {
+      return { type: "ol", indent, text: trimmed.replace(/^\d+[\).]\s+/, "") };
+    }
+    return null;
+  };
+
+  const rootLists: ListNode[] = [];
+  const stack: ListNode[] = [];
+
+  for (const raw of rawLines) {
+    const parsed = parseItem(raw);
+    if (!parsed) continue;
+    const itemHtml = formatInline(parsed.text, ctx);
+
+    while (stack.length > 1 && parsed.indent < stack[stack.length - 1].indent) {
+      stack.pop();
+    }
+
+    const top = stack[stack.length - 1];
+    if (!top) {
+      const node: ListNode = { type: parsed.type, indent: parsed.indent, items: [{ html: itemHtml, children: [] }] };
+      rootLists.push(node);
+      stack.push(node);
+    } else if (parsed.indent > top.indent) {
+      const child: ListNode = { type: parsed.type, indent: parsed.indent, items: [{ html: itemHtml, children: [] }] };
+      const parentItem = top.items[top.items.length - 1];
+      if (parentItem) parentItem.children.push(child);
+      else rootLists.push(child);
+      stack.push(child);
+    } else if (parsed.type === top.type) {
+      top.items.push({ html: itemHtml, children: [] });
+    } else {
+      stack.pop();
+      const parent = stack[stack.length - 1];
+      const sibling: ListNode = { type: parsed.type, indent: parsed.indent, items: [{ html: itemHtml, children: [] }] };
+      if (parent && parent.items.length > 0) parent.items[parent.items.length - 1].children.push(sibling);
+      else rootLists.push(sibling);
+      stack.push(sibling);
+    }
+  }
+
+  const renderNode = (node: ListNode, depth: number): string => {
+    const cls = node.type === "ul"
+      ? (depth === 0 ? "dr-list-ul" : "dr-list-ul dr-list-nested")
+      : (depth === 0 ? "dr-list-ol" : "dr-list-ol dr-list-nested");
+    const inner = node.items
+      .map((it) => {
+        const sub = it.children.map((c) => renderNode(c, depth + 1)).join("");
+        return `<li><div class="dr-li-body">${it.html}</div>${sub}</li>`;
+      })
+      .join("");
+    return `<${node.type} class="${cls}">${inner}</${node.type}>`;
+  };
+
+  return rootLists.map((n) => renderNode(n, 0)).join("");
+}
+
 export function parseFrontmatter(raw: string): {
   meta: Record<string, string | string[]>;
   body: string;
@@ -452,7 +529,7 @@ function formatInline(raw: string, ctx: MarkdownRenderContext): string {
   s = escapeHtml(s);
 
   s = s.replace(/\[\^([^\]]+)\]/g, (_, id: string) =>
-    `<sup class="dr-fn-ref" class="dr-footnote-ref" data-fn="${escapeHtml(id)}" role="button" tabindex="0" aria-label="Catatan kaki ${escapeHtml(id)}">[${escapeHtml(id)}]</sup>`
+    `<sup class="dr-fn-ref dr-footnote-ref" data-fn="${escapeHtml(id)}" role="button" tabindex="0" aria-label="Catatan kaki ${escapeHtml(id)}">[${escapeHtml(id)}]</sup>`
   );
 
   s = s.replace(/(?<!\*)\*\*\*([^*\n]+)\*\*\*(?!\*)/g, "<strong><em>$1</em></strong>");
@@ -901,6 +978,9 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
       const first = qLines[0] ?? "";
       const isCallout = first.startsWith("[!");
       const isSeya = /\[!tip\]|broty|seya/i.test(first);
+      const isTldr = /^\[!(?:tldr|summary)\]/i.test(first);
+      const isRecall = /^\[!(?:recall|question)\]/i.test(first);
+      const isRedFlag = /^\[!(?:redflag|danger|warning)\]/i.test(first);
       const isPlainSeyaHeader =
         !isCallout && /^[*_\s]*(?:kata|catatan)\s+(?:seya|broty)[*_\s:]*$/i.test(first);
 
@@ -913,7 +993,39 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
           ? first.replace(/[*_\x60:]/g, "").trim()
           : "";
 
-      if (isSeya) {
+      if (isTldr) {
+        const tldrTitle = rawTitle || "Ringkasan 30 Detik";
+        const tldrItems = bodyLines
+          .map((l) => {
+            const clean = l.replace(/^[-*+]\s+/, "");
+            return `<li>${formatInline(clean, ctx)}</li>`;
+          })
+          .join("");
+        blocks.push({
+          kind: "quote",
+          html: `<aside class="dr-tldr-box" aria-label="${escapeHtml(tldrTitle)}"><p class="dr-callout-kicker">${escapeHtml(tldrTitle)}</p><ul class="dr-tldr-list">${tldrItems}</ul></aside>`,
+        });
+      } else if (isRecall) {
+        const recallTitle = rawTitle || "Active Recall · Coba Tebak Dulu";
+        const promptLine = bodyLines[0] ?? "Apa poin klinis utamanya?";
+        const answerLines = bodyLines.slice(1);
+        const answerHtml = answerLines
+          .map((l) => `<p>${formatInline(l.replace(/^[-*+]\s+/, ""), ctx)}</p>`)
+          .join("");
+        blocks.push({
+          kind: "quote",
+          html: `<details class="dr-recall-box"><summary class="dr-recall-summary"><span class="dr-callout-kicker">${escapeHtml(recallTitle)}</span><span class="dr-recall-q">${formatInline(promptLine, ctx)}</span><span class="dr-recall-cta">Tap untuk cek jawaban</span></summary><div class="dr-recall-answer">${answerHtml || "<p>Cek kembali poin pada paragraf di atas.</p>"}</div></details>`,
+        });
+      } else if (isRedFlag) {
+        const rfTitle = rawTitle || "Red Flag Klinis";
+        const rfHtml = bodyLines
+          .map((l) => `<p>${formatInline(l.replace(/^[-*+]\s+/, ""), ctx)}</p>`)
+          .join("");
+        blocks.push({
+          kind: "quote",
+          html: `<aside class="dr-redflag-box" role="note" aria-label="${escapeHtml(rfTitle)}"><p class="dr-callout-kicker">${escapeHtml(rfTitle)}</p><div class="dr-redflag-body">${rfHtml}</div></aside>`,
+        });
+      } else if (isSeya) {
         const cleanTitle =
           (rawTitle || "Kata Seya")
             .replace(/broty/gi, "Seya")
@@ -959,23 +1071,22 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
       continue;
     }
 
-    if (/^[-*+]\s+/.test(trimmed)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) {
-        items.push(`<li>${formatInline(lines[i].trim().replace(/^[-*+]\s+/, ""), ctx)}</li>`);
-        i++;
+    if (/^(?:[-*+]|\d+[\).])\s+/.test(trimmed)) {
+      const listLines: string[] = [];
+      const isListLine = (ln: string) => /^(?:[-*+]|\d+[\).])\s+/.test(ln.trim());
+      while (i < lines.length) {
+        if (isListLine(lines[i])) {
+          listLines.push(lines[i]);
+          i++;
+          continue;
+        }
+        if (lines[i].trim() === "" && i + 1 < lines.length && isListLine(lines[i + 1])) {
+          i++;
+          continue;
+        }
+        break;
       }
-      blocks.push({ kind: "list", html: `<ul class="dr-list-ul">${items.join("")}</ul>` });
-      continue;
-    }
-
-    if (/^\d+[\).]\s+/.test(trimmed)) {
-      const items: string[] = [];
-      while (i < lines.length && /^\s*\d+[\).]\s+/.test(lines[i])) {
-        items.push(`<li>${formatInline(lines[i].trim().replace(/^\d+[\).]\s+/, ""), ctx)}</li>`);
-        i++;
-      }
-      blocks.push({ kind: "list", html: `<ol class="dr-list-ol">${items.join("")}</ol>` });
+      blocks.push({ kind: "list", html: buildNestedListHtml(listLines, ctx) });
       continue;
     }
 
