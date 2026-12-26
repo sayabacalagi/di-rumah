@@ -1030,7 +1030,7 @@ export function BetaTutorialOverlay({
         actionHint = "Masuk atau buat akun";
       } else {
         displayTitle = "Masuk dulu untuk mulai";
-        displayBody = "Masuk dulu biar catatan dan progres belajarmu nggak hilang pas refresh.";
+        displayBody = "Masuk dulu biar catatan dan progres belajarmu tetap tersimpan.";
         actionHint = "Klik “Masuk”";
       }
     } else if (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname)) {
@@ -1044,7 +1044,7 @@ export function BetaTutorialOverlay({
     if (lessonPhase === "pretest_intro") {
       displayTitle = "Mulai pretest dulu ya";
       displayBody =
-        "Pretest ini bukan nilai akhir kok—cuma buat nandain bagian materi yang paling perlu kamu baca. Gas mulai.";
+        "Pretest ini bukan nilai akhir kok, cuma buat nandain bagian materi yang paling perlu kamu baca ulang.";
       actionHint = "Klik “Mulai pretest”";
     } else if (lessonPhase === "pretest_q1") {
       displayTitle = "Pretest tanpa tekanan";
@@ -1062,7 +1062,7 @@ export function BetaTutorialOverlay({
       displayBody = "Kamu sudah sampai di akhir materi. Pilih Lanjut ke posttest untuk melihat langkah berikutnya.";
       actionHint = "Klik “Lanjut ke posttest”";
     } else {
-      displayTitle = "Bedah ringkasan bareng Seya";
+      displayTitle = "Baca ringkasan materi";
       displayBody =
         "Materinya sudah diringkas per poin di sini. Baca sekilas, lalu gulir ke paling bawah buat lanjut Posttest.";
       actionHint = "Gulir ke bawah materi";
@@ -1081,7 +1081,7 @@ export function BetaTutorialOverlay({
     } else if (lessonPhase === "posttest_intro") {
       displayTitle = "Bisa tunda posttest kapan saja";
       displayBody =
-        "Kalau lagi mager atau belum sempat, pilih Kerjakan nanti—pengingatnya aku simpan di ikon lonceng Notifikasi.";
+        "Kalau otak lagi penuh dan belum sanggup Posttest sekarang, pilih Kerjakan nanti saja. Pengingatnya aman di ikon lonceng.";
       actionHint = "Klik “Kerjakan nanti” / lonceng";
     } else {
       displayTitle = "Cek ikon lonceng Notifikasi";

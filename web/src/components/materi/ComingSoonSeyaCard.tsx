@@ -2,9 +2,9 @@ import Link from "next/link";
 import { BrotyPortrait, pickSeyaEmotion } from "@/components/broty/BrotyPortrait";
 
 const SEYA_LINES = [
-  "Bagian ini masih dirakit di belakang layar. Aku juga belum hafal semua babnya, jadi sementara cek materi lain dulu ya.",
-  "Halaman ini masih dalam pengerjaan. Sabar dulu, lagi dirapikan biar pas dibuka nggak bikin tambah pusing.",
-  "Masih disusun di balik layar. Sementara mampir ke blok atau materi lain dulu, gas?",
+  "Bagian ini masih aku rapikan pelan-pelan. Kemarin aku sempat bingung sendiri bacanya. Sementara cek materi lain dulu ya.",
+  "Halaman ini masih dalam pengerjaan. Lagi dirapikan dulu biar pas dibuka nggak bikin tambah pusing.",
+  "Masih disusun di balik layar. Aku juga belum hafal semua babnya, jadi sementara cek materi lain dulu, seya~",
 ];
 
 export function ComingSoonSeyaCard({

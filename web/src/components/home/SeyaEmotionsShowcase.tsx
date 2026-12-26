@@ -11,7 +11,7 @@ const EMOTIONS: ReadonlyArray<{
   {
     key: "calm",
     label: "Ramah",
-    caption: "Santai saja. Mampir baca satu submateri dulu juga sudah valid.",
+    caption: "Mampir baca satu submateri dulu juga sudah cukup. Aku biasanya mulai dari situ.",
   },
   {
     key: "thinking",
@@ -21,52 +21,52 @@ const EMOTIONS: ReadonlyArray<{
   {
     key: "explaining",
     label: "Menjelaskan",
-    caption: "Ngerunut ulang mekanisme fisiologi dan patofisiologi biar nggak sekadar hafalan.",
+    caption: "Merunut ulang mekanisme fisiologi biar nyangkut, soalnya hafalanku gampang bocor.",
   },
   {
     key: "determined",
     label: "Fokus Blok",
-    caption: "Mode serius kejar materi blok, Posttest, dan poin wajib SKDI.",
+    caption: "Mode serius nyicil blok, Posttest, dan poin wajib SKDI sebelum mepet ujian.",
   },
   {
     key: "encouraging",
     label: "Menyemangati",
-    caption: "Skor belum naik? Valid kok, nggak usah toxic positivity. Tarik napas, ulang pelan-pelan.",
+    caption: "Kemarin aku salah di soal yang sama dua kali. Rasanya pengen tutup laptop. Tapi ya sudahlah, tarik napas dulu, ulang lagi nanti.",
   },
   {
     key: "happy",
     label: "Senang",
-    caption: "Lega banget akhirnya satu konsep yang kemarin bikin overthinking mulai nyangkut.",
+    caption: "Lega akhirnya satu konsep patofisiologi yang dari kemarin muter-muter mulai masuk akal, seya~",
   },
   {
     key: "celebrate",
     label: "Merayakan",
-    caption: "Satu Posttest kelar. Progres di Rapor auto naik, gas lanjut?",
+    caption: "Satu Posttest kelar. Progres di Rapor ikut naik, lumayan buat bukti hari ini jalan.",
   },
   {
     key: "proud",
     label: "Percaya Diri",
-    caption: "Aku hijau, bukan otomatis green flag—tapi kali ini persiapanmu beneran solid.",
+    caption: "Persiapanmu kelihatan rapi. Aku ikut tenang lihatnya.",
   },
   {
     key: "worried",
     label: "Gugup OSCE",
-    caption: "Bel stasiun OSCE bunyi 10 detik lagi. Ingetin aku: tarik napas, cuci tangan, perkenalan, consent.",
+    caption: "Tiap dengar bunyi timer OSCE, hafalan anamnesisku minta izin pulang, seya~",
   },
   {
     key: "shocked",
     label: "Terkejut",
-    caption: "Itu red flag klinis, bukan red flag relationship. Walaupun relationship sama OSCE juga sama-sama toxic.",
+    caption: "Baru sadar di soal tadi ada red flag-nya. Untung ini baru latihan, bukan pasien beneran.",
   },
   {
     key: "dizzy",
     label: "Pusing",
-    caption: "Tadi hafal lima langkah anamnesis, sekarang tinggal dua setengah. Sisanya hilang bareng dosis farmako.",
+    caption: "Baru hafal satu golongan antibiotik, nama obat di blok kemarin malah ikut ke-overwrite.",
   },
   {
     key: "sleepy",
     label: "Jaga Malam",
-    caption: "Masih melek lewat jam 10? Valid sih ngejar blok, tapi otak butuh tidur buat konsolidasi memori. Jangan delulu.",
+    caption: "Udah lewat jam 10 malam. Aku tadi niat baca 10 menit, malah ketiduran di paragraf patofisiologi. Jangan lupa istirahat, seya~",
   },
 ];
 

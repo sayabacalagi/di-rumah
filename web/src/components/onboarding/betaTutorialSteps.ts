@@ -32,7 +32,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "pick_lesson",
     title: "Mulai dari satu materi dulu",
-    body: "Pilih satu kategori lalu buka satu materi dulu. Kita mulai dari situ.",
+    body: "Pilih satu kategori lalu buka satu materi dulu. Kita mulai pelan-pelan dari situ, seya~",
     highlightTerms: [],
     targetSelector: '[data-tutorial="lesson-card-first"]',
     routeHint: "/materi",
@@ -50,8 +50,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "seya_companion",
-    title: "Bedah ringkasan bareng Seya",
-    body: "Materinya sudah diringkas per poin biar nggak bikin pusing. Baca sekilas, lalu gulir ke bawah buat lanjut Posttest.",
+    title: "Baca ringkasan materi",
+    body: "Materinya sudah diringkas per poin. Baca sekilas, lalu gulir ke bawah buat lanjut ke Posttest.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="seya-callout"]',
     routeHint: "/materi",
@@ -60,7 +60,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "defer_posttest",
     title: "Pengingat posttest di Notifikasi",
-    body: "Posttest yang ditunda aku simpan di sini biar gampang dilanjutin nanti. Kalau sudah cek, gas ke Feed.",
+    body: "Posttest yang ditunda aku simpan di sini biar gampang dilanjutkan nanti. Kalau sudah cek, lanjut ke Feed.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="defer-posttest-btn"]',
     routeHint: "/notifications",
@@ -69,7 +69,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "hide_score",
     title: "Feed Sejawat & privasi nilai",
-    body: "Di Feed kamu bisa spill catatan, tanya soal, atau bagiin progres. Nilai juga bisa disembunyikan kalau lagi malu. Lanjut ke Komunitas?",
+    body: "Di Feed kamu bisa berbagi catatan, tanya soal, atau bagikan progres. Nilai juga bisa disembunyikan kalau lagi nggak pengen dilihat orang lain. Lanjut ke Komunitas?",
     highlightTerms: [],
     targetSelector: '[data-tutorial="feed-hide-score-toggle"]',
     routeHint: "/feed",

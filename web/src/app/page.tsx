@@ -105,14 +105,14 @@ export default async function HomePage() {
         <div className="mx-auto max-w-4xl space-y-6 text-center">
           <p className="dr-eyebrow">Catatan Blok &amp; Diskusi Sejawat</p>
           <h1 className="font-editorial dr-hero-display">
-            Belajar pelan-pelan, bahas bareng, nggak perlu kelihatan sudah paham semuanya.
+            Nyicil blok pelan-pelan, bahas bareng, nggak perlu kelihatan sudah paham semuanya.
           </h1>
           <p
             className="mx-auto max-w-[54ch] text-base leading-[1.75] sm:text-lg"
             style={{ color: "var(--dr-muted)" }}
           >
             Ada {totalLessons} submateri di {systemCount} sistem. Cek baseline lewat Pretest,
-            bedah konsep bareng Seya, lalu uji lagi di Posttest.
+            baca ringkasannya bareng Seya, lalu uji lagi di Posttest.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
             <Link
@@ -251,29 +251,26 @@ export default async function HomePage() {
             <div className="space-y-2">
               <p className="dr-eyebrow">Kenalan dulu</p>
               <h2 className="font-editorial dr-chapter-display">
-                Hai, aku Seya — Budi Panasea.
+                Hai, aku Seya (Budi Panasea).
               </h2>
             </div>
 
             <p
-              className="dr-justify text-sm leading-[1.85] sm:text-base"
+              className="text-left text-sm leading-[1.85] sm:text-base"
               style={{ color: "var(--dr-muted)" }}
             >
-              POV: kamu buka rumah belajar, terus ada makhluk hijau nongol. Nama lengkapku{" "}
-              <strong style={{ color: "var(--dr-ink)" }}>Budi Panasea</strong>—bukan
-              &ldquo;panas&rdquo; doang, tapi <em>Panasea</em> (obat segala penyakit di mitologi).
-              Orang tuaku berharap tinggi banget, sementara aku masih mahasiswa yang kadang lupa
-              materi semalam.
+              Nama panjangku dari mitologi, obat segala penyakit. Padahal aku masih sering ketukar
+              mekanisme diuretik.
             </p>
 
             <p
-              className="dr-justify text-sm leading-[1.85] sm:text-base"
+              className="text-left text-sm leading-[1.85] sm:text-base"
               style={{ color: "var(--dr-muted)" }}
             >
-              Jujur, <em>imposter syndrome</em>-ku setinggi sistolik pasien hipertensi, dan tiap mau{" "}
-              <strong style={{ color: "var(--dr-ink)" }}>OSCE</strong> aku auto keringat dingin.
-              Aku bawa <em>anxiety</em>, catatan blok, dan stetoskop pinjaman. Kamu bawa otak dan
-              kesabaran. Deal?
+              Aku grogi tiap dengar bel{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>OSCE</strong>, dan materi yang baru
+              dibaca semalam sering hilang. Kalau kamu juga nyicil blok pelan-pelan, kita satu tim,
+              seya~
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
@@ -281,7 +278,7 @@ export default async function HomePage() {
                 href="/materi"
                 className="dr-btn-primary inline-block rounded-full px-6 py-3 text-xs font-semibold sm:text-sm"
               >
-                Gas mulai belajar
+                Mulai dari satu blok
               </Link>
               <TrakteerButton />
             </div>
