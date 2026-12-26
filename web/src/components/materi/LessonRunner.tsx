@@ -446,6 +446,9 @@ export function LessonRunner({
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
   const [miniTocOpen, setMiniTocOpen] = useState(false);
   const [zenMode, setZenMode] = useState(false);
+  const [readerScale, setReaderScale] = useState<"sm" | "md" | "lg">("md");
+  const [readerFont, setReaderFont] = useState<"sans" | "serif">("sans");
+  const [readerPanelOpen, setReaderPanelOpen] = useState(false);
   const [shareCopied, setShareCopied] = useState(false);
 
   async function handleSharePosttestResult() {
@@ -485,6 +488,14 @@ export function LessonRunner({
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [isZenActive]);
+  useEffect(() => {
+    document.documentElement.dataset.readerScale = readerScale;
+    document.documentElement.dataset.readerFont = readerFont;
+    return () => {
+      delete document.documentElement.dataset.readerScale;
+      delete document.documentElement.dataset.readerFont;
+    };
+  }, [readerScale, readerFont]);
 
   useEffect(() => {
     const rafId = window.requestAnimationFrame(() => {
@@ -1519,52 +1530,95 @@ export function LessonRunner({
             </div>
           )}
 
-          <button
-            type="button"
-            aria-pressed={isZenActive}
-            aria-label={isZenActive ? "Keluar dari mode fokus baca" : "Aktifkan mode fokus baca"}
-            onClick={() => setZenMode((v) => !v)}
-            className="fixed left-4 z-40 flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-semibold shadow-md backdrop-blur-md transition-transform active:scale-95"
+          <div
+            className="pointer-events-none fixed inset-x-0 z-40 flex flex-col items-center gap-2.5 px-4 transition-[bottom] duration-300 ease-out"
             style={{
               bottom: isZenActive
-                ? "calc(1.25rem + env(safe-area-inset-bottom))"
-                : "calc(5.25rem + env(safe-area-inset-bottom))",
-              borderColor: isZenActive ? "var(--dr-forest)" : "var(--dr-border)",
-              backgroundColor: isZenActive
-                ? "var(--dr-forest)"
-                : "color-mix(in srgb, var(--dr-surface) 92%, transparent)",
-              color: isZenActive ? "var(--dr-on-primary)" : "var(--dr-ink)",
+                ? "calc(1.1rem + env(safe-area-inset-bottom))"
+                : "calc(5.15rem + env(safe-area-inset-bottom))",
             }}
           >
-            <span>{isZenActive ? "Keluar Fokus" : "Fokus Baca"}</span>
-          </button>
-
-          {tocItems.length >= 2 && (
-            <>
-              <button
-                type="button"
-                aria-label="Daftar bab materi"
-                onClick={() => setMiniTocOpen(true)}
-                className="fixed right-4 z-40 flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-semibold shadow-md backdrop-blur-md transition-transform active:scale-95"
+            {readerPanelOpen && (
+              <div
+                role="dialog"
+                aria-label="Pengaturan tampilan baca"
+                className="dr-anim-pop pointer-events-auto w-full max-w-[280px] rounded-2xl border p-3.5 shadow-xl backdrop-blur-xl"
                 style={{
-                  bottom: "calc(5.25rem + env(safe-area-inset-bottom))",
                   borderColor: "var(--dr-border)",
-                  backgroundColor: "color-mix(in srgb, var(--dr-surface) 92%, transparent)",
+                  backgroundColor: "color-mix(in srgb, var(--dr-surface) 95%, transparent)",
                   color: "var(--dr-ink)",
                 }}
               >
-                <span>Daftar Bab</span>
-                <span
-                  className="rounded-full px-1.5 py-0.5 text-[10px] font-bold"
-                  style={{
-                    backgroundColor: "var(--dr-forest-soft, rgba(37, 76, 67, 0.12))",
-                    color: "var(--dr-forest)",
-                  }}
-                >
-                  {tocItems.length}
-                </span>
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-semibold tracking-wide uppercase opacity-65">Ukuran Teks</span>
+                    <div className="inline-flex rounded-full border p-0.5" style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}>
+                      {(["sm", "md", "lg"] as const).map((sz) => (
+                        <button key={sz} type="button" onClick={() => setReaderScale(sz)} className="dr-micro-tap rounded-full px-2.5 py-1 text-xs font-semibold" style={{ backgroundColor: readerScale === sz ? "var(--dr-forest)" : "transparent", color: readerScale === sz ? "var(--dr-on-primary)" : "var(--dr-ink)" }}>
+                          {sz === "sm" ? "A-" : sz === "md" ? "A" : "A+"}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-semibold tracking-wide uppercase opacity-65">Gaya Huruf</span>
+                    <div className="inline-flex rounded-full border p-0.5" style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}>
+                      <button type="button" onClick={() => setReaderFont("sans")} className="dr-micro-tap rounded-full px-3 py-1 text-xs font-semibold" style={{ backgroundColor: readerFont === "sans" ? "var(--dr-forest)" : "transparent", color: readerFont === "sans" ? "var(--dr-on-primary)" : "var(--dr-ink)" }}>Sans</button>
+                      <button type="button" onClick={() => setReaderFont("serif")} className="dr-micro-tap font-classical rounded-full px-3 py-1 text-xs font-semibold" style={{ backgroundColor: readerFont === "serif" ? "var(--dr-forest)" : "transparent", color: readerFont === "serif" ? "var(--dr-on-primary)" : "var(--dr-ink)" }}>Serif</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
+            <div
+              className="dr-reading-dock pointer-events-auto inline-flex items-center gap-1 rounded-full border p-1.5 shadow-lg backdrop-blur-xl"
+              style={{
+                borderColor: isZenActive ? "color-mix(in srgb, var(--dr-forest) 45%, var(--dr-border))" : "var(--dr-border)",
+                backgroundColor: "color-mix(in srgb, var(--dr-surface) 92%, transparent)",
+                color: "var(--dr-ink)",
+              }}
+            >
+              <button
+                type="button"
+                aria-pressed={isZenActive}
+                aria-label={isZenActive ? "Keluar dari mode fokus baca" : "Aktifkan mode fokus baca"}
+                onClick={() => { setZenMode((v) => !v); setReaderPanelOpen(false); }}
+                className="dr-micro-tap flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold"
+                style={{ backgroundColor: isZenActive ? "var(--dr-forest)" : "transparent", color: isZenActive ? "var(--dr-on-primary)" : "var(--dr-ink)" }}
+              >
+                <span aria-hidden="true" className="text-[11px]">{isZenActive ? "✕" : "◎"}</span>
+                <span>{isZenActive ? "Keluar" : "Fokus"}</span>
               </button>
-
+              <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
+              <span className="px-2 text-[11px] font-semibold tabular-nums opacity-70" title="Progres baca">{Math.round(readProgress)}%</span>
+              <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
+              <button
+                type="button"
+                aria-expanded={readerPanelOpen}
+                aria-label="Atur ukuran dan gaya huruf"
+                onClick={() => setReaderPanelOpen((v) => !v)}
+                className="dr-micro-tap rounded-full px-3 py-1.5 text-xs font-semibold"
+                style={{ backgroundColor: readerPanelOpen ? "var(--dr-forest-soft, rgba(37, 76, 67, 0.14))" : "transparent", color: readerPanelOpen ? "var(--dr-forest)" : "var(--dr-ink)" }}
+              >Aa</button>
+              {tocItems.length >= 2 && (
+                <>
+                  <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
+                  <button
+                    type="button"
+                    aria-label="Daftar bab materi"
+                    onClick={() => { setReaderPanelOpen(false); setMiniTocOpen(true); }}
+                    className="dr-micro-tap flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold"
+                    style={{ color: "var(--dr-ink)" }}
+                  >
+                    <span>Bab</span>
+                    <span className="rounded-full px-1.5 py-0.5 text-[10px] font-bold" style={{ backgroundColor: "var(--dr-forest-soft, rgba(37, 76, 67, 0.12))", color: "var(--dr-forest)" }}>{tocItems.length}</span>
+                  </button>
+                </>
+              )}
+            </div>
+          </div>
+          {tocItems.length >= 2 && (
+            <>
               {miniTocOpen && (
                 <div
                   className="dr-anim-backdrop fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
