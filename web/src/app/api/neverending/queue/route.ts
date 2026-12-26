@@ -145,7 +145,8 @@ export async function POST(req: Request) {
       questions,
       exhausted: questions.length === 0,
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/neverending/queue] unhandled error:", err);
     return NextResponse.json({ ok: false, error: "Gagal menyiapkan antrean soal." }, { status: 500 });
   }
 }

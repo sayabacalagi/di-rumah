@@ -158,12 +158,14 @@ export async function POST(req: Request) {
           },
         });
 
-        if (!postErr) {
+        if (postErr) {
+          console.error("[api/quiz/finish] posts insert failed:", postErr);
+        } else {
           autoPostedToFeed = true;
         }
       }
-    } catch {
-      // Tetap kembalikan ok jika penyimpanan status selesai berhasil
+    } catch (err) {
+      console.error("[api/quiz/finish] auto-post to feed error:", err);
     }
 
     return NextResponse.json({
@@ -173,7 +175,8 @@ export async function POST(req: Request) {
       score: existing.posttest_score,
       autoPostedToFeed,
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/quiz/finish] unhandled error:", err);
     return NextResponse.json({ ok: false, error: "Gagal menyelesaikan sesi posttest." }, { status: 500 });
   }
 }

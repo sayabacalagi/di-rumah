@@ -270,7 +270,6 @@ export function LessonRunner({
   const [postResult, setPostResult] = useState<GradeResult | null>(initialPostResult);
 
   const quizStorageKey = `dr_lesson_quiz:${lesson.systemSlug}/${lesson.slug}`;
-  const autoFinishedKeyRef = useRef<string | null>(null);
 
   useEffect(() => {
     try {
@@ -279,6 +278,7 @@ export function LessonRunner({
       const parsed = JSON.parse(raw) as {
         preResult?: GradeResult | null;
         postResult?: GradeResult | null;
+        preAnswers?: Record<string, string>;
         postAnswers?: Record<string, string>;
       };
       if (!initialPreResult && parsed.preResult) {
@@ -288,12 +288,20 @@ export function LessonRunner({
             setStage("material");
           }
         });
+      } else if (!initialPreResult && parsed.preAnswers && Object.keys(parsed.preAnswers).length > 0) {
+        queueMicrotask(() => {
+          setPreAnswers((prev) => (Object.keys(prev).length === 0 ? parsed.preAnswers! : prev));
+        });
       }
       if (!initialPostResult && parsed.postResult) {
         queueMicrotask(() => {
           setPostResult(parsed.postResult!);
           if (parsed.postAnswers) setPostAnswers(parsed.postAnswers);
           if (!isAdminBypass && !parsed.postResult?.alreadyLocked && !initialCompleted) setStage("posttest");
+        });
+      } else if (!initialPostResult && parsed.postAnswers && Object.keys(parsed.postAnswers).length > 0) {
+        queueMicrotask(() => {
+          setPostAnswers((prev) => (Object.keys(prev).length === 0 ? parsed.postAnswers! : prev));
         });
       }
     } catch {
@@ -302,16 +310,18 @@ export function LessonRunner({
   }, [initialCompleted, initialPostResult, initialPreResult, isAdminBypass, quizStorageKey]);
 
   useEffect(() => {
-    if (!preResult && !postResult) return;
+    const hasDraft =
+      Object.keys(preAnswers).length > 0 || Object.keys(postAnswers).length > 0;
+    if (!preResult && !postResult && !hasDraft) return;
     try {
       window.localStorage.setItem(
         quizStorageKey,
-        JSON.stringify({ preResult, postResult, postAnswers })
+        JSON.stringify({ preResult, postResult, preAnswers, postAnswers })
       );
     } catch {
       // Abaikan jika kuota penyimpanan penuh
     }
-  }, [postAnswers, postResult, preResult, quizStorageKey]);
+  }, [postAnswers, postResult, preAnswers, preResult, quizStorageKey]);
 
   const [remainingSec, setRemainingSec] = useState<number>(durationSec);
   const [submitting, setSubmitting] = useState(false);

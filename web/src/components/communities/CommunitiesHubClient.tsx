@@ -7,7 +7,6 @@ import {
   Flame,
   MessageSquare,
   Search,
-  Users,
   X,
 } from "lucide-react";
 
@@ -63,7 +62,6 @@ function formatShortDate(iso: string): string {
 export function CommunitiesHubClient({
   groups,
   popularThreads,
-  isLoggedIn: _isLoggedIn,
 }: {
   groups: CommunityCategoryGroup[];
   popularThreads: PopularThreadItem[];
@@ -91,7 +89,7 @@ export function CommunitiesHubClient({
         }),
       }))
       .filter((g) => g.items.length > 0);
-  }, [groups, activeCategory, query]);
+  }, [groups, query]);
 
   const filteredThreads = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -103,8 +101,6 @@ export function CommunitiesHubClient({
         t.authorLabel.toLowerCase().includes(q)
     );
   }, [popularThreads, query]);
-
-  const totalVisibleBoards = filteredGroups.reduce((acc, g) => acc + g.items.length, 0);
 
   return (
     <div className="mx-auto max-w-5xl space-y-6" data-tutorial="community-section">

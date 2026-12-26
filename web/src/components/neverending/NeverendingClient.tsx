@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -97,6 +97,71 @@ export function NeverendingClient() {
 
   // Bookmark & Report
   const [bookmarkBusy, setBookmarkBusy] = useState(false);
+  const prefetchedBatchRef = useRef<{ key: string; items: PublicNeverendingQuestion[] }>({
+    key: "",
+    items: [],
+  });
+  const prefetchingRef = useRef(false);
+
+  const prefetchNextBatchSilently = useCallback(
+    async (
+      mode: NeverendingMode,
+      discipline: string | undefined,
+      exclude: string[]
+    ) => {
+      const cacheKey = `${mode}:${discipline ?? ""}`;
+      if (prefetchingRef.current) return;
+      if (
+        prefetchedBatchRef.current.key === cacheKey &&
+        prefetchedBatchRef.current.items.length > 0
+      ) {
+        return;
+      }
+      prefetchingRef.current = true;
+      try {
+        const res = await fetch("/api/neverending/queue", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            mode,
+            disciplineCode: discipline,
+            limit: 10,
+            excludeKeys: exclude.slice(-200),
+          }),
+        });
+        const data = await res.json();
+        if (res.ok && data.ok && Array.isArray(data.questions) && data.questions.length > 0) {
+          prefetchedBatchRef.current = { key: cacheKey, items: data.questions };
+        }
+      } catch {
+        // Prefetch bersifat opsional; fallback ke fetchBatch normal bila gagal
+      } finally {
+        prefetchingRef.current = false;
+      }
+    },
+    []
+  );
+
+  useEffect(() => {
+    if (!inSession || sessionComplete || queue.length === 0) return;
+    const remainingInQueue = queue.length - 1 - currentIdx;
+    const needsMoreForSession =
+      sessionTarget === 0 || sessionAnswered + remainingInQueue < sessionTarget;
+    if (remainingInQueue <= 2 && needsMoreForSession) {
+      void prefetchNextBatchSilently(activeMode, activeDiscipline, seenKeys);
+    }
+  }, [
+    activeDiscipline,
+    activeMode,
+    currentIdx,
+    inSession,
+    prefetchNextBatchSilently,
+    queue.length,
+    seenKeys,
+    sessionAnswered,
+    sessionComplete,
+    sessionTarget,
+  ]);
   const [reportOpen, setReportOpen] = useState(false);
   const [reportReason, setReportReason] = useState("");
   const [reportStatus, setReportStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -263,8 +328,19 @@ export function NeverendingClient() {
       return;
     }
 
-    // Muat batch berikutnya secara mulus untuk mode bebas atau antrean lanjutan
-    const batch = await fetchBatch(activeMode, activeDiscipline, seenKeys, 10);
+    // Gunakan batch hasil prefetch jika sudah siap, kalau belum baru fetch langsung
+    const cacheKey = `${activeMode}:${activeDiscipline ?? ""}`;
+    let batch: PublicNeverendingQuestion[] = [];
+    if (
+      prefetchedBatchRef.current.key === cacheKey &&
+      prefetchedBatchRef.current.items.length > 0
+    ) {
+      batch = prefetchedBatchRef.current.items;
+      prefetchedBatchRef.current = { key: "", items: [] };
+    } else {
+      batch = await fetchBatch(activeMode, activeDiscipline, seenKeys, 10);
+    }
+
     if (batch.length === 0) {
       setSessionComplete(true);
       void loadSummary();
@@ -294,19 +370,30 @@ export function NeverendingClient() {
   async function handleToggleBookmark() {
     const current = queue[currentIdx];
     if (!current || bookmarkBusy) return;
-    const nextVal = !current.bookmarked;
+    const prevVal = Boolean(current.bookmarked);
+    const nextVal = !prevVal;
+    const targetKey = current.questionKey;
+
+    // Optimistic UI: langsung ubah status bookmark tanpa menunggu jaringan
+    setQueue((prev) =>
+      prev.map((q) => (q.questionKey === targetKey ? { ...q, bookmarked: nextVal } : q))
+    );
     setBookmarkBusy(true);
     try {
       const res = await fetch("/api/neverending/bookmark", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ questionKey: current.questionKey, bookmarked: nextVal }),
+        body: JSON.stringify({ questionKey: targetKey, bookmarked: nextVal }),
       });
-      if (res.ok) {
+      if (!res.ok) {
         setQueue((prev) =>
-          prev.map((q, idx) => (idx === currentIdx ? { ...q, bookmarked: nextVal } : q))
+          prev.map((q) => (q.questionKey === targetKey ? { ...q, bookmarked: prevVal } : q))
         );
       }
+    } catch {
+      setQueue((prev) =>
+        prev.map((q) => (q.questionKey === targetKey ? { ...q, bookmarked: prevVal } : q))
+      );
     } finally {
       setBookmarkBusy(false);
     }

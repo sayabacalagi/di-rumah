@@ -7,7 +7,6 @@ import {
   Bell,
   Bookmark,
   ChevronDown,
-  Compass,
   Crown,
   LogOut,
   Menu,

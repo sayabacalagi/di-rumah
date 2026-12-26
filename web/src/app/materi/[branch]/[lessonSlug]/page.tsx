@@ -1,5 +1,4 @@
 import { cookies } from "next/headers";
-import Link from "next/link";
 import { redirect, notFound } from "next/navigation";
 import tree from "@/generated/folder-tree.json";
 import { LessonRunner, type GradeResult } from "@/components/materi/LessonRunner";
@@ -238,10 +237,6 @@ export default async function MateriLessonPage({
   } catch {
     // Tetap tampilkan materi jika sesi auth belum aktif
   }
-
-  const mutedStyle = { color: "var(--dr-muted)" };
-  const forestStyle = { color: "var(--dr-forest)" };
-  const branchHref = `/materi/${branchNode.slug}`;
 
   return (
     <div className="space-y-5">

@@ -123,8 +123,8 @@ export async function POST(req: Request) {
           });
           pointsEarned = Number(awarded ?? 0);
         }
-      } catch {
-        // Abaikan jika fungsi SQL belum terpasang
+      } catch (err) {
+        console.error("[api/neverending/answer] award_learning_points failed:", err);
       }
     }
 
@@ -138,7 +138,8 @@ export async function POST(req: Request) {
       nextReviewAt: schedule.nextReviewAt,
       pointsEarned,
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/neverending/answer] unhandled error:", err);
     return NextResponse.json({ ok: false, error: "Gagal menilai jawaban." }, { status: 500 });
   }
 }

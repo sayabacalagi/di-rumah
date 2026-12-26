@@ -1,5 +1,6 @@
-import { sanitizeLessonHtml } from "./LessonRunner";
 "use client";
+
+import { sanitizeLessonHtml } from "./LessonRunner";
 
 import Link from "next/link";
 import { useState } from "react";

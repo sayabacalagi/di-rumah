@@ -2070,4 +2070,22 @@ html {
   select {
     font-size: 16px;
   }
+
+  /* Jaga kenyamanan baca paragraf & daftar materi panjang di layar HP */
+  .dr-article-content p,
+  .dr-article-content li,
+  .dr-article-content blockquote,
+  .dr-article-body p,
+  .dr-article-body li {
+    font-size: 15px;
+    line-height: 1.72;
+  }
+
+  /* Jaga tap target minimal 44px (px absolut, tidak ikut menyusut oleh rem 80%) */
+  .dr-btn-primary,
+  .dr-btn-secondary,
+  button[type="submit"],
+  label:has(> input[type="radio"]) {
+    min-height: 44px;
+  }
 }

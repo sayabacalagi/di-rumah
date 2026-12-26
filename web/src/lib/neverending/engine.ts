@@ -127,6 +127,14 @@ export function computeNextReview(params: {
   };
 }
 
+type LoadedNeverendingItem = {
+  publicQuestion: PublicNeverendingQuestion;
+  answer: string;
+  explanation: string;
+};
+
+const PARSED_ENTRY_CACHE = new Map<string, LoadedNeverendingItem[]>();
+
 export async function loadQuestionsFromEntries(
   entries: PrePostestEntry[]
 ): Promise<
@@ -138,12 +146,14 @@ export async function loadQuestionsFromEntries(
 > {
   const results = await Promise.all(
     entries.map(async (entry) => {
+      const cached = PARSED_ENTRY_CACHE.get(entry.path);
+      if (cached) return cached;
       try {
         const md = await readPrePostestMarkdown(entry);
         if (!md) return [];
         const parsed = parseServerQuizMarkdown(md);
         const { code, label } = getEntryDiscipline(entry);
-        return parsed
+        const items: LoadedNeverendingItem[] = parsed
           .filter((q) => Boolean(q.answer) && Object.keys(q.options).length >= 2)
           .map((q) => ({
             publicQuestion: {
@@ -159,6 +169,14 @@ export async function loadQuestionsFromEntries(
             answer: q.answer.toUpperCase(),
             explanation: q.explanation || "",
           }));
+        if (items.length > 0) {
+          if (PARSED_ENTRY_CACHE.size > 120) {
+            const firstKey = PARSED_ENTRY_CACHE.keys().next().value;
+            if (firstKey) PARSED_ENTRY_CACHE.delete(firstKey);
+          }
+          PARSED_ENTRY_CACHE.set(entry.path, items);
+        }
+        return items;
       } catch {
         return [];
       }
