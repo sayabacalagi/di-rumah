@@ -1,5 +1,7 @@
 "use client";
 
+import { AnimatedNumber } from "@/components/ui/AnimatedNumber";
+
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import {
@@ -620,7 +622,7 @@ export function NeverendingClient() {
               </p>
               <h2 className="font-editorial text-2xl sm:text-3xl" style={{ color: "var(--dr-ink)" }}>
                 {sessionAnswered > 0
-                  ? `${sessionCorrect} dari ${sessionAnswered} soal terjawab tepat`
+                  ? <><AnimatedNumber value={sessionCorrect} /> dari {sessionAnswered} soal terjawab tepat</>
                   : "Antrean untuk mode ini sudah habis"}
               </h2>
               <p className="mx-auto max-w-md text-sm" style={{ color: "var(--dr-muted)" }}>

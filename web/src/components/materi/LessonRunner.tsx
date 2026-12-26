@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { AnimatedNumber } from "@/components/ui/AnimatedNumber";
 import { DEFAULT_PASSING_SCORE } from "@/lib/feed-and-raport";
 import { ModalPortal } from "@/components/ui/ModalPortal";
 
@@ -1646,7 +1647,7 @@ export function LessonRunner({
                     {preResult && postResult && <span className="mx-2 opacity-40">·</span>}
                     {postResult && (
                       <span style={{ color: "var(--dr-forest)" }}>
-                        Posttest: {postResult.score}% ({postResult.correct}/{postResult.total})
+                        Posttest: <AnimatedNumber value={postResult.score} suffix="%" /> ({postResult.correct}/{postResult.total})
                       </span>
                     )}
                   </p>

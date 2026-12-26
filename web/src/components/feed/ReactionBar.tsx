@@ -183,7 +183,7 @@ export function ReactionBar({
           onClick={() => void toggleReaction("appreciate")}
           aria-label="Apresiasi"
           aria-pressed={appreciateMine}
-          className="inline-flex cursor-pointer items-center gap-1.5 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90"
+          className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90 ${appreciateMine ? "dr-anim-pop" : ""}`}
           style={{
             color: appreciateMine ? "var(--dr-terracotta)" : "var(--dr-muted)",
           }}
@@ -203,7 +203,7 @@ export function ReactionBar({
               title={r.label}
               aria-pressed={isMine}
               onClick={() => void toggleReaction(r.key)}
-              className="inline-flex cursor-pointer items-center gap-1 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90"
+              className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90 ${isMine ? "dr-anim-pop" : ""}`}
               style={{
                 color: isMine ? "var(--dr-forest)" : "var(--dr-muted)",
                 fontWeight: isMine ? 600 : 400,
