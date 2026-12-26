@@ -87,10 +87,11 @@ export function parseAchievementContent(content: string): ParsedAchievement | nu
     };
   }
 
-  // Format 3 (Mode Ramah — tanpa angka mentah):
-  // Menyelesaikan modul "Judul" (Blok) — Pemahaman meningkat. Catatan refleksi: ...
+  // Format 3 (Mode Tanpa Angka Nilai):
+  // Menyelesaikan modul "Judul" (Blok). Catatan refleksi: ...
+  // atau format lama: Menyelesaikan modul "Judul" (Blok) — Pemahaman meningkat. Catatan refleksi: ...
   const friendlyMatch = cleaned.match(
-    /^Menyelesaikan\s+modul\s+["“](.+?)["”]\s*(?:\(([^()]+)\))?\s*[—–-]\s*([^.\n]+)\.?([\s\S]*)$/i
+    /^Menyelesaikan\s+modul\s+["“](.+?)["”]\s*(?:\(([^()]+)\))?(?:\s*[—–-]\s*([^.\n]+))?\.?([\s\S]*)$/i
   );
   if (friendlyMatch) {
     const meta = extractScoreMeta(friendlyMatch[4] || "");
@@ -99,7 +100,7 @@ export function parseAchievementContent(content: string): ParsedAchievement | nu
       block: (friendlyMatch[2] || "Umum").trim(),
       postScore: 100,
       hideScore: true,
-      growthStatus: friendlyMatch[3].trim(),
+      growthStatus: "Menyelesaikan",
       reflection: meta.reflection,
     };
   }
@@ -133,7 +134,7 @@ export function AchievementCard({ data }: { data: ParsedAchievement }) {
               color: "var(--dr-forest)",
             }}
           >
-            {data.growthStatus || "Pemahaman meningkat"}
+            Menyelesaikan
           </span>
         </div>
 

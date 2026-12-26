@@ -58,7 +58,7 @@ export async function POST(req: Request) {
         : {};
 
     // Sudah dikunci sebelumnya: jangan timpa refleksi dan jangan insert post baru ke feed
-    if (existing.completed || Boolean(prevRaw.posttestFinishedAt)) {
+    if (Boolean(prevRaw.posttestFinishedAt)) {
       return NextResponse.json({
         ok: true,
         alreadyFinished: true,
@@ -141,7 +141,7 @@ export async function POST(req: Request) {
 
         const autoContent = showScoreInFeed
           ? `Skor Posttest: ${existing.posttest_score}% — "${finalTitle}" (${finalSystem})${scorePart}${prePart}.${refPart}`
-          : `Menyelesaikan modul "${finalTitle}" (${finalSystem}) — ${growthStatus}.${refPart}`;
+          : `Menyelesaikan modul "${finalTitle}" (${finalSystem}).${refPart}`;
 
         const { error: postErr } = await admin.from("posts").insert({
           author_id: user.id,

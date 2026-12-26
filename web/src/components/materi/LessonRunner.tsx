@@ -2153,7 +2153,7 @@ export function LessonRunner({
                             Sembunyikan angka nilai
                           </strong>
                           <span style={{ color: "var(--dr-muted)" }}>
-                            Tampilkan modul tuntas, status kenaikan, &amp; catatan refleksi.
+                            Tetap dibagikan ke Feed hanya sebagai status “Menyelesaikan” &amp; catatan refleksi, tanpa angka nilai.
                           </span>
                         </span>
                       </label>
