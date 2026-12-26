@@ -112,6 +112,44 @@ function findHeaderLink(href: string): HTMLElement | null {
   return null;
 }
 
+function findMobileMenuButton(): HTMLElement | null {
+  const buttons = Array.from(document.querySelectorAll("header button, nav button")) as HTMLElement[];
+  const byAria = buttons.find((b) => {
+    if (!isVisibleElement(b)) return false;
+    const label = `${b.getAttribute("aria-label") ?? ""} ${b.getAttribute("title") ?? ""}`.toLowerCase();
+    return label.includes("menu") || label.includes("navigasi") || label.includes("drawer");
+  });
+  if (byAria) return byAria;
+  const visibleIconBtns = buttons.filter((b) => isVisibleElement(b) && Boolean(b.querySelector("svg")));
+  if (visibleIconBtns.length === 0) return null;
+  visibleIconBtns.sort((a, b) => b.getBoundingClientRect().right - a.getBoundingClientRect().right);
+  return visibleIconBtns[0] ?? null;
+}
+
+function findMobileDrawerLink(href: string): HTMLElement | null {
+  const links = Array.from(document.querySelectorAll(`a[href="${href}"]`)) as HTMLElement[];
+  return (
+    links.find((el) => {
+      if (!isVisibleElement(el)) return false;
+      if (el.closest("main")) return false;
+      const r = el.getBoundingClientRect();
+      return r.top >= 52 || Boolean(el.closest("aside, [role='dialog'], [data-mobile-menu]"));
+    }) ?? null
+  );
+}
+
+function getNextMobileNavHref(stepId: BetaTutorialStep["id"], pathname: string): string | null {
+  if (stepId === "defer_posttest" && pathname.startsWith("/notifications")) return "/feed";
+  if (stepId === "hide_score") return pathname.startsWith("/feed") ? "/communities" : "/feed";
+  if (stepId === "community" && !pathname.startsWith("/communities")) return "/communities";
+  if (stepId === "dominion") return pathname.startsWith("/communities") ? "/ranking" : "/communities";
+  if (stepId === "leaderboard") return pathname.startsWith("/ranking") ? "/materi" : "/ranking";
+  if (stepId === "neverending" && !pathname.startsWith("/neverending") && pathname !== "/materi") {
+    return "/materi";
+  }
+  return null;
+}
+
 function findNotificationBell(): HTMLElement | null {
   const direct = findHeaderLink("/notifications");
   if (direct) return direct;
@@ -338,6 +376,7 @@ export function BetaTutorialOverlay({
   const [dialogSize, setDialogSize] = useState<{ w: number; h: number }>({ w: 352, h: 200 });
   const [isMobileInputFocused, setIsMobileInputFocused] = useState(false);
   const [minimizedKey, setMinimizedKey] = useState<string | null>(null);
+  const [isMobileDrawerTargetActive, setIsMobileDrawerTargetActive] = useState(false);
 
   const lastIdx = BETA_TUTORIAL_STEPS.length - 1;
   const active = mounted && (forceActive || !completed);
@@ -593,7 +632,6 @@ export function BetaTutorialOverlay({
         } else if (step.id === "defer_posttest") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/notifications")) {
-            // Tampilkan & bingkai daftar posttest tertunda terlebih dulu (bukan menu Feed)
             el = findPendingNotificationsBlock();
           } else if (phase === "posttest_intro") {
             el =
@@ -605,33 +643,30 @@ export function BetaTutorialOverlay({
         } else if (step.id === "hide_score") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/feed")) {
-            // Tampilkan isi Feed Sejawat terlebih dulu (bukan menu Komunitas)
             el = findFeedShowcaseBlock();
           } else {
-            el = findHeaderLink("/feed");
+            el = findHeaderLink("/feed") ?? (vw < 1024 ? findMobileMenuButton() : null);
           }
         } else if (step.id === "community") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/communities")) {
             el = document.querySelector('[data-tutorial="community-section"]') as HTMLElement | null;
           } else {
-            el = findHeaderLink("/communities");
+            el = findHeaderLink("/communities") ?? (vw < 1024 ? findMobileMenuButton() : null);
           }
         } else if (step.id === "dominion") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/communities")) {
-            // Tampilkan & bingkai Peta Dominion FK Indonesia terlebih dulu (bukan menu Peringkat)
             el = domSection;
           } else {
-            el = findHeaderLink("/communities");
+            el = findHeaderLink("/communities") ?? (vw < 1024 ? findMobileMenuButton() : null);
           }
         } else if (step.id === "leaderboard") {
           shouldAutoScroll = false;
           if (pathname.startsWith("/ranking")) {
-            // Tampilkan & bingkai kartu Peringkat + tab Materi terlebih dulu (bukan menu Materi di navbar)
             el = document.querySelector('[data-tutorial="leaderboard-card"]') as HTMLElement | null;
           } else {
-            el = findHeaderLink("/ranking");
+            el = findHeaderLink("/ranking") ?? (vw < 1024 ? findMobileMenuButton() : null);
           }
         } else if (step.id === "neverending") {
           if (pathname.startsWith("/neverending")) {
@@ -639,9 +674,20 @@ export function BetaTutorialOverlay({
           } else if (pathname === "/materi") {
             el = findNeverendingBannerOnMateri();
           } else {
-            el = findHeaderLink("/materi");
+            el = findHeaderLink("/materi") ?? (vw < 1024 ? findMobileMenuButton() : null);
             shouldAutoScroll = false;
           }
+        }
+
+        // Khusus mobile: begitu user membuka menu garis 3 (☰), langsung sorot item tujuan di dalam drawer
+        const nextMobileHref = vw < 1024 ? getNextMobileNavHref(step.id, pathname) : null;
+        const drawerTarget = nextMobileHref ? findMobileDrawerLink(nextMobileHref) : null;
+        if (drawerTarget) {
+          el = drawerTarget;
+          shouldAutoScroll = false;
+          setIsMobileDrawerTargetActive(true);
+        } else {
+          setIsMobileDrawerTargetActive(false);
         }
 
         if (el !== observedTarget) {
@@ -720,11 +766,12 @@ export function BetaTutorialOverlay({
 
   // Mode ulasan halaman: bingkai konten utama dengan ring hijau tegas + 0% penggelap agar konten & navbar sama-sama jelas
   const isPageReviewMode =
-    (step.id === "defer_posttest" && pathname.startsWith("/notifications")) ||
-    (step.id === "hide_score" && pathname.startsWith("/feed")) ||
-    (step.id === "community" && pathname.startsWith("/communities")) ||
-    (step.id === "dominion" && pathname.startsWith("/communities")) ||
-    (step.id === "leaderboard" && pathname.startsWith("/ranking"));
+    !isMobileDrawerTargetActive &&
+    ((step.id === "defer_posttest" && pathname.startsWith("/notifications")) ||
+      (step.id === "hide_score" && pathname.startsWith("/feed")) ||
+      (step.id === "community" && pathname.startsWith("/communities")) ||
+      (step.id === "dominion" && pathname.startsWith("/communities")) ||
+      (step.id === "leaderboard" && pathname.startsWith("/ranking")));
 
   const isMobile = viewport.w < 1024;
   const isMobileHidden = isMobile && (viewport.keyboardOpen || isMobileInputFocused);
@@ -942,9 +989,14 @@ export function BetaTutorialOverlay({
   } else if (step.id === "defer_posttest") {
     if (pathname.startsWith("/notifications")) {
       displayTitle = "Pengingat posttest di Notifikasi";
-      displayBody =
-        "Semua posttest yang masih tertunda tersimpan rapi di sini agar bisa kamu lanjutkan kapan saja. Yuk mampir ke Feed.";
-      actionHint = "Buka menu “Feed”";
+      displayBody = isMobile
+        ? "Semua posttest yang masih tertunda tersimpan rapi di sini. Selanjutnya, buka menu garis tiga (☰) di kanan atas lalu pilih Feed."
+        : "Semua posttest yang masih tertunda tersimpan rapi di sini agar bisa kamu lanjutkan kapan saja. Yuk mampir ke Feed.";
+      actionHint = isMobile
+        ? isMobileDrawerTargetActive
+          ? "Pilih “Feed” di menu"
+          : "Buka ☰ → pilih “Feed”"
+        : "Buka menu “Feed”";
     } else if (lessonPhase === "posttest_intro") {
       displayTitle = "Bisa tunda posttest kapan saja";
       displayBody =
@@ -956,13 +1008,43 @@ export function BetaTutorialOverlay({
       actionHint = "Klik ikon lonceng";
     }
   } else if (step.id === "hide_score") {
-    actionHint = pathname.startsWith("/feed") ? "Buka menu “Komunitas”" : "Buka menu “Feed”";
+    if (isMobile) {
+      displayBody = pathname.startsWith("/feed")
+        ? "Di Feed kamu bisa berbagi catatan, pertanyaan, atau progres belajar—dan bebas menyembunyikan nilai kalau mau. Buka menu garis tiga (☰) di kanan atas lalu pilih Komunitas."
+        : "Buka menu garis tiga (☰) di kanan atas lalu pilih Feed untuk melihat Feed Sejawat.";
+      actionHint = pathname.startsWith("/feed")
+        ? isMobileDrawerTargetActive
+          ? "Pilih “Komunitas” di menu"
+          : "Buka ☰ → pilih “Komunitas”"
+        : isMobileDrawerTargetActive
+          ? "Pilih “Feed” di menu"
+          : "Buka ☰ → pilih “Feed”";
+    } else {
+      actionHint = pathname.startsWith("/feed") ? "Buka menu “Komunitas”" : "Buka menu “Feed”";
+    }
   } else if (step.id === "community") {
-    actionHint = pathname.startsWith("/communities") ? "Gulir ke Peta Dominion" : "Buka menu “Komunitas”";
+    if (isMobile && !pathname.startsWith("/communities")) {
+      displayBody = "Buka menu garis tiga (☰) di kanan atas lalu pilih Komunitas.";
+      actionHint = isMobileDrawerTargetActive ? "Pilih “Komunitas” di menu" : "Buka ☰ → pilih “Komunitas”";
+    } else {
+      actionHint = pathname.startsWith("/communities") ? "Gulir ke Peta Dominion" : "Buka menu “Komunitas”";
+    }
   } else if (step.id === "dominion") {
-    actionHint = "Buka menu “Peringkat”";
+    if (isMobile) {
+      displayBody =
+        "Ini peta 12 wilayah Dominion tempat kampus-kampus FK bernaung. Setelah melihatnya, buka menu garis tiga (☰) di kanan atas lalu pilih Peringkat.";
+      actionHint = isMobileDrawerTargetActive ? "Pilih “Peringkat” di menu" : "Buka ☰ → pilih “Peringkat”";
+    } else {
+      actionHint = "Buka menu “Peringkat”";
+    }
   } else if (step.id === "leaderboard") {
-    actionHint = "Buka menu “Materi”";
+    if (isMobile) {
+      displayBody =
+        "Di sini kamu bisa memantau capaian umum maupun tab Materi tanpa memaksa menampilkan EXP mentah. Terakhir, buka menu garis tiga (☰) di kanan atas lalu pilih Materi.";
+      actionHint = isMobileDrawerTargetActive ? "Pilih “Materi” di menu" : "Buka ☰ → pilih “Materi”";
+    } else {
+      actionHint = "Buka menu “Materi”";
+    }
   } else if (step.id === "neverending") {
     if (pathname.startsWith("/neverending")) {
       displayTitle = "Mode Neverending siap!";
