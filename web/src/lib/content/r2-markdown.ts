@@ -6,6 +6,10 @@ interface R2TextBucketLike {
   get(key: string): Promise<{ text(): Promise<string> } | null>;
 }
 
+interface CloudflareCachesLike {
+  default?: Cache;
+}
+
 export interface MarkdownReadResult {
   text: string;
   source: "local" | "r2" | "none";
@@ -14,6 +18,7 @@ export interface MarkdownReadResult {
 }
 
 const MAX_CACHE_ENTRIES = 150;
+const EDGE_CACHE_TTL_SEC = 1800; // 30 menit
 const r2Cache = new Map<string, string>();
 
 function setCache(key: string, value: string) {
@@ -22,6 +27,21 @@ function setCache(key: string, value: string) {
     if (oldest) r2Cache.delete(oldest);
   }
   r2Cache.set(key, value);
+}
+
+function getEdgeCache(): Cache | null {
+  try {
+    const cfCaches = (globalThis as unknown as { caches?: CloudflareCachesLike }).caches;
+    return cfCaches?.default ?? null;
+  } catch {
+    return null;
+  }
+}
+
+function buildEdgeCacheRequest(cleanKey: string): Request {
+  return new Request(`https://r2-md-cache.di-rumah.internal/v1/${encodeURIComponent(cleanKey)}`, {
+    method: "GET",
+  });
 }
 
 export function readLocalMarkdown(relPath: string): string {
@@ -53,13 +73,30 @@ export async function readR2MarkdownWithMeta(relPath: string): Promise<MarkdownR
     return { text: "", source: "none", error: "invalid_key" };
   }
 
+  // L1: in-memory isolate cache
   const cached = r2Cache.get(cleanKey);
   if (cached !== undefined) {
     return { text: cached, source: "r2", hasBucket: true };
   }
 
+  // L2: Cloudflare Edge Cache (caches.default)
+  const edgeCache = getEdgeCache();
+  const edgeReq = edgeCache ? buildEdgeCacheRequest(cleanKey) : null;
+  if (edgeCache && edgeReq) {
+    try {
+      const hit = await edgeCache.match(edgeReq);
+      if (hit) {
+        const text = await hit.text();
+        setCache(cleanKey, text);
+        return { text, source: "r2", hasBucket: true };
+      }
+    } catch {
+      // Abaikan kegagalan cache dan lanjut baca R2 langsung
+    }
+  }
+
   try {
-    const { env } = await getCloudflareContext({ async: true });
+    const { env, ctx } = await getCloudflareContext({ async: true });
     const envMap = env as unknown as Record<string, unknown>;
     const bucket = envMap["MEDIA_BUCKET"] as R2TextBucketLike | undefined;
 
@@ -73,6 +110,24 @@ export async function readR2MarkdownWithMeta(relPath: string): Promise<MarkdownR
     }
     const text = await obj.text();
     setCache(cleanKey, text);
+
+    if (edgeCache && edgeReq) {
+      const putPromise = edgeCache
+        .put(
+          edgeReq,
+          new Response(text, {
+            headers: {
+              "Content-Type": "text/markdown; charset=utf-8",
+              "Cache-Control": `public, max-age=${EDGE_CACHE_TTL_SEC}`,
+            },
+          })
+        )
+        .catch(() => {});
+      if (ctx && typeof ctx.waitUntil === "function") {
+        ctx.waitUntil(putPromise);
+      }
+    }
+
     return { text, source: "r2", hasBucket: true };
   } catch (err) {
     return {

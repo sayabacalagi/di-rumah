@@ -411,6 +411,26 @@ export function LessonRunner({
   const [readProgress, setReadProgress] = useState(0);
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
   const [miniTocOpen, setMiniTocOpen] = useState(false);
+  const [zenMode, setZenMode] = useState(false);
+  const isZenActive = zenMode && stage === "material";
+
+  useEffect(() => {
+    if (isZenActive) {
+      document.documentElement.dataset.zen = "1";
+    } else {
+      delete document.documentElement.dataset.zen;
+    }
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && isZenActive) {
+        setZenMode(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      delete document.documentElement.dataset.zen;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [isZenActive]);
 
   useEffect(() => {
     const rafId = window.requestAnimationFrame(() => {
@@ -1444,6 +1464,26 @@ export function LessonRunner({
               />
             </div>
           )}
+
+          <button
+            type="button"
+            aria-pressed={isZenActive}
+            aria-label={isZenActive ? "Keluar dari mode fokus baca" : "Aktifkan mode fokus baca"}
+            onClick={() => setZenMode((v) => !v)}
+            className="fixed left-4 z-40 flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-semibold shadow-md backdrop-blur-md transition-transform active:scale-95"
+            style={{
+              bottom: isZenActive
+                ? "calc(1.25rem + env(safe-area-inset-bottom))"
+                : "calc(5.25rem + env(safe-area-inset-bottom))",
+              borderColor: isZenActive ? "var(--dr-forest)" : "var(--dr-border)",
+              backgroundColor: isZenActive
+                ? "var(--dr-forest)"
+                : "color-mix(in srgb, var(--dr-surface) 92%, transparent)",
+              color: isZenActive ? "var(--dr-on-primary)" : "var(--dr-ink)",
+            }}
+          >
+            <span>{isZenActive ? "Keluar Fokus" : "Fokus Baca"}</span>
+          </button>
 
           {tocItems.length >= 2 && (
             <>

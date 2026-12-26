@@ -2160,3 +2160,14 @@ html {
     box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
   }
 }
+
+/* DR_ZEN_MODE_V2_3 */
+html[data-zen="1"] header,
+html[data-zen="1"] footer,
+html[data-zen="1"] nav.fixed {
+  display: none !important;
+}
+html[data-zen="1"] main {
+  padding-top: 1.25rem !important;
+  padding-bottom: 4.5rem !important;
+}
