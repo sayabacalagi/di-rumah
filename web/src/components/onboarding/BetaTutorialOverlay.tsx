@@ -42,7 +42,6 @@ type LessonPhase =
 
 const emptySubscribe = () => () => {};
 
-// Hidup selama 1 sesi SPA; reset otomatis ke Langkah 1 di "/" saat reload atau tutup-buka web
 let hasInitializedPageLoad = false;
 let inMemoryStepIdx = 0;
 
@@ -70,33 +69,46 @@ function writeCompletedToStorage(completed: boolean): void {
   }
 }
 
+function isSameRect(a: SpotlightRect | null, b: SpotlightRect | null): boolean {
+  if (a === b) return true;
+  if (!a || !b) return false;
+  return (
+    Math.abs(a.top - b.top) < 1 &&
+    Math.abs(a.left - b.left) < 1 &&
+    Math.abs(a.width - b.width) < 1 &&
+    Math.abs(a.height - b.height) < 1 &&
+    Math.abs(a.radius - b.radius) < 1
+  );
+}
+
 function isVisibleElement(el: HTMLElement | null): el is HTMLElement {
-  if (!el) return false;
-  if (el.closest(".dr-tutorial-dialog")) return false;
-  const style = window.getComputedStyle(el);
-  if (style.display === "none" || style.visibility === "hidden" || Number(style.opacity) === 0) {
-    return false;
-  }
+  if (!el || !el.isConnected) return false;
+  if (el.closest(".dr-tutorial-root")) return false;
   const r = el.getBoundingClientRect();
-  return r.width > 8 && r.height > 8;
+  if (r.width <= 8 || r.height <= 8) return false;
+  const style = window.getComputedStyle(el);
+  return style.display !== "none" && style.visibility !== "hidden" && style.opacity !== "0";
 }
 
 function isElementInViewport(el: HTMLElement | null): boolean {
-  if (!isVisibleElement(el)) return false;
+  if (!el || !el.isConnected) return false;
   const r = el.getBoundingClientRect();
+  if (r.width <= 8 || r.height <= 8) return false;
   const vh = window.visualViewport?.height ?? window.innerHeight;
   return r.top < vh - 60 && r.bottom > 70;
 }
 
 function findButtonByText(keywords: string[], scope: ParentNode = document): HTMLElement | null {
-  const candidates = Array.from(scope.querySelectorAll("button, a")) as HTMLElement[];
-  return (
-    candidates.find((el) => {
-      if (!isVisibleElement(el)) return false;
-      const t = (el.textContent ?? "").trim().toLowerCase();
-      return keywords.some((kw) => t.includes(kw));
-    }) ?? null
-  );
+  const candidates = scope.querySelectorAll("button, a");
+  for (let i = 0; i < candidates.length; i += 1) {
+    const el = candidates[i] as HTMLElement;
+    const t = (el.textContent ?? "").trim().toLowerCase();
+    if (!t) continue;
+    if (keywords.some((kw) => t.includes(kw)) && isVisibleElement(el)) {
+      return el;
+    }
+  }
+  return null;
 }
 
 function findHeaderLink(href: string): HTMLElement | null {
@@ -127,15 +139,16 @@ function findMobileMenuButton(): HTMLElement | null {
 }
 
 function findMobileDrawerLink(href: string): HTMLElement | null {
-  const links = Array.from(document.querySelectorAll(`a[href="${href}"]`)) as HTMLElement[];
-  return (
-    links.find((el) => {
-      if (!isVisibleElement(el)) return false;
-      if (el.closest("main")) return false;
-      const r = el.getBoundingClientRect();
-      return r.top >= 52 || Boolean(el.closest("aside, [role='dialog'], [data-mobile-menu]"));
-    }) ?? null
-  );
+  const links = document.querySelectorAll(`a[href="${href}"]`);
+  for (let i = 0; i < links.length; i += 1) {
+    const el = links[i] as HTMLElement;
+    if (el.closest("main") || !isVisibleElement(el)) continue;
+    const r = el.getBoundingClientRect();
+    if (r.top >= 52 || Boolean(el.closest("aside, [role='dialog'], [data-mobile-menu]"))) {
+      return el;
+    }
+  }
+  return null;
 }
 
 function getNextMobileNavHref(stepId: BetaTutorialStep["id"], pathname: string): string | null {
@@ -153,17 +166,16 @@ function getNextMobileNavHref(stepId: BetaTutorialStep["id"], pathname: string):
 function findNotificationBell(): HTMLElement | null {
   const direct = findHeaderLink("/notifications");
   if (direct) return direct;
-  const headerEls = Array.from(
-    document.querySelectorAll("header a, header button, nav a, nav button")
-  ) as HTMLElement[];
-  return (
-    headerEls.find((el) => {
-      if (!isVisibleElement(el)) return false;
-      const aria = (el.getAttribute("aria-label") ?? "").toLowerCase();
-      const title = (el.getAttribute("title") ?? "").toLowerCase();
-      return aria.includes("notifikasi") || title.includes("notifikasi") || aria.includes("bell");
-    }) ?? null
-  );
+  const headerEls = document.querySelectorAll("header a, header button, nav a, nav button");
+  for (let i = 0; i < headerEls.length; i += 1) {
+    const el = headerEls[i] as HTMLElement;
+    const aria = (el.getAttribute("aria-label") ?? "").toLowerCase();
+    const title = (el.getAttribute("title") ?? "").toLowerCase();
+    if ((aria.includes("notifikasi") || title.includes("notifikasi") || aria.includes("bell")) && isVisibleElement(el)) {
+      return el;
+    }
+  }
+  return null;
 }
 
 function findDominionWelcomeCard(pathname: string): HTMLElement | null {
@@ -186,34 +198,26 @@ function findDominionWelcomeCard(pathname: string): HTMLElement | null {
       cur = cur.parentElement;
     }
   }
-
-  const allNodes = Array.from(
-    document.querySelectorAll("[role='dialog'], section, article, div")
-  ) as HTMLElement[];
-  let best: HTMLElement | null = null;
-  for (const n of allNodes) {
-    if (!isVisibleElement(n)) continue;
-    const txt = (n.textContent ?? "").toLowerCase();
-    if (!txt.includes("selamat datang di dominion") || !txt.includes("lanjut ke materi")) continue;
-    if (n.offsetWidth < 260 || n.offsetWidth > window.innerWidth * 0.94) continue;
-    if (!best || n.offsetWidth < best.offsetWidth) {
-      best = n;
-    }
-  }
-  return best;
+  return null;
 }
 
 function findWideMateriContainer(): HTMLElement | null {
-  const firstCard = Array.from(document.querySelectorAll('main a[href^="/materi/"]')).find((a) => {
+  const links = document.querySelectorAll('main a[href^="/materi/"]');
+  let firstCard: HTMLElement | null = null;
+  for (let i = 0; i < links.length; i += 1) {
+    const a = links[i] as HTMLElement;
     const txt = (a.textContent ?? "").toLowerCase();
-    return !txt.includes("kembali") && !txt.includes("katalog");
-  }) as HTMLElement | null;
-  if (!isVisibleElement(firstCard)) return null;
+    if (!txt.includes("kembali") && !txt.includes("katalog") && isVisibleElement(a)) {
+      firstCard = a;
+      break;
+    }
+  }
+  if (!firstCard) return null;
 
   const tabsEl = document.querySelector("main [role='tablist'], main button") as HTMLElement | null;
   let cur: HTMLElement | null = firstCard.parentElement;
   while (cur && cur.tagName !== "MAIN" && cur !== document.body) {
-    if (tabsEl && cur.contains(tabsEl) && !cur.textContent?.toLowerCase().includes("neverending")) {
+    if (tabsEl && cur.contains(tabsEl) && !cur.querySelector('a[href="/neverending"]')) {
       return cur;
     }
     cur = cur.parentElement;
@@ -234,23 +238,23 @@ function findNeverendingBannerOnMateri(): HTMLElement | null {
 function findPendingNotificationsBlock(): HTMLElement | null {
   const mainEl = document.querySelector("main");
   if (!mainEl) return null;
-  const pendingLink = Array.from(mainEl.querySelectorAll("a, li, article, div")).find((n) => {
-    const el = n as HTMLElement;
+  const nodes = mainEl.querySelectorAll("a, li, article");
+  for (let i = 0; i < nodes.length; i += 1) {
+    const el = nodes[i] as HTMLElement;
     const t = (el.textContent ?? "").toLowerCase();
-    return (
-      isVisibleElement(el) &&
+    if (
       t.includes("belum dikerjakan") &&
       el.offsetHeight >= 48 &&
       el.offsetHeight <= 420 &&
-      el.offsetWidth >= 260
-    );
-  }) as HTMLElement | null;
-  if (pendingLink) {
-    const listWrap = pendingLink.parentElement;
-    if (isVisibleElement(listWrap) && listWrap.offsetHeight <= window.innerHeight * 0.72) {
-      return listWrap;
+      el.offsetWidth >= 260 &&
+      isVisibleElement(el)
+    ) {
+      const listWrap = el.parentElement;
+      if (isVisibleElement(listWrap) && listWrap.offsetHeight <= window.innerHeight * 0.72) {
+        return listWrap;
+      }
+      return el;
     }
-    return pendingLink;
   }
   const fallback = mainEl.querySelector("section, ul, div") as HTMLElement | null;
   return isVisibleElement(fallback) ? fallback : null;
@@ -265,11 +269,27 @@ function findFeedShowcaseBlock(): HTMLElement | null {
   return isVisibleElement(firstCard) ? firstCard : null;
 }
 
+// Ringan: cek selektor DOM dulu tanpa membaca seluruh mainEl.textContent
 function detectLessonPhase(pathname: string): LessonPhase {
   if (!/^\/materi\/[^/]+\/[^/]+/.test(pathname)) return "none";
 
-  const mainEl = document.querySelector("main") ?? document.body;
-  const mainText = (mainEl.textContent ?? "").toLowerCase();
+  const mainEl = document.querySelector("main");
+  if (!mainEl) return "none";
+
+  if (mainEl.querySelector(".dr-article-content, .dr-article-body")) {
+    return "material";
+  }
+
+  const unsureEl = mainEl.querySelector('[data-tutorial="pretest-unsure-option"]') as HTMLElement | null;
+  if (isVisibleElement(unsureEl)) {
+    const hasChecked = Boolean(mainEl.querySelector('input[type="radio"]:checked'));
+    if (hasChecked) return "pretest_active";
+    const legendText = (mainEl.querySelector("legend, header, h2")?.textContent ?? "").toLowerCase();
+    const headerSlice = (mainEl.firstElementChild?.textContent ?? "").slice(0, 220).toLowerCase();
+    const isQ1 = legendText.includes("soal 1 dari") || headerSlice.includes("soal 1 dari");
+    const answeredMatch = /[1-9]\d*\/\d+\s+terjawab/i.test(headerSlice);
+    return isQ1 && !answeredMatch ? "pretest_q1" : "pretest_active";
+  }
 
   if (findButtonByText(["mulai pretest"], mainEl)) {
     return "pretest_intro";
@@ -279,20 +299,8 @@ function detectLessonPhase(pathname: string): LessonPhase {
     return "posttest_intro";
   }
 
-  if (findButtonByText(["lanjut ke posttest"], mainEl) || document.querySelector(".dr-article-content, .dr-article-body")) {
+  if (findButtonByText(["lanjut ke posttest"], mainEl)) {
     return "material";
-  }
-
-  const unsureEl = document.querySelector('[data-tutorial="pretest-unsure-option"]') as HTMLElement | null;
-  if (isVisibleElement(unsureEl) || mainText.includes("pretest")) {
-    const isQ1 = mainText.includes("soal 1 dari");
-    const hasAnsweredAny =
-      /[1-9]\d*\/\d+\s+terjawab/i.test(mainText) ||
-      Boolean(mainEl.querySelector('input[type="radio"]:checked'));
-    if (isQ1 && !hasAnsweredAny) {
-      return "pretest_q1";
-    }
-    return "pretest_active";
   }
 
   return "none";
@@ -302,7 +310,7 @@ function measureSpotlight(
   el: HTMLElement,
   vw: number,
   vh: number,
-  options?: { spacious?: boolean }
+  options?: { spacious?: boolean; cachedRadius?: number }
 ): SpotlightRect | null {
   const raw = el.getBoundingClientRect();
   if (raw.width < 8 || raw.height < 8) return null;
@@ -313,16 +321,17 @@ function measureSpotlight(
   const headerOffset = vw < 768 ? 64 : 74;
   const isTallSection = raw.height > vh - headerOffset - 48;
 
-  const top = isTallSection ? Math.max(headerOffset, raw.top - padY) : Math.max(8, raw.top - padY);
-  const bottom = isTallSection ? Math.min(vh - 8, raw.bottom + padY) : Math.min(vh - 8, raw.bottom + padY);
-  const left = Math.max(8, raw.left - padX);
-  const right = Math.min(vw - 8, raw.right + padX);
+  const top = Math.round(isTallSection ? Math.max(headerOffset, raw.top - padY) : Math.max(8, raw.top - padY));
+  const bottom = Math.round(isTallSection ? Math.min(vh - 8, raw.bottom + padY) : Math.min(vh - 8, raw.bottom + padY));
+  const left = Math.round(Math.max(8, raw.left - padX));
+  const right = Math.round(Math.min(vw - 8, raw.right + padX));
 
   const width = Math.max(0, right - left);
   const height = Math.max(0, bottom - top);
   if (width < 10 || height < 10) return null;
 
-  const computedRadius = Number.parseFloat(window.getComputedStyle(el).borderRadius) || 14;
+  const computedRadius =
+    options?.cachedRadius ?? (Number.parseFloat(window.getComputedStyle(el).borderRadius) || 14);
   const maxNaturalRadius = Math.round(Math.min(width, height) / 2);
   const radius =
     isPillOrCompact && computedRadius >= height / 2 - 4
@@ -363,6 +372,7 @@ export function BetaTutorialOverlay({
   const [stepIdx, setStepIdx] = useState<number>(() => (hasInitializedPageLoad ? inMemoryStepIdx : 0));
   const [completed, setCompleted] = useState<boolean>(() => readCompletedFromStorage());
   const [rect, setRect] = useState<SpotlightRect | null>(null);
+  const [isScrolling, setIsScrolling] = useState(false);
   const [isDominionCardVisible, setIsDominionCardVisible] = useState(false);
   const [lessonPhase, setLessonPhase] = useState<LessonPhase>("none");
   const [posttestBtnInView, setPosttestBtnInView] = useState(false);
@@ -403,7 +413,7 @@ export function BetaTutorialOverlay({
     }
   }, [pathname]);
 
-  // Reset otomatis ke Langkah 1 di "/" jika user reload atau keluar-masuk web sebelum selesai
+  // Reset otomatis ke Langkah 1 di "/" saat reload / sesi baru sebelum selesai
   useEffect(() => {
     if (!mounted) return;
     if (hasInitializedPageLoad) return;
@@ -434,7 +444,14 @@ export function BetaTutorialOverlay({
         const h = Math.round(vv?.height ?? window.innerHeight);
         const offsetTop = Math.round(vv?.offsetTop ?? 0);
         const keyboardOpen = w < 1024 && window.innerHeight - h > 110;
-        setViewport({ w, h, offsetTop, keyboardOpen });
+        setViewport((prev) =>
+          prev.w === w &&
+          prev.h === h &&
+          prev.offsetTop === offsetTop &&
+          prev.keyboardOpen === keyboardOpen
+            ? prev
+            : { w, h, offsetTop, keyboardOpen }
+        );
       });
     };
     syncViewport();
@@ -481,7 +498,7 @@ export function BetaTutorialOverlay({
     };
   }, [active]);
 
-  // Tambah ruang scroll bawah di mobile agar tombol paling bawah tidak pernah ketutup kartu panduan
+  // Tambah ruang scroll bawah di mobile agar tombol paling bawah tidak tertutup kartu panduan
   useEffect(() => {
     if (!active || viewport.w >= 1024) return;
     const prevPadding = document.body.style.paddingBottom;
@@ -496,8 +513,12 @@ export function BetaTutorialOverlay({
     const node = dialogRef.current;
     const syncSize = () => {
       const box = node.getBoundingClientRect();
-      if (box.width > 40 && box.height > 40) {
-        setDialogSize({ w: Math.round(box.width), h: Math.round(box.height) });
+      const w = Math.round(box.width);
+      const h = Math.round(box.height);
+      if (w > 40 && h > 40) {
+        setDialogSize((prev) =>
+          Math.abs(prev.w - w) < 2 && Math.abs(prev.h - h) < 2 ? prev : { w, h }
+        );
       }
     };
     syncSize();
@@ -550,221 +571,278 @@ export function BetaTutorialOverlay({
     backGuardRef.current = null;
   }, [pathname]);
 
-  // Lacak target spotlight sesuai isi halaman yang sedang diulas
+  // Optimasi utama: pisahkan target discovery (debounced) vs rect measurement (1x getBoundingClientRect saat scroll)
   useEffect(() => {
     if (!active) return;
 
-    let rafId = 0;
-    let settleTimer1 = 0;
-    let settleTimer2 = 0;
+    let measureRafId = 0;
+    let discoverTimer = 0;
+    let settleTimer = 0;
+    let scrollEndTimer = 0;
     let scrolledOnce = false;
-    let observedTarget: HTMLElement | null = null;
-    const targetResizeObserver = new ResizeObserver(() => updateRect());
 
-    const updateRect = () => {
-      if (rafId) return;
-      rafId = window.requestAnimationFrame(() => {
-        rafId = 0;
+    let currentTarget: HTMLElement | null = null;
+    let currentTargetRadius = 14;
+    let cachedPosttestBtn: HTMLElement | null = null;
+    let cachedDominionSection: HTMLElement | null = null;
+    const isWideCatalog =
+      step.id === "pick_lesson" &&
+      (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname));
+
+    const measureCurrent = () => {
+      if (measureRafId) return;
+      measureRafId = window.requestAnimationFrame(() => {
+        measureRafId = 0;
         const vw = window.visualViewport?.width ?? window.innerWidth;
         const vh = window.visualViewport?.height ?? window.innerHeight;
-        const onAuthRoute = pathname.startsWith("/auth");
 
-        const dominionWelcome = findDominionWelcomeCard(pathname);
-        setIsDominionCardVisible(Boolean(dominionWelcome));
-
-        const phase = detectLessonPhase(pathname);
-        setLessonPhase(phase);
-
-        const posttestBtn =
-          phase === "material"
-            ? findButtonByText(["lanjut ke posttest"], document.querySelector("main") ?? document)
-            : null;
-        setPosttestBtnInView(isElementInViewport(posttestBtn));
-
-        const domSection = pathname.startsWith("/communities")
-          ? (document.querySelector('[data-tutorial="dominion-section"]') as HTMLElement | null)
-          : null;
-        setDominionSectionInView(isElementInViewport(domSection));
-
-        let el: HTMLElement | null = null;
-        let shouldAutoScroll = true;
-
-        if (dominionWelcome) {
-          el = dominionWelcome;
-          shouldAutoScroll = false;
-        } else if (step.id === "pick_lesson") {
-          if (!isAuthenticated) {
-            if (onAuthRoute) {
-              shouldAutoScroll = false;
-              const authForm = document.querySelector("main form") as HTMLElement | null;
-              el =
-                (authForm?.closest(
-                  "section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']"
-                ) as HTMLElement | null) ?? authForm;
-            } else {
-              el = findHeaderLink("/auth") ?? findButtonByText(["masuk"]);
-              shouldAutoScroll = false;
-            }
-          } else if (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname)) {
-            el = findWideMateriContainer();
-          } else {
-            el =
-              findButtonByText(["jelajahi materi"], document.querySelector("main") ?? document) ??
-              findHeaderLink("/materi");
-            shouldAutoScroll = false;
-          }
-        } else if (step.id === "pretest_unsure") {
-          if (phase === "pretest_intro") {
-            el = findButtonByText(["mulai pretest"], document.querySelector("main") ?? document);
-          } else if (phase === "pretest_q1") {
-            el = document.querySelector('[data-tutorial="pretest-unsure-option"]') as HTMLElement | null;
-          } else if (phase === "pretest_active") {
-            el = null;
-            shouldAutoScroll = false;
-          }
-        } else if (step.id === "seya_companion") {
-          shouldAutoScroll = false;
-          if (posttestBtn && isElementInViewport(posttestBtn)) {
-            el = posttestBtn;
-          } else {
-            el = null;
-          }
-        } else if (step.id === "defer_posttest") {
-          shouldAutoScroll = false;
-          if (pathname.startsWith("/notifications")) {
-            el = findPendingNotificationsBlock();
-          } else if (phase === "posttest_intro") {
-            el =
-              findButtonByText(["kerjakan nanti", "tunda posttest"], document.querySelector("main") ?? document) ??
-              findNotificationBell();
-          } else {
-            el = findNotificationBell();
-          }
-        } else if (step.id === "hide_score") {
-          shouldAutoScroll = false;
-          if (pathname.startsWith("/feed")) {
-            el = findFeedShowcaseBlock();
-          } else {
-            el = findHeaderLink("/feed") ?? (vw < 1024 ? findMobileMenuButton() : null);
-          }
-        } else if (step.id === "community") {
-          shouldAutoScroll = false;
-          if (pathname.startsWith("/communities")) {
-            el = document.querySelector('[data-tutorial="community-section"]') as HTMLElement | null;
-          } else {
-            el = findHeaderLink("/communities") ?? (vw < 1024 ? findMobileMenuButton() : null);
-          }
-        } else if (step.id === "dominion") {
-          shouldAutoScroll = false;
-          if (pathname.startsWith("/communities")) {
-            el = domSection;
-          } else {
-            el = findHeaderLink("/communities") ?? (vw < 1024 ? findMobileMenuButton() : null);
-          }
-        } else if (step.id === "leaderboard") {
-          shouldAutoScroll = false;
-          if (pathname.startsWith("/ranking")) {
-            el = document.querySelector('[data-tutorial="leaderboard-card"]') as HTMLElement | null;
-          } else {
-            el = findHeaderLink("/ranking") ?? (vw < 1024 ? findMobileMenuButton() : null);
-          }
-        } else if (step.id === "neverending") {
-          if (pathname.startsWith("/neverending")) {
-            el = document.querySelector('[data-tutorial="neverending-entry"]') as HTMLElement | null;
-          } else if (pathname === "/materi") {
-            el = findNeverendingBannerOnMateri();
-          } else {
-            el = findHeaderLink("/materi") ?? (vw < 1024 ? findMobileMenuButton() : null);
-            shouldAutoScroll = false;
+        if (cachedPosttestBtn && cachedPosttestBtn.isConnected) {
+          const inView = isElementInViewport(cachedPosttestBtn);
+          setPosttestBtnInView(inView);
+          if (step.id === "seya_companion") {
+            currentTarget = inView ? cachedPosttestBtn : null;
           }
         }
 
-        // Khusus mobile: begitu user membuka menu garis 3 (☰), langsung sorot item tujuan di dalam drawer
-        const nextMobileHref = vw < 1024 ? getNextMobileNavHref(step.id, pathname) : null;
-        const drawerTarget = nextMobileHref ? findMobileDrawerLink(nextMobileHref) : null;
-        if (drawerTarget) {
-          el = drawerTarget;
-          shouldAutoScroll = false;
-          setIsMobileDrawerTargetActive(true);
-        } else {
-          setIsMobileDrawerTargetActive(false);
+        if (cachedDominionSection && cachedDominionSection.isConnected) {
+          setDominionSectionInView(isElementInViewport(cachedDominionSection));
         }
 
-        if (el !== observedTarget) {
-          targetResizeObserver.disconnect();
-          observedTarget = el;
-          if (el) targetResizeObserver.observe(el);
-        }
-
-        if (!isVisibleElement(el)) {
-          if (!settleTimer1) {
-            settleTimer1 = window.setTimeout(() => {
-              settleTimer1 = 0;
-              if (!observedTarget || !isVisibleElement(observedTarget)) {
-                setRect(null);
-              }
-            }, 140);
-          }
+        if (!currentTarget || !currentTarget.isConnected) {
+          setRect((prev) => (prev === null ? prev : null));
           return;
         }
-        if (settleTimer1) {
-          window.clearTimeout(settleTimer1);
-          settleTimer1 = 0;
-        }
 
-        const raw = el.getBoundingClientRect();
-        const headerOffset = vw < 768 ? 68 : 78;
-        if (shouldAutoScroll && !scrolledOnce && (raw.top < headerOffset || raw.bottom > vh - 32)) {
-          scrolledOnce = true;
-          const isTall = raw.height > vh * 0.65;
-          el.scrollIntoView({ behavior: "smooth", block: isTall ? "start" : "center" });
-          settleTimer1 = window.setTimeout(updateRect, 180);
-          settleTimer2 = window.setTimeout(updateRect, 450);
-        }
-
-        const isWideCatalog =
-          step.id === "pick_lesson" &&
-          (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname));
-        setRect(measureSpotlight(el, vw, vh, { spacious: isWideCatalog }));
+        const next = measureSpotlight(currentTarget, vw, vh, {
+          spacious: isWideCatalog,
+          cachedRadius: currentTargetRadius,
+        });
+        setRect((prev) => (isSameRect(prev, next) ? prev : next));
       });
     };
 
-    const clearId = window.requestAnimationFrame(() => {
-      updateRect();
-    });
+    const targetResizeObserver = new ResizeObserver(measureCurrent);
 
-    const mutationObserver = new MutationObserver(updateRect);
-    mutationObserver.observe(document.body, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      attributeFilter: ["checked", "class", "style"],
+    const discoverTarget = () => {
+      const vw = window.visualViewport?.width ?? window.innerWidth;
+      const vh = window.visualViewport?.height ?? window.innerHeight;
+      const onAuthRoute = pathname.startsWith("/auth");
+
+      const dominionWelcome = findDominionWelcomeCard(pathname);
+      setIsDominionCardVisible(Boolean(dominionWelcome));
+
+      const phase = detectLessonPhase(pathname);
+      setLessonPhase(phase);
+
+      cachedPosttestBtn =
+        phase === "material"
+          ? findButtonByText(["lanjut ke posttest"], document.querySelector("main") ?? document)
+          : null;
+      const posttestVisible = isElementInViewport(cachedPosttestBtn);
+      setPosttestBtnInView(posttestVisible);
+
+      cachedDominionSection = pathname.startsWith("/communities")
+        ? (document.querySelector('[data-tutorial="dominion-section"]') as HTMLElement | null)
+        : null;
+      setDominionSectionInView(isElementInViewport(cachedDominionSection));
+
+      let el: HTMLElement | null = null;
+      let shouldAutoScroll = true;
+
+      if (dominionWelcome) {
+        el = dominionWelcome;
+        shouldAutoScroll = false;
+      } else if (step.id === "pick_lesson") {
+        if (!isAuthenticated) {
+          if (onAuthRoute) {
+            shouldAutoScroll = false;
+            const authForm = document.querySelector("main form") as HTMLElement | null;
+            el =
+              (authForm?.closest(
+                "section, article, [class*='rounded-2xl'], [class*='rounded-3xl'], [class*='max-w-']"
+              ) as HTMLElement | null) ?? authForm;
+          } else {
+            el = findHeaderLink("/auth") ?? findButtonByText(["masuk"]);
+            shouldAutoScroll = false;
+          }
+        } else if (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname)) {
+          el = findWideMateriContainer();
+        } else {
+          el =
+            findButtonByText(["jelajahi materi"], document.querySelector("main") ?? document) ??
+            findHeaderLink("/materi");
+          shouldAutoScroll = false;
+        }
+      } else if (step.id === "pretest_unsure") {
+        if (phase === "pretest_intro") {
+          el = findButtonByText(["mulai pretest"], document.querySelector("main") ?? document);
+        } else if (phase === "pretest_q1") {
+          el = document.querySelector('[data-tutorial="pretest-unsure-option"]') as HTMLElement | null;
+        } else if (phase === "pretest_active") {
+          el = null;
+          shouldAutoScroll = false;
+        }
+      } else if (step.id === "seya_companion") {
+        shouldAutoScroll = false;
+        el = posttestVisible ? cachedPosttestBtn : null;
+      } else if (step.id === "defer_posttest") {
+        shouldAutoScroll = false;
+        if (pathname.startsWith("/notifications")) {
+          el = findPendingNotificationsBlock();
+        } else if (phase === "posttest_intro") {
+          el =
+            findButtonByText(["kerjakan nanti", "tunda posttest"], document.querySelector("main") ?? document) ??
+            findNotificationBell();
+        } else {
+          el = findNotificationBell();
+        }
+      } else if (step.id === "hide_score") {
+        shouldAutoScroll = false;
+        if (pathname.startsWith("/feed")) {
+          el = findFeedShowcaseBlock();
+        } else {
+          el = findHeaderLink("/feed") ?? (vw < 1024 ? findMobileMenuButton() : null);
+        }
+      } else if (step.id === "community") {
+        shouldAutoScroll = false;
+        if (pathname.startsWith("/communities")) {
+          el = document.querySelector('[data-tutorial="community-section"]') as HTMLElement | null;
+        } else {
+          el = findHeaderLink("/communities") ?? (vw < 1024 ? findMobileMenuButton() : null);
+        }
+      } else if (step.id === "dominion") {
+        shouldAutoScroll = false;
+        if (pathname.startsWith("/communities")) {
+          el = cachedDominionSection;
+        } else {
+          el = findHeaderLink("/communities") ?? (vw < 1024 ? findMobileMenuButton() : null);
+        }
+      } else if (step.id === "leaderboard") {
+        shouldAutoScroll = false;
+        if (pathname.startsWith("/ranking")) {
+          el = document.querySelector('[data-tutorial="leaderboard-card"]') as HTMLElement | null;
+        } else {
+          el = findHeaderLink("/ranking") ?? (vw < 1024 ? findMobileMenuButton() : null);
+        }
+      } else if (step.id === "neverending") {
+        if (pathname.startsWith("/neverending")) {
+          el = document.querySelector('[data-tutorial="neverending-entry"]') as HTMLElement | null;
+        } else if (pathname === "/materi") {
+          el = findNeverendingBannerOnMateri();
+        } else {
+          el = findHeaderLink("/materi") ?? (vw < 1024 ? findMobileMenuButton() : null);
+          shouldAutoScroll = false;
+        }
+      }
+
+      const nextMobileHref = vw < 1024 ? getNextMobileNavHref(step.id, pathname) : null;
+      const drawerTarget = nextMobileHref ? findMobileDrawerLink(nextMobileHref) : null;
+      if (drawerTarget) {
+        el = drawerTarget;
+        shouldAutoScroll = false;
+        setIsMobileDrawerTargetActive(true);
+      } else {
+        setIsMobileDrawerTargetActive(false);
+      }
+
+      if (el !== currentTarget) {
+        targetResizeObserver.disconnect();
+        currentTarget = el;
+        if (el) {
+          currentTargetRadius = Number.parseFloat(window.getComputedStyle(el).borderRadius) || 14;
+          targetResizeObserver.observe(el);
+        }
+      }
+
+      if (!el || !isVisibleElement(el)) {
+        if (!settleTimer) {
+          settleTimer = window.setTimeout(() => {
+            settleTimer = 0;
+            if (!currentTarget || !isVisibleElement(currentTarget)) {
+              setRect((prev) => (prev === null ? prev : null));
+            }
+          }, 140);
+        }
+        return;
+      }
+
+      if (settleTimer) {
+        window.clearTimeout(settleTimer);
+        settleTimer = 0;
+      }
+
+      const raw = el.getBoundingClientRect();
+      const headerOffset = vw < 768 ? 68 : 78;
+      if (shouldAutoScroll && !scrolledOnce && (raw.top < headerOffset || raw.bottom > vh - 32)) {
+        scrolledOnce = true;
+        const isTall = raw.height > vh * 0.65;
+        el.scrollIntoView({ behavior: "smooth", block: isTall ? "start" : "center" });
+      }
+
+      measureCurrent();
+    };
+
+    const scheduleDiscovery = (delay = 90) => {
+      if (discoverTimer) return;
+      discoverTimer = window.setTimeout(() => {
+        discoverTimer = 0;
+        discoverTarget();
+      }, delay);
+    };
+
+    const onScroll = () => {
+      setIsScrolling(true);
+      if (scrollEndTimer) window.clearTimeout(scrollEndTimer);
+      scrollEndTimer = window.setTimeout(() => {
+        scrollEndTimer = 0;
+        setIsScrolling(false);
+      }, 120);
+      measureCurrent();
+    };
+
+    const onInteraction = () => scheduleDiscovery(40);
+
+    const initRaf = window.requestAnimationFrame(discoverTarget);
+
+    // Hanya pantau childList di luar .dr-tutorial-root (nol loop atribut style!)
+    const mutationObserver = new MutationObserver((mutations) => {
+      for (let i = 0; i < mutations.length; i += 1) {
+        const target = mutations[i].target;
+        if (target instanceof HTMLElement && target.closest(".dr-tutorial-root")) {
+          continue;
+        }
+        scheduleDiscovery(100);
+        return;
+      }
     });
-    window.addEventListener("resize", updateRect, { passive: true });
-    window.addEventListener("scroll", updateRect, { passive: true, capture: true });
-    window.addEventListener("change", updateRect, { passive: true, capture: true });
-    window.visualViewport?.addEventListener("resize", updateRect, { passive: true });
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
+
+    window.addEventListener("scroll", onScroll, { passive: true, capture: true });
+    window.addEventListener("resize", measureCurrent, { passive: true });
+    window.addEventListener("change", onInteraction, { passive: true, capture: true });
+    window.addEventListener("click", onInteraction, { passive: true, capture: true });
+    window.visualViewport?.addEventListener("resize", measureCurrent, { passive: true });
 
     return () => {
-      window.cancelAnimationFrame(clearId);
-      if (rafId) window.cancelAnimationFrame(rafId);
-      if (settleTimer1) window.clearTimeout(settleTimer1);
-      if (settleTimer2) window.clearTimeout(settleTimer2);
+      window.cancelAnimationFrame(initRaf);
+      if (measureRafId) window.cancelAnimationFrame(measureRafId);
+      if (discoverTimer) window.clearTimeout(discoverTimer);
+      if (settleTimer) window.clearTimeout(settleTimer);
+      if (scrollEndTimer) window.clearTimeout(scrollEndTimer);
       mutationObserver.disconnect();
       targetResizeObserver.disconnect();
-      window.removeEventListener("resize", updateRect);
-      window.removeEventListener("scroll", updateRect, true);
-      window.removeEventListener("change", updateRect, true);
-      window.visualViewport?.removeEventListener("resize", updateRect);
+      window.removeEventListener("scroll", onScroll, true);
+      window.removeEventListener("resize", measureCurrent);
+      window.removeEventListener("change", onInteraction, true);
+      window.removeEventListener("click", onInteraction, true);
+      window.visualViewport?.removeEventListener("resize", measureCurrent);
     };
   }, [active, pathname, step.id, isAuthenticated]);
 
-  // Mode terang penuh (0% penggelap) untuk membaca soal pretest Q2+ dan membaca materi
   const clearReadingMode =
     (step.id === "pretest_unsure" && lessonPhase === "pretest_active") ||
     (step.id === "seya_companion" && lessonPhase === "material" && !posttestBtnInView);
 
-  // Mode ulasan halaman: bingkai konten utama dengan ring hijau tegas + 0% penggelap agar konten & navbar sama-sama jelas
   const isPageReviewMode =
     !isMobileDrawerTargetActive &&
     ((step.id === "defer_posttest" && pathname.startsWith("/notifications")) ||
@@ -781,26 +859,30 @@ export function BetaTutorialOverlay({
     (minimizedKey === currentContextKey ||
       (isDominionCardVisible && minimizedKey !== `open:${currentContextKey}`));
 
+  // GPU-composited spotlight: transform translate3d + 120vmax shadow + jeda transisi saat scroll
   const spotlightStyle = useMemo<React.CSSProperties | undefined>(() => {
     if (!rect || clearReadingMode || isMobileHidden) return undefined;
     return {
       position: "fixed",
       boxSizing: "border-box",
-      top: rect.top,
-      left: rect.left,
+      top: 0,
+      left: 0,
       width: rect.width,
       height: rect.height,
+      transform: `translate3d(${rect.left}px, ${rect.top}px, 0)`,
       borderRadius: rect.radius,
       boxShadow: isPageReviewMode
         ? "0 0 0 4px rgba(37, 76, 67, 0.16)"
-        : "0 0 0 9999px rgba(15, 23, 20, 0.62)",
+        : "0 0 0 120vmax rgba(15, 23, 20, 0.62)",
       border: "2px solid var(--dr-forest)",
       pointerEvents: "none",
       zIndex: 9990,
-      transition:
-        "top 380ms cubic-bezier(0.22,1,0.36,1), left 380ms cubic-bezier(0.22,1,0.36,1), width 380ms cubic-bezier(0.22,1,0.36,1), height 380ms cubic-bezier(0.22,1,0.36,1), border-radius 300ms ease",
+      willChange: "transform, width, height",
+      transition: isScrolling
+        ? "none"
+        : "transform 340ms cubic-bezier(0.22,1,0.36,1), width 340ms cubic-bezier(0.22,1,0.36,1), height 340ms cubic-bezier(0.22,1,0.36,1), border-radius 260ms ease",
     };
-  }, [rect, clearReadingMode, isPageReviewMode, isMobileHidden]);
+  }, [rect, clearReadingMode, isPageReviewMode, isMobileHidden, isScrolling]);
 
   const dialogPositionStyle = useMemo<React.CSSProperties>(() => {
     const { w: vw, h: vh, offsetTop, keyboardOpen } = viewport;
@@ -813,7 +895,6 @@ export function BetaTutorialOverlay({
     const targetW = isDesktop ? Math.min(352, vw - margin * 2) : Math.min(420, vw - margin * 2);
     const cardH = Math.min(Math.max(dialogSize.h, 140), Math.round(vh * 0.46));
 
-    // Default: pojok kanan-bawah (desktop) atau bawah-tengah (mobile)
     let x = isDesktop ? Math.round(vw - targetW - margin) : Math.round((vw - targetW) / 2);
     let y = Math.round(bottomSafeEdge - cardH);
 
@@ -882,13 +963,14 @@ export function BetaTutorialOverlay({
       zIndex: 9995,
       width: `${targetW}px`,
       transform: `translate3d(${clampedX}px, ${clampedY}px, 0)`,
-      transition:
-        "transform 400ms cubic-bezier(0.22, 1, 0.36, 1), width 320ms cubic-bezier(0.22, 1, 0.36, 1)",
+      transition: isScrolling
+        ? "opacity 160ms ease"
+        : "transform 360ms cubic-bezier(0.22, 1, 0.36, 1), width 280ms cubic-bezier(0.22, 1, 0.36, 1), opacity 160ms ease",
       opacity: isMobileHidden ? 0 : 1,
       pointerEvents: isMobileHidden ? "none" : "auto",
       willChange: "transform",
     };
-  }, [viewport, dialogSize.h, rect, clearReadingMode, isPageReviewMode, isMobileHidden, isMobileMinimized]);
+  }, [viewport, dialogSize.h, rect, clearReadingMode, isPageReviewMode, isMobileHidden, isMobileMinimized, isScrolling]);
 
   if (!active) return null;
 
@@ -931,7 +1013,6 @@ export function BetaTutorialOverlay({
   const canGoBack = stepIdx > 0 && !isDominionCardVisible;
   const isFinishedReady = step.id === "neverending" && pathname.startsWith("/neverending");
 
-  // Copy natural Seya tanpa 4th-wall break
   let displayTitle = step.title;
   let displayBody = step.body;
   let actionHint = "Lanjutkan di halaman";
@@ -1058,7 +1139,7 @@ export function BetaTutorialOverlay({
   }
 
   return (
-    <>
+    <div className="dr-tutorial-root">
       {!isMobileHidden && !clearReadingMode && !isPageReviewMode && !spotlightStyle && (
         <div
           className="fixed inset-0 z-[9989] pointer-events-none transition-opacity duration-300"
@@ -1090,92 +1171,92 @@ export function BetaTutorialOverlay({
             </span>
           </button>
         ) : (
-        <div
-          ref={dialogRef}
-          role="dialog"
-          aria-modal="false"
-          aria-live="polite"
-          aria-label="Panduan Seya"
-          className="dr-tutorial-dialog pointer-events-auto w-full max-h-[42dvh] sm:max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-2xl border shadow-2xl"
-          style={{
-            backgroundColor: "var(--dr-surface)",
-            borderColor: "var(--dr-forest)",
-            color: "var(--dr-ink)",
-          }}
-        >
           <div
-            className="h-1 w-full overflow-hidden rounded-t-2xl"
-            style={{ backgroundColor: "var(--dr-surface-soft)" }}
+            ref={dialogRef}
+            role="dialog"
+            aria-modal="false"
+            aria-live="polite"
+            aria-label="Panduan Seya"
+            className="dr-tutorial-dialog pointer-events-auto w-full max-h-[42dvh] sm:max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-2xl border shadow-2xl"
+            style={{
+              backgroundColor: "var(--dr-surface)",
+              borderColor: "var(--dr-forest)",
+              color: "var(--dr-ink)",
+            }}
           >
             <div
-              className="h-full transition-all duration-300"
-              style={{ width: `${progressPct}%`, backgroundColor: "var(--dr-forest)" }}
-            />
-          </div>
-
-          <div className="p-4 sm:p-5">
-            <div
-              className="mb-1.5 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider"
-              style={{ color: "var(--dr-forest)" }}
+              className="h-1 w-full overflow-hidden rounded-t-2xl"
+              style={{ backgroundColor: "var(--dr-surface-soft)" }}
             >
-              <span>Panduan Seya</span>
-              <span className="flex items-center gap-2">
-                <span>
-                  {stepIdx + 1} / {BETA_TUTORIAL_STEPS.length}
+              <div
+                className="h-full transition-all duration-300"
+                style={{ width: `${progressPct}%`, backgroundColor: "var(--dr-forest)" }}
+              />
+            </div>
+
+            <div className="p-4 sm:p-5">
+              <div
+                className="mb-1.5 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider"
+                style={{ color: "var(--dr-forest)" }}
+              >
+                <span>Panduan Seya</span>
+                <span className="flex items-center gap-2">
+                  <span>
+                    {stepIdx + 1} / {BETA_TUTORIAL_STEPS.length}
+                  </span>
+                  {isMobile && (
+                    <button
+                      type="button"
+                      onClick={() => setMinimizedKey(currentContextKey)}
+                      className="rounded-md border px-1.5 py-0.5 text-[10px] font-semibold normal-case tracking-normal"
+                      style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
+                      aria-label="Lipat panduan sementara"
+                    >
+                      Lipat
+                    </button>
+                  )}
                 </span>
-                {isMobile && (
+              </div>
+
+              <h3 className="text-[15px] font-bold leading-snug sm:text-base">{displayTitle}</h3>
+              <p className="mt-1.5 text-[13px] leading-relaxed opacity-90 sm:text-sm">{displayBody}</p>
+
+              <div className="mt-4 flex items-center justify-between gap-2">
+                {canGoBack ? (
                   <button
                     type="button"
-                    onClick={() => setMinimizedKey(currentContextKey)}
-                    className="rounded-md border px-1.5 py-0.5 text-[10px] font-semibold normal-case tracking-normal"
+                    onClick={handleGoBack}
+                    className="dr-pressable min-h-[38px] rounded-xl border px-3.5 py-1.5 text-xs font-semibold sm:text-sm"
                     style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
-                    aria-label="Lipat panduan sementara"
                   >
-                    Lipat
+                    Kembali
                   </button>
+                ) : (
+                  <span />
                 )}
-              </span>
-            </div>
 
-            <h3 className="text-[15px] font-bold leading-snug sm:text-base">{displayTitle}</h3>
-            <p className="mt-1.5 text-[13px] leading-relaxed opacity-90 sm:text-sm">{displayBody}</p>
-
-            <div className="mt-4 flex items-center justify-between gap-2">
-              {canGoBack ? (
-                <button
-                  type="button"
-                  onClick={handleGoBack}
-                  className="dr-pressable min-h-[38px] rounded-xl border px-3.5 py-1.5 text-xs font-semibold sm:text-sm"
-                  style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
-                >
-                  Kembali
-                </button>
-              ) : (
-                <span />
-              )}
-
-              {isFinishedReady ? (
-                <button
-                  type="button"
-                  onClick={() => updateStep(lastIdx + 1)}
-                  className="dr-pressable min-h-[38px] rounded-xl px-4 py-1.5 text-xs font-semibold text-white sm:text-sm"
-                  style={{ backgroundColor: "var(--dr-forest)" }}
-                >
-                  Selesai
-                </button>
-              ) : (
-                <span
-                  className="inline-flex min-h-[38px] items-center rounded-xl px-3 py-1.5 text-xs font-medium"
-                  style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}
-                >
-                  {actionHint}
-                </span>
-              )}
+                {isFinishedReady ? (
+                  <button
+                    type="button"
+                    onClick={() => updateStep(lastIdx + 1)}
+                    className="dr-pressable min-h-[38px] rounded-xl px-4 py-1.5 text-xs font-semibold text-white sm:text-sm"
+                    style={{ backgroundColor: "var(--dr-forest)" }}
+                  >
+                    Selesai
+                  </button>
+                ) : (
+                  <span
+                    className="inline-flex min-h-[38px] items-center rounded-xl px-3 py-1.5 text-xs font-medium"
+                    style={{ backgroundColor: "var(--dr-surface-soft)", color: "var(--dr-forest)" }}
+                  >
+                    {actionHint}
+                  </span>
+                )}
+              </div>
             </div>
           </div>
-        </div>
         )}
       </div>
-    </>
+    </div>
   );
 }
