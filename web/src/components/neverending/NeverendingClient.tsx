@@ -104,6 +104,7 @@ export function NeverendingClient() {
   const prefetchingRef = useRef(false);
   const swipeStartRef = useRef<{ x: number; y: number } | null>(null);
   const nextQuestionRef = useRef<() => void>(() => {});
+  const submitAnswerRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     if (!inSession || sessionComplete || !feedback) return;
@@ -191,6 +192,56 @@ export function NeverendingClient() {
     sessionTarget,
   ]);
   const [reportOpen, setReportOpen] = useState(false);
+
+  useEffect(() => {
+    if (!inSession || sessionComplete || reportOpen) return;
+    const currentQ = queue[currentIdx];
+    if (!currentQ) return;
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      const key = e.key;
+      const lower = key.toLowerCase();
+      const optionLetters = Object.keys(currentQ.options);
+
+      if (!feedback) {
+        const digitMap: Record<string, string> = {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+        };
+        const mapped = digitMap[key] ?? (lower.length === 1 ? lower.toUpperCase() : "");
+        if (mapped && optionLetters.includes(mapped)) {
+          e.preventDefault();
+          setSelectedOption(mapped);
+          return;
+        }
+        if ((key === "Enter" || key === " ") && selectedOption && !submitting) {
+          e.preventDefault();
+          submitAnswerRef.current();
+        }
+      } else if (key === "Enter" || key === " " || key === "ArrowRight") {
+        e.preventDefault();
+        nextQuestionRef.current();
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [currentIdx, feedback, inSession, queue, reportOpen, selectedOption, sessionComplete, submitting]);
   const [reportReason, setReportReason] = useState("");
   const [reportStatus, setReportStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
 
@@ -298,6 +349,10 @@ export function NeverendingClient() {
     setQueue(batch);
     setSeenKeys(batch.map((q) => q.questionKey));
   }
+
+  submitAnswerRef.current = () => {
+    void handleSubmitAnswer();
+  };
 
   async function handleSubmitAnswer() {
     const current = queue[currentIdx];

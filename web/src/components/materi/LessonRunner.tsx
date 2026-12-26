@@ -332,6 +332,81 @@ export function LessonRunner({
   const [postQuestionIdx, setPostQuestionIdx] = useState(0);
   const [postNavOpen, setPostNavOpen] = useState(false);
   const [postReviewMode, setPostReviewMode] = useState(false);
+
+  // DR_QUIZ_KEYBOARD_SHORTCUTS: pintasan keyboard ala Anki untuk sesi Pretest & Posttest di desktop
+  useEffect(() => {
+    const isPreActive = stage === "pretest" && preStarted && !preResult && !preReviewMode;
+    const isPostActive = stage === "posttest" && postStarted && !postResult && !postReviewMode;
+    if (!isPreActive && !isPostActive) return;
+
+    const currentIndex = isPreActive ? preQuestionIdx : postQuestionIdx;
+    const currentQ = quiz[currentIndex];
+    if (!currentQ) return;
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      const key = e.key;
+      const lower = key.toLowerCase();
+      const optionLetters = Object.keys(currentQ.options ?? {});
+      const digitMap: Record<string, string> = {
+        "1": "A",
+        "2": "B",
+        "3": "C",
+        "4": "D",
+        "5": "E",
+      };
+      const mapped = digitMap[key] ?? (lower.length === 1 ? lower.toUpperCase() : "");
+
+      if (mapped && optionLetters.includes(mapped)) {
+        e.preventDefault();
+        if (isPreActive) {
+          setPreAnswers((prev) => ({ ...prev, [String(currentQ.num)]: mapped }));
+        } else {
+          setPostAnswers((prev) => ({ ...prev, [String(currentQ.num)]: mapped }));
+        }
+        return;
+      }
+
+      if (key === "ArrowRight" || key === "Enter") {
+        if (currentIndex < quiz.length - 1) {
+          e.preventDefault();
+          if (isPreActive) setPreQuestionIdx((i) => Math.min(quiz.length - 1, i + 1));
+          else setPostQuestionIdx((i) => Math.min(quiz.length - 1, i + 1));
+        }
+      } else if (key === "ArrowLeft") {
+        if (currentIndex > 0) {
+          e.preventDefault();
+          if (isPreActive) setPreQuestionIdx((i) => Math.max(0, i - 1));
+          else setPostQuestionIdx((i) => Math.max(0, i - 1));
+        }
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [
+    postQuestionIdx,
+    postResult,
+    postReviewMode,
+    postStarted,
+    preQuestionIdx,
+    preResult,
+    preReviewMode,
+    preStarted,
+    quiz,
+    stage,
+  ]);
   const [tocOpen, setTocOpen] = useState(false);
   const [readProgress, setReadProgress] = useState(0);
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);

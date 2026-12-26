@@ -8,7 +8,7 @@ import {
   type MaterialRequestItem,
 } from "@/components/home/MaterialRequestSection";
 import homeStats from "@/generated/home-stats.json";
-import { createAdminClient } from "@/lib/supabase/server";
+import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 
@@ -28,9 +28,75 @@ async function getInitialRequests(): Promise<MaterialRequestItem[]> {
   return items;
 }
 
+interface ResumeLessonInfo {
+  href: string;
+  title: string;
+  systemName: string;
+  statusLabel: string;
+}
+
+function formatSlugTitle(slug: string): string {
+  return slug
+    .split("-")
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+async function getResumeLesson(): Promise<ResumeLessonInfo | null> {
+  try {
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    if (!user) return null;
+
+    const { data } = await supabase
+      .from("learning_progress")
+      .select("module_slug, pretest_score, posttest_score, completed, raw_record, updated_at")
+      .eq("user_id", user.id)
+      .eq("completed", false)
+      .order("updated_at", { ascending: false })
+      .limit(1);
+
+    const row = data?.[0];
+    if (!row || !row.module_slug) return null;
+
+    const parts = String(row.module_slug).split("/").filter(Boolean);
+    if (parts.length < 2) return null;
+
+    const [branchSlug, lessonSlug] = parts;
+    const raw = (row.raw_record ?? {}) as Record<string, unknown>;
+    const title =
+      typeof raw.lessonTitle === "string" && raw.lessonTitle.trim()
+        ? raw.lessonTitle.trim()
+        : formatSlugTitle(lessonSlug);
+    const systemName =
+      typeof raw.systemName === "string" && raw.systemName.trim()
+        ? raw.systemName.trim()
+        : formatSlugTitle(branchSlug);
+
+    const statusLabel =
+      row.pretest_score !== null && row.posttest_score === null
+        ? "Pretest selesai · Lanjut baca & Posttest"
+        : row.posttest_score !== null
+          ? "Posttest belum dikunci · Lanjutkan"
+          : "Sedang dipelajari";
+
+    return {
+      href: `/materi/${branchSlug}/${lessonSlug}`,
+      title,
+      systemName,
+      statusLabel,
+    };
+  } catch {
+    return null;
+  }
+}
+
 export default async function HomePage() {
   const { systemCount, totalLessons } = homeStats;
-  const initialRequests = await getInitialRequests();
+  const [initialRequests, resumeLesson] = await Promise.all([getInitialRequests(), getResumeLesson()]);
 
   return (
     <div className="space-y-24 pb-12 sm:space-y-36">
@@ -62,6 +128,46 @@ export default async function HomePage() {
               Ke Feed
             </Link>
           </div>
+
+          {resumeLesson && (
+            <div className="mx-auto max-w-xl pt-3 text-left">
+              <Link
+                href={resumeLesson.href}
+                className="group flex items-center justify-between gap-4 rounded-2xl border px-4 py-3.5 transition-colors hover:border-[var(--dr-forest)]"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
+              >
+                <div className="min-w-0 space-y-0.5">
+                  <p
+                    className="text-[11px] font-semibold uppercase tracking-wider"
+                    style={{ color: "var(--dr-forest)" }}
+                  >
+                    Lanjutkan Terakhir Dibaca · {resumeLesson.systemName}
+                  </p>
+                  <p
+                    className="truncate text-sm font-semibold sm:text-base"
+                    style={{ color: "var(--dr-ink)" }}
+                  >
+                    {resumeLesson.title}
+                  </p>
+                  <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
+                    {resumeLesson.statusLabel}
+                  </p>
+                </div>
+                <span
+                  className="shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-transform group-hover:translate-x-0.5"
+                  style={{
+                    backgroundColor: "var(--dr-forest)",
+                    color: "var(--dr-on-primary)",
+                  }}
+                >
+                  Lanjut →
+                </span>
+              </Link>
+            </div>
+          )}
         </div>
 
         {/* Dominant frameless visual — Seya full body directly on canvas */}
