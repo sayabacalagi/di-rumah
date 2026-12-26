@@ -14,6 +14,11 @@ tags:
   - risiko-jatuh
   - depresi-geriatri
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Setiap tindakan prosedural (IV line, kateterisasi urin, pemasangan NGT, hecting) wajib mengikuti alur: **indikasi & kontraindikasi → *informed consent* → persiapan alat steril → cuci tangan & APD → teknik aseptik → verifikasi posisi/fungsi → dokumentasi & edukasi pasca-tindakan**.
+> - Pada **kegawatdaruratan/resusitasi (BLS/ACLS)**, utamakan **3A** (*Aman diri, Aman lingkungan, Aman pasien*), cek respons & nadi karotis ($\le 10$ detik), lalu **RJP berkualitas tinggi** (kecepatan 100–120x/menit, kedalaman 5–6 cm, *full chest recoil*, minim jeda) dan defibrilasi dini pada irama *shockable* (VF/pVT).
+
 ## Chapter 1: Skrining Kognitif Geriatri (*AMT, Mini-Cog & CDT, serta MMSE*)
 
 *Tiga instrumen utama evaluasi status mental dan fungsi kognitif lansia—dari skrining singkat (AMT dan Mini-Cog/CDT) hingga penilaian kognitif menyeluruh (MMSE)[^1].*
@@ -145,6 +150,18 @@ Mendeteksi **gejala depresi pada lansia** melalui **$15$ pertanyaan Ya/Tidak**: 
 - **Risiko Jatuh & Depresi:** **MFS** ($6$ item: $0\text{–}24$ tak berisiko, $25\text{–}50$ rendah/standar, $\ge 51$ tinggi/tingkat lanjut) · **GDS-15** ($<5$ normal, $5\text{–}10$ ringan, $>10$ berat)[^1].
 
 ---
+
+> [!redflag] Red Flag Prosedural & Resusitasi · Kontraindikasi Mutlak
+> - **Kateterisasi urin uretra:** **kontraindikasi mutlak** bila curiga **ruptur uretra** (darah di meatus uretra, hematom perineum *butterfly*, atau *high-riding prostate*) — lakukan sistostomi suprapubik/konsul urologi.
+> - **Pemasangan NGT:** **kontraindikasi** pada kecurigaan **fraktur basis kranii** (*raccoon eyes, Battle sign*, otorea/rinorea LCS) karena risiko jalur intrakranial — gunakan rute orogastrik (OGT).
+> - **RJP:** hindari jeda kompresi $> 10$ detik dan hindari hiperventilasi karena menurunkan aliran balik vena (*venous return*).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara memastikan ujung **NGT** berada di lambung (bukan di trakea) serta dua irama henti jantung mana yang termasuk ***shockable rhythm***?
+> - Konfirmasi **NGT:** aspirasi cairan lambung (uji pH asam) dan konfirmasi standar emas berupa **foto toraks/abdomen** sebelum pemberian nutrisi/obat. Dua irama ***shockable*** pada ACLS adalah **Ventricular Fibrillation (VF)** dan **Pulseless Ventricular Tachycardia (pVT)**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Interpretasi EKG** untuk pengenalan cepat VF, VT, PEA, dan asistol, serta **Penulisan Resep Obat**.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Geriatri — *Pengkajian Paripurna Pasien Geriatri (P3G): AMT, Mini-Cog & CDT, MMSE, ADL Indeks Barthel, Lawton IADL, Morse Fall Scale (MFS), dan GDS-15*.
