@@ -227,14 +227,7 @@ export default async function HomePage() {
         className="border-t pt-16 sm:pt-24"
         style={{ borderColor: "var(--dr-divider)" }}
       >
-        <section className="mx-auto max-w-4xl space-y-8">
-          <h2 className="font-editorial dr-chapter-display text-center">
-            Sumpah Hipokrates
-          </h2>
-          <div className="dr-justify">
-            <HippocraticOathSection />
-          </div>
-        </section>
+        <HippocraticOathSection />
       </ScrollChapterReveal>
 
       {/* 5. KENALAN DULU — SEYA & EMOSINYA (FRAMELESS APPLE-STYLE SPOTLIGHT) */}

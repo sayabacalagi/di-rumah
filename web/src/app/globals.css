@@ -2352,3 +2352,42 @@ label,
     animation: none !important;
   }
 }
+
+/* DR_SACRED_OATH_TYPOGRAPHY */
+.font-classical {
+  font-family: var(--font-classical), Georgia, "Times New Roman", serif;
+  font-optical-sizing: auto;
+}
+
+.dr-oath-verse {
+  opacity: 0.28;
+  transform: translateY(10px);
+  transition:
+    opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.dr-oath-verse[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.dr-oath-rule {
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.dr-oath-rule[data-visible="true"] {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dr-oath-verse {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .dr-oath-rule {
+    transform: scaleX(1) !important;
+    transition: none !important;
+  }
+}

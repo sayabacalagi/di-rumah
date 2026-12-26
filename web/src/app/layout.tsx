@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Serif_Display, Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { DM_Serif_Display, Inter, Newsreader, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { AppShell } from "@/components/layout/AppShell";
 
@@ -7,6 +7,14 @@ const dmSerif = DM_Serif_Display({
   subsets: ["latin"],
   weight: ["400"],
   variable: "--font-editorial",
+  display: "swap",
+});
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-classical",
   display: "swap",
 });
 
@@ -84,7 +92,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="id" data-theme="light" className={`${dmSerif.variable} ${plusJakarta.variable} ${inter.variable}`}>
+    <html lang="id" data-theme="light" className={`${dmSerif.variable} ${newsreader.variable} ${plusJakarta.variable} ${inter.variable}`}>
       <body>
         <AppShell>{children}</AppShell>
       </body>
