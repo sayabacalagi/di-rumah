@@ -32,7 +32,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "pick_lesson",
     title: "Mulai dari satu materi dulu",
-    body: "Pilih kategori dan satu materi yang ingin kamu pelajari untuk membuka ruang belajarnya.",
+    body: "Pilih satu kategori lalu buka satu materi dulu. Kita mulai dari situ.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="lesson-card-first"]',
     routeHint: "/materi",
@@ -50,8 +50,8 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   },
   {
     id: "seya_companion",
-    title: "Bedah materi bersama Seya",
-    body: "Di ruang baca ini materinya disusun ringkas bareng Seya. Baca sekilas, lalu gulir ke paling bawah untuk lanjut ke posttest.",
+    title: "Bedah ringkasan bareng Seya",
+    body: "Materinya sudah diringkas per poin biar nggak bikin pusing. Baca sekilas, lalu gulir ke bawah buat lanjut Posttest.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="seya-callout"]',
     routeHint: "/materi",
@@ -60,7 +60,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "defer_posttest",
     title: "Pengingat posttest di Notifikasi",
-    body: "Semua posttest yang masih tertunda tersimpan di sini supaya kamu bisa lanjut kapan saja. Kalau sudah lihat, mampir ke Feed yuk.",
+    body: "Posttest yang ditunda aku simpan di sini biar gampang dilanjutin nanti. Kalau sudah cek, gas ke Feed.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="defer-posttest-btn"]',
     routeHint: "/notifications",
@@ -69,7 +69,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "hide_score",
     title: "Feed Sejawat & privasi nilai",
-    body: "Di Feed kamu bisa berbagi catatan, pertanyaan, atau progres belajar—dan bebas menyembunyikan nilai kalau mau. Yuk lanjut ke Komunitas.",
+    body: "Di Feed kamu bisa spill catatan, tanya soal, atau bagiin progres. Nilai juga bisa disembunyikan kalau lagi malu. Lanjut ke Komunitas?",
     highlightTerms: [],
     targetSelector: '[data-tutorial="feed-hide-score-toggle"]',
     routeHint: "/feed",
@@ -105,7 +105,7 @@ export const BETA_TUTORIAL_STEPS: BetaTutorialStep[] = [
   {
     id: "neverending",
     title: "Mode Neverending",
-    body: "Latihan campuran lintas materi tanpa batas untuk mengasah ingatanmu kapan saja.",
+    body: "Latihan soal acak lintas materi buat active recall kapan saja.",
     highlightTerms: [],
     targetSelector: '[data-tutorial="neverending-entry"]',
     routeHint: "/neverending",

@@ -17,7 +17,7 @@ export default function GlobalError({ reset }: { reset: () => void }) {
       </p>
       <h1 className="font-editorial mt-2 text-2xl">Ada gangguan saat memuat halaman.</h1>
       <p className="mt-2 text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-        Seya agak pusing sebentar, tapi data belajarmu tetap aman. Coba muat ulang halaman ini.
+        Halaman ini lagi sinkop sebentar. Tenang, progres belajarmu aman—coba refresh dulu.
       </p>
       <button
         type="button"

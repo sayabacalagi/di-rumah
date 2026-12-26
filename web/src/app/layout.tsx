@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://di-rumah.com"),
-  title: "Ayo belajar bersama Seya",
+  title: "di-rumah · Catatan Blok & Latihan Soal Kedokteran",
   applicationName: "di-rumah",
   appleWebApp: {
     capable: true,
@@ -55,29 +55,29 @@ export const metadata: Metadata = {
     apple: "/seya-apple-icon.png?v=seya5",
   },
   description:
-    "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+    "Catatan blok, latihan soal pretest-posttest, dan teman belajar bareng Seya untuk mahasiswa preklinik dan koas.",
   openGraph: {
     type: "website",
     locale: "id_ID",
     url: "https://di-rumah.com",
     siteName: "di-rumah",
-    title: "Ayo belajar bersama Seya",
+    title: "di-rumah · Catatan Blok & Latihan Soal Kedokteran",
     description:
-      "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+      "Catatan blok, latihan soal pretest-posttest, dan teman belajar bareng Seya untuk mahasiswa preklinik dan koas.",
     images: [
       {
         url: "/images/seya/og-card.jpg",
         width: 1200,
         height: 630,
-        alt: "di-rumah — Ruang Belajar & Komunitas Sejawat",
+        alt: "di-rumah · Catatan Blok & Diskusi Sejawat",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ayo belajar bersama Seya",
+    title: "di-rumah · Catatan Blok & Latihan Soal Kedokteran",
     description:
-      "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+      "Catatan blok, latihan soal pretest-posttest, dan teman belajar bareng Seya untuk mahasiswa preklinik dan koas.",
     images: ["/images/seya/og-card.jpg"],
   },
 };

@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "di-rumah — Ruang Belajar Kedokteran",
+    name: "di-rumah · Catatan Kedokteran",
     short_name: "di-rumah",
     description:
-      "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
+      "Catatan blok, latihan soal pretest-posttest, dan teman belajar bareng Seya untuk mahasiswa preklinik dan koas.",
     start_url: "/",
     display: "standalone",
     orientation: "portrait",

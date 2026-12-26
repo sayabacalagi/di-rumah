@@ -1030,7 +1030,7 @@ export function BetaTutorialOverlay({
         actionHint = "Masuk atau buat akun";
       } else {
         displayTitle = "Masuk dulu untuk mulai";
-        displayBody = "Klik tombol Masuk agar Seya bisa menyimpan catatan dan progres belajarmu.";
+        displayBody = "Masuk dulu biar catatan dan progres belajarmu nggak hilang pas refresh.";
         actionHint = "Klik “Masuk”";
       }
     } else if (pathname === "/materi" || /^\/materi\/[^/]+$/.test(pathname)) {
@@ -1044,7 +1044,7 @@ export function BetaTutorialOverlay({
     if (lessonPhase === "pretest_intro") {
       displayTitle = "Mulai pretest dulu ya";
       displayBody =
-        "Pretest ini bukan penilaian akhir—cuma bantu Seya tahu bagian mana yang paling berguna untukmu. Yuk mulai.";
+        "Pretest ini bukan nilai akhir kok—cuma buat nandain bagian materi yang paling perlu kamu baca. Gas mulai.";
       actionHint = "Klik “Mulai pretest”";
     } else if (lessonPhase === "pretest_q1") {
       displayTitle = "Pretest tanpa tekanan";
@@ -1062,9 +1062,9 @@ export function BetaTutorialOverlay({
       displayBody = "Kamu sudah sampai di akhir materi. Pilih Lanjut ke posttest untuk melihat langkah berikutnya.";
       actionHint = "Klik “Lanjut ke posttest”";
     } else {
-      displayTitle = "Bedah materi bersama Seya";
+      displayTitle = "Bedah ringkasan bareng Seya";
       displayBody =
-        "Di sini materi disusun ringkas dan rapi bareng Seya. Baca sekilas, lalu gulir ke paling bawah untuk lanjut ke posttest.";
+        "Materinya sudah diringkas per poin di sini. Baca sekilas, lalu gulir ke paling bawah buat lanjut Posttest.";
       actionHint = "Gulir ke bawah materi";
     }
   } else if (step.id === "defer_posttest") {
@@ -1081,7 +1081,7 @@ export function BetaTutorialOverlay({
     } else if (lessonPhase === "posttest_intro") {
       displayTitle = "Bisa tunda posttest kapan saja";
       displayBody =
-        "Kalau belum sempat sekarang, pilih Kerjakan nanti—Seya simpan pengingatnya di ikon lonceng Notifikasi.";
+        "Kalau lagi mager atau belum sempat, pilih Kerjakan nanti—pengingatnya aku simpan di ikon lonceng Notifikasi.";
       actionHint = "Klik “Kerjakan nanti” / lonceng";
     } else {
       displayTitle = "Cek ikon lonceng Notifikasi";
@@ -1130,10 +1130,10 @@ export function BetaTutorialOverlay({
     if (pathname.startsWith("/neverending")) {
       displayTitle = "Mode Neverending siap!";
       displayBody =
-        "Kamu sudah mengenal seluruh ruang di-rumah. Kapan pun ingin latihan lintas materi tanpa batas, ruang ini selalu terbuka.";
+        "Semua menu utama sudah kamu coba. Kapan pun mau latihan soal acak lintas materi, langsung buka Neverending.";
     } else {
       displayTitle = "Kenalan dengan Neverending";
-      displayBody = "Buka mode Neverending di bawah katalog untuk latihan campuran lintas materi tanpa batas.";
+      displayBody = "Buka Neverending di bawah katalog buat latihan soal acak lintas materi.";
       actionHint = "Klik “NEVERENDING”";
     }
   }
@@ -1164,7 +1164,7 @@ export function BetaTutorialOverlay({
             }}
           >
             <span className="truncate">
-              {isDominionCardVisible ? "Klik Lanjut ke materi" : "Panduan Seya"}
+              {isDominionCardVisible ? "Klik Lanjut ke materi" : "Panduan"}
             </span>
             <span className="shrink-0 opacity-75">
               {stepIdx + 1}/{BETA_TUTORIAL_STEPS.length}
@@ -1176,7 +1176,7 @@ export function BetaTutorialOverlay({
             role="dialog"
             aria-modal="false"
             aria-live="polite"
-            aria-label="Panduan Seya"
+            aria-label="Panduan"
             className="dr-tutorial-dialog pointer-events-auto w-full max-h-[42dvh] sm:max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-2xl border shadow-2xl"
             style={{
               backgroundColor: "var(--dr-surface)",
@@ -1199,7 +1199,7 @@ export function BetaTutorialOverlay({
                 className="mb-1.5 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider"
                 style={{ color: "var(--dr-forest)" }}
               >
-                <span>Panduan Seya</span>
+                <span>Panduan</span>
                 <span className="flex items-center gap-2">
                   <span>
                     {stepIdx + 1} / {BETA_TUTORIAL_STEPS.length}

@@ -595,7 +595,7 @@ export function NeverendingClient() {
               color: "var(--dr-muted)",
             }}
           >
-            Menyiapkan soal berikutnya bersama Seya…
+            Lagi nyiapin soal berikutnya…
           </div>
         ) : sessionComplete ? (
           <div
@@ -626,8 +626,8 @@ export function NeverendingClient() {
                   : "Antrean untuk mode ini sudah habis"}
               </h2>
               <p className="mx-auto max-w-md text-sm" style={{ color: "var(--dr-muted)" }}>
-                Setiap soal yang baru saja kamu kerjakan sudah tersimpan ke jadwal ulas pribadimu.
-                Siap lanjut atau istirahat dulu?
+                Semua jawaban barusan sudah masuk jadwal ulangmu.
+                Mau gas lagi atau istirahat dulu?
               </p>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-3">
@@ -1058,7 +1058,7 @@ export function NeverendingClient() {
               NEVERENDING · Long Live the Learner
             </div>
             <h1 className="font-editorial text-3xl leading-tight sm:text-4xl" style={{ color: "var(--dr-ink)" }}>
-              Latihan soal tanpa batas, sesuai ritmemu sendiri.
+              Latihan soal acak lintas materi, atur sendiri jumlahnya. Salah juga santai, bukan ujian blok.
             </h1>
             <p className="text-sm leading-relaxed sm:text-base" style={{ color: "var(--dr-muted)" }}>
               Belajar tidak berhenti setelah menyelesaikan materi. Terus asah pemahamanmu, satu soal
@@ -1097,7 +1097,7 @@ export function NeverendingClient() {
               style={{ borderColor: "var(--dr-forest)" }}
             />
             <span className="text-[11px] font-medium" style={{ color: "var(--dr-muted)" }}>
-              Seya siap menemani
+              Gas satu soal?
             </span>
           </div>
         </div>

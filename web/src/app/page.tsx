@@ -103,16 +103,16 @@ export default async function HomePage() {
       {/* 1. HERO: ONE MESSAGE, ONE VISUAL (FRAMELESS SEYA FULL BODY) */}
       <section className="dr-reveal space-y-10 pt-6 sm:space-y-14 sm:pt-12">
         <div className="mx-auto max-w-4xl space-y-6 text-center">
-          <p className="dr-eyebrow">Ruang Belajar &amp; Komunitas Sejawat</p>
+          <p className="dr-eyebrow">Catatan Blok &amp; Diskusi Sejawat</p>
           <h1 className="font-editorial dr-hero-display">
-            Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna.
+            Belajar pelan-pelan, bahas bareng, nggak perlu kelihatan sudah paham semuanya.
           </h1>
           <p
             className="mx-auto max-w-[54ch] text-base leading-[1.75] sm:text-lg"
             style={{ color: "var(--dr-muted)" }}
           >
-            Akses {totalLessons} submateri di {systemCount} sistem, cek baseline lewat Pretest,
-            bedah konsep bersama Seya, dan pantau progres belajarmu.
+            Ada {totalLessons} submateri di {systemCount} sistem. Cek baseline lewat Pretest,
+            bedah konsep bareng Seya, lalu uji lagi di Posttest.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
             <Link
@@ -182,7 +182,7 @@ export default async function HomePage() {
             src="/images/seya/seya-full.png"
             width={620}
             height={720}
-            alt="Seya (Budi Panasea) — pendamping belajar di ruang belajar di-rumah"
+            alt="Seya (Budi Panasea), maskot mahasiswa kedokteran di-rumah"
             loading="eager"
             fetchPriority="high"
             decoding="async"
@@ -251,7 +251,7 @@ export default async function HomePage() {
             <div className="space-y-2">
               <p className="dr-eyebrow">Kenalan dulu</p>
               <h2 className="font-editorial dr-chapter-display">
-                Ayo belajar bersama Seya — Budi Panasea.
+                Hai, aku Seya — Budi Panasea.
               </h2>
             </div>
 
@@ -259,21 +259,21 @@ export default async function HomePage() {
               className="dr-justify text-sm leading-[1.85] sm:text-base"
               style={{ color: "var(--dr-muted)" }}
             >
-              Nama panjangnya <strong style={{ color: "var(--dr-ink)" }}>Budi Panasea</strong>.
-              Orang tuanya memberi nama <em>Panasea</em> karena dalam mitologi, Panasea adalah
-              lambang obat dari segala penyakit—harapan besar supaya kelak ia bisa menolong banyak
-              orang.
+              POV: kamu buka rumah belajar, terus ada makhluk hijau nongol. Nama lengkapku{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>Budi Panasea</strong>—bukan
+              &ldquo;panas&rdquo; doang, tapi <em>Panasea</em> (obat segala penyakit di mitologi).
+              Orang tuaku berharap tinggi banget, sementara aku masih mahasiswa yang kadang lupa
+              materi semalam.
             </p>
 
             <p
               className="dr-justify text-sm leading-[1.85] sm:text-base"
               style={{ color: "var(--dr-muted)" }}
             >
-              Kenapa ia ada di sini? Jujur saja, Seya sebenarnya sangat takut menghadapi{" "}
-              <strong style={{ color: "var(--dr-ink)" }}>OSCE</strong> dan sering lupa materi
-              yang baru semalam dibaca. Karena itu ia ingin belajar bersama kalian semua di
-              di-rumah. Yuk, bantu Seya mengulang blok, menaklukkan soal, dan pelan-pelan jadi
-              sejawat yang lebih siap.
+              Jujur, <em>imposter syndrome</em>-ku setinggi sistolik pasien hipertensi, dan tiap mau{" "}
+              <strong style={{ color: "var(--dr-ink)" }}>OSCE</strong> aku auto keringat dingin.
+              Aku bawa <em>anxiety</em>, catatan blok, dan stetoskop pinjaman. Kamu bawa otak dan
+              kesabaran. Deal?
             </p>
 
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
@@ -281,7 +281,7 @@ export default async function HomePage() {
                 href="/materi"
                 className="dr-btn-primary inline-block rounded-full px-6 py-3 text-xs font-semibold sm:text-sm"
               >
-                Bantu Seya belajar
+                Gas mulai belajar
               </Link>
               <TrakteerButton />
             </div>

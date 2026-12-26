@@ -2,9 +2,9 @@ import Link from "next/link";
 import { BrotyPortrait, pickSeyaEmotion } from "@/components/broty/BrotyPortrait";
 
 const SEYA_LINES = [
-  "Maaf ya, Seya dan tim masih membangun bagian ini supaya nanti makin nyaman dipakai.",
-  "Mohon maaf, fitur atau halaman ini masih dalam tahap pembangunan untuk fase berikutnya.",
-  "Seya minta maaf dulu ya — bagian ini sedang dikerjakan dan disempurnakan di balik layar.",
+  "Bagian ini masih dirakit di belakang layar. Aku juga belum hafal semua babnya, jadi sementara cek materi lain dulu ya.",
+  "Halaman ini masih dalam pengerjaan. Sabar dulu, lagi dirapikan biar pas dibuka nggak bikin tambah pusing.",
+  "Masih disusun di balik layar. Sementara mampir ke blok atau materi lain dulu, gas?",
 ];
 
 export function ComingSoonSeyaCard({
@@ -24,11 +24,11 @@ export function ComingSoonSeyaCard({
     Math.abs(seed.split("").reduce((acc, ch) => acc + ch.charCodeAt(0), 0)) %
     SEYA_LINES.length;
 
-  const badgeText = "Dalam Tahap Pembangunan";
-  const headingText = `Maaf, ${title} sedang dalam tahap pembangunan`;
+  const badgeText = "Sedang Disusun";
+  const headingText = `${title} masih disusun`;
   const bodyText =
     variant === "quiz"
-      ? "Maaf ya, paket 15 soal evaluasi untuk topik ini masih dalam tahap pembangunan. Kamu tetap bisa membaca ringkasan materinya dulu."
+      ? "Paket 15 soal buat topik ini masih disusun. Ringkasan materinya sudah bisa kamu baca duluan."
       : SEYA_LINES[lineIndex];
 
   return (
@@ -84,7 +84,7 @@ export function ComingSoonSeyaCard({
                 color: "var(--dr-on-primary)",
               }}
             >
-              Kirim masukan ke Seya
+              Usulkan atau beri masukan
             </Link>
           </div>
         </div>

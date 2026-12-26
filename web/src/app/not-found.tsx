@@ -16,7 +16,7 @@ export default function NotFound() {
       </p>
       <h1 className="font-editorial mt-2 text-2xl sm:text-3xl">Halaman ini tidak ada.</h1>
       <p className="mt-2 text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
-        Seya ikut kaget—tautan yang kamu buka mungkin sudah berpindah atau belum tersedia.
+        404: halamannya hilang kayak hafalan lima langkah anamnesis pas masuk ruang OSCE.
       </p>
       <div className="mt-6 flex flex-wrap justify-center gap-3">
         <Link

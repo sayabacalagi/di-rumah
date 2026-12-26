@@ -582,7 +582,7 @@ export function LessonRunner({
 
         const badge = document.createElement("span");
         badge.className = "seya-spotlight-badge";
-        badge.textContent = `Seya · Fokus Pretest #${qNum}`;
+        badge.textContent = `Fokus Pretest #${qNum}`;
         if (bestEl.tagName === "TR" && bestEl.firstElementChild) {
           bestEl.firstElementChild.prepend(badge);
         } else {
@@ -1101,7 +1101,7 @@ export function LessonRunner({
                 <p>
                   Pretest ini bukan penilaian akhir—salah atau belum tahu adalah bagian normal dari belajar.
                   Jika belum yakin, kamu bisa memilih <strong>&ldquo;Hehe, saya belum tahu&rdquo;</strong>{" "}
-                  agar Seya bisa menandai bagian materi yang paling berguna untuk dipelajari.
+                  supaya aku bisa nandain bagian materi yang paling perlu kamu baca ulang.
                 </p>
                 <p>
                   Setelah pretest selesai, materi terbuka otomatis dan kamu bebas mengatur ritme belajarmu sebelum posttest.
@@ -1662,7 +1662,7 @@ export function LessonRunner({
                             if (preResult.correct > 0) parts.push(`${preResult.correct} sudah cukup dipahami`);
                             if (reinforceCount > 0) parts.push(`${reinforceCount} bisa diperkuat`);
                             if (idkCount > 0) parts.push(`${idkCount} mari pelajari lebih lanjut`);
-                            return `Titik awalmu: ${parts.join(" · ")}. Seya menandai bagian terkait di bawah untuk membantumu fokus.`;
+                            return `Baseline kamu: ${parts.join(" · ")}. Bagian terkait sudah aku tandain di bawah biar langsung fokus.`;
                           })()
                         : "Semua konsep dasar di Pretest sudah cukup dipahami. Tinjau ringkasan di bawah lalu cek perkembanganmu di Posttest."}
                   </p>
@@ -1983,7 +1983,7 @@ export function LessonRunner({
                   Mari lihat perkembanganmu
                 </p>
                 <p>
-                  Kamu sudah mempelajari materi ini. Tujuannya bukan sekadar mengejar nilai sempurna,
+                  Materinya sudah kelar dibaca. Bukan soal nilai sempurna,
                   melainkan melihat konsep apa yang sekarang sudah lebih kamu pahami.
                 </p>
                 <p>
@@ -2588,7 +2588,7 @@ export function LessonRunner({
                       className="pt-2 text-right text-[11px] tracking-wide opacity-60"
                       style={{ color: "var(--dr-muted)" }}
                     >
-                      di-rumah.com · Belajar bareng, tumbuh bareng
+                      di-rumah.com
                     </p>
                   </div>
                 </div>
