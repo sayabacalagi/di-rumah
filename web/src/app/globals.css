@@ -2180,3 +2180,146 @@ label,
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
+
+/* DR_APPLE_MOTION_V2_9 */
+:root {
+  --dr-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --dr-ease-ios: cubic-bezier(0.32, 0.72, 0, 1);
+  --dr-ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Macro: Native Cross-Page View Transitions (Chrome/Safari modern, fallback aman) */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root) {
+  animation: 180ms var(--dr-ease-ios) both drVtFadeOut;
+}
+::view-transition-new(root) {
+  animation: 220ms var(--dr-ease-spring) both drVtFadeIn;
+}
+@keyframes drVtFadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+@keyframes drVtFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Micro: Tactile press ala tombol fisik iOS */
+.dr-tactile,
+.dr-btn-primary,
+.dr-btn-secondary {
+  transition-property: transform, opacity, background-color, border-color, color;
+  transition-duration: 150ms;
+  transition-timing-function: var(--dr-ease-spring);
+}
+.dr-tactile:active:not(:disabled),
+.dr-btn-primary:active:not(:disabled),
+.dr-btn-secondary:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Micro: Wrong answer shake (±4px), Correct pop, Bookmark bounce */
+@keyframes drWrongShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  45% { transform: translateX(4px); }
+  70% { transform: translateX(-2.5px); }
+  88% { transform: translateX(2px); }
+}
+.dr-anim-wrong {
+  animation: drWrongShake 260ms var(--dr-ease-ios) both;
+}
+
+@keyframes drCorrectPop {
+  0% { transform: scale(0.985); }
+  55% { transform: scale(1.014); }
+  100% { transform: scale(1); }
+}
+.dr-anim-correct {
+  animation: drCorrectPop 240ms var(--dr-ease-bounce) both;
+}
+
+@keyframes drIconPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.18); }
+  75% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+.dr-anim-pop {
+  animation: drIconPop 260ms var(--dr-ease-bounce) both;
+}
+
+/* Mini: Backdrop fade, iOS Bottom Sheet slide-up, Modal spring-in, Feedback reveal */
+@keyframes drBackdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.dr-anim-backdrop {
+  animation: drBackdropIn 180ms ease-out both;
+}
+
+@keyframes drSheetUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.dr-anim-sheet {
+  animation: drSheetUp 280ms var(--dr-ease-ios) both;
+  will-change: transform, opacity;
+}
+
+@keyframes drModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.dr-anim-modal {
+  animation: drModalIn 220ms var(--dr-ease-spring) both;
+  will-change: transform, opacity;
+}
+
+@keyframes drFeedbackIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.dr-anim-feedback {
+  animation: drFeedbackIn 240ms var(--dr-ease-spring) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  .dr-anim-wrong,
+  .dr-anim-correct,
+  .dr-anim-pop,
+  .dr-anim-backdrop,
+  .dr-anim-sheet,
+  .dr-anim-modal,
+  .dr-anim-feedback {
+    animation: none !important;
+  }
+  .dr-tactile:active:not(:disabled),
+  .dr-btn-primary:active:not(:disabled),
+  .dr-btn-secondary:active:not(:disabled) {
+    transform: none !important;
+  }
+}

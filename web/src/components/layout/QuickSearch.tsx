@@ -158,13 +158,13 @@ export function QuickSearch() {
             onClick={(e) => {
               if (e.target === e.currentTarget) setOpen(false);
             }}
-            className="fixed inset-0 z-[90] flex items-start justify-center bg-black/55 px-3 pt-4 backdrop-blur-xs sm:px-4 sm:pt-16"
+            className="dr-anim-backdrop fixed inset-0 z-[90] flex items-start justify-center bg-black/55 px-3 pt-4 backdrop-blur-xs sm:px-4 sm:pt-16"
             style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}
           >
             <div
               ref={panelRef}
               onClick={(e) => e.stopPropagation()}
-              className="flex max-h-[82dvh] w-full max-w-lg flex-col overflow-hidden rounded-2xl border shadow-2xl"
+              className="dr-anim-modal flex max-h-[82dvh] w-full max-w-lg flex-col overflow-hidden rounded-2xl border shadow-2xl"
               style={{
                 borderColor: "var(--dr-border)",
                 backgroundColor: "var(--dr-paper)",

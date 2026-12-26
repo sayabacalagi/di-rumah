@@ -1566,14 +1566,14 @@ export function LessonRunner({
 
               {miniTocOpen && (
                 <div
-                  className="fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
+                  className="dr-anim-backdrop fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
                   onClick={() => setMiniTocOpen(false)}
                 >
                   <div
                     role="dialog"
                     aria-modal="true"
                     aria-label="Daftar Bab Materi"
-                    className="w-full max-w-lg rounded-t-3xl border-t px-5 pt-3 shadow-2xl sm:rounded-2xl sm:border"
+                    className="dr-anim-sheet w-full max-w-lg rounded-t-3xl border-t px-5 pt-3 shadow-2xl sm:rounded-2xl sm:border"
                     style={{
                       paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom))",
                       borderColor: "var(--dr-border)",

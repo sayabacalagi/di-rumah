@@ -750,7 +750,7 @@ export function NeverendingClient() {
                   disabled={bookmarkBusy}
                   onClick={() => void handleToggleBookmark()}
                   title={current.bookmarked ? "Hapus dari tersimpan" : "Simpan soal"}
-                  className="inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
+                  className={`dr-tactile inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${current.bookmarked ? "dr-anim-pop" : ""}`}
                   style={{
                     borderColor: current.bookmarked ? "var(--dr-forest)" : "var(--dr-border)",
                     backgroundColor: current.bookmarked
@@ -877,7 +877,7 @@ export function NeverendingClient() {
                     type="button"
                     disabled={Boolean(feedback)}
                     onClick={() => setSelectedOption(letter)}
-                    className="flex min-h-[52px] w-full items-start gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-all sm:text-[15px]"
+                    className={`dr-tactile flex min-h-[52px] w-full items-start gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-all sm:text-[15px] ${isWrongSelected ? "dr-anim-wrong" : feedback && isCorrectOpt ? "dr-anim-correct" : ""}`}
                     style={{ borderColor, backgroundColor: bgColor, color: "var(--dr-ink)" }}
                   >
                     <span
@@ -921,7 +921,7 @@ export function NeverendingClient() {
             {/* Feedback & Explanation */}
             {feedback && (
               <div
-                className="space-y-3 rounded-xl border p-4 sm:p-5"
+                className="dr-anim-feedback space-y-3 rounded-xl border p-4 sm:p-5"
                 style={{
                   borderColor: feedback.isCorrect
                     ? "rgba(37, 76, 67, 0.35)"
