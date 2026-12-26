@@ -13,6 +13,12 @@ tags:
   - patient-safety
   - osce
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Resep yang sah dan aman terdiri atas 6 bagian baku: **Inscriptio** (identitas dokter, SIP, tanggal), **Invocatio** (`R/`), **Praescriptio** (nama, kekuatan, bentuk sediaan, jumlah), **Signatura** (`S` aturan pakai), **Subscriptio** (paraf/tanda tangan), dan **Pro** (identitas, usia/BB pasien).
+> - Ketepatan singkatan Latin (`S 3 dd tab I p.c.`, `p.r.n.`, `a.c.`) mencegah salah tafsir antara dokter, apoteker, dan pasien.
+> - Penulisan resep rasional selalu mengikuti prinsip tepat indikasi, tepat obat, tepat dosis, tepat pasien, dan waspada efek samping.
+
 ## Chapter 1: Nomenklatur, Klasifikasi Golongan Obat & Sediaan Dosis
 
 *Dasar penamaan obat, empat golongan regulasi obat di Indonesia beserta logo dan tanda peringatannya, serta pemahaman bentuk sediaan, satuan dosis, dan rute pemberian[^1][^2].*
@@ -271,6 +277,18 @@ $$\text{Numero} = \text{Lama Terapi (hari)} \times \text{Frekuensi per Hari}$$
 - **Keselamatan Pasien** → Waspadai **LASA** (Serzone vs Seroquel), hindari singkatan obat ($\text{MgSO}_4$), **tanpa *trailing zero*** & **wajib *leading zero***, cegah resep tidak lengkap, tulisan jelek (Buspar vs Prozac), dan komunikasi buruk (Isordil vs Plendil)[^1][^2][^3].
 
 ---
+
+> [!redflag] Red Flag Klinis & OSCE · Kesalahan Peresepan
+> - **Auto-fail klasik OSCE & pemicu *medication error*:** lupa menuliskan **usia/berat badan pasien anak**, tidak mencantumkan **kekuatan sediaan** (mis. mg), tidak membubuhkan **paraf penutup** pada tiap `R/`, atau menulis singkatan rawan salah baca (seperti `U` alih-alih `unit`, atau `.5` tanpa angka nol di depan `0.5`).
+> - Selalu verifikasi **riwayat alergi obat**, kehamilan/menyusui, dan fungsi organ sebelum menandatangani resep.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa 6 elemen wajib dalam struktur resep baku dari atas ke bawah agar sah secara hukum dan aman di apotek?
+> - **Inscriptio** (identitas dokter, alamat, SIP, tanggal) → **Invocatio** (`R/`) → **Praescriptio/Ordinatio** (nama obat, kekuatan, bentuk, jumlah) → **Signatura** (`S` aturan pakai) → **Subscriptio** (paraf/tanda tangan) → **Pro** (nama, usia/BB, dan alamat pasien).
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Personal Drugs** untuk metode pemilihan obat rasional WHO.
+> - Pelajari **Obat Racikan** untuk aturan penulisan puyer (`dtd` vs non-`dtd`) dan **Formularium Nasional**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik & Keterampilan Klinik Dasar: *Penulisan Resep Obat, Klasifikasi Obat di Indonesia, Singkatan Latin, dan Patient Safety*.

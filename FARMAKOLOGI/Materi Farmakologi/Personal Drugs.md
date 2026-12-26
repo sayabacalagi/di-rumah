@@ -13,6 +13,12 @@ tags:
   - terapi-rasional
   - keterampilan-klinik
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **P-drug (*Personal Drug*)** adalah daftar obat pilihan pertama yang disusun dokter secara sistematis sesuai *WHO Guide to Good Prescribing* untuk indikasi klinis yang sering ditemui.
+> - Pemilihan P-drug dinilai secara objektif berdasarkan 4 kriteria: **Efikasi, Keamanan (*Safety*), Kesesuaian (*Suitability*), dan Biaya (*Cost*)**.
+> - Sebelum meresepkan P-drug kepada pasien tertentu, dokter wajib memverifikasi ulang kesesuaian (*suitability*) terhadap kondisi klinis pasien tersebut.
+
 ## Chapter 1: Konsep Dasar Peresepan Rasional & Mengapa P-Drugs?
 
 *Landasan Rational Use of Drug (RUD), konsep Personal Drugs berbasis kriteria ESSC, kesenjangan pengetahuan obat, serta beban bahaya reaksi obat merugikan dan medication error[^1].*
@@ -207,6 +213,18 @@ Perbandingan empat obat golongan *beta-blocker* (seluruhnya dalam **bentuk sedia
 - **Kasus Angina Stabil + Hipertensi** → **Beta-Bloker** unggul atas nitrat (jangka panjang, kontrol hipertensi, bebas toleransi nitrat) $\rightarrow$ **Atenolol $50\text{ mg}$ tablet $1\times/\text{hari}$** sesuai interval kontrol[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Penerapan P-Drug
+> - **P-drug bukan resep seragam (*one-size-fits-all*):** gagal memverifikasi *suitability* pada pasien hamil/menyusui, anak, lansia, gagal ginjal/hati, atau polifarmasi dapat memicu efek samping serius.
+> - Hindari memilih obat semata-mata karena kebiasaan atau promosi tanpa meninjau bukti efikasi dan profil keamanan terkini.
+
+> [!recall] Active Recall · Cek Ingatan
+> Sebutkan 4 kriteria WHO untuk menetapkan **P-drug**, dan kriteria mana yang paling wajib dicek ulang saat menghadapi pasien spesifik?
+> - **Efikasi, Keamanan (*Safety*), Kesesuaian (*Suitability*), dan Biaya (*Cost*)**. Pada saat konsultasi individual, **Kesesuaian (*Suitability*)** (kontraindikasi, alergi, kehamilan, komorbid, interaksi obat) wajib diverifikasi ulang sebelum resep ditulis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Penulisan Resep Obat** untuk menuangkan P-drug ke format resep yang sah.
+> - Bandingkan pilihan P-drug dengan acuan **Formularium Nasional** untuk praktik layanan JKN.
 
 ## REFERENCES
 [^1]: World Health Organization (WHO). *Guide to Good Prescribing: A Practical Manual* & Materi Kuliah Farmakologi Klinik (*Personal Drugs / ESSC & Rational Prescribing*).

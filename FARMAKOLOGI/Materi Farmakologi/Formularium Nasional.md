@@ -13,6 +13,12 @@ tags:
   - formularium-rs
   - terapi-rasional
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Formularium Nasional (Fornas)** adalah daftar obat terpilih yang ditetapkan Kementerian Kesehatan sebagai acuan kendali mutu dan kendali biaya pada pelayanan JKN/BPJS.
+> - Obat dalam Fornas dilengkapi informasi **bentuk sediaan/kekuatan**, **tingkat fasilitas kesehatan** (FKTP vs FKRTL), serta **restriksi dan peresepan maksimal**.
+> - Memahami Fornas membantu dokter memilih terapi berbasis bukti yang tetap dapat diakses pasien secara berkesinambungan.
+
 ## Chapter 1: Konsep Dasar, Lingkup & Tujuan Formularium Nasional (Fornas)
 
 *Pengenalan daftar obat terpilih berbasis bukti ilmiah untuk menjamin kendali mutu, kendali biaya, dan ketersediaan obat dalam sistem Jaminan Kesehatan Nasional (JKN)[^1][^2].*
@@ -93,6 +99,18 @@ Penerapan formularium penting sebagai **panduan bagi dokter** agar peresepan tid
 - **Restriksi Kunci** → **Fentanil inj.** (nyeri berat + tim mampu resusitasi), **Ketoprofen supp.** ($2\times/\text{hari}$, maks. $3$ hari), **Kandesartan $8\text{ mg}$** (maks. $30$ tab/bulan), dan obat khusus (kemoterapi, *valganciclovir*) di fasilitas/SDM terlatih atau PPK 3[^1][^2][^3].
 
 ---
+
+> [!redflag] Red Flag Praktik Klinik · Restriksi Fornas
+> - Meresepkan obat di luar **tingkat faskes yang berwenang** (mis. obat khusus FKRTL diresepkan di FKTP tanpa skema PRB) atau melebihi **peresepan maksimal** berisiko membuat klaim obat tidak terjamin dan memutus kepatuhan terapi pasien.
+> - Pastikan syarat klinis/penunjang pada kolom restriksi terdokumentasi jelas di rekam medis.
+
+> [!recall] Active Recall · Cek Ingatan
+> Tiga informasi operasional apa yang wajib dicek pada kolom **Formularium Nasional** sebelum meresepkan obat bagi pasien JKN?
+> - (1) **Tingkat faskes** yang berwenang (FKTP/FKRTL/PRB), (2) **restriksi indikasi klinis** (termasuk syarat pemeriksaan penunjang bila ada), dan (3) **batas peresepan maksimal** per kunjungan/bulan.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Personal Drugs** untuk menyelaraskan obat pilihan pribadi dengan ketersediaan Fornas.
+> - Tinjau ulang **Penulisan Resep Obat** untuk format penulisan resep yang lengkap.
 
 ## REFERENCES
 [^1]: Kementerian Kesehatan Republik Indonesia. *Keputusan Menteri Kesehatan RI Nomor 624 Tahun 2015 tentang Formularium Nasional dalam Pelaksanaan Program Jaminan Kesehatan Nasional (JKN)*.

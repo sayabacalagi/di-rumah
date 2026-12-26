@@ -11,6 +11,12 @@ tags:
   - konsep-dasar
   - preklinik
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Farmakokinetika** membahas nasib obat di dalam tubuh (ADME), sedangkan **farmakodinamika** membahas mekanisme kerja obat pada target/reseptor dan efek biologisnya.
+> - Interaksi ligan-reseptor terbagi menjadi **agonis penuh**, **agonis parsial**, serta **antagonis kompetitif** (dapat diatasi dengan menaikkan dosis agonis) dan **non-kompetitif** (menurunkan $E_{\max}$).
+> - **Potensi ($EC_{50}$)** menunjukkan dosis yang diperlukan untuk 50% efek maksimal, sedangkan **efikasi ($E_{\max}$)** menunjukkan respons maksimal yang mampu dicapai obat.
+
 Seorang pria berusia 26 tahun dibawa ke IGD dalam kondisi agitasi berat, suhu $39^\circ\text{C}$, dan tekanan darah $160/100\text{ mmHg}$ akibat overdosis metamfetamin intravena, lalu dokter memberikannya **amonium klorida** parenteral.
 
 > [!tip] Kata Seya
@@ -155,6 +161,19 @@ Pemilihan strategi terapi menyesuaikan urgensi kondisi pasien: **terapi akut** (
 | **Xenobiotik** | Zat kimia asing yang tidak disintesis secara alami oleh tubuh manusia[^1][^3]. |
 
 ---
+
+> [!redflag] Red Flag Klinis · Indeks Terapeutik Sempit
+> - Obat dengan **indeks terapeutik sempit** ($TI = TD_{50}/ED_{50}$ rendah) — seperti **digoksin, warfarin, litium, teofilin, dan fenitoin** — memiliki jarak sangat tipis antara dosis efektif dan toksik.
+> - Perubahan kecil pada dosis, fungsi ginjal/hati, atau interaksi enzim CYP450 dapat memicu toksisitas akut; lakukan pemantauan klinis dan kadar obat (*therapeutic drug monitoring*) bila tersedia.
+
+> [!recall] Active Recall · Cek Ingatan
+> Pada pemilihan obat di klinik, apa perbedaan utama antara **potensi ($EC_{50}$)** dan **efikasi ($E_{\max}$)**, dan mana yang umumnya lebih menentukan?
+> - **Potensi** melihat seberapa kecil dosis untuk mencapai 50% efek maksimal ($EC_{50}$ rendah = lebih poten), sedangkan **efikasi** melihat puncak respons maksimal ($E_{\max}$). Dalam praktik klinis, **efikasi** umumnya lebih menentukan karena dosis obat kurang poten masih dapat disesuaikan asalkan $E_{\max}$ dan profil keamanannya memadai.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Farmakokinetika dan Farmakodinamika** untuk pendalaman kurva ADME, $V_d$, dan *steady state*.
+> - Pelajari **Penulisan Resep Obat** dan **Personal Drugs** untuk penerapan pemilihan obat rasional.
+> - Uji pemahaman lewat **Posttest Pengantar Farmakologi**.
 
 ## REFERENCES
 [^1]: Harvey RA, Clark MA, Finkel R, Rey JA, Whalen K. *Lippincott's Illustrated Reviews: Pharmacology*. 5th ed. Philadelphia: Wolters Kluwer / Lippincott Williams & Wilkins; 2012:1–24.

@@ -14,6 +14,12 @@ tags:
   - antihistamin-h1
   - kortikosteroid
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Antihistamin $H_1$ generasi 2** (cetirizin, loratadin, feksofenadin) menjadi pilihan utama untuk bersin, rinore, dan gatal karena minim efek kantuk dibandingkan generasi 1 (CTM, difenhidramin).
+> - **Dekongestan** ($\alpha$-adrenergik agonis) mengurangi edema mukosa hidung melalui vasokonstriksi — tersedia dalam bentuk oral (pseudoefedrin) dan topikal (oksimetazolin).
+> - **Kortikosteroid intranasal** merupakan terapi pengendali paling efektif untuk rinitis alergi sedang-berat atau persisten.
+
 ## Chapter 1: Dekongestan, Kortikosteroid & Antagonis Reseptor Leukotrien
 
 *Tiga golongan obat utama untuk meredakan pembengkakan mukosa hidung (hidung tersumbat) dan mengendalikan peradangan saluran napas atas pada pilek serta rinitis alergi[^1].*
@@ -90,6 +96,20 @@ Digunakan untuk menekan inflamasi mukosa saluran napas dan hidung pada keluhan p
 - **Antihistamin $\text{H}_1$:** **Gen 1 (CTM, Diphenhydramine)** = non-selektif, tembus BBB, sedasi kuat + antikolinergik keringkan ingus, tidak langsung atasi batuk; **Gen 2 (Cetirizine $\text{DA}=\text{DD}/4$, Loratadine)** = selektif perifer, sulit tembus BBB, tanpa antikolinergik, *non-drowsy* untuk rinitis alergi[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Dekongestan & Antihistamin
+> - **Rhinitis medicamentosa (*rebound congestion*):** batasi penggunaan dekongestan semprot/tetes hidung (oksimetazolin) maksimal **3–5 hari**.
+> - **Dekongestan oral** (pseudoefedrin, fenilefrin) hati-hati atau hindari pada hipertensi tidak terkontrol, penyakit jantung koroner, hipertiroidisme, glaukoma sudut tertutup, dan pengguna MAOI.
+> - **Antihistamin generasi 1** memicu sedasi dan efek antikolinergik (retensi urin, kebingungan/delirium pada lansia).
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **antihistamin $H_1$ generasi 2** (cetirizin, loratadin) jauh lebih jarang menimbulkan kantuk dibandingkan **generasi 1** (CTM, difenhidramin)?
+> - Generasi 2 bersifat lebih polar/hidrofilik dan merupakan substrat *P-glycoprotein*, sehingga penetrasinya menembus sawar darah-otak (*blood-brain barrier*) menuju reseptor $H_1$ sentral sangat minimal.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Batuk** untuk pendekatan lengkap keluhan ISPA/alergi.
+> - Perhatikan **Antihipertensive** terkait risiko lonjakan tekanan darah akibat dekongestan oral.
+> - Uji pemahaman lewat **Posttest Pilek dan bersin**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Obat Pilek dan Bersin (Dekongestan Alpha-Adrenergic Agonist, Kortikosteroid, Antagonis Reseptor Leukotrien, dan Antihistamin H1 Generasi Pertama & Kedua)*.

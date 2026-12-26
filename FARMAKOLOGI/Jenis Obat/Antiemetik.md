@@ -13,6 +13,12 @@ tags:
   - dopamin-d2
   - serotonin-5ht3
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pemilihan antiemetik bergantung pada jalur pemicu muntah: **antagonis $5\text{-HT}_3$** (ondansetron) unggul pada mual pasca-kemoterapi dan pasca-operasi (PONV).
+> - **Antagonis dopamin $D_2$ / prokinetik** (metoklopramid, domperidon) membantu mual saluran cerna dan gastroparesis.
+> - **Antihistamin $H_1$** (dimenhidrinat) dan **antikolinergik** (skopolamin) menjadi lini utama untuk mabuk perjalanan (*motion sickness*) dan gangguan vestibular.
+
 ## Chapter 1: Fisiologi Reseptor Dopamin $\text{D}_2$ & Antagonis Reseptor $\text{D}_2$
 
 *Pemahaman peran reseptor dopamin $\text{D}_2$ di empat jalur utama otak untuk menjelaskan efek terapeutik sekaligus efek samping obat antiemetik golongan penghambat dopamin[^1].*
@@ -83,6 +89,20 @@ tags:
 - **Ondansetron:** Antagonis selektif **$\text{5-HT}_3$** (usus/saraf vagus, CTZ, *vomiting center*) $\rightarrow$ andalan mual **kemoterapi, radiasi, pascaoperasi**; efek samping utama **sakit kepala & sembelit**[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Efek Samping Antiemetik
+> - **Gejala ekstrapiramidal (EPS)** (distonia akut, akatisia, parkinsonisme, hingga *tardive dyskinesia* pada pemakaian kronis): risiko tinggi pada **metoklopramid** karena menembus sawar darah-otak.
+> - **Pemanjangan interval QT (*torsades de pointes*):** waspadai pada pemberian **ondansetron** IV dosis tinggi atau **domperidon** (terutama bila disertai hipokalemia/hipomagnesemia atau obat pemanjang QT lain).
+> - Jangan berikan **prokinetik** bila dicurigai **obstruksi mekanik atau perforasi saluran cerna**.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **domperidon** memiliki risiko gejala ekstrapiramidal (EPS) jauh lebih rendah daripada **metoklopramid** meski keduanya sama-sama antagonis reseptor $D_2$?
+> - Domperidon sulit menembus sawar darah-otak, sehingga kerjanya terbatas di perifer dan area *chemoreceptor trigger zone* (CTZ) yang terletak di luar sawar darah-otak; metoklopramid bebas masuk ke SSP dan memblokir reseptor $D_2$ nigrostriatal.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anti-Gastric Acid** untuk tata laksana dispepsia dan refluks asam lambung.
+> - Pelajari **Pengantar Farmakologi** untuk memahami profil reseptor $D_2$, $5\text{-HT}_3$, dan $H_1$.
+> - Uji pemahaman lewat **Posttest Antiemetik**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Antiemetik (Fisiologi Reseptor Dopamin D2, Antagonis Dopamin D2, dan Antagonis Reseptor Serotonin 5-HT3)*.

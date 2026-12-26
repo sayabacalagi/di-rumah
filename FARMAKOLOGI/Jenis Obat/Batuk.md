@@ -14,6 +14,12 @@ tags:
   - ekspektoran
   - antitusif
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Terapi batuk wajib disesuaikan dengan karakteristiknya: **batuk kering (non-produktif)** memakai **antitusif** (dekstrometorfan, kodein) untuk menekan refleks batuk di medula.
+> - **Batuk berdahak (produktif)** ditangani dengan **ekspektoran** (guaifenesin) atau **mukolitik** (N-asetilsistein, ambroksol, bromheksin) untuk mengencerkan dan mempermudah pengeluaran sekret.
+> - Hidrasi adekuat dan identifikasi penyebab dasar (infeksi, asma, GERD, efek samping ACEi) tetap menjadi prioritas utama.
+
 ## Chapter 1: Obat Batuk Berdahak (Mukolitik & Ekspektoran)
 
 *Perbedaan mekanisme antara agen pengencer dan pemecah struktur kimia dahak kental (**mukolitik & sekretolitik**) serta agen penambah volume cairan saluran napas (**ekspektoran**)[^1].*
@@ -77,6 +83,20 @@ Golongan mukolitik dan sekretolitik sama-sama menurunkan kekentalan dahak, namun
 - **Antitusif:** **Dextromethorphan** (antagonis **NMDA**, mirip opioid tanpa euforia dosis normal) vs **Codein** (opioid lemah **Narkotika Gol. III**, diubah hati $\rightarrow$ morfin, efek analgesik tambahan, risiko penyalahgunaan lebih tinggi)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Terapi Batuk
+> - **Jangan berikan antitusif** pada batuk produktif dengan sekret banyak karena berisiko menyebabkan retensi dahak, obstruksi saluran napas, dan infeksi sekunder.
+> - Waspadai tanda bahaya batuk: **hemoptisis**, sesak napas/stridor, batuk >2 minggu (evaluasi TB), nyeri dada pleuritik, atau penurunan berat badan.
+> - **Kodein** dikontraindikasikan pada anak usia <12 tahun (dan pasca-tonsilektomi) karena risiko depresi napas berat akibat variasi genetik *ultra-rapid metabolizer* CYP2D6.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **antitusif** (seperti dekstrometorfan atau kodein) tidak boleh diberikan pada pasien dengan **batuk produktif berdahak kental**?
+> - Penekanan refleks batuk menghambat pembersihan jalan napas sehingga sekret menumpuk di bronkus, memperburuk ventilasi, dan meningkatkan risiko atelektasis maupun pneumonia sekunder.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Pilek dan bersin** untuk manajemen gejala saluran napas atas lainnya.
+> - Tinjau **Antihipertensive** untuk mengenali batuk kering kronis akibat efek samping **ACE inhibitor**.
+> - Uji pemahaman lewat **Posttest Batuk**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Obat Batuk (Mukolitik, Sekretolitik, Ekspektoran, dan Antitusif)*.

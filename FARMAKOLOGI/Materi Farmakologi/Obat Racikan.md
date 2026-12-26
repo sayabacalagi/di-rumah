@@ -13,6 +13,12 @@ tags:
   - patient-safety
   - keterampilan-klinik
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Obat racikan (*compounding*)** — seperti *pulveres* (puyer), kapsul, atau sediaan topikal campuran — dipakai bila dosis atau bentuk sediaan jadi yang sesuai tidak tersedia (sering pada pasien pediatri).
+> - Perbedaan kunci penulisan resep racikan terletak pada instruksi **`dtd` (*da tales doses*)** (dosis tertulis per bungkus) vs **tanpa `dtd`** (dosis tertulis adalah jumlah total yang dibagi rata).
+> - Rasionalitas racikan menuntut pemeriksaan **stabilitas, kompatibilitas fisik-kimia, dan kesesuaian bentuk sediaan asal**.
+
 ## Chapter 1: Konsep Dasar, Epidemiologi & Justifikasi Obat Racikan
 
 *Klasifikasi, definisi regulasi, sejarah, tren penggunaan global hingga Indonesia, serta pertimbangan keamanan dan hukum dalam penggunaan sediaan obat racikan[^1][^2].*
@@ -210,6 +216,19 @@ Anak usia $1$ tahun ($\text{BB} = 10\text{ kg}$) diberikan selama $5$ hari ($3\t
 - **Penulisan resep:** **Cara I** (dosis per kali $\rightarrow$ **`m.f.p d.t.d No. XV`**) vs **Cara II** (dosis total $\rightarrow$ **`m.f.p No. XV`** tanpa `d.t.d.`)[^1][^2].
 
 ---
+
+> [!redflag] Red Flag Klinis · Sediaan Terlarang untuk Digerus
+> - **Jangan pernah menggerus/meracik** tablet **lepas lambat (*SR, XR, ER, CR, Retard*)** karena merusak matriks pelepasan dan dapat memicu *dose dumping* (toksisitas akut).
+> - **Jangan menggerus** sediaan **salut enterik (*enteric-coated*)** (obat rusak oleh asam lambung atau mengiritasi mukosa gaster) maupun obat sitotoksik/teratogenik tanpa fasilitas khusus.
+> - Hindari mencampur obat higroskopis atau bahan yang saling bereaksi/inkompatibel dalam satu puyer.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa perbedaan perhitungan jumlah zat aktif antara resep `m.f. pulv. dtd. No. X` dan `m.f. pulv. No. X` (tanpa `dtd`)?
+> - Dengan **`dtd`**, dosis yang ditulis adalah dosis **untuk 1 bungkus**, sehingga apotek mengalikannya dengan 10 untuk membuat 10 bungkus. **Tanpa `dtd`**, dosis yang ditulis adalah **dosis total keseluruhan** yang kemudian dibagi rata menjadi 10 bungkus.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Penulisan Resep Obat** untuk struktur lengkap resep dan singkatan Latin.
+> - Pelajari **Personal Drugs** dan **Formularium Nasional** untuk memilih sediaan jadi yang lebih terstandar bila tersedia.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik & Keterampilan Peresepan: *Obat Racikan (Compounded Formulations), Stabilitas Sediaan, dan Keselamatan Pasien*.
