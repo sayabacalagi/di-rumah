@@ -153,7 +153,7 @@ export function FeedClient({
           </p>
         </div>
       ) : (
-        <div>
+        <div className="dr-stagger">
           {posts.map((post) => (
             <PostCard key={post.id} post={post} onDelete={handleDelete} />
           ))}
