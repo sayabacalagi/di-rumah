@@ -95,7 +95,8 @@ export async function PATCH(req: Request) {
     await syncUserDominionMembership(user.id, academicAffiliation);
 
     return NextResponse.json({ ok: true });
-  } catch {
+  } catch (err) {
+    console.error("[api/profile]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

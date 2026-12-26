@@ -129,7 +129,8 @@ export async function POST(
       if (notifRows.length > 0) {
         await admin.from("notifications").insert(notifRows);
       }
-    } catch {
+    } catch (err) {
+      console.error("[api/posts/[id]/comments]", err);
       // Jangan gagalkan pengiriman balasan jika notifikasi gagal dicatat
     }
 
@@ -142,7 +143,8 @@ export async function POST(
       .single();
 
     return NextResponse.json({ ok: true, comment: safeComment }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/posts/[id]/comments]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

@@ -91,7 +91,8 @@ export async function POST(req: Request) {
       supporterBetaNote: "Diaktifkan lewat jalur uji Closed Beta (QRIS gateway belum ditagih).",
       pointsBalance: Number(prof?.points_balance ?? 0),
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/shop/purchase]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

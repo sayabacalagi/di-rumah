@@ -72,7 +72,8 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true, category: item.category, equippedId: item.id });
-  } catch {
+  } catch (err) {
+    console.error("[api/shop/equip]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

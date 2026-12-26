@@ -44,7 +44,8 @@ export async function GET(req: Request) {
     }
 
     return NextResponse.json({ ok: true, items: data ?? [] });
-  } catch {
+  } catch (err) {
+    console.error("[api/communities]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }
@@ -120,7 +121,8 @@ export async function POST(req: Request) {
     ]);
 
     return NextResponse.json({ ok: true, community }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/communities]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

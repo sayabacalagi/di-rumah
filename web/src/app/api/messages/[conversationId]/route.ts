@@ -120,7 +120,8 @@ export async function POST(
     }
 
     return NextResponse.json({ ok: true, message: msg }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/messages/[conversationId]]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

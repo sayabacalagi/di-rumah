@@ -161,7 +161,8 @@ export async function POST(req: Request) {
     ]);
 
     return NextResponse.json({ ok: true, conversationId: created.id }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/messages/conversations]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

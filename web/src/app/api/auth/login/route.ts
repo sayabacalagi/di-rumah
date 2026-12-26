@@ -28,7 +28,8 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true, handle });
-  } catch {
+  } catch (err) {
+    console.error("[api/auth/login]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

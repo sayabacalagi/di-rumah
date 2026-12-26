@@ -61,7 +61,8 @@ export async function GET(req: Request) {
       profiles: profRes.data ?? [],
       communities: commRes.data ?? [],
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/explore]", err);
     return NextResponse.json({ ok: false, error: "Gagal melakukan pencarian." }, { status: 500 });
   }
 }

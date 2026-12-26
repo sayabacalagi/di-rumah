@@ -43,7 +43,8 @@ export async function POST(req: Request) {
     });
 
     return NextResponse.json({ ok: true });
-  } catch {
+  } catch (err) {
+    console.error("[api/analytics/funnel]", err);
     return NextResponse.json({ ok: true });
   }
 }

@@ -34,7 +34,8 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true });
-  } catch {
+  } catch (err) {
+    console.error("[api/neverending/report]", err);
     return NextResponse.json({ ok: false, error: "Gagal mengirim laporan soal." }, { status: 500 });
   }
 }

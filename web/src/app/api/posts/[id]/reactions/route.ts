@@ -103,7 +103,8 @@ export async function POST(
     }
 
     return NextResponse.json({ ok: true, active: true, reactionType });
-  } catch {
+  } catch (err) {
+    console.error("[api/posts/[id]/reactions]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

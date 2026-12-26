@@ -37,7 +37,8 @@ export async function GET(req: Request) {
     });
 
     return NextResponse.json({ ok: true, ...data });
-  } catch {
+  } catch (err) {
+    console.error("[api/ranking]", err);
     return NextResponse.json({ ok: false, error: "Gagal memuat papan peringkat." }, { status: 500 });
   }
 }

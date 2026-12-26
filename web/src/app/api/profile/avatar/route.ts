@@ -52,7 +52,8 @@ export async function POST(req: Request) {
     try {
       const { env } = await getCloudflareContext({ async: true });
       r2Bucket = (env as unknown as { MEDIA_BUCKET?: R2BucketLike }).MEDIA_BUCKET;
-    } catch {
+    } catch (err) {
+      console.error("[api/profile/avatar]", err);
       r2Bucket = undefined;
     }
 
@@ -94,7 +95,8 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true, avatarUrl });
-  } catch {
+  } catch (err) {
+    console.error("[api/profile/avatar]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }
@@ -120,7 +122,8 @@ export async function DELETE() {
     }
 
     return NextResponse.json({ ok: true });
-  } catch {
+  } catch (err) {
+    console.error("[api/profile/avatar]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

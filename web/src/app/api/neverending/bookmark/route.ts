@@ -45,7 +45,8 @@ export async function POST(req: Request) {
     );
 
     return NextResponse.json({ ok: true, bookmarked: parsed.data.bookmarked });
-  } catch {
+  } catch (err) {
+    console.error("[api/neverending/bookmark]", err);
     return NextResponse.json({ ok: false, error: "Gagal menyimpan bookmark." }, { status: 500 });
   }
 }

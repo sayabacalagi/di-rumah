@@ -103,7 +103,8 @@ export async function POST(req: Request) {
     await supabase.auth.signInWithPassword({ email, password });
 
     return NextResponse.json({ ok: true, handle, displayName: finalName }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/auth/register]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

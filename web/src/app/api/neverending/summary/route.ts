@@ -57,7 +57,8 @@ export async function GET() {
       },
       disciplines: listAvailableDisciplines(),
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/neverending/summary]", err);
     return NextResponse.json({ ok: false, error: "Gagal memuat ringkasan NEVERENDING." }, { status: 500 });
   }
 }

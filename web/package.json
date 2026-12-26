@@ -11,7 +11,8 @@
     "predev": "npm run build:content",
     "cf:build": "npm run build:content && opennextjs-cloudflare build",
     "cf:preview": "npm run cf:build && opennextjs-cloudflare preview",
-    "cf:deploy": "npm run cf:build && opennextjs-cloudflare deploy"
+    "cf:deploy": "npm run cf:build && opennextjs-cloudflare deploy",
+    "verify": "tsc --noEmit && npm run lint"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.12",

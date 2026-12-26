@@ -283,7 +283,8 @@ export async function POST(req: Request) {
                 }
               }
             }
-          } catch {
+          } catch (err) {
+            console.error("[api/quiz/submit]", err);
             // Diabaikan bila fungsi SQL belum terpasang
           }
         }
@@ -315,7 +316,8 @@ export async function POST(req: Request) {
           ? explanationMap
           : undefined,
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/quiz/submit]", err);
     return NextResponse.json({ ok: false, error: "Gagal menilai kuis di server." }, { status: 500 });
   }
 }

@@ -68,7 +68,8 @@ export async function PATCH(req: Request) {
     }
 
     return NextResponse.json({ ok: true });
-  } catch {
+  } catch (err) {
+    console.error("[api/notifications]", err);
     return NextResponse.json({ ok: false, error: "Gagal memperbarui notifikasi." }, { status: 500 });
   }
 }

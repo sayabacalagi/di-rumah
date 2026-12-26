@@ -76,9 +76,13 @@ function DominionMapPreview({ dominion }: { dominion: WelcomeDominionInfo }) {
       }}
     >
       {dominion.slug && !imgFailed ? (
+        // eslint-disable-next-line @next/next/no-img-element
         <img
           src={`/images/dominions/${dominion.slug}.svg`}
           alt={`Peta ${dominion.name}`}
+          width={640}
+          height={176}
+          decoding="async"
           onError={() => setImgFailed(true)}
           className="h-44 w-full rounded-xl object-contain"
         />

@@ -52,7 +52,8 @@ export async function PATCH(
     }
 
     return NextResponse.json({ ok: true, isHelpful: nextHelpful });
-  } catch {
+  } catch (err) {
+    console.error("[api/comments/[id]/helpful]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

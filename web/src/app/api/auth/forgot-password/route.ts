@@ -52,7 +52,8 @@ export async function POST(req: Request) {
       message:
         "Jika akun memiliki email pemulihan terdaftar, tautan reset password telah dikirim.",
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/auth/forgot-password]", err);
     return NextResponse.json(
       { ok: false, error: "Gagal memproses permintaan reset password." },
       { status: 500 }

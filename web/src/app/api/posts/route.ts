@@ -89,7 +89,8 @@ export async function GET(req: Request) {
     const nextCursor = hasMore && items.length > 0 ? items[items.length - 1].created_at : null;
 
     return NextResponse.json({ ok: true, items, nextCursor });
-  } catch {
+  } catch (err) {
+    console.error("[api/posts]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }
@@ -151,7 +152,8 @@ export async function POST(req: Request) {
       : null;
 
     return NextResponse.json({ ok: true, post: hydrated }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/posts]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

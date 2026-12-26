@@ -76,7 +76,8 @@ export async function POST(
     }
 
     return NextResponse.json({ ok: true, joined: true, status });
-  } catch {
+  } catch (err) {
+    console.error("[api/communities/[slug]/membership]", err);
     return NextResponse.json(
       { ok: false, error: "Terjadi kesalahan server." },
       { status: 500 }

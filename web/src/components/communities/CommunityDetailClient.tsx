@@ -174,7 +174,7 @@ export function CommunityDetailClient({
 }) {
   const isDominion = boardCategory === "dominion";
   const [joined, setJoined] = useState(initialJoined);
-  const [memberCount, setMemberCount] = useState(initialMemberCount);
+  const [, setMemberCount] = useState(initialMemberCount);
   const [posts, setPosts] = useState<FeedPost[]>(initialPosts);
   const [repliesByPost, setRepliesByPost] =
     useState<Record<string, BoardReplyItem[]>>(initialRepliesByPost);

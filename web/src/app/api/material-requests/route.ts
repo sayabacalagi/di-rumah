@@ -77,7 +77,8 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true, item: inserted }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/material-requests]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

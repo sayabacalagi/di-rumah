@@ -55,7 +55,8 @@ export async function POST(
           { community_id: community.id, user_id: user.id, role: "member", status: "active" },
           { onConflict: "community_id,user_id", ignoreDuplicates: true }
         );
-      } catch {
+      } catch (err) {
+        console.error("[api/communities/[slug]/posts]", err);
         // Lanjutkan; jika sudah anggota atau RLS mengizinkan, insert tetap berhasil
       }
     }
@@ -120,7 +121,8 @@ export async function POST(
           );
         }
       }
-    } catch {
+    } catch (err) {
+      console.error("[api/communities/[slug]/posts]", err);
       // Jangan gagalkan pengiriman post jika notifikasi gagal dicatat
     }
 
@@ -133,7 +135,8 @@ export async function POST(
       .single();
 
     return NextResponse.json({ ok: true, post: safePost }, { status: 201 });
-  } catch {
+  } catch (err) {
+    console.error("[api/communities/[slug]/posts]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }

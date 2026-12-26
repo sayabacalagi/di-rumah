@@ -71,7 +71,7 @@ export function CommunitiesHubClient({
   createAction?: ReactNode;
 }) {
   const [query, setQuery] = useState("");
-  const [activeCategory, setActiveCategory] = useState<string>("all");
+  const [, setActiveCategory] = useState<string>("all");
 
   const filteredGroups = useMemo(() => {
     const q = query.trim().toLowerCase();

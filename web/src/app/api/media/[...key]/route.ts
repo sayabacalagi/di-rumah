@@ -39,7 +39,8 @@ export async function GET(
         "Cache-Control": "public, max-age=31536000, immutable",
       },
     });
-  } catch {
+  } catch (err) {
+    console.error("[api/media/[...key]]", err);
     return NextResponse.json({ error: "Server error" }, { status: 500 });
   }
 }

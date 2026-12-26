@@ -2089,3 +2089,27 @@ html {
     min-height: 44px;
   }
 }
+
+/* DR_PRINT_CLEANUP */
+@media print {
+  header,
+  nav,
+  aside,
+  footer,
+  .dr-btn-primary,
+  .dr-btn-secondary,
+  [data-tutorial="beta-overlay"] {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .dr-article-content table,
+  .dr-article-content blockquote,
+  article {
+    break-inside: avoid;
+  }
+}

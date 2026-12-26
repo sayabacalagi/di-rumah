@@ -65,13 +65,15 @@ export async function POST(req: Request) {
 
     try {
       await syncUserDominionMembership(user.id, campus);
-    } catch {
+    } catch (err) {
+      console.error("[api/auth/complete-profile]", err);
       // Aman jika seed Dominion belum aktif
     }
 
     const dominion = getDominionByCampus(campus);
     return NextResponse.json({ ok: true, dominion });
-  } catch {
+  } catch (err) {
+    console.error("[api/auth/complete-profile]", err);
     return NextResponse.json(
       { ok: false, error: "Terjadi kesalahan saat menyimpan profil." },
       { status: 500 }

@@ -54,7 +54,8 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ ok: true, following: true });
-  } catch {
+  } catch (err) {
+    console.error("[api/follows]", err);
     return NextResponse.json({ ok: false, error: "Terjadi kesalahan server." }, { status: 500 });
   }
 }
