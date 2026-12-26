@@ -57,7 +57,7 @@ tags:
 
 > [!redflag] Red Flag Pencarian Literatur · Jebakan Search String
 > - **Mengandalkan MeSH saja tanpa `[tiab]`** akan melewatkan artikel *in-process / ahead of print* terbaru di PubMed yang belum diberi indeks MeSH.
-> - **Salah menempatkan tanda kurung `()` pada kombinasi `AND` dan `OR`** dapat mengubah logika pencarian secara drastis dan membuat hasil pencarian membengkak atau justru kosong.
+> - **Salah menempatkan tanda kurung `` pada kombinasi `AND` dan `OR`** dapat mengubah logika pencarian secara drastis dan membuat hasil pencarian membengkak atau justru kosong.
 
 > [!recall] Active Recall · Cek Ingatan
 > Kapan kita menggunakan operator **`OR`** dan kapan menggunakan **`AND`** saat menyusun *search string* PubMed berbasis PICO?

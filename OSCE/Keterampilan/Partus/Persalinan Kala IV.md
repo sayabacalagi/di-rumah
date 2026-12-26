@@ -45,7 +45,7 @@ tags: - obstetri-ginekologi - persalinan-kala-4 - perdarahan-postpartum - ruptur
 > * Perdarahan + kontraksi **baik** = **perlukaan jalan lahir**; fundus **naik** di Kala IV = curigai **bekuan darah**!
 > * **Episiotomi** saat kepala tampak **$2\text{–}3\text{ cm}$** (forseps: **setelah** forseps terpasang)!
 > * Jahit robekan dalam **$24$ jam pertama** — lewat $24$ jam **tunda hingga $3$ bulan postpartum**! --- ## REFERENCES
-[^1]: Bagian Obstetri & Ginekologi FK UNPAD. *Obstetri Fisiologi: Ilmu Kesehatan Reproduksi* (Ed. 2) — Modul Pemantauan & Asuhan Selama Proses Persalinan Kala IV`.
+[^1]: Bagian Obstetri & Ginekologi FK UNPAD. *Obstetri Fisiologi: Ilmu Kesehatan Reproduksi* (Ed. 2) — Modul Pemantauan & Asuhan Selama Proses Persalinan Kala IV.
 
 > [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
 > - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.

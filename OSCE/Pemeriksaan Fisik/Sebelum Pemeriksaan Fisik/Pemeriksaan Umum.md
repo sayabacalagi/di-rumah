@@ -145,7 +145,7 @@ Observasi dilakukan **secara terus-menerus**, dimulai sejak **pertemuan awal** d
 > **Hafalan kilat skor GCS paling sering tertukar:**
 > * **TIDAK ADA SKOR ENOL!!!**
 > * **Motorik 3 vs 2:** **M3 = Fleksi (deKORtikasi)** $\rightarrow$ bayangkan tangan menarik ke *CORE* (dada/inti tubuh); **M2 = Ekstensi (deSEREbrasi)** $\rightarrow$ lengan lurus kaku ke luar!
-> * **Verbal `1T`:** Jangan tulis angka asal pada pasien terpasang ETT—tulis **`1T`**!
+> * **Verbal `1T:** Jangan tulis angka asal pada pasien terpasang ETT—tulis **`1T`**!
 > * **Batas bahaya jalan napas:** **$\text{GCS} < 8$** = *"Less than 8, intubate!"* (pertimbangkan jalan napas definitif karena refleks jalan napas menurun).
 
 ## Chapter 4: Pengukuran Tinggi Badan, Berat Badan & Indeks Massa Tubuh / BMI (PE1-2)

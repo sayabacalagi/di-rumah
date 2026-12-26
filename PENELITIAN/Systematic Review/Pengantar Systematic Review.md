@@ -110,7 +110,7 @@ Dalam praktik EBM, pencarian artikel harus dilakukan **minimal menggunakan dua d
 1. Akses [PubMed](https://pubmed.ncbi.nlm.nih.gov/) lalu klik tombol **"ADVANCED"**.
 2. **Kolom A (*terms*):** Pilih kategori pencarian (judul, abstrak, penulis, tahun publikasi, dll.).
 3. **Kolom B (*search box*):** Masukkan kata kunci pencarian; gunakan *truncation*/*wildcards* bila perlu.
-4. **Kolom C (*Boolean operators*):** Gabungkan konsep dengan `AND`, `OR`, atau `NOT`.
+4. **Kolom C (*Boolean operators*):** Gabungkan konsep dengan `AND, `OR, atau `NOT.
 5. **Kolom D (*Query Box*):** Menampilkan sintaks pencarian lengkap beserta hasil yang dapat disimpan dan digunakan kembali untuk pencarian sistematis di masa mendatang[^2].
 
 ![[6.1.png]]

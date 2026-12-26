@@ -43,7 +43,7 @@ Golongan mukolitik dan sekretolitik sama-sama menurunkan kekentalan dahak, namun
 * **Contoh Sediaan Kombinasi:** **Guaifenesin** *(komponen ekspektoran)*, yang dalam praktik klinis juga sering dijumpai dalam sediaan kombinasi **Dextromethorphan / Guaifenesin**[^1].
 
 > [!tip] Kata Seya
-> **Cermati obat kombinasi `Dextromethorphan / Guaifenesin`:** Di dalamnya ada dua peran sekaligus—**Guaifenesin** bertindak sebagai **ekspektoran** (mengencerkan & menambah volume dahak), sedangkan **Dextromethorphan** bertindak sebagai **antitusif** (menekan refleks batuk). Jangan sampai tertukar perannya saat ujian farmakologi!
+> **Cermati obat kombinasi `Dextromethorphan / Guaifenesin:** Di dalamnya ada dua peran sekaligus—**Guaifenesin** bertindak sebagai **ekspektoran** (mengencerkan & menambah volume dahak), sedangkan **Dextromethorphan** bertindak sebagai **antitusif** (menekan refleks batuk). Jangan sampai tertukar perannya saat ujian farmakologi!
 
 ## Chapter 2: Obat Penekan Batuk (Antitusif)
 

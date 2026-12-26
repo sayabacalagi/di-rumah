@@ -149,7 +149,7 @@ $$\text{Numero} = \text{Lama Terapi (hari)} \times \text{Frekuensi per Hari}$$
 ***Signatura*** (`S` / `∫` = *tandailah* oleh apoteker) adalah instruksi cara minum obat untuk pasien yang **wajib menjawab tiga hal**: **berapa banyak**, **berapa sering**, dan **bagaimana caranya**[^1].
 
 * **Dosis $1\times$ pakai:** Pada sediaan tablet $50\text{ mg}$, dosis sekali minum bisa $25\text{ mg}$ ($1/2\text{ tab}$), $50\text{ mg}$ ($1\text{ tab}$), atau $100\text{ mg}$ ($2\text{ tab}$).
-* **Frekuensi $3\times$ sehari $1$ tablet:** `∫ t.d.d. tab I`, `∫ 3 d.d. tab I`, atau `∫ o.8 h tab I` (*omni 8 hora* = setiap $8$ jam).
+* **Frekuensi $3\times$ sehari $1$ tablet:** `∫ t.d.d. tab I, `∫ 3 d.d. tab I, atau `∫ o.8 h tab I` (*omni 8 hora* = setiap $8$ jam).
 
 #### Contoh Kasus Penulisan Resep
 
@@ -240,7 +240,7 @@ $$\text{Numero} = \text{Lama Terapi (hari)} \times \text{Frekuensi per Hari}$$
 | **Penulisan Angka Desimal** | Angka tanpa aturan nol memicu kesalahan dosis $10\times$ lipat | **Hindari *trailing zero*:** tulis **`5 mg`** *(bukan `5,0 mg` yang bisa terbaca `50 mg`)* dan **`0,7 g`** *(bukan `,70`)*. **Selalu gunakan *leading zero*:** tulis **`0,8 ml`** *(bukan `,8 ml` yang bisa terbaca `8 ml`)* |
 
 > [!tip] Kata Seya
-> **Hafalan emas desimal keselamatan pasien:** **YES *leading zero* (`0,8 ml`) — NO *trailing zero* (`5 mg`, bukan `5,0 mg`)!** Satu titik koma yang samar di kertas resep bisa membuat dosis melesat **10 kali lipat** dan fatal bagi pasien!
+> **Hafalan emas desimal keselamatan pasien:** **YES *leading zero* (`0,8 ml`) — NO *trailing zero* (`5 mg, bukan `5,0 mg`)!** Satu titik koma yang samar di kertas resep bisa membuat dosis melesat **10 kali lipat** dan fatal bagi pasien!
 
 ### 2. Tiga Masalah Utama dalam Penulisan Resep
 
@@ -279,7 +279,7 @@ $$\text{Numero} = \text{Lama Terapi (hari)} \times \text{Frekuensi per Hari}$$
 ---
 
 > [!redflag] Red Flag Klinis & OSCE · Kesalahan Peresepan
-> - **Auto-fail klasik OSCE & pemicu *medication error*:** lupa menuliskan **usia/berat badan pasien anak**, tidak mencantumkan **kekuatan sediaan** (mis. mg), tidak membubuhkan **paraf penutup** pada tiap `R/`, atau menulis singkatan rawan salah baca (seperti `U` alih-alih `unit`, atau `.5` tanpa angka nol di depan `0.5`).
+> - **Auto-fail klasik OSCE & pemicu *medication error*:** lupa menuliskan **usia/berat badan pasien anak**, tidak mencantumkan **kekuatan sediaan** (mis. mg), tidak membubuhkan **paraf penutup** pada tiap `R/`, atau menulis singkatan rawan salah baca (seperti `U` alih-alih `unit, atau `.5` tanpa angka nol di depan `0.5`).
 > - Selalu verifikasi **riwayat alergi obat**, kehamilan/menyusui, dan fungsi organ sebelum menandatangani resep.
 
 > [!recall] Active Recall · Cek Ingatan
