@@ -1130,7 +1130,7 @@ export function BetaTutorialOverlay({
     if (pathname.startsWith("/neverending")) {
       displayTitle = "Mode Neverending siap!";
       displayBody =
-        "Semua menu utama sudah kamu coba. Kapan pun mau latihan soal acak lintas materi, langsung buka Neverending.";
+        "Semua menu utama sudah kamu coba. Kapan pun mau latihan soal acak lintas materi, langsung buka Neverending, seya~";
     } else {
       displayTitle = "Kenalan dengan Neverending";
       displayBody = "Buka Neverending di bawah katalog buat latihan soal acak lintas materi.";
