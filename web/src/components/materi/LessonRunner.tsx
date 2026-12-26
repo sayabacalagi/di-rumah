@@ -446,6 +446,38 @@ export function LessonRunner({
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
   const [miniTocOpen, setMiniTocOpen] = useState(false);
   const [activeFootnote, setActiveFootnote] = useState<{ id: string; text: string } | null>(null);
+  const [totalReadMins, setTotalReadMins] = useState<number>(0);
+  const [pinnedIds, setPinnedIds] = useState<string[]>([]);
+
+  useEffect(() => {
+    const raf = window.requestAnimationFrame(() => {
+      const article = document.querySelector(".dr-article-content");
+      const text = article?.textContent?.trim() ?? "";
+      const words = text ? text.split(/\s+/).length : 0;
+      setTotalReadMins(words > 0 ? Math.max(1, Math.ceil(words / 200)) : 0);
+
+      try {
+        const key = `dr-pinned-sections:${window.location.pathname}`;
+        const saved = JSON.parse(window.localStorage.getItem(key) ?? "[]");
+        if (Array.isArray(saved)) setPinnedIds(saved.filter((x): x is string => typeof x === "string"));
+      } catch {
+        // Abaikan jika storage dibatasi browser
+      }
+    });
+    return () => window.cancelAnimationFrame(raf);
+  }, [stage]);
+
+  const togglePinSection = (id: string) => {
+    setPinnedIds((prev) => {
+      const next = prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id];
+      try {
+        window.localStorage.setItem(`dr-pinned-sections:${window.location.pathname}`, JSON.stringify(next));
+      } catch {
+        // Abaikan jika storage penuh
+      }
+      return next;
+    });
+  };
 
   useEffect(() => {
     const onFootnoteClick = (e: MouseEvent) => {
@@ -1567,7 +1599,14 @@ export function LessonRunner({
                 <span>{isZenActive ? "Keluar" : "Fokus"}</span>
               </button>
               <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
-              <span className="px-2 text-[11px] font-semibold tabular-nums opacity-70" title="Progres baca">{Math.round(readProgress)}%</span>
+              <span className="px-2 text-[11px] font-semibold tabular-nums opacity-75" title="Progres & estimasi sisa waktu baca">
+                {Math.round(readProgress)}%
+                {totalReadMins > 0 && (
+                  <span className="ml-1 opacity-70">
+                    · ~{Math.max(1, Math.ceil(totalReadMins * (1 - Math.min(readProgress, 99) / 100)))}m
+                  </span>
+                )}
+              </span>
               {tocItems.length >= 2 && (
                 <>
                   <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
@@ -1649,8 +1688,23 @@ export function LessonRunner({
                     </div>
                     <nav className="max-h-[60vh] space-y-1 overflow-y-auto pr-1">
                       {tocItems.map((item) => (
+                        <div key={item.id} className="flex items-center gap-1">
                         <button
-                          key={item.id}
+                          type="button"
+                          aria-label={pinnedIds.includes(item.id) ? "Lepas pin bab" : "Sematkan bab untuk diulang"}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            togglePinSection(item.id);
+                          }}
+                          className="dr-micro-tap shrink-0 rounded-full px-2 py-1 text-xs"
+                          style={{
+                            color: pinnedIds.includes(item.id) ? "var(--dr-terracotta)" : "var(--dr-muted)",
+                            opacity: pinnedIds.includes(item.id) ? 1 : 0.45,
+                          }}
+                        >
+                          {pinnedIds.includes(item.id) ? "★" : "☆"}
+                        </button>
+                        <button
                           type="button"
                           onClick={() => {
                             setMiniTocOpen(false);
@@ -1665,6 +1719,8 @@ export function LessonRunner({
                         >
                           {item.text}
                         </button>
+                      
+                        </div>
                       ))}
                     </nav>
                   </div>
