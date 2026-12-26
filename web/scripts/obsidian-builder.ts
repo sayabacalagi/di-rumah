@@ -554,10 +554,61 @@ function mdToHtmlCore(md: string, imgMap: Map<string, string>): string {
       }
       const first = quoteLines[0] ?? "";
       const isBroty = /\[!tip\]|broty|seya/i.test(first);
+      const firstTagMatch = first.match(/^\[!([a-z0-9_-]+)\]/i);
+      const calloutType = firstTagMatch ? firstTagMatch[1].toLowerCase() : "";
+      const rawTitle = first.startsWith("[!") ? first.replace(/^\[![^\]]+\]\s*/, "").trim() : "";
       const bodyLines = first.startsWith("[!") ? quoteLines.slice(1) : quoteLines;
-      const title = first.startsWith("[!")
-        ? first.replace(/^\[![^\]]+\]\s*/, "").trim() || "Catatan Seya"
-        : "";
+      const title = rawTitle || "Catatan Seya";
+
+      if (calloutType === "tldr" || calloutType === "summary") {
+        const tldrTitle = rawTitle || "Ringkasan 30 Detik";
+        const items = bodyLines
+          .filter((l) => l.trim().length > 0)
+          .map((l) => `<li>${formatInline(l.replace(/^[-*+]\s+/, ""), imgMap)}</li>`)
+          .join("");
+        out.push(
+          `<aside class="dr-tldr-box" aria-label="${escapeHtml(tldrTitle)}"><p class="dr-callout-kicker">${escapeHtml(tldrTitle)}</p><ul class="dr-tldr-list">${items}</ul></aside>`
+        );
+        continue;
+      }
+
+      if (calloutType === "recall" || calloutType === "question") {
+        const recallTitle = rawTitle || "Active Recall · Coba Tebak Dulu";
+        const nonEmpty = bodyLines.filter((l) => l.trim().length > 0);
+        const qLine = nonEmpty[0] ?? "Apa poin klinis utamanya?";
+        const ansHtml = nonEmpty
+          .slice(1)
+          .map((l) => `<p>${formatInline(l.replace(/^[-*+]\s+/, ""), imgMap)}</p>`)
+          .join("");
+        out.push(
+          `<details class="dr-recall-box"><summary class="dr-recall-summary"><span class="dr-callout-kicker">${escapeHtml(recallTitle)}</span><span class="dr-recall-q">${formatInline(qLine, imgMap)}</span><span class="dr-recall-cta">Tap untuk cek jawaban</span></summary><div class="dr-recall-answer">${ansHtml || "<p>Cek kembali poin pada paragraf di atas.</p>"}</div></details>`
+        );
+        continue;
+      }
+
+      if (calloutType === "redflag" || calloutType === "danger" || calloutType === "warning") {
+        const rfTitle = rawTitle || "Red Flag Klinis";
+        const rfHtml = bodyLines
+          .filter((l) => l.trim().length > 0)
+          .map((l) => `<p>${formatInline(l.replace(/^[-*+]\s+/, ""), imgMap)}</p>`)
+          .join("");
+        out.push(
+          `<aside class="dr-redflag-box" role="note" aria-label="${escapeHtml(rfTitle)}"><p class="dr-callout-kicker">${escapeHtml(rfTitle)}</p><div class="dr-redflag-body">${rfHtml}</div></aside>`
+        );
+        continue;
+      }
+
+      if (calloutType === "related" || calloutType === "crosslink" || calloutType === "lihat-juga") {
+        const relTitle = rawTitle || "Lanjut & Tautan Terkait";
+        const items = bodyLines
+          .filter((l) => l.trim().length > 0)
+          .map((l) => `<li>${formatInline(l.replace(/^[-*+]\s+/, ""), imgMap)}</li>`)
+          .join("");
+        out.push(
+          `<aside class="dr-related-box" aria-label="${escapeHtml(relTitle)}"><p class="dr-callout-kicker">${escapeHtml(relTitle)}</p><ul class="dr-related-list">${items}</ul></aside>`
+        );
+        continue;
+      }
       if (isBroty) {
         const cleanTitle = (title || "Kata Seya")
           .replace(/broty/gi, "Seya")
