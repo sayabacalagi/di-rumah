@@ -2171,3 +2171,12 @@ html[data-zen="1"] main {
   padding-top: 1.25rem !important;
   padding-bottom: 4.5rem !important;
 }
+
+/* DR_MOBILE_TOUCH_V2_8 */
+button,
+a,
+label,
+[role="button"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}

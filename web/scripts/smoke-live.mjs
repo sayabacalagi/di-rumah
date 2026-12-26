@@ -9,6 +9,9 @@ const checks = [
   { path: "/neverending", expect: "Neverending" },
   { path: "/ranking", expect: "Peringkat" },
   { path: "/api/ranking", expect: "ok" },
+  { path: "/manifest.webmanifest", expect: "di-rumah" },
+  { path: "/sw.js", expect: "di-rumah-offline" },
+  { path: "/offline", expect: "offline" },
 ];
 
 let failed = 0;
