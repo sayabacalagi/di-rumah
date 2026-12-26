@@ -275,11 +275,23 @@ function buildFigureData(
   ctx: MarkdownRenderContext,
   explicitAlt?: string
 ): { html: string; isPortrait: boolean } {
-  const parts = rawSpec.split("|").map((p) => p.trim());
+  const parts = rawSpec.split("|").map((p) => p.trim()).filter(Boolean);
   const target = parts[0] ?? "";
-  const extra = parts[1] ?? "";
-  const widthPx = /^\d{2,4}$/.test(extra) ? Number(extra) : null;
-  const caption = widthPx ? "" : extra;
+  let widthPx: number | null = null;
+  let caption = "";
+  let focusHint = "";
+
+  for (const seg of parts.slice(1)) {
+    if (/^\d{2,4}$/.test(seg) && widthPx === null) {
+      widthPx = Number(seg);
+    } else if (/^fokus(?:\s+lihat(?:\s+di\s+sini)?)?\s*:/i.test(seg)) {
+      focusHint = seg.replace(/^fokus(?:\s+lihat(?:\s+di\s+sini)?)?\s*:/i, "").trim();
+    } else if (!caption) {
+      caption = seg;
+    } else if (!focusHint) {
+      focusHint = seg;
+    }
+  }
 
   const src = resolveImageUrl(target, ctx);
   const dims = getImageDims(src);
@@ -302,8 +314,17 @@ function buildFigureData(
 
   const dimAttrs = dims ? ` width="${dims[0]}" height="${dims[1]}"` : "";
   const styleAttr = widthPx && !isPortrait ? ` style="max-width:${widthPx}px;"` : "";
-  const capHtml = caption
-    ? `<figcaption class="dr-figure-caption">${escapeHtml(caption)}</figcaption>`
+  const capParts: string[] = [];
+  if (caption) {
+    capParts.push(`<span class="dr-figure-caption-main">${escapeHtml(caption)}</span>`);
+  }
+  if (focusHint) {
+    capParts.push(
+      `<span class="dr-figure-focus"><span class="dr-figure-focus-label">Fokus lihat di sini</span>${escapeHtml(focusHint)}</span>`
+    );
+  }
+  const capHtml = capParts.length
+    ? `<figcaption class="dr-figure-caption">${capParts.join("")}</figcaption>`
     : "";
   const figClass = isPortrait ? "dr-figure dr-figure-portrait" : "dr-figure dr-figure-landscape";
 
@@ -981,6 +1002,7 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
       const isTldr = /^\[!(?:tldr|summary)\]/i.test(first);
       const isRecall = /^\[!(?:recall|question)\]/i.test(first);
       const isRedFlag = /^\[!(?:redflag|danger|warning)\]/i.test(first);
+      const isRelated = /^\[!(?:related|crosslink|lihat-juga)\]/i.test(first);
       const isPlainSeyaHeader =
         !isCallout && /^[*_\s]*(?:kata|catatan)\s+(?:seya|broty)[*_\s:]*$/i.test(first);
 
@@ -1024,6 +1046,15 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
         blocks.push({
           kind: "quote",
           html: `<aside class="dr-redflag-box" role="note" aria-label="${escapeHtml(rfTitle)}"><p class="dr-callout-kicker">${escapeHtml(rfTitle)}</p><div class="dr-redflag-body">${rfHtml}</div></aside>`,
+        });
+      } else if (isRelated) {
+        const relTitle = rawTitle || "Lanjut & Tautan Terkait";
+        const relItems = bodyLines
+          .map((l) => `<li>${formatInline(l.replace(/^[-*+]\s+/, ""), ctx)}</li>`)
+          .join("");
+        blocks.push({
+          kind: "quote",
+          html: `<aside class="dr-related-box" aria-label="${escapeHtml(relTitle)}"><p class="dr-callout-kicker">${escapeHtml(relTitle)}</p><ul class="dr-related-list">${relItems}</ul></aside>`,
         });
       } else if (isSeya) {
         const cleanTitle =
