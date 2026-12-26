@@ -199,11 +199,48 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     };
   }, [menuOpen, accountOpen]);
 
+  const [isOffline, setIsOffline] = useState(false);
+
+  useEffect(() => {
+    const rafId = window.requestAnimationFrame(() => {
+      setIsOffline(!window.navigator.onLine);
+    });
+    const onOffline = () => setIsOffline(true);
+    const onOnline = () => setIsOffline(false);
+    window.addEventListener("offline", onOffline);
+    window.addEventListener("online", onOnline);
+
+    if (
+      process.env.NODE_ENV === "production" &&
+      "serviceWorker" in navigator
+    ) {
+      navigator.serviceWorker.register("/sw.js").catch(() => {});
+    }
+
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      window.removeEventListener("offline", onOffline);
+      window.removeEventListener("online", onOnline);
+    };
+  }, []);
+
   return (
     <div className="min-h-dvh pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
       <Suspense fallback={null}>
         <TopProgressBar />
       </Suspense>
+      {isOffline && (
+        <div
+          role="status"
+          className="px-4 py-2 text-center text-xs font-medium"
+          style={{
+            backgroundColor: "var(--dr-terracotta)",
+            color: "#FFFFFF",
+          }}
+        >
+          Sedang offline — materi yang baru dibuka tetap bisa dibaca.
+        </div>
+      )}
       <header
         className={`sticky top-0 z-30 border-b backdrop-blur-md transition-[transform,colors] duration-200 ${headerHidden ? "-translate-y-full lg:translate-y-0" : "translate-y-0"}`}
         style={{
