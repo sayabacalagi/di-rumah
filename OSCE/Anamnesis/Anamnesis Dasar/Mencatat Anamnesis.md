@@ -11,6 +11,12 @@ tags:
   - keterampilan-klinik
   - osce
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Fundamental Four** melengkapi RPS lewat **RPD** (penyakit kronis, rawat inap, operasi, obat rutin, alergi, imunisasi), **RPK** (penyakit herediter/menular di keluarga), dan **Riwayat Personal-Sosial-Ekonomi (PSE)** termasuk kebiasaan merokok, alkohol, pekerjaan, dan dukungan sosial.
+> - **Review of Systems (ROS)** berfungsi sebagai jaring pengaman sistematis dari kepala hingga kaki untuk menangkap gejala relevan yang belum muncul di RPS.
+> - Pada topik sensitif (seksual, adiksi, alkohol, spiritual), gunakan **bahasa netral tanpa menghakimi** dan tegaskan kembali **kerahasiaan medis**.
+
 ## Chapter 1: Prinsip & Tujuan Pencatatan Anamnesis
 
 *Panduan menyusun laporan anamnesis yang jelas, ringkas, dan komprehensif sebagai alat dokumentasi medis sekaligus sarana komunikasi antar-tenaga kesehatan[^1].*
@@ -116,6 +122,17 @@ Dibesarkan sebagai Katolik, MN berhenti ke gereja setelah kematian suaminya. Mes
 - **Anti-redundansi & kewaspadaan klinis** → Rujuk ulang ke *"Lihat Penyakit Sekarang"* bila sudah dibahas di RPS, dan tetap peka pada temuan tersembunyi di Riwayat Sosial & ROS[^1].
 
 ---
+
+> [!redflag] Red Flag OSCE · Anamnesis Lanjutan & Topik Sensitif
+> - **Lupa menanyakan riwayat alergi obat dan obat yang sedang dikonsumsi** adalah celah keselamatan pasien (*patient safety*) paling fatal sebelum meresepkan terapi.
+> - Sikap menghakimi, kaget, atau berasumsi pada riwayat seksual/adiksi akan langsung memutus *rapport* dan membuat pasien menyembunyikan informasi krusial.
+
+> [!recall] Active Recall · Cek Ingatan
+> Empat pertanyaan skrining cepat apa yang digunakan pada kuesioner **CAGE** untuk mendeteksi penyalahgunaan alkohol?
+> - **C**ut down (pernah merasa perlu mengurangi?), **A**nnoyed (kesal bila dikritik soal minum?), **G**uilty (merasa bersalah?), dan **E**ye-opener (pernah minum pagi hari untuk meredakan *hangover*/gemetar?). Skor $\ge 2$ bermakna klinis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Pembukaan OSCE** dan **Keluhan Utama & RPS** untuk merangkai alur anamnesis yang utuh.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM. *Bates' Guide to Physical Examination and History Taking*. 12th ed. Philadelphia: Wolters Kluwer; 2017.

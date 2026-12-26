@@ -11,6 +11,11 @@ tags:
   - keterampilan-klinik
   - osce
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Keluhan Utama (KU)** dicatat singkat dalam bahasa pasien disertai durasi, sedangkan **Riwayat Penyakit Sekarang (RPS)** disusun kronologis dengan kerangka **Sacred Seven / OLDCARTS** (lokasi, onset, kronologi, kualitas, kuantitas/keparahan, faktor memperberat-memperingan, gejala penyerta).
+> - Mulai dengan **pertanyaan terbuka** untuk memberi ruang pasien bercerita, lalu mengerucut ke pertanyaan tertutup demi menyingkirkan diagnosis banding utama (*pertinent positives & negatives*).
+
 ## Chapter 1: Eksplorasi & Karakterisasi Keluhan Utama
 
 *Penggalian keluhan utama (KU / CC) secara sistematis melalui atribut gejala dan jembatan keledai klinis agar riwayat penyakit tergambarkan secara lengkap[^1].*
@@ -189,6 +194,17 @@ Untuk mempersempit diagnosis banding di dalam HPI, dokumentasikan dua jenis temu
 - **Kronologi & efisiensi** → jangan campur format tanggal; tulis *"sesuai RPS"* di bagian lain untuk mencegah pengulangan[^1].
 
 ---
+
+> [!redflag] Red Flag OSCE · Kesalahan Menggali RPS
+> - **Terlalu cepat melompat ke pertanyaan tertutup** atau memakai **pertanyaan mengarahkan (*leading questions*)** membuat keluhan penting dan *red flag* klinis terlewat.
+> - Jangan lupa menanyakan **upaya pengobatan yang sudah dilakukan** dan responsnya sebelum pasien datang ke klinik/IGD.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuh komponen **Sacred Seven** yang wajib digali untuk menguraikan Keluhan Utama menjadi RPS yang tajam?
+> - (1) **Lokasi**, (2) **Onset & kronologi**, (3) **Kualitas**, (4) **Kuantitas/derajat keparahan**, (5) **Faktor memperberat**, (6) **Faktor memperingan**, dan (7) **Gejala penyerta** (*pertinent positives & negatives*).
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Riwayat Penyakit Dahulu (RPD)**, **Riwayat Penyakit Keluarga (RPK)**, dan **Review of Systems (ROS)**.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM. *Bates' Guide to Physical Examination and History Taking*. 12th ed. Philadelphia: Wolters Kluwer; 2017:chap 3.
