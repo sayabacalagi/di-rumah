@@ -9,6 +9,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Notifikasi",
+  robots: { index: false, follow: false },
 };
 
 export default async function NotificationsPage() {

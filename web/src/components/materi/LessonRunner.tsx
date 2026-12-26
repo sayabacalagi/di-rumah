@@ -694,6 +694,14 @@ export function LessonRunner({
     setPostResult(null);
     setPostStarted(false);
     setShareError("");
+    try {
+      window.localStorage.setItem(
+        quizStorageKey,
+        JSON.stringify({ preResult, postResult: null, preAnswers, postAnswers: {} })
+      );
+    } catch {
+      // Abaikan jika localStorage tidak tersedia
+    }
   }
 
   const isLocked = Boolean(sharedDone || initialCompleted || postResult?.alreadyLocked);
@@ -1198,7 +1206,20 @@ export function LessonRunner({
               )}
 
               {errorMsg && (
-                <p className="text-sm font-medium text-red-700 dark:text-red-300">{errorMsg}</p>
+                <div
+                  role="alert"
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-red-300/60 bg-red-50/70 px-3.5 py-2.5 text-sm text-red-700 dark:border-red-900/60 dark:bg-red-950/30 dark:text-red-300"
+                >
+                  <span className="font-medium">{errorMsg}</span>
+                  <button
+                    type="button"
+                    disabled={submitting}
+                    onClick={() => void submitQuiz("pretest", false)}
+                    className="rounded-full border border-current px-3 py-1 text-xs font-semibold hover:opacity-80 disabled:opacity-50"
+                  >
+                    Coba lagi
+                  </button>
+                </div>
               )}
 
               {/* Zone E: Question Step Navigation & Submit */}
@@ -1301,6 +1322,20 @@ export function LessonRunner({
       {/* TAHAP 2: BACA MATERI (langsung di atas kanvas paper, tanpa card-itis) */}
       {stage === "material" && (
         <div className="space-y-10">
+          {readProgress > 0 && (
+            <div
+              aria-hidden="true"
+              className="pointer-events-none fixed inset-x-0 top-0 z-40 h-[2px] bg-transparent"
+            >
+              <div
+                className="h-full transition-[width] duration-150 ease-out"
+                style={{
+                  width: `${readProgress}%`,
+                  backgroundColor: "var(--dr-forest)",
+                }}
+              />
+            </div>
+          )}
           {(preResult || postResult) && (
             <div
               className="dr-card dr-card-elevated flex flex-wrap items-center justify-between gap-4 rounded-[20px] px-5 py-4"
@@ -1919,7 +1954,20 @@ export function LessonRunner({
               )}
 
               {errorMsg && (
-                <p className="text-sm font-medium text-red-700 dark:text-red-300">{errorMsg}</p>
+                <div
+                  role="alert"
+                  className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-red-300/60 bg-red-50/70 px-3.5 py-2.5 text-sm text-red-700 dark:border-red-900/60 dark:bg-red-950/30 dark:text-red-300"
+                >
+                  <span className="font-medium">{errorMsg}</span>
+                  <button
+                    type="button"
+                    disabled={submitting}
+                    onClick={() => void submitQuiz("posttest", false)}
+                    className="rounded-full border border-current px-3 py-1 text-xs font-semibold hover:opacity-80 disabled:opacity-50"
+                  >
+                    Coba lagi
+                  </button>
+                </div>
               )}
 
               {!postReviewMode && (

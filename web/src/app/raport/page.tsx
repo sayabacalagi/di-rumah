@@ -67,6 +67,7 @@ function formatShortDate(iso: string): string {
 
 export const metadata: Metadata = {
   title: "Rapor Kamu",
+  robots: { index: false, follow: false },
 };
 
 export default async function RaportPage() {
