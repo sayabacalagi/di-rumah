@@ -13,6 +13,11 @@ tags:
   - penelitian
   - biostatistika
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Telaah Kritis Jurnal** (PENELITIAN · Systematic Review) mencakup fokus utama: **Chapter 1: Telaah Kritis — Studi Terapi (RAM)**, **Validitas Internal: Kerangka RAM**, **Seberapa Besar Efek Pengobatannya?**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Telaah Kritis — Studi Terapi (RAM)
 
 *Evaluasi sistematis uji klinis terandomisasi (RCT) berdasarkan validitas internal (**Randomisasi, Alokasi, Masking**), besaran serta ketepatan efek terapi (**RR, ARR, RRR, NNT, CI**), dan penerapannya pada pasien[^1].*
@@ -193,6 +198,14 @@ Formulir telaah kritis ini dirancang oleh ***Critical Appraisal Skills Programme
 - **Etiologi (CASP 11 Pertanyaan):** Fokus, metode, pemilihan kasus & kontrol, akurasi paparan (hubungan temporal), kontrol perancu (genetik/lingkungan/sosial ekonomi via stratifikasi/regresi), **OR & CI**, **kriteria *Bradford Hill***, serta konsistensi bukti lokal[^1][^2].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Telaah Kritis — Studi Terapi (RAM)** dan **Validitas Internal: Kerangka RAM** pada topik **Telaah Kritis Jurnal**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Telaah Kritis — Studi Terapi (RAM)**, menghubungkannya dengan **Validitas Internal: Kerangka RAM**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **PENELITIAN · Systematic Review** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Telaah Kritis Jurnal Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Centre for Evidence-Based Medicine (CEBM), University of Oxford. *Critical Appraisal Tools: Randomized Controlled Trials (Therapy), Diagnostic Accuracy Studies, and Prognostic Studies*. Tersedia di: https://www.cebm.ox.ac.uk/resources/ebm-tools/critical-appraisal-tools.

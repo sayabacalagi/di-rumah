@@ -13,6 +13,11 @@ tags:
   - status-dermatologikus
   - ukk
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Status Lokalis Kulit** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Anamnesis Dermatologi Lengkap (CC, RPS, RPD, RPK & Sosial–Ekonomi)**, **Keluhan Utama (Chief Complaint / CC) & Riwayat Penyakit Sekarang (RPS)**, **Riwayat Penyakit Dahulu (RPD) & Riwayat Penyakit Keluarga (RPK)**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Anamnesis Dermatologi Lengkap (CC, RPS, RPD, RPK & Sosial–Ekonomi)
 
 *Kerangka penggalian riwayat medis khusus keluhan kulit secara sistematis—mulai dari keluhan utama, delapan domain riwayat penyakit sekarang, riwayat pengobatan dan alergi, hingga penelusuran faktor penularan di lingkungan keluarga maupun sosial–ekonomi[^1].*
@@ -168,6 +173,14 @@ Tujuh aspek lingkungan dan gaya hidup berikut sangat menentukan arah diagnosis d
 - **UKK:** **Primer** (Makula–Patch, Papul–Plak, Vesikel–Bula dengan batas **$1\text{ cm}$**, Pustul, Nodul $>1\text{ cm}$, Urtikaria/*wheal*, Kista); **Sekunder & Khusus** (Krusta, Skuama, Likenifikasi, Atrofi, Sikatriks/keloid, Komedo, Kanalikuli/*burrow* skabies, Telangiektasis)[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Anamnesis Dermatologi Lengkap (CC, RPS, RPD, RPK & Sosial–Ekonomi)** dan **Keluhan Utama (Chief Complaint / CC) & Riwayat Penyakit Sekarang (RPS)** pada topik **Status Lokalis Kulit**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Anamnesis Dermatologi Lengkap (CC, RPS, RPD, RPK & Sosial–Ekonomi)**, menghubungkannya dengan **Keluhan Utama (Chief Complaint / CC) & Riwayat Penyakit Sekarang (RPS)**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Status Lokalis Kulit Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Materi Kuliah & Keterampilan Klinik Dermatologi Dasar: *PE3 — Skin Examination (Anamnesis Penyakit Kulit, Status Dermatologikus, serta Efloresensi UKK Primer, Sekunder, dan Khusus)*.

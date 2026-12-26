@@ -15,6 +15,11 @@ tags:
   - visus
   - funduskopi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Status Lokalis Mata** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Inspeksi Struktur Mata, Sklera–Konjungtiva & Struktur Eksternal**, **Urutan Inspeksi Struktur Mata & Singkatan Dokumentasi Baku**, **Pemeriksaan Sklera, Konjungtiva & Struktur Eksternal**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Inspeksi Struktur Mata, Sklera–Konjungtiva & Struktur Eksternal
 
 *Urutan sistematis inspeksi segmen eksternal hingga anterior mata beserta singkatan dokumentasi baku klinik, evaluasi sklera–konjungtiva, serta pemeriksaan kelopak mata dan sistem lakrimal[^1].*
@@ -265,6 +270,14 @@ Dokumentasi lengkap mencakup: **(1) Informasi pasien**, **(2) Ketajaman visual (
 - **Motilitas, TIO & Funduskopi:** **Hirschberg** ($33\text{ cm}$, $1\text{ mm} = 15\text{ PD}$: tepi pupil $30$, tengah iris $60$, limbus $90\text{ PD}$); **Cover test** paling akurat (gerak keluar = esotropia, ke dalam = exotropia); **Maddox ganda** = siklotropia; **Tonometri** (Goldmann, non-kontak, iCare, *tonopen*); **Oftalmoskopi** ($0\text{ D}$, $15$ inci, $15^\circ$ lateral, pegangan miring $20^\circ$, kanan–kanan / kiri–kiri, miopia putar **minus/merah**)[^1][^2].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Inspeksi Struktur Mata, Sklera–Konjungtiva & Struktur Eksternal** dan **Urutan Inspeksi Struktur Mata & Singkatan Dokumentasi Baku** pada topik **Status Lokalis Mata**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Inspeksi Struktur Mata, Sklera–Konjungtiva & Struktur Eksternal**, menghubungkannya dengan **Urutan Inspeksi Struktur Mata & Singkatan Dokumentasi Baku**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Status Lokalis Mata Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Materi Kuliah & Keterampilan Klinik Oftalmologi Dasar: *PE5 — Eyes Examination (Inspeksi Mata, Pemeriksaan Pupil, Ketajaman Penglihatan, Lapang Pandang, Penglihatan Warna, Motilitas Okular, TIO, dan Funduskopi)*.

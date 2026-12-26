@@ -13,6 +13,11 @@ tags:
   - saraf-kranialis
   - nervi-kraniales
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Pemeriksaan Saraf Kranialis** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Saraf Kranialis I (Olfactorius) & II (Opticus)**, **CN I (Olfactorius) — Penciuman**, **CN II (Opticus) — Penglihatan**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Saraf Kranialis I (*Olfactorius*) & II (*Opticus*)
 
 *Evaluasi fungsi sensorik khusus penciuman dan penglihatan—mencakup jaras anatomis, prosedur pemeriksaan kualitatif maupun kuantitatif, serta interpretasi klinis kelainannya[^1].*
@@ -176,6 +181,14 @@ Ketiga saraf ini bekerja sama mengontrol pergerakan bola mata. Pemeriksaan utama
 - **CN IX, X, XI, XII:** **CN IX** (rasa **$1/3$ posterior lidah**, *m. stylopharyngeus*, *gag-reflex*) & **CN X** (suara, disartria, sengau, palatum mole–uvula, refleks batuk); **CN XI** (*foramen jugulare*; trapezius & SCM); **CN XII** (*kanalis hipoglosus*; dorong pipi + julurkan lidah cek atrofi, tremor, fasikulasi); lanjutkan inspeksi **postur, habitus, gerakan involunter**, serta **trofi & tonus (pasif/aktif) lengan & tungkai**[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Saraf Kranialis I (Olfactorius) & II (Opticus)** dan **CN I (Olfactorius) — Penciuman** pada topik **Pemeriksaan Saraf Kranialis**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Saraf Kranialis I (Olfactorius) & II (Opticus)**, menghubungkannya dengan **CN I (Olfactorius) — Penciuman**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Pemeriksaan Saraf Kranialis Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Neurologi — *Pemeriksaan Saraf Kranialis (CN I–XII): Anatomi, Prosedur Uji Klinis, dan Interpretasi*.

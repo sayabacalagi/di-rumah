@@ -14,6 +14,11 @@ tags:
   - pmi
   - heaves-thrills
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Palpasi Jantung Detail** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Ictus Cordis / Apical Impulse / Point of Maximal Impulse**, **Definisi, Pelokalisasian & Deskripsi PMI**, **Temuan Abnormal & Pertimbangan Khusus PMI**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: *Ictus Cordis* / *Apical Impulse* / *Point of Maximal Impulse*
 
 *Anatomi fisiologis impuls apikal ventrikel kiri, teknik pelokalisasian dan deskripsi posisi yang tepat, penilaian diameter serta durasi normal, hingga interpretasi temuan abnormal dan kondisi khusus[^1].*
@@ -157,6 +162,14 @@ Berada di ruang interkostal tepat di atas saluran keluar aorta (**ICS 2 kanan**)
 - **Basis Jantung:** **Arteri pulmonalis** (tahan ekspirasi; lebih informatif pasca-aktivitas/eksitasi; $\text{S}_2$ teraba = *"pulmonary artery tap"* $\rightarrow$ hipertensi pulmonal) & **Aortic Outflow Tract** (pulsasi $\rightarrow$ dilatasi/aneurisma aorta)[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Ictus Cordis / Apical Impulse / Point of Maximal Impulse** dan **Definisi, Pelokalisasian & Deskripsi PMI** pada topik **Palpasi Jantung Detail**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Ictus Cordis / Apical Impulse / Point of Maximal Impulse**, menghubungkannya dengan **Definisi, Pelokalisasian & Deskripsi PMI**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Palpasi Jantung Detail Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 16: Teknik Palpasi Prekordium (*PMI/Ictus Cordis, Heaves & Thrills, Palpasi S1–S4, Right Ventricular Area, Pulmonary Artery, dan Aortic Outflow Tract*).

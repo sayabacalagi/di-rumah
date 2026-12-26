@@ -13,6 +13,11 @@ tags:
   - dpsico-td
   - penelitian
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Merumuskan Pertanyaan Klinis** (PENELITIAN · Systematic Review) mencakup fokus utama: **Chapter 1: Penerapan PICO pada 4 Jenis Pertanyaan Klinis**, **PICO — Terapi**, **PICO — Diagnosis**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Penerapan PICO pada 4 Jenis Pertanyaan Klinis
 
 *Penyesuaian struktur PICO/PECO secara spesifik untuk skenario Terapi, Diagnosis, Etiologi (Kohort vs Kasus–Kontrol), dan Prognosis beserta analisis kasus klinisnya[^1].*
@@ -150,6 +155,14 @@ Jenis pertanyaan klinis secara langsung menentukan **desain penelitian yang pali
 - **DPSICO-TD:** Menambah **D (*Disease*)**, **S (*Setting*)**, **T (*Time*)**, dan **D (*Design*)** untuk pertanyaan klinis yang lebih tajam[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Penerapan PICO pada 4 Jenis Pertanyaan Klinis** dan **PICO — Terapi** pada topik **Merumuskan Pertanyaan Klinis**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Penerapan PICO pada 4 Jenis Pertanyaan Klinis**, menghubungkannya dengan **PICO — Terapi**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **PENELITIAN · Systematic Review** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Merumuskan Pertanyaan Klinis Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Praktik Evidence-Based Medicine (EBM) & Penyusunan Evidence-Based Case Report (EBCR): Perumusan Pertanyaan Klinis Menggunakan Format PICO (Terapi, Diagnosis, Etiologi, Prognosis) dan Format DPSICO-TD.

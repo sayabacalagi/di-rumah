@@ -15,6 +15,11 @@ tags:
   - refleks-patologis
   - refleks-primitif
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Refleks Motorik General, Fisiologis & Patologis** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Pemeriksaan Motorik Umum (General Motorik)**, **Inspeksi Umum, Trofi & Tonus Otot**, **Pemeriksaan & Skoring Kekuatan Otot ($0\text{–}5$)**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Pemeriksaan Motorik Umum (*General Motorik*)
 
 *Empat langkah evaluasi motorik dasar secara sistematis—inspeksi umum postur dan gerakan involunter, perbandingan trofi otot bilateral, penilaian tonus pasif maupun aktif, serta uji dan skoring kekuatan otot $0\text{–}5$[^1].*
@@ -170,6 +175,14 @@ tags:
 - **Refleks Primitif:** ***Snout*** (mulut $\rightarrow$ mencucu), ***Rooting*** (pipi $\rightarrow$ membuka), ***Grasp*** (telapak tangan $\rightarrow$ menggenggam), **Glabela** (glabela $\rightarrow$ menutup mata, normal $-$), **Palmomental** (usap palmar $\rightarrow$ kontraksi dagu/mental, normal $-$)[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Pemeriksaan Motorik Umum (General Motorik)** dan **Inspeksi Umum, Trofi & Tonus Otot** pada topik **Refleks Motorik General, Fisiologis & Patologis**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Pemeriksaan Motorik Umum (General Motorik)**, menghubungkannya dengan **Inspeksi Umum, Trofi & Tonus Otot**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Refleks Motorik General, Fisiologis & Patologis Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Neurologi — *Pemeriksaan Refleks Motorik General, Fisiologis, Patologis, Klonus, dan Refleks Primitif*.

@@ -13,6 +13,11 @@ tags:
   - koordinasi
   - serebelum
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Pemeriksaan Koordinasi** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Koordinasi Dinamis & Keseimbangan (Inspeksi Cara Jalan & Shallow Knee Bend)**, **Inspeksi Cara Jalan (Gait Inspection)**, **Shallow Knee Bend**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Koordinasi Dinamis & Keseimbangan (*Inspeksi Cara Jalan & Shallow Knee Bend*)
 
 *Evaluasi awal koordinasi tubuh menyeluruh, pola melangkah, serta stabilitas postural melalui inspeksi gaya berjalan dalam dua kondisi penglihatan dan manuver menekuk lutut dangkal (*shallow knee bend*)[^1].*
@@ -82,6 +87,14 @@ tags:
 - **Koordinasi Ekstremitas:** **Telunjuk–Hidung** (*finger-to-nose* $\rightarrow$ akurasi & kelancaran), **Tumit–Lutut** (*heel-to-knee* sepanjang tulang kering dari lutut ke pergelangan kaki $\rightarrow$ akurasi & kelancaran), serta **Tes Diadokokinesis** (**RAM supinasi–pronasi tangan** $\rightarrow$ **akurasi, kecepatan, dan kelancaran gerakan**)[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Koordinasi Dinamis & Keseimbangan (Inspeksi Cara Jalan & Shallow Knee Bend)** dan **Inspeksi Cara Jalan (Gait Inspection)** pada topik **Pemeriksaan Koordinasi**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Koordinasi Dinamis & Keseimbangan (Inspeksi Cara Jalan & Shallow Knee Bend)**, menghubungkannya dengan **Inspeksi Cara Jalan (Gait Inspection)**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Pemeriksaan Koordinasi Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Neurologi — *Pemeriksaan Koordinasi (Inspeksi Cara Jalan, Shallow Knee Bend, Telunjuk–Hidung, Tumit–Lutut, dan Tes Diadokokinesis)*.

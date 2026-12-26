@@ -13,6 +13,11 @@ tags:
   - rangsang-meningeal
   - meningitis
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Rangsang Meningeal** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Persiapan & Pemeriksaan Kaku Kuduk (Nuchal Rigidity)**, **Persiapan Pemeriksaan Rangsang Meningeal**, **Kaku Kuduk (Nuchal Rigidity)**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Persiapan & Pemeriksaan Kaku Kuduk (*Nuchal Rigidity*)
 
 *Prasyarat keselamatan sebelum memulai pemeriksaan rangsang meningeal, teknik baku pemeriksaan kaku kuduk, etiologi hasil positif, serta kondisi klinis yang dapat menyamarkan kaku kuduk[^1].*
@@ -131,6 +136,14 @@ Setelah menyelesaikan seluruh rangkaian tes, **laporkan hasil pemeriksaan rangsa
 - **Diagnosis Banding Rangkaian Tes:** **Meningitis**, **spondilosis servikalis**, **tetanus**, dan **distonia**[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Persiapan & Pemeriksaan Kaku Kuduk (Nuchal Rigidity)** dan **Persiapan Pemeriksaan Rangsang Meningeal** pada topik **Rangsang Meningeal**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Persiapan & Pemeriksaan Kaku Kuduk (Nuchal Rigidity)**, menghubungkannya dengan **Persiapan Pemeriksaan Rangsang Meningeal**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Rangsang Meningeal Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Neurologi — *Pemeriksaan Rangsang Meningeal (Persiapan, Kaku Kuduk, Brudzinski 1–4, Lasègue, dan Kernig)*.

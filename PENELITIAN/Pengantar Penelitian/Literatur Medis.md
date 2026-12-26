@@ -13,6 +13,11 @@ tags:
   - penelitian
   - biostatistika
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Literatur Medis** (PENELITIAN · Pengantar Penelitian) mencakup fokus utama: **Chapter 1: Tipologi & Perbandingan Jenis Tinjauan Literatur Medis**, **Empat Belas Jenis Tinjauan Literatur Medis (Review Types)**, **Perbandingan Lima Jenis Tinjauan Utama**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Tipologi & Perbandingan Jenis Tinjauan Literatur Medis
 
 *Pemetaan 14 jenis tinjauan literatur medis berdasarkan karakteristik metodologis, penilaian kualitas, serta penyajian hasilnya, dilanjutkan perbandingan mendalam lima jenis tinjauan yang paling sering dijumpai di praktik klinis[^1][^2].*
@@ -124,6 +129,14 @@ Lima komponen statistik kunci yang wajib dicermati saat membaca jurnal etiologi 
 - **Mitigasi Bias & Statistik:** Randomisasi, *blinding*, instrumen tervalidasi, *power* & sampel cukup, *ITT*, penanganan *missing data*; baca **RR/OR/HR, CI, *p-value*, analisis subkelompok, dan *adjustment* perancu**[^1][^2].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Tipologi & Perbandingan Jenis Tinjauan Literatur Medis** dan **Empat Belas Jenis Tinjauan Literatur Medis (Review Types)** pada topik **Literatur Medis**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Tipologi & Perbandingan Jenis Tinjauan Literatur Medis**, menghubungkannya dengan **Empat Belas Jenis Tinjauan Literatur Medis (Review Types)**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **PENELITIAN · Pengantar Penelitian** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Literatur Medis Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Grant MJ, Booth A. A typology of reviews: an analysis of 14 review types and associated methodologies. *Health Information and Libraries Journal*. 2009;26(2):91–108.

@@ -13,6 +13,11 @@ tags:
   - tulang-belakang
   - muskuloskeletal
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Pemeriksaan Tulang Belakang** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Inspeksi, Perkusi & Palpasi Tulang Belakang**, **Inspeksi saat Istirahat & saat Bergerak**, **Perkusi & Palpasi Sepanjang Alignment Tulang Belakang**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Inspeksi, Perkusi & Palpasi Tulang Belakang
 
 *Empat langkah pemeriksaan dasar kolumna vertebralis—dimulai dari pengamatan postur statis dan dinamis saat berjalan, dilanjutkan perkusi nyeri ketok, hingga palpasi sistematis untuk mendeteksi kelainan alignment, deformitas, dan nyeri tekan[^1].*
@@ -75,6 +80,14 @@ tags:
 - **Tes Provokasi:** **Tekanan vertikal** (pasien duduk, pemeriksa di belakang, tekan kepala $20'$ $\rightarrow$ **nyeri leher belakang, punggung atas, dan menjalar ke lengan**); **Tes *Patrick*** & **Tes *Kontra-Patrick*** (**dilakukan di $2$ kaki** $\rightarrow$ nilai **nyeri di sendi panggul**)[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Inspeksi, Perkusi & Palpasi Tulang Belakang** dan **Inspeksi saat Istirahat & saat Bergerak** pada topik **Pemeriksaan Tulang Belakang**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Inspeksi, Perkusi & Palpasi Tulang Belakang**, menghubungkannya dengan **Inspeksi saat Istirahat & saat Bergerak**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Pemeriksaan Tulang Belakang Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Neurologi — *Pemeriksaan Tulang Belakang (Inspeksi Istirahat & Bergerak, Perkusi, Palpasi, Tekanan Vertikal, Tes Patrick, dan Tes Kontra-Patrick)*.

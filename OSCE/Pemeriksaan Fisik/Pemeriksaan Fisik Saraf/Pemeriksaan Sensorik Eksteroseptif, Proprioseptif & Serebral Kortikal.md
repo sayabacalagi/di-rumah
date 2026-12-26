@@ -15,6 +15,11 @@ tags:
   - proprioseptif
   - kortikal
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Materi **Pemeriksaan Sensorik Eksteroseptif, Proprioseptif & Serebral Kortikal** (OSCE · Pemeriksaan Fisik) mencakup fokus utama: **Chapter 1: Pemeriksaan Sensorik Eksteroseptif (Nyeri, Raba Halus & Suhu)**, **Tiga Modalitas Sensorik Eksteroseptif**, **Chapter 2: Pemeriksaan Sensorik Proprioseptif (Gerak–Posisi & Tekan)**.
+> - Gunakan struktur subbab secara berurutan untuk membangun alur klinis yang runtut sebelum berpindah ke evaluasi soal.
+
 ## Chapter 1: Pemeriksaan Sensorik Eksteroseptif (*Nyeri, Raba Halus & Suhu*)
 
 *Evaluasi tiga modalitas sensasi superfisial—nyeri, raba halus, dan suhu—dengan prinsip baku mengenalkan stimulus terlebih dahulu, menutup mata pasien, serta membandingkan kedua sisi ekstremitas atas dan bawah[^1].*
@@ -78,6 +83,14 @@ tags:
 - **Serebral / Kortikal ($2$ uji):** **Diskriminasi $2$ titik** ($2$ tusuk gigi, dari **jarak jauh didekatkan bertahap** $\rightarrow$ tanyakan $2$ atau $1$ titik) dan **Stereognosis** (**benda umum** di tangan saat mata tertutup $\rightarrow$ tebak nama benda)[^1].
 
 ---
+
+> [!recall] Active Recall · Cek Ingatan
+> Tanpa melihat catatan di atas, coba jelaskan ulang benang merah antara **Chapter 1: Pemeriksaan Sensorik Eksteroseptif (Nyeri, Raba Halus & Suhu)** dan **Tiga Modalitas Sensorik Eksteroseptif** pada topik **Pemeriksaan Sensorik Eksteroseptif, Proprioseptif & Serebral Kortikal**!
+> - Pastikan kamu bisa menguraikan poin kunci pada **Chapter 1: Pemeriksaan Sensorik Eksteroseptif (Nyeri, Raba Halus & Suhu)**, menghubungkannya dengan **Tiga Modalitas Sensorik Eksteroseptif**, serta mengecek kembali detail penting pada tabel/daftar di bagian atas sebelum lanjut ke kuis.
+
+> [!related] Lanjut & Tautan Terkait
+> - Jelajahi topik pendamping lainnya di modul **OSCE · Pemeriksaan Fisik** untuk melengkapi pemahaman lintas bab.
+> - Uji retensi materimu lewat **Pemeriksaan Sensorik Eksteroseptif, Proprioseptif & Serebral Kortikal Pre-postest** di akhir sesi belajar.
 
 ## REFERENCES
 [^1]: Panduan Keterampilan Klinik Neurologi — *Pemeriksaan Sensorik Eksteroseptif, Proprioseptif, dan Serebral/Kortikal*.
