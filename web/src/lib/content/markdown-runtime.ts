@@ -452,7 +452,7 @@ function formatInline(raw: string, ctx: MarkdownRenderContext): string {
   s = escapeHtml(s);
 
   s = s.replace(/\[\^([^\]]+)\]/g, (_, id: string) =>
-    `<sup class="dr-fn-ref">[${escapeHtml(id)}]</sup>`
+    `<sup class="dr-fn-ref" class="dr-footnote-ref" data-fn="${escapeHtml(id)}" role="button" tabindex="0" aria-label="Catatan kaki ${escapeHtml(id)}">[${escapeHtml(id)}]</sup>`
   );
 
   s = s.replace(/(?<!\*)\*\*\*([^*\n]+)\*\*\*(?!\*)/g, "<strong><em>$1</em></strong>");
@@ -942,7 +942,7 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
 
         blocks.push({
           kind: "seya",
-          html: `<aside class="dr-seya-callout" aria-label="${escapeHtml(cleanTitle)}"><div class="dr-seya-portrait dr-seya-emo-${emo}" role="img" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"></div><div class="dr-seya-callout-body"><p class="dr-seya-callout-title">${escapeHtml(cleanTitle)}</p>${seyaParts.join("")}</div></aside>`,
+          html: `<aside class="dr-seya-callout" aria-label="${escapeHtml(cleanTitle)}"${/red flag|darurat|igd|kontraindikasi|toksik|overdosis|peringatan/i.test(cleanTitle + " " + seyaParts.join("")) ? ' data-safety="1"' : ""}><div class="dr-seya-portrait dr-seya-emo-${emo}" role="img" aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"></div><div class="dr-seya-callout-body"><p class="dr-seya-callout-title">${escapeHtml(cleanTitle)}</p>${seyaParts.join("")}</div></aside>`,
         });
       } else {
         const bodyHtml = bodyLines

@@ -445,10 +445,26 @@ export function LessonRunner({
   const [readProgress, setReadProgress] = useState(0);
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
   const [miniTocOpen, setMiniTocOpen] = useState(false);
+  const [activeFootnote, setActiveFootnote] = useState<{ id: string; text: string } | null>(null);
+
+  useEffect(() => {
+    const onFootnoteClick = (e: MouseEvent) => {
+      const target = (e.target as HTMLElement | null)?.closest(".dr-article-content [data-fn]") as HTMLElement | null;
+      if (!target) return;
+      const id = target.dataset.fn ?? "";
+      const article = target.closest(".dr-article-content");
+      const fnItem = Array.from(article?.querySelectorAll(".dr-footnotes li") ?? []).find((li) =>
+        (li.textContent ?? "").includes(`[${id}]`)
+      );
+      if (fnItem) {
+        e.preventDefault();
+        setActiveFootnote({ id, text: (fnItem.textContent ?? "").replace(`[${id}]`, "").trim() });
+      }
+    };
+    document.addEventListener("click", onFootnoteClick);
+    return () => document.removeEventListener("click", onFootnoteClick);
+  }, []);
   const [zenMode, setZenMode] = useState(false);
-  const [readerScale, setReaderScale] = useState<"sm" | "md" | "lg">("md");
-  const [readerFont, setReaderFont] = useState<"sans" | "serif">("sans");
-  const [readerPanelOpen, setReaderPanelOpen] = useState(false);
   const [shareCopied, setShareCopied] = useState(false);
 
   async function handleSharePosttestResult() {
@@ -488,14 +504,6 @@ export function LessonRunner({
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [isZenActive]);
-  useEffect(() => {
-    document.documentElement.dataset.readerScale = readerScale;
-    document.documentElement.dataset.readerFont = readerFont;
-    return () => {
-      delete document.documentElement.dataset.readerScale;
-      delete document.documentElement.dataset.readerFont;
-    };
-  }, [readerScale, readerFont]);
 
   useEffect(() => {
     const rafId = window.requestAnimationFrame(() => {
@@ -1538,38 +1546,7 @@ export function LessonRunner({
                 : "calc(5.15rem + env(safe-area-inset-bottom))",
             }}
           >
-            {readerPanelOpen && (
-              <div
-                role="dialog"
-                aria-label="Pengaturan tampilan baca"
-                className="dr-anim-pop pointer-events-auto w-full max-w-[280px] rounded-2xl border p-3.5 shadow-xl backdrop-blur-xl"
-                style={{
-                  borderColor: "var(--dr-border)",
-                  backgroundColor: "color-mix(in srgb, var(--dr-surface) 95%, transparent)",
-                  color: "var(--dr-ink)",
-                }}
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-semibold tracking-wide uppercase opacity-65">Ukuran Teks</span>
-                    <div className="inline-flex rounded-full border p-0.5" style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}>
-                      {(["sm", "md", "lg"] as const).map((sz) => (
-                        <button key={sz} type="button" onClick={() => setReaderScale(sz)} className="dr-micro-tap rounded-full px-2.5 py-1 text-xs font-semibold" style={{ backgroundColor: readerScale === sz ? "var(--dr-forest)" : "transparent", color: readerScale === sz ? "var(--dr-on-primary)" : "var(--dr-ink)" }}>
-                          {sz === "sm" ? "A-" : sz === "md" ? "A" : "A+"}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-semibold tracking-wide uppercase opacity-65">Gaya Huruf</span>
-                    <div className="inline-flex rounded-full border p-0.5" style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}>
-                      <button type="button" onClick={() => setReaderFont("sans")} className="dr-micro-tap rounded-full px-3 py-1 text-xs font-semibold" style={{ backgroundColor: readerFont === "sans" ? "var(--dr-forest)" : "transparent", color: readerFont === "sans" ? "var(--dr-on-primary)" : "var(--dr-ink)" }}>Sans</button>
-                      <button type="button" onClick={() => setReaderFont("serif")} className="dr-micro-tap font-classical rounded-full px-3 py-1 text-xs font-semibold" style={{ backgroundColor: readerFont === "serif" ? "var(--dr-forest)" : "transparent", color: readerFont === "serif" ? "var(--dr-on-primary)" : "var(--dr-ink)" }}>Serif</button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            )}
+            
             <div
               className="dr-reading-dock pointer-events-auto inline-flex items-center gap-1 rounded-full border p-1.5 shadow-lg backdrop-blur-xl"
               style={{
@@ -1582,7 +1559,7 @@ export function LessonRunner({
                 type="button"
                 aria-pressed={isZenActive}
                 aria-label={isZenActive ? "Keluar dari mode fokus baca" : "Aktifkan mode fokus baca"}
-                onClick={() => { setZenMode((v) => !v); setReaderPanelOpen(false); }}
+                onClick={() => { setZenMode((v) => !v); }}
                 className="dr-micro-tap flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold"
                 style={{ backgroundColor: isZenActive ? "var(--dr-forest)" : "transparent", color: isZenActive ? "var(--dr-on-primary)" : "var(--dr-ink)" }}
               >
@@ -1591,22 +1568,13 @@ export function LessonRunner({
               </button>
               <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
               <span className="px-2 text-[11px] font-semibold tabular-nums opacity-70" title="Progres baca">{Math.round(readProgress)}%</span>
-              <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
-              <button
-                type="button"
-                aria-expanded={readerPanelOpen}
-                aria-label="Atur ukuran dan gaya huruf"
-                onClick={() => setReaderPanelOpen((v) => !v)}
-                className="dr-micro-tap rounded-full px-3 py-1.5 text-xs font-semibold"
-                style={{ backgroundColor: readerPanelOpen ? "var(--dr-forest-soft, rgba(37, 76, 67, 0.14))" : "transparent", color: readerPanelOpen ? "var(--dr-forest)" : "var(--dr-ink)" }}
-              >Aa</button>
               {tocItems.length >= 2 && (
                 <>
                   <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
                   <button
                     type="button"
                     aria-label="Daftar bab materi"
-                    onClick={() => { setReaderPanelOpen(false); setMiniTocOpen(true); }}
+                    onClick={() => { setMiniTocOpen(true); }}
                     className="dr-micro-tap flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold"
                     style={{ color: "var(--dr-ink)" }}
                   >
@@ -1619,7 +1587,38 @@ export function LessonRunner({
           </div>
           {tocItems.length >= 2 && (
             <>
-              {miniTocOpen && (
+              {activeFootnote && (
+            <div
+              className="dr-anim-backdrop fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
+              onClick={() => setActiveFootnote(null)}
+            >
+              <div
+                role="dialog"
+                aria-modal="true"
+                aria-label="Catatan Kaki"
+                className="dr-anim-sheet w-full max-w-lg rounded-t-3xl border-t px-5 pt-4 shadow-2xl sm:rounded-2xl sm:border"
+                style={{
+                  paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom))",
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                  color: "var(--dr-ink)",
+                }}
+                onClick={(e) => e.stopPropagation()}
+              >
+                <div className="mb-2 flex items-center justify-between">
+                  <span className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--dr-forest)" }}>
+                    Referensi [{activeFootnote.id}]
+                  </span>
+                  <button type="button" onClick={() => setActiveFootnote(null)} className="rounded-full px-2.5 py-1 text-xs font-medium opacity-75 hover:opacity-100">
+                    Tutup
+                  </button>
+                </div>
+                <p className="font-classical text-sm leading-relaxed">{activeFootnote.text}</p>
+              </div>
+            </div>
+          )}
+
+          {miniTocOpen && (
                 <div
                   className="dr-anim-backdrop fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
                   onClick={() => setMiniTocOpen(false)}
