@@ -109,9 +109,14 @@ export function CommentThread({
       style={{ borderColor: "var(--dr-border)" }}
     >
       {loading ? (
-        <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
-          Memuat diskusi...
-        </p>
+        <div className="space-y-2.5 py-1" aria-label="Memuat diskusi">
+          {[0, 1].map((i) => (
+            <div key={i} className="animate-pulse space-y-1.5 rounded-xl border p-3" style={{ borderColor: "var(--dr-border)" }}>
+              <div className="h-3 w-28 rounded bg-black/10 dark:bg-white/10" />
+              <div className="h-3 w-5/6 rounded bg-black/10 dark:bg-white/10" />
+            </div>
+          ))}
+        </div>
       ) : comments.length === 0 ? (
         <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
           Belum ada balasan. Jadilah sejawat pertama yang merespons.

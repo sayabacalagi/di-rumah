@@ -412,6 +412,40 @@ export function LessonRunner({
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
   const [miniTocOpen, setMiniTocOpen] = useState(false);
   const [zenMode, setZenMode] = useState(false);
+  const [lightboxImg, setLightboxImg] = useState<{ src: string; alt: string } | null>(null);
+  const [lightboxZoom, setLightboxZoom] = useState<number>(1);
+
+  useEffect(() => {
+    if (stage !== "material") return;
+    const container = articleBodyRef.current;
+    if (!container) return;
+    const onClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (!target || target.tagName !== "IMG") return;
+      const img = target as HTMLImageElement;
+      const src = img.currentSrc || img.src;
+      if (!src) return;
+      setLightboxImg({ src, alt: img.alt || "Gambar klinis" });
+      setLightboxZoom(1);
+    };
+    container.addEventListener("click", onClick);
+    return () => container.removeEventListener("click", onClick);
+  }, [stage, lesson.html]);
+
+  useEffect(() => {
+    if (!lightboxImg) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setLightboxImg(null);
+      } else if (e.key === "+" || e.key === "=") {
+        setLightboxZoom((z) => Math.min(3, Number((z + 0.5).toFixed(1))));
+      } else if (e.key === "-") {
+        setLightboxZoom((z) => Math.max(1, Number((z - 0.5).toFixed(1))));
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [lightboxImg]);
   const isZenActive = zenMode && stage === "material";
 
   useEffect(() => {
@@ -1484,6 +1518,68 @@ export function LessonRunner({
           >
             <span>{isZenActive ? "Keluar Fokus" : "Fokus Baca"}</span>
           </button>
+
+          {lightboxImg && (
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-label="Pratinjau gambar klinis"
+              className="fixed inset-0 z-[70] flex flex-col bg-black/92 text-white backdrop-blur-sm"
+              onClick={() => setLightboxImg(null)}
+            >
+              <div
+                className="flex items-center justify-between gap-3 border-b border-white/15 px-4 py-3"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <p className="truncate text-xs font-medium text-white/85 sm:text-sm">
+                  {lightboxImg.alt}
+                </p>
+                <div className="flex shrink-0 items-center gap-1.5">
+                  {[1, 1.5, 2, 3].map((scale) => (
+                    <button
+                      key={scale}
+                      type="button"
+                      onClick={() => setLightboxZoom(scale)}
+                      className={`rounded-full px-2.5 py-1 text-xs font-semibold transition-colors ${
+                        lightboxZoom === scale
+                          ? "bg-white text-black"
+                          : "bg-white/15 text-white hover:bg-white/25"
+                      }`}
+                    >
+                      {scale}×
+                    </button>
+                  ))}
+                  <button
+                    type="button"
+                    onClick={() => setLightboxImg(null)}
+                    className="ml-1 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white hover:bg-white/25"
+                  >
+                    Tutup
+                  </button>
+                </div>
+              </div>
+              <div
+                className="flex flex-1 items-center justify-center overflow-auto p-4"
+                onClick={() => setLightboxImg(null)}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={lightboxImg.src}
+                  alt={lightboxImg.alt}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setLightboxZoom((z) => (z >= 2 ? 1 : 2));
+                  }}
+                  className="max-h-full max-w-full rounded-lg object-contain transition-transform duration-200"
+                  style={{
+                    transform: `scale(${lightboxZoom})`,
+                    transformOrigin: "center center",
+                    cursor: lightboxZoom >= 2 ? "zoom-out" : "zoom-in",
+                  }}
+                />
+              </div>
+            </div>
+          )}
 
           {tocItems.length >= 2 && (
             <>
