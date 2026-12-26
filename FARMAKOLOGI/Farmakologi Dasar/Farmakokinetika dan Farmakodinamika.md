@@ -11,11 +11,17 @@ tags:
   - konsep-dasar
   - preklinik
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ADME** (Absorpsi, Distribusi, Metabolisme, Eliminasi) menentukan konsentrasi obat di plasma dan mula/durasi kerja.
+> - Mayoritas obat masuk lewat **difusi pasif** (bentuk tidak terionisasi / larut lemak); rasio ionisasinya mengikuti **Henderson-Hasselbalch**.
+> - **Eliminasi orde pertama** memiliki $t_{1/2}$ konstan dan mencapai *steady state* ($C_{ss}$) dalam **4–5 waktu paruh**, sedangkan **orde nol** rawan toksisitas karena enzim jenuh.
+
 ## Chapter 1: Kinetika
  
 *Alur empat tahap farmakokinetika (ADME) yang menentukan mula kerja, intensitas, dan durasi efek obat[^1].*
 
-![[2.2.png]]
+![[2.2.png|Alur empat tahap farmakokinetika (ADME)|Fokus: hubungan absorpsi, distribusi, metabolisme, dan eliminasi terhadap kadar obat di sirkulasi sistemik]]
 
 ### Absorpsi & Bioavailabilitas
 Absorpsi adalah perpindahan obat dari lokasi pemberian ke sirkulasi sistemik melalui empat mekanisme transpor membran: 
@@ -72,7 +78,13 @@ $$\text{Bioavailabilitas } (F) = \frac{\text{AUC}_{\text{oral}}}{\text{AUC}_{\te
 Bioavailabilitas oral sangat ditekan oleh **metabolisme lintas pertama (*first-pass hepatic metabolism*)** saat obat melewati vena porta menuju hati—contohnya >90% nitrogliserin hancur pada lintas pertama sehingga harus diberikan secara sublingual[^1][^2].
 
 > [!tip] Kata Seya  
-> Inti bioavailability cuma satu: **berapa fraksi obat yang benar-benar sampai ke sirkulasi sistemik**. IV = 100%. Oral bisa turun karena first-pass di hati. 
+> Inti bioavailability cuma satu: **berapa fraksi obat yang benar-benar sampai ke sirkulasi sistemik**. IV = 100%. Oral bisa turun karena first-pass di hati.
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara cepat membedakan **difusi pasif**, **difusi terfasilitasi**, dan **transpor aktif**?
+> - **Difusi pasif:** tanpa ATP, tidak jenuh, searah gradien.
+> - **Difusi terfasilitasi:** butuh *carrier* (bisa jenuh), tanpa ATP, searah gradien.
+> - **Transpor aktif:** butuh ATP, bisa jenuh, melawan gradien konsentrasi.
 
 ### Distribusi & Volume Distribusi ($V_d$)
 
@@ -325,6 +337,11 @@ Batas keamanan obat dinyatakan dengan **Indeks Terapeutik (*margin of safety*)**
 - **TI sempit = pantau kadar obat**[^1][^2][^3].
 
 ---
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Pengantar Farmakologi** untuk fondasi reseptor & kurva dosis-respons.
+> - Terapkan konsep ADME pada **Antihipertensive** (pilihan golongan RAAS, CCB, & diuretik).
+> - Uji pemahaman lewat **Posttest Farmakokinetika dan Farmakodinamika** di akhir sesi.
 
 ## REFERENCES
 [^1]: Harvey RA, Clark MA, Finkel R, Rey JA, Whalen K. *Lippincott's Illustrated Reviews: Pharmacology*. 5th ed. Philadelphia: Wolters Kluwer / Lippincott Williams & Wilkins; 2012:1–24.

@@ -15,6 +15,12 @@ tags:
   - diuretik
   - simpatolitik
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Empat pilar utama antihipertensi: **Penghambat RAAS (ACEi/ARB)**, **CCB (DHP & Non-DHP)**, **Diuretik**, dan **Simpatolitik**.
+> - **ACEi/ARB** memberi proteksi organ target (jantung & ginjal) pada hipertensi, gagal jantung, dan PGK/diabetes.
+> - **CCB DHP** (amlodipin) dominan vasodilator perifer, sedangkan **Non-DHP** (verapamil, diltiazem) juga menekan laju dan kontraktilitas jantung.
+
 ## Chapter 1: Penghambat Sistem Renin–Angiotensin–Aldosteron (RAAS)
 
 *Pengendalian hiperaktivasi RAAS pada hipertensi, gagal jantung, dan penyakit ginjal kronis melalui empat subkelas: ACE Inhibitor, ARB, Direct Renin Inhibitor, dan Antagonis Reseptor Aldosteron[^1].*
@@ -32,7 +38,7 @@ Dalam kondisi normal, RAAS berperan sebagai **sistem penyelamat** untuk menjaga 
 
 **Penghambat RAAS (ACEi, ARB)** menekan sistem hiperaktif ini untuk memberikan proteksi organ target[^1].
 
-![[9.1.png]]
+![[9.1.png|Kaskade RAAS dan titik kerja penghambatnya|Fokus: lokasi blokade Renin (Aliskiren), ACE (ACEi), reseptor AT1 (ARB), dan reseptor aldosteron (MRA)]]
 
 ### 2. *Angiotensin-Converting Enzyme Inhibitors* (ACEi)
 
@@ -54,6 +60,11 @@ Dalam kondisi normal, RAAS berperan sebagai **sistem penyelamat** untuk menjaga 
 | **Quinapril** *(Niche)* | Afinitas jaringan tinggi | Kurang populer karena kalah dukungan bukti kardiovaskular dibanding Ramipril (HOPE) dan Perindopril (EUROPA) |
 | **Benazepril** *(Niche)* | Penggunaan terbatas | Sering digunakan dalam **kedokteran hewan** (gagal jantung pada anjing dan kucing) |
 | **Moexipril** *(Niche)* | Ekskresi **empedu & feses ($50\%$)** + urin | Menguntungkan pada gangguan ginjal ringan–sedang; **aturan pakai tidak praktis** *(harus dikonsumsi jauh dari makanan)* dan bukti klinis terbatas di luar hipertensi |
+
+> [!redflag] Red Flag Klinis · Kontraindikasi Penghambat RAAS
+> - **Mutlak kontraindikasi pada kehamilan** (risiko teratogenik dan gagal ginjal janin).
+> - Waspadai **hiperkalemia**, **stenosis arteri renalis bilateral**, serta **angioedema** (terutama pada ACEi akibat akumulasi bradikinin).
+> - Hindari kombinasi ganda **ACEi + ARB** atau dengan **Aliskiren** karena meningkatkan risiko hipotensi, hiperkalemia, dan perburukan fungsi ginjal.
 
 ### 3. *Angiotensin II Receptor Blockers* (ARB)
 
@@ -90,6 +101,10 @@ Memiliki **peran ganda**: sebagai **penghambat RAAS** (efek **anti-remodeling** 
 > * Pasien **gangguan ginjal berat** butuh ACEi tanpa ubah dosis $\rightarrow$ **Fosinopril** atau **Trandolapril** (*eliminasi 2 jalur*); kalau butuh ARB eliminasi hati $\rightarrow$ **Telmisartan**.
 > * **JANGAN pernah** mengombinasikan **Aliskiren (DRI)** dengan ACEi/ARB (risiko **stroke & hipotensi**)!
 > * Pria mengalami **ginekomastia** akibat **Spironolactone** $\rightarrow$ pindah ke **Eplerenone**!
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **ACE inhibitor** sering memicu **batuk kering** sedangkan **ARB** jarang?
+> - ACE juga memecah **bradikinin**. Hambatan ACE meningkatkan bradikinin di saluran napas sehingga memicu batuk kering dan risiko angioedema; ARB memblokir reseptor $AT_1$ secara selektif tanpa menghambat degradasi bradikinin.
 
 ## Chapter 2: *Calcium Channel Blockers* (CCB) & Diuretik
 
@@ -225,6 +240,11 @@ Sistem beta-adrenergik mengatur respons ***"fight-or-flight"***: reseptor **$\be
 - **Simpatolitik:** Beta-blocker ($\beta_1$ kardioselektif aman paru, **Esmolol** IV singkat, ISA kurangi bradikardia/lipid, **Carvedilol** HFrEF, **Labetalol** emergensi, **Nebivolol** NO); Alpha-blocker (BPH & feokromositoma); Alpha-2 agonis (**Methyldopa** hamil, **Clonidine** *withdrawal*/*rebound*); *Obsolete* (**Guanethidine**, **Reserpine/VMAT2**)[^1].
 
 ---
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Farmakokinetika dan Farmakodinamika** untuk memahami *steady state* & penyesuaian dosis.
+> - Lanjutkan ke **Penulisan Resep Obat** untuk latihan peresepan antihipertensi rasional.
+> - Uji ingatan lewat **Posttest Antihipertensive** setelah selesai membaca.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Obat Antihipertensi (Penghambat RAAS, Calcium Channel Blockers, Diuretik, Beta-Blocker, Alpha-Blocker, Alpha-2 Agonist, dan Adrenergic Neuron-Blocking Agents)*.

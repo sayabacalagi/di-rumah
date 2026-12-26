@@ -14,6 +14,11 @@ tags:
   - surgical-anatomy
   - clinical-style
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Memahami lapisan dinding abdomen, vaskularisasi (**a. epigastrika inferior**), dan jalur saraf (**torakoabdominal, L1, genitofemoralis, kutaneus femoralis lateralis**) krusial untuk mencegah cedera bedah obstetri.
+> - Dasar panggul, vaskularisasi uterus, dan perubahan anatomi maternal menjadi patokan utama saat pemeriksaan fisik, insisi Pfannenstiel, maupun persalinan.
+
 ## Chapter 1: Dinding Abdomen Anterior
 
 *Pemahaman anatomi dinding abdomen menjadi fondasi akses utama pada seksio sesarea dan laparotomi obstetri, sekaligus mencegah cedera saraf serta pembuluh darah iatrogenik[^1][^2].*
@@ -149,6 +154,18 @@ Pelvis tersusun dari 4 tulang (2 koksa, sakrum, koksiks) yang dibagi oleh *linea
 4. **Platipeloid:** Transversal lebar namun anteroposterior sangat sempit (<3%)—risiko tinggi *arrest* di pintu atas panggul[^1].
 
 ---
+
+> [!redflag] Red Flag Bedah Obstetri & Ginekologi
+> - **Arteri epigastrika inferior** berjalan di permukaan posterior *m. rectus abdominis* (~5,5 cm dari garis tengah di atas simfisis pubis; ~4,5 cm setinggi umbilikus) — rawan cedera saat pemasangan trokar laparoskopi lateral.
+> - **Cabang L1** (*n. iliohipogastrikus* & *n. ilioinguinalis*) rawan terjepit saat penjahitan sudut lateral insisi Pfannenstiel; kompresi retraktor atau fleksi panggul berlebih saat litotomi dapat memicu neuropati *n. genitofemoralis* atau *n. kutaneus femoralis lateralis*.
+
+> [!recall] Active Recall · Cek Ingatan
+> Saraf apa yang paling rawan terjepit pada **sudut lateral insisi Pfannenstiel**, dan di mana jalurnya?
+> - **Cabang L1 (*n. iliohipogastrikus* dan *n. ilioinguinalis*)**, berjalan di antara *m. obliquus internus* dan *m. transversus abdominis* di medial SIAS.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Fisiologi & Inisiasi Persalinan** untuk memahami dinamika uterus & kala persalinan.
+> - Uji pemahaman anatomi klinis lewat **Posttest Anatomi Maternal**.
 
 ## REFERENCES
 [^1]: Hoffman BL. Maternal anatomy. In: Cunningham FG, Leveno KJ, Bloom SL, et al, eds. *Williams Obstetrics*. 25th ed. McGraw Hill; 2018:chap 2.
