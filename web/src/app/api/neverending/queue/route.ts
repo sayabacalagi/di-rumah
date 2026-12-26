@@ -99,13 +99,23 @@ export async function POST(req: Request) {
           ? allEntries.filter((e) => getEntryDiscipline(e).code === disciplineCode.toUpperCase())
           : allEntries;
 
-      const selectedEntries = shuffleArray(filteredEntries).slice(0, 3);
-      const loaded = await loadQuestionsFromEntries(selectedEntries);
-      const candidates = shuffleArray(
-        loaded
-          .map((x) => x.publicQuestion)
-          .filter((q) => !excludeSet.has(q.questionKey))
-      ).slice(0, limit);
+      const shuffledEntries = shuffleArray(filteredEntries);
+      const collected: PublicNeverendingQuestion[] = [];
+      const seenInBatch = new Set<string>(excludeSet);
+      const maxEntriesToScan = Math.min(shuffledEntries.length, 16);
+
+      for (let i = 0; i < maxEntriesToScan && collected.length < limit; i += 4) {
+        const batch = shuffledEntries.slice(i, i + 4);
+        const loaded = await loadQuestionsFromEntries(batch);
+        const fresh = shuffleArray(loaded.map((x) => x.publicQuestion)).filter((q) => {
+          if (seenInBatch.has(q.questionKey)) return false;
+          seenInBatch.add(q.questionKey);
+          return true;
+        });
+        collected.push(...fresh);
+      }
+
+      const candidates = shuffleArray(collected).slice(0, limit);
 
       if (candidates.length > 0) {
         const { data: userProg } = await supabase

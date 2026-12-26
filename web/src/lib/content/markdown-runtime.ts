@@ -564,7 +564,14 @@ function extractFootnotes(body: string): {
   cleanedBody: string;
   footnotes: Array<{ id: string; text: string }>;
 } {
-  const lines = body.replace(/\r\n/g, "\n").split("\n");
+  // Pisahkan header Kunci Jawaban yang menempel di akhir baris opsi (mis. "... 2 cm **Kunci Jawaban:**")
+  const normalizedBody = body
+    .replace(/\r\n/g, "\n")
+    .replace(
+      /([^\n])\s+(\*{0,2}(?:kunci(?:\s+jawaban)?|answer\s*key)(?:\s*(?:&|dan|\+|\/)\s*(?:pembahasan|penjelasan|rasional))?(?:\s*\([^)]*\))?\*{0,2}\s*:?\*{0,2})\s*(?=\n|$)/gi,
+      "$1\n$2\n"
+    );
+  const lines = normalizedBody.split("\n");
   const keep: string[] = [];
   const footnotes: Array<{ id: string; text: string }> = [];
 
@@ -1031,7 +1038,9 @@ export function parseServerQuizMarkdown(rawMarkdown: string): ServerQuizQuestion
   let current: (typeof questions)[number] | null = null;
   let lastOptionKey: string | null = null;
 
-  for (const rawLine of questionLines) {
+  const pendingLines = [...questionLines];
+  for (let idx = 0; idx < pendingLines.length; idx += 1) {
+    const rawLine = pendingLines[idx];
     const trimmed = rawLine.trim().replace(/^>+\s*/, "");
     if (!trimmed) continue;
 
@@ -1042,7 +1051,20 @@ export function parseServerQuizMarkdown(rawMarkdown: string): ServerQuizQuestion
     );
     if (optMatch && current) {
       const letter = optMatch[1].toUpperCase();
-      current.options[letter] = optMatch[2].trim();
+      let optText = optMatch[2].trim();
+      // Jika nomor soal berikutnya (current.num + 1) menempel di akhir opsi D/E, pecah menjadi baris soal baru
+      if (letter === "E" || (letter === "D" && Object.keys(current.options).length >= 3)) {
+        const nextNum = current.num + 1;
+        const inlineNextRe = new RegExp(`\\s+(\\*{0,2}${nextNum}\\*{0,2}[\\).:]\\s+(?=[A-Z“"'(\\d]))`);
+        const splitMatch = optText.match(inlineNextRe);
+        if (splitMatch && typeof splitMatch.index === "number" && splitMatch.index > 8) {
+          const before = optText.slice(0, splitMatch.index).trim();
+          const after = optText.slice(splitMatch.index).trim();
+          optText = before;
+          pendingLines.splice(idx + 1, 0, after);
+        }
+      }
+      current.options[letter] = optText;
       lastOptionKey = letter;
       continue;
     }
