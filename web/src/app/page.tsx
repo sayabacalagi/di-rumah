@@ -10,7 +10,7 @@ import {
 import homeStats from "@/generated/home-stats.json";
 import { createAdminClient } from "@/lib/supabase/server";
 
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 let homeReqCache: { expiresAt: number; items: MaterialRequestItem[] } | null = null;
 
