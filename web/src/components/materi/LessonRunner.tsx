@@ -250,6 +250,39 @@ export function LessonRunner({
   const [zoomImg, setZoomImg] = useState<{ src: string; alt: string } | null>(null);
   const [zoomScale, setZoomScale] = useState<1 | 2>(1);
   const [readScale, setReadScale] = useState<0.92 | 1 | 1.12>(1);
+
+  useEffect(() => {
+    const rafId = window.requestAnimationFrame(() => {
+      try {
+        const saved = window.localStorage.getItem("dirumah_read_scale_v1");
+        if (saved === "0.92") setReadScale(0.92);
+        else if (saved === "1.12") setReadScale(1.12);
+      } catch {
+        // Abaikan jika localStorage tidak tersedia
+      }
+    });
+    return () => window.cancelAnimationFrame(rafId);
+  }, []);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem("dirumah_read_scale_v1", String(readScale));
+    } catch {
+      // Abaikan jika localStorage tidak tersedia
+    }
+  }, [readScale]);
+
+  useEffect(() => {
+    if (!zoomImg) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setZoomImg(null);
+        setZoomScale(1);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [zoomImg]);
   const readingMinutes = Math.max(
     1,
     Math.round(
@@ -432,40 +465,6 @@ export function LessonRunner({
       // Pengguna membatalkan dialog share
     }
   }
-  const [lightboxImg, setLightboxImg] = useState<{ src: string; alt: string } | null>(null);
-  const [lightboxZoom, setLightboxZoom] = useState<number>(1);
-
-  useEffect(() => {
-    if (stage !== "material") return;
-    const container = articleBodyRef.current;
-    if (!container) return;
-    const onClick = (e: MouseEvent) => {
-      const target = e.target as HTMLElement | null;
-      if (!target || target.tagName !== "IMG") return;
-      const img = target as HTMLImageElement;
-      const src = img.currentSrc || img.src;
-      if (!src) return;
-      setLightboxImg({ src, alt: img.alt || "Gambar klinis" });
-      setLightboxZoom(1);
-    };
-    container.addEventListener("click", onClick);
-    return () => container.removeEventListener("click", onClick);
-  }, [stage, lesson.html]);
-
-  useEffect(() => {
-    if (!lightboxImg) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setLightboxImg(null);
-      } else if (e.key === "+" || e.key === "=") {
-        setLightboxZoom((z) => Math.min(3, Number((z + 0.5).toFixed(1))));
-      } else if (e.key === "-") {
-        setLightboxZoom((z) => Math.max(1, Number((z - 0.5).toFixed(1))));
-      }
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [lightboxImg]);
   const isZenActive = zenMode && stage === "material";
 
   useEffect(() => {
@@ -1539,68 +1538,6 @@ export function LessonRunner({
             <span>{isZenActive ? "Keluar Fokus" : "Fokus Baca"}</span>
           </button>
 
-          {lightboxImg && (
-            <div
-              role="dialog"
-              aria-modal="true"
-              aria-label="Pratinjau gambar klinis"
-              className="fixed inset-0 z-[70] flex flex-col bg-black/92 text-white backdrop-blur-sm"
-              onClick={() => setLightboxImg(null)}
-            >
-              <div
-                className="flex items-center justify-between gap-3 border-b border-white/15 px-4 py-3"
-                onClick={(e) => e.stopPropagation()}
-              >
-                <p className="truncate text-xs font-medium text-white/85 sm:text-sm">
-                  {lightboxImg.alt}
-                </p>
-                <div className="flex shrink-0 items-center gap-1.5">
-                  {[1, 1.5, 2, 3].map((scale) => (
-                    <button
-                      key={scale}
-                      type="button"
-                      onClick={() => setLightboxZoom(scale)}
-                      className={`rounded-full px-2.5 py-1 text-xs font-semibold transition-colors ${
-                        lightboxZoom === scale
-                          ? "bg-white text-black"
-                          : "bg-white/15 text-white hover:bg-white/25"
-                      }`}
-                    >
-                      {scale}×
-                    </button>
-                  ))}
-                  <button
-                    type="button"
-                    onClick={() => setLightboxImg(null)}
-                    className="ml-1 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white hover:bg-white/25"
-                  >
-                    Tutup
-                  </button>
-                </div>
-              </div>
-              <div
-                className="flex flex-1 items-center justify-center overflow-auto p-4"
-                onClick={() => setLightboxImg(null)}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={lightboxImg.src}
-                  alt={lightboxImg.alt}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setLightboxZoom((z) => (z >= 2 ? 1 : 2));
-                  }}
-                  className="max-h-full max-w-full rounded-lg object-contain transition-transform duration-200"
-                  style={{
-                    transform: `scale(${lightboxZoom})`,
-                    transformOrigin: "center center",
-                    cursor: lightboxZoom >= 2 ? "zoom-out" : "zoom-in",
-                  }}
-                />
-              </div>
-            </div>
-          )}
-
           {tocItems.length >= 2 && (
             <>
               <button
@@ -1849,36 +1786,52 @@ export function LessonRunner({
               </nav>
             )}
 
-            <div className="flex items-center justify-end gap-1.5 pb-1">
-              <span className="mr-1 text-[11px] font-medium" style={{ color: "var(--dr-muted)" }}>
-                Ukuran teks
-              </span>
-              {(
-                [
-                  { label: "A-", val: 0.92 as const, title: "Teks lebih ringkas" },
-                  { label: "A", val: 1 as const, title: "Teks standar" },
-                  { label: "A+", val: 1.12 as const, title: "Teks lebih besar" },
-                ]
-              ).map((opt) => {
-                const active = readScale === opt.val;
-                return (
-                  <button
-                    key={opt.label}
-                    type="button"
-                    title={opt.title}
-                    aria-pressed={active}
-                    onClick={() => setReadScale(opt.val)}
-                    className="dr-tabular cursor-pointer rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition-colors"
-                    style={{
-                      borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
-                      backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
-                      color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
-                    }}
-                  >
-                    {opt.label}
-                  </button>
-                );
-              })}
+            <div className="flex items-center justify-end pb-1">
+              <div
+                role="group"
+                aria-label="Ukuran teks materi"
+                className="inline-flex items-center overflow-hidden rounded-full border"
+                style={{
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "var(--dr-surface)",
+                }}
+              >
+                <button
+                  type="button"
+                  aria-label="Perkecil teks"
+                  title="Perkecil teks"
+                  disabled={readScale === 0.92}
+                  onClick={() => setReadScale((s) => (s === 1.12 ? 1 : 0.92))}
+                  className="flex h-7 w-8 cursor-pointer items-center justify-center text-sm font-semibold transition-colors hover:bg-black/5 disabled:cursor-not-allowed disabled:opacity-35 dark:hover:bg-white/10"
+                  style={{ color: "var(--dr-ink)" }}
+                >
+                  −
+                </button>
+                <button
+                  type="button"
+                  aria-label="Reset ukuran teks ke standar"
+                  title="Reset ukuran teks"
+                  onClick={() => setReadScale(1)}
+                  className="flex h-7 cursor-pointer items-center justify-center border-x px-2.5 text-[11px] font-semibold tracking-tight transition-colors hover:bg-black/5 dark:hover:bg-white/10"
+                  style={{
+                    borderColor: "var(--dr-divider)",
+                    color: readScale === 1 ? "var(--dr-muted)" : "var(--dr-forest)",
+                  }}
+                >
+                  Aa
+                </button>
+                <button
+                  type="button"
+                  aria-label="Perbesar teks"
+                  title="Perbesar teks"
+                  disabled={readScale === 1.12}
+                  onClick={() => setReadScale((s) => (s === 0.92 ? 1 : 1.12))}
+                  className="flex h-7 w-8 cursor-pointer items-center justify-center text-sm font-semibold transition-colors hover:bg-black/5 disabled:cursor-not-allowed disabled:opacity-35 dark:hover:bg-white/10"
+                  style={{ color: "var(--dr-ink)" }}
+                >
+                  +
+                </button>
+              </div>
             </div>
 
             <div
