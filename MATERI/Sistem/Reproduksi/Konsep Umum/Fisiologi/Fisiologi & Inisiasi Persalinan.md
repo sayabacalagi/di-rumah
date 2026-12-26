@@ -6,6 +6,12 @@ quiz: Fisiologi & Inisiasi Persalinan Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - fisiologi-persalinan - inisiasi-persalinan - miometrium - endokrinologi-kehamilan - his
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Fisiologi persalinan berjalan dalam **4 fase miometrium**: Fase 1 (*quiescence*/tenang, dominan progesteron), Fase 2 (aktivasi & pematangan serviks), Fase 3 (stimulasi/persalinan aktif Kala I–III), dan Fase 4 (involusi nifas).
+> - Inisiasi persalinan dipicu oleh *functional progesterone withdrawal*, *upregulation* reseptor oksitosin, pembentukan *gap junction* (*connexin-43*), serta lonjakan prostaglandin ($PGE_2, PGF_{2\alpha}$).
+> - Kemajuan persalinan dievaluasi lewat keseimbangan **3P** (*Power, Passage, Passenger*) dan **7 gerakan kardinal** janin.
+
 ## Chapter 1: Tahapan, Klasifikasi & Fase Awal Persalinan *Pengertian dan lima tahapan berurutan persalinan, klasifikasi berdasarkan usia kehamilan serta berat lahir, dan dua proses fundamental pada tahap awal: fase quiescence rahim dan pelunakan serviks[^1].* ### 1. Definisi, Lima Tahapan & Klasifikasi Persalinan Persalinan adalah serangkaian kejadian yang berakhir dengan pengeluaran bayi cukup bulan atau hampir cukup bulan, disusul pengeluaran plasenta dan selaput dari tubuh ibu. ***Onset of labor*** melibatkan perubahan biokimia pada rahim dan serviks yang dipicu oleh **sinyal endokrin dan parakrin dari ibu dan janin**[^1]. * **Lima Tahapan Persalinan:** **(1) Inisiasi persalinan** $\rightarrow$ **(2) *Onset of labor*** $\rightarrow$ **(3) Persalinan aktif** $\rightarrow$ **(4) Pengeluaran plasenta** $\rightarrow$ **(5) Pemulihan (*recovery*)**. | Klasifikasi Persalinan | Usia Kehamilan | Berat Badan Bayi |
 |:--- |:---: |:---: |
 | **Abortus** | $< 20$ minggu | $\le 500$ gram |
@@ -57,3 +63,16 @@ tags: - obstetri-ginekologi - fisiologi-persalinan - inisiasi-persalinan - miome
 | **Kala II** *(setelah dilatasi lengkap)* | **Tekanan intraabdomen maternal** menjadi **gaya utama untuk ekspulsi janin** *(paling efektif saat serviks sudah terbuka lengkap)*, memberikan dukungan tambahan bagi kontraksi uterus | > [!tip] Kata Seya
 > **Empat angka fisika His di Chapter 4 wajib hafal:** Kecepatan rambatan gelombang kontraksi = **$2\text{ cm/detik}$** (mulai dari **sudut tuba falopi**, puncak serentak terkuat di **fundus uteri**) · Frekuensi his persalinan = **$2\text{–}4\times/10\text{ menit}$** · Durasi meningkat dari **$20$ detik $\rightarrow 60\text{–}90$ detik** · Amplitudo akhir Kala I mencapai **$60\text{ mmHg}$**! **Jangkar Klinis Fisiologi & Inisiasi Persalinan ():** - **Tahap Awal & Teori:** $5$ tahap persalinan; *quiescence* & pelunakan serviks (*barrier* infeksi, perubahan matriks ekstraselular); $4$ teori inisiasi (hilangnya pemelihara, sintesis penginduksi, kematangan janin, uterotonin). - **Molekuler & Hormon:** $\uparrow \text{Ca}^{2+} \rightarrow \text{Ca}^{2+}\text{-kalmodulin} \rightarrow \text{MLCK} \rightarrow$ fosforilasi MLC $\rightarrow$ aktin–miosin; *gap junction* ($2$ *connexons* $\times 6$ *connexin*; tipe **$26, 40, 43, 45$**); influks leukosit & $\uparrow \text{IL-8}$ postpartum; progesteron $\rightarrow \uparrow \text{ZEB1} \rightarrow \downarrow \text{CAPs}$ (*connexin* $43$ & OTR); estrogen *up-regulation* OTR. - **4 Fase & CRH:** *Quiescence* (P, relaksin, NO, cAMP) $\rightarrow$ Aktivasi (E, PG, Cx43) $\rightarrow$ Stimulasi (OT, PG, endothelin-1) $\rightarrow$ Involusi (OT, PG); *human fetal HPA–placental axis* & **positive feedback CRH plasenta $\leftrightarrow$ kortisol** (*Fetal–Placental Clock*). - **His:** Simetris, terkuat di fundus, diikuti relaksasi & retraksi; mulai **sudut tuba falopi** dengan kecepatan **$2\text{ cm/detik}$**; $>30$ mgg makin kuat, $>36$ mgg makin aktif, akhir Kala I **$60\text{ mmHg}$**; Kala I **$2\text{–}4\times/10$ mnt** ($20 \rightarrow 60\text{–}90$ dtk); Kala II gaya utama = **tekanan intraabdomen maternal**[^1]. --- ## REFERENCES
 [^1]: Cunningham FG, Leveno KJ, Bloom SL, et al. *Williams Obstetrics* & *Obstetri Fisiologi* — Modul Fisiologi & Inisiasi Persalinan` (9.2.1 Regulasi Biokimia, 9.2.2 Stimulasi Uterus, 9.2.3 Kontribusi Janin & CRH, dan 9.2.4 His).
+
+> [!redflag] Red Flag Intrapartum & Pascasalin
+> - **Gawat janin:** deselerasi lambat berulang, deselerasi variabel berat, atau bradikardia janin menetap — segera evaluasi resusitasi intrauterin dan kesiapan terminasi.
+> - **Ruptur uteri:** nyeri abdomen hebat mendadak, hilangnya kontur his, bagian janin mudah teraba superfisial, atau perdarahan disertai syok.
+> - **Perdarahan pascasalin (PPH):** evaluasi cepat **4T** (*Tone* atonia uteri, *Trauma* jalan lahir, *Tissue* sisa plasenta, *Thrombin* koagulopati).
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa pembeda utama regulasi hormonal pada **Fase 1 (*quiescence*)** dibandingkan **Fase 2–3 (aktivasi & persalinan)**?
+> - **Fase 1** dipertahankan oleh **progesteron**, prostasiklin, dan relaksin yang menekan kontraktilitas miometrium. Menjelang persalinan (**Fase 2–3**), terjadi *functional progesterone withdrawal*, naiknya rasio estrogen:progesteron, *upregulation* reseptor oksitosin, sintesis prostaglandin, dan terbentuknya *gap junction* (*connexin-43*) agar kontraksi terkoordinasi.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** untuk patokan panggul, dasar panggul, dan vaskularisasi uterus.
+> - Uji pemahaman lewat **Posttest Fisiologi & Inisiasi Persalinan**.

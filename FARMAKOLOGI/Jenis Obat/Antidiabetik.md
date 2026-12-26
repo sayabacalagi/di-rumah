@@ -12,6 +12,12 @@ tags:
   - endokrin
   - diabetes-melitus
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Metformin** adalah lini pertama DM tipe 2 (menekan glukoneogenesis hati, *weight-neutral*, risiko hipoglikemia rendah).
+> - **SGLT2 inhibitor** dan **GLP-1 RA** menjadi pilihan utama tambahan pada pasien dengan risiko kardiovaskular, gagal jantung, atau penyakit ginjal kronis.
+> - **Insulin** mutlak pada DM tipe 1 serta dibutuhkan pada hiperglikemia berat/dekompensasi akut, kehamilan tertentu, atau kegagalan terapi oral.
+
 ## Chapter 1: Pencernaan, Hati & Terapi Berbasis Inkretin
 
 *Pemetaan target kerja obat antidiabetik mengikuti perjalanan fisiologis glukosa—mulai dari pemecahan karbohidrat di saluran cerna, penyerapan menuju vena porta hepatika, penyimpanan di hati, hingga pelepasan hormon inkretin[^1].*
@@ -139,6 +145,20 @@ Ginjal terus memfiltrasi darah beserta glukosa di dalamnya. Normalnya, protein t
 - **Hati-hati kontraindikasi & hipoglikemia:** **TZD (Pioglitazone)** hindari di **gagal jantung & risiko fraktur**; **Sulfonylurea** waspada hipoglikemia (Chlorpropamide $60$ jam + disulfiram + hiponatremia; Glibenclamide tinggi risiko); **Linagliptin** aman tanpa penyesuaian dosis pada gangguan ginjal[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Terapi Antidiabetik
+> - **Hipoglikemia berat** (terutama pada **insulin** dan **sulfonilurea**): kenali Trias Whipple dan koreksi glukosa segera.
+> - **Asidosis laktat** terkait metformin: hindari pada **eGFR $< 30\text{ mL/menit}/1{,}73\text{ m}^2$**, hipoksia berat, sepsis, atau gagal hati dekompensata.
+> - **Ketoasidosis diabetikum (KAD) euglikemik** pada pengguna **SGLT2 inhibitor**: tunda obat saat sakit akut, dehidrasi, atau puasa pra-operasi.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **Metformin** jauh lebih jarang menyebabkan hipoglikemia dibandingkan **Sulfonilurea**?
+> - Metformin bekerja menekan glukoneogenesis hepatik dan meningkatkan sensitivitas insulin perifer tanpa memicu sekresi insulin sel beta secara langsung; sulfonilurea menutup kanal $K^+_{ATP}$ sel beta sehingga tetap merangsang pelepasan insulin meski kadar glukosa darah sudah rendah.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Farmakokinetika dan Farmakodinamika** untuk memahami mula kerja & durasi berbagai sediaan insulin.
+> - Pelajari **Antihipertensive** untuk proteksi ginjal dengan ACEi/ARB pada nefropati diabetik.
+> - Uji pemahaman lewat **Posttest Antidiabetik**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Fisiologi Metabolisme Glukosa & Farmakologi Obat Antidiabetik (Alpha-Glucosidase Inhibitor, Biguanide, Incretin-based Therapy, Sulfonylurea, Insulin, TZD, dan SGLT2 Inhibitor)*.

@@ -15,6 +15,12 @@ tags:
   - kortikosteroid
   - opioid
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Parasetamol (asetaminofen)** bekerja dominan di SSP sebagai analgesik-antipiretik tanpa efek antiinflamasi klinis bermakna dan relatif aman bagi mukosa gaster.
+> - **NSAID** menghambat enzim **COX-1/COX-2** (menurunkan sintesis prostaglandin) sehingga memberi efek analgesik, antipiretik, dan antiinflamasi sekaligus.
+> - Pemilihan NSAID mempertimbangkan keseimbangan **risiko saluran cerna** (lebih rendah pada COX-2 selektif) vs **risiko kardiovaskular & ginjal**.
+
 ## Chapter 1: Konsep Dasar & Kortikosteroid (Glukokortikoid)
 
 *Pemahaman mendasar perbedaan target terapi antiinflamasi versus antipiretik, serta mekanisme, profil potensi, sediaan, dan dosis golongan kortikosteroid sistemik maupun inhalasi[^1].*
@@ -159,6 +165,20 @@ Golongan ini **tidak menghambat COX-1/COX-2 di sistem perifer** sehingga **tidak
 - **Kolkisin:** Ikat **tubulin $\rightarrow$ blok mikrotubulus** $\rightarrow$ hambat kemotaksis neutrofil & **NLRP3/$\text{IL-1}\beta$** (**tidak menurunkan asam urat**)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Analgesik & NSAID
+> - **Toksisitas parasetamol:** dosis berlebih membentuk metabolit hepatotoksik **NAPQI** — antidotum spesifiknya adalah **N-asetilsistein (NAC)**.
+> - **Gastroenteropati & AKI akibat NSAID:** risiko meningkat tajam pada lansia, riwayat ulkus/perdarahan GI, dehidrasi, PGK, atau kombinasi *triple whammy* (**NSAID + ACEi/ARB + Diuretik**).
+> - **Sindrom Reye:** hindari **aspirin** pada anak/remaja dengan infeksi virus (influenza, varisela).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana mekanisme **NSAID** memicu **Acute Kidney Injury (AKI)** pada pasien dehidrasi atau pengguna ACEi/ARB?
+> - NSAID menghambat sintesis prostaglandin vasodilator di **arteriol aferen** glomerulus sehingga perfusi glomerulus dan GFR turun drastis (terutama bila arteriol eferen ikut dilatasi akibat ACEi/ARB).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anti-Gastric Acid** untuk strategi gastroproteksi PPI pada terapi NSAID kronis.
+> - Pelajari **Antihipertensive** untuk mengenali interaksi *triple whammy* pada ginjal.
+> - Uji pemahaman lewat **Posttest Antipiretik, Antiinflamasi & Analgesik**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Antipiretik, Antiinflamasi & Analgesik (Kortikosteroid, NSAID/COX Inhibitor, Opioid, Non-Opioid Non-NSAID, dan Kolkisin)*.

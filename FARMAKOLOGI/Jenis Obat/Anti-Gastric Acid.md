@@ -13,6 +13,12 @@ tags:
   - ppi
   - antasida
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Penekanan asam lambung bertingkat dari penetral cepat (**Antasida**), penghambat reseptor histamin (**H2RA**), hingga supresi terkuat (**PPI** yang memblokir pompa $H^+/K^+$-ATPase secara ireversibel).
+> - Agen sitoprotektor (**Sukralfat**, **Misoprostol**, **Bismut**) melindungi mukosa lambung secara langsung dan berguna pada pencegahan/terapi ulkus tertentu.
+> - **PPI** paling efektif diminum **30–60 menit sebelum makan pertama** saat pompa proton sedang aktif.
+
 ## Chapter 1: Penetral Asam & Pelindung Mukosa (Antasida & Agen Sitoprotektif)
 
 *Kelompok obat saluran cerna atas yang meredakan gejala dan melindungi dinding lambung **tanpa menghambat produksi asam lambung**—bekerja baik dengan menetralkan asam yang sudah terbentuk maupun membentuk perisai fisik di atas tukak[^1].*
@@ -83,6 +89,20 @@ tags:
 - **Penghambat produksi asam di sel parietal:** **PPI** (*Omeprazole, Pantoprazole, Lansoprazole* $\rightarrow$ enzim **$\text{H}^+/\text{K}^+$ ATPase**) & **Antagonis $\text{H}_2$** (*Ranitidine* $\rightarrow$ blokade **kompetitif & reversibel** reseptor $\text{H}_2$, turunkan volume asam & ion $\text{H}^+$, bukan $\text{H}_1$ seperti Cetirizine)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Dispepsia & Terapi Asam Lambung
+> - **Alarm symptoms dispepsia** (awitan baru usia lanjut, penurunan berat badan tak jelas, disfagia/odinofagia, muntah persisten, anemia defisiensi besi, hematemesis/melena) wajib evaluasi endoskopi—jangan hanya ditutup dengan PPI empiris.
+> - **Misoprostol** **mutlak kontraindikasi pada kehamilan** karena bersifat uterotonika dan abortifasien.
+> - Penggunaan **PPI jangka panjang** tanpa indikasi jelas meningkatkan risiko infeksi *C. difficile*, hipomagnesemia, defisiensi vitamin $\text{B}_{12}$, dan fraktur.
+
+> [!recall] Active Recall · Cek Ingatan
+> Kapan waktu konsumsi **PPI** yang paling optimal, dan apa dasar farmakologisnya?
+> - **30–60 menit sebelum makan pertama (sarapan)**. PPI adalah *prodrug* yang diaktivasi di kanalikuli parietal dan hanya dapat mengikat pompa $H^+/K^+$-ATPase yang sedang aktif disekresikan akibat stimulasi makan.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Antiemetik** untuk manajemen mual-muntah saluran cerna.
+> - Tinjau **Antipiretik, Antiinflamasi & Analgesik** untuk memahami mekanisme gastropati NSAID & indikasi gastroproteksi PPI.
+> - Uji pemahaman lewat **Posttest Anti-Gastric Acid**.
 
 ## REFERENCES
 [^1]: Materi Kuliah Farmakologi Klinik: *Obat Anti-Gastric Acid (Antasida, Agen Sitoprotektif, Proton Pump Inhibitor, dan Antagonis Reseptor Histamin H2)*.
