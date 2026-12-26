@@ -14,6 +14,12 @@ tags:
   - prostat
   - ginekologi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pemeriksaan **payudara & aksila (SADANIS)** serta **genitalia-rektal** adalah pemeriksaan sensitif yang **wajib** didahului *informed consent* spesifik, kehadiran **pendamping (*chaperone*)**, privasi penuh, dan pemakaian sarung tangan/lubrikan.
+> - Pada **payudara**, inspeksi dilakukan dalam berbagai posisi (lengan di samping, diangkat, berkacak pinggang) diikuti palpasi sistematis seluruh kuadran + *tail of Spence* + KGB aksila/supraklavikula.
+> - Pada **colok dubur (*rectal touche*)**, evaluasi tonus sfingter ani, mukosa rektum, prostat (pria: ukuran, konsistensi, sulkus medianus, nodul), nyeri tekan, serta warna feses/darah di sarung tangan.
+
 1. Pada modul pemeriksaan genitalia dan rektal pria (PE14-A), urutan standar tiga langkah pemeriksaan yang tercantum adalah…
 A. Genitalia eksternal → Area sakrokoksigeal & perianal → Palpasi prostat
 B. Area sakrokoksigeal & perianal → Palpasi area utama (kanal anal, rektum, prostat) → Genitalia eksternal (penis, isi skrotum, hernia indirek)
@@ -135,3 +141,15 @@ E. Pasien 1 diperiksa dalam posisi litotomi; Pasien 2 diperiksa sambil berdiri m
 13. A
 14. D
 15. B
+
+> [!redflag] Red Flag Klinis & OSCE · Pemeriksaan Sensitif
+> - **Auto-fail OSCE:** melakukan pemeriksaan payudara atau genitalia-rektal **tanpa *informed consent* jelas, tanpa menawarkan *chaperone*, atau tanpa menjaga privasi/*draping***.
+> - **Payudara:** massa keras, tidak nyeri, batas tidak tegas, terfiksir, retraksi puting baru, *peau d'orange*, atau *nipple discharge* berdarah wajib evaluasi keganasan (*triple assessment*).
+> - **Genitalia pria:** nyeri skrotum akut mendadak + posisi testis tinggi/horizontal + **refleks kremaster menghilang** — curiga **torsio testis** (kegawatan bedah urologi $< 6$ jam).
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa perbedaan temuan palpasi prostat pada **BPH (Hiperplasia Prostat Jinak)** dibandingkan **Karsinoma Prostat** saat *rectal touche*?
+> - **BPH:** pembesaran simetris, permukaan licin, konsistensi **kenyal elastis**, tidak nyeri, sulkus medianus dapat mendatar. **Karsinoma prostat:** teraba **nodul keras berbenjol-benjol (*stony hard*)**, asimetris, dan dapat terfiksir.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Persiapan Pemeriksaan Fisik** untuk standar privasi, *draping*, dan *chaperone*.

@@ -6,6 +6,11 @@ quiz: Antenatal Care Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - antenatal-care - anc - who-2016 - osce-obstetri
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ANC terpadu** memastikan konfirmasi kehamilan, penentuan **usia gestasi & HPL (Rumus Naegele)**, skrining faktor risiko maternal-janin, pemeriksaan **Leopold I–IV**, DJJ (normal 110–160 dpm), serta suplementasi zat besi/asam folat dan edukasi tanda bahaya.
+> - Pemantauan intrapartum menggunakan **partograf** (mulai fase aktif pembukaan $\ge 4$ cm) untuk mendeteksi distosia dini, dilengkapi **Manajemen Aktif Kala III (MAK III)** (oksitosin 10 IU IM, peregangan tali pusat terkendali, masase fundus) untuk mencegah perdarahan pascasalin.
+
 ## Chapter 1: Komponen Utama (10T), Jadwal WHO 2016 & Persiapan ANC *Sepuluh komponen pelayanan antenatal standar (10T), jadwal minimal 8 kali kunjungan WHO 2016 untuk menekan morbiditas–mortalitas perinatal, serta daftar persiapan pasien dan peralatan klinik[^1].* ### 1. Sepuluh Komponen Utama ANC (*10T* — WHO 2016) *Antenatal Care* (ANC) merupakan serangkaian pemeriksaan kehamilan yang krusial bagi kesehatan ibu dan janin, mencakup **sepuluh komponen utama**[^1]: | No. | Komponen Utama (1–5) | No. | Komponen Utama (6–10) |
 |:---: |:--- |:---: |:--- |
 | **1** | **Timbang berat badan** dan **ukur tinggi badan** | **6** | **Skrining dan pemberian Tetanus Toksoid (TT)** |
@@ -53,3 +58,15 @@ tags: - obstetri-ginekologi - antenatal-care - anc - who-2016 - osce-obstetri
 > 2. Memakai **jargon medis tanpa dijelaskan** sehingga pasien kewalahan (Langkah 10)!
 > 3. Lupa menanyakan **5 keluhan khusus kehamilan lanjut (*late pregnancy*)** (Langkah 8): **Gerakan janin, Kontraksi, Sering BAK, Edema, dan Masalah akibat pembesaran uterus**! **Jangkar Klinis *Antenatal Care* ():** - **10T & Jadwal WHO 2016:** 10 komponen (BB/TB, TD, gizi, TFU, presentasi/DJJ, TT, tablet besi, lab rutin/khusus, tata laksana kasus, temu wicara); **minimal $8$ kali kunjungan** (**T1: $1\times <12\text{ mgg}$; T2: $2\times$ di $20, 26\text{ mgg}$; T3: $5\times$ di $30, 34, 36, 38, 40\text{ mgg}$** + kontak tambahan **minggu ke-$41$**); pendekatan ***woman-centered*** & rujuk Sp.OG bila berisiko. - **Persiapan & 6 Alur:** Pasien bawa pasangan/pendamping, **kosongkan kandung kemih**, bawa catatan medis; alat termasuk Doppler/monoskop, LiLA, buku KIA, *rapid test* (**HIV, sifilis, malaria**); alur **Anamnesis $\rightarrow$ PF $\rightarrow$ Penunjang $\rightarrow$ Intervensi & Konseling $\rightarrow$ Tindak Lanjut $\rightarrow$ Dokumentasi**. - **Detail Klinis & 13 Langkah OSCE:** Suplemen (**asam folat, zat besi, vitamin D, kalsium**), imunisasi (**influenza, Tdap**), skrining **KDRT, depresi, DM gestasional, preeklampsia**; OSCE $13$ langkah tekankan risiko obstetri (**SC, ekstraksi vakum, kuretase**), **$5$ pertanyaan kehamilan lanjut**, **hindari nasihat prematur & jargon medis**, verifikasi pemahaman, dan ringkas sesi[^1]. --- ## REFERENCES
 [^1]: World Health Organization (WHO, 2016) & Panduan Keterampilan Klinik Obstetri — Modul Antenatal Care (ANC)`: Komponen 10T, Jadwal 8 Kunjungan, Prosedur Pemeriksaan, dan *Checklist* 13 Langkah Konsultasi ANC.
+
+> [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
+> - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.
+> - **Perdarahan antepartum trimester 2–3:** **jangan lakukan pemeriksaan dalam (*vaginal touche*)** sebelum menyingkirkan **plasenta previa** dengan USG.
+> - **Partograf melewati garis bertindak (*action line*)**, DJJ $< 110$ atau $> 160$ dpm menetap, atau air ketuban bercampur mekonium kental menandakan kegawatan obstetri.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuan masing-masing dari **4 manuver Leopold** pada pemeriksaan abdomen ibu hamil?
+> - **Leopold I:** mengukur tinggi fundus uteri (TFU) dan menentukan bagian janin di fundus; **Leopold II:** menentukan letak punggung dan ekstremitas janin; **Leopold III:** menentukan bagian terbawah janin dan apakah sudah masuk PAP; **Leopold IV:** menilai seberapa jauh bagian terbawah janin masuk rongga panggul (konvergen vs divergen).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** dan **Fisiologi & Inisiasi Persalinan** di modul Sistem Reproduksi.

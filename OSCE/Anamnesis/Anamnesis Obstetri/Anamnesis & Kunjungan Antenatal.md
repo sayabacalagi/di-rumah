@@ -6,6 +6,11 @@ quiz: Anamnesis & Kunjungan Antenatal Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - antenatal-care - anc - anamnesis - naegele-rule - tpal
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ANC terpadu** memastikan konfirmasi kehamilan, penentuan **usia gestasi & HPL (Rumus Naegele)**, skrining faktor risiko maternal-janin, pemeriksaan **Leopold I–IV**, DJJ (normal 110–160 dpm), serta suplementasi zat besi/asam folat dan edukasi tanda bahaya.
+> - Pemantauan intrapartum menggunakan **partograf** (mulai fase aktif pembukaan $\ge 4$ cm) untuk mendeteksi distosia dini, dilengkapi **Manajemen Aktif Kala III (MAK III)** (oksitosin 10 IU IM, peregangan tali pusat terkendali, masase fundus) untuk mencegah perdarahan pascasalin.
+
 ## Chapter 1: Tujuan Asuhan Prenatal, Konfirmasi Kehamilan & Penentuan Usia Gestasi / HPL *Empat tujuan kunjungan antenatal pertama, perbandingan tes kehamilan serum versus urin, lima manfaat penentuan usia gestasi yang akurat, serta rumus Naegele dan keterbatasan penanggalan berbasis HPHT[^1].* ### 1. Tujuan Asuhan Prenatal (*Initial* vs *Subsequent Visits*) Asuhan prenatal bertujuan **mengoptimalkan kesehatan sekaligus meminimalkan risiko** bagi ibu dan janin[^1]: | Jenis Kunjungan | Fokus & Tujuan Utama |
 |:--- |:--- |
 | **Kunjungan Prenatal Awal (*Initial Visit*)** *(idealnya sejak awal kehamilan; sesuaikan anamnesis bila kunjungan terlambat)* | 1. **Menentukan status kesehatan** ibu dan janin<br>2. **Mengonfirmasi kehamilan** dan **mengestimasi usia gestasi**<br>3. **Menyusun rencana perawatan berkelanjutan**<br>4. **Mengkonseling ibu** mengenai ekspektasi dan kekhawatirannya |
@@ -87,3 +92,15 @@ tags: - obstetri-ginekologi - antenatal-care - anc - anamnesis - naegele-rule - 
 > * **4 Tanya Wajib:** **Gerak janin – Kontraksi – Rembes cairan – Perdarahan vagina**!
 > * **3 Cek Urin Wajib:** **Infeksi – Glukosa – Protein** (ingat: **proteinuria + hipertensi** = alarm **preeklampsia**)! **Jangkar Klinis Anamnesis & Kunjungan ANC (, & ):** - **Konfirmasi & HPL:** Tes **serum** (lebih akurat, lebih awal, ukur hCG pasti $\rightarrow$ **ektopik & viabilitas**) vs urin; **Rumus Naegele** ($\text{LMP} + 7\text{ hari} - 3\text{ bulan} + 1\text{ tahun}$); standar $40\text{ mgg}$, IVF pakai usia konsepsi ($-2\text{ mgg}$); cek HPHT terhadap **tinggi fundus** & **USG** bila diskrepansi. - **Gejala & Sikap:** Mual muntah dialami **$75\%$** ibu (berat = hiperemesis), nyeri perut bawah T2 = **ligamentum rotundum**, edema mendadak + HTN = **preeklampsia**, disuria = **ISK**; pendekatan **terbuka, fleksibel, nonjudgmental**, hormati keragaman keluarga. - **Obstetri, Klinis & Risiko:** **Gravida–Para ($\ge 24$ mgg)–TPAL** (kembar = $1$ G & $1$ P, tetapi $2$ L $\rightarrow$ **`G1P1002`**); gali hiperkoagulabilitas (*lupus anticoagulant*, antikardiolipin), depresi postpartum, HIV/IMS, *Pap smear*, riwayat genetik etnis, serta $4$ faktor risiko (zat, lingkungan, gaya hidup, stres/kekerasan pasangan). - **Rencana & Kunjungan Lanjutan:** Skrining aneuploidi (T21, T18, T13, seks), *carrier* (Tay–Sachs, SMA, CF, Fragile X), elektroforesis Hb; edukasi menyusui prenatal $\uparrow \mathbf{2{,}5\times}$ ASI eksklusif $6$ bulan; kontrasepsi postpartum (preferensi, klinis, menyusui); **jadwal ANC** ($\le 28$ bulanan, $28\text{–}36$ $2$ mingguan, $\ge 36$ mingguan) + $4$ riwayat, $4$ PF (TTV/BB, TFU, FHR, posisi), & urin (**infeksi, glukosa, protein**)[^1]. --- ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 20: (*Initial Prenatal History*), (*Determining Gestational Age & EDD*), dan (*Subsequent Prenatal Visits*).
+
+> [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
+> - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.
+> - **Perdarahan antepartum trimester 2–3:** **jangan lakukan pemeriksaan dalam (*vaginal touche*)** sebelum menyingkirkan **plasenta previa** dengan USG.
+> - **Partograf melewati garis bertindak (*action line*)**, DJJ $< 110$ atau $> 160$ dpm menetap, atau air ketuban bercampur mekonium kental menandakan kegawatan obstetri.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuan masing-masing dari **4 manuver Leopold** pada pemeriksaan abdomen ibu hamil?
+> - **Leopold I:** mengukur tinggi fundus uteri (TFU) dan menentukan bagian janin di fundus; **Leopold II:** menentukan letak punggung dan ekstremitas janin; **Leopold III:** menentukan bagian terbawah janin dan apakah sudah masuk PAP; **Leopold IV:** menilai seberapa jauh bagian terbawah janin masuk rongga panggul (konvergen vs divergen).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** dan **Fisiologi & Inisiasi Persalinan** di modul Sistem Reproduksi.

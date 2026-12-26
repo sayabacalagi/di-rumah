@@ -6,6 +6,11 @@ quiz: Pengantar Persalinan Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - persalinan - kala-persalinan - power-passage-passenger
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ANC terpadu** memastikan konfirmasi kehamilan, penentuan **usia gestasi & HPL (Rumus Naegele)**, skrining faktor risiko maternal-janin, pemeriksaan **Leopold I–IV**, DJJ (normal 110–160 dpm), serta suplementasi zat besi/asam folat dan edukasi tanda bahaya.
+> - Pemantauan intrapartum menggunakan **partograf** (mulai fase aktif pembukaan $\ge 4$ cm) untuk mendeteksi distosia dini, dilengkapi **Manajemen Aktif Kala III (MAK III)** (oksitosin 10 IU IM, peregangan tali pusat terkendali, masase fundus) untuk mencegah perdarahan pascasalin.
+
 ## Chapter 1: Definisi, Klasifikasi, Empat Kala & Tanda Persalinan *Pengertian dan jenis persalinan, klasifikasi berdasarkan usia kehamilan dan berat lahir, perbandingan durasi empat kala persalinan hingga masa nifas, serta pembedaan tanda persalinan sudah dekat versus tanda persalinan sejati[^1].* ### 1. Definisi, Jenis & Klasifikasi Persalinan Persalinan adalah proses pengeluaran hasil konsepsi (**janin dan plasenta**) yang telah cukup bulan atau dapat hidup di luar kandungan melalui jalan lahir atau jalan lain, dengan bantuan atau tanpa bantuan (*kekuatan sendiri*). Penyebab awal persalinan belum diketahui pasti melainkan interaksi berbagai faktor hingga kontraksi *Braxton Hicks* berubah menjadi kontraksi terkoordinasi yang membuka serviks dan mendorong pengeluaran bayi[^1]. * **Tiga Jenis Persalinan:** * **Spontan:** Berlangsung dengan kekuatan ibu sendiri melalui jalan lahir. * **Buatan:** Dibantu dengan alat *(misalnya forseps)* atau operasi seksio sesarea. * **Anjuran:** Persalinan yang dimulai setelah pemecahan ketuban, pemberian pitosin, atau prostaglandin.
 * **Klasifikasi Usia Kehamilan & Berat Bayi:** * **Abortus:** $< 20\text{ minggu}$ atau berat bayi $\le 500\text{ gram}$. * **Partus Prematurus:** $20\text{–}37\text{ minggu}$ atau berat bayi $500\text{–}2500\text{ gram}$. * **Partus Maturus / *A'terme*:** $37\text{–}42\text{ minggu}$ atau berat bayi $\ge 2500\text{ gram}$. * **Partus Postmaturus / Serotinus:** $> 42\text{ minggu}$. ### 2. Empat Kala Persalinan, Durasi & Masa Nifas | Kala | Nama & Batas Klinis | Primigravida | Multigravida |
 |:---: |:--- |:---: |:---: |
@@ -45,3 +50,15 @@ tags: - obstetri-ginekologi - persalinan - kala-persalinan - power-passage-passe
 > * **Passage:** Segmen atas **aktif menebal (terkuat di fundus)** vs segmen bawah **pasif menipis**; **ligamentum rotundum** meluruskan sumbu uterus searah jalan lahir!
 > * **Passenger:** Sutura sagitalis arah muka–belakang **buruk di PAP** (sempit), tetapi **menguntungkan di PBP** (terpanjang)! **Jangkar Klinis Dasar & Proses Persalinan:** - **Dasar & 4 Kala:** Jenis (*spontan, buatan, anjuran*); abortus ($<20$ mgg/$\le 500$ g), prematurus ($20\text{–}37$ mgg), maturus ($37\text{–}42$ mgg), postmaturus ($>42$ mgg); total primi **$14$ jam** vs multi **$8$ jam**; Kala IV = **$1$ jam** kritis perdarahan; nifas **$6\text{–}8$ minggu**. - **Tanda Persalinan:** Dekat (*lightening*, his pendahuluan, perlunakan serviks, *nesting instinct*) vs Sejati (his pembukaan makin kuat saat berjalan, *show*, ketuban pecah). - **3P:** **Power** (4 penyebab nyeri his, 4 jenis his, refleks mengejan: glotis tutup–perut kontraksi–diafragma turun); **Passage** (segmen atas vs bawah, pendataran vs pembukaan); **Passenger** (Leopold I–III + auskultasi + PD UUK kiri melintang; sutura AP di PAP vs PBP)[^1]. --- ## REFERENCES
 [^1]: Bagian Obstetri & Ginekologi FK UNPAD. *Obstetri Fisiologi: Ilmu Kesehatan Reproduksi* (Ed. 2) — Modul Persalinan` & Proses Persalinan`.
+
+> [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
+> - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.
+> - **Perdarahan antepartum trimester 2–3:** **jangan lakukan pemeriksaan dalam (*vaginal touche*)** sebelum menyingkirkan **plasenta previa** dengan USG.
+> - **Partograf melewati garis bertindak (*action line*)**, DJJ $< 110$ atau $> 160$ dpm menetap, atau air ketuban bercampur mekonium kental menandakan kegawatan obstetri.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuan masing-masing dari **4 manuver Leopold** pada pemeriksaan abdomen ibu hamil?
+> - **Leopold I:** mengukur tinggi fundus uteri (TFU) dan menentukan bagian janin di fundus; **Leopold II:** menentukan letak punggung dan ekstremitas janin; **Leopold III:** menentukan bagian terbawah janin dan apakah sudah masuk PAP; **Leopold IV:** menilai seberapa jauh bagian terbawah janin masuk rongga panggul (konvergen vs divergen).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** dan **Fisiologi & Inisiasi Persalinan** di modul Sistem Reproduksi.

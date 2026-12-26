@@ -6,6 +6,11 @@ quiz: Pemeriksaan Fisik Anak Pre-postest
 topic_last_updated: 2026-12-24
 tags: - pediatri - pemeriksaan-fisik - antropometri - tanner-stages - neonatologi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pendekatan **pediatri** selalu melibatkan orang tua/pengasuh (alloanamnesis) dengan evaluasi menyeluruh: riwayat kehamilan-persalinan, nutrisi/ASI, **status imunisasi IDAI**, serta pemetaan **pertumbuhan (kurva WHO/CDC)** dan **perkembangan**.
+> - Pada **neonatus**, menit pertama pasca-lahir (*Golden Minute*) berfokus pada penilaian cepat (cukup bulan, tonus otot, bernapas/menangis) dan **langkah awal resusitasi neonatal** (hangatkan, posisikan, bersihkan jalan napas bila perlu, keringkan, stimulasi).
+
 ## Chapter 1: Prinsip Dasar, Aspek Awal & Alur Sistematis Pemeriksaan Fisik Anak *Pendekatan khusus pemeriksaan pediatri yang berpusat pada kenyamanan anak dan keluarga, tiga aspek penilaian awal (keadaan umum, tanda vital, antropometri), serta urutan fleksibel pemeriksaan fisik anak[^1].* ### 1. Prinsip Dasar Pendekatan Pediatri Anak **bukan sekadar "orang dewasa kecil"**. Tujuan utama pemeriksaan fisik anak adalah memperoleh **data kesehatan fisik yang akurat tanpa membuat anak merasa takut, menangis, atau menolak pemeriksaan**: * **Kehadiran orang tua (terutama ibu)** sangat penting untuk memberi rasa aman.
 * **Bayi usia $> 4$ bulan:** Mulai pemeriksaan di **pangkuan ibu**, lalu pindahkan bayi/anak ke **meja pemeriksaan secara bertahap**.
 * **Anak usia $1\text{–}2$ tahun:** Gunakan **pendekatan verbal yang lembut**[^1]. ### 2. Tiga Aspek Penilaian Awal | Aspek Penilaian | Rincian Parameter yang Diperiksa |
@@ -80,3 +85,15 @@ tags: - pediatri - pemeriksaan-fisik - antropometri - tanner-stages - neonatolog
 | **Catatan Klinis Penting** | • **Nilai normal tanda vital bervariasi sesuai usia bayi/anak**<br>• **Pemeriksaan lingkar kepala krusial hingga usia $2\text{–}3$ tahun** karena **ubun-ubun masih terbuka** *(lingkar kepala abnormal dapat mengindikasikan **masalah perkembangan otak**)*<br>• Setelah **antropometri**, lanjutkan dengan pemeriksaan **keadaan umum dan tanda patognomonik** | > [!tip] Kata Seya
 > **Mengapa pengukuran Lingkar Kepala wajib rutin sampai usia $2\text{–}3$ tahun?** Karena selama **ubun-ubun masih terbuka**, pertumbuhan lingkar kepala secara langsung mencerminkan pertumbuhan otak—sehingga deviasi lingkar kepala menjadi detektor dini **gangguan perkembangan otak**! **Jangkar Klinis Pemeriksaan Fisik Anak ():** - **Prinsip & Alur:** Anak bukan "orang dewasa kecil"; bayi **$> 4$ bulan** mulai di **pangkuan ibu**, anak **$1\text{–}2$ tahun** pendekatan verbal lembut; urutan fleksibel, **alat & tenggorokan paling akhir**, anterior dulu baru posterior; hangatkan tangan; privasi & persetujuan untuk **remaja**. - **Temuan Khas Pediatri:** **Hati anak Indonesia** normal teraba sampai **usia $5\text{–}6$ tahun** ($1/3\text{–}1/3$, tepi tajam, kenyal, rata, tidak nyeri tekan); **lingkar kepala krusial hingga $2\text{–}3$ tahun** *(ubun-ubun terbuka)*; tenggorokan nilai tonsil, detritus, palatal petekie, *strawberry tongue*; neurologis sertakan **refleks primitif**. - **Pubertas (*Tanner Stages*):** Testis membesar rata-rata **$11{,}5$ thn**, pacu tumbuh **$13$ thn**, rambut pubis **$12 \pm 1{,}1$ thn (P)** & **$13{,}5 \pm 1{,}2$ thn (L)**; Tanner II laki-laki ($1{,}6\text{–}6\text{ mL}$, skrotum tipis–merah–besar), perempuan (*breast bud*), IV (*secondary mound* areola), V (testis $> 20\text{ mL}$, areola surut, rambut pubis ke paha dalam). - **BBL & Kesimpulan:** Periksa di bawah pemanas (**saat lahir, $24$ jam, saat pulang**); usia gestasi (*Ballard, Dubowitz*, fisik luar, neurologis); antropometri disesuaikan usia gestasi; alur $5$ langkah (cuci tangan $\rightarrow$ KU/TTV/antropometri $\rightarrow$ patognomonis $\rightarrow$ *head-to-toe* $\rightarrow$ cuci tangan)[^1]. --- ## REFERENCES
 [^1]: Pedoman Keterampilan Klinik Pediatri — Modul Pemeriksaan Fisik Anak` (Prinsip Pemeriksaan, HEENT, Toraks–Abdomen, Genitalia & *Tanner Stages*, Neurologis, serta Bayi Baru Lahir).
+
+> [!redflag] Red Flag Pediatri & Neonatal · Tanda Bahaya Umum
+> - **Tanda bahaya umum anak (MTBS):** tidak bisa minum/menyusu, memuntahkan semuanya, kejang, letargis/tidak sadar, stridor saat tenang, atau tarikan dinding dada ke dalam (*chest indrawing*) — rujuk/tangani segera.
+> - **Dehidrasi berat:** letargis, mata sangat cekung, tidak mampu minum, cubitan kulit perut kembali sangat lambat ($> 2$ detik) — segera resusitasi cairan IV sesuai rencana C.
+> - **Resusitasi neonatal:** bila bayi tetap apnea/megap-megap atau **HR $< 100$ dpm** setelah langkah awal, segera mulai **Ventilasi Tekanan Positif (VTP)** dalam 60 detik pertama.
+
+> [!recall] Active Recall · Cek Ingatan
+> Pada **resusitasi neonatal**, kapan kita memulai **Ventilasi Tekanan Positif (VTP)** dan kapan memulai **kompresi dada**?
+> - Mulai **VTP** bila setelah langkah awal bayi **apnea, megap-megap, atau HR $< 100$ dpm**. Mulai **kompresi dada** (rasio 3:1 dengan ventilasi) bila **HR tetap $< 60$ dpm** meskipun telah diberikan VTP efektif selama 30 detik.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Penulisan Resep Obat** dan **Obat Racikan** untuk perhitungan dosis pediatri berbasis berat badan (mg/kgBB).

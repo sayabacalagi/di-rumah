@@ -14,6 +14,12 @@ tags:
   - punggung
   - payudara-aksila
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pemeriksaan **payudara & aksila (SADANIS)** serta **genitalia-rektal** adalah pemeriksaan sensitif yang **wajib** didahului *informed consent* spesifik, kehadiran **pendamping (*chaperone*)**, privasi penuh, dan pemakaian sarung tangan/lubrikan.
+> - Pada **payudara**, inspeksi dilakukan dalam berbagai posisi (lengan di samping, diangkat, berkacak pinggang) diikuti palpasi sistematis seluruh kuadran + *tail of Spence* + KGB aksila/supraklavikula.
+> - Pada **colok dubur (*rectal touche*)**, evaluasi tonus sfingter ani, mukosa rektum, prostat (pria: ukuran, konsistensi, sulkus medianus, nodul), nyeri tekan, serta warna feses/darah di sarung tangan.
+
 ## Chapter 1: Pemeriksaan Toraks Anterior
 
 *Evaluasi menyeluruh dinding dada depan melalui empat teknik kardinal—mengenali enam variasi bentuk dada, menilai ekspansi serta fremitus, melakukan perkusi komparatif dan pemetaan batas jantung, hingga auskultasi paru dan katup jantung[^1].*
@@ -185,6 +191,18 @@ Getaran teraba yang merambat melalui cabang bronkopulmoner ke dinding dada saat 
 - **Payudara & Aksila (PE13):** Wanita (**4 posisi inspeksi**, palpasi, puting); Semua pasien (inspeksi aksila + **6 parameter KGB aksila**); Pria (puting, areola, nodul/bengkak/ulserasi)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis & OSCE · Pemeriksaan Sensitif
+> - **Auto-fail OSCE:** melakukan pemeriksaan payudara atau genitalia-rektal **tanpa *informed consent* jelas, tanpa menawarkan *chaperone*, atau tanpa menjaga privasi/*draping***.
+> - **Payudara:** massa keras, tidak nyeri, batas tidak tegas, terfiksir, retraksi puting baru, *peau d'orange*, atau *nipple discharge* berdarah wajib evaluasi keganasan (*triple assessment*).
+> - **Genitalia pria:** nyeri skrotum akut mendadak + posisi testis tinggi/horizontal + **refleks kremaster menghilang** — curiga **torsio testis** (kegawatan bedah urologi $< 6$ jam).
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa perbedaan temuan palpasi prostat pada **BPH (Hiperplasia Prostat Jinak)** dibandingkan **Karsinoma Prostat** saat *rectal touche*?
+> - **BPH:** pembesaran simetris, permukaan licin, konsistensi **kenyal elastis**, tidak nyeri, sulkus medianus dapat mendatar. **Karsinoma prostat:** teraba **nodul keras berbenjol-benjol (*stony hard*)**, asimetris, dan dapat terfiksir.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Persiapan Pemeriksaan Fisik** untuk standar privasi, *draping*, dan *chaperone*.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — PE8 (*Anterior Thorax*), PE10 (*Posterior Thorax & Lungs*), PE11 (*Back Examination*), dan PE13 (*Breast & Axillary Examination*).

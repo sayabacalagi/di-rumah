@@ -6,6 +6,11 @@ quiz: Persalinan Kala IV Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - persalinan-kala-4 - perdarahan-postpartum - ruptur-perineum - episiotomi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ANC terpadu** memastikan konfirmasi kehamilan, penentuan **usia gestasi & HPL (Rumus Naegele)**, skrining faktor risiko maternal-janin, pemeriksaan **Leopold I–IV**, DJJ (normal 110–160 dpm), serta suplementasi zat besi/asam folat dan edukasi tanda bahaya.
+> - Pemantauan intrapartum menggunakan **partograf** (mulai fase aktif pembukaan $\ge 4$ cm) untuk mendeteksi distosia dini, dilengkapi **Manajemen Aktif Kala III (MAK III)** (oksitosin 10 IU IM, peregangan tali pusat terkendali, masase fundus) untuk mencegah perdarahan pascasalin.
+
 ## Chapter 1: Pengawasan Kala IV & Manajemen Perdarahan Pasca Salin (HPP) *Pengawasan intensif selama satu jam kritis setelah plasenta lahir, tanda klinis syok perdarahan, pembedaan penyebab atonia versus perlukaan, serta lima langkah berjenjang tata laksana perdarahan pascasalin[^1].* ### 1. Pengawasan Intensif Kala IV Kala IV adalah **periode $1$ jam setelah plasenta lahir** dengan risiko perdarahan tinggi akibat **atonia uteri** — pasien **belum boleh dipindahkan atau ditinggalkan oleh bidan/penolong**. **Tiga tugas utama Kala IV:** (1) mengawasi perdarahan postpartum, (2) menjahit robekan perineum, dan (3) memeriksa bayi. | Aspek Pengawasan | Fokus Evaluasi Klinis |
 |:--- |:--- |
 | **Plasenta** | Periksa **kelengkapan** setelah lahir |
@@ -41,3 +46,15 @@ tags: - obstetri-ginekologi - persalinan-kala-4 - perdarahan-postpartum - ruptur
 > * **Episiotomi** saat kepala tampak **$2\text{–}3\text{ cm}$** (forseps: **setelah** forseps terpasang)!
 > * Jahit robekan dalam **$24$ jam pertama** — lewat $24$ jam **tunda hingga $3$ bulan postpartum**! --- ## REFERENCES
 [^1]: Bagian Obstetri & Ginekologi FK UNPAD. *Obstetri Fisiologi: Ilmu Kesehatan Reproduksi* (Ed. 2) — Modul Pemantauan & Asuhan Selama Proses Persalinan Kala IV`.
+
+> [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
+> - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.
+> - **Perdarahan antepartum trimester 2–3:** **jangan lakukan pemeriksaan dalam (*vaginal touche*)** sebelum menyingkirkan **plasenta previa** dengan USG.
+> - **Partograf melewati garis bertindak (*action line*)**, DJJ $< 110$ atau $> 160$ dpm menetap, atau air ketuban bercampur mekonium kental menandakan kegawatan obstetri.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuan masing-masing dari **4 manuver Leopold** pada pemeriksaan abdomen ibu hamil?
+> - **Leopold I:** mengukur tinggi fundus uteri (TFU) dan menentukan bagian janin di fundus; **Leopold II:** menentukan letak punggung dan ekstremitas janin; **Leopold III:** menentukan bagian terbawah janin dan apakah sudah masuk PAP; **Leopold IV:** menilai seberapa jauh bagian terbawah janin masuk rongga panggul (konvergen vs divergen).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** dan **Fisiologi & Inisiasi Persalinan** di modul Sistem Reproduksi.

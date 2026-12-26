@@ -6,6 +6,11 @@ quiz: Persalinan Kala I Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - persalinan-kala-1 - pemeriksaan-dalam - ktg - partograf
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ANC terpadu** memastikan konfirmasi kehamilan, penentuan **usia gestasi & HPL (Rumus Naegele)**, skrining faktor risiko maternal-janin, pemeriksaan **Leopold I–IV**, DJJ (normal 110–160 dpm), serta suplementasi zat besi/asam folat dan edukasi tanda bahaya.
+> - Pemantauan intrapartum menggunakan **partograf** (mulai fase aktif pembukaan $\ge 4$ cm) untuk mendeteksi distosia dini, dilengkapi **Manajemen Aktif Kala III (MAK III)** (oksitosin 10 IU IM, peregangan tali pusat terkendali, masase fundus) untuk mencegah perdarahan pascasalin.
+
 ## Chapter 1: Fase Kala I, Faktor Prognosis, Psikologi & Diagnosis *In Partu* *Karakteristik his dan pembagian fase Kala I, stratifikasi risiko ibu berdasarkan umur dan paritas, dukungan psikologis pimpinan persalinan, serta pembedaan kontraksi persalinan sejati dari non-persalinan[^1].* ### 1. Karakteristik His, Durasi & Fase-Fase Kala I * **His Kala I:** Fase **awal** *(lemah, interval $10\text{–}15$ menit, ibu masih bisa berjalan)* $\rightarrow$ **progresif** *(bertambah kuat, interval memendek, durasi lebih lama)*.
 * **Durasi & Laju Pembukaan:** **Primigravida:** $\sim 12$ jam (**$1\text{ cm/jam}$**) · **Multigravida:** $\sim 8$ jam (**$2\text{ cm/jam}$**).
 * **Pembagian Fase Kala I:** * **Fase Laten ($0\text{–}4\text{ cm}$):** **$8$ jam** *(primigravida)* · **$5\text{–}6$ jam** *(multipara)*. * **Fase Aktif:** Pada **primigravida** terbagi menjadi **Fase Akselerasi ($3\text{–}4\text{ cm}$: $2$ jam)** $\rightarrow$ **Fase Kemajuan Maksimal ($4\text{–}9\text{ cm}$: $2$ jam)** $\rightarrow$ **Fase Deselerasi ($9\text{–}10\text{ cm}$: $2$ jam)**; pada **multipara** hanya membutuhkan **$\sim 1$ jam**[^1]. ### 2. Faktor Prognosis & Profil Risiko Berdasarkan Umur dan Paritas | Faktor / Kelompok Risiko | Penjelasan & Efek / Komplikasi Klinis |
@@ -68,3 +73,15 @@ tags: - obstetri-ginekologi - persalinan-kala-1 - pemeriksaan-dalam - ktg - part
 > * **Uji Ketuban:** **AmniSure®** = **PAMG-1** · **Actim® PROM** = **IGFBP-1** (jauh lebih spesifik dari Nitrazin)! **Jangkar Klinis Persalinan Kala I:** - **Fase & Risiko:** Primi $12$ jam ($1\text{ cm/jam}$), Multi $8$ jam ($2\text{ cm/jam}$); Primi muda ($12\text{–}16$) = toksemia, Primi tua ($\ge 35$) = partus lama/HTN/mioma, Grandemultipara ($\ge 5$) = atonia/ruptur/previa/solusio. - **PD & Ketuban:** Sikat tangan $1$ mnt + lengan $0{,}5$ mnt; $7$ poin PD (kaki $3$ tonjolan vs tangan $2$ tonjolan; arkus pubis tumpul); Nitrazin/Fern vs AmniSure (PAMG-1) & Actim PROM (IGFBP-1). - **KTG & Partograf:** KTG $1\text{ cm/mnt}$, miring kiri, Kategori I–III; Partograf mulai **$4\text{ cm}$**, kode **U-J-M-D-K**, molase **0–3**, kontraksi `•••`/`═══`/`■■■`, Garis Bertindak $4$ jam kanan Garis Waspada[^1][^2]. --- ## REFERENCES
 [^1]: Bagian Obstetri & Ginekologi FK UNPAD. *Obstetri Fisiologi: Ilmu Kesehatan Reproduksi* (Ed. 2) — Modul Pemantauan & Tindakan Selama Proses Persalinan Kala I`.
 [^2]: Pedoman Pemantauan Intrapartum — *Uji Biokimia Pecah Ketuban (PAMG-1 & IGFBP-1), Kardiotokografi (KTG), dan Partograf*.
+
+> [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
+> - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.
+> - **Perdarahan antepartum trimester 2–3:** **jangan lakukan pemeriksaan dalam (*vaginal touche*)** sebelum menyingkirkan **plasenta previa** dengan USG.
+> - **Partograf melewati garis bertindak (*action line*)**, DJJ $< 110$ atau $> 160$ dpm menetap, atau air ketuban bercampur mekonium kental menandakan kegawatan obstetri.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuan masing-masing dari **4 manuver Leopold** pada pemeriksaan abdomen ibu hamil?
+> - **Leopold I:** mengukur tinggi fundus uteri (TFU) dan menentukan bagian janin di fundus; **Leopold II:** menentukan letak punggung dan ekstremitas janin; **Leopold III:** menentukan bagian terbawah janin dan apakah sudah masuk PAP; **Leopold IV:** menilai seberapa jauh bagian terbawah janin masuk rongga panggul (konvergen vs divergen).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** dan **Fisiologi & Inisiasi Persalinan** di modul Sistem Reproduksi.

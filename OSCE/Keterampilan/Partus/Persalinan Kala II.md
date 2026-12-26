@@ -6,6 +6,11 @@ quiz: Persalinan Kala II Pre-postest
 topic_last_updated: 2026-12-24
 tags: - obstetri-ginekologi - persalinan-kala-2 - mekanisme-persalinan - perasat-ritgen - kaput-suksedaneum - sefal-hematom
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **ANC terpadu** memastikan konfirmasi kehamilan, penentuan **usia gestasi & HPL (Rumus Naegele)**, skrining faktor risiko maternal-janin, pemeriksaan **Leopold I–IV**, DJJ (normal 110–160 dpm), serta suplementasi zat besi/asam folat dan edukasi tanda bahaya.
+> - Pemantauan intrapartum menggunakan **partograf** (mulai fase aktif pembukaan $\ge 4$ cm) untuk mendeteksi distosia dini, dilengkapi **Manajemen Aktif Kala III (MAK III)** (oksitosin 10 IU IM, peregangan tali pusat terkendali, masase fundus) untuk mencegah perdarahan pascasalin.
+
 ## Chapter 1: Tujuh Tahap Mekanisme Persalinan Normal *Distribusi posisi presentasi kepala serta tujuh gerakan kardinal janin untuk melewati panggul ibu secara spontan—catatan fisiologis: engagement dan awal desensus dapat dimulai sebelum atau selama Kala I, lalu berlanjut dan memuncak pada proses kelahiran di Kala II[^1][^2].* ### 1. Distribusi Presentasi Janin **Presentasi kepala** terjadi pada **$96\%$ persalinan** *(karena kepala lebih besar dan berat, serta bentuk uterus memberi ruang lebih luas di atas untuk bokong–ekstremitas dan ruang lebih sempit di bawah untuk kepala)*, dengan proporsi posisi: **UUK kiri depan ($58\%$)** · **UUK kanan depan ($23\%$)** · **UUK kanan belakang ($11\%$)** · **UUK kiri belakang ($8\%$)**. ### 2. Rangkaian Tujuh Gerakan Kardinal Persalinan ![[11.132.png]] ![[11.133.png]] ![[11.134.png]] ![[11.135.png]] ![[11.136.png]] ![[11.137.png]] ![[11.138.png]] ![[11.139.png]] ![[11.140.png]] ![[11.141.png]] ![[11.142.png]] | No. | Tahap Mekanisme | Deskripsi Klinis & Poin Kunci |
 |:---: |:--- |:--- |
 | **1** | ***Engagement*** | **Diameter biparietal** melewati **PAP** *($70\%$ masuk dengan **oksiput melintang** pada panggul ginekoid)*.<br>• **Sinklitismus Normal:** Sutura sagitalis tepat di tengah antara simfisis pubis & sakrum<br>• **Asinklitismus Anterior:** Sutura sagitalis lebih dekat ke arah **sakrum**<br>• **Asinklitismus Posterior:** Sutura sagitalis lebih dekat ke arah **simfisis pubis** |
@@ -43,3 +48,15 @@ tags: - obstetri-ginekologi - persalinan-kala-2 - mekanisme-persalinan - perasat
 > 4. **Kaput** = *lewat sutura*, hilang **beberapa jam** vs **Sefal hematom** = *tak lewat sutura*, hilang **beberapa minggu**! **Jangkar Klinis Persalinan Kala II:** - **7 Gerakan Kardinal:** Presentasi kepala **$96\%$** (UUK kiri depan **$58\%$**); **Engagement** *(asinklitismus anterior = dekat sakrum, posterior = dekat simfisis)* $\rightarrow$ **Fleksi** (*suboksipitobregmatika $9{,}5\text{ cm}$*) $\rightarrow$ **Desensus** *(4 gaya; nulipara vs multipara)* $\rightarrow$ **PPD** (*spina iskiadika*) $\rightarrow$ **Ekstensi** (*bregma–dahi–muka–dagu*) $\rightarrow$ **PPL** (*bahu $45^\circ$*) $\rightarrow$ **Ekspulsi** (*bahu depan bawah $\rightarrow$ belakang atas*). - **Manajemen Kala II:** Nulipara maks $2$ jam ($2\text{–}3$ jam regional), Multipara maks $1$ jam ($1\text{–}2$ jam regional); meneran hanya saat his, cek DJJ tiap kontraksi, bersihkan tinja dengan antiseptik; APD steril (**topi/masker dulu**); **Perasat *Ritgen*** ($6\text{–}8\text{ cm}$); klem tali pusat **$\pm 5\text{ cm}$**, ikat **$\pm 2\text{ cm}$**; prematur potong **secepat mungkin** cegah ikterus berat. - **Kepala Bayi:** **Kaput suksedaneum** *(lewat sutura, jam)* · **Mulase** *(suboksipitobregmatika $\downarrow$, mento-oksipitalis $\uparrow$, awas perdarahan intrakranial)* · **Sefal hematom** *(tak lewat sutura, minggu)*[^1][^2]. --- ## REFERENCES
 [^1]: Bagian Obstetri & Ginekologi FK UNPAD. *Obstetri Fisiologi: Ilmu Kesehatan Reproduksi* (Ed. 2) — Modul (*Mekanisme Persalinan*) & (*Kala II*).
 [^2]: Cunningham FG, Leveno KJ, Bloom SL, et al. *Williams Obstetrics* (Ed. 25) — *Physiology of Labor* & studi Kala II (*Cohen 1977*, *Menticoglou 1995*, *Eason 2000*, *Myles & Santolaya 2003*, *Schaffer 2005*, *Berghella 2008*).
+
+> [!redflag] Red Flag Obstetri · Tanda Bahaya Kehamilan & Persalinan
+> - **Preeklamsia berat / Eklamsia:** $TD \ge 160/110$ mmHg, nyeri kepala hebat, gangguan penglihatan, nyeri epigastrium/RUQ, edema paru, atau kejang — segera berikan **$	ext{MgSO}_4$** dan antihipertensi sesuai protokol.
+> - **Perdarahan antepartum trimester 2–3:** **jangan lakukan pemeriksaan dalam (*vaginal touche*)** sebelum menyingkirkan **plasenta previa** dengan USG.
+> - **Partograf melewati garis bertindak (*action line*)**, DJJ $< 110$ atau $> 160$ dpm menetap, atau air ketuban bercampur mekonium kental menandakan kegawatan obstetri.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa tujuan masing-masing dari **4 manuver Leopold** pada pemeriksaan abdomen ibu hamil?
+> - **Leopold I:** mengukur tinggi fundus uteri (TFU) dan menentukan bagian janin di fundus; **Leopold II:** menentukan letak punggung dan ekstremitas janin; **Leopold III:** menentukan bagian terbawah janin dan apakah sudah masuk PAP; **Leopold IV:** menilai seberapa jauh bagian terbawah janin masuk rongga panggul (konvergen vs divergen).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** dan **Fisiologi & Inisiasi Persalinan** di modul Sistem Reproduksi.

@@ -14,6 +14,11 @@ tags:
   - muskuloskeletal
   - neurologis
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pemeriksaan **muskuloskeletal/ekstremitas** mengikuti prinsip **Look (inspeksi deformitas, edema, eritema) → Feel (suhu, nyeri tekan, krepitasi, pulsasi distal & CRT) → Move (ROM aktif, pasif, dan tes provokasi khusus)**.
+> - Pemeriksaan **neurologis** sistematis mencakup: status mental/GCS, **12 saraf kranial**, sistem **motorik** (skala kekuatan 0–5, tonus, trofi), **refleks fisiologis & patologis** (Babinski), **sensorik**, **koordinasi/serebelar**, dan **tanda rangsang meningeal** (kaku kuduk, Kernig, Brudzinski).
+
 ## Chapter 1: Pemeriksaan Ekstremitas pada Posisi Terlentang (*Supine*)
 
 *Evaluasi terintegrasi tiga sistem utama—vaskular perifer, muskuloskeletal, dan sistem saraf—ketika pasien masih berada dalam posisi berbaring terlentang agar pemeriksaan berjalan efisien dan minim perubahan posisi[^1].*
@@ -57,6 +62,18 @@ tags:
 - **Transisi Posisi:** **Setiap sistem dapat dinilai lebih lanjut** saat pasien beralih dari **terlentang ke berdiri**[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Neurologi & Vaskular Ekstremitas
+> - **6P Iskemia Tungkai Akut** (*Pain, Pallor, Pulselessness, Poikilothermia, Paresthesia, Paralysis*) atau **sindrom kompartemen** (nyeri hebat tak proporsional saat peregangan pasif) adalah kegawatan bedah vaskular/ortopedi.
+> - **Sindrom Kauda Ekuina:** nyeri punggung bawah + **anestesi sadel (*saddle anesthesia*)** + **retensi urin/inkontinensia** + kelemahan tungkai bilateral — rujuk bedah saraf/ortopedi cito.
+> - **Defisit neurologis fokal mendadak (FAST)** — segera aktifkan protokol **stroke akut**.
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana membedakan lesi **Upper Motor Neuron (UMN)** dan **Lower Motor Neuron (LMN)** pada pemeriksaan motorik dan refleks?
+> - **UMN:** tonus meningkat (**spastik**), **hiperrefleksia**, **refleks patologis positif (Babinski +)**, tanpa atrofi/fasikulasi dini. **LMN:** tonus menurun (**flaksid**), **hiporefleksia/arefleksia**, Babinski negatif, disertai **atrofi otot dan fasikulasi**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Pemeriksaan Umum & GCS** untuk menyatukan penilaian kesadaran dengan defisit fokal.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — PE12 (*Extremity Examination: Supine & Standing Assessment*).

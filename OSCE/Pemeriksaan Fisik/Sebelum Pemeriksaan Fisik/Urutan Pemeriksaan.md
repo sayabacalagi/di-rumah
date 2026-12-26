@@ -12,6 +12,12 @@ tags:
   - urutan-pemeriksaan
   - inspeksi-palpasi-perkusi-auskultasi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Sebelum menyentuh pasien, selesaikan 4 prasyarat wajib OSCE: **cuci tangan 6 langkah WHO**, **siapkan alat & pencahayaan/privasi ruang**, **jelaskan prosedur + *informed consent***, dan **posisikan pasien secara nyaman** (umumnya pemeriksaan dari **sisi kanan** pasien).
+> - Terapkan **kewaspadaan standar (*standard precautions*)** dan jaga *draping* (membuka hanya area tubuh yang diperiksa) sepanjang pemeriksaan.
+> - Dokumentasikan hasil secara objektif, sistematis, dan kronologis (format **SOAP**) tanpa mencampur interpretasi subjektif pada data objektif.
+
 ## Chapter 1: Empat Teknik Utama & Teknik Khusus Pemeriksaan Fisik
 
 *Penguasaan empat teknik kardinal pemeriksaan fisik—inspeksi, palpasi, perkusi, dan auskultasi—beserta pengecualian urutan penting pada pemeriksaan abdomen dan ragam teknik pemeriksaan khusus tambahan[^1].*
@@ -76,6 +82,17 @@ Mengembangkan pendekatan sistematis menjamin pemeriksaan berlangsung **menyeluru
 - **Alur Sistematis:** Maksimalkan kenyamanan + minimalkan ubah posisi + tingkatkan efisiensi; gerak **kepala ke kaki**, **duduk** (kepala–leher) vs **terlentang** (perut), standar **dari sisi kanan pasien**[^1].
 
 ---
+
+> [!redflag] Red Flag OSCE · Auto-Fail Persiapan & Profesionalisme
+> - **Lupa cuci tangan** sebelum dan sesudah pemeriksaan atau **memeriksa tanpa meminta izin** memotong poin keselamatan pasien secara drastis.
+> - Mengabaikan privasi (tirai terbuka, *draping* berlebihan) atau tidak memperhatikan ekspresi nyeri pasien saat palpasi merupakan pelanggaran profesionalisme.
+
+> [!recall] Active Recall · Cek Ingatan
+> Dari sisi mana dokter umumnya melakukan pemeriksaan fisik pasien yang berbaring, dan apa 5 momen cuci tangan WHO?
+> - Pemeriksaan fisik standar dilakukan dari **sisi kanan pasien**. Lima momen cuci tangan WHO: (1) sebelum kontak pasien, (2) sebelum tindakan aseptik, (3) setelah pajanan cairan tubuh, (4) setelah kontak pasien, dan (5) setelah menyentuh lingkungan sekitar pasien.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Pemeriksaan Umum & GCS** serta **Tanda-Tanda Vital (TTV)** sebagai langkah awal pemeriksaan fisik objektif.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 4: Empat Teknik Utama & Urutan Pemeriksaan Fisik.

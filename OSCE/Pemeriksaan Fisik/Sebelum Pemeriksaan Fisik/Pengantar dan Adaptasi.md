@@ -13,6 +13,12 @@ tags:
   - laporan-klinis
   - dokumentasi-medis
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Sebelum menyentuh pasien, selesaikan 4 prasyarat wajib OSCE: **cuci tangan 6 langkah WHO**, **siapkan alat & pencahayaan/privasi ruang**, **jelaskan prosedur + *informed consent***, dan **posisikan pasien secara nyaman** (umumnya pemeriksaan dari **sisi kanan** pasien).
+> - Terapkan **kewaspadaan standar (*standard precautions*)** dan jaga *draping* (membuka hanya area tubuh yang diperiksa) sepanjang pemeriksaan.
+> - Dokumentasikan hasil secara objektif, sistematis, dan kronologis (format **SOAP**) tanpa mencampur interpretasi subjektif pada data objektif.
+
 ## Chapter 1: Adaptasi Pemeriksaan Fisik pada Kondisi Pasien Khusus 
 
 *Penyesuaian teknik pemeriksaan fisik untuk enam kelompok pasien dengan kebutuhan khusus agar pemeriksaan tetap aman, akurat, dan nyaman—sambil tetap menghormati batasan medis maupun prosedur pencegahan infeksi[^1].*
@@ -115,6 +121,17 @@ Enam kelompok pasien yang memerlukan adaptasi teknik pemeriksaan fisik meliputi:
 - **Standar Dokumentasi Kasus MN:** Sertakan ukuran manset & posisi pada TD ($164/98$ vs **$152/88$ manset lebar**), JVP ($1\text{ cm}$ di atas sudut sternal pada $30^\circ$), deskripsi lengkap murmur (**midsistolik $\text{II/VI}$, nada menengah, ICS 2 kanan, tidak menjalar ke leher**), rentang hepar ($7\text{ cm}$ MCL kanan, $1\text{ cm}$ bawah RCM), keterbatasan objektif (serumen kanan, adneksa tak teraba), serta skala nadi (`2+`) dan refleks[^1].
 
 ---
+
+> [!redflag] Red Flag OSCE · Auto-Fail Persiapan & Profesionalisme
+> - **Lupa cuci tangan** sebelum dan sesudah pemeriksaan atau **memeriksa tanpa meminta izin** memotong poin keselamatan pasien secara drastis.
+> - Mengabaikan privasi (tirai terbuka, *draping* berlebihan) atau tidak memperhatikan ekspresi nyeri pasien saat palpasi merupakan pelanggaran profesionalisme.
+
+> [!recall] Active Recall · Cek Ingatan
+> Dari sisi mana dokter umumnya melakukan pemeriksaan fisik pasien yang berbaring, dan apa 5 momen cuci tangan WHO?
+> - Pemeriksaan fisik standar dilakukan dari **sisi kanan pasien**. Lima momen cuci tangan WHO: (1) sebelum kontak pasien, (2) sebelum tindakan aseptik, (3) setelah pajanan cairan tubuh, (4) setelah kontak pasien, dan (5) setelah menyentuh lingkungan sekitar pasien.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Pemeriksaan Umum & GCS** serta **Tanda-Tanda Vital (TTV)** sebagai langkah awal pemeriksaan fisik objektif.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 4: PE0-1 (Adaptasi Pemeriksaan pada Kondisi Pasien Khusus) & PE0 (Contoh Laporan Klinis Pemeriksaan Fisik Pasien MN).

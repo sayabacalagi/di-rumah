@@ -6,6 +6,11 @@ quiz: Anamnesis Anak Pre-postest
 topic_last_updated: 2026-12-24
 tags: - pediatri - anamnesis - komunikasi-klinis - socrates - headss - tumbuh-kembang
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pendekatan **pediatri** selalu melibatkan orang tua/pengasuh (alloanamnesis) dengan evaluasi menyeluruh: riwayat kehamilan-persalinan, nutrisi/ASI, **status imunisasi IDAI**, serta pemetaan **pertumbuhan (kurva WHO/CDC)** dan **perkembangan**.
+> - Pada **neonatus**, menit pertama pasca-lahir (*Golden Minute*) berfokus pada penilaian cepat (cukup bulan, tonus otot, bernapas/menangis) dan **langkah awal resusitasi neonatal** (hangatkan, posisikan, bersihkan jalan napas bila perlu, keringkan, stimulasi).
+
 ## Chapter 1: Konsep Dasar, Faktor Keakuratan & Teknik Anamnesis Pediatrik *Dasar pengumpulan informasi medis pada pasien anak melalui kombinasi alloanamnesis dan autoanamnesis, lima faktor yang memengaruhi akurasi wawancara, serta lima teknik anamnesis pediatrik berbasis bukti[^1].* ### 1. Jenis Anamnesis Pediatrik Anamnesis pediatrik adalah proses pengumpulan informasi medis secara menyeluruh mengenai pasien anak. Berdasarkan studi terbaru NCBI, terdapat dua jenis utama anamnesis[^1]: | Jenis Anamnesis | Definisi | Aplikasi Klinis |
 |:--- |:--- |:--- |
 | **Alloanamnesis** | Informasi diperoleh dari **orang tua, wali, atau pengasuh** | **Semua usia**, terutama **bayi dan balita** |
@@ -44,3 +49,15 @@ tags: - pediatri - anamnesis - komunikasi-klinis - socrates - headss - tumbuh-ke
 > * **Psikososial Remaja = HEADSS:** **H**ome · **E**ducation · **A**ctivities · **D**rugs · **S**exuality · **S**uicide/depression! ## Chapter 3: Lampiran Visual Panduan Anamnesis Anak *Rangkaian tangkapan layar panduan lengkap langkah-langkah serta contoh pertanyaan anamnesis pediatrik untuk melengkapi tinjauan visual[^1].* ![[4.2.png]] **Jangkar Klinis Anamnesis Anak:** - **Jenis Anamnesis:** **Alloanamnesis** (orang tua/wali/pengasuh; semua usia, terutama bayi & balita) + **Autoanamnesis** (langsung dari anak; anak lebih besar & remaja) — **kombinasi keduanya** krusial pada **anak usia sekolah dan remaja**. - **5 Faktor Akurasi & 5 Teknik Berbasis Bukti:** Faktor (pendidikan/literasi orang tua, budaya/kepercayaan, kemampuan komunikasi anak, kecemasan, keterampilan dokter); Teknik (**alat bantu visual**, **wawancara motivasional remaja**, **pendekatan bertahap**, **kuesioner skrining terstandarisasi**, **teknologi digital/aplikasi kesehatan**). - **10 Langkah Sistematis:** Identitas (**buku KIA**) $\rightarrow$ Keluhan Utama (**SOCRATES**) $\rightarrow$ RPS (beda presentasi anak vs dewasa) $\rightarrow$ Riwayat Medis $\rightarrow$ **Perinatal** *(menangis/tidak)* $\rightarrow$ **Tumbuh Kembang** (**grafik WHO**) $\rightarrow$ **Nutrisi** *(ASI/formula)* $\rightarrow$ **Imunisasi** (**buku KIA**) $\rightarrow$ Keluarga (***pedigree***) $\rightarrow$ Psikososial (PHBS & **HEADSS remaja**)[^1]. > [!tip] Kata Seya
 > Dan jangan pernah melupakan **4 riwayat khas pediatri** yang sering tidak ditanyakan di pasien dewasa: **Perinatal (menangis/tidak saat lahir) – Tumbuh Kembang (grafik WHO) – Nutrisi (ASI/sufor) – Imunisasi (cek buku KIA)**! --- ## REFERENCES
 [^1]: National Center for Biotechnology Information (NCBI) & Pedoman Keterampilan Klinik Pediatri — Modul Anamnesis Anak` (Alloanamnesis–Autoanamnesis, 8 Komponen Kritis, Teknik Berbasis Bukti, dan 10 Langkah Sistematis).
+
+> [!redflag] Red Flag Pediatri & Neonatal · Tanda Bahaya Umum
+> - **Tanda bahaya umum anak (MTBS):** tidak bisa minum/menyusu, memuntahkan semuanya, kejang, letargis/tidak sadar, stridor saat tenang, atau tarikan dinding dada ke dalam (*chest indrawing*) — rujuk/tangani segera.
+> - **Dehidrasi berat:** letargis, mata sangat cekung, tidak mampu minum, cubitan kulit perut kembali sangat lambat ($> 2$ detik) — segera resusitasi cairan IV sesuai rencana C.
+> - **Resusitasi neonatal:** bila bayi tetap apnea/megap-megap atau **HR $< 100$ dpm** setelah langkah awal, segera mulai **Ventilasi Tekanan Positif (VTP)** dalam 60 detik pertama.
+
+> [!recall] Active Recall · Cek Ingatan
+> Pada **resusitasi neonatal**, kapan kita memulai **Ventilasi Tekanan Positif (VTP)** dan kapan memulai **kompresi dada**?
+> - Mulai **VTP** bila setelah langkah awal bayi **apnea, megap-megap, atau HR $< 100$ dpm**. Mulai **kompresi dada** (rasio 3:1 dengan ventilasi) bila **HR tetap $< 60$ dpm** meskipun telah diberikan VTP efektif selama 30 detik.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Penulisan Resep Obat** dan **Obat Racikan** untuk perhitungan dosis pediatri berbasis berat badan (mg/kgBB).

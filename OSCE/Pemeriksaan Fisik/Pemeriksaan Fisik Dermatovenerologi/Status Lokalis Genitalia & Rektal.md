@@ -14,6 +14,12 @@ tags:
   - prostat
   - ginekologi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pemeriksaan **payudara & aksila (SADANIS)** serta **genitalia-rektal** adalah pemeriksaan sensitif yang **wajib** didahului *informed consent* spesifik, kehadiran **pendamping (*chaperone*)**, privasi penuh, dan pemakaian sarung tangan/lubrikan.
+> - Pada **payudara**, inspeksi dilakukan dalam berbagai posisi (lengan di samping, diangkat, berkacak pinggang) diikuti palpasi sistematis seluruh kuadran + *tail of Spence* + KGB aksila/supraklavikula.
+> - Pada **colok dubur (*rectal touche*)**, evaluasi tonus sfingter ani, mukosa rektum, prostat (pria: ukuran, konsistensi, sulkus medianus, nodul), nyeri tekan, serta warna feses/darah di sarung tangan.
+
 ## Chapter 1: Pemeriksaan Genitalia & Rektal pada Pria (PE14-A)
 
 *Urutan standar pemeriksaan sakrokoksigeal, rektal, prostat, dan genitalia eksternal pada pasien pria, pengecualian urutan bila pasien tidak mampu berdiri, serta pilihan posisi pemeriksaan rektal[^1].*
@@ -82,6 +88,18 @@ tags:
 - **Wanita (PE14-B):** Posisi pasien = **terlentang litotomi** (hal. 119); urutan: (1) Eksternal + **pendamping bila diperlukan** $\rightarrow$ (2) Internal (**vagina, serviks, sampel *Pap smear*, palpasi bimanual uterus & adneksa**) $\rightarrow$ (3) **Rektal jika diindikasikan**; posisi pemeriksa: **duduk** saat **spekulum** & **berdiri** saat **bimanual (uterus, adneksa, rektum)**; ikuti urutan demi **efisiensi optimal** dan **utamakan kenyamanan pasien**[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis & OSCE · Pemeriksaan Sensitif
+> - **Auto-fail OSCE:** melakukan pemeriksaan payudara atau genitalia-rektal **tanpa *informed consent* jelas, tanpa menawarkan *chaperone*, atau tanpa menjaga privasi/*draping***.
+> - **Payudara:** massa keras, tidak nyeri, batas tidak tegas, terfiksir, retraksi puting baru, *peau d'orange*, atau *nipple discharge* berdarah wajib evaluasi keganasan (*triple assessment*).
+> - **Genitalia pria:** nyeri skrotum akut mendadak + posisi testis tinggi/horizontal + **refleks kremaster menghilang** — curiga **torsio testis** (kegawatan bedah urologi $< 6$ jam).
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa perbedaan temuan palpasi prostat pada **BPH (Hiperplasia Prostat Jinak)** dibandingkan **Karsinoma Prostat** saat *rectal touche*?
+> - **BPH:** pembesaran simetris, permukaan licin, konsistensi **kenyal elastis**, tidak nyeri, sulkus medianus dapat mendatar. **Karsinoma prostat:** teraba **nodul keras berbenjol-benjol (*stony hard*)**, asimetris, dan dapat terfiksir.
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Persiapan Pemeriksaan Fisik** untuk standar privasi, *draping*, dan *chaperone*.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — PE14-A (*Genital and Rectal Examination in Men*) dan PE14-B (*Genital and Rectal Examination for Women*, hal. 119).

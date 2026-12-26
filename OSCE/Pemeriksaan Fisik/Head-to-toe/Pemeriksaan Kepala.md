@@ -13,6 +13,12 @@ tags:
   - dermatologi
   - neurologi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Pemeriksaan **Kepala–Mata–THT–Leher** memadukan inspeksi simetri, fungsi organ indera (**visus Snellen, lapang pandang konfrontasi, refleks cahaya pupil, gerak bola mata, otoskopi/rinoskopi, tes garpu tala Rinne–Weber**), serta palpasi **KGB servikal, trakea, dan kelenjar tiroid**.
+> - Saat palpasi **tiroid** (dari belakang atau depan), minta pasien **menelan air** agar batas lobus dan mobilitas nodul teraba jelas.
+> - Evaluasi **pupil (PERRLA)** dan **deviasi trakea** merupakan penanda cepat kegawatan neurologis maupun toraks.
+
 ## Chapter 1: Pemeriksaan Rambut (*Examine Hair*)
 
 *Evaluasi awal rambut dan kulit kepala menggunakan inspeksi visual serta palpasi terarah untuk menilai kepadatan, kualitas, pola pertumbuhan, hingga tanda infeksi jamur seperti tinea kapitis[^1].*
@@ -109,6 +115,18 @@ Lakukan **inspeksi visual dan palpasi** pada tujuh komponen berikut[^1]:
 - **Kulit Wajah:** Nilai **7 aspek** (warna, tekstur, lesi, simetri/*drooping*, edema mata/pipi, gerakan involunter/tremor, massa); **6 kelompok temuan** (dermatologis [akne, rosasea, seboroik], neurologis [*facial nerve palsy*, *hemifacial spasm*], vaskular [telangiektasis, *port-wine stains*], endokrin [Cushing, tiroid], sistemik [lupus, skleroderma], neoplasma [BCC, melanoma, lipoma])[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Kepala, Mata, THT & Leher
+> - **Mata merah nyeri hebat + visus turun mendadak + halo + pupil mid-dilatasi non-reaktif + bola mata keras:** curiga **glaukoma sudut tertutup akut** (kegawatan oftalmologi).
+> - **Defisit pupil aferen relatif (RAPD / Marcus Gunn pupil)** menandakan lesi nervus optikus atau retina berat.
+> - **Stridor inspiratorik, *drooling*, posisi *tripod*** (curiga epiglotitis/obstruksi jalan napas atas) — **jangan memaksa membuka mulut dengan spatel lidah**; segera amankan jalan napas.
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana hasil tes **Rinne** dan **Weber** pada **tuli konduktif telinga kanan** dibandingkan **tuli sensorineural telinga kanan**?
+> - **Tuli konduktif kanan:** Rinne kanan **negatif** ($BC > AC$), Weber **lateralisasi ke telinga sakit (kanan)**. **Tuli sensorineural kanan:** Rinne kanan **positif** ($AC > BC$), Weber **lateralisasi ke telinga sehat (kiri)**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pilek dan bersin** serta **Batuk** di modul Farmakologi untuk terapi keluhan THT umum.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — PE4 (*Head Examination: Examine Hair, Scalp & Skull, and Facial Skin*).
