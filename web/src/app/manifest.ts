@@ -2,15 +2,15 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "di-rumah — Ruang Belajar Sejawat",
+    name: "di-rumah — Ruang Belajar Kedokteran",
     short_name: "di-rumah",
     description:
-      "Ruang belajar kedokteran dan komunitas sejawat untuk mahasiswa preklinik dan koas.",
+      "Belajar bareng, tumbuh bareng, tanpa harus selalu terlihat sempurna. Ruang belajar kedokteran untuk mahasiswa preklinik dan koas.",
     start_url: "/",
     display: "standalone",
+    orientation: "portrait",
     background_color: "#F4F1EA",
     theme_color: "#254C43",
-    orientation: "portrait",
     lang: "id",
     icons: [
       {
@@ -21,9 +21,9 @@ export default function manifest(): MetadataRoute.Manifest {
       },
       {
         src: "/seya-apple-icon.png?v=seya5",
-        sizes: "180x180",
+        sizes: "256x256",
         type: "image/png",
-        purpose: "any",
+        purpose: "maskable",
       },
     ],
   };

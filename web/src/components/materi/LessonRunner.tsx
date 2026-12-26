@@ -334,6 +334,39 @@ export function LessonRunner({
   const [postReviewMode, setPostReviewMode] = useState(false);
   const [tocOpen, setTocOpen] = useState(false);
   const [readProgress, setReadProgress] = useState(0);
+  const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
+  const [miniTocOpen, setMiniTocOpen] = useState(false);
+
+  useEffect(() => {
+    const rafId = window.requestAnimationFrame(() => {
+      if (stage !== "material") {
+        setTocItems([]);
+        setMiniTocOpen(false);
+        return;
+      }
+      const container = articleBodyRef.current;
+      if (!container) return;
+      const headings = Array.from(container.querySelectorAll("h2, h3"));
+      const items: Array<{ id: string; text: string; level: number }> = [];
+      headings.forEach((h, idx) => {
+        const text = (h.textContent ?? "").trim();
+        if (!text) return;
+        let id = h.id;
+        if (!id) {
+          const slug = text
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "")
+            .slice(0, 48);
+          id = `bab-${idx + 1}-${slug || "bagian"}`;
+          h.id = id;
+        }
+        items.push({ id, text, level: h.tagName === "H3" ? 3 : 2 });
+      });
+      setTocItems(items);
+    });
+    return () => window.cancelAnimationFrame(rafId);
+  }, [stage, lesson.html]);
   const articleBodyRef = useRef<HTMLDivElement | null>(null);
   const [spotlightHits, setSpotlightHits] = useState<Record<number, string>>({});
 
@@ -1225,7 +1258,7 @@ export function LessonRunner({
               {/* Zone E: Question Step Navigation & Submit */}
               {!preReviewMode && (
                 <div
-                  className="flex flex-wrap items-center justify-between gap-3 border-t pt-6"
+                  className="dr-quiz-sticky-bar flex flex-wrap items-center justify-between gap-3 border-t pt-6"
                   style={{ borderColor: "var(--dr-divider)" }}
                 >
                   <div className="flex items-center gap-2.5">
@@ -1335,6 +1368,87 @@ export function LessonRunner({
                 }}
               />
             </div>
+          )}
+
+          {tocItems.length >= 2 && (
+            <>
+              <button
+                type="button"
+                aria-label="Daftar bab materi"
+                onClick={() => setMiniTocOpen(true)}
+                className="fixed right-4 z-40 flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-semibold shadow-md backdrop-blur-md transition-transform active:scale-95"
+                style={{
+                  bottom: "calc(5.25rem + env(safe-area-inset-bottom))",
+                  borderColor: "var(--dr-border)",
+                  backgroundColor: "color-mix(in srgb, var(--dr-surface) 92%, transparent)",
+                  color: "var(--dr-ink)",
+                }}
+              >
+                <span>Daftar Bab</span>
+                <span
+                  className="rounded-full px-1.5 py-0.5 text-[10px] font-bold"
+                  style={{
+                    backgroundColor: "var(--dr-forest-soft, rgba(37, 76, 67, 0.12))",
+                    color: "var(--dr-forest)",
+                  }}
+                >
+                  {tocItems.length}
+                </span>
+              </button>
+
+              {miniTocOpen && (
+                <div
+                  className="fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
+                  onClick={() => setMiniTocOpen(false)}
+                >
+                  <div
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Daftar Bab Materi"
+                    className="w-full max-w-lg rounded-t-3xl border-t px-5 pt-3 shadow-2xl sm:rounded-2xl sm:border"
+                    style={{
+                      paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom))",
+                      borderColor: "var(--dr-border)",
+                      backgroundColor: "var(--dr-surface)",
+                      color: "var(--dr-ink)",
+                    }}
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-black/20 dark:bg-white/25 sm:hidden" />
+                    <div className="mb-3 flex items-center justify-between gap-3">
+                      <h3 className="text-sm font-semibold">Daftar Bab</h3>
+                      <button
+                        type="button"
+                        onClick={() => setMiniTocOpen(false)}
+                        className="rounded-full px-2.5 py-1 text-xs font-medium opacity-75 hover:opacity-100"
+                      >
+                        Tutup
+                      </button>
+                    </div>
+                    <nav className="max-h-[60vh] space-y-1 overflow-y-auto pr-1">
+                      {tocItems.map((item) => (
+                        <button
+                          key={item.id}
+                          type="button"
+                          onClick={() => {
+                            setMiniTocOpen(false);
+                            const el = document.getElementById(item.id);
+                            if (el) {
+                              el.scrollIntoView({ behavior: "smooth", block: "start" });
+                            }
+                          }}
+                          className={`flex min-h-[40px] w-full items-center rounded-xl px-3 py-2 text-left text-sm transition-colors hover:bg-black/5 dark:hover:bg-white/5 ${
+                            item.level === 3 ? "pl-6 text-xs opacity-80" : "font-medium"
+                          }`}
+                        >
+                          {item.text}
+                        </button>
+                      ))}
+                    </nav>
+                  </div>
+                </div>
+              )}
+            </>
           )}
           {(preResult || postResult) && (
             <div
@@ -1972,7 +2086,7 @@ export function LessonRunner({
 
               {!postReviewMode && (
                 <div
-                  className="flex flex-wrap items-center justify-between gap-3 border-t pt-6"
+                  className="dr-quiz-sticky-bar flex flex-wrap items-center justify-between gap-3 border-t pt-6"
                   style={{ borderColor: "var(--dr-divider)" }}
                 >
                   <div className="flex items-center gap-2.5">

@@ -102,6 +102,34 @@ export function NeverendingClient() {
     items: [],
   });
   const prefetchingRef = useRef(false);
+  const swipeStartRef = useRef<{ x: number; y: number } | null>(null);
+  const nextQuestionRef = useRef<() => void>(() => {});
+
+  useEffect(() => {
+    if (!inSession || sessionComplete || !feedback) return;
+    const onTouchStart = (e: TouchEvent) => {
+      if (e.touches.length !== 1) return;
+      const target = e.target as HTMLElement | null;
+      if (target?.closest("table, .dr-table-wrap, input, textarea, select")) return;
+      swipeStartRef.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+    };
+    const onTouchEnd = (e: TouchEvent) => {
+      const start = swipeStartRef.current;
+      swipeStartRef.current = null;
+      if (!start || e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - start.x;
+      const dy = e.changedTouches[0].clientY - start.y;
+      if (dx < -65 && Math.abs(dy) < 48) {
+        nextQuestionRef.current();
+      }
+    };
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchend", onTouchEnd, { passive: true });
+    return () => {
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchend", onTouchEnd);
+    };
+  }, [feedback, inSession, sessionComplete]);
 
   const prefetchNextBatchSilently = useCallback(
     async (
@@ -309,6 +337,10 @@ export function NeverendingClient() {
     }
   }
 
+  nextQuestionRef.current = () => {
+    void handleNextQuestion();
+  };
+
   async function handleNextQuestion() {
     const nextAnswered = sessionAnswered;
     if (sessionTarget > 0 && nextAnswered >= sessionTarget) {
@@ -375,6 +407,9 @@ export function NeverendingClient() {
     const targetKey = current.questionKey;
 
     // Optimistic UI: langsung ubah status bookmark tanpa menunggu jaringan
+    if (typeof navigator !== "undefined" && "vibrate" in navigator) {
+      navigator.vibrate(10);
+    }
     setQueue((prev) =>
       prev.map((q) => (q.questionKey === targetKey ? { ...q, bookmarked: nextVal } : q))
     );
@@ -853,7 +888,7 @@ export function NeverendingClient() {
             )}
 
             {/* Primary CTA */}
-            <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <div className="dr-quiz-sticky-bar flex flex-wrap items-center justify-between gap-3 border-t pt-3 md:border-t-0 md:pt-2" style={{ borderColor: "var(--dr-divider)" }}>
               <button
                 type="button"
                 onClick={exitSession}

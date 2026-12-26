@@ -166,6 +166,38 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   }
 
   const cleanHandle = activeUser ? activeUser.handle.replace(/^@+/, "") : "";
+  const [headerHidden, setHeaderHidden] = useState(false);
+  const lastScrollYRef = useRef(0);
+
+  useEffect(() => {
+    let rafId = 0;
+    const onScroll = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
+        if (window.innerWidth >= 1024 || menuOpen || accountOpen) {
+          setHeaderHidden(false);
+          lastScrollYRef.current = window.scrollY;
+          return;
+        }
+        const currentY = Math.max(0, window.scrollY);
+        const delta = currentY - lastScrollYRef.current;
+        if (currentY <= 48) {
+          setHeaderHidden(false);
+        } else if (delta > 10 && currentY > 96) {
+          setHeaderHidden(true);
+        } else if (delta < -8) {
+          setHeaderHidden(false);
+        }
+        lastScrollYRef.current = currentY;
+      });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [menuOpen, accountOpen]);
 
   return (
     <div className="min-h-dvh pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0" style={{ backgroundColor: "var(--dr-paper)", color: "var(--dr-ink)" }}>
@@ -173,7 +205,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <TopProgressBar />
       </Suspense>
       <header
-        className="sticky top-0 z-30 border-b backdrop-blur-md transition-colors"
+        className={`sticky top-0 z-30 border-b backdrop-blur-md transition-[transform,colors] duration-200 ${headerHidden ? "-translate-y-full lg:translate-y-0" : "translate-y-0"}`}
         style={{
           borderColor: "var(--dr-divider)",
           backgroundColor: "var(--dr-header-bg)",

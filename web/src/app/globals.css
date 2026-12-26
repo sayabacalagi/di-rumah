@@ -2113,3 +2113,50 @@ html {
     break-inside: avoid;
   }
 }
+
+/* DR_MOBILE_V2_1_POLISH */
+/* Redupkan diagram medis berlatar terang saat Dark Mode agar nyaman dibaca malam hari */
+[data-theme="dark"] .dr-article-content img,
+[data-theme="dark"] .dr-article-body img {
+  filter: brightness(0.9) contrast(1.04);
+  border-radius: 0.75rem;
+}
+
+/* Offset scroll heading agar tidak tertutup sticky header saat loncat dari Daftar Bab */
+.dr-article-content h2,
+.dr-article-content h3,
+.dr-article-body h2,
+.dr-article-body h3 {
+  scroll-margin-top: 5.5rem;
+}
+
+@media (max-width: 767px) {
+  /* Indikator halus bahwa tabel bisa digeser horizontal di layar HP */
+  .dr-article-content .dr-table-wrap,
+  .dr-article-body .dr-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background:
+      linear-gradient(to right, var(--dr-paper) 30%, transparent),
+      linear-gradient(to left, var(--dr-paper) 30%, transparent) 100% 0,
+      radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.14), transparent),
+      radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.14), transparent) 100% 0;
+    background-repeat: no-repeat;
+    background-size: 28px 100%, 28px 100%, 10px 100%, 10px 100%;
+    background-attachment: local, local, scroll, scroll;
+  }
+
+  /* Thumb-zone sticky bottom bar untuk navigasi soal Pretest & Posttest */
+  .dr-quiz-sticky-bar {
+    position: sticky;
+    bottom: calc(4.25rem + env(safe-area-inset-bottom));
+    z-index: 25;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding: 0.65rem 1rem;
+    background-color: color-mix(in srgb, var(--dr-paper) 94%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+  }
+}
