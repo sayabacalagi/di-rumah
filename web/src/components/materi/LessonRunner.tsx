@@ -448,6 +448,45 @@ export function LessonRunner({
   const [activeFootnote, setActiveFootnote] = useState<{ id: string; text: string } | null>(null);
   const [totalReadMins, setTotalReadMins] = useState<number>(0);
   const [pinnedIds, setPinnedIds] = useState<string[]>([]);
+  const [resumeY, setResumeY] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (stage !== "material") return;
+    const posKey = `dr-read-pos:${window.location.pathname}`;
+
+    const raf = window.requestAnimationFrame(() => {
+      try {
+        const raw = Number(window.localStorage.getItem(posKey) ?? "0");
+        if (Number.isFinite(raw) && raw > 360 && window.scrollY < 180) {
+          setResumeY(raw);
+        }
+      } catch {
+        // Abaikan jika storage dibatasi
+      }
+    });
+
+    let timer: number | null = null;
+    const onScroll = () => {
+      if (timer !== null) return;
+      timer = window.setTimeout(() => {
+        timer = null;
+        try {
+          if (window.scrollY > 240) {
+            window.localStorage.setItem(posKey, String(Math.round(window.scrollY)));
+          }
+        } catch {
+          // Abaikan
+        }
+      }, 400);
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.cancelAnimationFrame(raf);
+      if (timer !== null) window.clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+  }, [stage]);
 
   useEffect(() => {
     const raf = window.requestAnimationFrame(() => {
@@ -1626,7 +1665,53 @@ export function LessonRunner({
           </div>
           {tocItems.length >= 2 && (
             <>
-              {activeFootnote && (
+              {resumeY !== null && stage === "material" && (
+            <div
+              className="dr-anim-pop fixed inset-x-0 z-40 flex justify-center px-4 pointer-events-none"
+              style={{
+                bottom: isZenActive
+                  ? "calc(4.75rem + env(safe-area-inset-bottom))"
+                  : "calc(8.75rem + env(safe-area-inset-bottom))",
+              }}
+            >
+              <div
+                role="status"
+                className="pointer-events-auto inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs shadow-lg backdrop-blur-xl"
+                style={{
+                  borderColor: "color-mix(in srgb, var(--dr-forest) 35%, var(--dr-border))",
+                  backgroundColor: "color-mix(in srgb, var(--dr-surface) 95%, transparent)",
+                  color: "var(--dr-ink)",
+                }}
+              >
+                <span className="opacity-80">Lanjut dari posisi terakhir?</span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const y = resumeY;
+                    setResumeY(null);
+                    window.scrollTo({ top: y, behavior: "smooth" });
+                  }}
+                  className="dr-micro-tap rounded-full px-2.5 py-0.5 font-semibold"
+                  style={{
+                    backgroundColor: "var(--dr-forest)",
+                    color: "var(--dr-on-primary)",
+                  }}
+                >
+                  Lompat
+                </button>
+                <button
+                  type="button"
+                  aria-label="Tutup pengingat posisi baca"
+                  onClick={() => setResumeY(null)}
+                  className="dr-micro-tap rounded-full px-1.5 py-0.5 opacity-60 hover:opacity-100"
+                >
+                  ✕
+                </button>
+              </div>
+            </div>
+          )}
+
+          {activeFootnote && (
             <div
               className="dr-anim-backdrop fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
               onClick={() => setActiveFootnote(null)}
