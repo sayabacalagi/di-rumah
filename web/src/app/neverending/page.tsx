@@ -5,7 +5,7 @@ import { NeverendingClient } from "@/components/neverending/NeverendingClient";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Neverending · Latihan Soal Acak",
+  title: "Latihan soal bareng Seya",
   description: "Latihan soal klinis acak lintas materi bareng Seya dengan jadwal ulang otomatis.",
 };
 

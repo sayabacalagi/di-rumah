@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 
 export const metadata: Metadata = {
-  title: "Pesan",
+  title: "Pesan sejawat",
   robots: { index: false, follow: false },
 };
 

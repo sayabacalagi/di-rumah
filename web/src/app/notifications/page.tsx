@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 
 export const metadata: Metadata = {
-  title: "Notifikasi",
+  title: "Pengingat dari Seya",
   robots: { index: false, follow: false },
 };
 

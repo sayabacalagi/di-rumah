@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ReloadButton } from "./ReloadButton";
 
 export const metadata: Metadata = {
-  title: "Sedang Offline",
+  title: "Lagi offline sebentar",
   robots: { index: false, follow: false },
 };
 

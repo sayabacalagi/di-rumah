@@ -7,7 +7,7 @@ import type { CurrentUserProfile, FeedPost } from "@/types/social";
 import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 
 export const metadata: Metadata = {
-  title: "Feed Sejawat",
+  title: "Obrolan sejawat di-rumah",
 };
 
 let anonFeedCache: {

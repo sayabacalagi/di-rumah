@@ -6,7 +6,7 @@ import { requireCompleteProfile } from "@/lib/auth/require-complete-profile";
 
 
 export const metadata: Metadata = {
-  title: "Peringkat",
+  title: "Papan progres sejawat",
 };
 
 export default async function RankingPage() {

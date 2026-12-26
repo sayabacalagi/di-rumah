@@ -1,3 +1,5 @@
+export const metadata = { title: "Nyicil blok bareng Seya" };
+
 import Link from "next/link";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import { BrotyPortrait } from "@/components/broty/BrotyPortrait";

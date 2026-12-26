@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://di-rumah.com"),
-  title: "di-rumah · Catatan Blok & Latihan Soal Kedokteran",
+  title: "Belajar bersama Seya",
   applicationName: "di-rumah",
   appleWebApp: {
     capable: true,
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     locale: "id_ID",
     url: "https://di-rumah.com",
     siteName: "di-rumah",
-    title: "di-rumah · Catatan Blok & Latihan Soal Kedokteran",
+    title: "Belajar bersama Seya",
     description:
       "Catatan blok, latihan soal pretest-posttest, dan teman belajar bareng Seya untuk mahasiswa preklinik dan koas.",
     images: [
@@ -69,13 +69,13 @@ export const metadata: Metadata = {
         url: "/images/seya/og-card.jpg",
         width: 1200,
         height: 630,
-        alt: "di-rumah · Catatan Blok & Diskusi Sejawat",
+        alt: "Belajar bersama Seya di-rumah",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "di-rumah · Catatan Blok & Latihan Soal Kedokteran",
+    title: "Belajar bersama Seya",
     description:
       "Catatan blok, latihan soal pretest-posttest, dan teman belajar bareng Seya untuk mahasiswa preklinik dan koas.",
     images: ["/images/seya/og-card.jpg"],

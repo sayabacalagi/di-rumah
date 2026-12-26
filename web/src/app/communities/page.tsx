@@ -16,7 +16,7 @@ import { createClient } from "@/lib/supabase/server";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Komunitas",
+  title: "Tongkrongan dan Dominion FK",
 };
 
 const OPEN_CATEGORY_ORDER = [

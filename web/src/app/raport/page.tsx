@@ -66,7 +66,7 @@ function formatShortDate(iso: string): string {
 }
 
 export const metadata: Metadata = {
-  title: "Rapor Kamu",
+  title: "Rapor belajarmu",
   robots: { index: false, follow: false },
 };
 

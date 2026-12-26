@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 
 
 export const metadata: Metadata = {
-  title: "Bookmark",
+  title: "Simpanan catatanmu",
 };
 
 export default async function BookmarksPage() {

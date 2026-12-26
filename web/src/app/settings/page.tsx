@@ -37,7 +37,7 @@ interface SettingsProfileRow {
 }
 
 export const metadata: Metadata = {
-  title: "Pengaturan",
+  title: "Pengaturan akun",
 };
 
 export default async function SettingsPage() {

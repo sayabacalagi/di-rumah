@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 
 export const metadata: Metadata = {
-  title: "Toko Poin · Dalam Tahap Pembangunan",
+  title: "Pojok Seya",
 };
 
 export default function TokoPage() {
