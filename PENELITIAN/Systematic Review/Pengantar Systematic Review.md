@@ -13,6 +13,12 @@ tags:
   - telaah-kritis
   - systematic-review
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Systematic Review** menyintesis seluruh bukti relevan secara terstruktur, transparan, dan dapat direproduksi untuk menjawab satu pertanyaan klinis spesifik (berbasis **PICO**).
+> - Alur bakunya meliputi: perumusan **PICO** → protokol & registrasi (**PROSPERO**) → pencarian sistematis lintas basis data → seleksi **PRISMA** (independen oleh ≥2 penilai) → *critical appraisal* → ekstraksi & sintesis data.
+> - **Meta-analysis** adalah tahap kuantitatif opsional di dalam *systematic review* bila studi yang terkumpul cukup homogen secara klinis dan metodologis.
+
 ## Chapter 1: Merumuskan PICO, Kriteria Inklusi–Eksklusi & *Systematic Searching*
 
 *Fondasi praktik Evidence-Based Medicine (EBM) mulai dari menerjemahkan masalah klinis menjadi pertanyaan PICO/PECO, menetapkan kriteria eligibilitas, hingga melakukan penelusuran literatur secara sistematis dan dapat direproduksi[^1][^2].*
@@ -452,6 +458,18 @@ Kriteria penentuan peringkat bukti dan rekomendasi mencakup tiga pilar: **Tingka
 - **Tahap 4 (LoE & GRADE):** **CEBM Oxford** (1a–5 sesuai domain) → **Grade A–D** → **GRADE** (RCT = tinggi, observasional = rendah; bisa *downgrade*/*upgrade*)[^1][^2][^3][^4][^5].
 
 ---
+
+> [!redflag] Red Flag Metodologi · Jebakan Systematic Review
+> - **Mengubah kriteria inklusi di tengah jalan** (*post-hoc selection*) atau hanya mencari di 1 basis data memicu *selection bias* berat dan menurunkan validitas tinjauan.
+> - **Memaksakan meta-analisis pada studi yang sangat heterogen** (*apple-to-orange pooling*) menghasilkan estimasi gabungan yang menyesatkan — gunakan sintesis naratif bila heterogenitas klinis terlalu tinggi.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa perbedaan mendasar antara **Literature Review biasa**, **Systematic Review**, dan **Meta-Analysis**?
+> - **Literature Review** bersifat naratif luas tanpa protokol pencarian/seleksi ketat; **Systematic Review** memakai protokol *pre-defined*, kriteria inklusi-eksklusi, dan penilaian kualitas formal untuk meminimalkan bias; **Meta-Analysis** adalah penggabungan statistik kuantitatif dari beberapa studi homogen untuk meningkatkan *statistical power*.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Kriteria Inklusi dan Eksklusi** untuk menyusun batasan seleksi artikel yang tajam.
+> - Pelajari **MeSH Term** untuk membangun *search string* PubMed yang presisi.
 
 ## REFERENCES
 [^1]: Sackett DL, Rosenberg WMC, Gray JAM, Haynes RB, Richardson WS. Evidence based medicine: what it is and what it isn't. *BMJ*. 1996;312(7023):71–72.

@@ -13,6 +13,12 @@ tags:
   - pico
   - systematic-review
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Kriteria inklusi** menetapkan karakteristik wajib studi yang masuk (diturunkan langsung dari **PICO/PECO** + desain studi, rentang tahun, dan bahasa).
+> - **Kriteria eksklusi** bukan sekadar kebalikan kalimat dari kriteria inklusi, melainkan faktor tambahan yang membuat studi yang semula memenuhi inklusi harus dikeluarkan (mis. *conference abstract* tanpa teks lengkap, duplikasi kohort, data luaran tidak dapat diekstrak).
+> - Kriteria yang jelas dan ditetapkan **sebelum skrining** (*a priori*) adalah kunci transparansi diagram alur **PRISMA**.
+
 ## Chapter 1: Penjabaran Kriteria Inklusi & Eksklusi Berdasarkan PICO
 
 *Penerjemahan tiap komponen pertanyaan klinis (Populasi, Intervensi/Eksposur, Pembanding, dan Luaran) menjadi batasan operasional yang tajam untuk memilih artikel penelitian[^1].*
@@ -133,6 +139,18 @@ Dalam praktik EBM, penting untuk menggunakan **bukti yang valid dan terpercaya**
 - **Bahasa & Tipe Publikasi:** Batasan bahasa Inggris memicu **bias publikasi**; utamakan **jurnal *peer-reviewed*** dan hindari ***grey literature***[^1].
 
 ---
+
+> [!redflag] Red Flag Metodologi · Kesalahan Kriteria Seleksi
+> - **Menulis kriteria eksklusi sebagai lawan kata mentah dari inklusi** (mis. inklusi "pasien dewasa $\ge 18$ tahun", lalu eksklusi "pasien $< 18$ tahun") adalah kesalahan klasik yang membuat protokol redundan.
+> - **Pembatasan bahasa/tahun tanpa justifikasi ilmiah** berisiko menimbulkan *language bias* atau menghilangkan studi fondasional penting.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **kriteria eksklusi** tidak boleh sekadar menjadi negasi (kebalikan) dari **kriteria inklusi**?
+> - Karena kriteria inklusi sudah otomatis menyaring siapa yang masuk; kriteria eksklusi seharusnya menyingkirkan artikel yang **lolos kriteria inklusi** tetapi tidak layak dianalisis (misalnya tidak tersedia *full-text*, duplikat populasi, atau studi sekunder/editorial).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Pengantar Systematic Review** untuk melihat posisi kriteria seleksi di alur PRISMA.
+> - Lanjutkan ke **MeSH Term** agar setiap komponen PICO diterjemahkan ke kata kunci pencarian yang tepat.
 
 ## REFERENCES
 [^1]: Panduan Praktik Evidence-Based Medicine (EBM) & Penyusunan Evidence-Based Case Report (EBCR): Penentuan Kriteria Inklusi dan Eksklusi Berdasarkan PICO, Jenis Penelitian, Periode Publikasi, Bahasa Publikasi, dan Tipe Publikasi.
