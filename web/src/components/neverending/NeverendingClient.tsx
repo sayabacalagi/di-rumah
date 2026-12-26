@@ -244,6 +244,29 @@ export function NeverendingClient() {
   }, [currentIdx, feedback, inSession, queue, reportOpen, selectedOption, sessionComplete, submitting]);
   const [reportReason, setReportReason] = useState("");
   const [reportStatus, setReportStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [shareCopied, setShareCopied] = useState(false);
+
+  async function handleShareSession() {
+    const url = "https://di-rumah.com/neverending";
+    const pct = sessionAnswered > 0 ? Math.round((sessionCorrect / sessionAnswered) * 100) : 0;
+    const text =
+      sessionAnswered > 0
+        ? `Baru saja menuntaskan sesi Neverending di di-rumah: ${sessionCorrect}/${sessionAnswered} soal tepat (${pct}%).`
+        : "Baru saja menuntaskan antrean latihan Neverending di di-rumah!";
+    try {
+      if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+        await navigator.share({ title: "Ringkasan Sesi Neverending · di-rumah", text, url });
+        return;
+      }
+      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(`${text} ${url}`);
+        setShareCopied(true);
+        window.setTimeout(() => setShareCopied(false), 2200);
+      }
+    } catch {
+      // Pengguna membatalkan dialog share
+    }
+  }
 
   const loadSummary = useCallback(async () => {
     setLoadingSummary(true);
@@ -624,6 +647,13 @@ export function NeverendingClient() {
               </button>
               <button
                 type="button"
+                onClick={() => void handleShareSession()}
+                className="dr-btn-secondary rounded-full px-5 py-2.5 text-sm font-medium"
+              >
+                {shareCopied ? "Teks Tersalin ✓" : "Bagikan Hasil"}
+              </button>
+              <button
+                type="button"
                 onClick={exitSession}
                 className="rounded-full border px-5 py-2.5 text-sm font-medium"
                 style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
@@ -631,6 +661,12 @@ export function NeverendingClient() {
                 Selesai dulu
               </button>
             </div>
+            <p
+              className="pt-1 text-[11px] tracking-wide opacity-60"
+              style={{ color: "var(--dr-muted)" }}
+            >
+              di-rumah.com · Neverending Practice
+            </p>
           </div>
         ) : !current ? (
           <div

@@ -412,6 +412,26 @@ export function LessonRunner({
   const [tocItems, setTocItems] = useState<Array<{ id: string; text: string; level: number }>>([]);
   const [miniTocOpen, setMiniTocOpen] = useState(false);
   const [zenMode, setZenMode] = useState(false);
+  const [shareCopied, setShareCopied] = useState(false);
+
+  async function handleSharePosttestResult() {
+    if (!postResult) return;
+    const url = typeof window !== "undefined" ? window.location.href : "https://di-rumah.com";
+    const text = `Baru saja menyelesaikan Posttest "${lesson.title}" di di-rumah dengan skor ${postResult.score}% (${postResult.correct}/${postResult.total} benar).`;
+    try {
+      if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+        await navigator.share({ title: `Skor Posttest · ${lesson.title}`, text, url });
+        return;
+      }
+      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(`${text} ${url}`);
+        setShareCopied(true);
+        window.setTimeout(() => setShareCopied(false), 2200);
+      }
+    } catch {
+      // Pengguna membatalkan dialog share
+    }
+  }
   const [lightboxImg, setLightboxImg] = useState<{ src: string; alt: string } | null>(null);
   const [lightboxZoom, setLightboxZoom] = useState<number>(1);
 
@@ -2591,6 +2611,14 @@ export function LessonRunner({
 
                       <button
                         type="button"
+                        onClick={() => void handleSharePosttestResult()}
+                        className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium sm:text-sm"
+                      >
+                        {shareCopied ? "Teks Tersalin ✓" : "Bagikan Skor"}
+                      </button>
+
+                      <button
+                        type="button"
                         disabled={sharing}
                         onClick={() => void finishPosttestAndPublish()}
                         className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
@@ -2602,6 +2630,12 @@ export function LessonRunner({
                         {sharing ? "Mengunggah…" : "Selesai & ke Feed"}
                       </button>
                     </div>
+                    <p
+                      className="pt-2 text-right text-[11px] tracking-wide opacity-60"
+                      style={{ color: "var(--dr-muted)" }}
+                    >
+                      di-rumah.com · Belajar bareng, tumbuh bareng
+                    </p>
                   </div>
                 </div>
               )}
