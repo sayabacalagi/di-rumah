@@ -14,6 +14,11 @@ tags:
   - aortopulmonal
   - azygoesophageal
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Sebelum membaca kelainan, wajib evaluasi **kelayakan teknis foto (RIPE)**: **R**otasi (jarak klavikula ke prosesus spinosus simetris), **I**nspirasi (iga posterior 9–10 / anterior 5–6 tampak), **P**royeksi (PA vs AP — kardiomegali hanya akurat dinilai pada PA), dan **E**ksposur/penetrasi.
+> - Gunakan urutan sistematis **ABCDE**: **A**irway (trakea), **B**reathing (parenkim & pleura), **C**irculation (jantung/CTR $< 50\%$ pada PA, mediastinum, hilus), **D**iaphragm (sudut kostofrenikus tajam), dan **E**verything else (tulang & jaringan lunak).
+
 ## Chapter 1: Kompartemen Mediastinum & Jendela Aortopulmonal (*AP Window*)
 
 *Pembagian anatomis mediastinum menjadi tiga kompartemen utama beserta patologi khasnya, dilanjutkan evaluasi bentuk normal dan kasus klinis kelainan pada jendela aortopulmonal[^1].*
@@ -122,6 +127,18 @@ Evaluasi mediastinum pada foto toraks berfokus pada tiga komponen utama: **garis
 - **Rongga Azygoesophageal:** Garis mediastinal terpenting — tergeser pada **hernia hiatal** (tersering, udara di foto lateral), **limfadenopati subkarinal stasiun 7** (bagian atas bawah karina, tekan atrium kiri di CT), dan **akalasia** (pergeseran superior–inferior + ***air-fluid level*** + dilatasi esofagus masif + **pneumonia aspirasi** di lingula/paru kiri)[^1].
 
 ---
+
+> [!redflag] Red Flag Radiologi · Temuan Foto Toraks Kritis
+> - **Pneumotoraks masif/tension:** area lusen avaskular perifer dengan *visceral pleural line* + pergeseran mediastinum ke sisi kontralateral.
+> - **Pneumoperitoneum:** udara bebas berbentuk bulan sabit di bawah hemidiafragma (curiga perforasi organ berongga).
+> - **Pelebaran mediastinum $> 8\text{ cm}$** pada trauma/nyeri dada robek — waspadai **diseksi atau ruptur aorta**.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa rasio kardiotoraks (**CTR**) tidak akurat digunakan untuk mendiagnosis kardiomegali pada foto toraks proyeksi **AP (*anteroposterior*)**?
+> - Pada proyeksi **AP**, jantung berada lebih jauh dari detektor/film sehingga mengalami **magnifikasi geometris** yang membuat bayangan jantung tampak lebih besar dari ukuran sebenarnya.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Posterior & Paru** untuk mencocokkan temuan perkusi/auskultasi dengan gambaran radiologis.
 
 ## REFERENCES
 [^1]: Smithuis R. *Chest X-Ray — Basic Interpretation: Mediastinum*. The Radiology Assistant. Tersedia di: https://radiologyassistant.nl/chest/chest-x-ray/basic-interpretation.

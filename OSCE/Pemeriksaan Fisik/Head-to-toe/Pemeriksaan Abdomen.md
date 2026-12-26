@@ -14,6 +14,12 @@ tags:
   - apendisitis
   - kolesistitis
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Urutan pemeriksaan abdomen **berbeda dari sistem lain**: **Inspeksi → Auskultasi → Perkusi → Palpasi** (auskultasi dilakukan sebelum perkusi/palpasi agar bising usus tidak berubah akibat manipulasi).
+> - Mulai palpasi superfisial dari **kuadran yang paling tidak nyeri** menuju area nyeri sambil memperhatikan ekspresi wajah pasien.
+> - Kuasai teknik evaluasi organ (**hepar, limpa/Schuffner, ginjal/ballottement & CVA**) serta tanda iritasi peritoneal (**defans muskular, *rebound tenderness*, Murphy, Rovsing, psoas, obturator**).
+
 ## Chapter 1: Pemeriksaan Dasar Abdomen (*Inspeksi, Auskultasi, Perkusi & Palpasi*)
 
 *Urutan baku pemeriksaan fisik abdomen—dimulai dari inspeksi, dilanjutkan auskultasi sebelum perkusi dan palpasi agar motilitas usus tidak terpengaruh—hingga teknik palpasi dangkal dan dalam[^1].*
@@ -132,6 +138,18 @@ tags:
 - **Teknik Khusus:** **Asites** (*fluid wave, shifting dullness*), **Apendisitis** (*McBurney* $1/3$ SIAS–umbilikus, *Rovsing*, *Psoas* retrosekal), **Kolesistitis** (*Murphy* & *Sonographic Murphy*), **Hernia Ventralis** (*Valsalva* + ukuran/reduksi/nyeri), **Massa Dinding Perut** (***Carnett's test*** + USG/CT)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Akut Abdomen
+> - **Defans muskular (*involuntary guarding*)**, nyeri lepas difus (*rebound tenderness*), abdomen papan (*board-like rigidity*), dan hilangnya bising usus menandakan **peritonitis** yang memerlukan penanganan bedah segera.
+> - Nyeri abdomen hebat disertai **hipotensi/syok** pada wanita usia reproduktif wajib menyingkirkan **kehamilan ektopik terganggu (KET)**; pada lansia singkirkan **ruptur aneurisma aorta abdominalis**.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa **auskultasi abdomen** harus dikerjakan **sebelum perkusi dan palpasi**?
+> - Stimulasi mekanik dari perkusi dan palpasi dapat meningkatkan peristaltik usus secara artifisial sehingga mengaburkan penilaian bising usus yang sebenarnya (misalnya pada ileus paralitik atau obstruksi).
+
+> [!related] Lanjut & Tautan Terkait
+> - Tinjau ulang **Anatomi Maternal** untuk korelasi lapisan dinding abdomen dan inervasi regional.
+> - Hubungkan dengan **Anti-Gastric Acid** dan **Antiemetik** untuk pendekatan gejala gastrointestinal.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 19: PE9 (*Abdominal Examination: Dasar, Organ Abdomen & Teknik Khusus*).

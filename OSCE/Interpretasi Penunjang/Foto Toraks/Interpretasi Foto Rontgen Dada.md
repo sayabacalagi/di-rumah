@@ -14,6 +14,11 @@ tags:
   - abcde
   - keterampilan-klinik
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Sebelum membaca kelainan, wajib evaluasi **kelayakan teknis foto (RIPE)**: **R**otasi (jarak klavikula ke prosesus spinosus simetris), **I**nspirasi (iga posterior 9–10 / anterior 5–6 tampak), **P**royeksi (PA vs AP — kardiomegali hanya akurat dinilai pada PA), dan **E**ksposur/penetrasi.
+> - Gunakan urutan sistematis **ABCDE**: **A**irway (trakea), **B**reathing (parenkim & pleura), **C**irculation (jantung/CTR $< 50\%$ pada PA, mediastinum, hilus), **D**iaphragm (sudut kostofrenikus tajam), dan **E**verything else (tulang & jaringan lunak).
+
 ## Chapter 1: Konfirmasi Detail & Penilaian Kualitas Gambar (RIPE)
 
 *Langkah prapembacaan wajib sebelum menilai kelainan patologis pada foto rontgen dada: verifikasi identitas pasien, perbandingan film lama, serta pemeriksaan mutu teknis menggunakan mnemonik **RIPE**[^1].*
@@ -224,6 +229,18 @@ Sebelum menyimpulkan hasil foto rontgen dada, periksa ulang lima area di mana pa
 - **E & *Review Areas*:** *Aortic knuckle* (aneurisma), jendela aortopulmonal (KGB/keganasan), tulang, jaringan lunak & aksila, 4 kelompok implan/alat medis, serta 5 *review areas*[^1].
 
 ---
+
+> [!redflag] Red Flag Radiologi · Temuan Foto Toraks Kritis
+> - **Pneumotoraks masif/tension:** area lusen avaskular perifer dengan *visceral pleural line* + pergeseran mediastinum ke sisi kontralateral.
+> - **Pneumoperitoneum:** udara bebas berbentuk bulan sabit di bawah hemidiafragma (curiga perforasi organ berongga).
+> - **Pelebaran mediastinum $> 8\text{ cm}$** pada trauma/nyeri dada robek — waspadai **diseksi atau ruptur aorta**.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa rasio kardiotoraks (**CTR**) tidak akurat digunakan untuk mendiagnosis kardiomegali pada foto toraks proyeksi **AP (*anteroposterior*)**?
+> - Pada proyeksi **AP**, jantung berada lebih jauh dari detektor/film sehingga mengalami **magnifikasi geometris** yang membuat bayangan jantung tampak lebih besar dari ukuran sebenarnya.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Posterior & Paru** untuk mencocokkan temuan perkusi/auskultasi dengan gambaran radiologis.
 
 ## REFERENCES
 [^1]: Materi Kuliah & Keterampilan Klinik Radiologi Dasar: *Interpretasi Foto Rontgen Dada (Konfirmasi Detail, Kualitas RIPE, Pendekatan Sistematis ABCDE, dan Review Areas)*.

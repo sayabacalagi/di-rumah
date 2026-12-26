@@ -15,6 +15,12 @@ tags:
   - suhu-tubuh
   - nyeri
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Lima parameter vital inti: **tekanan darah (TD)**, **denyut nadi**, **laju napas (RR)**, **suhu tubuh**, dan **skala nyeri** (plus $SpO_2$ di klinik/IGD).
+> - Akurasi TD bergantung pada **ukuran manset** (lebar ~40%, panjang ~80% lingkar lengan atas), posisi lengan setinggi jantung, dan istirahat $\ge 5$ menit.
+> - Lakukan **palpasi arteri radialis** saat memompa manset untuk menghindari kesalahan akibat *auscultatory gap*.
+
 ## Chapter 1: Persiapan, Urutan Standar TTV & Pemilihan Manset Tekanan Darah
 
 *Prasyarat dasar sebelum pengukuran tanda vital, urutan baku enam parameter TTV, serta panduan memilih dan memasang ukuran manset tekanan darah secara tepat pada dewasa maupun anak-anak[^1].*
@@ -243,6 +249,19 @@ Nyeri merupakan salah satu gejala tersering di praktik medis *(prevalensinya ber
 - **Suhu & Nyeri:** Inti $\sim 37^\circ\text{C}$, standar emas arteri pulmonal $37{,}2^\circ\text{C}$, Aksila $<$ Oral $\approx$ Timpani $<$ Rektal; hiperpireksia $>41{,}1^\circ\text{C}$, hipotermia $<35^\circ\text{C}$ rektal; nyeri = lokalisasi + **7 Atribut Gejala** + riwayat psikososial[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Ketidakstabilan Tanda Vital
+> - **Hipotensi ($TD < 90/60\text{ mmHg}$) disertai takikardia, akral dingin, atau penurunan kesadaran** mengarah ke **syok** — segera aktifkan tatalaksana resusitasi.
+> - **Krisis hipertensi ($TD \ge 180/120\text{ mmHg}$)** dengan nyeri dada, sesak, defisit neurologis, atau gangguan penglihatan adalah **hipertensi emergensi**.
+> - **Bradipnea ($RR < 10\times/$menit)** atau **takipnea berat ($RR > 30\times/$menit)** menandakan ancaman gagal napas.
+
+> [!recall] Active Recall · Cek Ingatan
+> Apa dampak penggunaan **manset tensimeter yang terlalu kecil** dibandingkan **terlalu besar** terhadap hasil pengukuran tekanan darah?
+> - **Manset terlalu kecil** menghasilkan pembacaan tekanan darah **lebih tinggi dari sebenarnya (*overestimation*)**; **manset terlalu besar** menghasilkan pembacaan **lebih rendah (*underestimation*)**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Antihipertensive** untuk klasifikasi dan tata laksana farmakologis hipertensi.
+> - Lanjutkan ke **Pemeriksaan Toraks & Jantung** serta **Pemeriksaan Paru**.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 4 & 8: PE2 Lengkap (Tanda-Tanda Vital, Pengukuran & Klasifikasi Tekanan Darah Dewasa dan Anak, Situasi Khusus TKD, Denyut Nadi/HR, Pernapasan/RR, Suhu Inti Tubuh, dan Penilaian Nyeri).

@@ -11,6 +11,12 @@ tags:
   - keterampilan-klinik
   - osce
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Pembukaan stasiun OSCE (1–2 menit pertama)** wajib mencakup: salam, perkenalan nama & peran, verifikasi identitas pasien, jaminan kerahasiaan, dan *informed consent* wawancara.
+> - Dokumentasikan **tanggal & jam evaluasi** (krusial di IGD/rawat inap) serta sumber anamnesis (autoanamnesis vs alloanamnesis).
+> - Penilaian **keandalan narasumber (*reliability*)** dicatat di akhir wawancara, bukan ditebak di awal.
+
 ## Chapter 1: Informasi Awal
 
 *Langkah pembuka dokumentasi medis yang mencatat waktu evaluasi, identitas pasien secara rahasia, serta sumber dan keandalan informasi klinis[^1].*
@@ -63,6 +69,18 @@ Informasi klinis dapat berasal dari beberapa kategori sumber[^1]:
 - **Keandalan sumber** → nilai **setelah** wawancara selesai dan selalu dokumentasikan[^1].
 
 ---
+
+> [!redflag] Red Flag OSCE · Auto-Fail Pembukaan
+> - Langsung menanyakan keluhan tanpa memperkenalkan diri, tanpa memverifikasi identitas pasien, atau tanpa meminta izin (*informed consent*) memotong poin profesionalisme sejak menit pertama.
+> - Pada kondisi gawat darurat, dahulukan stabilisasi **ABC** sebelum anamnesis demografis panjang.
+
+> [!recall] Active Recall · Cek Ingatan
+> Empat elemen komunikasi apa yang wajib terucap dalam 60 detik pertama stasiun anamnesis OSCE?
+> - (1) **Salam & perkenalan diri/peran**, (2) **konfirmasi identitas pasien**, (3) **penjelasan singkat tujuan wawancara & kerahasiaan**, serta (4) **persetujuan (*informed consent*)** untuk memulai wawancara.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke materi **Anamnesis Keluhan Utama & RPS (OLDCARTS/SOCRATES)**.
+> - Hubungkan dengan **Pemeriksaan Umum & Tanda-Tanda Vital** untuk transisi mulus ke pemeriksaan fisik.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM. *Bates' Guide to Physical Examination and History Taking*. 12th ed. Philadelphia: Wolters Kluwer; 2017.

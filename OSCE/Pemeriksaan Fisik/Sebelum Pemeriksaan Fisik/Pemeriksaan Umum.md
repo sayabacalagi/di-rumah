@@ -14,6 +14,12 @@ tags:
   - antropometri
   - bmi
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - **Pemeriksaan umum** dimulai sejak pasien masuk ruangan: kesan sakit, postur, tingkat kesadaran, status gizi/BMI, serta tanda distres akut.
+> - **GCS (*Glasgow Coma Scale*)** menilai tiga domain secara objektif: **Eye (E1–4)**, **Verbal (V1–5)**, dan **Motorik (M1–6)** — skor total **3–15**.
+> - Selalu catat **rincian komponen** ($E_xV_yM_z$), bukan hanya angka total, terutama pada pasien terintubasi ($V_T$) atau afasia.
+
 ## Chapter 1: Kerangka Survei Umum & Observasi Penampilan Umum 
 
 *Prinsip observasi berkesinambungan sejak pertemuan pertama melalui delapan domain survei umum serta pengamatan detail keadaan kesehatan, pakaian, bau khas, hingga postur tubuh pasien[^1].*
@@ -210,6 +216,18 @@ Untuk pasien dengan **$\text{IMT} > 25\text{ kg/m}^2$**, nilai empat kategori **
 - **Tinggi, Berat & BMI (PE1-2):** Stadiometer baca hingga **$1\text{ mm}$**, waktu sama tiap hari (kompresi tulang belakang); timbang tanpa sepatu/mantel + kosongkan kateter/stoma; $\text{BMI} = \text{BB (kg)} / \text{TB (m)}^2$ ($<18{,}5$ kurang; $18{,}5\text{–}24{,}9$ normal; $25\text{–}29{,}9$ berlebih; $30\text{–}34{,}9$ Obesitas I; $35\text{–}39{,}9$ Obesitas II; $\ge 40$ Obesitas Ekstrem III); **$\text{BMI} > 25$** wajib nilai risiko kardiovaskular, metabolik, gaya hidup, & genetik[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Penurunan Kesadaran
+> - **GCS $\le 8$** menandakan koma dan ancaman hilangnya proteksi jalan napas — pertimbangkan segera **intubasi endotrakeal** (*"GCS 8, intubate"*).
+> - **Penurunan GCS $\ge 2$ poin** dari *baseline* atau munculnya anisokor/defisit motorik fokal adalah tanda bahaya peningkatan tekanan intrakranial/herniasi yang memerlukan evaluasi darurat.
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana membedakan respons motorik **M4 (fleksi menghindar)**, **M3 (fleksi abnormal/dekortikasi)**, dan **M2 (ekstensi abnormal/deserebrasi)** pada penilaian GCS?
+> - **M4:** menarik ekstremitas menjauh dari rangsang nyeri secara normal; **M3:** fleksi lambat lengan disertai adduksi bahu dan ekstensi tungkai (lesi di atas *red nucleus*); **M2:** ekstensi kaku dengan pronasi lengan dan ekstensi tungkai (lesi batang otak/di bawah *red nucleus*).
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Tanda-Tanda Vital (TTV)** untuk melengkapi penilaian stabilitas hemodinamik.
+> - Tinjau ulang **Pemeriksaan Fisik Neurologis** untuk penilaian saraf kranial dan refleks.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 4: PE1 (Pemeriksaan Umum), PE1-1 (*Glasgow Coma Scale*), PE1-2 (Tinggi, Berat & BMI), dan PE1-3 (Penampilan Umum).

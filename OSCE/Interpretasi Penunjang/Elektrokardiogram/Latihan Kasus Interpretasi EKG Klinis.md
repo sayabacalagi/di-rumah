@@ -12,6 +12,12 @@ tags:
   - kardiovaskular
   - interpretasi-penunjang
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Baca EKG secara sistematis dengan urutan tetap: **Kalibrasi (25 mm/s, 10 mm/mV) → Irama (sinus/tidak) → Laju (*Rate*) → Aksis → Gelombang P → Interval PR → Kompleks QRS → Segmen ST & Gelombang T → Interval QT**.
+> - Nilai normal acuan: **PR 0,12–0,20 detik** (3–5 kotak kecil), **QRS $< 0,12$ detik** (<3 kotak kecil), dan **QTc $< 440\text{ ms}$** (pria) / **$< 460\text{ ms}$** (wanita).
+> - Selalu interpretasikan EKG bersama **klinis pasien** dan bandingkan dengan rekaman EKG sebelumnya bila tersedia.
+
 ## Chapter 1: Latihan Interpretasi Strip Kalibrasi Standar (Paper 1 & Paper 2)
 
 *Latihan pembacaan sistematis strip EKG berkalibrasi standar ($10\text{ mm/mV}$, $25\text{ mm/s}$) mulai dari evaluasi kelayakan baca, irama, laju jantung, aksis, segmen ST–T, hingga penarikan kesan klinis[^1].*
@@ -179,6 +185,18 @@ $$V_2 = 9 \times 4 = 36\text{ mm}, \qquad V_6 = 10 \times 4 = 40\text{ mm} \impl
 - **Metode HR** → Teratur ($300 \div \text{kotak besar R–R}$); Ireguler / AF ($\text{kompleks dalam 6 detik} \times 10$, Paper 1)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · EKG Gawat Darurat
+> - **STEMI:** elevasi segmen ST baru pada $\ge 2$ sadapan berdekatan (*contiguous leads*) — segera aktifkan jalur reperfusi (PCI primer / fibrinolisis).
+> - **Aritmia mengancam nyawa:** **VF, VT tanpa nadi, asistol, PEA** (segera RJP/defibrilasi sesuai algoritma ACLS), **AV blok derajat III (total)**, serta **hiperkalemia berat** (gelombang T tinggi runcing → QRS melebar → *sine wave*).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara cepat menentukan **irama sinus normal** pada strip EKG?
+> - (1) Setiap gelombang **P diikuti kompleks QRS** dengan rasio 1:1, (2) gelombang **P positif di sadapan I, II, aVF dan negatif di aVR**, (3) interval **PR reguler (0,12–0,20 detik)**, serta (4) laju jantung **60–100 kali/menit**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Anterior & Jantung** untuk korelasi auskultasi dan hemodinamik.
+> - Tinjau **Antiemetik** terkait risiko pemanjangan interval QT (*torsades de pointes*).
 
 ## REFERENCES
 [^1]: Dokumentasi Latihan Interpretasi Strip EKG (Paper 1–5) & Panduan Pembacaan EKG Klinis.

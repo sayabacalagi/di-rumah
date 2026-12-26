@@ -14,6 +14,12 @@ tags:
   - kardiovaskular
   - interpretasi-penunjang
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Baca EKG secara sistematis dengan urutan tetap: **Kalibrasi (25 mm/s, 10 mm/mV) → Irama (sinus/tidak) → Laju (*Rate*) → Aksis → Gelombang P → Interval PR → Kompleks QRS → Segmen ST & Gelombang T → Interval QT**.
+> - Nilai normal acuan: **PR 0,12–0,20 detik** (3–5 kotak kecil), **QRS $< 0,12$ detik** (<3 kotak kecil), dan **QTc $< 440\text{ ms}$** (pria) / **$< 460\text{ ms}$** (wanita).
+> - Selalu interpretasikan EKG bersama **klinis pasien** dan bandingkan dengan rekaman EKG sebelumnya bila tersedia.
+
 ## Chapter 1: Blok AV (*Atrioventricular Block*)
 
 *Gangguan perlambatan hingga terputusnya transmisi impuls listrik dari atrium menuju ventrikel—mulai dari pemanjangan interval PR ringan hingga blok jantung komplit[^1].*
@@ -240,6 +246,18 @@ RBBB dianggap **inkomplit** bila terdapat pola **$\text{RSR}'$ di V1–V3** deng
 - **LBBB vs RBBB ($\text{QRS} >120\text{ ms}$):** LBBB (dominan S di V1, R monofasik lebar I/aVL/V5–V6, cek **Kriteria Sgarbossa** untuk IM) vs RBBB ($\text{RSR}'$/M di V1–V3, S *slurred* di lateral; inkomplit bila $<120\text{ ms}$, waspada **Brugada**)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · EKG Gawat Darurat
+> - **STEMI:** elevasi segmen ST baru pada $\ge 2$ sadapan berdekatan (*contiguous leads*) — segera aktifkan jalur reperfusi (PCI primer / fibrinolisis).
+> - **Aritmia mengancam nyawa:** **VF, VT tanpa nadi, asistol, PEA** (segera RJP/defibrilasi sesuai algoritma ACLS), **AV blok derajat III (total)**, serta **hiperkalemia berat** (gelombang T tinggi runcing → QRS melebar → *sine wave*).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara cepat menentukan **irama sinus normal** pada strip EKG?
+> - (1) Setiap gelombang **P diikuti kompleks QRS** dengan rasio 1:1, (2) gelombang **P positif di sadapan I, II, aVF dan negatif di aVR**, (3) interval **PR reguler (0,12–0,20 detik)**, serta (4) laju jantung **60–100 kali/menit**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Anterior & Jantung** untuk korelasi auskultasi dan hemodinamik.
+> - Tinjau **Antiemetik** terkait risiko pemanjangan interval QT (*torsades de pointes*).
 
 ## REFERENCES
 [^1]: Catatan Klinis & Panduan Interpretasi EKG Blok Konduksi (Blok AV Derajat 1–3, LBBB, dan RBBB).

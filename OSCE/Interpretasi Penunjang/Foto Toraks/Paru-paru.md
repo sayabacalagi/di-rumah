@@ -15,6 +15,11 @@ tags:
   - atelektasis
   - interstisial
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Sebelum membaca kelainan, wajib evaluasi **kelayakan teknis foto (RIPE)**: **R**otasi (jarak klavikula ke prosesus spinosus simetris), **I**nspirasi (iga posterior 9–10 / anterior 5–6 tampak), **P**royeksi (PA vs AP — kardiomegali hanya akurat dinilai pada PA), dan **E**ksposur/penetrasi.
+> - Gunakan urutan sistematis **ABCDE**: **A**irway (trakea), **B**reathing (parenkim & pleura), **C**irculation (jantung/CTR $< 50\%$ pada PA, mediastinum, hilus), **D**iaphragm (sudut kostofrenikus tajam), dan **E**verything else (tulang & jaringan lunak).
+
 ## Chapter 1: Pendekatan Dasar Densitas Paru (Meningkat vs Menurun)
 
 *Kerangka awal interpretasi kelainan parenkim paru pada foto rontgen dada berdasarkan perubahan radiodensitas—membedakan empat pola peningkatan densitas dan dua contoh utama penurunan densitas[^1].*
@@ -98,6 +103,18 @@ Selain peningkatan densitas, kelainan parenkim paru juga dapat tampil sebagai ar
 - **Kelainan Densitas Menurun:** **Emfisema** dan **Kista paru**[^1][^2].
 
 ---
+
+> [!redflag] Red Flag Radiologi · Temuan Foto Toraks Kritis
+> - **Pneumotoraks masif/tension:** area lusen avaskular perifer dengan *visceral pleural line* + pergeseran mediastinum ke sisi kontralateral.
+> - **Pneumoperitoneum:** udara bebas berbentuk bulan sabit di bawah hemidiafragma (curiga perforasi organ berongga).
+> - **Pelebaran mediastinum $> 8\text{ cm}$** pada trauma/nyeri dada robek — waspadai **diseksi atau ruptur aorta**.
+
+> [!recall] Active Recall · Cek Ingatan
+> Mengapa rasio kardiotoraks (**CTR**) tidak akurat digunakan untuk mendiagnosis kardiomegali pada foto toraks proyeksi **AP (*anteroposterior*)**?
+> - Pada proyeksi **AP**, jantung berada lebih jauh dari detektor/film sehingga mengalami **magnifikasi geometris** yang membuat bayangan jantung tampak lebih besar dari ukuran sebenarnya.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Posterior & Paru** untuk mencocokkan temuan perkusi/auskultasi dengan gambaran radiologis.
 
 ## REFERENCES
 [^1]: Smithuis R. *Chest X-Ray — Basic Interpretation: Lungs (Consolidation, Atelectasis, Nodule-Masses, Interstitial Pattern, and Decreased Density)*. The Radiology Assistant. Tersedia di: https://radiologyassistant.nl/chest/chest-x-ray/basic-interpretation.

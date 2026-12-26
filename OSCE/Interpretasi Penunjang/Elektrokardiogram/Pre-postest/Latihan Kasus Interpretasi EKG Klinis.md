@@ -12,6 +12,12 @@ tags:
   - kardiovaskular
   - interpretasi-penunjang
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Baca EKG secara sistematis dengan urutan tetap: **Kalibrasi (25 mm/s, 10 mm/mV) → Irama (sinus/tidak) → Laju (*Rate*) → Aksis → Gelombang P → Interval PR → Kompleks QRS → Segmen ST & Gelombang T → Interval QT**.
+> - Nilai normal acuan: **PR 0,12–0,20 detik** (3–5 kotak kecil), **QRS $< 0,12$ detik** (<3 kotak kecil), dan **QTc $< 440\text{ ms}$** (pria) / **$< 460\text{ ms}$** (wanita).
+> - Selalu interpretasikan EKG bersama **klinis pasien** dan bandingkan dengan rekaman EKG sebelumnya bila tersedia.
+
 1. Perhatikan strip EKG Paper 1 berikut.
 ![[5.55.png]]
 Mengapa penghitungan laju ventrikel pada strip ini secara teknis harus menggunakan metode menghitung jumlah kompleks QRS dalam 6 detik (30 kotak besar) lalu dikali 10, bukan metode 300 dibagi jumlah kotak besar R–R?
@@ -159,3 +165,15 @@ E. Memeriksa ada tidaknya ST depresi pada sadapan prekordial meskipun laju jantu
 13. B
 14. C
 15. D
+
+> [!redflag] Red Flag Klinis · EKG Gawat Darurat
+> - **STEMI:** elevasi segmen ST baru pada $\ge 2$ sadapan berdekatan (*contiguous leads*) — segera aktifkan jalur reperfusi (PCI primer / fibrinolisis).
+> - **Aritmia mengancam nyawa:** **VF, VT tanpa nadi, asistol, PEA** (segera RJP/defibrilasi sesuai algoritma ACLS), **AV blok derajat III (total)**, serta **hiperkalemia berat** (gelombang T tinggi runcing → QRS melebar → *sine wave*).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara cepat menentukan **irama sinus normal** pada strip EKG?
+> - (1) Setiap gelombang **P diikuti kompleks QRS** dengan rasio 1:1, (2) gelombang **P positif di sadapan I, II, aVF dan negatif di aVR**, (3) interval **PR reguler (0,12–0,20 detik)**, serta (4) laju jantung **60–100 kali/menit**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Anterior & Jantung** untuk korelasi auskultasi dan hemodinamik.
+> - Tinjau **Antiemetik** terkait risiko pemanjangan interval QT (*torsades de pointes*).

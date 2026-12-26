@@ -12,6 +12,12 @@ tags:
   - kardiovaskular
   - interpretasi-penunjang
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Baca EKG secara sistematis dengan urutan tetap: **Kalibrasi (25 mm/s, 10 mm/mV) → Irama (sinus/tidak) → Laju (*Rate*) → Aksis → Gelombang P → Interval PR → Kompleks QRS → Segmen ST & Gelombang T → Interval QT**.
+> - Nilai normal acuan: **PR 0,12–0,20 detik** (3–5 kotak kecil), **QRS $< 0,12$ detik** (<3 kotak kecil), dan **QTc $< 440\text{ ms}$** (pria) / **$< 460\text{ ms}$** (wanita).
+> - Selalu interpretasikan EKG bersama **klinis pasien** dan bandingkan dengan rekaman EKG sebelumnya bila tersedia.
+
 ## Chapter 1: Detail Pasien, Denyut Jantung & Sumbu Jantung
 
 *Langkah sistematis awal sebelum membaca gelombang EKG: verifikasi identitas dan kalibrasi, penghitungan laju jantung teratur maupun tidak teratur, serta penentuan aksis listrik jantung[^1].*
@@ -215,6 +221,18 @@ Untuk menentukan sumbu jantung secara cepat, periksa defleksi QRS pada **sadapan
 - **Terapi ACLS Inti** → Sinus bradikardia simptomatik (**atropine/dopamine/epinephrine**); Blok AV tipe II & derajat 3 (**transcutaneous pacing**); SVT (**vagal, adenosine, synchronized cardioversion**); Pulseless vFib (**defibrillation, epinephrine, amiodarone, lidocaine HCl**)[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · EKG Gawat Darurat
+> - **STEMI:** elevasi segmen ST baru pada $\ge 2$ sadapan berdekatan (*contiguous leads*) — segera aktifkan jalur reperfusi (PCI primer / fibrinolisis).
+> - **Aritmia mengancam nyawa:** **VF, VT tanpa nadi, asistol, PEA** (segera RJP/defibrilasi sesuai algoritma ACLS), **AV blok derajat III (total)**, serta **hiperkalemia berat** (gelombang T tinggi runcing → QRS melebar → *sine wave*).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara cepat menentukan **irama sinus normal** pada strip EKG?
+> - (1) Setiap gelombang **P diikuti kompleks QRS** dengan rasio 1:1, (2) gelombang **P positif di sadapan I, II, aVF dan negatif di aVR**, (3) interval **PR reguler (0,12–0,20 detik)**, serta (4) laju jantung **60–100 kali/menit**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Anterior & Jantung** untuk korelasi auskultasi dan hemodinamik.
+> - Tinjau **Antiemetik** terkait risiko pemanjangan interval QT (*torsades de pointes*).
 
 ## REFERENCES
 [^1]: Catatan Klinis Pembacaan Sistematis EKG & Algoritma Irama ACLS.

@@ -12,6 +12,12 @@ tags:
   - kardiovaskular
   - interpretasi-penunjang
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Baca EKG secara sistematis dengan urutan tetap: **Kalibrasi (25 mm/s, 10 mm/mV) → Irama (sinus/tidak) → Laju (*Rate*) → Aksis → Gelombang P → Interval PR → Kompleks QRS → Segmen ST & Gelombang T → Interval QT**.
+> - Nilai normal acuan: **PR 0,12–0,20 detik** (3–5 kotak kecil), **QRS $< 0,12$ detik** (<3 kotak kecil), dan **QTc $< 440\text{ ms}$** (pria) / **$< 460\text{ ms}$** (wanita).
+> - Selalu interpretasikan EKG bersama **klinis pasien** dan bandingkan dengan rekaman EKG sebelumnya bila tersedia.
+
 ## Chapter 1: Pembesaran / Hipertrofi Atrium (LAE & RAE)
 
 *Perubahan morfologi gelombang P akibat peningkatan tekanan atau volume pada atrium kiri maupun atrium kanan yang mencerminkan beban hemodinamik ruang atas jantung[^1].*
@@ -192,6 +198,18 @@ Perubahan EKG yang menunjukkan LVH dapat dinilai melalui beberapa kriteria berik
 - **RVH:** Aksis kanan $\ge +100^\circ$, $R_{\text{V1}} > 7\text{ mm}$ ($R/S > 1$), $S_{\text{V5/V6}} > 7\text{ mm}$ ($R/S < 1$), $\text{QRS} < 120\text{ ms}$; dapat berkembang menjadi **RBBB**[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · EKG Gawat Darurat
+> - **STEMI:** elevasi segmen ST baru pada $\ge 2$ sadapan berdekatan (*contiguous leads*) — segera aktifkan jalur reperfusi (PCI primer / fibrinolisis).
+> - **Aritmia mengancam nyawa:** **VF, VT tanpa nadi, asistol, PEA** (segera RJP/defibrilasi sesuai algoritma ACLS), **AV blok derajat III (total)**, serta **hiperkalemia berat** (gelombang T tinggi runcing → QRS melebar → *sine wave*).
+
+> [!recall] Active Recall · Cek Ingatan
+> Bagaimana cara cepat menentukan **irama sinus normal** pada strip EKG?
+> - (1) Setiap gelombang **P diikuti kompleks QRS** dengan rasio 1:1, (2) gelombang **P positif di sadapan I, II, aVF dan negatif di aVR**, (3) interval **PR reguler (0,12–0,20 detik)**, serta (4) laju jantung **60–100 kali/menit**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Hubungkan dengan **Pemeriksaan Toraks Anterior & Jantung** untuk korelasi auskultasi dan hemodinamik.
+> - Tinjau **Antiemetik** terkait risiko pemanjangan interval QT (*torsades de pointes*).
 
 ## REFERENCES
 [^1]: Catatan Klinis & Panduan Interpretasi EKG Hipertrofi Ruang Jantung (LAE, RAE, LVH, dan RVH).

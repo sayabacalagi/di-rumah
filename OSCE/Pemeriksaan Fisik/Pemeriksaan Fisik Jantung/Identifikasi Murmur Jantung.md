@@ -13,6 +13,12 @@ tags:
   - murmur
   - skala-levine
 ---
+
+> [!tldr] Ringkasan 30 Detik
+> - Urutan baku pemeriksaan jantung/toraks anterior: **Inspeksi → Palpasi (*ictus cordis*/PMI, *heave*, *thrill*) → Perkusi batas jantung → Auskultasi 4 katup**.
+> - Empat area auskultasi utama: **Aorta** (ICS II kanan), **Pulmonal** (ICS II kiri), **Trikuspid** (ICS IV–V linea sternalis kiri), dan **Mitral/Apeks** (ICS V linea midklavikularis kiri).
+> - Gunakan **diafragma** untuk bunyi nada tinggi ($S_1, S_2$, regurgitasi aorta/mitral) dan **bel** (tekanan ringan) untuk nada rendah ($S_3, S_4$, stenosis mitral).
+
 ## Chapter 1: Waktu (*Timing*) Murmur Jantung
 
 *Langkah pertama dalam mengidentifikasi murmur jantung—menentukan hubungannya terhadap siklus sistol dan diastol, mengklasifikasikan subtipe sistolik, diastolik, serta kontinu, hingga mengenali signifikansi klinis masing-masing[^1].*
@@ -179,6 +185,18 @@ Contoh di atas menyatukan seluruh komponen utama dalam satu kalimat klinis yang 
 - ***Pitch*, Kualitas & Sisi:** *High/medium/low*; *blowing/harsh/rumbling/musical*; **kanan $\uparrow$ inspirasi**, **kiri $\uparrow$ ekspirasi**; contoh lengkap AR: *"Medium-pitched, grade $2/4$, blowing decrescendo diastolic murmur, ICS 4 kiri, radiasi ke apeks"*[^1].
 
 ---
+
+> [!redflag] Red Flag Klinis · Temuan Kardiovaskular
+> - **Pergeseran *ictus cordis* ke inferolateral** dengan impuls melebar (*sustained*) menandakan **hipertrofi/dilatasi ventrikel kiri**.
+> - **Murmur diastolik**, murmur sistolik derajat $\ge 3/6$ disertai *thrill*, atau bunyi **$S_3$ gallop** pada dewasa usia >40 tahun hampir selalu bersifat **patologis** dan memerlukan evaluasi ekokardiografi.
+
+> [!recall] Active Recall · Cek Ingatan
+> Di mana lokasi anatomis auskultasi **4 katup jantung** dan kapan kita memilih sisi **bel** stetoskop?
+> - **Aorta:** ICS II parasternal kanan; **Pulmonal:** ICS II parasternal kiri; **Trikuspid:** ICS IV–V parasternal kiri; **Mitral:** ICS V midklavikularis kiri. Gunakan **bel** (ditempel ringan) untuk menangkap bunyi bernada rendah seperti **$S_3$, $S_4$, dan murmur stenosis mitral**.
+
+> [!related] Lanjut & Tautan Terkait
+> - Lanjutkan ke **Interpretasi EKG** untuk korelasi klinis irama dan iskemia miokard.
+> - Tinjau **Pemeriksaan Toraks Posterior & Paru** untuk evaluasi kongesti paru pada gagal jantung.
 
 ## REFERENCES
 [^1]: Bickley LS, Szilagyi PG, Hoffman RM, Soriano RP. *Bates' Guide to Physical Examination and History Taking* — Bab 16: Identifikasi Murmur Jantung (*Timing, Shape & Radiation, Intensity & Grading, serta Pitch & Quality*).
