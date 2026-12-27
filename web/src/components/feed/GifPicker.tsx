@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Loader2, Search, X } from "lucide-react";
 import type { GifAttachment } from "@/lib/feed/gif";
+import { useFocusTrap } from "@/lib/a11y/useFocusTrap";
 
 const QUICK_TAGS = ["semangat", "belajar", "dokter", "kopi", "mantap", "terima kasih"];
 
@@ -22,19 +23,12 @@ export function GifPicker({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const inputRef = useRef<HTMLInputElement | null>(null);
+  const dialogRef = useRef<HTMLDivElement | null>(null);
 
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    const t = window.setTimeout(() => inputRef.current?.focus(), 60);
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      window.clearTimeout(t);
-    };
-  }, [open, onClose]);
+  useFocusTrap(open, dialogRef, {
+    onEscape: onClose,
+    initialFocusRef: inputRef,
+  });
 
   useEffect(() => {
     if (!open) return;
@@ -79,6 +73,8 @@ export function GifPicker({
       onClick={onClose}
     >
       <div
+        ref={dialogRef}
+        tabIndex={-1}
         role="dialog"
         aria-modal="true"
         aria-label="Pilih GIF"

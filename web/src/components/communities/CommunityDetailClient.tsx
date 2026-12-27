@@ -208,33 +208,88 @@ export function CommunityDetailClient({
   const [highlightedId, setHighlightedId] = useState<string | null>(null);
   const [copiedPostId, setCopiedPostId] = useState<string | null>(null);
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
+  const [deletingPostId, setDeletingPostId] = useState<string | null>(null);
+  const [statusNotice, setStatusNotice] = useState<{
+    tone: "info" | "error";
+    text: string;
+  } | null>(null);
 
   const switcherRef = useRef<HTMLDivElement | null>(null);
+  const switcherBtnRef = useRef<HTMLButtonElement | null>(null);
+  const switcherMenuRef = useRef<HTMLDivElement | null>(null);
   const replyTextareaRef = useRef<HTMLTextAreaElement | null>(null);
 
-  // Tutup dropdown board switcher saat klik di luar / Esc
+  function showNotice(text: string, tone: "info" | "error" = "info") {
+    setStatusNotice({ text, tone });
+  }
+
+  useEffect(() => {
+    if (!statusNotice) return;
+    const t = window.setTimeout(() => setStatusNotice(null), 4500);
+    return () => window.clearTimeout(t);
+  }, [statusNotice]);
+
+  // Dropdown board switcher: fokus awal, navigasi panah, & kembalikan fokus ke pemicu saat Esc/Tab
   useEffect(() => {
     if (!boardMenuOpen) return;
+    const menuItems = () =>
+      Array.from(
+        switcherMenuRef.current?.querySelectorAll<HTMLElement>('[role="menuitem"]') ?? []
+      );
+    const t = window.setTimeout(() => {
+      const items = menuItems();
+      const activeEl =
+        items.find((el) => el.getAttribute("aria-current") === "page") ?? items[0];
+      activeEl?.focus();
+    }, 20);
+
     function onClick(e: MouseEvent) {
       if (switcherRef.current && !switcherRef.current.contains(e.target as Node)) {
         setBoardMenuOpen(false);
       }
     }
     function onKey(e: KeyboardEvent) {
-      if (e.key === "Escape") setBoardMenuOpen(false);
+      const items = menuItems();
+      if (e.key === "Escape") {
+        e.preventDefault();
+        setBoardMenuOpen(false);
+        window.requestAnimationFrame(() => switcherBtnRef.current?.focus());
+        return;
+      }
+      if (e.key === "Tab") {
+        setBoardMenuOpen(false);
+        return;
+      }
+      if (items.length === 0) return;
+      const idx = items.indexOf(document.activeElement as HTMLElement);
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        items[(idx + 1 + items.length) % items.length]?.focus();
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        items[(idx - 1 + items.length) % items.length]?.focus();
+      } else if (e.key === "Home") {
+        e.preventDefault();
+        items[0]?.focus();
+      } else if (e.key === "End") {
+        e.preventDefault();
+        items[items.length - 1]?.focus();
+      }
     }
     document.addEventListener("mousedown", onClick);
     document.addEventListener("keydown", onKey);
     return () => {
+      window.clearTimeout(t);
       document.removeEventListener("mousedown", onClick);
       document.removeEventListener("keydown", onKey);
     };
   }, [boardMenuOpen]);
 
-  // Auto-fokus kotak balas saat dibuka
+  // Auto-fokus kotak balas saat dibuka + pastikan terlihat di layar 375px
   useEffect(() => {
     if (replyBoxPostId && replyTextareaRef.current) {
-      replyTextareaRef.current.focus();
+      replyTextareaRef.current.focus({ preventScroll: true });
+      replyTextareaRef.current.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
   }, [replyBoxPostId]);
 
@@ -253,7 +308,11 @@ export function CommunityDetailClient({
       highlightTimer = window.setTimeout(() => {
         setExpandedThreads((prev) => ({ ...prev, [match.id]: true }));
         setHighlightedId(match.id);
-        document.getElementById(hash)?.scrollIntoView({ behavior: "smooth", block: "center" });
+        const el = document.getElementById(hash);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+          el.focus({ preventScroll: true });
+        }
       }, 60);
 
       clearTimer = window.setTimeout(() => {
@@ -354,7 +413,8 @@ export function CommunityDetailClient({
     }
     const el = domId ? document.getElementById(domId) : null;
     if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      el.focus({ preventScroll: true });
     }
   }
 
@@ -366,17 +426,22 @@ export function CommunityDetailClient({
       const res = await fetch(`/api/communities/${slug}/membership`, { method: "POST" });
       const data = await res.json();
       if (!res.ok || !data.ok) {
-        setError(data.error || "Gagal memperbarui keanggotaan.");
+        const msg = data.error || "Gagal memperbarui keanggotaan.";
+        setError(msg);
+        showNotice(msg, "error");
         return;
       }
       const next = Boolean(data.joined);
       setJoined(next);
       setMemberCount((c) => Math.max(0, c + (next ? 1 : -1)));
+      showNotice(next ? "Berhasil bergabung di ruang ini." : "Kamu keluar dari ruang ini.", "info");
       if (next && openComposerAfter) {
         setComposerOpen(true);
       }
     } catch {
-      setError("Koneksi terganggu saat memperbarui keanggotaan.");
+      const msg = "Koneksi terganggu saat memperbarui keanggotaan.";
+      setError(msg);
+      showNotice(msg, "error");
     } finally {
       setLoadingJoin(false);
     }
@@ -483,16 +548,21 @@ export function CommunityDetailClient({
   }
 
   async function handleDeletePost(id: string) {
+    if (deletingPostId) return;
+    setDeletingPostId(id);
     try {
       const res = await fetch(`/api/posts/${id}`, { method: "DELETE" });
       if (res.ok) {
         setPosts((prev) => prev.filter((p) => p.id !== id));
         setConfirmDeleteId(null);
+        showNotice("Thread berhasil dihapus.", "info");
       } else {
-        setError("Gagal menghapus thread.");
+        showNotice("Gagal menghapus thread.", "error");
       }
     } catch {
-      setError("Koneksi terganggu saat menghapus thread.");
+      showNotice("Koneksi terganggu saat menghapus thread.", "error");
+    } finally {
+      setDeletingPostId(null);
     }
   }
 
@@ -578,6 +648,33 @@ export function CommunityDetailClient({
 
   return (
     <div className="space-y-5">
+      {statusNotice && (
+        <div
+          role={statusNotice.tone === "error" ? "alert" : "status"}
+          aria-live="polite"
+          className="flex items-center justify-between gap-3 rounded-xl border px-3.5 py-2 text-xs font-medium"
+          style={{
+            borderColor:
+              statusNotice.tone === "error" ? "rgba(185, 28, 28, 0.35)" : "var(--dr-forest)",
+            backgroundColor:
+              statusNotice.tone === "error"
+                ? "rgba(185, 28, 28, 0.08)"
+                : "var(--dr-surface-soft)",
+            color: statusNotice.tone === "error" ? "#b91c1c" : "var(--dr-ink)",
+          }}
+        >
+          <span>{statusNotice.text}</span>
+          <button
+            type="button"
+            onClick={() => setStatusNotice(null)}
+            aria-label="Tutup pemberitahuan"
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full opacity-75 hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:h-7 sm:w-7"
+          >
+            <X className="h-3.5 w-3.5" strokeWidth={1.75} />
+          </button>
+        </div>
+      )}
+
       {/* 1. Prestige Board Switcher Dropdown */}
       {navBoards.length > 0 && (
         <nav
@@ -586,6 +683,7 @@ export function CommunityDetailClient({
         >
           <div ref={switcherRef} className="relative">
             <button
+              ref={switcherBtnRef}
               type="button"
               aria-haspopup="menu"
               aria-expanded={boardMenuOpen}
@@ -609,7 +707,9 @@ export function CommunityDetailClient({
 
             {boardMenuOpen && (
               <div
+                ref={switcherMenuRef}
                 role="menu"
+                aria-label="Pilih ruang komunitas"
                 className="absolute right-0 z-30 mt-2 max-h-72 w-64 overflow-y-auto rounded-2xl border p-1.5 shadow-xl"
                 style={{
                   borderColor: "var(--dr-border)",
@@ -621,9 +721,11 @@ export function CommunityDetailClient({
                   return (
                     <Link
                       key={b.slug}
+                      role="menuitem"
+                      aria-current={active ? "page" : undefined}
                       href={`/communities/${b.slug}`}
                       onClick={() => setBoardMenuOpen(false)}
-                      className="flex items-center justify-between rounded-xl px-3 py-2 text-xs transition-colors"
+                      className="flex min-h-[44px] items-center justify-between rounded-xl px-3 py-2 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[36px]"
                       style={{
                         backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
                         color: active ? "var(--dr-forest)" : "var(--dr-ink)",
@@ -640,9 +742,10 @@ export function CommunityDetailClient({
                   style={{ borderColor: "var(--dr-divider)" }}
                 >
                   <Link
+                    role="menuitem"
                     href="/communities"
                     onClick={() => setBoardMenuOpen(false)}
-                    className="block rounded-xl px-3 py-2 text-xs font-semibold hover:underline"
+                    className="flex min-h-[44px] items-center rounded-xl px-3 py-2 text-xs font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[36px]"
                     style={{ color: "var(--dr-forest)" }}
                   >
                     Lihat semua ruang →
@@ -731,7 +834,7 @@ export function CommunityDetailClient({
                 type="button"
                 disabled={loadingJoin}
                 onClick={() => void toggleMembership(true)}
-                className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold shadow-sm transition-opacity hover:opacity-90 disabled:opacity-50"
+                className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full px-4 text-xs font-semibold shadow-sm transition-opacity hover:opacity-90 disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[38px]"
                 style={{
                   backgroundColor: "var(--dr-forest)",
                   color: "var(--dr-on-primary)",
@@ -976,7 +1079,8 @@ export function CommunityDetailClient({
               <article
                 key={post.id}
                 id={`t-${opNo}`}
-                className="rounded-2xl border p-5 transition-colors sm:p-6"
+                tabIndex={-1}
+                className="scroll-mt-24 rounded-2xl border p-5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:scroll-mt-28 sm:p-6"
                 style={{
                   borderColor: isHighlighted ? "var(--dr-forest)" : "var(--dr-divider)",
                   backgroundColor: "var(--dr-surface)",
@@ -1041,7 +1145,8 @@ export function CommunityDetailClient({
                       type="button"
                       onClick={() => handleCopyThreadLink(post.id)}
                       title="Salin tautan thread"
-                      className="inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
+                      aria-label="Salin tautan thread"
+                      className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full border px-2.5 text-[11px] font-medium transition hover:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[32px] sm:min-w-0"
                       style={{
                         borderColor: "var(--dr-divider)",
                         backgroundColor: "var(--dr-paper)",
@@ -1072,7 +1177,7 @@ export function CommunityDetailClient({
                           preview: post.content,
                         })
                       }
-                      className="inline-flex items-center gap-1 rounded-full border px-3 py-1 text-[11px] font-semibold transition hover:border-[var(--dr-forest)]"
+                      className="inline-flex min-h-[44px] items-center gap-1 rounded-full border px-3 text-[11px] font-semibold transition hover:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[32px]"
                       style={{
                         borderColor: "var(--dr-border)",
                         backgroundColor: "var(--dr-paper)",
@@ -1088,18 +1193,23 @@ export function CommunityDetailClient({
 
                     {post.is_owner &&
                       (confirmDeleteId === post.id ? (
-                        <div className="inline-flex items-center gap-1">
+                        <div className="inline-flex items-center gap-1.5" role="group" aria-label="Konfirmasi hapus thread">
                           <button
                             type="button"
+                            disabled={deletingPostId === post.id}
                             onClick={() => void handleDeletePost(post.id)}
-                            className="rounded-full bg-red-600 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-red-700"
+                            className="inline-flex min-h-[44px] items-center gap-1 rounded-full bg-red-600 px-3.5 text-xs font-semibold text-white hover:bg-red-700 disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 sm:min-h-[32px] sm:px-3 sm:text-[11px]"
                           >
-                            Hapus
+                            {deletingPostId === post.id && (
+                              <Loader2 className="h-3 w-3 animate-spin" aria-hidden="true" />
+                            )}
+                            <span>{deletingPostId === post.id ? "Menghapus..." : "Hapus"}</span>
                           </button>
                           <button
                             type="button"
+                            disabled={deletingPostId === post.id}
                             onClick={() => setConfirmDeleteId(null)}
-                            className="rounded-full border px-2 py-1 text-[11px]"
+                            className="inline-flex min-h-[44px] items-center rounded-full border px-3 text-xs font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[32px] sm:px-2.5 sm:text-[11px]"
                             style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
                           >
                             Batal
@@ -1110,10 +1220,10 @@ export function CommunityDetailClient({
                           type="button"
                           onClick={() => setConfirmDeleteId(post.id)}
                           aria-label="Hapus thread"
-                          className="rounded-full p-1.5 transition hover:opacity-80"
+                          className="inline-flex h-11 w-11 items-center justify-center rounded-full transition hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:h-8 sm:w-8"
                           style={{ color: "var(--dr-terracotta)" }}
                         >
-                          <Trash2 className="h-3.5 w-3.5"  strokeWidth={1.75}/>
+                          <Trash2 className="h-4 w-4 sm:h-3.5 sm:w-3.5" strokeWidth={1.75} />
                         </button>
                       ))}
                   </div>
@@ -1132,10 +1242,22 @@ export function CommunityDetailClient({
                   <div className="mt-3.5">
                     <button
                       type="button"
-                      onClick={() =>
-                        setExpandedThreads((prev) => ({ ...prev, [post.id]: !isExpanded }))
-                      }
-                      className="rounded-full px-3 py-1 text-xs font-medium transition hover:opacity-85"
+                      aria-expanded={isExpanded}
+                      onClick={() => {
+                        const nextExpanded = !isExpanded;
+                        setExpandedThreads((prev) => ({ ...prev, [post.id]: nextExpanded }));
+                        if (nextExpanded && allReplies.length > 0) {
+                          const firstId = `p-${shortNo(allReplies[0].id)}`;
+                          window.setTimeout(() => {
+                            const el = document.getElementById(firstId);
+                            if (el) {
+                              el.scrollIntoView({ behavior: "smooth", block: "start" });
+                              el.focus({ preventScroll: true });
+                            }
+                          }, 50);
+                        }
+                      }}
+                      className="inline-flex min-h-[44px] items-center rounded-full px-3.5 text-xs font-medium transition hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[32px]"
                       style={{
                         backgroundColor: "var(--dr-surface-soft)",
                         color: "var(--dr-forest)",
@@ -1169,7 +1291,8 @@ export function CommunityDetailClient({
                         <div
                           key={r.id}
                           id={`p-${rNo}`}
-                          className="rounded-xl border px-4 py-3 transition"
+                          tabIndex={-1}
+                          className="scroll-mt-24 rounded-xl border px-4 py-3 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:scroll-mt-28"
                           style={{
                             borderColor: isReplyHighlighted
                               ? "var(--dr-forest)"
@@ -1225,7 +1348,7 @@ export function CommunityDetailClient({
                                   preview: r.content,
                                 })
                               }
-                              className="rounded-full border px-2.5 py-0.5 text-[11px] font-medium transition hover:border-[var(--dr-forest)]"
+                              className="inline-flex min-h-[44px] items-center rounded-full border px-3 text-[11px] font-medium transition hover:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[28px] sm:px-2.5"
                               style={{
                                 borderColor: "var(--dr-border)",
                                 color: "var(--dr-forest)",
@@ -1248,7 +1371,7 @@ export function CommunityDetailClient({
 
                 {/* Kotak Balas Cepat */}
                 {replyBoxPostId === post.id && (
-                  <div className="mt-4 border-l-2 pl-3.5 sm:pl-5" style={{ borderColor: "var(--dr-forest)" }}>
+                  <div className="scroll-mt-24 scroll-mb-24 mt-4 border-l-2 pl-3.5 sm:scroll-mt-28 sm:pl-5" style={{ borderColor: "var(--dr-forest)" }}>
                     {!isLoggedIn ? (
                       <p className="text-xs" style={{ color: "var(--dr-muted)" }}>
                         <Link
@@ -1319,9 +1442,10 @@ export function CommunityDetailClient({
                               type="button"
                               onClick={() => setReplyBoxPostId(null)}
                               aria-label="Tutup form balasan"
+                              className="inline-flex h-11 w-11 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:h-7 sm:w-7"
                               style={{ color: "var(--dr-muted)" }}
                             >
-                              <X className="h-3.5 w-3.5"  strokeWidth={1.75}/>
+                              <X className="h-3.5 w-3.5" strokeWidth={1.75} />
                             </button>
                           </div>
                         </div>
