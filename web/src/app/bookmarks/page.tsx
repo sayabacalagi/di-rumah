@@ -32,7 +32,7 @@ export default async function BookmarksPage() {
         </p>
         <Link
           href="/auth"
-          className="mt-6 inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          className="mt-6 inline-flex min-h-[44px] items-center justify-center rounded-full px-6 text-sm font-medium transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           Masuk atau buat akun
@@ -58,7 +58,11 @@ export default async function BookmarksPage() {
         "id, public_author_id, author_display_name, author_handle, author_avatar_url, author_stage, author_affiliation, identity_mode, is_anonymous, is_owner, post_type, medical_label, content, reference_meta, created_at"
       )
       .in("id", ids);
-    posts = await hydrateFeedPosts(supabase, (data ?? []) as FeedPost[], user.id);
+    const byId = new Map(((data ?? []) as FeedPost[]).map((item) => [item.id, item]));
+    const ordered = ids
+      .map((id) => byId.get(id))
+      .filter((item): item is FeedPost => Boolean(item));
+    posts = await hydrateFeedPosts(supabase, ordered, user.id);
   }
 
   return (

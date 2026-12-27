@@ -1,3 +1,5 @@
+import type { GifAttachment } from "@/lib/feed/gif";
+
 export type IdentityMode = "pseudonymous" | "professional" | "anonymous";
 export type PostType = "discussion" | "note" | "experience" | "achievement" | "checkin";
 export type MedicalLabel =
@@ -34,7 +36,7 @@ export interface FeedPost {
   post_type: PostType;
   medical_label: MedicalLabel;
   content: string;
-  reference_meta: { source?: string } | null;
+  reference_meta: { source?: string; gif?: GifAttachment } | null;
   created_at: string;
   reaction_summary?: ReactionSummary;
   comment_summary?: CommentSummary;

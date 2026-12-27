@@ -1,4 +1,4 @@
-const CACHE_NAME = "di-rumah-offline-v1";
+const CACHE_NAME = "di-rumah-offline-v2";
 const OFFLINE_URL = "/offline";
 const MAX_MATERI_ENTRIES = 12;
 const MAX_MEDIA_ENTRIES = 30;
@@ -53,6 +53,8 @@ self.addEventListener("fetch", (event) => {
     pathname.startsWith("/raport") ||
     pathname.startsWith("/messages") ||
     pathname.startsWith("/notifications") ||
+    pathname.startsWith("/bookmarks") ||
+    pathname.startsWith("/settings") ||
     (pathname.startsWith("/api/") && !pathname.startsWith("/api/media/"))
   ) {
     return;
@@ -88,7 +90,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          if (res && res.ok && pathname.startsWith("/materi")) {
+          if (res && res.ok && !res.redirected && res.type === "basic" && pathname.startsWith("/materi")) {
             const copy = res.clone();
             event.waitUntil(
               caches

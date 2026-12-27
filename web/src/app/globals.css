@@ -1080,39 +1080,6 @@ a:hover > .dr-arrow-glide {
   opacity: 1;
 }
 
-/* List bernomor & bullet */
-.dr-article-content .dr-list-ul {
-  margin: 0.85rem 0 1.2rem;
-  padding-left: 1.35rem;
-  list-style-type: disc;
-}
-
-.dr-article-content .dr-list-ol {
-  margin: 0.85rem 0 1.2rem;
-  padding-left: 1.45rem;
-  list-style-type: decimal;
-}
-
-.dr-article-content .dr-list-ul > li,
-.dr-article-content .dr-list-ol > li {
-  padding-left: 0.25rem;
-}
-
-.dr-article-content .dr-list-ul > li::marker {
-  color: var(--dr-forest);
-}
-
-.dr-article-content .dr-list-ol > li::marker {
-  color: var(--dr-forest);
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-}
-
-.dr-article-content .dr-list-ul > li + li,
-.dr-article-content .dr-list-ol > li + li {
-  margin-top: 0.5rem;
-}
-
 /* Blok Rumus Bergaya Clinical Pearl */
 .dr-article-content .dr-math-block {
   margin: 1.65rem 0;
@@ -1614,22 +1581,6 @@ html {
 .dr-article-content strong {
   font-weight: 650;
   color: var(--dr-ink);
-}
-
-.dr-article-content ul,
-.dr-article-content ol {
-  margin-top: 0.5em;
-  margin-bottom: 1.15em;
-  padding-left: 1.35em;
-}
-
-.dr-article-content li {
-  margin-bottom: 0.4em;
-}
-
-.dr-article-content li::marker {
-  color: var(--dr-forest);
-  font-weight: 600;
 }
 
 .dr-article-content blockquote {
@@ -2420,21 +2371,6 @@ label,
   -webkit-hyphens: auto;
 }
 
-/* List: justify hanya di layar >= 640px agar mobile tidak bolong */
-.dr-article-content li,
-.dr-article-content .dr-li-body {
-  text-align: left;
-  hyphens: none;
-  -webkit-hyphens: none;
-}
-@media (min-width: 640px) {
-  .dr-article-content .dr-li-body {
-    text-align: justify;
-    text-justify: inter-word;
-    text-align-last: left;
-  }
-}
-
 .dr-article-content h1,
 .dr-article-content h2,
 .dr-article-content h3,
@@ -2468,33 +2404,6 @@ label,
   margin-left: 0.08em;
   color: var(--dr-forest);
   opacity: 0.85;
-}
-
-.dr-article-content ul.dr-list-ul {
-  list-style-type: disc;
-  padding-left: 1.25rem;
-  margin-block: 0.85rem;
-}
-.dr-article-content ol.dr-list-ol {
-  list-style-type: decimal;
-  padding-left: 1.35rem;
-  margin-block: 0.85rem;
-}
-.dr-article-content .dr-list-ul > li + li,
-.dr-article-content .dr-list-ol > li + li {
-  margin-top: 0.65rem;
-}
-.dr-article-content .dr-list-nested {
-  margin-top: 0.55rem;
-  margin-bottom: 0.35rem;
-  padding-left: 1.15rem;
-  border-left: 1.5px solid color-mix(in srgb, var(--dr-forest) 24%, var(--dr-border));
-}
-.dr-article-content ul.dr-list-nested {
-  list-style-type: circle;
-}
-.dr-article-content .dr-list-nested > li + li {
-  margin-top: 0.48rem;
 }
 
 .dr-article-content .dr-table-wrap,
@@ -2588,12 +2497,53 @@ html[data-zen="1"] main {
   overflow: hidden;
 }
 .dr-article-content .dr-recall-summary {
+  position: relative;
   list-style: none;
   cursor: pointer;
-  padding: 1rem 1.2rem;
+  min-height: 44px;
+  padding: 1rem 3.25rem 1rem 1.2rem;
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
+  transition: background-color 160ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.dr-article-content .dr-recall-summary:hover {
+  background-color: color-mix(in srgb, var(--dr-forest) 5%, transparent);
+}
+.dr-article-content .dr-recall-summary:active {
+  background-color: color-mix(in srgb, var(--dr-forest) 9%, transparent);
+}
+.dr-article-content .dr-recall-summary:focus-visible {
+  outline: 2px solid var(--dr-forest);
+  outline-offset: -2px;
+  border-radius: 0.85rem;
+}
+.dr-article-content .dr-recall-summary::after {
+  content: "";
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  transform: translateY(-50%);
+  background-color: color-mix(in srgb, var(--dr-forest) 10%, transparent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23254C43' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 16px 16px;
+  transition: transform 200ms ease, background-color 160ms ease;
+}
+.dr-article-content .dr-recall-box[open] .dr-recall-summary::after {
+  transform: translateY(-50%) rotate(180deg);
+  background-color: color-mix(in srgb, var(--dr-forest) 16%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .dr-article-content .dr-recall-summary,
+  .dr-article-content .dr-recall-summary::after {
+    transition: none;
+  }
 }
 .dr-article-content .dr-recall-summary::-webkit-details-marker {
   display: none;
@@ -2692,3 +2642,94 @@ html[data-zen="1"] main {
   color: var(--dr-forest);
   font-weight: 600;
 }
+
+/* DR_LIST_EDITORIAL_POLISH_V1_START */
+/* ==========================================================================
+   Lists & Footnote Refs — Single Source of Truth (8pt grid)
+   ========================================================================== */
+.dr-article-content ul,
+.dr-article-content ol {
+  margin: 0.75rem 0 1rem;        /* 12px / 16px */
+  padding-left: 1.25rem;         /* 20px — hanging indent */
+  list-style-position: outside;
+}
+.dr-article-content ul {
+  list-style-type: disc;
+}
+.dr-article-content ol {
+  list-style-type: decimal;
+}
+
+.dr-article-content li {
+  margin: 0;
+  padding-left: 0.25rem;         /* 4px — optical breathing */
+  text-wrap: pretty;
+}
+.dr-article-content li + li {
+  margin-top: 0.5rem;            /* 8px */
+}
+.dr-article-content li > p {
+  margin-block: 0;
+}
+.dr-article-content li > p + p {
+  margin-top: 0.375rem;          /* 6px */
+}
+
+/* Marker tenang (weight 500, tabular-nums khusus ol) */
+.dr-article-content li::marker {
+  color: var(--dr-forest);
+  font-weight: 500;
+}
+.dr-article-content ol > li::marker {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Nested list — indentasi saja, tanpa garis border */
+.dr-article-content li > ul,
+.dr-article-content li > ol {
+  margin-top: 0.375rem;          /* 6px */
+  margin-bottom: 0.25rem;        /* 4px */
+  padding-left: 1rem;            /* 16px */
+  border-left: none;
+}
+.dr-article-content li > ul {
+  list-style-type: circle;
+}
+.dr-article-content li > ul > li + li,
+.dr-article-content li > ol > li + li {
+  margin-top: 0.25rem;           /* 4px */
+}
+
+/* Rata kiri untuk semua list agar istilah medis tidak bolong */
+.dr-article-content li,
+.dr-article-content .dr-li-body {
+  text-align: left !important;
+  text-justify: auto !important;
+  hyphens: none !important;
+  -webkit-hyphens: none !important;
+  line-height: 1.65;
+}
+
+/* Sitasi [1] [2] merapat, tidak memisahkan tanda titik */
+.dr-article-content sup {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+  margin-inline: 0;
+}
+.dr-article-content .dr-footnote-ref {
+  padding: 0 0.06rem;
+  margin-inline: 0;
+  letter-spacing: -0.01em;
+}
+
+/* Catatan kaki & sumber: tanpa bullet bawaan karena sudah punya nomor [1], [2] */
+.dr-article-content .dr-footnotes ul,
+.dr-article-content .dr-footnotes ol {
+  list-style: none;
+  padding-left: 0;
+}
+.dr-article-content .dr-footnotes li {
+  padding-left: 0;
+}
+/* DR_LIST_EDITORIAL_POLISH_V1_END */

@@ -20,7 +20,7 @@ const submitSchema = z.object({
 
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = submitSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Payload kuis tidak valid." }, { status: 400 });

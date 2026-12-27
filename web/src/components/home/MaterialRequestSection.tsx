@@ -102,7 +102,7 @@ export function MaterialRequestSection({
                 onChange={(e) => setOrganSystem(e.target.value)}
                 placeholder="Contoh: Kardiovaskular, Neurologi, OSCE"
                 maxLength={80}
-                className="w-full rounded-md border px-3 py-2 text-sm font-normal"
+                className="min-h-[44px] w-full rounded-xl border px-3.5 py-2.5 text-sm font-normal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[40px]"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-paper)",
@@ -120,7 +120,7 @@ export function MaterialRequestSection({
                 onChange={(e) => setTopic(e.target.value)}
                 placeholder="Judul atau topik yang diusulkan"
                 maxLength={140}
-                className="w-full rounded-md border px-3 py-2 text-sm font-normal"
+                className="min-h-[44px] w-full rounded-xl border px-3.5 py-2.5 text-sm font-normal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[40px]"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-paper)",
@@ -138,7 +138,7 @@ export function MaterialRequestSection({
               onChange={(e) => setNote(e.target.value)}
               placeholder="Referensi buku, fokus kasus klinis, atau poin penting yang ingin dibahas..."
               maxLength={600}
-              className="w-full rounded-md border px-3 py-2 text-sm font-normal"
+              className="min-h-[44px] w-full rounded-xl border px-3.5 py-2.5 text-sm font-normal transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[40px]"
               style={{
                 borderColor: "var(--dr-border)",
                 backgroundColor: "var(--dr-paper)",
@@ -151,7 +151,7 @@ export function MaterialRequestSection({
             <button
               type="submit"
               disabled={submitting}
-              className="rounded-md px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-60 sm:text-sm"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-full px-5 text-sm font-semibold transition-all hover:opacity-95 active:scale-[0.98] disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none sm:min-h-[40px]"
               style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
             >
               {submitting ? "Mengirim..." : "Kirim Usulan Materi"}

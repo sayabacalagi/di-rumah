@@ -89,31 +89,68 @@ function formatTime(iso: string): string {
 
 export function NotificationsClient({ initialItems }: { initialItems: NotificationItem[] }) {
   const [items, setItems] = useState<NotificationItem[]>(initialItems);
+  const [markingAll, setMarkingAll] = useState(false);
+  const [error, setError] = useState("");
   const unreadCount = items.filter((i) => !i.is_read).length;
 
   async function markAllRead() {
-    const res = await fetch("/api/notifications", {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ markAll: true }),
-    });
-    if (res.ok) {
-      setItems((prev) => prev.map((i) => ({ ...i, is_read: true })));
+    if (markingAll) return;
+    setMarkingAll(true);
+    setError("");
+    const snapshot = items;
+    setItems((prev) => prev.map((i) => ({ ...i, is_read: true })));
+    try {
+      const res = await fetch("/api/notifications", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ markAll: true }),
+      });
+      if (!res.ok) {
+        setItems(snapshot);
+        setError("Gagal menandai semua notifikasi sebagai dibaca.");
+      }
+    } catch {
+      setItems(snapshot);
+      setError("Koneksi bermasalah saat memperbarui notifikasi.");
+    } finally {
+      setMarkingAll(false);
     }
   }
 
   function markOneRead(id: string) {
     if (id.startsWith("pending-posttest:")) return;
+    setError("");
+    const snapshot = items;
     setItems((prev) => prev.map((i) => (i.id === id ? { ...i, is_read: true } : i)));
     void fetch("/api/notifications", {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ id }),
-    }).catch(() => {});
+    })
+      .then((res) => {
+        if (!res.ok) {
+          setItems(snapshot);
+          setError("Gagal memperbarui status notifikasi.");
+        }
+      })
+      .catch(() => {
+        setItems(snapshot);
+        setError("Koneksi bermasalah saat memperbarui notifikasi.");
+      });
   }
 
   return (
     <div className="space-y-4">
+      {error && (
+        <div
+          role="alert"
+          className="rounded-xl border px-3.5 py-2.5 text-xs font-medium text-red-700 dark:text-red-300"
+          style={{ borderColor: "rgba(220,38,38,0.35)", backgroundColor: "rgba(220,38,38,0.06)" }}
+        >
+          {error}
+        </div>
+      )}
+
       {unreadCount > 0 && (
         <div className="flex items-center justify-between text-xs">
           <span className="dr-tabular" style={{ color: "var(--dr-muted)" }}>
@@ -121,11 +158,12 @@ export function NotificationsClient({ initialItems }: { initialItems: Notificati
           </span>
           <button
             type="button"
+            disabled={markingAll}
             onClick={() => void markAllRead()}
-            className="font-medium hover:underline"
+            className="inline-flex min-h-[44px] items-center rounded-full px-3 font-medium transition-colors hover:underline disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[34px]"
             style={{ color: "var(--dr-forest)" }}
           >
-            Tandai semua dibaca
+            {markingAll ? "Memproses..." : "Tandai semua dibaca"}
           </button>
         </div>
       )}

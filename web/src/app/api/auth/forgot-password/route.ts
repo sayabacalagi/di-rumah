@@ -28,10 +28,10 @@ export async function POST(req: Request) {
       .eq("handle", normalizedHandle)
       .maybeSingle();
 
-    const origin =
-      req.headers.get("origin") ||
-      process.env.NEXT_PUBLIC_SITE_URL ||
-      "https://di-rumah.com";
+    const siteBase = (process.env.NEXT_PUBLIC_SITE_URL || "https://di-rumah.com").replace(/\/+$/, "");
+    const allowedOrigins = new Set([siteBase, "https://di-rumah.com", "https://www.di-rumah.com"]);
+    const reqOrigin = req.headers.get("origin")?.replace(/\/+$/, "");
+    const origin = reqOrigin && allowedOrigins.has(reqOrigin) ? reqOrigin : siteBase;
 
     if (profile?.id) {
       const { data: authUserRes } = await admin.auth.admin.getUserById(profile.id);

@@ -44,7 +44,7 @@ export async function PATCH(req: Request) {
       return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = markSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Payload tidak valid." }, { status: 400 });

@@ -17,7 +17,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Silakan masuk terlebih dahulu." }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = equipSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Data aksesoris tidak valid." }, { status: 400 });
@@ -26,7 +26,7 @@ export async function POST(req: Request) {
     const admin = createAdminClient();
     const { data: item } = await admin
       .from("shop_items")
-      .select("id, category, cost_points")
+      .select("id, category, tier, cost_points")
       .eq("id", parsed.data.itemId)
       .maybeSingle();
 
@@ -34,7 +34,8 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Item tidak ditemukan." }, { status: 404 });
     }
 
-    const isFreeDefault = Number(item.cost_points ?? 0) === 0;
+    const isFreeDefault =
+      (item.tier === "points" || item.tier === "free") && Number(item.cost_points ?? 0) === 0;
     if (!isFreeDefault) {
       const { data: owned } = await admin
         .from("user_inventory")

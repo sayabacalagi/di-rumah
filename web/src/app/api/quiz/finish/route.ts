@@ -14,7 +14,7 @@ const finishSchema = z.object({
 
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = finishSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Payload tidak valid." }, { status: 400 });

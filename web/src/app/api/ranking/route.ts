@@ -1,3 +1,4 @@
+import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import {
   getRankingData,
@@ -5,6 +6,8 @@ import {
   type RankingScope,
 } from "@/lib/ranking/leaderboard";
 import { createClient } from "@/lib/supabase/server";
+
+export const dynamic = "force-dynamic";
 
 export async function GET(req: Request) {
   try {
@@ -23,22 +26,34 @@ export async function GET(req: Request) {
         ? scopeParam
         : "global";
 
-    const supabase = await createClient();
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
+    const cookieStore = await cookies();
+    const hasAuthCookie = cookieStore
+      .getAll()
+      .some((c) => c.name.startsWith("sb-") && c.name.includes("auth-token"));
+
+    let currentUserId: string | null = null;
+    if (hasAuthCookie) {
+      const supabase = await createClient();
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+      currentUserId = user?.id ?? null;
+    }
 
     const data = await getRankingData({
       period,
       scope,
       campus,
       subject,
-      currentUserId: user?.id ?? null,
+      currentUserId,
     });
 
     return NextResponse.json({ ok: true, ...data });
   } catch (err) {
     console.error("[api/ranking]", err);
-    return NextResponse.json({ ok: false, error: "Gagal memuat papan peringkat." }, { status: 500 });
+    return NextResponse.json(
+      { ok: false, error: "Gagal memuat papan peringkat." },
+      { status: 500 }
+    );
   }
 }

@@ -1,6 +1,7 @@
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { sanitizeGifAttachment } from "@/lib/feed/gif";
 import { hydrateFeedPosts } from "@/lib/feed/hydrate";
 import { createClient } from "@/lib/supabase/server";
 import type { FeedPost } from "@/types/social";
@@ -9,12 +10,14 @@ const createPostSchema = z.object({
   content: z
     .string()
     .trim()
-    .min(3, "Tulisan minimal 3 karakter.")
-    .max(5000, "Tulisan maksimal 5000 karakter."),
+    .max(5000, "Tulisan maksimal 5000 karakter.")
+    .optional()
+    .default(""),
   identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous").transform(() => "pseudonymous" as const),
   postType: z.enum(["discussion", "note", "experience", "achievement", "checkin"]).default("discussion"),
   medicalLabel: z.enum(["community_discussion", "student_notes"]).default("community_discussion"),
   referenceSource: z.string().trim().max(240).optional().default(""),
+  gif: z.unknown().optional().nullable(),
 });
 
 export async function GET(req: Request) {
@@ -109,7 +112,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = createPostSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json(
@@ -118,7 +121,22 @@ export async function POST(req: Request) {
       );
     }
 
-    const { content, identityMode, postType, medicalLabel, referenceSource } = parsed.data;
+    const { content, identityMode, postType, medicalLabel, referenceSource, gif } = parsed.data;
+    const safeGif = sanitizeGifAttachment(gif);
+    if (!safeGif && content.length < 3) {
+      return NextResponse.json(
+        { ok: false, error: "Tulisan minimal 3 karakter atau lampirkan GIF." },
+        { status: 400 }
+      );
+    }
+
+    const referenceMeta =
+      referenceSource || safeGif
+        ? {
+            ...(referenceSource ? { source: referenceSource } : {}),
+            ...(safeGif ? { gif: safeGif } : {}),
+          }
+        : null;
     const isAnonymous = false;
 
     const { data: inserted, error: insErr } = await supabase
@@ -129,14 +147,24 @@ export async function POST(req: Request) {
         is_anonymous: isAnonymous,
         post_type: postType,
         medical_label: medicalLabel,
-        content,
-        reference_meta: referenceSource ? { source: referenceSource } : null,
+        content: content || (safeGif ? (safeGif.alt || "GIF") : ""),
+        reference_meta: referenceMeta,
       })
       .select("id")
       .single();
 
     if (insErr || !inserted) {
-      return NextResponse.json({ ok: false, error: "Gagal menyimpan postingan." }, { status: 500 });
+      console.error("[api/posts] insert failed:", insErr);
+      return NextResponse.json(
+        {
+          ok: false,
+          error: insErr?.message
+            ? `Gagal menyimpan postingan: ${insErr.message}`
+            : "Gagal menyimpan postingan.",
+          code: insErr?.code ?? null,
+        },
+        { status: 500 }
+      );
     }
 
     const { data: safePost } = await supabase

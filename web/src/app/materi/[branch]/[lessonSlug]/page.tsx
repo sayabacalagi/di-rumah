@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import { redirect, notFound } from "next/navigation";
 import tree from "@/generated/folder-tree.json";
@@ -58,6 +59,35 @@ function collectFiles(dirs: DirNode[] = [], parentGroup = ""): GroupedFileNode[]
     }
   }
   return out;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ branch: string; lessonSlug: string }>;
+}): Promise<Metadata> {
+  const { branch, lessonSlug } = await params;
+  const branches = ((tree as { branches?: BranchNode[] }).branches ?? []);
+  const foundBranch = branches.find((b) => b.slug === branch);
+  if (!foundBranch) {
+    return { title: "Materi tidak ditemukan", robots: { index: false, follow: false } };
+  }
+  const allFiles: FileNode[] = [
+    ...(foundBranch.files ?? []),
+    ...collectFiles(foundBranch.dirs ?? []),
+  ].filter((f) => f.kind === "md");
+  const foundFile = allFiles.find(
+    (f) => f.slug === lessonSlug || toCatalogSlug(f.slug) === lessonSlug
+  );
+  if (!foundFile) {
+    return { title: foundBranch.name, robots: { index: false, follow: false } };
+  }
+  const cleanTitle = foundFile.name.replace(/\.md$/i, "").trim();
+  return {
+    title: `${cleanTitle} — ${foundBranch.name}`,
+    description: `Pelajari ${cleanTitle} (${foundBranch.name}) lengkap dengan pretest, catatan ringkas, dan posttest di di-rumah.`,
+    alternates: { canonical: `/materi/${foundBranch.slug}/${foundFile.slug}` },
+  };
 }
 
 export default async function MateriLessonPage({

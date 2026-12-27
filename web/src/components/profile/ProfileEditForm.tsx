@@ -390,7 +390,7 @@ export function ProfileEditForm({
         <form onSubmit={onSave} className="space-y-5">
           {/* 1. Kartu Identitas, Foto & Akademik */}
           <section
-            className="space-y-5 rounded-2xl border p-5 sm:p-6"
+            className="space-y-5 rounded-2xl border p-5 sm:p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
             style={{
               borderColor: "var(--dr-divider)",
               backgroundColor: "var(--dr-surface)",
@@ -402,7 +402,7 @@ export function ProfileEditForm({
                   <img
                     src={avatarUrl}
                     alt={displayName}
-                    className="h-16 w-16 shrink-0 rounded-full object-cover"
+                    className="h-16 w-16 shrink-0 rounded-full object-cover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                     style={{ border: `${frameVis.ringWidth} solid ${frameVis.ringColor}` }}
                   />
                 ) : (
@@ -428,20 +428,20 @@ export function ProfileEditForm({
                   type="file"
                   accept="image/jpeg,image/png,image/webp"
                   onChange={handleAvatarChange}
-                  className="hidden"
+                  className="hidden text-[16px] sm:text-sm"
                 />
                 <button
                   type="button"
                   disabled={uploadingAvatar}
                   onClick={() => fileInputRef.current?.click()}
-                  className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition hover:border-[var(--dr-forest)] disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition hover:border-[var(--dr-forest)] disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                   style={{
                     borderColor: "var(--dr-border)",
                     backgroundColor: "var(--dr-paper)",
                     color: "var(--dr-ink)",
                   }}
                 >
-                  <Camera className="h-3.5 w-3.5" />
+                  <Camera className="h-3.5 w-3.5"  strokeWidth={1.75}/>
                   {uploadingAvatar ? "Mengunggah…" : avatarUrl ? "Ganti foto" : "Tambah foto"}
                 </button>
                 {avatarUrl && (
@@ -450,7 +450,7 @@ export function ProfileEditForm({
                     disabled={uploadingAvatar}
                     onClick={() => void handleRemoveAvatar()}
                     aria-label="Hapus foto profil"
-                    className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-medium text-red-700 transition hover:opacity-80 disabled:opacity-50 dark:text-red-300"
+                    className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-medium text-red-700 transition hover:opacity-80 disabled:opacity-50 dark:text-red-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                   >
                     <Trash2 className="h-3.5 w-3.5" />
                   </button>
@@ -550,7 +550,7 @@ export function ProfileEditForm({
                   value={customCampus}
                   onChange={(e) => setCustomCampus(e.target.value)}
                   placeholder="Ketik nama FK / kampusmu"
-                  className="mt-2 w-full rounded-xl border px-3.5 py-2 text-sm outline-none transition focus:border-[var(--dr-forest)]"
+                  className="mt-2 w-full rounded-xl border px-3.5 py-2 text-sm outline-none transition focus:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                   style={inputStyle}
                 />
               )}
@@ -591,7 +591,7 @@ export function ProfileEditForm({
 
           {/* 2. Kartu Status Saat Ini */}
           <section
-            className="space-y-3.5 rounded-2xl border p-5 sm:p-6"
+            className="space-y-3.5 rounded-2xl border p-5 sm:p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
             style={{
               borderColor: "var(--dr-divider)",
               backgroundColor: "var(--dr-surface)",
@@ -625,7 +625,7 @@ export function ProfileEditForm({
                     key={preset.label}
                     type="button"
                     onClick={() => setStatusText(active ? "" : preset.label)}
-                    className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs transition-colors"
+                    className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                     style={{
                       borderColor: active ? "var(--dr-forest)" : "var(--dr-border)",
                       backgroundColor: active ? "var(--dr-forest)" : "var(--dr-paper)",
@@ -643,7 +643,7 @@ export function ProfileEditForm({
 
           {/* 3. Kartu Kurasi 3 Badge Profil Publik */}
           <section
-            className="space-y-4 rounded-2xl border p-5 sm:p-6"
+            className="space-y-4 rounded-2xl border p-5 sm:p-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
             style={{
               borderColor: "var(--dr-divider)",
               backgroundColor: "var(--dr-surface)",
@@ -657,7 +657,7 @@ export function ProfileEditForm({
                 </p>
               </div>
               <span
-                className="dr-tabular rounded-full border px-2.5 py-0.5 text-xs font-semibold"
+                className="dr-tabular rounded-full border px-2.5 py-0.5 text-xs font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                 style={{
                   borderColor: "var(--dr-divider)",
                   backgroundColor: "var(--dr-paper)",
@@ -670,7 +670,7 @@ export function ProfileEditForm({
 
             {/* 3 Slot Badge Terpilih */}
             <div
-              className="flex flex-wrap items-center gap-2 rounded-xl border p-3"
+              className="flex flex-wrap items-center gap-2 rounded-xl border p-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
               style={{
                 borderColor: "var(--dr-divider)",
                 backgroundColor: "var(--dr-paper)",
@@ -684,7 +684,7 @@ export function ProfileEditForm({
                 pinned.map((token) => (
                   <div key={token} className="inline-flex max-w-full items-center gap-1">
                     {renderResolvedBadge(token, true) ?? (
-                      <span className="rounded-full border px-2.5 py-1 text-[11px]" style={{ borderColor: "var(--dr-border)" }}>
+                      <span className="rounded-full border px-2.5 py-1 text-[11px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]" style={{ borderColor: "var(--dr-border)" }}>
                         {token}
                       </span>
                     )}
@@ -692,7 +692,7 @@ export function ProfileEditForm({
                       type="button"
                       onClick={() => toggleBadge(token)}
                       aria-label="Lepas badge"
-                      className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition hover:border-[var(--dr-terracotta)] hover:text-[var(--dr-terracotta)]"
+                      className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full border transition hover:border-[var(--dr-terracotta)] hover:text-[var(--dr-terracotta)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                       style={{
                         borderColor: "var(--dr-divider)",
                         backgroundColor: "var(--dr-surface)",
@@ -710,7 +710,7 @@ export function ProfileEditForm({
             <div
               role="tablist"
               aria-label="Kategori badge profil"
-              className="inline-flex w-fit flex-wrap items-center gap-1 rounded-full border p-1"
+              className="inline-flex w-fit flex-wrap items-center gap-1 rounded-full border p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
               style={{
                 borderColor: "var(--dr-divider)",
                 backgroundColor: "var(--dr-paper)",
@@ -731,7 +731,7 @@ export function ProfileEditForm({
                     role="tab"
                     aria-selected={active}
                     onClick={() => setBadgeTab(tab.id)}
-                    className="dr-tabular rounded-full px-3 py-1 text-xs font-medium transition-colors"
+                    className="dr-tabular rounded-full px-3 py-1 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                     style={{
                       backgroundColor: active ? "var(--dr-forest)" : "transparent",
                       color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
@@ -756,7 +756,7 @@ export function ProfileEditForm({
                       type="button"
                       disabled={disabled}
                       onClick={() => toggleBadge(b.id)}
-                      className="inline-flex items-center gap-1 rounded-full transition-all hover:opacity-90 disabled:opacity-35"
+                      className="inline-flex items-center gap-1 rounded-full transition-all hover:opacity-90 disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                       style={{
                         outline: selected ? `2px solid ${b.accent}` : "none",
                         outlineOffset: "2px",
@@ -764,7 +764,7 @@ export function ProfileEditForm({
                     >
                       <PersonaBadgePill badge={b} compact />
                       {selected && (
-                        <Check className="mr-1 h-3.5 w-3.5 shrink-0" style={{ color: b.accent }} />
+                        <Check className="mr-1 h-3.5 w-3.5 shrink-0" style={{ color: b.accent }}  strokeWidth={1.75}/>
                       )}
                     </button>
                   );
@@ -783,7 +783,7 @@ export function ProfileEditForm({
                       type="button"
                       disabled={disabled}
                       onClick={() => toggleBadge(b.id)}
-                      className="inline-flex items-center gap-1 rounded-full transition-all hover:opacity-90 disabled:opacity-35"
+                      className="inline-flex items-center gap-1 rounded-full transition-all hover:opacity-90 disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                       style={{
                         outline: selected ? `2px solid ${b.accent}` : "none",
                         outlineOffset: "2px",
@@ -791,7 +791,7 @@ export function ProfileEditForm({
                     >
                       <PersonaBadgePill badge={b} compact />
                       {selected && (
-                        <Check className="mr-1 h-3.5 w-3.5 shrink-0" style={{ color: b.accent }} />
+                        <Check className="mr-1 h-3.5 w-3.5 shrink-0" style={{ color: b.accent }}  strokeWidth={1.75}/>
                       )}
                     </button>
                   );
@@ -802,7 +802,7 @@ export function ProfileEditForm({
             {badgeTab === "module" && (
               completedModules.length === 0 ? (
                 <div
-                  className="rounded-xl border border-dashed px-4 py-6 text-center text-xs"
+                  className="rounded-xl border border-dashed px-4 py-6 text-center text-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
                 >
                   <Award className="mx-auto mb-2 h-5 w-5 opacity-60" />
@@ -819,7 +819,7 @@ export function ProfileEditForm({
                         type="button"
                         disabled={disabled}
                         onClick={() => toggleBadge(mod.moduleSlug)}
-                        className="inline-flex max-w-full items-center gap-1 rounded-full transition-all hover:opacity-90 disabled:opacity-35"
+                        className="inline-flex max-w-full items-center gap-1 rounded-full transition-all hover:opacity-90 disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                         style={{
                           outline: selected ? "2px solid var(--dr-forest)" : "none",
                           outlineOffset: "2px",
@@ -837,7 +837,7 @@ export function ProfileEditForm({
                           <Check
                             className="mr-1 h-3.5 w-3.5 shrink-0"
                             style={{ color: "var(--dr-forest)" }}
-                          />
+                           strokeWidth={1.75}/>
                         )}
                       </button>
                     );
@@ -854,7 +854,7 @@ export function ProfileEditForm({
               <div className="flex items-center gap-2 text-xs">
                 <span style={{ color: "var(--dr-muted)" }}>Identitas default:</span>
                 <div
-                  className="inline-flex items-center gap-0.5 rounded-full border p-0.5"
+                  className="inline-flex items-center gap-0.5 rounded-full border p-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{
                     borderColor: "var(--dr-divider)",
                     backgroundColor: "var(--dr-paper)",
@@ -872,7 +872,7 @@ export function ProfileEditForm({
                         key={opt.id}
                         type="button"
                         onClick={() => setDefaultIdentityMode(opt.id)}
-                        className="rounded-full px-2.5 py-1 text-[11px] font-medium transition-colors"
+                        className="rounded-full px-2.5 py-1 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                         style={{
                           backgroundColor: active ? "var(--dr-forest)" : "transparent",
                           color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
@@ -910,7 +910,7 @@ export function ProfileEditForm({
 
           {/* Sticky Save Bar */}
           <div
-            className="sticky bottom-4 z-20 flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-4 py-3 shadow-lg transition-all"
+            className="sticky bottom-4 z-20 flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-4 py-3 shadow-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
             style={{
               borderColor: isDirty ? "var(--dr-forest)" : "var(--dr-divider)",
               backgroundColor: "var(--dr-surface)",
@@ -924,7 +924,7 @@ export function ProfileEditForm({
                 <button
                   type="button"
                   onClick={resetChanges}
-                  className="inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-xs font-medium transition hover:opacity-80"
+                  className="inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-xs font-medium transition hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                   style={{
                     borderColor: "var(--dr-border)",
                     color: "var(--dr-muted)",
@@ -938,7 +938,7 @@ export function ProfileEditForm({
               <button
                 type="submit"
                 disabled={saving || !isDirty}
-                className="rounded-full px-5 py-1.5 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-45"
+                className="rounded-full px-5 py-1.5 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-45 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                 style={{
                   backgroundColor: "var(--dr-forest)",
                   color: "var(--dr-on-primary)",
@@ -963,7 +963,7 @@ export function ProfileEditForm({
         </p>
 
         <div
-          className="overflow-hidden rounded-2xl border shadow-sm"
+          className="overflow-hidden rounded-2xl border shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
           style={{
             borderColor: "var(--dr-divider)",
             backgroundColor: "var(--dr-surface)",
@@ -992,7 +992,7 @@ export function ProfileEditForm({
                 <img
                   src={avatarUrl}
                   alt={displayName}
-                  className="h-16 w-16 rounded-full object-cover"
+                  className="h-16 w-16 rounded-full object-cover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{
                     border: `${frameVis.ringWidth} solid ${
                       honors?.profileRank === 1
@@ -1008,7 +1008,7 @@ export function ProfileEditForm({
                 />
               ) : (
                 <div
-                  className="rounded-full"
+                  className="rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{ boxShadow: "0 0 0 4px var(--dr-surface)" }}
                 >
                   <BrotyPortrait
@@ -1022,7 +1022,7 @@ export function ProfileEditForm({
               )}
 
               <span
-                className="dr-tabular rounded-full border px-2.5 py-0.5 text-[10.5px] font-semibold"
+                className="dr-tabular rounded-full border px-2.5 py-0.5 text-[10.5px] font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                 style={{
                   borderColor: "var(--dr-divider)",
                   backgroundColor: "var(--dr-paper)",
@@ -1076,7 +1076,7 @@ export function ProfileEditForm({
               {statusText.trim() && (
                 <div className="pt-1">
                   <span
-                    className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-medium"
+                    className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                     style={{
                       borderColor: "var(--dr-divider)",
                       backgroundColor: "var(--dr-paper)",
@@ -1084,7 +1084,7 @@ export function ProfileEditForm({
                     }}
                   >
                     <span
-                      className="h-1.5 w-1.5 rounded-full"
+                      className="h-1.5 w-1.5 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                       style={{ backgroundColor: "var(--dr-forest)" }}
                       aria-hidden="true"
                     />

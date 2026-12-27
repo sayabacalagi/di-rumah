@@ -91,7 +91,7 @@ export default async function RaportPage() {
         </p>
         <Link
           href="/auth"
-          className="dr-btn-primary mt-7 inline-block rounded-full px-6 py-3 text-sm font-medium"
+          className="dr-btn-primary mt-7 inline-block rounded-full px-6 py-3 text-sm font-medium inline-flex min-h-[44px] items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px]"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           Masuk atau buat akun
@@ -313,7 +313,7 @@ export default async function RaportPage() {
             <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
               Poin belajar
             </p>
-            <Sparkles className="h-4 w-4" style={{ color: "var(--dr-forest)" }} />
+            <Sparkles className="h-4 w-4" style={{ color: "var(--dr-forest)" }}  strokeWidth={1.75}/>
           </div>
           <p className="dr-tabular font-editorial mt-3 text-4xl leading-none">
             {pointsBalance}{" "}
@@ -331,7 +331,7 @@ export default async function RaportPage() {
             <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
               Modul tuntas
             </p>
-            <BookCheck className="h-4 w-4" style={{ color: "var(--dr-forest)" }} />
+            <BookCheck className="h-4 w-4" style={{ color: "var(--dr-forest)" }}  strokeWidth={1.75}/>
           </div>
           <p className="dr-tabular font-editorial mt-3 text-4xl leading-none">
             {completedPost.length}
@@ -346,7 +346,7 @@ export default async function RaportPage() {
             <p className="text-xs font-medium" style={{ color: "var(--dr-muted)" }}>
               Rata-rata posttest
             </p>
-            <TrendingUp className="h-4 w-4" style={{ color: "var(--dr-forest)" }} />
+            <TrendingUp className="h-4 w-4" style={{ color: "var(--dr-forest)" }}  strokeWidth={1.75}/>
           </div>
           <p className="dr-tabular font-editorial mt-3 text-4xl leading-none">
             {avgPost !== null ? `${avgPost}%` : "—"}
@@ -388,7 +388,7 @@ export default async function RaportPage() {
                         className="inline-flex items-center gap-1 text-sm font-semibold hover:underline"
                       >
                         <span className="truncate">{sys.systemName}</span>
-                        <ArrowUpRight className="h-3.5 w-3.5 shrink-0 opacity-60" />
+                        <ArrowUpRight className="h-3.5 w-3.5 shrink-0 opacity-60"  strokeWidth={1.75}/>
                       </Link>
                     ) : (
                       <p className="truncate text-sm font-semibold">{sys.systemName}</p>
@@ -439,7 +439,7 @@ export default async function RaportPage() {
           </p>
           <Link
             href="/materi"
-            className="mt-5 inline-block rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+            className="mt-5 inline-block rounded-full px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90 inline-flex min-h-[44px] items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px]"
             style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
             Buka katalog materi
@@ -573,7 +573,7 @@ export default async function RaportPage() {
         <section className="space-y-4">
           <div className="flex items-center justify-between">
             <h2 className="font-editorial text-2xl leading-snug">Riwayat poin</h2>
-            <Award className="h-4 w-4" style={{ color: "var(--dr-muted)" }} />
+            <Award className="h-4 w-4" style={{ color: "var(--dr-muted)" }}  strokeWidth={1.75}/>
           </div>
 
           <ul

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import tree from "@/generated/folder-tree.json";
@@ -30,6 +31,20 @@ function collectMdFiles(dirs: DirNode[] = []): FileNode[] {
     if (Array.isArray(d.dirs)) out.push(...collectMdFiles(d.dirs));
   }
   return out;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ branch: string; quizSlug: string }>;
+}): Promise<Metadata> {
+  const { branch, quizSlug } = await params;
+  const entry = findPrePostest(branch, quizSlug);
+  const title = entry ? `Kuis ${stripQuizAffixes(entry.title)}` : "Kuis Materi";
+  return {
+    title,
+    robots: { index: false, follow: false },
+  };
 }
 
 export default async function BranchQuizPage({

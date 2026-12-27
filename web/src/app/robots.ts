@@ -6,7 +6,16 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/", "/auth"],
+      disallow: [
+        "/api/",
+        "/auth",
+        "/messages",
+        "/notifications",
+        "/bookmarks",
+        "/settings",
+        "/raport",
+        "/offline",
+      ],
     },
     sitemap: "https://di-rumah.com/sitemap.xml",
   };

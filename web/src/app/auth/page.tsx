@@ -69,7 +69,7 @@ function DominionMapPreview({ dominion }: { dominion: WelcomeDominionInfo }) {
 
   return (
     <div
-      className="mt-4 overflow-hidden rounded-2xl border p-3"
+      className="mt-4 overflow-hidden rounded-2xl border p-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
       style={{
         borderColor: "var(--dr-border)",
         backgroundColor: "var(--dr-paper)",
@@ -84,7 +84,7 @@ function DominionMapPreview({ dominion }: { dominion: WelcomeDominionInfo }) {
           height={176}
           decoding="async"
           onError={() => setImgFailed(true)}
-          className="h-44 w-full rounded-xl object-contain"
+          className="h-44 w-full rounded-xl object-contain focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
         />
       ) : (
         <svg
@@ -274,7 +274,7 @@ function AuthPageContent() {
   return (
     <div className="mx-auto max-w-md py-10">
       <div
-        className="rounded-2xl border p-6 sm:p-7"
+        className="rounded-2xl border p-6 sm:p-7 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
         style={{
           borderColor: "var(--dr-border)",
           backgroundColor: "var(--dr-surface)",
@@ -282,7 +282,7 @@ function AuthPageContent() {
       >
         {!isCompleteProfileMode && (
           <div
-            className="mb-6 flex gap-2 rounded-full border p-1"
+            className="mb-6 flex gap-2 rounded-full border p-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
             style={{ borderColor: "var(--dr-divider)" }}
           >
             <button
@@ -292,7 +292,7 @@ function AuthPageContent() {
                 setError(null);
                 setResetMsg(null);
               }}
-              className="flex-1 rounded-full py-2 text-xs font-semibold transition-colors"
+              className="flex-1 rounded-full py-2 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
               style={{
                 backgroundColor: mode === "login" ? "var(--dr-forest)" : "transparent",
                 color: mode === "login" ? "var(--dr-on-primary)" : "var(--dr-muted)",
@@ -307,7 +307,7 @@ function AuthPageContent() {
                 setError(null);
                 setResetMsg(null);
               }}
-              className="flex-1 rounded-full py-2 text-xs font-semibold transition-colors"
+              className="flex-1 rounded-full py-2 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
               style={{
                 backgroundColor: mode === "register" ? "var(--dr-forest)" : "transparent",
                 color: mode === "register" ? "var(--dr-on-primary)" : "var(--dr-muted)",
@@ -342,7 +342,7 @@ function AuthPageContent() {
                 required
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
-                className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                 style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
               />
             </div>
@@ -355,7 +355,7 @@ function AuthPageContent() {
                 <select
                   value={educationStage}
                   onChange={(e) => setEducationStage(e.target.value)}
-                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
                 >
                   <option value="preklinik">Preklinik</option>
@@ -369,7 +369,7 @@ function AuthPageContent() {
                   required
                   value={academicAffiliation}
                   onChange={(e) => setAcademicAffiliation(e.target.value)}
-                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
                 >
                   <option value="">Pilih kampus</option>
@@ -389,7 +389,7 @@ function AuthPageContent() {
                     placeholder="Tulis nama kampus"
                     value={customCampus}
                     onChange={(e) => setCustomCampus(e.target.value)}
-                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                    className="w-full rounded-xl border px-3.5 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                     style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
                   />
                 </div>
@@ -408,7 +408,7 @@ function AuthPageContent() {
                   value={handle}
                   onChange={(e) => setHandle(e.target.value)}
                   placeholder="@sejawat"
-                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                  className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                   style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
                 />
               </div>
@@ -422,7 +422,7 @@ function AuthPageContent() {
                     autoComplete={mode === "login" ? "current-password" : "new-password"}
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm"
+                    className="mt-1 w-full rounded-xl border px-3.5 py-2.5 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                     style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-paper)" }}
                   />
                 </div>
@@ -455,13 +455,13 @@ function AuthPageContent() {
           )}
 
           {resetMsg && (
-            <p className="rounded-xl border border-emerald-600/30 bg-emerald-600/10 px-3.5 py-2 text-xs text-emerald-800">
+            <p className="rounded-xl border border-emerald-600/30 bg-emerald-600/10 px-3.5 py-2 text-xs text-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]">
               {resetMsg}
             </p>
           )}
 
           {error && (
-            <p className="rounded-xl border border-red-500/30 bg-red-500/10 px-3.5 py-2 text-xs text-red-700">
+            <p className="rounded-xl border border-red-500/30 bg-red-500/10 px-3.5 py-2 text-xs text-red-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]">
               {error}
             </p>
           )}
@@ -469,7 +469,7 @@ function AuthPageContent() {
           <button
             type="submit"
             disabled={loading}
-            className="dr-btn-primary w-full rounded-full py-2.5 text-sm font-semibold disabled:opacity-60"
+            className="dr-btn-primary w-full rounded-full py-2.5 text-sm font-semibold disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
             style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
           >
             {loading
@@ -523,7 +523,7 @@ function AuthPageContent() {
             <button
               type="button"
               onClick={closeWelcomeAndGo}
-              className="dr-btn-primary mt-7 w-full rounded-full py-3.5 text-base font-semibold"
+              className="dr-btn-primary mt-7 w-full rounded-full py-3.5 text-base font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
               style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
             >
               Lanjut ke materi

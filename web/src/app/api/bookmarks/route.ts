@@ -50,7 +50,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Masuk dulu untuk menyimpan ke koleksi." }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = bmSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Data bookmark tidak valid." }, { status: 400 });

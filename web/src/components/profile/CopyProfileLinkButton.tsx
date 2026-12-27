@@ -18,7 +18,7 @@ export function CopyProfileLinkButton({ handle }: { handle: string }) {
     <button
       type="button"
       onClick={handleCopy}
-      className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors hover:border-[var(--dr-forest)]"
+      className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors hover:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
       style={{
         borderColor: "var(--dr-border)",
         backgroundColor: "var(--dr-paper)",
@@ -28,7 +28,7 @@ export function CopyProfileLinkButton({ handle }: { handle: string }) {
     >
       {copied ? (
         <>
-          <Check className="h-3.5 w-3.5" aria-hidden="true" />
+          <Check className="h-3.5 w-3.5" aria-hidden="true"  strokeWidth={1.75}/>
           <span>Tersalin</span>
         </>
       ) : (

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, ChevronRight } from "lucide-react";
@@ -28,6 +29,24 @@ function collectFiles(dirs: DirNode[] = []): FileItem[] {
 export function generateStaticParams() {
   const branches = (tree.branches as BranchNode[]) ?? [];
   return branches.map((b) => ({ branch: b.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ branch: string }>;
+}): Promise<Metadata> {
+  const { branch } = await params;
+  const branches = (tree.branches as BranchNode[]) ?? [];
+  const found = branches.find((b) => b.slug === branch);
+  if (!found) {
+    return { title: "Materi tidak ditemukan", robots: { index: false, follow: false } };
+  }
+  return {
+    title: `Materi ${found.name}`,
+    description: `Kumpulan catatan belajar, pretest, dan posttest kedokteran untuk cabang ${found.name} di di-rumah.`,
+    alternates: { canonical: `/materi/${found.slug}` },
+  };
 }
 
 export default async function MateriBranchPage({

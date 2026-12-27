@@ -143,44 +143,32 @@ export interface RankingResponse {
   totalParticipants: number;
 }
 
-interface ProgressRow {
-  user_id: string;
-  module_slug: string | null;
-  pretest_score: number | null;
-  posttest_score: number | null;
-  posttest_submitted_at: string | null;
-}
-
-interface ProfileRow {
-  id: string;
+interface SnapshotUserRow {
+  userId: string;
   handle: string;
-  display_name: string;
-  avatar_url: string | null;
-  education_stage: string | null;
-  academic_affiliation: string | null;
-  points_balance: number | null;
-}
-
-interface UserStat {
+  displayName: string;
+  avatarUrl: string | null;
+  educationStage: string;
+  academicAffiliation: string;
+  pointsBalance: number;
   modulesCompleted: number;
   totalPosttest: number;
   totalImprovement: number;
 }
 
-function accumulateStat(map: Map<string, UserStat>, row: ProgressRow) {
-  if (typeof row.posttest_score !== "number") return;
-  const prev = map.get(row.user_id) ?? {
-    modulesCompleted: 0,
-    totalPosttest: 0,
-    totalImprovement: 0,
-  };
-  prev.modulesCompleted += 1;
-  prev.totalPosttest += row.posttest_score;
-  if (typeof row.pretest_score === "number" && row.posttest_score > row.pretest_score) {
-    const diff = row.posttest_score - row.pretest_score;
-    prev.totalImprovement += Math.min(20, Math.round(diff * 0.25));
-  }
-  map.set(row.user_id, prev);
+interface SnapshotSubjectRow {
+  userId: string;
+  code: string;
+  modulesCompleted: number;
+  totalPosttest: number;
+  totalImprovement: number;
+}
+
+interface RankingPeriodSnapshot {
+  globalRanked: RankingEntry[];
+  subjectRanked: Map<string, RankingEntry[]>;
+  campuses: string[];
+  subjects: RankingSubjectOption[];
 }
 
 function compareEntries(a: Omit<RankingEntry, "rank">, b: Omit<RankingEntry, "rank">): number {
@@ -190,44 +178,159 @@ function compareEntries(a: Omit<RankingEntry, "rank">, b: Omit<RankingEntry, "ra
   return b.pointsBalance - a.pointsBalance;
 }
 
-const RANKING_CACHE_TTL_MS = 45_000;
-const rankingResponseCache = new Map<string, { expiresAt: number; data: RankingResponse }>();
+const RANKING_CACHE_TTL_MS = 60_000;
+const periodSnapshotCache = new Map<
+  RankingPeriod,
+  { expiresAt: number; snapshot: RankingPeriodSnapshot }
+>();
 
-const EXCLUDED_RANKING_HANDLES = new Set(["jujubrot"]);
-
-function isExcludedRankingHandle(handle: string | null | undefined): boolean {
-  const normalized = (handle ?? "").replace(/^@/, "").trim().toLowerCase();
-  return EXCLUDED_RANKING_HANDLES.has(normalized);
-}
-
-export async function getRankingData(params: {
-  period?: RankingPeriod;
-  scope?: RankingScope;
-  campus?: string;
-  subject?: string;
-  currentUserId?: string | null;
-}): Promise<RankingResponse> {
-  const key = [
-    params.period ?? "all",
-    params.scope ?? "global",
-    (params.campus ?? "").trim(),
-    (params.subject ?? "").trim(),
-    params.currentUserId ?? "anon",
-  ].join("|");
+async function getPeriodSnapshot(period: RankingPeriod): Promise<RankingPeriodSnapshot> {
   const now = Date.now();
-  const hit = rankingResponseCache.get(key);
-  if (hit && hit.expiresAt > now) return hit.data;
+  const hit = periodSnapshotCache.get(period);
+  if (hit && hit.expiresAt > now) return hit.snapshot;
 
-  const data = await computeRankingData(params);
-  if (rankingResponseCache.size >= 100) {
-    const oldest = rankingResponseCache.keys().next().value;
-    if (oldest) rankingResponseCache.delete(oldest);
+  const admin = createAdminClient();
+  const monthStart =
+    period === "monthly"
+      ? new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth(), 1)).toISOString()
+      : null;
+
+  const { data: rpcData, error } = await admin.rpc("get_ranking_snapshot", {
+    p_month_start: monthStart,
+  });
+
+  if (error) {
+    throw new Error(`get_ranking_snapshot failed: ${error.message}`);
   }
-  rankingResponseCache.set(key, { expiresAt: now + RANKING_CACHE_TTL_MS, data });
-  return data;
+
+  const payload = (rpcData ?? {}) as {
+    users?: SnapshotUserRow[];
+    subjectStats?: SnapshotSubjectRow[];
+  };
+  const users = Array.isArray(payload.users) ? payload.users : [];
+  const subjectStats = Array.isArray(payload.subjectStats) ? payload.subjectStats : [];
+
+  const userById = new Map<string, SnapshotUserRow>();
+  const campusSet = new Set<string>();
+  for (const u of users) {
+    userById.set(u.userId, u);
+    if (u.academicAffiliation) campusSet.add(u.academicAffiliation);
+  }
+
+  // Kelompokkan statistik per kode subject
+  const bySubject = new Map<string, SnapshotSubjectRow[]>();
+  for (const s of subjectStats) {
+    if (!userById.has(s.userId) || s.modulesCompleted <= 0) continue;
+    const list = bySubject.get(s.code) ?? [];
+    list.push(s);
+    bySubject.set(s.code, list);
+  }
+
+  const userSubjectTags = new Map<string, SubjectRankTag[]>();
+  const subjectCounts = new Map<string, number>();
+  const subjectEntriesRaw = new Map<string, Omit<RankingEntry, "rank">[]>();
+
+  for (const [code, rows] of bySubject.entries()) {
+    const entries: Omit<RankingEntry, "rank">[] = [];
+    for (const r of rows) {
+      const u = userById.get(r.userId);
+      if (!u) continue;
+      entries.push({
+        userId: u.userId,
+        handle: u.handle,
+        displayName: u.displayName,
+        avatarUrl: u.avatarUrl ?? null,
+        educationStage: u.educationStage || "preklinik",
+        academicAffiliation: u.academicAffiliation || "",
+        pointsBalance: u.pointsBalance ?? 0,
+        modulesCompleted: r.modulesCompleted,
+        avgPosttest: Math.round(r.totalPosttest / r.modulesCompleted),
+        totalImprovement: r.totalImprovement,
+        compositeScore: r.totalPosttest + r.totalImprovement,
+        isQualified: r.modulesCompleted >= 1,
+        subjectTags: [],
+      });
+    }
+    entries.sort(compareEntries);
+    subjectCounts.set(code, entries.length);
+    subjectEntriesRaw.set(code, entries);
+
+    for (let i = 0; i < Math.min(3, entries.length); i++) {
+      const topUser = entries[i];
+      const rank = (i + 1) as 1 | 2 | 3;
+      const tags = userSubjectTags.get(topUser.userId) ?? [];
+      tags.push({
+        code,
+        label: SUBJECT_LABEL_MAP.get(code) ?? code,
+        rank,
+      });
+      userSubjectTags.set(topUser.userId, tags);
+    }
+  }
+
+  for (const tags of userSubjectTags.values()) {
+    tags.sort((a, b) => (a.rank !== b.rank ? a.rank - b.rank : a.code.localeCompare(b.code)));
+  }
+
+  const subjectRanked = new Map<string, RankingEntry[]>();
+  for (const [code, entries] of subjectEntriesRaw.entries()) {
+    subjectRanked.set(
+      code,
+      entries.map((item, idx) => ({
+        ...item,
+        subjectTags: userSubjectTags.get(item.userId) ?? [],
+        rank: idx + 1,
+      }))
+    );
+  }
+
+  const globalRaw: Omit<RankingEntry, "rank">[] = users
+    .filter((u) => u.modulesCompleted > 0)
+    .map((u) => ({
+      userId: u.userId,
+      handle: u.handle,
+      displayName: u.displayName,
+      avatarUrl: u.avatarUrl ?? null,
+      educationStage: u.educationStage || "preklinik",
+      academicAffiliation: u.academicAffiliation || "",
+      pointsBalance: u.pointsBalance ?? 0,
+      modulesCompleted: u.modulesCompleted,
+      avgPosttest: Math.round(u.totalPosttest / u.modulesCompleted),
+      totalImprovement: u.totalImprovement,
+      compositeScore: u.totalPosttest + u.totalImprovement,
+      isQualified: u.modulesCompleted >= 3,
+      subjectTags: userSubjectTags.get(u.userId) ?? [],
+    }));
+
+  globalRaw.sort(compareEntries);
+  const globalRanked: RankingEntry[] = globalRaw.map((item, idx) => ({
+    ...item,
+    rank: idx + 1,
+  }));
+
+  const subjects: RankingSubjectOption[] = RANKING_SUBJECTS.map((s) => ({
+    code: s.code,
+    label: s.label,
+    group: s.group,
+    participantCount: subjectCounts.get(s.code) ?? 0,
+  }));
+
+  const snapshot: RankingPeriodSnapshot = {
+    globalRanked,
+    subjectRanked,
+    campuses: Array.from(campusSet).sort((a, b) => a.localeCompare(b, "id")),
+    subjects,
+  };
+
+  periodSnapshotCache.set(period, {
+    expiresAt: now + RANKING_CACHE_TTL_MS,
+    snapshot,
+  });
+
+  return snapshot;
 }
 
-async function computeRankingData({
+export async function getRankingData({
   period = "all",
   scope = "global",
   campus = "",
@@ -240,191 +343,30 @@ async function computeRankingData({
   subject?: string;
   currentUserId?: string | null;
 }): Promise<RankingResponse> {
-  const admin = createAdminClient();
-
-  let progressQuery = admin
-    .from("learning_progress")
-    .select("user_id, module_slug, pretest_score, posttest_score, posttest_submitted_at")
-    .not("posttest_score", "is", null);
-
-  if (period === "monthly") {
-    const now = new Date();
-    const monthStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString();
-    progressQuery = progressQuery.gte("posttest_submitted_at", monthStart);
-  }
-
-  const { data: progData } = await progressQuery;
-  const rows = (progData ?? []) as ProgressRow[];
-
-  const emptySubjects: RankingSubjectOption[] = RANKING_SUBJECTS.map((s) => ({
-    code: s.code,
-    label: s.label,
-    group: s.group,
-    participantCount: 0,
-  }));
-
-  if (rows.length === 0) {
-    return {
-      period,
-      scope,
-      campus,
-      subject: subject.toUpperCase(),
-      entries: [],
-      campuses: [],
-      subjects: emptySubjects,
-      myEntry: null,
-      totalParticipants: 0,
-    };
-  }
-
-  const globalAgg = new Map<string, UserStat>();
-  const subjectAggMap = new Map<string, Map<string, UserStat>>();
-
-  for (const r of rows) {
-    accumulateStat(globalAgg, r);
-    const code = resolveSubjectCode(r.module_slug);
-    if (code) {
-      let subMap = subjectAggMap.get(code);
-      if (!subMap) {
-        subMap = new Map<string, UserStat>();
-        subjectAggMap.set(code, subMap);
-      }
-      accumulateStat(subMap, r);
-    }
-  }
-
-  const userIds = Array.from(globalAgg.keys());
-  const { data: roleRows } = await admin
-    .from("user_roles")
-    .select("user_id, role")
-    .in("role", ["admin", "superadmin"]);
-
-  const adminUserIds = new Set(
-    (roleRows ?? [])
-      .map((r: { user_id?: string | null }) => r.user_id)
-      .filter((id): id is string => typeof id === "string" && id.length > 0)
-  );
-
-  const { data: profData } = await admin
-    .from("profiles")
-    .select("id, handle, display_name, avatar_url, education_stage, academic_affiliation, points_balance")
-    .in("id", userIds);
-
-  const profiles = (profData ?? []) as ProfileRow[];
-  const profileById = new Map<string, ProfileRow>(profiles.map((p) => [p.id, p]));
-  const excludedUserIds = new Set<string>([
-    ...profiles.filter((p) => isExcludedRankingHandle(p.handle)).map((p) => p.id),
-    ...adminUserIds,
-  ]);
-  const campusSet = new Set<string>();
-  for (const p of profiles) {
-    const aff = (p.academic_affiliation ?? "").trim();
-    if (aff) campusSet.add(aff);
-  }
-
-  const userSubjectTags = new Map<string, SubjectRankTag[]>();
-  const subjectCounts = new Map<string, number>();
-
-  for (const [code, subMap] of subjectAggMap.entries()) {
-    for (const excludedId of excludedUserIds) subMap.delete(excludedId);
-    const subEntries: Omit<RankingEntry, "rank">[] = [];
-    for (const [uid, stat] of subMap.entries()) {
-      const p = profileById.get(uid);
-      if (!p || excludedUserIds.has(uid) || stat.modulesCompleted === 0) continue;
-      subEntries.push({
-        userId: p.id,
-        handle: p.handle,
-        displayName: p.display_name || p.handle.replace(/^@/, ""),
-        avatarUrl: p.avatar_url ?? null,
-        educationStage: p.education_stage || "preklinik",
-        academicAffiliation: (p.academic_affiliation ?? "").trim(),
-        pointsBalance: p.points_balance ?? 0,
-        modulesCompleted: stat.modulesCompleted,
-        avgPosttest: Math.round(stat.totalPosttest / stat.modulesCompleted),
-        totalImprovement: stat.totalImprovement,
-        compositeScore: stat.totalPosttest + stat.totalImprovement,
-        isQualified: stat.modulesCompleted >= 1,
-        subjectTags: [],
-      });
-    }
-    subjectCounts.set(code, subEntries.length);
-    subEntries.sort(compareEntries);
-
-    for (let i = 0; i < Math.min(3, subEntries.length); i++) {
-      const topUser = subEntries[i];
-      const rank = (i + 1) as 1 | 2 | 3;
-      const list = userSubjectTags.get(topUser.userId) ?? [];
-      list.push({
-        code,
-        label: SUBJECT_LABEL_MAP.get(code) ?? code,
-        rank,
-      });
-      userSubjectTags.set(topUser.userId, list);
-    }
-  }
-
-  for (const list of userSubjectTags.values()) {
-    list.sort((a, b) => (a.rank !== b.rank ? a.rank - b.rank : a.code.localeCompare(b.code)));
-  }
-
-  const subjects: RankingSubjectOption[] = RANKING_SUBJECTS.map((s) => ({
-    code: s.code,
-    label: s.label,
-    group: s.group,
-    participantCount: subjectCounts.get(s.code) ?? 0,
-  }));
+  const snapshot = await getPeriodSnapshot(period);
 
   let activeSubject = subject.toUpperCase().trim();
   if (scope === "materi" && (!activeSubject || !SUBJECT_LABEL_MAP.has(activeSubject))) {
-    const firstActive = subjects.find((s) => s.participantCount > 0);
+    const firstActive = snapshot.subjects.find((s) => s.participantCount > 0);
     activeSubject = firstActive?.code ?? "OBGY";
   }
 
-  const targetAgg =
-    scope === "materi" ? (subjectAggMap.get(activeSubject) ?? new Map<string, UserStat>()) : globalAgg;
-
-  const combined: Omit<RankingEntry, "rank">[] = [];
-
-  for (const [uid, stat] of targetAgg.entries()) {
-    const p = profileById.get(uid);
-    if (!p || excludedUserIds.has(uid) || stat.modulesCompleted === 0) continue;
-
-    const aff = (p.academic_affiliation ?? "").trim();
-    const avgPosttest = Math.round(stat.totalPosttest / stat.modulesCompleted);
-    const compositeScore = stat.totalPosttest + stat.totalImprovement;
-
-    combined.push({
-      userId: p.id,
-      handle: p.handle,
-      displayName: p.display_name || p.handle.replace(/^@/, ""),
-      avatarUrl: p.avatar_url ?? null,
-      educationStage: p.education_stage || "preklinik",
-      academicAffiliation: aff,
-      pointsBalance: p.points_balance ?? 0,
-      modulesCompleted: stat.modulesCompleted,
-      avgPosttest,
-      totalImprovement: stat.totalImprovement,
-      compositeScore,
-      isQualified: scope === "materi" ? stat.modulesCompleted >= 1 : stat.modulesCompleted >= 3,
-      subjectTags: userSubjectTags.get(p.id) ?? [],
-    });
+  let ranked: RankingEntry[];
+  if (scope === "materi") {
+    ranked = snapshot.subjectRanked.get(activeSubject) ?? [];
+  } else if (scope === "global") {
+    ranked = snapshot.globalRanked;
+  } else {
+    const campusTrim = campus.trim();
+    ranked = snapshot.globalRanked
+      .filter((item) => {
+        if (scope === "preklinik") return item.educationStage === "preklinik";
+        if (scope === "koas") return item.educationStage === "koas";
+        if (scope === "campus") return campusTrim.length > 0 && item.academicAffiliation === campusTrim;
+        return true;
+      })
+      .map((item, idx) => ({ ...item, rank: idx + 1 }));
   }
-
-  const filtered = combined.filter((item) => {
-    if (scope === "preklinik") return item.educationStage === "preklinik";
-    if (scope === "koas") return item.educationStage === "koas";
-    if (scope === "campus") {
-      return campus.trim().length > 0 && item.academicAffiliation === campus.trim();
-    }
-    return true;
-  });
-
-  filtered.sort(compareEntries);
-
-  const ranked: RankingEntry[] = filtered.map((item, idx) => ({
-    ...item,
-    rank: idx + 1,
-  }));
 
   const myEntry = currentUserId
     ? (ranked.find((e) => e.userId === currentUserId) ?? null)
@@ -436,8 +378,8 @@ async function computeRankingData({
     campus,
     subject: activeSubject,
     entries: ranked.slice(0, 50),
-    campuses: Array.from(campusSet).sort((a, b) => a.localeCompare(b, "id")),
-    subjects,
+    campuses: snapshot.campuses,
+    subjects: snapshot.subjects,
     myEntry,
     totalParticipants: ranked.length,
   };

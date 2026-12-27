@@ -21,7 +21,7 @@ const queueSchema = z.object({
 
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = queueSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Parameter antrean tidak valid." }, { status: 400 });

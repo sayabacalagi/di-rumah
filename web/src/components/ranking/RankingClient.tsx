@@ -95,6 +95,7 @@ export function RankingClient({
   const [loading, setLoading] = useState(false);
 
   const menuRef = useRef<HTMLDivElement | null>(null);
+  const abortRef = useRef<AbortController | null>(null);
   const isMateriView = scope === "materi";
 
   useEffect(() => {
@@ -115,28 +116,42 @@ export function RankingClient({
     };
   }, [subjectMenuOpen]);
 
+  useEffect(() => {
+    const ref = abortRef;
+    return () => {
+      ref.current?.abort();
+    };
+  }, []);
+
   async function loadRanking(
     nextPeriod: RankingPeriod,
     nextScope: RankingScope,
     nextCampus: string,
     nextSubject: string
   ) {
+    abortRef.current?.abort();
+    const ac = new AbortController();
+    abortRef.current = ac;
     setLoading(true);
     try {
       const qs = new URLSearchParams({ period: nextPeriod, scope: nextScope });
       if (nextScope === "campus" && nextCampus) qs.set("campus", nextCampus);
       if (nextScope === "materi" && nextSubject) qs.set("subject", nextSubject);
-      const res = await fetch(`/api/ranking?${qs.toString()}`);
+      const res = await fetch(`/api/ranking?${qs.toString()}`, { signal: ac.signal });
       const json = await res.json();
-      if (res.ok && json.ok) {
+      if (!ac.signal.aborted && res.ok && json.ok) {
         const nextData = json as RankingResponse;
         setData(nextData);
         if (nextScope === "materi" && nextData.subject) {
           setSubject(nextData.subject);
         }
       }
+    } catch (err) {
+      if ((err as { name?: string })?.name === "AbortError") return;
     } finally {
-      setLoading(false);
+      if (abortRef.current === ac) {
+        setLoading(false);
+      }
     }
   }
 
@@ -264,7 +279,7 @@ export function RankingClient({
                       void loadRanking(period, lastGeneralScope, campus, subject);
                     }
                   }}
-                  className="rounded-full px-4 py-1.5 text-xs font-medium transition-all sm:text-sm"
+                  className="rounded-full px-4 py-1.5 text-xs font-medium transition-all motion-reduce:transition-none sm:text-sm"
                   style={{
                     backgroundColor: active ? "var(--dr-forest)" : "transparent",
                     color: active ? "var(--dr-on-primary)" : "var(--dr-muted)",
@@ -285,7 +300,7 @@ export function RankingClient({
                 aria-haspopup="listbox"
                 aria-expanded={subjectMenuOpen}
                 onClick={() => setSubjectMenuOpen((v) => !v)}
-                className="inline-flex items-center gap-2 rounded-full border py-1.5 pl-2 pr-3.5 text-xs transition-all sm:text-sm"
+                className="inline-flex items-center gap-2 rounded-full border py-1.5 pl-2 pr-3.5 text-xs transition-all motion-reduce:transition-none sm:text-sm"
                 style={{
                   borderColor: subjectMenuOpen ? "var(--dr-forest)" : "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -532,7 +547,7 @@ export function RankingClient({
                   setPeriod(p.id);
                   void loadRanking(p.id, scope, campus, subject);
                 }}
-                className="rounded-full px-3.5 py-1 text-xs font-medium transition-colors sm:text-sm"
+                className="rounded-full px-3.5 py-1 text-xs font-medium transition-colors motion-reduce:transition-none sm:text-sm"
                 style={{
                   backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
                   color: active ? "var(--dr-ink)" : "var(--dr-muted)",
@@ -715,7 +730,7 @@ export function RankingClient({
                 return (
                   <li
                     key={entry.userId}
-                    className="grid grid-cols-[44px_1fr_auto] items-center gap-3 px-5 py-4 transition-colors sm:px-6"
+                    className="grid grid-cols-[44px_1fr_auto] items-center gap-3 px-5 py-4 transition-colors motion-reduce:transition-none sm:px-6"
                     style={{
                       backgroundColor: isMe ? "var(--dr-surface-soft)" : "transparent",
                       boxShadow: isMe ? "inset 3px 0 0 var(--dr-forest)" : "none",

@@ -211,7 +211,7 @@ export function QuickSearch() {
                 <button
                   type="button"
                   onClick={() => setOpen(false)}
-                  className="inline-flex min-h-[34px] cursor-pointer items-center rounded-full border px-2.5 text-xs font-medium"
+                  className="inline-flex min-h-[44px] cursor-pointer items-center rounded-full border px-3 text-xs font-medium transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[34px] sm:px-2.5"
                   style={{
                     borderColor: "var(--dr-border)",
                     backgroundColor: "var(--dr-surface)",

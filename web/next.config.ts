@@ -44,7 +44,13 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/(auth|messages|notifications|bookmarks)(.*)",
+        source: "/api/:path*",
+        headers: [
+          { key: "Cache-Control", value: "no-store, private, max-age=0" },
+        ],
+      },
+      {
+        source: "/(auth|messages|notifications|bookmarks|settings|raport|offline)(.*)",
         headers: [
           { key: "X-Robots-Tag", value: "noindex, nofollow" },
           { key: "Cache-Control", value: "no-store" },

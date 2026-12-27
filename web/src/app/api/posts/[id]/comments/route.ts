@@ -1,16 +1,19 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import { sanitizeGifAttachment } from "@/lib/feed/gif";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 const commentSchema = z.object({
   content: z
     .string()
     .trim()
-    .min(2, "Balasan minimal 2 karakter.")
-    .max(2500, "Balasan maksimal 2500 karakter."),
+    .max(2500, "Balasan maksimal 2500 karakter.")
+    .optional()
+    .default(""),
   identityMode: z.enum(["pseudonymous", "professional", "anonymous"]).default("pseudonymous").transform(() => "pseudonymous" as const),
   parentCommentId: z.string().uuid().nullable().optional().default(null),
   referenceSource: z.string().trim().max(240).optional().default(""),
+  gif: z.unknown().optional().nullable(),
 });
 
 export async function GET(
@@ -52,7 +55,7 @@ export async function POST(
       return NextResponse.json({ ok: false, error: "Masuk dulu untuk membalas diskusi." }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = commentSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json(
@@ -61,7 +64,23 @@ export async function POST(
       );
     }
 
-    const { content, identityMode, parentCommentId, referenceSource } = parsed.data;
+    const { content, identityMode, parentCommentId, referenceSource, gif } = parsed.data;
+    const safeGif = sanitizeGifAttachment(gif);
+    if (!safeGif && content.length < 2) {
+      return NextResponse.json(
+        { ok: false, error: "Balasan minimal 2 karakter atau lampirkan GIF." },
+        { status: 400 }
+      );
+    }
+
+    const referenceMeta =
+      referenceSource || safeGif
+        ? {
+            ...(referenceSource ? { source: referenceSource } : {}),
+            ...(safeGif ? { gif: safeGif } : {}),
+          }
+        : null;
+
     const { data: inserted, error: insErr } = await supabase
       .from("comments")
       .insert({
@@ -70,8 +89,8 @@ export async function POST(
         author_id: user.id,
         identity_mode: identityMode,
         is_anonymous: false,
-        content,
-        reference_meta: referenceSource ? { source: referenceSource } : null,
+        content: content || (safeGif ? (safeGif.alt || "GIF") : ""),
+        reference_meta: referenceMeta,
       })
       .select("id")
       .single();
@@ -110,7 +129,7 @@ export async function POST(
           actor_id: user.id,
           type: "reply",
           entity_id: postId,
-          payload: { senderHandle: senderLabel, preview: content.slice(0, 80) },
+          payload: { senderHandle: senderLabel, preview: content ? content.slice(0, 80) : "[GIF]" },
         });
       }
 
@@ -122,7 +141,7 @@ export async function POST(
           actor_id: user.id,
           type: "comment",
           entity_id: postId,
-          payload: { senderHandle: senderLabel, preview: content.slice(0, 80) },
+          payload: { senderHandle: senderLabel, preview: content ? content.slice(0, 80) : "[GIF]" },
         });
       }
 

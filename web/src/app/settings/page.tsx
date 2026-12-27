@@ -60,7 +60,7 @@ export default async function SettingsPage() {
         </p>
         <Link
           href="/auth"
-          className="mt-6 inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
+          className="mt-6 inline-block rounded-full px-6 py-2.5 text-sm font-medium transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           Masuk atau buat akun
@@ -86,7 +86,7 @@ export default async function SettingsPage() {
         </p>
         <Link
           href="/auth"
-          className="mt-4 inline-block rounded-full px-5 py-2 text-sm font-medium"
+          className="mt-4 inline-block rounded-full px-5 py-2 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           Buka halaman akun

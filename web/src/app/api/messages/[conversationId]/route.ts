@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 const sendSchema = z.object({
   content: z.string().trim().min(1, "Pesan tidak boleh kosong.").max(3000),
 });
@@ -11,6 +13,9 @@ export async function GET(
   context: { params: Promise<{ conversationId: string }> }
 ) {
   const { conversationId } = await context.params;
+  if (!UUID_RE.test(conversationId)) {
+    return NextResponse.json({ ok: false, error: "ID percakapan tidak valid." }, { status: 400 });
+  }
   const supabase = await createClient();
   const {
     data: { user },
@@ -54,6 +59,9 @@ export async function POST(
 ) {
   try {
     const { conversationId } = await context.params;
+  if (!UUID_RE.test(conversationId)) {
+    return NextResponse.json({ ok: false, error: "ID percakapan tidak valid." }, { status: 400 });
+  }
     const supabase = await createClient();
     const {
       data: { user },
@@ -63,7 +71,7 @@ export async function POST(
       return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = sendSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json(

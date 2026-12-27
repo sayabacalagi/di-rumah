@@ -1048,14 +1048,7 @@ export function markdownToHtml(rawMarkdown: string, ctx: MarkdownRenderContext =
           html: `<aside class="dr-redflag-box" role="note" aria-label="${escapeHtml(rfTitle)}"><p class="dr-callout-kicker">${escapeHtml(rfTitle)}</p><div class="dr-redflag-body">${rfHtml}</div></aside>`,
         });
       } else if (isRelated) {
-        const relTitle = rawTitle || "Lanjut & Tautan Terkait";
-        const relItems = bodyLines
-          .map((l) => `<li>${formatInline(l.replace(/^[-*+]\s+/, ""), ctx)}</li>`)
-          .join("");
-        blocks.push({
-          kind: "quote",
-          html: `<aside class="dr-related-box" aria-label="${escapeHtml(relTitle)}"><p class="dr-callout-kicker">${escapeHtml(relTitle)}</p><ul class="dr-related-list">${relItems}</ul></aside>`,
-        });
+        // [!related] dinonaktifkan agar tidak merender kotak Lanjut & Tautan Terkait
       } else if (isSeya) {
         const cleanTitle =
           (rawTitle || "Kata Seya")

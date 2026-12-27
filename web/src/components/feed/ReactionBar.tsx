@@ -1,14 +1,23 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Bookmark, Heart, MessageCircle, SmilePlus } from "lucide-react";
+import {
+  Bookmark,
+  Brain,
+  HandHeart,
+  Heart,
+  Lightbulb,
+  MessageCircle,
+  Smile,
+  SmilePlus,
+} from "lucide-react";
 import type { ReactionSummary } from "@/types/social";
 
 const EXTRA_REACTIONS = [
-  { key: "learned", emoji: "🧠", label: "Learned" },
-  { key: "helpful", emoji: "💡", label: "Helpful" },
-  { key: "support", emoji: "🫂", label: "Support" },
-  { key: "relatable", emoji: "😂", label: "Relatable" },
+  { key: "learned", icon: Brain, label: "Paham" },
+  { key: "helpful", icon: Lightbulb, label: "Membantu" },
+  { key: "support", icon: HandHeart, label: "Semangat" },
+  { key: "relatable", icon: Smile, label: "Relate" },
 ] as const;
 
 export function ReactionBar({
@@ -42,18 +51,18 @@ export function ReactionBar({
 
   useEffect(() => {
     if (initialSummary) return;
-    let active = true;
-    fetch(`/api/posts/${postId}/reactions`)
+    const ac = new AbortController();
+    fetch(`/api/posts/${postId}/reactions`, { signal: ac.signal })
       .then((r) => r.json())
       .then((data) => {
-        if (!active || !data.ok) return;
+        if (ac.signal.aborted || !data.ok) return;
         setCounts(data.counts ?? {});
         setMine(data.mine ?? []);
         setBookmarked(Boolean(data.bookmarked));
       })
       .catch(() => {});
     return () => {
-      active = false;
+      ac.abort();
     };
   }, [postId, initialSummary]);
 
@@ -64,8 +73,15 @@ export function ReactionBar({
         setPickerOpen(false);
       }
     };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setPickerOpen(false);
+    };
     document.addEventListener("mousedown", onOutside);
-    return () => document.removeEventListener("mousedown", onOutside);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onOutside);
+      document.removeEventListener("keydown", onKey);
+    };
   }, [pickerOpen]);
 
   async function toggleReaction(reactionType: string) {
@@ -79,7 +95,6 @@ export function ReactionBar({
     const wasMine = prevMine.includes(reactionType);
     const nextActive = !wasMine;
 
-    // Optimistic update (0ms feedback)
     setMine(
       nextActive
         ? [...new Set([...prevMine, reactionType])]
@@ -160,20 +175,24 @@ export function ReactionBar({
     (r) => (counts[r.key] ?? 0) > 0 || mine.includes(r.key)
   );
 
+  const btnBase =
+    "inline-flex min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center gap-1.5 rounded-full px-2.5 text-xs transition-all hover:opacity-80 active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none motion-reduce:transform-none sm:min-h-[34px] sm:min-w-[34px] sm:px-2";
+
   return (
-    <div ref={pickerWrapRef} className="mt-2.5 space-y-1.5">
-      <div className="-ml-1.5 flex flex-wrap items-center gap-4 text-xs sm:gap-5">
+    <div ref={pickerWrapRef} className="mt-1.5 space-y-1.5">
+      <div className="-ml-2.5 flex flex-wrap items-center gap-0.5 sm:gap-2">
         {/* Balas / Diskusi */}
         <button
           type="button"
           onClick={onToggleComments}
           aria-label="Buka diskusi"
-          className="inline-flex cursor-pointer items-center gap-1.5 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90"
+          aria-expanded={commentsOpen}
+          className={btnBase}
           style={{
             color: commentsOpen ? "var(--dr-forest)" : "var(--dr-muted)",
           }}
         >
-          <MessageCircle className="h-4 w-4" />
+          <MessageCircle className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
           {commentCount > 0 && <span className="dr-tabular">{commentCount}</span>}
         </button>
 
@@ -183,49 +202,56 @@ export function ReactionBar({
           onClick={() => void toggleReaction("appreciate")}
           aria-label="Apresiasi"
           aria-pressed={appreciateMine}
-          className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90 ${appreciateMine ? "dr-anim-pop" : ""}`}
+          className={`${btnBase} ${appreciateMine ? "dr-anim-pop" : ""}`}
           style={{
             color: appreciateMine ? "var(--dr-terracotta)" : "var(--dr-muted)",
           }}
         >
-          <Heart className="h-4 w-4 transition-transform" fill={appreciateMine ? "currentColor" : "none"} />
+          <Heart
+            className="h-4 w-4 shrink-0 transition-transform motion-reduce:transition-none"
+            strokeWidth={1.75}
+            fill={appreciateMine ? "currentColor" : "none"}
+            aria-hidden="true"
+          />
           {appreciateCount > 0 && <span className="dr-tabular">{appreciateCount}</span>}
         </button>
 
-        {/* Reaksi tambahan yang sudah ada angkanya */}
+        {/* Reaksi editorial tambahan yang aktif */}
         {activeExtras.map((r) => {
           const isMine = mine.includes(r.key);
           const cnt = counts[r.key] ?? 0;
+          const Icon = r.icon;
           return (
             <button
               key={r.key}
               type="button"
               title={r.label}
+              aria-label={r.label}
               aria-pressed={isMine}
               onClick={() => void toggleReaction(r.key)}
-              className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90 ${isMine ? "dr-anim-pop" : ""}`}
+              className={`${btnBase} ${isMine ? "dr-anim-pop" : ""}`}
               style={{
                 color: isMine ? "var(--dr-forest)" : "var(--dr-muted)",
                 fontWeight: isMine ? 600 : 400,
               }}
             >
-              <span className="text-[13px] leading-none">{r.emoji}</span>
+              <Icon className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
               {cnt > 0 && <span className="dr-tabular">{cnt}</span>}
             </button>
           );
         })}
 
-        {/* Picker reaksi medis lain */}
+        {/* Picker reaksi tambahan */}
         <button
           type="button"
           onClick={() => setPickerOpen((v) => !v)}
           aria-label="Reaksi lainnya"
           aria-expanded={pickerOpen}
           title="Reaksi lainnya"
-          className="inline-flex cursor-pointer items-center rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90"
+          className={btnBase}
           style={{ color: pickerOpen ? "var(--dr-forest)" : "var(--dr-muted)" }}
         >
-          <SmilePlus className="h-4 w-4" />
+          <SmilePlus className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
         </button>
 
         {/* Simpan (optimistik) */}
@@ -235,37 +261,48 @@ export function ReactionBar({
           aria-label={bookmarked ? "Hapus dari tersimpan" : "Simpan"}
           aria-pressed={bookmarked}
           title={bookmarked ? "Tersimpan" : "Simpan"}
-          className="ml-auto inline-flex cursor-pointer items-center rounded-full px-1.5 py-1 transition-all hover:opacity-80 active:scale-90"
+          className={`${btnBase} -mr-2.5 ml-auto`}
           style={{
             color: bookmarked ? "var(--dr-forest)" : "var(--dr-muted)",
           }}
         >
-          <Bookmark className="h-4 w-4 transition-transform" fill={bookmarked ? "currentColor" : "none"} />
+          <Bookmark
+            className="h-4 w-4 shrink-0 transition-transform motion-reduce:transition-none"
+            strokeWidth={1.75}
+            fill={bookmarked ? "currentColor" : "none"}
+            aria-hidden="true"
+          />
         </button>
       </div>
 
       {pickerOpen && (
         <div
-          className="inline-flex items-center gap-1 rounded-full border px-2 py-1 shadow-sm"
+          role="menu"
+          aria-label="Pilih reaksi"
+          className="dr-anim-pop inline-flex items-center gap-1 rounded-full border p-1 shadow-sm"
           style={{ borderColor: "var(--dr-border)", backgroundColor: "var(--dr-surface)" }}
         >
           {EXTRA_REACTIONS.map((r) => {
             const isMine = mine.includes(r.key);
+            const Icon = r.icon;
             return (
               <button
                 key={r.key}
                 type="button"
+                role="menuitem"
                 title={r.label}
+                aria-label={r.label}
                 onClick={() => {
                   void toggleReaction(r.key);
                   setPickerOpen(false);
                 }}
-                className="cursor-pointer rounded-full px-2 py-0.5 text-sm transition-transform hover:scale-110 active:scale-95"
+                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full transition-transform hover:scale-105 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none motion-reduce:transform-none sm:h-9 sm:w-9"
                 style={{
                   backgroundColor: isMine ? "var(--dr-surface-soft)" : "transparent",
+                  color: isMine ? "var(--dr-forest)" : "var(--dr-ink)",
                 }}
               >
-                {r.emoji}
+                <Icon className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
               </button>
             );
           })}
@@ -273,7 +310,7 @@ export function ReactionBar({
       )}
 
       {notice && (
-        <p className="text-xs" style={{ color: "var(--dr-terracotta)" }}>
+        <p role="status" aria-live="polite" className="text-xs" style={{ color: "var(--dr-terracotta)" }}>
           {notice}
         </p>
       )}

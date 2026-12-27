@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Check, Coins, Sparkles, Store } from "lucide-react";
+import { Check, Coins, Loader2, Sparkles, Store } from "lucide-react";
 import { BrotyPortrait, avatarTokenToEmotion } from "@/components/broty/BrotyPortrait";
 import {
   getBannerStyle,
@@ -162,7 +162,7 @@ export function ShopClient({
               <p className="text-[11px] font-semibold" style={{ color: "var(--dr-muted)" }}>
                 Saldo Poin Belajar
               </p>
-              <p className="font-editorial text-xl" style={{ color: "var(--dr-terracotta)" }}>
+              <p className="dr-tabular font-editorial text-xl" style={{ color: "var(--dr-terracotta)" }}>
                 {isLoggedIn ? `${points} XP` : "—"}
               </p>
             </div>
@@ -187,7 +187,7 @@ export function ShopClient({
 
       {feedback && (
         <div
-          role="status"
+          role={feedback.type === "err" ? "alert" : "status"}
           className="rounded-xl border px-4 py-3 text-xs font-semibold"
           style={{
             borderColor: feedback.type === "ok" ? "var(--dr-forest)" : "#dc2626",
@@ -213,7 +213,7 @@ export function ShopClient({
             key={tab.id}
             type="button"
             onClick={() => setCategory(tab.id)}
-            className="shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors"
+            className="inline-flex min-h-[44px] shrink-0 items-center rounded-full px-4 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[36px] sm:px-3.5"
             style={{
               backgroundColor: category === tab.id ? "var(--dr-forest)" : "var(--dr-surface)",
               color: category === tab.id ? "var(--dr-on-primary)" : "var(--dr-muted)",
@@ -249,7 +249,7 @@ export function ShopClient({
                       color: isPaid ? "var(--dr-terracotta)" : "var(--dr-forest)",
                     }}
                   >
-                    {isPaid ? <Coins className="h-3 w-3" /> : <Sparkles className="h-3 w-3" />}
+                    {isPaid ? <Coins className="h-3 w-3"  strokeWidth={1.75}/> : <Sparkles className="h-3 w-3"  strokeWidth={1.75}/>}
                     {isPaid
                       ? `Supporter • Rp${item.cost_idr.toLocaleString("id-ID")}`
                       : item.cost_points === 0
@@ -274,7 +274,7 @@ export function ShopClient({
                     className="inline-flex items-center gap-1 text-xs font-bold"
                     style={{ color: "var(--dr-forest)" }}
                   >
-                    <Check className="h-4 w-4" />
+                    <Check className="h-4 w-4"  strokeWidth={1.75}/>
                     Sedang Dipakai
                   </span>
                 ) : owned ? (
@@ -282,7 +282,7 @@ export function ShopClient({
                     type="button"
                     disabled={busy}
                     onClick={() => void handleEquip(item)}
-                    className="w-full rounded-xl border px-4 py-2 text-xs font-bold transition-colors disabled:opacity-50"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border px-4 text-xs font-bold transition-colors disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px]"
                     style={{
                       borderColor: "var(--dr-forest)",
                       color: "var(--dr-forest)",
@@ -296,13 +296,13 @@ export function ShopClient({
                     type="button"
                     disabled={busy}
                     onClick={() => void handleBuy(item)}
-                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90 disabled:opacity-50"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl px-4 text-xs font-semibold transition-opacity hover:opacity-90 active:scale-[0.98] disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px]"
                     style={{
                       backgroundColor: isPaid ? "var(--dr-terracotta)" : "var(--dr-forest)",
                       color: "var(--dr-on-primary)",
                     }}
                   >
-                    <Store className="h-3.5 w-3.5" />
+                    {busy ? <Loader2 className="h-3.5 w-3.5 animate-spin motion-reduce:animate-none" strokeWidth={1.75} /> : <Store className="h-3.5 w-3.5" strokeWidth={1.75} />}
                     {busy
                       ? "Memproses..."
                       : isPaid

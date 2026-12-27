@@ -45,7 +45,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label={label}
       title={label}
-      className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border transition-colors hover:opacity-80 active:scale-95"
+      className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border transition-transform hover:opacity-80 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-9 sm:w-9"
       style={{
         borderColor: "var(--dr-border)",
         backgroundColor: "var(--dr-surface)",
@@ -53,9 +53,9 @@ export function ThemeToggle() {
       }}
     >
       {theme === "dark" ? (
-        <Sun className="h-4 w-4" aria-hidden="true" />
+        <Sun className="h-[18px] w-[18px] sm:h-4 sm:w-4" strokeWidth={1.75} aria-hidden="true" />
       ) : (
-        <Moon className="h-4 w-4" aria-hidden="true" />
+        <Moon className="h-[18px] w-[18px] sm:h-4 sm:w-4" strokeWidth={1.75} aria-hidden="true" />
       )}
     </button>
   );

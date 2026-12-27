@@ -334,17 +334,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     setMenuOpen(false);
                   }}
                   aria-expanded={accountOpen}
-                  className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors sm:px-3.5 sm:text-sm ${activeUser.rank ? `dr-rank-pill-${activeUser.rank}` : ""}`}
+                  className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px] sm:text-sm ${activeUser.rank ? `dr-rank-pill-${activeUser.rank}` : ""}`}
                   style={{
                     borderColor: "var(--dr-border)",
                     backgroundColor: "var(--dr-surface)",
                     color: "var(--dr-ink)",
                   }}
                 >
-                  {activeUser.rank ? <Crown className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /> : null}
+                  {activeUser.rank ? <Crown className="h-3.5 w-3.5 shrink-0" strokeWidth={1.75} aria-hidden="true" /> : null}
                   <span className="max-w-[96px] truncate sm:max-w-[120px]">@{cleanHandle}</span>
                   <ChevronDown
-                    className="h-3.5 w-3.5 shrink-0"
+                    className={`h-3.5 w-3.5 shrink-0 transition-transform duration-200 motion-reduce:transition-none ${accountOpen ? "rotate-180" : ""}`}
+                    strokeWidth={1.75}
+                    aria-hidden="true"
                     style={{ color: "var(--dr-muted)" }}
                   />
                 </button>
@@ -428,10 +430,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     <button
                       type="button"
                       onClick={handleLogout}
-                      className="mt-1 flex w-full items-center gap-2 border-t px-3 py-2 text-left text-xs font-medium text-red-700 hover:opacity-80 dark:text-red-300"
+                      className="mt-1 flex min-h-[44px] w-full items-center gap-2 border-t px-3 text-left text-xs font-medium text-red-700 hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] dark:text-red-300 sm:min-h-[36px]"
                       style={{ borderColor: "var(--dr-divider)" }}
                     >
-                      <LogOut className="h-3.5 w-3.5" />
+                      <LogOut className="h-3.5 w-3.5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
                       Keluar
                     </button>
                   </div>
@@ -441,7 +443,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Link
                 href="/auth"
                 onClick={() => setMenuOpen(false)}
-                className="dr-btn-primary rounded-full px-4 py-1.5 text-xs font-medium sm:text-sm"
+                className="dr-btn-primary inline-flex min-h-[44px] items-center justify-center rounded-full px-4 text-xs font-medium transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px] sm:text-sm"
                 style={
                   isActive("/auth")
                     ? {
@@ -463,15 +465,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 setAccountOpen(false);
               }}
               aria-expanded={menuOpen}
-              aria-label="Buka menu navigasi"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full border lg:hidden"
+              aria-label={menuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none lg:hidden"
               style={{
                 borderColor: "var(--dr-border)",
                 backgroundColor: "var(--dr-surface)",
                 color: "var(--dr-ink)",
               }}
             >
-              {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+              {menuOpen ? <X className="h-[18px] w-[18px]" strokeWidth={1.75} aria-hidden="true" /> : <Menu className="h-[18px] w-[18px]" strokeWidth={1.75} aria-hidden="true" />}
             </button>
           </div>
         </div>

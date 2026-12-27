@@ -20,7 +20,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = purchaseSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Permintaan item tidak valid." }, { status: 400 });

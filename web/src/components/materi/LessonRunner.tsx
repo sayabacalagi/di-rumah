@@ -8,7 +8,7 @@ import { ModalPortal } from "@/components/ui/ModalPortal";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { Lock } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, List, Lock, Share2, Star, X } from "lucide-react";
 import { BrotyPortrait, scoreToBrotyEmotion } from "@/components/broty/BrotyPortrait";
 import { ComingSoonSeyaCard } from "@/components/materi/ComingSoonSeyaCard";
 import type { LessonItem, PublicQuizQuestion } from "@/lib/content/obsidian";
@@ -1206,16 +1206,18 @@ export function LessonRunner({
                     setPreReviewMode(false);
                     startTimedMode("pretest");
                   }}
-                  className="dr-btn-primary w-full rounded-full px-6 py-3 text-sm font-semibold sm:w-auto"
+                  className="dr-btn-primary group inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none sm:w-auto"
                   style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
                 >
-                  Mulai pretest
+                  <span>Mulai pretest</span>
+                  <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none motion-reduce:transition-none" strokeWidth={1.75} aria-hidden="true" />
                 </button>
                 <Link
                   href={`/materi/${lesson.systemSlug}`}
-                  className="dr-btn-secondary inline-flex w-full items-center justify-center rounded-full px-5 py-2.5 text-xs font-medium sm:w-auto sm:text-sm"
+                  className="dr-btn-secondary group inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full px-5 py-2.5 text-xs font-medium transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none sm:w-auto sm:text-sm"
                 >
-                  Kembali ke {lesson.systemName}
+                  <ArrowLeft className="h-4 w-4 shrink-0 transition-transform group-hover:-translate-x-0.5 motion-reduce:transform-none motion-reduce:transition-none" strokeWidth={1.75} aria-hidden="true" />
+                  <span>Kembali ke {lesson.systemName}</span>
                 </Link>
               </div>
             </div>
@@ -1372,19 +1374,21 @@ export function LessonRunner({
                     <button
                       type="button"
                       onClick={() => setPreReviewMode(false)}
-                      className="dr-btn-secondary rounded-full px-5 py-2.5 text-xs font-medium sm:text-sm"
+                      className="dr-btn-secondary inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-5 text-xs font-medium transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none sm:text-sm"
                     >
-                      Kembali ke soal
+                      <ArrowLeft className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                      <span>Kembali ke soal</span>
                     </button>
                     {preQuestionIdx >= quiz.length - 1 && (
                       <button
                         type="button"
                         disabled={submitting}
                         onClick={() => void submitQuiz("pretest", false)}
-                        className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-semibold disabled:opacity-50"
+                        className="dr-btn-primary inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-6 text-sm font-semibold transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 disabled:opacity-50 motion-reduce:transition-none"
                         style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
                       >
-                        {submitting ? "Menilai…" : "Kunci pretest"}
+                        {!submitting && <Lock className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />}
+                        <span>{submitting ? "Menilai…" : "Kunci pretest"}</span>
                       </button>
                     )}
                   </div>
@@ -1610,108 +1614,104 @@ export function LessonRunner({
           )}
 
           <div
-            className="pointer-events-none fixed inset-x-0 z-40 flex flex-col items-center gap-2.5 px-4 transition-[bottom] duration-300 ease-out"
+            className="pointer-events-none fixed inset-x-0 z-40 flex justify-center px-4 transition-[bottom] duration-300 ease-out motion-reduce:transition-none"
             style={{
               bottom: isZenActive
                 ? "calc(1.1rem + env(safe-area-inset-bottom))"
                 : "calc(5.15rem + env(safe-area-inset-bottom))",
             }}
           >
-            
             <div
-              className="dr-reading-dock pointer-events-auto inline-flex items-center gap-1 rounded-full border p-1.5 shadow-lg backdrop-blur-xl"
+              role={resumeY !== null && stage === "material" ? "status" : undefined}
+              className="dr-reading-dock pointer-events-auto inline-flex items-center gap-1 rounded-full border p-1 shadow-lg backdrop-blur-xl"
               style={{
-                borderColor: isZenActive ? "color-mix(in srgb, var(--dr-forest) 45%, var(--dr-border))" : "var(--dr-border)",
-                backgroundColor: "color-mix(in srgb, var(--dr-surface) 92%, transparent)",
+                borderColor:
+                  resumeY !== null && stage === "material"
+                    ? "color-mix(in srgb, var(--dr-forest) 38%, var(--dr-border))"
+                    : "var(--dr-border)",
+                backgroundColor: "color-mix(in srgb, var(--dr-surface) 94%, transparent)",
                 color: "var(--dr-ink)",
               }}
             >
-              <button
-                type="button"
-                aria-pressed={isZenActive}
-                aria-label={isZenActive ? "Keluar dari mode fokus baca" : "Aktifkan mode fokus baca"}
-                onClick={() => { setZenMode((v) => !v); }}
-                className="dr-micro-tap flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold"
-                style={{ backgroundColor: isZenActive ? "var(--dr-forest)" : "transparent", color: isZenActive ? "var(--dr-on-primary)" : "var(--dr-ink)" }}
-              >
-                <span aria-hidden="true" className="text-[11px]">{isZenActive ? "✕" : "◎"}</span>
-                <span>{isZenActive ? "Keluar" : "Fokus"}</span>
-              </button>
-              <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
-              <span className="px-2 text-[11px] font-semibold tabular-nums opacity-75" title="Progres & estimasi sisa waktu baca">
-                {Math.round(readProgress)}%
-                {totalReadMins > 0 && (
-                  <span className="ml-1 opacity-70">
-                    · ~{Math.max(1, Math.ceil(totalReadMins * (1 - Math.min(readProgress, 99) / 100)))}m
-                  </span>
-                )}
-              </span>
-              {tocItems.length >= 2 && (
+              {resumeY !== null && stage === "material" ? (
                 <>
-                  <span aria-hidden="true" className="h-4 w-px opacity-25" style={{ backgroundColor: "var(--dr-ink)" }} />
+                  <span className="pl-3 pr-1 text-xs font-medium opacity-85">
+                    Lanjut posisi terakhir?
+                  </span>
                   <button
                     type="button"
-                    aria-label="Daftar bab materi"
-                    onClick={() => { setMiniTocOpen(true); }}
-                    className="dr-micro-tap flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold"
-                    style={{ color: "var(--dr-ink)" }}
+                    onClick={() => {
+                      const y = resumeY;
+                      setResumeY(null);
+                      window.scrollTo({ top: y, behavior: "smooth" });
+                    }}
+                    className="dr-micro-tap inline-flex min-h-[44px] items-center rounded-full px-3.5 text-xs font-semibold transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[34px]"
+                    style={{
+                      backgroundColor: "var(--dr-forest)",
+                      color: "var(--dr-on-primary)",
+                    }}
                   >
-                    <span>Bab</span>
-                    <span className="rounded-full px-1.5 py-0.5 text-[10px] font-bold" style={{ backgroundColor: "var(--dr-forest-soft, rgba(37, 76, 67, 0.12))", color: "var(--dr-forest)" }}>{tocItems.length}</span>
+                    Lompat
                   </button>
+                  <button
+                    type="button"
+                    aria-label="Tutup pengingat posisi baca"
+                    onClick={() => setResumeY(null)}
+                    className="dr-micro-tap inline-flex h-11 w-11 items-center justify-center rounded-full opacity-65 transition-opacity hover:opacity-100 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-8 sm:w-8"
+                  >
+                    <X className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                  </button>
+                </>
+              ) : (
+                <>
+                  <span
+                    className="px-3 text-xs font-semibold tabular-nums opacity-75"
+                    title="Progres & estimasi sisa waktu baca"
+                  >
+                    {Math.round(readProgress)}%
+                    {totalReadMins > 0 && (
+                      <span className="ml-1 opacity-70">
+                        · ~{Math.max(1, Math.ceil(totalReadMins * (1 - Math.min(readProgress, 99) / 100)))}m
+                      </span>
+                    )}
+                  </span>
+                  {tocItems.length >= 2 && (
+                    <>
+                      <span
+                        aria-hidden="true"
+                        className="h-4 w-px opacity-20"
+                        style={{ backgroundColor: "var(--dr-ink)" }}
+                      />
+                      <button
+                        type="button"
+                        aria-label="Buka daftar bab materi"
+                        onClick={() => {
+                          setMiniTocOpen(true);
+                        }}
+                        className="dr-micro-tap inline-flex min-h-[44px] items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold transition-colors active:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[36px]"
+                        style={{ color: "var(--dr-ink)" }}
+                      >
+                        <List className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                        <span>Bab</span>
+                        <span
+                          className="rounded-full px-1.5 py-0.5 text-[10px] font-bold tabular-nums"
+                          style={{
+                            backgroundColor: "var(--dr-forest-soft, rgba(37, 76, 67, 0.12))",
+                            color: "var(--dr-forest)",
+                          }}
+                        >
+                          {tocItems.length}
+                        </span>
+                      </button>
+                    </>
+                  )}
                 </>
               )}
             </div>
           </div>
           {tocItems.length >= 2 && (
             <>
-              {resumeY !== null && stage === "material" && (
-            <div
-              className="dr-anim-pop fixed inset-x-0 z-40 flex justify-center px-4 pointer-events-none"
-              style={{
-                bottom: isZenActive
-                  ? "calc(4.75rem + env(safe-area-inset-bottom))"
-                  : "calc(8.75rem + env(safe-area-inset-bottom))",
-              }}
-            >
-              <div
-                role="status"
-                className="pointer-events-auto inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs shadow-lg backdrop-blur-xl"
-                style={{
-                  borderColor: "color-mix(in srgb, var(--dr-forest) 35%, var(--dr-border))",
-                  backgroundColor: "color-mix(in srgb, var(--dr-surface) 95%, transparent)",
-                  color: "var(--dr-ink)",
-                }}
-              >
-                <span className="opacity-80">Lanjut dari posisi terakhir?</span>
-                <button
-                  type="button"
-                  onClick={() => {
-                    const y = resumeY;
-                    setResumeY(null);
-                    window.scrollTo({ top: y, behavior: "smooth" });
-                  }}
-                  className="dr-micro-tap rounded-full px-2.5 py-0.5 font-semibold"
-                  style={{
-                    backgroundColor: "var(--dr-forest)",
-                    color: "var(--dr-on-primary)",
-                  }}
-                >
-                  Lompat
-                </button>
-                <button
-                  type="button"
-                  aria-label="Tutup pengingat posisi baca"
-                  onClick={() => setResumeY(null)}
-                  className="dr-micro-tap rounded-full px-1.5 py-0.5 opacity-60 hover:opacity-100"
-                >
-                  ✕
-                </button>
-              </div>
-            </div>
-          )}
-
-          {activeFootnote && (
+              {activeFootnote && (
             <div
               className="dr-anim-backdrop fixed inset-0 z-50 flex items-end justify-center bg-black/45 sm:items-center sm:p-4"
               onClick={() => setActiveFootnote(null)}
@@ -1733,8 +1733,14 @@ export function LessonRunner({
                   <span className="text-xs font-semibold uppercase tracking-wider" style={{ color: "var(--dr-forest)" }}>
                     Referensi [{activeFootnote.id}]
                   </span>
-                  <button type="button" onClick={() => setActiveFootnote(null)} className="rounded-full px-2.5 py-1 text-xs font-medium opacity-75 hover:opacity-100">
-                    Tutup
+                  <button
+                    type="button"
+                    aria-label="Tutup referensi"
+                    onClick={() => setActiveFootnote(null)}
+                    className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full px-2.5 text-xs font-medium opacity-75 transition-opacity hover:opacity-100 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
+                  >
+                    <X className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                    <span>Tutup</span>
                   </button>
                 </div>
                 <p className="font-classical text-sm leading-relaxed">{activeFootnote.text}</p>
@@ -1765,10 +1771,12 @@ export function LessonRunner({
                       <h3 className="text-sm font-semibold">Daftar Bab</h3>
                       <button
                         type="button"
+                        aria-label="Tutup daftar bab"
                         onClick={() => setMiniTocOpen(false)}
-                        className="rounded-full px-2.5 py-1 text-xs font-medium opacity-75 hover:opacity-100"
+                        className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 rounded-full px-2.5 text-xs font-medium opacity-75 transition-opacity hover:opacity-100 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                       >
-                        Tutup
+                        <X className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />
+                        <span>Tutup</span>
                       </button>
                     </div>
                     <nav className="max-h-[60vh] space-y-1 overflow-y-auto pr-1">
@@ -1777,17 +1785,23 @@ export function LessonRunner({
                         <button
                           type="button"
                           aria-label={pinnedIds.includes(item.id) ? "Lepas pin bab" : "Sematkan bab untuk diulang"}
+                          aria-pressed={pinnedIds.includes(item.id)}
                           onClick={(e) => {
                             e.stopPropagation();
                             togglePinSection(item.id);
                           }}
-                          className="dr-micro-tap shrink-0 rounded-full px-2 py-1 text-xs"
+                          className="dr-micro-tap inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-transform active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-9 sm:w-9"
                           style={{
                             color: pinnedIds.includes(item.id) ? "var(--dr-terracotta)" : "var(--dr-muted)",
-                            opacity: pinnedIds.includes(item.id) ? 1 : 0.45,
+                            opacity: pinnedIds.includes(item.id) ? 1 : 0.55,
                           }}
                         >
-                          {pinnedIds.includes(item.id) ? "★" : "☆"}
+                          <Star
+                            className="h-4 w-4"
+                            strokeWidth={1.75}
+                            fill={pinnedIds.includes(item.id) ? "currentColor" : "none"}
+                            aria-hidden="true"
+                          />
                         </button>
                         <button
                           type="button"
@@ -2064,10 +2078,11 @@ export function LessonRunner({
                   setStage("posttest");
                   setErrorMsg("");
                 }}
-                className="dr-btn-primary rounded-full px-6 py-2.5 text-sm font-medium"
+                className="dr-btn-primary group inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none sm:w-auto"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
-                {postResult ? "Lihat hasil posttest" : "Lanjut ke posttest"}
+                <span>{postResult ? "Lihat hasil posttest" : "Lanjut ke posttest"}</span>
+                <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none motion-reduce:transition-none" strokeWidth={1.75} aria-hidden="true" />
               </button>
             </div>
           )}
@@ -2760,22 +2775,33 @@ export function LessonRunner({
                       <button
                         type="button"
                         onClick={() => void handleSharePosttestResult()}
-                        className="dr-btn-secondary rounded-full px-4 py-2 text-xs font-medium sm:text-sm"
+                        className="dr-btn-secondary inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-4 text-xs font-medium transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none sm:text-sm"
                       >
-                        {shareCopied ? "Teks Tersalin ✓" : "Bagikan Skor"}
+                        {shareCopied ? (
+                          <>
+                            <Check className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                            <span>Teks Tersalin</span>
+                          </>
+                        ) : (
+                          <>
+                            <Share2 className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                            <span>Bagikan Skor</span>
+                          </>
+                        )}
                       </button>
 
                       <button
                         type="button"
                         disabled={sharing}
                         onClick={() => void finishPosttestAndPublish()}
-                        className="dr-btn-primary rounded-full px-6 py-2 text-xs font-semibold disabled:opacity-50 sm:text-sm"
+                        className="dr-btn-primary inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-6 text-xs font-semibold transition-transform active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 disabled:opacity-50 motion-reduce:transition-none sm:text-sm"
                         style={{
                           backgroundColor: "var(--dr-forest)",
                           color: "var(--dr-on-primary)",
                         }}
                       >
-                        {sharing ? "Mengunggah…" : "Selesai & ke Feed"}
+                        {!sharing && <Check className="h-4 w-4 shrink-0" strokeWidth={1.9} aria-hidden="true" />}
+                        <span>{sharing ? "Mengunggah…" : "Selesai & ke Feed"}</span>
                       </button>
                     </div>
                     <p

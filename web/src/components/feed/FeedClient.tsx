@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Loader2 } from "lucide-react";
 import type { CurrentUserProfile, FeedPost } from "@/types/social";
 import { PostCard } from "./PostCard";
 import { PostComposer } from "./PostComposer";
@@ -32,23 +33,46 @@ export function FeedClient({
   const [cursor, setCursor] = useState<string | null>(initialCursor);
   const [infoMsg, setInfoMsg] = useState("");
   const [loading, setLoading] = useState(false);
+  const [switching, setSwitching] = useState(false);
+  const abortRef = useRef<AbortController | null>(null);
+
+  useEffect(() => {
+    return () => {
+      abortRef.current?.abort();
+    };
+  }, []);
 
   const fetchFeed = useCallback(
     async (tab: string, scope: string, before: string | null, append: boolean) => {
+      abortRef.current?.abort();
+      const controller = new AbortController();
+      abortRef.current = controller;
+
       setLoading(true);
+      if (!append) setSwitching(true);
       setInfoMsg("");
+
       try {
         const qs = new URLSearchParams({ type: tab, scope, limit: "15" });
         if (before) qs.set("before", before);
-        const res = await fetch(`/api/posts?${qs.toString()}`);
+        const res = await fetch(`/api/posts?${qs.toString()}`, {
+          signal: controller.signal,
+        });
         const data = await res.json();
+        if (controller.signal.aborted) return;
         if (res.ok && data.ok) {
           setPosts((prev) => (append ? [...prev, ...(data.items ?? [])] : (data.items ?? [])));
           setCursor(data.nextCursor ?? null);
           if (data.info) setInfoMsg(data.info);
         }
+      } catch (err) {
+        if ((err as { name?: string })?.name === "AbortError") return;
+        setInfoMsg("Koneksi terganggu. Coba muat ulang sebentar lagi.");
       } finally {
-        setLoading(false);
+        if (!controller.signal.aborted) {
+          setLoading(false);
+          setSwitching(false);
+        }
       }
     },
     []
@@ -63,15 +87,15 @@ export function FeedClient({
 
   return (
     <div>
-      {/* Tab garis bawah gaya X + Scope dropdown ringkas */}
+      {/* Tab garis bawah + Scope dropdown aktif di mobile & desktop */}
       <div
-        className="flex items-center justify-between gap-3 border-b"
+        className="flex items-center justify-between gap-2 border-b"
         style={{ borderColor: "var(--dr-divider)" }}
       >
         <div
           role="tablist"
           aria-label="Filter jenis feed"
-          className="flex items-center gap-5 overflow-x-auto"
+          className="flex items-center gap-4 overflow-x-auto sm:gap-6"
         >
           {TABS.map((t) => {
             const active = activeTab === t.id;
@@ -85,7 +109,7 @@ export function FeedClient({
                   setActiveTab(t.id);
                   void fetchFeed(t.id, activeScope, null, false);
                 }}
-                className="relative shrink-0 pb-3 pt-1 text-sm transition-colors"
+                className="relative inline-flex min-h-[44px] shrink-0 items-center px-1 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                 style={{
                   color: active ? "var(--dr-ink)" : "var(--dr-muted)",
                   fontWeight: active ? 600 : 500,
@@ -103,7 +127,7 @@ export function FeedClient({
           })}
         </div>
 
-        <div className="hidden shrink-0 pb-2 sm:block">
+        <div className="shrink-0">
           <label htmlFor="feed-scope-select" className="sr-only">
             Ruang lingkup feed
           </label>
@@ -115,7 +139,7 @@ export function FeedClient({
               setActiveScope(next);
               void fetchFeed(activeTab, next, null, false);
             }}
-            className="bg-transparent text-xs font-medium outline-none"
+            className="min-h-[44px] cursor-pointer rounded-lg bg-transparent px-2 text-xs font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[36px]"
             style={{ color: "var(--dr-muted)" }}
           >
             {SCOPES.map((sc) => (
@@ -137,6 +161,8 @@ export function FeedClient({
 
       {infoMsg && (
         <div
+          role="status"
+          aria-live="polite"
           className="border-b py-3 text-xs"
           style={{ borderColor: "var(--dr-divider)", color: "var(--dr-muted)" }}
         >
@@ -144,7 +170,7 @@ export function FeedClient({
         </div>
       )}
 
-      {/* Flat stream tanpa kartu ber-border */}
+      {/* Flat stream dengan dimming lembut saat ganti tab/scope */}
       {posts.length === 0 && !loading ? (
         <div className="py-16 text-center">
           <p className="font-editorial text-xl">Belum ada kiriman.</p>
@@ -153,7 +179,12 @@ export function FeedClient({
           </p>
         </div>
       ) : (
-        <div className="dr-stagger">
+        <div
+          aria-busy={switching}
+          className={`dr-stagger transition-opacity duration-200 motion-reduce:transition-none ${
+            switching ? "pointer-events-none opacity-55" : "opacity-100"
+          }`}
+        >
           {posts.map((post) => (
             <PostCard key={post.id} post={post} onDelete={handleDelete} />
           ))}
@@ -166,10 +197,13 @@ export function FeedClient({
             type="button"
             disabled={loading}
             onClick={() => void fetchFeed(activeTab, activeScope, cursor, true)}
-            className="rounded-full border px-5 py-2 text-xs font-medium transition-opacity hover:opacity-80 disabled:opacity-50"
+            className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border px-5 text-xs font-medium transition-all hover:opacity-80 active:scale-[0.98] disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:min-h-[38px]"
             style={{ borderColor: "var(--dr-border)", color: "var(--dr-ink)" }}
           >
-            {loading ? "Memuat…" : "Muat sebelumnya"}
+            {loading && (
+              <Loader2 className="h-3.5 w-3.5 animate-spin motion-reduce:animate-none" strokeWidth={1.75} aria-hidden="true" />
+            )}
+            <span>{loading ? "Memuat…" : "Muat sebelumnya"}</span>
           </button>
         ) : (
           posts.length > 0 && (

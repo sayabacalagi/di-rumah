@@ -32,6 +32,7 @@ import {
   Users,
   Wind,
   type LucideIcon,
+  ArrowRight,
 } from "lucide-react";
 
 export type PillarKey = "materi" | "osce" | "penelitian" | "farmakologi";
@@ -299,7 +300,7 @@ export function CatalogFilterClient({ systems }: Props) {
                 aria-label={`${tab.label} (${totalSub} materi)`}
                 title={`${tab.label} (${totalSub})`}
                 onClick={() => setActiveTab(tab.key)}
-                className={`inline-flex h-10 w-10 items-center justify-center gap-2 rounded-full border p-0 text-sm font-medium transition sm:h-auto sm:w-auto sm:px-4 sm:py-2 ${
+                className={`inline-flex h-11 w-11 items-center justify-center gap-2 rounded-full border p-0 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-auto sm:min-h-[38px] sm:w-auto sm:px-4 sm:py-2 ${
                   isActive
                     ? "border-transparent text-white shadow-sm"
                     : "border-black/15 bg-transparent hover:border-black/30"
@@ -310,7 +311,7 @@ export function CatalogFilterClient({ systems }: Props) {
                     : { color: "var(--dr-ink, inherit)" }
                 }
               >
-                <TabIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <TabIcon className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
                 <span className="hidden sm:inline">{tab.label}</span>
                 <span
                   className={`dr-tabular hidden rounded-full px-2 py-0.5 text-xs sm:inline ${
@@ -342,7 +343,7 @@ export function CatalogFilterClient({ systems }: Props) {
               <Link
                 key={item.key}
                 href={item.href}
-                className="group flex flex-col justify-between rounded-xl border p-5 transition hover:border-[var(--dr-forest)]"
+                className="group flex flex-col justify-between rounded-xl border p-5 transition hover:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -358,7 +359,7 @@ export function CatalogFilterClient({ systems }: Props) {
                     }}
                     aria-hidden="true"
                   >
-                    <Icon className="h-5 w-5" strokeWidth={1.6} />
+                    <Icon className="h-5 w-5" strokeWidth={1.75} />
                   </span>
                   <h2 className="font-editorial pt-1 text-xl leading-snug group-hover:underline">
                     {item.title}
@@ -372,12 +373,7 @@ export function CatalogFilterClient({ systems }: Props) {
                   <span className="transition-colors group-hover:text-[var(--dr-forest)]">
                     Buka modul
                   </span>
-                  <span
-                    aria-hidden="true"
-                    className="transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--dr-forest)]"
-                  >
-                    →
-                  </span>
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:text-[var(--dr-forest)] motion-reduce:transform-none" strokeWidth={1.75} aria-hidden="true" />
                 </div>
               </Link>
             );

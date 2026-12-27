@@ -19,10 +19,34 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const label = decodeURIComponent(slug)
+  const supabase = await createClient();
+  const { data: community } = await supabase
+    .from("communities")
+    .select("name, category, description, visibility")
+    .eq("slug", slug)
+    .is("deleted_at", null)
+    .maybeSingle();
+
+  const fallbackLabel = decodeURIComponent(slug)
     .replace(/[-_]+/g, " ")
     .replace(/\b\w/g, (ch) => ch.toUpperCase());
-  return { title: label };
+
+  if (!community) {
+    return { title: fallbackLabel, robots: { index: false, follow: false } };
+  }
+
+  const isPrivateSpace =
+    community.category === "dominion" || community.visibility !== "public";
+
+  return {
+    title: community.name,
+    description:
+      community.description?.trim() ||
+      `Ruang diskusi ${community.name} di komunitas kedokteran di-rumah.`,
+    ...(isPrivateSpace
+      ? { robots: { index: false, follow: false } }
+      : { alternates: { canonical: `/communities/${slug}` } }),
+  };
 }
 
 export default async function CommunityDetailPage({
@@ -81,7 +105,7 @@ export default async function CommunityDetailPage({
               color: "var(--dr-terracotta)",
             }}
           >
-            <Lock className="h-5 w-5" />
+            <Lock className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
           </div>
           <h1 className="font-editorial text-2xl">{community.name}</h1>
           <p className="text-sm leading-relaxed" style={{ color: "var(--dr-muted)" }}>
@@ -92,14 +116,14 @@ export default async function CommunityDetailPage({
           <div className="flex items-center justify-center gap-3 pt-2">
             <Link
               href="/communities"
-              className="rounded-full border px-4 py-2 text-xs font-semibold hover:underline"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-full border px-5 text-xs font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[38px]"
               style={{ borderColor: "var(--dr-border)" }}
             >
               ← Kembali ke Boards
             </Link>
             <Link
               href={user ? "/settings" : "/auth"}
-              className="rounded-full px-4 py-2 text-xs font-semibold"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-full px-5 text-xs font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[38px]"
               style={{
                 backgroundColor: "var(--dr-forest)",
                 color: "var(--dr-on-primary)",

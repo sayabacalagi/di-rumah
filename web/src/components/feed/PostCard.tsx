@@ -39,6 +39,7 @@ export function PostCard({
     post.comment_summary?.participants ?? []
   );
   const [reportOpen, setReportOpen] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
 
   const initial = post.is_anonymous
     ? "?"
@@ -78,7 +79,11 @@ export function PostCard({
             </div>
           );
         return profileSlug && !post.is_anonymous ? (
-          <Link href={`/u/${profileSlug}`} aria-label={`Buka profil ${post.author_display_name}`}>
+          <Link
+            href={`/u/${profileSlug}`}
+            aria-label={`Buka profil ${post.author_display_name}`}
+            className="rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
+          >
             {avatarEl}
           </Link>
         ) : (
@@ -88,13 +93,13 @@ export function PostCard({
 
       {/* Kolom kanan: Konten sejajar satu garis vertikal */}
       <div className="min-w-0">
-        {/* Header 1 baris gaya X */}
+        {/* Header 1 baris */}
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-1.5 truncate">
             {profileSlug && !post.is_anonymous ? (
               <Link
                 href={`/u/${profileSlug}`}
-                className="truncate text-[15px] font-semibold hover:underline"
+                className="truncate text-[15px] font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                 style={{ color: "var(--dr-ink)" }}
               >
                 {post.author_display_name}
@@ -116,12 +121,12 @@ export function PostCard({
                 className={
                   post.author_rank
                     ? "shrink-0"
-                    : "hidden truncate text-xs sm:inline text-[var(--dr-muted)]"
+                    : "hidden truncate text-xs text-[var(--dr-muted)] sm:inline"
                 }
               />
             )}
 
-            <span className="shrink-0 text-xs" style={{ color: "var(--dr-muted)" }}>
+            <span className="dr-tabular shrink-0 text-xs" style={{ color: "var(--dr-muted)" }}>
               · {formatRelative(post.created_at)}
             </span>
 
@@ -135,31 +140,54 @@ export function PostCard({
             )}
           </div>
 
-          <div className="flex shrink-0 items-center gap-1">
+          <div className="-mr-2.5 flex shrink-0 items-center gap-0.5">
             {!post.is_owner && (
               <button
                 type="button"
                 onClick={() => setReportOpen(true)}
                 aria-label="Laporkan kiriman"
                 title="Laporkan"
-                className="rounded-full p-1 opacity-40 transition-opacity hover:opacity-100"
+                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full opacity-55 transition-opacity hover:opacity-100 active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-8 sm:w-8"
                 style={{ color: "var(--dr-muted)" }}
               >
-                <Flag className="h-3.5 w-3.5" />
+                <Flag className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
               </button>
             )}
 
             {post.is_owner && onDelete && post.post_type !== "achievement" && (
-              <button
-                type="button"
-                onClick={() => onDelete(post.id)}
-                aria-label="Hapus kiriman"
-                title="Hapus"
-                className="rounded-full p-1 opacity-40 transition-opacity hover:opacity-100"
-                style={{ color: "var(--dr-muted)" }}
-              >
-                <Trash2 className="h-3.5 w-3.5" />
-              </button>
+              confirmDelete ? (
+                <div className="dr-anim-pop flex items-center gap-1 pr-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setConfirmDelete(false);
+                      onDelete(post.id);
+                    }}
+                    className="inline-flex min-h-[36px] cursor-pointer items-center rounded-full bg-red-600 px-3 text-[11px] font-semibold text-white transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-600 sm:min-h-[28px]"
+                  >
+                    Hapus
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setConfirmDelete(false)}
+                    className="inline-flex min-h-[36px] cursor-pointer items-center rounded-full border px-2.5 text-[11px] font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-[28px]"
+                    style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
+                  >
+                    Batal
+                  </button>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setConfirmDelete(true)}
+                  aria-label="Hapus kiriman"
+                  title="Hapus"
+                  className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full opacity-55 transition-opacity hover:opacity-100 active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-8 sm:w-8"
+                  style={{ color: "var(--dr-muted)" }}
+                >
+                  <Trash2 className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
+                </button>
+              )
             )}
           </div>
         </div>
@@ -168,7 +196,7 @@ export function PostCard({
           <div className="mt-1">
             <Link
               href={`/communities/${post.community.slug}`}
-              className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium transition-opacity hover:opacity-80"
+              className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
               style={{
                 backgroundColor: "var(--dr-surface-soft)",
                 color: "var(--dr-forest)",
@@ -184,27 +212,55 @@ export function PostCard({
           {parsedAchievement ? (
             <AchievementCard data={parsedAchievement} />
           ) : (
-            <p
-              className="whitespace-pre-wrap text-[15px] leading-[1.55]"
-              style={{ color: "var(--dr-ink)" }}
-            >
-              {post.content}
-            </p>
+            <>
+              {post.content &&
+                !(
+                  post.reference_meta?.gif?.url &&
+                  (post.content.trim().toLowerCase() === "gif" ||
+                    (post.reference_meta.gif.alt &&
+                      post.content.trim().toLowerCase() ===
+                        post.reference_meta.gif.alt.trim().toLowerCase()))
+                ) && (
+                  <p
+                    className="whitespace-pre-wrap text-[15px] leading-[1.6] [text-wrap:pretty]"
+                    style={{ color: "var(--dr-ink)" }}
+                  >
+                    {post.content}
+                  </p>
+                )}
+              {post.reference_meta?.gif?.url && (
+                <div
+                  className="relative mt-2 inline-block max-w-full overflow-hidden rounded-xl border bg-black/5"
+                  style={{ borderColor: "var(--dr-border)" }}
+                >
+                  <img
+                    src={post.reference_meta.gif.url}
+                    alt={post.reference_meta.gif.alt || "GIF"}
+                    loading="lazy"
+                    decoding="async"
+                    className="max-h-72 w-auto max-w-full object-contain"
+                  />
+                  <span className="pointer-events-none absolute bottom-2 left-2 rounded-md bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold tracking-wider text-white">
+                    GIF
+                  </span>
+                </div>
+              )}
+            </>
           )}
         </div>
 
-        {/* Referensi opsional (hanya tampil jika ada) */}
+        {/* Referensi opsional */}
         {post.reference_meta?.source && (
           <p
             className="mt-2 inline-flex items-center gap-1.5 text-xs"
             style={{ color: "var(--dr-muted)" }}
           >
-            <BookMarked className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-forest)" }} />
+            <BookMarked className="h-3.5 w-3.5 shrink-0" strokeWidth={1.75} style={{ color: "var(--dr-forest)" }} aria-hidden="true" />
             <span>{post.reference_meta.source}</span>
           </p>
         )}
 
-        {/* Action bar minimalis gaya X */}
+        {/* Action bar */}
         <ReactionBar
           postId={post.id}
           initialSummary={post.reaction_summary}
@@ -213,22 +269,24 @@ export function PostCard({
           onToggleComments={() => setCommentsOpen((v) => !v)}
         />
 
-        {/* Petunjuk thread ringkas tanpa kotak */}
+        {/* Petunjuk thread ringkas */}
         {!commentsOpen && commentCount > 0 && commentParticipants.length > 0 && (
           <button
             type="button"
             onClick={() => setCommentsOpen(true)}
-            className="mt-1.5 block text-left text-xs hover:underline"
+            className="mt-0.5 inline-flex min-h-[36px] cursor-pointer items-center text-left text-xs hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] sm:min-h-0 sm:py-1"
             style={{ color: "var(--dr-muted)" }}
           >
-            Diskusi oleh{" "}
-            <span style={{ color: "var(--dr-ink)" }}>{commentParticipants.join(", ")}</span>
-            {commentCount > commentParticipants.length ? " dkk." : ""}
+            <span>
+              Diskusi oleh{" "}
+              <span style={{ color: "var(--dr-ink)" }}>{commentParticipants.join(", ")}</span>
+              {commentCount > commentParticipants.length ? " dkk." : ""}
+            </span>
           </button>
         )}
 
         {commentsOpen && (
-          <div className="mt-2">
+          <div className="dr-anim-pop mt-2">
             <CommentThread
               postId={post.id}
               isPostOwner={post.is_owner}

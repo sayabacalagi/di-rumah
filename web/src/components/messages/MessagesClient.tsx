@@ -29,8 +29,8 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
   const [sending, setSending] = useState(false);
   const bottomRef = useRef<HTMLDivElement | null>(null);
 
-  const loadConversations = useCallback(async () => {
-    const res = await fetch("/api/messages/conversations");
+  const loadConversations = useCallback(async (signal?: AbortSignal) => {
+    const res = await fetch("/api/messages/conversations", { signal });
     const data = await res.json();
     if (res.ok && data.ok) {
       const list = (data.items ?? []) as ConversationSummary[];
@@ -41,35 +41,50 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
   }, []);
 
   useEffect(() => {
-    let mounted = true;
-    fetch("/api/messages/conversations")
+    const ac = new AbortController();
+    fetch("/api/messages/conversations", { signal: ac.signal })
       .then((res) => res.json())
       .then((data) => {
-        if (!mounted || !data.ok) return;
+        if (ac.signal.aborted || !data.ok) return;
         const list = (data.items ?? []) as ConversationSummary[];
         setConversations(list);
-        const fromUrl = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("c") : null;
-        setActiveId((prev) => prev ?? (fromUrl && list.some((x) => x.id === fromUrl) ? fromUrl : list[0]?.id ?? null));
+        const fromUrl =
+          typeof window !== "undefined"
+            ? new URLSearchParams(window.location.search).get("c")
+            : null;
+        setActiveId(
+          (prev) =>
+            prev ??
+            (fromUrl && list.some((x) => x.id === fromUrl)
+              ? fromUrl
+              : list[0]?.id ?? null)
+        );
       })
-      .catch(() => {});
-
-    return () => {
-      mounted = false;
-    };
+      .catch((err) => {
+        if ((err as { name?: string })?.name !== "AbortError") {
+          setError("Gagal memuat daftar percakapan.");
+        }
+      });
+    return () => ac.abort();
   }, []);
 
   useEffect(() => {
     if (!activeId) return;
     let mounted = true;
 
-    fetch(`/api/messages/${activeId}`)
+    const ac = new AbortController();
+    fetch(`/api/messages/${activeId}`, { signal: ac.signal })
       .then((r) => r.json())
       .then((data) => {
-        if (mounted && data.ok) {
+        if (mounted && !ac.signal.aborted && data.ok) {
           setMessages(data.items ?? []);
         }
       })
-      .catch(() => {});
+      .catch((err) => {
+        if ((err as { name?: string })?.name !== "AbortError") {
+          setError("Gagal memuat riwayat pesan.");
+        }
+      });
 
     const supabase = createClient();
     const channel = supabase
@@ -93,31 +108,42 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
 
     return () => {
       mounted = false;
+      ac.abort();
       void supabase.removeChannel(channel);
     };
   }, [activeId]);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    const reduceMotion =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    bottomRef.current?.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "nearest",
+    });
   }, [messages.length]);
 
   async function startDm(e: React.FormEvent) {
     e.preventDefault();
     setError("");
     if (!targetHandle.trim()) return;
-    const res = await fetch("/api/messages/conversations", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ targetHandle }),
-    });
-    const data = await res.json();
-    if (!res.ok || !data.ok) {
-      setError(data.error || "Gagal memulai percakapan.");
-      return;
+    try {
+      const res = await fetch("/api/messages/conversations", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ targetHandle }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        setError(data.error || "Gagal memulai percakapan.");
+        return;
+      }
+      setTargetHandle("");
+      await loadConversations();
+      setActiveId(data.conversationId);
+    } catch {
+      setError("Koneksi bermasalah saat memulai percakapan.");
     }
-    setTargetHandle("");
-    await loadConversations();
-    setActiveId(data.conversationId);
   }
 
   async function sendMessage(e: React.FormEvent) {
@@ -162,7 +188,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
           value={targetHandle}
           onChange={(e) => setTargetHandle(e.target.value)}
           placeholder="Mulai pesan dengan @handle…"
-          className="flex-1 rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
+          className="flex-1 rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
           style={{
             borderColor: "var(--dr-border)",
             backgroundColor: "var(--dr-surface)",
@@ -171,7 +197,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
         />
         <button
           type="submit"
-          className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90"
+          className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
           style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
         >
           Mulai
@@ -208,7 +234,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
                     <button
                       type="button"
                       onClick={() => setActiveId(c.id)}
-                      className="w-full rounded-xl px-3 py-2.5 text-left transition-colors"
+                      className="w-full rounded-xl px-3 py-2.5 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                       style={{
                         backgroundColor: active ? "var(--dr-surface-soft)" : "transparent",
                       }}
@@ -265,7 +291,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
                 return (
                   <div key={m.id} className={`flex ${isMine ? "justify-end" : "justify-start"}`}>
                     <div
-                      className="max-w-[80%] rounded-2xl px-4 py-2 text-sm leading-relaxed"
+                      className="max-w-[80%] rounded-2xl px-4 py-2 text-sm leading-relaxed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)]"
                       style={{
                         backgroundColor: isMine ? "var(--dr-forest)" : "var(--dr-surface-soft)",
                         color: isMine ? "var(--dr-on-primary)" : "var(--dr-ink)",
@@ -295,7 +321,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
                 value={draft}
                 onChange={(e) => setDraft(e.target.value)}
                 placeholder="Tulis pesan…"
-                className="flex-1 rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)]"
+                className="flex-1 rounded-full border px-4 py-2 text-sm outline-none transition-colors focus:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -305,7 +331,7 @@ export function MessagesClient({ currentUserId }: { currentUserId: string }) {
               <button
                 type="submit"
                 disabled={sending || !draft.trim()}
-                className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-40"
+                className="rounded-full px-4 py-2 text-xs font-medium transition-opacity hover:opacity-90 disabled:opacity-40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                 style={{ backgroundColor: "var(--dr-forest)", color: "var(--dr-on-primary)" }}
               >
                 Kirim

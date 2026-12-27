@@ -63,34 +63,41 @@ export default async function CommunitiesPage() {
       .is("deleted_at", null)
       .order("name", { ascending: true })
       .limit(120),
-    supabase
-      .from("community_members")
-      .select("community_id, user_id")
-      .eq("status", "active")
-      .limit(2000),
+    supabase.rpc("get_community_member_counts"),
   ]);
 
   const user = authRes.data.user;
   const list = (commRes.data ?? []) as CommunityRow[];
 
   let userCampus: string | null = null;
+  const joinedSet = new Set<string>();
   if (user) {
-    const { data: profile } = await supabase
-      .from("profiles")
-      .select("academic_affiliation")
-      .eq("id", user.id)
-      .maybeSingle();
-    userCampus = profile?.academic_affiliation ? String(profile.academic_affiliation) : null;
+    const [profileRes, myMembersRes] = await Promise.all([
+      supabase
+        .from("profiles")
+        .select("academic_affiliation")
+        .eq("id", user.id)
+        .maybeSingle(),
+      supabase
+        .from("community_members")
+        .select("community_id")
+        .eq("user_id", user.id)
+        .eq("status", "active"),
+    ]);
+    userCampus = profileRes.data?.academic_affiliation
+      ? String(profileRes.data.academic_affiliation)
+      : null;
+    for (const row of myMembersRes.data ?? []) {
+      joinedSet.add(String(row.community_id));
+    }
   }
 
   const countMap = new Map<string, number>();
-  const joinedSet = new Set<string>();
-  for (const row of membersRes.data ?? []) {
-    const cid = String(row.community_id);
-    countMap.set(cid, (countMap.get(cid) ?? 0) + 1);
-    if (user && String(row.user_id) === user.id) {
-      joinedSet.add(cid);
-    }
+  for (const row of (membersRes.data ?? []) as Array<{
+    community_id: string;
+    member_count: number;
+  }>) {
+    countMap.set(String(row.community_id), Number(row.member_count) || 0);
   }
 
   // 1. Dominion khusus wilayah universitas user
@@ -162,14 +169,14 @@ export default async function CommunitiesPage() {
     const replyCountMap = new Map<string, number>();
 
     if (postIds.length > 0) {
-      const { data: commentRows } = await supabase
-        .from("feed_comments_view")
-        .select("post_id")
-        .in("post_id", postIds)
-        .limit(500);
-      for (const r of commentRows ?? []) {
-        const pid = String(r.post_id);
-        replyCountMap.set(pid, (replyCountMap.get(pid) ?? 0) + 1);
+      const { data: commentRows } = await supabase.rpc("get_post_reply_counts", {
+        p_post_ids: postIds,
+      });
+      for (const r of (commentRows ?? []) as Array<{
+        post_id: string;
+        reply_count: number;
+      }>) {
+        replyCountMap.set(String(r.post_id), Number(r.reply_count) || 0);
       }
     }
 

@@ -72,7 +72,7 @@ export async function POST(
       return NextResponse.json({ ok: false, error: "Masuk dulu untuk memberi reaksi." }, { status: 401 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = toggleSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Tipe reaksi tidak valid." }, { status: 400 });

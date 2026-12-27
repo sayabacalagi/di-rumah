@@ -65,10 +65,10 @@ export function RankHandlePill({
   const clean = handle.replace(/^@+/, "");
 
   if (rank === 1 || rank === 2 || rank === 3) {
-    const pillClass = `dr-rank-pill dr-rank-pill-${rank} ${className}`.trim();
+    const pillClass = `dr-rank-pill dr-rank-pill-${rank} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] ${className}`.trim();
     const content = (
       <>
-        <Crown className="h-3 w-3 shrink-0" aria-hidden="true" />
+        <Crown className="h-3 w-3 shrink-0" strokeWidth={1.75} aria-hidden="true" />
         <span className="truncate">@{clean}</span>
       </>
     );

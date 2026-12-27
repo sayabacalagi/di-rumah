@@ -1,4 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
+import { resolveCatalogLesson } from "@/lib/materi/resolve-module";
 
 export interface DerivedPendingPosttestNotification {
   id: string;
@@ -7,14 +8,6 @@ export interface DerivedPendingPosttestNotification {
   payload: Record<string, string>;
   is_read: boolean;
   created_at: string;
-}
-
-function formatSlugLabel(slug: string): string {
-  return slug
-    .split("-")
-    .filter(Boolean)
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ");
 }
 
 export async function getPendingPosttestNotifications(
@@ -33,37 +26,33 @@ export async function getPendingPosttestNotifications(
 
     if (error || !data) return [];
 
-    return data.map((row) => {
-      const moduleSlug = String(row.module_slug ?? "");
-      const [branchSlug = "", lessonSlug = ""] = moduleSlug.split("/");
-      const raw =
-        row.raw_record && typeof row.raw_record === "object"
-          ? (row.raw_record as Record<string, unknown>)
-          : {};
-      const title =
-        typeof raw.lessonTitle === "string" && raw.lessonTitle.trim()
-          ? raw.lessonTitle.trim()
-          : formatSlugLabel(lessonSlug || moduleSlug);
-      const systemName =
-        typeof raw.systemName === "string" && raw.systemName.trim()
-          ? raw.systemName.trim()
-          : formatSlugLabel(branchSlug);
+    const notifications: DerivedPendingPosttestNotification[] = [];
 
-      return {
-        id: `pending-posttest:${moduleSlug}`,
+    for (const row of data) {
+      const moduleSlug = String(row.module_slug ?? "");
+      const resolved = resolveCatalogLesson(moduleSlug);
+      if (!resolved) continue;
+
+      notifications.push({
+        id: `pending-posttest:${resolved.fullSlug}`,
         type: "pending_posttest",
-        entity_id: moduleSlug,
+        entity_id: resolved.fullSlug,
         payload: {
-          moduleSlug,
-          title,
-          systemName,
-          href: branchSlug && lessonSlug ? `/materi/${branchSlug}/${lessonSlug}` : "/materi",
-          preview: "Pretest sudah selesai. Lanjutkan baca materi dan cek perkembanganmu lewat Posttest.",
+          moduleSlug: resolved.fullSlug,
+          title: resolved.title,
+          systemName: resolved.systemName,
+          href: resolved.href,
+          preview:
+            "Pretest sudah selesai. Lanjutkan baca materi dan cek perkembanganmu lewat Posttest.",
         },
         is_read: false,
-        created_at: String(row.updated_at || row.pretest_submitted_at || new Date().toISOString()),
-      };
-    });
+        created_at: String(
+          row.updated_at || row.pretest_submitted_at || new Date().toISOString()
+        ),
+      });
+    }
+
+    return notifications;
   } catch {
     return [];
   }

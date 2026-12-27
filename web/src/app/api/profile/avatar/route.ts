@@ -5,6 +5,36 @@ import { createAdminClient, createClient } from "@/lib/supabase/server";
 const ALLOWED_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
 const MAX_BYTES = 2 * 1024 * 1024;
 
+function detectImageMime(bytes: Uint8Array): "image/jpeg" | "image/png" | "image/webp" | null {
+  if (bytes.length < 12) return null;
+  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return "image/jpeg";
+  if (
+    bytes[0] === 0x89 &&
+    bytes[1] === 0x50 &&
+    bytes[2] === 0x4e &&
+    bytes[3] === 0x47 &&
+    bytes[4] === 0x0d &&
+    bytes[5] === 0x0a &&
+    bytes[6] === 0x1a &&
+    bytes[7] === 0x0a
+  ) {
+    return "image/png";
+  }
+  if (
+    bytes[0] === 0x52 &&
+    bytes[1] === 0x49 &&
+    bytes[2] === 0x46 &&
+    bytes[3] === 0x46 &&
+    bytes[8] === 0x57 &&
+    bytes[9] === 0x45 &&
+    bytes[10] === 0x42 &&
+    bytes[11] === 0x50
+  ) {
+    return "image/webp";
+  }
+  return null;
+}
+
 interface R2BucketLike {
   put(
     key: string,
@@ -41,9 +71,17 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok: false, error: "Ukuran foto maksimal 2 MB." }, { status: 400 });
     }
 
-    const ext = file.type === "image/png" ? "png" : file.type === "image/webp" ? "webp" : "jpg";
-    const objectKey = `avatars/${user.id}/avatar-${Date.now()}.${ext}`;
     const bytes = new Uint8Array(await file.arrayBuffer());
+    const detectedType = detectImageMime(bytes);
+    if (!detectedType) {
+      return NextResponse.json(
+        { ok: false, error: "Isi file bukan gambar JPG, PNG, atau WebP yang valid." },
+        { status: 400 }
+      );
+    }
+
+    const ext = detectedType === "image/png" ? "png" : detectedType === "image/webp" ? "webp" : "jpg";
+    const objectKey = `avatars/${user.id}/avatar-${Date.now()}.${ext}`;
 
     let avatarUrl: string;
 
@@ -60,7 +98,7 @@ export async function POST(req: Request) {
     if (r2Bucket) {
       await r2Bucket.put(objectKey, bytes, {
         httpMetadata: {
-          contentType: file.type,
+          contentType: detectedType,
           cacheControl: "public, max-age=31536000, immutable",
         },
       });
@@ -75,7 +113,7 @@ export async function POST(req: Request) {
       }
       const filePath = `${user.id}/avatar-${Date.now()}.${ext}`;
       const { error: uploadErr } = await admin.storage.from("avatars").upload(filePath, bytes, {
-        contentType: file.type,
+        contentType: detectedType,
         upsert: true,
       });
       if (uploadErr) {

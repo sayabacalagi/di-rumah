@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { ScrollChapterReveal } from "@/components/home/ScrollChapterReveal";
 import { SeyaEmotionsShowcase } from "@/components/home/SeyaEmotionsShowcase";
 import { TrakteerButton } from "@/components/support/TrakteerButton";
@@ -8,6 +9,7 @@ import {
   type MaterialRequestItem,
 } from "@/components/home/MaterialRequestSection";
 import homeStats from "@/generated/home-stats.json";
+import { resolveCatalogLesson } from "@/lib/materi/resolve-module";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
@@ -57,38 +59,29 @@ async function getResumeLesson(): Promise<ResumeLessonInfo | null> {
       .eq("user_id", user.id)
       .eq("completed", false)
       .order("updated_at", { ascending: false })
-      .limit(1);
+      .limit(10);
 
-    const row = data?.[0];
-    if (!row || !row.module_slug) return null;
+    for (const row of data ?? []) {
+      if (!row?.module_slug) continue;
+      const resolved = resolveCatalogLesson(String(row.module_slug));
+      if (!resolved) continue;
 
-    const parts = String(row.module_slug).split("/").filter(Boolean);
-    if (parts.length < 2) return null;
+      const statusLabel =
+        row.pretest_score !== null && row.posttest_score === null
+          ? "Pretest selesai · Lanjut baca & Posttest"
+          : row.posttest_score !== null
+            ? "Posttest belum dikunci · Lanjutkan"
+            : "Sedang dipelajari";
 
-    const [branchSlug, lessonSlug] = parts;
-    const raw = (row.raw_record ?? {}) as Record<string, unknown>;
-    const title =
-      typeof raw.lessonTitle === "string" && raw.lessonTitle.trim()
-        ? raw.lessonTitle.trim()
-        : formatSlugTitle(lessonSlug);
-    const systemName =
-      typeof raw.systemName === "string" && raw.systemName.trim()
-        ? raw.systemName.trim()
-        : formatSlugTitle(branchSlug);
+      return {
+        href: resolved.href,
+        title: resolved.title,
+        systemName: resolved.systemName,
+        statusLabel,
+      };
+    }
 
-    const statusLabel =
-      row.pretest_score !== null && row.posttest_score === null
-        ? "Pretest selesai · Lanjut baca & Posttest"
-        : row.posttest_score !== null
-          ? "Posttest belum dikunci · Lanjutkan"
-          : "Sedang dipelajari";
-
-    return {
-      href: `/materi/${branchSlug}/${lessonSlug}`,
-      title,
-      systemName,
-      statusLabel,
-    };
+    return null;
   } catch {
     return null;
   }
@@ -117,13 +110,13 @@ export default async function HomePage() {
           <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
             <Link
               href="/materi"
-              className="dr-btn-primary rounded-full px-7 py-3.5 text-sm font-semibold"
+              className="dr-btn-primary inline-flex min-h-[44px] items-center justify-center rounded-full px-7 py-3 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none"
             >
               Jelajahi Materi
             </Link>
             <Link
               href="/feed"
-              className="dr-btn-secondary rounded-full px-6 py-3.5 text-sm font-medium"
+              className="dr-btn-secondary inline-flex min-h-[44px] items-center justify-center rounded-full px-6 py-3 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] focus-visible:ring-offset-2 motion-reduce:transition-none"
             >
               Ke Feed
             </Link>
@@ -133,7 +126,7 @@ export default async function HomePage() {
             <div className="mx-auto max-w-xl pt-3 text-left">
               <Link
                 href={resumeLesson.href}
-                className="group flex items-center justify-between gap-4 rounded-2xl border px-4 py-3.5 transition-colors hover:border-[var(--dr-forest)]"
+                className="group flex items-center justify-between gap-4 rounded-2xl border px-4 py-3.5 transition-colors hover:border-[var(--dr-forest)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none"
                 style={{
                   borderColor: "var(--dr-border)",
                   backgroundColor: "var(--dr-surface)",
@@ -157,13 +150,14 @@ export default async function HomePage() {
                   </p>
                 </div>
                 <span
-                  className="shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-transform group-hover:translate-x-0.5"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-semibold transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
                   style={{
                     backgroundColor: "var(--dr-forest)",
                     color: "var(--dr-on-primary)",
                   }}
                 >
-                  Lanjut →
+                  <span>Lanjut</span>
+                  <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} aria-hidden="true" />
                 </span>
               </Link>
             </div>

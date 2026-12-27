@@ -66,7 +66,7 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
                 aria-label={`${t.label} (${counts[t.key]})`}
                 title={`${t.label} (${counts[t.key]})`}
                 onClick={() => setActiveTab(t.key)}
-                className="inline-flex h-10 w-10 cursor-pointer items-center justify-center gap-2 p-0 text-sm font-medium transition-all duration-200 sm:h-auto sm:w-auto sm:px-4 sm:py-2"
+                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center gap-2 p-0 text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none sm:h-auto sm:min-h-[38px] sm:w-auto sm:px-4 sm:py-2"
                 style={{
                   borderRadius: "var(--dr-radius-pill)",
                   backgroundColor: active ? "var(--dr-forest)" : "var(--dr-surface)",
@@ -75,7 +75,7 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
                   boxShadow: active ? "0 6px 18px -10px rgba(37, 76, 67, 0.55)" : "none",
                 }}
               >
-                <TabIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <TabIcon className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
                 <span className="hidden sm:inline">{t.label}</span>
                 <span
                   className="dr-tabular hidden px-2 py-0.5 text-[11px] font-semibold sm:inline"
@@ -108,7 +108,7 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
             <Link
               key={item.route}
               href={item.route}
-              className="group relative flex min-h-[124px] flex-col justify-between overflow-hidden p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--dr-forest)] hover:shadow-[0_14px_32px_-18px_rgba(37,76,67,0.28)]"
+              className="group relative flex min-h-[124px] flex-col justify-between overflow-hidden p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--dr-forest)] hover:shadow-[0_14px_32px_-18px_rgba(37,76,67,0.28)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--dr-forest)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
               style={{
                 borderRadius: "var(--dr-radius-card)",
                 backgroundColor: "var(--dr-surface)",
@@ -127,7 +127,7 @@ export function MirrorCatalogTabs({ branches }: { branches: MirrorBranchCard[] }
                   style={{ borderColor: "var(--dr-border)", color: "var(--dr-muted)" }}
                   aria-hidden="true"
                 >
-                  <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none" strokeWidth={1.75} />
                 </span>
               </div>
               <h2

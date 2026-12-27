@@ -9,7 +9,7 @@ const reportSchema = z.object({
 
 export async function POST(req: Request) {
   try {
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = reportSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json({ ok: false, error: "Tuliskan alasan laporan minimal 3 karakter." }, { status: 400 });

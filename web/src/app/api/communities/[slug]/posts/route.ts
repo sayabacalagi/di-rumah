@@ -35,7 +35,7 @@ export async function POST(
       return NextResponse.json({ ok: false, error: "Komunitas tidak ditemukan." }, { status: 404 });
     }
 
-    const body = await req.json();
+    const body = await req.json().catch(() => null);
     const parsed = postSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json(

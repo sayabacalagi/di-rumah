@@ -1,8 +1,33 @@
-import { getAllOrganSystems } from "@/lib/content/obsidian";
+import tree from "@/generated/folder-tree.json";
+import { hasActivePrePostest } from "@/lib/prepostest/catalog";
 
 export const dynamic = "force-dynamic";
 
 const BASE_URL = "https://di-rumah.com";
+
+type FileItem = { name: string; slug: string; path: string; kind: "md" | "quiz" };
+type DirNode = { name: string; slug: string; files?: FileItem[]; dirs?: DirNode[] };
+type BranchNode = {
+  root: string;
+  name: string;
+  slug: string;
+  route: string;
+  files?: FileItem[];
+  dirs?: DirNode[];
+};
+
+function collectMdFiles(dirs: DirNode[] = []): FileItem[] {
+  const out: FileItem[] = [];
+  for (const d of dirs) {
+    if (Array.isArray(d.files)) {
+      out.push(...d.files.filter((f) => f.kind === "md"));
+    }
+    if (Array.isArray(d.dirs)) {
+      out.push(...collectMdFiles(d.dirs));
+    }
+  }
+  return out;
+}
 
 function escapeXml(str: string): string {
   return str
@@ -15,27 +40,38 @@ function escapeXml(str: string): string {
 
 export async function GET() {
   const lastmod = new Date().toISOString();
-  const urls: Array<{ loc: string; changefreq: string; priority: string }> = [
-    { loc: BASE_URL, changefreq: "daily", priority: "1.0" },
-    { loc: `${BASE_URL}/materi`, changefreq: "weekly", priority: "0.9" },
-    { loc: `${BASE_URL}/feed`, changefreq: "daily", priority: "0.8" },
-    { loc: `${BASE_URL}/communities`, changefreq: "weekly", priority: "0.7" },
-    { loc: `${BASE_URL}/ranking`, changefreq: "daily", priority: "0.6" },
-  ];
+  const seen = new Set<string>();
+  const urls: Array<{ loc: string; changefreq: string; priority: string }> = [];
 
-  const systems = getAllOrganSystems();
-  for (const sys of systems) {
-    urls.push({
-      loc: `${BASE_URL}/materi/${sys.slug}`,
-      changefreq: "weekly",
-      priority: "0.85",
-    });
-    for (const lesson of sys.lessons) {
-      urls.push({
-        loc: `${BASE_URL}/materi/${sys.slug}/${lesson.slug}`,
-        changefreq: "monthly",
-        priority: "0.75",
-      });
+  const pushUrl = (loc: string, changefreq: string, priority: string) => {
+    if (seen.has(loc)) return;
+    seen.add(loc);
+    urls.push({ loc, changefreq, priority });
+  };
+
+  pushUrl(BASE_URL, "daily", "1.0");
+  pushUrl(`${BASE_URL}/materi`, "weekly", "0.9");
+  pushUrl(`${BASE_URL}/neverending`, "weekly", "0.8");
+  pushUrl(`${BASE_URL}/feed`, "daily", "0.8");
+  pushUrl(`${BASE_URL}/communities`, "weekly", "0.7");
+  pushUrl(`${BASE_URL}/ranking`, "daily", "0.6");
+
+  const branches = ((tree as { branches?: BranchNode[] }).branches ?? []);
+  for (const branch of branches) {
+    pushUrl(`${BASE_URL}/materi/${encodeURIComponent(branch.slug)}`, "weekly", "0.85");
+
+    const mdFiles = [
+      ...(branch.files ?? []).filter((f) => f.kind === "md"),
+      ...collectMdFiles(branch.dirs ?? []),
+    ];
+
+    for (const file of mdFiles) {
+      if (!hasActivePrePostest(branch.slug, file.slug, file.name)) continue;
+      pushUrl(
+        `${BASE_URL}/materi/${encodeURIComponent(branch.slug)}/${encodeURIComponent(file.slug)}`,
+        "monthly",
+        "0.75"
+      );
     }
   }
 
