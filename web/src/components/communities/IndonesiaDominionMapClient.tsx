@@ -238,7 +238,7 @@ export function IndonesiaDominionMapClient({
                 color: "var(--dr-muted)",
                 transform: menuOpen ? "rotate(180deg)" : "rotate(0deg)",
               }}
-            />
+             strokeWidth={1.75} />
           </button>
 
           {menuOpen && (
@@ -262,7 +262,7 @@ export function IndonesiaDominionMapClient({
                     backgroundColor: "var(--dr-surface)",
                   }}
                 >
-                  <Search className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-muted)" }} />
+                  <Search className="h-3.5 w-3.5 shrink-0" style={{ color: "var(--dr-muted)" }}  strokeWidth={1.75} />
                   <input
                     type="text"
                     autoFocus
@@ -279,7 +279,7 @@ export function IndonesiaDominionMapClient({
                       aria-label="Hapus pencarian"
                       style={{ color: "var(--dr-muted)" }}
                     >
-                      <X className="h-3.5 w-3.5" />
+                      <X className="h-3.5 w-3.5"  strokeWidth={1.75} />
                     </button>
                   )}
                 </div>

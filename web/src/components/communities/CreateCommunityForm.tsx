@@ -90,7 +90,7 @@ export function CreateCommunityForm({ isLoggedIn }: { isLoggedIn: boolean }) {
           color: "var(--dr-on-primary, #ffffff)",
         }}
       >
-        <Plus className="h-4 w-4" aria-hidden="true" />
+        <Plus className="h-4 w-4" aria-hidden="true"  strokeWidth={1.75} />
         <span>Buat Komunitas</span>
       </button>
 
@@ -136,7 +136,7 @@ export function CreateCommunityForm({ isLoggedIn }: { isLoggedIn: boolean }) {
                   backgroundColor: "var(--dr-paper)",
                 }}
               >
-                <X className="h-4 w-4" />
+                <X className="h-4 w-4"  strokeWidth={1.75} />
               </button>
             </div>
 

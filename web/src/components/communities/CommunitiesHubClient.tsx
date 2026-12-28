@@ -115,7 +115,7 @@ export function CommunitiesHubClient({
               backgroundColor: "var(--dr-surface)",
             }}
           >
-            <Search className="h-4 w-4 shrink-0" style={{ color: "var(--dr-muted)" }} aria-hidden="true" />
+            <Search className="h-4 w-4 shrink-0" style={{ color: "var(--dr-muted)" }} aria-hidden="true"  strokeWidth={1.75} />
             <input
               type="text"
               value={query}
@@ -131,7 +131,7 @@ export function CommunitiesHubClient({
                 aria-label="Hapus pencarian"
                 style={{ color: "var(--dr-muted)" }}
               >
-                <X className="h-3.5 w-3.5" />
+                <X className="h-3.5 w-3.5"  strokeWidth={1.75} />
               </button>
             )}
           </div>
@@ -289,7 +289,7 @@ export function CommunitiesHubClient({
                   <div className="flex items-center justify-between text-[11px]" style={{ color: "var(--dr-muted)" }}>
                     <span className="truncate font-medium">{t.authorLabel}</span>
                     <span className="dr-tabular inline-flex shrink-0 items-center gap-1 font-semibold" style={{ color: "var(--dr-forest)" }}>
-                      <MessageSquare className="h-3 w-3" aria-hidden="true" />
+                      <MessageSquare className="h-3 w-3" aria-hidden="true"  strokeWidth={1.75} />
                       {t.replyCount} balasan
                     </span>
                   </div>
