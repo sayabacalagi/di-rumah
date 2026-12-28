@@ -20,7 +20,7 @@ C. Penurunan vaskularitas serviks dan pengecilan ukuran rahim sejak minggu ke-12
 D. Fase involusi dan pelepasan plasenta sebelum kontraksi Braxton Hicks terjadi
 E. Hanya pelunakan serviks tanpa adanya fase tenang (quiescence) rahim
 
-3. Empat teori utama mengenai inisiasi persalinan menurut bagian regulasi fisiologis dan biokimia (9.2.1) meliputi…
+3. Empat teori utama mengenai inisiasi persalinan menurut bagian regulasi fisiologis dan biokimia meliputi…
 A. Hilangnya faktor pemelihara kehamilan, sintesis faktor penginduksi persalinan, faktor kematangan janin, dan peran uterotonin
 B. Hanya teori tekanan gravitasi, teori berat badan ibu, teori ukuran panggul, dan teori anemia
 C. Hanya penurunan kalsium darah dan penghambatan hormon oksitosin
@@ -55,7 +55,7 @@ C. Progesteron meningkatkan sintesis prostaglandin dan mengaktifkan voltage-gate
 D. Progesteron merangsang sekresi endothelin-1 secara langsung pada fase stimulasi
 E. Progesteron menginduksi pematangan paru janin secara langsung tanpa melibatkan kortisol
 
-8. Pasangan empat fase regulasi aktivitas uterus (9.2.2) dengan faktor-faktor utamanya yang SELURUHNYA tepat adalah…
+8. Pasangan empat fase regulasi aktivitas uterus dengan faktor-faktor utamanya yang SELURUHNYA tepat adalah…
 A. 1. Quiescence (progesteron, relaksin, nitric oxide, cAMP) → 2. Aktivasi (estrogen, prostaglandin, connexin 43) → 3. Stimulasi (oksitosin, prostaglandin, endothelin-1) → 4. Involusi (oksitosin, prostaglandin)
 B. 1. Quiescence (oksitosin, endothelin-1) → 2. Aktivasi (progesteron, NO, cAMP) → 3. Stimulasi (relaksin) → 4. Involusi (progesteron)
 C. 1. Aktivasi (cAMP, relaksin) → 2. Quiescence (connexin 43) → 3. Involusi (endothelin-1) → 4. Stimulasi (progesteron)
@@ -83,14 +83,14 @@ C. Hanya peningkatan kadar progesteron murni yang memicu pematangan serviks
 D. Kortisol janin berfungsi menghambat sintesis prostaglandin dan menunda maturasi paru
 E. Sitokin pro-inflamasi berfungsi mempertahankan fase quiescence sepanjang kehamilan
 
-12. Terkait kontribusi janin pada usia kehamilan (9.2.3), bagaimana peran aksis HPA–plasenta pada manusia serta sifat umpan balik dan dinamika kadar CRH plasenta?
+12. Terkait kontribusi janin pada usia kehamilan, bagaimana peran aksis HPA–plasenta pada manusia serta sifat umpan balik dan dinamika kadar CRH plasenta?
 A. Aktivasi human fetal HPA–placental axis penting pada persalinan normal (aktivasi prematur dapat menyebabkan persalinan prematur); CRH disintesis di plasenta, membentuk umpan balik positif dengan kortisol (Fetal–Placental Clock), kadar plasma maternal rendah di trimester 1 lalu meningkat hingga puncak saat persalinan dan menurun pascapersalinan, sehingga kecepatan kenaikannya menjadi prediktor akurat outcome kehamilan
 B. CRH plasenta membentuk umpan balik negatif dengan kortisol sehingga kadarnya terus turun sejak trimester pertama hingga nol saat persalinan
 C. Aktivasi prematur aksis HPA–plasenta manusia mencegah persalinan prematur dan selalu memicu serotinus
 D. CRH hanya diproduksi oleh kelenjar tiroid ibu dan tidak mencerminkan Fetal–Placental Clock
 E. Kadar CRH plasenta mencapai titik tertinggi pada pascapersalinan minggu ke-6
 
-13. Tiga karakteristik His Sempurna (9.2.4), titik awal mulainya gelombang kontraksi, serta kecepatan rambatan gelombang kontraksi uterus secara berturut-turut adalah…
+13. Tiga karakteristik His Sempurna, titik awal mulainya gelombang kontraksi, serta kecepatan rambatan gelombang kontraksi uterus secara berturut-turut adalah…
 A. Asimetris, terkuat di segmen bawah rahim, tanpa relaksasi; mulai dari serviks dengan kecepatan 10 cm/detik
 B. Kontraksi simetris, terkuat di fundus uteri, dan diikuti relaksasi; gelombang mulai dari sudut tuba falopi (bergerak ke dalam & bawah menyebar ke seluruh uterus, puncak simultan di fundus, diikuti relaksasi dan retraksi) dengan kecepatan 2 cm per detik
 C. Kontraksi terkuat di ostium eksternum dengan kecepatan 0,2 cm per detik tanpa retraksi otot

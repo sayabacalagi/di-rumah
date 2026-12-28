@@ -161,7 +161,7 @@ $$\rightarrow \text{Puncak di fundus uteri (puncak kontraksi simultan)} \rightar
 > [!tip] Kata Seya
 > **Empat angka fisika His di Chapter 4 wajib hafal:** Kecepatan rambatan gelombang kontraksi = **$2\text{ cm/detik}$** (mulai dari **sudut tuba falopi**, puncak serentak terkuat di **fundus uteri**) · Frekuensi his persalinan = **$2\text{–}4\times/10\text{ menit}$** · Durasi meningkat dari **$20$ detik $\rightarrow 60\text{–}90$ detik** · Amplitudo akhir Kala I mencapai **$60\text{ mmHg}$**!
 
-**Jangkar Klinis Fisiologi & Inisiasi Persalinan (`[OBS.PHY]`):**  
+**Jangkar Klinis Fisiologi & Inisiasi Persalinan:**  
 - **Tahap Awal & Teori:** $5$ tahap persalinan; *quiescence* & pelunakan serviks (*barrier* infeksi, perubahan matriks ekstraselular); $4$ teori inisiasi (hilangnya pemelihara, sintesis penginduksi, kematangan janin, uterotonin).  
 - **Molekuler & Hormon:** $\uparrow \text{Ca}^{2+} \rightarrow \text{Ca}^{2+}\text{-kalmodulin} \rightarrow \text{MLCK} \rightarrow$ fosforilasi MLC $\rightarrow$ aktin–miosin; *gap junction* ($2$ *connexons* $\times 6$ *connexin*; tipe **$26, 40, 43, 45$**); influks leukosit & $\uparrow \text{IL-8}$ postpartum; progesteron $\rightarrow \uparrow \text{ZEB1} \rightarrow \downarrow \text{CAPs}$ (*connexin* $43$ & OTR); estrogen *up-regulation* OTR.  
 - **4 Fase & CRH:** *Quiescence* (P, relaksin, NO, cAMP) $\rightarrow$ Aktivasi (E, PG, Cx43) $\rightarrow$ Stimulasi (OT, PG, endothelin-1) $\rightarrow$ Involusi (OT, PG); *human fetal HPA–placental axis* & **positive feedback CRH plasenta $\leftrightarrow$ kortisol** (*Fetal–Placental Clock*).  
@@ -170,7 +170,7 @@ $$\rightarrow \text{Puncak di fundus uteri (puncak kontraksi simultan)} \rightar
 ---
 
 ## REFERENCES
-[^1]: Cunningham FG, Leveno KJ, Bloom SL, et al. *Williams Obstetrics* & *Obstetri Fisiologi* — Modul `[OBS.PHY] Fisiologi & Inisiasi Persalinan` (9.2.1 Regulasi Biokimia, 9.2.2 Stimulasi Uterus, 9.2.3 Kontribusi Janin & CRH, dan 9.2.4 His).
+[^1]: Cunningham FG, Leveno KJ, Bloom SL, et al. *Williams Obstetrics* & *Obstetri Fisiologi* — Modul Fisiologi & Inisiasi Persalinan.
 
 > [!redflag] Red Flag Intrapartum & Pascasalin
 > - **Gawat janin:** deselerasi lambat berulang, deselerasi variabel berat, atau bradikardia janin menetap — segera evaluasi resusitasi intrauterin dan kesiapan terminasi.
