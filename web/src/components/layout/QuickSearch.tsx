@@ -331,7 +331,7 @@ export function QuickSearch() {
         onClick={openSearch}
         aria-label="Cari materi cepat"
         title="Cari materi (⌘K)"
-        className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border transition-colors hover:opacity-80 active:scale-95 sm:w-auto sm:gap-2 sm:px-3"
+        className="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center whitespace-nowrap rounded-full border transition-colors hover:opacity-80 active:scale-95 sm:w-auto sm:gap-2 sm:px-3"
         style={{
           borderColor: "var(--dr-border)",
           backgroundColor: "var(--dr-surface)",
@@ -339,9 +339,9 @@ export function QuickSearch() {
         }}
       >
         <Search className="h-4 w-4 shrink-0" style={{ color: "var(--dr-ink)" }} />
-        <span className="hidden text-xs sm:inline">Cari materi…</span>
+        <span className="hidden whitespace-nowrap text-xs sm:inline">Cari materi…</span>
         <kbd
-          className="hidden rounded border px-1.5 py-0.5 font-sans text-[10px] font-medium md:inline"
+          className="hidden shrink-0 rounded border px-1.5 py-0.5 font-sans text-[10px] font-medium md:inline"
           style={{
             borderColor: "var(--dr-divider)",
             backgroundColor: "var(--dr-paper)",
