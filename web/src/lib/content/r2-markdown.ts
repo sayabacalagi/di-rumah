@@ -39,7 +39,7 @@ function getEdgeCache(): Cache | null {
 }
 
 function buildEdgeCacheRequest(cleanKey: string): Request {
-  return new Request(`https://r2-md-cache.di-rumah.internal/v3/${encodeURIComponent(cleanKey)}`, {
+  return new Request(`https://r2-md-cache.di-rumah.internal/v4/${encodeURIComponent(cleanKey)}`, {
     method: "GET",
   });
 }

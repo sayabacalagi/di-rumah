@@ -1098,10 +1098,7 @@ a:hover > .dr-arrow-glide {
 }
 
 .dr-article-content .dr-math-inline {
-  display: inline-block;
-  border-radius: 5px;
-  background-color: rgba(37, 76, 67, 0.07);
-  padding: 0.04em 0.34em;
+  display: inline;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 0.96em;
   color: var(--dr-ink);
@@ -1459,10 +1456,6 @@ a:hover > .dr-arrow-glide {
 }
 
 /* Paritas Mode Gelap */
-[data-theme="dark"] .dr-article-content .dr-math-inline {
-  background-color: rgba(78, 159, 135, 0.16);
-}
-
 [data-theme="dark"] .dr-article-content .dr-seya-callout {
   border-color: rgba(78, 159, 135, 0.28);
   background: linear-gradient(135deg, rgba(35, 46, 41, 0.92) 0%, var(--dr-surface) 100%);
