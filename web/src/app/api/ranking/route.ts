@@ -48,7 +48,11 @@ export async function GET(req: Request) {
       currentUserId,
     });
 
-    return NextResponse.json({ ok: true, ...data });
+    const headers: Record<string, string> = hasAuthCookie
+      ? { "Cache-Control": "private, no-store, max-age=0" }
+      : { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=60" };
+
+    return NextResponse.json({ ok: true, ...data }, { headers });
   } catch (err) {
     console.error("[api/ranking]", err);
     return NextResponse.json(
